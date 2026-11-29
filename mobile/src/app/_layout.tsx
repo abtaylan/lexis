@@ -142,11 +142,19 @@ export default function RootLayout() {
         return;
       }
       // Yaş ekranı gösterilecek -- RootNavigator henüz mount olmadığı
-      // için (bkz. asağıdaki render) native splash'i burada kapatmazsak
-      // AgeGateScreen hiç görünmez, kullanıcı native splash'te takılı
-      // kalır (RootNavigator'ın kendi hideAsync çağrısı sadece
-      // 'resolved' durumunda mount olduğu için çalışmaz).
-      SplashScreen.hideAsync().catch(() => {});
+      // için (bkz. asağıdaki render) native splash'i BURADA DEĞİL,
+      // AgeGateScreen'in kendi mount effect'inde kapatıyoruz (bkz. 29
+      // Kasım 2026 notu, AgeGateScreen.tsx). Eskiden hideAsync() burada,
+      // ageGateStatus 'needed' olur olmaz çağrılıyordu -- ama bu noktada
+      // ThemeProvider/LocaleProvider henüz kendi AsyncStorage
+      // okumalarını bitirmemiş olabilir (ikisi de `!loaded` iken `null`
+      // döner), bu yüzden splash kapanıp AgeGateScreen GERÇEKTEN
+      // boyanana kadar ekranda 1-3 saniyelik BOŞ/BEYAZ bir yanıp sönme
+      // oluyordu -- kullanıcı bunu "hatalı yaş girme görünümü çıkıyor,
+      // birkaç saniye sonra doğru ekran geliyor" diye bildirdi. Artık
+      // splash'i, tüm provider zinciri gerçekten render ETTİKTEN sonra
+      // (AgeGateScreen mount olduğunda) kapatıyoruz -- RootNavigator'ın
+      // 'resolved' dalında zaten yaptığı ile AYNI desen.
       setAgeGateStatus('needed');
     };
 
@@ -166,7 +174,8 @@ export default function RootLayout() {
         } else if (!AGE_GATE_ENABLED) {
           resolveWithDefault();
         } else {
-          SplashScreen.hideAsync().catch(() => {});
+          // 29 Kasım 2026: hideAsync() burada da kaldırıldı -- bkz.
+          // proceedAsNeeded() içindeki yukarıdaki not.
           setAgeGateStatus('needed');
         }
       })
