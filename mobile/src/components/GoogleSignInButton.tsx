@@ -136,12 +136,39 @@ export function GoogleSignInButton({ onError, onStart, onFinish }: Props) {
     try {
       await GoogleSignin.hasPlayServices({ showPlayServicesUpdateDialog: true });
       const response = await GoogleSignin.signIn();
-      if (!isSuccessResponse(response) || !response.data.idToken) {
+      if (!isSuccessResponse(response)) {
         onError(t('googleSignInFailedMsg'));
         return;
       }
 
-      const res = await authApi.googleSignIn({ id_token: response.data.idToken });
+      // ACIL DUZELTME (29 Kasim 2026, "hesap secici aciliyor ama hemen
+      // 'Google ile giris basarisiz' hatasi veriyor, backend'e/Supabase'e
+      // HICBIR istek gitmiyor" olayi): Android'de yeni Credential Manager
+      // tabanli native akista signIn() basarili donup hesap secici
+      // acilabiliyor ama response.data.idToken bazen null geliyor --
+      // bu, kutuphanenin kendi TypeScript tipinde de belgelenmis bilinen
+      // bir durum (User.idToken: `string | null`, ama GetTokensResponse.
+      // idToken HER ZAMAN dolu bir `string`). Onceden bu durumda dogrudan
+      // hata gosteriliyordu, authApi.googleSignIn() hic cagrilmiyordu --
+      // bu yuzden Supabase auth loglarinda hicbir Google denemesi
+      // gorunmuyordu. Simdi idToken bos gelirse GoogleSignin.getTokens()
+      // ile ayrica cekmeyi deniyoruz.
+      let idToken = response.data.idToken;
+      if (!idToken) {
+        try {
+          const tokens = await GoogleSignin.getTokens();
+          idToken = tokens.idToken;
+        } catch (tokenError) {
+          console.error('GoogleSignIn getTokens fallback error:', tokenError);
+        }
+      }
+
+      if (!idToken) {
+        onError(t('googleSignInFailedMsg'));
+        return;
+      }
+
+      const res = await authApi.googleSignIn({ id_token: idToken });
 
       await loginToStore(res.access_token, res.refresh_token, {
         id: res.user.id,
@@ -161,6 +188,7 @@ export function GoogleSignInButton({ onError, onStart, onFinish }: Props) {
       router.replace('/(app)/dashboard');
     } catch (e: unknown) {
       if (isErrorWithCode(e) && e.code === statusCodes.SIGN_IN_CANCELLED) return;
+      console.error('GoogleSignIn error:', e);
       onError(t('googleSignInFailedMsg'));
     } finally {
       onFinish?.();
