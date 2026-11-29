@@ -4,7 +4,7 @@
 // olmayan yeni ekranlar için 9 dilin hepsinde çeviri (OTP doğrulama, şifre
 // sıfırlama, push bildirim izni soft-ask ekranı, ağ/oturum durumu mesajları).
 // Web'deki page-local STRINGS deseniyle aynı yaklaşım (bkz. game/page.tsx).
-import type { Locale } from './locales';
+import type { UiLocale } from './locales';
 
 export interface MobileStrings {
   otpTitle: string;
@@ -94,7 +94,7 @@ export interface MobileStrings {
   ageGateInvalidYear: string;
 }
 
-export const MOBILE_STRINGS: Record<Locale, MobileStrings> = {
+export const MOBILE_STRINGS: Record<UiLocale, MobileStrings> = {
   tr: {
     otpTitle: 'Doğrulama Kodu',
     otpSubtitleTpl: '{email} adresine gönderilen 6 haneli kodu gir.',
@@ -774,5 +774,74 @@ export const MOBILE_STRINGS: Record<Locale, MobileStrings> = {
     ageGateYearLabel: 'Ano de nascimento',
     ageGateYearPlaceholder: 'ex. 2010',
     ageGateInvalidYear: 'Introduz um ano de nascimento válido.',
+  },
+
+  nl: {
+    otpTitle: 'Verificatiecode',
+    otpSubtitleTpl: 'Voer de 6-cijferige code in die naar {email} is gestuurd.',
+    otpCodeLabel: 'Code',
+    otpVerifyBtn: 'Verifiëren',
+    otpVerifyingBtn: 'Verifiëren…',
+    otpResendBtn: 'Code opnieuw sturen',
+    otpResendCooldownTpl: 'Opnieuw sturen ({n}s)',
+    otpWrongCode: 'Onjuiste of verlopen code.',
+    otpBackBtn: 'Terug',
+    forgotTitle: 'Wachtwoord vergeten',
+    forgotSubtitle: 'Voer je geregistreerde e-mailadres in en we sturen je een resetcode.',
+    forgotEmailSentMsg: 'Als dit e-mailadres geregistreerd is, is er een resetcode verstuurd.',
+    forgotSubmitBtn: 'Code versturen',
+    backToLoginBtn: 'Terug naar inloggen',
+    resetTitle: 'Wachtwoord resetten',
+    resetCodeLabel: 'Resetcode',
+    resetNewPasswordLabel: 'Nieuw wachtwoord',
+    resetSubmitBtn: 'Wachtwoord bijwerken',
+    resetSuccessMsg: 'Je wachtwoord is bijgewerkt. Je kunt nu inloggen.',
+    networkOfflineMsg: 'Geen internetverbinding.',
+    sessionExpiredMsg: 'Je sessie is verlopen, log opnieuw in.',
+    genericRetryBtn: 'Opnieuw proberen',
+    genericErrorMsg: 'Er is iets misgegaan.',
+    notifPermTitle: 'Blijf op de hoogte',
+    notifPermDesc: 'Weet wanneer vrienden contact zoeken, er een bericht binnenkomt of het tijd is om te studeren.',
+    notifPermAllowBtn: 'Toestaan',
+    notifPermLaterBtn: 'Later',
+    gameTabLabel: 'Spel',
+    logoutConfirmMsg: 'Weet je zeker dat je wilt uitloggen?',
+    logoutConfirmYes: 'Uitloggen',
+    phase3SectionLabel: 'Sociaal & competitie',
+    confirmYesDestructive: 'Ja, verwijderen',
+    deleteAccountBtn: 'Mijn account verwijderen',
+    deleteAccountConfirmMsg: 'Deze actie kan niet ongedaan worden gemaakt. Je account en al je gegevens (woorden, voortgang, berichten) worden definitief verwijderd.',
+    resetProgressBtn: 'Al mijn gegevens resetten',
+    resetProgressConfirmMsg: 'Je woordenpool, niveau, studieprogramma en studienotities worden definitief verwijderd. Je account wordt niet verwijderd, maar dit kan niet ongedaan worden gemaakt.',
+    deleteAccountSuccessMsg: 'Je account is verwijderd.',
+    registerStepAccount: 'Accountgegevens',
+    registerStepLanguage: 'Taalkeuze',
+    continueBtn: 'Doorgaan',
+    themeSectionTitle: 'Uiterlijk',
+    themeLight: 'Licht',
+    themeDark: 'Donker',
+    themeSystem: 'Systeem',
+    referralSectionTitle: 'Nodig een vriend uit',
+    referralSectionDesc: 'Deel je code: zodra je vriend een reeks van 3 dagen haalt, krijg jij +30 XP en 3 dagen gratis Premium, en je vriend +15 XP.',
+    referralYourCodeLabel: 'Jouw uitnodigingscode',
+    referralCopyBtn: 'Kopiëren',
+    referralCopiedLabel: 'Gekopieerd!',
+    referralShareBtn: 'Delen',
+    referralInvitedStatTpl: '{n} mensen uitgenodigd',
+    referralRewardedStatTpl: '{n} beloningen verdiend',
+    referralListEmpty: 'Je hebt nog niemand uitgenodigd.',
+    referralListEmptySub: 'Mensen die je uitnodigt, verschijnen hier zodra je je code deelt.',
+    referralPendingStatus: 'In afwachting',
+    referralRewardedStatus: 'Beloond',
+    referralAnonymousUser: 'Anonieme gebruiker',
+    referralDashboardCta: 'Nu uitnodigen',
+    referralCodeFieldLabel: 'Uitnodigingscode (optioneel)',
+    referralCodeFieldPlaceholder: 'bijv. A1B2C3D4',
+    referralCodeAppliedHint: 'Je doet mee via de uitnodiging van een vriend 🎉',
+    ageGateTitle: 'Hoe oud ben je?',
+    ageGateDesc: 'We hebben je geboortejaar nodig om advertenties en inhoud op je leeftijd af te stemmen.',
+    ageGateYearLabel: 'Geboortejaar',
+    ageGateYearPlaceholder: 'bijv. 2010',
+    ageGateInvalidYear: 'Voer een geldig geboortejaar in.',
   },
 };

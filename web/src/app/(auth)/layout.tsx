@@ -8,10 +8,10 @@ import { useAuth } from '@/store/auth';
 import { useLocale, LOCALE_META } from '@/lib/i18n';
 
 function LanguageSwitcher() {
-  const { locale, setLocale, t } = useLocale();
+  const { uiLocale, setLocale, t } = useLocale();
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
-  const current = LOCALE_META.find((l) => l.code === locale) ?? LOCALE_META[0];
+  const current = LOCALE_META.find((l) => l.code === uiLocale) ?? LOCALE_META[0];
 
   useEffect(() => {
     const onClick = (e: MouseEvent) => {
@@ -42,7 +42,7 @@ function LanguageSwitcher() {
               type="button"
               onClick={() => { setLocale(l.code); setOpen(false); }}
               className={`w-full flex items-center gap-2 px-3 py-2 text-sm text-left transition-colors ${
-                l.code === locale ? 'bg-sky-50 dark:bg-sky-500/10 text-sky-700 dark:text-sky-400 font-medium' : 'text-slate-600 dark:text-slate-300 hover:bg-slate-50 hover:dark:bg-slate-800'
+                l.code === uiLocale ? 'bg-sky-50 dark:bg-sky-500/10 text-sky-700 dark:text-sky-400 font-medium' : 'text-slate-600 dark:text-slate-300 hover:bg-slate-50 hover:dark:bg-slate-800'
               }`}
             >
               <span>{l.flag}</span>

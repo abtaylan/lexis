@@ -6,18 +6,18 @@
 import React, { createContext, useContext, useEffect, useMemo, useState } from 'react';
 import { I18nManager } from 'react-native';
 import { bulkStorage } from '@/utils/storage';
-import { LOCALE_META, RTL_LOCALES, type Locale } from './locales';
+import { LOCALE_META, RTL_LOCALES, type Locale, type UiLocale } from './locales';
 import translationsJson from './translations.json';
 import { MOBILE_STRINGS, type MobileStrings } from './mobileStrings';
 import { GAME_STRINGS, type GameStrings } from './gameStrings';
 import { EXAM_STRINGS, type ExamStrings } from './examStrings';
 import { XP_LABELS, LB_LABELS, BADGE_LABELS } from './dashboardStrings';
 
-export type { Locale };
+export type { Locale, UiLocale };
 export { LOCALE_META };
 
 type CentralDict = (typeof translationsJson)['tr'];
-const centralDict = translationsJson as unknown as Record<Locale, CentralDict>;
+const centralDict = translationsJson as unknown as Record<UiLocale, CentralDict>;
 
 const STORAGE_KEY = 'lexis_ui_locale';
 const DEFAULT_LOCALE: Locale = 'tr';
@@ -31,9 +31,17 @@ function interpolate(template: string, vars?: Record<string, string | number>): 
   return out;
 }
 
+// nl gibi henüz ekran-bazlı sözlüğü olmayan arayüz dilleri için etkin dil: İngilizce.
+function toEffectiveLocale(l: UiLocale): Locale {
+  return l === 'nl' ? 'en' : l;
+}
+
 interface LocaleContextType {
+  /** Ekran-bazlı sözlükleri indekslemekte kullanılan etkin dil (nl → en). */
   locale: Locale;
-  setLocale: (l: Locale) => void;
+  /** Kullanıcının seçtiği arayüz dili (nl dahil). */
+  uiLocale: UiLocale;
+  setLocale: (l: UiLocale) => void;
   isRTL: boolean;
   /** Merkezi sözlük (web ile ortak) — dashboard/kelimeler/program/profil/auth metinleri. */
   t: (key: keyof CentralDict, vars?: Record<string, string | number>) => string;
@@ -51,27 +59,28 @@ interface LocaleContextType {
 const LocaleContext = createContext<LocaleContextType | null>(null);
 
 export function LocaleProvider({ children }: { children: React.ReactNode }) {
-  const [locale, setLocaleState] = useState<Locale>(DEFAULT_LOCALE);
+  const [uiLocale, setLocaleState] = useState<UiLocale>(DEFAULT_LOCALE);
+  const locale = toEffectiveLocale(uiLocale);
   const [loaded, setLoaded] = useState(false);
 
   useEffect(() => {
     (async () => {
       const saved = await bulkStorage.getItem(STORAGE_KEY);
       if (saved && LOCALE_META.some((l) => l.code === saved)) {
-        setLocaleState(saved as Locale);
+        setLocaleState(saved as UiLocale);
       }
       setLoaded(true);
     })();
   }, []);
 
-  const setLocale = (l: Locale) => {
+  const setLocale = (l: UiLocale) => {
     setLocaleState(l);
     bulkStorage.setItem(STORAGE_KEY, l);
     // NOT: I18nManager.forceRTL tam düzen (layout) çevirisi için uygulamanın
     // yeniden başlatılmasını gerektirir. Faz 1'de sadece metin hizalaması
     // isRTL bayrağıyla ekranlarda elle yönetiliyor; tam native RTL flip
     // ileride (Expo Updates reload ile) eklenebilir.
-    const wantsRTL = RTL_LOCALES.includes(l);
+    const wantsRTL = RTL_LOCALES.includes(toEffectiveLocale(l));
     if (I18nManager.isRTL !== wantsRTL) {
       try {
         I18nManager.allowRTL(wantsRTL);
@@ -84,10 +93,11 @@ export function LocaleProvider({ children }: { children: React.ReactNode }) {
   const isRTL = RTL_LOCALES.includes(locale);
 
   const value = useMemo<LocaleContextType>(() => {
-    const dict = centralDict[locale] ?? centralDict[DEFAULT_LOCALE];
-    const mdict = MOBILE_STRINGS[locale] ?? MOBILE_STRINGS[DEFAULT_LOCALE];
+    const dict = centralDict[uiLocale] ?? centralDict[DEFAULT_LOCALE];
+    const mdict = MOBILE_STRINGS[uiLocale] ?? MOBILE_STRINGS[DEFAULT_LOCALE];
     return {
       locale,
+      uiLocale,
       setLocale,
       isRTL,
       t: (key, vars) => interpolate(String(dict[key] ?? ''), vars),
@@ -99,7 +109,7 @@ export function LocaleProvider({ children }: { children: React.ReactNode }) {
       badgeLabels: BADGE_LABELS[locale] ?? BADGE_LABELS[DEFAULT_LOCALE],
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [locale, isRTL]);
+  }, [locale, uiLocale, isRTL]);
 
   if (!loaded) return null;
 

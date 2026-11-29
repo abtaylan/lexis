@@ -36,7 +36,7 @@ const UI_SUPPORTED_CODES = new Set<string>(LOCALE_META.map((l) => l.code));
 function RegisterContent() {
   const router = useRouter();
   const searchParams = useSearchParams();
-  const { t, locale } = useLocale();
+  const { t, locale, uiLocale } = useLocale();
   const st = SOCIAL_AUTH_STRINGS[locale] ?? SOCIAL_AUTH_STRINGS.tr!;
   const it2 = INVITE_CODE_LABELS[locale] ?? INVITE_CODE_LABELS.en;
   const [socialError, setSocialError] = useState('');
@@ -76,17 +76,17 @@ function RegisterContent() {
   useEffect(() => {
     if (didPrefillLang.current || languages.length === 0) return;
     didPrefillLang.current = true;
-    if (languages.some((l) => l.code === locale)) {
+    if (languages.some((l) => l.code === uiLocale)) {
       // eslint-disable-next-line react-hooks/set-state-in-effect -- mount/parametre değişiminde veri çekme (fetch-on-effect) deseni; senkron setState çağrısı kasıtlı, davranış değiştirilmedi
       setForm((p) => ({
         ...p,
-        native_lang: locale,
+        native_lang: uiLocale,
         // Ana dil misafir arayüz diline eşitleniyor — o dil öğrenme
         // listesinde kalmışsa çıkar (setNativeLang'daki desenle aynı).
-        learning_langs: p.learning_langs.filter((c) => c !== locale),
+        learning_langs: p.learning_langs.filter((c) => c !== uiLocale),
       }));
     }
-  }, [languages, locale]);
+  }, [languages, uiLocale]);
 
   const validate = () => {
     const e: Record<string, string> = {};

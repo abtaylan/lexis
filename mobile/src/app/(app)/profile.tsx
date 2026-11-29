@@ -25,7 +25,7 @@ import { Button } from '@/components/ui/Button';
 import { ChipSelect } from '@/components/ui/ChipSelect';
 
 export default function ProfileScreen() {
-  const { t, mt, locale, setLocale } = useLocale();
+  const { t, mt, locale, uiLocale, setLocale } = useLocale();
   const c = useThemeColors();
   const { mode, setMode } = useThemeMode();
   const { user, logout, updateUser } = useAuth();
@@ -348,7 +348,7 @@ export default function ProfileScreen() {
             <Pressable
               key={l.code}
               onPress={() => setLocale(l.code)}
-              style={[styles.localeChip, { borderColor: locale === l.code ? c.primary : c.border, backgroundColor: locale === l.code ? c.primarySoft : c.surface }]}
+              style={[styles.localeChip, { borderColor: uiLocale === l.code ? c.primary : c.border, backgroundColor: uiLocale === l.code ? c.primarySoft : c.surface }]}
             >
               <Text>{l.flag} {l.label}</Text>
             </Pressable>
