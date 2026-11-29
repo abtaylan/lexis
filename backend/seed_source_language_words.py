@@ -91,12 +91,12 @@ from seed_general_word_pool import ADVANCED_WORDS, BEGINNER_WORDS, INTERMEDIATE_
 
 ANCHOR_LANG = "en"
 
-# Lexis'in desteklegi 12 dil (bkz. languages tablosu / migration
+# Lexis in desteklegi 13 dil (nl: Kasim 2026) (bkz. languages tablosu / migration
 # 068_add_korean_chinese_languages.sql). seed_general_word_pool.py'deki
 # TARGET_LANGS ile AYNI listeye 'en' eklenmis hali -- iki script de
 # BILEREK bu hardcoded listeyi kullaniyor (DB'den okumuyor), o script'in
 # kendi yorumundaki desenle tutarli.
-ALL_LANGS = ["en", "tr", "de", "fr", "es", "it", "ar", "ru", "ja", "pt", "ko", "zh"]
+ALL_LANGS = ["en", "tr", "de", "fr", "es", "it", "ar", "ru", "ja", "pt", "ko", "zh", "nl"]
 
 if len(sys.argv) < 2 or sys.argv[1] not in ALL_LANGS or sys.argv[1] == ANCHOR_LANG:
     valid = [l for l in ALL_LANGS if l != ANCHOR_LANG]
