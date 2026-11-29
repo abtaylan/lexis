@@ -66,13 +66,27 @@ export function AgeGateScreen({ onAnswered }: AgeGateScreenProps) {
     // KeyboardAvoidingView YOKTU, scroll={false} olduğu için iOS'ta
     // numara klavyesi açıldığında içerik hiç yukarı kaymıyor, merkezde
     // duran "Devam Et" butonu klavyenin arkasında kalıp erişilemez hale
-    // geliyordu (Android'de windowSoftInputMode zaten resize yaptığı için
-    // sorun yoktu). Fix: içeriği KeyboardAvoidingView (behavior: 'padding'
-    // sadece iOS'ta) ile sarmaladık.
+    // geliyordu. O tarihte Android için behavior=undefined bırakılmıştı
+    // (varsayım: windowSoftInputMode zaten resize yapıyor, JS tarafında
+    // ekstra bir şey gerekmiyor).
+    // 29 Kasım 2026 -- ACİL DÜZELTME: bu varsayım YANLIŞ çıktı. Gerçek
+    // cihazlarda (Android) rapor edilen davranış: yıl alanına dokununca
+    // numara klavyesi açılıyor ama TextField'in kendisi (kutu+placeholder)
+    // görünmez oluyor, sadece klavye görünüyor. Kök neden: Expo SDK 53+
+    // (bu projede SDK 57) Android'de edge-to-edge'i ZORUNLU kılıyor --
+    // yeni targetSdk'de sistem artık windowSoftInputMode=adjustResize'a
+    // güvenerek pencereyi otomatik küçültmüyor, insets'i (klavye dahil)
+    // uygulamanın kendisinin yönetmesi gerekiyor. behavior=undefined
+    // olunca Android'de HİÇBİR taraf (ne native ne JS) klavye için yer
+    // açmıyor, flex:1 + justifyContent:'center' olan wrap içeriği klavyenin
+    // ARKASINDA/dışında kalıyor. Fix: Android'de de behavior='height'
+    // kullan -- bu, native resize'a güvenmek yerine JS tarafında Keyboard
+    // show/hide event'lerini dinleyip view yüksekliğini klavye kadar
+    // azaltıyor, platformdan/edge-to-edge ayarından bağımsız çalışıyor.
     <ScreenContainer scroll={false} padded={false}>
       <KeyboardAvoidingView
         style={styles.flex}
-        behavior={Platform.OS === 'ios' ? 'padding' : undefined}
+        behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
       >
         <View style={styles.wrap}>
           <Text style={styles.emoji}>🎂</Text>
