@@ -94,11 +94,61 @@ def tier_for_level(level: int) -> TierInfo:
     raise AssertionError("unreachable")
 
 
-def all_tiers_summary() -> list[dict]:
-    """Mobil 'Level 1, Level 2 ...' listesi icin seviye araliklarinin ozeti."""
+# 30 Kasim 2026 (Gorev 3): zayif havuzlu dil ciftlerinde seviye sayisi otomatik
+# dusurulur. Kademe, ancak o dil cifti + zorluk bandinda yeterli aktif kelime
+# varsa acilir; esikler _TIER_MIN_POOL'da (kademe basina). Ayni band iki kademede
+# (ileri + Advance) kullanildigi icin Advance kademesi daha yuksek esik ister.
+# own_pool modu bundan etkilenmez (kullanicinin kendi kelimeleri).
+_TIER_MIN_POOL = [100, 90, 90, 200]  # _TIER_TABLE sirasiyla
+_MAX_LEVEL_CACHE: dict[tuple[str, str], tuple[float, int]] = {}
+_MAX_LEVEL_TTL = 600.0
+
+
+def _band_pool_count(learning_lang: str, native_lang: str, band: str) -> int:
+    res = (
+        supabase_admin.table("general_word_pool")
+        .select("id", count="exact")
+        .eq("source_lang", learning_lang)
+        .eq("target_lang", native_lang)
+        .eq("difficulty_level", band)
+        .eq("is_active", True)
+        .limit(1)
+        .execute()
+    )
+    return res.count or 0
+
+
+def max_level_for_pair(learning_lang: str, native_lang: str) -> int:
+    """standard/reverse modlari icin bu dil ciftinde acilabilen en yuksek
+    seviye (0 = hic seviye yok). Kademeler ardisik acilir: bir kademe esigi
+    gecmezse sonrakiler de kapali kalir. 10 dk bellekte onbelleklenir."""
+    import time
+
+    key = (learning_lang, native_lang)
+    now = time.time()
+    hit = _MAX_LEVEL_CACHE.get(key)
+    if hit and now - hit[0] < _MAX_LEVEL_TTL:
+        return hit[1]
+    counts: dict[str, int] = {}
+    max_level = 0
+    for (upper, band, _name, _bonus, _xp), min_pool in zip(_TIER_TABLE, _TIER_MIN_POOL):
+        if band not in counts:
+            counts[band] = _band_pool_count(learning_lang, native_lang, band)
+        if counts[band] < min_pool:
+            break
+        max_level = upper
+    _MAX_LEVEL_CACHE[key] = (now, max_level)
+    return max_level
+
+
+def all_tiers_summary(max_level: int | None = None) -> list[dict]:
+    """Mobil 'Level 1, Level 2 ...' listesi icin seviye araliklarinin ozeti.
+    max_level verilirse yalnizca o seviyeye kadar olan kademeler dondurulur."""
     out = []
     lower = 1
     for upper, band, name, _bonus, completion_xp in _TIER_TABLE:
+        if max_level is not None and lower > max_level:
+            break
         out.append({
             "name": name,
             "band": band,

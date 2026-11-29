@@ -410,6 +410,37 @@ def _random_window(
 SENTENCE_MIN_WORDS = 4
 SENTENCE_MAX_WORDS = 9
 
+# 30 Kasim 2026: ja/zh yazisinda kelimeler bosluksuz -- split() tum cumleyi TEK
+# token yapiyordu (ve uzunluk filtresi 0 sonuc donduruyordu). Bu dillerde token
+# = tek karakter (kapanis noktalamasi onceki karaktere eklenir); uzunluk
+# siniri karakter sayisiyla olculur. ko bosluklu yazildigi icin split() kalir.
+CJK_NOSPACE_LANGS = {"ja", "zh"}
+SENTENCE_MIN_CJK_TOKENS = 6
+SENTENCE_MAX_CJK_TOKENS = 16
+_CJK_TRAILING_PUNCT = "。、！？，．」』）…"
+
+
+def _sentence_tokens(text: str | None, lang: str | None) -> list[str]:
+    text = (text or "").strip()
+    if lang in CJK_NOSPACE_LANGS:
+        tokens: list[str] = []
+        for ch in text:
+            if ch.isspace():
+                continue
+            if tokens and ch in _CJK_TRAILING_PUNCT:
+                tokens[-1] += ch
+            else:
+                tokens.append(ch)
+        return tokens
+    return text.split()
+
+
+def _sentence_length_ok(text: str | None, lang: str | None) -> bool:
+    n = len(_sentence_tokens(text, lang))
+    if lang in CJK_NOSPACE_LANGS:
+        return SENTENCE_MIN_CJK_TOKENS <= n <= SENTENCE_MAX_CJK_TOKENS
+    return SENTENCE_MIN_WORDS <= n <= SENTENCE_MAX_WORDS
+
 
 def _example_contains_word(example: str, word: str) -> bool:
     """Örnek cümlede hedef kelime geçiyor mu (boşluk doldurma için). Latin
@@ -469,7 +500,7 @@ def _choose_sentence_word(learning_lang: str, native_lang: str, attempted: list[
 
     candidates = [
         r for r in rows
-        if SENTENCE_MIN_WORDS <= len((r.get("example") or "").split()) <= SENTENCE_MAX_WORDS
+        if _sentence_length_ok(r.get("example"), learning_lang)
     ]
     if not candidates:
         return None
@@ -1127,7 +1158,10 @@ async def next_word(
                 general_word_id=chosen_general_word_id,
                 meaning=meaning_text,
                 example=chosen.get("example"),
-                sentence_tokens=(chosen.get("example") or "").split(),
+                sentence_tokens=_sentence_tokens(
+                    chosen.get("example"),
+                    chosen.get("source_lang") if pool_source == "own" else learning_lang,
+                ),
             )
 
         # ── multiple_choice modu (direction'a göre iki farklı yön) ──

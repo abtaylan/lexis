@@ -83,13 +83,19 @@ class CrosswordHintIn(BaseModel):
 @router.get("/levels")
 async def list_levels(mode: str = Query("standard"), current_user=Depends(get_current_user)):
     mode = _validate_mode(mode)
-    learning_lang, _native_lang = _user_langs(current_user.id)
+    learning_lang, native_lang = _user_langs(current_user.id)
     current_level = crossword_service.get_user_progress(current_user.id, learning_lang, mode)
+    # 30 Kasim 2026: zayif havuzlu dil ciftlerinde seviye sayisi otomatik duser
+    # (own_pool etkilenmez).
+    if mode == "own_pool":
+        effective_max = crossword_service.MAX_LEVEL
+    else:
+        effective_max = crossword_service.max_level_for_pair(learning_lang, native_lang)
     return {
         "mode": mode,
-        "current_level": current_level,
-        "max_level": crossword_service.MAX_LEVEL,
-        "tiers": crossword_service.all_tiers_summary(),
+        "current_level": min(current_level, effective_max) if effective_max else current_level,
+        "max_level": effective_max,
+        "tiers": crossword_service.all_tiers_summary(effective_max),
     }
 
 
@@ -175,6 +181,8 @@ async def get_level(level: int, mode: str = Query("standard"), current_user=Depe
     if level < 1 or level > crossword_service.MAX_LEVEL:
         raise HTTPException(status_code=404, detail="Gecersiz seviye.")
     learning_lang, native_lang = _user_langs(current_user.id)
+    if mode != "own_pool" and level > crossword_service.max_level_for_pair(learning_lang, native_lang):
+        raise HTTPException(status_code=404, detail="Bu dil çifti için bu seviye henüz açılmadı.")
     user_id_for_pool = current_user.id if mode == "own_pool" else None
     try:
         puzzle = crossword_service.get_or_create_puzzle(mode, learning_lang, native_lang, level, user_id=user_id_for_pool)

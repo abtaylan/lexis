@@ -4053,7 +4053,7 @@ export default function GamePage() {
             >
               {sentenceResult === 'correct'
                 ? t.correctLabel
-                : `${t.wrongLabel} — ${(current.sentence_tokens ?? []).join(' ')}`}
+                : `${t.wrongLabel} — ${(current.sentence_tokens ?? []).join(/[\u3040-\u30ff\u4e00-\u9fff]/.test((current.sentence_tokens ?? []).join('')) ? '' : ' ')}`}
             </p>
           )}
         </>
