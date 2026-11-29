@@ -22,7 +22,7 @@ import Animated, {
 // RootNavigator, isLoading bitene (ve minimum süre dolana) kadar bunu
 // render eder.
 //
-// 12 dilde kelime öğren -> altı dilde örnek "merhaba" kelimesi sırayla
+// 13 dilde kelime öğren -> altı dilde örnek "merhaba" kelimesi sırayla
 // beliriyor: Türkçe, İngilizce, İspanyolca, Fransızca, Japonca, Korece.
 const WORDS = ['Merhaba', 'Hello', 'Hola', 'Bonjour', 'こんにちは', '안녕하세요'];
 const WORD_INTERVAL_MS = 1500;
@@ -184,7 +184,7 @@ export function AnimatedSplash() {
         </Animated.Text>
       </View>
 
-      <Text style={styles.caption}>12 DİLDE KELİME ÖĞREN</Text>
+      <Text style={styles.caption}>13 DİLDE KELİME ÖĞREN</Text>
     </View>
   );
 }

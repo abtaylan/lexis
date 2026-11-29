@@ -276,6 +276,9 @@ _DAILY_WORD_UI_STRINGS: dict[str, dict[str, str]] = {
     "pt": {"subject": "Lexis — Palavra do Dia: {word}", "meaning": "Significado", "examples": "Frases de Exemplo",
                "grammar": "📘 Nota Gramatical", "tip": "💡 Dica", "open_app": "Abrir Lexis", "follow_us": "Segue-nos",
                "unsub": "Se não quiseres receber este e-mail todos os dias, podes desativá-lo {link}.", "unsub_link": "aqui", "exam_title": "🎯 Pergunta Estilo Exame", "exam_cta": "Ver a Resposta no Telegram"},
+    "nl": {"subject": "Lexis — Woord van de Dag: {word}", "meaning": "Betekenis", "examples": "Voorbeeldzinnen",
+               "grammar": "📘 Grammaticanotitie", "tip": "💡 Tip", "open_app": "Lexis openen", "follow_us": "Volg ons",
+               "unsub": "Wil je deze e-mail niet elke dag ontvangen? Je kunt hem {link} uitschakelen.", "unsub_link": "hier", "exam_title": "🎯 Vraag in Examenstijl", "exam_cta": "Bekijk het antwoord op Telegram"},
 }
 
 # code -> (kendi dilindeki adı, bayrak emoji) — languages tablosuyla aynı veriler.
@@ -283,7 +286,7 @@ _LANGUAGE_META: dict[str, tuple[str, str]] = {
     "tr": ("Türkçe", "🇹🇷"), "en": ("English", "🇬🇧"), "es": ("Español", "🇪🇸"),
     "ar": ("العربية", "🇸🇦"), "ja": ("日本語", "🇯🇵"), "ru": ("Русский", "🇷🇺"),
     "fr": ("Français", "🇫🇷"), "it": ("Italiano", "🇮🇹"), "de": ("Deutsch", "🇩🇪"),
-    "pt": ("Português", "🇵🇹"),
+    "pt": ("Português", "🇵🇹"), "nl": ("Nederlands", "🇳🇱"),
 }
 
 # landing/src/lib/config.ts::SOCIAL_LINKS ile aynı gerçek adresler (6 Eylül

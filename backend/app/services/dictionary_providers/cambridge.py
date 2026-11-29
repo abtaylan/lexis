@@ -38,6 +38,9 @@ CAMBRIDGE_NATIVE_SLUG = {
     # english-russian/english-portuguese iki dilli sozlukleri var, sadece
     # haritaya eklenmemisti.
     "ru": "russian", "pt": "portuguese",
+    # 29 Kasim 2026: Felemenkce (nl) 13. dil olarak eklendi — Cambridge'in
+    # english-dutch iki dilli sozlugu ("dutch").
+    "nl": "dutch",
 }
 
 HEADERS = {

@@ -47,9 +47,9 @@ from seed_general_word_pool import ADVANCED_WORDS, BEGINNER_WORDS, INTERMEDIATE_
 
 ANCHOR_LANG = "en"
 
-# Lexis'in destekledigi 12 dil (bkz. languages tablosu / migration
+# Lexis'in destekledigi 13 dil (bkz. languages tablosu / migration
 # 068_add_korean_chinese_languages.sql) -- diger seed script'leriyle AYNI liste.
-ALL_LANGS = ["en", "tr", "de", "fr", "es", "it", "ar", "ru", "ja", "pt", "ko", "zh"]
+ALL_LANGS = ["en", "tr", "de", "fr", "es", "it", "ar", "ru", "ja", "pt", "ko", "zh", "nl"]
 
 # Sozluk/ceviri API'lerine nazik davranmak icin istekler arasi bekleme
 # (saniye) -- diger seed script'leriyle AYNI deger.

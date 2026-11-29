@@ -123,7 +123,7 @@ const websiteJsonLd = {
   '@type': 'WebSite',
   name: 'Lexis',
   url: SITE_URL,
-  inLanguage: ['tr', 'en', 'de', 'fr', 'es', 'it', 'ru', 'ar', 'ja', 'pt', 'zh', 'ko'],
+  inLanguage: ['tr', 'en', 'de', 'fr', 'es', 'it', 'ru', 'ar', 'ja', 'pt', 'zh', 'ko', 'nl'],
 };
 
 // FAQPage JSON-LD — Google arama sonuçlarında "sıkça sorulan sorular" zengin

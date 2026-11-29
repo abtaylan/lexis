@@ -405,6 +405,7 @@ LANGUAGE_NAMES: dict[str, str] = {
     "pt": "Portekizce",
     "ko": "Korece",
     "zh": "Cince",
+    "nl": "Felemenkce",
 }
 
 _PLACEMENT_SUBMIT_TOOL = {

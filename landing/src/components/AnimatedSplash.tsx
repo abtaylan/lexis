@@ -31,7 +31,7 @@ const STAGE_H = 720;
 const ANIM_MS = 3200;
 const FADE_MS = 450;
 
-// 12 dilde "Merhaba" — arka planda yavaşça düşen kelime yağmuru.
+// 13 dilde "Merhaba" — arka planda yavaşça düşen kelime yağmuru.
 // (Artifact'ta onaylanan dağılım/renk/süre değerleriyle birebir aynı.)
 const RAIN_WORDS: Array<{
   left: number;
@@ -43,6 +43,7 @@ const RAIN_WORDS: Array<{
   word: string;
 }> = [
   { left: 43.5, size: 22, color: '#FFFFFF', duration: 8.71, delay: 0.41, opacity: 0.27, word: 'Merhaba' },
+  { left: 52.4, size: 16, color: '#FB8C00', duration: 9.4, delay: -2.3, opacity: 0.3, word: 'Hoi' },
   { left: 76.6, size: 20, color: '#8B82E8', duration: 6.56, delay: -5.66, opacity: 0.25, word: 'Hello' },
   { left: 77.1, size: 14, color: '#FFFFFF', duration: 11.79, delay: -1.81, opacity: 0.38, word: 'Hallo' },
   { left: 15.8, size: 14, color: '#378ADD', duration: 6.36, delay: -6.91, opacity: 0.29, word: 'Bonjour' },
@@ -143,7 +144,7 @@ export function AnimatedSplash() {
             <span className="lx-logo-text">Lexis</span>
           </div>
           <div className="lx-text-block">
-            <div className="lx-t lx-t1">12 dilde</div>
+            <div className="lx-t lx-t1">13 dilde</div>
             <div className="lx-t lx-t2 lx-t-accent">kelime öğren</div>
             <div className="lx-sub lx-t3">Aralıklı tekrar algoritmasıyla</div>
             <div className="lx-sub lx-t4">kalıcı şekilde aklında kalsın.</div>
@@ -202,7 +203,7 @@ export function AnimatedSplash() {
           color: #fff;
         }
 
-        /* --- arka plan: 12 dilde düşen "Merhaba" kelimeleri --- */
+        /* --- arka plan: 13 dilde düşen "Merhaba" kelimeleri --- */
         .lx-rain {
           position: absolute;
           top: 0;

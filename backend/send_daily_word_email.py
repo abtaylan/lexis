@@ -159,6 +159,7 @@ _POOL_TIP_BY_NATIVE_LANG: dict[str, str] = {
     "it": "Prova a usare questa parola in una tua frase oggi — la pratica è il modo migliore per ricordarla.",
     "de": "Versuche, dieses Wort heute in einem eigenen Satz zu benutzen — Übung ist der beste Weg, es dir zu merken.",
     "pt": "Tenta usar esta palavra numa frase tua hoje — a prática é a melhor forma de a fixares.",
+    "nl": "Probeer dit woord vandaag in je eigen zin te gebruiken — oefenen is de beste manier om het te onthouden.",
 }
 
 # backend/monthly_user_report.py'nin tüm kullanıcılara toplu gönderim yaptığı

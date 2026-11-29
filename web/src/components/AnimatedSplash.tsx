@@ -67,7 +67,7 @@ export function AnimatedSplash() {
         ))}
       </div>
 
-      <p className="lx-caption">12 dilde kelime öğren</p>
+      <p className="lx-caption">13 dilde kelime öğren</p>
 
       <style jsx>{`
         .lx-splash {

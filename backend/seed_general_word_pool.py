@@ -58,7 +58,7 @@ from app.core.database import supabase_admin
 from app.services.dictionary_service import lookup_word
 
 SOURCE_LANG = "en"
-TARGET_LANGS = ["tr", "de", "fr", "es", "it", "ar", "ru", "ja", "pt", "ko", "zh"]
+TARGET_LANGS = ["tr", "de", "fr", "es", "it", "ar", "ru", "ja", "pt", "ko", "zh", "nl"]
 
 # Komut satırından tek dil verilirse sadece onu işle (ör: `python seed_general_word_pool.py ru`)
 if len(sys.argv) > 1:

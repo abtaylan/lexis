@@ -12,8 +12,8 @@ export function Hero() {
   const { t, locale } = useLocale();
   const parallaxRef = useRef<HTMLDivElement>(null);
 
-  // Lexis 12 dilde çalışıyor; ekran görüntüleri ise bunlardan 8'i için ayrı
-  // çekildi (en/de/fr/es/it/ru/ar/ja). tr, pt, zh ve ko bilinçli olarak kök/
+  // Lexis 13 dilde çalışıyor; ekran görüntüleri ise bunlardan 8'i için ayrı
+  // çekildi (en/de/fr/es/it/ru/ar/ja). tr, pt, zh, ko ve nl bilinçli olarak kök/
   // varsayılan sete (`public/screenshots/*.png`) düşer.
   const LOCALIZED_SCREENSHOTS = ['en', 'de', 'fr', 'es', 'it', 'ru', 'ar', 'ja'];
   const screenshotSrc = (name: string) =>
