@@ -476,41 +476,64 @@ def _choose_sentence_word(learning_lang: str, native_lang: str, attempted: list[
     return random.choice(candidates)
 
 
-def _choose_grammar_sentence(attempted: list[str]) -> dict | None:
+def _choose_grammar_sentence(
+    learning_lang: str, native_lang: str, attempted: list[str]
+) -> dict | None:
     """"Gramer Cümle Kurma" modu (23 Ekim 2026, bkz. GameMode.grammar_sentence
-    yorumu) için game_grammar_sentences'tan rastgele bir satır seçer.
-    _choose_sentence_word'daki (bkz. yukarısı) AYNI "rastgele ofsetli
-    pencere" deseni -- konuya (topic_tag) ya da pool_source'a BAĞLI
-    DEĞİL, sadece status='published' olan bütün havuzdan seçilir."""
-    query = (
-        supabase_admin.table("game_grammar_sentences")
-        .select(
-            "id, topic_tag, level, question_type, native_sentence, "
-            "target_sentence, acceptable_answers, word_hints"
-        )
-        .eq("status", "published")
-    )
-    if attempted:
-        query = query.not_.in_("id", attempted)
+    yorumu) için cümle seçer.
 
-    count_query = (
-        supabase_admin.table("game_grammar_sentences")
-        .select("id", count="exact")
-        .eq("status", "published")
-    )
-    if attempted:
-        count_query = count_query.not_.in_("id", attempted)
-    total = count_query.limit(1).execute().count or 0
-    if total == 0:
-        return None
-
-    offset = random.randint(0, max(0, total - CANDIDATE_FETCH_LIMIT))
+    29 Kasim 2026: 13 dilin tum cift kombinasyonlari icin yeniden yazildi.
+    Cumleler artik dil-bagimsiz bir "kavram" (game_grammar_sentences satiri,
+    topic_tag + level) + o kavramin her dildeki karsiligi
+    (game_grammar_sentence_translations, bkz. migration 130) olarak
+    tutuluyor. pick_grammar_sentence() SQL fonksiyonu, kullanicinin hem
+    ogrenilen hem ana dilinde yayinlanmis karsiligi olan rastgele bir
+    kavram secer; yon (ana dil -> ogrenilen dil / tersi) burada %50/%50
+    rastgele belirlenir (eskiden tr_en/en_tr satirlari ayri ayri
+    tutuluyordu). word_hints: ceviri satirlarindaki ipucu listeleri indeks
+    hizali; phrase=ogrenilen dil, translation=ana dil.
+    Kullanicinin dil ciftinde henuz icerik yoksa None doner."""
     rows = (
-        query.order("id").range(offset, offset + CANDIDATE_FETCH_LIMIT - 1).execute().data
+        supabase_admin.rpc(
+            "pick_grammar_sentence",
+            {
+                "p_learning": learning_lang,
+                "p_native": native_lang,
+                "p_attempted": attempted or [],
+            },
+        )
+        .execute()
+        .data
     ) or []
     if not rows:
         return None
-    return random.choice(rows)
+    r = rows[0]
+    native_to_learning = random.random() < 0.5
+    learning_hints = r.get("learning_hints") or []
+    native_hints = r.get("native_hints") or []
+    word_hints = [
+        {"phrase": ph, "translation": tr}
+        for ph, tr in zip(learning_hints, native_hints)
+        if ph and tr
+    ]
+    if native_to_learning:
+        question_type = f"{native_lang}_{learning_lang}"
+        prompt_sentence = r["native_sentence"]
+        correct_sentence = r["learning_sentence"]
+    else:
+        question_type = f"{learning_lang}_{native_lang}"
+        prompt_sentence = r["learning_sentence"]
+        correct_sentence = r["native_sentence"]
+    return {
+        "id": r["id"],
+        "topic_tag": r.get("topic_tag"),
+        "level": r.get("level"),
+        "question_type": question_type,
+        "prompt_sentence": prompt_sentence,
+        "correct_sentence": correct_sentence,
+        "acceptable_answers": [],
+        "word_hints": word_hints,
+    }
 
 
 def _choose_general_word(
@@ -861,16 +884,16 @@ async def next_word(
         # üstte ele alınır -- her zaman game_grammar_sentences'tan beslenir.
         if mode == GameMode.grammar_sentence.value:
             attempted = _attempted_ids(session_id, "grammar_sentence_id")
-            chosen = _choose_grammar_sentence(attempted)
+            gs_learning_lang, gs_native_lang = _get_profile_langs(current_user.id)
+            chosen = _choose_grammar_sentence(gs_learning_lang, gs_native_lang, attempted)
             if chosen is None:
                 return NextWordResponse(finished=True)
-            is_tr_en = chosen["question_type"] == "tr_en"
             return NextWordResponse(
                 finished=False,
                 grammar_sentence_id=chosen["id"],
                 question_type=chosen["question_type"],
-                prompt_sentence=chosen["native_sentence"] if is_tr_en else chosen["target_sentence"],
-                correct_sentence=chosen["target_sentence"] if is_tr_en else chosen["native_sentence"],
+                prompt_sentence=chosen["prompt_sentence"],
+                correct_sentence=chosen["correct_sentence"],
                 acceptable_answers=chosen.get("acceptable_answers") or [],
                 word_hints=chosen.get("word_hints") or [],
                 topic_tag=chosen.get("topic_tag"),
