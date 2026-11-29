@@ -9,9 +9,41 @@
 // Google'ın rehberliğine uygun olarak soru nötr tutuldu: "13 yaşından
 // büyük müsünüz?" gibi doğru cevabı ima eden bir ifade yerine doğum yılı
 // soruluyor.
-import React, { useEffect, useState } from 'react';
-import { KeyboardAvoidingView, Platform, StyleSheet, Text, View } from 'react-native';
+//
+// 29 Kasım 2026 (3. düzeltme, tablet/yatay klavye) -- KeyboardAvoidingView
+// TAMAMEN KALDIRILDI. Önceki iki deneme (behavior='height', sonra
+// ScrollView içine sarma) tablette yatay modda işe yaramadı: KAV bir
+// ScrollView'ın İÇİNDE olunca kendi yüksekliğini küçültüyor ama
+// ScrollView'ın görünür alanı klavyenin arkasına kadar uzanmaya devam
+// ediyor; içerik sığmayınca ortalanmış içerik hem üstten hem alttan
+// taşıyor ve TextField klavyenin arkasında kalıyordu. Ayrıca Expo SDK 57
+// edge-to-edge'de Android pencereyi klavye için küçültmüyor.
+//
+// Yeni yaklaşım (platformdan/edge-to-edge'den bağımsız, deterministik):
+// klavye açıldığında, ekranın GERÇEKTE klavyeyle ne kadar örtüştüğünü
+// (container'ın penceredeki alt kenarı - klavyenin üst kenarı) ölçüp
+// ScrollView içeriğine o kadar alt boşluk ekliyoruz ve en alta
+// kaydırıyoruz -- böylece yıl alanı + Devam Et butonu her zaman klavyenin
+// hemen üstünde görünüyor. Pencere zaten küçülmüşse (eski Android) örtüşme
+// 0 çıkıyor, çift boşluk oluşmuyor. Klavye açıkken 🎂 emojisi gizlenip üst
+// boşluk küçültülüyor (yatay tablette dikey alan çok kısıtlı).
+//
+// Ekranın en altına küçük bir "JS sürümü" etiketi eklendi: hangi OTA
+// paketinin cihazda gerçekten çalıştığını görebilmek için (gömülü paket mi,
+// yoksa indirilen güncelleme mi). Böylece "düzeltme cihaza ulaştı mı?"
+// sorusu tahmine kalmıyor.
+import React, { useEffect, useRef, useState } from 'react';
+import {
+  Keyboard,
+  Platform,
+  ScrollView,
+  StyleSheet,
+  Text,
+  View,
+  type KeyboardEvent,
+} from 'react-native';
 import * as SplashScreen from 'expo-splash-screen';
+import * as Updates from 'expo-updates';
 import { useLocale } from '@/i18n';
 import { useThemeColors } from '@/hooks/useThemeColors';
 import { spacing } from '@/constants/theme';
@@ -26,27 +58,72 @@ interface AgeGateScreenProps {
 
 const MIN_YEAR = 1920;
 
+function getJsBundleLabel(): string {
+  try {
+    if (!Updates.isEnabled) return 'dev';
+    if (Updates.isEmbeddedLaunch || !Updates.createdAt) return 'gömülü';
+    const d = Updates.createdAt;
+    const pad = (n: number) => String(n).padStart(2, '0');
+    return `${pad(d.getDate())}.${pad(d.getMonth() + 1)} ${pad(d.getHours())}:${pad(d.getMinutes())}`;
+  } catch {
+    return '?';
+  }
+}
+
 export function AgeGateScreen({ onAnswered }: AgeGateScreenProps) {
   const { mt } = useLocale();
   const c = useThemeColors();
   const [year, setYear] = useState('');
   const [error, setError] = useState(false);
   const [submitting, setSubmitting] = useState(false);
+  const [keyboardPad, setKeyboardPad] = useState(0);
+  const [keyboardOpen, setKeyboardOpen] = useState(false);
+  const containerRef = useRef<View>(null);
+  const scrollRef = useRef<ScrollView>(null);
 
-  // 29 Kasım 2026 -- native splash'i artık app/_layout.tsx'teki
-  // ageGateStatus geçişinde DEĞİL, burada (bu ekran gerçekten mount
-  // olup boyandığında) kapatıyoruz. Eskiden _layout.tsx, ageGateStatus
-  // 'needed' olur olmaz hideAsync() çağırıyordu -- ama bu ekran
-  // ThemeProvider/LocaleProvider'ın İÇİNDE render oluyor, ve o ikisi
-  // kendi AsyncStorage okumaları bitene kadar (!loaded iken) `null`
-  // döndürüyor. Yani splash kapanıp bu ekran gerçekten görünene kadar
-  // 1-3 saniyelik boş/beyaz bir ekran oluşabiliyordu -- kullanıcının
-  // "hatalı yaş girme görünümü çıkıyor, birkaç saniye sonra doğru ekran
-  // geliyor" diye bildirdiği şey tam olarak buydu. RootNavigator zaten
-  // aynı deseni ('resolved' dalında, kendi mount effect'inde hideAsync)
-  // kullanıyor -- burada da aynısını yapıyoruz.
+  // 29 Kasım 2026 -- native splash'i app/_layout.tsx'teki ageGateStatus
+  // geçişinde DEĞİL, burada (bu ekran gerçekten mount olup boyandığında)
+  // kapatıyoruz. Bu ekran ThemeProvider/LocaleProvider'ın İÇİNDE render
+  // oluyor ve o ikisi kendi AsyncStorage okumaları bitene kadar `null`
+  // döndürüyor; splash erken kapanırsa 1-3 sn boş/beyaz ekran görünüyordu.
   useEffect(() => {
     SplashScreen.hideAsync().catch(() => {});
+  }, []);
+
+  useEffect(() => {
+    const showEvent = Platform.OS === 'ios' ? 'keyboardWillShow' : 'keyboardDidShow';
+    const hideEvent = Platform.OS === 'ios' ? 'keyboardWillHide' : 'keyboardDidHide';
+
+    const onShow = (e: KeyboardEvent) => {
+      const keyboardTop = e.endCoordinates.screenY;
+      const keyboardHeight = e.endCoordinates.height;
+      setKeyboardOpen(true);
+      const node = containerRef.current;
+      if (!node) {
+        setKeyboardPad(keyboardHeight);
+        return;
+      }
+      node.measureInWindow((_x, y, _w, h) => {
+        let overlap = keyboardHeight;
+        if (typeof y === 'number' && typeof h === 'number' && h > 0) {
+          overlap = Math.max(0, y + h - keyboardTop);
+        }
+        setKeyboardPad(overlap > 0 ? overlap + spacing.md : 0);
+        setTimeout(() => scrollRef.current?.scrollToEnd({ animated: true }), 60);
+      });
+    };
+
+    const onHide = () => {
+      setKeyboardOpen(false);
+      setKeyboardPad(0);
+    };
+
+    const showSub = Keyboard.addListener(showEvent, onShow);
+    const hideSub = Keyboard.addListener(hideEvent, onHide);
+    return () => {
+      showSub.remove();
+      hideSub.remove();
+    };
   }, []);
 
   const handleSubmit = async () => {
@@ -60,6 +137,7 @@ export function AgeGateScreen({ onAnswered }: AgeGateScreenProps) {
     setSubmitting(true);
     try {
       const answer = await setAgeGateAnswer(parsed);
+      Keyboard.dismiss();
       onAnswered(answer.isChild);
     } finally {
       setSubmitting(false);
@@ -67,93 +145,69 @@ export function AgeGateScreen({ onAnswered }: AgeGateScreenProps) {
   };
 
   return (
-    // 20 Kasım 2026 -- KOK NEDEN BULUNDU: bu ekran kodda `padded={false}`
-    // OLMADAN `scroll={false}` kullanan TEK yerdi (leaderboard.tsx,
-    // profile.tsx, roadmap.tsx, schedule.tsx, words.tsx hepsi ikisini
-    // BİRLİKTE kullanıyor). Sonuç: ScreenContainer'ın kendi `padded` View'ı
-    // (flex YOK, içeriğe göre boyutlanıyor) ile bu bileşenin kendi
-    // `styles.wrap`'ındaki (flex:1, justifyContent/alignItems:'center')
-    // View iç içe geçince Yoga için belirsiz/döngüsel bir boyutlandırma
-    // durumu oluşuyordu -- başlık/açıklama/buton metni görünmüyor,
-    // justifyContent:'center' hiç etki etmiyor, içerik üstte sıkışık
-    // kalıyordu (test cihazında gözlemlenen tam olarak buydu). Fix:
-    // diğer tüm ekranlarla AYNI, kanıtlanmış deseni kullan --
-    // `padded={false}`, kendi flex:1/padding'ini `wrap` zaten yönetiyor.
-    // 20 Kasım 2026 -- klavye sayfayı kaplama fix'i: bu ekranda
-    // KeyboardAvoidingView YOKTU, scroll={false} olduğu için iOS'ta
-    // numara klavyesi açıldığında içerik hiç yukarı kaymıyor, merkezde
-    // duran "Devam Et" butonu klavyenin arkasında kalıp erişilemez hale
-    // geliyordu. O tarihte Android için behavior=undefined bırakılmıştı
-    // (varsayım: windowSoftInputMode zaten resize yapıyor, JS tarafında
-    // ekstra bir şey gerekmiyor).
-    // 29 Kasım 2026 -- ACİL DÜZELTME: bu varsayım YANLIŞ çıktı. Gerçek
-    // cihazlarda (Android) rapor edilen davranış: yıl alanına dokununca
-    // numara klavyesi açılıyor ama TextField'in kendisi (kutu+placeholder)
-    // görünmez oluyor, sadece klavye görünüyor. Kök neden: Expo SDK 53+
-    // (bu projede SDK 57) Android'de edge-to-edge'i ZORUNLU kılıyor --
-    // yeni targetSdk'de sistem artık windowSoftInputMode=adjustResize'a
-    // güvenerek pencereyi otomatik küçültmüyor, insets'i (klavye dahil)
-    // uygulamanın kendisinin yönetmesi gerekiyor. behavior=undefined
-    // olunca Android'de HİÇBİR taraf (ne native ne JS) klavye için yer
-    // açmıyor, flex:1 + justifyContent:'center' olan wrap içeriği klavyenin
-    // ARKASINDA/dışında kalıyor. Fix: Android'de de behavior='height'
-    // kullan -- bu, native resize'a güvenmek yerine JS tarafında Keyboard
-    // show/hide event'lerini dinleyip view yüksekliğini klavye kadar
-    // azaltıyor, platformdan/edge-to-edge ayarından bağımsız çalışıyor.
-    // 29 Kasım 2026 -- İKİNCİ DÜZELTME (tablet/yatay ekran): behavior=
-    // 'height' tek başına yetmedi -- kullanıcı tabletinde (yatay/landscape,
-    // dikeyde çok daha az yer var) klavye açıldığında TextField HALA
-    // görünmüyordu. Neden: ScreenContainer `scroll={false}` ile çağrılıyordu,
-    // yani içerik bir ScrollView'a değil, düz bir View'a sarılıydı (bkz.
-    // ScreenContainer.tsx). `wrap` (flex:1, justifyContent:'center') içeriği
-    // (emoji+başlık+açıklama+input+buton) klavye yüksekliği View'ı
-    // küçülttüğünde artık sığmıyordu, ve scroll OLMADIĞI için taşan kısım
-    // (TextField+Button) basitçe görünür alanın dışında kalıyordu -- kaydırıp
-    // görmenin bir yolu yoktu. Fix: `scroll`'u aç -- ScrollView'ın
-    // `contentContainerStyle={flexGrow:1}` + içerideki flex:1 `wrap` sayesinde
-    // içerik sığdığında (telefon/dikey) görünüm AYNI (ortalanmış) kalıyor,
-    // sığmadığında (tablet/yatay + klavye açık) artık KAYDIRILABİLİYOR.
-    <ScreenContainer scroll padded={false}>
-      <KeyboardAvoidingView
-        style={styles.flex}
-        behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
-      >
-        <View style={styles.wrap}>
-          <Text style={styles.emoji}>🎂</Text>
-          <Text style={[styles.title, { color: c.text }]}>{mt('ageGateTitle')}</Text>
-          <Text style={[styles.desc, { color: c.textSecondary }]}>{mt('ageGateDesc')}</Text>
+    // 20 Kasım 2026 notu hâlâ geçerli: ScreenContainer'da `scroll={false}`
+    // kullanılıyorsa `padded={false}` da ZORUNLU (aksi halde Yoga'da
+    // belirsiz boyutlandırma -> metinler görünmüyordu). Kaydırma artık bu
+    // bileşenin kendi ScrollView'ı ile yapılıyor.
+    <ScreenContainer scroll={false} padded={false}>
+      <View ref={containerRef} style={styles.flex} collapsable={false}>
+        <ScrollView
+          ref={scrollRef}
+          style={styles.flex}
+          contentContainerStyle={[styles.scrollContent, { paddingBottom: keyboardPad }]}
+          keyboardShouldPersistTaps="handled"
+          showsVerticalScrollIndicator={false}
+        >
+          <View style={[styles.wrap, { paddingTop: keyboardOpen ? spacing.md : spacing.xxl }]}>
+            {!keyboardOpen && <Text style={styles.emoji}>🎂</Text>}
+            <Text style={[styles.title, { color: c.text }]}>{mt('ageGateTitle')}</Text>
+            <Text style={[styles.desc, { color: c.textSecondary }]}>{mt('ageGateDesc')}</Text>
 
-          <View style={{ width: '100%', marginTop: spacing.xl }}>
-            <TextField
-              label={mt('ageGateYearLabel')}
-              placeholder={mt('ageGateYearPlaceholder')}
-              keyboardType="number-pad"
-              maxLength={4}
-              value={year}
-              onChangeText={(v) => {
-                setYear(v.replace(/[^0-9]/g, ''));
-                setError(false);
-              }}
-              error={error ? mt('ageGateInvalidYear') : undefined}
-              onSubmitEditing={handleSubmit}
-            />
-            <Button
-              title={mt('continueBtn')}
-              onPress={handleSubmit}
-              loading={submitting}
-              disabled={year.length === 0}
-            />
+            <View style={styles.form}>
+              <TextField
+                label={mt('ageGateYearLabel')}
+                placeholder={mt('ageGateYearPlaceholder')}
+                keyboardType="number-pad"
+                maxLength={4}
+                value={year}
+                onChangeText={(v) => {
+                  setYear(v.replace(/[^0-9]/g, ''));
+                  setError(false);
+                }}
+                error={error ? mt('ageGateInvalidYear') : undefined}
+                onSubmitEditing={handleSubmit}
+              />
+              <Button
+                title={mt('continueBtn')}
+                onPress={handleSubmit}
+                loading={submitting}
+                disabled={year.length === 0}
+              />
+            </View>
+
+            {!keyboardOpen && (
+              <Text style={[styles.version, { color: c.textSecondary }]}>JS {getJsBundleLabel()}</Text>
+            )}
           </View>
-        </View>
-      </KeyboardAvoidingView>
+        </ScrollView>
+      </View>
     </ScreenContainer>
   );
 }
 
 const styles = StyleSheet.create({
   flex: { flex: 1 },
-  wrap: { flex: 1, alignItems: 'center', justifyContent: 'center', paddingTop: spacing.xxl, paddingHorizontal: spacing.lg },
+  scrollContent: { flexGrow: 1 },
+  wrap: {
+    flex: 1,
+    alignItems: 'center',
+    justifyContent: 'center',
+    paddingHorizontal: spacing.lg,
+    paddingBottom: spacing.lg,
+  },
   emoji: { fontSize: 56, marginBottom: spacing.lg },
   title: { fontSize: 20, fontWeight: '700', textAlign: 'center' },
   desc: { fontSize: 14, textAlign: 'center', marginTop: spacing.sm, lineHeight: 20 },
+  form: { width: '100%', maxWidth: 480, marginTop: spacing.xl },
+  version: { fontSize: 10, marginTop: spacing.lg, opacity: 0.6 },
 });
