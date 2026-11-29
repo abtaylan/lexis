@@ -10,7 +10,7 @@
 import { useEffect, useState } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { useQuery } from '@tanstack/react-query';
-import { ArrowLeft, CheckCircle2, Loader2, XCircle } from 'lucide-react';
+import { ArrowLeft, CheckCircle2, Eye, EyeOff, Loader2, XCircle } from 'lucide-react';
 import { examsApi, studyProgramApi } from '@/lib/api';
 import { useLocale, type Locale } from '@/lib/i18n';
 import { safeBack } from '@/lib/navBack';
@@ -61,6 +61,10 @@ const L: Partial<Record<Locale, Record<string, string>>> = {
     grammarHintStructureLabel: 'Yapı',
     grammarHintBlankTypeLabel: 'Boşluk Türü',
     grammarHintReasoningLabel: 'Neden',
+    importantWarningLabel: 'Önemli Uyarı',
+    criticalSummaryLabel: 'Kritik Gramer Özeti',
+    answersToggleHideLabel: 'Cevapları Gizle',
+    answersToggleShowLabel: 'Cevapları Göster',
   },
   en: {
     back: 'Back',
@@ -95,6 +99,10 @@ const L: Partial<Record<Locale, Record<string, string>>> = {
     grammarHintStructureLabel: 'Structure',
     grammarHintBlankTypeLabel: 'Blank Type',
     grammarHintReasoningLabel: 'Why',
+    importantWarningLabel: 'Important Warning',
+    criticalSummaryLabel: 'Critical Grammar Summary',
+    answersToggleHideLabel: 'Hide Answers',
+    answersToggleShowLabel: 'Show Answers',
   },
 };
 
@@ -142,6 +150,10 @@ export default function ExamTopicPracticePage() {
   const [userAnswer, setUserAnswer] = useState('');
   const [translationRevealed, setTranslationRevealed] = useState(false);
   const [translationCorrect, setTranslationCorrect] = useState(false);
+  // 24 Kasım 2026 (4. tur) -- kullanıcının mockup'ındaki "Cevapları
+  // Gizle/Göster" butonu: taktik kartlarındaki örneklerin boşluk
+  // cevaplarını gösterir/gizler (kendi kendini test etme).
+  const [answersVisible, setAnswersVisible] = useState(true);
 
   useEffect(() => {
     // eslint-disable-next-line react-hooks/set-state-in-effect -- yeni soru seti geldiğinde ilerlemeyi sıfırlama (fetch-on-effect) deseni; dashboard/page.tsx'teki aynı yaklaşım
@@ -255,15 +267,31 @@ export default function ExamTopicPracticePage() {
               ? t.monthlyTacticExamTitle
               : data?.related_grammar_topic?.title_tr ?? t.defaultTitle}
       </h1>
-      <p className="text-sm text-gray-500 dark:text-slate-400 mt-1">
-        {isWeeklyQuiz
-          ? t.weeklyQuizSubtitle
-          : isBulkPractice
-            ? t.bulkPracticeSubtitle
-            : isMonthlyTacticExam
-              ? t.monthlyTacticExamSubtitle
-              : t.subtitle}
-      </p>
+      <div className="flex items-start justify-between gap-3 mt-1">
+        <p className="text-sm text-gray-500 dark:text-slate-400">
+          {isWeeklyQuiz
+            ? t.weeklyQuizSubtitle
+            : isBulkPractice
+              ? t.bulkPracticeSubtitle
+              : isMonthlyTacticExam
+                ? t.monthlyTacticExamSubtitle
+                : t.subtitle}
+        </p>
+        {!isLoading && !isError && (!!data?.tactic || !!data?.tactics?.length) && (
+          <button
+            type="button"
+            onClick={() => setAnswersVisible((v) => !v)}
+            className="shrink-0 flex items-center gap-1.5 text-xs font-bold border border-gray-200 dark:border-slate-700 rounded-full px-3 py-1.5 text-gray-700 dark:text-slate-300 hover:bg-gray-50 dark:hover:bg-slate-800 transition-colors"
+          >
+            {answersVisible ? (
+              <Eye className="w-3.5 h-3.5" style={{ color: '#D97706' }} />
+            ) : (
+              <EyeOff className="w-3.5 h-3.5 text-gray-400 dark:text-slate-500" />
+            )}
+            {answersVisible ? t.answersToggleHideLabel : t.answersToggleShowLabel}
+          </button>
+        )}
+      </div>
 
       {/* 23 Kasım 2026 -- "Sınav Taktikleri": bu konu için exam_tactics'te
           bir satır varsa, soru havuzunun ÜSTÜNDE banner olarak gösterilir
@@ -276,8 +304,12 @@ export default function ExamTopicPracticePage() {
             title={data.tactic.title_tr}
             tactic={data.tactic.tactic_tr}
             examples={data.tactic.examples_tr}
+            breakdown={data.tactic.breakdown}
             badgeLabel={t.tacticBadgeLabel}
             examplesLabel={t.tacticExamplesLabel}
+            importantWarningLabel={t.importantWarningLabel}
+            criticalSummaryLabel={t.criticalSummaryLabel}
+            answersVisible={answersVisible}
           />
         </div>
       )}
@@ -293,8 +325,12 @@ export default function ExamTopicPracticePage() {
               title={tac.title_tr}
               tactic={tac.tactic_tr}
               examples={tac.examples_tr}
+              breakdown={tac.breakdown}
               badgeLabel={t.tacticBadgeLabel}
               examplesLabel={t.tacticExamplesLabel}
+              importantWarningLabel={t.importantWarningLabel}
+              criticalSummaryLabel={t.criticalSummaryLabel}
+              answersVisible={answersVisible}
             />
           ))}
         </div>

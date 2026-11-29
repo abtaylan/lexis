@@ -45,6 +45,7 @@ type Strings = {
   monthlyCta: string;
   tacticBadgeLabel: string;
   tacticExamplesLabel: string;
+  tacticCriticalSummaryLabel: string;
 };
 
 const STRINGS: Partial<Record<Locale, Strings>> = {
@@ -79,6 +80,7 @@ const STRINGS: Partial<Record<Locale, Strings>> = {
     monthlyCta: 'Başla',
     tacticBadgeLabel: 'Taktik',
     tacticExamplesLabel: 'Örnekler',
+    tacticCriticalSummaryLabel: 'Kritik Gramer Özeti',
   },
   en: {
     title: "This Week's Plan",
@@ -111,6 +113,7 @@ const STRINGS: Partial<Record<Locale, Strings>> = {
     monthlyCta: 'Start',
     tacticBadgeLabel: 'Tactic',
     tacticExamplesLabel: 'Examples',
+    tacticCriticalSummaryLabel: 'Critical Grammar Summary',
   },
 };
 
@@ -232,8 +235,10 @@ export function StudyProgramCard({ program, locale }: { program: StudyProgram; l
                   title={t.tactic.title_tr}
                   tactic={t.tactic.tactic_tr}
                   examples={t.tactic.examples_tr}
+                  breakdown={t.tactic.breakdown}
                   badgeLabel={s.tacticBadgeLabel}
                   examplesLabel={s.tacticExamplesLabel}
+                  criticalSummaryLabel={s.tacticCriticalSummaryLabel}
                 />
               </div>
             )}

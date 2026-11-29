@@ -17,7 +17,7 @@ import React, { useEffect, useState } from 'react';
 import { ActivityIndicator, Pressable, StyleSheet, Text, View } from 'react-native';
 import { router, useLocalSearchParams } from 'expo-router';
 import { useQuery } from '@tanstack/react-query';
-import { CheckCircle2, Flag, XCircle } from 'lucide-react-native';
+import { CheckCircle2, Eye, EyeOff, Flag, XCircle } from 'lucide-react-native';
 import { useLocale } from '@/i18n';
 import { examsApi } from '@/api/exams';
 import { studyProgramApi } from '@/api/studyProgram';
@@ -113,6 +113,10 @@ export default function ExamTopicPracticeScreen() {
   const [revealed, setRevealed] = useState(false);
   // "Hata bildirimi" butonu -- 16 Ekim 2026
   const [reportModalOpen, setReportModalOpen] = useState(false);
+  // 24 Kasım 2026 (4. tur) -- kullanıcının mockup'ındaki "Cevapları
+  // Gizle/Göster" butonu: taktik kartlarındaki örneklerin boşluk
+  // cevaplarını gösterir/gizler (kendi kendini test etme).
+  const [answersVisible, setAnswersVisible] = useState(true);
   // 23 Ekim 2026 — MCQ fazından sonra gelen EK çeviri cümlesi pratiği fazı;
   // ayrı index/duruma sahip, kutudan tıklama yok, kullanıcı cümleyi kendi yazar.
   const [translationIndex, setTranslationIndex] = useState(0);
@@ -206,6 +210,29 @@ export default function ExamTopicPracticeScreen() {
               : et.topicPracticeSubtitle}
       </Text>
 
+      {!isLoading && !isError && (!!data?.tactic || !!data?.tactics?.length) && (
+        <Pressable
+          onPress={() => setAnswersVisible((v) => !v)}
+          style={{
+            flexDirection: 'row',
+            alignItems: 'center',
+            gap: 6,
+            alignSelf: 'flex-end',
+            marginTop: spacing.sm,
+            borderWidth: 1,
+            borderColor: c.border,
+            borderRadius: radius.full,
+            paddingVertical: 6,
+            paddingHorizontal: 12,
+          }}
+        >
+          {answersVisible ? <Eye color={c.amber} size={14} /> : <EyeOff color={c.textMuted} size={14} />}
+          <Text style={{ fontSize: 12, fontWeight: '700', color: c.text }}>
+            {answersVisible ? et.answersToggleHideLabel : et.answersToggleShowLabel}
+          </Text>
+        </Pressable>
+      )}
+
       {/* 23 Kasım 2026 -- "Sınav Taktikleri": bu konu için exam_tactics'te
           bir satır varsa, soru havuzunun ÜSTÜNDE banner olarak gösterilir
           (bkz. backend ExamPracticeQuestionsResult.tactic). */}
@@ -216,6 +243,8 @@ export default function ExamTopicPracticeScreen() {
             title={data.tactic.title_tr}
             tactic={data.tactic.tactic_tr}
             examples={data.tactic.examples_tr}
+            breakdown={data.tactic.breakdown}
+            answersVisible={answersVisible}
           />
         </View>
       )}
@@ -226,7 +255,14 @@ export default function ExamTopicPracticeScreen() {
       {!isLoading && !isError && (isWeeklyQuiz || isBulkPractice || isMonthlyTacticExam) && !!data?.tactics?.length && (
         <View style={{ marginTop: spacing.md, gap: spacing.sm }}>
           {data.tactics.map((t) => (
-            <ExamTacticCard key={t.id} title={t.title_tr} tactic={t.tactic_tr} examples={t.examples_tr} />
+            <ExamTacticCard
+              key={t.id}
+              title={t.title_tr}
+              tactic={t.tactic_tr}
+              examples={t.examples_tr}
+              breakdown={t.breakdown}
+              answersVisible={answersVisible}
+            />
           ))}
         </View>
       )}

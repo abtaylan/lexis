@@ -82,6 +82,7 @@ export default function ExamTacticsScreen() {
                     title={tactic.title_tr}
                     tactic={tactic.tactic_tr}
                     examples={tactic.examples_tr}
+                    breakdown={tactic.breakdown}
                   />
                 ))}
               </View>
@@ -102,6 +103,7 @@ export default function ExamTacticsScreen() {
                     subtitle={tactic.related_grammar_topic ? `${et.examTacticsTopicLabel}: ${tactic.related_grammar_topic.title_tr}` : null}
                     tactic={tactic.tactic_tr}
                     examples={tactic.examples_tr}
+                    breakdown={tactic.breakdown}
                     footer={<Button title={et.examTacticsPracticeBtn} onPress={() => openTopicPractice(tactic)} />}
                   />
                 ))}

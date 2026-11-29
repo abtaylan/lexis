@@ -35,6 +35,7 @@ const L: Partial<Record<Locale, Record<string, string>>> = {
     topicLabel: 'Konu',
     badgeLabel: 'Taktik',
     examplesLabel: 'Örnekler',
+    criticalSummaryLabel: 'Kritik Gramer Özeti',
     practiceBtn: 'Bu Konudan Pratik Yap',
     loading: 'Yükleniyor…',
     error: 'Bir şeyler ters gitti, tekrar dene.',
@@ -49,6 +50,7 @@ const L: Partial<Record<Locale, Record<string, string>>> = {
     topicLabel: 'Topic',
     badgeLabel: 'Tactic',
     examplesLabel: 'Examples',
+    criticalSummaryLabel: 'Critical Grammar Summary',
     practiceBtn: 'Practice This Topic',
     loading: 'Loading…',
     error: 'Something went wrong, please try again.',
@@ -115,8 +117,10 @@ export default function ExamTacticsPage() {
                     title={item.title_tr}
                     tactic={item.tactic_tr}
                     examples={item.examples_tr}
+                    breakdown={item.breakdown}
                     badgeLabel={t.badgeLabel}
                     examplesLabel={t.examplesLabel}
+                    criticalSummaryLabel={t.criticalSummaryLabel}
                   />
                 ))}
               </div>
@@ -137,8 +141,10 @@ export default function ExamTacticsPage() {
                     subtitle={item.related_grammar_topic ? `${t.topicLabel}: ${item.related_grammar_topic.title_tr}` : null}
                     tactic={item.tactic_tr}
                     examples={item.examples_tr}
+                    breakdown={item.breakdown}
                     badgeLabel={t.badgeLabel}
                     examplesLabel={t.examplesLabel}
+                    criticalSummaryLabel={t.criticalSummaryLabel}
                     footer={
                       <button
                         onClick={() => openTopicPractice(item)}

@@ -173,7 +173,7 @@ export function TopicRow({ topic, s, c }: { topic: StudyProgramTopic; s: Strings
           olarak gösterilir, aynı zamanda bu taktiğe de çalışılmış olur. */}
       {!!topic.tactic && (
         <View style={{ marginTop: spacing.xs }}>
-          <ExamTacticCard title={topic.tactic.title_tr} tactic={topic.tactic.tactic_tr} examples={topic.tactic.examples_tr} />
+          <ExamTacticCard title={topic.tactic.title_tr} tactic={topic.tactic.tactic_tr} examples={topic.tactic.examples_tr} breakdown={topic.tactic.breakdown} />
         </View>
       )}
     </View>
