@@ -9,8 +9,9 @@
 // Google'ın rehberliğine uygun olarak soru nötr tutuldu: "13 yaşından
 // büyük müsünüz?" gibi doğru cevabı ima eden bir ifade yerine doğum yılı
 // soruluyor.
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { KeyboardAvoidingView, Platform, StyleSheet, Text, View } from 'react-native';
+import * as SplashScreen from 'expo-splash-screen';
 import { useLocale } from '@/i18n';
 import { useThemeColors } from '@/hooks/useThemeColors';
 import { spacing } from '@/constants/theme';
@@ -31,6 +32,22 @@ export function AgeGateScreen({ onAnswered }: AgeGateScreenProps) {
   const [year, setYear] = useState('');
   const [error, setError] = useState(false);
   const [submitting, setSubmitting] = useState(false);
+
+  // 29 Kasım 2026 -- native splash'i artık app/_layout.tsx'teki
+  // ageGateStatus geçişinde DEĞİL, burada (bu ekran gerçekten mount
+  // olup boyandığında) kapatıyoruz. Eskiden _layout.tsx, ageGateStatus
+  // 'needed' olur olmaz hideAsync() çağırıyordu -- ama bu ekran
+  // ThemeProvider/LocaleProvider'ın İÇİNDE render oluyor, ve o ikisi
+  // kendi AsyncStorage okumaları bitene kadar (!loaded iken) `null`
+  // döndürüyor. Yani splash kapanıp bu ekran gerçekten görünene kadar
+  // 1-3 saniyelik boş/beyaz bir ekran oluşabiliyordu -- kullanıcının
+  // "hatalı yaş girme görünümü çıkıyor, birkaç saniye sonra doğru ekran
+  // geliyor" diye bildirdiği şey tam olarak buydu. RootNavigator zaten
+  // aynı deseni ('resolved' dalında, kendi mount effect'inde hideAsync)
+  // kullanıyor -- burada da aynısını yapıyoruz.
+  useEffect(() => {
+    SplashScreen.hideAsync().catch(() => {});
+  }, []);
 
   const handleSubmit = async () => {
     const currentYear = new Date().getFullYear();
@@ -83,7 +100,20 @@ export function AgeGateScreen({ onAnswered }: AgeGateScreenProps) {
     // kullan -- bu, native resize'a güvenmek yerine JS tarafında Keyboard
     // show/hide event'lerini dinleyip view yüksekliğini klavye kadar
     // azaltıyor, platformdan/edge-to-edge ayarından bağımsız çalışıyor.
-    <ScreenContainer scroll={false} padded={false}>
+    // 29 Kasım 2026 -- İKİNCİ DÜZELTME (tablet/yatay ekran): behavior=
+    // 'height' tek başına yetmedi -- kullanıcı tabletinde (yatay/landscape,
+    // dikeyde çok daha az yer var) klavye açıldığında TextField HALA
+    // görünmüyordu. Neden: ScreenContainer `scroll={false}` ile çağrılıyordu,
+    // yani içerik bir ScrollView'a değil, düz bir View'a sarılıydı (bkz.
+    // ScreenContainer.tsx). `wrap` (flex:1, justifyContent:'center') içeriği
+    // (emoji+başlık+açıklama+input+buton) klavye yüksekliği View'ı
+    // küçülttüğünde artık sığmıyordu, ve scroll OLMADIĞI için taşan kısım
+    // (TextField+Button) basitçe görünür alanın dışında kalıyordu -- kaydırıp
+    // görmenin bir yolu yoktu. Fix: `scroll`'u aç -- ScrollView'ın
+    // `contentContainerStyle={flexGrow:1}` + içerideki flex:1 `wrap` sayesinde
+    // içerik sığdığında (telefon/dikey) görünüm AYNI (ortalanmış) kalıyor,
+    // sığmadığında (tablet/yatay + klavye açık) artık KAYDIRILABİLİYOR.
+    <ScreenContainer scroll padded={false}>
       <KeyboardAvoidingView
         style={styles.flex}
         behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
