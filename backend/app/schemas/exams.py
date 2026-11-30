@@ -17,6 +17,23 @@ class ExamType(str, Enum):
     ielts = "ielts"
     toefl = "toefl"
     placement = "placement"  # 18 Eylul 2026 -- coklu dil seviye tespit sinavi (bkz. seed_placement_exam_questions.py)
+    # 30 Kasim 2026 (Gorev 4, bkz. 131_multilang_exam_prep_schema.sql): diger dillerin ana sinavlari
+    goethe = "goethe"
+    testdaf = "testdaf"
+    dele = "dele"
+    siele = "siele"
+    delf = "delf"
+    tcf = "tcf"
+    cils = "cils"
+    celi = "celi"
+    caple = "caple"
+    celpe_bras = "celpe_bras"
+    torfl = "torfl"
+    arabic_prof = "arabic_prof"
+    jlpt = "jlpt"
+    topik = "topik"
+    hsk = "hsk"
+    nt2 = "nt2"
 
 
 class ExamSessionMode(str, Enum):

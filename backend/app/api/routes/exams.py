@@ -97,7 +97,24 @@ router = APIRouter()
 # EXAM_TYPE_ORDER (mobil) / eşdeğeri (web) listelerine BİLEREK eklenmedi, o
 # yüzden normal "Sınav Hazırlık" tür seçim ekranında görünmez, sadece
 # yönlendirme akışıyla (bkz. /exams/placement/status) erişilir.
-SUPPORTED_EXAM_TYPES = ["yds", "yokdil", "ielts", "toefl", "placement"]
+# 30 Kasim 2026 (Gorev 4): her ogrenilen dilin ana sinavlari (exam_catalog ile ayni kodlar).
+EXAMS_BY_LANG: dict[str, list[str]] = {
+    "en": ["yds", "yokdil", "ielts", "toefl"],
+    "de": ["goethe", "testdaf"],
+    "es": ["dele", "siele"],
+    "fr": ["delf", "tcf"],
+    "it": ["cils", "celi"],
+    "pt": ["caple", "celpe_bras"],
+    "ru": ["torfl"],
+    "ar": ["arabic_prof"],
+    "ja": ["jlpt"],
+    "ko": ["topik"],
+    "zh": ["hsk"],
+    "nl": ["nt2"],
+}
+SUPPORTED_EXAM_TYPES = ["yds", "yokdil", "ielts", "toefl", "placement"] + [
+    code for codes in EXAMS_BY_LANG.values() for code in codes if code not in ("yds", "yokdil", "ielts", "toefl")
+]
 
 PRACTICE_DEFAULT_QUESTIONS = 10
 CANDIDATE_FETCH_LIMIT = 200
@@ -118,6 +135,12 @@ EXAM_MOCK_CONFIG: dict[str, dict[str, int]] = {
     "ielts": {"total_questions": 15, "time_limit_seconds": 20 * 60},
     "placement": {"total_questions": 25, "time_limit_seconds": 20 * 60},
     "toefl": {"total_questions": 15, "time_limit_seconds": 20 * 60},
+    **{
+        code: {"total_questions": 15, "time_limit_seconds": 20 * 60}
+        for codes in EXAMS_BY_LANG.values()
+        for code in codes
+        if code not in ("yds", "yokdil", "ielts", "toefl")
+    },
 }
 
 # 24 Eylul 2026 -- Adaptif Ogrenme Motoru Madde 3: periyodik yeniden seviye
@@ -258,7 +281,9 @@ async def list_exam_types(current_user=Depends(get_current_user)):
 
     _, learning_lang = _profile_langs(current_user.id)
     infos = []
-    for exam_type in SUPPORTED_EXAM_TYPES:
+    # Yalnizca kullanicinin ogrendigi dilin sinavlari (+ placement) listelenir.
+    visible_types = [t for t in SUPPORTED_EXAM_TYPES if t == "placement" or t in EXAMS_BY_LANG.get(learning_lang, [])]
+    for exam_type in visible_types:
         # NOT: count="exact" kasıtlı olarak kullanılmıyor — games.py'deki aynı
         # kararla tutarlı (kurulu supabase-py sürümünde test edilmedi, bkz.
         # games.py::_prior_attempt_count yorumu). len(result.data) güvenli.
@@ -284,7 +309,7 @@ async def create_session(session_in: ExamSessionCreate, current_user=Depends(get
     if not _exam_area_enabled(current_user.id):
         raise HTTPException(
             status_code=403,
-            detail="Sınav Hazırlık Alanı şu an sadece İngilizce öğrenen kullanıcılar için kullanılabilir.",
+            detail="Sınav Hazırlık Alanı bu dil için henüz hazır değil.",
         )
 
     exam_type = session_in.exam_type.value
@@ -1184,7 +1209,7 @@ async def suggest_question(
     if not _exam_area_enabled(current_user.id):
         raise HTTPException(
             status_code=403,
-            detail="Sınav Hazırlık Alanı şu an sadece İngilizce öğrenen kullanıcılar için kullanılabilir.",
+            detail="Sınav Hazırlık Alanı bu dil için henüz hazır değil.",
         )
 
     option_ids = [opt.id for opt in payload.options]
@@ -1613,7 +1638,7 @@ async def practice_questions_by_topic(
     if not _exam_area_enabled(current_user.id):
         raise HTTPException(
             status_code=403,
-            detail="Sınav Hazırlık Alanı şu an sadece İngilizce öğrenen kullanıcılar için kullanılabilir.",
+            detail="Sınav Hazırlık Alanı bu dil için henüz hazır değil.",
         )
     limit = max(1, min(limit, 10))
     # "Konu Bazlı Çeviri Pratiği" (23 Ekim 2026) -- bir konuda en fazla 40
@@ -1767,11 +1792,13 @@ async def list_exam_tactics(current_user=Depends(get_current_user)):
     if not _exam_area_enabled(current_user.id):
         raise HTTPException(
             status_code=403,
-            detail="Sınav Hazırlık Alanı şu an sadece İngilizce öğrenen kullanıcılar için kullanılabilir.",
+            detail="Sınav Hazırlık Alanı bu dil için henüz hazır değil.",
         )
+    _, tactics_learning_lang = _profile_langs(current_user.id)
     rows = (
         supabase_admin.table("exam_tactics")
         .select("id, topic_tag, title_tr, tactic_tr, examples_tr, sort_order, breakdown")
+        .eq("learning_lang", tactics_learning_lang)
         .order("sort_order")
         .execute()
         .data
