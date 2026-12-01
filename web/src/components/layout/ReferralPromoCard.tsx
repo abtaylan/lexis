@@ -28,6 +28,21 @@ const LABELS: Partial<Record<Locale, { title: string; desc: string; cta: string 
     desc: "Share your code: once your friend hits a 3-day streak, you get +30 XP and 3 days of free Premium, they get +15 XP.",
     cta: 'Invite Now',
   },
+  nl: {
+    title: 'Een vriend uitnodigen',
+    desc: "Deel je code: zodra je vriend een reeks van 3 dagen haalt, krijg jij +30 XP en 3 dagen gratis Premium, en je vriend +15 XP.",
+    cta: 'Nu uitnodigen',
+  },
+  ko: {
+    title: '친구 초대',
+    desc: "코드를 공유하세요: 친구가 3일 연속 학습을 달성하면 나는 +30 XP와 프리미엄 3일 무료, 친구는 +15 XP를 받습니다.",
+    cta: '지금 초대하기',
+  },
+  zh: {
+    title: '邀请好友',
+    desc: "分享你的邀请码：好友连续学习满 3 天后，你将获得 +30 XP 和 3 天免费高级会员，好友获得 +15 XP。",
+    cta: '立即邀请',
+  },
   de: {
     title: 'Freund einladen',
     desc: 'Teile deinen Code: Sobald dein Freund eine 3-Tage-Serie erreicht, erhältst du +30 XP und 3 Tage kostenloses Premium, er/sie +15 XP.',

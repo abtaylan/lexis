@@ -63,6 +63,36 @@ const L: Partial<Record<Locale, Record<string, string>>> = {
     xpEarnedTpl: '+{xp} XP earned!',
     xpNoneMsg: 'Session ended.',
   },
+  nl: {
+    title: 'Rollenspeloefening',
+    subtitle: 'Kies een categorie en dan een scenario.',
+    error: 'Er is iets misgegaan.',
+    back: 'Terug',
+    finishBtn: 'Afronden',
+    newSessionBtn: 'Ander scenario',
+    xpEarnedTpl: '+{xp} XP verdiend!',
+    xpNoneMsg: 'Sessie beëindigd.',
+  },
+  ko: {
+    title: '롤플레이 연습',
+    subtitle: '카테고리를 고른 다음 시나리오를 고르세요.',
+    error: '문제가 발생했습니다.',
+    back: '뒤로',
+    finishBtn: '완료',
+    newSessionBtn: '다른 시나리오',
+    xpEarnedTpl: '+{xp} XP 획득!',
+    xpNoneMsg: '세션이 종료되었습니다.',
+  },
+  zh: {
+    title: '角色扮演练习',
+    subtitle: '先选一个分类，再选一个场景。',
+    error: '出了点问题。',
+    back: '返回',
+    finishBtn: '完成',
+    newSessionBtn: '换一个场景',
+    xpEarnedTpl: '已获得 +{xp} XP！',
+    xpNoneMsg: '会话已结束。',
+  },
 };
 
 type Stage = 'loading' | 'categories' | 'pick' | 'chat' | 'finished';

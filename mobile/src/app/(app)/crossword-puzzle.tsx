@@ -29,7 +29,7 @@ import { ScreenNavBar } from '@/components/ui/ScreenNavBar';
 import { Card } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
 
-const L: Record<'tr' | 'en', Record<string, string>> = {
+const L: Record<'tr' | 'en' | 'nl' | 'ko' | 'zh', Record<string, string>> = {
   tr: {
     error: 'Bir şeyler ters gitti.',
     levelLabel: 'Seviye',
@@ -70,6 +70,66 @@ const L: Record<'tr' | 'en', Record<string, string>> = {
     resultDefinitionLabel: 'Definition',
     resultContinue: 'Continue',
   },
+  nl: {
+    error: 'Er is iets misgegaan.',
+    levelLabel: 'Niveau',
+    progressTpl: '{solved}/{total} woorden',
+    completeTitle: 'Puzzel voltooid! 🎉',
+    completeBonusTpl: '+{xp} XP bonus',
+    nextLevelBtn: 'Naar het volgende niveau',
+    backToListBtn: 'Terug naar de niveaulijst',
+    allDoneTitle: "Je hebt alle niveaus voltooid! 🏆",
+    acrossLabel: 'Horizontaal',
+    downLabel: 'Verticaal',
+    lettersLabel: 'letters',
+    shuffleLabel: 'Husselen',
+    backspaceLabel: 'Wissen',
+    hintBtn: 'Hint (-10 XP)',
+    hintAdBtn: 'Bekijk een advertentie voor een hint',
+    resultCorrect: 'Goed',
+    resultDefinitionLabel: 'Definitie',
+    resultContinue: 'Doorgaan',
+  },
+  ko: {
+    error: '문제가 발생했습니다.',
+    levelLabel: '레벨',
+    progressTpl: '{solved}/{total}개 단어',
+    completeTitle: '퍼즐 완성! 🎉',
+    completeBonusTpl: '+{xp} XP 보너스',
+    nextLevelBtn: '다음 레벨로',
+    backToListBtn: '레벨 목록으로 돌아가기',
+    allDoneTitle: "모든 레벨을 완료했습니다! 🏆",
+    acrossLabel: '가로',
+    downLabel: '세로',
+    lettersLabel: '글자',
+    shuffleLabel: '섞기',
+    backspaceLabel: '지우기',
+    hintBtn: '힌트(-10 XP)',
+    hintAdBtn: '광고를 보고 힌트 받기',
+    resultCorrect: '정답',
+    resultDefinitionLabel: '정의',
+    resultContinue: '계속',
+  },
+  zh: {
+    error: '出了点问题。',
+    levelLabel: '等级',
+    progressTpl: '{solved}/{total} 个单词',
+    completeTitle: '谜题完成！🎉',
+    completeBonusTpl: '+{xp} XP 奖励',
+    nextLevelBtn: '前往下一关',
+    backToListBtn: '返回关卡列表',
+    allDoneTitle: "你已通关所有关卡！🏆",
+    acrossLabel: '横向',
+    downLabel: '纵向',
+    lettersLabel: '个字母',
+    shuffleLabel: '打乱',
+    backspaceLabel: '删除',
+    hintBtn: '提示（-10 XP）',
+    hintAdBtn: '观看广告获取提示',
+    resultCorrect: '正确',
+    resultDefinitionLabel: '释义',
+    resultContinue: '继续',
+  },
 };
 
 // web/src/app/(app)/crossword/[level]/page.tsx ve mobile/src/app/(app)/
@@ -85,6 +145,10 @@ const SPEECH_LANG_MAP: Record<string, string> = {
   ja: 'ja-JP',
   ar: 'ar-SA',
   ru: 'ru-RU',
+  pt: 'pt-PT',
+  nl: 'nl-NL',
+  ko: 'ko-KR',
+  zh: 'zh-CN',
 };
 
 function errorDetail(err: unknown): string {

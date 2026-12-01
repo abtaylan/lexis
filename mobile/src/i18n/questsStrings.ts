@@ -33,6 +33,20 @@ export const QUESTS_STRINGS: Record<Locale, QuestsStrings> = {
     startBtn: 'Start', continueBtn: 'Continue',
     milestoneHint: 'This is a milestone — it progresses automatically. Earn XP by studying words, playing games, or dueling!', lockedHint: 'This quest is locked. Complete the previous quests first.',
   },
+  ko: {
+    title: '퀘스트 맵', subtitle: '월드를 순서대로 탐험하며 XP와 배지를 얻으세요.',
+    error: '문제가 발생했습니다.', empty: '아직 정의된 퀘스트가 없습니다.',
+    completedLabel: '완료', lockedLabel: '잠김', rewardLabel: '보상', badgeRewardLabel: '배지',
+    startBtn: '시작', continueBtn: '계속',
+    milestoneHint: '이것은 마일스톤입니다 — 자동으로 진행됩니다. 단어 학습, 게임, 듀얼로 XP를 얻으세요!', lockedHint: '이 퀘스트는 잠겨 있습니다. 먼저 이전 퀘스트를 완료하세요.',
+  },
+  zh: {
+    title: '任务地图', subtitle: '按顺序探索每个世界，赢取 XP 和徽章。',
+    error: '出了点问题。', empty: '还没有设定任何任务。',
+    completedLabel: '已完成', lockedLabel: '已锁定', rewardLabel: '奖励', badgeRewardLabel: '徽章',
+    startBtn: '开始', continueBtn: '继续',
+    milestoneHint: '这是一个里程碑——会自动推进。通过学习单词、玩游戏或对决来赚取 XP！', lockedHint: '此任务已锁定。请先完成之前的任务。',
+  },
   nl: { title: "Opdrachtenkaart", subtitle: "Verken elke wereld op volgorde om XP en badges te verdienen.", error: "Er is iets misgegaan.", empty: "Er zijn nog geen opdrachten.", completedLabel: "Voltooid", lockedLabel: "Vergrendeld", rewardLabel: "Beloning", badgeRewardLabel: "badge", startBtn: "Starten", continueBtn: "Doorgaan", milestoneHint: "Dit is een mijlpaal — die vordert automatisch. Verdien XP door woorden te studeren, spellen te spelen of te duelleren!", lockedHint: "Deze opdracht is vergrendeld. Voltooi eerst de vorige opdrachten." },
   de: {
     title: 'Aufgabenkarte', subtitle: 'Entdecke jede Welt der Reihe nach, um XP und Abzeichen zu verdienen.',

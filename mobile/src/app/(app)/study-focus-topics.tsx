@@ -19,9 +19,12 @@ import { ScreenContainer } from '@/components/ui/ScreenContainer';
 import { ScreenNavBar } from '@/components/ui/ScreenNavBar';
 import { STRINGS, TopicRow } from '@/components/StudyProgramCard';
 
-const EMPTY_TEXT: Record<'tr' | 'en', string> = {
+const EMPTY_TEXT: Record<'tr' | 'en' | 'nl' | 'ko' | 'zh', string> = {
   tr: 'Şu anda odak konun yok.',
   en: 'No focus topics right now.',
+  nl: 'Geen focusonderwerpen op dit moment.',
+  ko: '지금은 집중 주제가 없습니다.',
+  zh: '目前没有重点主题。',
 };
 
 export default function StudyFocusTopicsScreen() {

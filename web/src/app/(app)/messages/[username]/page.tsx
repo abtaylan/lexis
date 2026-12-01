@@ -37,6 +37,16 @@ const L: Record<Locale, Record<string, string>> = {
     placeholder: 'Write a message…', sendBtn: 'Send', emptyThread: 'No messages yet — send the first one!',
     blockedError: 'You cannot message this user.',
   },
+  ko: {
+    back: '메시지', loading: '불러오는 중…', error: '대화를 불러오지 못했습니다.', notFound: '이 사용자를 찾을 수 없습니다.',
+    placeholder: '메시지를 입력하세요…', sendBtn: '보내기', emptyThread: '아직 메시지가 없습니다 — 첫 메시지를 보내 보세요!',
+    blockedError: '이 사용자에게 메시지를 보낼 수 없습니다.',
+  },
+  zh: {
+    back: '消息', loading: '加载中…', error: '无法加载对话。', notFound: '找不到该用户。',
+    placeholder: '写一条消息…', sendBtn: '发送', emptyThread: '还没有消息——发送第一条吧！',
+    blockedError: '你无法给该用户发消息。',
+  },
   nl: { back: "Berichten", loading: "Laden…", error: "Het gesprek kon niet worden geladen.", notFound: "Deze gebruiker is niet gevonden.", placeholder: "Schrijf een bericht…", sendBtn: "Verzenden", emptyThread: "Nog geen berichten — stuur het eerste!", blockedError: "Je kunt deze gebruiker geen bericht sturen." },
   de: {
     back: 'Nachrichten', loading: 'Lädt…', error: 'Unterhaltung konnte nicht geladen werden.', notFound: 'Dieser Nutzer wurde nicht gefunden.',

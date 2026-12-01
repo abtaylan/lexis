@@ -40,6 +40,22 @@ export const MESSAGES_STRINGS: Record<Locale, MessagesStrings> = {
     placeholder: 'Write a message…', sendBtn: 'Send', emptyThread: 'No messages yet — send the first one!',
     blockedError: 'You cannot message this user.',
   },
+  ko: {
+    inboxTitle: '메시지', inboxError: '메시지를 불러오지 못했습니다.',
+    empty: "아직 대화가 없습니다.", emptySub: '사용자 프로필에서 "메시지"로 시작하세요.',
+    you: '나',
+    threadBack: '메시지', threadError: '대화를 불러오지 못했습니다.', notFound: '이 사용자를 찾을 수 없습니다.',
+    placeholder: '메시지를 입력하세요…', sendBtn: '보내기', emptyThread: '아직 메시지가 없습니다 — 첫 메시지를 보내 보세요!',
+    blockedError: '이 사용자에게 메시지를 보낼 수 없습니다.',
+  },
+  zh: {
+    inboxTitle: '消息', inboxError: '无法加载消息。',
+    empty: "你还没有任何对话。", emptySub: '从用户的个人资料页点击“消息”即可开始。',
+    you: '你',
+    threadBack: '消息', threadError: '无法加载对话。', notFound: '找不到该用户。',
+    placeholder: '写一条消息…', sendBtn: '发送', emptyThread: '还没有消息——发送第一条吧！',
+    blockedError: '你无法给该用户发消息。',
+  },
   nl: { inboxTitle: "Berichten", inboxError: "Berichten konden niet worden geladen.", empty: "Je hebt nog geen gesprekken.", emptySub: "Begin er een via het profiel van een gebruiker met \"Bericht\".", you: "Jij", threadBack: "Berichten", threadError: "Het gesprek kon niet worden geladen.", notFound: "Deze gebruiker is niet gevonden.", placeholder: "Schrijf een bericht…", sendBtn: "Versturen", emptyThread: "Nog geen berichten — stuur het eerste!", blockedError: "Je kunt deze gebruiker geen bericht sturen." },
   de: {
     inboxTitle: 'Nachrichten', inboxError: 'Nachrichten konnten nicht geladen werden.',

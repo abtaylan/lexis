@@ -19,6 +19,8 @@ import { useLocale, type Locale } from '@/lib/i18n';
 const XP_LABELS: Record<Locale, { level: string; toNextLevel: string }> = {
   tr: { level: 'Seviye', toNextLevel: 'sonraki seviyeye' },
   en: { level: 'Level', toNextLevel: 'to next level' },
+  ko: { level: '레벨', toNextLevel: '다음 레벨까지' },
+  zh: { level: '等级', toNextLevel: '距下一级' },
   nl: { level: "Niveau", toNextLevel: "tot volgend niveau" },
   de: { level: 'Level', toNextLevel: 'bis zum nächsten Level' },
   fr: { level: 'Niveau', toNextLevel: "jusqu'au niveau suivant" },

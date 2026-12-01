@@ -31,6 +31,10 @@ const SPEECH_LANG_MAP: Record<string, string> = {
   ja: 'ja-JP',
   ar: 'ar-SA',
   ru: 'ru-RU',
+  pt: 'pt-PT',
+  nl: 'nl-NL',
+  ko: 'ko-KR',
+  zh: 'zh-CN',
 };
 
 // Offline mod / onbellekleme (24 Eylul 2026, V2 oncelik #11): en son

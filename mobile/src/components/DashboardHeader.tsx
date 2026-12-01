@@ -20,9 +20,12 @@ import { radius, spacing } from '@/constants/theme';
 // güncelliyor ama hiçbir ekranda gösterilmiyordu). Web'deki gibi kısa
 // tr/en isim seti -- bu dosyadaki diğer bazı etiketler (ör. "SERİ") zaten
 // tam i18n kapsamında değil, aynı hafif desen izleniyor.
-const CEFR_LEVEL_NAMES: Record<'tr' | 'en', Record<string, string>> = {
+const CEFR_LEVEL_NAMES: Record<'tr' | 'en' | 'nl' | 'ko' | 'zh', Record<string, string>> = {
   tr: { a1: 'Başlangıç', a2: 'Temel', b1: 'Orta', b2: 'Orta-Üstü', c1: 'İleri', c2: 'Uzman' },
   en: { a1: 'Beginner', a2: 'Elementary', b1: 'Intermediate', b2: 'Upper-Int.', c1: 'Advanced', c2: 'Proficient' },
+  nl: { a1: 'Beginner', a2: 'Basisniveau', b1: 'Gemiddeld', b2: 'Hoger gem.', c1: 'Gevorderd', c2: 'Vloeiend' },
+  ko: { a1: '입문', a2: '초급', b1: '중급', b2: '중상급', c1: '고급', c2: '능숙' },
+  zh: { a1: '入门', a2: '初级', b1: '中级', b2: '中高级', c1: '高级', c2: '精通' },
 };
 
 // 25 Eylül 2026 -- Bento Modern (açık) / Gamified (koyu) canvas yeniden

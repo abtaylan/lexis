@@ -17,7 +17,7 @@
 // games.py/duels.py'deki kasıtlı modül bağımsızlığı kuralıyla aynı
 // gerekçeyle (mobil/web birbirinden habersiz, bağımsız derlenir).
 
-export type FeatureAnnounceLocale = 'tr' | 'en' | 'ar' | 'ru' | 'de' | 'fr' | 'es' | 'it' | 'ja' | 'pt' | 'nl';
+export type FeatureAnnounceLocale = 'tr' | 'en' | 'ar' | 'ru' | 'de' | 'fr' | 'es' | 'it' | 'ja' | 'pt' | 'nl' | 'ko' | 'zh';
 
 export interface FeatureAnnounceStrings {
   kicker: string;
@@ -76,6 +76,34 @@ export const FEATURE_ANNOUNCE_STRINGS: Record<FeatureAnnounceLocale, FeatureAnno
     crosswordDesc: 'Los de puzzel op met behulp van de aanwijzingen.',
     lingoTitle: 'Lingo',
     lingoDesc: 'Raad het hele woord — juiste letters blijven vastgezet.',
+  },
+  ko: {
+    kicker: '새로운 업데이트',
+    headline: '새 기능 3가지가 도착했어요',
+    subtitle: '이미지 스캔, 훅 크로스워드, 링고가 이제 Lexis에 있습니다',
+    cta: '지금 해보기',
+    dismiss: '나중에',
+    newTag: 'NEW',
+    scanTitle: '이미지 스캔',
+    scanDesc: '사진 속 글자를 읽고 즉시 번역해 한 번의 탭으로 단어 목록에 추가하세요.',
+    crosswordTitle: '훅 크로스워드',
+    crosswordDesc: '단서를 보고 퍼즐을 푸세요.',
+    lingoTitle: '링고',
+    lingoDesc: '단어 전체를 맞혀 보세요 — 맞은 글자는 고정됩니다.',
+  },
+  zh: {
+    kicker: '新版本更新',
+    headline: '3 项新功能上线了',
+    subtitle: '扫描图片、Hook 填字游戏和 Lingo 现已加入 Lexis',
+    cta: '立即体验',
+    dismiss: '以后再说',
+    newTag: 'NEW',
+    scanTitle: '扫描图片',
+    scanDesc: '读取照片中的文字，即时翻译，一键把单词加入你的列表。',
+    crosswordTitle: 'Hook 填字游戏',
+    crosswordDesc: '根据线索解开谜题。',
+    lingoTitle: 'Lingo',
+    lingoDesc: '猜出整个单词——猜对的字母会被锁定。',
   },
   ar: {
     kicker: 'تحديث جديد',

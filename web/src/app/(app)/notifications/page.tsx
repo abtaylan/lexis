@@ -25,6 +25,16 @@ const L: Record<Locale, Record<string, string>> = {
     empty: 'No notifications yet.', emptySub: 'Notifications will show up here once something happens.',
     markAllRead: 'Mark all as read',
   },
+  ko: {
+    title: '알림', loading: '불러오는 중…', error: '알림을 불러오지 못했습니다.',
+    empty: '아직 알림이 없습니다.', emptySub: '무슨 일이 생기면 여기에 알림이 표시됩니다.',
+    markAllRead: '모두 읽음으로 표시',
+  },
+  zh: {
+    title: '通知', loading: '加载中…', error: '无法加载通知。',
+    empty: '暂无通知。', emptySub: '有新动态时，通知会显示在这里。',
+    markAllRead: '全部标为已读',
+  },
   nl: { title: "Meldingen", loading: "Laden…", error: "Meldingen konden niet worden geladen.", empty: "Nog geen meldingen.", emptySub: "Meldingen verschijnen hier zodra er iets gebeurt.", markAllRead: "Alles als gelezen markeren" },
   de: {
     title: 'Benachrichtigungen', loading: 'Lädt…', error: 'Benachrichtigungen konnten nicht geladen werden.',

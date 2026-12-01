@@ -26,6 +26,21 @@ const LABELS: Partial<Record<Locale, { title: string; example: string; tip: stri
     example: 'Example',
     tip: 'Tip',
   },
+  nl: {
+    title: 'Woord van de dag',
+    example: 'Voorbeeld',
+    tip: 'Tip',
+  },
+  ko: {
+    title: '오늘의 단어',
+    example: '예문',
+    tip: '팁',
+  },
+  zh: {
+    title: '每日一词',
+    example: '例句',
+    tip: '小贴士',
+  },
 };
 
 export function WordOfTheDayCard() {

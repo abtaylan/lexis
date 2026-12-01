@@ -36,6 +36,24 @@ const CEFR_LABELS: Partial<Record<Locale, { badgeTitle: string; levelNames: Reco
       a1: 'Beginner', a2: 'Elementary', b1: 'Intermediate', b2: 'Upper-Intermediate', c1: 'Advanced', c2: 'Proficient',
     },
   },
+  nl: {
+    badgeTitle: 'Huidig niveau',
+    levelNames: {
+      a1: 'Beginner', a2: 'Basisniveau', b1: 'Gemiddeld', b2: 'Hoger gemiddeld', c1: 'Gevorderd', c2: 'Vloeiend',
+    },
+  },
+  ko: {
+    badgeTitle: '현재 레벨',
+    levelNames: {
+      a1: '입문', a2: '초급', b1: '중급', b2: '중상급', c1: '고급', c2: '능숙',
+    },
+  },
+  zh: {
+    badgeTitle: '当前等级',
+    levelNames: {
+      a1: '入门', a2: '初级', b1: '中级', b2: '中高级', c1: '高级', c2: '精通',
+    },
+  },
 };
 
 interface CefrBadgeProps {

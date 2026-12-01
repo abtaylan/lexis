@@ -14,7 +14,7 @@ import { useThemeColors } from '@/hooks/useThemeColors';
 import { useLocale } from '@/i18n';
 import { radius, spacing } from '@/constants/theme';
 
-const L: Record<'tr' | 'en', Record<string, string>> = {
+const L: Record<'tr' | 'en' | 'nl' | 'ko' | 'zh', Record<string, string>> = {
   tr: {
     title: 'Günlük Kelime Avı',
     solved: 'Bugünü çözdün!',
@@ -28,6 +28,27 @@ const L: Record<'tr' | 'en', Record<string, string>> = {
     failed: "Today's word got away",
     pending: "Today's word is waiting",
     play: 'Play',
+  },
+  nl: {
+    title: 'Woord van de dag zoeken',
+    solved: "Je hebt het woord van vandaag opgelost!",
+    failed: "Het woord van vandaag is ontsnapt",
+    pending: "Het woord van vandaag wacht op je",
+    play: 'Spelen',
+  },
+  ko: {
+    title: '오늘의 단어 찾기',
+    solved: "오늘의 단어를 맞혔어요!",
+    failed: "오늘의 단어를 놓쳤어요",
+    pending: "오늘의 단어가 기다리고 있어요",
+    play: '플레이',
+  },
+  zh: {
+    title: '每日单词挑战',
+    solved: "你解出了今天的单词！",
+    failed: "今天的单词溜走了",
+    pending: "今天的单词在等你",
+    play: '开始',
   },
 };
 

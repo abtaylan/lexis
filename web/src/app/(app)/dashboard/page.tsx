@@ -48,6 +48,21 @@ const EXAM_BANNER: Partial<Record<Locale, { title: string; subtitle: string; cta
     subtitle: 'Practice with sample questions for YDS, YÖKDİL, IELTS and TOEFL, read the answer analysis, and add words to your vocabulary.',
     cta: 'Start Practicing',
   },
+  nl: {
+    title: 'Examenvoorbereiding',
+    subtitle: 'Oefen met voorbeeldvragen voor YDS, YÖKDİL, IELTS en TOEFL, lees de antwoordanalyse en voeg woorden toe aan je woordenschat.',
+    cta: 'Beginnen met oefenen',
+  },
+  ko: {
+    title: '시험 준비 영역',
+    subtitle: 'YDS, YÖKDİL, IELTS, TOEFL 예제 문제로 연습하고, 정답 해설을 읽고, 단어를 어휘에 추가하세요.',
+    cta: '연습 시작',
+  },
+  zh: {
+    title: '考试备考区',
+    subtitle: '用 YDS、YÖKDİL、IELTS 和 TOEFL 的样题练习，阅读答案解析，并把单词加入你的词汇。',
+    cta: '开始练习',
+  },
 };
 
 // Kullanıcı isteği (19 Eylül 2026): "sisteme girerken Alert olarak ekrana
@@ -68,6 +83,21 @@ const PLACEMENT_ALERT_STRINGS: Partial<Record<Locale, { title: string; message: 
     title: 'Placement Exam',
     message: 'To show you the right words for your level, you need to complete a short placement exam first.',
     cta: 'Start Exam',
+  },
+  nl: {
+    title: 'Niveaubepaling',
+    message: 'Om je de juiste woorden voor jouw niveau te tonen, moet je eerst een korte niveautest doen.',
+    cta: 'Test starten',
+  },
+  ko: {
+    title: '배치 시험',
+    message: '수준에 맞는 단어를 보여 드리려면 먼저 짧은 배치 시험을 완료해야 합니다.',
+    cta: '시험 시작',
+  },
+  zh: {
+    title: '分级考试',
+    message: '为了向你展示适合你水平的单词，你需要先完成一次简短的分级考试。',
+    cta: '开始考试',
   },
 };
 
@@ -90,6 +120,24 @@ const RECHECK_BANNER_STRINGS: Partial<Record<Locale, { title: string; message: s
     cta: 'Start Short Exam',
     dismiss: 'Later',
   },
+  nl: {
+    title: 'Controleer je niveau opnieuw',
+    message: 'Je niveau is mogelijk veranderd door je recente prestaties. Een korte test kan het bijwerken.',
+    cta: 'Korte test starten',
+    dismiss: 'Later',
+  },
+  ko: {
+    title: '수준 다시 확인',
+    message: '최근 성적에 따라 수준이 바뀌었을 수 있습니다. 짧은 시험으로 업데이트할 수 있습니다.',
+    cta: '짧은 시험 시작',
+    dismiss: '나중에',
+  },
+  zh: {
+    title: '重新检测你的水平',
+    message: '根据你最近的表现，你的水平可能已经变化。一次简短的考试可以更新它。',
+    cta: '开始简短考试',
+    dismiss: '以后再说',
+  },
 };
 
 // Çalışma dili seçicisi ile mesaj simgesi arasındaki hızlı erişim tema
@@ -97,6 +145,8 @@ const RECHECK_BANNER_STRINGS: Partial<Record<Locale, { title: string; message: s
 // (merkezi i18n.tsx sözlüğüne dokunmadan yerel çeviri).
 const THEME_LABEL: Record<Locale, string> = {
   tr: 'Tema', en: 'Theme',
+  ko: '테마',
+  zh: '主题',
   nl: "Thema", ar: 'المظهر', ru: 'Тема', de: 'Thema',
   fr: 'Thème', es: 'Tema', it: 'Tema', ja: 'テーマ', pt: 'Tema',
 };
@@ -118,6 +168,8 @@ const MSG_LABELS: Record<
 > = {
   tr: { iconLabel: 'Mesajlar', title: 'Mesajlar', empty: 'Henüz bir konuşman yok.', emptySub: 'Bir arkadaşının profilinden mesaj gönderebilirsin.', viewAll: 'Tümünü gör', you: 'Sen' },
   en: { iconLabel: 'Messages', title: 'Messages', empty: "You don't have any conversations yet.", emptySub: "Message a friend from their profile to start.", viewAll: 'View all', you: 'You' },
+  ko: { iconLabel: '메시지', title: '메시지', empty: "아직 대화가 없습니다.", emptySub: "친구 프로필에서 메시지를 보내 시작하세요.", viewAll: '모두 보기', you: '나' },
+  zh: { iconLabel: '消息', title: '消息', empty: "你还没有任何对话。", emptySub: "从好友的个人资料页发消息即可开始。", viewAll: '查看全部', you: '你' },
   nl: { iconLabel: "Berichten", title: "Berichten", empty: "Je hebt nog geen gesprekken.", emptySub: "Stuur een bericht naar een vriend via zijn of haar profiel.", viewAll: "Alles bekijken", you: "Jij" },
   de: { iconLabel: 'Nachrichten', title: 'Nachrichten', empty: 'Du hast noch keine Unterhaltungen.', emptySub: 'Schreibe einem Freund über sein Profil.', viewAll: 'Alle anzeigen', you: 'Du' },
   fr: { iconLabel: 'Messages', title: 'Messages', empty: "Tu n'as pas encore de conversation.", emptySub: "Envoie un message à un ami depuis son profil.", viewAll: 'Tout voir', you: 'Toi' },

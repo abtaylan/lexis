@@ -29,6 +29,24 @@ const L: Partial<Record<Locale, { celebrate: string; happy: string; idle: string
     idle: `{streak}-day streak going — add a word today too?`,
     sad: "You haven't started today. One small step — I'll cheer you on!",
   },
+  nl: {
+    celebrate: "Mooi! Je hebt het doel van vandaag gehaald. 🎉",
+    happy: "Je doet het geweldig, ga zo door!",
+    idle: `{streak} dagen op rij — voeg vandaag ook een woord toe?`,
+    sad: "Je bent vandaag nog niet begonnen. Eén kleine stap — ik moedig je aan!",
+  },
+  ko: {
+    celebrate: "잘했어요! 오늘 목표를 달성했어요. 🎉",
+    happy: "아주 잘하고 있어요, 계속 힘내세요!",
+    idle: `{streak}일 연속 학습 중 — 오늘도 단어를 추가해 볼까요?`,
+    sad: "오늘은 아직 시작하지 않았어요. 작은 한 걸음 — 응원할게요!",
+  },
+  zh: {
+    celebrate: "太棒了！你达成了今天的目标。🎉",
+    happy: "你做得很好，继续保持！",
+    idle: `已连续学习 {streak} 天——今天也添加一个单词吧？`,
+    sad: "你今天还没开始。迈出小小一步——我为你加油！",
+  },
 };
 
 function moodFor(streak: number, todayAdded: number, dailyGoal: number): MascotMood {

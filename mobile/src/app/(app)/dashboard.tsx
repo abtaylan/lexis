@@ -59,7 +59,7 @@ interface QuickAction {
 // V2 madde #6 (Faz 2) -- oyun tarafi zayif alan ozeti. Web'deki
 // WEAK_DIFFICULTY_STRINGS ile birebir ayni tr/en metinler (bkz.
 // web/src/app/(app)/dashboard/page.tsx).
-const WEAK_DIFFICULTY_STRINGS: Record<'tr' | 'en', { title: string; subtitle: string; cta: string; levelLabels: Record<string, string> }> = {
+const WEAK_DIFFICULTY_STRINGS: Record<'tr' | 'en' | 'nl' | 'ko' | 'zh', { title: string; subtitle: string; cta: string; levelLabels: Record<string, string> }> = {
   tr: {
     title: 'Zayıf Zorluk Seviyen',
     subtitle: 'Oyunlarda en çok yanlış yaptığın zorluk seviyeleri',
@@ -72,6 +72,24 @@ const WEAK_DIFFICULTY_STRINGS: Record<'tr' | 'en', { title: string; subtitle: st
     cta: 'Play a Game',
     levelLabels: { beginner: 'Beginner', intermediate: 'Intermediate', advanced: 'Advanced' },
   },
+  nl: {
+    title: 'Je zwakke moeilijkheidsniveau',
+    subtitle: 'Moeilijkheidsniveaus die je in spellen het vaakst mist',
+    cta: 'Een spel spelen',
+    levelLabels: { beginner: 'Beginner', intermediate: 'Gemiddeld', advanced: 'Gevorderd' },
+  },
+  ko: {
+    title: '취약한 난이도',
+    subtitle: '게임에서 가장 많이 틀리는 난이도',
+    cta: '게임 하기',
+    levelLabels: { beginner: '입문', intermediate: '중급', advanced: '고급' },
+  },
+  zh: {
+    title: '你的薄弱难度等级',
+    subtitle: '你在游戏中最常答错的难度等级',
+    cta: '玩游戏',
+    levelLabels: { beginner: '入门', intermediate: '中级', advanced: '高级' },
+  },
 };
 
 // Kullanıcı isteği (19 Eylül 2026): "sisteme girerken Alert olarak ekrana
@@ -82,7 +100,7 @@ const WEAK_DIFFICULTY_STRINGS: Record<'tr' | 'en', { title: string; subtitle: st
 // zorunlu akışın bir parçası olmaya devam ediyor, sadece artık kullanıcıya
 // önce haber veriliyor. WEAK_DIFFICULTY_STRINGS ile aynı desen: tr/en dolu,
 // diğer diller tr'ye düşer.
-const PLACEMENT_ALERT_STRINGS: Record<'tr' | 'en', { title: string; message: string; cta: string }> = {
+const PLACEMENT_ALERT_STRINGS: Record<'tr' | 'en' | 'nl' | 'ko' | 'zh', { title: string; message: string; cta: string }> = {
   tr: {
     title: 'Seviye Tespit Sınavı',
     message: 'Sana en uygun kelimeleri gösterebilmemiz için önce kısa bir seviye tespit sınavı çözmen gerekiyor.',
@@ -92,6 +110,21 @@ const PLACEMENT_ALERT_STRINGS: Record<'tr' | 'en', { title: string; message: str
     title: 'Placement Exam',
     message: 'To show you the right words for your level, you need to complete a short placement exam first.',
     cta: 'Start Exam',
+  },
+  nl: {
+    title: 'Niveaubepaling',
+    message: 'Om je de juiste woorden voor jouw niveau te tonen, moet je eerst een korte niveautest doen.',
+    cta: 'Test starten',
+  },
+  ko: {
+    title: '배치 시험',
+    message: '수준에 맞는 단어를 보여 드리려면 먼저 짧은 배치 시험을 완료해야 합니다.',
+    cta: '시험 시작',
+  },
+  zh: {
+    title: '分级考试',
+    message: '为了向你展示适合你水平的单词，你需要先完成一次简短的分级考试。',
+    cta: '开始考试',
   },
 };
 
@@ -112,6 +145,24 @@ const RECHECK_BANNER_STRINGS: Partial<Record<Locale, { title: string; message: s
     message: 'Your level may have shifted based on your recent performance. A short exam can update it.',
     cta: 'Start Short Exam',
     dismiss: 'Later',
+  },
+  nl: {
+    title: 'Controleer je niveau opnieuw',
+    message: 'Je niveau is mogelijk veranderd door je recente prestaties. Een korte test kan het bijwerken.',
+    cta: 'Korte test starten',
+    dismiss: 'Later',
+  },
+  ko: {
+    title: '수준 다시 확인',
+    message: '최근 성적에 따라 수준이 바뀌었을 수 있습니다. 짧은 시험으로 업데이트할 수 있습니다.',
+    cta: '짧은 시험 시작',
+    dismiss: '나중에',
+  },
+  zh: {
+    title: '重新检测你的水平',
+    message: '根据你最近的表现，你的水平可能已经变化。一次简短的考试可以更新它。',
+    cta: '开始简短考试',
+    dismiss: '以后再说',
   },
 };
 

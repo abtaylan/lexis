@@ -72,6 +72,9 @@ const STEPS: Step[] = [
 const UI: Partial<Record<Locale, { next: string; back: string; skip: string; start: string; help: string }>> = {
   tr: { next: 'İleri', back: 'Geri', skip: 'Geç', start: 'Başlayalım!', help: 'Tanıtım turu' },
   en: { next: 'Next', back: 'Back', skip: 'Skip', start: "Let's start!", help: 'Guided tour' },
+  nl: { next: 'Volgende', back: 'Terug', skip: 'Overslaan', start: "Laten we beginnen!", help: 'Rondleiding' },
+  ko: { next: '다음', back: '뒤로', skip: '건너뛰기', start: "시작해 볼까요!", help: '가이드 투어' },
+  zh: { next: '下一步', back: '返回', skip: '跳过', start: "开始吧！", help: '引导教程' },
 };
 
 function markSeen() {

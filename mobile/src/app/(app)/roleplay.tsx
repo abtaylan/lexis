@@ -41,7 +41,7 @@ const ICONS: Record<string, typeof Plane> = {
   car: Car,
 };
 
-const L: Record<'tr' | 'en', Record<string, string>> = {
+const L: Record<'tr' | 'en' | 'nl' | 'ko' | 'zh', Record<string, string>> = {
   tr: {
     title: 'Diyalog Pratiği',
     subtitle: 'Bir kategori seç, sonra bir senaryo seç.',
@@ -61,6 +61,36 @@ const L: Record<'tr' | 'en', Record<string, string>> = {
     xpEarnedTpl: '+{xp} XP earned!',
     xpNoneMsg: 'Session ended.',
     home: 'Home',
+  },
+  nl: {
+    title: 'Rollenspeloefening',
+    subtitle: 'Kies een categorie en dan een scenario.',
+    error: 'Er is iets misgegaan.',
+    finishBtn: 'Afronden',
+    newSessionBtn: 'Ander scenario',
+    xpEarnedTpl: '+{xp} XP verdiend!',
+    xpNoneMsg: 'Sessie beëindigd.',
+    home: 'Home',
+  },
+  ko: {
+    title: '롤플레이 연습',
+    subtitle: '카테고리를 고른 다음 시나리오를 고르세요.',
+    error: '문제가 발생했습니다.',
+    finishBtn: '완료',
+    newSessionBtn: '다른 시나리오',
+    xpEarnedTpl: '+{xp} XP 획득!',
+    xpNoneMsg: '세션이 종료되었습니다.',
+    home: '홈',
+  },
+  zh: {
+    title: '角色扮演练习',
+    subtitle: '先选一个分类，再选一个场景。',
+    error: '出了点问题。',
+    finishBtn: '完成',
+    newSessionBtn: '换一个场景',
+    xpEarnedTpl: '已获得 +{xp} XP！',
+    xpNoneMsg: '会话已结束。',
+    home: '首页',
   },
 };
 

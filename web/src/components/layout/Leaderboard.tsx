@@ -39,6 +39,8 @@ const LB_LABELS: Record<
 > = {
   tr: { title: 'Sıralama', tabAll: 'Genel', tabWeekly: 'Haftalık', tabMonthly: 'Aylık', you: 'Sen', points: 'puan', empty: 'Bu dönemde henüz kimse puan kazanmamış.', loading: 'Yükleniyor…', error: 'Sıralama yüklenemedi.' },
   en: { title: 'Leaderboard', tabAll: 'Overall', tabWeekly: 'Weekly', tabMonthly: 'Monthly', you: 'You', points: 'pts', empty: 'No one has scored yet this period.', loading: 'Loading…', error: 'Could not load the leaderboard.' },
+  ko: { title: '리더보드', tabAll: '전체', tabWeekly: '주간', tabMonthly: '월간', you: '나', points: '점', empty: '이 기간에는 아직 점수를 얻은 사람이 없습니다.', loading: '불러오는 중…', error: '리더보드를 불러오지 못했습니다.' },
+  zh: { title: '排行榜', tabAll: '总榜', tabWeekly: '周榜', tabMonthly: '月榜', you: '你', points: '分', empty: '本期还没有人得分。', loading: '加载中…', error: '无法加载排行榜。' },
   nl: { title: "Ranglijst", tabAll: "Algemeen", tabWeekly: "Wekelijks", tabMonthly: "Maandelijks", you: "Jij", points: "ptn", empty: "Niemand heeft deze periode al gescoord.", loading: "Laden…", error: "De ranglijst kon niet worden geladen." },
   de: { title: 'Bestenliste', tabAll: 'Gesamt', tabWeekly: 'Wöchentlich', tabMonthly: 'Monatlich', you: 'Du', points: 'Pkt.', empty: 'In diesem Zeitraum hat noch niemand Punkte erzielt.', loading: 'Lädt…', error: 'Bestenliste konnte nicht geladen werden.' },
   fr: { title: 'Classement', tabAll: 'Général', tabWeekly: 'Hebdomadaire', tabMonthly: 'Mensuel', you: 'Toi', points: 'pts', empty: "Personne n'a encore marqué de points cette période.", loading: 'Chargement…', error: "Le classement n'a pas pu être chargé." },

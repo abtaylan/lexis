@@ -17,6 +17,8 @@ import { SOCIAL_AUTH_STRINGS } from '@/lib/socialAuthStrings';
 const INVITE_CODE_LABELS: Record<Locale, { label: string; placeholder: string; appliedHint: string }> = {
   tr: { label: 'Davet Kodu (opsiyonel)', placeholder: 'Örn. A1B2C3D4', appliedHint: 'Bir arkadaşının davetiyle katılıyorsun 🎉' },
   en: { label: 'Invite Code (optional)', placeholder: 'e.g. A1B2C3D4', appliedHint: "You're joining via a friend's invite 🎉" },
+  ko: { label: '초대 코드(선택)', placeholder: 'e.g. A1B2C3D4', appliedHint: "친구의 초대로 가입하고 있어요 🎉" },
+  zh: { label: '邀请码（可选）', placeholder: 'e.g. A1B2C3D4', appliedHint: "你正通过好友的邀请加入 🎉" },
   nl: { label: "Uitnodigingscode (optioneel)", placeholder: "bijv. A1B2C3D4", appliedHint: "Je doet mee via de uitnodiging van een vriend 🎉" },
   de: { label: 'Einladungscode (optional)', placeholder: 'z. B. A1B2C3D4', appliedHint: 'Du trittst über die Einladung eines Freundes bei 🎉' },
   fr: { label: "Code d'invitation (optionnel)", placeholder: 'ex. A1B2C3D4', appliedHint: "Tu rejoins via l'invitation d'un ami 🎉" },

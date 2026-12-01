@@ -26,6 +26,24 @@ const WEAK_DIFFICULTY_STRINGS: Partial<Record<Locale, { title: string; subtitle:
     accuracyTpl: 'Accuracy: {percent}%',
     levelLabels: { beginner: 'Beginner', intermediate: 'Intermediate', advanced: 'Advanced' },
   },
+  nl: {
+    title: 'Je zwakke moeilijkheidsniveau',
+    subtitle: 'Moeilijkheidsniveaus die je in spellen het vaakst mist',
+    accuracyTpl: 'Nauwkeurigheid: {percent}%',
+    levelLabels: { beginner: 'Beginner', intermediate: 'Gemiddeld', advanced: 'Gevorderd' },
+  },
+  ko: {
+    title: '취약한 난이도',
+    subtitle: '게임에서 가장 많이 틀리는 난이도',
+    accuracyTpl: '정확도: {percent}%',
+    levelLabels: { beginner: '입문', intermediate: '중급', advanced: '고급' },
+  },
+  zh: {
+    title: '你的薄弱难度等级',
+    subtitle: '你在游戏中最常答错的难度等级',
+    accuracyTpl: '正确率：{percent}%',
+    levelLabels: { beginner: '入门', intermediate: '中级', advanced: '高级' },
+  },
 };
 
 export function WeakDifficultyCard() {

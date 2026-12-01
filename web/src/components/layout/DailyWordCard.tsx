@@ -32,6 +32,30 @@ const LABELS: Partial<Record<Locale, { title: string; solved: string; failed: st
     play: 'Play',
     streakSuffix: 'day streak',
   },
+  nl: {
+    title: 'Woord van de dag zoeken',
+    solved: "Je hebt het woord van vandaag opgelost!",
+    failed: "Het woord van vandaag is ontsnapt",
+    pending: "Het woord van vandaag wacht op je",
+    play: 'Spelen',
+    streakSuffix: 'dagen op rij',
+  },
+  ko: {
+    title: '오늘의 단어 찾기',
+    solved: "오늘의 단어를 맞혔어요!",
+    failed: "오늘의 단어를 놓쳤어요",
+    pending: "오늘의 단어가 기다리고 있어요",
+    play: '플레이',
+    streakSuffix: '일 연속',
+  },
+  zh: {
+    title: '每日单词挑战',
+    solved: "你解出了今天的单词！",
+    failed: "今天的单词溜走了",
+    pending: "今天的单词在等你",
+    play: '开始',
+    streakSuffix: '天连续',
+  },
 };
 
 export function DailyWordCard() {

@@ -16,6 +16,9 @@ type S = { label: string; earned: string };
 const STR: Record<string, S> = {
   tr: { label: 'Reklam izle, +10 XP kazan', earned: '+10 XP kazandın! 🎉' },
   en: { label: 'Watch an ad, earn +10 XP', earned: 'You earned +10 XP! 🎉' },
+  nl: { label: 'Bekijk een advertentie, verdien +10 XP', earned: 'Je hebt +10 XP verdiend! 🎉' },
+  ko: { label: '광고를 보고 +10 XP 받기', earned: '+10 XP를 획득했어요! 🎉' },
+  zh: { label: '观看广告，赚取 +10 XP', earned: '你获得了 +10 XP！🎉' },
   de: { label: 'Werbung ansehen, +10 XP verdienen', earned: 'Du hast +10 XP verdient! 🎉' },
   fr: { label: 'Regarder une pub, gagner +10 XP', earned: 'Tu as gagné +10 XP ! 🎉' },
   es: { label: 'Ver un anuncio, ganar +10 XP', earned: '¡Ganaste +10 XP! 🎉' },

@@ -18,7 +18,7 @@ import { radius, spacing } from '@/constants/theme';
 
 const WEEKS = 18;
 
-const L: Record<'tr' | 'en', { title: string; activeDaysTpl: string; less: string; more: string }> = {
+const L: Record<'tr' | 'en' | 'nl' | 'ko' | 'zh', { title: string; activeDaysTpl: string; less: string; more: string }> = {
   tr: {
     title: 'Çalışma Takvimi',
     activeDaysTpl: 'son {weeks} haftada {n} gün aktif',
@@ -31,11 +31,32 @@ const L: Record<'tr' | 'en', { title: string; activeDaysTpl: string; less: strin
     less: 'Less',
     more: 'More',
   },
+  nl: {
+    title: 'Activiteitenkalender',
+    activeDaysTpl: '{n} actieve dagen in de afgelopen {weeks} weken',
+    less: 'Minder',
+    more: 'Meer',
+  },
+  ko: {
+    title: '활동 캘린더',
+    activeDaysTpl: '최근 {weeks}주 동안 {n}일 활동',
+    less: '적게',
+    more: '많이',
+  },
+  zh: {
+    title: '活动日历',
+    activeDaysTpl: '最近 {weeks} 周中有 {n} 个活跃日',
+    less: '少',
+    more: '多',
+  },
 };
 
-const DAY_LABELS: Record<'tr' | 'en', string[]> = {
+const DAY_LABELS: Record<'tr' | 'en' | 'nl' | 'ko' | 'zh', string[]> = {
   tr: ['Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt', 'Paz'],
   en: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'],
+  nl: ['Ma', 'Di', 'Wo', 'Do', 'Vr', 'Za', 'Zo'],
+  ko: ['월', '화', '수', '목', '금', '토', '일'],
+  zh: ['周一', '周二', '周三', '周四', '周五', '周六', '周日'],
 };
 
 // Web'deki LEVEL_CLASSES (#D9EFC4/#B3DE8F/#7FBD52/#3B6D11 açık,

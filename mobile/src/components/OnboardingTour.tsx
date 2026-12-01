@@ -67,9 +67,12 @@ const STEPS: Step[] = [
   },
 ];
 
-const UI: Record<'tr' | 'en', { next: string; back: string; start: string; help: string }> = {
+const UI: Record<'tr' | 'en' | 'nl' | 'ko' | 'zh', { next: string; back: string; start: string; help: string }> = {
   tr: { next: 'İleri', back: 'Geri', start: 'Başlayalım!', help: 'Tanıtım turu' },
   en: { next: 'Next', back: 'Back', start: "Let's start!", help: 'Guided tour' },
+  nl: { next: 'Volgende', back: 'Terug', start: "Laten we beginnen!", help: 'Rondleiding' },
+  ko: { next: '다음', back: '뒤로', start: "시작해 볼까요!", help: '가이드 투어' },
+  zh: { next: '下一步', back: '返回', start: "开始吧！", help: '引导教程' },
 };
 
 // 24 Eylül 2026 -- showTrigger: kullanıcı geri bildirimi ("dashboard zaten

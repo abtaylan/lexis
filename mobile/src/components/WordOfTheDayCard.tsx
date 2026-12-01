@@ -17,7 +17,7 @@ import { useThemeColors } from '@/hooks/useThemeColors';
 import { useLocale } from '@/i18n';
 import { radius, spacing } from '@/constants/theme';
 
-const L: Record<'tr' | 'en', Record<string, string>> = {
+const L: Record<'tr' | 'en' | 'nl' | 'ko' | 'zh', Record<string, string>> = {
   tr: {
     title: 'Günün Kelimesi',
     example: 'Örnek',
@@ -27,6 +27,21 @@ const L: Record<'tr' | 'en', Record<string, string>> = {
     title: 'Word of the Day',
     example: 'Example',
     tip: 'Tip',
+  },
+  nl: {
+    title: 'Woord van de dag',
+    example: 'Voorbeeld',
+    tip: 'Tip',
+  },
+  ko: {
+    title: '오늘의 단어',
+    example: '예문',
+    tip: '팁',
+  },
+  zh: {
+    title: '每日一词',
+    example: '例句',
+    tip: '小贴士',
   },
 };
 

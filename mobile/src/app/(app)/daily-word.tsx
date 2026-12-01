@@ -25,7 +25,7 @@ import { Card } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
 import { getKeyboardRowsForLanguage, isLetterGuessSupported } from '@/constants/keyboards';
 
-const L: Record<'tr' | 'en', Record<string, string>> = {
+const L: Record<'tr' | 'en' | 'nl' | 'ko' | 'zh', Record<string, string>> = {
   tr: {
     title: 'Günlük Kelime Avı',
     error: 'Bir şeyler ters gitti.',
@@ -55,6 +55,51 @@ const L: Record<'tr' | 'en', Record<string, string>> = {
     shareBtn: 'Share',
     unsupportedTitle: "This mode isn't available for this language yet",
     unsupportedBody: "Daily Word Hunt currently only works for languages that use letter-by-letter guessing. We'll bring a different game experience for this language soon.",
+  },
+  nl: {
+    title: 'Woord van de dag zoeken',
+    error: 'Er is iets misgegaan.',
+    noneTitle: 'Geen woord vandaag',
+    noneBody: "Het woord van vandaag voor deze taal is nog niet klaar — kom later terug.",
+    livesLabel: 'Levens',
+    streakLabel: 'dagen op rij',
+    wonTitle: 'Gelukt! 🎉',
+    lostTitle: 'Geen levens meer',
+    correctWordTpl: 'Het woord was: {word}',
+    guessedLabel: 'Geraden letters',
+    shareBtn: 'Delen',
+    unsupportedTitle: "Deze modus is nog niet beschikbaar voor deze taal",
+    unsupportedBody: "Woord van de dag zoeken werkt momenteel alleen voor talen waarin letter voor letter geraden wordt. Voor deze taal komt er binnenkort een andere spelervaring.",
+  },
+  ko: {
+    title: '오늘의 단어 찾기',
+    error: '문제가 발생했습니다.',
+    noneTitle: '오늘의 단어 없음',
+    noneBody: "이 언어의 오늘 단어는 아직 준비되지 않았습니다 — 곧 다시 확인해 주세요.",
+    livesLabel: '목숨',
+    streakLabel: '일 연속',
+    wonTitle: '맞혔어요! 🎉',
+    lostTitle: '목숨 소진',
+    correctWordTpl: '정답 단어: {word}',
+    guessedLabel: '추측한 글자',
+    shareBtn: '공유',
+    unsupportedTitle: "이 모드는 아직 이 언어에서 사용할 수 없습니다",
+    unsupportedBody: "오늘의 단어 찾기는 현재 글자 단위로 추측하는 언어에서만 작동합니다. 이 언어를 위한 다른 게임 경험을 곧 선보이겠습니다.",
+  },
+  zh: {
+    title: '每日单词挑战',
+    error: '出了点问题。',
+    noneTitle: '今天没有单词',
+    noneBody: "该语言今天的单词还没准备好——请稍后再来看看。",
+    livesLabel: '生命',
+    streakLabel: '天连续',
+    wonTitle: '你答对了！🎉',
+    lostTitle: '生命用完了',
+    correctWordTpl: '单词是：{word}',
+    guessedLabel: '已猜的字母',
+    shareBtn: '分享',
+    unsupportedTitle: "该模式暂不支持这种语言",
+    unsupportedBody: "每日单词挑战目前仅适用于逐字母猜测的语言。我们很快会为这种语言带来不同的游戏体验。",
   },
 };
 

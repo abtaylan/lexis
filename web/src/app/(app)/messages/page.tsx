@@ -29,6 +29,16 @@ const L: Record<Locale, Record<string, string>> = {
     empty: "You don't have any conversations yet.", emptySub: 'Start one from a user\'s profile with "Message".',
     you: 'You',
   },
+  ko: {
+    title: '메시지', loading: '불러오는 중…', error: '메시지를 불러오지 못했습니다.',
+    empty: "아직 대화가 없습니다.", emptySub: '사용자 프로필에서 "메시지"로 시작하세요.',
+    you: '나',
+  },
+  zh: {
+    title: '消息', loading: '加载中…', error: '无法加载消息。',
+    empty: "你还没有任何对话。", emptySub: '从用户的个人资料页点击“消息”即可开始。',
+    you: '你',
+  },
   nl: { title: "Berichten", loading: "Laden…", error: "Berichten konden niet worden geladen.", empty: "Je hebt nog geen gesprekken.", emptySub: "Begin er een via het profiel van een gebruiker met \"Bericht\".", you: "Jij" },
   de: {
     title: 'Nachrichten', loading: 'Lädt…', error: 'Nachrichten konnten nicht geladen werden.',
