@@ -659,6 +659,9 @@ export default function ReportPage() {
                 <StatBlock label={t.badgesNewLabel} value={growthData.badges_earned_in_range} />
               </Card>
 
+            </div>
+            {growthData.activity && <ActivitySection a={ACTIVITY_L[locale]} act={growthData.activity} />}
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
               <Card className="sm:col-span-2">
                 <SectionTitle icon={<Trophy className="w-4 h-4" />} title={t.sectionLeague} tone="amber" />
                 <div className="flex flex-col gap-2">
@@ -671,7 +674,6 @@ export default function ReportPage() {
 
               <PlatformCard t={t} platform={growthData.platform} />
             </div>
-            {growthData.activity && <ActivitySection a={ACTIVITY_L[locale]} act={growthData.activity} />}
           </div>
         )
       ) : data === null ? (
@@ -794,6 +796,9 @@ export default function ReportPage() {
               </div>
             </Card>
 
+          </div>
+          {data.activity && <ActivitySection a={ACTIVITY_L[locale]} act={data.activity} />}
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
             <Card>
               <SectionTitle icon={<Trophy className="w-4 h-4" />} title={t.sectionLeague} tone="amber" />
               <div className="mb-4 flex flex-col gap-2">
@@ -869,7 +874,6 @@ export default function ReportPage() {
               )}
             </Card>
           </div>
-          {data.activity && <ActivitySection a={ACTIVITY_L[locale]} act={data.activity} />}
         </div>
       )}
     </div>
