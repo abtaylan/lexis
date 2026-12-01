@@ -6,6 +6,7 @@ import { Sparkles, Loader2, Check, X, Clock, User, Bot, FileText, ShieldCheck, S
 import { adminApi } from '@/lib/api';
 import type { PendingExamQuestion, ExamType, AIQuestionGenerateResult } from '@/types';
 import { useAuth } from '@/store/auth';
+import { EXAM_TYPE_OPTIONS } from '@/lib/examLabels';
 
 // backend HTTPException'ların { detail: string } govdesini `any` kullanmadan
 // okumak icin (bkz. friends/page.tsx'teki ayni desen) -- 12 Eylul 2026'da bu
@@ -25,12 +26,7 @@ function errorDetail(err: unknown): string | undefined {
 // (GET /admin/questions/pending, POST /admin/questions/{id}/approve|reject,
 // POST /admin/questions/generate-ai).
 
-const EXAM_TYPES: { value: ExamType; label: string }[] = [
-  { value: 'yds', label: 'YDS' },
-  { value: 'yokdil', label: 'YÖKDİL' },
-  { value: 'ielts', label: 'IELTS' },
-  { value: 'toefl', label: 'TOEFL' },
-];
+const EXAM_TYPES = EXAM_TYPE_OPTIONS;
 
 // V2 backlog #10 (14 Eylül 2026) — kullanıcı önerisi gönderilirken çalışan AI
 // ön-kontrolünün sonucu. ASLA otomatik onay/red anlamına gelmez, sadece

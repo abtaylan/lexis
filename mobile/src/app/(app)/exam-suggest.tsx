@@ -4,7 +4,7 @@
 // linkinden açılır. Backend: POST /api/v1/exams/questions/suggest — soru
 // status=pending olarak kaydedilir, admin onaylayana kadar havuzda görünmez
 // (bkz. backend/app/api/routes/exams.py::suggest_question).
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { ScrollView, Text, View } from 'react-native';
 import { router } from 'expo-router';
 import { CheckCircle2 } from 'lucide-react-native';
@@ -19,8 +19,9 @@ import { Card } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
 import { TextField } from '@/components/ui/TextField';
 import { ChipSelect } from '@/components/ui/ChipSelect';
+import { examDisplayName, selectableExamTypes } from '@/constants/examLabels';
 
-const EXAM_TYPE_ORDER: ExamType[] = ['yds', 'yokdil', 'ielts', 'toefl'];
+const DEFAULT_EXAM_TYPES: ExamType[] = ['yds', 'yokdil', 'ielts', 'toefl'];
 const OPTION_LETTERS = ['a', 'b', 'c', 'd'];
 
 export default function ExamSuggestScreen() {
@@ -28,6 +29,20 @@ export default function ExamSuggestScreen() {
   const c = useThemeColors();
 
   const [examType, setExamType] = useState<ExamType>('yds');
+  // Kullanicinin ogrendigi dilin sinavlari backend'den gelir (Gorev 4); hata olursa varsayilan liste kalir.
+  const [examTypeOptions, setExamTypeOptions] = useState<ExamType[]>(DEFAULT_EXAM_TYPES);
+  useEffect(() => {
+    examsApi
+      .listExamTypes()
+      .then((res) => {
+        const types = selectableExamTypes(res);
+        if (types.length > 0) {
+          setExamTypeOptions(types);
+          setExamType((prev) => (types.includes(prev) ? prev : types[0]));
+        }
+      })
+      .catch(() => {});
+  }, []);
   const [questionText, setQuestionText] = useState('');
   const [optionTexts, setOptionTexts] = useState<Record<string, string>>({ a: '', b: '', c: '', d: '' });
   const [correctOption, setCorrectOption] = useState<string | null>(null);
@@ -112,9 +127,9 @@ export default function ExamSuggestScreen() {
           {et.suggestExamTypeLabel}
         </Text>
         <ChipSelect
-          options={EXAM_TYPE_ORDER.map((type) => ({
+          options={examTypeOptions.map((type) => ({
             value: type,
-            label: type === 'yds' ? et.examTypeYds : type === 'yokdil' ? et.examTypeYokdil : type === 'ielts' ? et.examTypeIelts : et.examTypeToefl,
+            label: examDisplayName(type),
           }))}
           value={examType}
           onChange={(v) => setExamType(v as ExamType)}

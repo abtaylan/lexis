@@ -25,10 +25,10 @@ import { ScreenNavBar } from '@/components/ui/ScreenNavBar';
 import { Card } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
 import { ReportQuestionModal } from '@/components/ReportQuestionModal';
+import { examDisplayName, selectableExamTypes } from '@/constants/examLabels';
 
 type Stage = 'loading' | 'disabled' | 'select-type' | 'select-mode' | 'playing' | 'result' | 'error';
 
-const EXAM_TYPE_ORDER: ExamType[] = ['yds', 'yokdil', 'ielts', 'toefl'];
 
 function formatTime(totalSeconds: number): string {
   const m = Math.floor(totalSeconds / 60);
@@ -252,11 +252,10 @@ export default function ExamPrepScreen() {
         <Text style={[styles.title, { color: c.text }]}>{et.pageTitle}</Text>
         <Text style={[styles.subtitle, { color: c.textSecondary }]}>{et.pageSubtitle}</Text>
         <View style={{ marginTop: spacing.lg, gap: spacing.md }}>
-          {EXAM_TYPE_ORDER.map((type) => {
+          {selectableExamTypes(examTypes).map((type) => {
             const info = examTypes?.find((t) => t.exam_type === type);
             const available = !!info?.available;
-            const label =
-              type === 'yds' ? et.examTypeYds : type === 'yokdil' ? et.examTypeYokdil : type === 'ielts' ? et.examTypeIelts : et.examTypeToefl;
+            const label = examDisplayName(type);
             return (
               <Pressable
                 key={type}

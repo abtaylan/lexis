@@ -5,14 +5,15 @@
 // (POST /api/v1/exams/questions/suggest — status=pending, admin onaylayana
 // kadar havuzda görünmez). exam-prep/page.tsx'in sınav türü seçim ekranındaki
 // "Soru Öner" linkinden açılır.
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { CheckCircle2, ChevronLeft } from 'lucide-react';
 import { examsApi } from '@/lib/api';
 import { useLocale, type Locale } from '@/lib/i18n';
 import type { ExamType } from '@/types';
+import { examDisplayName, selectableExamTypes } from '@/lib/examLabels';
 
-const EXAM_TYPE_ORDER: ExamType[] = ['yds', 'yokdil', 'ielts', 'toefl'];
+const DEFAULT_EXAM_TYPES: ExamType[] = ['yds', 'yokdil', 'ielts', 'toefl'];
 const OPTION_LETTERS = ['a', 'b', 'c', 'd'];
 
 type SuggestStrings = {
@@ -103,6 +104,20 @@ export default function ExamSuggestPage() {
   const st = SUGGEST_STRINGS[locale] ?? SUGGEST_STRINGS.tr!;
 
   const [examType, setExamType] = useState<ExamType>('yds');
+  // Kullanicinin ogrendigi dilin sinavlari backend'den gelir (Gorev 4); hata olursa varsayilan liste kalir.
+  const [examTypeOptions, setExamTypeOptions] = useState<ExamType[]>(DEFAULT_EXAM_TYPES);
+  useEffect(() => {
+    examsApi
+      .listExamTypes()
+      .then((res) => {
+        const types = selectableExamTypes(res);
+        if (types.length > 0) {
+          setExamTypeOptions(types);
+          setExamType((prev) => (types.includes(prev) ? prev : types[0]));
+        }
+      })
+      .catch(() => {});
+  }, []);
   const [questionText, setQuestionText] = useState('');
   const [optionTexts, setOptionTexts] = useState<Record<string, string>>({ a: '', b: '', c: '', d: '' });
   const [correctOption, setCorrectOption] = useState<string | null>(null);
@@ -150,8 +165,7 @@ export default function ExamSuggestPage() {
     }
   }
 
-  const examTypeLabel = (type: ExamType) =>
-    type === 'yds' ? st.examTypeYds : type === 'yokdil' ? st.examTypeYokdil : type === 'ielts' ? st.examTypeIelts : st.examTypeToefl;
+  const examTypeLabel = (type: ExamType) => examDisplayName(type);
 
   if (done) {
     return (
@@ -200,7 +214,7 @@ export default function ExamSuggestPage() {
       <div className="mt-6">
         <label className="text-xs font-semibold text-gray-500 dark:text-slate-400">{st.examTypeLabel}</label>
         <div className="mt-2 flex flex-wrap gap-2">
-          {EXAM_TYPE_ORDER.map((type) => (
+          {examTypeOptions.map((type) => (
             <button
               key={type}
               onClick={() => setExamType(type)}

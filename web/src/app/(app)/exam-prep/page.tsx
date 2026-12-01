@@ -24,10 +24,10 @@ import type {
   ExamType,
   NextQuestionResult,
 } from '@/types';
+import { examDisplayName, selectableExamTypes } from '@/lib/examLabels';
 
 type Stage = 'loading' | 'disabled' | 'select-type' | 'select-mode' | 'playing' | 'result' | 'error';
 
-const EXAM_TYPE_ORDER: ExamType[] = ['yds', 'yokdil', 'ielts', 'toefl'];
 
 type ExamStrings = {
   pageTitle: string;
@@ -402,11 +402,10 @@ export default function ExamPrepPage() {
         <p className="text-sm text-gray-500 dark:text-slate-400 mt-2 leading-relaxed">{et.pageSubtitle}</p>
 
         <div className="mt-6 flex flex-col gap-3">
-          {EXAM_TYPE_ORDER.map((type) => {
+          {selectableExamTypes(examTypes).map((type) => {
             const info = examTypes?.find((t) => t.exam_type === type);
             const available = !!info?.available;
-            const label =
-              type === 'yds' ? et.examTypeYds : type === 'yokdil' ? et.examTypeYokdil : type === 'ielts' ? et.examTypeIelts : et.examTypeToefl;
+            const label = examDisplayName(type);
             return (
               <button
                 key={type}

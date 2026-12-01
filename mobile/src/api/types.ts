@@ -813,7 +813,11 @@ export interface GameFinishResult {
 // 18 Eylul 2026 -- 'placement' EXAM_TYPE_ORDER (exam-prep.tsx) gibi
 // browsable listelere BILEREK eklenmedi -- sadece /exams/placement/status
 // yonlendirmesiyle erisilir (bkz. backend exams.py SUPPORTED_EXAM_TYPES yorumu).
-export type ExamType = 'yds' | 'yokdil' | 'ielts' | 'toefl' | 'placement';
+export type ExamType =
+  | 'yds' | 'yokdil' | 'ielts' | 'toefl' | 'placement'
+  // 30 Kasim 2026 (Gorev 4): diger dillerin ana sinavlari (backend schemas/exams.py ExamType ile ayni)
+  | 'goethe' | 'testdaf' | 'dele' | 'siele' | 'delf' | 'tcf' | 'cils' | 'celi'
+  | 'caple' | 'celpe_bras' | 'torfl' | 'arabic_prof' | 'jlpt' | 'topik' | 'hsk' | 'nt2';
 export type ExamSessionMode = 'practice' | 'timed_mock';
 
 export interface ExamTypeInfo {

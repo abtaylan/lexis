@@ -10,6 +10,7 @@ import type {
   PlatformSnapshotBenchmark, PlatformSnapshotBenchmarkMetrics,
 } from '@/types';
 import { UserReportExplorer, OrgReportExplorer } from '@/components/admin/ReportExplorer';
+import { EXAM_TYPE_OPTIONS } from '@/lib/examLabels';
 
 // İstatistik & Raporlama Faz 2 — içerik doğruluk raporları (11 Eylül 2026).
 // Backend: admin_platform.py /content-accuracy/{summary,questions,words}
@@ -58,12 +59,7 @@ import { UserReportExplorer, OrgReportExplorer } from '@/components/admin/Report
 //
 // Faz 3'ün TÜM maddeleri (A-I) bu güncellemeyle BİTTİ.
 
-const EXAM_TYPES: { value: ExamType; label: string }[] = [
-  { value: 'yds', label: 'YDS' },
-  { value: 'yokdil', label: 'YÖKDİL' },
-  { value: 'ielts', label: 'IELTS' },
-  { value: 'toefl', label: 'TOEFL' },
-];
+const EXAM_TYPES = EXAM_TYPE_OPTIONS;
 
 const ORDER_OPTIONS: { value: 'weakest' | 'strongest' | 'most_attempted'; label: string }[] = [
   { value: 'weakest', label: 'En zayıf (düşük doğruluk)' },
