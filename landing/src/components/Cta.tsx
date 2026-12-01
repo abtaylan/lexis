@@ -2,7 +2,7 @@
 
 import { ArrowRight } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
-import { REGISTER_URL } from '@/lib/config';
+import { REGISTER_URL, APP_STORE_URL, PLAY_STORE_URL } from '@/lib/config';
 import { Reveal } from './Reveal';
 import { RibbonMotif } from './RibbonMotif';
 import { MagneticButton } from './MagneticButton';
@@ -27,6 +27,25 @@ export function Cta() {
             {t('ctaButton')}
             <ArrowRight className="w-4 h-4 rtl:rotate-180" />
           </MagneticButton>
+          <p className="relative mt-8 text-sm text-white/60">{t('ctaStoreNote')}</p>
+          <div className="relative mt-3 flex items-center justify-center gap-3">
+            <a
+              href={APP_STORE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-full border border-white/20 bg-white/[0.08] px-5 py-2 text-sm font-semibold text-white hover:bg-white/15 transition-colors"
+            >
+              App Store
+            </a>
+            <a
+              href={PLAY_STORE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-full border border-white/20 bg-white/[0.08] px-5 py-2 text-sm font-semibold text-white hover:bg-white/15 transition-colors"
+            >
+              Google Play
+            </a>
+          </div>
         </div>
       </Reveal>
     </section>

@@ -12,6 +12,12 @@ export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://lexiswords.
 export const LOGIN_URL = `${APP_URL}/login`;
 export const REGISTER_URL = `${APP_URL}/register`;
 
+// Mobil uygulama mağaza adresleri (web/ tarafındaki premium sayfasıyla aynı; uygulama
+// App Store ve Google Play'de yayında — 2 Aralık 2026'da landing'deki "geliştirme
+// aşamasında" ifadesi bu yüzden kaldırıldı).
+export const APP_STORE_URL = process.env.NEXT_PUBLIC_APP_STORE_URL || 'https://apps.apple.com/app/id6806612758';
+export const PLAY_STORE_URL = process.env.NEXT_PUBLIC_PLAY_STORE_URL || 'https://play.google.com/store/apps/details?id=app.lexis.mobile';
+
 export const CONTACT_EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL || 'lexisappinfo@gmail.com';
 
 export interface SocialLink {

@@ -11,6 +11,8 @@ import {
   PencilLine,
   Scale,
   Link2,
+  Grid3x3,
+  BookOpenCheck,
   type LucideIcon,
 } from 'lucide-react';
 import { useLocale, type TranslationKey } from '@/lib/i18n';
@@ -20,7 +22,7 @@ import { Reveal } from './Reveal';
  * Oyunlar bölümü — "02 Oyunla pekiştir" teaser'ının hemen altına, Features'ın
  * ardından geliyor (bkz. page.tsx): tek satırlık genel geçer tanıtımın
  * ("6 oyun modu" şeklindeki eski kopya) somut, taranabilir bir karşılığı.
- * 10 oyun modu, web uygulamasındaki mod seçim ekranıyla (web/game/page.tsx)
+ * 12 oyun modu, web uygulamasındaki mod seçim ekranıyla (web/game/page.tsx)
  * aynı ikon + renk eşlemesini kullanıyor — iki sayfa arasında görsel
  * tutarlılık için. MoreFeatures'ın "kartsız ızgara + Reveal" dilini takip
  * eder, ama her oyunun kendi rengi olduğundan tekdüzen marka rengi yerine
@@ -37,6 +39,8 @@ const GAMES: { icon: LucideIcon; bg: string; fg: string; nameKey: TranslationKey
   { icon: PencilLine, bg: '#E4F5EA', fg: '#1D7A46', nameKey: 'game8Name', descKey: 'game8Desc' },
   { icon: Scale, bg: '#FEE2E2', fg: '#DC2626', nameKey: 'game9Name', descKey: 'game9Desc' },
   { icon: Link2, bg: '#EEEDFE', fg: '#534AB7', nameKey: 'game10Name', descKey: 'game10Desc' },
+  { icon: Grid3x3, bg: '#FFF1D6', fg: '#9A6400', nameKey: 'game11Name', descKey: 'game11Desc' },
+  { icon: BookOpenCheck, bg: '#E6F1FB', fg: '#378ADD', nameKey: 'game12Name', descKey: 'game12Desc' },
 ] as const;
 
 export function Games() {
@@ -49,7 +53,7 @@ export function Games() {
         <p className="mt-3 text-lg text-gray-500">{t('gamesSubtitle')}</p>
       </Reveal>
 
-      <div className="grid grid-cols-2 gap-6 sm:grid-cols-3 lg:grid-cols-5 lg:gap-8">
+      <div className="grid grid-cols-2 gap-6 sm:grid-cols-3 lg:grid-cols-6 lg:gap-8">
         {GAMES.map((game, i) => (
           <Reveal key={game.nameKey} delay={i * 60} variant={i % 2 === 0 ? 'left' : 'right'}>
             <div className="flex flex-col gap-3">

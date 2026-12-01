@@ -173,7 +173,7 @@ const faqJsonLd = {
       name: 'Mobil uygulama var mı?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Mobil uygulama şu anda geliştirme aşamasında. Bu sırada web sürümünü telefon tarayıcından da rahatlıkla kullanabilirsin.',
+        text: 'Evet! Lexis mobil uygulaması App Store ve Google Play’de yayında; aynı hesabınla giriş yapıp kaldığın yerden devam edebilirsin. İstersen web sürümünü telefon tarayıcından da kullanabilirsin.',
       },
     },
     {

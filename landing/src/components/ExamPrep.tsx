@@ -8,9 +8,9 @@ import { RibbonMotif } from './RibbonMotif';
 import { MagneticButton } from './MagneticButton';
 
 /**
- * Sınav Hazırlık (YDS/YÖKDİL) tanıtım bölümü — Cta.tsx'teki lacivert
+ * Sınav Hazırlık (20 sınav, 12 dil) tanıtım bölümü — Cta.tsx'teki lacivert
  * "spotlight" kartıyla aynı dilde (RibbonMotif + navy-900), ama daha büyük:
- * rozet + başlık + 3 istatistik + 3 madde + CTA. Uygulamanın büyüyen
+ * rozet + başlık + 4 istatistik + sınav listesi + 3 madde + CTA. Uygulamanın büyüyen
  * özellik setini (soru bankası, gramer rehberi, kişiselleştirilmiş öneri)
  * anlatmak için Features/Showcase'den sonra, Header nav + Footer'a da
  * bağlı ("Sınav Hazırlık").
@@ -22,6 +22,14 @@ export function ExamPrep() {
     { value: t('examStat1Value'), label: t('examStat1Label') },
     { value: t('examStat2Value'), label: t('examStat2Label') },
     { value: t('examStat3Value'), label: t('examStat3Label') },
+    { value: t('examStat4Value'), label: t('examStat4Label') },
+  ];
+
+  // Soru bankasındaki 20 sınav (placement hariç) — adlar tüm dillerde aynı, yalnızca
+  // Arapça yeterlilik sınavının adı yerelleştiriliyor.
+  const exams = [
+    'YDS', 'YÖKDİL', 'TOEFL', 'IELTS', 'DELF', 'TCF', 'DELE', 'SIELE', 'Goethe', 'TestDaF',
+    'CELI', 'CILS', 'CAPLE', 'Celpe-Bras', 'JLPT', 'TOPIK', 'TORFL', 'HSK', 'NT2', t('examArabicName'),
   ];
 
   const points = [
@@ -49,13 +57,27 @@ export function ExamPrep() {
             </h2>
             <p className="mt-4 max-w-2xl text-lg text-white/70">{t('examSubtitle')}</p>
 
-            <div className="mt-9 grid grid-cols-3 gap-4 max-w-lg border-t border-white/10 pt-7">
+            <div className="mt-9 grid grid-cols-2 sm:grid-cols-4 gap-x-6 gap-y-5 max-w-2xl border-t border-white/10 pt-7">
               {stats.map((s) => (
                 <div key={s.label}>
                   <div className="display text-2xl sm:text-3xl font-bold text-white">{s.value}</div>
                   <div className="text-xs text-white/55 mt-1 leading-snug">{s.label}</div>
                 </div>
               ))}
+            </div>
+
+            <div className="mt-9">
+              <div className="text-xs font-semibold uppercase tracking-wide text-white/55">{t('examListTitle')}</div>
+              <div className="mt-3 flex flex-wrap gap-2">
+                {exams.map((name) => (
+                  <span
+                    key={name}
+                    className="rounded-full border border-white/15 bg-white/[0.06] px-3 py-1 text-xs font-medium text-white/80"
+                  >
+                    {name}
+                  </span>
+                ))}
+              </div>
             </div>
 
             <div className="mt-10 grid gap-8 sm:grid-cols-3">
