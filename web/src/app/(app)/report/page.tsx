@@ -25,10 +25,12 @@ import {
   type UserReport,
   type UserGrowthReport,
   type UserReportTopicAccuracy,
+  type UserReportActivity,
 } from '@/lib/api';
 import { ReportExportMenu } from '@/components/reports/ReportExportMenu';
 import { useLocale, type Locale } from '@/lib/i18n';
 import { REPORT_L } from '@/lib/reportLocale';
+import { ACTIVITY_L, type ActivityStrings } from '@/lib/reportActivityLocale';
 import { TIER_NAMES, formatDateRange } from '@/lib/leagueLocale';
 import { PageHeader } from '@/components/layout/PageHeader';
 
@@ -271,6 +273,116 @@ function PlatformCard({ t, platform }: { t: ReportStrings; platform: PlatformDat
   );
 }
 
+// "Genel Etkinlik": sistemdeki tüm etkinliğin sayısal özeti (tüm zamanlar).
+function MiniStat({ label, value, unit }: { label: string; value: number | string; unit?: string }) {
+  return (
+    <div className="rounded-xl bg-gray-50 dark:bg-slate-800/60 px-3 py-2.5 min-w-0">
+      <div className="text-lg font-bold tabular-nums text-gray-900 dark:text-slate-100">
+        {typeof value === 'number' ? value.toLocaleString() : value}
+        {unit && <span className="ml-1 text-xs font-medium text-gray-400 dark:text-slate-500">{unit}</span>}
+      </div>
+      <div className="text-[11px] text-gray-500 dark:text-slate-400 leading-snug">{label}</div>
+    </div>
+  );
+}
+
+function BarRow({ label, value, max, right, color }: { label: string; value: number; max: number; right: string; color: string }) {
+  return (
+    <li className="flex flex-col gap-1">
+      <div className="flex items-center justify-between gap-3 text-xs">
+        <span className="font-medium text-gray-700 dark:text-slate-300 truncate">{label}</span>
+        <span className="tabular-nums text-gray-500 dark:text-slate-400 whitespace-nowrap">{right}</span>
+      </div>
+      <div className="h-1.5 rounded-full bg-gray-100 dark:bg-slate-800 overflow-hidden">
+        <div className={clsx('h-full rounded-full', color)} style={{ width: `${Math.max(3, (value / Math.max(1, max)) * 100)}%` }} />
+      </div>
+    </li>
+  );
+}
+
+function ActivitySection({ a, act }: { a: ActivityStrings; act: UserReportActivity }) {
+  const catLabel: Record<string, string> = {
+    games: a.catGames, exams: a.catExams, flashcards: a.catFlashcards,
+    daily_word: a.catDaily, crossword: a.catCrossword, rewards: a.catRewards,
+  };
+  const maxXp = Math.max(1, ...act.xp.by_category.map((c) => c.xp));
+  const maxModes = Math.max(1, ...act.games.by_mode.map((m) => m.sessions));
+  const pr = act.practice;
+  const prAcc = pr.practice_attempts > 0 ? Math.round((pr.practice_correct / pr.practice_attempts) * 100) : null;
+  return (
+    <div className="mt-8">
+      <h2 className="text-base font-semibold text-gray-800 dark:text-slate-200 mb-4">{a.title}</h2>
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <Card>
+          <SectionTitle icon={<Zap className="w-4 h-4" />} title={a.groupXp} tone="amber" />
+          <div className="grid grid-cols-2 gap-2.5 mb-4">
+            <MiniStat label={a.totalXp} value={act.xp.total} />
+            <MiniStat label={a.level} value={act.xp.level} />
+            <MiniStat label={a.xpPeriod} value={act.xp.period} />
+            <MiniStat label={a.xpEvents} value={act.xp.events} />
+          </div>
+          <ul className="flex flex-col gap-2.5">
+            {act.xp.by_category.map((c) => (
+              <BarRow key={c.key} label={catLabel[c.key] ?? topicLabel(c.key)} value={c.xp} max={maxXp}
+                right={`${c.xp.toLocaleString()} XP`} color="bg-amber-400" />
+            ))}
+          </ul>
+        </Card>
+
+        <Card>
+          <SectionTitle icon={<Gamepad2 className="w-4 h-4" />} title={a.groupGames} tone="purple" />
+          <div className="grid grid-cols-2 gap-2.5 mb-4">
+            <MiniStat label={a.totalSessions} value={act.games.total_sessions} />
+            <MiniStat label="XP" value={act.games.total_xp} />
+          </div>
+          <ul className="flex flex-col gap-2.5">
+            {act.games.by_mode.map((m) => (
+              <BarRow key={m.mode} label={a.modes[m.mode] ?? topicLabel(m.mode)} value={m.sessions} max={maxModes}
+                right={`${m.sessions} ${a.sessions} · ${a.avgScore} ${m.avg_score}`} color="bg-violet-400" />
+            ))}
+          </ul>
+        </Card>
+
+        <Card>
+          <SectionTitle icon={<Target className="w-4 h-4" />} title={a.groupLearning} tone="green" />
+          <div className="grid grid-cols-2 gap-2.5">
+            <MiniStat label={a.examSessions} value={act.exams.sessions} />
+            <MiniStat label={a.examQuestions} value={act.exams.questions} />
+            <MiniStat label={a.practiceAttempts} value={pr.practice_attempts} />
+            <MiniStat label={a.practiceAccuracy} value={prAcc !== null ? `${prAcc}%` : '—'} />
+            <MiniStat label={a.translationAttempts} value={pr.translation_attempts} />
+            <MiniStat label={a.crosswordSolved} value={act.crossword.completed} />
+          </div>
+        </Card>
+
+        <Card>
+          <SectionTitle icon={<Flame className="w-4 h-4" />} title={a.groupEngage} tone="orange" />
+          <div className="grid grid-cols-2 gap-2.5">
+            <MiniStat label={a.dailyPlayed} value={act.daily_word.played} />
+            <MiniStat label={a.dailyCompleted} value={act.daily_word.completed} />
+            <MiniStat label={a.rpSessions} value={act.roleplay.sessions} />
+            <MiniStat label={a.rpCompleted} value={act.roleplay.completed} />
+            <MiniStat label={a.rpTurns} value={act.roleplay.turns} />
+            <MiniStat label={a.duelsPlayed} value={act.duels.played} />
+          </div>
+        </Card>
+
+        <Card className="sm:col-span-2">
+          <SectionTitle icon={<Globe className="w-4 h-4" />} title={a.groupSocial} tone="blue" />
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5">
+            <MiniStat label={a.friends} value={act.social.friends} />
+            <MiniStat label={a.pending} value={act.social.pending} />
+            <MiniStat label={a.followers} value={act.social.followers} />
+            <MiniStat label={a.following} value={act.social.following} />
+            <MiniStat label={a.notes} value={act.notes.total} />
+            <MiniStat label={a.scheduleDays} value={act.schedule.days_done} />
+          </div>
+        </Card>
+      </div>
+    </div>
+  );
+}
+
 function TierBadge({ slug, names }: { slug: string | null; names: Record<string, string> }) {
   if (!slug) return <span className="text-2xl font-bold text-gray-300 dark:text-slate-600">—</span>;
   return (
@@ -385,7 +497,7 @@ export default function ReportPage() {
         : '';
 
   return (
-    <div className="max-w-5xl">
+    <div className="max-w-5xl p-4 md:p-8">
       <PageHeader title={t.title} subtitle={t.subtitle} />
 
       {/* Araç çubuğu: segmentli dönem seçici + dönem aralığı + dışa aktarma */}
@@ -559,6 +671,7 @@ export default function ReportPage() {
 
               <PlatformCard t={t} platform={growthData.platform} />
             </div>
+            {growthData.activity && <ActivitySection a={ACTIVITY_L[locale]} act={growthData.activity} />}
           </div>
         )
       ) : data === null ? (
@@ -756,6 +869,7 @@ export default function ReportPage() {
               )}
             </Card>
           </div>
+          {data.activity && <ActivitySection a={ACTIVITY_L[locale]} act={data.activity} />}
         </div>
       )}
     </div>

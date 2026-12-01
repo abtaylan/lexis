@@ -237,6 +237,171 @@ def _get_platform_comparison(
     }
 
 
+# ---------------------------------------------------------------------------
+# "Genel Etkinlik" — kullanıcının sistemdeki TÜM etkinliğinin sayısal özeti
+# (2 Aralık 2026, kullanıcı isteği: rapor sayfası sistemdeki her şeyle ilgili
+# istatistiksel/sayısal veri göstermeli). Dönemden bağımsız, tüm zamanlar.
+# Her alt sorgu ayrı ayrı korunur: bir tablo/sütun hata verirse yalnız o
+# bölüm sıfırlanır, rapor çökmez.
+# ---------------------------------------------------------------------------
+
+_XP_CATEGORIES: list[tuple[str, tuple[str, ...]]] = [
+    ("crossword", ("game_crossword",)),
+    ("games", ("game_",)),
+    ("exams", ("exam_",)),
+    ("flashcards", ("flashcard",)),
+    ("daily_word", ("daily_word",)),
+]
+
+
+def _xp_category(source_type: str) -> str:
+    for name, prefixes in _XP_CATEGORIES:
+        if any(source_type.startswith(p) for p in prefixes):
+            return name
+    return "rewards"  # quest_complete, streak_milestone, leaderboard_reward, ad_reward...
+
+
+def _fetch_all(table: str, columns: str, user_col: str, user_id: str, max_rows: int = 20000) -> list[dict[str, Any]]:
+    """Supabase 1000 satır sınırını aşmak için sayfalayarak çeker."""
+    out: list[dict[str, Any]] = []
+    page = 1000
+    while len(out) < max_rows:
+        res = (
+            supabase_admin.table(table)
+            .select(columns)
+            .eq(user_col, user_id)
+            .range(len(out), len(out) + page - 1)
+            .execute()
+        )
+        rows = res.data or []
+        out.extend(rows)
+        if len(rows) < page:
+            break
+    return out
+
+
+def _count(table: str, filters: dict[str, Any], not_null: str | None = None) -> int:
+    try:
+        q = supabase_admin.table(table).select("id", count="exact")
+        for col, val in filters.items():
+            q = q.eq(col, val)
+        if not_null:
+            q = q.not_.is_(not_null, "null")
+        return int(q.limit(1).execute().count or 0)
+    except Exception:
+        return 0
+
+
+def _safe(fn, default):
+    try:
+        return fn()
+    except Exception:
+        return default
+
+
+def _get_activity_summary(user_id: str, profile: dict[str, Any], period_start: datetime) -> dict[str, Any]:
+    period_iso = period_start.isoformat()
+
+    def xp_block() -> dict[str, Any]:
+        rows = _fetch_all("xp_events", "source_type,amount,created_at", "user_id", user_id)
+        cats: dict[str, dict[str, int]] = {}
+        in_period = 0
+        for r in rows:
+            amt = int(r.get("amount") or 0)
+            c = cats.setdefault(_xp_category(str(r.get("source_type") or "")), {"events": 0, "xp": 0})
+            c["events"] += 1
+            c["xp"] += amt
+            if (r.get("created_at") or "") >= period_iso:
+                in_period += amt
+        return {
+            "total": int(profile.get("total_xp") or 0),
+            "level": int(profile.get("level") or 1),
+            "period": in_period,
+            "events": len(rows),
+            "by_category": [{"key": k, **v} for k, v in sorted(cats.items(), key=lambda kv: -kv[1]["xp"])],
+        }
+
+    def games_block() -> dict[str, Any]:
+        rows = _fetch_all("game_sessions", "mode,score,xp_earned", "user_id", user_id)
+        modes: dict[str, dict[str, float]] = {}
+        for r in rows:
+            m = modes.setdefault(str(r.get("mode")), {"sessions": 0, "score_sum": 0.0, "xp": 0})
+            m["sessions"] += 1
+            m["score_sum"] += float(r.get("score") or 0)
+            m["xp"] += int(r.get("xp_earned") or 0)
+        by_mode = [
+            {"mode": k, "sessions": int(v["sessions"]), "avg_score": round(v["score_sum"] / v["sessions"], 1), "xp": int(v["xp"])}
+            for k, v in sorted(modes.items(), key=lambda kv: -kv[1]["sessions"])
+        ]
+        return {"total_sessions": len(rows), "total_xp": sum(m["xp"] for m in by_mode), "by_mode": by_mode}
+
+    def exams_block() -> dict[str, Any]:
+        rows = _fetch_all("exam_sessions", "exam_type,total_questions,score,xp_earned", "user_id", user_id)
+        types: dict[str, int] = {}
+        for r in rows:
+            k = str(r.get("exam_type"))
+            types[k] = types.get(k, 0) + 1
+        return {
+            "sessions": len(rows),
+            "questions": sum(int(r.get("total_questions") or 0) for r in rows),
+            "xp": sum(int(r.get("xp_earned") or 0) for r in rows),
+            "types": [{"exam_type": k, "sessions": v} for k, v in sorted(types.items(), key=lambda kv: -kv[1])],
+        }
+
+    def practice_block() -> dict[str, Any]:
+        a = _fetch_all("topic_practice_attempts", "is_correct", "user_id", user_id)
+        b = _fetch_all("topic_translation_attempts", "is_correct", "user_id", user_id)
+        return {
+            "practice_attempts": len(a),
+            "practice_correct": sum(1 for r in a if r.get("is_correct")),
+            "translation_attempts": len(b),
+            "translation_correct": sum(1 for r in b if r.get("is_correct")),
+        }
+
+    def daily_block() -> dict[str, Any]:
+        rows = _fetch_all("daily_word_attempts", "is_complete,is_failed", "user_id", user_id)
+        return {
+            "played": len(rows),
+            "completed": sum(1 for r in rows if r.get("is_complete")),
+            "failed": sum(1 for r in rows if r.get("is_failed")),
+        }
+
+    def roleplay_block() -> dict[str, Any]:
+        rows = _fetch_all("roleplay_sessions", "status,turn_count,completed_at", "user_id", user_id)
+        return {
+            "sessions": len(rows),
+            "completed": sum(1 for r in rows if r.get("completed_at")),
+            "turns": sum(int(r.get("turn_count") or 0) for r in rows),
+        }
+
+    def duels_block() -> dict[str, Any]:
+        rows = _fetch_all("duel_participants", "duel_id,score", "user_id", user_id)
+        return {"played": len(rows), "total_score": sum(int(r.get("score") or 0) for r in rows)}
+
+    def social_block() -> dict[str, Any]:
+        out = {"friends": 0, "pending": 0}
+        for col in ("requester_id", "addressee_id"):
+            out["friends"] += _count("friendships", {col: user_id, "status": "accepted"})
+        out["pending"] = _count("friendships", {"addressee_id": user_id, "status": "pending"})
+        out["followers"] = _count("follows", {"following_id": user_id})
+        out["following"] = _count("follows", {"follower_id": user_id})
+        return out
+
+    return {
+        "xp": _safe(xp_block, {"total": int(profile.get("total_xp") or 0), "level": int(profile.get("level") or 1), "period": 0, "events": 0, "by_category": []}),
+        "games": _safe(games_block, {"total_sessions": 0, "total_xp": 0, "by_mode": []}),
+        "exams": _safe(exams_block, {"sessions": 0, "questions": 0, "xp": 0, "types": []}),
+        "practice": _safe(practice_block, {"practice_attempts": 0, "practice_correct": 0, "translation_attempts": 0, "translation_correct": 0}),
+        "daily_word": _safe(daily_block, {"played": 0, "completed": 0, "failed": 0}),
+        "roleplay": _safe(roleplay_block, {"sessions": 0, "completed": 0, "turns": 0}),
+        "crossword": {"completed": _count("user_crossword_sessions", {"user_id": user_id}, not_null="completed_at")},
+        "duels": _safe(duels_block, {"played": 0, "total_score": 0}),
+        "social": _safe(social_block, {"friends": 0, "pending": 0, "followers": 0, "following": 0}),
+        "notes": {"total": _count("study_notes", {"user_id": user_id})},
+        "schedule": {"days_done": _count("schedule_day_completions", {"user_id": user_id, "is_done": True})},
+    }
+
+
 async def get_user_report(user_id: str, period: Period = "week") -> dict[str, Any]:
     previous_start, current_start, now = _period_bounds(period)
     profile = _get_profile(user_id)
@@ -487,6 +652,7 @@ async def get_user_report(user_id: str, period: Period = "week") -> dict[str, An
         "platform": _get_platform_comparison(
             user_id, active_lang, current_start, now, profile.get("total_xp") or 0
         ),
+        "activity": _get_activity_summary(user_id, profile, current_start),
     }
 
 
@@ -676,4 +842,5 @@ async def get_user_growth_report(
         "total_xp": profile.get("total_xp") or 0,
         "platform": platform,
         "daily": daily,
+        "activity": _get_activity_summary(user_id, profile, start),
     }

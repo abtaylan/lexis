@@ -529,6 +529,20 @@ export interface UserReportLeagueHistoryEntry {
   final_xp: number | null;
 }
 
+export interface UserReportActivity {
+  xp: { total: number; level: number; period: number; events: number; by_category: { key: string; events: number; xp: number }[] };
+  games: { total_sessions: number; total_xp: number; by_mode: { mode: string; sessions: number; avg_score: number; xp: number }[] };
+  exams: { sessions: number; questions: number; xp: number; types: { exam_type: string; sessions: number }[] };
+  practice: { practice_attempts: number; practice_correct: number; translation_attempts: number; translation_correct: number };
+  daily_word: { played: number; completed: number; failed: number };
+  roleplay: { sessions: number; completed: number; turns: number };
+  crossword: { completed: number };
+  duels: { played: number; total_score: number };
+  social: { friends: number; pending: number; followers: number; following: number };
+  notes: { total: number };
+  schedule: { days_done: number };
+}
+
 export interface UserReport {
   period: 'week' | 'month';
   learning_lang: string;
@@ -566,6 +580,7 @@ export interface UserReport {
     xp_percentile: number | null;
     same_country_cohort: boolean;
   };
+  activity?: UserReportActivity;
 }
 
 export interface UserGrowthReportTopicAccuracy {
@@ -610,6 +625,7 @@ export interface UserGrowthReport {
     same_country_cohort: boolean;
   };
   daily: UserGrowthReportDailyPoint[];
+  activity?: UserReportActivity;
 }
 
 export const statsApi = {
