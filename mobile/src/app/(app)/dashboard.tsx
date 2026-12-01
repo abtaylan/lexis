@@ -28,6 +28,7 @@ import { DailyWordCard } from '@/components/DailyWordCard';
 import { MascotGreeting } from '@/components/MascotGreeting';
 import { OnboardingTour } from '@/components/OnboardingTour';
 import { FeatureAnnounceModal } from '@/components/FeatureAnnounceModal';
+import { ReviewPromptModal } from '@/components/ReviewPromptModal';
 import { AdBanner } from '@/components/ads/AdBanner';
 import { bulkStorage } from '@/utils/storage';
 
@@ -346,6 +347,7 @@ export default function DashboardScreen() {
           OnboardingTour.tsx), sadece elle yeniden açma yolu şimdilik yok. */}
       <OnboardingTour showTrigger={false} />
       <FeatureAnnounceModal />
+      <ReviewPromptModal />
       <DashboardHeader
         greeting={`${greetingText}${user?.display_name ? `, ${user.display_name}` : ''} 👋`}
         subtitle={t('dailySummarySubtitle')}
