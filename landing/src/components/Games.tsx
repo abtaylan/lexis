@@ -12,7 +12,7 @@ import {
   Scale,
   Link2,
   Grid3x3,
-  BookOpenCheck,
+  Puzzle,
   type LucideIcon,
 } from 'lucide-react';
 import { useLocale, type TranslationKey } from '@/lib/i18n';
@@ -40,7 +40,7 @@ const GAMES: { icon: LucideIcon; bg: string; fg: string; nameKey: TranslationKey
   { icon: Scale, bg: '#FEE2E2', fg: '#DC2626', nameKey: 'game9Name', descKey: 'game9Desc' },
   { icon: Link2, bg: '#EEEDFE', fg: '#534AB7', nameKey: 'game10Name', descKey: 'game10Desc' },
   { icon: Grid3x3, bg: '#FFF1D6', fg: '#9A6400', nameKey: 'game11Name', descKey: 'game11Desc' },
-  { icon: BookOpenCheck, bg: '#E6F1FB', fg: '#378ADD', nameKey: 'game12Name', descKey: 'game12Desc' },
+  { icon: Puzzle, bg: '#E4F5EA', fg: '#1D7A46', nameKey: 'game12Name', descKey: 'game12Desc' },
 ] as const;
 
 export function Games() {
