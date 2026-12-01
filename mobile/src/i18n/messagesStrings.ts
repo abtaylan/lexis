@@ -40,6 +40,7 @@ export const MESSAGES_STRINGS: Record<Locale, MessagesStrings> = {
     placeholder: 'Write a message…', sendBtn: 'Send', emptyThread: 'No messages yet — send the first one!',
     blockedError: 'You cannot message this user.',
   },
+  nl: { inboxTitle: "Berichten", inboxError: "Berichten konden niet worden geladen.", empty: "Je hebt nog geen gesprekken.", emptySub: "Begin er een via het profiel van een gebruiker met \"Bericht\".", you: "Jij", threadBack: "Berichten", threadError: "Het gesprek kon niet worden geladen.", notFound: "Deze gebruiker is niet gevonden.", placeholder: "Schrijf een bericht…", sendBtn: "Versturen", emptyThread: "Nog geen berichten — stuur het eerste!", blockedError: "Je kunt deze gebruiker geen bericht sturen." },
   de: {
     inboxTitle: 'Nachrichten', inboxError: 'Nachrichten konnten nicht geladen werden.',
     empty: 'Du hast noch keine Unterhaltungen.', emptySub: 'Starte eine über „Nachricht senden" im Profil eines Nutzers.',

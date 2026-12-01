@@ -33,6 +33,7 @@ export const QUESTS_STRINGS: Record<Locale, QuestsStrings> = {
     startBtn: 'Start', continueBtn: 'Continue',
     milestoneHint: 'This is a milestone — it progresses automatically. Earn XP by studying words, playing games, or dueling!', lockedHint: 'This quest is locked. Complete the previous quests first.',
   },
+  nl: { title: "Opdrachtenkaart", subtitle: "Verken elke wereld op volgorde om XP en badges te verdienen.", error: "Er is iets misgegaan.", empty: "Er zijn nog geen opdrachten.", completedLabel: "Voltooid", lockedLabel: "Vergrendeld", rewardLabel: "Beloning", badgeRewardLabel: "badge", startBtn: "Starten", continueBtn: "Doorgaan", milestoneHint: "Dit is een mijlpaal — die vordert automatisch. Verdien XP door woorden te studeren, spellen te spelen of te duelleren!", lockedHint: "Deze opdracht is vergrendeld. Voltooi eerst de vorige opdrachten." },
   de: {
     title: 'Aufgabenkarte', subtitle: 'Entdecke jede Welt der Reihe nach, um XP und Abzeichen zu verdienen.',
     error: 'Etwas ist schiefgelaufen.', empty: 'Noch keine Aufgaben definiert.',

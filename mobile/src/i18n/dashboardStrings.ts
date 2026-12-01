@@ -5,6 +5,7 @@ import type { Locale } from './locales';
 export const XP_LABELS: Record<Locale, { level: string; toNextLevel: string }> = {
   tr: { level: 'Seviye', toNextLevel: 'sonraki seviyeye' },
   en: { level: 'Level', toNextLevel: 'to next level' },
+  nl: { level: "Niveau", toNextLevel: "tot volgend niveau" },
   de: { level: 'Level', toNextLevel: 'bis zum nächsten Level' },
   fr: { level: 'Niveau', toNextLevel: "jusqu'au niveau suivant" },
   es: { level: 'Nivel', toNextLevel: 'para el siguiente nivel' },
@@ -21,6 +22,7 @@ export const LB_LABELS: Record<
 > = {
   tr: { title: 'Sıralama', tabAll: 'Genel', tabWeekly: 'Haftalık', tabMonthly: 'Aylık', you: 'Sen', points: 'puan', empty: 'Bu dönemde henüz kimse puan kazanmamış.', loading: 'Yükleniyor…', error: 'Sıralama yüklenemedi.' },
   en: { title: 'Leaderboard', tabAll: 'Overall', tabWeekly: 'Weekly', tabMonthly: 'Monthly', you: 'You', points: 'pts', empty: 'No one has scored yet this period.', loading: 'Loading…', error: 'Could not load the leaderboard.' },
+  nl: { title: "Ranglijst", tabAll: "Totaal", tabWeekly: "Wekelijks", tabMonthly: "Maandelijks", you: "Jij", points: "ptn", empty: "Niemand heeft in deze periode nog gescoord.", loading: "Laden…", error: "De ranglijst kon niet worden geladen." },
   de: { title: 'Bestenliste', tabAll: 'Gesamt', tabWeekly: 'Wöchentlich', tabMonthly: 'Monatlich', you: 'Du', points: 'Pkt.', empty: 'In diesem Zeitraum hat noch niemand Punkte erzielt.', loading: 'Lädt…', error: 'Bestenliste konnte nicht geladen werden.' },
   fr: { title: 'Classement', tabAll: 'Général', tabWeekly: 'Hebdomadaire', tabMonthly: 'Mensuel', you: 'Toi', points: 'pts', empty: "Personne n'a encore marqué de points cette période.", loading: 'Chargement…', error: "Le classement n'a pas pu être chargé." },
   es: { title: 'Clasificación', tabAll: 'General', tabWeekly: 'Semanal', tabMonthly: 'Mensual', you: 'Tú', points: 'pts', empty: 'Nadie ha sumado puntos todavía en este período.', loading: 'Cargando…', error: 'No se pudo cargar la clasificación.' },
@@ -35,6 +37,7 @@ export const LB_LABELS: Record<
 export const BADGE_LABELS: Record<Locale, { title: string; empty: string; loading: string; seeAll: string }> = {
   tr: { title: 'Rozetlerim', empty: 'Henüz rozet kazanmadın — çalışmaya devam!', loading: 'Yükleniyor…', seeAll: 'Tümünü Gör' },
   en: { title: 'My Badges', empty: "You haven't earned a badge yet — keep going!", loading: 'Loading…', seeAll: 'See All' },
+  nl: { title: "Mijn badges", empty: "Je hebt nog geen badge verdiend — ga zo door!", loading: "Laden…", seeAll: "Alles bekijken" },
   de: { title: 'Meine Abzeichen', empty: 'Du hast noch kein Abzeichen verdient — mach weiter!', loading: 'Lädt…', seeAll: 'Alle ansehen' },
   fr: { title: 'Mes badges', empty: "Tu n'as pas encore gagné de badge — continue !", loading: 'Chargement…', seeAll: 'Tout voir' },
   es: { title: 'Mis insignias', empty: 'Aún no has ganado ninguna insignia — ¡sigue así!', loading: 'Cargando…', seeAll: 'Ver todas' },

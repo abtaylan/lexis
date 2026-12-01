@@ -1,4 +1,4 @@
-export type Locale = 'tr' | 'en' | 'ar' | 'ru' | 'de' | 'fr' | 'es' | 'it' | 'ja' | 'pt';
+export type Locale = 'tr' | 'en' | 'ar' | 'ru' | 'de' | 'fr' | 'es' | 'it' | 'ja' | 'pt' | 'nl';
 
 // 29 Kasım 2026 — Felemenkçe (nl) arayüz dili. `Locale` (tam çevrilmiş 10 dil)
 // bilinçli olarak değiştirilmedi: ekran-bazlı sözlükler (gameStrings,
@@ -8,7 +8,7 @@ export type Locale = 'tr' | 'en' | 'ar' | 'ru' | 'de' | 'fr' | 'es' | 'it' | 'ja
 //                  (`t`), mobil ekler (`mt`) ve seçiciler bunu kullanır.
 //   - `locale`   : ekran-bazlı sözlükleri indekslemekte kullanılan "etkin" dil;
 //                  nl için İngilizceye düşer.
-export type UiLocale = Locale | 'nl';
+export type UiLocale = Locale;
 
 export const RTL_LOCALES: Locale[] = ['ar'];
 

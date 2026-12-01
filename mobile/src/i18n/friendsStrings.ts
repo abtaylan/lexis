@@ -67,6 +67,7 @@ export const FRIENDS_STRINGS: Record<Locale, FriendsStrings> = {
     respondInRequestsHint: 'Respond from the Requests tab', followBtn: 'Follow', unfollowBtn: 'Unfollow',
     levelPrefix: 'Lv.', sendError: 'Could not send the request.', actionError: 'The action failed.',
   },
+  nl: { title: "Vrienden", tabFriends: "Mijn vrienden", tabRequests: "Verzoeken", tabSearch: "Gebruikers zoeken", error: "Er is iets misgegaan.", friendsEmpty: "Je hebt nog geen vrienden.", friendsEmptySub: "Voeg vrienden toe via het tabblad Gebruikers zoeken.", incomingTitle: "Binnenkomende verzoeken", incomingEmpty: "Geen binnenkomende verzoeken.", outgoingTitle: "Verzonden verzoeken", outgoingEmpty: "Geen openstaande verzonden verzoeken.", pendingLabel: "In afwachting", acceptBtn: "Accepteren", declineBtn: "Weigeren", removeBtn: "Verwijderen", removeConfirm: "Weet je zeker dat je deze persoon uit je vrienden wilt verwijderen?", searchPlaceholder: "Zoek op gebruikersnaam of naam…", searchBtn: "Zoeken", searchEmpty: "Geen resultaten gevonden.", searchHint: "Typ een gebruikersnaam om te zoeken.", sendRequestBtn: "Vriend toevoegen", requestSentBtn: "Verzoek verzonden", alreadyFriendsLabel: "Vrienden", respondInRequestsHint: "Reageer via het tabblad Verzoeken", followBtn: "Volgen", unfollowBtn: "Ontvolgen", levelPrefix: "Nv.", sendError: "Het verzoek kon niet worden verzonden.", actionError: "De actie is mislukt." },
   de: {
     title: 'Freunde', tabFriends: 'Meine Freunde', tabRequests: 'Anfragen', tabSearch: 'Nutzer suchen',
     error: 'Etwas ist schiefgelaufen.',

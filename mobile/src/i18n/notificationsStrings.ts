@@ -39,6 +39,7 @@ export const NOTIFICATIONS_STRINGS: Record<Locale, NotificationsStrings> = {
     clearAllBtn: 'Clear',
     deleteBtn: 'Delete',
   },
+  nl: { title: "Meldingen", markAllRead: "Alles als gelezen markeren", empty: "Nog geen meldingen", emptySub: "Nieuwe berichten, vriendschapsverzoeken en beloningen verschijnen hier.", error: "Meldingen konden niet worden geladen.", clearAll: "Alles wissen", clearAllConfirm: "Alle meldingen definitief verwijderen?", clearAllBtn: "Wissen", deleteBtn: "Verwijderen" },
   de: {
     title: 'Benachrichtigungen',
     markAllRead: 'Alle als gelesen markieren',
