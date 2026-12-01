@@ -33,7 +33,7 @@ function interpolate(template: string, vars?: Record<string, string | number>): 
 
 // nl gibi henüz ekran-bazlı sözlüğü olmayan arayüz dilleri için etkin dil: İngilizce.
 function toEffectiveLocale(l: UiLocale): Locale {
-  return l;
+  return l === 'ko' || l === 'zh' ? 'en' : l;
 }
 
 interface LocaleContextType {

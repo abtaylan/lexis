@@ -8,7 +8,7 @@ export type Locale = 'tr' | 'en' | 'ar' | 'ru' | 'de' | 'fr' | 'es' | 'it' | 'ja
 //                  (`t`), mobil ekler (`mt`) ve seçiciler bunu kullanır.
 //   - `locale`   : ekran-bazlı sözlükleri indekslemekte kullanılan "etkin" dil;
 //                  nl için İngilizceye düşer.
-export type UiLocale = Locale;
+export type UiLocale = Locale | 'ko' | 'zh';
 
 export const RTL_LOCALES: Locale[] = ['ar'];
 
@@ -24,4 +24,6 @@ export const LOCALE_META: { code: UiLocale; label: string; flag: string }[] = [
   { code: 'ja', label: '日本語', flag: '🇯🇵' },
   { code: 'pt', label: 'Português', flag: '🇵🇹' },
   { code: 'nl', label: 'Nederlands', flag: '🇳🇱' },
+  { code: 'ko', label: '한국어', flag: '🇰🇷' },
+  { code: 'zh', label: '中文', flag: '🇨🇳' },
 ];
