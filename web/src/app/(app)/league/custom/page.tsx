@@ -54,6 +54,7 @@ const L: Record<Locale, Record<string, string>> = {
     acceptBtn: 'Accept', declineBtn: 'Decline', cancelInviteBtn: 'Cancel', waitingBadge: 'Waiting',
     nameRequired: 'League name is required.',
   },
+  nl: { title: "Eigen competities", subtitle: "Maak je eigen competitie met vrienden en iedereen die je uitnodigt.", createBtn: "Eigen competitie maken", loading: "Laden…", error: "Er is iets misgegaan.", empty: "Je hebt nog geen eigen competitie.", emptySub: "Maak je eerste competitie!", membersLabel: "leden", openBtn: "Openen", refreshBtn: "Vernieuwen", creatorBadge: "Eigenaar", namePlaceholder: "Naam van de competitie (bijv. Woordenclub)", maxMembersLabel: "Max. aantal leden", createSubmitBtn: "Maken", createCancelBtn: "Annuleren", pendingInvitesTitle: "Openstaande uitnodigingen", noPendingInvites: "Geen openstaande uitnodigingen.", incomingInviteLabel: "heeft je uitgenodigd", outgoingInviteLabel: "uitgenodigd", acceptBtn: "Accepteren", declineBtn: "Weigeren", cancelInviteBtn: "Annuleren", waitingBadge: "Wachten", nameRequired: "Een naam voor de competitie is verplicht." },
   de: {
     title: 'Eigene Ligen', subtitle: 'Gründe deine eigene Liga mit Freunden und anderen Nutzern.',
     createBtn: 'Eigene Liga erstellen', loading: 'Wird geladen…', error: 'Etwas ist schiefgelaufen.',

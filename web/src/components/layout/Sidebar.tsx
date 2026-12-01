@@ -21,6 +21,7 @@ import { ThemeSwitch } from '@/components/ui';
 const GAME_LABEL: Record<Locale, string> = {
   tr: 'Kelime Oyunu',
   en: 'Word Game',
+  nl: "Woordenspel",
   ar: 'لعبة الكلمات',
   ru: 'Игра слов',
   de: 'Wortspiel',
@@ -35,6 +36,7 @@ const GAME_LABEL: Record<Locale, string> = {
 const ROADMAP_LABEL: Record<Locale, string> = {
   tr: 'Program Haritası',
   en: 'Program Roadmap',
+  nl: "Programmaroute",
   ar: 'خارطة البرنامج',
   ru: 'Карта программы',
   de: 'Programm-Fahrplan',
@@ -51,6 +53,7 @@ const ROADMAP_LABEL: Record<Locale, string> = {
 const STUDY_NOTES_LABEL: Record<Locale, string> = {
   tr: 'Çalışma Notlarım',
   en: 'My Study Notes',
+  nl: "Mijn studienotities",
   ar: 'ملاحظات دراستي',
   ru: 'Мои заметки',
   de: 'Meine Lernnotizen',
@@ -65,6 +68,7 @@ const STUDY_NOTES_LABEL: Record<Locale, string> = {
 const FRIENDS_LABEL: Record<Locale, string> = {
   tr: 'Arkadaşlar',
   en: 'Friends',
+  nl: "Vrienden",
   ar: 'الأصدقاء',
   ru: 'Друзья',
   de: 'Freunde',
@@ -79,29 +83,34 @@ const FRIENDS_LABEL: Record<Locale, string> = {
 // etiketleri (yerel çeviri deseni — merkezi i18n.tsx'e dokunmadan, GAME_LABEL/
 // FRIENDS_LABEL ile aynı yaklaşım).
 const DUELS_LABEL: Record<Locale, string> = {
-  tr: 'Düello', en: 'Duel', ar: 'مبارزة', ru: 'Дуэль', de: 'Duell',
+  tr: 'Düello', en: 'Duel',
+  nl: "Duel", ar: 'مبارزة', ru: 'Дуэль', de: 'Duell',
   fr: 'Duel', es: 'Duelo', it: 'Duello', ja: 'デュエル', pt: 'Duelo',
 };
 const LEAGUE_LABEL: Record<Locale, string> = {
-  tr: 'Lig', en: 'League', ar: 'الدوري', ru: 'Лига', de: 'Liga',
+  tr: 'Lig', en: 'League',
+  nl: "Competitie", ar: 'الدوري', ru: 'Лига', de: 'Liga',
   fr: 'Ligue', es: 'Liga', it: 'Lega', ja: 'リーグ', pt: 'Liga',
 };
 const QUESTS_LABEL: Record<Locale, string> = {
-  tr: 'Görev Haritası', en: 'Quest Map', ar: 'خريطة المهام', ru: 'Карта заданий', de: 'Aufgabenkarte',
+  tr: 'Görev Haritası', en: 'Quest Map',
+  nl: "Opdrachtenkaart", ar: 'خريطة المهام', ru: 'Карта заданий', de: 'Aufgabenkarte',
   fr: 'Carte des Quêtes', es: 'Mapa de Misiones', it: 'Mappa delle Missioni', ja: 'クエストマップ', pt: 'Mapa de Missões',
 };
 
 // "Roleplay/diyalog botu" (24 Eylül 2026, Madde 2 — ikinci seçim). Aynı
 // yerel çeviri deseni (DUELS_LABEL/QUESTS_LABEL ile aynı).
 const ROLEPLAY_LABEL: Record<Locale, string> = {
-  tr: 'Diyalog Pratiği', en: 'Roleplay', ar: 'لعب الأدوار', ru: 'Ролевая игра', de: 'Rollenspiel',
+  tr: 'Diyalog Pratiği', en: 'Roleplay',
+  nl: "Rollenspel", ar: 'لعب الأدوار', ru: 'Ролевая игра', de: 'Rollenspiel',
   fr: 'Jeu de rôle', es: 'Juego de roles', it: 'Gioco di ruolo', ja: 'ロールプレイ', pt: 'Roleplay',
 };
 
 // V2 öncelik #2 (11 Eylül 2026) — Rozetler ve Ödüller tam katalog sayfası
 // (app/(app)/rewards/page.tsx). Aynı yerel çeviri deseni.
 const REWARDS_LABEL: Record<Locale, string> = {
-  tr: 'Rozetler ve Ödüller', en: 'Badges & Rewards', ar: 'الأوسمة والمكافآت', ru: 'Значки и награды', de: 'Abzeichen & Belohnungen',
+  tr: 'Rozetler ve Ödüller', en: 'Badges & Rewards',
+  nl: "Badges & beloningen", ar: 'الأوسمة والمكافآت', ru: 'Значки и награды', de: 'Abzeichen & Belohnungen',
   fr: 'Badges et récompenses', es: 'Insignias y recompensas', it: 'Badge e ricompense', ja: 'バッジと報酬', pt: 'Insígnias e Recompensas',
 };
 
@@ -110,7 +119,8 @@ const REWARDS_LABEL: Record<Locale, string> = {
 // deseni. Mevcut /stats (grafikler) sayfasından farklı — bu sayfa dönemsel
 // (bu hafta/ay) % değişim özetine odaklanıyor.
 const REPORT_LABEL: Record<Locale, string> = {
-  tr: 'Raporum', en: 'My Report', ar: 'تقريري', ru: 'Мой отчёт', de: 'Mein Bericht',
+  tr: 'Raporum', en: 'My Report',
+  nl: "Mijn rapport", ar: 'تقريري', ru: 'Мой отчёт', de: 'Mein Bericht',
   fr: 'Mon rapport', es: 'Mi informe', it: 'Il mio report', ja: 'マイレポート', pt: 'Meu Relatório',
 };
 
@@ -120,7 +130,8 @@ const REPORT_LABEL: Record<Locale, string> = {
 // sayfalarının artık gerçek bir giriş noktası — onlar bu sayfadan link
 // alıyor (bkz. [orgId]/page.tsx).
 const ORGANIZATIONS_LABEL: Record<Locale, string> = {
-  tr: 'Kurumlarım', en: 'My Organizations', ar: 'مؤسساتي', ru: 'Мои организации', de: 'Meine Organisationen',
+  tr: 'Kurumlarım', en: 'My Organizations',
+  nl: "Mijn organisaties", ar: 'مؤسساتي', ru: 'Мои организации', de: 'Meine Organisationen',
   fr: 'Mes organisations', es: 'Mis organizaciones', it: 'Le mie organizzazioni', ja: '所属組織', pt: 'Minhas Organizações',
 };
 
@@ -131,7 +142,8 @@ const ORGANIZATIONS_LABEL: Record<Locale, string> = {
 // açtığında "disabled" ekranını görür (nav etiketi görünmez bile, aşağıda
 // filtreleniyor).
 const EXAM_PREP_LABEL: Record<Locale, string> = {
-  tr: 'Sınav Hazırlık', en: 'Exam Prep', ar: 'Sınav Hazırlık', ru: 'Sınav Hazırlık',
+  tr: 'Sınav Hazırlık', en: 'Exam Prep',
+  nl: "Examentraining", ar: 'Sınav Hazırlık', ru: 'Sınav Hazırlık',
   de: 'Sınav Hazırlık', fr: 'Sınav Hazırlık', es: 'Sınav Hazırlık', it: 'Sınav Hazırlık',
   ja: 'Sınav Hazırlık', pt: 'Sınav Hazırlık',
 };
@@ -143,6 +155,7 @@ const EXAM_PREP_LABEL: Record<Locale, string> = {
 const IMAGE_SCAN_LABEL: Record<Locale, string> = {
   tr: 'Görsel Tara',
   en: 'Scan Image',
+  nl: "Afbeelding scannen",
   ar: 'مسح الصورة',
   ru: 'Сканировать изображение',
   de: 'Bild scannen',
@@ -158,6 +171,7 @@ const IMAGE_SCAN_LABEL: Record<Locale, string> = {
 const THEME_LABEL: Record<Locale, string> = {
   tr: 'Tema',
   en: 'Theme',
+  nl: "Thema",
   ar: 'المظهر',
   ru: 'Тема',
   de: 'Thema',
@@ -175,23 +189,28 @@ const THEME_LABEL: Record<Locale, string> = {
 // başlık grubuna indirildi -- toplam 6 üst seviye satır. Aynı yerel çeviri
 // deseni (diğer *_LABEL sözlükleriyle AYNI).
 const LEARN_GROUP_LABEL: Record<Locale, string> = {
-  tr: 'Öğren', en: 'Learn', ar: 'تعلم', ru: 'Учиться', de: 'Lernen',
+  tr: 'Öğren', en: 'Learn',
+  nl: "Leren", ar: 'تعلم', ru: 'Учиться', de: 'Lernen',
   fr: 'Apprendre', es: 'Aprender', it: 'Impara', ja: '学ぶ', pt: 'Aprender',
 };
 const EXAM_GROUP_LABEL: Record<Locale, string> = {
-  tr: 'Sınav Çalışmaları', en: 'Exam Studies', ar: 'دراسات الامتحان', ru: 'Подготовка к экзамену', de: 'Prüfungsvorbereitung',
+  tr: 'Sınav Çalışmaları', en: 'Exam Studies',
+  nl: "Examenvoorbereiding", ar: 'دراسات الامتحان', ru: 'Подготовка к экзамену', de: 'Prüfungsvorbereitung',
   fr: "Préparation à l'examen", es: 'Preparación de examen', it: 'Preparazione esame', ja: '試験対策', pt: 'Preparação para Exame',
 };
 const SOCIAL_GROUP_LABEL: Record<Locale, string> = {
-  tr: 'Sosyal & Yarışma', en: 'Social & Compete', ar: 'اجتماعي ومنافسة', ru: 'Общение и соревнования', de: 'Sozial & Wettbewerb',
+  tr: 'Sosyal & Yarışma', en: 'Social & Compete',
+  nl: "Sociaal & competitie", ar: 'اجتماعي ومنافسة', ru: 'Общение и соревнования', de: 'Sozial & Wettbewerb',
   fr: 'Social et compétition', es: 'Social y competencia', it: 'Sociale e competizione', ja: 'ソーシャル＆対戦', pt: 'Social e Competição',
 };
 const PROGRESS_GROUP_LABEL: Record<Locale, string> = {
-  tr: 'İlerleme', en: 'Progress', ar: 'التقدم', ru: 'Прогресс', de: 'Fortschritt',
+  tr: 'İlerleme', en: 'Progress',
+  nl: "Voortgang", ar: 'التقدم', ru: 'Прогресс', de: 'Fortschritt',
   fr: 'Progrès', es: 'Progreso', it: 'Progresso', ja: '進捗', pt: 'Progresso',
 };
 const ACCOUNT_GROUP_LABEL: Record<Locale, string> = {
-  tr: 'Hesap', en: 'Account', ar: 'الحساب', ru: 'Аккаунт', de: 'Konto',
+  tr: 'Hesap', en: 'Account',
+  nl: "Account", ar: 'الحساب', ru: 'Аккаунт', de: 'Konto',
   fr: 'Compte', es: 'Cuenta', it: 'Account', ja: 'アカウント', pt: 'Conta',
 };
 

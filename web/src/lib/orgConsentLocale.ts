@@ -49,6 +49,7 @@ export const ORG_CONSENT_L: Record<Locale, OrgConsentStrings> = {
     grantBtn: 'Give Consent', revokeBtn: 'Withdraw Consent',
     saving: 'Saving…', saveError: 'Something went wrong, please try again.',
   },
+  nl: { title: "Toestemming voor rapportdeling", subtitle: "Beheer of je naam verschijnt in de rapporten die de beheerder van je organisatie kan zien.", explanation: "De beheerder van je organisatie kan een periodiek organisatierapport zien (op het scherm, gedownload als PDF/CSV/Excel of per e-mail) met de beste leerlingen op gebruikersnaam en verdiende XP. Of je naam daarin voorkomt, is volledig JOUW KEUZE — als je geen toestemming geeft, word je niet bij naam genoemd in deze rapporten. Je kunt je toestemming op elk moment intrekken.", loading: "Laden…", loadError: "De toestemmingsstatus kon niet worden geladen.", forbiddenError: "Je bent geen lid van deze organisatie.", retryBtn: "Opnieuw proberen", grantedLabel: "Toestemming gegeven", notGrantedLabel: "Geen toestemming gegeven", consentedAtTpl: "Je hebt toestemming gegeven op {date}.", grantBtn: "Toestemming geven", revokeBtn: "Toestemming intrekken", saving: "Opslaan…", saveError: "Er is iets misgegaan, probeer het opnieuw." },
   de: {
     title: 'Einwilligung zur Berichtsfreigabe',
     subtitle: 'Verwalte, ob dein Name in den Berichten erscheint, die dein Organisationsmanager sehen kann.',

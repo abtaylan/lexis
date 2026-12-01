@@ -55,6 +55,7 @@ const L: Record<Locale, Record<string, string>> = {
     deleteRoomBtn: 'Delete Room',
     modeQuizLabel: 'Quiz (Multiple Choice)', modeWordleLabel: 'Word Guess', modeLingoLabel: 'Lingo',
   },
+  nl: { title: "Duel", subtitle: "Een live woordenschatwedstrijd met meerdere spelers tegelijk.", createBtn: "Kamer maken", loading: "Laden…", error: "Er is iets misgegaan.", empty: "Er zijn nu geen wachtkamers.", emptySub: "Open als eerste een kamer!", playersLabel: "spelers", joinBtn: "Meedoen", refreshBtn: "Vernieuwen", inviteSectionTitle: "Een vriend uitnodigen", inviteFriendPlaceholder: "Kies een vriend", noFriendsForInvite: "Je hebt geen vrienden om uit te nodigen.", sendInviteBtn: "Uitnodiging sturen", pendingInvitesTitle: "Openstaande uitnodigingen", noPendingInvites: "Geen openstaande uitnodigingen.", incomingInviteLabel: "heeft je uitgenodigd", outgoingInviteLabel: "uitgenodigd", acceptBtn: "Accepteren", declineBtn: "Weigeren", cancelInviteBtn: "Annuleren", waitingBadge: "Wachten", deleteRoomBtn: "Kamer verwijderen", modeQuizLabel: "Quiz (meerkeuze)", modeWordleLabel: "Woord raden", modeLingoLabel: "Lingo" },
   de: {
     title: 'Duell', subtitle: 'Ein Live-Vokabelwettbewerb mit mehreren Spielern gleichzeitig.',
     createBtn: 'Raum erstellen', loading: 'Wird geladen…', error: 'Etwas ist schiefgelaufen.',

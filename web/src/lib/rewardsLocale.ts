@@ -49,6 +49,7 @@ export const REWARDS_L: Record<Locale, Record<string, string>> = {
     titlesEmpty: 'Coming soon — titles and cosmetic rewards will appear here.',
     backToProfile: 'Back to Profile',
   },
+  nl: { title: "Badges en beloningen", subtitle: "Alles wat je hebt verdiend — en alles wat je kunt verdienen.", loading: "Laden…", error: "Badges konden niet worden geladen.", retryBtn: "Opnieuw proberen", earnedCountTpl: "{earned} / {total} verdiend", achievementsTab: "Badges", titlesTab: "Beloningen", lockedLabel: "Vergrendeld", earnedLabel: "Verdiend", howToEarn: "Zo verdien je het:", section_quest: "Opdrachtenkaart", section_streak: "Reeks", section_duel: "Duel", section_league: "Competitie", section_leaderboard: "Ranglijst", section_level: "Niveau", titlesEmpty: "Binnenkort — titels en cosmetische beloningen verschijnen hier.", backToProfile: "Terug naar profiel" },
   de: {
     title: 'Abzeichen und Belohnungen', subtitle: 'Alles, was du verdient hast — und alles, was du noch verdienen kannst.',
     loading: 'Lädt…', error: 'Abzeichen konnten nicht geladen werden.', retryBtn: 'Erneut versuchen',

@@ -13,7 +13,8 @@ import { useLocale, type Locale } from '@/lib/i18n';
 // Yerel tarih biçimi için toLocaleDateString hedef locale'i — interfaceLanguageLabel
 // vb. gibi ayrı bir sözlük anahtarı gerektirmiyor, sadece Intl için doğru kodu seçiyor.
 const DATE_LOCALE: Record<Locale, string> = {
-  tr: 'tr-TR', en: 'en-US', ar: 'ar-SA', ru: 'ru-RU',
+  tr: 'tr-TR', en: 'en-US',
+  nl: "nl-NL", ar: 'ar-SA', ru: 'ru-RU',
   de: 'de-DE', fr: 'fr-FR', es: 'es-ES', it: 'it-IT', ja: 'ja-JP', pt: 'pt-PT',
 };
 

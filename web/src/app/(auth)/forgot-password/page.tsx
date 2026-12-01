@@ -50,6 +50,7 @@ const STRINGS: Record<Locale, FPStrings> = {
     enterCodeBtn: 'Enter code',
     backToLogin: 'Back to login',
   },
+  nl: { title: "Wachtwoord vergeten?", subtitle: "Vul je e-mailadres in en we sturen je een resetcode.", emailLabel: "E-mail", emailPlaceholder: "jij@voorbeeld.nl", emailInvalid: "Vul een geldig e-mailadres in.", genericError: "Er is iets misgegaan, probeer het opnieuw.", sendBtn: "Resetcode sturen", checkEmailTitle: "Controleer je e-mail", checkEmailBodyTpl: "Als {email} geregistreerd is, hebben we een code van 6 cijfers gestuurd om je wachtwoord te resetten.", enterCodeBtn: "Code invoeren", backToLogin: "Terug naar inloggen" },
   ar: {
     title: 'هل نسيت كلمة المرور؟',
     subtitle: 'أدخل بريدك الإلكتروني وسنرسل لك رمز إعادة التعيين.',

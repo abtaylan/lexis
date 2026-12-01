@@ -29,6 +29,7 @@ const L: Record<Locale, Record<string, string>> = {
     empty: "You don't have any conversations yet.", emptySub: 'Start one from a user\'s profile with "Message".',
     you: 'You',
   },
+  nl: { title: "Berichten", loading: "Laden…", error: "Berichten konden niet worden geladen.", empty: "Je hebt nog geen gesprekken.", emptySub: "Begin er een via het profiel van een gebruiker met \"Bericht\".", you: "Jij" },
   de: {
     title: 'Nachrichten', loading: 'Lädt…', error: 'Nachrichten konnten nicht geladen werden.',
     empty: 'Du hast noch keine Unterhaltungen.', emptySub: 'Starte eine über „Nachricht senden" im Profil eines Nutzers.',

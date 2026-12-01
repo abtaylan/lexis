@@ -16,6 +16,7 @@ import { useLocale, type Locale } from '@/lib/i18n';
 const BADGE_LABELS: Record<Locale, { title: string; empty: string; loading: string; seeAll: string }> = {
   tr: { title: 'Rozetlerim', empty: 'Henüz rozet kazanmadın — çalışmaya devam!', loading: 'Yükleniyor…', seeAll: 'Tümünü Gör' },
   en: { title: 'My Badges', empty: "You haven't earned a badge yet — keep going!", loading: 'Loading…', seeAll: 'See All' },
+  nl: { title: "Mijn badges", empty: "Je hebt nog geen badge verdiend — ga zo door!", loading: "Laden…", seeAll: "Alles bekijken" },
   de: { title: 'Meine Abzeichen', empty: 'Du hast noch kein Abzeichen verdient — mach weiter!', loading: 'Lädt…', seeAll: 'Alle ansehen' },
   fr: { title: 'Mes badges', empty: "Tu n'as pas encore gagné de badge — continue !", loading: 'Chargement…', seeAll: 'Tout voir' },
   es: { title: 'Mis insignias', empty: 'Aún no has ganado ninguna insignia — ¡sigue así!', loading: 'Cargando…', seeAll: 'Ver todas' },

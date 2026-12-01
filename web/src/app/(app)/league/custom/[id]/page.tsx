@@ -52,6 +52,7 @@ const L: Record<Locale, Record<string, string>> = {
     creatorCannotLeave: 'The owner cannot leave — delete the league instead.', membersFull: 'League is full.',
     transferSectionTitle: 'Transfer Ownership', transferBtn: 'Transfer', transferSuccess: 'Ownership transferred.',
   },
+  nl: { back: "Eigen competities", loading: "Laden…", error: "Er is iets misgegaan.", notFound: "Je hebt geen toegang tot deze competitie, of ze is verwijderd.", refreshBtn: "Vernieuwen", rankLabel: "Rang", userLabel: "Gebruiker", xpLabel: "XP", youLabel: "Jij", gamesWonLabel: "Spellen", duelsWonLabel: "Duels", flashcardsLabel: "Kaarten", inviteSectionTitle: "Een lid uitnodigen", searchPlaceholder: "Zoek op gebruikersnaam of naam…", searching: "Zoeken…", noResults: "Geen resultaten gevonden.", inviteBtn: "Uitnodigen", inviteSent: "Uitnodiging verzonden.", deleteLeagueBtn: "Competitie verwijderen", leaveLeagueBtn: "Competitie verlaten", creatorCannotLeave: "De eigenaar kan niet vertrekken — verwijder in plaats daarvan de competitie.", membersFull: "De competitie is vol.", transferSectionTitle: "Eigendom overdragen", transferBtn: "Overdragen", transferSuccess: "Eigendom overgedragen." },
   de: {
     back: 'Eigene Ligen', loading: 'Wird geladen…', error: 'Etwas ist schiefgelaufen.',
     notFound: 'Du hast keinen Zugriff auf diese Liga, oder sie wurde gelöscht.', refreshBtn: 'Aktualisieren',

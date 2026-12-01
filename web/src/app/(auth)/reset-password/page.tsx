@@ -71,6 +71,7 @@ const STRINGS: Record<Locale, RPStrings> = {
     updateBtn: 'Update password',
     backToLogin: 'Back to login',
   },
+  nl: { invalidLink: "Ongeldige link.", backToForgot: "Terug naar wachtwoord vergeten", codeIncomplete: "Vul de volledige code van 6 cijfers in.", tooShort: "Het wachtwoord moet minstens 6 tekens bevatten.", mismatch: "De wachtwoorden komen niet overeen.", genericError: "Ongeldige of verlopen code.", doneTitle: "Wachtwoord bijgewerkt", doneBody: "Je kunt nu inloggen met je nieuwe wachtwoord.", goToLoginBtn: "Naar inloggen", title: "Je wachtwoord resetten", subtitleTpl: "Vul de code van 6 cijfers in die naar {email} is gestuurd, en je nieuwe wachtwoord.", codeLabel: "Verificatiecode", newPasswordLabel: "Nieuw wachtwoord", newPasswordPlaceholder: "Minstens 6 tekens", confirmLabel: "Nieuw wachtwoord (bevestigen)", confirmPlaceholder: "Voer je wachtwoord opnieuw in", updateBtn: "Wachtwoord bijwerken", backToLogin: "Terug naar inloggen" },
   ar: {
     invalidLink: 'رابط غير صالح.',
     backToForgot: 'العودة إلى صفحة نسيت كلمة المرور',

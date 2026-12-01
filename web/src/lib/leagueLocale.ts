@@ -12,6 +12,7 @@ import type { Locale } from '@/lib/i18n';
 export const TIER_NAMES: Record<Locale, Record<string, string>> = {
   tr: { bronze: 'Bronz', silver: 'Gümüş', gold: 'Altın', platinum: 'Platin', diamond: 'Elmas', master: 'Usta', iron: 'Demir', emerald: 'Zümrüt', ruby: 'Yakut', grandmaster: 'Üstat', champion: 'Şampiyon', legend: 'Efsane' },
   en: { bronze: 'Bronze', silver: 'Silver', gold: 'Gold', platinum: 'Platinum', diamond: 'Diamond', master: 'Master', iron: 'Iron', emerald: 'Emerald', ruby: 'Ruby', grandmaster: 'Grandmaster', champion: 'Champion', legend: 'Legend' },
+  nl: { bronze: "Brons", silver: "Zilver", gold: "Goud", platinum: "Platina", diamond: "Diamant", master: "Master", iron: "IJzer", emerald: "Smaragd", ruby: "Robijn", grandmaster: "Grootmeester", champion: "Kampioen", legend: "Legende" },
   de: { bronze: 'Bronze', silver: 'Silber', gold: 'Gold', platinum: 'Platin', diamond: 'Diamant', master: 'Meister', iron: 'Eisen', emerald: 'Smaragd', ruby: 'Rubin', grandmaster: 'Großmeister', champion: 'Champion', legend: 'Legende' },
   fr: { bronze: 'Bronze', silver: 'Argent', gold: 'Or', platinum: 'Platine', diamond: 'Diamant', master: 'Maître', iron: 'Fer', emerald: 'Émeraude', ruby: 'Rubis', grandmaster: 'Grand Maître', champion: 'Champion', legend: 'Légende' },
   es: { bronze: 'Bronce', silver: 'Plata', gold: 'Oro', platinum: 'Platino', diamond: 'Diamante', master: 'Maestro', iron: 'Hierro', emerald: 'Esmeralda', ruby: 'Rubí', grandmaster: 'Gran Maestro', champion: 'Campeón', legend: 'Leyenda' },
@@ -45,6 +46,7 @@ export const LEAGUE_L: Record<Locale, Record<string, string>> = {
     gamesWonLabel: 'Games', duelsWonLabel: 'Duels', flashcardsLabel: 'Cards',
     customLeaguesBtn: 'Custom Leagues',
   },
+  nl: { title: "Competitie", subtitleWeek: "week", loading: "Laden…", error: "Er is iets misgegaan.", refreshBtn: "Vernieuwen", youLabel: "jij", xpLabel: "XP", rankLabel: "Rang", userLabel: "Gebruiker", empty: "Je bent nog niet in een competitiegroep geplaatst.", emptySub: "Je wordt automatisch toegevoegd zodra je XP begint te verdienen.", promoteHint: "Promotiezone", demoteHint: "Degradatiezone", allLeaguesTitle: "Alle competities", membersSuffix: "leden", groupLabel: "Groep", yourGroupBadge: "Jouw competitie", backBtn: "Terug naar competitie", detailError: "Deze competitiegroep is niet gevonden.", prevLeagueLabel: "Lagere competitie", nextLeagueLabel: "Hogere competitie", gamesWonLabel: "Spellen", duelsWonLabel: "Duels", flashcardsLabel: "Kaarten", customLeaguesBtn: "Eigen competities" },
   de: {
     title: 'Liga', subtitleWeek: 'Woche',
     loading: 'Wird geladen…', error: 'Etwas ist schiefgelaufen.', refreshBtn: 'Aktualisieren',

@@ -51,6 +51,7 @@ const STRINGS: Record<Locale, VOStrings> = {
     resendingLabel: 'Sending…',
     resendLabel: 'Resend code',
   },
+  nl: { invalidLink: "Ongeldige verificatielink.", backToLogin: "Terug naar inloggen", title: "Verificatiecode invoeren", subtitleTpl: "Vul de code van 6 cijfers in die naar {email} is gestuurd.", codeIncomplete: "Vul de volledige code van 6 cijfers in.", genericVerifyError: "Ongeldige of verlopen code.", resendGenericError: "De code kon niet opnieuw worden verzonden.", verifyBtn: "Verifiëren", resendCooldownTpl: "Nieuwe code ({s}s)", resendingLabel: "Verzenden…", resendLabel: "Code opnieuw verzenden" },
   ar: {
     invalidLink: 'رابط تحقق غير صالح.',
     backToLogin: 'العودة لتسجيل الدخول',

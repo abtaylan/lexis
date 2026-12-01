@@ -17,7 +17,7 @@
 // games.py/duels.py'deki kasıtlı modül bağımsızlığı kuralıyla aynı
 // gerekçeyle (mobil/web birbirinden habersiz, bağımsız derlenir).
 
-export type FeatureAnnounceLocale = 'tr' | 'en' | 'ar' | 'ru' | 'de' | 'fr' | 'es' | 'it' | 'ja' | 'pt';
+export type FeatureAnnounceLocale = 'tr' | 'en' | 'ar' | 'ru' | 'de' | 'fr' | 'es' | 'it' | 'ja' | 'pt' | 'nl';
 
 export interface FeatureAnnounceStrings {
   kicker: string;
@@ -62,6 +62,20 @@ export const FEATURE_ANNOUNCE_STRINGS: Record<FeatureAnnounceLocale, FeatureAnno
     crosswordDesc: 'Solve the puzzle using the clues.',
     lingoTitle: 'Lingo',
     lingoDesc: 'Guess the whole word — correct letters lock in place.',
+  },
+  nl: {
+    kicker: 'NIEUWE UPDATE',
+    headline: '3 nieuwe functies zijn er',
+    subtitle: 'Afbeelding scannen, Hook-kruiswoordpuzzel en Lingo zitten nu in Lexis',
+    cta: 'Nu proberen',
+    dismiss: 'Misschien later',
+    newTag: 'NIEUW',
+    scanTitle: 'Afbeelding scannen',
+    scanDesc: 'Lees tekst van een foto, vertaal die direct en voeg woorden met één tik toe aan je lijst.',
+    crosswordTitle: 'Hook-kruiswoordpuzzel',
+    crosswordDesc: 'Los de puzzel op met behulp van de aanwijzingen.',
+    lingoTitle: 'Lingo',
+    lingoDesc: 'Raad het hele woord — juiste letters blijven vastgezet.',
   },
   ar: {
     kicker: 'تحديث جديد',

@@ -96,7 +96,8 @@ const RECHECK_BANNER_STRINGS: Partial<Record<Locale, { title: string; message: s
 // butonunun etiketi — Sidebar.tsx'teki THEME_LABEL ile aynı çeviri deseni
 // (merkezi i18n.tsx sözlüğüne dokunmadan yerel çeviri).
 const THEME_LABEL: Record<Locale, string> = {
-  tr: 'Tema', en: 'Theme', ar: 'المظهر', ru: 'Тема', de: 'Thema',
+  tr: 'Tema', en: 'Theme',
+  nl: "Thema", ar: 'المظهر', ru: 'Тема', de: 'Thema',
   fr: 'Thème', es: 'Tema', it: 'Tema', ja: 'テーマ', pt: 'Tema',
 };
 
@@ -117,6 +118,7 @@ const MSG_LABELS: Record<
 > = {
   tr: { iconLabel: 'Mesajlar', title: 'Mesajlar', empty: 'Henüz bir konuşman yok.', emptySub: 'Bir arkadaşının profilinden mesaj gönderebilirsin.', viewAll: 'Tümünü gör', you: 'Sen' },
   en: { iconLabel: 'Messages', title: 'Messages', empty: "You don't have any conversations yet.", emptySub: "Message a friend from their profile to start.", viewAll: 'View all', you: 'You' },
+  nl: { iconLabel: "Berichten", title: "Berichten", empty: "Je hebt nog geen gesprekken.", emptySub: "Stuur een bericht naar een vriend via zijn of haar profiel.", viewAll: "Alles bekijken", you: "Jij" },
   de: { iconLabel: 'Nachrichten', title: 'Nachrichten', empty: 'Du hast noch keine Unterhaltungen.', emptySub: 'Schreibe einem Freund über sein Profil.', viewAll: 'Alle anzeigen', you: 'Du' },
   fr: { iconLabel: 'Messages', title: 'Messages', empty: "Tu n'as pas encore de conversation.", emptySub: "Envoie un message à un ami depuis son profil.", viewAll: 'Tout voir', you: 'Toi' },
   es: { iconLabel: 'Mensajes', title: 'Mensajes', empty: 'Todavía no tienes conversaciones.', emptySub: 'Escribe a un amigo desde su perfil.', viewAll: 'Ver todo', you: 'Tú' },

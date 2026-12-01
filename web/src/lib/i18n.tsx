@@ -3,7 +3,7 @@
 import { createContext, useContext, useEffect, useMemo, useState } from 'react';
 import { useAuth } from '@/store/auth';
 
-export type Locale = 'tr' | 'en' | 'ar' | 'ru' | 'de' | 'fr' | 'es' | 'it' | 'ja' | 'pt';
+export type Locale = 'tr' | 'en' | 'ar' | 'ru' | 'de' | 'fr' | 'es' | 'it' | 'ja' | 'pt' | 'nl';
 
 // 29 Kasım 2026 — Felemenkçe (nl) arayüz dili. `Locale` (tam çevrilmiş 10 dil)
 // bilinçli olarak DEĞİŞTİRİLMEDİ: ~70 sayfa/bileşen kendi `Record<Locale, …>`
@@ -14,7 +14,7 @@ export type Locale = 'tr' | 'en' | 'ar' | 'ru' | 'de' | 'fr' | 'es' | 'it' | 'ja
 //   - `locale`    : sayfaların kendi sözlüklerini indekslemekte kullandığı
 //                   "etkin" dil. nl için İngilizceye düşer (sayfa-bazlı nl
 //                   çevirisi eklendikçe bu sayfalar uiLocale'e geçirilecek).
-export type UiLocale = Locale | 'nl';
+export type UiLocale = Locale;
 
 const RTL_LOCALES: Locale[] = ['ar'];
 const STORAGE_KEY = 'lexis_ui_locale';
@@ -1145,7 +1145,7 @@ return 'tr';
 
 // nl gibi henüz sayfa-bazlı sözlüğü olmayan arayüz dilleri için etkin dil: İngilizce.
 function toEffectiveLocale(l: UiLocale): Locale {
-return l === 'nl' ? 'en' : l;
+return l;
 }
 
 export function LocaleProvider({ children }: { children: React.ReactNode }) {

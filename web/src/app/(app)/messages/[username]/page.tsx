@@ -37,6 +37,7 @@ const L: Record<Locale, Record<string, string>> = {
     placeholder: 'Write a message…', sendBtn: 'Send', emptyThread: 'No messages yet — send the first one!',
     blockedError: 'You cannot message this user.',
   },
+  nl: { back: "Berichten", loading: "Laden…", error: "Het gesprek kon niet worden geladen.", notFound: "Deze gebruiker is niet gevonden.", placeholder: "Schrijf een bericht…", sendBtn: "Verzenden", emptyThread: "Nog geen berichten — stuur het eerste!", blockedError: "Je kunt deze gebruiker geen bericht sturen." },
   de: {
     back: 'Nachrichten', loading: 'Lädt…', error: 'Unterhaltung konnte nicht geladen werden.', notFound: 'Dieser Nutzer wurde nicht gefunden.',
     placeholder: 'Nachricht schreiben…', sendBtn: 'Senden', emptyThread: 'Noch keine Nachrichten — schreib die erste!',

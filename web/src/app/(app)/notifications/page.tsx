@@ -25,6 +25,7 @@ const L: Record<Locale, Record<string, string>> = {
     empty: 'No notifications yet.', emptySub: 'Notifications will show up here once something happens.',
     markAllRead: 'Mark all as read',
   },
+  nl: { title: "Meldingen", loading: "Laden…", error: "Meldingen konden niet worden geladen.", empty: "Nog geen meldingen.", emptySub: "Meldingen verschijnen hier zodra er iets gebeurt.", markAllRead: "Alles als gelezen markeren" },
   de: {
     title: 'Benachrichtigungen', loading: 'Lädt…', error: 'Benachrichtigungen konnten nicht geladen werden.',
     empty: 'Noch keine Benachrichtigungen.', emptySub: 'Sie erscheinen hier, sobald etwas passiert.',

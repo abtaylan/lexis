@@ -48,6 +48,7 @@ export const ORG_LIST_L: Record<Locale, OrgListStrings> = {
     roleMember: 'Member',
     viewBtn: 'View',
   },
+  nl: { title: "Mijn organisaties", subtitle: "Organisaties waartoe je behoort of die je beheert — organisatierapporten, ledenbeheer en meer, vanaf hier.", loading: "Laden…", error: "Organisaties konden niet worden geladen.", retryBtn: "Opnieuw proberen", emptyTitle: "Je hebt nog geen organisatie", emptyBody: "Organisaties worden nu door het Lexis-team ingericht voor klanten die het B2B-pakket kopen. Neem contact met ons op als je een zakelijk account wilt.", roleOwner: "Eigenaar", roleAdmin: "Beheerder", roleMember: "Lid", viewBtn: "Bekijken" },
   de: {
     title: 'Meine Organisationen',
     subtitle: 'Organisationen, denen du angehörst oder die du verwaltest — Berichte, Mitgliederverwaltung und mehr, von hier aus.',

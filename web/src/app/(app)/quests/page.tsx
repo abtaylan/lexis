@@ -115,6 +115,7 @@ const L: Record<Locale, Record<string, string>> = {
     badgeRewardLabel: 'badge', startBtn: 'Start', continueBtn: 'Continue',
     milestoneHint: 'This is a milestone — it progresses automatically. Earn XP by studying words, playing games, or dueling!', lockedHint: 'This quest is locked. Complete the previous quests first.',
   },
+  nl: { title: "Opdrachtenkaart", subtitle: "Verken elke wereld in volgorde om XP en badges te verdienen.", loading: "Laden…", error: "Er is iets misgegaan.", refreshBtn: "Vernieuwen", empty: "Er zijn nog geen opdrachten gedefinieerd.", completedLabel: "Voltooid", lockedLabel: "Vergrendeld", rewardLabel: "Beloning", badgeRewardLabel: "badge", startBtn: "Starten", continueBtn: "Doorgaan", milestoneHint: "Dit is een mijlpaal — hij vordert automatisch. Verdien XP door woorden te leren, spellen te spelen of te duelleren!", lockedHint: "Deze opdracht is vergrendeld. Voltooi eerst de vorige opdrachten." },
   de: {
     title: 'Aufgabenkarte', subtitle: 'Entdecke jede Welt der Reihe nach, um XP und Abzeichen zu verdienen.',
     loading: 'Wird geladen…', error: 'Etwas ist schiefgelaufen.', refreshBtn: 'Aktualisieren',

@@ -22,6 +22,7 @@ const CONSENT_LABELS: Record<Locale, { text: string; accept: string; reject: str
     accept: 'Accept',
     reject: 'Decline',
   },
+  nl: { text: "We tonen gepersonaliseerde advertenties om Lexis gratis te houden. Geef je toestemming voor advertentiecookies? Weigeren heeft geen enkele invloed op je account of leergegevens.", accept: "Accepteren", reject: "Weigeren" },
   de: {
     text: 'Wir zeigen personalisierte Werbung, um Lexis kostenlos anbieten zu können. Stimmst du Werbe-Cookies zu? Eine Ablehnung wirkt sich nicht auf dein Konto oder deine Lerndaten aus.',
     accept: 'Akzeptieren',
