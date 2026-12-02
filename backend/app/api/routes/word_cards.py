@@ -15,10 +15,11 @@ PDF yerleşimi ve şablonlar: app/services/word_card_pdf_service.py
 
 from __future__ import annotations
 
+import logging
 import re
 from typing import Literal
 
-from fastapi import APIRouter, Depends, HTTPException, Query
+from fastapi import APIRouter, Depends, HTTPException
 from fastapi.concurrency import run_in_threadpool
 from fastapi.responses import Response
 from pydantic import BaseModel, Field
@@ -32,6 +33,8 @@ from app.services.word_card_pdf_service import (
     build_word_cards_pdf,
     label,
 )
+
+logger = logging.getLogger(__name__)
 
 router = APIRouter()
 
@@ -220,6 +223,7 @@ def _pool_info(learning: str, words: list[str]) -> dict[str, dict]:
                 or []
             )
         except Exception:
+            logger.warning("word_cards: havuz seviye sorgusu basarisiz", exc_info=True)
             continue
         for r in rows:
             key = (r.get("word") or "").strip().lower()
