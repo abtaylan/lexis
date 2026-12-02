@@ -26,6 +26,7 @@ from pydantic import BaseModel, Field
 from app.core.auth import get_current_user
 from app.core.database import supabase_admin
 from app.services.word_card_pdf_service import (
+    CEFR_RANGE,
     LEVELS,
     TEMPLATES,
     CardData,
@@ -87,7 +88,7 @@ def _count(query) -> int:
 def _system_query(learning: str, native: str, level: str):
     return (
         supabase_admin.table("general_word_pool")
-        .select("id,word,meaning,example,difficulty_level")
+        .select("id,word,meaning,example,difficulty_level,part_of_speech")
         .eq("source_lang", learning)
         .eq("target_lang", native)
         .eq("difficulty_level", level)
@@ -129,6 +130,7 @@ def _system_cards(learning: str, native: str, level: str, start: int, count: int
             word=_clean(r.get("word")),
             meaning=_clean(r.get("meaning")),
             example=_clean(r.get("example")),
+            word_type=_clean(r.get("part_of_speech")),
             level=r.get("difficulty_level") or "beginner",
             number=start + i,
         )
@@ -152,6 +154,37 @@ def _own_query(user_id: str, learning: str, status: str):
     return q
 
 
+def _pool_info(learning: str, words: list[str]) -> dict[str, dict]:
+    """Kullanıcının kendi kelimeleri için seviye (ve eksikse kelime türü)
+    bilgisini genel kelime havuzundan bulur. words tablosunda seviye
+    tutulmuyor; havuzda eşleşen kelime yoksa kart "Listem" etiketiyle basılır."""
+    info: dict[str, dict] = {}
+    uniq = sorted({v for w in words if w and w.strip() for v in (w.strip(), w.strip().lower())})
+    for i in range(0, len(uniq), 80):  # URL uzunluğu sınırı için parça parça
+        chunk = uniq[i:i + 80]
+        try:
+            rows = (
+                supabase_admin.table("general_word_pool")
+                .select("word,difficulty_level,part_of_speech")
+                .eq("source_lang", learning)
+                .eq("is_active", True)
+                .in_("word", chunk)
+                .execute()
+                .data
+                or []
+            )
+        except Exception:
+            continue
+        for r in rows:
+            key = (r.get("word") or "").strip().lower()
+            cur = info.setdefault(key, {})
+            if r.get("difficulty_level") and not cur.get("level"):
+                cur["level"] = r["difficulty_level"]
+            if r.get("part_of_speech") and not cur.get("pos"):
+                cur["pos"] = r["part_of_speech"]
+    return info
+
+
 def _own_cards(user_id: str, learning: str, status: str, start: int, count: int) -> list[CardData]:
     rows = (
         _own_query(user_id, learning, status)
@@ -160,17 +193,27 @@ def _own_cards(user_id: str, learning: str, status: str, start: int, count: int)
         .data
         or []
     )
-    return [
-        CardData(
-            word=_clean(r.get("word")),
-            meaning=_clean(r.get("meaning_native") or r.get("meaning")),
-            example=_clean(r.get("example")),
-            word_type=_clean(r.get("word_type_native") or r.get("word_type")),
-            level="own",
-            number=start + i,
+    pool = _pool_info(learning, [r.get("word") or "" for r in rows])
+    cards: list[CardData] = []
+    for i, r in enumerate(rows):
+        word = _clean(r.get("word"))
+        match = pool.get(word.lower(), {})
+        lvl = match.get("level")
+        cards.append(
+            CardData(
+                word=word,
+                meaning=_clean(r.get("meaning_native") or r.get("meaning")),
+                example=_clean(r.get("example")),
+                # Kelime türü İngilizce terimle (noun, verb...) — sistem
+                # havuzundaki part_of_speech ile tutarlı olsun diye
+                # word_type_native yerine word_type tercih edilir.
+                word_type=_clean(r.get("word_type") or match.get("pos") or r.get("word_type_native")),
+                level=lvl or "own",
+                cefr=CEFR_RANGE.get(lvl or "", ""),
+                number=start + i,
+            )
         )
-        for i, r in enumerate(rows)
-    ]
+    return cards
 
 
 # ── Şemalar ─────────────────────────────────────────────────────────────
@@ -180,6 +223,7 @@ class WordCardSample(BaseModel):
     example: str = ""
     word_type: str = ""
     level: str
+    cefr: str = ""
 
 
 class WordCardOptions(BaseModel):
@@ -192,6 +236,7 @@ class WordCardOptions(BaseModel):
     templates: list[str]
     max_cards: int
     card_labels: dict[str, str]
+    cefr: dict[str, str]
 
 
 class WordCardSampleResponse(BaseModel):
@@ -254,6 +299,7 @@ async def get_word_card_options(current_user=Depends(get_current_user)):
         templates=list(TEMPLATES),
         max_cards=MAX_CARDS_PER_PDF,
         card_labels=card_labels,
+        cefr=dict(CEFR_RANGE),
     )
 
 
@@ -271,7 +317,8 @@ async def get_word_card_sample(
         cards = _system_cards(learning, native, "beginner" if level == "all" else level, 1, 3)
     return WordCardSampleResponse(
         cards=[
-            WordCardSample(word=c.word, meaning=c.meaning, example=c.example, word_type=c.word_type, level=c.level)
+            WordCardSample(word=c.word, meaning=c.meaning, example=c.example, word_type=c.word_type, level=c.level,
+                           cefr=c.cefr or CEFR_RANGE.get(c.level, ""))
             for c in cards
         ]
     )

@@ -66,7 +66,9 @@ function QrStub({ color = NAVY }: { color?: string }) {
 
 function PreviewFront({ tpl, card, labels }: { tpl: WordCardTemplate; card: WordCardSample; labels: Labels }) {
   const [dark, light] = LEVEL_COLORS[card.level] ?? LEVEL_COLORS.own;
-  const levelLabel = labels[card.level as keyof Labels] ?? '';
+  // Kart üzerinde CEFR etiketi (A1–A2, B1–B2, C1); eşleşmeyen kendi
+  // kelimelerinde "Listem" — backend level_badge() ile aynı mantık.
+  const levelLabel = card.cefr || labels.own;
   const wordSize = card.word.length > 12 ? 'text-[0.8rem]' : card.word.length > 8 ? 'text-base' : 'text-xl';
 
   if (tpl === 'vivid') {
@@ -90,7 +92,7 @@ function PreviewFront({ tpl, card, labels }: { tpl: WordCardTemplate; card: Word
         <div className="absolute inset-0 flex flex-col items-center justify-center px-2 text-center">
           <span className={`${wordSize} font-bold leading-tight break-words`}>{card.word}</span>
           <span className="block w-8 h-px bg-gray-800 mt-1.5" />
-          {card.word_type && <span className="text-[8px] mt-1 text-gray-500">{card.word_type}</span>}
+          {card.word_type && <span className="text-[8px] mt-1 font-medium text-gray-500">{card.word_type}</span>}
         </div>
         <div className="absolute bottom-2 left-2 flex gap-[3px]">
           {[1, 2, 3, 4, 5].map((n) => <span key={n} className="w-2 h-2 border border-gray-400" />)}
@@ -105,7 +107,7 @@ function PreviewFront({ tpl, card, labels }: { tpl: WordCardTemplate; card: Word
       <span className="absolute top-2 left-2 text-[8px] font-bold rounded-full px-2 py-0.5" style={{ background: light, color: dark }}>{levelLabel}</span>
       <div className="absolute inset-x-0 top-0 bottom-[12%] flex flex-col items-center justify-center px-2 text-center">
         <span className={`${wordSize} font-bold leading-tight break-words`} style={{ color: NAVY }}>{card.word}</span>
-        {card.word_type && <span className="text-[8px] mt-1 text-gray-500">{card.word_type}</span>}
+        {card.word_type && <span className="text-[8px] mt-1 font-medium text-gray-500">{card.word_type}</span>}
       </div>
       <div className="absolute inset-x-0 bottom-0 h-[12%] flex items-center px-2" style={{ background: NAVY }}>
         <span className="text-[8px] font-bold text-white">LEXIS</span>
@@ -236,8 +238,9 @@ export default function WordCardsPage() {
     word: s.sampleFallbackWord,
     meaning: s.sampleFallbackMeaning,
     example: s.sampleFallbackExample,
-    word_type: '',
+    word_type: 'noun',
     level: source === 'own' ? 'own' : (level === 'all' ? 'beginner' : level),
+    cefr: source === 'own' ? '' : options?.cefr[level === 'all' ? 'beginner' : level] ?? '',
   };
 
   const handleDownload = async () => {
@@ -281,9 +284,9 @@ export default function WordCardsPage() {
     { id: 'minimal', name: s.tplMinimal, desc: s.tplMinimalDesc },
   ];
   const levelChips: { id: WordCardLevel; label: string }[] = [
-    { id: 'beginner', label: s.levelBeginner },
-    { id: 'intermediate', label: s.levelIntermediate },
-    { id: 'advanced', label: s.levelAdvanced },
+    { id: 'beginner', label: `${options.cefr.beginner} · ${s.levelBeginner}` },
+    { id: 'intermediate', label: `${options.cefr.intermediate} · ${s.levelIntermediate}` },
+    { id: 'advanced', label: `${options.cefr.advanced} · ${s.levelAdvanced}` },
     { id: 'all', label: s.levelAll },
   ];
   const statusChips: { id: WordCardOwnStatus; label: string }[] = [

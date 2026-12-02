@@ -92,6 +92,17 @@ LEVEL_COLORS: dict[str, tuple[str, str]] = {
     "own": ("#E07A2E", "#FDF0E6"),
 }
 
+# CEFR karşılıkları. general_word_pool'da kelime başına yalnızca 3 kova var
+# (beginner/intermediate/advanced, cefr_level sütununda A1/B1/C1 olarak
+# tutuluyor) — tek tek A1 mi A2 mi olduğu bilinmediği için kart üzerinde
+# kovanın CEFR ARALIĞI yazılır. İleride kelime bazında ince CEFR verisi
+# eklenirse CardData.cefr doğrudan "A2" gibi tek seviye taşıyabilir.
+CEFR_RANGE: dict[str, str] = {
+    "beginner": "A1–A2",
+    "intermediate": "B1–B2",
+    "advanced": "C1",
+}
+
 TEMPLATES = ("classic", "vivid", "minimal")
 LEVELS = ("beginner", "intermediate", "advanced")
 
@@ -105,8 +116,13 @@ class CardData:
     meaning: str
     example: str = ""
     word_type: str = ""
-    level: str = "own"  # beginner | intermediate | advanced | own
+    level: str = "own"  # beginner | intermediate | advanced | own (renk kovası)
     number: int = 0
+    cefr: str = ""  # kartta yazan CEFR etiketi (örn. "A1–A2"); boşsa "Listem"
+
+
+def level_badge(card: CardData, lang: str) -> str:
+    return card.cefr or CEFR_RANGE.get(card.level) or label(lang, "own")
 
 
 # ── Kart üzerindeki kısa etiketler (öğrencinin ANA diline göre) ──────────
@@ -369,7 +385,7 @@ def _classic_front(c, x, y, card: CardData, lang: str) -> None:
     _brand(c, x + PAD, y + 2 * mm + 3.2 * mm, white)
     _number(c, x + CARD_W - PAD, y + 2 * mm + 3.2 * mm, card.number, HexColor("#AFC3E6"))
     # seviye etiketi
-    _pill(c, x + PAD, y + CARD_H - PAD - 6 * mm, label(lang, card.level), light, dark)
+    _pill(c, x + PAD, y + CARD_H - PAD - 6 * mm, level_badge(card, lang), light, dark)
     # kelime
     inner_w = CARD_W - 2 * PAD
     font, size, lines = _fit_block(card.word, True, inner_w, 34 * mm, 24, 11)
@@ -378,8 +394,8 @@ def _classic_front(c, x, y, card: CardData, lang: str) -> None:
     _draw_lines(c, lines, font, size, x + CARD_W / 2, x + PAD, top, NAVY)
     if card.word_type:
         c.setFillColor(MUTED)
-        c.setFont(_font(card.word_type), 7.5)
-        c.drawCentredString(x + CARD_W / 2, top - block_h - 4 * mm, _shape(card.word_type))
+        c.setFont(_font(card.word_type), 8)
+        c.drawCentredString(x + CARD_W / 2, top - block_h - 4.5 * mm, _shape(card.word_type))
 
 
 def _classic_back(c, x, y, card: CardData, lang: str, qr: Drawing) -> None:
@@ -432,7 +448,7 @@ def _vivid_front(c, x, y, card: CardData, lang: str) -> None:
     c.circle(x + CARD_W - 8 * mm, y + CARD_H - 10 * mm, 14 * mm, stroke=0, fill=1)
     c.circle(x + 9 * mm, y + 12 * mm, 9 * mm, stroke=0, fill=1)
     c.restoreState()
-    _pill(c, x + PAD, y + CARD_H - PAD - 6 * mm, label(lang, card.level), white, dark)
+    _pill(c, x + PAD, y + CARD_H - PAD - 6 * mm, level_badge(card, lang), white, dark)
     inner_w = CARD_W - 2 * PAD
     font, size, lines = _fit_block(card.word, True, inner_w, 38 * mm, 26, 11)
     block_h = len(lines) * size * 1.22
@@ -484,8 +500,9 @@ def _minimal_front(c, x, y, card: CardData, lang: str) -> None:
     c.setLineWidth(0.7)
     c.rect(x + 2 * mm, y + 2 * mm, CARD_W - 4 * mm, CARD_H - 4 * mm, stroke=1, fill=0)
     c.setFillColor(INK)
-    c.setFont(_font(label(lang, card.level)), 6.5)
-    c.drawString(x + PAD, y + CARD_H - PAD - 4, _shape(label(lang, card.level).upper()))
+    badge = level_badge(card, lang)
+    c.setFont(_font(badge, True), 7)
+    c.drawString(x + PAD, y + CARD_H - PAD - 4, _shape(badge.upper()))
     _number(c, x + CARD_W - PAD, y + CARD_H - PAD - 4, card.number, MUTED)
     # Leitner kutu işaretleri: 1-5 (öğrenci ilerledikçe işaretler)
     bx = x + PAD
