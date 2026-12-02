@@ -1,7 +1,7 @@
 """Kelime Kartı Oluştur — basılabilir kelime kartı PDF uçları (Aralık 2026).
 
 İki kaynak:
-- system : general_word_pool (öğrenilen dil -> ana dil), seviye başına ~600 kelime
+- system : general_word_pool (A1/B1/C1) + new_headword_stage (A2/B2), seviye başına ~600 kelime
 - own    : kullanıcının kendi kelime listesi (words), karışık seviye
 
 Uçlar:
@@ -84,24 +84,77 @@ def _count(query) -> int:
         return 0
 
 
-def _system_query(learning: str, native: str, level: str):
-    return (
+def _pool_count(learning: str, native: str, level: str) -> int:
+    return _count(
         supabase_admin.table("general_word_pool")
-        .select("id,word,meaning,example,cefr_level,part_of_speech")
+        .select("id", count="exact")
         .eq("source_lang", learning)
         .eq("target_lang", native)
         .eq("cefr_level", level)
         .eq("is_active", True)
-        .order("created_at")
-        .order("id")
+        .limit(1)
     )
 
 
-def _fetch_all(query_factory) -> list[dict]:
+def _stage_count(learning: str, level: str) -> int:
+    return _count(
+        supabase_admin.table("new_headword_stage")
+        .select("id", count="exact")
+        .eq("source_lang", learning)
+        .eq("cefr_level", level)
+        .limit(1)
+    )
+
+
+def _level_count(learning: str, native: str, level: str) -> int:
+    """Seviye başına kelime sayısı: önce genel havuz; havuzda o seviye yoksa
+    (A2/B2 henüz havuza aktarılmadı) new_headword_stage tablosu."""
+    n = _pool_count(learning, native, level)
+    return n if n > 0 else _stage_count(learning, level)
+
+
+def _stage_meaning(r: dict, native: str) -> str:
+    if native == "tr":
+        return r.get("tr_meaning") or r.get("en_meaning") or ""
+    return r.get("en_meaning") or r.get("tr_meaning") or ""
+
+
+def _level_rows(learning: str, native: str, level: str, offset: int, limit: int) -> list[dict]:
+    """Tek seviyeden [offset, offset+limit) arası satırlar; ortak biçime çevrilir."""
+    if _pool_count(learning, native, level) > 0:
+        return (
+            supabase_admin.table("general_word_pool")
+            .select("id,word,meaning,example,cefr_level,part_of_speech")
+            .eq("source_lang", learning)
+            .eq("target_lang", native)
+            .eq("cefr_level", level)
+            .eq("is_active", True)
+            .order("created_at")
+            .order("id")
+            .range(offset, offset + limit - 1)
+            .execute()
+            .data
+            or []
+        )
+    rows = (
+        supabase_admin.table("new_headword_stage")
+        .select("id,word,example,cefr_level,part_of_speech,en_meaning,tr_meaning")
+        .eq("source_lang", learning)
+        .eq("cefr_level", level)
+        .order("id")
+        .range(offset, offset + limit - 1)
+        .execute()
+        .data
+        or []
+    )
+    return [{**r, "meaning": _stage_meaning(r, native)} for r in rows]
+
+
+def _fetch_level(learning: str, native: str, level: str) -> list[dict]:
     rows: list[dict] = []
     offset = 0
     while True:
-        batch = query_factory().range(offset, offset + _PAGE - 1).execute().data or []
+        batch = _level_rows(learning, native, level, offset, _PAGE)
         rows.extend(batch)
         if len(batch) < _PAGE:
             return rows
@@ -110,19 +163,13 @@ def _fetch_all(query_factory) -> list[dict]:
 
 def _system_cards(learning: str, native: str, level: str, start: int, count: int) -> list[CardData]:
     levels = list(LEVELS) if level == "all" else [level]
-    rows: list[dict] = []
     if len(levels) == 1:
-        rows = (
-            _system_query(learning, native, level)
-            .range(start - 1, start - 1 + count - 1)
-            .execute()
-            .data
-            or []
-        )
+        rows = _level_rows(learning, native, level, start - 1, count)
     else:
         # "Tüm seviyeler": A1 -> A2 -> B1 -> B2 -> C1 sırasıyla tek deste
+        rows = []
         for lv in levels:
-            rows.extend(_fetch_all(lambda lv=lv: _system_query(learning, native, lv)))
+            rows.extend(_fetch_level(learning, native, lv))
         rows = rows[start - 1:start - 1 + count]
     return [
         CardData(
@@ -175,6 +222,25 @@ def _pool_info(learning: str, words: list[str]) -> dict[str, dict]:
         except Exception:
             continue
         for r in rows:
+            key = (r.get("word") or "").strip().lower()
+            cur = info.setdefault(key, {})
+            if r.get("cefr_level") and not cur.get("level"):
+                cur["level"] = r["cefr_level"]
+            if r.get("part_of_speech") and not cur.get("pos"):
+                cur["pos"] = r["part_of_speech"]
+        try:
+            stage = (
+                supabase_admin.table("new_headword_stage")
+                .select("word,cefr_level,part_of_speech")
+                .eq("source_lang", learning)
+                .in_("word", chunk)
+                .execute()
+                .data
+                or []
+            )
+        except Exception:
+            stage = []
+        for r in stage:
             key = (r.get("word") or "").strip().lower()
             cur = info.setdefault(key, {})
             if r.get("cefr_level") and not cur.get("level"):
@@ -257,15 +323,7 @@ async def get_word_card_options(current_user=Depends(get_current_user)):
 
     system_counts: dict[str, int] = {}
     for lv in LEVELS:
-        system_counts[lv] = _count(
-            supabase_admin.table("general_word_pool")
-            .select("id", count="exact")
-            .eq("source_lang", learning)
-            .eq("target_lang", native)
-            .eq("cefr_level", lv)
-            .eq("is_active", True)
-            .limit(1)
-        )
+        system_counts[lv] = _level_count(learning, native, lv)
     system_counts["all"] = sum(system_counts[lv] for lv in LEVELS)
 
     own_counts: dict[str, int] = {}
