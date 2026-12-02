@@ -1,0 +1,26 @@
+name: Lexis - Lexo & Lexa duyurusu (tek seferlik)
+
+# BILINCLI OLARAK otomatik (push/schedule) DEGIL -- tum kullanicilara tek
+# seferlik "Sizleri Lexo ve Lexa'nin eglenceli hayatina davet ediyoruz"
+# push'u (tiklayinca YouTube kanali acilir). `external_link` dokunma
+# isleyicisi mobil uygulamaya OTA/surum ile ULASTIKTAN SONRA elle
+# (workflow_dispatch) tetiklenir (bkz. script docstring'i).
+on:
+  workflow_dispatch: {}
+
+jobs:
+  trigger-lexo-lexa-notification:
+    runs-on: ubuntu-latest
+    steps:
+      - name: POST /internal/cron/send-lexo-lexa-notification
+        run: |
+          set -e
+          http_code=$(curl -s -o /tmp/response.json -w "%{http_code}" \
+            -X POST "${{ secrets.LEXIS_BACKEND_URL }}/internal/cron/send-lexo-lexa-notification" \
+            -H "X-Cron-Secret: ${{ secrets.LEXIS_CRON_SECRET }}")
+          echo "HTTP $http_code"
+          cat /tmp/response.json
+          if [ "$http_code" -ge 300 ]; then
+            echo "Istek basarisiz (HTTP $http_code)"
+            exit 1
+          fi

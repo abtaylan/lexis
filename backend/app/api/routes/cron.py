@@ -325,6 +325,29 @@ async def run_send_feature_image_scan_notification(
     return {"status": "ok", "result": result}
 
 
+# 2 Aralik 2026 -- kullanici istegi: Lexo & Lexa animasyon dizisi duyurusu
+# ("Sizleri Lexo ve Lexa'nin eglenceli hayatina davet ediyoruz"), bildirime
+# dokununca YouTube kanali aciliyor. feature-image-scan ile AYNI desen --
+# GitHub Actions'tan workflow_dispatch ile SADECE elle tetiklenir,
+# already_ran_today korumasi YOK. Script: backend/send_lexo_lexa_notification.py.
+@router.post("/send-lexo-lexa-notification")
+async def run_send_lexo_lexa_notification(
+    x_cron_secret: str | None = Header(default=None, alias="X-Cron-Secret"),
+):
+    _check_secret(x_cron_secret)
+
+    def _run() -> dict:
+        import send_lexo_lexa_notification
+
+        with job_run("send_lexo_lexa_notification") as run:
+            result = send_lexo_lexa_notification.main()
+            run.detail = result
+        return result
+
+    result = await run_in_threadpool(_run)
+    return {"status": "ok", "result": result}
+
+
 # Kullanici istegi (18 Eylul 2026) -- iOS App Store'da 1.0.2 (acilis cokmesi
 # duzeltmesi) yayina girdiginde tum kayitli iOS push token'larina tek seferlik
 # "yeni surum yayinda, hemen guncelleyin" bildirimi. Yukaridaki job'larla ayni

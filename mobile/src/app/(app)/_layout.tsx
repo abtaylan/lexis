@@ -1,5 +1,5 @@
 import React, { useEffect, useRef } from 'react';
-import { AppState } from 'react-native';
+import { AppState, Linking } from 'react-native';
 import { Tabs } from 'expo-router';
 import * as Notifications from 'expo-notifications';
 import { CalendarDays, Trophy, User } from 'lucide-react-native';
@@ -72,7 +72,7 @@ export default function AppTabsLayout() {
   useEffect(() => {
     const sub = Notifications.addNotificationResponseReceivedListener((response) => {
       const data = response.notification.request.content.data as
-        | { type?: string; duelId?: string; route?: string }
+        | { type?: string; duelId?: string; route?: string; url?: string }
         | undefined;
       if (data?.type === 'duel_invite') {
         // Davet edilen kisi: bekleyen davetler listesi Düello ekraninda.
@@ -87,6 +87,14 @@ export default function AppTabsLayout() {
         // dogrudan yonlendiriyor, ilerideki her yeni duyuru icin tekrar
         // kullanilabilir (bkz. send_feature_image_scan_notification.py).
         router.push(data.route as Parameters<typeof router.push>[0]);
+      } else if (data?.type === 'external_link' && data.url) {
+        // Lexo & Lexa duyurusu (2 Aralik 2026) -- bildirime dokununca
+        // YouTube kanalina yonlendirme. Guvenlik: sadece https ve YouTube
+        // alan adlarina izin veriliyor (backend'den gelen data'ya kor
+        // guvenmemek icin).
+        if (/^https:\/\/(www\.)?(youtube\.com|youtu\.be)\//i.test(data.url)) {
+          Linking.openURL(data.url).catch(() => {});
+        }
       }
     });
     return () => sub.remove();
