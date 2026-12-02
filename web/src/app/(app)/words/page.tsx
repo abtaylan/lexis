@@ -3,11 +3,13 @@
 import { useEffect, useState, useCallback } from 'react';
 import {
   Plus, Search, Pencil, Trash2, X, BookOpen, CheckCircle2,
-  Archive, RefreshCw, Sparkles, Loader2,
+  Archive, RefreshCw, Sparkles, Loader2, Printer,
 } from 'lucide-react';
+import Link from 'next/link';
 import { wordsApi, dictionaryApi, languagesApi } from '@/lib/api';
 import { useAuth } from '@/store/auth';
 import { useLocale } from '@/lib/i18n';
+import { WORD_CARDS_NAV_LABEL } from '@/lib/wordCardsLocale';
 import { getErrorMessage } from '@/lib/errors';
 import type { Word, WordCreate, WordUpdate, DictionaryMeaning, Language } from '@/types';
 
@@ -304,9 +306,15 @@ export default function WordsPage() {
           <h1 className="text-2xl font-bold text-gray-900 dark:text-slate-100">{t('words')}</h1>
           <p className="text-sm text-gray-500 dark:text-slate-400 mt-0.5">{t('totalWordsCountTpl').replace('{n}', String(total))}</p>
         </div>
-        <button onClick={() => setShowCreate(true)} className="flex items-center gap-2 bg-[#378ADD] hover:bg-[#2d73c4] text-white rounded-xl px-4 py-2.5 text-sm font-medium shadow-sm transition-colors">
-          <Plus className="w-4 h-4" />{t('addWordBtn')}
-        </button>
+        <div className="flex items-center gap-2">
+          {/* Kelime Kartı Oluştur (Aralık 2026) — basılabilir kart PDF'i */}
+          <Link href="/word-cards" className="flex items-center gap-2 border border-gray-200 dark:border-slate-700 hover:border-[#378ADD] text-gray-700 dark:text-slate-200 rounded-xl px-4 py-2.5 text-sm font-medium transition-colors">
+            <Printer className="w-4 h-4" />{WORD_CARDS_NAV_LABEL[locale]}
+          </Link>
+          <button onClick={() => setShowCreate(true)} className="flex items-center gap-2 bg-[#378ADD] hover:bg-[#2d73c4] text-white rounded-xl px-4 py-2.5 text-sm font-medium shadow-sm transition-colors">
+            <Plus className="w-4 h-4" />{t('addWordBtn')}
+          </button>
+        </div>
       </div>
 
       <div className="grid grid-cols-3 gap-4">

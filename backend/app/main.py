@@ -35,6 +35,7 @@ from app.api.routes import (
     study_program,
     subscription,
     user_languages,
+    word_cards,
     words,
 )
 from app.core.config import settings
@@ -108,6 +109,9 @@ app.include_router(study_notes.router, prefix="/api/v1/study-notes", tags=["Stud
 # Premium özellik (10 Kasım 2026 kullanıcı isteği) — görsel metin tarama:
 # OCR + çeviri + kelime listesi (bkz. image_scan.py modül docstring'i).
 app.include_router(image_scan.router, prefix="/api/v1/image-scan", tags=["Image Scan"])
+# Kelime Kartı Oluştur (Aralık 2026) — basılabilir kelime kartı PDF'i
+# (sistem havuzu veya kullanıcının kendi listesi, 3 şablon). Bkz. word_cards.py
+app.include_router(word_cards.router, prefix="/api/v1/word-cards", tags=["Word Cards"])
 # Vercel Cron / GitHub Actions'tan secret-korumalı tetikleme — bkz. app/api/routes/cron.py
 app.include_router(cron.router, prefix="/internal/cron", tags=["Internal Cron"])
 

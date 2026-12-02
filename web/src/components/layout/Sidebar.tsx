@@ -8,11 +8,12 @@ import {
   LayoutDashboard, BookOpen, Layers, HelpCircle, Gamepad2,
   CalendarDays, ShieldCheck, LogOut, User, BarChart3, Crown,
   Menu, X, Users, GraduationCap, Swords, Trophy, Map, Award, FileBarChart2,
-  Building2, MessagesSquare, Route, NotebookPen, ScanText, ChevronDown,
+  Building2, MessagesSquare, Route, NotebookPen, ScanText, ChevronDown, Printer,
 } from 'lucide-react';
 import { useAuth } from '@/store/auth';
 import { organizationsApi } from '@/lib/api';
 import { useLocale, type Locale } from '@/lib/i18n';
+import { WORD_CARDS_NAV_LABEL } from '@/lib/wordCardsLocale';
 import { XPBar } from '@/components/layout/XPBar';
 import { ThemeSwitch } from '@/components/ui';
 
@@ -256,7 +257,7 @@ const ACCOUNT_GROUP_LABEL: Record<Locale, string> = {
 // seviyesinde tutulup pathname değişince hangi grubun otomatik açılacağını
 // bulmak için kullanılıyor (bkz. aşağıdaki openGroup state'i).
 const NAV_GROUP_HREFS: Record<string, string[]> = {
-  learn: ['/words', '/flashcards', '/quiz', '/game', '/image-scan', '/roleplay'],
+  learn: ['/words', '/word-cards', '/flashcards', '/quiz', '/game', '/image-scan', '/roleplay'],
   exam: ['/exam-prep', '/roadmap', '/study-notes', '/schedule'],
   social: ['/duels', '/league', '/quests', '/friends'],
   progress: ['/report', '/stats', '/rewards'],
@@ -310,6 +311,7 @@ export function Sidebar() {
       icon: Layers,
       items: [
         { href: '/words', label: t('words'), icon: BookOpen },
+        { href: '/word-cards', label: WORD_CARDS_NAV_LABEL[locale], icon: Printer },
         { href: '/flashcards', label: t('flashcards'), icon: Layers },
         { href: '/quiz', label: t('quiz'), icon: HelpCircle },
         { href: '/game', label: GAME_LABEL[locale], icon: Gamepad2 },
