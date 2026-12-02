@@ -268,6 +268,7 @@ def grow_word_pool(
             "meaning": meaning_native,
             "example": row.get("example"),
             "difficulty_level": LEVEL_TO_BAND[level],
+            "cefr_level": "C1" if level == "c2" else level.upper(),
             "is_active": True,
         }
         result = supabase_admin.table("general_word_pool").insert(insert_row).execute()

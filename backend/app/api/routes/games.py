@@ -222,12 +222,15 @@ def _get_current_level(user_id: str, learning_lang: str) -> str | None:
 # general_word_pool.difficulty_level 3 kademeli (beginner/intermediate/
 # advanced) -- level_assessment_service.py'deki LEVEL_TO_BAND/BAND_ORDER ile
 # AYNI esleme (bilerek kopyalandi, yukaridaki not).
+# 2 Aralik 2026: havuz artik 5 CEFR seviyesi (A1/A2/B1/B2/C1, her biri 600
+# kelime) iceriyor; bant secimi general_word_pool.cefr_level uzerinden.
+# C2 kullanicilar C1 kelimeleriyle calisir (havuzda C2 yok).
 _LEVEL_TO_BAND: dict[str, str] = {
-    "a1": "beginner", "a2": "beginner",
-    "b1": "intermediate", "b2": "intermediate",
-    "c1": "advanced", "c2": "advanced",
+    "a1": "A1", "a2": "A2",
+    "b1": "B1", "b2": "B2",
+    "c1": "C1", "c2": "C1",
 }
-_BAND_ORDER: list[str] = ["beginner", "intermediate", "advanced"]
+_BAND_ORDER: list[str] = ["A1", "A2", "B1", "B2", "C1"]
 
 # Kullanici istegi (18 Eylul 2026): "... diger seviyelerden kelimelere
 # calismasi gerekecek" -- yani pratik SADECE kullanicinin kendi bandinda
@@ -328,7 +331,7 @@ def _known_word_texts(user_id: str, learning_lang: str) -> set[str]:
 def _general_pool_query(learning_lang: str, native_lang: str, attempted: list[str], direction: str):
     query = (
         supabase_admin.table("general_word_pool")
-        .select("id, word, meaning, example, definition, difficulty_level, part_of_speech")
+        .select("id, word, meaning, example, definition, difficulty_level, cefr_level, part_of_speech")
         .eq("source_lang", learning_lang)
         .eq("target_lang", native_lang)
         .eq("is_active", True)
@@ -356,7 +359,7 @@ def _band_count(
     if direction == Direction.definition_to_word.value:
         query = query.not_.is_("definition", "null")
     if band:
-        query = query.eq("difficulty_level", band)
+        query = query.eq("cefr_level", band)
     return query.limit(1).execute().count or 0
 
 
@@ -395,7 +398,7 @@ def _random_window(
     offset = random.randint(0, max(0, total - CANDIDATE_FETCH_LIMIT))
     query = _general_pool_query(learning_lang, native_lang, attempted, direction)
     if band:
-        query = query.eq("difficulty_level", band)
+        query = query.eq("cefr_level", band)
     return (
         query.order("id").range(offset, offset + CANDIDATE_FETCH_LIMIT - 1).execute().data
     ) or []
