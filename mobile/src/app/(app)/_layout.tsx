@@ -7,6 +7,7 @@ import { useLocale } from '@/i18n';
 import { useThemeColors } from '@/hooks/useThemeColors';
 import { WordsTabIcon, GameTabIcon, DashboardTabIcon } from '@/components/icons/TabIcons';
 import { useNotificationsSetup } from '@/hooks/useNotificationsSetup';
+import { openStoreReview } from '@/components/ReviewPromptModal';
 import { router } from 'expo-router';
 
 // Alt sekme çubuğu — telefon ekranlarında 5 sekmenin metin etiketiyle sığmaması
@@ -87,6 +88,11 @@ export default function AppTabsLayout() {
         // dogrudan yonlendiriyor, ilerideki her yeni duyuru icin tekrar
         // kullanilabilir (bkz. send_feature_image_scan_notification.py).
         router.push(data.route as Parameters<typeof router.push>[0]);
+      } else if (data?.type === 'store_review') {
+        // Puan/yorum isteme duyurusu (2 Aralik 2026) -- bildirime dokununca
+        // platformun magaza "yorum yaz" sayfasi aciliyor (iOS: App Store,
+        // Android: Play Store). Bkz. backend/send_app_review_notification.py.
+        openStoreReview().catch(() => {});
       } else if (data?.type === 'external_link' && data.url) {
         // Lexo & Lexa duyurusu (2 Aralik 2026) -- bildirime dokununca
         // YouTube kanalina yonlendirme. Guvenlik: sadece https ve YouTube

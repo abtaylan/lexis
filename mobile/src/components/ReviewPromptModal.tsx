@@ -69,7 +69,7 @@ async function saveState(s: ReviewState): Promise<void> {
   }
 }
 
-async function openStoreReview(): Promise<void> {
+export async function openStoreReview(): Promise<void> {
   const primary = Platform.OS === 'ios' ? IOS_REVIEW_URL : Platform.OS === 'android' ? ANDROID_MARKET_URL : ANDROID_WEB_URL;
   const fallback = Platform.OS === 'ios' ? IOS_REVIEW_WEB_URL : ANDROID_WEB_URL;
   try {
