@@ -83,28 +83,24 @@ INK = HexColor("#1F2937")
 MUTED = HexColor("#6B7280")
 LINE = HexColor("#D1D5DB")
 
+# CEFR seviyeleri — general_word_pool.cefr_level (A1, A2, B1, B2, C1),
+# her seviye ~600 kelime hedefiyle. Kendi listesindeki kelimeler bu
+# havuzla eşleşirse aynı seviyeyi alır, eşleşmezse "own" (Listem).
+CEFR_LEVELS = ("A1", "A2", "B1", "B2", "C1")
+LEVELS = CEFR_LEVELS
+
 # Seviye renkleri — web önizlemesindeki LEVEL_COLORS ile aynı tutulmalı.
 LEVEL_COLORS: dict[str, tuple[str, str]] = {
     # seviye: (koyu/dolgu, açık ton)
-    "beginner": ("#2E9E6A", "#E7F6EE"),
-    "intermediate": ("#378ADD", "#E6F0FB"),
-    "advanced": ("#7A4FD6", "#F0EAFB"),
+    "A1": ("#2E9E6A", "#E7F6EE"),
+    "A2": ("#1C9A9A", "#E3F5F5"),
+    "B1": ("#378ADD", "#E6F0FB"),
+    "B2": ("#4F5BD5", "#ECEEFB"),
+    "C1": ("#7A4FD6", "#F0EAFB"),
     "own": ("#E07A2E", "#FDF0E6"),
 }
 
-# CEFR karşılıkları. general_word_pool'da kelime başına yalnızca 3 kova var
-# (beginner/intermediate/advanced, cefr_level sütununda A1/B1/C1 olarak
-# tutuluyor) — tek tek A1 mi A2 mi olduğu bilinmediği için kart üzerinde
-# kovanın CEFR ARALIĞI yazılır. İleride kelime bazında ince CEFR verisi
-# eklenirse CardData.cefr doğrudan "A2" gibi tek seviye taşıyabilir.
-CEFR_RANGE: dict[str, str] = {
-    "beginner": "A1–A2",
-    "intermediate": "B1–B2",
-    "advanced": "C1",
-}
-
 TEMPLATES = ("classic", "vivid", "minimal")
-LEVELS = ("beginner", "intermediate", "advanced")
 
 APP_URL = "https://lexiswords.com"
 
@@ -116,13 +112,13 @@ class CardData:
     meaning: str
     example: str = ""
     word_type: str = ""
-    level: str = "own"  # beginner | intermediate | advanced | own (renk kovası)
+    level: str = "own"  # A1 | A2 | B1 | B2 | C1 | own
     number: int = 0
-    cefr: str = ""  # kartta yazan CEFR etiketi (örn. "A1–A2"); boşsa "Listem"
 
 
 def level_badge(card: CardData, lang: str) -> str:
-    return card.cefr or CEFR_RANGE.get(card.level) or label(lang, "own")
+    """Kartın sol üstündeki etiket: CEFR seviyesi, yoksa "Listem"."""
+    return card.level if card.level in CEFR_LEVELS else label(lang, "own")
 
 
 # ── Kart üzerindeki kısa etiketler (öğrencinin ANA diline göre) ──────────

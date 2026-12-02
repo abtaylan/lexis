@@ -23,9 +23,8 @@ export interface WordCardsStrings {
   wordsTpl: string;
   step2System: string;
   step2Own: string;
-  levelBeginner: string;
-  levelIntermediate: string;
-  levelAdvanced: string;
+  /** CEFR seviye açıklamaları (A1..C1) */
+  levelNames: Record<'A1' | 'A2' | 'B1' | 'B2' | 'C1', string>;
   levelAll: string;
   statusAll: string;
   statusLearning: string;
@@ -79,9 +78,7 @@ const tr: WordCardsStrings = {
   wordsTpl: '{n} kelime',
   step2System: '2. Seviye seç',
   step2Own: '2. Hangi kelimeler?',
-  levelBeginner: 'Başlangıç',
-  levelIntermediate: 'Orta',
-  levelAdvanced: 'İleri',
+  levelNames: { A1: 'Başlangıç', A2: 'Temel', B1: 'Orta', B2: 'Orta üstü', C1: 'İleri' },
   levelAll: 'Tüm seviyeler',
   statusAll: 'Tümü',
   statusLearning: 'Öğreniyorum',
@@ -140,9 +137,7 @@ const en: WordCardsStrings = {
   wordsTpl: '{n} words',
   step2System: '2. Choose a level',
   step2Own: '2. Which words?',
-  levelBeginner: 'Beginner',
-  levelIntermediate: 'Intermediate',
-  levelAdvanced: 'Advanced',
+  levelNames: { A1: 'Beginner', A2: 'Elementary', B1: 'Intermediate', B2: 'Upper-intermediate', C1: 'Advanced' },
   levelAll: 'All levels',
   statusAll: 'All',
   statusLearning: 'Learning',

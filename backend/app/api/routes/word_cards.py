@@ -26,7 +26,6 @@ from pydantic import BaseModel, Field
 from app.core.auth import get_current_user
 from app.core.database import supabase_admin
 from app.services.word_card_pdf_service import (
-    CEFR_RANGE,
     LEVELS,
     TEMPLATES,
     CardData,
@@ -40,7 +39,7 @@ MAX_CARDS_PER_PDF = 600
 _PAGE = 1000  # PostgREST varsayılan satır üst sınırı
 
 Source = Literal["system", "own"]
-LevelSel = Literal["beginner", "intermediate", "advanced", "all"]
+LevelSel = Literal["A1", "A2", "B1", "B2", "C1", "all"]
 OwnStatus = Literal["all", "learning", "learned"]
 Template = Literal["classic", "vivid", "minimal"]
 
@@ -88,10 +87,10 @@ def _count(query) -> int:
 def _system_query(learning: str, native: str, level: str):
     return (
         supabase_admin.table("general_word_pool")
-        .select("id,word,meaning,example,difficulty_level,part_of_speech")
+        .select("id,word,meaning,example,cefr_level,part_of_speech")
         .eq("source_lang", learning)
         .eq("target_lang", native)
-        .eq("difficulty_level", level)
+        .eq("cefr_level", level)
         .eq("is_active", True)
         .order("created_at")
         .order("id")
@@ -121,7 +120,7 @@ def _system_cards(learning: str, native: str, level: str, start: int, count: int
             or []
         )
     else:
-        # "Tüm seviyeler": başlangıç -> orta -> ileri sırasıyla tek deste
+        # "Tüm seviyeler": A1 -> A2 -> B1 -> B2 -> C1 sırasıyla tek deste
         for lv in levels:
             rows.extend(_fetch_all(lambda lv=lv: _system_query(learning, native, lv)))
         rows = rows[start - 1:start - 1 + count]
@@ -131,7 +130,7 @@ def _system_cards(learning: str, native: str, level: str, start: int, count: int
             meaning=_clean(r.get("meaning")),
             example=_clean(r.get("example")),
             word_type=_clean(r.get("part_of_speech")),
-            level=r.get("difficulty_level") or "beginner",
+            level=r.get("cefr_level") or "own",
             number=start + i,
         )
         for i, r in enumerate(rows)
@@ -165,7 +164,7 @@ def _pool_info(learning: str, words: list[str]) -> dict[str, dict]:
         try:
             rows = (
                 supabase_admin.table("general_word_pool")
-                .select("word,difficulty_level,part_of_speech")
+                .select("word,cefr_level,part_of_speech")
                 .eq("source_lang", learning)
                 .eq("is_active", True)
                 .in_("word", chunk)
@@ -178,8 +177,8 @@ def _pool_info(learning: str, words: list[str]) -> dict[str, dict]:
         for r in rows:
             key = (r.get("word") or "").strip().lower()
             cur = info.setdefault(key, {})
-            if r.get("difficulty_level") and not cur.get("level"):
-                cur["level"] = r["difficulty_level"]
+            if r.get("cefr_level") and not cur.get("level"):
+                cur["level"] = r["cefr_level"]
             if r.get("part_of_speech") and not cur.get("pos"):
                 cur["pos"] = r["part_of_speech"]
     return info
@@ -208,8 +207,7 @@ def _own_cards(user_id: str, learning: str, status: str, start: int, count: int)
                 # havuzundaki part_of_speech ile tutarlı olsun diye
                 # word_type_native yerine word_type tercih edilir.
                 word_type=_clean(r.get("word_type") or match.get("pos") or r.get("word_type_native")),
-                level=lvl or "own",
-                cefr=CEFR_RANGE.get(lvl or "", ""),
+                level=lvl if lvl in LEVELS else "own",
                 number=start + i,
             )
         )
@@ -222,8 +220,7 @@ class WordCardSample(BaseModel):
     meaning: str
     example: str = ""
     word_type: str = ""
-    level: str
-    cefr: str = ""
+    level: str  # A1..C1 veya "own"
 
 
 class WordCardOptions(BaseModel):
@@ -236,7 +233,6 @@ class WordCardOptions(BaseModel):
     templates: list[str]
     max_cards: int
     card_labels: dict[str, str]
-    cefr: dict[str, str]
 
 
 class WordCardSampleResponse(BaseModel):
@@ -245,7 +241,7 @@ class WordCardSampleResponse(BaseModel):
 
 class WordCardPdfRequest(BaseModel):
     source: Source = "system"
-    level: LevelSel = "beginner"
+    level: LevelSel = "A1"
     status: OwnStatus = "all"
     start: int = Field(1, ge=1)
     count: int = Field(90, ge=1, le=MAX_CARDS_PER_PDF)
@@ -266,7 +262,7 @@ async def get_word_card_options(current_user=Depends(get_current_user)):
             .select("id", count="exact")
             .eq("source_lang", learning)
             .eq("target_lang", native)
-            .eq("difficulty_level", lv)
+            .eq("cefr_level", lv)
             .eq("is_active", True)
             .limit(1)
         )
@@ -286,7 +282,7 @@ async def get_word_card_options(current_user=Depends(get_current_user)):
 
     card_labels = {
         k: label(native, k)
-        for k in ("beginner", "intermediate", "advanced", "own", "meaning", "example", "note")
+        for k in ("own", "meaning", "example", "note")
     }
 
     return WordCardOptions(
@@ -299,14 +295,13 @@ async def get_word_card_options(current_user=Depends(get_current_user)):
         templates=list(TEMPLATES),
         max_cards=MAX_CARDS_PER_PDF,
         card_labels=card_labels,
-        cefr=dict(CEFR_RANGE),
     )
 
 
 @router.get("/sample", response_model=WordCardSampleResponse)
 async def get_word_card_sample(
     source: Source = "system",
-    level: LevelSel = "beginner",
+    level: LevelSel = "A1",
     status: OwnStatus = "all",
     current_user=Depends(get_current_user),
 ):
@@ -314,11 +309,10 @@ async def get_word_card_sample(
     if source == "own":
         cards = _own_cards(current_user.id, learning, status, 1, 3)
     else:
-        cards = _system_cards(learning, native, "beginner" if level == "all" else level, 1, 3)
+        cards = _system_cards(learning, native, "A1" if level == "all" else level, 1, 3)
     return WordCardSampleResponse(
         cards=[
-            WordCardSample(word=c.word, meaning=c.meaning, example=c.example, word_type=c.word_type, level=c.level,
-                           cefr=c.cefr or CEFR_RANGE.get(c.level, ""))
+            WordCardSample(word=c.word, meaning=c.meaning, example=c.example, word_type=c.word_type, level=c.level)
             for c in cards
         ]
     )
@@ -339,7 +333,7 @@ async def create_word_cards_pdf(body: WordCardPdfRequest, current_user=Depends(g
     names = _lang_names()
     pair = f"{names.get(learning, learning.upper())} → {names.get(native, native.upper())}"
     part = label(native, "own") if body.source == "own" else (
-        " / ".join(label(native, lv) for lv in LEVELS) if body.level == "all" else label(native, body.level)
+        f"{LEVELS[0]}–{LEVELS[-1]}" if body.level == "all" else body.level
     )
     first, last = cards[0].number, cards[-1].number
     deck_title = f"{pair} · {part} · {first}–{last}"

@@ -2226,7 +2226,8 @@ export const crosswordApi = {
 // Basılabilir kelime kartı PDF'i: Lexis kelime havuzu veya kullanıcının
 // kendi listesi, 3 şablon (bkz. backend app/api/routes/word_cards.py).
 export type WordCardSource = 'system' | 'own';
-export type WordCardLevel = 'beginner' | 'intermediate' | 'advanced' | 'all';
+export type WordCardCefr = 'A1' | 'A2' | 'B1' | 'B2' | 'C1';
+export type WordCardLevel = WordCardCefr | 'all';
 export type WordCardOwnStatus = 'all' | 'learning' | 'learned';
 export type WordCardTemplate = 'classic' | 'vivid' | 'minimal';
 
@@ -2240,11 +2241,8 @@ export interface WordCardOptions {
   templates: WordCardTemplate[];
   max_cards: number;
   card_labels: {
-    beginner: string; intermediate: string; advanced: string; own: string;
-    meaning: string; example: string; note: string;
+    own: string; meaning: string; example: string; note: string;
   };
-  /** Seviye -> CEFR etiketi, örn. beginner -> "A1–A2" */
-  cefr: Record<'beginner' | 'intermediate' | 'advanced', string>;
 }
 
 export interface WordCardSample {
@@ -2252,9 +2250,8 @@ export interface WordCardSample {
   meaning: string;
   example: string;
   word_type: string;
+  /** CEFR seviyesi (A1..C1) veya havuzla eşleşmeyen kendi kelimeleri için "own" */
   level: string;
-  /** Kartta yazan CEFR etiketi; boşsa "Listem" */
-  cefr: string;
 }
 
 export interface WordCardPdfRequest {

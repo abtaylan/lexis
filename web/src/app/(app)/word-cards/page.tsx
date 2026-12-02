@@ -15,6 +15,7 @@ import {
 } from 'lucide-react';
 import {
   wordCardsApi,
+  type WordCardCefr,
   type WordCardLevel,
   type WordCardOptions,
   type WordCardOwnStatus,
@@ -29,14 +30,17 @@ import { PRINT_PARTNERS } from '@/lib/printPartners';
 const CARDS_PER_SHEET = 9;
 const BATCH = 90; // 10 yaprak
 
-// Backend LEVEL_COLORS ile aynı (koyu, açık)
+// Backend LEVEL_COLORS ile aynı (koyu, açık) — CEFR seviyesi başına renk
 const LEVEL_COLORS: Record<string, [string, string]> = {
-  beginner: ['#2E9E6A', '#E7F6EE'],
-  intermediate: ['#378ADD', '#E6F0FB'],
-  advanced: ['#7A4FD6', '#F0EAFB'],
+  A1: ['#2E9E6A', '#E7F6EE'],
+  A2: ['#1C9A9A', '#E3F5F5'],
+  B1: ['#378ADD', '#E6F0FB'],
+  B2: ['#4F5BD5', '#ECEEFB'],
+  C1: ['#7A4FD6', '#F0EAFB'],
   own: ['#E07A2E', '#FDF0E6'],
 };
 const NAVY = '#071C44';
+const CEFR_LEVELS: WordCardCefr[] = ['A1', 'A2', 'B1', 'B2', 'C1'];
 
 type Labels = WordCardOptions['card_labels'];
 
@@ -66,9 +70,9 @@ function QrStub({ color = NAVY }: { color?: string }) {
 
 function PreviewFront({ tpl, card, labels }: { tpl: WordCardTemplate; card: WordCardSample; labels: Labels }) {
   const [dark, light] = LEVEL_COLORS[card.level] ?? LEVEL_COLORS.own;
-  // Kart üzerinde CEFR etiketi (A1–A2, B1–B2, C1); eşleşmeyen kendi
+  // Kart üzerinde CEFR seviyesi (A1..C1); havuzla eşleşmeyen kendi
   // kelimelerinde "Listem" — backend level_badge() ile aynı mantık.
-  const levelLabel = card.cefr || labels.own;
+  const levelLabel = CEFR_LEVELS.includes(card.level as WordCardCefr) ? card.level : labels.own;
   const wordSize = card.word.length > 12 ? 'text-[0.8rem]' : card.word.length > 8 ? 'text-base' : 'text-xl';
 
   if (tpl === 'vivid') {
@@ -180,7 +184,7 @@ export default function WordCardsPage() {
   const [loadState, setLoadState] = useState<'loading' | 'error' | 'ready'>('loading');
 
   const [source, setSource] = useState<WordCardSource>('system');
-  const [level, setLevel] = useState<WordCardLevel>('beginner');
+  const [level, setLevel] = useState<WordCardLevel>('A1');
   const [status, setStatus] = useState<WordCardOwnStatus>('all');
   const [rangeStart, setRangeStart] = useState<number>(1); // 0 = hepsi
   const [template, setTemplate] = useState<WordCardTemplate>('classic');
@@ -239,8 +243,7 @@ export default function WordCardsPage() {
     meaning: s.sampleFallbackMeaning,
     example: s.sampleFallbackExample,
     word_type: 'noun',
-    level: source === 'own' ? 'own' : (level === 'all' ? 'beginner' : level),
-    cefr: source === 'own' ? '' : options?.cefr[level === 'all' ? 'beginner' : level] ?? '',
+    level: source === 'own' ? 'own' : (level === 'all' ? 'A1' : level),
   };
 
   const handleDownload = async () => {
@@ -284,9 +287,7 @@ export default function WordCardsPage() {
     { id: 'minimal', name: s.tplMinimal, desc: s.tplMinimalDesc },
   ];
   const levelChips: { id: WordCardLevel; label: string }[] = [
-    { id: 'beginner', label: `${options.cefr.beginner} · ${s.levelBeginner}` },
-    { id: 'intermediate', label: `${options.cefr.intermediate} · ${s.levelIntermediate}` },
-    { id: 'advanced', label: `${options.cefr.advanced} · ${s.levelAdvanced}` },
+    ...CEFR_LEVELS.map((c) => ({ id: c as WordCardLevel, label: `${c} · ${s.levelNames[c]}` })),
     { id: 'all', label: s.levelAll },
   ];
   const statusChips: { id: WordCardOwnStatus; label: string }[] = [
