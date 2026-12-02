@@ -825,11 +825,17 @@ def send_monthly_user_report_email(
         vocab = last_30_days.get("vocabulary", {})
         games = last_30_days.get("games", {})
         exam = last_30_days.get("exam", {})
+        _chg = study.get('minutes_change_pct')
+        if _chg is None:
+            # Onceki ay 0 dakika ise yuzde tanimsiz -- "+None%" yerine "yeni".
+            _chg_text = "onceki ay veri yok" if not study.get('minutes_current') else "yeni"
+        else:
+            _chg_text = f"{'+' if _chg >= 0 else ''}{_chg}% onceki aya gore"
         last_month_block = f"""
       <p style="color:#0f172a; font-weight:bold; font-size:15px; margin-top:20px; margin-bottom:0;">Son 30 gun</p>
       <ul style="margin:8px 0 0; padding-left:20px; font-size:14px; color:#0f172a;">
         <li>Calisma suresi: <strong>{study.get('minutes_current', 0)} dakika</strong>
-          ({'+' if (study.get('minutes_change_pct') or 0) >= 0 else ''}{study.get('minutes_change_pct')}% onceki aya gore)</li>
+          ({_chg_text})</li>
         <li>Yeni eklenen kelime: <strong>{vocab.get('new_words_current', 0)}</strong></li>
         <li>Oyun ortalama skoru: <strong>{games.get('avg_score_current', 0)}</strong></li>
         <li>Sinav/konu dogrulugu: <strong>{f"%{exam.get('accuracy_current')}" if exam.get('accuracy_current') is not None else 'veri yok'}</strong></li>

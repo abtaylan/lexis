@@ -147,6 +147,60 @@ def _get_cefr_level(user_id: str, learning_lang: str) -> dict[str, Any] | None:
     return result
 
 
+# ---------------------------------------------------------------------------
+# Çalışma süresi (2 Aralık 2026 düzeltmesi): önceden SADECE study_sessions
+# (flashcard oturumları) sayılıyordu; oyun, sınav ve rol yapma süreleri
+# hiç hesaba katılmadığı için yalnızca oyun/gramer çalışan kullanıcıya rapor
+# "0 dakika" gösteriyordu. Artık bu üç oturum tipinin (bitiş zamanı olanların)
+# süresi de eklenir. Terk edilmiş oturumlar (örn. oyun açık bırakılıp
+# saatler sonra bitmiş) yapay şişirmesin diye oturum başına üst sınır var.
+# ---------------------------------------------------------------------------
+
+_TIMED_SOURCES: list[tuple[str, str, int]] = [
+    # (tablo, bitiş sütunu, oturum başına üst sınır — saniye)
+    ("game_sessions", "ended_at", 1800),
+    ("exam_sessions", "ended_at", 7200),
+    ("roleplay_sessions", "completed_at", 3600),
+]
+
+
+def _iso_seconds(start: str | None, end: str | None, cap: int) -> int:
+    if not start or not end:
+        return 0
+    try:
+        a = datetime.fromisoformat(start.replace("Z", "+00:00"))
+        b = datetime.fromisoformat(end.replace("Z", "+00:00"))
+    except ValueError:
+        return 0
+    return max(0, min(int((b - a).total_seconds()), cap))
+
+
+def _timed_sessions(
+    user_ids: list[str], active_lang: str, start_iso: str, end_iso: str | None = None
+) -> list[dict[str, Any]]:
+    """Oyun/sınav/rol yapma oturumlarını {user_id, started_at, secs} olarak döner."""
+    out: list[dict[str, Any]] = []
+    for table, end_col, cap in _TIMED_SOURCES:
+        try:
+            q = (
+                supabase_admin.table(table)
+                .select(f"user_id, started_at, {end_col}")
+                .in_("user_id", user_ids)
+                .eq("learning_lang", active_lang)
+                .gte("started_at", start_iso)
+            )
+            if end_iso:
+                q = q.lt("started_at", end_iso)
+            rows = q.limit(10000).execute().data or []
+        except Exception:
+            continue
+        for r in rows:
+            secs = _iso_seconds(r.get("started_at"), r.get(end_col), cap)
+            if secs > 0:
+                out.append({"user_id": r["user_id"], "started_at": r["started_at"], "secs": secs})
+    return out
+
+
 def _get_platform_comparison(
     user_id: str, active_lang: str, current_start: datetime, now: datetime, user_total_xp: int
 ) -> dict[str, Any]:
@@ -178,10 +232,13 @@ def _get_platform_comparison(
             .gte("started_at", current_start.isoformat())
             .execute()
         ).data or []
-        active_peer_ids = {s["user_id"] for s in sessions}
+        extra = _timed_sessions(cohort_ids, active_lang, current_start.isoformat())
+        active_peer_ids = {s["user_id"] for s in sessions} | {e["user_id"] for e in extra}
         active_peers_current = len(active_peer_ids)
         if active_peer_ids:
-            total_minutes = sum((s.get("duration_secs") or 0) for s in sessions) / 60
+            total_minutes = (
+                sum((s.get("duration_secs") or 0) for s in sessions) + sum(e["secs"] for e in extra)
+            ) / 60
             avg_minutes = round(total_minutes / len(active_peer_ids), 1)
 
         words = (
@@ -419,6 +476,10 @@ async def get_user_report(user_id: str, period: Period = "week") -> dict[str, An
 
     def _bucket(rows: list[dict], start: datetime, end: datetime) -> list[dict]:
         return [r for r in rows if start.isoformat() <= r["started_at"] < end.isoformat()]
+
+    # Oyun/sınav/rol yapma süreleri de çalışma süresine dahil (bkz. _timed_sessions).
+    for e in _timed_sessions([user_id], active_lang, previous_start.isoformat()):
+        sessions.append({"started_at": e["started_at"], "duration_secs": e["secs"]})
 
     sess_current = _bucket(sessions, current_start, now)
     sess_previous = _bucket(sessions, previous_start, current_start)
@@ -691,6 +752,8 @@ async def get_user_growth_report(
         .lt("started_at", end_iso)
         .execute()
     ).data or []
+    for e in _timed_sessions([user_id], active_lang, start_iso, end_iso):
+        sessions.append({"started_at": e["started_at"], "duration_secs": e["secs"]})
     study_minutes = round(sum(s.get("duration_secs") or 0 for s in sessions) / 60)
 
     progress_rows = (
