@@ -1424,9 +1424,13 @@ export default function GameScreen() {
         </Card>
         <RewardedAdButton />
         <View style={{ height: spacing.sm }} />
-        <Button title={gt.playAgainBtn} onPress={() => setStage('mode')} />
+        {/* 2 Aralık 2026 kullanıcı düzeltmesi: "Panele Dön" ana panele (dashboard)
+            değil, OYUN panelindeki mod seçimine dönmeli. "Tekrar Oyna" ise artık
+            aynı mod/havuz/yönle yeniden başlatıyor (önceden o da mod seçimine
+            gidiyordu, iki düğme aynı işi yapıyordu). */}
+        <Button title={gt.playAgainBtn} onPress={() => start(gameMode, poolSource, direction)} />
         <View style={{ height: spacing.sm }} />
-        <Button title={gt.backToDashboardBtn} variant="ghost" onPress={() => router.push('/(app)/dashboard')} />
+        <Button title={gt.backToDashboardBtn} variant="ghost" onPress={() => setStage('mode')} />
         <AdBanner style={{ marginTop: spacing.md }} />
       </CenterScreen>
     );
@@ -1542,11 +1546,17 @@ export default function GameScreen() {
   const isChain = gameMode === 'word_chain';
   const keyboardRows = getKeyboardRowsForLanguage(user?.learning_lang);
   const letterGuessSupported = isLetterGuessSupported(user?.learning_lang);
-  const keyGapSize = 6;
+  const keyGapSize = keyboardRows.some((row) => row.length > 8) ? 4 : 6;
   const maxRowLen = Math.max(...keyboardRows.map((row) => row.length), 1);
   const keyboardAreaWidth = Math.min(windowWidth - spacing.lg * 2, 520);
-  const keySize = Math.max(42, Math.min(64, Math.floor((keyboardAreaWidth - keyGapSize * (maxRowLen - 1)) / maxRowLen)));
-  const keyFontSize = Math.round(keySize * (17 / 42));
+  // 2 Aralık 2026 düzeltmesi: tuş genişliğinin 42'ye KİLİTLENMESİ (Math.max(42, ...))
+  // 11 tuşlu Arapça satırlarda (11*42 + boşluklar ≈ 520dp) dar telefon ekranından
+  // taşıp tuşların kesilmesine yol açıyordu. Artık tuşlar mevcut genişliğe
+  // SIĞACAK şekilde küçülüyor (alt sınır 22), harf boyutu ve tuş yüksekliği
+  // okunaklı kalacak şekilde ayrı alt sınırlarla korunuyor.
+  const keySize = Math.max(22, Math.min(64, Math.floor((keyboardAreaWidth - keyGapSize * (maxRowLen - 1)) / maxRowLen)));
+  const keyFontSize = Math.max(15, Math.round(keySize * (17 / 42)));
+  const keyHeight = Math.max(44, Math.round(keySize * (48 / 42)));
   const activeDirection = current.direction ?? direction;
   const isDefinition = activeDirection === 'definition_to_word';
   const isReverse = !isWordle && (activeDirection === 'meaning_to_word' || isDefinition);
@@ -1753,7 +1763,7 @@ export default function GameScreen() {
                           styles.key,
                           {
                             width: keySize,
-                            height: keySize * (48 / 42),
+                            height: keyHeight,
                             backgroundColor: isGuessed ? (isCorrectGuess ? c.successSoft : c.border) : c.surface,
                             borderColor: isGuessed ? 'transparent' : c.border,
                           },

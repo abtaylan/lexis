@@ -114,11 +114,17 @@ export default function DailyWordScreen() {
   const keyboardRows = getKeyboardRowsForLanguage(state?.learning_lang);
   const letterGuessSupported = isLetterGuessSupported(state?.learning_lang);
   const { width: windowWidth } = useWindowDimensions();
-  const keyGapSize = 6;
+  const keyGapSize = keyboardRows.some((row) => row.length > 8) ? 4 : 6;
   const maxRowLen = Math.max(...keyboardRows.map((row) => row.length), 1);
   const keyboardAreaWidth = Math.min(windowWidth - spacing.lg * 2, 520);
-  const keySize = Math.max(42, Math.min(64, Math.floor((keyboardAreaWidth - keyGapSize * (maxRowLen - 1)) / maxRowLen)));
-  const keyFontSize = Math.round(keySize * (17 / 42));
+  // 2 Aralık 2026 düzeltmesi: tuş genişliğinin 42'ye KİLİTLENMESİ (Math.max(42, ...))
+  // 11 tuşlu Arapça satırlarda (11*42 + boşluklar ≈ 520dp) dar telefon ekranından
+  // taşıp tuşların kesilmesine yol açıyordu. Artık tuşlar mevcut genişliğe
+  // SIĞACAK şekilde küçülüyor (alt sınır 22), harf boyutu ve tuş yüksekliği
+  // okunaklı kalacak şekilde ayrı alt sınırlarla korunuyor.
+  const keySize = Math.max(22, Math.min(64, Math.floor((keyboardAreaWidth - keyGapSize * (maxRowLen - 1)) / maxRowLen)));
+  const keyFontSize = Math.max(15, Math.round(keySize * (17 / 42)));
+  const keyHeight = Math.max(44, Math.round(keySize * (48 / 42)));
 
   useEffect(() => {
     dailyChallengeApi
@@ -277,7 +283,7 @@ export default function DailyWordScreen() {
                           styles.key,
                           {
                             width: keySize,
-                            height: keySize * (48 / 42),
+                            height: keyHeight,
                             backgroundColor: isGuessed ? (isCorrectGuess ? c.successSoft : c.border) : c.surface,
                             borderColor: isGuessed ? 'transparent' : c.border,
                           },

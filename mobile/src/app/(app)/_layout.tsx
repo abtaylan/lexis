@@ -221,6 +221,11 @@ export default function AppTabsLayout() {
           Router sekme çubuğuna varsayılan ikonlu, istenmeyen bir sekme ekler. */}
       <Tabs.Screen name="crossword" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="crossword-puzzle" options={{ href: null, headerShown: false }} />
+      {/* "Sınav Taktikleri" (2 Aralık 2026): exam-tactics.tsx listelenmediği için
+          Expo Router alt çubuğa varsayılan (kırık ikonlu) 7. bir sekme ekliyordu.
+          Artık sekme yok; dashboard'daki "Görsel Tara"nın yanındaki kutucuktan
+          açılıyor (bkz. dashboard.tsx) ve exam-prep.tsx'teki bağlantıdan. */}
+      <Tabs.Screen name="exam-tactics" options={{ href: null, headerShown: false }} />
     </Tabs>
   );
 }

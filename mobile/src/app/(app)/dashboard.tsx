@@ -2,7 +2,7 @@ import React, { useCallback, useEffect, useState } from 'react';
 import { Alert, Pressable, StyleSheet, Text, View } from 'react-native';
 import { router, useFocusEffect } from 'expo-router';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
-import { BookOpen, Plus, Clock, Play, Zap, Layers, BarChart3, Users, GraduationCap, ChevronRight, CalendarDays, Swords, Trophy, Map, FileBarChart2, MessagesSquare, NotebookPen, ScanText } from 'lucide-react-native';
+import { BookOpen, Plus, Clock, Play, Zap, Layers, BarChart3, Users, GraduationCap, ChevronRight, CalendarDays, Swords, Trophy, Map, FileBarChart2, MessagesSquare, NotebookPen, ScanText, Lightbulb } from 'lucide-react-native';
 import { useLocale } from '@/i18n';
 import type { Locale } from '@/i18n/locales';
 import { FRIENDS_STRINGS } from '@/i18n/friendsStrings';
@@ -586,6 +586,16 @@ export default function DashboardScreen() {
               onPress={() => router.push('/(app)/image-scan')}
               bg={c.warningSoft}
               fg={c.warning}
+            />
+            {/* "Sınav Taktikleri" (2 Aralık 2026 kullanıcı isteği): alt sekme
+                çubuğundaki 7. (kırık ikonlu) sekme kaldırıldı, bölüm artık
+                Görsel Tara'nın yanındaki bu kutucuktan açılıyor. */}
+            <ActionTile
+              icon={Lightbulb}
+              label={et.examTacticsPageTitle}
+              onPress={() => router.push('/(app)/exam-tactics')}
+              bg={c.successSoft}
+              fg={c.success}
             />
             {/* "Çengel Bulmaca" dashboard kısayolu 20 Kasım 2026'da
                 kaldırıldı (kullanıcı isteği): ayrı bir özellikmiş gibi
