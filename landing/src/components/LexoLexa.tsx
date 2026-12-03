@@ -11,7 +11,7 @@ import { Reveal } from './Reveal';
  * Sol: iki karakter kartı; sağ: ilk bölüm (YouTube Shorts) — tıklayınca yüklenen
  * hafif oynatıcı (sayfa açılışında iframe yüklenmez).
  */
-export function LexoLexa() {
+export function LexoLexa({ episodeId = LEXO_LEXA_EPISODE_ID }: { episodeId?: string }) {
   const { locale } = useLocale();
   const s = LEXO_LEXA_LANDING[locale] ?? LEXO_LEXA_LANDING.en;
   const [playing, setPlaying] = useState(false);
@@ -45,7 +45,7 @@ export function LexoLexa() {
             <div className="relative w-full max-w-[250px] overflow-hidden rounded-3xl border border-white/10 bg-black shadow-2xl" style={{ aspectRatio: '9 / 16' }}>
               {playing ? (
                 <iframe
-                  src={`https://www.youtube-nocookie.com/embed/${LEXO_LEXA_EPISODE_ID}?autoplay=1&rel=0&playsinline=1`}
+                  src={`https://www.youtube-nocookie.com/embed/${episodeId}?autoplay=1&rel=0&playsinline=1`}
                   title="Lexo & Lexa"
                   className="absolute inset-0 h-full w-full"
                   allow="autoplay; encrypted-media; picture-in-picture"
@@ -54,7 +54,7 @@ export function LexoLexa() {
               ) : (
                 <button type="button" onClick={() => setPlaying(true)} aria-label={s.play} className="group absolute inset-0 h-full w-full">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={`https://i.ytimg.com/vi/${LEXO_LEXA_EPISODE_ID}/hqdefault.jpg`} alt="" loading="lazy" className="h-full w-full object-cover opacity-90" />
+                  <img src={`https://i.ytimg.com/vi/${episodeId}/hqdefault.jpg`} alt="" loading="lazy" className="h-full w-full object-cover opacity-90" />
                   <span className="absolute inset-0 flex items-center justify-center bg-black/20 transition group-hover:bg-black/30">
                     <span className="flex h-16 w-16 items-center justify-center rounded-full bg-white/95 text-[#0B1E46] shadow-xl transition group-hover:scale-105">
                       <Play size={28} fill="currentColor" />

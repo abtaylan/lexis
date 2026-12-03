@@ -69,6 +69,25 @@ def _learning_lang(user_id: str) -> str:
     return (res.data or {}).get("learning_lang", "en")
 
 
+@router.get("/public/latest")
+async def public_latest_episode():
+    """Landing sayfası için (giriş gerektirmez): yayında olan en son bölümün
+    YouTube linki. Yayın görevi bölümü açtıkça landing otomatik güncellenir."""
+    res = (
+        supabase_admin.table("cartoon_episodes")
+        .select("season, episode, title, youtube_url")
+        .eq("is_published", True)
+        .not_.is_("youtube_url", "null")
+        .order("season", desc=True)
+        .order("episode", desc=True)
+        .limit(1)
+        .execute()
+    )
+    if not res.data:
+        raise HTTPException(status_code=404, detail="Yayında bölüm yok.")
+    return res.data[0]
+
+
 @router.get("/episodes")
 async def list_episodes(current_user=Depends(get_current_user)):
     eps = (
