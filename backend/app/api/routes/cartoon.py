@@ -11,8 +11,11 @@ yeni bolumu yayinlayinca satirlari ekler. Kullanici tarafi:
 """
 
 import hashlib
+import json
 import random
 from datetime import UTC, datetime
+from functools import lru_cache
+from pathlib import Path
 
 from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel
@@ -88,41 +91,116 @@ async def public_latest_episode():
     return res.data[0]
 
 
-@router.get("/game/rounds")
-async def game_rounds(count: int = 6, current_user=Depends(get_current_user)):
-    """Lexo & Lexa oyunları (Hazine Avı / Lexa'nın Mutfağı) için tur listesi:
-    yayındaki bölümlerin kelimelerinden rastgele `count` kelime; her tur için
-    doğru tanım + 2 yanıltıcı tanım (seçenekler karışık). Kelime sayısı 3'ten
-    azsa boş liste döner (oyun "yakında" gösterir)."""
-    count = max(3, min(count, 10))
-    eps = (
-        supabase_admin.table("cartoon_episodes").select("id").eq("is_published", True).execute()
-    ).data or []
-    if not eps:
-        return {"rounds": []}
-    rows = (
-        supabase_admin.table("cartoon_episode_words")
-        .select("id, word, definition")
-        .in_("episode_id", [e["id"] for e in eps])
-        .execute()
-    ).data or []
+_GAME_FILE = Path(__file__).resolve().parents[2] / "data" / "lexo_game_content.json"
+
+
+@lru_cache(maxsize=1)
+def _game_content() -> dict:
+    """Kitap hattından üretilen oyun içeriği (90 bölüm, ~450 kelime). Statik dosya."""
+    try:
+        return json.loads(_GAME_FILE.read_text(encoding="utf-8"))
+    except Exception:
+        return {"words": [], "stories": []}
+
+
+def _wid(w: dict) -> str:
+    return f"{w['season']}-{w['episode']}-{w['word']}"
+
+
+def _word_pool() -> list[dict]:
     seen: set[str] = set()
-    words = []
-    for r in rows:
-        key = r["word"].strip().lower()
+    out = []
+    for w in _game_content().get("words", []):
+        key = w["word"].strip().lower()
         if key and key not in seen:
             seen.add(key)
-            words.append(r)
+            out.append(w)
+    return out
+
+
+@router.get("/game/rounds")
+async def game_rounds(count: int = 6, current_user=Depends(get_current_user)):
+    """Hazine Avı / Lexa'nın Mutfağı: rastgele `count` kelime; her tur için doğru
+    tanım + 2 yanıltıcı tanım (karışık). Havuz < 3 kelimeyse boş liste."""
+    count = max(3, min(count, 10))
+    words = _word_pool()
     if len(words) < 3:
         return {"rounds": []}
-    picked = random.sample(words, min(count, len(words)))
     rounds = []
-    for w in picked:
+    for w in random.sample(words, min(count, len(words))):
         others = [x["definition"] for x in words if x["definition"] != w["definition"]]
         options = random.sample(others, min(2, len(others))) + [w["definition"]]
         random.shuffle(options)
-        rounds.append({"word_id": w["id"], "word": w["word"].strip(), "definition": w["definition"], "options": options})
+        rounds.append({"word_id": _wid(w), "word": w["word"].strip(), "definition": w["definition"], "options": options})
     return {"rounds": rounds}
+
+
+@router.get("/game/pool")
+async def game_pool(count: int = 12, current_user=Depends(get_current_user)):
+    """Hafıza, Balon, Hızlı Tren, Sihirli Şapka, Kelime Yağmuru için ham kelime
+    havuzu (kelime + tanım). İstemci seçenekleri/çiftleri kendisi kurar."""
+    count = max(6, min(count, 30))
+    words = _word_pool()
+    if len(words) < 6:
+        return {"words": []}
+    picked = random.sample(words, min(count, len(words)))
+    return {"words": [{"id": _wid(w), "word": w["word"].strip(), "definition": w["definition"], "type": w.get("type")} for w in picked]}
+
+
+@router.get("/game/cloze")
+async def game_cloze(count: int = 6, current_user=Depends(get_current_user)):
+    """Cümleyi Tamamla: bölüm metninden cümle (boşluklu) + 4 kelime seçeneği."""
+    count = max(3, min(count, 10))
+    words = _word_pool()
+    cl = [w for w in words if w.get("cloze")]
+    if len(cl) < 4:
+        return {"rounds": []}
+    rounds = []
+    for w in random.sample(cl, min(count, len(cl))):
+        distractors = random.sample([x["word"] for x in words if x["word"] != w["word"]], 3)
+        options = distractors + [w["word"]]
+        random.shuffle(options)
+        rounds.append({"id": _wid(w), "sentence": w["cloze"], "full": w["full"], "answer": w["word"], "definition": w["definition"], "options": options})
+    return {"rounds": rounds}
+
+
+@router.get("/game/story")
+async def game_story(current_user=Depends(get_current_user)):
+    """Hikâye Sırası: YAYINDAKİ bölümlerden birinin 4-5 cümlesi (spoiler yok).
+    `items` karışık gelir, `answer` doğru sıradaki id listesidir."""
+    eps = (
+        supabase_admin.table("cartoon_episodes").select("season, episode").eq("is_published", True).execute()
+    ).data or []
+    published = {(e["season"], e["episode"]) for e in eps}
+    cands = [s for s in _game_content().get("stories", []) if (s["season"], s["episode"]) in published and len(s["lines"]) >= 4]
+    if not cands:
+        return {"story": None}
+    st = random.choice(cands)
+    lines = st["lines"]
+    n = min(5, len(lines))
+    idxs = sorted({round(i * (len(lines) - 1) / (n - 1)) for i in range(n)}) if n > 1 else [0]
+    chosen = [lines[i] for i in idxs]
+    items = [{"id": str(i), "text": t} for i, t in enumerate(chosen)]
+    answer = [it["id"] for it in items]
+    random.shuffle(items)
+    return {"story": {"title": st["title"], "season": st["season"], "episode": st["episode"], "items": items, "answer": answer}}
+
+
+@router.get("/game/listen")
+async def game_listen(count: int = 6, current_user=Depends(get_current_user)):
+    """Dinle ve Bul — ALTYAPI (Telaffuz/ses bölümü gelince açılacak).
+    Şimdilik `audio_url` her zaman null; istemci `tts_text` ile cihaz TTS'i
+    kullanabilir ya da ses dosyaları eklenince `audio_url` doldurulur."""
+    count = max(3, min(count, 10))
+    words = _word_pool()
+    if len(words) < 4:
+        return {"rounds": [], "audio_ready": False}
+    rounds = []
+    for w in random.sample(words, min(count, len(words))):
+        options = random.sample([x["word"] for x in words if x["word"] != w["word"]], 3) + [w["word"]]
+        random.shuffle(options)
+        rounds.append({"id": _wid(w), "answer": w["word"], "tts_text": w["word"], "audio_url": None, "options": options})
+    return {"rounds": rounds, "audio_ready": False}
 
 
 @router.get("/episodes")

@@ -8,6 +8,12 @@ export function GameStyles() {
       @keyframes lx-float { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-6px) } }
       @keyframes lx-pop { 0% { transform: scale(0.4); opacity: 0 } 70% { transform: scale(1.15); opacity: 1 } 100% { transform: scale(1) } }
       @keyframes lx-steam { 0% { transform: translateY(0) scale(1); opacity: .7 } 100% { transform: translateY(-34px) scale(1.5); opacity: 0 } }
+      @keyframes lx-fall { from { transform: translateY(-50px) } to { transform: translateY(330px) } }
+      @keyframes lx-rise { from { transform: translateY(60px); opacity: 0 } to { transform: translateY(0); opacity: 1 } }
+      @keyframes lx-burst { 0% { transform: scale(1) } 40% { transform: scale(1.35); opacity: 1 } 100% { transform: scale(0.1); opacity: 0 } }
+      .lx-fall { animation-name: lx-fall; animation-timing-function: linear; animation-fill-mode: forwards }
+      .lx-rise { animation: lx-rise .5s ease-out both }
+      .lx-burst { animation: lx-burst .35s ease-out forwards }
       .lx-bounce { animation: lx-bounce .7s ease-out }
       .lx-shake { animation: lx-shake .5s ease-in-out }
       .lx-float { animation: lx-float 2.4s ease-in-out infinite }

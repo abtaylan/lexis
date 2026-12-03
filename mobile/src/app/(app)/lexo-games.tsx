@@ -1,5 +1,6 @@
-// src/app/(app)/lexo-games.tsx — Lexo & Lexa oyunları ana ekranı (3 Aralık 2026):
-// Hazine Avı + Lexa'nın Mutfağı. Kelimeler yayındaki bölümlerden gelir.
+// src/app/(app)/lexo-games.tsx — Lexo & Lexa oyunları ana ekranı (4 Aralık 2026).
+// Kompakt kart ızgarası, bölümlere ayrılmış (kelime / hız / cümle-hikâye).
+// Oyun listesi `GAMES` (@/api/lexoGames) içinden gelir.
 import React from 'react';
 import { Pressable, Text, View } from 'react-native';
 import { useRouter } from 'expo-router';
@@ -9,44 +10,52 @@ import { radius, spacing } from '@/constants/theme';
 import { ScreenContainer } from '@/components/ui/ScreenContainer';
 import { ScreenNavBar } from '@/components/ui/ScreenNavBar';
 import { AnimatedMascot } from '@/components/lexo/AnimatedMascot';
-import { gamesT } from '@/api/lexoGames';
+import { LexoLexaMascot } from '@/components/LexoLexaMascot';
+import { GAMES, gamesT, type GameSection } from '@/api/lexoGames';
+
+const SECTIONS: { id: GameSection; key: string; icon: string }[] = [
+  { id: 'words', key: 'secWords', icon: '🔤' },
+  { id: 'speed', key: 'secSpeed', icon: '⚡' },
+  { id: 'story', key: 'secStory', icon: '📚' },
+];
 
 export default function LexoGamesHub() {
   const router = useRouter();
   const { locale } = useLocale();
   const g = gamesT(locale);
   const c = useThemeColors();
-  const cards = [
-    { route: '/(app)/lexo-treasure', title: g.treasureName, desc: g.treasureDesc, who: 'lexo' as const, pose: 'merhaba' as const, bg: '#534AB7', emoji: '💎' },
-    { route: '/(app)/lexo-kitchen', title: g.kitchenName, desc: g.kitchenDesc, who: 'lexa' as const, pose: 'mutlu' as const, bg: '#1F8C80', emoji: '🍲' },
-  ];
   return (
     <ScreenContainer>
       <ScreenNavBar />
-      <View style={{ alignItems: 'center', marginBottom: spacing.lg }}>
+      <View style={{ alignItems: 'center', marginBottom: spacing.md }}>
         <View style={{ flexDirection: 'row' }}>
-          <AnimatedMascot who="lexo" pose="merhaba" size={72} anim="idle" />
-          <AnimatedMascot who="lexa" pose="mutlu" size={72} anim="idle" />
+          <AnimatedMascot who="lexo" pose="merhaba" size={60} anim="idle" />
+          <AnimatedMascot who="lexa" pose="mutlu" size={60} anim="idle" />
         </View>
-        <Text style={{ color: c.text, fontSize: 22, fontWeight: '800', marginTop: spacing.sm }}>{g.hubTitle}</Text>
+        <Text style={{ color: c.text, fontSize: 21, fontWeight: '800', marginTop: 4 }}>{g.hubTitle}</Text>
         <Text style={{ color: c.textMuted, fontSize: 12, marginTop: 2, textAlign: 'center' }}>{g.hubSub}</Text>
       </View>
-      <View style={{ gap: spacing.md }}>
-        {cards.map((card) => (
-          <Pressable key={card.route} onPress={() => router.push(card.route as never)}
-            style={{ backgroundColor: card.bg, borderRadius: radius.xl, padding: spacing.lg }}>
-            <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-start' }}>
-              <AnimatedMascot who={card.who} pose={card.pose} size={64} anim="idle" />
-              <Text style={{ fontSize: 30 }}>{card.emoji}</Text>
-            </View>
-            <Text style={{ color: '#FFFFFF', fontSize: 18, fontWeight: '800', marginTop: spacing.sm }}>{card.title}</Text>
-            <Text style={{ color: 'rgba(255,255,255,0.85)', fontSize: 13, marginTop: 2 }}>{card.desc}</Text>
-            <View style={{ alignSelf: 'flex-start', marginTop: spacing.md, backgroundColor: '#FFFFFF', borderRadius: radius.full, paddingHorizontal: spacing.md, paddingVertical: 6 }}>
-              <Text style={{ color: '#2D2A6E', fontWeight: '800', fontSize: 13 }}>{g.play} ▶</Text>
-            </View>
-          </Pressable>
-        ))}
-      </View>
+      {SECTIONS.map((sec) => (
+        <View key={sec.id} style={{ marginBottom: spacing.md }}>
+          <Text style={{ color: c.textMuted, fontSize: 11, fontWeight: '800', letterSpacing: 1, marginBottom: spacing.sm }}>{sec.icon} {g[sec.key].toUpperCase()}</Text>
+          <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm }}>
+            {GAMES.filter((x) => x.section === sec.id).map((x) => (
+              <Pressable key={x.id} disabled={x.soon} onPress={() => router.push(x.route as never)}
+                style={{ width: '48.5%', backgroundColor: x.from, borderRadius: radius.lg, padding: spacing.md, opacity: x.soon ? 0.55 : 1 }}>
+                <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-start' }}>
+                  <LexoLexaMascot who={x.who} pose={x.pose} size={40} />
+                  <Text style={{ fontSize: 22 }}>{x.emoji}</Text>
+                </View>
+                <Text style={{ color: '#FFFFFF', fontSize: 14, fontWeight: '800', marginTop: 6 }}>{g[x.name]}</Text>
+                <Text numberOfLines={2} style={{ color: 'rgba(255,255,255,0.85)', fontSize: 11, marginTop: 2, minHeight: 28 }}>{g[x.desc]}</Text>
+                <View style={{ alignSelf: 'flex-start', backgroundColor: '#FFFFFF', borderRadius: radius.full, paddingHorizontal: 10, paddingVertical: 3, marginTop: 6 }}>
+                  <Text style={{ color: '#2D2A6E', fontWeight: '800', fontSize: 11 }}>{x.soon ? g.soon : `${g.play} ▶`}</Text>
+                </View>
+              </Pressable>
+            ))}
+          </View>
+        </View>
+      ))}
     </ScreenContainer>
   );
 }

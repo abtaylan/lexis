@@ -1,44 +1,67 @@
 'use client';
 
-// app/(app)/lexo-games/page.tsx — Lexo & Lexa oyunları ana sayfası (3 Aralık 2026).
-// Faz 1: Hazine Avı + Lexa'nın Mutfağı. Kelimeler yayındaki bölümlerden gelir.
+// app/(app)/lexo-games/page.tsx — Lexo & Lexa oyunları ana sayfası (4 Aralık 2026).
+// Kompakt kart ızgarası, bölümlere ayrılmış (kelime / hız / cümle-hikâye). Oyun
+// listesi `GAMES` (lib/lexoGames.ts) içinden gelir; yeni oyun = oraya bir satır.
 import Link from 'next/link';
 import { useLocale } from '@/lib/i18n';
-import { gamesT } from '@/lib/lexoGames';
+import { GAMES, gamesT, type GameSection } from '@/lib/lexoGames';
 import { Mascot } from '@/components/Mascot';
 import { GameStyles } from '@/components/lexo/GameStyles';
+
+const SECTIONS: { id: GameSection; key: string; icon: string }[] = [
+  { id: 'words', key: 'secWords', icon: '🔤' },
+  { id: 'speed', key: 'secSpeed', icon: '⚡' },
+  { id: 'story', key: 'secStory', icon: '📚' },
+];
 
 export default function LexoGamesHub() {
   const { locale } = useLocale();
   const g = gamesT(locale);
-  const cards = [
-    { href: '/lexo-games/treasure', title: g.treasureName, desc: g.treasureDesc, who: 'lexo' as const, pose: 'merhaba' as const, grad: 'linear-gradient(135deg,#7B5CD6,#534AB7)', emoji: '💎' },
-    { href: '/lexo-games/kitchen', title: g.kitchenName, desc: g.kitchenDesc, who: 'lexa' as const, pose: 'mutlu' as const, grad: 'linear-gradient(135deg,#2FB8A8,#1F8C80)', emoji: '🍲' },
-  ];
   return (
-    <div className="max-w-2xl mx-auto space-y-6 pb-10">
+    <div className="max-w-3xl mx-auto space-y-6 pb-10">
       <GameStyles />
       <div className="text-center">
         <div className="flex justify-center -space-x-3">
-          <Mascot who="lexo" pose="merhaba" size={84} className="lx-float" />
-          <Mascot who="lexa" pose="mutlu" size={84} className="lx-float" />
+          <Mascot who="lexo" pose="merhaba" size={72} className="lx-float" />
+          <Mascot who="lexa" pose="mutlu" size={72} className="lx-float" />
         </div>
-        <h1 className="mt-2 text-2xl font-extrabold text-gray-900 dark:text-white">{g.hubTitle}</h1>
+        <h1 className="mt-1 text-2xl font-extrabold text-gray-900 dark:text-white">{g.hubTitle}</h1>
         <p className="text-sm text-gray-500 dark:text-slate-400">{g.hubSub}</p>
       </div>
-      <div className="grid gap-4 sm:grid-cols-2">
-        {cards.map((c) => (
-          <Link key={c.href} href={c.href} className="group rounded-3xl p-5 text-white shadow-md hover:shadow-xl transition hover:-translate-y-0.5" style={{ background: c.grad }}>
-            <div className="flex items-start justify-between">
-              <Mascot who={c.who} pose={c.pose} size={72} />
-              <span className="text-3xl">{c.emoji}</span>
+
+      {SECTIONS.map((sec) => {
+        const items = GAMES.filter((x) => x.section === sec.id);
+        return (
+          <section key={sec.id} className="space-y-3">
+            <h2 className="text-xs font-extrabold tracking-wider uppercase text-gray-400 dark:text-slate-500">{sec.icon} {g[sec.key]}</h2>
+            <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
+              {items.map((x) => {
+                const inner = (
+                  <>
+                    <div className="flex items-start justify-between">
+                      <Mascot who={x.who} pose={x.pose} size={44} />
+                      <span className="text-2xl leading-none">{x.emoji}</span>
+                    </div>
+                    <p className="mt-2 text-sm font-extrabold leading-tight">{g[x.name]}</p>
+                    <p className="mt-0.5 text-[11px] leading-snug text-white/85 line-clamp-2">{g[x.desc]}</p>
+                    <span className="mt-2 inline-block rounded-full bg-white/95 px-3 py-0.5 text-[11px] font-bold" style={{ color: '#2D2A6E' }}>
+                      {x.soon ? g.soon : `${g.play} ▶`}
+                    </span>
+                  </>
+                );
+                const style = { background: `linear-gradient(135deg,${x.from},${x.to})` };
+                const cls = 'rounded-2xl p-3.5 text-white shadow-sm';
+                return x.soon ? (
+                  <div key={x.id} className={`${cls} opacity-60`} style={style}>{inner}</div>
+                ) : (
+                  <Link key={x.id} href={x.href} className={`${cls} hover:shadow-lg hover:-translate-y-0.5 transition`} style={style}>{inner}</Link>
+                );
+              })}
             </div>
-            <p className="mt-3 text-lg font-extrabold">{c.title}</p>
-            <p className="text-sm text-white/85 mt-1">{c.desc}</p>
-            <span className="mt-4 inline-block rounded-full bg-white/95 px-4 py-1.5 text-sm font-bold" style={{ color: '#2D2A6E' }}>{g.play} ▶</span>
-          </Link>
-        ))}
-      </div>
+          </section>
+        );
+      })}
     </div>
   );
 }

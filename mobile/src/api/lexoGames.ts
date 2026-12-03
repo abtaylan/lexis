@@ -4,9 +4,38 @@ import { api } from './client';
 
 export interface GameRound { word_id: string; word: string; definition: string; options: string[] }
 
+export interface PoolWord { id: string; word: string; definition: string; type?: string | null }
+export interface ClozeRound { id: string; sentence: string; full: string; answer: string; definition: string; options: string[] }
+export interface StoryGame { title: string; season: number; episode: number; items: { id: string; text: string }[]; answer: string[] }
+export interface ListenRound { id: string; answer: string; tts_text: string; audio_url: string | null; options: string[] }
+
 export const lexoGamesApi = {
   rounds: async (count = 6) => (await api.get<{ rounds: GameRound[] }>('/cartoon/game/rounds', { params: { count } })).data.rounds,
+  pool: async (count = 12) => (await api.get<{ words: PoolWord[] }>('/cartoon/game/pool', { params: { count } })).data.words,
+  cloze: async (count = 6) => (await api.get<{ rounds: ClozeRound[] }>('/cartoon/game/cloze', { params: { count } })).data.rounds,
+  story: async () => (await api.get<{ story: StoryGame | null }>('/cartoon/game/story')).data.story,
+  // Altyapı: Telaffuz/ses bölümü gelince "Dinle ve Bul" bunu kullanacak (audio_url şimdilik null).
+  listen: async (count = 6) => (await api.get<{ rounds: ListenRound[]; audio_ready: boolean }>('/cartoon/game/listen', { params: { count } })).data,
 };
+
+export type GameSection = 'words' | 'speed' | 'story';
+export interface GameMeta {
+  id: string; route: string; emoji: string; from: string; section: GameSection;
+  who: 'lexo' | 'lexa'; pose: 'merhaba' | 'mutlu' | 'dusunuyor' | 'bekliyor'; name: string; desc: string; soon?: boolean;
+}
+/** Oyun listesi (hub bunu çizer). Yeni oyun = buraya bir satır + ekran + _layout kaydı. */
+export const GAMES: GameMeta[] = [
+  { id: 'treasure', route: '/(app)/lexo-treasure', emoji: '💎', from: '#534AB7', section: 'words', who: 'lexo', pose: 'merhaba', name: 'treasureName', desc: 'treasureDesc' },
+  { id: 'kitchen', route: '/(app)/lexo-kitchen', emoji: '🍲', from: '#1F8C80', section: 'words', who: 'lexa', pose: 'mutlu', name: 'kitchenName', desc: 'kitchenDesc' },
+  { id: 'memory', route: '/(app)/lexo-memory', emoji: '🃏', from: '#D97706', section: 'words', who: 'lexo', pose: 'dusunuyor', name: 'memoryName', desc: 'memoryDesc' },
+  { id: 'hat', route: '/(app)/lexo-hat', emoji: '🎩', from: '#BE185D', section: 'words', who: 'lexa', pose: 'merhaba', name: 'hatName', desc: 'hatDesc' },
+  { id: 'balloon', route: '/(app)/lexo-balloon', emoji: '🎈', from: '#E11D48', section: 'speed', who: 'lexa', pose: 'mutlu', name: 'balloonName', desc: 'balloonDesc' },
+  { id: 'train', route: '/(app)/lexo-train', emoji: '🚂', from: '#1D4ED8', section: 'speed', who: 'lexo', pose: 'merhaba', name: 'trainName', desc: 'trainDesc' },
+  { id: 'rain', route: '/(app)/lexo-rain', emoji: '🌧️', from: '#0E7490', section: 'speed', who: 'lexo', pose: 'bekliyor', name: 'rainName', desc: 'rainDesc' },
+  { id: 'cloze', route: '/(app)/lexo-cloze', emoji: '✏️', from: '#047857', section: 'story', who: 'lexa', pose: 'dusunuyor', name: 'clozeName', desc: 'clozeDesc' },
+  { id: 'story', route: '/(app)/lexo-story', emoji: '📖', from: '#6D28D9', section: 'story', who: 'lexo', pose: 'mutlu', name: 'storyName', desc: 'storyDesc' },
+  { id: 'listen', route: '/(app)/lexo-listen', emoji: '🎧', from: '#334155', section: 'story', who: 'lexa', pose: 'bekliyor', name: 'listenName', desc: 'listenDesc', soon: true },
+];
 
 export function shuffle<T>(arr: T[]): T[] {
   const a = [...arr];
@@ -29,7 +58,7 @@ export function scramble(word: string): string[] {
 
 type Str = Record<string, string>;
 const TR: Str = {
-  hubTitle: 'Lexo & Lexa Oyunları', hubSub: 'Bölümlerdeki kelimelerle eğlenceli oyunlar.',
+  hubTitle: 'Lexo & Lexa Oyunları', hubSub: 'Çizgi filmdeki kelimelerle 10 oyun.',
   treasureName: 'Hazine Avı', treasureDesc: 'Lexo ile kazı yap: doğru anlamı bul, hazineyi çıkar!',
   kitchenName: "Lexa'nın Mutfağı", kitchenDesc: 'Tarifteki kelimeyi harflerden hazırla, yemeği pişir!',
   play: 'Oyna', back: 'Oyunlara dön', error: 'Bir şeyler ters gitti, tekrar dene.',
@@ -38,6 +67,24 @@ const TR: Str = {
   next: 'İleri', finish: 'Bitir', again: 'Tekrar oyna',
   treasureDone: 'Hazine bulundu!', kitchenDone: 'Yemek hazır!', score: '{c}/{t} doğru',
   recipe: 'TARİF', clear: 'Temizle', skip: 'Geç', answerWas: 'Cevap', cooked: 'Pişti!', tryAgain: 'Tekrar dene!',
+  memoryName: 'Hafıza Kartları', memoryDesc: 'Kelimeyi anlamıyla eşleştir.',
+  hatName: 'Sihirli Şapka', hatDesc: 'Harfleri tahmin et, kelimeyi şapkadan çıkar.',
+  balloonName: 'Balon Patlat', balloonDesc: 'Doğru anlamı taşıyan balonu patlat.',
+  trainName: 'Hızlı Tren', trainDesc: '30 saniyede doğru mu yanlış mı?',
+  rainName: 'Kelime Yağmuru', rainDesc: 'Düşen kelimeler arasından doğrusunu yakala.',
+  clozeName: 'Cümleyi Tamamla', clozeDesc: 'Bölümden bir cümle: eksik kelimeyi bul.',
+  storyName: 'Hikâye Sırası', storyDesc: 'Bölümdeki olayları doğru sıraya diz.',
+  listenName: 'Dinle ve Bul', listenDesc: 'Duyduğun kelimeyi bul.', soon: 'Yakında',
+  secWords: 'Kelime oyunları', secSpeed: 'Hız oyunları', secStory: 'Cümle ve hikâye',
+  moves: 'Hamle', time: 'Süre', seconds: 'sn', lives: 'Can', streak: 'Seri', best: 'En iyi seri',
+  memoryDone: 'Hepsini eşleştirdin!', hatDone: 'Şapkadan hepsi çıktı!', balloonDone: 'Tüm balonlar patladı!',
+  trainDone: 'Tren vardı!', rainDone: 'Yağmur dindi!', clozeDone: 'Cümleler tamam!', storyDone: 'Hikâye yerli yerinde!',
+  memoryHint: 'Kelimeyi anlamıyla eşleştir', balloonHint: 'Bu kelimenin anlamını taşıyan balonu patlat',
+  isMeaning: 'Bu anlam doğru mu?', yes: 'Doğru', no: 'Yanlış', timeUp: 'Süre doldu!', gameOver: 'Oyun bitti!',
+  hatHint: 'İpucu', wordWas: 'Kelime', catchWord: 'Bu anlama uyan kelimeyi yakala', pickWord: 'Eksik kelimeyi seç',
+  orderStory: 'Cümleleri hikâyedeki sıraya diz', check: 'Kontrol et', showAnswer: 'Cevabı göster', reset: 'Sıfırla',
+  storyOk: 'Doğru sıra!', storyNo: 'Henüz değil, tekrar dene.', noStory: 'Hikâye oyunu için yayınlanmış bir bölüm lazım.',
+  listenSoon: 'Dinle ve Bul, Telaffuz bölümüyle birlikte geliyor.', start: 'Başla', ready: 'Hazır mısın?',
 };
 const EN: Str = {
   hubTitle: 'Lexo & Lexa Games', hubSub: 'Fun games with the words from the episodes.',
@@ -49,5 +96,23 @@ const EN: Str = {
   next: 'Next', finish: 'Finish', again: 'Play again',
   treasureDone: 'Treasure found!', kitchenDone: 'Dish is ready!', score: '{c}/{t} correct',
   recipe: 'RECIPE', clear: 'Clear', skip: 'Skip', answerWas: 'Answer', cooked: 'Cooked!', tryAgain: 'Try again!',
+  memoryName: 'Memory Cards', memoryDesc: 'Match each word with its meaning.',
+  hatName: 'Magic Hat', hatDesc: 'Guess the letters and pull the word out of the hat.',
+  balloonName: 'Balloon Pop', balloonDesc: 'Pop the balloon with the right meaning.',
+  trainName: 'Speed Train', trainDesc: 'True or false in 30 seconds.',
+  rainName: 'Word Rain', rainDesc: 'Catch the right word as it falls.',
+  clozeName: 'Complete the Sentence', clozeDesc: 'A line from the episode: find the missing word.',
+  storyName: 'Story Order', storyDesc: 'Put the events of the episode in order.',
+  listenName: 'Listen & Find', listenDesc: 'Find the word you hear.', soon: 'Soon',
+  secWords: 'Word games', secSpeed: 'Speed games', secStory: 'Sentences and stories',
+  moves: 'Moves', time: 'Time', seconds: 's', lives: 'Lives', streak: 'Streak', best: 'Best streak',
+  memoryDone: 'You matched them all!', hatDone: 'All words out of the hat!', balloonDone: 'All balloons popped!',
+  trainDone: 'The train has arrived!', rainDone: 'The rain has stopped!', clozeDone: 'Sentences complete!', storyDone: 'The story is in place!',
+  memoryHint: 'Match each word with its meaning', balloonHint: 'Pop the balloon with the meaning of this word',
+  isMeaning: 'Is this meaning right?', yes: 'True', no: 'False', timeUp: "Time's up!", gameOver: 'Game over!',
+  hatHint: 'Hint', wordWas: 'The word', catchWord: 'Catch the word that fits this meaning', pickWord: 'Pick the missing word',
+  orderStory: 'Put the lines in story order', check: 'Check', showAnswer: 'Show answer', reset: 'Reset',
+  storyOk: 'Right order!', storyNo: 'Not yet, try again.', noStory: 'The story game needs a published episode.',
+  listenSoon: 'Listen & Find is coming with the Pronunciation section.', start: 'Start', ready: 'Ready?',
 };
 export function gamesT(locale: string): Str { return locale === 'tr' ? TR : EN; }
