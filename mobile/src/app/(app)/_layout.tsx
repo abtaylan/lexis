@@ -233,6 +233,7 @@ export default function AppTabsLayout() {
           açılıyor (bkz. dashboard.tsx) ve exam-prep.tsx'teki bağlantıdan. */}
       <Tabs.Screen name="exam-tactics" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="lexo-lexa" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="lexo-lexa-hub" options={{ href: null, headerShown: false }} />
     </Tabs>
   );
 }

@@ -658,7 +658,7 @@ export default function DashboardScreen() {
             <ActionTile
               icon={LexoTileIcon}
               label={cartoonT(locale).tile}
-              onPress={() => router.push('/(app)/lexo-lexa')}
+              onPress={() => router.push('/(app)/lexo-lexa-hub')}
               bg={c.primarySoft}
               fg={c.primary}
             />

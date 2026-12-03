@@ -8,7 +8,7 @@ import {
   LayoutDashboard, BookOpen, Layers, HelpCircle, Gamepad2,
   CalendarDays, ShieldCheck, LogOut, User, BarChart3, Crown,
   Menu, X, Users, GraduationCap, Swords, Trophy, Map, Award, FileBarChart2,
-  Building2, MessagesSquare, Route, NotebookPen, ScanText, ChevronDown, Printer,
+  Building2, MessagesSquare, Route, NotebookPen, ScanText, ChevronDown, Printer, Clapperboard, BookMarked, Sparkles,
 } from 'lucide-react';
 import { useAuth } from '@/store/auth';
 import { organizationsApi } from '@/lib/api';
@@ -238,6 +238,53 @@ const SOCIAL_GROUP_LABEL: Record<Locale, string> = {
   nl: "Sociaal & competitie", ar: 'اجتماعي ومنافسة', ru: 'Общение и соревнования', de: 'Sozial & Wettbewerb',
   fr: 'Social et compétition', es: 'Social y competencia', it: 'Sociale e competizione', ja: 'ソーシャル＆対戦', pt: 'Social e Competição',
 };
+// "Lexo & Lexa" grubu (3 Aralık 2026 kullanıcı isteği): çizgi film, dijital kitap, oyunlar.
+const LEXO_CARTOON_LABEL: Record<Locale, string> = {
+  tr: "Çizgi Film",
+  en: "Cartoon",
+  ko: "만화",
+  zh: "动画",
+  nl: "Tekenfilm",
+  ar: "الكرتون",
+  ru: "Мультфильм",
+  de: "Zeichentrick",
+  fr: "Dessin animé",
+  es: "Dibujos animados",
+  it: "Cartone animato",
+  ja: "アニメ",
+  pt: "Desenho animado",
+};
+const LEXO_BOOK_LABEL: Record<Locale, string> = {
+  tr: "Dijital Kitap",
+  en: "Digital Book",
+  ko: "디지털 북",
+  zh: "电子书",
+  nl: "Digitaal boek",
+  ar: "الكتاب الرقمي",
+  ru: "Цифровая книга",
+  de: "Digitales Buch",
+  fr: "Livre numérique",
+  es: "Libro digital",
+  it: "Libro digitale",
+  ja: "デジタルブック",
+  pt: "Livro digital",
+};
+const LEXO_GAMES_LABEL: Record<Locale, string> = {
+  tr: "Oyunlar",
+  en: "Games",
+  ko: "게임",
+  zh: "游戏",
+  nl: "Spellen",
+  ar: "الألعاب",
+  ru: "Игры",
+  de: "Spiele",
+  fr: "Jeux",
+  es: "Juegos",
+  it: "Giochi",
+  ja: "ゲーム",
+  pt: "Jogos",
+};
+
 const PROGRESS_GROUP_LABEL: Record<Locale, string> = {
   tr: 'İlerleme', en: 'Progress',
   ko: '진행 상황',
@@ -260,6 +307,7 @@ const NAV_GROUP_HREFS: Record<string, string[]> = {
   learn: ['/words', '/word-cards', '/flashcards', '/quiz', '/game', '/image-scan', '/roleplay'],
   exam: ['/exam-prep', '/roadmap', '/study-notes', '/schedule'],
   social: ['/duels', '/league', '/quests', '/friends'],
+  lexo: ['/lexo-lexa', '/digital-book', '/lexo-games'],
   progress: ['/report', '/stats', '/rewards'],
   account: ['/profile', '/organizations'],
 };
@@ -343,6 +391,16 @@ export function Sidebar() {
         { href: '/league', label: LEAGUE_LABEL[locale], icon: Trophy },
         { href: '/quests', label: QUESTS_LABEL[locale], icon: Map },
         { href: '/friends', label: FRIENDS_LABEL[locale], icon: Users },
+      ],
+    },
+    {
+      id: 'lexo',
+      label: 'Lexo & Lexa',
+      icon: Sparkles,
+      items: [
+        { href: '/lexo-lexa', label: LEXO_CARTOON_LABEL[locale], icon: Clapperboard },
+        { href: '/digital-book', label: LEXO_BOOK_LABEL[locale], icon: BookMarked },
+        { href: '/lexo-games', label: LEXO_GAMES_LABEL[locale], icon: Gamepad2 },
       ],
     },
     {

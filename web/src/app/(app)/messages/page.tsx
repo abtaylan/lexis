@@ -143,7 +143,7 @@ export default function MessagesInboxPage() {
         {!loading && error && <p className="text-sm text-red-400 dark:text-red-300 py-4 text-center">{t.error}</p>}
         {!loading && !error && (items?.length ?? 0) === 0 && (
           <div className="text-center py-8 flex flex-col items-center">
-            <Mascot who="lexo" pose="bekliyor" size=88 className="mb-2" />
+            <Mascot who="lexo" pose="bekliyor" size={88} className="mb-2" />
             <p className="text-sm text-gray-400 dark:text-slate-500">{t.empty}</p>
             <p className="text-xs text-gray-300 dark:text-slate-600 mt-1">{t.emptySub}</p>
           </div>
