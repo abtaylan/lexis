@@ -19,10 +19,15 @@ export default function LexoLexaScreen() {
   const s = cartoonT(locale);
   const c = useThemeColors();
   const [openId, setOpenId] = useState<string | null>(null);
+  const [seasonSel, setSeasonSel] = useState<number | null>(null);
   const list = useQuery({ queryKey: ['cartoon-episodes'], queryFn: cartoonApi.list });
 
   if (openId) return <EpisodeView id={openId} onBack={() => setOpenId(null)} />;
   const items = list.data?.items ?? [];
+  // Sezon sekmeleri: yayındaki sezonlar (yeniden eskiye); varsayılan en yeni sezon.
+  const seasons = Array.from(new Set(items.map((e) => e.season))).sort((a, b) => b - a);
+  const season = seasonSel ?? seasons[0];
+  const seasonItems = items.filter((e) => e.season === season);
 
   return (
     <ScreenContainer>
@@ -48,10 +53,32 @@ export default function LexoLexaScreen() {
           <Text style={{ color: c.textMuted, marginTop: spacing.md, textAlign: 'center' }}>{s.empty}</Text>
         </View>
       ) : (
-        <View style={{ gap: spacing.sm, marginTop: spacing.lg }}>
-          {items.map((ep, i) => (
-            <EpisodeRow key={ep.id} ep={ep} s={s} latest={i === 0} onOpen={() => setOpenId(ep.id)} />
-          ))}
+        <View style={{ marginTop: spacing.lg }}>
+          <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: spacing.sm }}>
+            {seasons.map((n) => {
+              const active = n === season;
+              return (
+                <Pressable
+                  key={n}
+                  onPress={() => setSeasonSel(n)}
+                  style={{
+                    paddingHorizontal: spacing.md, paddingVertical: 8, borderRadius: radius.full, borderWidth: 1,
+                    borderColor: active ? c.primary : c.border, backgroundColor: active ? c.primary : c.surface,
+                  }}
+                >
+                  <Text style={{ color: active ? '#FFFFFF' : c.textSecondary, fontWeight: '700', fontSize: 13 }}>{s.season} {n}</Text>
+                </Pressable>
+              );
+            })}
+          </ScrollView>
+          <Text style={{ fontSize: 12, color: c.textMuted, marginTop: spacing.sm, marginBottom: spacing.sm }}>
+            {s.season} {season} · {seasonItems.length} {s.ep.toLowerCase()}
+          </Text>
+          <View style={{ gap: spacing.sm }}>
+            {seasonItems.map((ep) => (
+              <EpisodeRow key={ep.id} ep={ep} s={s} latest={ep.id === items[0]?.id} onOpen={() => setOpenId(ep.id)} />
+            ))}
+          </View>
         </View>
       )}
     </ScreenContainer>

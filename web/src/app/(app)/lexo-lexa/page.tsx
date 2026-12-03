@@ -1,10 +1,9 @@
 'use client';
 
 // app/(app)/lexo-lexa/page.tsx — "Lexo & Lexa" bölüm ekranı (3 Aralık 2026).
-// Liste -> bölüm detayı (YouTube'da izle, kelimeler + "listeme ekle", mini quiz).
+// Liste (sezon sekmeleri + bölümler) -> bölüm detayı (YouTube'da izle, kelimeler + "listeme ekle", mini quiz).
 // Quiz bölüm başına İLK tamamlamada XP + "Lexo & Lexa Hayranı" rozeti verir.
 import { useState } from 'react';
-import { useRouter } from 'next/navigation';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { ArrowLeft, Check, Loader2, Play, Plus } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
@@ -15,10 +14,10 @@ const PRIMARY = '#378ADD';
 const ACCENT = '#534AB7';
 
 export default function LexoLexaPage() {
-  const router = useRouter();
   const { locale } = useLocale();
   const s = cartoonT(locale);
   const [openId, setOpenId] = useState<string | null>(null);
+  const [seasonSel, setSeasonSel] = useState<number | null>(null);
 
   const list = useQuery({ queryKey: ['cartoon-episodes'], queryFn: cartoonApi.list });
 
@@ -26,13 +25,13 @@ export default function LexoLexaPage() {
 
   const items = list.data?.items ?? [];
   const latest = items[0];
+  // Sezon sekmeleri: yayındaki sezonlar (yeniden eskiye); varsayılan en yeni sezon.
+  const seasons = Array.from(new Set(items.map((e) => e.season))).sort((a, b) => b - a);
+  const season = seasonSel ?? seasons[0];
+  const seasonItems = items.filter((e) => e.season === season);
 
   return (
     <div className="max-w-2xl mx-auto space-y-5 pb-10">
-      <button onClick={() => router.back()} className="flex items-center gap-1 text-sm text-gray-500 dark:text-slate-400">
-        <ArrowLeft size={16} /> {s.back}
-      </button>
-
       <div className="flex items-center gap-3">
         <div className="flex -space-x-3">
           <Mascot who="lexo" pose="merhaba" size={64} />
@@ -60,11 +59,29 @@ export default function LexoLexaPage() {
           <EpisodeCard ep={latest} s={s} featured onOpen={() => setOpenId(latest.id)} />
         </>
       )}
-      {items.length > 1 && (
+      {items.length > 0 && (
         <>
           <p className="text-xs font-bold tracking-wider text-gray-400">{s.all.toUpperCase()}</p>
+          <div className="flex flex-wrap gap-2">
+            {seasons.map((n) => {
+              const active = n === season;
+              return (
+                <button
+                  key={n}
+                  onClick={() => setSeasonSel(n)}
+                  className={`px-4 py-1.5 rounded-full text-sm font-semibold border transition ${
+                    active ? 'text-white border-transparent' : 'bg-white dark:bg-slate-900 text-gray-600 dark:text-slate-300 border-gray-200 dark:border-slate-700 hover:border-gray-300'
+                  }`}
+                  style={active ? { background: `linear-gradient(120deg, ${PRIMARY}, ${ACCENT})` } : undefined}
+                >
+                  {s.season} {n}
+                </button>
+              );
+            })}
+          </div>
+          <p className="text-xs text-gray-400">{s.season} {season} · {seasonItems.length} {s.ep.toLowerCase()}</p>
           <div className="space-y-3">
-            {items.slice(1).map((ep) => <EpisodeCard key={ep.id} ep={ep} s={s} onOpen={() => setOpenId(ep.id)} />)}
+            {seasonItems.map((ep) => <EpisodeCard key={ep.id} ep={ep} s={s} onOpen={() => setOpenId(ep.id)} />)}
           </div>
         </>
       )}
