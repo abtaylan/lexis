@@ -46,7 +46,9 @@ from reportlab.lib.pagesizes import A4
 from reportlab.lib.units import mm
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
+from reportlab.lib.utils import ImageReader
 from reportlab.pdfgen import canvas as rl_canvas
+from PIL import Image
 
 _FONTS_DIR = Path(__file__).resolve().parent.parent / "assets" / "fonts"
 
@@ -366,6 +368,44 @@ def _number(c: rl_canvas.Canvas, x_right: float, y: float, n: int, color: Color)
         c.drawRightString(x_right, y, f"#{n}")
 
 
+# ── Maskotlar (Lexo & Lexa) ──────────────────────────────────────────────
+# Aralık 2026: kartlara Lexo ve Lexa ikonları eklendi. Karakter kelimeden
+# deterministik seçilir (harf kodları toplamı çift -> Lexo, tek -> Lexa; web
+# önizlemesi AYNI kuralı kullanır, bkz. word-cards/page.tsx::mascotWho).
+# "minimal" şablon mürekkep dostu kalsın diye gri tonlu basılır.
+_MASCOT_DIR = Path(__file__).resolve().parent.parent / "assets" / "mascots"
+_MASCOT_CACHE: dict[tuple[str, str, bool], ImageReader] = {}
+
+
+def mascot_who(word: str) -> str:
+    return "lexo" if sum(ord(ch) for ch in word) % 2 == 0 else "lexa"
+
+
+def _mascot_image(who: str, pose: str, gray: bool) -> ImageReader | None:
+    key = (who, pose, gray)
+    if key not in _MASCOT_CACHE:
+        path = _MASCOT_DIR / f"{who}-{pose}.png"
+        if not path.exists():
+            return None
+        img = Image.open(path).convert("RGBA")
+        if gray:
+            r, g, b, a = img.split()
+            lum = Image.merge("RGB", (r, g, b)).convert("L")
+            img = Image.merge("RGBA", (lum, lum, lum, a))
+        _MASCOT_CACHE[key] = ImageReader(img)
+    return _MASCOT_CACHE[key]
+
+
+def _mascot(c: rl_canvas.Canvas, x: float, y: float, card: CardData, pose: str,
+            h: float, gray: bool = False) -> None:
+    """(x, y) sol-alt köşe, yükseklik h; genişlik oranı korunur. Görsel yoksa sessizce atlar."""
+    img = _mascot_image(mascot_who(card.word), pose, gray)
+    if img is None:
+        return
+    iw, ih = img.getSize()
+    c.drawImage(img, x, y, width=h * iw / ih, height=h, mask="auto")
+
+
 # ── Şablon: classic ─────────────────────────────────────────────────────
 def _classic_front(c, x, y, card: CardData, lang: str) -> None:
     dark, light = _level_colors(card.level)
@@ -382,6 +422,7 @@ def _classic_front(c, x, y, card: CardData, lang: str) -> None:
     _number(c, x + CARD_W - PAD, y + 2 * mm + 3.2 * mm, card.number, HexColor("#AFC3E6"))
     # seviye etiketi
     _pill(c, x + PAD, y + CARD_H - PAD - 6 * mm, level_badge(card, lang), light, dark)
+    _mascot(c, x + CARD_W - PAD - 13 * mm, y + CARD_H - PAD - 14 * mm, card, "merhaba", 14 * mm)
     # kelime
     inner_w = CARD_W - 2 * PAD
     font, size, lines = _fit_block(card.word, True, inner_w, 34 * mm, 24, 11)
@@ -427,6 +468,7 @@ def _classic_back(c, x, y, card: CardData, lang: str, qr: Drawing) -> None:
     c.setFont("DejaVuSans", 6)
     c.drawString(x + PAD, y + 6.5 * mm, "lexiswords.com")
     _brand(c, x + PAD, y + 9.5 * mm, NAVY, 7)
+    _mascot(c, x + CARD_W / 2 - 5 * mm, y + 3.5 * mm, card, "mutlu", 12 * mm)
 
 
 # ── Şablon: vivid ───────────────────────────────────────────────────────
@@ -456,6 +498,7 @@ def _vivid_front(c, x, y, card: CardData, lang: str) -> None:
         c.drawCentredString(x + CARD_W / 2, top - block_h - 4 * mm, _shape(card.word_type))
     _brand(c, x + PAD, y + PAD, white)
     _number(c, x + CARD_W - PAD, y + PAD, card.number, light)
+    _mascot(c, x + CARD_W / 2 - 7 * mm, y + 4 * mm, card, "merhaba", 17 * mm)
 
 
 def _vivid_back(c, x, y, card: CardData, lang: str, qr: Drawing) -> None:
@@ -488,6 +531,7 @@ def _vivid_back(c, x, y, card: CardData, lang: str, qr: Drawing) -> None:
     c.setFillColor(MUTED)
     c.setFont("DejaVuSans", 6)
     c.drawString(x + PAD, y + 6.5 * mm, "lexiswords.com")
+    _mascot(c, x + CARD_W / 2 - 5 * mm, y + 3.5 * mm, card, "mutlu", 12 * mm)
 
 
 # ── Şablon: minimal ─────────────────────────────────────────────────────
@@ -500,6 +544,7 @@ def _minimal_front(c, x, y, card: CardData, lang: str) -> None:
     c.setFont(_font(badge, True), 7)
     c.drawString(x + PAD, y + CARD_H - PAD - 4, _shape(badge.upper()))
     _number(c, x + CARD_W - PAD, y + CARD_H - PAD - 4, card.number, MUTED)
+    _mascot(c, x + CARD_W - PAD - 11 * mm, y + CARD_H - PAD - 4 * mm - 13 * mm, card, "merhaba", 13 * mm, gray=True)
     # Leitner kutu işaretleri: 1-5 (öğrenci ilerledikçe işaretler)
     bx = x + PAD
     for i in range(5):
@@ -550,12 +595,13 @@ def _minimal_back(c, x, y, card: CardData, lang: str, qr: Drawing) -> None:
     c.setStrokeColor(LINE)
     c.setLineWidth(0.5)
     ly = note_top - 5 * mm
-    while ly > y + 10 * mm:
+    while ly > y + 15 * mm:
         c.line(x + PAD, ly, x + CARD_W - PAD, ly)
         ly -= 5.5 * mm
     c.setFillColor(MUTED)
     c.setFont("DejaVuSans", 5.5)
     c.drawString(x + PAD, y + PAD, "lexiswords.com")
+    _mascot(c, x + CARD_W - PAD - 9 * mm, y + 3.5 * mm, card, "mutlu", 10 * mm, gray=True)
 
 
 _RENDERERS = {
@@ -605,6 +651,12 @@ def _guide_page(c: rl_canvas.Canvas, lang: str, deck_title: str, n_cards: int, n
     c.setFillColor(HexColor("#AFC3E6"))
     c.setFont("DejaVuSans", 10)
     c.drawString(left, PAGE_H - 40 * mm, str(g["count"]).format(n=n_cards, p=n_sheets))
+    for i, who in enumerate(("lexo", "lexa")):
+        img = _mascot_image(who, "merhaba" if who == "lexo" else "mutlu", False)
+        if img is not None:
+            iw, ih = img.getSize()
+            hh = 34 * mm
+            c.drawImage(img, PAGE_W - left - 2 * hh * iw / ih + i * (hh * iw / ih) + 2 * mm, PAGE_H - 44 * mm, width=hh * iw / ih, height=hh, mask="auto")
 
     y = PAGE_H - 64 * mm
 

@@ -26,6 +26,19 @@ import {
 import { useLocale } from '@/lib/i18n';
 import { wordCardsStrings } from '@/lib/wordCardsLocale';
 import { PRINT_PARTNERS } from '@/lib/printPartners';
+import { Mascot, type MascotPose } from '@/components/Mascot';
+
+// Karttaki karakter kelimeden deterministik seçilir — backend
+// word_card_pdf_service.py::mascot_who ile AYNI kural (harf kodları toplamı çift -> Lexo).
+function mascotWho(word: string): 'lexo' | 'lexa' {
+  let sum = 0;
+  for (const ch of word) sum += ch.codePointAt(0) ?? 0;
+  return sum % 2 === 0 ? 'lexo' : 'lexa';
+}
+
+function CardMascot({ word, pose, className }: { word: string; pose: MascotPose; className: string }) {
+  return <Mascot who={mascotWho(word)} pose={pose} className={`absolute h-auto ${className}`} />;
+}
 
 const CARDS_PER_SHEET = 9;
 const BATCH = 90; // 10 yaprak
@@ -86,6 +99,7 @@ function PreviewFront({ tpl, card, labels }: { tpl: WordCardTemplate; card: Word
           {card.word_type && <span className="text-[8px] mt-1 opacity-80">{card.word_type}</span>}
         </div>
         <span className="absolute bottom-2 left-2 text-[8px] font-bold">LEXIS</span>
+        <CardMascot word={card.word} pose="merhaba" className="bottom-[4.5%] left-1/2 -translate-x-1/2 w-[27%]" />
       </CardShell>
     );
   }
@@ -93,6 +107,7 @@ function PreviewFront({ tpl, card, labels }: { tpl: WordCardTemplate; card: Word
     return (
       <CardShell className="bg-white border border-gray-800 text-gray-900">
         <span className="absolute top-2 left-2 text-[7px] uppercase tracking-wide">{levelLabel}</span>
+        <CardMascot word={card.word} pose="merhaba" className="top-[10%] right-[8%] w-[17%] grayscale" />
         <div className="absolute inset-0 flex flex-col items-center justify-center px-2 text-center">
           <span className={`${wordSize} font-bold leading-tight break-words`}>{card.word}</span>
           <span className="block w-8 h-px bg-gray-800 mt-1.5" />
@@ -109,6 +124,7 @@ function PreviewFront({ tpl, card, labels }: { tpl: WordCardTemplate; card: Word
   return (
     <CardShell className="bg-white rounded-xl border-2" style={{ borderColor: NAVY }}>
       <span className="absolute top-2 left-2 text-[8px] font-bold rounded-full px-2 py-0.5" style={{ background: light, color: dark }}>{levelLabel}</span>
+      <CardMascot word={card.word} pose="merhaba" className="top-[5%] right-[8%] w-[21%]" />
       <div className="absolute inset-x-0 top-0 bottom-[12%] flex flex-col items-center justify-center px-2 text-center">
         <span className={`${wordSize} font-bold leading-tight break-words`} style={{ color: NAVY }}>{card.word}</span>
         {card.word_type && <span className="text-[8px] mt-1 font-medium text-gray-500">{card.word_type}</span>}
@@ -135,6 +151,7 @@ function PreviewBack({ tpl, card, labels }: { tpl: WordCardTemplate; card: WordC
           <span className="text-[7px] font-bold" style={{ color: dark }}>LEXIS</span>
           <QrStub />
         </div>
+        <CardMascot word={card.word} pose="mutlu" className="bottom-[4%] left-1/2 -translate-x-[45%] w-[18%]" />
       </CardShell>
     );
   }
@@ -148,6 +165,7 @@ function PreviewBack({ tpl, card, labels }: { tpl: WordCardTemplate; card: WordC
           {[0, 1, 2].map((i) => <span key={i} className="block h-px bg-gray-300 mt-2.5" />)}
         </div>
         <span className="absolute bottom-1.5 left-2 text-[6px] text-gray-500">lexiswords.com</span>
+        <CardMascot word={card.word} pose="mutlu" className="bottom-[4%] right-[8%] w-[15%] grayscale" />
       </CardShell>
     );
   }
@@ -171,6 +189,7 @@ function PreviewBack({ tpl, card, labels }: { tpl: WordCardTemplate; card: WordC
         </div>
         <QrStub />
       </div>
+      <CardMascot word={card.word} pose="mutlu" className="bottom-[4%] left-1/2 -translate-x-[45%] w-[18%]" />
     </CardShell>
   );
 }
