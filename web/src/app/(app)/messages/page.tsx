@@ -14,6 +14,7 @@ import { MessageCircle } from 'lucide-react';
 import { socialApi } from '@/lib/api';
 import { useAuth } from '@/store/auth';
 import { useLocale, type Locale } from '@/lib/i18n';
+import { Mascot } from '@/components/Mascot';
 import type { ConversationItem } from '@/types';
 
 const POLL_MS = 8000;
@@ -141,7 +142,8 @@ export default function MessagesInboxPage() {
         {loading && <p className="text-sm text-gray-400 dark:text-slate-500 py-4 text-center">{t.loading}</p>}
         {!loading && error && <p className="text-sm text-red-400 dark:text-red-300 py-4 text-center">{t.error}</p>}
         {!loading && !error && (items?.length ?? 0) === 0 && (
-          <div className="text-center py-8">
+          <div className="text-center py-8 flex flex-col items-center">
+            <Mascot who="lexo" pose="bekliyor" size=88 className="mb-2" />
             <p className="text-sm text-gray-400 dark:text-slate-500">{t.empty}</p>
             <p className="text-xs text-gray-300 dark:text-slate-600 mt-1">{t.emptySub}</p>
           </div>

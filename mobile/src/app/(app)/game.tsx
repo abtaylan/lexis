@@ -19,6 +19,7 @@ import { Card } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
 import { AdBanner } from '@/components/ads/AdBanner';
 import { RewardedAdButton } from '@/components/ads/RewardedAdButton';
+import { LexoLexaMascot } from '@/components/LexoLexaMascot';
 import { onRoundCompleted } from '@/lib/adsManager';
 import { ARABIC_KEYBOARD_ROWS, getKeyboardRowsForLanguage, isLetterGuessSupported } from '@/constants/keyboards';
 
@@ -1416,7 +1417,8 @@ export default function GameScreen() {
     const xp = finishResult?.xp_earned ?? xpEarned;
     return (
       <CenterScreen>
-        <Text style={styles.emoji}>🏆</Text>
+        {/* Sonuç ekranı: başarıya göre Lexo sevinir ya da Lexa düşünür. */}
+        <LexoLexaMascot who={total > 0 && correct / total >= 0.6 ? 'lexo' : 'lexa'} pose={total > 0 && correct / total >= 0.6 ? 'mutlu' : 'dusunuyor'} size={110} style={{ marginBottom: spacing.sm }} />
         <Title c={c}>{gt.doneTitle}</Title>
         <Subtitle c={c}>{gt.doneScoreTpl.replace('{correct}', String(correct)).replace('{total}', String(total))}</Subtitle>
         <Card style={{ backgroundColor: c.accentSoft, borderColor: c.accentSoft, alignItems: 'center', marginTop: spacing.md, marginBottom: spacing.lg }}>

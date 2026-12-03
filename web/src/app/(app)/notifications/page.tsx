@@ -12,6 +12,7 @@ import { useEffect, useState } from 'react';
 import { Bell, CheckCheck, Flame, MessageCircle, Trophy, UserPlus } from 'lucide-react';
 import { notificationsApi } from '@/lib/api';
 import { useLocale, type Locale } from '@/lib/i18n';
+import { Mascot } from '@/components/Mascot';
 import type { Notification } from '@/types';
 
 const L: Record<Locale, Record<string, string>> = {
@@ -167,7 +168,8 @@ export default function NotificationsPage() {
         {loading && <p className="text-sm text-gray-400 dark:text-slate-500 py-4 text-center">{t.loading}</p>}
         {!loading && error && <p className="text-sm text-red-400 dark:text-red-300 py-4 text-center">{t.error}</p>}
         {!loading && !error && (items?.length ?? 0) === 0 && (
-          <div className="text-center py-8">
+          <div className="text-center py-8 flex flex-col items-center">
+            <Mascot who="lexa" pose="bekliyor" size=88 className="mb-2" />
             <p className="text-sm text-gray-400 dark:text-slate-500">{t.empty}</p>
             <p className="text-xs text-gray-300 dark:text-slate-600 mt-1">{t.emptySub}</p>
           </div>

@@ -667,7 +667,8 @@ export default function DashboardPage() {
           className="rounded-2xl border px-4 py-3 flex items-center justify-between"
           style={{ background: 'linear-gradient(to right, #FAEEDA, #FAF0E0)', borderColor: '#FAC775' }}
         >
-          <div>
+          <Mascot who="lexa" pose="mutlu" size={44} className="mr-3 flex-shrink-0" />
+          <div className="flex-1">
             <p className="text-sm font-medium" style={{ color: '#854F0B' }}>
               {stats!.current_streak} {t('streakActive')}
             </p>

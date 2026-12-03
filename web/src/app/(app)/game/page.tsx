@@ -7,7 +7,6 @@ import {
   CheckCircle2,
   XCircle,
   Loader2,
-  Trophy,
   RotateCcw,
   Gamepad2,
   Sparkles,
@@ -42,6 +41,7 @@ import {
 import { useLocale, type Locale } from '@/lib/i18n';
 import { useAuth } from '@/store/auth';
 import { WeakDifficultyCard } from '@/components/layout/WeakDifficultyCard';
+import { Mascot } from '@/components/Mascot';
 
 type Strings = {
   pageTitle: string;
@@ -3238,9 +3238,12 @@ export default function GamePage() {
     return (
       <div className="p-6 flex flex-col items-center justify-center min-h-[70vh]">
         <div className="bg-white dark:bg-slate-900 rounded-2xl border border-gray-100 dark:border-slate-800 shadow-sm p-10 flex flex-col items-center gap-5 w-full max-w-sm text-center">
-          <div className="w-16 h-16 rounded-2xl flex items-center justify-center bg-[#EAF3DE]">
-            <Trophy className="w-8 h-8 text-[#3B6D11]" />
-          </div>
+          {/* Sonuç ekranı: başarıya göre Lexo sevinir ya da Lexa düşünür. */}
+          <Mascot
+            who={total > 0 && correct / total >= 0.6 ? 'lexo' : 'lexa'}
+            pose={total > 0 && correct / total >= 0.6 ? 'mutlu' : 'dusunuyor'}
+            size={110}
+          />
           <div>
             <p className="text-2xl font-bold text-gray-900 dark:text-slate-100">{t.doneTitle}</p>
             <p className="text-sm text-gray-500 dark:text-slate-400 mt-1">
