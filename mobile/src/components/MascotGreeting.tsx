@@ -6,7 +6,8 @@
 // olarak geçiyor.
 import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
-import { Mascot, type MascotMood } from './Mascot';
+import { type MascotMood } from './Mascot';
+import { LexoMascot } from './LexoMascot';
 import { useLocale } from '@/i18n';
 import { useThemeColors } from '@/hooks/useThemeColors';
 import { radius, spacing } from '@/constants/theme';
@@ -66,7 +67,7 @@ export function MascotGreeting({ streak, todayAdded, dailyGoal }: MascotGreeting
 
   return (
     <View style={[styles.wrap, { backgroundColor: c.surface, borderColor: c.border }]}>
-      <Mascot mood={mood} size={48} />
+      <LexoMascot mood={mood} size={52} />
       <View style={[styles.bubble, { backgroundColor: c.background }]}>
         <Text style={{ color: c.text, fontSize: 13, lineHeight: 18 }}>{message}</Text>
       </View>
