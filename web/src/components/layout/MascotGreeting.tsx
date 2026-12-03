@@ -7,7 +7,8 @@
 // GET /stats çağrısının tekrarını önlemek için).
 'use client';
 
-import { Mascot, type MascotMood } from './Mascot';
+import { type MascotMood } from './Mascot';
+import { LexoMascot } from './LexoMascot';
 import { useLocale, type Locale } from '@/lib/i18n';
 
 interface MascotGreetingProps {
@@ -64,7 +65,7 @@ export function MascotGreeting({ streak, todayAdded, dailyGoal }: MascotGreeting
 
   return (
     <div className="rounded-2xl border border-gray-100 dark:border-slate-800 bg-white dark:bg-slate-900 px-4 py-3 flex items-center gap-3">
-      <Mascot mood={mood} size={52} className="shrink-0" />
+      <LexoMascot mood={mood} size={56} className="shrink-0" />
       <div className="relative flex-1 rounded-2xl rounded-tl-sm bg-gray-50 dark:bg-slate-800/70 px-3.5 py-2.5">
         <p className="text-sm text-gray-700 dark:text-slate-200 leading-snug">{message}</p>
       </div>
