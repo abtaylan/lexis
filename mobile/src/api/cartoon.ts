@@ -368,3 +368,25 @@ export const CARTOON_STRINGS: Record<string, Record<string, string>> = {
   },
 };
 export function cartoonT(locale: string) { return CARTOON_STRINGS[locale] ?? CARTOON_STRINGS.en; }
+
+// ── Hikâye yapısı (4 Aralık 2026): Hikâye 1 = S1–S9, Hikâye 2 "Kutsal Yolculuk" = S10–S18 ──
+export const SEASONS_PER_STORY = 9;
+export const storyOfSeason = (season: number) => (season <= SEASONS_PER_STORY ? 0 : 1);
+
+export const CARTOON_STORY: Record<string, { storyWord: string; story1: string; story2: string; meta: string; soon: string; soonStory: string }> = {
+  tr: { storyWord: 'HİKÂYE', story1: 'Lexo\'nun Hikâyesi', story2: 'Kutsal Yolculuk', meta: '9 sezon · 90 bölüm', soon: 'YAKINDA', soonStory: 'Bu hikâye çok yakında başlıyor!' },
+  en: { storyWord: 'STORY', story1: 'Lexo\'s Story', story2: 'The Holy Journey', meta: '9 seasons · 90 episodes', soon: 'COMING SOON', soonStory: 'This story is starting very soon!' },
+  de: { storyWord: 'GESCHICHTE', story1: 'Lexos Geschichte', story2: 'Die Heilige Reise', meta: '9 Staffeln · 90 Folgen', soon: 'BALD', soonStory: 'Diese Geschichte startet sehr bald!' },
+  fr: { storyWord: 'HISTOIRE', story1: 'L\'histoire de Lexo', story2: 'Le Voyage sacré', meta: '9 saisons · 90 épisodes', soon: 'BIENTÔT', soonStory: 'Cette histoire commence très bientôt !' },
+  es: { storyWord: 'HISTORIA', story1: 'La historia de Lexo', story2: 'El viaje sagrado', meta: '9 temporadas · 90 episodios', soon: 'PRÓXIMAMENTE', soonStory: '¡Esta historia empieza muy pronto!' },
+  it: { storyWord: 'STORIA', story1: 'La storia di Lexo', story2: 'Il viaggio sacro', meta: '9 stagioni · 90 episodi', soon: 'PRESTO', soonStory: 'Questa storia inizia prestissimo!' },
+  pt: { storyWord: 'HISTÓRIA', story1: 'A história de Lexo', story2: 'A jornada sagrada', meta: '9 temporadas · 90 episódios', soon: 'EM BREVE', soonStory: 'Esta história começa em breve!' },
+  nl: { storyWord: 'VERHAAL', story1: 'Het verhaal van Lexo', story2: 'De heilige reis', meta: '9 seizoenen · 90 afleveringen', soon: 'BINNENKORT', soonStory: 'Dit verhaal begint heel binnenkort!' },
+  ru: { storyWord: 'ИСТОРИЯ', story1: 'История Lexo', story2: 'Священное путешествие', meta: '9 сезонов · 90 серий', soon: 'СКОРО', soonStory: 'Эта история начнётся очень скоро!' },
+  ar: { storyWord: 'القصة', story1: 'حكاية Lexo', story2: 'الرحلة المقدّسة', meta: '9 مواسم · 90 حلقة', soon: 'قريبًا', soonStory: 'هذه القصة تبدأ قريبًا جدًا!' },
+  ja: { storyWord: '物語', story1: 'Lexoの物語', story2: '聖なる旅', meta: '9シーズン・90話', soon: '近日公開', soonStory: 'このお話はもうすぐ始まります！' },
+  ko: { storyWord: '이야기', story1: 'Lexo의 이야기', story2: '성스러운 여정', meta: '9시즌 · 90화', soon: '공개 예정', soonStory: '이 이야기가 곧 시작돼요!' },
+  zh: { storyWord: '故事', story1: 'Lexo的故事', story2: '神圣之旅', meta: '9季 · 90集', soon: '即将上线', soonStory: '这个故事马上就要开始了！' },
+};
+
+export function cartoonStoryT(locale: string) { return CARTOON_STORY[locale] ?? CARTOON_STORY.en; }

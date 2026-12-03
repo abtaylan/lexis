@@ -7,7 +7,7 @@ import { useState } from 'react';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { ArrowLeft, Check, Loader2, Play, Plus } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
-import { cartoonApi, cartoonT, youtubeId, type CartoonEpisode, type CartoonQuizResult } from '@/lib/cartoonApi';
+import { cartoonApi, cartoonT, cartoonStoryT, storyOfSeason, SEASONS_PER_STORY, youtubeId, type CartoonEpisode, type CartoonQuizResult } from '@/lib/cartoonApi';
 import { Mascot } from '@/components/Mascot';
 
 const PRIMARY = '#378ADD';
@@ -17,6 +17,8 @@ export default function LexoLexaPage() {
   const { locale } = useLocale();
   const s = cartoonT(locale);
   const [openId, setOpenId] = useState<string | null>(null);
+  const st = cartoonStoryT(locale);
+  const [storySel, setStorySel] = useState<number | null>(null);
   const [seasonSel, setSeasonSel] = useState<number | null>(null);
 
   const list = useQuery({ queryKey: ['cartoon-episodes'], queryFn: cartoonApi.list });
@@ -25,10 +27,16 @@ export default function LexoLexaPage() {
 
   const items = list.data?.items ?? [];
   const latest = items[0];
-  // Sezon sekmeleri: yayındaki sezonlar (yeniden eskiye); varsayılan en yeni sezon.
-  const seasons = Array.from(new Set(items.map((e) => e.season))).sort((a, b) => b - a);
-  const season = seasonSel ?? seasons[0];
+  // Hikâye (1: S1–S9, 2: S10–S18) -> sezon sekmeleri (hepsi gösterilir, yayında olmayanlar soluk) -> bölümler.
+  const published = new Set(items.map((e) => e.season));
+  const story = storySel ?? (latest ? storyOfSeason(latest.season) : 0);
+  const storyStart = story * SEASONS_PER_STORY + 1;
+  const storySeasons = Array.from({ length: SEASONS_PER_STORY }, (_, k) => storyStart + k);
+  const newestInStory = [...storySeasons].reverse().find((n) => published.has(n));
+  const season = seasonSel !== null && storySeasons.includes(seasonSel) ? seasonSel : (newestInStory ?? storyStart);
   const seasonItems = items.filter((e) => e.season === season);
+  const storyHasEpisodes = storySeasons.some((n) => published.has(n));
+  const pickStory = (i: number) => { setStorySel(i); setSeasonSel(null); };
 
   return (
     <div className="max-w-2xl mx-auto space-y-5 pb-10">
@@ -62,27 +70,68 @@ export default function LexoLexaPage() {
       {items.length > 0 && (
         <>
           <p className="text-xs font-bold tracking-wider text-gray-400">{s.all.toUpperCase()}</p>
-          <div className="flex flex-wrap gap-2">
-            {seasons.map((n) => {
-              const active = n === season;
+          <div className="grid grid-cols-2 gap-3">
+            {[0, 1].map((i) => {
+              const active = story === i;
+              const hasEps = i === 0 ? true : items.some((e) => storyOfSeason(e.season) === 1);
               return (
                 <button
-                  key={n}
-                  onClick={() => setSeasonSel(n)}
-                  className={`px-4 py-1.5 rounded-full text-sm font-semibold border transition ${
-                    active ? 'text-white border-transparent' : 'bg-white dark:bg-slate-900 text-gray-600 dark:text-slate-300 border-gray-200 dark:border-slate-700 hover:border-gray-300'
+                  key={i}
+                  onClick={() => pickStory(i)}
+                  aria-pressed={active}
+                  className={`text-left rounded-2xl border p-3.5 transition ${
+                    active ? 'border-transparent text-white shadow-md' : 'bg-white dark:bg-slate-900 border-gray-200 dark:border-slate-700 hover:border-gray-300'
                   }`}
                   style={active ? { background: `linear-gradient(120deg, ${PRIMARY}, ${ACCENT})` } : undefined}
                 >
-                  {s.season} {n}
+                  <span className={`block text-[11px] font-bold tracking-wider ${active ? 'text-white/80' : 'text-gray-400'}`}>
+                    {st.storyWord} {i + 1}{hasEps ? '' : ` · ${st.soon}`}
+                  </span>
+                  <span className={`block text-base font-extrabold leading-tight mt-1 ${active ? '' : 'text-gray-900 dark:text-white'}`}>{i === 0 ? st.story1 : st.story2}</span>
+                  <span className={`block text-xs mt-0.5 ${active ? 'text-white/80' : 'text-gray-500 dark:text-slate-400'}`}>{st.meta}</span>
                 </button>
               );
             })}
           </div>
-          <p className="text-xs text-gray-400">{s.season} {season} · {seasonItems.length} {s.ep.toLowerCase()}</p>
-          <div className="space-y-3">
-            {seasonItems.map((ep) => <EpisodeCard key={ep.id} ep={ep} s={s} onOpen={() => setOpenId(ep.id)} />)}
+
+          <div className="flex flex-wrap gap-2">
+            {storySeasons.map((n) => {
+              const active = n === season;
+              const has = published.has(n);
+              return (
+                <button
+                  key={n}
+                  onClick={() => has && setSeasonSel(n)}
+                  disabled={!has}
+                  aria-pressed={active}
+                  aria-label={`${s.season} ${n}`}
+                  className={`min-w-[46px] px-3 py-1.5 rounded-full text-sm font-semibold border transition ${
+                    active ? 'text-white border-transparent'
+                    : has ? 'bg-white dark:bg-slate-900 text-gray-600 dark:text-slate-300 border-gray-200 dark:border-slate-700 hover:border-gray-300'
+                    : 'bg-transparent text-gray-300 dark:text-slate-600 border-dashed border-gray-200 dark:border-slate-800 cursor-default'
+                  }`}
+                  style={active ? { background: `linear-gradient(120deg, ${PRIMARY}, ${ACCENT})` } : undefined}
+                >
+                  S{n}
+                </button>
+              );
+            })}
           </div>
+
+          {storyHasEpisodes ? (
+            <>
+              <p className="text-xs text-gray-400">{s.season} {season} · {seasonItems.length} {s.ep.toLowerCase()}</p>
+              <div className="space-y-3">
+                {seasonItems.map((ep) => <EpisodeCard key={ep.id} ep={ep} s={s} onOpen={() => setOpenId(ep.id)} />)}
+              </div>
+            </>
+          ) : (
+            <div className="text-center py-8 rounded-2xl border border-dashed border-gray-200 dark:border-slate-700">
+              <Mascot who="lexa" pose="mutlu" size={96} className="mx-auto" />
+              <p className="text-sm font-semibold text-gray-700 dark:text-slate-200 mt-2">{st.story2}</p>
+              <p className="text-sm text-gray-500 dark:text-slate-400 mt-1">{st.soonStory}</p>
+            </div>
+          )}
         </>
       )}
     </div>
