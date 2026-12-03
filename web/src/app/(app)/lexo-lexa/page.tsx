@@ -1,0 +1,225 @@
+'use client';
+
+// app/(app)/lexo-lexa/page.tsx — "Lexo & Lexa" bölüm ekranı (3 Aralık 2026).
+// Liste -> bölüm detayı (YouTube'da izle, kelimeler + "listeme ekle", mini quiz).
+// Quiz bölüm başına İLK tamamlamada XP + "Lexo & Lexa Hayranı" rozeti verir.
+import { useState } from 'react';
+import { useRouter } from 'next/navigation';
+import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
+import { ArrowLeft, Check, Loader2, Play, Plus } from 'lucide-react';
+import { useLocale } from '@/lib/i18n';
+import { cartoonApi, cartoonT, youtubeId, type CartoonEpisode, type CartoonQuizResult } from '@/lib/cartoonApi';
+import { Mascot } from '@/components/Mascot';
+
+const PRIMARY = '#378ADD';
+const ACCENT = '#534AB7';
+
+export default function LexoLexaPage() {
+  const router = useRouter();
+  const { locale } = useLocale();
+  const s = cartoonT(locale);
+  const [openId, setOpenId] = useState<string | null>(null);
+
+  const list = useQuery({ queryKey: ['cartoon-episodes'], queryFn: cartoonApi.list });
+
+  if (openId) return <EpisodeView id={openId} onBack={() => setOpenId(null)} />;
+
+  const items = list.data?.items ?? [];
+  const latest = items[0];
+
+  return (
+    <div className="max-w-2xl mx-auto space-y-5 pb-10">
+      <button onClick={() => router.back()} className="flex items-center gap-1 text-sm text-gray-500 dark:text-slate-400">
+        <ArrowLeft size={16} /> {s.back}
+      </button>
+
+      <div className="flex items-center gap-3">
+        <div className="flex -space-x-3">
+          <Mascot who="lexo" pose="merhaba" size={64} />
+          <Mascot who="lexa" pose="mutlu" size={64} />
+        </div>
+        <div>
+          <h1 className="text-2xl font-extrabold text-gray-900 dark:text-white">{s.title}</h1>
+          <p className="text-sm text-gray-500 dark:text-slate-400">{s.subtitle}</p>
+        </div>
+      </div>
+
+      {list.isLoading && <div className="flex items-center gap-2 text-sm text-gray-400"><Loader2 className="animate-spin" size={16} /> {s.loading}</div>}
+      {list.isError && <p className="text-sm text-red-500">{s.error}</p>}
+
+      {!list.isLoading && !list.isError && items.length === 0 && (
+        <div className="text-center py-10">
+          <Mascot who="lexo" pose="uykulu" size={120} className="mx-auto" />
+          <p className="text-sm text-gray-500 dark:text-slate-400 mt-3">{s.empty}</p>
+        </div>
+      )}
+
+      {latest && (
+        <>
+          <p className="text-xs font-bold tracking-wider text-gray-400">{s.latest.toUpperCase()}</p>
+          <EpisodeCard ep={latest} s={s} featured onOpen={() => setOpenId(latest.id)} />
+        </>
+      )}
+      {items.length > 1 && (
+        <>
+          <p className="text-xs font-bold tracking-wider text-gray-400">{s.all.toUpperCase()}</p>
+          <div className="space-y-3">
+            {items.slice(1).map((ep) => <EpisodeCard key={ep.id} ep={ep} s={s} onOpen={() => setOpenId(ep.id)} />)}
+          </div>
+        </>
+      )}
+    </div>
+  );
+}
+
+function EpisodeCard({ ep, s, featured, onOpen }: { ep: CartoonEpisode; s: Record<string, string>; featured?: boolean; onOpen: () => void }) {
+  return (
+    <button
+      onClick={onOpen}
+      className="w-full text-left rounded-2xl border border-gray-100 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm hover:shadow-md transition p-4 flex items-center gap-3"
+      style={featured ? { borderColor: `${PRIMARY}66` } : undefined}
+    >
+      <div className="w-12 h-12 rounded-xl flex items-center justify-center text-white font-bold flex-shrink-0" style={{ background: `linear-gradient(120deg, ${PRIMARY}, ${ACCENT})` }}>
+        <Play size={20} fill="currentColor" />
+      </div>
+      <div className="flex-1 min-w-0">
+        <p className="text-[11px] text-gray-400">{s.season} {ep.season} · {s.ep} {ep.episode} · {ep.level}</p>
+        <p className="text-sm font-semibold text-gray-900 dark:text-slate-100 truncate">{ep.title}</p>
+        {featured && ep.summary && <p className="text-xs text-gray-500 dark:text-slate-400 mt-1 line-clamp-2">{ep.summary}</p>}
+        <p className="text-xs text-gray-400 mt-1">{ep.word_count} {s.words}{ep.quiz_done ? ` · ✅ ${ep.quiz_score}/${ep.quiz_total}` : ''}</p>
+      </div>
+    </button>
+  );
+}
+
+function EpisodeView({ id, onBack }: { id: string; onBack: () => void }) {
+  const { locale } = useLocale();
+  const s = cartoonT(locale);
+  const qc = useQueryClient();
+  const [quizOpen, setQuizOpen] = useState(false);
+  const [toast, setToast] = useState<string | null>(null);
+
+  const q = useQuery({ queryKey: ['cartoon-episode', id], queryFn: () => cartoonApi.get(id) });
+  const add = useMutation({
+    mutationFn: (wordId: string) => cartoonApi.addWord(id, wordId),
+    onSuccess: () => { setToast(s.addedToast); qc.invalidateQueries({ queryKey: ['cartoon-episode', id] }); setTimeout(() => setToast(null), 2000); },
+  });
+
+  if (q.isLoading) return <div className="flex items-center gap-2 text-sm text-gray-400"><Loader2 className="animate-spin" size={16} /> {s.loading}</div>;
+  if (q.isError || !q.data) return <p className="text-sm text-red-500">{s.error}</p>;
+  const { episode, words, completion, can_add_words } = q.data;
+  const vid = youtubeId(episode.youtube_url);
+
+  return (
+    <div className="max-w-2xl mx-auto space-y-5 pb-10">
+      <button onClick={onBack} className="flex items-center gap-1 text-sm text-gray-500 dark:text-slate-400"><ArrowLeft size={16} /> {s.back}</button>
+      <div>
+        <p className="text-xs text-gray-400">{s.season} {episode.season} · {s.ep} {episode.episode} · {episode.level}</p>
+        <h1 className="text-xl font-extrabold text-gray-900 dark:text-white">{episode.title}</h1>
+        {episode.summary && <p className="text-sm text-gray-500 dark:text-slate-400 mt-1">{episode.summary}</p>}
+      </div>
+
+      {vid ? (
+        <div className="mx-auto rounded-2xl overflow-hidden bg-black" style={{ width: 'min(100%, 270px)', aspectRatio: '9 / 16' }}>
+          <iframe src={`https://www.youtube.com/embed/${vid}`} title={episode.title} className="w-full h-full" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowFullScreen />
+        </div>
+      ) : null}
+      {episode.youtube_url && (
+        <a href={episode.youtube_url} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 rounded-full font-bold text-sm py-3 text-white" style={{ background: `linear-gradient(120deg, ${PRIMARY}, ${ACCENT})` }}>
+          <Play size={16} fill="currentColor" /> {s.watch}
+        </a>
+      )}
+
+      <div className="rounded-2xl border border-gray-100 dark:border-slate-800 bg-white dark:bg-slate-900 p-4">
+        <p className="text-sm font-bold text-gray-800 dark:text-slate-200 mb-3">{s.wordsTitle}</p>
+        <ul className="space-y-3">
+          {words.map((w) => (
+            <li key={w.id} className="flex items-center gap-3">
+              <div className="flex-1 min-w-0">
+                <p className="text-sm font-semibold text-gray-900 dark:text-slate-100">{w.word}</p>
+                <p className="text-xs text-gray-500 dark:text-slate-400">{w.definition}</p>
+              </div>
+              {can_add_words && (w.in_my_list ? (
+                <span className="flex items-center gap-1 text-xs text-emerald-600"><Check size={14} /> {s.added}</span>
+              ) : (
+                <button onClick={() => add.mutate(w.id)} disabled={add.isPending} className="flex items-center gap-1 text-xs font-medium px-3 py-1.5 rounded-lg text-white disabled:opacity-60" style={{ background: PRIMARY }}>
+                  <Plus size={14} /> {s.addToList}
+                </button>
+              ))}
+            </li>
+          ))}
+        </ul>
+        {!can_add_words && <p className="text-xs text-gray-400 mt-3">{s.enOnly}</p>}
+      </div>
+
+      <button onClick={() => setQuizOpen(true)} className="w-full rounded-full font-bold text-sm py-3 border-2" style={{ borderColor: ACCENT, color: ACCENT }}>
+        {completion ? `${s.retryQuiz} (${completion.score}/${completion.total})` : s.startQuiz}
+      </button>
+
+      {toast && <div className="fixed bottom-6 left-1/2 -translate-x-1/2 bg-gray-900 text-white text-sm px-4 py-2 rounded-full shadow-lg">{toast}</div>}
+      {quizOpen && <QuizModal episodeId={id} onClose={() => { setQuizOpen(false); qc.invalidateQueries({ queryKey: ['cartoon-episode', id] }); qc.invalidateQueries({ queryKey: ['cartoon-episodes'] }); qc.invalidateQueries({ queryKey: ['xp-summary'] }); }} />}
+    </div>
+  );
+}
+
+function QuizModal({ episodeId, onClose }: { episodeId: string; onClose: () => void }) {
+  const { locale } = useLocale();
+  const s = cartoonT(locale);
+  const [idx, setIdx] = useState(0);
+  const [answers, setAnswers] = useState<Record<string, string>>({});
+  const [result, setResult] = useState<CartoonQuizResult | null>(null);
+  const q = useQuery({ queryKey: ['cartoon-quiz', episodeId], queryFn: () => cartoonApi.quiz(episodeId), staleTime: 0, gcTime: 0 });
+  const submit = useMutation({
+    mutationFn: () => cartoonApi.submitQuiz(episodeId, Object.entries(answers).map(([word_id, definition]) => ({ word_id, definition }))),
+    onSuccess: setResult,
+  });
+  const questions = q.data?.questions ?? [];
+  const cur = questions[idx];
+
+  return (
+    <div className="fixed inset-0 z-[70] flex items-center justify-center bg-black/60 p-4" onClick={onClose}>
+      <div className="w-full max-w-md rounded-3xl bg-white dark:bg-slate-900 p-6 max-h-[90vh] overflow-y-auto" onClick={(e) => e.stopPropagation()}>
+        {q.isLoading && <Loader2 className="animate-spin mx-auto" />}
+        {result ? (
+          <div className="text-center space-y-3">
+            <Mascot who={result.score === result.total ? 'lexa' : 'lexo'} pose={result.score === result.total ? 'mutlu' : 'dusunuyor'} size={110} className="mx-auto" />
+            <p className="text-2xl font-extrabold text-gray-900 dark:text-white">{s.score}: {result.score}/{result.total}</p>
+            {result.xp_gained > 0 && <p className="text-sm font-semibold" style={{ color: PRIMARY }}>+{result.xp_gained} {s.xpGained}</p>}
+            {result.new_badge && <p className="text-sm font-semibold" style={{ color: ACCENT }}>🎬 {s.badgeGained}</p>}
+            <ul className="text-left text-sm space-y-1 pt-2">
+              {questions.map((qq) => (
+                <li key={qq.word_id} className={result.results[qq.word_id] ? 'text-emerald-600' : 'text-red-500'}>
+                  {result.results[qq.word_id] ? '✓' : '✗'} <b>{qq.word}</b> — {result.correct_definitions[qq.word_id]}
+                </li>
+              ))}
+            </ul>
+            <button onClick={onClose} className="w-full rounded-full font-bold text-sm py-3 text-white" style={{ background: PRIMARY }}>{s.close}</button>
+          </div>
+        ) : cur ? (
+          <div className="space-y-4">
+            <p className="text-xs text-gray-400">{idx + 1}/{questions.length} · {s.quizTitle}</p>
+            <p className="text-3xl font-extrabold text-center text-gray-900 dark:text-white">{cur.word}</p>
+            <div className="space-y-2">
+              {cur.options.map((o) => {
+                const picked = answers[cur.word_id] === o;
+                return (
+                  <button key={o} onClick={() => setAnswers((a) => ({ ...a, [cur.word_id]: o }))}
+                    className="w-full text-left text-sm rounded-xl border-2 px-4 py-3 transition"
+                    style={{ borderColor: picked ? ACCENT : 'rgba(148,163,184,0.35)', background: picked ? `${ACCENT}14` : 'transparent' }}>
+                    {o}
+                  </button>
+                );
+              })}
+            </div>
+            <button
+              disabled={!answers[cur.word_id] || submit.isPending}
+              onClick={() => (idx + 1 < questions.length ? setIdx(idx + 1) : submit.mutate())}
+              className="w-full rounded-full font-bold text-sm py-3 text-white disabled:opacity-50" style={{ background: PRIMARY }}>
+              {idx + 1 < questions.length ? s.next : s.finish}
+            </button>
+          </div>
+        ) : null}
+      </div>
+    </div>
+  );
+}

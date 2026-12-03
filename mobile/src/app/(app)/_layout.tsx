@@ -232,6 +232,7 @@ export default function AppTabsLayout() {
           Artık sekme yok; dashboard'daki "Görsel Tara"nın yanındaki kutucuktan
           açılıyor (bkz. dashboard.tsx) ve exam-prep.tsx'teki bağlantıdan. */}
       <Tabs.Screen name="exam-tactics" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="lexo-lexa" options={{ href: null, headerShown: false }} />
     </Tabs>
   );
 }

@@ -11,6 +11,7 @@ from app.api.routes import (
     cron,
     crossword,
     custom_leagues,
+    cartoon,
     daily_challenge,
     dictionary,
     duels,
@@ -98,6 +99,8 @@ app.include_router(grammar.router, prefix="/api/v1/grammar", tags=["Grammar"])
 app.include_router(leagues.router, prefix="/api/v1/leagues", tags=["Leagues"])
 # V2 Faz 3c — görev haritası, sunucu taraflı ilerleme (bkz. quests.py modül docstring'i).
 app.include_router(quests.router, prefix="/api/v1/quests", tags=["Quests"])
+# Lexo & Lexa çizgi film entegrasyonu (3 Aralık 2026)
+app.include_router(cartoon.router, prefix="/api/v1/cartoon", tags=["Cartoon"])
 # V2 Faz 3d — B2B/kurumsal ligler, en dusuk oncelik (bkz. organizations.py modül docstring'i).
 app.include_router(organizations.router, prefix="/api/v1/organizations", tags=["Organizations"])
 app.include_router(referrals.router, prefix="/api/v1/referrals", tags=["Referrals"])

@@ -10,6 +10,7 @@
 import { useEffect, useState } from 'react';
 import { X, Play } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
+import { Mascot } from '@/components/Mascot';
 import { LEXO_LEXA_STRINGS, LEXO_LEXA_YOUTUBE_URL } from '@/lib/lexoLexaAnnounceStrings';
 
 const SEEN_KEY = 'lexis_lexo_lexa_announce_v1_seen';
@@ -66,6 +67,7 @@ export function LexoLexaAnnounceModal() {
         </button>
 
         <div className="px-7 pt-8 pb-7 text-center">
+          <div className="flex justify-center -space-x-4 mb-3"><Mascot who="lexo" pose="merhaba" size={84} /><Mascot who="lexa" pose="mutlu" size={84} /></div>
           <span
             className="inline-block text-[11px] font-bold tracking-wider rounded-full px-3 py-1 mb-4"
             style={{ color: PRIMARY, background: `${PRIMARY}1f`, border: `1px solid ${PRIMARY}59` }}

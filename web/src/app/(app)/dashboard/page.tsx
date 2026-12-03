@@ -18,6 +18,8 @@ import { CefrBadge } from '@/components/layout/CefrBadge';
 import { DailyWordCard } from '@/components/layout/DailyWordCard';
 import { WordOfTheDayCard } from '@/components/layout/WordOfTheDayCard';
 import { MascotGreeting } from '@/components/layout/MascotGreeting';
+import { Mascot } from '@/components/Mascot';
+import { cartoonT } from '@/lib/cartoonApi';
 import { OnboardingTour } from '@/components/layout/OnboardingTour';
 import type { Stats, Word, DailyProgress, Language, UserLanguage, ConversationItem, StudyProgram } from '@/types';
 
@@ -831,6 +833,13 @@ export default function DashboardPage() {
             iconBg: '#E1F5EE', iconColor: '#0F6E56',
             href: '/words',
           },
+          {
+            label: cartoonT(locale).tile,
+            sub: cartoonT(locale).tileSub,
+            icon: <Mascot who="lexo" pose="merhaba" size={26} />,
+            iconBg: '#EEEDFE', iconColor: '#534AB7',
+            href: '/lexo-lexa',
+          },
         ].map(({ label, sub, icon, iconBg, iconColor, href }) => (
           <button
             key={label}
@@ -857,7 +866,8 @@ export default function DashboardPage() {
           className="rounded-2xl border px-4 py-3 flex items-center justify-between"
           style={{ background: '#E6F1FB', borderColor: '#B5D4F4' }}
         >
-          <div>
+          <Mascot who="lexo" pose="bekliyor" size={44} className="mr-3 flex-shrink-0" />
+          <div className="flex-1">
             <p className="text-sm font-medium" style={{ color: '#185FA5' }}>
               {dueWords.length} {t('dueTimeLabel')}
             </p>

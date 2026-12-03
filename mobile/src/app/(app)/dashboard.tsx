@@ -26,6 +26,8 @@ import { StudyProgramCard } from '@/components/StudyProgramCard';
 import { LevelGoalCard } from '@/components/LevelGoalCard';
 import { DailyWordCard } from '@/components/DailyWordCard';
 import { MascotGreeting } from '@/components/MascotGreeting';
+import { LexoTileIcon } from '@/components/LexoLexaMascot';
+import { cartoonT } from '@/api/cartoon';
 import { OnboardingTour } from '@/components/OnboardingTour';
 import { FeatureAnnounceModal } from '@/components/FeatureAnnounceModal';
 import { ReviewPromptModal } from '@/components/ReviewPromptModal';
@@ -650,6 +652,15 @@ export default function DashboardScreen() {
               onPress={() => router.push('/(app)/exam-tactics')}
               bg={c.successSoft}
               fg={c.success}
+            />
+            {/* "Lexo & Lexa" çizgi film bölümü (3 Aralık 2026): bölüm listesi,
+                bölüm kelimeleri + listeme ekle, mini quiz (bkz. lexo-lexa.tsx). */}
+            <ActionTile
+              icon={LexoTileIcon}
+              label={cartoonT(locale).tile}
+              onPress={() => router.push('/(app)/lexo-lexa')}
+              bg={c.primarySoft}
+              fg={c.primary}
             />
             {/* "Çengel Bulmaca" dashboard kısayolu 20 Kasım 2026'da
                 kaldırıldı (kullanıcı isteği): ayrı bir özellikmiş gibi

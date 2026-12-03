@@ -89,6 +89,8 @@ XPSourceType = Literal[
     # daily_challenge_service.py'nin guess_letter()'inda, gunun kelimesi
     # ILK KEZ tamamlaninca (o gun icin ikinci kez verilmez) cagrilir.
     "daily_word_challenge",
+    # Lexo & Lexa bölüm quizi (3 Aralık 2026) — api/routes/cartoon.py, bölüm başına İLK tamamlamada.
+    "cartoon_quiz",
     # "Roleplay/diyalog botu" (24 Eylul 2026 ilk surum; 25 Kasim 2026'da
     # dallanan diyalog agacina gecis) -- roleplay_service.py'nin
     # choose_option()'inda, oturum senaryonun DOGAL SONUNA ulastiginda
@@ -193,6 +195,7 @@ XP_AMOUNTS: dict[str, int] = {
     "duel_participation": 8,
     "duel_win": 20,
     "quest_complete": 20,
+    "cartoon_quiz": 10,
     # Referral: davet eden 30 (yüksek değerli, seyrek bir aksiyon — leaderboard_
     # reward/duel_win'in (20) biraz üstü), davet edilen 15 (game_wordle (15)
     # ile aynı, bir "hoş geldin" bonusu). process_referral_rewards.py bu iki
