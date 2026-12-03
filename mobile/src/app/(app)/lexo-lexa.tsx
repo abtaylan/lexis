@@ -5,7 +5,7 @@ import React, { useState } from 'react';
 import { ActivityIndicator, Alert, Linking, Modal, Pressable, ScrollView, Text, View } from 'react-native';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { useLocale } from '@/i18n';
-import { cartoonApi, cartoonT, type CartoonEpisode, type CartoonQuizResult } from '@/api/cartoon';
+import { cartoonApi, cartoonT, cartoonStoryT, storyOfSeason, SEASONS_PER_STORY, type CartoonEpisode, type CartoonQuizResult } from '@/api/cartoon';
 import { useThemeColors } from '@/hooks/useThemeColors';
 import { radius, spacing } from '@/constants/theme';
 import { ScreenContainer } from '@/components/ui/ScreenContainer';
@@ -19,15 +19,24 @@ export default function LexoLexaScreen() {
   const s = cartoonT(locale);
   const c = useThemeColors();
   const [openId, setOpenId] = useState<string | null>(null);
+  const st = cartoonStoryT(locale);
+  const [storySel, setStorySel] = useState<number | null>(null);
   const [seasonSel, setSeasonSel] = useState<number | null>(null);
   const list = useQuery({ queryKey: ['cartoon-episodes'], queryFn: cartoonApi.list });
 
   if (openId) return <EpisodeView id={openId} onBack={() => setOpenId(null)} />;
   const items = list.data?.items ?? [];
-  // Sezon sekmeleri: yayındaki sezonlar (yeniden eskiye); varsayılan en yeni sezon.
-  const seasons = Array.from(new Set(items.map((e) => e.season))).sort((a, b) => b - a);
-  const season = seasonSel ?? seasons[0];
+  // Hikâye (1: S1–S9, 2: S10–S18) -> sezon sekmeleri (hepsi gösterilir, yayında olmayanlar soluk) -> bölümler.
+  const published = new Set(items.map((e) => e.season));
+  const story = storySel ?? (items[0] ? storyOfSeason(items[0].season) : 0);
+  const storyStart = story * SEASONS_PER_STORY + 1;
+  const storySeasons = Array.from({ length: SEASONS_PER_STORY }, (_, k) => storyStart + k);
+  const newestInStory = [...storySeasons].reverse().find((n) => published.has(n));
+  const season = seasonSel !== null && storySeasons.includes(seasonSel) ? seasonSel : (newestInStory ?? storyStart);
   const seasonItems = items.filter((e) => e.season === season);
+  const storyHasEpisodes = storySeasons.some((n) => published.has(n));
+  const story2HasEpisodes = items.some((e) => storyOfSeason(e.season) === 1);
+  const pickStory = (i: number) => { setStorySel(i); setSeasonSel(null); };
 
   return (
     <ScreenContainer>
@@ -54,31 +63,69 @@ export default function LexoLexaScreen() {
         </View>
       ) : (
         <View style={{ marginTop: spacing.lg }}>
-          <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: spacing.sm }}>
-            {seasons.map((n) => {
-              const active = n === season;
+          <View style={{ flexDirection: 'row', gap: spacing.sm }}>
+            {[0, 1].map((i) => {
+              const active = story === i;
+              const hasEps = i === 0 ? true : story2HasEpisodes;
               return (
                 <Pressable
-                  key={n}
-                  onPress={() => setSeasonSel(n)}
+                  key={i}
+                  onPress={() => pickStory(i)}
                   style={{
-                    paddingHorizontal: spacing.md, paddingVertical: 8, borderRadius: radius.full, borderWidth: 1,
+                    flex: 1, padding: spacing.md, borderRadius: radius.lg, borderWidth: 1,
                     borderColor: active ? c.primary : c.border, backgroundColor: active ? c.primary : c.surface,
                   }}
                 >
-                  <Text style={{ color: active ? '#FFFFFF' : c.textSecondary, fontWeight: '700', fontSize: 13 }}>{s.season} {n}</Text>
+                  <Text style={{ fontSize: 10, fontWeight: '700', letterSpacing: 0.6, color: active ? '#FFFFFFCC' : c.textMuted }}>
+                    {st.storyWord} {i + 1}{hasEps ? '' : ` · ${st.soon}`}
+                  </Text>
+                  <Text style={{ fontSize: 15, fontWeight: '800', marginTop: 2, color: active ? '#FFFFFF' : c.text }}>{i === 0 ? st.story1 : st.story2}</Text>
+                  <Text style={{ fontSize: 11, marginTop: 2, color: active ? '#FFFFFFCC' : c.textMuted }}>{st.meta}</Text>
+                </Pressable>
+              );
+            })}
+          </View>
+
+          <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: spacing.sm }} style={{ marginTop: spacing.md }}>
+            {storySeasons.map((n) => {
+              const active = n === season;
+              const has = published.has(n);
+              return (
+                <Pressable
+                  key={n}
+                  disabled={!has}
+                  onPress={() => setSeasonSel(n)}
+                  accessibilityLabel={`${s.season} ${n}`}
+                  style={{
+                    minWidth: 46, alignItems: 'center', paddingHorizontal: spacing.md, paddingVertical: 8, borderRadius: radius.full, borderWidth: 1,
+                    borderStyle: has ? 'solid' : 'dashed', opacity: has ? 1 : 0.45,
+                    borderColor: active ? c.primary : c.border, backgroundColor: active ? c.primary : c.surface,
+                  }}
+                >
+                  <Text style={{ color: active ? '#FFFFFF' : c.textSecondary, fontWeight: '700', fontSize: 13 }}>S{n}</Text>
                 </Pressable>
               );
             })}
           </ScrollView>
-          <Text style={{ fontSize: 12, color: c.textMuted, marginTop: spacing.sm, marginBottom: spacing.sm }}>
-            {s.season} {season} · {seasonItems.length} {s.ep.toLowerCase()}
-          </Text>
-          <View style={{ gap: spacing.sm }}>
-            {seasonItems.map((ep) => (
-              <EpisodeRow key={ep.id} ep={ep} s={s} latest={ep.id === items[0]?.id} onOpen={() => setOpenId(ep.id)} />
-            ))}
-          </View>
+
+          {storyHasEpisodes ? (
+            <>
+              <Text style={{ fontSize: 12, color: c.textMuted, marginTop: spacing.sm, marginBottom: spacing.sm }}>
+                {s.season} {season} · {seasonItems.length} {s.ep.toLowerCase()}
+              </Text>
+              <View style={{ gap: spacing.sm }}>
+                {seasonItems.map((ep) => (
+                  <EpisodeRow key={ep.id} ep={ep} s={s} latest={ep.id === items[0]?.id} onOpen={() => setOpenId(ep.id)} />
+                ))}
+              </View>
+            </>
+          ) : (
+            <View style={{ alignItems: 'center', marginTop: spacing.lg, padding: spacing.lg, borderRadius: radius.lg, borderWidth: 1, borderStyle: 'dashed', borderColor: c.border }}>
+              <Mascot who="lexa" pose="mutlu" size={90} />
+              <Text style={{ fontWeight: '700', color: c.text, marginTop: spacing.sm }}>{st.story2}</Text>
+              <Text style={{ color: c.textMuted, marginTop: 4, textAlign: 'center' }}>{st.soonStory}</Text>
+            </View>
+          )}
         </View>
       )}
     </ScreenContainer>
