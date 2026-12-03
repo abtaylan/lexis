@@ -29,6 +29,8 @@ export const GAMES: GameMeta[] = [
   { id: 'kitchen', route: '/(app)/lexo-kitchen', emoji: '🍲', from: '#1F8C80', section: 'words', who: 'lexa', pose: 'mutlu', name: 'kitchenName', desc: 'kitchenDesc' },
   { id: 'memory', route: '/(app)/lexo-memory', emoji: '🃏', from: '#D97706', section: 'words', who: 'lexo', pose: 'dusunuyor', name: 'memoryName', desc: 'memoryDesc' },
   { id: 'hat', route: '/(app)/lexo-hat', emoji: '🎩', from: '#BE185D', section: 'words', who: 'lexa', pose: 'merhaba', name: 'hatName', desc: 'hatDesc' },
+  { id: 'search', route: '/(app)/lexo-search', emoji: '🔎', from: '#0369A1', section: 'words', who: 'lexo', pose: 'dusunuyor', name: 'searchName', desc: 'searchDesc' },
+  { id: 'spell', route: '/(app)/lexo-spell', emoji: '⌨️', from: '#4D7C0F', section: 'words', who: 'lexa', pose: 'mutlu', name: 'spellName', desc: 'spellDesc' },
   { id: 'balloon', route: '/(app)/lexo-balloon', emoji: '🎈', from: '#E11D48', section: 'speed', who: 'lexa', pose: 'mutlu', name: 'balloonName', desc: 'balloonDesc' },
   { id: 'train', route: '/(app)/lexo-train', emoji: '🚂', from: '#1D4ED8', section: 'speed', who: 'lexo', pose: 'merhaba', name: 'trainName', desc: 'trainDesc' },
   { id: 'rain', route: '/(app)/lexo-rain', emoji: '🌧️', from: '#0E7490', section: 'speed', who: 'lexo', pose: 'bekliyor', name: 'rainName', desc: 'rainDesc' },
@@ -56,9 +58,50 @@ export function scramble(word: string): string[] {
   return letters.reverse();
 }
 
+export interface GridWord { word: string; cells: [number, number][] }
+/** Kelime Avı tablosu: kelimeleri →, ↓, ↘ yönlerinde yerleştirir, kalan hücreleri rastgele harfle doldurur. */
+export function buildGrid(words: string[], size = 9): { grid: string[][]; placed: GridWord[] } {
+  const grid: (string | null)[][] = Array.from({ length: size }, () => Array(size).fill(null));
+  const dirs: [number, number][] = [[0, 1], [1, 0], [1, 1]];
+  const placed: GridWord[] = [];
+  for (const raw of words) {
+    const w = raw.toUpperCase();
+    if (w.length > size) continue;
+    for (let t = 0; t < 120; t++) {
+      const [dr, dc] = dirs[Math.floor(Math.random() * dirs.length)];
+      const r0 = Math.floor(Math.random() * size);
+      const c0 = Math.floor(Math.random() * size);
+      const r1 = r0 + dr * (w.length - 1);
+      const c1 = c0 + dc * (w.length - 1);
+      if (r1 >= size || c1 >= size) continue;
+      const cells: [number, number][] = [];
+      let ok = true;
+      for (let i = 0; i < w.length; i++) {
+        const r = r0 + dr * i; const c = c0 + dc * i;
+        if (grid[r][c] !== null && grid[r][c] !== w[i]) { ok = false; break; }
+        cells.push([r, c]);
+      }
+      if (!ok) continue;
+      cells.forEach(([r, c], i) => { grid[r][c] = w[i]; });
+      placed.push({ word: raw, cells });
+      break;
+    }
+  }
+  const abc = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+  return { grid: grid.map((row) => row.map((ch) => ch ?? abc[Math.floor(Math.random() * 26)])), placed };
+}
+/** İki hücre arasındaki düz çizgi (yatay/dikey/çapraz); değilse null. */
+export function lineCells(a: [number, number], b: [number, number]): [number, number][] | null {
+  const dr = b[0] - a[0]; const dc = b[1] - a[1];
+  if (!(dr === 0 || dc === 0 || Math.abs(dr) === Math.abs(dc))) return null;
+  const n = Math.max(Math.abs(dr), Math.abs(dc)) + 1;
+  const sr = Math.sign(dr); const sc = Math.sign(dc);
+  return Array.from({ length: n }, (_, i) => [a[0] + sr * i, a[1] + sc * i] as [number, number]);
+}
+
 type Str = Record<string, string>;
 const TR: Str = {
-  hubTitle: 'Lexo & Lexa Oyunları', hubSub: 'Çizgi filmdeki kelimelerle 10 oyun.',
+  hubTitle: 'Lexo & Lexa Oyunları', hubSub: 'Çizgi filmdeki kelimelerle 12 oyun.',
   treasureName: 'Hazine Avı', treasureDesc: 'Lexo ile kazı yap: doğru anlamı bul, hazineyi çıkar!',
   kitchenName: "Lexa'nın Mutfağı", kitchenDesc: 'Tarifteki kelimeyi harflerden hazırla, yemeği pişir!',
   play: 'Oyna', back: 'Oyunlara dön', error: 'Bir şeyler ters gitti, tekrar dene.',
@@ -85,6 +128,10 @@ const TR: Str = {
   orderStory: 'Cümleleri hikâyedeki sıraya diz', check: 'Kontrol et', showAnswer: 'Cevabı göster', reset: 'Sıfırla',
   storyOk: 'Doğru sıra!', storyNo: 'Henüz değil, tekrar dene.', noStory: 'Hikâye oyunu için yayınlanmış bir bölüm lazım.',
   listenSoon: 'Dinle ve Bul, Telaffuz bölümüyle birlikte geliyor.', start: 'Başla', ready: 'Hazır mısın?',
+  searchName: 'Kelime Avı', searchDesc: 'Harf tablosunda saklanan kelimeleri bul.',
+  spellName: 'Yazım Ustası', spellDesc: 'Anlamı oku, kelimeyi doğru yaz.',
+  searchDone: 'Hepsini buldun!', spellDone: 'Yazım ustası oldun!',
+  searchHint: 'Kelimenin ilk ve son harfine dokun.', found: 'Bulundu', typeIt: 'Kelimeyi yaz…', hintBtn: 'İpucu', hintsUsed: 'ipucu', lettersCount: 'harf',
 };
 const EN: Str = {
   hubTitle: 'Lexo & Lexa Games', hubSub: 'Fun games with the words from the episodes.',
@@ -114,5 +161,9 @@ const EN: Str = {
   orderStory: 'Put the lines in story order', check: 'Check', showAnswer: 'Show answer', reset: 'Reset',
   storyOk: 'Right order!', storyNo: 'Not yet, try again.', noStory: 'The story game needs a published episode.',
   listenSoon: 'Listen & Find is coming with the Pronunciation section.', start: 'Start', ready: 'Ready?',
+  searchName: 'Word Search', searchDesc: 'Find the words hidden in the letter grid.',
+  spellName: 'Spelling Pro', spellDesc: 'Read the meaning, spell the word.',
+  searchDone: 'You found them all!', spellDone: 'Spelling pro!',
+  searchHint: 'Tap the first and the last letter of a word.', found: 'Found', typeIt: 'Type the word…', hintBtn: 'Hint', hintsUsed: 'hints', lettersCount: 'letters',
 };
 export function gamesT(locale: string): Str { return locale === 'tr' ? TR : EN; }
