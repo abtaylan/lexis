@@ -11,14 +11,12 @@ import { AppDownload } from '@/components/AppDownload';
 import { Faq } from '@/components/Faq';
 import { Cta } from '@/components/Cta';
 import { Footer } from '@/components/Footer';
-import { getLatestEpisodeId } from '@/lib/latestEpisode';
 
 // Lexo & Lexa bölümündeki video, yayındaki en son bölüme otomatik güncellenir
 // (10 dk önbellek; backend'e ulaşılamazsa ilk bölüm gösterilir).
 export const revalidate = 600;
 
-export default async function HomePage() {
-  const latestEpisodeId = await getLatestEpisodeId();
+export default function HomePage() {
   return (
     <>
       <Header />
@@ -26,7 +24,7 @@ export default async function HomePage() {
         <Hero />
         <Features />
         <Games />
-        <LexoLexa episodeId={latestEpisodeId} />
+        <LexoLexa />
         <ExamPrep />
         <MoreFeatures />
         <Showcase />
