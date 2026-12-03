@@ -88,6 +88,43 @@ async def public_latest_episode():
     return res.data[0]
 
 
+@router.get("/game/rounds")
+async def game_rounds(count: int = 6, current_user=Depends(get_current_user)):
+    """Lexo & Lexa oyunları (Hazine Avı / Lexa'nın Mutfağı) için tur listesi:
+    yayındaki bölümlerin kelimelerinden rastgele `count` kelime; her tur için
+    doğru tanım + 2 yanıltıcı tanım (seçenekler karışık). Kelime sayısı 3'ten
+    azsa boş liste döner (oyun "yakında" gösterir)."""
+    count = max(3, min(count, 10))
+    eps = (
+        supabase_admin.table("cartoon_episodes").select("id").eq("is_published", True).execute()
+    ).data or []
+    if not eps:
+        return {"rounds": []}
+    rows = (
+        supabase_admin.table("cartoon_episode_words")
+        .select("id, word, definition")
+        .in_("episode_id", [e["id"] for e in eps])
+        .execute()
+    ).data or []
+    seen: set[str] = set()
+    words = []
+    for r in rows:
+        key = r["word"].strip().lower()
+        if key and key not in seen:
+            seen.add(key)
+            words.append(r)
+    if len(words) < 3:
+        return {"rounds": []}
+    picked = random.sample(words, min(count, len(words)))
+    rounds = []
+    for w in picked:
+        others = [x["definition"] for x in words if x["definition"] != w["definition"]]
+        options = random.sample(others, min(2, len(others))) + [w["definition"]]
+        random.shuffle(options)
+        rounds.append({"word_id": w["id"], "word": w["word"].strip(), "definition": w["definition"], "options": options})
+    return {"rounds": rounds}
+
+
 @router.get("/episodes")
 async def list_episodes(current_user=Depends(get_current_user)):
     eps = (
