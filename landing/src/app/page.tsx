@@ -7,6 +7,7 @@ import { ExamPrep } from '@/components/ExamPrep';
 import { MoreFeatures } from '@/components/MoreFeatures';
 import { Showcase } from '@/components/Showcase';
 import { HowItWorks } from '@/components/HowItWorks';
+import { AppDownload } from '@/components/AppDownload';
 import { Faq } from '@/components/Faq';
 import { Cta } from '@/components/Cta';
 import { Footer } from '@/components/Footer';
@@ -30,6 +31,7 @@ export default async function HomePage() {
         <MoreFeatures />
         <Showcase />
         <HowItWorks />
+        <AppDownload />
         <Faq />
         <Cta />
       </main>
