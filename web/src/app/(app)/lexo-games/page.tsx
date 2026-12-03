@@ -4,8 +4,9 @@
 // Kompakt kart ızgarası, bölümlere ayrılmış (kelime / hız / cümle-hikâye). Oyun
 // listesi `GAMES` (lib/lexoGames.ts) içinden gelir; yeni oyun = oraya bir satır.
 import Link from 'next/link';
+import { useQuery } from '@tanstack/react-query';
 import { useLocale } from '@/lib/i18n';
-import { GAMES, gamesT, type GameSection } from '@/lib/lexoGames';
+import { GAMES, gamesT, lexoGamesApi, type GameSection } from '@/lib/lexoGames';
 import { Mascot } from '@/components/Mascot';
 import { GameStyles } from '@/components/lexo/GameStyles';
 
@@ -18,6 +19,9 @@ const SECTIONS: { id: GameSection; key: string; icon: string }[] = [
 export default function LexoGamesHub() {
   const { locale } = useLocale();
   const g = gamesT(locale);
+  const status = useQuery({ queryKey: ['lexo-game-status'], queryFn: () => lexoGamesApi.status(), staleTime: 30_000 });
+  const streak = status.data?.streak ?? 0;
+  const done = status.data?.daily_done ?? false;
   return (
     <div className="max-w-3xl mx-auto space-y-6 pb-10">
       <GameStyles />
@@ -29,6 +33,18 @@ export default function LexoGamesHub() {
         <h1 className="mt-1 text-2xl font-extrabold text-gray-900 dark:text-white">{g.hubTitle}</h1>
         <p className="text-sm text-gray-500 dark:text-slate-400">{g.hubSub}</p>
       </div>
+
+      <Link href="/lexo-games/daily" className="block rounded-2xl p-4 text-white shadow-md hover:shadow-lg transition" style={{ background: 'linear-gradient(120deg,#F59E0B,#EF4444 60%,#BE185D)' }}>
+        <div className="flex items-center gap-3">
+          <span className="text-4xl lx-float">🔥</span>
+          <div className="flex-1 min-w-0">
+            <p className="text-base font-extrabold leading-tight">{g.dailyName}</p>
+            <p className="text-xs text-white/90">{done ? g.todayDone : g.dailyDesc}</p>
+            {streak > 0 && <p className="text-xs font-bold mt-0.5">{g.streakDays.replace('{n}', String(streak))}</p>}
+          </div>
+          <span className="rounded-full bg-white/95 px-3 py-1 text-xs font-bold whitespace-nowrap" style={{ color: '#9A3412' }}>{done ? g.dailyDone.split('!')[0] : `${g.play} ▶`}</span>
+        </div>
+      </Link>
 
       {SECTIONS.map((sec) => {
         const items = GAMES.filter((x) => x.section === sec.id);

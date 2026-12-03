@@ -90,7 +90,7 @@ export default function TrainGame() {
         </>
       )}
       {phase === 'over' && (
-        <ResultCard g={g} emoji="🚉" title={g.trainDone} lines={[`✅ ${right}  ·  ❌ ${wrong}`, `${g.best}: ${best}`]} gradient="linear-gradient(120deg,#3B82F6,#1D4ED8)" onAgain={() => { setPhase('ready'); setSession((s) => s + 1); }} />
+        <ResultCard g={g} emoji="🚉" title={g.trainDone} lines={[`✅ ${right}  ·  ❌ ${wrong}`, `${g.best}: ${best}`]} gradient="linear-gradient(120deg,#3B82F6,#1D4ED8)" onAgain={() => { setPhase('ready'); setSession((s) => s + 1); }} game="train" score={Math.min(right, 20)} total={20} />
       )}
     </GameFrame>
   );

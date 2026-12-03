@@ -70,7 +70,7 @@ export default function HatGame() {
           )}
         </>
       ) : (
-        <ResultCard g={g} emoji="🎩" title={g.hatDone} lines={[g.score.replace('{c}', String(solved)).replace('{t}', String(words.length))]} gradient="linear-gradient(120deg,#EC4899,#BE185D)" onAgain={again} />
+        <ResultCard g={g} emoji="🎩" title={g.hatDone} lines={[g.score.replace('{c}', String(solved)).replace('{t}', String(words.length))]} gradient="linear-gradient(120deg,#EC4899,#BE185D)" onAgain={again} game="hat" score={solved} total={words.length} />
       )}
     </GameFrame>
   );

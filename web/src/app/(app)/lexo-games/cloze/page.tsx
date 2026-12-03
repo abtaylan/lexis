@@ -56,7 +56,7 @@ export default function ClozeGame() {
           )}
         </>
       ) : (
-        <ResultCard g={g} emoji="📝" title={g.clozeDone} lines={[g.score.replace('{c}', String(score)).replace('{t}', String(rounds.length))]} gradient="linear-gradient(120deg,#10B981,#047857)" onAgain={again} />
+        <ResultCard g={g} emoji="📝" title={g.clozeDone} lines={[g.score.replace('{c}', String(score)).replace('{t}', String(rounds.length))]} gradient="linear-gradient(120deg,#10B981,#047857)" onAgain={again} game="cloze" score={score} total={rounds.length} />
       )}
     </GameFrame>
   );

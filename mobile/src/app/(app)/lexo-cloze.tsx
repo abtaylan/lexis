@@ -60,7 +60,7 @@ export default function ClozeScreen() {
           ) : null}
         </View>
       ) : (
-        <ResultCard g={g} emoji="📝" title={g.clozeDone} lines={[g.score.replace('{c}', String(score)).replace('{t}', String(rounds.length))]} color="#047857" onAgain={again} />
+        <ResultCard g={g} emoji="📝" title={g.clozeDone} lines={[g.score.replace('{c}', String(score)).replace('{t}', String(rounds.length))]} color="#047857" onAgain={again} game="cloze" score={score} total={rounds.length} />
       )}
     </GameFrame>
   );

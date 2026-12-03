@@ -11,6 +11,7 @@ import { useLocale } from '@/lib/i18n';
 import { gamesT, lexoGamesApi, scramble } from '@/lib/lexoGames';
 import { Mascot } from '@/components/Mascot';
 import { GameStyles } from '@/components/lexo/GameStyles';
+import { RewardLine } from '@/components/lexo/GameFrame';
 
 const TOTAL = 6;
 const DISHES = ['🍲', '🍝', '🥘', '🍛', '🍜', '🥗'];
@@ -140,6 +141,7 @@ export default function LexaKitchen() {
           <h2 className="text-2xl font-extrabold text-gray-900 dark:text-white">{g.kitchenDone}</h2>
           <p className="text-lg">{DISHES.slice(0, cooked).join(' ')}</p>
           <p className="text-sm text-gray-500 dark:text-slate-400">{g.score.replace('{c}', String(cooked)).replace('{t}', String(rounds.length))}</p>
+          <RewardLine g={g} game="kitchen" score={cooked} total={rounds.length} />
           <button onClick={again} className="w-full rounded-2xl py-3 text-sm font-bold text-white" style={{ background: 'linear-gradient(120deg,#2FB8A8,#1F8C80)' }}>{g.again}</button>
           <Link href="/lexo-games" className="block text-sm text-gray-500 dark:text-slate-400 py-1">{g.back}</Link>
         </div>

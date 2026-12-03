@@ -91,6 +91,9 @@ XPSourceType = Literal[
     "daily_word_challenge",
     # Lexo & Lexa bölüm quizi (3 Aralık 2026) — api/routes/cartoon.py, bölüm başına İLK tamamlamada.
     "cartoon_quiz",
+    # Lexo & Lexa oyunları (4 Aralık 2026): sıradan oyun (günlük sınırlı) ve Günlük Macera (günde 1).
+    "cartoon_game",
+    "cartoon_daily",
     # "Roleplay/diyalog botu" (24 Eylul 2026 ilk surum; 25 Kasim 2026'da
     # dallanan diyalog agacina gecis) -- roleplay_service.py'nin
     # choose_option()'inda, oturum senaryonun DOGAL SONUNA ulastiginda
@@ -196,6 +199,8 @@ XP_AMOUNTS: dict[str, int] = {
     "duel_win": 20,
     "quest_complete": 20,
     "cartoon_quiz": 10,
+    "cartoon_game": 2,
+    "cartoon_daily": 10,
     # Referral: davet eden 30 (yüksek değerli, seyrek bir aksiyon — leaderboard_
     # reward/duel_win'in (20) biraz üstü), davet edilen 15 (game_wordle (15)
     # ile aynı, bir "hoş geldin" bonusu). process_referral_rewards.py bu iki

@@ -71,7 +71,7 @@ export default function SpellGame() {
           )}
         </>
       ) : (
-        <ResultCard g={g} emoji="🏅" title={g.spellDone} lines={[g.score.replace('{c}', String(score)).replace('{t}', String(words.length)), `💡 ${hintTotal} ${g.hintsUsed}`]} gradient="linear-gradient(120deg,#84CC16,#4D7C0F)" onAgain={again} />
+        <ResultCard g={g} emoji="🏅" title={g.spellDone} lines={[g.score.replace('{c}', String(score)).replace('{t}', String(words.length)), `💡 ${hintTotal} ${g.hintsUsed}`]} gradient="linear-gradient(120deg,#84CC16,#4D7C0F)" onAgain={again} game="spell" score={score} total={words.length} />
       )}
     </GameFrame>
   );

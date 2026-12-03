@@ -10,7 +10,17 @@ export interface ClozeRound { id: string; sentence: string; full: string; answer
 export interface StoryGame { title: string; season: number; episode: number; items: { id: string; text: string }[]; answer: string[] }
 export interface ListenRound { id: string; answer: string; tts_text: string; audio_url: string | null; options: string[] }
 
+
+export interface DailyQuestion { id: string; kind: 'meaning' | 'cloze'; word?: string; sentence?: string; options: string[] }
+export interface DailyState { day: string; done: boolean; streak: number; result: { score: number; total: number; xp: number; streak: number } | null; questions: DailyQuestion[] }
+export interface DailyResult { score: number; total: number; results: Record<string, boolean>; correct: Record<string, string>; first_time: boolean; xp_gained: number; streak: number; new_badge: boolean }
+export interface GameStatus { daily_done: boolean; streak: number }
+
 export const lexoGamesApi = {
+  status: async () => (await api.get<GameStatus>('/cartoon/game/status')).data,
+  daily: async () => (await api.get<DailyState>('/cartoon/game/daily')).data,
+  submitDaily: async (answers: { id: string; answer: string }[]) => (await api.post<DailyResult>('/cartoon/game/daily', { answers })).data,
+  complete: async (game: string, score: number, total: number) => (await api.post<{ xp_gained: number; capped: boolean }>('/cartoon/game/complete', { game, score, total })).data,
   rounds: async (count = 6) => (await api.get<{ rounds: GameRound[] }>('/cartoon/game/rounds', { params: { count } })).data.rounds,
   pool: async (count = 12) => (await api.get<{ words: PoolWord[] }>('/cartoon/game/pool', { params: { count } })).data.words,
   cloze: async (count = 6) => (await api.get<{ rounds: ClozeRound[] }>('/cartoon/game/cloze', { params: { count } })).data.rounds,
@@ -135,6 +145,10 @@ const TR: Str = {
   spellName: 'Yazım Ustası', spellDesc: 'Anlamı oku, kelimeyi doğru yaz.',
   searchDone: 'Hepsini buldun!', spellDone: 'Yazım ustası oldun!',
   searchHint: 'Kelimenin ilk ve son harfine dokun.', found: 'Bulundu', typeIt: 'Kelimeyi yaz…', hintBtn: 'İpucu', hintsUsed: 'ipucu', lettersCount: 'harf',
+  dailyName: 'Günlük Macera', dailyDesc: 'Her gün 5 yeni soru. Seriyi bozma!', streakDays: '{n} gün seri', startDaily: 'Maceraya başla',
+  dailyDone: 'Bugünün macerası tamam!', comeBack: 'Yarın yeni sorular seni bekliyor.', todayDone: 'Bugün tamamlandı ✓',
+  xpGained: '+{n} XP', xpCapped: 'Bugünkü oyun XP sınırı doldu.', newBadge: 'Yeni rozet kazandın!', question: 'Soru', sentenceQ: 'Eksik kelimeyi seç', meaningQ: 'Bu kelimenin anlamı?',
+  streakLine: 'Seri', todayScore: 'Bugünkü skor',
 };
 const EN: Str = {
   hubTitle: 'Lexo & Lexa Games', hubSub: 'Fun games with the words from the episodes.',
@@ -169,6 +183,10 @@ const EN: Str = {
   spellName: 'Spelling Pro', spellDesc: 'Read the meaning, spell the word.',
   searchDone: 'You found them all!', spellDone: 'Spelling pro!',
   searchHint: 'Tap the first and the last letter of a word.', found: 'Found', typeIt: 'Type the word…', hintBtn: 'Hint', hintsUsed: 'hints', lettersCount: 'letters',
+  dailyName: 'Daily Adventure', dailyDesc: '5 new questions every day. Keep your streak!', streakDays: '{n}-day streak', startDaily: 'Start the adventure',
+  dailyDone: "Today's adventure is done!", comeBack: 'New questions are waiting for you tomorrow.', todayDone: 'Done for today ✓',
+  xpGained: '+{n} XP', xpCapped: "Today's game XP limit is reached.", newBadge: 'You earned a new badge!', question: 'Question', sentenceQ: 'Pick the missing word', meaningQ: 'What does this word mean?',
+  streakLine: 'Streak', todayScore: "Today's score",
 };
 export const GAME_STRINGS: Partial<Record<Locale, Str>> = { tr: TR, en: EN };
 export function gamesT(locale: Locale): Str { return GAME_STRINGS[locale] ?? EN; }

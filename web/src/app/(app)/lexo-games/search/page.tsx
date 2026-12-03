@@ -70,7 +70,7 @@ export default function SearchGame() {
           </div>
         </>
       )}
-      {done && <ResultCard g={g} emoji="🔎" title={g.searchDone} lines={[`${found.length}/${data!.words.length}`]} gradient="linear-gradient(120deg,#0EA5E9,#0369A1)" onAgain={again} />}
+      {done && <ResultCard g={g} emoji="🔎" title={g.searchDone} lines={[`${found.length}/${data!.words.length}`]} gradient="linear-gradient(120deg,#0EA5E9,#0369A1)" onAgain={again} game="search" score={found.length} total={data!.words.length} />}
     </GameFrame>
   );
 }

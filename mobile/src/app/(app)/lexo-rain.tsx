@@ -98,7 +98,7 @@ export default function RainScreen() {
         </View>
       ) : null}
       {phase === 'over' ? (
-        <ResultCard g={g} emoji="🌈" title={g.rainDone} lines={[`${g.gameOver} ✅ ${score}`]} color="#0E7490" onAgain={() => { setPhase('ready'); setSession((s) => s + 1); }} />
+        <ResultCard g={g} emoji="🌈" title={g.rainDone} lines={[`${g.gameOver} ✅ ${score}`]} color="#0E7490" onAgain={() => { setPhase('ready'); setSession((s) => s + 1); }} game="rain" score={Math.min(score, 15)} total={15} />
       ) : null}
     </GameFrame>
   );

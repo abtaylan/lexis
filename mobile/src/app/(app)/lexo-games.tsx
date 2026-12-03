@@ -4,6 +4,7 @@
 import React from 'react';
 import { Pressable, Text, View } from 'react-native';
 import { useRouter } from 'expo-router';
+import { useQuery } from '@tanstack/react-query';
 import { useLocale } from '@/i18n';
 import { useThemeColors } from '@/hooks/useThemeColors';
 import { radius, spacing } from '@/constants/theme';
@@ -11,7 +12,7 @@ import { ScreenContainer } from '@/components/ui/ScreenContainer';
 import { ScreenNavBar } from '@/components/ui/ScreenNavBar';
 import { AnimatedMascot } from '@/components/lexo/AnimatedMascot';
 import { LexoLexaMascot } from '@/components/LexoLexaMascot';
-import { GAMES, gamesT, type GameSection } from '@/api/lexoGames';
+import { GAMES, gamesT, lexoGamesApi, type GameSection } from '@/api/lexoGames';
 
 const SECTIONS: { id: GameSection; key: string; icon: string }[] = [
   { id: 'words', key: 'secWords', icon: '🔤' },
@@ -24,6 +25,9 @@ export default function LexoGamesHub() {
   const { locale } = useLocale();
   const g = gamesT(locale);
   const c = useThemeColors();
+  const status = useQuery({ queryKey: ['lexo-game-status'], queryFn: () => lexoGamesApi.status(), staleTime: 30_000 });
+  const streak = status.data?.streak ?? 0;
+  const done = status.data?.daily_done ?? false;
   return (
     <ScreenContainer>
       <ScreenNavBar />
@@ -35,6 +39,18 @@ export default function LexoGamesHub() {
         <Text style={{ color: c.text, fontSize: 21, fontWeight: '800', marginTop: 4 }}>{g.hubTitle}</Text>
         <Text style={{ color: c.textMuted, fontSize: 12, marginTop: 2, textAlign: 'center' }}>{g.hubSub}</Text>
       </View>
+      <Pressable onPress={() => router.push('/(app)/lexo-daily' as never)}
+        style={{ backgroundColor: '#EA580C', borderRadius: radius.lg, padding: spacing.md, flexDirection: 'row', alignItems: 'center', gap: spacing.sm, marginBottom: spacing.md }}>
+        <Text style={{ fontSize: 34 }}>🔥</Text>
+        <View style={{ flex: 1 }}>
+          <Text style={{ color: '#FFFFFF', fontSize: 16, fontWeight: '800' }}>{g.dailyName}</Text>
+          <Text style={{ color: 'rgba(255,255,255,0.9)', fontSize: 11 }}>{done ? g.todayDone : g.dailyDesc}</Text>
+          {streak > 0 ? <Text style={{ color: '#FFFFFF', fontSize: 11, fontWeight: '800', marginTop: 2 }}>{g.streakDays.replace('{n}', String(streak))}</Text> : null}
+        </View>
+        <View style={{ backgroundColor: '#FFFFFF', borderRadius: radius.full, paddingHorizontal: 12, paddingVertical: 5 }}>
+          <Text style={{ color: '#9A3412', fontWeight: '800', fontSize: 12 }}>{done ? '✓' : `${g.play} ▶`}</Text>
+        </View>
+      </Pressable>
       {SECTIONS.map((sec) => (
         <View key={sec.id} style={{ marginBottom: spacing.md }}>
           <Text style={{ color: c.textMuted, fontSize: 11, fontWeight: '800', letterSpacing: 1, marginBottom: spacing.sm }}>{sec.icon} {g[sec.key].toUpperCase()}</Text>

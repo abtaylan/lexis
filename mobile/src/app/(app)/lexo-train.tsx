@@ -91,7 +91,7 @@ export default function TrainScreen() {
         </View>
       ) : null}
       {phase === 'over' ? (
-        <ResultCard g={g} emoji="🚉" title={g.trainDone} lines={[`✅ ${right}  ·  ❌ ${wrong}`, `${g.best}: ${best}`]} color="#1D4ED8" onAgain={() => { setPhase('ready'); setSession((s) => s + 1); }} />
+        <ResultCard g={g} emoji="🚉" title={g.trainDone} lines={[`✅ ${right}  ·  ❌ ${wrong}`, `${g.best}: ${best}`]} color="#1D4ED8" onAgain={() => { setPhase('ready'); setSession((s) => s + 1); }} game="train" score={Math.min(right, 20)} total={20} />
       ) : null}
     </GameFrame>
   );

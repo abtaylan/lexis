@@ -11,6 +11,7 @@ import { radius, spacing } from '@/constants/theme';
 import { ScreenContainer } from '@/components/ui/ScreenContainer';
 import { ScreenNavBar } from '@/components/ui/ScreenNavBar';
 import { Card } from '@/components/ui/Card';
+import { RewardLine } from '@/components/lexo/GameFrame';
 import { AnimatedMascot } from '@/components/lexo/AnimatedMascot';
 import { LexoLexaMascot } from '@/components/LexoLexaMascot';
 import { gamesT, lexoGamesApi, scramble } from '@/api/lexoGames';
@@ -144,6 +145,7 @@ export default function LexaKitchenScreen() {
           <Text style={{ fontSize: 22, fontWeight: '800', color: c.text }}>{g.kitchenDone}</Text>
           <Text style={{ fontSize: 20 }}>{DISHES.slice(0, cooked).join(' ')}</Text>
           <Text style={{ color: c.textMuted }}>{g.score.replace('{c}', String(cooked)).replace('{t}', String(rounds.length))}</Text>
+          <RewardLine g={g} game="kitchen" score={cooked} total={rounds.length} />
           <Pressable onPress={again} style={[tealBtn, { alignSelf: 'stretch', marginTop: spacing.sm }]}>
             <Text style={{ color: '#FFFFFF', fontWeight: '800' }}>{g.again}</Text>
           </Pressable>

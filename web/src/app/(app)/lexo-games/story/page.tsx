@@ -76,7 +76,7 @@ export default function StoryGame() {
               <button onClick={check} disabled={order.length !== story.answer.length} className="rounded-2xl py-3 text-sm font-bold text-white disabled:opacity-40" style={{ background: 'linear-gradient(120deg,#8B5CF6,#6D28D9)' }}>{g.check}</button>
             </div>
           ) : (
-            <ResultCard g={g} emoji={state === 'ok' ? '📖' : '👀'} title={state === 'ok' ? g.storyDone : g.showAnswer} lines={[]} gradient="linear-gradient(120deg,#8B5CF6,#6D28D9)" onAgain={again} />
+            <ResultCard g={g} emoji={state === 'ok' ? '📖' : '👀'} title={state === 'ok' ? g.storyDone : g.showAnswer} lines={[]} gradient="linear-gradient(120deg,#8B5CF6,#6D28D9)" onAgain={again} game="story" score={state === 'ok' ? 1 : 0} total={1} />
           )}
         </>
       )}

@@ -90,7 +90,7 @@ export default function BalloonScreen() {
           ) : null}
         </View>
       ) : (
-        <ResultCard g={g} emoji="🎈" title={g.balloonDone} lines={[g.score.replace('{c}', String(firstTry)).replace('{t}', String(rounds.length))]} color="#E11D48" onAgain={again} />
+        <ResultCard g={g} emoji="🎈" title={g.balloonDone} lines={[g.score.replace('{c}', String(firstTry)).replace('{t}', String(rounds.length))]} color="#E11D48" onAgain={again} game="balloon" score={firstTry} total={rounds.length} />
       )}
     </GameFrame>
   );

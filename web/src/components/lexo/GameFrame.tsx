@@ -2,10 +2,11 @@
 
 // components/lexo/GameFrame.tsx — Lexo & Lexa oyunları için ortak çerçeve ve sonuç kartı
 // (geri bağlantısı, başlık, yükleniyor/hata/boş durumları, tur sonu kartı).
-import type { ReactNode } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import Link from 'next/link';
 import { Loader2 } from 'lucide-react';
 import { Mascot } from '@/components/Mascot';
+import { lexoGamesApi } from '@/lib/lexoGames';
 import { GameStyles } from '@/components/lexo/GameStyles';
 
 type G = Record<string, string>;
@@ -28,8 +29,22 @@ export function GameFrame({ g, emoji, title, loading, error, empty, emptyText, c
   );
 }
 
-export function ResultCard({ g, emoji, title, lines, gradient, onAgain }: {
-  g: G; emoji: string; title: string; lines: string[]; gradient: string; onAgain: () => void;
+/** Tur bitince bir kez sunucuya bildirir ve kazanılan XP'yi gösterir (günlük sınır sunucuda). */
+export function RewardLine({ g, game, score, total }: { g: G; game: string; score: number; total: number }) {
+  const [res, setRes] = useState<{ xp_gained: number; capped: boolean } | null>(null);
+  const sent = useRef(false);
+  useEffect(() => {
+    if (sent.current || score <= 0) return;
+    sent.current = true;
+    lexoGamesApi.complete(game, score, total).then(setRes).catch(() => {});
+  }, [game, score, total]);
+  if (!res) return null;
+  if (res.xp_gained > 0) return <p className="lx-pop text-sm font-extrabold text-amber-500">⭐ {g.xpGained.replace('{n}', String(res.xp_gained))}</p>;
+  return res.capped ? <p className="text-xs text-gray-400">{g.xpCapped}</p> : null;
+}
+
+export function ResultCard({ g, emoji, title, lines, gradient, onAgain, game, score, total }: {
+  g: G; emoji: string; title: string; lines: string[]; gradient: string; onAgain: () => void; game?: string; score?: number; total?: number;
 }) {
   return (
     <div className="lx-pop rounded-3xl bg-white dark:bg-slate-900 border border-gray-100 dark:border-slate-800 shadow-sm p-6 text-center space-y-3">
@@ -40,6 +55,7 @@ export function ResultCard({ g, emoji, title, lines, gradient, onAgain }: {
       </div>
       <h2 className="text-2xl font-extrabold text-gray-900 dark:text-white">{title}</h2>
       {lines.map((l, i) => <p key={i} className="text-sm text-gray-500 dark:text-slate-400">{l}</p>)}
+      {game && score !== undefined && total !== undefined && <RewardLine g={g} game={game} score={score} total={total} />}
       <button onClick={onAgain} className="w-full rounded-2xl py-3 text-sm font-bold text-white" style={{ background: gradient }}>{g.again}</button>
       <Link href="/lexo-games" className="block text-sm text-gray-500 dark:text-slate-400 py-1">{g.back}</Link>
     </div>

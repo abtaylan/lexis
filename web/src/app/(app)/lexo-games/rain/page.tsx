@@ -81,7 +81,7 @@ export default function RainGame() {
         </>
       )}
       {phase === 'over' && (
-        <ResultCard g={g} emoji="🌈" title={g.rainDone} lines={[`${g.gameOver} ✅ ${score}`]} gradient="linear-gradient(120deg,#06B6D4,#0E7490)" onAgain={() => { setPhase('ready'); setSession((s) => s + 1); }} />
+        <ResultCard g={g} emoji="🌈" title={g.rainDone} lines={[`${g.gameOver} ✅ ${score}`]} gradient="linear-gradient(120deg,#06B6D4,#0E7490)" onAgain={() => { setPhase('ready'); setSession((s) => s + 1); }} game="rain" score={Math.min(score, 15)} total={15} />
       )}
     </GameFrame>
   );

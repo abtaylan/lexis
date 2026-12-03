@@ -11,6 +11,7 @@ import { radius, spacing } from '@/constants/theme';
 import { ScreenContainer } from '@/components/ui/ScreenContainer';
 import { ScreenNavBar } from '@/components/ui/ScreenNavBar';
 import { Card } from '@/components/ui/Card';
+import { RewardLine } from '@/components/lexo/GameFrame';
 import { AnimatedMascot } from '@/components/lexo/AnimatedMascot';
 import { LexoLexaMascot } from '@/components/LexoLexaMascot';
 import { gamesT, lexoGamesApi } from '@/api/lexoGames';
@@ -115,6 +116,7 @@ export default function TreasureHuntScreen() {
           <Text style={{ fontSize: 22, fontWeight: '800', color: c.text }}>{g.treasureDone}</Text>
           <Text style={{ fontSize: 18 }}>{'🪙'.repeat(score)}</Text>
           <Text style={{ color: c.textMuted }}>{g.score.replace('{c}', String(score)).replace('{t}', String(rounds.length))}</Text>
+          <RewardLine g={g} game="treasure" score={score} total={rounds.length} />
           <Pressable onPress={again} style={[primaryBtn, { alignSelf: 'stretch', marginTop: spacing.sm }]}>
             <Text style={{ color: '#FFFFFF', fontWeight: '800' }}>{g.again}</Text>
           </Pressable>

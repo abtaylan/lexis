@@ -235,6 +235,7 @@ export default function AppTabsLayout() {
       <Tabs.Screen name="lexo-lexa" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="lexo-lexa-hub" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="lexo-games" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="lexo-daily" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="lexo-treasure" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="lexo-kitchen" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="lexo-memory" options={{ href: null, headerShown: false }} />

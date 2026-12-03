@@ -75,7 +75,7 @@ export default function SpellScreen() {
           )}
         </View>
       ) : (
-        <ResultCard g={g} emoji="🏅" title={g.spellDone} lines={[g.score.replace('{c}', String(score)).replace('{t}', String(words.length)), `💡 ${hintTotal} ${g.hintsUsed}`]} color="#4D7C0F" onAgain={again} />
+        <ResultCard g={g} emoji="🏅" title={g.spellDone} lines={[g.score.replace('{c}', String(score)).replace('{t}', String(words.length)), `💡 ${hintTotal} ${g.hintsUsed}`]} color="#4D7C0F" onAgain={again} game="spell" score={score} total={words.length} />
       )}
     </GameFrame>
   );

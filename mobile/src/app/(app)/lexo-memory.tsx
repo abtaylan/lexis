@@ -71,7 +71,7 @@ export default function MemoryScreen() {
           </View>
         </View>
       ) : (
-        <ResultCard g={g} emoji={'⭐'.repeat(stars)} title={g.memoryDone} lines={[`${g.moves}: ${moves}`]} color="#D97706" onAgain={() => setSession((s) => s + 1)} />
+        <ResultCard g={g} emoji={'⭐'.repeat(stars)} title={g.memoryDone} lines={[`${g.moves}: ${moves}`]} color="#D97706" onAgain={() => setSession((s) => s + 1)} game="memory" score={stars} total={3} />
       )}
     </GameFrame>
   );

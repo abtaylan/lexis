@@ -1,5 +1,5 @@
 // src/components/lexo/GameFrame.tsx — Lexo & Lexa oyunları için ortak çerçeve, buton ve sonuç kartı.
-import React from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { ActivityIndicator, Pressable, Text, View, type ViewStyle } from 'react-native';
 import { useRouter } from 'expo-router';
 import { useThemeColors } from '@/hooks/useThemeColors';
@@ -9,6 +9,7 @@ import { ScreenNavBar } from '@/components/ui/ScreenNavBar';
 import { Card } from '@/components/ui/Card';
 import { AnimatedMascot } from '@/components/lexo/AnimatedMascot';
 import { LexoLexaMascot } from '@/components/LexoLexaMascot';
+import { lexoGamesApi } from '@/api/lexoGames';
 
 type G = Record<string, string>;
 
@@ -41,7 +42,22 @@ export function BigButton({ label, color, onPress, disabled, style }: { label: s
   );
 }
 
-export function ResultCard({ g, emoji, title, lines, color, onAgain }: { g: G; emoji: string; title: string; lines: string[]; color: string; onAgain: () => void }) {
+/** Tur bitince bir kez sunucuya bildirir ve kazanılan XP'yi gösterir (günlük sınır sunucuda). */
+export function RewardLine({ g, game, score, total }: { g: G; game: string; score: number; total: number }) {
+  const c = useThemeColors();
+  const [res, setRes] = useState<{ xp_gained: number; capped: boolean } | null>(null);
+  const sent = useRef(false);
+  useEffect(() => {
+    if (sent.current || score <= 0) return;
+    sent.current = true;
+    lexoGamesApi.complete(game, score, total).then(setRes).catch(() => {});
+  }, [game, score, total]);
+  if (!res) return null;
+  if (res.xp_gained > 0) return <Text style={{ color: '#F59E0B', fontWeight: '800' }}>⭐ {g.xpGained.replace('{n}', String(res.xp_gained))}</Text>;
+  return res.capped ? <Text style={{ color: c.textMuted, fontSize: 12 }}>{g.xpCapped}</Text> : null;
+}
+
+export function ResultCard({ g, emoji, title, lines, color, onAgain, game, score, total }: { g: G; emoji: string; title: string; lines: string[]; color: string; onAgain: () => void; game?: string; score?: number; total?: number }) {
   const c = useThemeColors();
   const router = useRouter();
   return (
@@ -53,6 +69,7 @@ export function ResultCard({ g, emoji, title, lines, color, onAgain }: { g: G; e
       </View>
       <Text style={{ fontSize: 22, fontWeight: '800', color: c.text, textAlign: 'center' }}>{title}</Text>
       {lines.map((l, i) => <Text key={i} style={{ color: c.textMuted }}>{l}</Text>)}
+      {game && score !== undefined && total !== undefined ? <RewardLine g={g} game={game} score={score} total={total} /> : null}
       <BigButton label={g.again} color={color} onPress={onAgain} style={{ alignSelf: 'stretch', marginTop: spacing.sm }} />
       <Pressable onPress={() => router.replace('/(app)/lexo-games' as never)}><Text style={{ color: c.textMuted, paddingVertical: 6 }}>{g.back}</Text></Pressable>
     </Card>

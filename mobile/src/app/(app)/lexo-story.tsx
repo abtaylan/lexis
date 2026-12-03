@@ -78,7 +78,7 @@ export default function StoryScreen() {
               <BigButton label={g.check} color="#6D28D9" onPress={check} disabled={order.length !== story.answer.length} style={{ flex: 1, paddingVertical: 12 }} />
             </View>
           ) : (
-            <ResultCard g={g} emoji={state === 'ok' ? '📖' : '👀'} title={state === 'ok' ? g.storyDone : g.showAnswer} lines={[]} color="#6D28D9" onAgain={again} />
+            <ResultCard g={g} emoji={state === 'ok' ? '📖' : '👀'} title={state === 'ok' ? g.storyDone : g.showAnswer} lines={[]} color="#6D28D9" onAgain={again} game="story" score={state === 'ok' ? 1 : 0} total={1} />
           )}
         </View>
       ) : null}

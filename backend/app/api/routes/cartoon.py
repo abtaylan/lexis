@@ -16,6 +16,7 @@ import random
 from datetime import UTC, datetime
 from functools import lru_cache
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel
@@ -201,6 +202,160 @@ async def game_listen(count: int = 6, current_user=Depends(get_current_user)):
         random.shuffle(options)
         rounds.append({"id": _wid(w), "answer": w["word"], "tts_text": w["word"], "audio_url": None, "options": options})
     return {"rounds": rounds, "audio_ready": False}
+
+
+# ---------------------------------------------------------------------------
+# Oyun ödülleri + Günlük Macera (4 Aralık 2026)
+# ---------------------------------------------------------------------------
+GAME_IDS = {"treasure", "kitchen", "memory", "hat", "search", "spell", "balloon", "train", "rain", "cloze", "story"}
+GAME_XP_PLAYS_PER_DAY = 5  # günde en fazla 5 oyun XP verir (istemci skoru güvenilmez → düşük tavan)
+DAILY_BADGE = "lexo_daily_7"
+_TZ = ZoneInfo("Europe/Istanbul")
+
+
+def _today():
+    return datetime.now(_TZ).date()
+
+
+def _daily_streak(user_id: str, today) -> tuple[int, bool]:
+    """(seri, bugün tamamlandı mı). Dün tamamlandıysa seri hâlâ yaşıyor sayılır."""
+    row = (
+        supabase_admin.table("cartoon_game_daily")
+        .select("day, streak")
+        .eq("user_id", user_id)
+        .order("day", desc=True)
+        .limit(1)
+        .execute()
+    ).data
+    if not row:
+        return 0, False
+    last = datetime.fromisoformat(str(row[0]["day"])).date()
+    if last == today:
+        return int(row[0]["streak"]), True
+    if (today - last).days == 1:
+        return int(row[0]["streak"]), False
+    return 0, False
+
+
+@router.get("/game/status")
+async def game_status(current_user=Depends(get_current_user)):
+    streak, done = _daily_streak(current_user.id, _today())
+    return {"daily_done": done, "streak": streak}
+
+
+class GameComplete(BaseModel):
+    game: str
+    score: int
+    total: int
+
+
+@router.post("/game/complete")
+async def game_complete(body: GameComplete, current_user=Depends(get_current_user)):
+    """Bir oyun turu bitince çağrılır. XP: 1 + 3*oran (en fazla 4), günde en fazla
+    GAME_XP_PLAYS_PER_DAY oyun için; skor istemciden gelir, bu yüzden tavan düşük."""
+    if body.game not in GAME_IDS:
+        raise HTTPException(status_code=400, detail="Bilinmeyen oyun.")
+    total = max(1, min(body.total, 50))
+    score = max(0, min(body.score, total))
+    today = _today()
+    played = (
+        supabase_admin.table("cartoon_game_plays")
+        .select("id", count="exact")
+        .eq("user_id", current_user.id)
+        .eq("played_on", today.isoformat())
+        .gt("xp", 0)
+        .execute()
+    )
+    used = played.count or 0
+    xp = 0
+    if score > 0 and used < GAME_XP_PLAYS_PER_DAY:
+        xp = 1 + round(3 * score / total)
+        await award_xp(current_user.id, "cartoon_game", amount=xp, metadata={"game": body.game})
+    supabase_admin.table("cartoon_game_plays").insert(
+        {"user_id": current_user.id, "game": body.game, "score": score, "total": total, "xp": xp, "played_on": today.isoformat()}
+    ).execute()
+    return {"xp_gained": xp, "capped": score > 0 and used >= GAME_XP_PLAYS_PER_DAY}
+
+
+def _daily_questions(day) -> list[tuple[dict, str]]:
+    """Gün tohumlu (herkese aynı) 5 soru: 3 anlam + 2 cümle tamamlama. (soru, doğru cevap)."""
+    rnd = random.Random(int(day.strftime("%Y%m%d")) * 7919 + 13)
+    pool = sorted(_word_pool(), key=lambda w: (w["season"], w["episode"], w["word"]))
+    if len(pool) < 8:
+        return []
+    meaning = rnd.sample(pool, 3)
+    used = {w["word"] for w in meaning}
+    cl_pool = [w for w in pool if w.get("cloze") and w["word"] not in used]
+    cloze = rnd.sample(cl_pool, min(2, len(cl_pool)))
+    out: list[tuple[dict, str]] = []
+    for w in meaning:
+        others = [x["definition"] for x in pool if x["definition"] != w["definition"]]
+        opts = rnd.sample(others, 2) + [w["definition"]]
+        rnd.shuffle(opts)
+        out.append(({"id": f"m:{_wid(w)}", "kind": "meaning", "word": w["word"], "options": opts}, w["definition"]))
+    for w in cloze:
+        others = [x["word"] for x in pool if x["word"] != w["word"]]
+        opts = rnd.sample(others, 3) + [w["word"]]
+        rnd.shuffle(opts)
+        out.append(({"id": f"c:{_wid(w)}", "kind": "cloze", "sentence": w["cloze"], "options": opts}, w["word"]))
+    return out
+
+
+@router.get("/game/daily")
+async def game_daily(current_user=Depends(get_current_user)):
+    today = _today()
+    streak, done = _daily_streak(current_user.id, today)
+    row = (
+        supabase_admin.table("cartoon_game_daily")
+        .select("score, total, xp, streak")
+        .eq("user_id", current_user.id)
+        .eq("day", today.isoformat())
+        .limit(1)
+        .execute()
+    ).data
+    if row:
+        return {"day": today.isoformat(), "done": True, "streak": streak, "result": row[0], "questions": []}
+    qs = [q for q, _ in _daily_questions(today)]
+    return {"day": today.isoformat(), "done": False, "streak": streak, "result": None, "questions": qs}
+
+
+class DailyAnswer(BaseModel):
+    id: str
+    answer: str
+
+
+class DailySubmit(BaseModel):
+    answers: list[DailyAnswer]
+
+
+@router.post("/game/daily")
+async def game_daily_submit(body: DailySubmit, current_user=Depends(get_current_user)):
+    """Sunucu cevapları doğrular (kopya çekilemez). Günde bir kez XP + seri."""
+    today = _today()
+    existing = (
+        supabase_admin.table("cartoon_game_daily").select("score").eq("user_id", current_user.id).eq("day", today.isoformat()).limit(1).execute()
+    ).data
+    qs = _daily_questions(today)
+    truth = {q["id"]: ans for q, ans in qs}
+    given = {a.id: a.answer for a in body.answers}
+    results = {qid: given.get(qid) == ans for qid, ans in truth.items()}
+    score = sum(1 for ok in results.values() if ok)
+    total = len(truth)
+    if existing:
+        streak, _ = _daily_streak(current_user.id, today)
+        return {"score": score, "total": total, "results": results, "correct": truth, "first_time": False, "xp_gained": 0, "streak": streak, "new_badge": False}
+    prev_streak, _ = _daily_streak(current_user.id, today)  # bugün yok → dünkü seri (yoksa 0)
+    streak = prev_streak + 1
+    xp = score * 2 + (5 if streak % 7 == 0 else 0)
+    supabase_admin.table("cartoon_game_daily").insert(
+        {"user_id": current_user.id, "day": today.isoformat(), "score": score, "total": total, "xp": xp, "streak": streak}
+    ).execute()
+    if xp > 0:
+        await award_xp(current_user.id, "cartoon_daily", amount=xp, source_id=today.isoformat())
+    new_badge = False
+    if streak >= 7:
+        new_badge = await badge_service.award_badge(current_user.id, DAILY_BADGE)
+    return {"score": score, "total": total, "results": results, "correct": truth, "first_time": True, "xp_gained": xp, "streak": streak, "new_badge": new_badge}
 
 
 @router.get("/episodes")

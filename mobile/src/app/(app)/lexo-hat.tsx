@@ -73,7 +73,7 @@ export default function HatScreen() {
           ) : null}
         </View>
       ) : (
-        <ResultCard g={g} emoji="🎩" title={g.hatDone} lines={[g.score.replace('{c}', String(solved)).replace('{t}', String(words.length))]} color="#BE185D" onAgain={again} />
+        <ResultCard g={g} emoji="🎩" title={g.hatDone} lines={[g.score.replace('{c}', String(solved)).replace('{t}', String(words.length))]} color="#BE185D" onAgain={again} game="hat" score={solved} total={words.length} />
       )}
     </GameFrame>
   );

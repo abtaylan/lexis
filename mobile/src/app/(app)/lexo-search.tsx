@@ -79,7 +79,7 @@ export default function SearchScreen() {
           </View>
         </View>
       ) : null}
-      {done && data ? <ResultCard g={g} emoji="🔎" title={g.searchDone} lines={[`${found.length}/${data.words.length}`]} color="#0369A1" onAgain={again} /> : null}
+      {done && data ? <ResultCard g={g} emoji="🔎" title={g.searchDone} lines={[`${found.length}/${data.words.length}`]} color="#0369A1" onAgain={again} game="search" score={found.length} total={data.words.length} /> : null}
     </GameFrame>
   );
 }
