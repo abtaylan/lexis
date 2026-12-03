@@ -395,6 +395,61 @@ async def stats_detailed(days: int = 30, admin=Depends(get_current_admin)):
     }
 
 
+@router.get("/stats/levels")
+async def stats_levels(admin=Depends(get_current_admin)):
+    """Sistemdeki (bot olmayan) kullanıcıların öğrenilen dil başına CEFR seviyeleri.
+
+    Kaynak: user_learning_languages (aktif diller). Seviye yoksa kullanıcı
+    seviye tespit sınavını henüz çözmemiş veya atlamıştır (placement_skipped_at).
+    """
+    profiles = (
+        supabase_admin.table("profiles")
+        .select("id, display_name, username, total_xp, is_bot")
+        .execute()
+    ).data or []
+    by_id = {p["id"]: p for p in profiles if not p.get("is_bot")}
+
+    langs = (
+        supabase_admin.table("user_learning_languages")
+        .select(
+            "user_id, learning_lang, current_level, placement_level, target_level, "
+            "level_last_assessed_at, placement_completed_at, placement_skipped_at"
+        )
+        .eq("is_active", True)
+        .execute()
+    ).data or []
+
+    rows = []
+    for r in langs:
+        prof = by_id.get(r["user_id"])
+        if not prof:
+            continue
+        rows.append({
+            "user_id": r["user_id"],
+            "display_name": prof.get("display_name"),
+            "username": prof.get("username"),
+            "total_xp": prof.get("total_xp") or 0,
+            "learning_lang": r["learning_lang"],
+            "current_level": (r.get("current_level") or "").upper() or None,
+            "placement_level": (r.get("placement_level") or "").upper() or None,
+            "target_level": (r.get("target_level") or "").upper() or None,
+            "level_last_assessed_at": r.get("level_last_assessed_at"),
+            "placement_completed_at": r.get("placement_completed_at"),
+            "placement_skipped": bool(r.get("placement_skipped_at")),
+        })
+
+    distribution = {lv: 0 for lv in ("A1", "A2", "B1", "B2", "C1", "C2")}
+    unassessed = 0
+    for row in rows:
+        lv = row["current_level"]
+        if lv in distribution:
+            distribution[lv] += 1
+        else:
+            unassessed += 1
+
+    return {"distribution": distribution, "unassessed": unassessed, "rows": rows}
+
+
 def _date_range(days: int) -> list[str]:
     today = datetime.now(UTC).date()
     return [(today - timedelta(days=i)).isoformat() for i in range(days - 1, -1, -1)]

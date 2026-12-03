@@ -10,6 +10,7 @@ import { adminApi } from '@/lib/api';
 import type { AdminStats, DetailedStats } from '@/types';
 import { useThemeMode } from '@/store/theme';
 import { UserReportExplorer, OrgReportExplorer } from '@/components/admin/ReportExplorer';
+import UserLevelsTable from '@/components/admin/UserLevelsTable';
 
 // NOT: Bu sayfa önceden artık var olmayan bir i18n API'sine (useT/t) bağlıydı
 // — bkz. app/(admin)/layout.tsx'teki not. Admin panel iç kullanım için
@@ -183,6 +184,8 @@ export default function AdminStatsPage() {
           ) : <p className="text-sm text-gray-400 dark:text-slate-500">Henüz yeterli veri yok (7+ gün önce kayıtlı kullanıcı bekleniyor).</p>}
         </div>
       </div>
+
+      <UserLevelsTable />
       </>
       )}
     </div>

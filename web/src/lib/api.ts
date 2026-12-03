@@ -87,6 +87,7 @@ import type {
   MobileCrashReportsResponse,
   MobileReviewsResponse,
   DetailedStats,
+  UserLevelsResponse,
   Payment,
   PaymentsSummary,
   WordPoolEntry,
@@ -1130,6 +1131,10 @@ export const adminApi = {
   },
   getDetailedStats: async (days = 30): Promise<DetailedStats> => {
     const res = await api.get<DetailedStats>('/admin/stats/detailed', { params: { days } });
+    return res.data;
+  },
+  getUserLevels: async (): Promise<UserLevelsResponse> => {
+    const res = await api.get<UserLevelsResponse>('/admin/stats/levels');
     return res.data;
   },
   getPayments: async (params?: { status_filter?: string; plan_code?: string }): Promise<Payment[]> => {

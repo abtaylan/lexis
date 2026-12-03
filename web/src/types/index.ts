@@ -1110,6 +1110,26 @@ export interface DetailedStats {
   };
 }
 
+export interface UserLevelRow {
+  user_id: string;
+  display_name: string | null;
+  username: string | null;
+  total_xp: number;
+  learning_lang: string;
+  current_level: string | null;
+  placement_level: string | null;
+  target_level: string | null;
+  level_last_assessed_at: string | null;
+  placement_completed_at: string | null;
+  placement_skipped: boolean;
+}
+
+export interface UserLevelsResponse {
+  distribution: Record<string, number>;
+  unassessed: number;
+  rows: UserLevelRow[];
+}
+
 export interface Payment {
   id: string;
   user_id: string;
