@@ -113,7 +113,7 @@ export default function RewardsPage() {
     }
     return CATEGORY_ORDER.filter((key) => grouped.has(key)).map((key) => ({
       key,
-      label: t[`section_${key}`] ?? key,
+      label: t[`section_${key}`] ?? (key === 'cartoon' ? 'Lexo & Lexa' : key),
       items: grouped.get(key)!,
     }));
   }, [items, tab, t]);

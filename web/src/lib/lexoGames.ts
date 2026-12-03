@@ -20,7 +20,7 @@ export const lexoGamesApi = {
   status: async () => (await api.get<GameStatus>('/cartoon/game/status')).data,
   daily: async () => (await api.get<DailyState>('/cartoon/game/daily')).data,
   submitDaily: async (answers: { id: string; answer: string }[]) => (await api.post<DailyResult>('/cartoon/game/daily', { answers })).data,
-  complete: async (game: string, score: number, total: number) => (await api.post<{ xp_gained: number; capped: boolean }>('/cartoon/game/complete', { game, score, total })).data,
+  complete: async (game: string, score: number, total: number) => (await api.post<{ xp_gained: number; capped: boolean; new_badges?: string[] }>('/cartoon/game/complete', { game, score, total })).data,
   rounds: async (count = 6) => (await api.get<{ rounds: GameRound[] }>('/cartoon/game/rounds', { params: { count } })).data.rounds,
   pool: async (count = 12) => (await api.get<{ words: PoolWord[] }>('/cartoon/game/pool', { params: { count } })).data.words,
   cloze: async (count = 6) => (await api.get<{ rounds: ClozeRound[] }>('/cartoon/game/cloze', { params: { count } })).data.rounds,

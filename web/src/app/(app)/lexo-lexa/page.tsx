@@ -4,6 +4,7 @@
 // Liste (sezon sekmeleri + bölümler) -> bölüm detayı (YouTube'da izle, kelimeler + "listeme ekle", mini quiz).
 // Quiz bölüm başına İLK tamamlamada XP + "Lexo & Lexa Hayranı" rozeti verir.
 import { useState } from 'react';
+import Link from 'next/link';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { ArrowLeft, Check, Loader2, Play, Plus } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
@@ -50,6 +51,10 @@ export default function LexoLexaPage() {
           <p className="text-sm text-gray-500 dark:text-slate-400">{s.subtitle}</p>
         </div>
       </div>
+
+      <Link href="/lexo-lexa/roadmap" className="flex items-center gap-2 rounded-2xl bg-violet-50 dark:bg-violet-900/20 border border-violet-200 dark:border-violet-800 px-4 py-3 text-sm font-bold text-violet-700 dark:text-violet-300">
+        🗺️ {locale === 'tr' ? 'Macera Yol Haritası' : 'Adventure Roadmap'} <span className="ml-auto">→</span>
+      </Link>
 
       {list.isLoading && <div className="flex items-center gap-2 text-sm text-gray-400"><Loader2 className="animate-spin" size={16} /> {s.loading}</div>}
       {list.isError && <p className="text-sm text-red-500">{s.error}</p>}

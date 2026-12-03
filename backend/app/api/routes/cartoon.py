@@ -210,6 +210,7 @@ async def game_listen(count: int = 6, current_user=Depends(get_current_user)):
 GAME_IDS = {"treasure", "kitchen", "memory", "hat", "search", "spell", "balloon", "train", "rain", "cloze", "story"}
 GAME_XP_PLAYS_PER_DAY = 5  # günde en fazla 5 oyun XP verir (istemci skoru güvenilmez → düşük tavan)
 DAILY_BADGE = "lexo_daily_7"
+SEASON_EPISODES = 10
 _TZ = ZoneInfo("Europe/Istanbul")
 
 
@@ -274,7 +275,54 @@ async def game_complete(body: GameComplete, current_user=Depends(get_current_use
     supabase_admin.table("cartoon_game_plays").insert(
         {"user_id": current_user.id, "game": body.game, "score": score, "total": total, "xp": xp, "played_on": today.isoformat()}
     ).execute()
-    return {"xp_gained": xp, "capped": score > 0 and used >= GAME_XP_PLAYS_PER_DAY}
+    new_badges = await _award_game_badges(current_user.id)
+    return {"xp_gained": xp, "capped": score > 0 and used >= GAME_XP_PLAYS_PER_DAY, "new_badges": new_badges}
+
+
+async def _award_game_badges(user_id: str) -> list[str]:
+    """Oynama sayısı / farklı oyun sayısına göre rozet verir; YENİ verilenlerin kodlarını döner."""
+    rows = (
+        supabase_admin.table("cartoon_game_plays").select("game").eq("user_id", user_id).execute()
+    ).data or []
+    plays = len(rows)
+    distinct = {r["game"] for r in rows}
+    wanted = []
+    if plays >= 1:
+        wanted.append("lexo_first_game")
+    if plays >= 10:
+        wanted.append("lexo_games_10")
+    if plays >= 50:
+        wanted.append("lexo_games_50")
+    if GAME_IDS <= distinct:
+        wanted.append("lexo_all_games")
+    new = []
+    for code in wanted:
+        if await badge_service.award_badge(user_id, code):
+            new.append(code)
+    return new
+
+
+async def _award_season_badge(user_id: str, season: int) -> str | None:
+    """Sezonun 10 bölümünün quizi bitmişse sezon rozeti (1–9)."""
+    if not 1 <= season <= 9:
+        return None
+    eps = (
+        supabase_admin.table("cartoon_episodes").select("id").eq("season", season).eq("is_published", True).execute()
+    ).data or []
+    if len(eps) < SEASON_EPISODES:
+        return None
+    done = (
+        supabase_admin.table("cartoon_quiz_completions")
+        .select("episode_id")
+        .eq("user_id", user_id)
+        .in_("episode_id", [e["id"] for e in eps])
+        .execute()
+    ).data or []
+    if len(done) >= SEASON_EPISODES:
+        code = f"lexo_season_{season}"
+        if await badge_service.award_badge(user_id, code):
+            return code
+    return None
 
 
 def _daily_questions(day) -> list[tuple[dict, str]]:
@@ -356,6 +404,56 @@ async def game_daily_submit(body: DailySubmit, current_user=Depends(get_current_
     if streak >= 7:
         new_badge = await badge_service.award_badge(current_user.id, DAILY_BADGE)
     return {"score": score, "total": total, "results": results, "correct": truth, "first_time": True, "xp_gained": xp, "streak": streak, "new_badge": new_badge}
+
+
+@router.get("/roadmap")
+async def roadmap(current_user=Depends(get_current_user)):
+    """Sezon = seviye yol haritası: her sezon için seviye, bölüm/quiz ilerlemesi, çıkartmalar
+    (quiz tamam ✅ / tam puan ⭐) ve sezon rozeti. Yayında olmayan sezonlar kilitli döner."""
+    eps = (
+        supabase_admin.table("cartoon_episodes")
+        .select("id, season, episode, level")
+        .eq("is_published", True)
+        .execute()
+    ).data or []
+    done = {
+        c["episode_id"]: c
+        for c in (
+            supabase_admin.table("cartoon_quiz_completions")
+            .select("episode_id, score, total")
+            .eq("user_id", current_user.id)
+            .execute()
+        ).data
+        or []
+    }
+    badges = {
+        b["badge_code"]
+        for b in (
+            supabase_admin.table("user_badges").select("badge_code").eq("user_id", current_user.id).like("badge_code", "lexo_season_%").execute()
+        ).data
+        or []
+    }
+    out = []
+    for n in range(1, 10):
+        mine = sorted((e for e in eps if e["season"] == n), key=lambda e: e["episode"])
+        stickers = []
+        for e in mine:
+            c = done.get(e["id"])
+            stickers.append({"episode": e["episode"], "state": "none" if not c else ("perfect" if c["score"] == c["total"] else "done")})
+        levels = [e["level"] for e in mine]
+        out.append(
+            {
+                "season": n,
+                "level": max(set(levels), key=levels.count) if levels else None,
+                "published": len(mine),
+                "total": SEASON_EPISODES,
+                "done": sum(1 for s in stickers if s["state"] != "none"),
+                "perfect": sum(1 for s in stickers if s["state"] == "perfect"),
+                "stickers": stickers,
+                "badge": f"lexo_season_{n}" in badges,
+            }
+        )
+    return {"seasons": out}
 
 
 @router.get("/episodes")
@@ -514,7 +612,7 @@ class QuizSubmit(BaseModel):
 
 @router.post("/episodes/{episode_id}/quiz")
 async def submit_quiz(episode_id: str, body: QuizSubmit, current_user=Depends(get_current_user)):
-    _published_episode(episode_id)
+    ep = _published_episode(episode_id)
     words = _episode_words(episode_id)
     truth = {w["id"]: w["definition"] for w in words}
     given = {a.word_id: a.definition for a in body.answers}
@@ -525,6 +623,7 @@ async def submit_quiz(episode_id: str, body: QuizSubmit, current_user=Depends(ge
     first_time = _completion(current_user.id, episode_id) is None
     xp_gained = 0
     new_badge = False
+    season_badge = None
     if first_time:
         supabase_admin.table("cartoon_quiz_completions").insert(
             {"user_id": current_user.id, "episode_id": episode_id, "score": score, "total": total}
@@ -532,7 +631,9 @@ async def submit_quiz(episode_id: str, body: QuizSubmit, current_user=Depends(ge
         xp_gained = 10 if score == total else 5
         await award_xp(current_user.id, "cartoon_quiz", amount=xp_gained, source_id=episode_id)
         new_badge = await badge_service.award_badge(current_user.id, BADGE_CODE)
+        season_badge = await _award_season_badge(current_user.id, int(ep["season"]))
     return {
+        "season_badge": season_badge,
         "score": score,
         "total": total,
         "results": results,

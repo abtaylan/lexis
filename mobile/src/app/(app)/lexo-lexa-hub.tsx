@@ -118,6 +118,9 @@ const SUB_GAMES: Record<string, string> = {
   pt: "Jogos de palavras divertidos com Lexo & Lexa",
 };
 
+const ROADMAP: Record<string, string> = { tr: 'Macera Yol Haritası', en: 'Adventure Roadmap' };
+const SUB_ROADMAP: Record<string, string> = { tr: 'Sezonları ilerle, çıkartma ve rozet topla', en: 'Progress through seasons, collect stickers and badges' };
+
 export default function LexoLexaHubScreen() {
   const router = useRouter();
   const { locale } = useLocale();
@@ -128,6 +131,7 @@ export default function LexoLexaHubScreen() {
     { key: 'cartoon', title: pick(CARTOON), sub: pick(SUB_CARTOON), who: 'lexo' as const, pose: 'merhaba' as const, route: '/(app)/lexo-lexa' as string | null, bg: c.primarySoft },
     { key: 'book', title: pick(BOOK), sub: pick(SUB_BOOK), who: 'lexa' as const, pose: 'dusunuyor' as const, route: null as string | null, bg: c.accentSoft },
     { key: 'games', title: pick(GAMES), sub: pick(SUB_GAMES), who: 'lexo' as const, pose: 'mutlu' as const, route: '/(app)/lexo-games' as string | null, bg: c.successSoft },
+    { key: 'roadmap', title: pick(ROADMAP), sub: pick(SUB_ROADMAP), who: 'lexa' as const, pose: 'merhaba' as const, route: '/(app)/lexo-roadmap' as string | null, bg: c.warningSoft },
   ];
 
   return (

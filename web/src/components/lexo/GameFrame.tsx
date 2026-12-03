@@ -31,7 +31,7 @@ export function GameFrame({ g, emoji, title, loading, error, empty, emptyText, c
 
 /** Tur bitince bir kez sunucuya bildirir ve kazanılan XP'yi gösterir (günlük sınır sunucuda). */
 export function RewardLine({ g, game, score, total }: { g: G; game: string; score: number; total: number }) {
-  const [res, setRes] = useState<{ xp_gained: number; capped: boolean } | null>(null);
+  const [res, setRes] = useState<{ xp_gained: number; capped: boolean; new_badges?: string[] } | null>(null);
   const sent = useRef(false);
   useEffect(() => {
     if (sent.current || score <= 0) return;
@@ -39,7 +39,9 @@ export function RewardLine({ g, game, score, total }: { g: G; game: string; scor
     lexoGamesApi.complete(game, score, total).then(setRes).catch(() => {});
   }, [game, score, total]);
   if (!res) return null;
-  if (res.xp_gained > 0) return <p className="lx-pop text-sm font-extrabold text-amber-500">⭐ {g.xpGained.replace('{n}', String(res.xp_gained))}</p>;
+  const badge = res.new_badges && res.new_badges.length > 0 ? <p className="lx-pop text-sm font-extrabold text-violet-500">🏅 {g.newBadge}</p> : null;
+  if (res.xp_gained > 0) return <><p className="lx-pop text-sm font-extrabold text-amber-500">⭐ {g.xpGained.replace('{n}', String(res.xp_gained))}</p>{badge}</>;
+  if (badge) return badge;
   return res.capped ? <p className="text-xs text-gray-400">{g.xpCapped}</p> : null;
 }
 

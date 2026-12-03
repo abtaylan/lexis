@@ -45,7 +45,7 @@ export function BigButton({ label, color, onPress, disabled, style }: { label: s
 /** Tur bitince bir kez sunucuya bildirir ve kazanılan XP'yi gösterir (günlük sınır sunucuda). */
 export function RewardLine({ g, game, score, total }: { g: G; game: string; score: number; total: number }) {
   const c = useThemeColors();
-  const [res, setRes] = useState<{ xp_gained: number; capped: boolean } | null>(null);
+  const [res, setRes] = useState<{ xp_gained: number; capped: boolean; new_badges?: string[] } | null>(null);
   const sent = useRef(false);
   useEffect(() => {
     if (sent.current || score <= 0) return;
@@ -53,7 +53,9 @@ export function RewardLine({ g, game, score, total }: { g: G; game: string; scor
     lexoGamesApi.complete(game, score, total).then(setRes).catch(() => {});
   }, [game, score, total]);
   if (!res) return null;
-  if (res.xp_gained > 0) return <Text style={{ color: '#F59E0B', fontWeight: '800' }}>⭐ {g.xpGained.replace('{n}', String(res.xp_gained))}</Text>;
+  const badge = res.new_badges && res.new_badges.length > 0 ? <Text style={{ color: '#8B5CF6', fontWeight: '800' }}>🏅 {g.newBadge}</Text> : null;
+  if (res.xp_gained > 0) return <><Text style={{ color: '#F59E0B', fontWeight: '800' }}>⭐ {g.xpGained.replace('{n}', String(res.xp_gained))}</Text>{badge}</>;
+  if (badge) return badge;
   return res.capped ? <Text style={{ color: c.textMuted, fontSize: 12 }}>{g.xpCapped}</Text> : null;
 }
 

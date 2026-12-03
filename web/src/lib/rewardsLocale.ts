@@ -14,6 +14,7 @@ import type { Locale } from '@/lib/i18n';
 export const CATEGORY_SECTION: Record<string, string> = {
   quest: 'quest',
   quest_world: 'quest',
+  cartoon: 'cartoon',
   streak: 'streak',
   duel: 'duel',
   league: 'league',
@@ -22,7 +23,7 @@ export const CATEGORY_SECTION: Record<string, string> = {
   level: 'level',
 };
 
-export const CATEGORY_ORDER = ['quest', 'streak', 'duel', 'league', 'leaderboard', 'level'];
+export const CATEGORY_ORDER = ['quest', 'cartoon', 'streak', 'duel', 'league', 'leaderboard', 'level'];
 
 export const REWARDS_L: Record<Locale, Record<string, string>> = {
   tr: {

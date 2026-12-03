@@ -73,7 +73,7 @@ export default function RewardsScreen() {
   }
   const sections = CATEGORY_ORDER.filter((key) => grouped.has(key)).map((key) => ({
     key,
-    label: (t as unknown as Record<string, string>)[`section_${key}`] ?? key,
+    label: (t as unknown as Record<string, string>)[`section_${key}`] ?? (key === 'cartoon' ? 'Lexo & Lexa' : key),
     items: grouped.get(key)!,
   }));
 
