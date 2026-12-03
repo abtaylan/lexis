@@ -156,6 +156,12 @@ RECHECK_MOCK_CONFIG: dict[str, int] = {"total_questions": 15, "time_limit_second
 # gun sonra otomatik olarak yeni bir recheck onerilir (placement/status
 # uzerinden, ZORUNLU DEGIL -- sadece dashboard'da bir teklif karti).
 RECHECK_INTERVAL_DAYS = 14
+
+# 3 Aralik 2026 -- kullanici istegi: seviye tespit sinavi artik ZORUNLU degil,
+# ilk giriste 'Sinavi coz' ya da 'Simdilik atla (A1'den basla)' secenegi
+# sunuluyor. Atlayan kullaniciya bu kadar gun sure taniniyor; sure dolunca
+# sinav tekrar zorunlu hale geliyor (bkz. get_placement_status).
+PLACEMENT_SKIP_GRACE_DAYS = 3
 # Erken tetikleme: Madde 1'in periyodik (oyun performansina dayali, dolayli)
 # degerlendirmesi ust uste ayni yonde SURUKLENME gosterirse (iki ardisik
 # 'up' ya da iki ardisik 'down'), bu dolayli sinyali doGrulamak icin takvimi
@@ -1086,7 +1092,7 @@ async def get_placement_status(current_user=Depends(get_current_user)):
     _finalize_stale_placement_sessions(current_user.id, learning_lang)
     rows = (
         supabase_admin.table("user_learning_languages")
-        .select("placement_level, placement_completed_at, current_level")
+        .select("placement_level, placement_completed_at, current_level, placement_skipped_at")
         .eq("user_id", current_user.id)
         .eq("learning_lang", learning_lang)
         .execute()
@@ -1096,6 +1102,25 @@ async def get_placement_status(current_user=Depends(get_current_user)):
     completed_at = row.get("placement_completed_at")
     has_content = learning_lang in _exam_content_learning_langs()
     needs_placement = has_content and not completed_at
+
+    # 3 Aralik 2026 -- atlama + sure mantigi. Hic karar vermemis kullanici:
+    # needs_placement=True, can_skip=True (istemci iki secenek sunar).
+    # Atlamis ve sure dolmamis: needs_placement=False (A1 kabul edilir,
+    # grace_days_left kalan gun). Atlamis ve sure dolmus: needs_placement=True,
+    # can_skip=False (sinav zorunlu, tekrar atlanamaz).
+    skipped_at = row.get("placement_skipped_at")
+    can_skip = False
+    skipped = False
+    grace_days_left: int | None = None
+    if needs_placement:
+        if skipped_at:
+            elapsed = datetime.now(UTC) - _parse_ts(skipped_at)
+            if elapsed < timedelta(days=PLACEMENT_SKIP_GRACE_DAYS):
+                needs_placement = False
+                skipped = True
+                grace_days_left = max(1, PLACEMENT_SKIP_GRACE_DAYS - elapsed.days)
+        else:
+            can_skip = True
 
     # 24 Eylul 2026 -- Madde 3: periyodik yeniden seviye tespiti onerisi.
     # SADECE placement zaten tamamlanmissa anlamli (ilk kez cozecek
@@ -1136,7 +1161,48 @@ async def get_placement_status(current_user=Depends(get_current_user)):
             )
         ),
         needs_recheck=needs_recheck,
+        can_skip=can_skip,
+        skipped=skipped,
+        grace_days_left=grace_days_left,
     )
+
+
+@router.post("/placement/skip", response_model=PlacementStatusResponse)
+async def skip_placement(current_user=Depends(get_current_user)):
+    """3 Aralik 2026 -- seviye tespit sinavini simdilik atla: seviye A1 kabul
+    edilir, PLACEMENT_SKIP_GRACE_DAYS gun sonra sinav tekrar zorunlu olur.
+    Idempotent: ikinci cagri sayaci SIFIRLAMAZ (surekli atlayip sinavdan
+    kacilamasin). Sinav tamamlanmissa hicbir sey yapmaz."""
+    _, learning_lang = _profile_langs(current_user.id)
+    rows = (
+        supabase_admin.table("user_learning_languages")
+        .select("placement_completed_at, placement_skipped_at, current_level")
+        .eq("user_id", current_user.id)
+        .eq("learning_lang", learning_lang)
+        .execute()
+        .data
+    ) or []
+    row = rows[0] if rows else None
+    if not row or not (row.get("placement_completed_at") or row.get("placement_skipped_at")):
+        now_iso = datetime.now(UTC).isoformat()
+        if row:
+            supabase_admin.table("user_learning_languages").update(
+                {
+                    "placement_skipped_at": now_iso,
+                    "current_level": row.get("current_level") or "a1",
+                }
+            ).eq("user_id", current_user.id).eq("learning_lang", learning_lang).execute()
+        else:
+            supabase_admin.table("user_learning_languages").insert(
+                {
+                    "user_id": current_user.id,
+                    "learning_lang": learning_lang,
+                    "is_active": True,
+                    "placement_skipped_at": now_iso,
+                    "current_level": "a1",
+                }
+            ).execute()
+    return await get_placement_status(current_user)
 
 
 @router.post(

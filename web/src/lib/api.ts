@@ -964,6 +964,11 @@ export const examsApi = {
     const res = await api.get<PlacementStatusResult>('/exams/placement/status');
     return res.data;
   },
+  // 3 Aralık 2026 — seviye tespit sınavını şimdilik atla (A1 kabul, 3 gün süre).
+  skipPlacement: async (): Promise<PlacementStatusResult> => {
+    const res = await api.post<PlacementStatusResult>('/exams/placement/skip');
+    return res.data;
+  },
   // 23 Kasım 2026 -- "Sınav Taktikleri": mobile/src/api/exams.ts ile birebir
   // aynı endpoint (bkz. backend list_exam_tactics, GET /exams/tactics).
   listTactics: async (): Promise<ExamTacticItem[]> => {

@@ -156,6 +156,12 @@ class PlacementStatusResponse(BaseModel):
     # 24 Eylul 2026 -- Adaptif Ogrenme Motoru Madde 3: periyodik yeniden
     # seviye tespiti onerisi (ZORUNLU DEGIL, needs_placement'in aksine).
     needs_recheck: bool = False
+    # 3 Aralik 2026 -- seviye tespiti artik atlanabilir (3 gun sure).
+    # can_skip: istemci 'Simdilik atla' secenegini gostersin mi.
+    # skipped/grace_days_left: atlamis ve sure icinde (A1 kabul, sinava kalan gun).
+    can_skip: bool = False
+    skipped: bool = False
+    grace_days_left: int | None = None
 
 
 class AddWordFromQuestionResponse(BaseModel):

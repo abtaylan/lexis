@@ -821,6 +821,7 @@ async def reset_progress(current_user=Depends(get_current_user)):
                 "current_level": None,
                 "placement_level": None,
                 "placement_completed_at": None,
+                "placement_skipped_at": None,
                 "level_last_assessed_at": None,
                 "target_level": None,
                 "target_level_set_at": None,

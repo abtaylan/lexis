@@ -721,6 +721,10 @@ export interface PlacementStatusResult {
   completed_at: string | null;
   has_resumable_session?: boolean;
   needs_recheck?: boolean;
+  // 3 Aralik 2026 -- seviye tespiti atlanabilir (3 gun sure)
+  can_skip?: boolean;
+  skipped?: boolean;
+  grace_days_left?: number | null;
 }
 
 export interface AddWordFromQuestionResult {

@@ -129,6 +129,36 @@ const PLACEMENT_ALERT_STRINGS: Record<'tr' | 'en' | 'nl' | 'ko' | 'zh', { title:
   },
 };
 
+// 3 Aralik 2026 -- seviye tespiti artik atlanabilir: 'Simdilik Atla (A1)'
+// secenegi + 3 gun sure; sure dolunca can_skip=false ve sinav zorunlu.
+const PLACEMENT_SKIP_STRINGS: Record<'tr' | 'en' | 'nl' | 'ko' | 'zh', { chooseMessage: string; mustMessage: string; skip: string }> = {
+  tr: {
+    chooseMessage: 'Sana en uygun kelimeleri gösterebilmemiz için kısa bir seviye tespit sınavı çözebilirsin. İstersen şimdilik atlayıp A1 seviyesinden başlayabilirsin; 3 gün sonra sınav karşına çıkacak.',
+    mustMessage: 'Seviye tespit sınavını atlama süren doldu. Sana en uygun kelimeleri gösterebilmemiz için kısa sınavı çözmen gerekiyor.',
+    skip: 'Şimdilik Atla (A1)',
+  },
+  en: {
+    chooseMessage: 'Take a short placement exam so we can show you the right words. Or skip for now and start at A1; the exam will come up again in 3 days.',
+    mustMessage: 'Your 3 days are up. To show you the right words for your level, please complete the short placement exam.',
+    skip: 'Skip for now (A1)',
+  },
+  nl: {
+    chooseMessage: 'Doe een korte niveautest zodat we de juiste woorden kunnen tonen. Of sla over en begin op A1; over 3 dagen verschijnt de test opnieuw.',
+    mustMessage: 'Je 3 dagen zijn voorbij. Doe de korte niveautest om de juiste woorden voor jouw niveau te zien.',
+    skip: 'Nu overslaan (A1)',
+  },
+  ko: {
+    chooseMessage: '짧은 배치 시험을 보면 수준에 맞는 단어를 보여 드립니다. 지금은 건너뛰고 A1부터 시작할 수도 있으며, 3일 후 시험이 다시 안내됩니다.',
+    mustMessage: '3일이 지났습니다. 수준에 맞는 단어를 보여 드리려면 짧은 배치 시험을 완료해 주세요.',
+    skip: '나중에 하기 (A1)',
+  },
+  zh: {
+    chooseMessage: '参加简短的分级考试，我们就能为你展示合适的单词。你也可以先跳过，从 A1 开始；3 天后考试会再次出现。',
+    mustMessage: '3 天期限已到。为了向你展示适合你水平的单词，请完成简短的分级考试。',
+    skip: '暂时跳过 (A1)',
+  },
+};
+
 // 24 Eylul 2026 -- Adaptif Ogrenme Motoru Madde 3: periyodik yeniden
 // seviye tespiti onerisi. PLACEMENT_ALERT_STRINGS'in aksine ZORUNLU DEGIL
 // -- kapatilabilir kart (Alert.alert degil), backend needs_recheck=true
@@ -178,6 +208,9 @@ export default function DashboardScreen() {
   const lgs = LEAGUE_STRINGS[locale] ?? LEAGUE_STRINGS.tr;
   const qs = QUESTS_STRINGS[locale] ?? QUESTS_STRINGS.tr;
   const pas = PLACEMENT_ALERT_STRINGS[locale] ?? PLACEMENT_ALERT_STRINGS.tr;
+  const pss =
+    (PLACEMENT_SKIP_STRINGS as Record<string, (typeof PLACEMENT_SKIP_STRINGS)['tr']>)[locale] ??
+    PLACEMENT_SKIP_STRINGS.tr;
   const rs = REPORT_STRINGS[locale] ?? REPORT_STRINGS.tr;
   const rbs = (RECHECK_BANNER_STRINGS[locale] ?? RECHECK_BANNER_STRINGS.tr)!;
   // Madde 3: dismissible recheck onerisi -- zorunlu placement Alert'inin
@@ -232,20 +265,41 @@ export default function DashboardScreen() {
   useFocusEffect(
     useCallback(() => {
       if (placementStatus?.needs_placement) {
-        Alert.alert(
-          pas.title,
-          pas.message,
-          [
-            {
-              text: pas.cta,
-              onPress: () =>
-                router.replace({ pathname: '/(app)/exam-prep', params: { examType: 'placement', sessionMode: 'timed_mock' } }),
-            },
-          ],
-          { cancelable: false }
-        );
+        const goExam = () =>
+          router.replace({ pathname: '/(app)/exam-prep', params: { examType: 'placement', sessionMode: 'timed_mock' } });
+        if (placementStatus.can_skip) {
+          // 3 Aralik 2026 -- ilk giriste iki secenek: sinavi coz / simdilik atla (A1).
+          Alert.alert(
+            pas.title,
+            pss.chooseMessage,
+            [
+              {
+                text: pss.skip,
+                style: 'cancel',
+                onPress: () => {
+                  examsApi
+                    .skipPlacement()
+                    .then(() => qc.invalidateQueries({ queryKey: ['exam-placement-status'] }))
+                    .catch(() => {
+                      /* sessizce yoksay -- bir sonraki odakta secenek tekrar sunulur */
+                    });
+                },
+              },
+              { text: pas.cta, onPress: goExam },
+            ],
+            { cancelable: false }
+          );
+        } else {
+          // Atlama suresi dolmus (ya da atlama hic sunulmamis eski durum): zorunlu.
+          Alert.alert(
+            pas.title,
+            placementStatus.skipped === false && placementStatus.completed_at == null ? pss.mustMessage : pas.message,
+            [{ text: pas.cta, onPress: goExam }],
+            { cancelable: false }
+          );
+        }
       }
-    }, [placementStatus, pas])
+    }, [placementStatus, pas, pss, qc])
   );
 
   useFocusEffect(
