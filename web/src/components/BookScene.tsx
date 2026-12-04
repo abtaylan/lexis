@@ -5,6 +5,7 @@
 // bu yüzden hem yatay şerit hem dikey panelde kırpılsa da görünür kalır.
 import { useId, type ReactNode } from 'react';
 import { kyMotif, kyPlan } from './BookSceneKY';
+import { envFromText, todFromText, kyMotifFromText, layoutCast, weatherOf, Weather } from './BookCast';
 
 type Env = 'sea' | 'city' | 'hills' | 'desert' | 'mountain' | 'room' | 'stage';
 type Tod = 'day' | 'dusk' | 'night' | 'dawn' | 'overcast';
@@ -239,10 +240,12 @@ export interface SceneProps {
   chapterText?: string;
   /** Aynı bölümdeki farklı sayfaların birbirinden ayrışması için. */
   variant?: number;
+  /** true: karakterler (Lexo, Lexa, yardımcılar) + sayfa metnine göre ortam/saat/nesne/hava. */
+  cast?: boolean;
   className?: string;
 }
 
-export function Scene({ series, season, episode, text = '', chapterText = '', variant = 0, className }: SceneProps) {
+export function Scene({ series, season, episode, text = '', chapterText = '', variant = 0, cast = false, className }: SceneProps) {
   const uid = useId().replace(/:/g, '');
   const t = text.toLowerCase();
   const ct = chapterText.toLowerCase();
@@ -258,6 +261,26 @@ export function Scene({ series, season, episode, text = '', chapterText = '', va
   } else if (/storm|thunder|rain/.test(`${t} ${ct}`)) tod = 'overcast';
   const m = ky ? ky.motif : pickMotif(t) ?? pickMotif(ct) ?? FALLBACK[hash(`${season}:${episode}`) % FALLBACK.length];
   const wall = (season * 47 + episode * 13) % 360;
+  if (cast) {
+    const pageText = text || chapterText;
+    const pe = envFromText(pageText);
+    const pt = todFromText(pageText);
+    const pm = ky ? kyMotifFromText(pageText) : pickMotif(t);
+    const env2: Env = pe ?? env;
+    const tod2: Tod = pt ?? tod;
+    const m2 = pm ?? m;
+    const seed2 = hash(`${season}:${episode}:${variant}:${t.length}`);
+    const lay = layoutCast({ series: series ?? 'lexo-lexa', season, text: pageText, seed: seed2 });
+    const wx = weatherOf(pageText);
+    return (
+      <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" className={className} role="img" aria-hidden="true">
+        <Backdrop env={env2} tod={tod2} seed={seed2} uid={uid} wall={wall} />
+        <g transform={`translate(${lay.motifX - 50 * lay.motifScale} ${200 - 50 * lay.motifScale}) scale(${lay.motifScale})`} opacity=".95">{(ky && kyMotif(m2)) || motif(m2)}</g>
+        {lay.node}
+        {wx && <Weather kind={wx} seed={seed2} />}
+      </svg>
+    );
+  }
   const flip = variant % 2 === 1;
   return (
     <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" className={className} role="img" aria-hidden="true">

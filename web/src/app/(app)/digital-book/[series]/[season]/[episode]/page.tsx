@@ -327,7 +327,7 @@ function NarrationBar({ mode, s, onMode }: { mode: Narration; s: Strings; onMode
 function OpenerArt({ series, season, episode, text, label }: { series: string; season: number; episode: number; text: string; label: string }) {
   return (
     <div className="relative h-56 md:h-auto md:w-[42%] shrink-0 overflow-hidden">
-      <Scene series={series} season={season} episode={episode} text={text} className="absolute inset-0 w-full h-full" />
+      <Scene cast series={series} season={season} episode={episode} text={text} className="absolute inset-0 w-full h-full" />
       <div className="absolute left-4 top-4 rounded-full bg-black/30 px-3 py-1 text-[11px] font-extrabold uppercase tracking-widest text-white backdrop-blur-sm">{label}</div>
 
 
@@ -382,8 +382,8 @@ function BookPage({ series, page, index, total, side, size, active, season, epis
   return (
     <div className={`relative flex min-h-[420px] flex-col bg-[#FBF6EC] dark:bg-slate-800 p-4 sm:p-6 ${side === 'right' ? 'md:border-l md:border-amber-200/60' : ''}`}>
       <div className={`pointer-events-none absolute inset-y-0 hidden md:block w-8 ${spine} from-black/10 to-transparent`} />
-      <div className="mb-4 h-32 sm:h-36 overflow-hidden rounded-xl shadow-md ring-1 ring-black/5">
-        <Scene series={series} season={season} episode={episode} variant={index} text={pageText} chapterText={chapterText} className="w-full h-full" />
+      <div className="mb-4 h-52 sm:h-60 overflow-hidden rounded-xl shadow-md ring-1 ring-black/5">
+        <Scene cast series={series} season={season} episode={episode} variant={index} text={pageText} chapterText={chapterText} className="w-full h-full" />
       </div>
       <div className={`flex-1 space-y-3 font-serif text-[#2B2F42] dark:text-slate-100 ${PAGE_TEXT[size]}`}>
         {page.map((b) => (
