@@ -203,7 +203,6 @@ export default function WordCardsScreen() {
 
   return (
     <ScreenContainer>
-      <BackBar fallback="/(app)/dashboard" />
       <ScrollView contentContainerStyle={{ paddingBottom: spacing.xxl }}>
         <Text style={{ color: c.text, fontSize: 24, fontWeight: '800' }}>{s.title}</Text>
         <Text style={{ color: c.textSecondary, marginTop: spacing.xs }}>{s.sub}</Text>
@@ -362,6 +361,7 @@ export default function WordCardsScreen() {
           </>
         )}
       </ScrollView>
+      <BackBar fallback="/(app)/dashboard" />
     </ScreenContainer>
   );
 }

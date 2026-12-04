@@ -30,7 +30,6 @@ export default function LexoGamesHub() {
   const done = status.data?.daily_done ?? false;
   return (
     <ScreenContainer>
-      <BackBar fallback="/(app)/lexo-lexa-hub" />
       <View style={{ alignItems: 'center', marginBottom: spacing.md }}>
         <View style={{ flexDirection: 'row' }}>
           <AnimatedMascot who="lexo" pose="merhaba" size={60} anim="idle" />
@@ -72,6 +71,7 @@ export default function LexoGamesHub() {
           </View>
         </View>
       ))}
+      <BackBar fallback="/(app)/lexo-lexa-hub" />
     </ScreenContainer>
   );
 }

@@ -71,7 +71,6 @@ export default function LexoRoadmap() {
 
   return (
     <ScreenContainer>
-      <BackBar fallback="/(app)/lexo-lexa-hub" />
       <View style={{ alignItems: 'center', marginBottom: spacing.md }}>
         <View style={{ flexDirection: 'row' }}>
           <AnimatedMascot who="lexo" pose="mutlu" size={60} anim="idle" />
@@ -116,6 +115,7 @@ export default function LexoRoadmap() {
           {active.seasons.map((s) => <SeasonCard key={s.season} s={s} t={t} />)}
         </>
       ) : null}
+      <BackBar fallback="/(app)/lexo-lexa-hub" />
     </ScreenContainer>
   );
 }

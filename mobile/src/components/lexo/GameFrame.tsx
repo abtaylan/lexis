@@ -19,7 +19,6 @@ export function GameFrame({ g, emoji, title, loading, error, empty, emptyText, c
   const c = useThemeColors();
   return (
     <ScreenContainer>
-      <BackBar fallback="/(app)/lexo-games" />
       <Text style={{ color: c.text, fontSize: 20, fontWeight: '800', marginBottom: spacing.md }}>{emoji} {title}</Text>
       {loading ? <ActivityIndicator color={c.primary} style={{ marginTop: spacing.xxl }} /> : null}
       {error ? <Text style={{ color: c.danger }}>{g.error}</Text> : null}
@@ -30,6 +29,7 @@ export function GameFrame({ g, emoji, title, loading, error, empty, emptyText, c
         </View>
       ) : null}
       {!loading && !error && !empty ? children : null}
+      <BackBar fallback="/(app)/lexo-games" />
     </ScreenContainer>
   );
 }

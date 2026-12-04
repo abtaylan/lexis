@@ -139,7 +139,6 @@ export default function LexoLexaHubScreen() {
   return (
     <ScreenContainer>
       {showSplash ? <LexoLexaSplash onFinish={() => setShowSplash(false)} /> : null}
-      <BackBar fallback="/(app)/dashboard" />
       <View style={{ alignItems: 'center', marginBottom: spacing.md }}>
         <View style={{ flexDirection: 'row', alignItems: 'flex-end', gap: spacing.sm }}>
           <LexoLexaMascot who="lexo" pose="merhaba" size={72} />
@@ -174,6 +173,7 @@ export default function LexoLexaHubScreen() {
           );
         })}
       </View>
+      <BackBar fallback="/(app)/dashboard" />
     </ScreenContainer>
   );
 }

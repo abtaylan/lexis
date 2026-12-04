@@ -40,7 +40,6 @@ export default function LexoLexaScreen() {
 
   return (
     <ScreenContainer>
-      <BackBar fallback="/(app)/lexo-lexa-hub" />
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.md }}>
         <View style={{ flexDirection: 'row' }}>
           <Mascot who="lexo" pose="merhaba" size={56} />
@@ -128,6 +127,7 @@ export default function LexoLexaScreen() {
           )}
         </View>
       )}
+      <BackBar fallback="/(app)/lexo-lexa-hub" />
     </ScreenContainer>
   );
 }
@@ -166,13 +166,12 @@ function EpisodeView({ id, onBack }: { id: string; onBack: () => void }) {
     },
   });
 
-  if (q.isLoading) return <ScreenContainer><BackBar fallback="/(app)/lexo-lexa-hub" /><ActivityIndicator color={c.primary} style={{ marginTop: spacing.xxl }} /></ScreenContainer>;
-  if (q.isError || !q.data) return <ScreenContainer><BackBar fallback="/(app)/lexo-lexa-hub" /><Text style={{ color: c.danger }}>{s.error}</Text></ScreenContainer>;
+  if (q.isLoading) return <ScreenContainer><ActivityIndicator color={c.primary} style={{ marginTop: spacing.xxl }} /><BackBar fallback="/(app)/lexo-lexa-hub" /></ScreenContainer>;
+  if (q.isError || !q.data) return <ScreenContainer><Text style={{ color: c.danger }}>{s.error}</Text><BackBar fallback="/(app)/lexo-lexa-hub" /></ScreenContainer>;
   const { episode, words, completion, can_add_words } = q.data;
 
   return (
     <ScreenContainer>
-      <BackBar fallback="/(app)/lexo-lexa-hub" />
       <Pressable onPress={onBack}><Text style={{ color: c.primary, fontSize: 13, marginBottom: spacing.sm }}>‹ {s.back}</Text></Pressable>
       <Text style={{ fontSize: 11, color: c.textMuted }}>{s.season} {episode.season} · {s.ep} {episode.episode} · {episode.level}</Text>
       <Text style={{ fontSize: 20, fontWeight: '800', color: c.text }}>{episode.title}</Text>
@@ -225,6 +224,7 @@ function EpisodeView({ id, onBack }: { id: string; onBack: () => void }) {
           }}
         />
       </Modal>
+      <BackBar fallback="/(app)/lexo-lexa-hub" />
     </ScreenContainer>
   );
 }

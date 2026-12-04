@@ -48,7 +48,6 @@ export default function DigitalBookScreen() {
 
   return (
     <ScreenContainer>
-      <BackBar fallback="/(app)/lexo-lexa-hub" />
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.md }}>
         {series ? (
           <Pressable onPress={back} hitSlop={10} style={{ paddingRight: spacing.xs }}>
@@ -185,6 +184,7 @@ export default function DigitalBookScreen() {
           )}
         </View>
       )}
+      <BackBar fallback="/(app)/lexo-lexa-hub" />
     </ScreenContainer>
   );
 }

@@ -57,7 +57,6 @@ export default function LexaKitchenScreen() {
 
   return (
     <ScreenContainer>
-      <BackBar fallback="/(app)/lexo-games" />
       <Text style={{ color: c.text, fontSize: 20, fontWeight: '800', marginBottom: spacing.md }}>🍲 {g.kitchenName}</Text>
 
       {q.isLoading ? <ActivityIndicator color={c.primary} style={{ marginTop: spacing.xxl }} /> : null}
@@ -152,6 +151,7 @@ export default function LexaKitchenScreen() {
           <Pressable onPress={() => router.replace('/(app)/lexo-games' as never)}><Text style={{ color: c.textMuted, paddingVertical: 6 }}>{g.back}</Text></Pressable>
         </Card>
       ) : null}
+      <BackBar fallback="/(app)/lexo-games" />
     </ScreenContainer>
   );
 }
