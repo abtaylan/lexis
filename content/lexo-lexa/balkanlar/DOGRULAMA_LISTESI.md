@@ -1,0 +1,41 @@
+# Hikâye 4 — Doğrulama Listesi (yazmadan önce kaynakla kontrol)
+
+5 Aralık 2026'da web'den kısmen doğrulandı (kaynak türü parantezde: UNESCO, Britannica, resmî/seyahat siteleri). "Doğrulandı" maddeleri bile metne "yaklaşık" ve "insanlar söyler" diliyle, bölüm yazılırken yeniden kontrol edilerek girer.
+
+## Doğrulandı (kaynaklarda var)
+- **Selimiye (Edirne):** Mimar Sinan; inşa 1568/1569–1574/1575 (kaynaklara göre değişir), Sultan II. Selim; tek büyük kubbe, dört ince minare (üç şerefeli), 2011'de UNESCO Dünya Mirası; Sinan'ın "ustalık eseri" dediği söylenir (UNESCO, Britannica, Kültür Bakanlığı).
+- **II. Bayezid Külliyesi (Edirne):** 1488, hastane/darüşşifa, tıp medresesi, bugün Sağlık Müzesi (1997); su sesi, koku ve müzikle tedavi anlatılır (Trakya Üniversitesi, Hürriyet Daily News).
+- **Edirne köprüleri:** Tunca Köprüsü (Ekmekçizade Ahmet Paşa), 1608–1615; Meriç (Mecidiye) Köprüsü 1842–1847, 263 m, 12 kemer; II. Bayezid Köprüsü 1488; Yalnızgöz Köprüsü (tek kemerli).
+- **Mostar Eski Köprüsü (Stari Most):** inşa 1557–1566, Kanuni Sultan Süleyman döneminde, mimar Mimar Hayreddin (Sinan'ın öğrencisi); 9 Kasım 1993'te yıkıldı (metinde işlenmez); 2001–2004'te aynı yöntem ve aynı ocaktan taşla yeniden yapıldı, 23 Temmuz 2004'te açıldı; "Mostar" adı "köprü bekçileri"nden (mostari); Koski Mehmed Paşa Camii 1618; Kujundžiluk Çarşısı ve Kriva Ćuprija mevcut.
+- **Vişegrad Drina Köprüsü:** Mehmed Paşa Sokolović Köprüsü, Mimar Sinan, Sadrazam Sokollu Mehmed Paşa'nın emriyle, 1571–1577, 179,5 m, 11 kemer (11–15 m açıklık), UNESCO 2007.
+- **Saraybosna:** Gazi Hüsrev Bey Camii 1531 (bazı kaynaklar 1530–1532), ülkenin en büyük tarihî camii; Baş Çarşı 15. yy'da Isa Bey tarafından kurulmuş şehrin çarşısı; Sebilj; Eski Sinagog 1581; Eski Ortodoks Kilisesi yaklaşık 1539; Saat Kulesi batıma göre ayarlı (kaynakta "12.00'yi gösterir, gün batımında çalar"); camii savaşta hasar görmüş, 1996'da onarım başlamış (metinde yok).
+- **Üsküp:** Taş Köprü, Fatih Sultan Mehmed döneminde 1451–1469, 214 m, 12 yarım daire kemer (sayı kaynağa göre doğrulanacak); Mustafa Paşa Camii 1492 (Mustafa Paşa Yavuz Selim ve II. Bayezid'in veziri; türbesi ve kızının lahdi); Çarşı: Bezistan, Çifte Hamam, Kapan Han, Suli Han, Kurşunlu Han; Kale (6. yy temelleri).
+- **Filibe (Plovdiv):** Cuma Camii (Dzhumaya) 1363–64'te inşa, 15. yy'da II. Murad döneminde yeniden yapılmış (kaynaklar uyumsuz: 14. yy / 15. yy); dokuz kubbeli, 23 m minare, güneş saati duvarda; Roma Stadyumu (Hadrian dönemi, Dzhumaya Meydanı altında); Roma Tiyatrosu hâlâ kullanımda; Eski Şehir, Bulgar Uyanış evleri. Gül Vadisi ve gül yağı (kg başına ~3000 kg yaprak iddiası tek kaynakta; metinde "çok yaprak" dili).
+- **Ohri:** Ohri Bölgesi UNESCO (kültürel 1979, doğal 1980); Samuel Kalesi (Çar Samuil, 10.–11. yy); Aziz Naum Manastırı (göl güneyi); Kaneo'da Aziz Yovan Kilisesi; Ali Paşa Camii'nin kule/minaresi Kaneo manzarasında görünüyor (cami adı ve yılı doğrulanacak).
+- **Berat:** UNESCO 2008 (Gjirokastër ile); "bin pencereli şehir" (çok pencereli evler, Mangalem); Kurşunlu Camii 1555; Kral Camii 16. yy; Bekârlar Camii (kaynak 1820'ler ya da 1872 diyor: yıl yazılmayacak); Halveti Tekkesi; Etnografya Müzesi 18. yy evinde; ad "Beyaz Şehir" anlamına gelen Slav kökenli sözcükten türer (doğrulanacak).
+- **Prizren:** Sinan Paşa Camii 1607–1615 (Sofu Sinan Paşa), Şadırvan Meydanı'nda, kale altında; Taş Köprü 16. yy, 1979 selinde yıkıldı, 1982'de yeniden yapıldı; Gazi Mehmed Paşa (Bayraklı) Camii 1573; Prizren'de yaklaşık 40 cami ve çeşitli hamam/çeşmeler.
+- **Sözlük bilgileri:** "Balkan" Türkçe balkan "dağ silsilesi"; "yogurt" Türkçe yoğurt, İngilizce'de 1625'ten.
+
+## Doğrulanmadı / kurgu (yayından önce kontrol edilecek)
+- Edirne'de Meriç, Tunca ve Arda'nın buluştuğu yer ve "üç nehir" ifadesi (Arda'nın Edirne'de Meriç'e katıldığı genel bilgi; harita kaynağıyla kontrol).
+- Edirne badem ezmesi ve tatlıları, Edirne'nin eski adı Adrianople (metinde kullanılacaksa), Eski Cami'nin yılı (1414) ve hat yazıları; Üç Şerefeli Camii yılları (1437–1447).
+- Sağlık Müzesi'nde kullanılan tedavi yöntemleri çocuk diliyle ("insanlar öyle söyler").
+- Filibe'nin tepe sayısı (6/7); Cuma Camii adının "Cuma"dan geldiği; güneş saati; Gül Vadisi gül yağı üretimi rakamları; "Bulgar yoğurdu bakterisi" bilgisi.
+- Sofya: Banya Başı Camii yapım yılı ve Sinan'a atfedilmesi; Sofya Sinagogu bilgileri; "Hoşgörü Meydanı/üç ibadethane" ifadesi; Boyana Kilisesi UNESCO; mineral su kaynakları.
+- Üsküp: Taş Köprü kemer sayısı kaynaklara göre değişiyor; Matka Kanyonu; Rahibe Teresa Anı Evi (aziz sayıldığı için çizim yok, sadece anılabilir; karar bekliyor).
+- Ohri: göl bilgileri (yaş, derinlik, endemik canlılar), Ohri incisi zanaatı ve gizli tarif, alabalık, Edebiyat Okulu bilgileri, antik tiyatro.
+- Berat: Et'hem Bey Camii (Tiran) bilgileri; Berat'taki camilerin yılları; Etnografya Müzesi.
+- Prizren: Taş Köprü yılları ve yapımcı; telkâri zanaatı; Prizren Festivali bilgileri; sel yılı ve yeniden yapım.
+- Saraybosna: Gazi Hüsrev Bey Kütüphanesi ve medresesi; Avrupa'nın Kudüs'ü lakabı; Saat Kulesi ayrıntısı; kahve kültürü ("merak") ifadesi; mahalle/çarşı rakamları.
+- Vişegrad: Köprünün hikâyesi (vezirin memleketine hediyesi) çocuk diline ve savaşsız anlatıma uyacak şekilde; devşirme konusu işlenmez.
+- Mostar: "11 yıl sonra açılışa davet" hikâyesi (kaynakta gerçek bir kişiye atfedilmiş, doğrulanacak ve gerekirse hiç kullanılmaz); Blagay (Buna kaynağı, tekke) ve Poçitel bilgileri; köprü atlayıcıları (taklit edilmesin diye anılmayabilir).
+- Tüm kelime kökenleri (yogurt dışında): kiosk, bazaar, han, coffee, rose, attar vb. sözlük kaynağıyla kontrol edilmeden yazılmaz.
+- Yerel dostlar (Hasan Usta, Defne, Rada, Boyan, Lyuba, Kiril, Ali Usta, Elena, Petar, Marija, Ilir, Drita, Besa, Ardian, Fjolla, Mirza, Lejla, Emir, Sabina) kurgusaldır; gerçek kişi değildir.
+
+## Hassas başlıklar (içerikte işlenmeyecek)
+Savaş ve yakın dönem çatışmalar, sebep ve taraflar, can kaybı; ülke/sınır/bağımsızlık tartışmaları ve "kime ait" söylemi; yapıların başka amaçla kullanılma tarihçesi (cami ↔ kilise dönüşümleri; Ohri'deki Aziz Kliment ve Panteleimon kilisesi ile Prizren'deki Sinan Paşa Camii için farklı kaynaklar çelişiyor) — gerekirse yalnızca "yapı zamanla farklı amaçlarla kullanıldı"; devşirme sistemi; dinî figürlerin resmi.
+
+## Ek (Osmanlı izleri genişletmesi) — doğrulama durumu
+- **Doğrulandı:** Banya Başı Camii 1566–67 civarı, Kadı Seyfullah Efendi tarafından yaptırıldı; Sofya'nın tek faal camisi. **Sinan'a atıf** kaynaklarda var ama bir kaynağa göre kesin doğrulanmamış → metinde "tasarımının Mimar Sinan'a ait olduğu söylenir" dili. Yapım yılı kaynaklara göre 1566/67 ile 1576 arasında değişiyor → yılsız veya "16. yüzyıl" yazılır.
+- **Doğrulanacak:** Filibe Mevlevihanesi'nin bugünkü durumu; Köstendil, Kırcaali/Hasköy; Kurşunlu Han; Kalkandelen Alaca Camii (1495 civarı, tarih kontrol); Manastır camileri; Zeynel Abidin Paşa Tekkesi; Elbasan; Gjakova çarşısı; Travnik; İnat Kuşu Evi; Poçitel; Blagay Tekkesi.
+- **İşlenmeyecek:** Sofya 2011 camii olayları, Kosova 1990'ları, Saraybosna 1914 olayı ve 1990'lar, Vişegrad 1990'ları, Latin Köprüsü'nün siyasi anlamı.

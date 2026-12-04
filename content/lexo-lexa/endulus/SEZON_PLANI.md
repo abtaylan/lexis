@@ -92,3 +92,21 @@ Karakterler (kurgusal): Marta (limancı kız), annesi Elena (tekne/depo), büyü
 | E10 | The Page of Honest Trade | honest, trust, deal, promise, clue |
 
 Sayfa değeri: "Honest trade earns trust." Sonraki ipucu: "Find the city on a hill, where a river wraps around the stone and many languages meet." (Tuleytula/Toledo)
+
+## S23 — Tuleytula / Toledo (B2, ~470 kelime hedef; gerçekte 440–510)
+Karakterler (kurgusal): Clara (rehber kız), annesi Inés (çevirmen), Teo (usturlap ustası), Rafael (damasken ustası). Mekânlar: Tajo vadisi ve Alcázar, Bab el-Mardum (Cristo de la Luz), çeviri odası, Mirador del Valle, Alcántara ve San Martín köprüleri.
+
+| Bölüm | Başlık | Kelimeler |
+|---|---|---|
+| E1 | The City on the Hill | gorge, steep, fortress, crossing, ancient |
+| E2 | The Little Mosque | vault, dome, inscription, column, preserve |
+| E3 | The Room of Many Languages | translate, manuscript, interpreter, accurate, volume |
+| E4 | A Word Named After a Man | algorithm, procedure, sequence, logical, precise |
+| E5 | The Maker of Instruments | astrolabe, observe, brass, altitude, navigate |
+| E6 | Stars with Arabic Names | zenith, nadir, azimuth, horizon, constellation |
+| E7 | Gold on Steel | inlay, engrave, steel, delicate, skill |
+| E8 | The Bridge Called al-Qantara | span, foundation, flood, medieval, sturdy |
+| E9 | Olives, Sugar and Pillows | borrow, vocabulary, overlap, neighbor, evolve |
+| E10 | The Page of Many Languages | combine, harmony, respect, community, clue |
+
+Sayfa değeri: "Combine many languages, and you can hear the whole world." Sonraki ipucu: "Find the red fortress where water sings in every courtyard, and a fountain rests on twelve stone lions." (Gırnata/Elhamra)

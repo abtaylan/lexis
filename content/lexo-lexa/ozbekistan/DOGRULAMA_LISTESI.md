@@ -1,0 +1,36 @@
+# Hikâye 5 — Doğrulama Listesi (yazmadan önce kaynakla kontrol)
+
+5 Aralık 2026'da web'den kısmen doğrulandı (kaynak türü parantezde). "Doğrulandı" maddeleri bile metne "yaklaşık" ve "insanlar söyler" diliyle, yazarken yeniden kontrol edilerek girer.
+
+## Doğrulandı (kaynaklarda var)
+- **Semerkant Registan:** Üç medrese: Uluğ Bey (1417–1420), Şir-Dor (1619–1636), Tilla-Kari (1646–1660) (Wikipedia ve seyahat kaynakları, UNESCO listesindeki "Semerkant: Kültürlerin Kavşağı").
+- **Uluğ Bey Rasathanesi:** 15. yy (1420'ler/1428 kaynağa göre), yaklaşık 1018 yıldız kataloğu (Zij-i Sultani); "dünyanın en büyük rasathanesi" iddiası tek kaynakta, kullanılmaz.
+- **Bibi Hanım Camii:** 14. yy sonu/15. yy başı, kısmen onarılmış dev yapı; **Şahi Zinda:** türbe sokağı, zengin çini işçiliği; **Gur-i Emir:** Timur ve ailesinin türbesi, 1403'te başlandı, Uluğ Bey tamamladı (türbe yalnızca mimari olarak anılabilir; karar bekliyor).
+- **Buhara:** Po-i Kalyan Külliyesi (Kalyan Minaresi, Büyük/Kalyan Camii, Mir-i Arab Medresesi), Ark Kalesi, Samani Türbesi (10. yy), Lab-i Havz, Magoki Attari Camii, Çar Minar, Kalyan Minaresi yaklaşık 45 m (seyahat kaynağı); Buhara Samani Devleti başkenti (850'lerden), İmam Buhari'nin doğum yeri.
+- **Hive İçan Kala:** UNESCO 1990; Cuma Camii (212 ahşap sütun); Kalta Minor (mavi çinili kısa minare); Tash Hauli Sarayı (1863–1871, 119 oda, bugün 13'ü süslü) ; İslam Hoca Minaresi; Muhammed Emin Han Medresesi bugün otel.
+- **Taşkent:** Hazreti İmam Külliyesi (Barak Han Medresesi 16. yy, Muyi Muborak Medresesi 1856–57, Tilla-Şeyh Camii 19. yy sonu, Hazreti İmam Camii 2007); Kükeldaş Medresesi 1570 civarı (Şeybânî dönemi); Çorsu Pazarı Orta Asya'nın en eski pazarlarından biri; Osman Mushafı (353 parşömen sayfa) bu külliyedeki kütüphanede korunuyor (kaynaklar arasında farklı anlatımlar var).
+- **Fergana Vadisi:** Margilan ipek üretimiyle ünlü (Yodgorlik İpek Fabrikası); Rişton (Rishtan) sırlı seramik, mavi sır, yerel killi toprak; Kokand: Hudayar Han Sarayı (1870), Cuma Camii.
+- **Bilginler:** Harezmi (Harezm'de, 9. yy; "algebra" el-cebir kitabından; "algorithm" Latince adından); Birûnî (973–1048, Harezm; dağ yüksekliğinden yer yarıçapı yöntemi); İbn Sina (980 civarı Buhara yakınında doğdu; Kitab eş-Şifa, Tıbbın Kanunu); Cemşid el-Kâşî (Uluğ Bey'in çağdaşı, pi hesabı); İmam Buhari (Buhara doğumlu, 810; çizilmez).
+
+## Doğrulanmadı / kurgu (yayından önce kontrol edilecek)
+- Taşkent metrosu istasyonları, ekmek adları (tandır/non), Çorsu Pazarı kubbesi.
+- Muyi Muborak'taki Osman Mushafı ile ilgili tüm iddialar (kaynaklar farklı anlatıyor; metinde yalnızca "çok eski bir kitap" dili).
+- Margilan ipek ve ikat üretim aşamaları, Rişton seramiği ve ustalar; Kokand yapı tarihleri; Fergana pilavı adabı.
+- Registan adının "kum yeri" anlamı; Şir-Dor'daki aslan figürü (kutsal yaratık çizimi sorun değil ama dinî hassasiyet için karar), Siyob Çarşısı.
+- Uluğ Bey Rasathanesi'nin ayrıntıları (büyük yay, yeraltı kısmı), yıl hesabı doğruluğu, Kâşî'nin pi hesabı.
+- Kâğıdın Semerkant'a ve batıya yolculuğu (8. yy anlatısı; savaş/tutsak anlatısı işlenmez), Semerkant kâğıdı (Konigil Meros) atölye bilgileri, su değirmeni.
+- Bibi Hanım Camii'nin hasar ve onarım hikâyesi (doğal olay dili), Şahi Zinda'nın ayrıntıları ve ziyaret görgüsü.
+- Buhara: Toki Zargaron gibi çarşı kubbelerinin adları, Çar Minar (dört minareli) ayrıntıları, Magoki Attari'nin "gömülü yapı" anlatısı, Samani Türbesi mimari anlatısı, Ark Kalesi müzesi.
+- Hive: Kalta Minor'un "yarım kalan minare" hikâyesi, Muhammed Emin Han Medresesi'nin otel kullanımı, kavun ve el sanatları, fener gecesi, Pehlivan Mahmud Külliyesi bilgileri.
+- Kelime kökenleri (silk, paper, caravan, bazaar, algebra, algorithm): sözlük kaynağıyla kontrol; yanıltıcı etimoloji yazılmaz.
+- Yerel dostlar kurgusaldır (Rustam, Dilnoza, Zulfiya, Anvar, Bahodir, Madina, Kamola, Jasur, Sevara, Ulugbek Usta, Zarina, Nodira, Shavkat, Gulnora, Aziz, Laylo).
+- Mevsim/iklim: yolculuk takvimine göre kıyafet ve hava (yaz çok sıcak, kış soğuk).
+
+## Hassas başlıklar (içerikte işlenmeyecek)
+Moğol akını, Timur seferleri ve fetih tarihçesi; Uluğ Bey'in sonu; Sovyet dönemi yıkımları ve yapıların kullanım değişikliği; güncel siyaset, sınırlar, milliyet söylemleri; Aral Gölü'nün kuruması; devlet başkanları ve anıtlar; dinî emanetlerin gerçekliği tartışmaları; imam, âlim ve evliya çizimleri.
+
+## Ek (Türk devletleri izleri genişletmesi) — doğrulama durumu
+- **Doğrulandı:** Kalyan Minaresi 1127'de Karahanlı hükümdarı Arslan Han tarafından yaptırıldı, mimarı Bako, yükseklik 45,6 m (UNESCO/Leiden/Wikipedia). Rabat-ı Melik (1078–79 civarı, Karahanlı Şemsülmülk Nasr; bugün esas olarak portal kalmıştır; "kervansaray" niteliği tartışmalı). Şahi Zinda: en eski çekirdek 11. yy Karahanlı dönemi, ağırlıklı katman Timurlu (14.–15. yy); türbe Kusam bin Abbas'a (Peygamber'in amcaoğlu) bağlanır.
+- **Düzeltme (öneride yanlış/eksik):** Kalyan, Magoki Attari ve Rabat-ı Melik **Selçuklu değil Karahanlı** dönemidir; "Selçuklu tuğla işçiliği" ifadesi kullanılmaz. Selçuklu etkisi ancak siyasi üstünlük olarak anılabilir (kaynak kontrolü sonra). Köhne Ürgenç Türkmenistan'dadır.
+- **Doğrulanacak:** Afrasiyab müzesi/Soğd duvar resimleri ayrıntıları; Magoki Attari'nin dönemi ve yeniden yapımları; Harezmşahlar dönemi bilgi ortamı (hangi bilgin hangi hükümdar döneminde); Büyük Selçuklu–Karahanlı ilişkisi.
+- **İşlenmeyecek:** Kusam bin Abbas'ın şehadet hikâyesi (şiddet ve kutsal şahsiyet), Moğol yıkımı, Harezmşah–Moğol çatışması, hanedan savaşları.
