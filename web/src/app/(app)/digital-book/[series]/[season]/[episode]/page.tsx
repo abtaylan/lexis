@@ -3,11 +3,12 @@
 // web/src/app/(app)/digital-book/[series]/[season]/[episode]/page.tsx — bölüm okuyucusu.
 // Cümle senkronlu sesli okuma (sayfa akışında yapışkan oynatıcı: alttaki Geri/Ana Menü çubuğunu
 // asla kapatmaz), vurgulu kelimeye dokununca anlam, bölüm sonu mini quiz, cihazda okuma ilerlemesi.
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import Link from 'next/link';
 import { useParams } from 'next/navigation';
 import { useQuery } from '@tanstack/react-query';
-import { ArrowRight, BookOpen, Check, Headphones, List, Loader2, Pause, Play, X } from 'lucide-react';
+import { ArrowLeft, ArrowRight, BookOpen, Check, Headphones, List, Loader2, Pause, Play, X } from 'lucide-react';
+import { Scene } from '@/components/BookScene';
 import { useLocale } from '@/lib/i18n';
 import {
   AUDIO_BASE, SERIES, bookT, fetchBook, fetchChapter, fetchChapters, getNarrationPref, getSubsPref, lang2, markRead, readKey,
@@ -15,14 +16,41 @@ import {
   type BookWord, type Narration, type QuizQ, type Sentence, type Strings,
 } from '@/lib/bookApi';
 
-const TEXT_SIZES = ['text-base leading-7', 'text-lg leading-8', 'text-xl leading-9'] as const;
-
 function fmt(t: number): string {
   if (!isFinite(t) || t < 0) return '0:00';
   const m = Math.floor(t / 60);
   const s = Math.floor(t % 60);
   return `${m}:${s.toString().padStart(2, '0')}`;
 }
+
+const BUDGET = [500, 410, 330] as const;
+interface PageBlock { pi: number; first: boolean; sens: { si: number; sen: Sentence }[] }
+
+/** Paragrafları sayfalara böler (karakter bütçesi; yazı boyutuna göre). */
+function paginate(paras: Sentence[][], budget: number): PageBlock[][] {
+  const pages: PageBlock[][] = [];
+  let cur: PageBlock[] = [];
+  let used = 0;
+  paras.forEach((par, pi) => {
+    let block: PageBlock | null = null;
+    par.forEach((sen, si) => {
+      const len = sen.text.length + 1;
+      if (used + len > budget && cur.length > 0) { pages.push(cur); cur = []; used = 0; block = null; }
+      if (!block) { block = { pi, first: si === 0, sens: [] }; cur.push(block); used += 36; }
+      block.sens.push({ si, sen });
+      used += len;
+    });
+  });
+  if (cur.length) pages.push(cur);
+  return pages;
+}
+
+const subscribeWide = (cb: () => void) => {
+  const m = window.matchMedia('(min-width: 768px)');
+  m.addEventListener('change', cb);
+  return () => m.removeEventListener('change', cb);
+};
+const getWide = () => window.matchMedia('(min-width: 768px)').matches;
 
 export default function ReaderPage() {
   const { series, season, episode } = useParams<{ series: string; season: string; episode: string }>();
@@ -56,6 +84,8 @@ function Reader({ series, season, episode }: { series: string; season: string; e
   // Tercihler cihazdan okunur; ilk görünüm yükleme ekranı olduğundan hydration farkı oluşmaz.
   const [narr, setNarr] = useState<Narration>(getNarrationPref);
   const [subs, setSubs] = useState<boolean>(getSubsPref);
+  const [cur, setCur] = useState(0);
+  const wide = useSyncExternalStore(subscribeWide, getWide, () => false);
 
   useEffect(() => { window.scrollTo({ top: 0 }); }, []);
 
@@ -76,16 +106,28 @@ function Reader({ series, season, episode }: { series: string; season: string; e
   const wordMap = useMemo(() => new Map((view?.words ?? []).map((w) => [w.word.toLowerCase(), w])), [view]);
   const changeMode = (m: Narration) => {
     setNarr(m); setNarrationPref(m);
-    setPlaying(false); setActive(null); setNow(0); setDur(0);
+    setPlaying(false); setActive(null); setNow(0); setDur(0); setCur(0);
   };
   const changeSubs = (on: boolean) => { setSubs(on); setSubsPref(on); };
   const done = () => markRead(readKey(series, seasonNo, ep));
+  const pages = useMemo(() => paginate(view?.paragraphs ?? [], BUDGET[size]), [view, size]);
+  const pageOf = useMemo(() => {
+    const m = new Map<string, number>();
+    pages.forEach((pg, i) => pg.forEach((b) => b.sens.forEach(({ si }) => m.set(`${b.pi}-${si}`, i))));
+    return m;
+  }, [pages]);
+  const curC = Math.min(cur, Math.max(0, pages.length - 1));
+  const leftIdx = wide ? curC - (curC % 2) : curC;
 
   const onTime = () => {
     const a = audioRef.current; if (!a) return;
     setNow(a.currentTime);
     const hit = sentenceTimes.find((x) => a.currentTime >= x.start && a.currentTime < x.end);
     setActive(hit ? `${hit.p}-${hit.s}` : null);
+    if (hit) {
+      const pg = pageOf.get(`${hit.p}-${hit.s}`);
+      if (pg !== undefined) { const target = wide ? pg - (pg % 2) : pg; if (target !== leftIdx) setCur(target); }
+    }
   };
   const toggle = () => {
     const a = audioRef.current; if (!a) return;
@@ -137,7 +179,7 @@ function Reader({ series, season, episode }: { series: string; season: string; e
       <div className="max-w-3xl mx-auto pb-6">
         {audioEl}
         <div className="overflow-hidden rounded-3xl bg-[#FBF6EC] dark:bg-slate-800 shadow-lg border border-amber-100 dark:border-slate-700 md:flex">
-          <OpenerArt series={series} gradient={meta?.gradient ?? ''} cover={meta?.cover} label={`${meta?.title[lg] ?? ''} · ${s.season} ${seasonNo}`} />
+          <OpenerArt season={seasonNo} episode={ep} text={`${view.title} ${view.words.map((w) => w.word).join(' ')}`} label={`${meta?.title[lg] ?? ''} · ${s.season} ${seasonNo}`} />
           <div className="flex-1 p-6 sm:p-8 flex flex-col">
             <div className="font-serif text-7xl leading-none font-extrabold text-[#E6D9B8] dark:text-slate-600">{String(ep).padStart(2, '0')}</div>
             <h1 className="mt-2 font-serif text-3xl font-extrabold leading-tight text-[#1E2A44] dark:text-slate-100">{view.title}</h1>
@@ -181,7 +223,7 @@ function Reader({ series, season, episode }: { series: string; season: string; e
   }
 
   return (
-    <div className="max-w-2xl mx-auto space-y-5 pb-6">
+    <div className="max-w-4xl mx-auto space-y-5 pb-6">
       <header className={`rounded-3xl bg-gradient-to-br ${meta?.gradient ?? 'from-sky-500 to-violet-500'} p-5 text-white shadow-lg`}>
         <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-white/85">
           <span>{meta?.title[lg]}</span><span>·</span><span>{s.season} {seasonNo}</span><span>·</span><span>{s.chapter} {ep}</span>
@@ -192,7 +234,7 @@ function Reader({ series, season, episode }: { series: string; season: string; e
           {total > 0 && <span className="flex items-center gap-1 rounded-full bg-white/25 px-3 py-0.5"><Headphones size={12} /> {Math.max(1, Math.round(total / 60))} {s.min}</span>}
           <span className="ml-auto flex items-center gap-1" aria-label={s.fontSize}>
             {[0, 1, 2].map((i) => (
-              <button key={i} onClick={() => setSize(i)} className={`w-7 h-7 rounded-full font-bold ${size === i ? 'bg-white text-gray-800' : 'bg-white/25 text-white'}`} style={{ fontSize: 11 + i * 3 }}>A</button>
+              <button key={i} onClick={() => { setSize(i); setCur(0); }} className={`w-7 h-7 rounded-full font-bold ${size === i ? 'bg-white text-gray-800' : 'bg-white/25 text-white'}`} style={{ fontSize: 11 + i * 3 }}>A</button>
             ))}
           </span>
         </div>
@@ -202,50 +244,14 @@ function Reader({ series, season, episode }: { series: string; season: string; e
       {narrBar && <div className="rounded-2xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-4 py-2.5 shadow-sm">{narrBar}</div>}
       <p className="text-xs text-gray-400 px-1">{s.tapHint}</p>
 
-      <article className={`rounded-3xl border border-amber-100 dark:border-slate-700 bg-[#FBF6EC] dark:bg-slate-800 p-6 sm:p-9 shadow-sm space-y-5 font-serif text-[#2B2F42] dark:text-slate-100 ${TEXT_SIZES[size]}`}>
-        {view.paragraphs.map((par, pi) => (
-          <p key={pi} className={pi === 0 ? 'first-letter:float-left first-letter:mr-2 first-letter:text-6xl first-letter:leading-[0.85] first-letter:font-extrabold first-letter:text-sky-600 dark:first-letter:text-sky-300' : undefined}>
-            {par.map((sen, si) => {
-              const on = active === `${pi}-${si}`;
-              return (
-                <span key={si} onClick={() => seekSentence(pi, si)} className={`rounded-md px-0.5 -mx-0.5 cursor-pointer transition-colors duration-200 ${on ? 'bg-yellow-200/80 dark:bg-yellow-600/40' : 'hover:bg-gray-50 dark:hover:bg-slate-700/40'}`}>
-                  <SentenceText sen={sen} onWord={(w) => setWordOpen(wordMap.get(w.toLowerCase()) ?? null)} />{' '}
-                </span>
-              );
-            })}
-          </p>
-        ))}
-      </article>
+      <Book pages={pages} left={leftIdx} wide={wide} size={size} active={active} season={seasonNo} episode={ep}
+        chapterText={`${view.title} ${view.words.map((w) => w.word).join(' ')}`}
+        onSeek={seekSentence} onWord={(w) => setWordOpen(wordMap.get(w.toLowerCase()) ?? null)}
+        onGo={(i) => setCur(i)} s={s} />
 
-      <section className="rounded-3xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-5 shadow-sm">
-        <h2 className="text-sm font-extrabold text-gray-800 dark:text-slate-100 mb-3">{s.wordsTitle}</h2>
-        <div className="grid gap-2 sm:grid-cols-2">
-          {view.words.map((w) => (
-            <div key={w.word} className="rounded-2xl bg-sky-50/70 dark:bg-slate-700/40 px-3 py-2.5">
-              <div className="text-sm font-extrabold text-sky-600 dark:text-sky-300">{w.word} <span className="text-[11px] font-medium text-gray-400">{w.type}</span></div>
-              <div className="text-sm text-gray-600 dark:text-slate-300">{w.definition}</div>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      {view.quiz.length > 0 && <Quiz key={`${ch.id}-${mode}`} quiz={view.quiz} s={s} onDone={done} />}
-
-      <div className="flex gap-3">
-        <Link href={base} className="flex items-center justify-center gap-2 rounded-2xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-4 py-3 text-sm font-bold text-gray-700 dark:text-slate-200">
-          <List size={16} /> {s.toList}
-        </Link>
-        {ep < maxEp && (
-          <Link href={`${base}/${ep + 1}`} onClick={done} className="flex-1 flex items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-sky-500 to-violet-500 px-4 py-3 text-sm font-bold text-white shadow-md">
-            {s.next} <ArrowRight size={16} />
-          </Link>
-        )}
-      </div>
-
-      {/* Yapışkan oynatıcı: sayfa akışının sonunda durur, ekranın altına yapışarak okurken görünür kalır;
-          içerik bittiğinde yerine oturur ve alttaki Geri / Ana Menü çubuğunu kapatmaz. */}
+      {/* Oynatıcı: kitabın sayfa düğmelerinin hemen altında, sayfa akışında durur (hiçbir şeyi kapatmaz). */}
       {view.audio && (
-        <div className="sticky bottom-3 z-20 space-y-2">
+        <div className="space-y-2">
           {subText && (
             <div className="rounded-2xl bg-black/80 text-white text-sm leading-snug px-4 py-2.5 text-center shadow-xl">{subText}</div>
           )}
@@ -276,7 +282,7 @@ function Reader({ series, season, episode }: { series: string; season: string; e
         </div>
       )}
       {!view.audio && wordOpen && (
-        <div className="sticky bottom-3 z-20 rounded-2xl border border-sky-200 dark:border-sky-700 bg-white/95 dark:bg-slate-800/95 backdrop-blur shadow-xl p-4 flex items-start gap-3">
+        <div className="rounded-2xl border border-sky-200 dark:border-sky-700 bg-white/95 dark:bg-slate-800/95 backdrop-blur shadow-xl p-4 flex items-start gap-3">
           <div className="flex-1">
             <div className="text-base font-extrabold text-sky-600 dark:text-sky-300">{wordOpen.word}</div>
             <div className="text-sm text-gray-700 dark:text-slate-200 mt-0.5">{wordOpen.definition}</div>
@@ -284,6 +290,33 @@ function Reader({ series, season, episode }: { series: string; season: string; e
           <button onClick={() => setWordOpen(null)} className="text-gray-400" aria-label="close"><X size={18} /></button>
         </div>
       )}
+
+
+      <section className="rounded-3xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-5 shadow-sm">
+        <h2 className="text-sm font-extrabold text-gray-800 dark:text-slate-100 mb-3">{s.wordsTitle}</h2>
+        <div className="grid gap-2 sm:grid-cols-2">
+          {view.words.map((w) => (
+            <div key={w.word} className="rounded-2xl bg-sky-50/70 dark:bg-slate-700/40 px-3 py-2.5">
+              <div className="text-sm font-extrabold text-sky-600 dark:text-sky-300">{w.word} <span className="text-[11px] font-medium text-gray-400">{w.type}</span></div>
+              <div className="text-sm text-gray-600 dark:text-slate-300">{w.definition}</div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {view.quiz.length > 0 && <Quiz key={`${ch.id}-${mode}`} quiz={view.quiz} s={s} onDone={done} />}
+
+      <div className="flex gap-3">
+        <Link href={base} className="flex items-center justify-center gap-2 rounded-2xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-4 py-3 text-sm font-bold text-gray-700 dark:text-slate-200">
+          <List size={16} /> {s.toList}
+        </Link>
+        {ep < maxEp && (
+          <Link href={`${base}/${ep + 1}`} onClick={done} className="flex-1 flex items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-sky-500 to-violet-500 px-4 py-3 text-sm font-bold text-white shadow-md">
+            {s.next} <ArrowRight size={16} />
+          </Link>
+        )}
+      </div>
+
     </div>
   );
 }
@@ -305,33 +338,82 @@ function NarrationBar({ mode, subs, s, showModes, onMode, onSubs }: { mode: Narr
   );
 }
 
-function OpenerArt({ series, gradient, cover, label }: { series: string; gradient: string; cover?: string; label: string }) {
+function OpenerArt({ season, episode, text, label }: { season: number; episode: number; text: string; label: string }) {
   return (
-    <div className={`relative h-56 md:h-auto md:w-[42%] shrink-0 overflow-hidden bg-gradient-to-br ${gradient}`}>
-      {series === 'lexo-lexa' ? (
-        <svg viewBox="0 0 470 700" preserveAspectRatio="xMidYMid slice" className="absolute inset-0 w-full h-full" role="img" aria-label="Dolunay altında Kuru Kafa Adası ve açık denizde bir gemi">
-          <defs>
-            <linearGradient id="opSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#171C47" /><stop offset=".55" stopColor="#4F4496" /><stop offset="1" stopColor="#F0A06A" /></linearGradient>
-            <radialGradient id="opMoon"><stop offset="0" stopColor="#FFF1C2" stopOpacity=".85" /><stop offset="1" stopColor="#FFF1C2" stopOpacity="0" /></radialGradient>
-            <linearGradient id="opSea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#3A5FB0" /><stop offset="1" stopColor="#16295F" /></linearGradient>
-          </defs>
-          <rect width="470" height="700" fill="url(#opSky)" />
-          <circle cx="280" cy="200" r="190" fill="url(#opMoon)" /><circle cx="280" cy="200" r="78" fill="#FFF1C2" />
-          <g fill="#fff" opacity=".85"><circle cx="50" cy="60" r="2.4" /><circle cx="140" cy="110" r="1.8" /><circle cx="210" cy="50" r="2.4" /><circle cx="400" cy="70" r="2" /><circle cx="430" cy="300" r="1.8" /><circle cx="70" cy="260" r="2" /></g>
-          <path d="M0 470 Q70 380 150 430 Q210 340 290 410 Q370 380 470 450 L470 500 L0 500 Z" fill="#292C69" />
-          <ellipse cx="290" cy="372" rx="48" ry="40" fill="#383C78" /><ellipse cx="274" cy="372" rx="10" ry="12" fill="#12163A" /><ellipse cx="306" cy="372" rx="10" ry="12" fill="#12163A" /><path d="M285 392 L295 392 L290 382 Z" fill="#12163A" />
-          <rect y="486" width="470" height="214" fill="url(#opSea)" />
-          <g stroke="#fff" strokeOpacity=".25" strokeWidth="3.5" fill="none" strokeLinecap="round"><path d="M30 540 q16 -9 32 0 t32 0" /><path d="M300 560 q16 -9 32 0 t32 0" /><path d="M140 610 q16 -9 32 0 t32 0" /><path d="M330 650 q16 -9 32 0 t32 0" /></g>
-          <g transform="translate(70,430) scale(1.5)"><path d="M0 72 L100 72 L84 96 L16 96 Z" fill="#6B3F2A" /><rect x="48" y="0" width="4" height="72" fill="#4A2B1B" /><path d="M52 6 L52 64 L92 64 Z" fill="#F6EBD3" /><path d="M48 6 L48 58 L16 58 Z" fill="#EADBB8" /><path d="M52 0 L70 6 L52 12 Z" fill="#F2705A" /></g>
-        </svg>
-      ) : (
-        <>
-          <div className="absolute -right-10 -top-10 w-48 h-48 rounded-full bg-white/10" />
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          {cover && <img src={cover} alt="" className="absolute left-1/2 top-1/2 h-[82%] -translate-x-1/2 -translate-y-1/2 rotate-2 rounded-xl shadow-2xl ring-1 ring-white/30" style={{ aspectRatio: '360 / 520' }} />}
-        </>
-      )}
-      <div className="absolute left-4 top-4 rounded-full bg-white/25 px-3 py-1 text-[11px] font-extrabold uppercase tracking-widest text-white backdrop-blur-sm">{label}</div>
+    <div className="relative h-56 md:h-auto md:w-[42%] shrink-0 overflow-hidden">
+      <Scene season={season} episode={episode} text={text} className="absolute inset-0 w-full h-full" />
+      <div className="absolute left-4 top-4 rounded-full bg-black/30 px-3 py-1 text-[11px] font-extrabold uppercase tracking-widest text-white backdrop-blur-sm">{label}</div>
+
+
+    </div>
+  );
+}
+
+const PAGE_TEXT = ['text-[15px] leading-6', 'text-[17px] leading-7', 'text-[19px] leading-8'] as const;
+
+function Book({ pages, left, wide, size, active, season, episode, chapterText, onSeek, onWord, onGo, s }: {
+  pages: PageBlock[][]; left: number; wide: boolean; size: number; active: string | null; season: number; episode: number; chapterText: string;
+  onSeek: (p: number, s: number) => void; onWord: (w: string) => void; onGo: (i: number) => void; s: Strings;
+}) {
+  const step = wide ? 2 : 1;
+  const shown = wide ? [left, left + 1] : [left];
+  const canPrev = left > 0;
+  const canNext = left + step < pages.length;
+  const label = wide ? `${left + 1}–${Math.min(left + 2, pages.length)}` : `${left + 1}`;
+  return (
+    <section aria-label="book" className="space-y-3">
+      <style>{`@keyframes lxTurn{from{opacity:0;transform:perspective(1100px) rotateY(-10deg) translateX(10px)}to{opacity:1;transform:none}}`}</style>
+      <div className="rounded-3xl bg-gradient-to-b from-[#9A6A3A] to-[#6B3F2A] p-1.5 sm:p-2 shadow-2xl">
+        <div key={left} className="grid md:grid-cols-2 overflow-hidden rounded-2xl bg-[#FBF6EC]" style={{ animation: 'lxTurn .4s ease both', transformOrigin: 'left center' }}>
+          {shown.map((idx, k) => (
+            <BookPage key={idx} page={pages[idx]} index={idx} total={pages.length} side={k === 0 ? 'left' : 'right'} size={size} active={active}
+              season={season} episode={episode} chapterText={chapterText} onSeek={onSeek} onWord={onWord} />
+          ))}
+        </div>
+      </div>
+      <div className="flex items-center justify-between gap-3">
+        <button disabled={!canPrev} onClick={() => onGo(Math.max(0, left - step))} className="flex items-center gap-1.5 rounded-full border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-4 py-2 text-sm font-bold text-gray-700 dark:text-slate-200 disabled:opacity-30">
+          <ArrowLeft size={16} /> {s.prevPage}
+        </button>
+        <span className="text-xs font-bold text-gray-500 dark:text-slate-400">{s.pageWord} {label} / {pages.length}</span>
+        <button disabled={!canNext} onClick={() => onGo(left + step)} className="flex items-center gap-1.5 rounded-full bg-gradient-to-r from-sky-500 to-violet-500 px-4 py-2 text-sm font-bold text-white shadow disabled:opacity-30">
+          {s.nextPage} <ArrowRight size={16} />
+        </button>
+      </div>
+    </section>
+  );
+}
+
+function BookPage({ page, index, total, side, size, active, season, episode, chapterText, onSeek, onWord }: {
+  page: PageBlock[] | undefined; index: number; total: number; side: 'left' | 'right'; size: number; active: string | null; season: number; episode: number; chapterText: string;
+  onSeek: (p: number, s: number) => void; onWord: (w: string) => void;
+}) {
+  const spine = side === 'left' ? 'right-0 bg-gradient-to-l' : 'left-0 bg-gradient-to-r';
+  if (!page) {
+    return <div className="relative hidden md:flex min-h-[420px] items-center justify-center bg-[#FBF6EC] border-l border-amber-200/60"><div className={`pointer-events-none absolute inset-y-0 w-8 ${spine} from-black/10 to-transparent`} /><span className="font-serif text-4xl text-[#E6D9B8]">❦</span></div>;
+  }
+  const pageText = page.flatMap((b) => b.sens.map((x) => x.sen.text)).join(' ');
+  return (
+    <div className={`relative flex min-h-[420px] flex-col bg-[#FBF6EC] dark:bg-slate-800 p-4 sm:p-6 ${side === 'right' ? 'md:border-l md:border-amber-200/60' : ''}`}>
+      <div className={`pointer-events-none absolute inset-y-0 hidden md:block w-8 ${spine} from-black/10 to-transparent`} />
+      <div className="mb-4 h-32 sm:h-36 overflow-hidden rounded-xl shadow-md ring-1 ring-black/5">
+        <Scene season={season} episode={episode} variant={index} text={pageText} chapterText={chapterText} className="w-full h-full" />
+      </div>
+      <div className={`flex-1 space-y-3 font-serif text-[#2B2F42] dark:text-slate-100 ${PAGE_TEXT[size]}`}>
+        {page.map((b) => (
+          <p key={`${b.pi}-${b.sens[0].si}`} className={index === 0 && b.pi === 0 && b.first ? 'first-letter:float-left first-letter:mr-2 first-letter:text-5xl first-letter:leading-[0.85] first-letter:font-extrabold first-letter:text-sky-600' : undefined}>
+            {b.sens.map(({ si, sen }) => {
+              const on = active === `${b.pi}-${si}`;
+              return (
+                <span key={si} onClick={() => onSeek(b.pi, si)} className={`rounded-md px-0.5 -mx-0.5 cursor-pointer transition-colors duration-200 ${on ? 'bg-yellow-200/80 dark:bg-yellow-600/40' : 'hover:bg-amber-100/60 dark:hover:bg-slate-700/40'}`}>
+                  <SentenceText sen={sen} onWord={onWord} />{' '}
+                </span>
+              );
+            })}
+          </p>
+        ))}
+      </div>
+      <div className="mt-3 text-center text-xs font-bold text-[#B9A27A]">{index + 1} / {total}</div>
     </div>
   );
 }
