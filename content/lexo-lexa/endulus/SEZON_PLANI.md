@@ -56,3 +56,21 @@ Defter sayfası: *Birçok küçük parça, birlikte, güzel bir şey yapar.* İp
 | 10 | The Page of Small Stones | Binanın zamanla değişmesi (nötr dil), defter sayfası, ipucu. |
 
 S21–S27 bölüm planları sezon yazımına başlarken, kaynak doğrulaması ve rota kararıyla birlikte çıkarılır.
+
+## S21 — Kurtuba bilgi şehri + Medinetüzzehra (B1, ~380 kelime)
+Karakterler: Rashid (müstensih), Samira (bahçıvan), Layla (S20'den arkadaş). Tarihî kişiler "Resimler Kitabı" cihazıyla anlatılır (Behçet onayı bekliyor).
+
+| Bölüm | Başlık | Kelimeler |
+|---|---|---|
+| E1 | The House of Books | library, copy, ink, scholar, shelf |
+| E2 | Lubna and the Numbers | mathematician, secretary, problem, solve, calculate |
+| E3 | The Word for Nothing | zero, empty, symbol, secret, cipher |
+| E4 | The Surgeon's Instruments | surgeon, instrument, patient, careful, teach |
+| E5 | Putting the Pieces Together | algebra, equation, balance, broken, unknown |
+| E6 | The Blackbird's Song | musician, string, melody, rhythm, perform |
+| E7 | The Man Who Wanted to Fly | feather, wing, glide, brave, invent |
+| E8 | The Shining City | palace, terrace, ruins, ambassador, radiant |
+| E9 | The Water Gardens | garden, pool, reflection, bloom, orchard |
+| E10 | The Page of Shared Knowledge | share, knowledge, generation, gift, clue |
+
+Sayfa değeri: "Knowledge grows when you share it." Sonraki ipucu: "Follow the river to the city of the golden tower."
