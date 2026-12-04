@@ -21,3 +21,8 @@ S20 (web'den kısmen doğrulandı, 5 Aralık 2026; kalan maddeler yayından önc
 Doğrulandı: Medinetüzzehra 936'da III. Abdurrahman tarafından kuruldu, "parlayan şehir", üç teras, bahçe/havuzlar; ez-Zehravi, et-Tasrif 30 bölüm, son bölüm cerrahi, 200+ alet çizimi; Ziryab 822'de geldi, müzik okulu, udun beşinci çift teli (rivayet); cebir al-jabr, zero/cipher sifr "boş".
 Temkinli yazıldı: İbn Firnas uçuşu (rivayet); kütüphane büyüklüğü (400.000 kanıtlanamaz, "insanlar söylüyor"); Lübne'nin sekreterliği.
 Doğrulanmadı / kurgu: "Resimler Kitabı" cihazı; Rashid, Samira kurgusal; E9 meyve türleri; E8 elçi anlatıları ve kazı durumu genel ifade.
+
+## S22 — Doğrulama
+Doğrulandı: Torre del Oro 1220–21'de Muvahhid valisi tarafından nehir girişini denetlemek için yapıldı, nehir boyunca zincir, bugün denizcilik müzesi; ad kaynağı (sıva/güneş) rivayet olarak yazıldı. Giralda on ikinci yüzyıl minaresi, bugün katedralin çan kulesi, 35 rampa (at/binici anlatısı "insanlar söylüyor"), üst kısım 16. yy. Triana çini/çömlek geleneği, Plaza de España çinileri (Triana'da yapıldı, "birçoğu"), azulejo < al-zillij "cilalı taş". Kökenler: cotton < qutn, sugar < sukkar, lemon < laymun (Farsçadan alıntı olasılığı), magazine < makhazin "depolar", mattress < matrah "atılan yer", alcove < al-qubba, admiral < amir (al-bahr), candy < qandi; syrup–sharab bağı "bazı sözlükler" diye temkinli.
+Doğrulanmadı / kurgu: Marta ve ailesi, Pilar, Hamid, Antonio; pazar ve depo sahneleri; Giralda'ya girişte eşarp/şapka kuralı (katedral, sade saygı jesti).
+Din notu: Giralda/katedral "yapı zamanla değişti" diliyle anlatıldı; gözden geçirme listesine ekle.

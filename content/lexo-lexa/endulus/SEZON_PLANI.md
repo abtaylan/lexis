@@ -74,3 +74,21 @@ Karakterler: Rashid (müstensih), Samira (bahçıvan), Layla (S20'den arkadaş).
 | E10 | The Page of Shared Knowledge | share, knowledge, generation, gift, clue |
 
 Sayfa değeri: "Knowledge grows when you share it." Sonraki ipucu: "Follow the river to the city of the golden tower."
+
+## S22 — İşbiliye / Sevilla (B1+, ~430 kelime hedef; gerçekte 350–440)
+Karakterler (kurgusal): Marta (limancı kız), annesi Elena (tekne/depo), büyükannesi Rosa (dokumacı), Señora Pilar (fırıncı), Hamid Bey (limoncu), Antonio (çini ustası). Mekânlar: Altın Kule, Giralda (dışarıdan/çıkış rampaları), Triana.
+
+| Bölüm | Başlık | Kelimeler |
+|---|---|---|
+| E1 | The Golden Tower | tower, harbor, merchant, cargo, anchor |
+| E2 | The Bell Tower with No Stairs | minaret, ramp, climb, bell, view |
+| E3 | The Soft Word | cotton, fabric, thread, weave, soft |
+| E4 | The Sweet Road | sugar, cane, syrup, recipe, sweet |
+| E5 | The Lemon Market | lemon, sour, juice, stall, bargain |
+| E6 | Where Things Are Kept | magazine, storehouse, goods, supply, inventory |
+| E7 | The Soft Place to Sleep | mattress, alcove, cushion, rest, comfortable |
+| E8 | Tiles of Triana | tile, glaze, kiln, pattern, craftsman |
+| E9 | The Admiral's Word | admiral, fleet, commander, voyage, chart |
+| E10 | The Page of Honest Trade | honest, trust, deal, promise, clue |
+
+Sayfa değeri: "Honest trade earns trust." Sonraki ipucu: "Find the city on a hill, where a river wraps around the stone and many languages meet." (Tuleytula/Toledo)
