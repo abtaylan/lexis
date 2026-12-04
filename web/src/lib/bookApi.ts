@@ -122,10 +122,10 @@ export async function fetchBook(series: string, season: number): Promise<Book | 
 }
 
 /** Tüm kitaplardaki bölüm numaraları (sezon başına bölüm sayısı + ilerleme için). Hafif sorgu. */
-export async function fetchChapterIndex(): Promise<{ book_id: string; episode: number }[]> {
-  const { data, error } = await supabase.from('cartoon_book_chapters').select('book_id,episode').order('episode');
+export async function fetchChapterIndex(): Promise<{ book_id: string; episode: number; title: string }[]> {
+  const { data, error } = await supabase.from('cartoon_book_chapters').select('book_id,episode,title').order('episode');
   if (error) throw error;
-  return (data ?? []) as { book_id: string; episode: number }[];
+  return (data ?? []) as { book_id: string; episode: number; title: string }[];
 }
 
 export async function fetchChapters(bookId: string): Promise<ChapterRow[]> {

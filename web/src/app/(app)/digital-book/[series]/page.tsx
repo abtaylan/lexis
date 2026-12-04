@@ -39,15 +39,14 @@ export default function SeriesPage() {
             {list.filter((b) => (b.story_no ?? 1) === st).map((b) => {
               const total = (index.data ?? []).filter((c) => c.book_id === b.id).length;
               const done = [...read].filter((k) => k.startsWith(`${series}:${b.season}:`)).length;
+              const firstTitle = (index.data ?? []).find((c) => c.book_id === b.id && c.episode === 1)?.title ?? '';
               const pct = total ? Math.round((Math.min(done, total) / total) * 100) : 0;
               return (
                 <Link key={b.id} href={`/digital-book/${series}/${b.season}`}
                   className="group rounded-2xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-4 shadow-sm hover:shadow-md hover:border-blue-300 dark:hover:border-blue-600 transition">
-                  {series === 'kutsal-yolculuk' && (
-                    <div className="-mx-4 -mt-4 mb-3 h-20 overflow-hidden rounded-t-2xl" aria-hidden="true">
-                      <Scene series={series} season={b.season} episode={1} className="w-full h-full" />
-                    </div>
-                  )}
+                  <div className="-mx-4 -mt-4 mb-3 h-20 overflow-hidden rounded-t-2xl" aria-hidden="true">
+                    <Scene series={series} season={b.season} episode={1} text={firstTitle} className="w-full h-full" />
+                  </div>
                   <div className="flex items-start justify-between">
                     <span className="text-4xl font-black text-transparent bg-clip-text bg-gradient-to-br from-sky-500 to-violet-500">{b.season}</span>
                     <span className={`rounded-full px-2 py-0.5 text-[11px] font-bold ${levelClass(b.level)}`}>{b.level}</span>

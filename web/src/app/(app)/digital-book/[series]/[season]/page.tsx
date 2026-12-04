@@ -30,11 +30,9 @@ export default function SeasonPage() {
   return (
     <div className="max-w-2xl mx-auto space-y-5 pb-10">
       <div className={`relative overflow-hidden rounded-3xl bg-gradient-to-br ${meta?.gradient ?? 'from-sky-500 to-violet-500'} p-5 text-white shadow-lg`}>
-        {series === 'kutsal-yolculuk' && (
-          <div className="absolute inset-y-0 right-0 w-1/2 opacity-90 [mask-image:linear-gradient(to_right,transparent,black_45%)]" aria-hidden="true">
-            <Scene series={series} season={seasonNo} episode={1} className="w-full h-full" />
-          </div>
-        )}
+        <div className="absolute inset-y-0 right-0 w-1/2 opacity-90 [mask-image:linear-gradient(to_right,transparent,black_45%)]" aria-hidden="true">
+          <Scene series={series} season={seasonNo} episode={1} text={rows[0]?.title ?? ''} className="w-full h-full" />
+        </div>
         <div className="relative text-xs font-bold uppercase tracking-wider text-white/80">{meta?.title[lg]}</div>
         <div className="flex items-center justify-between mt-1">
           <h1 className="text-2xl font-extrabold">{s.season} {seasonNo}</h1>
@@ -58,18 +56,12 @@ export default function SeasonPage() {
           return (
             <Link key={c.id} href={`/digital-book/${series}/${seasonNo}/${c.episode}`}
               className="flex items-center gap-3 rounded-2xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-4 py-3.5 shadow-sm hover:shadow-md hover:border-blue-300 dark:hover:border-blue-600 transition">
-              {series === 'kutsal-yolculuk' ? (
-                <span className="relative w-14 h-14 shrink-0 rounded-xl overflow-hidden ring-1 ring-black/10">
-                  <Scene series={series} season={seasonNo} episode={c.episode} className="w-full h-full" />
-                  <span className={`absolute left-1 top-1 w-5 h-5 rounded-full flex items-center justify-center text-[11px] font-bold ${isRead ? 'bg-emerald-500 text-white' : 'bg-black/55 text-white'}`}>
-                    {isRead ? <Check size={12} /> : c.episode}
-                  </span>
+              <span className="relative w-14 h-14 shrink-0 rounded-xl overflow-hidden ring-1 ring-black/10">
+                <Scene series={series} season={seasonNo} episode={c.episode} text={c.title} className="w-full h-full" />
+                <span className={`absolute left-1 top-1 w-5 h-5 rounded-full flex items-center justify-center text-[11px] font-bold ${isRead ? 'bg-emerald-500 text-white' : 'bg-black/55 text-white'}`}>
+                  {isRead ? <Check size={12} /> : c.episode}
                 </span>
-              ) : (
-                <span className={`w-9 h-9 shrink-0 rounded-full flex items-center justify-center text-sm font-bold ${isRead ? 'bg-emerald-500 text-white' : 'bg-gradient-to-br from-sky-500 to-violet-500 text-white'}`}>
-                  {isRead ? <Check size={18} /> : c.episode}
-                </span>
-              )}
+              </span>
               <span className="flex-1 min-w-0">
                 <span className="block font-semibold text-gray-800 dark:text-slate-100 truncate">{c.title}</span>
                 {lg === 'tr' && c.title_tr && <span className="block text-xs text-gray-400 truncate">{c.title_tr}</span>}
