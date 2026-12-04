@@ -130,3 +130,4 @@ S17E4 El-Ula/Hicr (Nebati mezarları, terk edilmiş istasyon; ibret hikâyesi an
 | `vidiq_to_ky.py` | vidIQ Derya çıktısını bölüm mp3'lerine keser, zaman dosyası üretir |
 | `yukle_ky.py` | Metin, ses ve zaman bilgisini Supabase'e yükler (`--yayinla`) |
 | `oyun_icerik_ky.py` | S10–S18 kelime/hikâye içeriğini oyun havuzuna ekler |
+| `gorseller/` | `kiyafetler.png` (Lexo/Lexa/Zeytin kıyafetleri), `karakterler.png` + `karakterler/*.svg` (Dede ve yerel dostlar), `mekanlar.png` (sezon sahneleri); üretici betikler `kiyafet_uret.py`, `karakterler_uret.py` |
