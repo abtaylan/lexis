@@ -60,8 +60,10 @@ function Reader({ series, season, episode }: { series: string; season: string; e
   useEffect(() => { window.scrollTo({ top: 0 }); }, []);
 
   // Çift dilli bölüm (Kutsal Yolculuk): EN veya TR anlatım. Türkçe katmanı olmayan bölümler hep EN.
-  const bi = !!ch?.paragraphs_tr;
-  const mode: Narration = bi ? narr : 'en';
+  // TR düğmesi yalnızca Türkçe sesi de olan bölümde görünür; sadece TR metni olan bölümde EN anlatım + TR altyazı çalışır.
+  const hasTr = !!ch?.paragraphs_tr;
+  const hasTrAudio = hasTr && !!ch?.audio_path_tr;
+  const mode: Narration = hasTrAudio ? narr : 'en';
   const view = useMemo(() => {
     if (!ch) return null;
     if (mode === 'tr' && ch.paragraphs_tr) {
@@ -113,11 +115,11 @@ function Reader({ series, season, episode }: { series: string; season: string; e
   // Altyazı: o an okunan cümlenin diğer dildeki karşılığı (cümle bazlı eşleşme).
   const otherPars = mode === 'tr' ? ch.paragraphs : ch.paragraphs_tr;
   const subText = (() => {
-    if (!subs || !bi || !active || !otherPars) return null;
+    if (!subs || !hasTr || !active || !otherPars) return null;
     const [pi, si] = active.split('-').map(Number);
     return otherPars[pi]?.[si]?.text ?? null;
   })();
-  const narrBar = bi ? <NarrationBar mode={mode} subs={subs} s={s} onMode={changeMode} onSubs={changeSubs} /> : null;
+  const narrBar = hasTr ? <NarrationBar mode={mode} subs={subs} s={s} showModes={hasTrAudio} onMode={changeMode} onSubs={changeSubs} /> : null;
 
   const audioEl = view.audio ? (
     <audio key={mode} ref={audioRef} src={AUDIO_BASE + view.audio} preload="metadata" onTimeUpdate={onTime}
@@ -286,11 +288,11 @@ function Reader({ series, season, episode }: { series: string; season: string; e
   );
 }
 
-function NarrationBar({ mode, subs, s, onMode, onSubs }: { mode: Narration; subs: boolean; s: Strings; onMode: (m: Narration) => void; onSubs: (on: boolean) => void }) {
+function NarrationBar({ mode, subs, s, showModes, onMode, onSubs }: { mode: Narration; subs: boolean; s: Strings; showModes: boolean; onMode: (m: Narration) => void; onSubs: (on: boolean) => void }) {
   return (
     <div className="flex flex-wrap items-center gap-2 text-xs font-bold">
-      <span className="text-gray-400">{s.narration}</span>
-      {(['en', 'tr'] as const).map((m) => (
+      {showModes && <span className="text-gray-400">{s.narration}</span>}
+      {showModes && (['en', 'tr'] as const).map((m) => (
         <button key={m} type="button" onClick={() => onMode(m)} aria-pressed={mode === m}
           className={`rounded-full px-3 py-1 ${mode === m ? 'bg-sky-500 text-white' : 'bg-gray-100 text-gray-600 dark:bg-slate-700 dark:text-slate-200'}`}>
           {m === 'en' ? s.narrEn : s.narrTr}
