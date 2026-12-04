@@ -128,3 +128,22 @@ Karakterler (kurgusal): Lucía (rehber kız), babası Salvador (çini ustası), 
 | E10 | The Page of Patience | patience, restore, craftsmanship, enduring, legacy |
 
 Sayfa değeri: "Beauty is made with patience." Sonraki ipucu: "Follow the sun toward the sea, to the town where people say Europe's first paper was made, and a castle watches over two hills." (Mursiye/Şatiba, S25, C1)
+
+## S25 — Mursiye ve Şatiba (C1, ~530 kelime hedef; gerçekte 530–620)
+Karakterler (kurgusal): Dani (12 yaşında Mursiyeli çocuk), büyükannesi Remedios (masalcı), amcası Vicent (Şatiba'da kâğıt ustası), Carmen (kuyumcu, E8). Mekânlar: Segura Nehri ve huerta, noria (su çarkı), Mursiye'nin eski şehri, Şatiba kalesi (iki tepe), kâğıt atölyesi, Şatiba pazarı, Vicent'in arşiv odası.
+Not: S26 kıyıdan (Akdeniz) başlar ve denizi geçerek Fas'a, Şafşavan'a gider; plan tablosundaki "Gırnata'dan ayrılış" ifadesi bu şekilde okunmalıdır.
+
+| Bölüm | Başlık | Kelimeler |
+|---|---|---|
+| E1 | The River and the Orchard | meander, fertile, silt, bountiful, cultivate |
+| E2 | The Wheel That Sings | ingenious, mechanism, rotate, lever, sluice |
+| E3 | The Girl Who Carried Words | narrate, vivid, folklore, oral, anecdote |
+| E4 | The Thinker from Mursiya | contemplate, introspective, boundless, reconcile, perspective |
+| E5 | The Castle of Two Hills | summit, fortification, strategic, crumble, vantage |
+| E6 | The Oldest Sheet | pulp, fiber, rag, mill, parchment |
+| E7 | One Sheet at a Time | translucent, supple, durable, fragile, meticulous |
+| E8 | Words in the Market | ream, tariff, carat, jar, tabby |
+| E9 | The Letter | correspondence, tangible, ephemeral, archive, circulate |
+| E10 | The Page of Travelling Words | disseminate, posterity, resonate, testament, venture |
+
+Sayfa değeri: "Writing makes knowledge a traveler." Sonraki ipucu: "Cross the water once more, to the mountains of the Rif, where a whole city is painted the color of the sky." (Şafşavan/Fas, S26, C1+)
