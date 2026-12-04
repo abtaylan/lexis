@@ -8,7 +8,7 @@ import type { Locale } from '@/lib/i18n';
 export const AUDIO_BASE = `${process.env.NEXT_PUBLIC_SUPABASE_URL}/storage/v1/object/public/book-audio/`;
 
 export interface Book { id: string; series: string; story_no: number | null; season: number; title: string; level: string }
-export interface ChapterRow { id: string; episode: number; title: string; level: string | null; audio_duration_ms: number | null }
+export interface ChapterRow { id: string; episode: number; title: string; title_tr: string | null; level: string | null; audio_duration_ms: number | null }
 export interface BookWord { word: string; type?: string; definition: string; forms?: string[] }
 export interface Sentence { text: string; highlights: [number, number, string][] }
 export interface QuizQ { question: string; correct: string; options: string[] }
@@ -19,6 +19,32 @@ export interface Chapter extends ChapterRow {
   quiz: QuizQ[];
   timeline: TimelineItem[] | null;
   audio_path: string | null;
+  // Çift dilli seriler (Kutsal Yolculuk): Türkçe katman. Hikâye 1'de hepsi null.
+  paragraphs_tr: Sentence[][] | null;
+  words_tr: BookWord[] | null;
+  quiz_tr: QuizQ[] | null;
+  timeline_tr: TimelineItem[] | null;
+  audio_path_tr: string | null;
+  audio_duration_ms_tr: number | null;
+}
+
+/** Anlatım dili (EN/TR) ve altyazı tercihi — cihazda hatırlanır. */
+export type Narration = 'en' | 'tr';
+const NARR_KEY = 'lx_book_narr';
+const SUBS_KEY = 'lx_book_subs';
+export function getNarrationPref(): Narration {
+  if (typeof window === 'undefined') return 'en';
+  try { return localStorage.getItem(NARR_KEY) === 'tr' ? 'tr' : 'en'; } catch { return 'en'; }
+}
+export function setNarrationPref(n: Narration) {
+  try { localStorage.setItem(NARR_KEY, n); } catch { /* tercih tutulamaz; okuma etkilenmez */ }
+}
+export function getSubsPref(): boolean {
+  if (typeof window === 'undefined') return false;
+  try { return localStorage.getItem(SUBS_KEY) === '1'; } catch { return false; }
+}
+export function setSubsPref(on: boolean) {
+  try { localStorage.setItem(SUBS_KEY, on ? '1' : '0'); } catch { /* tercih tutulamaz */ }
 }
 
 export interface SeriesMeta {
@@ -55,18 +81,18 @@ export const T = {
     chapters: 'bölüm', read: 'okundu', loading: 'Yükleniyor…', error: 'Yüklenemedi, tekrar dene.', soon: 'Yakında', open: 'Aç', seasonsTitle: 'Sezonlar',
     wordsTitle: 'Bu bölümün kelimeleri', tapHint: 'Renkli kelimelere dokun, anlamını gör.', quiz: 'Mini quiz', check: 'Kontrol et',
     score: 'Sonuç', again: 'Tekrar dene', next: 'Sonraki bölüm', toList: 'Bölüm listesi', play: 'Dinle', pause: 'Duraklat', min: 'dk', listen: 'Sesli oku',
-    prevPage: 'Önceki sayfa', nextPage: 'Sonraki sayfa', pageWord: 'Sayfa',
     learnWords: 'Bu bölümde öğreneceğin kelimeler', startRead: 'Okumaya başla', startListen: 'Dinleyerek başla', readTime: 'dk okuma', listenTime: 'ses',
     perfect: 'Harika! Hepsi doğru.', keep: 'Güzel gidiyorsun!', fontSize: 'Yazı boyutu', noChapters: 'Bu sezonda henüz bölüm yok.',
+    narration: 'Anlatım', narrEn: 'İngilizce', narrTr: 'Türkçe', subtitles: 'Altyazı',
   },
   en: {
     title: 'Digital Book', subtitle: 'Read the stories, listen, learn the words.', story: 'Story', season: 'Season', chapter: 'Chapter',
     chapters: 'chapters', read: 'read', loading: 'Loading…', error: 'Could not load. Try again.', soon: 'Coming soon', open: 'Open', seasonsTitle: 'Seasons',
     wordsTitle: 'Words in this chapter', tapHint: 'Tap the colored words to see their meaning.', quiz: 'Mini quiz', check: 'Check',
     score: 'Score', again: 'Try again', next: 'Next chapter', toList: 'Chapter list', play: 'Listen', pause: 'Pause', min: 'min', listen: 'Listen',
-    prevPage: 'Previous page', nextPage: 'Next page', pageWord: 'Page',
     learnWords: 'Words you will learn in this chapter', startRead: 'Start reading', startListen: 'Start listening', readTime: 'min read', listenTime: 'audio',
     perfect: 'Perfect! All correct.', keep: 'Nice work!', fontSize: 'Text size', noChapters: 'No chapters in this season yet.',
+    narration: 'Narration', narrEn: 'English', narrTr: 'Turkish', subtitles: 'Subtitles',
   },
 } as const;
 export type Strings = Record<keyof typeof T.tr, string>;
@@ -101,14 +127,14 @@ export async function fetchChapterIndex(): Promise<{ book_id: string; episode: n
 }
 
 export async function fetchChapters(bookId: string): Promise<ChapterRow[]> {
-  const { data, error } = await supabase.from('cartoon_book_chapters').select('id,episode,title,level,audio_duration_ms').eq('book_id', bookId).order('episode');
+  const { data, error } = await supabase.from('cartoon_book_chapters').select('id,episode,title,title_tr,level,audio_duration_ms').eq('book_id', bookId).order('episode');
   if (error) throw error;
   return (data ?? []) as ChapterRow[];
 }
 
 export async function fetchChapter(bookId: string, episode: number): Promise<Chapter> {
   const { data, error } = await supabase.from('cartoon_book_chapters')
-    .select('id,episode,title,level,audio_duration_ms,audio_path,words,paragraphs,quiz,timeline')
+    .select('id,episode,title,title_tr,level,audio_duration_ms,audio_path,words,paragraphs,quiz,timeline,paragraphs_tr,words_tr,quiz_tr,timeline_tr,audio_path_tr,audio_duration_ms_tr')
     .eq('book_id', bookId).eq('episode', episode).single();
   if (error) throw error;
   return data as Chapter;

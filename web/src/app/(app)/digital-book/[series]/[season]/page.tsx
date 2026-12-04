@@ -57,6 +57,7 @@ export default function SeasonPage() {
               </span>
               <span className="flex-1 min-w-0">
                 <span className="block font-semibold text-gray-800 dark:text-slate-100 truncate">{c.title}</span>
+                {lg === 'tr' && c.title_tr && <span className="block text-xs text-gray-400 truncate">{c.title_tr}</span>}
                 <span className="flex items-center gap-2 mt-0.5 text-xs text-gray-400">
                   {c.audio_duration_ms ? <span className="flex items-center gap-1"><Headphones size={12} /> {Math.max(1, Math.round(c.audio_duration_ms / 60000))} {s.min}</span> : null}
                   <span className={`rounded-full px-2 py-px text-[10px] font-bold ${levelClass(c.level)}`}>{c.level}</span>

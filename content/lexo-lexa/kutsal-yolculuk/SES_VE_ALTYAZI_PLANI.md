@@ -48,3 +48,13 @@ Doğrulama: `build_book.py` benzeri bir kontrol, EN ve TR dosyalardaki paragraf 
 - **Türkçe ses:** Günlük kelime videolarındaki ses: `tr-TR-EmelNeural`, hız `-8%` (`video-studio/ses_uret.py`). İngilizce ses de aynı betikteki `en-US-JennyNeural`, `-8%`. Böylece iki dil aynı hatla ve aynı hızla üretilir.
 - **Altyazı:** Videoya gömülmez. Platformdan ayrı altyazı parçası olarak yüklenir (YouTube: .vtt/.srt altyazı dosyası; altyazı simgesiyle açılır/kapanır). EN videoya TR parçası, TR videoya EN parçası.
 - Kitap okuyucuda altyazı seçeneği yine cümle tabanlı JSON ile çalışır (bölüm 4).
+
+## Durum (4 Aralık 2026, akşama doğru)
+- TR çeviri S10–S18 bitti, `tr_check.py` hepsinde TAMAM. `build_tr.py` TR metni EN ile cümle cümle hizalı `season-NN.tr.json`'a çevirir.
+- DB: migration `138_book_bilingual_columns` uygulandı. Şemada `subs_en/subs_tr` kolonu YOK: altyazı, cümle eşleşmesinden türetilir
+  (EN anlatımda TR altyazı = `paragraphs_tr[p][s]` + EN ses zamanı; TR anlatımda EN altyazı = `paragraphs[p][s]` + TR ses zamanı).
+  Yeni kolonlar: `title_tr`, `paragraphs_tr`, `words_tr`, `quiz_tr`, `audio_path_tr`, `audio_duration_ms_tr`, `timeline_tr` (kitap tablosunda `title_tr`).
+- Ses: `ses_uret_ky.py` (EN Jenny -8%, TR Emel -8%) kullanıcının PC'sinde çalışır (bulut ortamı Bing TTS'e erişemiyor).
+- Yükleme: `yukle_ky.py` (series='kutsal-yolculuk', story_no=2, season=10..18; varsayılan kapalı, `--yayinla` ile açılır).
+- Web okuyucu: EN/TR anlatım seçici + altyazı onay kutusu (varsayılan kapalı, tercih cihazda hatırlanır).
+- Mobil: dijital kitap okuyucusu mobilde henüz yok; mobil sürüm kitap okuyucusu eklendiğinde aynı alanlar kullanılacak.
