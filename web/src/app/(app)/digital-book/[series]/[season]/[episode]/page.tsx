@@ -179,7 +179,7 @@ function Reader({ series, season, episode }: { series: string; season: string; e
       <div className="max-w-3xl mx-auto pb-6">
         {audioEl}
         <div className="overflow-hidden rounded-3xl bg-[#FBF6EC] dark:bg-slate-800 shadow-lg border border-amber-100 dark:border-slate-700 md:flex">
-          <OpenerArt season={seasonNo} episode={ep} text={`${view.title} ${view.words.map((w) => w.word).join(' ')}`} label={`${meta?.title[lg] ?? ''} · ${s.season} ${seasonNo}`} />
+          <OpenerArt series={series} season={seasonNo} episode={ep} text={`${view.title} ${view.words.map((w) => w.word).join(' ')}`} label={`${meta?.title[lg] ?? ''} · ${s.season} ${seasonNo}`} />
           <div className="flex-1 p-6 sm:p-8 flex flex-col">
             <div className="font-serif text-7xl leading-none font-extrabold text-[#E6D9B8] dark:text-slate-600">{String(ep).padStart(2, '0')}</div>
             <h1 className="mt-2 font-serif text-3xl font-extrabold leading-tight text-[#1E2A44] dark:text-slate-100">{view.title}</h1>
@@ -244,7 +244,7 @@ function Reader({ series, season, episode }: { series: string; season: string; e
       {narrBar && <div className="rounded-2xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-4 py-2.5 shadow-sm">{narrBar}</div>}
       <p className="text-xs text-gray-400 px-1">{s.tapHint}</p>
 
-      <Book pages={pages} left={leftIdx} wide={wide} size={size} active={active} season={seasonNo} episode={ep}
+      <Book series={series} pages={pages} left={leftIdx} wide={wide} size={size} active={active} season={seasonNo} episode={ep}
         chapterText={`${view.title} ${view.words.map((w) => w.word).join(' ')}`}
         onSeek={seekSentence} onWord={(w) => setWordOpen(wordMap.get(w.toLowerCase()) ?? null)}
         onGo={(i) => setCur(i)} s={s} />
@@ -338,10 +338,10 @@ function NarrationBar({ mode, subs, s, showModes, onMode, onSubs }: { mode: Narr
   );
 }
 
-function OpenerArt({ season, episode, text, label }: { season: number; episode: number; text: string; label: string }) {
+function OpenerArt({ series, season, episode, text, label }: { series: string; season: number; episode: number; text: string; label: string }) {
   return (
     <div className="relative h-56 md:h-auto md:w-[42%] shrink-0 overflow-hidden">
-      <Scene season={season} episode={episode} text={text} className="absolute inset-0 w-full h-full" />
+      <Scene series={series} season={season} episode={episode} text={text} className="absolute inset-0 w-full h-full" />
       <div className="absolute left-4 top-4 rounded-full bg-black/30 px-3 py-1 text-[11px] font-extrabold uppercase tracking-widest text-white backdrop-blur-sm">{label}</div>
 
 
@@ -351,8 +351,8 @@ function OpenerArt({ season, episode, text, label }: { season: number; episode: 
 
 const PAGE_TEXT = ['text-[15px] leading-6', 'text-[17px] leading-7', 'text-[19px] leading-8'] as const;
 
-function Book({ pages, left, wide, size, active, season, episode, chapterText, onSeek, onWord, onGo, s }: {
-  pages: PageBlock[][]; left: number; wide: boolean; size: number; active: string | null; season: number; episode: number; chapterText: string;
+function Book({ series, pages, left, wide, size, active, season, episode, chapterText, onSeek, onWord, onGo, s }: {
+  series: string; pages: PageBlock[][]; left: number; wide: boolean; size: number; active: string | null; season: number; episode: number; chapterText: string;
   onSeek: (p: number, s: number) => void; onWord: (w: string) => void; onGo: (i: number) => void; s: Strings;
 }) {
   const step = wide ? 2 : 1;
@@ -366,7 +366,7 @@ function Book({ pages, left, wide, size, active, season, episode, chapterText, o
       <div className="rounded-3xl bg-gradient-to-b from-[#9A6A3A] to-[#6B3F2A] p-1.5 sm:p-2 shadow-2xl">
         <div key={left} className="grid md:grid-cols-2 overflow-hidden rounded-2xl bg-[#FBF6EC]" style={{ animation: 'lxTurn .4s ease both', transformOrigin: 'left center' }}>
           {shown.map((idx, k) => (
-            <BookPage key={idx} page={pages[idx]} index={idx} total={pages.length} side={k === 0 ? 'left' : 'right'} size={size} active={active}
+            <BookPage key={idx} series={series} page={pages[idx]} index={idx} total={pages.length} side={k === 0 ? 'left' : 'right'} size={size} active={active}
               season={season} episode={episode} chapterText={chapterText} onSeek={onSeek} onWord={onWord} />
           ))}
         </div>
@@ -384,8 +384,8 @@ function Book({ pages, left, wide, size, active, season, episode, chapterText, o
   );
 }
 
-function BookPage({ page, index, total, side, size, active, season, episode, chapterText, onSeek, onWord }: {
-  page: PageBlock[] | undefined; index: number; total: number; side: 'left' | 'right'; size: number; active: string | null; season: number; episode: number; chapterText: string;
+function BookPage({ series, page, index, total, side, size, active, season, episode, chapterText, onSeek, onWord }: {
+  series: string; page: PageBlock[] | undefined; index: number; total: number; side: 'left' | 'right'; size: number; active: string | null; season: number; episode: number; chapterText: string;
   onSeek: (p: number, s: number) => void; onWord: (w: string) => void;
 }) {
   const spine = side === 'left' ? 'right-0 bg-gradient-to-l' : 'left-0 bg-gradient-to-r';
@@ -397,7 +397,7 @@ function BookPage({ page, index, total, side, size, active, season, episode, cha
     <div className={`relative flex min-h-[420px] flex-col bg-[#FBF6EC] dark:bg-slate-800 p-4 sm:p-6 ${side === 'right' ? 'md:border-l md:border-amber-200/60' : ''}`}>
       <div className={`pointer-events-none absolute inset-y-0 hidden md:block w-8 ${spine} from-black/10 to-transparent`} />
       <div className="mb-4 h-32 sm:h-36 overflow-hidden rounded-xl shadow-md ring-1 ring-black/5">
-        <Scene season={season} episode={episode} variant={index} text={pageText} chapterText={chapterText} className="w-full h-full" />
+        <Scene series={series} season={season} episode={episode} variant={index} text={pageText} chapterText={chapterText} className="w-full h-full" />
       </div>
       <div className={`flex-1 space-y-3 font-serif text-[#2B2F42] dark:text-slate-100 ${PAGE_TEXT[size]}`}>
         {page.map((b) => (

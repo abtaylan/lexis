@@ -4,6 +4,7 @@
 // Tüm çizim SVG'dir (görsel dosyası gerekmez). Ana nesne x 130–270, y 130–270 aralığındadır,
 // bu yüzden hem yatay şerit hem dikey panelde kırpılsa da görünür kalır.
 import { useId, type ReactNode } from 'react';
+import { kyMotif, kyPlan } from './BookSceneKY';
 
 type Env = 'sea' | 'city' | 'hills' | 'desert' | 'mountain' | 'room' | 'stage';
 type Tod = 'day' | 'dusk' | 'night' | 'dawn' | 'overcast';
@@ -228,6 +229,8 @@ function Backdrop({ env, tod, seed, uid, wall }: { env: Env; tod: Tod; seed: num
 }
 
 export interface SceneProps {
+  /** Seri (varsayılan lexo-lexa). 'kutsal-yolculuk' için bölüm bazlı elle seçilmiş sahne planı kullanılır. */
+  series?: string;
   season: number;
   episode: number;
   /** Bu sahneye özgü metin (sayfa metni ya da bölüm başlığı + kelimeleri). */
@@ -239,23 +242,28 @@ export interface SceneProps {
   className?: string;
 }
 
-export function Scene({ season, episode, text = '', chapterText = '', variant = 0, className }: SceneProps) {
+export function Scene({ series, season, episode, text = '', chapterText = '', variant = 0, className }: SceneProps) {
   const uid = useId().replace(/:/g, '');
   const t = text.toLowerCase();
   const ct = chapterText.toLowerCase();
   const seed = hash(`${season}:${episode}:${variant}`);
-  const env = pickEnv(`${t} ${ct}`.trim() || ' ', season);
+  const ky = series === 'kutsal-yolculuk' ? kyPlan(season, episode) : null;
+  const env = ky ? ky.env : pickEnv(`${t} ${ct}`.trim() || ' ', season);
   const todList: Tod[] = env === 'sea' ? ['dusk', 'night', 'day', 'dawn'] : env === 'city' && season === 5 ? ['night'] : ['day', 'dusk', 'dawn', 'day'];
   let tod: Tod = todList[seed % todList.length];
-  if (/storm|thunder|rain/.test(`${t} ${ct}`)) tod = 'overcast';
-  const m = pickMotif(t) ?? pickMotif(ct) ?? FALLBACK[hash(`${season}:${episode}`) % FALLBACK.length];
+  if (ky) {
+    // Bölüm kapağı planlı saati kullanır; aynı bölümün sonraki sayfaları saati döndürerek ayrışır.
+    const cycle: Tod[] = ['day', 'dusk', 'dawn', 'night'];
+    tod = variant === 0 ? ky.tod : ky.tod === 'overcast' ? 'overcast' : cycle[(cycle.indexOf(ky.tod) + variant) % cycle.length];
+  } else if (/storm|thunder|rain/.test(`${t} ${ct}`)) tod = 'overcast';
+  const m = ky ? ky.motif : pickMotif(t) ?? pickMotif(ct) ?? FALLBACK[hash(`${season}:${episode}`) % FALLBACK.length];
   const wall = (season * 47 + episode * 13) % 360;
   const flip = variant % 2 === 1;
   return (
     <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" className={className} role="img" aria-hidden="true">
       <Backdrop env={env} tod={tod} seed={seed} uid={uid} wall={wall} />
       <ellipse cx="200" cy="272" rx="70" ry="9" fill="#000" opacity=".15" />
-      <g transform={flip ? 'translate(270 128) scale(-1.4 1.4)' : 'translate(130 128) scale(1.4)'}>{motif(m)}</g>
+      <g transform={flip ? 'translate(270 128) scale(-1.4 1.4)' : 'translate(130 128) scale(1.4)'}>{(ky && kyMotif(m)) || motif(m)}</g>
     </svg>
   );
 }

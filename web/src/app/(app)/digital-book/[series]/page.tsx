@@ -6,6 +6,7 @@ import { useParams } from 'next/navigation';
 import { useQuery } from '@tanstack/react-query';
 import { Loader2 } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
+import { Scene } from '@/components/BookScene';
 import { SERIES, bookT, fetchBooks, fetchChapterIndex, useReadSet, lang2, levelClass } from '@/lib/bookApi';
 
 export default function SeriesPage() {
@@ -42,6 +43,11 @@ export default function SeriesPage() {
               return (
                 <Link key={b.id} href={`/digital-book/${series}/${b.season}`}
                   className="group rounded-2xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-4 shadow-sm hover:shadow-md hover:border-blue-300 dark:hover:border-blue-600 transition">
+                  {series === 'kutsal-yolculuk' && (
+                    <div className="-mx-4 -mt-4 mb-3 h-20 overflow-hidden rounded-t-2xl" aria-hidden="true">
+                      <Scene series={series} season={b.season} episode={1} className="w-full h-full" />
+                    </div>
+                  )}
                   <div className="flex items-start justify-between">
                     <span className="text-4xl font-black text-transparent bg-clip-text bg-gradient-to-br from-sky-500 to-violet-500">{b.season}</span>
                     <span className={`rounded-full px-2 py-0.5 text-[11px] font-bold ${levelClass(b.level)}`}>{b.level}</span>
