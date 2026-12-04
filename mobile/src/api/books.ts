@@ -1,0 +1,132 @@
+// src/api/books.ts — Dijital Kitap (Lexo & Lexa + Kutsal Yolculuk) mobil veri katmanı (4 Aralık 2026).
+// Backend: api/routes/books.py. Web karşılığı: web/src/lib/bookApi.ts (web Supabase'ten doğrudan okur,
+// mobilde Supabase istemcisi olmadığı için aynı veri bu uç noktalardan gelir).
+// Okuma ilerlemesi ve anlatım tercihi cihazda (AsyncStorage) tutulur.
+import AsyncStorage from '@react-native-async-storage/async-storage';
+import { api } from './client';
+
+export interface Book { id: string; series: string; story_no: number | null; season: number; title: string; title_tr: string | null; level: string; cover_url: string | null }
+export interface ChapterRow {
+  id: string; episode: number; title: string; title_tr: string | null; level: string | null;
+  audio_duration_ms: number | null; audio_duration_ms_tr?: number | null; audio_path_tr?: string | null;
+}
+export interface BookWord { word: string; type?: string; definition: string; forms?: string[] }
+export interface Sentence { text: string; highlights: [number, number, string][] }
+export interface QuizQ { question: string; correct: string; options: string[] }
+export interface TimelineItem { kind: 'title' | 'sentence'; p?: number; s?: number; start: number; end: number }
+export interface Chapter extends ChapterRow {
+  words: BookWord[];
+  paragraphs: Sentence[][];
+  quiz: QuizQ[];
+  timeline: TimelineItem[] | null;
+  audio_path: string | null;
+  paragraphs_tr: Sentence[][] | null;
+  words_tr: BookWord[] | null;
+  quiz_tr: QuizQ[] | null;
+  timeline_tr: TimelineItem[] | null;
+  audio_path_tr: string | null;
+  audio_duration_ms_tr: number | null;
+}
+
+export const booksApi = {
+  list: async () =>
+    (await api.get<{ books: Book[]; chapters: { book_id: string; episode: number; title: string }[]; audio_base: string }>('/books')).data,
+  chapters: async (bookId: string) =>
+    (await api.get<{ book: Book; chapters: ChapterRow[] }>(`/books/${bookId}/chapters`)).data,
+  chapter: async (bookId: string, episode: number) =>
+    (await api.get<{ book: Book; chapter: Chapter; audio_base: string }>(`/books/${bookId}/chapters/${episode}`)).data,
+};
+
+export type Narration = 'en' | 'tr';
+
+export interface SeriesMeta {
+  slug: string;
+  title: Record<'tr' | 'en', string>;
+  tagline: Record<'tr' | 'en', string>;
+  colors: [string, string];
+  mascot: boolean;
+}
+
+// Yeni bir seri eklemek için buraya bir satır eklemek yeterli (kitaplar DB'de series=slug ile durur).
+export const SERIES: SeriesMeta[] = [
+  {
+    slug: 'lexo-lexa',
+    title: { tr: 'Lexo & Lexa', en: 'Lexo & Lexa' },
+    tagline: { tr: 'Üç büyük macera, 90 bölüm. Oku, dinle, kelimeleri öğren.', en: 'Three big adventures, 90 chapters. Read, listen, learn the words.' },
+    colors: ['#0EA5E9', '#7C3AED'],
+    mascot: true,
+  },
+  {
+    slug: 'kutsal-yolculuk',
+    title: { tr: 'Kutsal Yolculuk', en: 'Holy Journey' },
+    tagline: { tr: 'Türkiye · Suriye · Filistin · Arabistan', en: 'Türkiye · Syria · Palestine · Arabia' },
+    colors: ['#F59E0B', '#059669'],
+    mascot: false,
+  },
+];
+
+export const BOOK_STRINGS = {
+  tr: {
+    title: 'Dijital Kitap', subtitle: 'Hikâyeleri oku, dinle, kelimeleri öğren.', story: 'Hikâye', season: 'Sezon', chapter: 'Bölüm',
+    chapters: 'bölüm', read: 'okundu', loading: 'Yükleniyor…', error: 'Yüklenemedi, tekrar dene.', soon: 'Yakında', seasonsTitle: 'Sezonlar',
+    wordsTitle: 'Bu bölümün kelimeleri', tapHint: 'Renkli kelimelere dokun, anlamını gör.', quiz: 'Mini quiz', check: 'Kontrol et',
+    score: 'Sonuç', again: 'Tekrar dene', next: 'Sonraki bölüm', toList: 'Bölüm listesi', play: 'Dinle', pause: 'Duraklat', min: 'dk',
+    prevPage: 'Önceki', nextPage: 'Sonraki', pageWord: 'Sayfa',
+    learnWords: 'Bu bölümde öğreneceğin kelimeler', startRead: 'Okumaya başla', startListen: 'Dinleyerek başla', readTime: 'dk okuma', listenTime: 'ses',
+    perfect: 'Harika! Hepsi doğru.', keep: 'Güzel gidiyorsun!', fontSize: 'Yazı boyutu', noChapters: 'Bu sezonda henüz bölüm yok.',
+    narration: 'Anlatım', narrEn: 'İngilizce', narrTr: 'Türkçe',
+  },
+  en: {
+    title: 'Digital Book', subtitle: 'Read the stories, listen, learn the words.', story: 'Story', season: 'Season', chapter: 'Chapter',
+    chapters: 'chapters', read: 'read', loading: 'Loading…', error: 'Could not load. Try again.', soon: 'Coming soon', seasonsTitle: 'Seasons',
+    wordsTitle: 'Words in this chapter', tapHint: 'Tap the colored words to see their meaning.', quiz: 'Mini quiz', check: 'Check',
+    score: 'Score', again: 'Try again', next: 'Next chapter', toList: 'Chapter list', play: 'Listen', pause: 'Pause', min: 'min',
+    prevPage: 'Previous', nextPage: 'Next', pageWord: 'Page',
+    learnWords: 'Words you will learn in this chapter', startRead: 'Start reading', startListen: 'Start listening', readTime: 'min read', listenTime: 'audio',
+    perfect: 'Perfect! All correct.', keep: 'Nice work!', fontSize: 'Text size', noChapters: 'No chapters in this season yet.',
+    narration: 'Narration', narrEn: 'English', narrTr: 'Turkish',
+  },
+} as const;
+export type BookStrings = Record<keyof typeof BOOK_STRINGS.tr, string>;
+export const bookT = (locale: string): BookStrings => (locale === 'tr' ? BOOK_STRINGS.tr : BOOK_STRINGS.en);
+export const lang2 = (locale: string): 'tr' | 'en' => (locale === 'tr' ? 'tr' : 'en');
+
+/** CEFR seviyesine göre rozet rengi. */
+export function levelColors(level: string | null | undefined): { bg: string; fg: string } {
+  const c = (level ?? 'B1').trim().charAt(0).toUpperCase();
+  if (c === 'A') return { bg: '#D1FAE5', fg: '#047857' };
+  if (c === 'B') return { bg: '#E0F2FE', fg: '#0369A1' };
+  return { bg: '#EDE9FE', fg: '#6D28D9' };
+}
+
+// ── Cihazdaki tercihler / ilerleme ──────────────────────────────────────────
+const NARR_KEY = 'lx_book_narr';
+const READ_KEY = 'lx_book_read';
+
+export async function getNarrationPref(): Promise<Narration> {
+  try { return (await AsyncStorage.getItem(NARR_KEY)) === 'tr' ? 'tr' : 'en'; } catch { return 'en'; }
+}
+export async function setNarrationPref(n: Narration): Promise<void> {
+  try { await AsyncStorage.setItem(NARR_KEY, n); } catch { /* tercih tutulamaz; okuma etkilenmez */ }
+}
+
+export const readKey = (series: string, season: number, episode: number) => `${series}:${season}:${episode}`;
+
+export async function getReadSet(): Promise<Set<string>> {
+  try {
+    return new Set(JSON.parse((await AsyncStorage.getItem(READ_KEY)) || '[]') as string[]);
+  } catch {
+    return new Set();
+  }
+}
+
+export async function markRead(key: string): Promise<void> {
+  try {
+    const s = await getReadSet();
+    if (s.has(key)) return;
+    s.add(key);
+    await AsyncStorage.setItem(READ_KEY, JSON.stringify([...s]));
+  } catch {
+    // depolama kapalıysa ilerleme tutulmaz; okuma etkilenmez.
+  }
+}

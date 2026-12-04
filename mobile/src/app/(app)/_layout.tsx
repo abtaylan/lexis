@@ -234,6 +234,9 @@ export default function AppTabsLayout() {
       <Tabs.Screen name="exam-tactics" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="lexo-lexa" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="lexo-lexa-hub" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="digital-book" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="digital-book-reader" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="word-cards" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="lexo-games" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="lexo-roadmap" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="lexo-daily" options={{ href: null, headerShown: false }} />

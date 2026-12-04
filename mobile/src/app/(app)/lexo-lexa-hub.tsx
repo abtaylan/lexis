@@ -129,7 +129,7 @@ export default function LexoLexaHubScreen() {
 
   const cards = [
     { key: 'cartoon', title: pick(CARTOON), sub: pick(SUB_CARTOON), who: 'lexo' as const, pose: 'merhaba' as const, route: '/(app)/lexo-lexa' as string | null, bg: c.primarySoft },
-    { key: 'book', title: pick(BOOK), sub: pick(SUB_BOOK), who: 'lexa' as const, pose: 'dusunuyor' as const, route: null as string | null, bg: c.accentSoft },
+    { key: 'book', title: pick(BOOK), sub: pick(SUB_BOOK), who: 'lexa' as const, pose: 'dusunuyor' as const, route: '/(app)/digital-book' as string | null, bg: c.accentSoft },
     { key: 'games', title: pick(GAMES), sub: pick(SUB_GAMES), who: 'lexo' as const, pose: 'mutlu' as const, route: '/(app)/lexo-games' as string | null, bg: c.successSoft },
     { key: 'roadmap', title: pick(ROADMAP), sub: pick(SUB_ROADMAP), who: 'lexa' as const, pose: 'merhaba' as const, route: '/(app)/lexo-roadmap' as string | null, bg: c.warningSoft },
   ];

@@ -8,6 +8,7 @@ from app.api.routes import (
     admin_platform,
     ads,
     auth,
+    books,
     cron,
     crossword,
     custom_leagues,
@@ -101,6 +102,8 @@ app.include_router(leagues.router, prefix="/api/v1/leagues", tags=["Leagues"])
 app.include_router(quests.router, prefix="/api/v1/quests", tags=["Quests"])
 # Lexo & Lexa çizgi film entegrasyonu (3 Aralık 2026)
 app.include_router(cartoon.router, prefix="/api/v1/cartoon", tags=["Cartoon"])
+# Dijital Kitap okuma uc noktalari (mobil, 4 Aralik 2026)
+app.include_router(books.router, prefix="/api/v1/books", tags=["Books"])
 # V2 Faz 3d — B2B/kurumsal ligler, en dusuk oncelik (bkz. organizations.py modül docstring'i).
 app.include_router(organizations.router, prefix="/api/v1/organizations", tags=["Organizations"])
 app.include_router(referrals.router, prefix="/api/v1/referrals", tags=["Referrals"])
