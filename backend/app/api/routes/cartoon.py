@@ -97,7 +97,7 @@ _GAME_FILE = Path(__file__).resolve().parents[2] / "data" / "lexo_game_content.j
 
 @lru_cache(maxsize=1)
 def _game_content() -> dict:
-    """Kitap hattından üretilen oyun içeriği (90 bölüm, ~450 kelime). Statik dosya."""
+    """Kitap hattından üretilen oyun içeriği (Hikâye 1: S1-S9, Hikâye 2: S10-S18; 180 bölüm, ~900 kelime). Statik dosya."""
     try:
         return json.loads(_GAME_FILE.read_text(encoding="utf-8"))
     except Exception:
@@ -173,6 +173,16 @@ async def game_story(current_user=Depends(get_current_user)):
         supabase_admin.table("cartoon_episodes").select("season, episode").eq("is_published", True).execute()
     ).data or []
     published = {(e["season"], e["episode"]) for e in eps}
+    # Kutsal Yolculuk (S10+) için çizgi film bölümü yok; yayındaki kitap bölümleri sayılır.
+    kbooks = (
+        supabase_admin.table("cartoon_books").select("id, season").eq("series", "kutsal-yolculuk").eq("is_published", True).execute()
+    ).data or []
+    if kbooks:
+        by_id = {b["id"]: b["season"] for b in kbooks}
+        chs = (
+            supabase_admin.table("cartoon_book_chapters").select("book_id, episode").in_("book_id", list(by_id)).execute()
+        ).data or []
+        published |= {(by_id[c["book_id"]], c["episode"]) for c in chs}
     cands = [s for s in _game_content().get("stories", []) if (s["season"], s["episode"]) in published and len(s["lines"]) >= 4]
     if not cands:
         return {"story": None}

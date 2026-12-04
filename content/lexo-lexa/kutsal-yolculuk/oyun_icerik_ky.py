@@ -1,0 +1,46 @@
+"""Hikâye 2 (S10-S18) kelime/cümle/hikâye içeriğini oyun havuzuna ekler.
+Kullanım (repo kökünden):  python content/lexo-lexa/kutsal-yolculuk/oyun_icerik_ky.py
+Hedef: backend/app/data/lexo_game_content.json (S1-S9 korunur; S10+ her çalıştırmada yeniden üretilir)."""
+import json, sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+TARGET = HERE.parents[2] / "backend" / "app" / "data" / "lexo_game_content.json"
+FIRST_KY = 10
+
+
+def main():
+    g = json.loads(TARGET.read_text(encoding="utf-8"))
+    g["words"] = [w for w in g["words"] if w["season"] < FIRST_KY]
+    g["stories"] = [s for s in g["stories"] if s["season"] < FIRST_KY]
+    nw = ns = ncloze = 0
+    for sn in range(10, 19):
+        data = json.loads((HERE / f"season-{sn}.json").read_text(encoding="utf-8"))
+        for ch in data["chapters"]:
+            sents = [s for p in ch["paragraphs"] for s in p]
+            for w in ch["words"]:
+                cloze = full = None
+                for s in sents:
+                    for a, b, key in s["highlights"]:
+                        if key == w["word"] and s["text"][a:b].lower() == w["word"].lower() and 4 <= len(s["text"].split()) <= 22 and s["text"].count('"') % 2 == 0:
+                            cloze = s["text"][:a] + "____" + s["text"][b:]
+                            full = s["text"]
+                            break
+                    if cloze:
+                        break
+                row = {"word": w["word"], "definition": w["definition"], "type": w["type"],
+                       "season": ch["season"], "episode": ch["episode"], "level": ch["level"]}
+                if cloze:
+                    row["cloze"], row["full"] = cloze, full
+                    ncloze += 1
+                g["words"].append(row)
+                nw += 1
+            g["stories"].append({"season": ch["season"], "episode": ch["episode"], "title": ch["title"],
+                                 "lines": [s["text"] for s in sents]})
+            ns += 1
+    TARGET.write_text(json.dumps(g, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"kelime +{nw} (cloze'lu {ncloze}), hikaye +{ns}; toplam kelime {len(g['words'])}, hikaye {len(g['stories'])}")
+
+
+if __name__ == "__main__":
+    main()

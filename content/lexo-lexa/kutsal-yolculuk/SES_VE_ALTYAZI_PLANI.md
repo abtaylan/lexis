@@ -2,8 +2,7 @@
 
 ## Gereksinim
 - Her bölüm için 2 seslendirme: İngilizce (EN) ve Türkçe (TR).
-- Altyazı özelliği: EN anlatımda TR altyazı, TR anlatımda EN altyazı.
-- Altyazılar varsayılan kapalı. Kullanıcı işaretleyince (toggle) görünür.
+- Altyazı: **yalnızca çizgi filmde** (EN anlatımda TR altyazı, TR anlatımda EN altyazı). Dijital kitapta altyazı yok (4 Aralık kararı).
 
 ## 1. Metin formatı (Türkçe çeviri)
 Her sezon dosyasının yanına `season-XX.tr.txt` eklenir. Yapı EN dosyayla birebir aynı olur:
@@ -46,15 +45,16 @@ Doğrulama: `build_book.py` benzeri bir kontrol, EN ve TR dosyalardaki paragraf 
 ## Kararlar (4 Aralık 2026)
 - **Türkçe sürümde kelime ve quiz:** Quiz soruları ve şıkları Türkçe olacak, İngilizce sürümle aynı yapıda. Türkçe izleyen çocuklar ve Türkçe öğrenenler soruları Türkçe görecek. Tanımlar Türkçe. Hedef kelimelerin kendisi (İngilizce) metinde korunur.
 - **Türkçe ses:** Günlük kelime videolarındaki ses: `tr-TR-EmelNeural`, hız `-8%` (`video-studio/ses_uret.py`). İngilizce ses de aynı betikteki `en-US-JennyNeural`, `-8%`. Böylece iki dil aynı hatla ve aynı hızla üretilir.
-- **Altyazı:** Videoya gömülmez. Platformdan ayrı altyazı parçası olarak yüklenir (YouTube: .vtt/.srt altyazı dosyası; altyazı simgesiyle açılır/kapanır). EN videoya TR parçası, TR videoya EN parçası.
-- Kitap okuyucuda altyazı seçeneği yine cümle tabanlı JSON ile çalışır (bölüm 4).
+- ~~Altyazı videoya gömülmez~~ **Güncellendi (4 Aralık, öğleden sonra):** Altyazı çizgi filme gömülür (burned-in). Kaynak: DB'deki cümle hizalı EN↔TR metin + ses zaman çizelgeleri (`timeline` / `timeline_tr`).
+- Dijital kitapta altyazı yok; okuyucuda yalnızca anlatım dili seçilir (EN/TR), TR düğmesi yalnızca TR sesi olan bölümde görünür.
 
-## Durum (4 Aralık 2026, akşama doğru)
-- TR çeviri S10–S18 bitti, `tr_check.py` hepsinde TAMAM. `build_tr.py` TR metni EN ile cümle cümle hizalı `season-NN.tr.json`'a çevirir.
-- DB: migration `138_book_bilingual_columns` uygulandı. Şemada `subs_en/subs_tr` kolonu YOK: altyazı, cümle eşleşmesinden türetilir
-  (EN anlatımda TR altyazı = `paragraphs_tr[p][s]` + EN ses zamanı; TR anlatımda EN altyazı = `paragraphs[p][s]` + TR ses zamanı).
-  Yeni kolonlar: `title_tr`, `paragraphs_tr`, `words_tr`, `quiz_tr`, `audio_path_tr`, `audio_duration_ms_tr`, `timeline_tr` (kitap tablosunda `title_tr`).
-- Ses: `ses_uret_ky.py` (EN Jenny -8%, TR Emel -8%) kullanıcının PC'sinde çalışır (bulut ortamı Bing TTS'e erişemiyor).
-- Yükleme: `yukle_ky.py` (series='kutsal-yolculuk', story_no=2, season=10..18; varsayılan kapalı, `--yayinla` ile açılır).
-- Web okuyucu: EN/TR anlatım seçici + altyazı onay kutusu (varsayılan kapalı, tercih cihazda hatırlanır).
-- Mobil: dijital kitap okuyucusu mobilde henüz yok; mobil sürüm kitap okuyucusu eklendiğinde aynı alanlar kullanılacak.
+## Durum (4 Aralık 2026, öğleden sonra)
+- **Metin:** TR çeviri S10–S18 bitti (`tr_check.py` hepsinde TAMAM); `build_tr.py` → `season-NN.tr.json` (EN ile cümle cümle hizalı).
+- **DB:** migration `138_book_bilingual_columns`. Yeni kolonlar: `title_tr`, `paragraphs_tr`, `words_tr`, `quiz_tr`, `audio_path_tr`, `audio_duration_ms_tr`, `timeline_tr`. `subs_en/subs_tr` yok; çizgi film altyazısı cümle eşleşmesinden türetilir.
+- **Yükleme:** `yukle_ky.py` (varsayılan kapalı, `--yayinla` ile açılır). S10–S18 yüklendi ve yayında (90 bölüm, EN metin + TR metin).
+- **EN ses:** S10–S18 tamam (`audio/en`, Storage `kutsal-yolculuk/en/`).
+- **TR ses:** Yalnızca **S10 (10 bölüm)** hazır ve yayında (`audio/tr/s10e01–10.mp3`, `season-10.audio.tr.json`). Üretim: vidIQ Derya sesi (voiceId `NNn9dv8zq2kUo7d3JSGG`), `vidiq_to_ky.py` ile cümle boşlukları (0,30 sn cümle, 0,80 sn paragraf, 1,00 sn başlık sonrası) eklenerek kesilir. TTS girişinde `Lexa`→`Leksa`, `Lexo`→`Lekso` düzeltmesi yapılır (görünen metin değişmez).
+- **TR ses planı:** S11–S18 (80 bölüm, ~4.700 kredi) vidIQ kredisi yenilenince (2 Ocak 2027) üretilecek. Edge TTS ile üretilecekse önce `ses_uret_ky.py`'ye Lekso/Leksa değişimi eklenmeli.
+- **Web okuyucu:** Açık kitap tasarımı, bölüm başına özel sahne kapağı (`BookSceneKY.tsx`), EN/TR anlatım seçici (TR yalnızca TR sesi varsa), altyazı yok.
+- **Oyun:** S10–S18 kelimeleri (450) ve hikâyeleri (90) `backend/app/data/lexo_game_content.json` dosyasına `oyun_icerik_ky.py` ile eklendi (S1–S9 ile toplam 900 kelime, 180 hikâye). Hikâye Sırası oyunu KY için yayındaki kitap bölümlerini sayar.
+- **Mobil:** Dijital kitap okuyucusu mobilde yok; 1.0.10 build'iyle eklenecek, aynı alanlar kullanılacak.

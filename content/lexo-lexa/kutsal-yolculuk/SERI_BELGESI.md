@@ -88,7 +88,7 @@ Bu tablodaki bilgiler hikâyeye yazılmadan önce kaynaklarıyla bir kez daha do
 - Bölüm uzunluğu seviyeyle artar (kelime sayısı): A1 ≈ 190, A2 ≈ 260, A2+ ≈ 320, B1 ≈ 380, B1+ ≈ 430, B2 ≈ 470, B2+ ≈ 500, C1 ≈ 530, C2 ≈ 560.
 - Her bölüm kendi içinde bitmeli, küçük bir olay + komik son + defter bağlantısı.
 - Her sezonun 10. bölümünde defter sayfası tamamlanır ve sonraki durağın ipucu verilir.
-- Video: Hikâye 1'deki üretim hattıyla birebir aynı (George anlatım sesi, 3 telifsiz müzik, "A Lexis Production" girişi, alt yazı yok).
+- Video: Hikâye 1'deki üretim hattıyla birebir aynı (George anlatım sesi, 3 telifsiz müzik, "A Lexis Production" girişi). Fark: Hikâye 2 çizgi filmlerinde EN↔TR altyazı videoya gömülür (bkz. SES_VE_ALTYAZI_PLANI.md); dijital kitapta altyazı yoktur.
 
 ## 6. Seviye haritası
 
@@ -119,3 +119,14 @@ Bu tablodaki bilgiler hikâyeye yazılmadan önce kaynaklarıyla bir kez daha do
 Savaş sahnesi gösterilmez. Tepenin adı yalnızca ders olarak anlatılır: elli okçu görev yerinden ayrılmamakla görevlendirilir; söz tutmanın önemi ve bağışlanma vurgulanır. Peygamber ve kutsal şahsiyetler yine çizilmez; Hamza'nın türbe bahçesine kapıdan selam verilir.
 ## Not: Eklenen duraklar
 S17E4 El-Ula/Hicr (Nebati mezarları, terk edilmiş istasyon; ibret hikâyesi anlatılmaz), S17E5 Hayber kalıntıları (tarih anlatılmaz), S17E8 Kıbleteyn, S17E10 Uhud; S18E2 roshan evleri, S18E5 Ayn Zübeyde/kervan yolu, S18E9 kisve atölyesi, Sevr, Arafat ve Kâbe'ye son bakış.
+
+## Dosya envanteri (içerik hattı)
+| Dosya | Ne işe yarar |
+|---|---|
+| `season-NN.txt` / `season-NN.json` | EN yazar metni ve derlenmiş hali |
+| `season-NN.tr.txt` / `season-NN.tr.json` | TR çeviri (EN ile cümle hizalı), `build_tr.py` ile derlenir |
+| `audio/en/`, `season-NN.audio.en.json` | EN ses ve cümle zamanları (S10 elde; S11–S18 Storage'da) |
+| `audio/tr/`, `season-NN.audio.tr.json` | TR ses ve zamanlar (şimdilik yalnızca S10) |
+| `vidiq_to_ky.py` | vidIQ Derya çıktısını bölüm mp3'lerine keser, zaman dosyası üretir |
+| `yukle_ky.py` | Metin, ses ve zaman bilgisini Supabase'e yükler (`--yayinla`) |
+| `oyun_icerik_ky.py` | S10–S18 kelime/hikâye içeriğini oyun havuzuna ekler |
