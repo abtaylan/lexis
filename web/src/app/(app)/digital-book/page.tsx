@@ -55,7 +55,16 @@ export default function DigitalBookHome() {
                   <Mascot who="lexa" pose="mutlu" size={84} />
                 </div>
               )}
-              {!sr.mascot && <Sparkles className="absolute right-5 bottom-5 opacity-30" size={72} />}
+              {!sr.mascot && sr.cover && (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img
+                  src={sr.cover}
+                  alt={sr.title[lg]}
+                  className="absolute right-4 bottom-4 w-[104px] rounded-lg shadow-xl ring-1 ring-white/30 rotate-3"
+                  style={{ aspectRatio: '360 / 520' }}
+                />
+              )}
+              {!sr.mascot && !sr.cover && <Sparkles className="absolute right-5 bottom-5 opacity-30" size={72} />}
               <div className="relative">
                 {!available && <span className="inline-block rounded-full bg-white/25 px-3 py-0.5 text-xs font-bold mb-2">{s.soon}</span>}
                 <h2 className="text-2xl font-extrabold leading-tight">{sr.title[lg]}</h2>

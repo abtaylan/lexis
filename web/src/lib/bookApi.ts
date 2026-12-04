@@ -27,6 +27,7 @@ export interface SeriesMeta {
   tagline: Record<'tr' | 'en', string>;
   gradient: string; // tailwind gradient sınıfları
   mascot: boolean;
+  cover?: string;
 }
 
 // Yeni bir seri eklemek için buraya bir satır eklemek yeterli (kitaplar DB'de series=slug ile durur).
@@ -44,6 +45,7 @@ export const SERIES: SeriesMeta[] = [
     tagline: { tr: 'Türkiye · Suriye · Filistin · Arabistan', en: 'Türkiye · Syria · Palestine · Arabia' },
     gradient: 'from-amber-500 via-orange-500 to-emerald-600',
     mascot: false,
+    cover: '/book-covers/kutsal-yolculuk.svg',
   },
 ];
 
