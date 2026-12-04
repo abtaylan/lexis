@@ -9,7 +9,7 @@ import { cartoonApi, cartoonT, cartoonStoryT, storyOfSeason, SEASONS_PER_STORY, 
 import { useThemeColors } from '@/hooks/useThemeColors';
 import { radius, spacing } from '@/constants/theme';
 import { ScreenContainer } from '@/components/ui/ScreenContainer';
-import { ScreenNavBar } from '@/components/ui/ScreenNavBar';
+import { BackBar } from '@/components/lexo/BackBar';
 import { Button } from '@/components/ui/Button';
 import { Card } from '@/components/ui/Card';
 import { LexoLexaMascot as Mascot } from '@/components/LexoLexaMascot';
@@ -40,7 +40,7 @@ export default function LexoLexaScreen() {
 
   return (
     <ScreenContainer>
-      <ScreenNavBar />
+      <BackBar fallback="/(app)/lexo-lexa-hub" />
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.md }}>
         <View style={{ flexDirection: 'row' }}>
           <Mascot who="lexo" pose="merhaba" size={56} />
@@ -166,13 +166,13 @@ function EpisodeView({ id, onBack }: { id: string; onBack: () => void }) {
     },
   });
 
-  if (q.isLoading) return <ScreenContainer><ScreenNavBar /><ActivityIndicator color={c.primary} style={{ marginTop: spacing.xxl }} /></ScreenContainer>;
-  if (q.isError || !q.data) return <ScreenContainer><ScreenNavBar /><Text style={{ color: c.danger }}>{s.error}</Text></ScreenContainer>;
+  if (q.isLoading) return <ScreenContainer><BackBar fallback="/(app)/lexo-lexa-hub" /><ActivityIndicator color={c.primary} style={{ marginTop: spacing.xxl }} /></ScreenContainer>;
+  if (q.isError || !q.data) return <ScreenContainer><BackBar fallback="/(app)/lexo-lexa-hub" /><Text style={{ color: c.danger }}>{s.error}</Text></ScreenContainer>;
   const { episode, words, completion, can_add_words } = q.data;
 
   return (
     <ScreenContainer>
-      <ScreenNavBar />
+      <BackBar fallback="/(app)/lexo-lexa-hub" />
       <Pressable onPress={onBack}><Text style={{ color: c.primary, fontSize: 13, marginBottom: spacing.sm }}>‹ {s.back}</Text></Pressable>
       <Text style={{ fontSize: 11, color: c.textMuted }}>{s.season} {episode.season} · {s.ep} {episode.episode} · {episode.level}</Text>
       <Text style={{ fontSize: 20, fontWeight: '800', color: c.text }}>{episode.title}</Text>

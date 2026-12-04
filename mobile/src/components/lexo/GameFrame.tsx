@@ -5,7 +5,7 @@ import { useRouter } from 'expo-router';
 import { useThemeColors } from '@/hooks/useThemeColors';
 import { radius, spacing } from '@/constants/theme';
 import { ScreenContainer } from '@/components/ui/ScreenContainer';
-import { ScreenNavBar } from '@/components/ui/ScreenNavBar';
+import { BackBar } from '@/components/lexo/BackBar';
 import { Card } from '@/components/ui/Card';
 import { AnimatedMascot } from '@/components/lexo/AnimatedMascot';
 import { LexoLexaMascot } from '@/components/LexoLexaMascot';
@@ -19,7 +19,7 @@ export function GameFrame({ g, emoji, title, loading, error, empty, emptyText, c
   const c = useThemeColors();
   return (
     <ScreenContainer>
-      <ScreenNavBar />
+      <BackBar fallback="/(app)/lexo-games" />
       <Text style={{ color: c.text, fontSize: 20, fontWeight: '800', marginBottom: spacing.md }}>{emoji} {title}</Text>
       {loading ? <ActivityIndicator color={c.primary} style={{ marginTop: spacing.xxl }} /> : null}
       {error ? <Text style={{ color: c.danger }}>{g.error}</Text> : null}

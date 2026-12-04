@@ -221,6 +221,15 @@ GAME_IDS = {"treasure", "kitchen", "memory", "hat", "search", "spell", "balloon"
 GAME_XP_PLAYS_PER_DAY = 5  # günde en fazla 5 oyun XP verir (istemci skoru güvenilmez → düşük tavan)
 DAILY_BADGE = "lexo_daily_7"
 SEASON_EPISODES = 10
+
+# Hikâyeler (5 Aralık 2026): sezon numaraları genel ve sürekli (Hikâye 1 = 1–9, Hikâye 2 = 10–18, ...).
+# Yeni bir hikâye eklemek = bu listeye bir satır + (rozetler için) yeni bir migration (bkz. 139_lexo_story_badges.sql).
+STORIES = [
+    {"story": 0, "key": "lexo", "first_season": 1, "seasons": 9, "title": {"tr": "Lexo'nun Hikâyesi", "en": "Lexo's Story"}},
+    {"story": 1, "key": "kutsal-yolculuk", "first_season": 10, "seasons": 9, "title": {"tr": "Kutsal Yolculuk", "en": "The Holy Journey"}},
+    {"story": 2, "key": "endulus", "first_season": 19, "seasons": 9, "title": {"tr": "Endülüs'te: Kelimelerin Yolu", "en": "Andalusia: The Path of Words"}},
+]
+MAX_SEASON = max(st["first_season"] + st["seasons"] - 1 for st in STORIES)
 _TZ = ZoneInfo("Europe/Istanbul")
 
 
@@ -313,8 +322,8 @@ async def _award_game_badges(user_id: str) -> list[str]:
 
 
 async def _award_season_badge(user_id: str, season: int) -> str | None:
-    """Sezonun 10 bölümünün quizi bitmişse sezon rozeti (1–9)."""
-    if not 1 <= season <= 9:
+    """Sezonun 10 bölümünün quizi bitmişse sezon rozeti (tüm hikâyelerin sezonları: 1–MAX_SEASON)."""
+    if not 1 <= season <= MAX_SEASON:
         return None
     eps = (
         supabase_admin.table("cartoon_episodes").select("id").eq("season", season).eq("is_published", True).execute()
@@ -419,7 +428,8 @@ async def game_daily_submit(body: DailySubmit, current_user=Depends(get_current_
 @router.get("/roadmap")
 async def roadmap(current_user=Depends(get_current_user)):
     """Sezon = seviye yol haritası: her sezon için seviye, bölüm/quiz ilerlemesi, çıkartmalar
-    (quiz tamam ✅ / tam puan ⭐) ve sezon rozeti. Yayında olmayan sezonlar kilitli döner."""
+    (quiz tamam ✅ / tam puan ⭐) ve sezon rozeti. Yayında olmayan sezonlar kilitli döner.
+    `stories`: hikâye bazında gruplu (Hikâye 1, 2, 3 …). `seasons`: eski istemciler için Hikâye 1'in sezonları."""
     eps = (
         supabase_admin.table("cartoon_episodes")
         .select("id, season, episode, level")
@@ -443,27 +453,42 @@ async def roadmap(current_user=Depends(get_current_user)):
         ).data
         or []
     }
-    out = []
-    for n in range(1, 10):
+
+    def season_row(n: int, local: int) -> dict:
         mine = sorted((e for e in eps if e["season"] == n), key=lambda e: e["episode"])
         stickers = []
         for e in mine:
             c = done.get(e["id"])
             stickers.append({"episode": e["episode"], "state": "none" if not c else ("perfect" if c["score"] == c["total"] else "done")})
         levels = [e["level"] for e in mine]
-        out.append(
+        return {
+            "season": n,
+            "local_season": local,  # hikâye içindeki sıra (1–9)
+            "level": max(set(levels), key=levels.count) if levels else None,
+            "published": len(mine),
+            "total": SEASON_EPISODES,
+            "done": sum(1 for s_ in stickers if s_["state"] != "none"),
+            "perfect": sum(1 for s_ in stickers if s_["state"] == "perfect"),
+            "stickers": stickers,
+            "badge": f"lexo_season_{n}" in badges,
+        }
+
+    stories = []
+    for st in STORIES:
+        rows = [season_row(st["first_season"] + k, k + 1) for k in range(st["seasons"])]
+        stories.append(
             {
-                "season": n,
-                "level": max(set(levels), key=levels.count) if levels else None,
-                "published": len(mine),
-                "total": SEASON_EPISODES,
-                "done": sum(1 for s in stickers if s["state"] != "none"),
-                "perfect": sum(1 for s in stickers if s["state"] == "perfect"),
-                "stickers": stickers,
-                "badge": f"lexo_season_{n}" in badges,
+                "story": st["story"],
+                "key": st["key"],
+                "title": st["title"],
+                "published": sum(r["published"] for r in rows),
+                "total": st["seasons"] * SEASON_EPISODES,
+                "done": sum(r["done"] for r in rows),
+                "badges": sum(1 for r in rows if r["badge"]),
+                "seasons": rows,
             }
         )
-    return {"seasons": out}
+    return {"seasons": stories[0]["seasons"], "stories": stories}
 
 
 @router.get("/episodes")

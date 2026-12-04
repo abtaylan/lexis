@@ -13,6 +13,18 @@ import { useLocale } from '@/i18n';
 import { LexoLexaMascot, type MascotPose } from '@/components/LexoLexaMascot';
 import { T_TOTAL, TI, backOut, charState, clamp, eo } from '@/components/lexoLexaSplashMath';
 
+// Splash sesi (5 Aralık 2026): düşüş/iniş, balon, marimba dansı, dönüş, ÇAK!, parıltı, harf tikleri —
+// zaman çizelgesiyle senkron, programatik sentezlenmiş orijinal ses (lisans gerektirmez).
+// expo-audio STATİK import EDİLMEZ (bkz. lib/questSounds.ts): native modül yoksa ses sessizce kapanır.
+type AudioPlayerLike = { play: () => void; pause: () => void; volume: number; remove?: () => void };
+let expoAudio: { createAudioPlayer: (source: number) => AudioPlayerLike } | null = null;
+try {
+  expoAudio = require('expo-audio');
+} catch {
+  expoAudio = null;
+}
+const SPLASH_SOUND = require('../../assets/sounds/lexo-lexa-splash.mp3');
+
 const SIZE = 124;
 const MASCOT_H = Math.round(SIZE * 1.09);
 const SCENE_SHIFT = -40; // sahne merkezi ekran ortasından biraz yukarıda
@@ -195,20 +207,40 @@ export function LexoLexaSplash({ onFinish }: { onFinish: () => void }) {
   const done = useRef(false);
   const t = useSharedValue(0);
 
+  // onFinish her render'da yeni bir fonksiyon olabilir; efekt (ses + zamanlayıcılar) yeniden
+  // başlamasın diye ref üzerinden çağrılır.
+  const onFinishRef = useRef(onFinish);
+  onFinishRef.current = onFinish;
   const finish = useCallback(() => {
     if (done.current) return;
     done.current = true;
     setVisible(false);
-    onFinish();
-  }, [onFinish]);
+    onFinishRef.current();
+  }, []);
 
   useEffect(() => {
     t.value = withTiming(T_TOTAL, { duration: T_TOTAL * 1000, easing: Easing.linear });
+    let player: AudioPlayerLike | null = null;
+    try {
+      if (expoAudio) {
+        player = expoAudio.createAudioPlayer(SPLASH_SOUND);
+        player.volume = 0.7;
+        player.play();
+      }
+    } catch {
+      player = null;
+    }
     const tp = setTimeout(() => setPose('mutlu'), TI * 1000);
     const tf = setTimeout(finish, T_TOTAL * 1000);
     return () => {
       clearTimeout(tp);
       clearTimeout(tf);
+      try {
+        player?.pause();
+        player?.remove?.();
+      } catch {
+        /* ses kapatılamadıysa sessizce geç */
+      }
     };
   }, [finish, t]);
 

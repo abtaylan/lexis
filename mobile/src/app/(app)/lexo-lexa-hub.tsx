@@ -9,7 +9,7 @@ import { useLocale } from '@/i18n';
 import { useThemeColors } from '@/hooks/useThemeColors';
 import { radius, spacing } from '@/constants/theme';
 import { ScreenContainer } from '@/components/ui/ScreenContainer';
-import { ScreenNavBar } from '@/components/ui/ScreenNavBar';
+import { BackBar } from '@/components/lexo/BackBar';
 import { LexoLexaMascot } from '@/components/LexoLexaMascot';
 import { LexoLexaSplash } from '@/components/LexoLexaSplash';
 
@@ -139,7 +139,7 @@ export default function LexoLexaHubScreen() {
   return (
     <ScreenContainer>
       {showSplash ? <LexoLexaSplash onFinish={() => setShowSplash(false)} /> : null}
-      <ScreenNavBar />
+      <BackBar fallback="/(app)/dashboard" />
       <View style={{ alignItems: 'center', marginBottom: spacing.md }}>
         <View style={{ flexDirection: 'row', alignItems: 'flex-end', gap: spacing.sm }}>
           <LexoLexaMascot who="lexo" pose="merhaba" size={72} />

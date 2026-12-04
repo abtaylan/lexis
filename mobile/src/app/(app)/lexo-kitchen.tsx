@@ -9,7 +9,7 @@ import { useLocale } from '@/i18n';
 import { useThemeColors } from '@/hooks/useThemeColors';
 import { radius, spacing } from '@/constants/theme';
 import { ScreenContainer } from '@/components/ui/ScreenContainer';
-import { ScreenNavBar } from '@/components/ui/ScreenNavBar';
+import { BackBar } from '@/components/lexo/BackBar';
 import { Card } from '@/components/ui/Card';
 import { RewardLine } from '@/components/lexo/GameFrame';
 import { AnimatedMascot } from '@/components/lexo/AnimatedMascot';
@@ -57,7 +57,7 @@ export default function LexaKitchenScreen() {
 
   return (
     <ScreenContainer>
-      <ScreenNavBar />
+      <BackBar fallback="/(app)/lexo-games" />
       <Text style={{ color: c.text, fontSize: 20, fontWeight: '800', marginBottom: spacing.md }}>🍲 {g.kitchenName}</Text>
 
       {q.isLoading ? <ActivityIndicator color={c.primary} style={{ marginTop: spacing.xxl }} /> : null}

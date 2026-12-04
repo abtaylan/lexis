@@ -39,10 +39,11 @@ export interface CartoonQuizResult {
   new_badge: boolean;
 }
 
-export interface RoadmapSeason { season: number; level: string | null; published: number; total: number; done: number; perfect: number; stickers: { episode: number; state: 'none' | 'done' | 'perfect' }[]; badge: boolean }
+export interface RoadmapSeason { season: number; local_season?: number; level: string | null; published: number; total: number; done: number; perfect: number; stickers: { episode: number; state: 'none' | 'done' | 'perfect' }[]; badge: boolean }
+export interface RoadmapStory { story: number; key: string; title: Record<string, string>; published: number; total: number; done: number; badges: number; seasons: RoadmapSeason[] }
 
 export const cartoonApi = {
-  roadmap: async () => (await api.get<{ seasons: RoadmapSeason[] }>('/cartoon/roadmap')).data,
+  roadmap: async () => (await api.get<{ seasons: RoadmapSeason[]; stories?: RoadmapStory[] }>('/cartoon/roadmap')).data,
   list: async () => (await api.get<{ items: CartoonEpisode[]; can_add_words: boolean }>('/cartoon/episodes')).data,
   get: async (id: string) =>
     (await api.get<{ episode: CartoonEpisode; words: CartoonWord[]; completion: { score: number; total: number } | null; can_add_words: boolean }>(`/cartoon/episodes/${id}`)).data,

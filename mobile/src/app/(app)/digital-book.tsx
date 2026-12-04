@@ -11,7 +11,7 @@ import { SERIES, bookT, booksApi, getReadSet, lang2, levelColors, readKey, type 
 import { useThemeColors } from '@/hooks/useThemeColors';
 import { radius, spacing } from '@/constants/theme';
 import { ScreenContainer } from '@/components/ui/ScreenContainer';
-import { ScreenNavBar } from '@/components/ui/ScreenNavBar';
+import { BackBar } from '@/components/lexo/BackBar';
 import { LexoLexaMascot as Mascot } from '@/components/LexoLexaMascot';
 
 export default function DigitalBookScreen() {
@@ -48,7 +48,7 @@ export default function DigitalBookScreen() {
 
   return (
     <ScreenContainer>
-      <ScreenNavBar />
+      <BackBar fallback="/(app)/lexo-lexa-hub" />
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.md }}>
         {series ? (
           <Pressable onPress={back} hitSlop={10} style={{ paddingRight: spacing.xs }}>

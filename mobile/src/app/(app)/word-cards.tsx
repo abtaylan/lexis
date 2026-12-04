@@ -15,7 +15,7 @@ import {
 import { useThemeColors } from '@/hooks/useThemeColors';
 import { radius, spacing } from '@/constants/theme';
 import { ScreenContainer } from '@/components/ui/ScreenContainer';
-import { ScreenNavBar } from '@/components/ui/ScreenNavBar';
+import { BackBar } from '@/components/lexo/BackBar';
 import { LexoLexaMascot as Mascot } from '@/components/LexoLexaMascot';
 
 const CARDS_PER_SHEET = 9;
@@ -203,7 +203,7 @@ export default function WordCardsScreen() {
 
   return (
     <ScreenContainer>
-      <ScreenNavBar />
+      <BackBar fallback="/(app)/dashboard" />
       <ScrollView contentContainerStyle={{ paddingBottom: spacing.xxl }}>
         <Text style={{ color: c.text, fontSize: 24, fontWeight: '800' }}>{s.title}</Text>
         <Text style={{ color: c.textSecondary, marginTop: spacing.xs }}>{s.sub}</Text>

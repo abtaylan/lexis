@@ -9,7 +9,7 @@ import { useLocale } from '@/i18n';
 import { useThemeColors } from '@/hooks/useThemeColors';
 import { radius, spacing } from '@/constants/theme';
 import { ScreenContainer } from '@/components/ui/ScreenContainer';
-import { ScreenNavBar } from '@/components/ui/ScreenNavBar';
+import { BackBar } from '@/components/lexo/BackBar';
 import { AnimatedMascot } from '@/components/lexo/AnimatedMascot';
 import { LexoLexaMascot } from '@/components/LexoLexaMascot';
 import { GAMES, gamesT, lexoGamesApi, type GameSection } from '@/api/lexoGames';
@@ -30,7 +30,7 @@ export default function LexoGamesHub() {
   const done = status.data?.daily_done ?? false;
   return (
     <ScreenContainer>
-      <ScreenNavBar />
+      <BackBar fallback="/(app)/lexo-lexa-hub" />
       <View style={{ alignItems: 'center', marginBottom: spacing.md }}>
         <View style={{ flexDirection: 'row' }}>
           <AnimatedMascot who="lexo" pose="merhaba" size={60} anim="idle" />
