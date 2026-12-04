@@ -43,7 +43,6 @@ export default function TreasureHunt() {
   return (
     <div className="max-w-xl mx-auto space-y-5 pb-10">
       <GameStyles />
-      <Link href="/lexo-games" className="text-sm text-gray-500 dark:text-slate-400">‹ {g.back}</Link>
       <h1 className="text-xl font-extrabold text-gray-900 dark:text-white">💎 {g.treasureName}</h1>
 
       {q.isLoading && <div className="flex items-center gap-2 text-sm text-gray-400"><Loader2 className="animate-spin" size={16} /> {g.loading}</div>}
