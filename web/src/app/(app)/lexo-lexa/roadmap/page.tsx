@@ -2,9 +2,8 @@
 
 // app/(app)/lexo-lexa/roadmap/page.tsx — Sezon yol haritası (4 Aralık 2026): her sezon = bir seviye.
 // Bölüm quizi bitince çıkartma (✅), tam puanla ⭐; 10 bölüm bitince sezon rozeti 🎖️.
-import Link from 'next/link';
 import { useQuery } from '@tanstack/react-query';
-import { ArrowLeft, Loader2 } from 'lucide-react';
+import { Loader2 } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
 import { cartoonApi, type RoadmapSeason } from '@/lib/cartoonApi';
 import { Mascot } from '@/components/Mascot';
@@ -54,7 +53,6 @@ export default function RoadmapPage() {
   const q = useQuery({ queryKey: ['cartoon-roadmap'], queryFn: cartoonApi.roadmap, staleTime: 0 });
   return (
     <div className="max-w-2xl mx-auto space-y-4 pb-10">
-      <Link href="/lexo-lexa" className="inline-flex items-center gap-1 text-sm text-gray-500 hover:text-gray-700"><ArrowLeft size={16} /> {t.back}</Link>
       <div className="flex items-center gap-3">
         <div className="flex -space-x-3"><Mascot who="lexo" pose="mutlu" size={60} /><Mascot who="lexa" pose="merhaba" size={60} /></div>
         <div>
