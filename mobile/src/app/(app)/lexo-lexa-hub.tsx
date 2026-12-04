@@ -2,7 +2,7 @@
 // Dashboard'daki Lexo & Lexa kutucuğu buraya açılır; çizgi film, dijital kitap
 // ve oyun bölümlerine giden seçenekler. Dijital kitap ve oyunlar hazır olunca
 // ilgili kartın `route` alanı doldurulur (şimdilik "Çok yakında").
-import React from 'react';
+import React, { useState } from 'react';
 import { Pressable, Text, View } from 'react-native';
 import { useRouter } from 'expo-router';
 import { useLocale } from '@/i18n';
@@ -11,6 +11,7 @@ import { radius, spacing } from '@/constants/theme';
 import { ScreenContainer } from '@/components/ui/ScreenContainer';
 import { ScreenNavBar } from '@/components/ui/ScreenNavBar';
 import { LexoLexaMascot } from '@/components/LexoLexaMascot';
+import { LexoLexaSplash } from '@/components/LexoLexaSplash';
 
 const CARTOON: Record<string, string> = {
   tr: "Çizgi Film",
@@ -126,6 +127,7 @@ export default function LexoLexaHubScreen() {
   const { locale } = useLocale();
   const c = useThemeColors();
   const pick = (m: Record<string, string>) => m[locale] ?? m.en;
+  const [showSplash, setShowSplash] = useState(true);
 
   const cards = [
     { key: 'cartoon', title: pick(CARTOON), sub: pick(SUB_CARTOON), who: 'lexo' as const, pose: 'merhaba' as const, route: '/(app)/lexo-lexa' as string | null, bg: c.primarySoft },
@@ -136,6 +138,7 @@ export default function LexoLexaHubScreen() {
 
   return (
     <ScreenContainer>
+      {showSplash ? <LexoLexaSplash onFinish={() => setShowSplash(false)} /> : null}
       <ScreenNavBar />
       <View style={{ alignItems: 'center', marginBottom: spacing.md }}>
         <View style={{ flexDirection: 'row', alignItems: 'flex-end', gap: spacing.sm }}>
