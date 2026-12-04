@@ -38,4 +38,21 @@ Defter sayfası: *Meraklı ol, bir soru yol açar.* İpucu: bin kemerli bir şeh
 | 9 | The Night Before the Sea | Çatıda yıldızlar, teleskop, veda gecesi. |
 | 10 | Across the Strait | Boğazı geçiş, Cebelitarık Kayası, ilk sayfa, yeni ipucu. |
 
-S20–S27 bölüm planları sezon yazımına başlarken, kaynak doğrulaması ve rota kararıyla birlikte çıkarılır.
+
+## S20 — Kurtuba: Ulu Cami | A2+ | "The Forest of Arches"
+Defter sayfası: *Birçok küçük parça, birlikte, güzel bir şey yapar.* İpucu: bin kitaplı bir ev (Kurtuba bilgi şehri, S21). Yerel dostlar: Layla ve babası taş ustası Karim (taslak isimler). Kelimelerin yolu: orange (Arapça narenc, İspanyolca naranja; E7, doğrulanacak).
+
+| # | Başlık | Olay |
+|---|---|---|
+| 1 | The Old Bridge | Roma köprüsü, 16 kemer, kule; Layla ile tanışma. |
+| 2 | The House with Flowers | Çiçekli avlu, komşular, Zeytin saksıda. |
+| 3 | The Mason's Workshop | Taş ustası Karim: çekiç, keski, desen. |
+| 4 | The Prince from Far Away | Layla anlatır: Şam'dan gelen genç prens, hurma ağacı ve Ulu Cami'nin başlangıcı (savaşsız, "hikâyeye göre"). |
+| 5 | The Forest of Arches | **Kurtuba Ulu Camii**: ayakkabılar, başörtüsü, kırmızı-beyaz kemerler, sütunlar. |
+| 6 | The Long Count | Lexo çizimdeki sütunları saymaya çalışır (komedi cami dışında). |
+| 7 | The Courtyard of Orange Trees | Portakal Ağaçları Avlusu, şadırvanlar, narenc kelimesi. |
+| 8 | The Shining Niche | Mihrap: at nalı kemer, minik mozaik parçaları, kabuk kubbe; Lexa çizmez. |
+| 9 | Light and Shadow | Gölge saati, lambalar. |
+| 10 | The Page of Small Stones | Binanın zamanla değişmesi (nötr dil), defter sayfası, ipucu. |
+
+S21–S27 bölüm planları sezon yazımına başlarken, kaynak doğrulaması ve rota kararıyla birlikte çıkarılır.
