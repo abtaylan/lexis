@@ -7,7 +7,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { useParams } from 'next/navigation';
 import { useQuery } from '@tanstack/react-query';
-import { ArrowRight, Check, Headphones, List, Loader2, Pause, Play, X } from 'lucide-react';
+import { ArrowRight, BookOpen, Check, Headphones, List, Loader2, Pause, Play, X } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
 import {
   AUDIO_BASE, SERIES, bookT, fetchBook, fetchChapter, fetchChapters, lang2, markRead, readKey,
@@ -51,6 +51,7 @@ function Reader({ series, season, episode }: { series: string; season: string; e
   const [dur, setDur] = useState(0);
   const [wordOpen, setWordOpen] = useState<BookWord | null>(null);
   const [size, setSize] = useState(1);
+  const [started, setStarted] = useState(false);
 
   useEffect(() => { window.scrollTo({ top: 0 }); }, []);
 
@@ -89,6 +90,64 @@ function Reader({ series, season, episode }: { series: string; season: string; e
   if (book.isLoading || chapter.isLoading) return <div className="max-w-2xl mx-auto flex items-center gap-2 text-sm text-gray-400"><Loader2 className="animate-spin" size={16} /> {s.loading}</div>;
   if (book.isError || chapter.isError || !ch) return <div className="max-w-2xl mx-auto"><p className="text-sm text-red-500">{s.error}</p></div>;
 
+  const audioEl = ch.audio_path ? (
+    <audio ref={audioRef} src={AUDIO_BASE + ch.audio_path} preload="metadata" onTimeUpdate={onTime}
+      onLoadedMetadata={(e) => setDur(e.currentTarget.duration)}
+      onPlay={() => setPlaying(true)} onPause={() => setPlaying(false)}
+      onEnded={() => { setPlaying(false); setActive(null); done(); }} />
+  ) : null;
+
+  if (!started) {
+    const intro = (ch.paragraphs[0] ?? []).slice(0, 2).map((x) => x.text).join(' ');
+    const words = (ch.words ?? []).slice(0, 5);
+    const minRead = Math.max(1, Math.round(ch.paragraphs.flat().reduce((n, x) => n + x.text.split(/\s+/).length, 0) / 150));
+    const chipColors = ['text-sky-600 bg-sky-50', 'text-violet-600 bg-violet-50', 'text-teal-600 bg-teal-50', 'text-amber-600 bg-amber-50', 'text-pink-600 bg-pink-50'];
+    return (
+      <div className="max-w-3xl mx-auto pb-6">
+        {audioEl}
+        <div className="overflow-hidden rounded-3xl bg-[#FBF6EC] dark:bg-slate-800 shadow-lg border border-amber-100 dark:border-slate-700 md:flex">
+          <OpenerArt series={series} gradient={meta?.gradient ?? ''} cover={meta?.cover} label={`${meta?.title[lg] ?? ''} · ${s.season} ${seasonNo}`} />
+          <div className="flex-1 p-6 sm:p-8 flex flex-col">
+            <div className="font-serif text-7xl leading-none font-extrabold text-[#E6D9B8] dark:text-slate-600">{String(ep).padStart(2, '0')}</div>
+            <h1 className="mt-2 font-serif text-3xl font-extrabold leading-tight text-[#1E2A44] dark:text-slate-100">{ch.title}</h1>
+            <div className="mt-3 flex flex-wrap items-center gap-2 text-xs font-bold text-[#8A7F6A] dark:text-slate-400">
+              <span className="rounded-full bg-sky-100 text-sky-700 px-3 py-0.5">{ch.level ?? book.data?.level}</span>
+              <span>{minRead} {s.readTime}</span>
+              {total > 0 && <><span>·</span><span>{fmt(total)} {s.listenTime}</span></>}
+            </div>
+            {words.length > 0 && (
+              <>
+                <div className="mt-6 text-[11px] font-extrabold tracking-widest uppercase text-[#8A7F6A] dark:text-slate-400">{s.learnWords}</div>
+                <div className="mt-2 flex flex-wrap gap-2">
+                  {words.map((w, i) => <span key={w.word} className={`rounded-2xl px-3 py-1.5 text-sm font-extrabold shadow-sm ${chipColors[i % 5]}`}>{w.word}</span>)}
+                </div>
+              </>
+            )}
+            {intro && <p className="mt-5 font-serif text-[15px] leading-6 text-[#4A5068] dark:text-slate-300 line-clamp-4">{intro}</p>}
+            <div className="flex-1 min-h-6" />
+            <div className="flex flex-col sm:flex-row gap-3">
+              <button onClick={() => setStarted(true)} className="flex-1 flex items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-sky-500 to-violet-500 px-4 py-3.5 text-base font-extrabold text-white shadow-lg">
+                <BookOpen size={18} /> {s.startRead}
+              </button>
+              {ch.audio_path && (
+                <button onClick={() => { setStarted(true); const a = audioRef.current; if (a) { a.playbackRate = rate; void a.play(); } }}
+                  className="flex items-center justify-center gap-2 rounded-2xl border-2 border-gray-300 dark:border-slate-600 bg-white dark:bg-slate-700 px-5 py-3 text-base font-extrabold text-[#2F3A5C] dark:text-slate-100">
+                  <Headphones size={18} /> {s.startListen}
+                </button>
+              )}
+            </div>
+            <div className="mt-5 flex items-center justify-center gap-1.5">
+              {Array.from({ length: maxEp || 10 }, (_, i) => (
+                <span key={i} className={`h-2 rounded-full ${i + 1 === ep ? 'w-6 bg-sky-500' : 'w-2 bg-gray-300 dark:bg-slate-600'}`} />
+              ))}
+              <span className="ml-2 text-xs font-bold text-[#8A7F6A]">{s.chapter} {ep} / {maxEp || 10}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
   return (
     <div className="max-w-2xl mx-auto space-y-5 pb-6">
       <header className={`rounded-3xl bg-gradient-to-br ${meta?.gradient ?? 'from-sky-500 to-violet-500'} p-5 text-white shadow-lg`}>
@@ -107,11 +166,12 @@ function Reader({ series, season, episode }: { series: string; season: string; e
         </div>
       </header>
 
+      {audioEl}
       <p className="text-xs text-gray-400 px-1">{s.tapHint}</p>
 
-      <article className={`rounded-3xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-5 sm:p-7 shadow-sm space-y-5 text-gray-800 dark:text-slate-100 ${TEXT_SIZES[size]}`}>
+      <article className={`rounded-3xl border border-amber-100 dark:border-slate-700 bg-[#FBF6EC] dark:bg-slate-800 p-6 sm:p-9 shadow-sm space-y-5 font-serif text-[#2B2F42] dark:text-slate-100 ${TEXT_SIZES[size]}`}>
         {ch.paragraphs.map((par, pi) => (
-          <p key={pi}>
+          <p key={pi} className={pi === 0 ? 'first-letter:float-left first-letter:mr-2 first-letter:text-6xl first-letter:leading-[0.85] first-letter:font-extrabold first-letter:text-sky-600 dark:first-letter:text-sky-300' : undefined}>
             {par.map((sen, si) => {
               const on = active === `${pi}-${si}`;
               return (
@@ -176,10 +236,7 @@ function Reader({ series, season, episode }: { series: string; season: string; e
               <button onClick={cycleRate} className="shrink-0 rounded-full border border-gray-300 dark:border-slate-600 px-3 py-1 text-xs font-bold text-gray-600 dark:text-slate-300">{rate}x</button>
             </div>
           </div>
-          <audio ref={audioRef} src={AUDIO_BASE + ch.audio_path} preload="metadata" onTimeUpdate={onTime}
-            onLoadedMetadata={(e) => setDur(e.currentTarget.duration)}
-            onPlay={() => setPlaying(true)} onPause={() => setPlaying(false)}
-            onEnded={() => { setPlaying(false); setActive(null); done(); }} />
+
         </div>
       )}
       {!ch.audio_path && wordOpen && (
@@ -191,6 +248,37 @@ function Reader({ series, season, episode }: { series: string; season: string; e
           <button onClick={() => setWordOpen(null)} className="text-gray-400" aria-label="close"><X size={18} /></button>
         </div>
       )}
+    </div>
+  );
+}
+
+function OpenerArt({ series, gradient, cover, label }: { series: string; gradient: string; cover?: string; label: string }) {
+  return (
+    <div className={`relative h-56 md:h-auto md:w-[42%] shrink-0 overflow-hidden bg-gradient-to-br ${gradient}`}>
+      {series === 'lexo-lexa' ? (
+        <svg viewBox="0 0 470 700" preserveAspectRatio="xMidYMid slice" className="absolute inset-0 w-full h-full" role="img" aria-label="Dolunay altında Kuru Kafa Adası ve açık denizde bir gemi">
+          <defs>
+            <linearGradient id="opSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#171C47" /><stop offset=".55" stopColor="#4F4496" /><stop offset="1" stopColor="#F0A06A" /></linearGradient>
+            <radialGradient id="opMoon"><stop offset="0" stopColor="#FFF1C2" stopOpacity=".85" /><stop offset="1" stopColor="#FFF1C2" stopOpacity="0" /></radialGradient>
+            <linearGradient id="opSea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#3A5FB0" /><stop offset="1" stopColor="#16295F" /></linearGradient>
+          </defs>
+          <rect width="470" height="700" fill="url(#opSky)" />
+          <circle cx="280" cy="200" r="190" fill="url(#opMoon)" /><circle cx="280" cy="200" r="78" fill="#FFF1C2" />
+          <g fill="#fff" opacity=".85"><circle cx="50" cy="60" r="2.4" /><circle cx="140" cy="110" r="1.8" /><circle cx="210" cy="50" r="2.4" /><circle cx="400" cy="70" r="2" /><circle cx="430" cy="300" r="1.8" /><circle cx="70" cy="260" r="2" /></g>
+          <path d="M0 470 Q70 380 150 430 Q210 340 290 410 Q370 380 470 450 L470 500 L0 500 Z" fill="#292C69" />
+          <ellipse cx="290" cy="372" rx="48" ry="40" fill="#383C78" /><ellipse cx="274" cy="372" rx="10" ry="12" fill="#12163A" /><ellipse cx="306" cy="372" rx="10" ry="12" fill="#12163A" /><path d="M285 392 L295 392 L290 382 Z" fill="#12163A" />
+          <rect y="486" width="470" height="214" fill="url(#opSea)" />
+          <g stroke="#fff" strokeOpacity=".25" strokeWidth="3.5" fill="none" strokeLinecap="round"><path d="M30 540 q16 -9 32 0 t32 0" /><path d="M300 560 q16 -9 32 0 t32 0" /><path d="M140 610 q16 -9 32 0 t32 0" /><path d="M330 650 q16 -9 32 0 t32 0" /></g>
+          <g transform="translate(70,430) scale(1.5)"><path d="M0 72 L100 72 L84 96 L16 96 Z" fill="#6B3F2A" /><rect x="48" y="0" width="4" height="72" fill="#4A2B1B" /><path d="M52 6 L52 64 L92 64 Z" fill="#F6EBD3" /><path d="M48 6 L48 58 L16 58 Z" fill="#EADBB8" /><path d="M52 0 L70 6 L52 12 Z" fill="#F2705A" /></g>
+        </svg>
+      ) : (
+        <>
+          <div className="absolute -right-10 -top-10 w-48 h-48 rounded-full bg-white/10" />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          {cover && <img src={cover} alt="" className="absolute left-1/2 top-1/2 h-[82%] -translate-x-1/2 -translate-y-1/2 rotate-2 rounded-xl shadow-2xl ring-1 ring-white/30" style={{ aspectRatio: '360 / 520' }} />}
+        </>
+      )}
+      <div className="absolute left-4 top-4 rounded-full bg-white/25 px-3 py-1 text-[11px] font-extrabold uppercase tracking-widest text-white backdrop-blur-sm">{label}</div>
     </div>
   );
 }
