@@ -11,8 +11,8 @@ import { ArrowLeft, ArrowRight, BookOpen, Check, Headphones, List, Loader2, Paus
 import { Scene } from '@/components/BookScene';
 import { useLocale } from '@/lib/i18n';
 import {
-  AUDIO_BASE, SERIES, bookT, fetchBook, fetchChapter, fetchChapters, getNarrationPref, getSubsPref, lang2, markRead, readKey,
-  setNarrationPref, setSubsPref,
+  AUDIO_BASE, SERIES, bookT, fetchBook, fetchChapter, fetchChapters, getNarrationPref, lang2, markRead, readKey,
+  setNarrationPref,
   type BookWord, type Narration, type QuizQ, type Sentence, type Strings,
 } from '@/lib/bookApi';
 
@@ -83,7 +83,6 @@ function Reader({ series, season, episode }: { series: string; season: string; e
   const [started, setStarted] = useState(false);
   // Tercihler cihazdan okunur; ilk görünüm yükleme ekranı olduğundan hydration farkı oluşmaz.
   const [narr, setNarr] = useState<Narration>(getNarrationPref);
-  const [subs, setSubs] = useState<boolean>(getSubsPref);
   const [cur, setCur] = useState(0);
   const wide = useSyncExternalStore(subscribeWide, getWide, () => false);
 
@@ -108,7 +107,6 @@ function Reader({ series, season, episode }: { series: string; season: string; e
     setNarr(m); setNarrationPref(m);
     setPlaying(false); setActive(null); setNow(0); setDur(0); setCur(0);
   };
-  const changeSubs = (on: boolean) => { setSubs(on); setSubsPref(on); };
   const done = () => markRead(readKey(series, seasonNo, ep));
   const pages = useMemo(() => paginate(view?.paragraphs ?? [], BUDGET[size]), [view, size]);
   const pageOf = useMemo(() => {
@@ -154,14 +152,8 @@ function Reader({ series, season, episode }: { series: string; season: string; e
   if (book.isLoading || chapter.isLoading) return <div className="max-w-2xl mx-auto flex items-center gap-2 text-sm text-gray-400"><Loader2 className="animate-spin" size={16} /> {s.loading}</div>;
   if (book.isError || chapter.isError || !ch || !view) return <div className="max-w-2xl mx-auto"><p className="text-sm text-red-500">{s.error}</p></div>;
 
-  // Altyazı: o an okunan cümlenin diğer dildeki karşılığı (cümle bazlı eşleşme).
-  const otherPars = mode === 'tr' ? ch.paragraphs : ch.paragraphs_tr;
-  const subText = (() => {
-    if (!subs || !hasTr || !active || !otherPars) return null;
-    const [pi, si] = active.split('-').map(Number);
-    return otherPars[pi]?.[si]?.text ?? null;
-  })();
-  const narrBar = hasTr ? <NarrationBar mode={mode} subs={subs} s={s} showModes={hasTrAudio} onMode={changeMode} onSubs={changeSubs} /> : null;
+  // Anlatım dili düğmesi yalnızca Türkçe sesi de olan bölümde görünür. (Altyazı çizgi filmde; dijital kitapta yok.)
+  const narrBar = hasTrAudio ? <NarrationBar mode={mode} s={s} onMode={changeMode} /> : null;
 
   const audioEl = view.audio ? (
     <audio key={mode} ref={audioRef} src={AUDIO_BASE + view.audio} preload="metadata" onTimeUpdate={onTime}
@@ -252,9 +244,6 @@ function Reader({ series, season, episode }: { series: string; season: string; e
       {/* Oynatıcı: kitabın sayfa düğmelerinin hemen altında, sayfa akışında durur (hiçbir şeyi kapatmaz). */}
       {view.audio && (
         <div className="space-y-2">
-          {subText && (
-            <div className="rounded-2xl bg-black/80 text-white text-sm leading-snug px-4 py-2.5 text-center shadow-xl">{subText}</div>
-          )}
           {wordOpen && (
             <div className="rounded-2xl border border-sky-200 dark:border-sky-700 bg-white/95 dark:bg-slate-800/95 backdrop-blur shadow-xl p-4 flex items-start gap-3">
               <div className="flex-1">
@@ -321,19 +310,16 @@ function Reader({ series, season, episode }: { series: string; season: string; e
   );
 }
 
-function NarrationBar({ mode, subs, s, showModes, onMode, onSubs }: { mode: Narration; subs: boolean; s: Strings; showModes: boolean; onMode: (m: Narration) => void; onSubs: (on: boolean) => void }) {
+function NarrationBar({ mode, s, onMode }: { mode: Narration; s: Strings; onMode: (m: Narration) => void }) {
   return (
     <div className="flex flex-wrap items-center gap-2 text-xs font-bold">
-      {showModes && <span className="text-gray-400">{s.narration}</span>}
-      {showModes && (['en', 'tr'] as const).map((m) => (
+      <span className="text-gray-400">{s.narration}</span>
+      {(['en', 'tr'] as const).map((m) => (
         <button key={m} type="button" onClick={() => onMode(m)} aria-pressed={mode === m}
           className={`rounded-full px-3 py-1 ${mode === m ? 'bg-sky-500 text-white' : 'bg-gray-100 text-gray-600 dark:bg-slate-700 dark:text-slate-200'}`}>
           {m === 'en' ? s.narrEn : s.narrTr}
         </button>
       ))}
-      <label className="ml-auto flex items-center gap-1.5 cursor-pointer text-gray-600 dark:text-slate-300">
-        <input type="checkbox" checked={subs} onChange={(e) => onSubs(e.target.checked)} /> {s.subtitles}
-      </label>
     </div>
   );
 }
