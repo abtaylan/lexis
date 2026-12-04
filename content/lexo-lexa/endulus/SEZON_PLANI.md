@@ -110,3 +110,21 @@ Karakterler (kurgusal): Clara (rehber kız), annesi Inés (çevirmen), Teo (ustu
 | E10 | The Page of Many Languages | combine, harmony, respect, community, clue |
 
 Sayfa değeri: "Combine many languages, and you can hear the whole world." Sonraki ipucu: "Find the red fortress where water sings in every courtyard, and a fountain rests on twelve stone lions." (Gırnata/Elhamra)
+
+## S24 — Gırnata / Elhamra (B2+, ~500 kelime hedef; gerçekte 500–550)
+Karakterler (kurgusal): Lucía (rehber kız), babası Salvador (çini ustası), Doña Amparo (Generalife bahçıvanı), Mister Hamza (çay evi sahibi). Mekânlar: Elhamra surları ve Alcazaba, Acequia Real, Generalife (Patio de la Acequia), Aslanlar Avlusu, İki Kız Kardeş Salonu (mukarnas), Albaicín çini atölyesi ve çay evi, Mirador de San Nicolás.
+
+| Bölüm | Başlık | Kelimeler |
+|---|---|---|
+| E1 | The Red Walls | rampart, clay, overlook, citadel, rust |
+| E2 | The Water Road | channel, irrigate, reservoir, gravity, current |
+| E3 | The Garden of Paradise | fragrant, blossom, shade, pavilion, tranquil |
+| E4 | The Palace of the Lions | sculpture, marble, basin, symmetry, spout |
+| E5 | A Poem in the Water | verse, inscribe, illusion, metaphor, vizier |
+| E6 | The Hall of the Two Sisters | vault, stucco, intricate, geometry, ornament |
+| E7 | The Tile Workshop | glaze, kiln, mosaic, fragment, precision |
+| E8 | Words from the Garden | azure, jasmine, carafe, lute, saffron |
+| E9 | The View from the Hill | dusk, glimmer, silhouette, horizon, nostalgia |
+| E10 | The Page of Patience | patience, restore, craftsmanship, enduring, legacy |
+
+Sayfa değeri: "Beauty is made with patience." Sonraki ipucu: "Follow the sun toward the sea, to the town where people say Europe's first paper was made, and a castle watches over two hills." (Mursiye/Şatiba, S25, C1)
