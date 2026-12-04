@@ -1,0 +1,141 @@
+// web/src/lib/bookApi.ts — Dijital Kitap (Lexo & Lexa ve gelecek seriler) veri katmanı.
+// Kaynak: Supabase cartoon_books / cartoon_book_chapters (RLS: yalnız yayınlanmışlar okunur),
+// ses: herkese açık "book-audio" bucket'ı. Okuma ilerlemesi cihazda (localStorage) tutulur.
+import { useQuery } from '@tanstack/react-query';
+import { supabase } from '@/lib/supabase';
+import type { Locale } from '@/lib/i18n';
+
+export const AUDIO_BASE = `${process.env.NEXT_PUBLIC_SUPABASE_URL}/storage/v1/object/public/book-audio/`;
+
+export interface Book { id: string; series: string; story_no: number | null; season: number; title: string; level: string }
+export interface ChapterRow { id: string; episode: number; title: string; level: string | null; audio_duration_ms: number | null }
+export interface BookWord { word: string; type?: string; definition: string; forms?: string[] }
+export interface Sentence { text: string; highlights: [number, number, string][] }
+export interface QuizQ { question: string; correct: string; options: string[] }
+export interface TimelineItem { kind: 'title' | 'sentence'; p?: number; s?: number; start: number; end: number }
+export interface Chapter extends ChapterRow {
+  words: BookWord[];
+  paragraphs: Sentence[][];
+  quiz: QuizQ[];
+  timeline: TimelineItem[] | null;
+  audio_path: string | null;
+}
+
+export interface SeriesMeta {
+  slug: string;
+  title: Record<'tr' | 'en', string>;
+  tagline: Record<'tr' | 'en', string>;
+  gradient: string; // tailwind gradient sınıfları
+  mascot: boolean;
+}
+
+// Yeni bir seri eklemek için buraya bir satır eklemek yeterli (kitaplar DB'de series=slug ile durur).
+export const SERIES: SeriesMeta[] = [
+  {
+    slug: 'lexo-lexa',
+    title: { tr: 'Lexo & Lexa', en: 'Lexo & Lexa' },
+    tagline: { tr: 'Üç büyük macera, 90 bölüm. Oku, dinle, kelimeleri öğren.', en: 'Three big adventures, 90 chapters. Read, listen, learn the words.' },
+    gradient: 'from-sky-500 via-blue-500 to-violet-500',
+    mascot: true,
+  },
+  {
+    slug: 'kutsal-yolculuk',
+    title: { tr: 'Kutsal Yolculuk', en: 'Holy Journey' },
+    tagline: { tr: 'Türkiye · Suriye · Filistin · Arabistan', en: 'Türkiye · Syria · Palestine · Arabia' },
+    gradient: 'from-amber-500 via-orange-500 to-emerald-600',
+    mascot: false,
+  },
+];
+
+export const T = {
+  tr: {
+    title: 'Dijital Kitap', subtitle: 'Hikâyeleri oku, dinle, kelimeleri öğren.', story: 'Hikâye', season: 'Sezon', chapter: 'Bölüm',
+    chapters: 'bölüm', read: 'okundu', loading: 'Yükleniyor…', error: 'Yüklenemedi, tekrar dene.', soon: 'Yakında', open: 'Aç', seasonsTitle: 'Sezonlar',
+    wordsTitle: 'Bu bölümün kelimeleri', tapHint: 'Renkli kelimelere dokun, anlamını gör.', quiz: 'Mini quiz', check: 'Kontrol et',
+    score: 'Sonuç', again: 'Tekrar dene', next: 'Sonraki bölüm', toList: 'Bölüm listesi', play: 'Dinle', pause: 'Duraklat', min: 'dk', listen: 'Sesli oku',
+    perfect: 'Harika! Hepsi doğru.', keep: 'Güzel gidiyorsun!', fontSize: 'Yazı boyutu', noChapters: 'Bu sezonda henüz bölüm yok.',
+  },
+  en: {
+    title: 'Digital Book', subtitle: 'Read the stories, listen, learn the words.', story: 'Story', season: 'Season', chapter: 'Chapter',
+    chapters: 'chapters', read: 'read', loading: 'Loading…', error: 'Could not load. Try again.', soon: 'Coming soon', open: 'Open', seasonsTitle: 'Seasons',
+    wordsTitle: 'Words in this chapter', tapHint: 'Tap the colored words to see their meaning.', quiz: 'Mini quiz', check: 'Check',
+    score: 'Score', again: 'Try again', next: 'Next chapter', toList: 'Chapter list', play: 'Listen', pause: 'Pause', min: 'min', listen: 'Listen',
+    perfect: 'Perfect! All correct.', keep: 'Nice work!', fontSize: 'Text size', noChapters: 'No chapters in this season yet.',
+  },
+} as const;
+export type Strings = Record<keyof typeof T.tr, string>;
+export const bookT = (locale: Locale): Strings => (locale === 'tr' ? T.tr : T.en);
+export const lang2 = (locale: Locale): 'tr' | 'en' => (locale === 'tr' ? 'tr' : 'en');
+
+/** CEFR seviyesine göre rozet renkleri. */
+export function levelClass(level: string | null | undefined): string {
+  const c = (level ?? 'B1').trim().charAt(0).toUpperCase();
+  if (c === 'A') return 'bg-emerald-100 text-emerald-700 dark:bg-emerald-900/30 dark:text-emerald-300';
+  if (c === 'B') return 'bg-sky-100 text-sky-700 dark:bg-sky-900/30 dark:text-sky-300';
+  return 'bg-violet-100 text-violet-700 dark:bg-violet-900/30 dark:text-violet-300';
+}
+
+export async function fetchBooks(): Promise<Book[]> {
+  const { data, error } = await supabase.from('cartoon_books').select('id,series,story_no,season,title,level').order('season');
+  if (error) throw error;
+  return (data ?? []) as Book[];
+}
+
+export async function fetchBook(series: string, season: number): Promise<Book | null> {
+  const { data, error } = await supabase.from('cartoon_books').select('id,series,story_no,season,title,level').eq('series', series).eq('season', season).maybeSingle();
+  if (error) throw error;
+  return (data as Book | null) ?? null;
+}
+
+/** Tüm kitaplardaki bölüm numaraları (sezon başına bölüm sayısı + ilerleme için). Hafif sorgu. */
+export async function fetchChapterIndex(): Promise<{ book_id: string; episode: number }[]> {
+  const { data, error } = await supabase.from('cartoon_book_chapters').select('book_id,episode').order('episode');
+  if (error) throw error;
+  return (data ?? []) as { book_id: string; episode: number }[];
+}
+
+export async function fetchChapters(bookId: string): Promise<ChapterRow[]> {
+  const { data, error } = await supabase.from('cartoon_book_chapters').select('id,episode,title,level,audio_duration_ms').eq('book_id', bookId).order('episode');
+  if (error) throw error;
+  return (data ?? []) as ChapterRow[];
+}
+
+export async function fetchChapter(bookId: string, episode: number): Promise<Chapter> {
+  const { data, error } = await supabase.from('cartoon_book_chapters')
+    .select('id,episode,title,level,audio_duration_ms,audio_path,words,paragraphs,quiz,timeline')
+    .eq('book_id', bookId).eq('episode', episode).single();
+  if (error) throw error;
+  return data as Chapter;
+}
+
+// ── Okuma ilerlemesi (cihazda) ──────────────────────────────────────────────
+const READ_KEY = 'lx_book_read';
+export const readKey = (series: string, season: number, episode: number) => `${series}:${season}:${episode}`;
+
+export function getReadSet(): Set<string> {
+  if (typeof window === 'undefined') return new Set();
+  try {
+    return new Set(JSON.parse(localStorage.getItem(READ_KEY) || '[]') as string[]);
+  } catch {
+    return new Set();
+  }
+}
+
+export function markRead(key: string) {
+  if (typeof window === 'undefined') return;
+  try {
+    const s = getReadSet();
+    if (s.has(key)) return;
+    s.add(key);
+    localStorage.setItem(READ_KEY, JSON.stringify([...s]));
+  } catch {
+    // localStorage kapalıysa ilerleme tutulmaz; okuma etkilenmez.
+  }
+}
+
+const EMPTY_SET: Set<string> = new Set();
+/** Cihazdaki okuma ilerlemesi (sayfa her açıldığında yeniden okunur). */
+export function useReadSet(): Set<string> {
+  const q = useQuery({ queryKey: ['book-read'], queryFn: async () => getReadSet(), gcTime: 0, staleTime: 0 });
+  return q.data ?? EMPTY_SET;
+}
