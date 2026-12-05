@@ -10,6 +10,7 @@ import { spacing } from '@/constants/theme';
 import { ScreenContainer } from '@/components/ui/ScreenContainer';
 import { TextField } from '@/components/ui/TextField';
 import { Button } from '@/components/ui/Button';
+import { BackButton } from '@/components/ui/NavActions';
 
 const RESEND_COOLDOWN = 60;
 
@@ -97,9 +98,7 @@ export default function VerifyOtpScreen() {
         </Text>
       </Pressable>
 
-      <Pressable onPress={() => router.back()} style={styles.backRow}>
-        <Text style={{ color: c.textSecondary, fontSize: 13 }}>{'← ' + mt('otpBackBtn')}</Text>
-      </Pressable>
+      <BackButton withLabel label={mt('otpBackBtn')} style={{ alignSelf: 'center', marginTop: spacing.lg }} />
     </ScreenContainer>
   );
 }

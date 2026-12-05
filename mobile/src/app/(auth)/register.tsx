@@ -14,6 +14,7 @@ import { Button } from '@/components/ui/Button';
 import { AppleSignInButton } from '@/components/AppleSignInButton';
 import { GoogleSignInButton } from '@/components/GoogleSignInButton';
 import { ChipSelect } from '@/components/ui/ChipSelect';
+import { BackButton } from '@/components/ui/NavActions';
 
 export default function RegisterScreen() {
   const { t, mt } = useLocale();
@@ -160,9 +161,7 @@ export default function RegisterScreen() {
           <View style={{ marginTop: spacing.xl }}>
             <Button title={t('createAccountBtn')} onPress={handleRegister} loading={loading} />
           </View>
-          <Pressable onPress={() => setStep('account')} style={{ marginTop: spacing.md, alignItems: 'center' }}>
-            <Text style={{ color: c.textSecondary }}>{'← ' + mt('otpBackBtn')}</Text>
-          </Pressable>
+          <BackButton withLabel label={mt('otpBackBtn')} onPress={() => setStep('account')} style={{ alignSelf: 'center', marginTop: spacing.md }} />
         </>
       )}
 

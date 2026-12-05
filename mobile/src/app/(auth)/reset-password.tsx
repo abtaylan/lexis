@@ -9,6 +9,7 @@ import { spacing } from '@/constants/theme';
 import { ScreenContainer } from '@/components/ui/ScreenContainer';
 import { TextField } from '@/components/ui/TextField';
 import { Button } from '@/components/ui/Button';
+import { BackButton } from '@/components/ui/NavActions';
 
 export default function ResetPasswordScreen() {
   const { mt } = useLocale();
@@ -53,9 +54,7 @@ export default function ResetPasswordScreen() {
         </>
       )}
 
-      <Pressable onPress={() => router.replace('/(auth)/login')} style={styles.backRow}>
-        <Text style={{ color: c.textSecondary, fontSize: 13 }}>{'← ' + mt('backToLoginBtn')}</Text>
-      </Pressable>
+      <BackButton withLabel label={mt('backToLoginBtn')} onPress={() => router.replace('/(auth)/login')} style={{ alignSelf: 'center', marginTop: spacing.lg }} />
     </ScreenContainer>
   );
 }

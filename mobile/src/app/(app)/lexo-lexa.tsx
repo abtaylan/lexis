@@ -13,6 +13,7 @@ import { BackBar } from '@/components/lexo/BackBar';
 import { Button } from '@/components/ui/Button';
 import { Card } from '@/components/ui/Card';
 import { LexoLexaMascot as Mascot } from '@/components/LexoLexaMascot';
+import { BackButton } from '@/components/ui/NavActions';
 
 export default function LexoLexaScreen() {
   const { locale } = useLocale();
@@ -172,7 +173,7 @@ function EpisodeView({ id, onBack }: { id: string; onBack: () => void }) {
 
   return (
     <ScreenContainer>
-      <Pressable onPress={onBack}><Text style={{ color: c.primary, fontSize: 13, marginBottom: spacing.sm }}>‹ {s.back}</Text></Pressable>
+      <BackButton withLabel label={s.back} onPress={onBack} style={{ marginBottom: spacing.sm }} />
       <Text style={{ fontSize: 11, color: c.textMuted }}>{s.season} {episode.season} · {s.ep} {episode.episode} · {episode.level}</Text>
       <Text style={{ fontSize: 20, fontWeight: '800', color: c.text }}>{episode.title}</Text>
       {episode.summary ? <Text style={{ fontSize: 13, color: c.textSecondary, marginTop: 4 }}>{episode.summary}</Text> : null}

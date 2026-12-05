@@ -652,7 +652,7 @@ export default function CrosswordPuzzleScreen() {
             ) : (
               <Text style={{ color: c.success, textAlign: 'center', fontWeight: '600' }}>{t.allDoneTitle}</Text>
             )}
-            <Button title={t.backToListBtn} variant="secondary" onPress={() => router.back()} />
+            <BackButton withLabel fullWidth label={t.backToListBtn} />
           </View>
         </Card>
       )}

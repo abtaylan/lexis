@@ -28,13 +28,15 @@ interface NavButtonProps {
   onPress?: () => void;
   /** true ise ikonun yanında yazı da gösterilir (hap görünümü). */
   withLabel?: boolean;
+  /** true (withLabel ile) ise buton satırın tüm genişliğine yayılır (sonuç/hata kartlarındaki alt butonlar). */
+  fullWidth?: boolean;
   /** withLabel için özel yazı (verilmezse yerel dildeki "Geri" / "Ana Menü"). */
   label?: string;
   style?: StyleProp<ViewStyle>;
 }
 
 function NavButton({
-  icon: Icon, iconSize, defaultLabel, onPress, withLabel, label, style,
+  icon: Icon, iconSize, defaultLabel, onPress, withLabel, fullWidth, label, style,
 }: NavButtonProps & { icon: typeof ChevronLeft; iconSize: number; defaultLabel: string }) {
   const c = useThemeColors();
   const text = label ?? defaultLabel;
@@ -46,6 +48,7 @@ function NavButton({
       accessibilityLabel={text}
       style={({ pressed }) => [
         withLabel ? styles.pill : styles.round,
+        withLabel && fullWidth ? styles.pillFull : null,
         { backgroundColor: c.surface, borderColor: c.border, opacity: pressed ? 0.7 : 1 },
         style,
       ]}
@@ -93,5 +96,6 @@ const styles = StyleSheet.create({
     flexDirection: 'row', alignItems: 'center', alignSelf: 'flex-start', gap: spacing.xs,
     height: 40, paddingHorizontal: spacing.md, borderRadius: radius.lg, borderWidth: 1,
   },
+  pillFull: { alignSelf: 'stretch', justifyContent: 'center' },
   pillText: { fontSize: 13, fontWeight: '700' },
 });

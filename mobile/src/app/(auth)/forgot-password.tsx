@@ -8,6 +8,7 @@ import { spacing } from '@/constants/theme';
 import { ScreenContainer } from '@/components/ui/ScreenContainer';
 import { TextField } from '@/components/ui/TextField';
 import { Button } from '@/components/ui/Button';
+import { BackButton } from '@/components/ui/NavActions';
 
 export default function ForgotPasswordScreen() {
   const { mt } = useLocale();
@@ -46,9 +47,7 @@ export default function ForgotPasswordScreen() {
       <TextField label="Email" value={email} onChangeText={setEmail} autoCapitalize="none" keyboardType="email-address" />
       <Button title={mt('forgotSubmitBtn')} onPress={handleSubmit} loading={loading} />
 
-      <Pressable onPress={() => router.replace('/(auth)/login')} style={styles.backRow}>
-        <Text style={{ color: c.textSecondary, fontSize: 13 }}>{'← ' + mt('backToLoginBtn')}</Text>
-      </Pressable>
+      <BackButton withLabel label={mt('backToLoginBtn')} onPress={() => router.replace('/(auth)/login')} style={{ alignSelf: 'center', marginTop: spacing.lg }} />
     </ScreenContainer>
   );
 }

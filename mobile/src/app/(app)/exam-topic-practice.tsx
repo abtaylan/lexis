@@ -31,6 +31,7 @@ import { ExamTacticCard } from '@/components/ExamTacticCard';
 import { Button } from '@/components/ui/Button';
 import { TextField } from '@/components/ui/TextField';
 import { ReportQuestionModal } from '@/components/ReportQuestionModal';
+import { HomeButton } from '@/components/ui/NavActions';
 
 const WEEKLY_QUIZ_TAG = 'weekly-quiz';
 // 23 Kasım 2026 -- "Haftalık Toplu Pratik" (backend BULK_PRACTICE_TAG ile
@@ -280,7 +281,7 @@ export default function ExamTopicPracticeScreen() {
           <CheckCircle2 color={c.success} size={36} />
           <Text style={[styles.title, { color: c.text, marginTop: spacing.md }]}>{et.topicPracticeDoneTitle}</Text>
           <View style={{ marginTop: spacing.xl, width: '100%', gap: spacing.sm }}>
-            <Button title={et.backToDashboardBtn} onPress={() => router.back()} />
+            <HomeButton withLabel fullWidth label={et.backToDashboardBtn} onPress={() => router.back()} />
           </View>
         </Card>
       ) : translationPhaseActive && currentTranslation ? (

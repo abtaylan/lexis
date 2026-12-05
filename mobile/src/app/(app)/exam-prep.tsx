@@ -26,6 +26,7 @@ import { Card } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
 import { ReportQuestionModal } from '@/components/ReportQuestionModal';
 import { examDisplayName, selectableExamTypes } from '@/constants/examLabels';
+import { BackButton, HomeButton } from '@/components/ui/NavActions';
 
 type Stage = 'loading' | 'disabled' | 'select-type' | 'select-mode' | 'playing' | 'result' | 'error';
 
@@ -223,7 +224,7 @@ export default function ExamPrepScreen() {
           <BookOpen color={c.textMuted} size={32} />
           <Text style={[styles.bodyText, { color: c.textSecondary, marginTop: spacing.md }]}>{et.disabledMessage}</Text>
           <View style={{ marginTop: spacing.lg, width: '100%' }}>
-            <Button title={et.backToDashboardBtn} variant="secondary" onPress={() => router.back()} />
+            <HomeButton withLabel fullWidth label={et.backToDashboardBtn} onPress={() => router.back()} />
           </View>
         </Card>
       </ScreenContainer>
@@ -237,7 +238,7 @@ export default function ExamPrepScreen() {
         <Card style={styles.centerCard}>
           <Text style={[styles.bodyText, { color: c.danger }]}>{et.genericError}</Text>
           <View style={{ marginTop: spacing.lg, width: '100%' }}>
-            <Button title={et.backBtn} variant="secondary" onPress={resetToStart} />
+            <BackButton withLabel fullWidth label={et.backBtn} onPress={resetToStart} />
           </View>
         </Card>
       </ScreenContainer>
@@ -324,7 +325,7 @@ export default function ExamPrepScreen() {
         </View>
         <View style={{ marginTop: spacing.xl, gap: spacing.sm }}>
           <Button title={et.startBtn} onPress={() => handleStart()} loading={busy} />
-          <Button title={et.backBtn} variant="ghost" onPress={() => setStage('select-type')} />
+          <BackButton withLabel fullWidth label={et.backBtn} onPress={() => setStage('select-type')} />
         </View>
       </ScreenContainer>
     );
@@ -514,9 +515,10 @@ export default function ExamPrepScreen() {
           )}
           <View style={{ marginTop: spacing.xl, width: '100%', gap: spacing.sm }}>
             {!isPlacement && <Button title={et.playAgainBtn} onPress={resetToStart} />}
-            <Button
-              title={et.backToDashboardBtn}
-              variant={isPlacement ? 'primary' : 'secondary'}
+            <HomeButton
+              withLabel
+              fullWidth
+              label={et.backToDashboardBtn}
               onPress={() => (isPlacement ? router.replace('/(app)/dashboard') : router.back())}
             />
           </View>
