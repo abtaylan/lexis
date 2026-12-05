@@ -10,7 +10,6 @@ import { Card } from '@/components/ui/Card';
 import { AnimatedMascot } from '@/components/lexo/AnimatedMascot';
 import { LexoLexaMascot } from '@/components/LexoLexaMascot';
 import { lexoGamesApi } from '@/api/lexoGames';
-import { BackButton } from '@/components/ui/NavActions';
 
 type G = Record<string, string>;
 
@@ -74,7 +73,6 @@ export function ResultCard({ g, emoji, title, lines, color, onAgain, game, score
       {lines.map((l, i) => <Text key={i} style={{ color: c.textMuted }}>{l}</Text>)}
       {game && score !== undefined && total !== undefined ? <RewardLine g={g} game={game} score={score} total={total} /> : null}
       <BigButton label={g.again} color={color} onPress={onAgain} style={{ alignSelf: 'stretch', marginTop: spacing.sm }} />
-      <BackButton withLabel label={g.back} onPress={() => router.replace('/(app)/lexo-games' as never)} style={{ alignSelf: 'center' }} />
     </Card>
   );
 }

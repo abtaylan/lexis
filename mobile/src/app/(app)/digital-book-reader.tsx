@@ -17,7 +17,7 @@ import {
 import { useThemeColors } from '@/hooks/useThemeColors';
 import { radius, spacing } from '@/constants/theme';
 import { ScreenContainer } from '@/components/ui/ScreenContainer';
-import { BackButton } from '@/components/ui/NavActions';
+import { BackBar } from '@/components/lexo/BackBar';
 
 type AudioPlayerLike = {
   playing: boolean; currentTime: number; duration: number;
@@ -185,17 +185,19 @@ function Reader({ series, seasonNo, ep, bookId }: { series: string; seasonNo: nu
   const changeMode = (m: Narration) => { setNarr(m); void setNarrationPref(m); setCur(0); setWordOpen(null); };
   const total = dur || (view?.ms ? view.ms / 1000 : 0);
 
+  // Geri/bölüm listesi: (app) Tabs olduğu için router.back() dashboard'a götürür; sezon sayfasına parametreyle gidilir.
+  const listHref = { pathname: '/(app)/digital-book', params: { series, season: String(seasonNo) } };
   const listBtn = (
     <Pressable
-      onPress={() => router.back()}
+      onPress={() => router.navigate(listHref as never)}
       style={{ flex: 1, alignItems: 'center', paddingVertical: spacing.md, borderRadius: radius.lg, borderWidth: 1, borderColor: c.border, backgroundColor: c.surface }}
     >
       <Text style={{ color: c.text, fontWeight: '700' }}>{s.toList}</Text>
     </Pressable>
   );
 
-  if (chapterQ.isLoading) return <ScreenContainer><BackButton withLabel onPress={() => router.back()} style={{ marginBottom: spacing.sm }} /><ActivityIndicator color={c.primary} style={{ marginTop: spacing.xxl }} /></ScreenContainer>;
-  if (chapterQ.isError || !ch || !view) return <ScreenContainer><BackButton withLabel onPress={() => router.back()} style={{ marginBottom: spacing.sm }} /><Text style={{ color: c.danger, marginTop: spacing.lg }}>{s.error}</Text></ScreenContainer>;
+  if (chapterQ.isLoading) return <ScreenContainer><ActivityIndicator color={c.primary} style={{ marginTop: spacing.xxl }} /><BackBar fallback={listHref} /></ScreenContainer>;
+  if (chapterQ.isError || !ch || !view) return <ScreenContainer><Text style={{ color: c.danger, marginTop: spacing.lg }}>{s.error}</Text><BackBar fallback={listHref} /></ScreenContainer>;
 
   // ── Bölüm açılış kartı ──
   if (!started) {
@@ -206,7 +208,6 @@ function Reader({ series, seasonNo, ep, bookId }: { series: string; seasonNo: nu
     const lv = levelColors(level);
     return (
       <ScreenContainer>
-        <BackButton withLabel onPress={() => router.back()} style={{ marginBottom: spacing.sm }} />
         <ScrollView showsVerticalScrollIndicator={false}>
           <View style={{ borderRadius: radius.xl, backgroundColor: '#FBF6EC', padding: spacing.lg, borderWidth: 1, borderColor: '#F3E8CF' }}>
             <Text style={{ fontSize: 11, fontWeight: '800', color: '#8A7F6A', letterSpacing: 0.6 }}>
@@ -250,6 +251,7 @@ function Reader({ series, seasonNo, ep, bookId }: { series: string; seasonNo: nu
             </View>
           </View>
         </ScrollView>
+        <BackBar fallback={listHref} />
       </ScreenContainer>
     );
   }
@@ -260,7 +262,6 @@ function Reader({ series, seasonNo, ep, bookId }: { series: string; seasonNo: nu
   const fs = FONT[size];
   return (
     <ScreenContainer>
-      <BackButton withLabel onPress={() => router.back()} style={{ marginBottom: spacing.sm }} />
       <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={{ paddingBottom: spacing.xl }}>
         <View style={{ borderRadius: radius.xl, backgroundColor: meta?.colors[0] ?? c.primary, padding: spacing.md }}>
           <Text style={{ color: '#FFFFFFD9', fontSize: 11, fontWeight: '700', letterSpacing: 0.5 }}>
@@ -370,6 +371,7 @@ function Reader({ series, seasonNo, ep, bookId }: { series: string; seasonNo: nu
           </>
         ) : null}
       </ScrollView>
+      <BackBar fallback={listHref} />
     </ScreenContainer>
   );
 }
