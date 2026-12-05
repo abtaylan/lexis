@@ -147,3 +147,44 @@ Not: S26 kıyıdan (Akdeniz) başlar ve denizi geçerek Fas'a, Şafşavan'a gide
 | E10 | The Page of Travelling Words | disseminate, posterity, resonate, testament, venture |
 
 Sayfa değeri: "Writing makes knowledge a traveler." Sonraki ipucu: "Cross the water once more, to the mountains of the Rif, where a whole city is painted the color of the sky." (Şafşavan/Fas, S26, C1+)
+
+## S26 — Şafşavan / Fas (C1+, ~545 kelime hedef; gerçekte 500–650)
+Rota: S25'ten sonra Akdeniz kıyısından vapurla Fas'a geçiş, ortak taksiyle Rif Dağları'na yolculuk (Tanca/Tetuan hattı), Şafşavan eski şehri.
+Karakterler (kurgusal): Imane (13, rehber kız), dedesi Si Hassan (dokumacı), Lalla Khadija (ortak çamaşırhanede kadın), teyzesi Lalla Rahma (yün ve boya), Youssef (badanacı), şoför Mustapha. Mekânlar: Rif yolu, mavi merdivenli evler, Ras el-Maa pınarı ve ortak çamaşırhane, dokuma atölyesi, boya avlusu, Plaza Uta el-Hammam ve kasbah, tepe seyir noktası.
+
+| Bölüm | Başlık | Kelimeler |
+|---|---|---|
+| E1 | The Road to the Rif | rugged, terrain, ascend, serpentine, backdrop |
+| E2 | The Blue Town | hue, tint, pigment, pervade, vibrant |
+| E3 | Why Blue? | speculate, plausible, refuge, symbolize, heritage |
+| E4 | The Head of the Water | gush, cascade, communal, trickle, replenish |
+| E5 | The Weaver's Loom | loom, shuttle, warp, weft, rhythm |
+| E6 | Wool and Dye | fleece, spindle, indigo, soak, fade |
+| E7 | A Fresh Coat | lime, coat, layer, renew, weather |
+| E8 | Words in the Old Town | sofa, caravan, sherbet, henna, kasbah |
+| E9 | The Tile on the Shelf | descendant, migrate, cherish, lineage, bond |
+| E10 | The Page of the Blue Door | continuity, threshold, bequeath, steward, wayfarer |
+
+Sayfa değeri: "The buildings stay, and the road goes on." (Yapılar kalır, yol sürer.) Sonraki ipucu: "Travel inland to the city where, people say, a woman founded a place of learning more than eleven centuries ago, and where leather dries in pools of color." (Fes, S27, C2)
+Türkçe bağlantı: E8'de şerbet ve sofa kelimelerinin Türkçe yolu anılır; E5'te text/textile (Latince "dokunmuş").
+
+## S27 — Fes (C2, ~560 kelime hedef; gerçekte 563–726) — SERİNİN FİNALİ
+Rota: S26'dan sonra Rif'ten Fes'e; eski şehir (medine), Karaviyyin kütüphanesi, Atarin Medresesi, Seffarin Meydanı, Şuara tabakhanesi, çeşmeler ve çarşı. Yolun sonu: Dede finalde (E10) ortaya çıkar.
+Karakterler (kurgusal): Salma (Karaviyyin kütüphanecisi), Brahim (bakırcı; S22'deki Hamid ile çakışmasın diye Hamid'den yeniden adlandırıldı), çırağı Ilyas, Rachid (tabak ve rehber), Dede (yalnız E10).
+
+| Bölüm | Başlık | Kelimeler |
+|---|---|---|
+| E1 | Into the Labyrinth | labyrinth, pedestrian, teem, disorient, cacophony |
+| E2 | The Woman Who Gave Her Fortune | inherit, endow, benefactor, enroll, vow |
+| E3 | The Library of Patience | palimpsest, binding, catalogue, conserve, illuminate |
+| E4 | The Perfumers' School | cedar, lattice, dormitory, serene, flourish |
+| E5 | The Copper Square | anvil, alloy, copper, apprentice, burnish |
+| E6 | Pools of Color | hide, tanner, vat, pungent, sprig |
+| E7 | The River Under the Streets | tributary, culvert, ubiquitous, myriad, sustain |
+| E8 | Words from the Souk | fez, babouche, cordwainer, attar, couscous |
+| E9 | The Thank-You Letters | gratitude, indebted, reciprocate, humble, bestow |
+| E10 | The Last Page | odyssey, retrospect, resolve, epilogue, anew |
+
+Sayfa değeri: "Every journey leaves a person a little better." Sonraki ipucu yok; epilogda "yol sürer", defter "bir sonraki el çiftini bekler".
+Türkçe bağlantı: E8'de fez/fes ve babouche/pabuç Türkçe yolu anılır; attar, Atarin Medresesi'nin adıyla bağlanır.
+Not: Endülüs serisi (S19–S27) bu sezonla tamamlandı.
