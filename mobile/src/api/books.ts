@@ -63,6 +63,13 @@ export const SERIES: SeriesMeta[] = [
     colors: ['#F59E0B', '#059669'],
     mascot: false,
   },
+  {
+    slug: 'endulus',
+    title: { tr: 'Endülüs\'te: Kelimelerin Yolu', en: 'Andalusia: The Road of Words' },
+    tagline: { tr: 'Tanca · Kurtuba · Sevilla · Toledo · Gırnata · Fes', en: 'Tangier · Córdoba · Seville · Toledo · Granada · Fez' },
+    colors: ['#E11D48', '#0D9488'],
+    mascot: false,
+  },
 ];
 
 export const BOOK_STRINGS = {
