@@ -1,18 +1,18 @@
 """Hikâye 2 (S10-S18) kelime/cümle/hikâye içeriğini oyun havuzuna ekler.
 Kullanım (repo kökünden):  python content/lexo-lexa/kutsal-yolculuk/oyun_icerik_ky.py
-Hedef: backend/app/data/lexo_game_content.json (S1-S9 korunur; S10+ her çalıştırmada yeniden üretilir)."""
+Hedef: backend/app/data/lexo_game_content.json (yalnız S10-S18 her çalıştırmada yeniden üretilir; diğer sezonlar korunur)."""
 import json, sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 TARGET = HERE.parents[2] / "backend" / "app" / "data" / "lexo_game_content.json"
-FIRST_KY = 10
+FIRST_KY, LAST_KY = 10, 18
 
 
 def main():
     g = json.loads(TARGET.read_text(encoding="utf-8"))
-    g["words"] = [w for w in g["words"] if w["season"] < FIRST_KY]
-    g["stories"] = [s for s in g["stories"] if s["season"] < FIRST_KY]
+    g["words"] = [w for w in g["words"] if not FIRST_KY <= w["season"] <= LAST_KY]
+    g["stories"] = [s for s in g["stories"] if not FIRST_KY <= s["season"] <= LAST_KY]
     nw = ns = ncloze = 0
     for sn in range(10, 19):
         data = json.loads((HERE / f"season-{sn}.json").read_text(encoding="utf-8"))

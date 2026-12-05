@@ -75,10 +75,10 @@ export default function LexoLexaPage() {
       {items.length > 0 && (
         <>
           <p className="text-xs font-bold tracking-wider text-gray-400">{s.all.toUpperCase()}</p>
-          <div className="grid grid-cols-2 gap-3">
-            {[0, 1].map((i) => {
+          <div className="grid grid-cols-3 gap-2">
+            {[0, 1, 2].map((i) => {
               const active = story === i;
-              const hasEps = i === 0 ? true : items.some((e) => storyOfSeason(e.season) === 1);
+              const hasEps = i === 0 ? true : items.some((e) => storyOfSeason(e.season) === i);
               return (
                 <button
                   key={i}
@@ -92,7 +92,7 @@ export default function LexoLexaPage() {
                   <span className={`block text-[11px] font-bold tracking-wider ${active ? 'text-white/80' : 'text-gray-400'}`}>
                     {st.storyWord} {i + 1}{hasEps ? '' : ` · ${st.soon}`}
                   </span>
-                  <span className={`block text-base font-extrabold leading-tight mt-1 ${active ? '' : 'text-gray-900 dark:text-white'}`}>{i === 0 ? st.story1 : st.story2}</span>
+                  <span className={`block text-base font-extrabold leading-tight mt-1 ${active ? '' : 'text-gray-900 dark:text-white'}`}>{i === 0 ? st.story1 : i === 1 ? st.story2 : st.story3}</span>
                   <span className={`block text-xs mt-0.5 ${active ? 'text-white/80' : 'text-gray-500 dark:text-slate-400'}`}>{st.meta}</span>
                 </button>
               );
@@ -133,7 +133,7 @@ export default function LexoLexaPage() {
           ) : (
             <div className="text-center py-8 rounded-2xl border border-dashed border-gray-200 dark:border-slate-700">
               <Mascot who="lexa" pose="mutlu" size={96} className="mx-auto" />
-              <p className="text-sm font-semibold text-gray-700 dark:text-slate-200 mt-2">{st.story2}</p>
+              <p className="text-sm font-semibold text-gray-700 dark:text-slate-200 mt-2">{story === 1 ? st.story2 : st.story3}</p>
               <p className="text-sm text-gray-500 dark:text-slate-400 mt-1">{st.soonStory}</p>
             </div>
           )}

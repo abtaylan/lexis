@@ -36,7 +36,7 @@ export default function LexoLexaScreen() {
   const season = seasonSel !== null && storySeasons.includes(seasonSel) ? seasonSel : (newestInStory ?? storyStart);
   const seasonItems = items.filter((e) => e.season === season);
   const storyHasEpisodes = storySeasons.some((n) => published.has(n));
-  const story2HasEpisodes = items.some((e) => storyOfSeason(e.season) === 1);
+  const storyHas = (i: number) => i === 0 || items.some((e) => storyOfSeason(e.season) === i);
   const pickStory = (i: number) => { setStorySel(i); setSeasonSel(null); };
 
   return (
@@ -64,9 +64,9 @@ export default function LexoLexaScreen() {
       ) : (
         <View style={{ marginTop: spacing.lg }}>
           <View style={{ flexDirection: 'row', gap: spacing.sm }}>
-            {[0, 1].map((i) => {
+            {[0, 1, 2].map((i) => {
               const active = story === i;
-              const hasEps = i === 0 ? true : story2HasEpisodes;
+              const hasEps = storyHas(i);
               return (
                 <Pressable
                   key={i}
@@ -79,7 +79,7 @@ export default function LexoLexaScreen() {
                   <Text style={{ fontSize: 10, fontWeight: '700', letterSpacing: 0.6, color: active ? '#FFFFFFCC' : c.textMuted }}>
                     {st.storyWord} {i + 1}{hasEps ? '' : ` · ${st.soon}`}
                   </Text>
-                  <Text style={{ fontSize: 15, fontWeight: '800', marginTop: 2, color: active ? '#FFFFFF' : c.text }}>{i === 0 ? st.story1 : st.story2}</Text>
+                  <Text style={{ fontSize: 15, fontWeight: '800', marginTop: 2, color: active ? '#FFFFFF' : c.text }}>{i === 0 ? st.story1 : i === 1 ? st.story2 : st.story3}</Text>
                   <Text style={{ fontSize: 11, marginTop: 2, color: active ? '#FFFFFFCC' : c.textMuted }}>{st.meta}</Text>
                 </Pressable>
               );
@@ -122,7 +122,7 @@ export default function LexoLexaScreen() {
           ) : (
             <View style={{ alignItems: 'center', marginTop: spacing.lg, padding: spacing.lg, borderRadius: radius.lg, borderWidth: 1, borderStyle: 'dashed', borderColor: c.border }}>
               <Mascot who="lexa" pose="mutlu" size={90} />
-              <Text style={{ fontWeight: '700', color: c.text, marginTop: spacing.sm }}>{st.story2}</Text>
+              <Text style={{ fontWeight: '700', color: c.text, marginTop: spacing.sm }}>{story === 1 ? st.story2 : st.story3}</Text>
               <Text style={{ color: c.textMuted, marginTop: 4, textAlign: 'center' }}>{st.soonStory}</Text>
             </View>
           )}

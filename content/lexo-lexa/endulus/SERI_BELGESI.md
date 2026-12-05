@@ -54,3 +54,9 @@ S19 A2 · S20 A2+ · S21 B1 · S22 B1+ · S23 B2 · S24 B2+ · S25 C1 · S26 C1+
 - [ ] 9+ yaş uygun.
 - [ ] Tüm hedef kelimeler en az 2 kez geçiyor; TR metin EN ile cümle hizalı.
 - [ ] Dinî ve tarihî doğruluk için güvenilir kişiyle sezon bazında son gözden geçirme.
+
+## 9. Üretim hazırlığı notları (6 Aralık 2026)
+- **Resimler Kitabı (S21, Rashid):** Behçet onayladı. Kutsal Yolculuk ile bağlantılı olacak; bağlantının nasıl kurulacağı (hangi bölüm, hangi ima) henüz netleşmedi ve metne dokunmadan, video aşamasından önce karara bağlanacak.
+- **Uzun film:** Endülüs bölümlerinin seçimi ayrı bir sohbette yapılacak.
+- **Hikâye 4 (Balkanlar) ve Hikâye 5 (Özbekistan):** Planlama ayrı sohbette; Hikâye 3 ile birlikte canlıya çıkacak.
+- **Yayın öncesi:** Web portal, landing ve mobilde Endülüs "Yakında" olarak görünür; hikâye ve çizgi film zamanı gelince eklenir. Ayrıntı: URETIM_DURUMU.md.
