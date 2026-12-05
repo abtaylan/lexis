@@ -11,7 +11,7 @@ import { Reveal } from './Reveal';
 /**
  * "Lexo & Lexa ile tanış" — çizgi film serisi tanıtım bölümü.
  * Sol: sabit fragman (son bölüm değil — seri büyüdükçe eskimez); sağ: hikâye
- * (Hikâye 1 / Kutsal Yolculuk, her biri 9 sezon) + sezon sekmeleri + sezon paneli.
+ * (Hikâye 1 / Kutsal Yolculuk / Endülüs, her biri 9 sezon) + sezon sekmeleri + sezon paneli.
  * Sezon başlıkları dilden bağımsız (dizi İngilizce); sadece UI metinleri çevrilir.
  */
 type Known = { title: string; level: string; words: string[]; blurb: 'b1' | 'b2' | 'b3' };
@@ -26,6 +26,7 @@ const STORIES: { start: number; known: Known[] }[] = [
     ],
   },
   { start: 10, known: [] },
+  { start: 19, known: [] },
 ];
 const SEASONS_PER_STORY = 9;
 
@@ -93,8 +94,8 @@ export function LexoLexa() {
 
           {/* Hikâye + sezon sekmeleri */}
           <Reveal delay={80} className="flex min-w-0 flex-col gap-4">
-            <div className="grid grid-cols-2 gap-3">
-              {[0, 1].map((i) => (
+            <div className="grid grid-cols-3 gap-2 sm:gap-3">
+              {[0, 1, 2].map((i) => (
                 <button
                   key={i}
                   type="button"
@@ -103,9 +104,9 @@ export function LexoLexa() {
                   className={`rounded-2xl border p-3.5 text-start text-white transition ${story === i ? 'border-indigo-400 bg-indigo-500/25' : 'border-white/15 bg-white/5 hover:bg-white/10'}`}
                 >
                   <span className={`block text-[11px] font-bold tracking-wider ${story === i ? 'text-indigo-200' : 'text-slate-400'}`}>
-                    {t.storyWord} {i + 1}{i === 1 ? ` · ${t.soon}` : ''}
+                    {t.storyWord} {i + 1}{i >= 1 ? ` · ${t.soon}` : ''}
                   </span>
-                  <span className="display mt-1 block text-lg font-extrabold leading-tight">{i === 0 ? t.story1 : t.story2}</span>
+                  <span className="display mt-1 block text-base font-extrabold leading-tight sm:text-lg">{i === 0 ? t.story1 : i === 1 ? t.story2 : t.story3}</span>
                   <span className="mt-0.5 block text-xs text-slate-300">{t.meta}</span>
                 </button>
               ))}
