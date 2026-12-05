@@ -65,9 +65,9 @@ export default function DigitalBookHome() {
                 />
               )}
               {!sr.mascot && !sr.cover && <Sparkles className="absolute right-5 bottom-5 opacity-30" size={72} />}
-              <div className="relative">
+              <div className={`relative ${!sr.mascot && sr.cover ? 'pr-32' : ''}`}>
                 {!available && <span className="inline-block rounded-full bg-white/25 px-3 py-0.5 text-xs font-bold mb-2">{s.soon}</span>}
-                <h2 className={`text-2xl font-extrabold leading-tight ${!sr.mascot && sr.cover ? 'pr-28' : ''}`}>{sr.title[lg]}</h2>
+                <h2 className="text-2xl font-extrabold leading-tight">{sr.title[lg]}</h2>
                 <p className="text-sm text-white/90 mt-1 max-w-[16rem]">{sr.tagline[lg]}</p>
               </div>
               {available && (
