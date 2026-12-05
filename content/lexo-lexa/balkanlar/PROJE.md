@@ -1,0 +1,58 @@
+# PROJE: Lexo & Lexa Balkanlar'da — Köprülerin Yolu (Hikâye 4, S28–S36)
+
+Bu dosya yeni sohbetlerde devam etmek için devir belgesidir. Yeni sohbete şunu yaz: "content/lexo-lexa/balkanlar/PROJE.md dosyasını oku ve oradaki sıradaki adımdan devam et."
+
+## 1. Durum (6 Aralık 2026)
+- Repo: `C:\Users\ytt\OneDrive\Masaüstü\PROJELER\lexis\lexis` (GitHub `abtaylan/lexis`), klasör: `content/lexo-lexa/balkanlar/`.
+- HAZIR (commit 41c5ea5, pushlandı): `SERI_BELGESI.md`, `SEZON_PLANI.md` (9 sezon × 10 bölüm başlık/olay + Ek A Osmanlı izleri), `DOGRULAMA_LISTESI.md`.
+- YOK: hiçbir `season-NN.txt` / `.tr.txt` yazılmadı; backend/mobil/web entegrasyonu yapılmadı.
+- Canlıya çıkış kararı: Hikâye 3 (Endülüs), 4 ve 5 TAMAMEN bitince birlikte. Önce canlıya alma, duyuru yapma.
+
+## 2. Özet
+Dede'nin üçüncü defteri Fes'te kapanır (S27 finali); S27E10'da Edirne damgalı paket/ipucu gelir. Lexo ve Lexa Edirne'den Mostar'a Osmanlı köprüleri ve mirası boyunca yolculuk eder. Çatı: "köprülerin yolu" (köprü = insanlar, zanaat ve kelimeler arası bağ). Her sezonun 10. bölümü = defter sayfası + sonraki ipucu. S36E10'da ipek sarılı paket gelir (Hikâye 5'e geçiş).
+
+| Sezon | Durak | Seviye |
+|---|---|---|
+| S28 | Edirne | A2 |
+| S29 | Filibe (Plovdiv) | A2+ |
+| S30 | Sofya | B1 |
+| S31 | Üsküp | B1+ |
+| S32 | Ohri (+Manastır) | B2 |
+| S33 | Berat + Tiran | B2+ |
+| S34 | Prizren | C1 |
+| S35 | Vişegrad + Saraybosna | C1+ |
+| S36 | Mostar | C2 |
+Küresel sezon numaraları: S28–S36; rozet kodu `lexo_season_{n}`; backend `STORIES` listesinde 4. hikâye (`story: 3, key: 'balkanlar', first_season: 28, seasons: 9`).
+
+## 3. Kalıcı kurallar (özet; ayrıntı SERI_BELGESI.md)
+- Peygamber ve kutsal şahsiyetler çizilmez (silüet/gölge/ses de yok); imam/âlim/evliya da çizilmez, eserleri üzerinden anılır.
+- Savaş, işgal, çatışma, şiddet, ölüm yok (Balkan 1990'ları, Sofya 2011, Saraybosna 1914, Kosova, Vişegrad 1990'lar anlatılmaz). Yapı zararı/onarımı "zaman ve doğa; ustalar yeniden yapar" dili.
+- Yaş 9+. İbadet ve kutsal konularda şaka yok. Cami kuralı: Lexa hafif başörtülü, Lexo uzun sade giysi, ayakkabı çıkarılır, Zeytin kapıda bekler; tekke ve türbe dıştan.
+- Güncel siyaset, sınır, milliyet tartışması işlenmez. Yerel dostlar kurgusal; tarihî kişiler gerçek ama kısa ve saygılı.
+- Doğrulanmamış bilgi (DOGRULAMA_LISTESI.md "doğrulanacak") metne girmeden önce web'den kaynakla kontrol edilir; Banya Başı/Sinan gibi tartışmalı atıflar "söylenir" diliyle.
+- Her bölüm: 5 hedef kelime (her biri ≥2 kez), 2 quiz sorusu; kelime sayısı A2≈260, A2+≈320, B1≈380, B1+≈430, B2≈470, B2+≈500, C1≈530, C1+≈545, C2≈560; 10 bölüm/sezon; bölümler kısaltılmaz.
+
+## 4. Onay bekleyen kararlar (Behçet) — SERI_BELGESI.md "Karar gerektiren maddeler"
+Başlık; ek şehirler (Belgrad, Zagreb); Prizren/Üsküp siyasi hassasiyeti; aziz/evliya çizimi; Mostar atlayıcıları; sinagog ve kiliselerin dıştan anlatımı; Ek A yan duraklarının (Kırcaali, Köstendil, Kalkandelen, Manastır, Elbasan, Yakova, Travnik, Blagay, Poçitel) hangilerinin girdiği. Yazıma başlamadan bu maddelerin yanıtı alınır; alınamazsa SERI_BELGESI.md'deki "önerilen" seçenek geçerli sayılır ve bu dosyada not edilir.
+
+## 5. Üretim hattı (Endülüs ve Kutsal Yolculuk kalıbı)
+Referans dizinler: `content/lexo-lexa/endulus/` (en yakın örnek), `kutsal-yolculuk/`, `kitap/` (build_book.py, README_KITAP.md).
+1. Sezon yazımı: `season-NN.txt` (EN) ve `season-NN.tr.txt` (TR, cümle hizalı). Format: `=== SxEy | Title | Level`, `@words` (word | type | definition | forms), `@text`, `@quiz` (Q | doğru ; yanlış ; yanlış). Başlık satırı: `# SEASON NN | Title | Level`.
+2. EN json: `kitap/build_book.py` ile `season-NN.json` (kullanım için `kitap/README_KITAP.md` ve endulus örneği).
+3. TR katman: bu klasöre `build_tr.py` kopyalanır (endulus'tan); `python build_tr.py 28 29 ...` → `season-NN.tr.json` (cümle sayısı EN ile aynı olmalı, aksi hata verir).
+4. Oyun içeriği: `oyun_icerik_balkanlar.py` (endulus/oyun_icerik_endulus.py kopyası; FIRST/LAST = 28/36). Varsayılan kuru çalışma; `--yaz` yalnızca YAYIN GÜNÜ.
+5. Ses/altyazı/görsel: kutsal-yolculuk'taki SES_VE_ALTYAZI_PLANI.md ve KARAKTER_TASARIM.md geçerli (EN George, TR Derya; videoda altyazı yok; EN ve TR ayrı video; YouTube/Instagram/Facebook).
+6. Backend: `backend/app/api/routes/cartoon.py::STORIES` 4. hikâye, `MAX_SEASON=36`; rozet migration'ı `lexo_season_28..36` (migration 141 — numarayı kontrol et; Özbekistan bunu izler); istemcilerde sezon/hikâye sabitleri roadmap verisinden okunur.
+7. Yayın: ancak Hikâye 3–5 bittiğinde; mobil OTA staging → test → `eas-promote-production.yml`; backend Railway deploy; web Vercel otomatik.
+
+## 6. Sıradaki adımlar
+1. Karar maddelerini netleştir (§4).
+2. Kaynak kontrolü: S28 (Edirne) için DOGRULAMA_LISTESI.md maddelerini web'den doğrula; tarihleri not et.
+3. S28 yaz: 10 bölüm EN + TR (A2). Sonra S29, S30, ... sırayla. Her sezondan sonra tr/cümle hizası ve kelime ≥2 kontrolü (script) çalıştır, git komutlarını ver.
+4. Her sezon sonunda hassasiyet kontrol listesi (SERI_BELGESI.md §8) işaretlenir.
+5. Tüm sezonlar bitince: entegrasyon (§5.6), oyun içeriği, ses/video planı, canlıya çıkış (Hikâye 3–5 birlikte).
+
+## 7. Çalışma notları
+- Behçet Türkçe konuşur; tam dosya yolları ve PowerShell git komutları ister (`git pull --rebase` öncesi commit/stash; `(app)` içeren yollar tırnaklı); kendi kendine ilerle, onay sormadan yürüt. Yeni büyük iş yeni sohbette.
+- Endülüs yazımı ayrı sohbette sürüyor; aynı dosyalara dokunma.
+- Son commit: 41c5ea5 (docs: Hikaye 4 ve 5).
