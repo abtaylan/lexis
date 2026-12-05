@@ -16,6 +16,7 @@ import { AdBanner } from '@/components/ads/AdBanner';
 import { RewardedAdButton } from '@/components/ads/RewardedAdButton';
 import { onRoundCompleted } from '@/lib/adsManager';
 import { useAuth } from '@/store/auth';
+import { HomeButton } from '@/components/ui/NavActions';
 
 // ── Quiz — web'deki app/(app)/quiz/page.tsx'in mobil karşılığı. Aynı mantık:
 // kullanıcının kelimelerinden 4 seçenekli çoktan seçmeli 20 soruluk bir tur
@@ -300,7 +301,7 @@ function DoneScreen({
             <Button title={t('retryQuizBtn')} icon={<RotateCcw color="#FFFFFF" size={16} />} onPress={onRestart} />
           </View>
           <View style={{ marginTop: spacing.sm, width: '100%' }}>
-            <Button title={gt.backToDashboardBtn} variant="ghost" onPress={() => router.push('/(app)/dashboard')} />
+            <HomeButton withLabel fullWidth label={gt.backToDashboardBtn} onPress={() => router.push('/(app)/dashboard')} />
           </View>
         </Card>
         <AdBanner style={{ marginTop: spacing.md }} />

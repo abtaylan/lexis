@@ -19,6 +19,7 @@ import { Mascot } from '@/components/Mascot';
 import { useIsOnline } from '@/hooks/useIsOnline';
 import { bulkStorage } from '@/utils/storage';
 import { enqueueReview, enqueueLogStudySession, flushOfflineOutbox } from '@/utils/offlineOutbox';
+import { HomeButton } from '@/components/ui/NavActions';
 
 // game.tsx::SPEECH_LANG_MAP ile BİREBİR aynı (kasıtlı küçük tekrar).
 const SPEECH_LANG_MAP: Record<string, string> = {
@@ -561,7 +562,7 @@ function DoneScreen({
             <Button title={t('restartBtn')} icon={<RotateCcw color="#FFFFFF" size={16} />} onPress={onRestart} />
           </View>
           <View style={{ marginTop: spacing.sm, width: '100%' }}>
-            <Button title={gt.backToDashboardBtn} variant="ghost" onPress={() => router.push('/(app)/dashboard')} />
+            <HomeButton withLabel fullWidth label={gt.backToDashboardBtn} onPress={() => router.push('/(app)/dashboard')} />
           </View>
         </Card>
       </View>

@@ -3,6 +3,7 @@ import { ActivityIndicator, Pressable, ScrollView, StyleSheet, Text, TextInput, 
 import { router, useLocalSearchParams } from 'expo-router';
 import * as Speech from 'expo-speech';
 import { Volume2, CheckSquare, Puzzle, Type, Timer, Shuffle, AlignLeft, PencilLine, Scale, Link2, Gamepad2, Grid3x3 } from 'lucide-react-native';
+import { BackButton, HomeButton } from '@/components/ui/NavActions';
 import Svg, { Rect } from 'react-native-svg';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useQueryClient } from '@tanstack/react-query';
@@ -1432,7 +1433,7 @@ export default function GameScreen() {
             gidiyordu, iki düğme aynı işi yapıyordu). */}
         <Button title={gt.playAgainBtn} onPress={() => start(gameMode, poolSource, direction)} />
         <View style={{ height: spacing.sm }} />
-        <Button title={gt.backToDashboardBtn} variant="ghost" onPress={() => setStage('mode')} />
+        <HomeButton withLabel fullWidth label={gt.backToDashboardBtn} onPress={() => setStage('mode')} />
         <AdBanner style={{ marginTop: spacing.md }} />
       </CenterScreen>
     );
@@ -2582,12 +2583,7 @@ function OptionButton({
 }
 
 function BackLink({ label, onPress }: { label: string; onPress: () => void }) {
-  const c = useThemeColors();
-  return (
-    <Pressable onPress={onPress} style={{ marginTop: spacing.md }}>
-      <Text style={{ color: c.textMuted, fontSize: 12 }}>{'← ' + label}</Text>
-    </Pressable>
-  );
+  return <BackButton onPress={onPress} withLabel label={label} style={{ marginTop: spacing.md }} />;
 }
 
 const gmStyles = StyleSheet.create({

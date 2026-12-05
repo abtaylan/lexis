@@ -16,7 +16,8 @@ import { ActivityIndicator, Pressable, ScrollView, StyleSheet, Text, View } from
 import Svg, { Line } from 'react-native-svg';
 import { router, useLocalSearchParams } from 'expo-router';
 import * as Speech from 'expo-speech';
-import { ArrowDown, ArrowLeft, ArrowRight, CheckCircle2, Delete, Lightbulb, Shuffle, Sparkles, Trophy, Volume2 } from 'lucide-react-native';
+import { ArrowDown, ArrowRight, CheckCircle2, Delete, Lightbulb, Shuffle, Sparkles, Trophy, Volume2 } from 'lucide-react-native';
+import { BackButton } from '@/components/ui/NavActions';
 import { useLocale } from '@/i18n';
 import { useAuth } from '@/store/auth';
 import { crosswordApi } from '@/api/crossword';
@@ -606,9 +607,7 @@ export default function CrosswordPuzzleScreen() {
     return (
       <ScreenContainer>
         <ScreenNavBar />
-        <Pressable onPress={() => router.back()} hitSlop={10} style={{ alignSelf: 'flex-start', marginBottom: spacing.sm }}>
-          <ArrowLeft color={c.textMuted} size={22} />
-        </Pressable>
+        <BackButton style={{ marginBottom: spacing.sm }} />
         <Text style={{ color: c.danger, textAlign: 'center', marginTop: spacing.md }}>{error}</Text>
       </ScreenContainer>
     );
@@ -621,9 +620,7 @@ export default function CrosswordPuzzleScreen() {
   return (
     <ScreenContainer>
       <ScreenNavBar />
-      <Pressable onPress={() => router.back()} hitSlop={10} style={{ alignSelf: 'flex-start', marginBottom: spacing.sm }}>
-        <ArrowLeft color={c.textMuted} size={22} />
-      </Pressable>
+      <BackButton style={{ marginBottom: spacing.sm }} />
       <View style={styles.headerRow}>
         <Text style={[styles.h1, { color: c.text }]}>
           {t.levelLabel} {puzzle.level}
@@ -655,7 +652,7 @@ export default function CrosswordPuzzleScreen() {
             ) : (
               <Text style={{ color: c.success, textAlign: 'center', fontWeight: '600' }}>{t.allDoneTitle}</Text>
             )}
-            <Button title={t.backToListBtn} variant="secondary" onPress={() => router.back()} />
+            <BackButton withLabel fullWidth label={t.backToListBtn} />
           </View>
         </Card>
       )}

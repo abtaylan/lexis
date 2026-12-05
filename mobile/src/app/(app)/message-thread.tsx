@@ -5,7 +5,8 @@ import {
 } from 'react-native';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { router, useLocalSearchParams } from 'expo-router';
-import { ArrowLeft, Home, Send } from 'lucide-react-native';
+import { Send } from 'lucide-react-native';
+import { BackButton, HomeButton } from '@/components/ui/NavActions';
 import { socialApi } from '@/api/social';
 import type { MessageItem } from '@/api/types';
 import { MESSAGES_STRINGS } from '@/i18n/messagesStrings';
@@ -92,14 +93,8 @@ export default function MessageThreadScreen() {
               {notFound ? ms.notFound : blocked ? ms.blockedError : ms.threadError}
             </Text>
           </View>
-          <Pressable onPress={goBack} style={{ flexDirection: 'row', alignItems: 'center', gap: 6, marginTop: spacing.md }}>
-            <ArrowLeft color={c.primary} size={16} />
-            <Text style={{ color: c.primary, fontSize: 13, fontWeight: '600' }}>{ms.threadBack}</Text>
-          </Pressable>
-          <Pressable onPress={() => router.replace('/(app)/dashboard')} style={{ flexDirection: 'row', alignItems: 'center', gap: 6, marginTop: spacing.sm }}>
-            <Home color={c.primary} size={16} />
-            <Text style={{ color: c.primary, fontSize: 13, fontWeight: '600' }}>{locale === 'tr' ? 'Ana Menü' : 'Home'}</Text>
-          </Pressable>
+          <BackButton onPress={goBack} withLabel label={ms.threadBack} style={{ marginTop: spacing.md }} />
+          <HomeButton withLabel style={{ marginTop: spacing.sm }} />
         </View>
       </SafeAreaView>
     );
@@ -123,9 +118,7 @@ export default function MessageThreadScreen() {
         keyboardVerticalOffset={Platform.OS === 'ios' ? 8 : 0}
       >
         <View style={[styles.header, { borderBottomColor: c.border }]}>
-          <Pressable onPress={goBack} hitSlop={10}>
-            <ArrowLeft color={c.textMuted} size={20} />
-          </Pressable>
+          <BackButton onPress={goBack} />
           <Pressable
             onPress={() => other.username && router.push({ pathname: '/(app)/user-profile', params: { username: other.username } })}
             style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.sm, flex: 1 }}
@@ -135,9 +128,7 @@ export default function MessageThreadScreen() {
             </View>
             <Text style={{ color: c.text, fontSize: 15, fontWeight: '700' }} numberOfLines={1}>{otherName}</Text>
           </Pressable>
-          <Pressable onPress={() => router.replace('/(app)/dashboard')} hitSlop={10}>
-            <Home color={c.textMuted} size={20} />
-          </Pressable>
+          <HomeButton />
         </View>
 
         {reversedMessages.length === 0 ? (

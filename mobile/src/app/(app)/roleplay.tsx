@@ -10,10 +10,11 @@ import {
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import {
-  ArrowLeft, Check, Flag, Home, Minus, MessagesSquare, Sparkles, X,
+  Check, Flag, Home, Minus, MessagesSquare, Sparkles, X,
   Plane, Utensils, ShoppingBag, GraduationCap, Users, Heart, Stethoscope,
   Landmark, Headphones, Ticket, FileText, Car, Briefcase,
 } from 'lucide-react-native';
+import { BackButton, HomeButton } from '@/components/ui/NavActions';
 import { useLocale } from '@/i18n';
 import { roleplayApi } from '@/api/roleplay';
 import type { RoleplayCategory, RoleplayOption } from '@/api/types';
@@ -205,12 +206,7 @@ export default function RoleplayScreen() {
     <SafeAreaView style={[styles.flex, { backgroundColor: c.background }]} edges={['top']}>
       <KeyboardAvoidingView style={styles.flex} behavior={Platform.OS === 'ios' ? 'padding' : 'height'}>
         <View style={[styles.header, { borderBottomColor: c.border }]}>
-          <Pressable
-            onPress={() => (stage === 'pick' ? setStage('categories') : router.back())}
-            hitSlop={10}
-          >
-            <ArrowLeft color={c.textMuted} size={20} />
-          </Pressable>
+          <BackButton onPress={() => (stage === 'pick' ? setStage('categories') : router.back())} />
           <Text style={{ color: c.text, fontSize: 15, fontWeight: '700', flex: 1 }}>{headerTitle}</Text>
           {stage === 'chat' && (
             <Pressable
@@ -227,9 +223,7 @@ export default function RoleplayScreen() {
               <Text style={{ color: c.textMuted, fontSize: 12, fontWeight: '600' }}>{t.finishBtn}</Text>
             </Pressable>
           )}
-          <Pressable onPress={() => router.replace('/(app)/dashboard')} hitSlop={10}>
-            <Home color={c.textMuted} size={20} />
-          </Pressable>
+          <HomeButton />
         </View>
 
         {!!error && (
