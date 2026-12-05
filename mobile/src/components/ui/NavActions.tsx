@@ -1,4 +1,7 @@
-// src/components/ui/NavActions.tsx — mobilde TEK standart "Geri" ve "Ana Menü" butonları (5 Aralık 2026).
+// src/components/ui/NavActions.tsx — ikon boyutu standardı (5 Aralık 2026).
+// !! 6 Aralık 2026 GERİ BUTONU KURALI: ekranlarda geri butonu için artık components/lexo/BackBar.tsx kullanılır
+// (MAVİ tam genişlik kutu, sayfanın ALTINDA, ÖNCEKİ ekrana döner). Üstte beyaz "Geri" hapı konmaz.
+// Bu dosyadaki BackButton yalnızca eski ekranlarda kalmıştır; yeni ekranlarda kullanma.
 // Kullanıcı isteği: "Mobil uygulamada tüm geri ve ana menü iconları standart hale gelmeli ve
 // profesyonel gösterim de olmalı." Daha önce her ekran kendi ikonunu/boyutunu/rengini kullanıyordu
 // (ArrowLeft 16/18/20/22, Home 16/20, "← Geri" metni). Artık hepsi buradan gelir:

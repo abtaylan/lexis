@@ -15,7 +15,6 @@ import { RewardLine } from '@/components/lexo/GameFrame';
 import { AnimatedMascot } from '@/components/lexo/AnimatedMascot';
 import { LexoLexaMascot } from '@/components/LexoLexaMascot';
 import { gamesT, lexoGamesApi, scramble } from '@/api/lexoGames';
-import { BackButton } from '@/components/ui/NavActions';
 
 const TOTAL = 6;
 const DISHES = ['🍲', '🍝', '🥘', '🍛', '🍜', '🥗'];
@@ -149,7 +148,6 @@ export default function LexaKitchenScreen() {
           <Pressable onPress={again} style={[tealBtn, { alignSelf: 'stretch', marginTop: spacing.sm }]}>
             <Text style={{ color: '#FFFFFF', fontWeight: '800' }}>{g.again}</Text>
           </Pressable>
-          <BackButton withLabel label={g.back} onPress={() => router.replace('/(app)/lexo-games' as never)} style={{ alignSelf: 'center' }} />
         </Card>
       ) : null}
       <BackBar fallback="/(app)/lexo-games" />

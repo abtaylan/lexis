@@ -1,6 +1,8 @@
-// src/components/lexo/BackBar.tsx — Lexo & Lexa bölümlerinde "önceki menüye dön" butonu (5 Aralık 2026).
-// Sayfanın ALTINDA, tam genişlikte buton. Genel ScreenNavBar (24 Eylül 2026'da bilerek kaldırıldı) yerine
-// yalnızca Lexo & Lexa alanında kullanılır.
+// src/components/lexo/BackBar.tsx — MOBİL STANDART GERİ BUTONU (güncelleme: 6 Aralık 2026).
+// KURAL (mobilde HER YERDE): geri butonu MAVİ (c.primary), tam genişlikte kutu; sayfanın ALTINDA durur
+// (üstte ayrı beyaz "Geri" hapı/ikon konmaz); basınca ANA MENÜYE değil, gelinen ÖNCEKİ EKRANA döner
+// (ör. kitap okuyucu → sezon bölüm listesi). Önceki ekran parametre gerektiriyorsa `fallback` nesne olarak verilir:
+// { pathname, params }. Yeni ekranlarda NavActions.tsx'deki BackButton/HomeButton kullanılmaz, BackBar kullanılır.
 // DİKKAT: (app) bir Tabs düzeni; router.back() sekme geçmişinde ilk sekmeye (dashboard) döndüğü için
 // kullanılmaz. Her ekran `fallback` olarak KENDİ ÜST MENÜSÜNÜ verir ve buton doğrudan oraya gider.
 import React from 'react';
@@ -13,7 +15,9 @@ import { radius, spacing } from '@/constants/theme';
 
 const LABEL: Record<string, string> = { tr: 'Geri', en: 'Back', es: 'Atrás', fr: 'Retour', de: 'Zurück', it: 'Indietro', pt: 'Voltar', nl: 'Terug', ru: 'Назад', ja: '戻る', ko: '뒤로', zh: '返回', ar: 'رجوع' };
 
-export function BackBar({ fallback = '/(app)/lexo-lexa-hub' }: { fallback?: string }) {
+export type BackTarget = string | { pathname: string; params?: Record<string, string> };
+
+export function BackBar({ fallback = '/(app)/lexo-lexa-hub', onPress }: { fallback?: BackTarget; onPress?: () => void }) {
   const router = useRouter();
   const { locale } = useLocale();
   const c = useThemeColors();
@@ -21,7 +25,7 @@ export function BackBar({ fallback = '/(app)/lexo-lexa-hub' }: { fallback?: stri
   return (
     <View style={{ marginTop: spacing.xl, marginBottom: spacing.lg }}>
       <Pressable
-        onPress={() => router.navigate(fallback as never)}
+        onPress={() => (onPress ? onPress() : router.navigate(fallback as never))}
         accessibilityRole="button"
         accessibilityLabel={label}
         style={({ pressed }) => ({

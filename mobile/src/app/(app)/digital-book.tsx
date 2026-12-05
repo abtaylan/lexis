@@ -2,9 +2,9 @@
 // Web karşılığı: web/src/app/(app)/digital-book/** (seri -> sezonlar -> bölümler -> okuyucu).
 // Mobilde seri/sezon/bölüm adımları bu ekranın içinde durum olarak tutulur; bölüm seçilince
 // okuyucu ekranına (digital-book-reader) gidilir. Geri dönünce kaldığın adım korunur.
-import React, { useCallback, useState } from 'react';
+import React, { useCallback, useEffect, useState } from 'react';
 import { ActivityIndicator, Pressable, Text, View } from 'react-native';
-import { router, useFocusEffect } from 'expo-router';
+import { router, useFocusEffect, useLocalSearchParams } from 'expo-router';
 import { useQuery } from '@tanstack/react-query';
 import { useLocale } from '@/i18n';
 import { SERIES, bookT, booksApi, getReadSet, lang2, levelColors, readKey, type Book } from '@/api/books';
@@ -19,8 +19,16 @@ export default function DigitalBookScreen() {
   const s = bookT(locale);
   const lg = lang2(locale);
   const c = useThemeColors();
-  const [series, setSeries] = useState<string | null>(null);
-  const [season, setSeason] = useState<number | null>(null);
+  // Okuyucudan geri dönüşte (series, season) parametresiyle ilgili sezon sayfası açılır.
+  const params = useLocalSearchParams<{ series?: string; season?: string }>();
+  const [series, setSeries] = useState<string | null>(typeof params.series === 'string' && params.series ? params.series : null);
+  const [season, setSeason] = useState<number | null>(params.season && Number.isFinite(Number(params.season)) ? Number(params.season) : null);
+  useEffect(() => {
+    if (typeof params.series === 'string' && params.series) {
+      setSeries(params.series);
+      setSeason(params.season && Number.isFinite(Number(params.season)) ? Number(params.season) : null);
+    }
+  }, [params.series, params.season]);
   const [read, setRead] = useState<Set<string>>(new Set());
 
   const books = useQuery({ queryKey: ['books-all'], queryFn: booksApi.list });
