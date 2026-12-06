@@ -54,3 +54,7 @@ Web'den doğrulandı: Tunca, Arda ve Meriç Edirne'de buluşur (TDV, KTB); Eski 
 ## S31 (Üsküp) yazım notu
 - Web'den bakıldı: Taş Köprü (15. yy, yaya, nehir üzerinde, 12 kemer ama kaynaklara göre değişir → 'sayı gizemdir'), Eski Çarşı (Taş Köprü'den Kale'ye), Kurşunlu Han (kurşun kaplı çatıdan, bugün müze), Mustafa Paşa Camii 1492 (dört sütunlu sundurma, kubbe; minare yüksekliği kaynaklarda 42/60 m çelişkili → yazılmadı), çınar ve türbe, Kale (6. yy, en yüksek nokta, armada), Matka Kanyonu (Treska, göl, kanyon kayalarında ortaçağ kiliseleri, tekne).
 - DOĞRULANMADI, yumuşak yazıldı: çarşıda bakırcılık geleneği (kurgusal Ali Usta atölyesi), 'Matka' sözcüğünün anlamı (çıkarıldı), kayık/mağara turu ayrıntıları, kapı/sundurma dışındaki cami iç ayrıntıları, çınarın caminin yaşıtı olduğu ('insanlar söyler').
+
+## S32 (Ohri) yazım notu
+- Web'den bakıldı: göl Balkanlar'ın en derin gölü (en büyük derinlik ≈ 290 m, 'neredeyse üç yüz metre'), dünyanın en eski göllerinden; 200+ endemik tür; Ohri incisi elle yapılır, deniz incisi değildir, ince balık pulu (plasica) + çok kat, aile sırrı, ~yüz yıllık gelenek ('insanlar söyler'); Ali Paşa Camii eski çarşıda, ~16. yy ('insanlar söyler'; kaynaklar değişir); Samuil Kalesi, Çar Samuil, ~bin yıl önce; Kaneo kilisesi sadece dıştan; Roma tiyatrosu yaklaşık iki bin yıl, 'insanlar söyler'; Ohri Edebiyat Okulu 'en eski öğrenim merkezlerinden', aziz tasviri yok.
+- DOĞRULANMADI, yumuşak yazıldı: gölün yaşı (sayı verilmedi), kâğıt atölyesi (kurgusal), minare izi ayrıntısı (bu yüzden yalnızca 'izler'), alabalık/av kuralları (genel).
