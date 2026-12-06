@@ -46,6 +46,8 @@ Referans: `content/lexo-lexa/endulus/`, `kutsal-yolculuk/`, `kitap/`.
 7. Yayın: Hikâye 3–5 birlikte; OTA staging → test → `eas-promote-production.yml`; Railway ve Vercel deploy.
 
 ## 6. Sıradaki adımlar
+**Güncelleme (6 Aralık 2026, gece):** S37 Taşkent kaynak kontrolü yapıldı → `DOGRULAMA_LISTESI.md` sonundaki "S37 Taşkent — kaynak kontrolü" bölümü (ekmek, Çorsu, metro, Kükeldaş, Hazreti İmam). Yazım hâlâ BEKLİYOR: Hikâye 4'ten yalnızca `balkanlar/season-28.txt` var; S36E10 yazılmadan S37 başlamaz. Kalan: "doppi" doğrulaması. §4 kararları için önerilen seçenekler geçerli (Behçet itiraz etmedi).
+
 1. Hikâye 4 finali netleşince S36E10 (paket) metnini S37E1 ile eşle.
 2. Karar maddelerini netleştir (§4).
 3. S37 Taşkent için kaynak kontrolü (Kükeldaş, Hazreti İmam külliyesi, metro, Çorsu) ve yerel kelime doğrulaması ("non", "doppi" vb.).

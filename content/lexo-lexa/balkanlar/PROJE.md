@@ -2,10 +2,11 @@
 
 Bu dosya yeni sohbetlerde devam etmek için devir belgesidir. Yeni sohbete şunu yaz: "content/lexo-lexa/balkanlar/PROJE.md dosyasını oku ve oradaki sıradaki adımdan devam et."
 
-## 1. Durum (6 Aralık 2026)
+## 1. Durum (6 Aralık 2026, gece güncellendi)
 - Repo: `C:\Users\ytt\OneDrive\Masaüstü\PROJELER\lexis\lexis` (GitHub `abtaylan/lexis`), klasör: `content/lexo-lexa/balkanlar/`.
 - HAZIR (commit 41c5ea5, pushlandı): `SERI_BELGESI.md`, `SEZON_PLANI.md` (9 sezon × 10 bölüm başlık/olay + Ek A Osmanlı izleri), `DOGRULAMA_LISTESI.md`.
-- YOK: hiçbir `season-NN.txt` / `.tr.txt` yazılmadı; backend/mobil/web entegrasyonu yapılmadı.
+- S28 (Edirne, A2) YAZILDI: `season-28.txt`, `season-28.tr.txt`, `season-28.json`, `season-28.tr.json` (10 bölüm; `build_tr.py` ve `tr_check.py` endulus'tan kopyalandı; `python tr_check.py 28` TAMAM). Gerçek bilgiler: üç nehir (Tunca, Meriç, Arda) Edirne'de buluşur; Eski Cami 1414; Üç Şerefeli 1447; Selimiye ~1575 (Sinan, "başyapıtım dediği söylenir"); II. Bayezid Külliyesi 1488, su ve müzik "insanlar söyler" diliyle; badem ezmesi "insanlar sarayın mutfaklarından geldiğini söyler"; Balkan = Türkçe dağ sözcüğünden gelir ("insanlar söyler"). Yalnızgöz'e özel tarih/nehir verilmedi (yalnızca "tek kemerli küçük taş köprü").
+- YOK: S29–S36 yazılmadı; backend/mobil/web entegrasyonu yapılmadı.
 - Canlıya çıkış kararı: Hikâye 3 (Endülüs), 4 ve 5 TAMAMEN bitince birlikte. Önce canlıya alma, duyuru yapma.
 
 ## 2. Özet
@@ -34,6 +35,7 @@ Küresel sezon numaraları: S28–S36; rozet kodu `lexo_season_{n}`; backend `ST
 
 ## 4. Onay bekleyen kararlar (Behçet) — SERI_BELGESI.md "Karar gerektiren maddeler"
 Başlık; ek şehirler (Belgrad, Zagreb); Prizren/Üsküp siyasi hassasiyeti; aziz/evliya çizimi; Mostar atlayıcıları; sinagog ve kiliselerin dıştan anlatımı; Ek A yan duraklarının (Kırcaali, Köstendil, Kalkandelen, Manastır, Elbasan, Yakova, Travnik, Blagay, Poçitel) hangilerinin girdiği. Yazıma başlamadan bu maddelerin yanıtı alınır; alınamazsa SERI_BELGESI.md'deki "önerilen" seçenek geçerli sayılır ve bu dosyada not edilir.
+**Not (6 Aralık 2026):** Yanıt gelmediği için S28 "önerilen" seçeneklerle yazıldı: başlık "Köprülerin Yolu", 9 şehirlik rota (Belgrad/Zagreb yok), aziz/evliya çizilmiyor (yalnızca mekân/eser), Sinan gibi yapı ustaları yalnızca anlatıda anılıyor, kilise/sinagog dıştan. Behçet farklı karar verirse S29'dan önce söylemesi yeterli; S28 bundan etkilenmez.
 
 ## 5. Üretim hattı (Endülüs ve Kutsal Yolculuk kalıbı)
 Referans dizinler: `content/lexo-lexa/endulus/` (en yakın örnek), `kutsal-yolculuk/`, `kitap/` (build_book.py, README_KITAP.md).
@@ -46,13 +48,13 @@ Referans dizinler: `content/lexo-lexa/endulus/` (en yakın örnek), `kutsal-yolc
 7. Yayın: ancak Hikâye 3–5 bittiğinde; mobil OTA staging → test → `eas-promote-production.yml`; backend Railway deploy; web Vercel otomatik.
 
 ## 6. Sıradaki adımlar
-1. Karar maddelerini netleştir (§4).
-2. Kaynak kontrolü: S28 (Edirne) için DOGRULAMA_LISTESI.md maddelerini web'den doğrula; tarihleri not et.
-3. S28 yaz: 10 bölüm EN + TR (A2). Sonra S29, S30, ... sırayla. Her sezondan sonra tr/cümle hizası ve kelime ≥2 kontrolü (script) çalıştır, git komutlarını ver.
+1. (Yapıldı) Karar maddeleri: önerilen seçenekler geçerli (§4 notu).
+2. (Yapıldı) S28 kaynak kontrolü.
+3. SIRADAKİ: S29 (Filibe/Plovdiv ve Gül Vadisi, A2+, ≈320 kelime/bölüm) yaz. Önce DOGRULAMA_LISTESI.md'deki Filibe maddelerini (Cuma Camii yılı, Mevlevihane durumu, gül yağı, yoğurt) web'den doğrula; S28E10 ipucu: "Follow the smell of roses to a city with Roman stones." Yerel dostlar: gül toplayıcı Rada, oğlu Boyan. Sonra S30... sırayla. Her sezondan sonra `python ../kitap/build_book.py season-NN.txt`, `python build_tr.py NN`, `python tr_check.py NN` çalıştır, git komutlarını ver.
 4. Her sezon sonunda hassasiyet kontrol listesi (SERI_BELGESI.md §8) işaretlenir.
 5. Tüm sezonlar bitince: entegrasyon (§5.6), oyun içeriği, ses/video planı, canlıya çıkış (Hikâye 3–5 birlikte).
 
 ## 7. Çalışma notları
 - Behçet Türkçe konuşur; tam dosya yolları ve PowerShell git komutları ister (`git pull --rebase` öncesi commit/stash; `(app)` içeren yollar tırnaklı); kendi kendine ilerle, onay sormadan yürüt. Yeni büyük iş yeni sohbette.
 - Endülüs yazımı ayrı sohbette sürüyor; aynı dosyalara dokunma.
-- Son commit: 41c5ea5 (docs: Hikaye 4 ve 5).
+- Son commit: a56f668 (docs devir belgeleri); S28 dosyaları commit bekliyor.
