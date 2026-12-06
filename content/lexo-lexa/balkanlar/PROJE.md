@@ -7,7 +7,8 @@ Bu dosya yeni sohbetlerde devam etmek için devir belgesidir. Yeni sohbete şunu
 - HAZIR (commit 41c5ea5, pushlandı): `SERI_BELGESI.md`, `SEZON_PLANI.md` (9 sezon × 10 bölüm başlık/olay + Ek A Osmanlı izleri), `DOGRULAMA_LISTESI.md`.
 - S28 (Edirne, A2) YAZILDI: `season-28.txt`, `season-28.tr.txt`, `season-28.json`, `season-28.tr.json` (10 bölüm; `build_tr.py` ve `tr_check.py` endulus'tan kopyalandı; `python tr_check.py 28` TAMAM). Gerçek bilgiler: üç nehir (Tunca, Meriç, Arda) Edirne'de buluşur; Eski Cami 1414; Üç Şerefeli 1447; Selimiye ~1575 (Sinan, "başyapıtım dediği söylenir"); II. Bayezid Külliyesi 1488, su ve müzik "insanlar söyler" diliyle; badem ezmesi "insanlar sarayın mutfaklarından geldiğini söyler"; Balkan = Türkçe dağ sözcüğünden gelir ("insanlar söyler"). Yalnızgöz'e özel tarih/nehir verilmedi (yalnızca "tek kemerli küçük taş köprü").
 - S29 (Filibe/Plovdiv + Gül Vadisi, A2+) YAZILDI: `season-29.txt/.tr.txt/.json/.tr.json` (tr_check TAMAM). Yerel dostlar: Boyan, annesi Rada, Boyan'ın amcası (oymacı, adsız). S29E10 ipucu: "Go where warm water sleeps under the stones." (= Sofya, kaplıcalar). Not: yoğurt kelimesi "insanlar Türkçeden geldiğini söyler" diliyle; Cuma Camii/güneş saati yaklaşık yıllarla.
-- YOK: S30–S36 yazılmadı; backend/mobil/web entegrasyonu yapılmadı (yayın günü için bkz. YAYIN_GUNU.md).
+- S30 (Sofya, B1) YAZILDI: `season-30.txt/.tr.txt/.json/.tr.json` (tr_check TAMAM; bölümler ≈400–470 kelime, B1 hedefi 380'in biraz üstünde). Yerel dostlar: su satıcısı Lyuba, çırağı Kiril (13). Banya Başı 'insanlar söyler' diliyle, Sinan atfı belirsiz; sinagog, katedral, kilise yalnızca dıştan; Boyana'da içeri girilmez (müzeden anlatım). S30E10 ipucu: "Cross the old stone bridge and find the narrow bazaar." (= Üsküp).
+- YOK: S31–S36 yazılmadı; backend/mobil/web entegrasyonu yapılmadı (yayın günü için bkz. YAYIN_GUNU.md).
 - Canlıya çıkış kararı: Hikâye 3 (Endülüs), 4 ve 5 TAMAMEN bitince birlikte. Önce canlıya alma, duyuru yapma.
 
 ## 2. Özet
@@ -51,14 +52,14 @@ Referans dizinler: `content/lexo-lexa/endulus/` (en yakın örnek), `kutsal-yolc
 ## 6. Sıradaki adımlar
 1. (Yapıldı) Karar maddeleri: önerilen seçenekler geçerli (§4 notu).
 2. (Yapıldı) S28 kaynak kontrolü.
-3. SIRADAKİ: S30 (Sofya, B1, ≈380 kelime/bölüm; ipucu: sıcak su taşların altında uyur → maden suları/kaplıcalar) yaz. Önce DOGRULAMA_LISTESI.md'deki Sofya maddelerini web'den doğrula. Sonra S31... sırayla. Her sezondan sonra `python3 -B ../kitap/build_book.py season-NN.txt`, `python3 -B build_tr.py NN`, `python3 -B tr_check.py NN` çalıştır, git komutlarını ver.
+3. SIRADAKİ: S31 (Üsküp, B1+, ≈430 kelime/bölüm; ipucu: taş köprü ve dar çarşı; yerel dostlar bakırcı Ali Usta ve kızı Elena) yaz. Önce DOGRULAMA_LISTESI.md'deki Üsküp maddelerini web'den doğrula (Taş Köprü kemer sayısı, Mustafa Paşa Camii, Çarşı, Matka). Sonra S32... sırayla. Her sezondan sonra `python3 -B ../kitap/build_book.py season-NN.txt`, `python3 -B build_tr.py NN`, `python3 -B tr_check.py NN`; iç içe tek tırnak ('...') kullanma (build_tr cümle sayımı şaşırıyor).
 4. Her sezon sonunda hassasiyet kontrol listesi (SERI_BELGESI.md §8) işaretlenir.
 5. Tüm sezonlar bitince: entegrasyon (§5.6), oyun içeriği, ses/video planı, canlıya çıkış (Hikâye 3–5 birlikte).
 
 ## 7. Çalışma notları
 - Behçet Türkçe konuşur; tam dosya yolları ve PowerShell git komutları ister (`git pull --rebase` öncesi commit/stash; `(app)` içeren yollar tırnaklı); kendi kendine ilerle, onay sormadan yürüt. Yeni büyük iş yeni sohbette.
 - Endülüs yazımı ayrı sohbette sürüyor; aynı dosyalara dokunma.
-- Son commit: dca34c2 (S28). S29 + altyapı (betikler, karakter SVG'leri, YAYIN_GUNU.md, SQL taslağı) commit bekliyor.
+- Son commit: 0d03768 (S29 + altyapı). S30 commit bekliyor.
 
 ## Not (Özbekistan sohbetinden, 6 Aralık 2026)
 Hikâye 4 ve 5 için ortak sistem bağlantısı yapıldı: `cartoon.py::STORIES` (balkanlar story 3, ozbekistan story 4), rozet migration'ı `140_lexo_story_badges_4_5.sql` (S28–S45, tekrar yapma). Dijital Kitap vitrininde yalnızca Özbekistan kartı eklendi; Balkanlar kartı (`bookApi.ts`, `books.ts`, kapak `book-covers/balkanlar.svg`) hâlâ bu sohbete ait. Hikâye 4 sekmeleri (Lexo & Lexa video ekranı, landing) video zamanı gelince eklenir.

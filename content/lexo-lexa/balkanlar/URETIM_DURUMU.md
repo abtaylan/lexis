@@ -6,8 +6,8 @@ Endülüs'ün `URETIM_DURUMU.md` kalıbı. İçerik yazımı sürüyor; ses, vid
 | Parça | Dosya / yer | Durum |
 |---|---|---|
 | Seri, plan, doğrulama, devir | `SERI_BELGESI.md`, `SEZON_PLANI.md`, `DOGRULAMA_LISTESI.md`, `PROJE.md` | tamam (S28 ile güncel) |
-| Metin EN + TR (hizalı) | `season-NN.txt`, `season-NN.tr.txt` | S28–S29 tamam (S30–S36 yazılıyor, aşağıdaki tabloya bak) |
-| Kitap JSON (EN, TR) | `season-NN.json`, `season-NN.tr.json` | S28–S29 üretildi, uyarı 0 |
+| Metin EN + TR (hizalı) | `season-NN.txt`, `season-NN.tr.txt` | S28–S30 tamam (S31–S36 yazılıyor, aşağıdaki tabloya bak) |
+| Kitap JSON (EN, TR) | `season-NN.json`, `season-NN.tr.json` | S28–S30 üretildi, uyarı 0 |
 | Üretim betikleri | `build_tr.py`, `tr_check.py`, `ses_uret_balkanlar.py`, `yukle_balkanlar.py`, `oyun_icerik_balkanlar.py` | hazır (ses/yükleme çalıştırılmadı) |
 | Karakterler | `gorseller/karakterler/*.svg` (22), `karakterler.html` | hazır (PNG için playwright gerekir) |
 | Tasarım ve ses planı | `KARAKTER_TASARIM.md`, `SES_VE_ALTYAZI_PLANI.md` | hazır |
@@ -19,3 +19,4 @@ Endülüs'ün `URETIM_DURUMU.md` kalıbı. İçerik yazımı sürüyor; ses, vid
 |---|---|---|---|---|
 | S28 | Edirne | A2 | tamam | tamam |
 | S29 | Filibe + Gül Vadisi | A2+ | tamam | tamam |
+| S30 | Sofya | B1 | tamam | tamam |

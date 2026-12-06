@@ -33,3 +33,6 @@ Karar (Behçet): Hikâye 3 (Endülüs), 4 (Balkanlar) ve 5 (Özbekistan) TAMAMEN
 ## F. Çizgi film ve uzun video
 - Günlük "Lexo & Lexa bölüm üretimi" görevi S28'den itibaren eklenir (Hikâye 3 bitince). EN ve TR ayrı video; YouTube, Instagram, Facebook; alt yazı yok.
 - `content/lexo-lexa/uzun-video/yayin-defteri.json` → `kuyruk` metnine "H4-S28-K1 … H4-S36-K2" eklenir (Hikâye 4 hazır olunca; o klasör başka sohbette yönetiliyor, dokunulmadı).
+
+## GÜNCELLEME (6 Aralık 2026, akşam)
+Özbekistan sohbeti, Hikâye 4+5 için ortak entegrasyonu uygulamaya başladı (commit bekliyor): `supabase/migrations/140_lexo_story_badges_4_5.sql` (sezon 28–45 rozetleri), `cartoon.py::STORIES` (balkanlar + ozbekistan) ve web/mobil vitrin kayıtları. Bu yüzden `yayin-gunu/140_lexo_balkanlar_badges.sql` taslağı GEREKSİZ; migration'a EKLENMEZ (aynı rozet kodlarını yeniden yazar). Backend/vitrin kısmı ortak commit olduğundan, canlıya çıkış kararı (3-4-5 birlikte) yayın gününde ayrıca onaylanır.
