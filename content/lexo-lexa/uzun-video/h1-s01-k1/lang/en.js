@@ -1,3 +1,4 @@
+// Dil paketi: en — H1-S01-K1 (hedef = hikayedeki yuzey bicimleri; anlamlar Ingilizce)
 (function(){const P={
  "tx": {
   "title": "High Seas",
@@ -23,15 +24,16 @@
    "rumors"
   ],
   "suspicious": [
-   "suspicious",
-   "suspiciouss"
+   "suspicious"
   ],
   "sneak": [
    "sneak",
+   "sneaked",
    "sneaks"
   ],
   "dig": [
    "dig",
+   "dug",
    "digs"
   ],
   "bargain": [
@@ -39,84 +41,77 @@
    "bargains"
   ],
   "haunted": [
-   "haunted",
-   "haunteds"
+   "haunted"
   ],
   "deliver": [
    "deliver",
-   "delivers"
+   "delivered",
+   "delivery"
   ],
   "whisper": [
    "whisper",
+   "whispered",
    "whispers"
   ],
   "shiver": [
    "shiver",
-   "shivers"
+   "shivered"
   ],
   "parcel": [
    "parcel",
    "parcels"
   ],
   "mutiny": [
-   "mutiny",
-   "mutinys"
+   "mutiny"
   ],
   "complain": [
    "complain",
-   "complains"
+   "complained"
   ],
   "demand": [
    "demand",
    "demands"
   ],
   "recipe": [
-   "recipe",
-   "recipes"
+   "recipe"
   ],
   "bland": [
-   "bland",
-   "blands"
+   "bland"
   ],
   "misleading": [
-   "misleading",
-   "misleadings"
+   "misleading"
   ],
   "compass": [
    "compass",
-   "compasss"
+   "compasses"
   ],
   "wander": [
    "wander",
-   "wanders"
+   "wandered",
+   "wandering"
   ],
   "reckless": [
-   "reckless",
-   "recklesss"
+   "reckless"
   ],
   "detour": [
-   "detour",
-   "detours"
+   "detour"
   ],
   "storm": [
    "storm",
    "storms"
   ],
   "panic": [
-   "panic",
-   "panics"
+   "panic"
   ],
   "brave": [
-   "brave",
-   "braves"
+   "brave"
   ],
   "drift": [
    "drift",
-   "drifts"
+   "drifted"
   ],
   "shelter": [
-   "shelter",
-   "shelters"
+   "shelter"
   ]
  }
 };if(typeof module!=='undefined')module.exports=P;else globalThis.LANGPACK=P;})();
