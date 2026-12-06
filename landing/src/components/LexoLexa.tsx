@@ -11,7 +11,7 @@ import { Reveal } from './Reveal';
 /**
  * "Lexo & Lexa ile tanış" — çizgi film serisi tanıtım bölümü.
  * Sol: sabit fragman (son bölüm değil — seri büyüdükçe eskimez); sağ: hikâye
- * (Hikâye 1 / Kutsal Yolculuk / Endülüs, her biri 9 sezon) + sezon sekmeleri + sezon paneli.
+ * (Hikâye 1 / Kutsal Yolculuk / Endülüs / Balkanlar / Özbekistan, her biri 9 sezon) + sezon sekmeleri + sezon paneli.
  * Sezon başlıkları dilden bağımsız (dizi İngilizce); sadece UI metinleri çevrilir.
  */
 type Known = { title: string; level: string; words: string[]; blurb: 'b1' | 'b2' | 'b3' };
@@ -27,6 +27,8 @@ const STORIES: { start: number; known: Known[] }[] = [
   },
   { start: 10, known: [] },
   { start: 19, known: [] },
+  { start: 28, known: [] },
+  { start: 37, known: [] },
 ];
 const SEASONS_PER_STORY = 9;
 
@@ -94,8 +96,8 @@ export function LexoLexa() {
 
           {/* Hikâye + sezon sekmeleri */}
           <Reveal delay={80} className="flex min-w-0 flex-col gap-4">
-            <div className="grid grid-cols-3 gap-2 sm:gap-3">
-              {[0, 1, 2].map((i) => (
+            <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 sm:gap-3">
+              {[0, 1, 2, 3, 4].map((i) => (
                 <button
                   key={i}
                   type="button"
@@ -106,7 +108,7 @@ export function LexoLexa() {
                   <span className={`block text-[11px] font-bold tracking-wider ${story === i ? 'text-indigo-200' : 'text-slate-400'}`}>
                     {t.storyWord} {i + 1}{i >= 1 ? ` · ${t.soon}` : ''}
                   </span>
-                  <span className="display mt-1 block text-base font-extrabold leading-tight sm:text-lg">{i === 0 ? t.story1 : i === 1 ? t.story2 : t.story3}</span>
+                  <span className="display mt-1 block text-base font-extrabold leading-tight sm:text-lg">{[t.story1, t.story2, t.story3, t.story4, t.story5][i]}</span>
                   <span className="mt-0.5 block text-xs text-slate-300">{t.meta}</span>
                 </button>
               ))}

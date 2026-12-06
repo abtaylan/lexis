@@ -36,3 +36,10 @@ Karar (Behçet): Hikâye 3 (Endülüs), 4 (Balkanlar) ve 5 (Özbekistan) TAMAMEN
 
 ## GÜNCELLEME (6 Aralık 2026, akşam)
 Özbekistan sohbeti, Hikâye 4+5 için ortak entegrasyonu uygulamaya başladı (commit bekliyor): `supabase/migrations/140_lexo_story_badges_4_5.sql` (sezon 28–45 rozetleri), `cartoon.py::STORIES` (balkanlar + ozbekistan) ve web/mobil vitrin kayıtları. Bu yüzden `yayin-gunu/140_lexo_balkanlar_badges.sql` taslağı GEREKSİZ; migration'a EKLENMEZ (aynı rozet kodlarını yeniden yazar). Backend/vitrin kısmı ortak commit olduğundan, canlıya çıkış kararı (3-4-5 birlikte) yayın gününde ayrıca onaylanır.
+
+## DURUM (6 Aralık 2026, gece — Balkanlar sohbetinde uygulandı)
+- A (backend): STORIES, game_story listesi, rozet migration (Özbekistan sohbeti) hazır; `lexo_game_content.json` Balkanlar eklendi (+450 kelime, +90 hikâye; toplam 1800/360). TAMAM.
+- C/D (web, mobil): `balkanlar` vitrin kaydı eklendi (bookApi.ts, books.ts); kapak `web/public/book-covers/balkanlar.svg` (geçici tasarım). TAMAM.
+- E (landing): `story4` (Balkanlar) ve `story5` (Özbekistan) 13 dilde eklendi, 5 hikâye sekmesi (başlangıç sezonları 28 ve 37). TAMAM.
+- B (ses + yükleme): BU ORTAMDA YAPILAMADI (edge-tts'e ağ erişimi yok). Behçet'in bilgisayarında: `python ses_uret_balkanlar.py --sezon 28 --only 1 --dil both` dene, sonra tüm sezonlar; sonra `yukle_balkanlar.py` ve `--yayinla`.
+- Canlıya çıkış onayı (3-4-5 birlikte) ve OTA/deploy: Behçet'te.

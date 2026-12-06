@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 520" width="360" height="520" role="img" aria-label="Balkanlar'da: Köprülerin Yolu — Lexo ve Lexa">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c4f7a"/><stop offset=".55" stop-color="#6fb7d6"/><stop offset="1" stop-color="#f6c978"/></linearGradient>
+    <linearGradient id="river" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1fa383"/><stop offset="1" stop-color="#0b6b64"/></linearGradient>
+  </defs>
+  <rect width="360" height="520" rx="18" fill="url(#sky)"/>
+  <circle cx="270" cy="150" r="34" fill="#fff1c2" opacity=".9"/>
+  <g stroke="#2b2230" stroke-width="3" stroke-linejoin="round">
+    <path d="M0 330 L60 250 L110 300 L170 230 L230 300 L290 245 L360 320 V420 H0Z" fill="#5d7f6a"/>
+    <path d="M0 360 L50 320 L120 350 L200 310 L280 350 L360 330 V430 H0Z" fill="#7a9a6e"/>
+    <path d="M0 410 H360 V520 H0Z" fill="url(#river)"/>
+    <path d="M20 410 V380 H80 V410Z M280 410 V380 H340 V410Z" fill="#e9ddc0"/>
+    <path d="M30 380 V350 L50 335 L70 350 V380Z M290 380 V350 L310 335 L330 350 V380Z" fill="#d9c8a0"/>
+    <path d="M70 392 Q180 205 290 392 L290 410 L70 410Z" fill="#f2ead6"/>
+    <path d="M100 410 Q180 270 260 410Z" fill="url(#river)"/>
+  </g>
+  <g fill="none" stroke="#fff" stroke-width="2.5" opacity=".6" stroke-linecap="round">
+    <path d="M20 445 Q50 438 80 445 T140 445"/><path d="M200 470 Q240 462 280 470 T340 470"/><path d="M60 495 Q100 487 140 495 T220 495"/>
+  </g>
+  <g stroke="#2b2230" stroke-width="3" stroke-linejoin="round">
+    <rect x="132" y="348" width="26" height="34" rx="3" fill="#c8423f"/>
+    <path d="M141 348 V382" stroke="#f6e7b8" stroke-width="3"/>
+    <circle cx="205" cy="318" r="10" fill="#f4d6b0"/><path d="M193 345 Q205 326 217 345 V374 H193Z" fill="#2a8fb0"/>
+    <circle cx="170" cy="322" r="10" fill="#f4d6b0"/><path d="M158 345 Q170 330 182 345 V374 H158Z" fill="#f2c14e"/>
+  </g>
+  <text x="180" y="70" text-anchor="middle" font-family="Georgia, serif" font-size="30" font-weight="700" fill="#fff" stroke="#14324d" stroke-width="1.5" paint-order="stroke">Balkanlar'da</text>
+  <text x="180" y="104" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#fff" stroke="#14324d" stroke-width="1.2" paint-order="stroke">Köprülerin Yolu</text>
+</svg>
