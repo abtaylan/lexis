@@ -1,6 +1,10 @@
 """
 backend/send_ios_update_notification.py
 
+7 Aralik 2026 -- GUNCEL KULLANIM: iOS 1.0.10 App Store'da yayinda; TITLE/BODY "yeni surum yayinda,
+App Store'dan guncelleyin" duyurusuna cevrildi, SADECE iOS token'larina gider (Android 1.0.10
+Google onayi beklerken Android'e gonderilmez). Asagidaki 21 Eylul notu TARIHSEL kayittir.
+
 GUNCELLEME (21 Eylul 2026, acilis/kapanis sorunu -- runtimeVersion OTA
 hotfix): Bu script ASLINDA 18 Eylul'de 1.0.2'nin App Store'a native
 build olarak cikmasi icin yazilmisti ("App Store'da yeni surum yayinda,
@@ -38,8 +42,11 @@ from app.core.database import supabase_admin
 from app.services.job_log import job_run
 from app.services.push_service import send_push_batch
 
-TITLE = "Lexis'te onemli duzeltme"
-BODY = "Acilista sorun yasiyorsaniz: uygulamayi silip App Store'dan tekrar yukleyin -- sorun cozuluyor."
+TITLE = "Lexis'in yeni sürümü yayında 🎉"
+BODY = (
+    "Lexo & Lexa, yeni oyunlar, Dijital Kitap ve daha fazlası için uygulamayı "
+    "App Store'dan güncelleyin."
+)
 
 
 def main() -> dict:
@@ -55,7 +62,7 @@ def main() -> dict:
         print("Kayitli iOS push token yok, gonderilecek cihaz bulunamadi.")
         return {"sent_count": 0, "failed_count": 0, "title": TITLE}
 
-    result = send_push_batch(tokens, TITLE, BODY, category="ios_reinstall_fix_1_0_1_ota")
+    result = send_push_batch(tokens, TITLE, BODY, category="announcement_ios_update_1_0_10")
     print(
         f"iOS guncelleme bildirimi gonderildi: '{TITLE}' -- "
         f"{result['sent']} basarili, {result['failed']} basarisiz ({len(tokens)} token)."
