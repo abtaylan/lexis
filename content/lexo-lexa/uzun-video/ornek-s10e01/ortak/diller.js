@@ -4,8 +4,8 @@
   const DILLER = {
     en: { ad: 'English',    yerel: 'English',    voice: 'en-US-JennyNeural',     rtl: false, cjk: false, font: 'Inter',        say: {} },
     es: { ad: 'Spanish',    yerel: 'Español',    voice: 'es-MX-DaliaNeural',     rtl: false, cjk: false, font: 'Inter',        say: { Lexo: 'Lekso', Lexa: 'Leksa' } },
-    de: { ad: 'German',     yerel: 'Deutsch',    voice: 'de-DE-KatjaNeural',     rtl: false, cjk: false, font: 'Inter',        say: { Lexo: 'Lexo', Lexa: 'Lexa' } },
-    fr: { ad: 'French',     yerel: 'Français',   voice: 'fr-FR-DeniseNeural',    rtl: false, cjk: false, font: 'Inter',        say: { Lexo: 'Lexo', Lexa: 'Lexa' } },
+    de: { ad: 'German',     yerel: 'Deutsch',    voice: 'de-DE-TanjaNeural',     rtl: false, cjk: false, font: 'Inter',        say: { Lexo: 'Lexo', Lexa: 'Lexa' } },
+    fr: { ad: 'French',     yerel: 'Français',   voice: 'fr-FR-YvetteNeural',    rtl: false, cjk: false, font: 'Inter',        say: { Lexo: 'Lexo', Lexa: 'Lexa' } },
     it: { ad: 'Italian',    yerel: 'Italiano',   voice: 'it-IT-ElsaNeural',      rtl: false, cjk: false, font: 'Inter',        say: { Lexo: 'Lexo', Lexa: 'Lexa' } },
     pt: { ad: 'Portuguese', yerel: 'Português',  voice: 'pt-BR-FranciscaNeural', rtl: false, cjk: false, font: 'Inter',        say: { Lexo: 'Lexo', Lexa: 'Lexa' } },
     ru: { ad: 'Russian',    yerel: 'Русский',    voice: 'ru-RU-SvetlanaNeural',  rtl: false, cjk: false, font: 'Inter',        say: { Lexo: 'Лексо', Lexa: 'Лекса' } },

@@ -94,7 +94,18 @@
       G.poly(ctx, [[-8, -90], [-8, 20], [-62, 20]], { fill: '#FFD23F', lw: 5, seed: 623 });
       G.line(ctx, [[-110, 96], [-60, 88], [-10, 98], [40, 88], [90, 98], [130, 90]], { color: '#3B7BE0', lw: 6, seed: 624 });
       ctx.restore();
-      G.text(ctx, globalThis.SCORE.TX.nb, 160, 172, { size: 34, fam: 'Caveat', weight: 700, color: '#3B2A7A', align: 'center' });
+      { // defter satiri sayfaya sigsin: uzunsa iki satira bol (bosluktan, yoksa ortadan), boyutu kucult
+        const txt = globalThis.SCORE.TX.nb, maxW = 250, lang = globalThis.SCORE.LANG;
+        const opt = { fam: 'Caveat', weight: 700, color: '#3B2A7A', align: 'center' };
+        if (G.measure(ctx, txt, 34, 'Caveat', 700, lang) <= maxW) G.text(ctx, txt, 160, 172, { size: 34, ...opt });
+        else {
+          const chars = [...txt]; let cut = Math.floor(chars.length / 2);
+          for (let d = 0; d < chars.length / 2; d++) { if (chars[cut + d] === ' ') { cut += d; break; } if (chars[cut - d] === ' ') { cut -= d; break; } }
+          const a = chars.slice(0, cut).join('').trim(), b = chars.slice(cut).join('').trim();
+          const size = Math.min(30, 30 * maxW / Math.max(G.measure(ctx, a, 30, 'Caveat', 700, lang), G.measure(ctx, b, 30, 'Caveat', 700, lang)));
+          G.text(ctx, a, 160, 152, { size, ...opt }); G.text(ctx, b, 160, 152 + size * 1.15, { size, ...opt });
+        }
+      }
     } else {
       G.text(ctx, '?', 160, 40, { size: 190, fam: 'Bungee', color: 'rgba(120,100,170,0.35)', align: 'center' });
       G.text(ctx, '?', -160, 40, { size: 190, fam: 'Bungee', color: 'rgba(120,100,170,0.35)', align: 'center' });
