@@ -58,7 +58,7 @@ export const SERIES: SeriesMeta[] = [
   },
   {
     slug: 'kutsal-yolculuk',
-    title: { tr: 'Kutsal Yolculuk', en: 'Holy Journey' },
+    title: { tr: 'Kutsal Topraklar\'da: Zeytin Dallarının Yolu', en: 'The Holy Land: The Road of Olive Branches' },
     tagline: { tr: 'Türkiye · Suriye · Filistin · Arabistan', en: 'Türkiye · Syria · Palestine · Arabia' },
     colors: ['#F59E0B', '#059669'],
     mascot: false,

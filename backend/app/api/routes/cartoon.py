@@ -226,7 +226,7 @@ SEASON_EPISODES = 10
 # Yeni bir hikâye eklemek = bu listeye bir satır + (rozetler için) yeni bir migration (bkz. 139_lexo_story_badges.sql).
 STORIES = [
     {"story": 0, "key": "lexo", "first_season": 1, "seasons": 9, "title": {"tr": "Lexo'nun Hikâyesi", "en": "Lexo's Story"}},
-    {"story": 1, "key": "kutsal-yolculuk", "first_season": 10, "seasons": 9, "title": {"tr": "Kutsal Yolculuk", "en": "The Holy Journey"}},
+    {"story": 1, "key": "kutsal-yolculuk", "first_season": 10, "seasons": 9, "title": {"tr": "Kutsal Topraklar'da: Zeytin Dallarının Yolu", "en": "The Holy Land: The Road of Olive Branches"}},
     {"story": 2, "key": "endulus", "first_season": 19, "seasons": 9, "title": {"tr": "Endülüs'te: Kelimelerin Yolu", "en": "Andalusia: The Road of Words"}},
 ]
 MAX_SEASON = max(st["first_season"] + st["seasons"] - 1 for st in STORIES)
