@@ -16,6 +16,9 @@
     ['Noto Nastaliq Urdu', 'engine/fonts/NotoNastaliqUrdu-Regular.ttf', '400'],
     ['Noto Naskh Arabic', 'engine/fonts/NotoNaskhArabic-Regular.ttf', '400'],
     ['Noto Naskh Arabic', 'engine/fonts/NotoNaskhArabic-Bold.ttf', '700'],
+    ['Noto Sans SC', 'engine/fonts/NotoSansSC.ttf', '100 900'],
+    ['Noto Sans JP', 'engine/fonts/NotoSansJP.ttf', '100 900'],
+    ['Noto Sans KR', 'engine/fonts/NotoSansKR.ttf', '100 900'],
     ['Noto Sans Devanagari', 'engine/fonts/NotoSansDevanagari-Regular.ttf', '400'],
     ['Noto Sans Devanagari', 'engine/fonts/NotoSansDevanagari-Bold.ttf', '700'],
   ];

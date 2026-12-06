@@ -29,6 +29,7 @@ const RAW_ARGS = process.argv.slice(2);
 const flagVal = (name) => { const i = RAW_ARGS.indexOf(name); return i >= 0 ? RAW_ARGS[i + 1] : null; };
 if (flagVal('--format')) process.env.ANIM_FORMAT = flagVal('--format');
 if (flagVal('--style')) process.env.ANIM_STYLE = flagVal('--style');
+if (flagVal('--lang')) process.env.ANIM_LANG = flagVal('--lang');
 const DRAFT = RAW_ARGS.includes('--draft'); // half-resolution frames: 2-4x faster, for iterating
 // --res 1440 (2K) / --res 2160 (4K): the frame's SHORT side in pixels. The film still draws on its 1080 stage;
 // the canvas scales it up, so lines and text stay sharp (vector) at any size.
@@ -241,7 +242,7 @@ async function openWorker(tag, url = PAGE, opts = {}) {
   }
 }
 
-const pageQuery = () => `v=${Date.now()}${process.env.ANIM_FORMAT ? '&format=' + encodeURIComponent(process.env.ANIM_FORMAT) : ''}${process.env.ANIM_STYLE ? '&style=' + encodeURIComponent(process.env.ANIM_STYLE) : ''}`;
+const pageQuery = () => `v=${Date.now()}${process.env.ANIM_FORMAT ? '&format=' + encodeURIComponent(process.env.ANIM_FORMAT) : ''}${process.env.ANIM_STYLE ? '&style=' + encodeURIComponent(process.env.ANIM_STYLE) : ''}${process.env.ANIM_LANG ? '&lang=' + encodeURIComponent(process.env.ANIM_LANG) : ''}`;
 // external: true opens any web page (website snapshots, brand extraction) and waits for it to load
 async function attach(proc, ws, dir, tag, url, { external = false, device = null } = {}) {
   const c = await cdp(ws, tag);

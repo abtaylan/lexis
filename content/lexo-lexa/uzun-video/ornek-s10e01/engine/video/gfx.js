@@ -368,12 +368,16 @@
   // the requested font for everything else. Right-to-left runs are drawn with direction 'rtl' and
   // the runs are laid out in reading order, so "Order on WhatsApp · آرڈر کریں" just works.
   G.SCRIPT_FONTS = { urdu: 'Noto Nastaliq Urdu', arabic: 'Noto Naskh Arabic', devanagari: 'Noto Sans Devanagari' };
-  G.SCRIPT_SCALE = { urdu: 0.9, arabic: 1, devanagari: 0.92 }; // match the Latin x-height
+  G.SCRIPT_FONTS.cjk_zh = 'Noto Sans SC'; G.SCRIPT_FONTS.cjk_ja = 'Noto Sans JP'; G.SCRIPT_FONTS.cjk_ko = 'Noto Sans KR';
+  G.SCRIPT_SCALE = { urdu: 0.9, arabic: 1, devanagari: 0.92, cjk_zh: 0.95, cjk_ja: 0.95, cjk_ko: 0.95 };
+  // video dili: ?lang=ja (sayfa) / ANIM_LANG (render.js). Han harfleri hangi fontla cizilecek buna bagli.
+  G.lang = (typeof location !== 'undefined' && new URLSearchParams(location.search).get('lang')) || 'en'; // match the Latin x-height
   const NEUTRAL = /[\s\d.,:;!?'"()[\]\-–—·•…/%+&@#*=<>|_~^$€£¥₹]/;
   const scriptOf = (ch) => {
     const cp = ch.codePointAt(0);
     if ((cp >= 0x0600 && cp <= 0x06ff) || (cp >= 0x0750 && cp <= 0x077f) || (cp >= 0xfb50 && cp <= 0xfdff) || (cp >= 0xfe70 && cp <= 0xfeff)) return 'arab';
     if ((cp >= 0x0900 && cp <= 0x097f) || (cp >= 0xa8e0 && cp <= 0xa8ff)) return 'deva';
+    if ((cp >= 0x3000 && cp <= 0x30ff) || (cp >= 0x3130 && cp <= 0x318f) || (cp >= 0x3400 && cp <= 0x4dbf) || (cp >= 0x4e00 && cp <= 0x9fff) || (cp >= 0xac00 && cp <= 0xd7af) || (cp >= 0x1100 && cp <= 0x11ff) || (cp >= 0xff00 && cp <= 0xffef)) return 'cjk';
     return NEUTRAL.test(ch) ? 'neutral' : 'latin';
   };
   G.runs = (str) => {
@@ -394,6 +398,7 @@
   const arabKind = (text, lang) => (lang === 'ar' ? 'arabic' : lang === 'ur' || lang === 'fa' ? 'urdu' : /[یکگٹڈڑںہھے]/.test(text) ? 'urdu' : /[يكة]/.test(text) ? 'arabic' : 'urdu');
   // lay out runs: fontFn(fam, size, weight) → CSS font for Latin runs
   G.layoutText = (ctx, str, { size = 48, fam = 'Caveat', weight = 700, lang, fontFn = G.font } = {}) => {
+    lang = lang || G.lang;
     const runs = G.runs(str);
     // bidi: spaces/punctuation between runs of opposite direction belong to the base direction,
     // so a run that goes against the base hands its trailing neutrals to the next run
@@ -410,7 +415,7 @@
     for (const r of runs) {
       if (r.script === 'latin') { r.font = fontFn(size, fam, weight); r.dir = 'ltr'; }
       else {
-        const kind = r.script === 'deva' ? 'devanagari' : arabKind(r.text, lang);
+        const kind = r.script === 'cjk' ? (lang === 'ja' ? 'cjk_ja' : lang === 'ko' ? 'cjk_ko' : 'cjk_zh') : r.script === 'deva' ? 'devanagari' : arabKind(r.text, lang);
         const w = kind === 'urdu' ? 400 : weight >= 600 ? 700 : 400;
         r.font = `${w} ${Math.round(size * G.SCRIPT_SCALE[kind])}px "${G.SCRIPT_FONTS[kind]}"`;
         r.dir = r.script === 'arab' ? 'rtl' : 'ltr';
@@ -442,7 +447,7 @@
     ctx.restore();
     return lay.total;
   };
-  const simple = (str) => { for (const ch of String(str)) { const sc = scriptOf(ch); if (sc === 'arab' || sc === 'deva') return false; } return true; };
+  const simple = (str) => { for (const ch of String(str)) { const sc = scriptOf(ch); if (sc === 'arab' || sc === 'deva' || sc === 'cjk') return false; } return true; };
 
   // decorative text (tiny timestamps, background signage) that the visual QA should not judge: G.decor(() => { … })
   G.decorDepth = 0;

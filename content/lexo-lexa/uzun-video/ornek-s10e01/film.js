@@ -274,25 +274,28 @@
     const c = S.chunks.find((k) => t >= k.t0 - 0.02 && t < k.hold);
     if (!c) return;
     const size = 74, y = H - 70;
+    const lang = S.LANG || G.lang, rtl = !!S.RTL, cjk = !!S.CJK;
+    const clean = (w) => { const x = w.w.replace(/^["“”「『]|["“”」』]$/g, ''); return lang === 'ja' || lang === 'zh' || lang === 'ko' || lang === 'ar' ? x : x.toUpperCase(); };
     ctx.save();
-    ctx.font = G.font(size, 'Inter', 900);
-    const gap = 28, ws = c.words.map((w) => ctx.measureText(w.w.replace(/^"|"$/g, '').toUpperCase()).width);
+    const gap = cjk ? 6 : 28;
+    const ws = c.words.map((w) => G.measure(ctx, clean(w), size, 'Inter', 900, lang));
     const total = ws.reduce((a, b) => a + b, 0) + gap * (c.words.length - 1);
     const maxW = W - 140;
     const k = total > maxW ? maxW / total : 1;
     const a = clamp((t - c.t0) / 0.08);
     ctx.translate(W / 2, y); ctx.scale(k * (0.92 + 0.08 * ease.outBack(a, 2)), k * (0.92 + 0.08 * ease.outBack(a, 2)));
+    // RTL (Arapca): kelimeler sagdan sola dizilir; ilk kelime en saga gelir
+    const idx = c.words.map((_, i) => i); if (rtl) idx.reverse();
     let x = -total / 2;
-    c.words.forEach((w, i) => {
-      const txt = w.w.replace(/^"|"$/g, '').toUpperCase();
+    idx.forEach((i) => {
+      const w = c.words[i];
+      const txt = clean(w);
       const active = t >= w.t0 && t < w.t1;
       const col = w.key ? '#FFD23F' : active ? '#FFFFFF' : 'rgba(255,255,255,0.88)';
       const sc = active ? 1.1 : 1;
       ctx.save(); ctx.translate(x + ws[i] / 2, 0); ctx.scale(sc, sc);
-      ctx.font = G.font(size, 'Inter', 900); ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
-      ctx.lineJoin = 'round'; ctx.strokeStyle = '#0A0716'; ctx.lineWidth = 14; ctx.strokeText(txt, 0, 0);
       if (w.key) { ctx.shadowColor = 'rgba(255,210,63,0.8)'; ctx.shadowBlur = 24; }
-      ctx.fillStyle = col; ctx.fillText(txt, 0, 0);
+      G.text(ctx, txt, 0, 0, { size, fam: 'Inter', weight: 900, color: col, align: 'center', stroke: '#0A0716', strokeW: 14, boil: 0, lang });
       ctx.restore();
       x += ws[i] + gap;
     });
