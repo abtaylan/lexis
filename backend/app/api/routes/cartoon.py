@@ -173,9 +173,9 @@ async def game_story(current_user=Depends(get_current_user)):
         supabase_admin.table("cartoon_episodes").select("season, episode").eq("is_published", True).execute()
     ).data or []
     published = {(e["season"], e["episode"]) for e in eps}
-    # Kutsal Yolculuk (S10+) ve Endülüs (S19+) için çizgi film bölümü yok; yayındaki kitap bölümleri sayılır.
+    # Kutsal Yolculuk (S10+), Endülüs (S19+) ve Balkanlar (S28+) için çizgi film bölümü yok; yayındaki kitap bölümleri sayılır.
     kbooks = (
-        supabase_admin.table("cartoon_books").select("id, season").in_("series", ["kutsal-yolculuk", "endulus"]).eq("is_published", True).execute()
+        supabase_admin.table("cartoon_books").select("id, season").in_("series", ["kutsal-yolculuk", "endulus", "balkanlar"]).eq("is_published", True).execute()
     ).data or []
     if kbooks:
         by_id = {b["id"]: b["season"] for b in kbooks}
@@ -228,6 +228,7 @@ STORIES = [
     {"story": 0, "key": "lexo", "first_season": 1, "seasons": 9, "title": {"tr": "Lexo'nun Hikâyesi", "en": "Lexo's Story"}},
     {"story": 1, "key": "kutsal-yolculuk", "first_season": 10, "seasons": 9, "title": {"tr": "Kutsal Topraklar'da: Zeytin Dallarının Yolu", "en": "The Holy Land: The Road of Olive Branches"}},
     {"story": 2, "key": "endulus", "first_season": 19, "seasons": 9, "title": {"tr": "Endülüs'te: Kelimelerin Yolu", "en": "Andalusia: The Road of Words"}},
+    {"story": 3, "key": "balkanlar", "first_season": 28, "seasons": 9, "title": {"tr": "Balkanlar'da: Köprülerin Yolu", "en": "The Balkans: The Road of Bridges"}},
 ]
 MAX_SEASON = max(st["first_season"] + st["seasons"] - 1 for st in STORIES)
 _TZ = ZoneInfo("Europe/Istanbul")
