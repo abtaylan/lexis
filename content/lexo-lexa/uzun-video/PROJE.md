@@ -100,7 +100,7 @@ Yeni sohbette ayrıca Behçet bu belgeye dayanarak günlük **planlı görev** k
 2. Final kartı: kelime videonun dilinde, anlam İngilizce.
 3. Müzik: 3 telifsiz parça; ilk 2–3 videodan sonra YouTube Studio "Telif" kontrolü, sorun varsa `lexis-track.mp3`.
 4. Dil kuyruğu: başlangıçta SIRALI; vidIQ ölçümüne göre kaydırmalı.
-5. Yayın saati: günlük ~18:07 TR (Shorts 14:47'den ayrı); render 2 gün önceden.
+5. Yayın saati: günlük 19:07 TR (Shorts 14:47 ve Threads 18:23 görevleriyle çakışmasın); render 2 gün önceden.
 6. Her bölüm girişinde 3 sn başlık kartı + kısa "A Lexis Production" girişi: EVET.
 7. Çeviri doğrulama: ilk yayınlardan sonra yorum/geri bildirimle; ayrı kontrolcü yok.
 
