@@ -70,6 +70,13 @@ export const SERIES: SeriesMeta[] = [
     colors: ['#E11D48', '#0D9488'],
     mascot: false,
   },
+  {
+    slug: 'balkanlar',
+    title: { tr: 'Balkanlar\'da: Köprülerin Yolu', en: 'The Balkans: The Road of Bridges' },
+    tagline: { tr: 'Edirne · Filibe · Sofya · Üsküp · Ohri · Berat · Prizren · Saraybosna · Mostar', en: 'Edirne · Plovdiv · Sofia · Skopje · Ohrid · Berat · Prizren · Sarajevo · Mostar' },
+    colors: ['#0284C7', '#10B981'],
+    mascot: false,
+  },
 ];
 
 export const BOOK_STRINGS = {
