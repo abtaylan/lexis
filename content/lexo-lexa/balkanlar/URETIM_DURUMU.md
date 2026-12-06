@@ -6,8 +6,8 @@ Endülüs'ün `URETIM_DURUMU.md` kalıbı. İçerik yazımı sürüyor; ses, vid
 | Parça | Dosya / yer | Durum |
 |---|---|---|
 | Seri, plan, doğrulama, devir | `SERI_BELGESI.md`, `SEZON_PLANI.md`, `DOGRULAMA_LISTESI.md`, `PROJE.md` | tamam (S28 ile güncel) |
-| Metin EN + TR (hizalı) | `season-NN.txt`, `season-NN.tr.txt` | S28–S34 tamam (S32–S36 yazılıyor, aşağıdaki tabloya bak) |
-| Kitap JSON (EN, TR) | `season-NN.json`, `season-NN.tr.json` | S28–S34 üretildi, uyarı 0 |
+| Metin EN + TR (hizalı) | `season-NN.txt`, `season-NN.tr.txt` | S28–S35 tamam (S36 yazılıyor, aşağıdaki tabloya bak) |
+| Kitap JSON (EN, TR) | `season-NN.json`, `season-NN.tr.json` | S28–S35 üretildi, uyarı 0 |
 | Üretim betikleri | `build_tr.py`, `tr_check.py`, `ses_uret_balkanlar.py`, `yukle_balkanlar.py`, `oyun_icerik_balkanlar.py` | hazır (ses/yükleme çalıştırılmadı) |
 | Karakterler | `gorseller/karakterler/*.svg` (22), `karakterler.html` | hazır (PNG için playwright gerekir) |
 | Tasarım ve ses planı | `KARAKTER_TASARIM.md`, `SES_VE_ALTYAZI_PLANI.md` | hazır |
@@ -24,3 +24,4 @@ Endülüs'ün `URETIM_DURUMU.md` kalıbı. İçerik yazımı sürüyor; ses, vid
 | S32 | Ohri | B2 | tamam | tamam |
 | S33 | Berat + Tiran | B2+ | tamam | tamam |
 | S34 | Prizren | C1 | tamam | tamam |
+| S35 | Vişegrad + Saraybosna | C1+ | tamam | tamam |

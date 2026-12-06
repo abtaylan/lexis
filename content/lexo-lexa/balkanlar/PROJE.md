@@ -12,7 +12,8 @@ Bu dosya yeni sohbetlerde devam etmek için devir belgesidir. Yeni sohbete şunu
 - S32 (Ohri, B2) YAZILDI: `season-32.txt/.tr.txt/.json/.tr.json` (tr_check TAMAM; bölümler ≈450–510 kelime). Yerel dostlar: balıkçı Petar (+annesi), inci ustası Marija (kurgusal). Sayfa: 'Su pasaport sormaz' (suyun sınır tanımadığı); ipucu: bin pencereli beyaz kent (Berat).
 - S33 (Berat ve Tiran, B2+) YAZILDI: `season-33.*` (tr_check TAMAM; bölümler ≈490–600 kelime). Yerel dostlar: İlir (13), büyükannesi Nene Drita, Tiran'dan kuzen Besa (16) — kurgusal. Sayfa: 'Pencere açmak komşuyu görmektir'; ipucu: iki kıyılı, iki kez yapılan köprünün kenti (Prizren). E8 başlığı plandaki 'The Lake of Frames' yerine 'The House of Many Rooms'. Hediyeler: dantel (Lexa), oyma ahşap panjur mandalı (Lexo).
 - S34 (Prizren, C1) YAZILDI: `season-34.*` (tr_check TAMAM; bölümler ≈500–610 kelime). Yerel dostlar: telkâri ustası Ardian (≈65), torunu çırak Fjolla (11) — kurgusal. Sayfa: 'Yeniden yapılan şey, onu sevenler tarafından yeniden yapılır'; ipucu: kervan yolu ve havası kahve kokan kent (Saraybosna). Hediye: iplik inceliğinde gümüş minik köprü. Sel/yeniden yapım: 1979 seli ve 1982'de açılış doğrulandı; taş numaralama, öğretmen, yaşlı kadın ve sepet kurgusal dramatizasyon.
-- YOK: S35–S36 yazılmadı; backend/mobil/web entegrasyonu yapılmadı (yayın günü için bkz. YAYIN_GUNU.md).
+- S35 (Vişegrad ve Saraybosna, C1+) YAZILDI: `season-35.*` (tr_check TAMAM; bölümler ≈500–600 kelime). Yerel dostlar: kahveci Mirza (≈65) ve torunu Lejla (12), kütüphaneci Amra, saat bekçisi Haris — kurgusal. E1–E3 Vişegrad (11 kemer + 4 kemerli rampa = 15; Lexo saymayı bırakır), E4–E10 Saraybosna (Baščaršija, Sebilj, kahve ritüeli/ćeif, Gazi Hüsrev Bey Camii, lunar saat kulesi, kütüphane, dört ibadet evi dıştan). Sayfa: 'Köprü, ayrı duran iki şeyi yan yana getirir'; ipucu: yeşil vadiden güneye, 'adı köprüsüne benzeyen kasaba' (Mostar). Hediye: bakır minik köprü (Lexa, şeride) ve bakır cezve (Lexo, çanta mandalına). E5 başlığı 'Coffee in No Hurry' (plandaki 'Coffee with Merak' yerine; 'merak' doğrulanmadığı için 'ćeif' kullanıldı).
+- YOK: S36 yazılmadı; backend/mobil/web entegrasyonu yapılmadı (yayın günü için bkz. YAYIN_GUNU.md).
 - Canlıya çıkış kararı: Hikâye 3 (Endülüs), 4 ve 5 TAMAMEN bitince birlikte. Önce canlıya alma, duyuru yapma.
 
 ## 2. Özet
@@ -56,14 +57,14 @@ Referans dizinler: `content/lexo-lexa/endulus/` (en yakın örnek), `kutsal-yolc
 ## 6. Sıradaki adımlar
 1. (Yapıldı) Karar maddeleri: önerilen seçenekler geçerli (§4 notu).
 2. (Yapıldı) S28 kaynak kontrolü.
-3. SIRADAKİ: S35 (Vişegrad ve Saraybosna, C1+, ≈550–600 kelime/bölüm; kahve, saat, kütüphane, mahalle, çok kültür; hangi köprü(ler) anlatılır SEZON_PLANI.md'ye göre karar ver, savaş anıları işlenmez; devşirme işlenmez). Önce DOGRULAMA_LISTESI.md'deki Vişegrad/Saraybosna maddelerini web'den doğrula. Sonra build_book, build_tr, tr_check, dokümanlar, git komutları.
+3. SIRADAKİ: S36 (Mostar ve çevresi, C2, FİNAL, ≈600–650 kelime/bölüm; taş ustası Emir ve kızı Sabina; sayfa 'Her yolculuk bir köprü kurar, her köprü bir yolculuk'; Eski Köprü/Stari Most, Koski Mehmed Paşa ve Karagöz Bey camileri, Blagaj Tekke yalnızca dıştan; temalar: yeniden yapım, taş, ustalık, miras, veda; savaş ayrıntısı ve siyaset işlenmez, devşirme işlenmez). Önce SEZON_PLANI.md S36 bölümünü ve DOGRULAMA_LISTESI.md'deki Mostar maddelerini web'den doğrula. Sonra build_book, build_tr, tr_check, dokümanlar, git komutları. Final bölümünde önceki hediyeler (göl taşı, bakır çekiç, panjur mandalı, dantel, gümüş ve bakır köprüler, cezve) ve Lexo'nun köprü korkusunun kapanışı toplanır.
 4. Her sezon sonunda hassasiyet kontrol listesi (SERI_BELGESI.md §8) işaretlenir.
 5. Tüm sezonlar bitince: entegrasyon (§5.6), oyun içeriği, ses/video planı, canlıya çıkış (Hikâye 3–5 birlikte).
 
 ## 7. Çalışma notları
 - Behçet Türkçe konuşur; tam dosya yolları ve PowerShell git komutları ister (`git pull --rebase` öncesi commit/stash; `(app)` içeren yollar tırnaklı); kendi kendine ilerle, onay sormadan yürüt. Yeni büyük iş yeni sohbette.
 - Endülüs yazımı ayrı sohbette sürüyor; aynı dosyalara dokunma.
-- Son commit: 3297293 (S33). S34 commit bekliyor.
+- Son commit: 24c0c1c (S34, push edildi). S35 commit bekliyor.
 
 ## Not (Özbekistan sohbetinden, 6 Aralık 2026)
 Hikâye 4 ve 5 için ortak sistem bağlantısı yapıldı: `cartoon.py::STORIES` (balkanlar story 3, ozbekistan story 4), rozet migration'ı `140_lexo_story_badges_4_5.sql` (S28–S45, tekrar yapma). Dijital Kitap vitrininde yalnızca Özbekistan kartı eklendi; Balkanlar kartı (`bookApi.ts`, `books.ts`, kapak `book-covers/balkanlar.svg`) hâlâ bu sohbete ait. Hikâye 4 sekmeleri (Lexo & Lexa video ekranı, landing) video zamanı gelince eklenir.
