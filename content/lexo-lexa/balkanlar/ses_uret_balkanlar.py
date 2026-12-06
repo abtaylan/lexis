@@ -39,7 +39,10 @@ def run(*a):
 def dur(p):
     r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(p)],
                        capture_output=True, text=True)
-    return float(r.stdout.strip())
+    out = r.stdout.strip()
+    if not out:
+        raise RuntimeError(f"ffprobe bos dondu: {p}")
+    return float(out)
 
 
 def silence(path, sec):
@@ -101,9 +104,23 @@ async def make_chapter(ch, lang, outdir, dry, sem):
         g = tmp / f"g{k:03d}.mp3"; silence(g, GAP_PAR if last else GAP_SENT); add(g)
     lst = tmp / "list.txt"
     lst.write_text("".join(f"file '{x.as_posix()}'\n" for x in pieces), encoding="utf-8")
-    run("ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c:a", "libmp3lame",
-        "-b:a", "64k", "-ar", str(SR), "-ac", "1", str(final))
-    total = dur(final)
+    total = None
+    for attempt in range(4):
+        try:
+            if final.exists():
+                final.unlink()
+            run("ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c:a", "libmp3lame",
+                "-b:a", "64k", "-ar", str(SR), "-ac", "1", str(final))
+            await asyncio.sleep(1 + attempt)
+            total = dur(final)
+            break
+        except Exception as e:
+            print(f"  tekrar ({attempt+1}/4) {lang} {tag}: {e}", flush=True)
+            await asyncio.sleep(2 * (attempt + 1))
+    if total is None:
+        if final.exists():
+            final.unlink()
+        raise RuntimeError(f"{lang} {tag} birlestirilemedi")
     shutil.rmtree(tmp, ignore_errors=True)
     print(f"ok {lang} {tag} {ch['title']} | {total:.0f} sn | {n} cumle", flush=True)
     return tag, dict(file=f"{tag}.mp3", seconds=round(total, 2), timeline=timeline)
@@ -131,9 +148,14 @@ async def main():
                 tag = f"s{ch['season']:02d}e{ch['episode']:02d}"
                 if a.only and ch["episode"] != a.only:
                     continue
-                if tag in meta and (outdir / f"{tag}.mp3").exists():
+                f_ = outdir / f"{tag}.mp3"
+                if tag in meta and f_.exists() and f_.stat().st_size > 1000:
                     print("atla", lang, tag); continue
-                k, v = await make_chapter(ch, lang, outdir, a.dry, sem)
+                try:
+                    k, v = await make_chapter(ch, lang, outdir, a.dry, sem)
+                except Exception as e:
+                    print(f"HATA {lang} {tag}: {e} (atlandi, sonra tekrar calistir)", flush=True)
+                    continue
                 meta[k] = v
                 if not a.dry:
                     meta_path.write_text(json.dumps(meta, indent=1), encoding="utf-8")
