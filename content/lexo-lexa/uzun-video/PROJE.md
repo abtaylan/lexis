@@ -95,6 +95,20 @@ Yeni sohbette ayrıca Behçet bu belgeye dayanarak günlük **planlı görev** k
 5. Defter + yükleme şablonu; planlı görevi kur (Behçet).
 6. İlerleyen: 12 günde bir yeni kısım sahnesi (boru hattı), Hikâye 4–5 ekleme.
 
+## 10b. Varsayılan kararlar (7 Aralık 2026 oturumu; Behçet itiraz etmedikçe geçerli)
+1. Yayın modu: ilk 3 uzun video TASLAK (Behçet onaylar) → sonra doğrudan yayın.
+2. Final kartı: kelime videonun dilinde, anlam İngilizce.
+3. Müzik: 3 telifsiz parça; ilk 2–3 videodan sonra YouTube Studio "Telif" kontrolü, sorun varsa `lexis-track.mp3`.
+4. Dil kuyruğu: başlangıçta SIRALI; vidIQ ölçümüne göre kaydırmalı.
+5. Yayın saati: günlük ~18:07 TR (Shorts 14:47'den ayrı); render 2 gün önceden.
+6. Her bölüm girişinde 3 sn başlık kartı + kısa "A Lexis Production" girişi: EVET.
+7. Çeviri doğrulama: ilk yayınlardan sonra yorum/geri bildirimle; ayrı kontrolcü yok.
+
+## 11b. İlerleme günlüğü
+- 6 Aralık gece: PROJE.md, yayin-defteri.json, ornek-s10e01 hazırlandı.
+- 7 Aralık (adım 1 + adım 2 başladı): §10b varsayılanları yazıldı. `ortak/diller.js` (12 dil kaydı: edge-tts ses adayı, RTL/CJK bayrağı, font, okunuş sözlüğü `say`) ve `ortak/chunker.js` (dile duyarlı kelime/chunk üretimi; CJK için Intl.Segmenter, hedef kelime eşleme) yazıldı; `node ortak/test_chunker.js` EN/ES/AR/JA/ZH/KO için çalışıyor.
+- Sırada (adım 2 devamı, PC'de Chrome gerekir): fontlar (Noto Sans JP/KR/SC → engine/fonts + boot.js FONTS), Arapça RTL çizimi (F.captions/final kartı), `score.js`'in chunker'a geçirilmesi + `ANIM_LANG`/`lang/<kod>/` yükleme, ES/AR/ZH/JA sheet testi.
+
 ## 12. Planlı görev taslağı (Behçet kuracak)
 Günlük görev adımları: (a) `yayin-defteri.json` + bugünkü dil → sıradaki kısmı seç; (b) çeviri/ses/sahne hazır mı kontrol et, hazır değilse raporla ve atla; (c) PC'de render + mix (veya önceden render edilmiş dosyayı al); (d) YouTube'a yükle (§8 şablonu, §10-1 modu); (e) defteri güncelle ve kısa rapor ver. Klasör bağlantısı: PROJELER\lexis\lexis (repo) görevine bağlı olmalı.
 
