@@ -13,7 +13,11 @@
   const clock = makeClock({ bpm: 100, offset: 0 });
   const { T, BEAT } = clock;
 
-  const L = VT.lines;
+  // dil + dil paketi (lang/<kod>.js): cumleler, hedef kelimeler, ekran yazilari (tx). Zamanlar VT'den (ses dosyasi).
+  const LANG = (node ? process.env.ANIM_LANG : new URLSearchParams(location.search).get('lang')) || 'en';
+  const PACK = node ? require('./lang/' + LANG + '.js') : globalThis.LANGPACK;
+  if (PACK.lines.length !== VT.lines.length) throw new Error('lang/' + LANG + ': cumle sayisi ' + PACK.lines.length + ' != ' + VT.lines.length);
+  const L = VT.lines.map((l, i) => ({ ...l, text: PACK.lines[i] }));
   const at = (i, f = 0) => L[i].t0 + f * (L[i].t1 - L[i].t0);
   const SPEECH_END = L[L.length - 1].t1;
   const CARD = SPEECH_END + 0.8;
@@ -22,12 +26,11 @@
 
 
   // dil: ANIM_LANG (render.js --lang) veya ?lang= (sayfa); varsayilan en. Dile duyarli kelime/chunk: ortak/chunker.js
-  const LANG = (node ? process.env.ANIM_LANG : new URLSearchParams(location.search).get('lang')) || 'en';
   const DL = node ? require('./ortak/diller.js') : globalThis.DILLER;
   const CH = node ? require('./ortak/chunker.js') : globalThis.CHUNKER;
   const CFG = DL.DILLER[LANG];
   // hedef kelimeler (dile ozel yuzey bicimleri). Baska dillerde lang/<kod>.js (VT.hedef) bunu gecersiz kilar.
-  const HEDEF = VT.hedef || { box: ['box', 'boxes'], old: ['old'], open: ['open', 'opens', 'opened', 'opening'], grandfather: ['grandfather'], page: ['page', 'pages'] };
+  const HEDEF = PACK.hedef || { box: ['box', 'boxes'], old: ['old'], open: ['open', 'opens', 'opened', 'opening'], grandfather: ['grandfather'], page: ['page', 'pages'] };
   const KEYS = Object.keys(HEDEF);
   const TARGET = {}; KEYS.forEach((k) => HEDEF[k].forEach((f) => { TARGET[f] = k; }));
   const { words, chunks } = CH.chunkla(L, LANG, HEDEF);
@@ -35,6 +38,6 @@
   const ev = { card: CARD, open: at(7, 0.3), yes: at(27, 0.55) };
   const markers = { card: CARD, open: ev.open };
 
-  const SCORE = { LANG, RTL: CFG.rtl, CJK: CFG.cjk && !CFG.spaced, FPS, FORMAT, W, H, SAFE, DURATION, clock, T, BEAT, m, L, at, words, chunks, TARGET, KEYS, ev, markers, SPEECH_END, CARD, TITLE_END };
+  const SCORE = { TX: PACK.tx, LANG, RTL: CFG.rtl, CJK: CFG.cjk && !CFG.spaced, FPS, FORMAT, W, H, SAFE, DURATION, clock, T, BEAT, m, L, at, words, chunks, TARGET, KEYS, ev, markers, SPEECH_END, CARD, TITLE_END };
   if (node) module.exports = SCORE; else globalThis.SCORE = SCORE;
 })();

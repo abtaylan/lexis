@@ -94,7 +94,7 @@
       G.poly(ctx, [[-8, -90], [-8, 20], [-62, 20]], { fill: '#FFD23F', lw: 5, seed: 623 });
       G.line(ctx, [[-110, 96], [-60, 88], [-10, 98], [40, 88], [90, 98], [130, 90]], { color: '#3B7BE0', lw: 6, seed: 624 });
       ctx.restore();
-      G.text(ctx, 'Start where two seas meet.', 160, 172, { size: 34, fam: 'Caveat', weight: 700, color: '#3B2A7A', align: 'center' });
+      G.text(ctx, globalThis.SCORE.TX.nb, 160, 172, { size: 34, fam: 'Caveat', weight: 700, color: '#3B2A7A', align: 'center' });
     } else {
       G.text(ctx, '?', 160, 40, { size: 190, fam: 'Bungee', color: 'rgba(120,100,170,0.35)', align: 'center' });
       G.text(ctx, '?', -160, 40, { size: 190, fam: 'Bungee', color: 'rgba(120,100,170,0.35)', align: 'center' });

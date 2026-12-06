@@ -5,7 +5,7 @@
 (function () {
   const node = typeof require !== 'undefined';
   const D = node ? require('./diller.js') : globalThis.DILLER;
-  const norm = (s) => s.toLowerCase().normalize('NFC').replace(/[^\p{L}\p{M}\p{N}']/gu, '').replace(/'s$/, '');
+  const norm = (s) => s.toLowerCase().normalize('NFC').replace(/[\u064B-\u065F\u0670\u0640]/g, '').replace(/[^\p{L}\p{M}\p{N}']/gu, '').replace(/'s$/, '');
 
   function tokenize(text, cfg) {
     if (cfg.cjk && !cfg.spaced) {
