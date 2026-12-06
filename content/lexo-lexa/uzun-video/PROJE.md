@@ -87,7 +87,6 @@ Yeni sohbette ayrıca Behçet bu belgeye dayanarak günlük **planlı görev** k
 6. Bölüm başlık kartları (her bölüm girişinde 3 sn) ve "A Lexis Production" girişi uzun videolara eklensin mi?
 7. Çeviri doğrulama: ilk dillerde ana dili konuşan biri kontrol etsin mi?
 
-- score.js çok bölümlü kısım desteği: `VT.chapters` varsa `S.MULTI`, `S.CHAPTERS`, `S.atC(c,k,f)`, `S.chapterAt(t)`, `S.captionsOn(t)`; `film.js` `F.chapterCard` (bölüm başlık kartı, `diller.js` `bolum` etiketi 12 dilde); `PACK.lines` artık opsiyonel (yoksa cümleler VT'den). Node'da sahte 2 bölümlü VT ile doğrulandı; görsel doğrulama PC'de (sheet) bekliyor.
 ## 11. Sıradaki adımlar (yeni sohbet)
 1. §10 kararlarını al (varsayılanları öner).
 2. Yatay motor altyapısı: `lang/` yapısı, `ANIM_LANG`, çok dilli `score.js`, fontlar (CJK/Kiril), RTL, CJK chunk. Test: `ornek-s10e01` metnini ES/AR/ZH/JA ile tek sahnede çiz (sheet).
@@ -114,6 +113,7 @@ Yeni sohbette ayrıca Behçet bu belgeye dayanarak günlük **planlı görev** k
 - 7 Aralık (adım 3 başladı): `ortak/ses_uret_uzun.py` yazıldı (dry modda test edildi; edge-tts gerçek çağrısı PC'de denenmedi). Modlar: `--list-voices` (aday sesler var mı), `--sample` (12 dil × 3 cümle → `ortak/ses_ornek/<dil>.mp3`, Behçet dinler), `lang/<dil>/<kısım>.json` (→ `ses/<dil>/<kısım>.mp3` + `.audio.json`: chapter kartı ≥3 sn, bölüm arası 1,5 sn, cümle zamanları). Lexo/Lexa seste `say` sözlüğüyle fonetik okunur, ekranda orijinal kalır.
 - 7 Aralık: PC'de `--list-voices` ve `--sample` çalıştı (edge-tts 7.4.2). Sonuç: 10/12 aday ses katalogda VAR; Almanca Katja ve Fransızca Denise katalogdan kalkmış (örnek üretimi yine de çalıştı ama güvenilmez) → `diller.js`'te de-DE-TanjaNeural ve fr-FR-YvetteNeural'e çevrildi (iki kopya). Behçet 12 örneği dinleyip onaylayacak (de/fr örnekleri yeni sesle tekrar üretilmeli: `--sample --lang de`, `--lang fr`). Windows notları: `pip` başlatıcısı bozuk → `python -m pip`; betik artık UTF-8 okuyor.
 - 7 Aralık: `ortak/build_timing.py` yazıldı (dry veriyle test edildi): çevrilmiş kısım JSON'u + `ses/<dil>/<kısım>.audio.json` → `timing.js` (`VT.lines` [t0,t1,c,p,s], `VT.chapters` [başlık kartı t0/cardEnd, i0/i1 cümle aralığı], `VT.end`). Cümle sayısı uyuşmazsa hata verir. Not: gerçek kısımlarda dil paketi (`lang/<kod>.js`) yalnızca `tx` + `hedef` taşıyacak; cümleler VT'den gelecek (score.js'te `PACK.lines` kontrolü buna göre gevşetilecek).
+- score.js çok bölümlü kısım desteği: `VT.chapters` varsa `S.MULTI`, `S.CHAPTERS`, `S.atC(c,k,f)`, `S.chapterAt(t)`, `S.captionsOn(t)`; `film.js` `F.chapterCard` (bölüm başlık kartı, `diller.js` `bolum` etiketi 12 dilde); `PACK.lines` artık opsiyonel (yoksa cümleler VT'den). Node'da sahte 2 bölümlü VT ile doğrulandı; görsel doğrulama PC'de (sheet) bekliyor.
 - Sırada: (a) Behçet 12 sesi dinleyip onaylar/değiştirir (`voice` diller.js'te; de=Tanja, fr=Yvette örnekleri 14:58'de üretildi); (b) score.js'i kısım tabanlı VT'ye uyarla (bölüm kartları, çoklu bölüm); (c) §11-4 ilk kısım (H1-S1-K1) sahneleri + 11 dile çeviri.
 
 ## 12. Planlı görev taslağı (Behçet kuracak)
