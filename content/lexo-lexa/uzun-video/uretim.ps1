@@ -17,3 +17,10 @@ python ortak/build_timing.py $json --out "$Folder/timing.js"
 if ($LASTEXITCODE -ne 0) { throw 'timing basarisiz' }
 $env:ANIM_LANG = $Lang; $env:ANIM_PART = $Part
 try { Set-Location $Folder; .\run.ps1 } finally { Set-Location $PSScriptRoot }
+
+# Yayin kuyruguna teslim: aciklama dosyasi + mp4 (yukleme gorevi yayin-kuyrugu/<dil>/ icinden alir)
+$kisim = 'H1-' + $Part.ToUpper()
+python ortak/aciklama_uret.py --lang $Lang --part $Part
+$q = "yayin-kuyrugu/$Lang"; New-Item -ItemType Directory -Force $q | Out-Null
+$mp4 = "$Folder/out/$kisim-$Lang.mp4"
+if (Test-Path $mp4) { Copy-Item $mp4 "$q/$kisim.mp4" -Force; Write-Host "KUYRUGA KONDU: $q/$kisim.mp4" }
