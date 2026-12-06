@@ -43,3 +43,8 @@ Karar (Behçet): Hikâye 3 (Endülüs), 4 (Balkanlar) ve 5 (Özbekistan) TAMAMEN
 - E (landing): `story4` (Balkanlar) ve `story5` (Özbekistan) 13 dilde eklendi, 5 hikâye sekmesi (başlangıç sezonları 28 ve 37). TAMAM.
 - B (ses + yükleme): BU ORTAMDA YAPILAMADI (edge-tts'e ağ erişimi yok). Behçet'in bilgisayarında: `python ses_uret_balkanlar.py --sezon 28 --only 1 --dil both` dene, sonra tüm sezonlar; sonra `yukle_balkanlar.py` ve `--yayinla`.
 - Canlıya çıkış onayı (3-4-5 birlikte) ve OTA/deploy: Behçet'te.
+
+## DURUM 2 (7 Aralık 2026, gece)
+- Web ve mobil Lexo & Lexa ekranları 5 hikâyeye çıkarıldı: `cartoonApi.ts` / `cartoon.ts` (`STORY_COUNT = 5`, `story4`/`story5` 13 dilde, `storyTitle()`), `lexo-lexa/page.tsx` ve `lexo-lexa.tsx` (5 sekme). Derleme/tsc çalıştırılmadı; Behçet'te `npm run build` / `tsc` ile kontrol edilecek.
+- Dijital Kitap: yalnızca `SERIES` kaydı gerekiyordu (balkanlar eklendi); okuyucu sahneleri `plain` ile çalışır.
+- Commit: 1992c3c (S36, oyun içeriği, kapak, landing). Bu turun dosyaları commit bekliyor.

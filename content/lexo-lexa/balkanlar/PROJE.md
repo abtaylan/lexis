@@ -65,7 +65,7 @@ Referans dizinler: `content/lexo-lexa/endulus/` (en yakın örnek), `kutsal-yolc
 ## 7. Çalışma notları
 - Behçet Türkçe konuşur; tam dosya yolları ve PowerShell git komutları ister (`git pull --rebase` öncesi commit/stash; `(app)` içeren yollar tırnaklı); kendi kendine ilerle, onay sormadan yürüt. Yeni büyük iş yeni sohbette.
 - Endülüs yazımı ayrı sohbette sürüyor; aynı dosyalara dokunma.
-- Son commit: f41dfde (S35, push edildi). S36 commit bekliyor. Yazım bitti; sırada yayın günü işleri (YAYIN_GUNU.md): EN ses, TR ses, yükleme, oyun kelimeleri, kapak, 3-4-5 birlikte canlı.
+- Son commit: 1992c3c (S36 + oyun içeriği + kapak + landing, push edildi). Yazım bitti; sırada yayın günü işleri (YAYIN_GUNU.md): EN ses, TR ses, yükleme, oyun kelimeleri, kapak, 3-4-5 birlikte canlı.
 
 ## Not (Özbekistan sohbetinden, 6 Aralık 2026)
 Hikâye 4 ve 5 için ortak sistem bağlantısı yapıldı: `cartoon.py::STORIES` (balkanlar story 3, ozbekistan story 4), rozet migration'ı `140_lexo_story_badges_4_5.sql` (S28–S45, tekrar yapma). Dijital Kitap vitrininde yalnızca Özbekistan kartı eklendi; Balkanlar kartı (`bookApi.ts`, `books.ts`, kapak `book-covers/balkanlar.svg`) hâlâ bu sohbete ait. Hikâye 4 sekmeleri (Lexo & Lexa video ekranı, landing) video zamanı gelince eklenir.
