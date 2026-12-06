@@ -269,6 +269,22 @@
     G.poly(ctx, [[x - w * 0.7, y - 4], [x - w * 0.3, y - w * 0.28], [x + w * 0.1, y - w * 0.2], [x + w * 0.5, y - w * 0.34], [x + w * 0.75, y - 4]], { fill: col, lw: 5, seed: 221, hatch: { color: 'rgba(0,0,0,0.15)', gap: 10 } });
   };
 
+  // ---------- bolum baslik karti (cok bolumlu uzun video): "Sezon 1 · Bolum 2" + bolum adi; S.CHAPTERS[c].t0..cardEnd arasi, yumusak giris/cikis ----------
+  F.chapterCard = function (ctx, t) {
+    const ch = S.CHAPTERS.find((c) => t >= c.t0 && t < c.cardEnd);
+    if (!ch) return;
+    const lang = S.LANG, label = globalThis.DILLER.DILLER[lang].bolum.replace('{s}', ch.season).replace('{e}', ch.episode);
+    const a = clamp((t - ch.t0) / 0.35) * clamp((ch.cardEnd - t) / 0.35); // gorunurluk
+    ctx.save();
+    ctx.globalAlpha = a;
+    const g = ctx.createLinearGradient(0, 0, W, H); g.addColorStop(0, '#2A2170'); g.addColorStop(1, '#5B3FB0'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+    const k = 0.94 + 0.06 * ease.outBack(clamp((t - ch.t0) / 0.5), 2);
+    ctx.translate(W / 2, H / 2); ctx.scale(k, k);
+    G.text(ctx, label, 0, -70, { size: 56, fam: 'Inter', weight: 800, color: '#C9BBFF', align: 'center', lang });
+    G.text(ctx, ch.title, 0, 60, { size: 110, fam: 'Bungee', color: '#FFD23F', stroke: '#0A0716', strokeW: 16, align: 'center', lang });
+    ctx.restore();
+  };
+
   // ---------- word-highlight captions (viral style) ----------
   F.captions = function (ctx, t) {
     const c = S.chunks.find((k) => t >= k.t0 - 0.02 && t < k.hold);

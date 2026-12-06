@@ -167,7 +167,8 @@
   Studio.film({
     draw(ctx, t) {
       film(ctx, t);
-      if (t >= S.L[0].t0 - 0.2 && t < S.CARD) F.captions(ctx, t);
+      if (S.MULTI) F.chapterCard(ctx, t);
+      if (S.captionsOn(t)) F.captions(ctx, t);
     },
     post: { paper: 0.25, vignette: 0.4, grain: 0.05 },
   });

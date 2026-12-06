@@ -87,6 +87,7 @@ Yeni sohbette ayrıca Behçet bu belgeye dayanarak günlük **planlı görev** k
 6. Bölüm başlık kartları (her bölüm girişinde 3 sn) ve "A Lexis Production" girişi uzun videolara eklensin mi?
 7. Çeviri doğrulama: ilk dillerde ana dili konuşan biri kontrol etsin mi?
 
+- score.js çok bölümlü kısım desteği: `VT.chapters` varsa `S.MULTI`, `S.CHAPTERS`, `S.atC(c,k,f)`, `S.chapterAt(t)`, `S.captionsOn(t)`; `film.js` `F.chapterCard` (bölüm başlık kartı, `diller.js` `bolum` etiketi 12 dilde); `PACK.lines` artık opsiyonel (yoksa cümleler VT'den). Node'da sahte 2 bölümlü VT ile doğrulandı; görsel doğrulama PC'de (sheet) bekliyor.
 ## 11. Sıradaki adımlar (yeni sohbet)
 1. §10 kararlarını al (varsayılanları öner).
 2. Yatay motor altyapısı: `lang/` yapısı, `ANIM_LANG`, çok dilli `score.js`, fontlar (CJK/Kiril), RTL, CJK chunk. Test: `ornek-s10e01` metnini ES/AR/ZH/JA ile tek sahnede çiz (sheet).
