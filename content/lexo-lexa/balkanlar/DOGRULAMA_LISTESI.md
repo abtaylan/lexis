@@ -42,3 +42,7 @@ Savaş ve yakın dönem çatışmalar, sebep ve taraflar, can kaybı; ülke/sın
 
 ## S28 (Edirne) yazım notu — 6 Aralık 2026
 Web'den doğrulandı: Tunca, Arda ve Meriç Edirne'de buluşur (TDV, KTB); Eski Cami 1402/03–1414, 9 kubbe, büyük hat yazıları; Üç Şerefeli 1437/38–1447, 4 minare, üç şerefeli minare en uzunu, minareler farklı süslü (TDV); badem ezmesi ve deva-i misk coğrafi işaretli, saray mutfağı mirası; II. Bayezid Külliyesi 1488, Sağlık Müzesi 1997, su sesi ve müzikle tedavi (metinde "insanlar söyler"). Metinde kesin yıl yerine "yaklaşık / …'dan eski" dili kullanıldı. Yalnızgöz Köprüsü için ayrıntı verilmedi.
+
+
+## S29 (Filibe) yazım notu
+- Cuma Camii: ilk kayıt ~14. yy (≈650 yıl önce) "insanlar söyler"; dokuz kubbe; güneş saati ~1878 ("yaklaşık 150 yıl"). Stadyum: 2. yy, ~30.000 kişi, ana caddenin altında. Roma tiyatrosu: yaklaşık 2000 yıl, hâlâ konserlerde. Gül hasadı: şafak, çiy; "ton yaprak = kilo yağ" yumuşak dille. Yoğurt: Türkçe yoğurt'tan ödünç (sözlük doğrulaması yayın öncesi yapılacak). Kesin tepe sayısı verilmedi ("yedi tepe diyorlar, eski şehre üçü yeter").
