@@ -293,7 +293,7 @@
     const lang = S.LANG || G.lang, rtl = !!S.RTL, cjk = !!S.CJK;
     const clean = (w) => { const x = w.w.replace(/^["“”「『]|["“”」』]$/g, ''); return lang === 'ja' || lang === 'zh' || lang === 'ko' || lang === 'ar' ? x : x.toUpperCase(); };
     ctx.save();
-    const gap = cjk ? 6 : 28;
+    const gap = cjk ? 10 : 48; // aktif kelime x1.1 + kontur payi icin genis bosluk
     const ws = c.words.map((w) => G.measure(ctx, clean(w), size, 'Inter', 900, lang));
     const total = ws.reduce((a, b) => a + b, 0) + gap * (c.words.length - 1);
     const maxW = W - 140;

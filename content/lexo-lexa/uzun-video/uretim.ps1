@@ -16,5 +16,4 @@ if (-not $SkipAudio) {
 python ortak/build_timing.py $json --out "$Folder/timing.js"
 if ($LASTEXITCODE -ne 0) { throw 'timing basarisiz' }
 $env:ANIM_LANG = $Lang; $env:ANIM_PART = $Part
-Set-Location $Folder
-.\run.ps1
+try { Set-Location $Folder; .\run.ps1 } finally { Set-Location $PSScriptRoot }
