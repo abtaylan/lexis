@@ -44,8 +44,8 @@ from app.services.push_service import send_push_batch
 
 TITLE = "Lexis'in yeni sürümü yayında 🎉"
 BODY = (
-    "Lexo & Lexa, yeni oyunlar, Dijital Kitap ve daha fazlası için uygulamayı "
-    "App Store'dan güncelleyin."
+    "Az önceki bildirimi dikkate almayın, uygulamayı silmenize gerek yok. "
+    "Lexo & Lexa, yeni oyunlar ve Dijital Kitap için App Store'dan güncelleyin."
 )
 
 
