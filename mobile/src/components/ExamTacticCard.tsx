@@ -279,6 +279,10 @@ function ItemCard({ item, index, c }: { item: TacticItem; index: number; c: Retu
     <View
       style={[
         styles.itemCard,
+        // Breakdown görünümünde içerik DİKEY akar (başlık satırı, sonra
+        // gövde blokları). styles.itemCard yan yana (row) olduğundan, aksi
+        // halde gövde blokları başlığın sağına taşıp ekran dışına çıkıyordu.
+        styles.itemCardColumn,
         {
           backgroundColor: warning ? c.dangerSoft : c.surface,
           borderColor: warning ? c.danger : c.border,
@@ -702,6 +706,12 @@ const styles = StyleSheet.create({
     gap: spacing.sm,
     borderRadius: radius.lg,
     padding: spacing.md,
+  },
+  itemCardColumn: {
+    flexDirection: 'column',
+    alignItems: 'stretch',
+    gap: 0,
+    overflow: 'hidden',
   },
   itemNumber: {
     width: 22,
