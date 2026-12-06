@@ -1,51 +1,107 @@
-# PROJE: Lexo & Lexa Uzun Video (YouTube) — EN / ES / AR
+# PROJE: Lexo & Lexa UZUN VİDEO (YouTube, yatay 16:9, 12 dilde tam dublaj)
 
-Devir belgesi. Yeni sohbete şunu yaz: "content/lexo-lexa/uzun-video/PROJE.md dosyasını oku ve sıradaki adımdan devam et."
+Devir belgesi (güncel: 6 Aralık 2026, gece). Yeni sohbete şunu yaz:
+"content/lexo-lexa/uzun-video/PROJE.md dosyasını oku ve §11'deki sıradaki adımdan devam et."
+Yeni sohbette ayrıca Behçet bu belgeye dayanarak günlük **planlı görev** kuracak (§12 taslak).
 
-## 1. Neden (6 Aralık 2026 vidIQ analizi, @lexiswordsapp)
-- 3 abone, 4.189 toplam izlenme, 67 video. Son 3 ayda (1 Eylül–6 Aralık): 3.960 izlenme, hepsi Shorts, ~213 dakika izlenme süresi, ortalama izlenme 16 sn; izlenmelerin ~%93'ü Shorts akışından.
-- Aylık izlenme: Eylül 505, Ekim 1.873, Kasım 492, Aralık'ın ilk 6 günü 1.087 (etkileşimli izlenme ve süre artıyor).
-- Ülkeler: TR 1.649 izlenme (etkileşim oranı ~%7); MX/AR/ES toplam ~450 izlenme ama etkileşim oranı ~%38. En iyi video: fZKlRxjxhdU (721 izlenme, 295 etkileşimli) → nedenini incele.
-- YPP yeni başvuru eşikleri 1 Şubat 2027'den itibaren: 1.000 abone + 8.000 saat (ya da 90 günde 20 milyon Shorts). Bugünkü seviyeden uzak; hedef kısa vadede GELİR değil, uygulamaya trafik, abone ve izlenme saati.
-- YouTube "generic/repetitive/template" içeriği demonetize ediyor (slayt gösterisi, şablon hikâye dahil) → uzun videolarda özgün animasyon ve özgün hikâye şart; yalnızca durağan görsel + ses yapılmaz.
+---
+## 1. Neden (vidIQ analizi, 6 Aralık 2026, @lexiswordsapp)
+- 3 abone, 4.189 toplam izlenme, 67 video; son 3 ayda ~213 dk izlenme süresi, ortalama izlenme 16 sn; ~%93'ü Shorts akışı.
+- YPP yeni başvuru eşiği (1 Şubat 2027'den): 1.000 abone + 8.000 saat (ya da 90 günde 20 milyon Shorts izlenmesi). Hedef kısa vadede GELİR değil: izlenme saati, abone ve uygulamaya trafik.
+- YouTube "generic/repetitive/şablon" içeriği demonetize eder (slayt + ses dahil) → uzun videolarda özgün animasyon ve özgün hikâye şart; yalnızca durağan görsel + ses YAPILMAZ.
+- Shorts üretimi DEĞİŞMEDEN devam eder (hikâye/sezon planına dokunulmaz, ekleme yapılmaz). Shorts = huni, uzun video = izlenme saati.
 
-## 2. Kararlar (Behçet, 6 Aralık 2026)
-- Uzun videoya geçiş: evet. TR video YAPILMAYACAK.
-- Diller: İngilizce, İspanyolca, Arapça. TEK kanal (@lexiswordsapp), dil başına AYRI oynatma listesi (ör. "Lexo & Lexa — Full Seasons (EN/ES/AR)").
-- Ses: vidIQ kredisi harcamadan üretilebilen sesler (edge-tts, kullanıcının PC'sinde). Bulutta edge-tts ağı engelli; ses üretimi PC'de (device_bash ile PC) yapılır. Aday sesler (bu oturumda test EDİLEMEDİ, PC'de doğrulanacak): EN en-US-JennyNeural (kitap sesi); ES es-MX-DaliaNeural veya es-ES-ElviraNeural; AR ar-SA-ZariyahNeural veya ar-EG-SalmaNeural.
-- Dördüncü dil önerisi (sonra): Portekizce (pt-BR) — Brezilya büyük İngilizce öğrenen pazar; önce 3 dil kanıtlansın.
+## 2. Kararlar (Behçet; güncel hâl)
+1. Shorts'tan uzun videoya (ek olarak) geçiş: EVET. Uzun videolar YATAY 16:9 (1920×1080); dikey sadece Shorts.
+2. Görüntü: 2B/2.5B animasyon (mevcut tarayıcı-canvas motoru); karakterler yatay kadraja yeniden yerleştirilir.
+3. **12 dil, TAM DUBLAJ** (anlatım o dilde, ekrandaki yazılar o dilde): EN, ES, DE, FR, IT, PT, RU, AR, NL, JA, KO, ZH. **TR YOK** (sistem sesi güzel değil, vidIQ kredisi harcanmayacak). Sistemin amacı tüm dilleri öğretmek.
+4. Ses: edge-tts (Microsoft sesleri, kredisiz), Behçet'in PC'sinde üretilir (bulutta ağ engelli). Kullanılan vidIQ kredisi: 0.
+5. Tek kanal (@lexiswordsapp); her dil için ayrı oynatma listesi (12 liste).
+6. **Birim:** her sezonda 10 bölüm var → sezon başına **2 uzun video** (Kısım 1 = bölüm 1–5, Kısım 2 = bölüm 6–10). Gerçek süre ses dosyalarından: 10–24 dk (§3).
+7. **Başlangıç: Hikâye 1'den (S1)**, sırayla Hikâye 2, Hikâye 3. Hikâye 4 (Balkanlar) ve 5 (Özbekistan) bitince kuyruğun SONUNA eklenir (Behçet ayrı sohbetlerde yürütüyor).
+8. Gömülü altyazı yok (çizgi film kuralı); ekran içi yazı + kelime vurgulu "chunk" yazıları var (S10E01 örneğindeki gibi). Dile göre yazı o dilde.
+9. Örnek (S10E01 "The Blue Box", 2 dk) izlendi, beğenildi: yatay yerleşim, ses ve yöntem onaylı. Klasör: `uzun-video/ornek-s10e01/` (referans; render ~5,4 kare/sn, `run.ps1` ile).
 
-## 3. Biçim (Behçet kararı, 6 Aralık 2026)
-- Dikey (9:16) videolar Shorts içindir. UZUN VİDEOLAR YATAY (16:9, 1920×1080) olacak; karakterler (Lexo, Lexa, Zeytin vb.) yatay sahneye uygun yeniden yerleştirilir.
-- Görüntü: 2B/2.5B animasyon (mevcut motor). Yalnızca ses ya da durağan görsel yok.
-- Teknik durum (inceleme, 6 Aralık): motor formatı destekliyor (`U.FORMATS`, `U.formatSize`, `render.js video --format 16:9` / `ANIM_FORMAT`; varsayılan 1920×1080). ANCAK mevcut bölüm sahneleri (scenes.js) 1080×1920 koordinatlarıyla sabit yazılmış (örn. x:540, y:1520); bu yüzden dikey bölümler yataya doğrudan çevrilmez. Karakter çizimleri (film.js: F.lexo, F.LEXA, pal/bow vb.) yeniden kullanılır; sahne yerleşimi (kompozisyon, kamera, ekran yazısı genişliği) yatay için yeniden yazılır.
-- Yol: (a) yatay sahne yardımcıları kütüphanesi (üçte bir kuralı, karakterleri sol/sağ yerleştirme, geniş arka planlar, `W`/`H`'a göre ölçekleme); (b) uzun videolar yeni yazılmış yatay sahnelerle, kitap metinlerinden (Hikâye 2, 3) üretilir; (c) Hikâye 1 dikey Shorts bölümleri Shorts olarak kalır, "Full Season" birleştirmesi dikey kalacaksa ayrı bir deneme olarak yapılır (siyah bantlı; asıl hedef yatay).
-- Videoda altyazı kuralı: çizgi film bölümlerinde gömülü altyazı yok, ekran içi yazılar var (kalıcı karar, 2 Aralık). ES/AR için aynı kural.
-- Müzik: yalnız 3 telifsiz parça. Kural: URETIM_REHBERI.md.
+## 3. Kapsam ve süreler (EN ses dosyalarından hesaplandı)
+| Hikâye | Sezonlar | Kısım süresi (EN) | Kısım sayısı |
+|---|---|---|---|
+| 1 Lexo & Lexa (korsan serisi, B1→C2 kelime seviyesi artar) | S1–S9 | 17,7–24,3 dk | 18 |
+| 2 Kutsal Yolculuk | S10–S18 | 10,2–23,2 dk | 18 |
+| 3 Endülüs | S19–S27 | 11,7–23,0 dk | 18 |
+| 4 Balkanlar (sonra ekle) | S28–S36 | – | 18 |
+| 5 Özbekistan (sonra ekle) | S37–S45 | – | 18 |
+- Şimdilik 54 kısım × 12 dil = **648 video ≈ 1,8 yıl** (günde 1). Hikâye 4–5 eklenince 1.080 video.
+- Metin kaynağı: `kitap/season-01..09.txt`, `kutsal-yolculuk/season-10..18.txt`, `endulus/season-19..27.txt` (EN) — ses/zaman: `*.audio.json` / `*.audio.en.json` (cümle başlangıç-bitiş, `kind: title|sentence`, `p`/`s` indeksleri). EN mp3'ler PC'de: `kitap/audio/`, `kutsal-yolculuk/audio/en/`, `endulus/audio/en/` (git dışı).
+- Not: Hikâye 1 kitap metni (bölüm ~4 dk) Shorts bölümünün (~80 sn) GENİŞ hâli; dikey Shorts sahneleri yatay videoya doğrudan çevrilmez, yeniden yazılır (karakter çizimleri yeniden kullanılır).
+- Aynı kısım 12 dilde çıkacak; farklı süreler (DE uzun, ZH kısa) sahneleri bozmaz çünkü sahneler `at(cümleNo)`'ya bağlıdır.
 
-## 3b. Ses ve kredi
-- Anlatım: edge-tts (Microsoft sesleri) → vidIQ KREDİSİ HARCANMAZ (kitap sesleriyle aynı yöntem). Kredi yalnızca vidIQ George ile üretilen günlük Shorts bölümlerinde (EN) ve vidIQ Derya TR kitap sesinde gider; bu proje ikisine de bağlı değil.
-- Uzun videolar için toplam vidIQ kredisi: 0. Maliyet yalnızca kendi bilgisayarında render süresi.
-- Ödünleşim: edge-tts sesleri George kadar ifadeli değil; pilotta dinleyip karar ver.
+## 4. Yayın mantığı (günlük görev bunu uygular)
+- Günde 1 uzun video. **Dil rotasyonu:** EN → ES → DE → FR → IT → PT → RU → AR → NL → JA → KO → ZH → (başa).
+- **Her dilin kendi kuyruğu sıralıdır:** o dilin oynatma listesi hikâye sırasıyla ilerler (H1-S1-K1, H1-S1-K2, H1-S2-K1 …). Bugünün dili belli olunca onun sıradaki yayınlanmamış kısmı seçilir.
+- Kayıt defteri: `uzun-video/yayin-defteri.json` (dil → yayınlanan kısımlar, tarih, YouTube linki). Görev her çalışmada okuyup/yazar; aynı (kısım, dil) ikilisi ASLA tekrar üretilmez.
+- Ilk 12 gün aynı görsel 12 dilde çıkar (aynı kısım). Tekrar/şablon riski izlenecek: gerekirse diller kısım olarak kaydırılır (ör. her dil bir önceki dilden 1–2 kısım geride başlar). Karar: başlangıçta SIRALI, vidIQ ölçümüne göre ayarla.
+- Hikâye 4/5 hazır olunca `kuyruk` listesinin sonuna eklenir; defter sayesinde plan bozulmaz.
+- Yeni kısım ihtiyacı: her dil kendi kuyruğunda ilerlediğinden en geç **12 günde bir yeni kısmın sahnesi** hazır olmalı (pratikte 3 kısım önde çalışılır).
 
-## 4. Pilot (güncel)
-- Pilot: YATAY, ~10–15 dk, tek hikâye seçkisi: Hikâye 2 (Kutsal Yolculuk) Sezon 10'un kitap metninden ilk 3–4 bölüm (EN ses hazır: en-US-JennyNeural; TR yok). Gerekçe: metin, ses ve zaman damgaları (season-10.audio.json) hazır; yalnız yatay sahneler yazılır. Alternatif: Hikâye 1 S01 (sahneler dikey; yatay sahne yeniden yazımı gerekir).
-- Pilot sonrası ES ve AR: metin çevirisi + edge-tts + aynı sahneler (yalnız ekran yazıları çevrilir).
-- 2–3 hafta sonra vidIQ ile ölç.
+## 5. Üretim hattı (bir KISIM için; 12 dile çoğalır)
+1. **Sahne yazımı (Claude, 1 kez/kısım):** yatay (1920×1080) sahneler; cümle numarasına bağlı kamera/kompozisyon; bölüm başına ~15–25 plan. Dilden bağımsız.
+2. **Metin çevirisi (Claude):** EN cümle listesi → 11 dile, cümle sayısı BİREBİR aynı (`lang/<kod>/<sezon>-k<1|2>.json`: başlık, cümleler, ekran balonları, final kartı kelimeleri ve tanımları). Özel adlar çevrilmez (Lexo, Lexa, Rook, Barnaby, Zeytin…). Okunuş sözlüğü (`say`): edge-tts "Lexa/Lexo"yu yanlış okuyabilir; her dil için fonetik yazım (ör. TR deneyimi: "Leksa/Lekso").
+3. **Ses (Behçet PC, edge-tts, kredisiz):** `ses_uret_uzun.py` (yazılacak; `kitap/ses_uret_kitap.py` kalıbı) → `<dil>/<kısım>.mp3` + zaman çizelgesi JSON (başlık + cümle başlangıç/bitişleri). Bölümler arası 1,5 sn sessizlik + bölüm başlık kartı.
+4. **Zamanlama:** `build_timing.py` (örnekte var, `--lang` ile genişletilecek) → `timing.js`.
+5. **Render (Behçet PC):** `node engine/render.js video 6 --format 16:9` + `ANIM_LANG=<kod>`; ~20 dk video ≈ 36.000 kare ≈ 1–2 saat (işçi sayısını artır). `mix.ps1` (müzik + ses; sidechain, loudnorm).
+6. **Yükleme (Claude in Chrome / YouTube Studio):** başlık, açıklama, dil, oynatma listesi, bölüm (chapter) zaman damgaları, kapak (§8). Yayın modu: bkz. §10-1.
+7. **Defter + ölçüm:** `yayin-defteri.json` güncelle; 2–3 haftada bir vidIQ ile ölç.
 
-## 5. Başarı ölçütleri (başlangıç değerleri 6 Aralık)
-Toplam izlenme süresi 3 ayda ~213 dk (hedef: pilotla ayda yüzlerce dakika), Shorts'tan uzun videoya geçen izleyici, aramadan gelen izlenme (160), abone (3).
+## 6. Dile bağlı teknik işler (BİR KEZ yapılacak, ilk sohbetin başında)
+- Fontlar: motorda **CJK yok** → Noto Sans JP/KR/SC (alt küme veya tam) ekle (`engine/fonts/`, `engine/video/boot.js` FONTS listesi). Kiril: Inter'in Kiril desteğini ve Bungee başlık yedek fontunu doğrula. Arapça: Noto Naskh Arabic mevcut.
+- **Arapça RTL:** `F.captions` ve final kartı için sağdan-sola düzen; balon ve başlık metinleri de.
+- **CJK yazı:** boşluksuz; kelime yerine karakter/anlamlı küme ile "chunk" ve vurgulu hedef kelime.
+- Çok dilli yazı katmanı: sahneler metni `L(key)` ile okur; `lang/<kod>.js` + `ANIM_LANG`; `score.js` kelime/chunk üretimi dile göre (örnek `score.js` EN-only).
+- edge-tts ses adayları (HİÇBİRİ test edilmedi, PC'de `edge-tts --list-voices` ve 3 cümlelik denemeyle doğrula): EN en-US-JennyNeural (kitap sesi), ES es-MX-DaliaNeural / es-ES-ElviraNeural, DE de-DE-KatjaNeural, FR fr-FR-DeniseNeural, IT it-IT-ElsaNeural, PT pt-BR-FranciscaNeural, RU ru-RU-SvetlanaNeural, AR ar-SA-ZariyahNeural / ar-EG-SalmaNeural, NL nl-NL-ColetteNeural, JA ja-JP-NanamiNeural, KO ko-KR-SunHiNeural, ZH zh-CN-XiaoxiaoNeural. Tek anlatıcı (kitaplardaki gibi); ritim: -8% hız.
+- Çeviri kalitesi: doğal çeviri benden; ana dili konuşan kontrolü yok. İlk yayınlardan yorum/geri bildirim izle; CJK ve Arapçada özellikle dikkat.
 
-## 6. Sıradaki adımlar
-1. Yatay sahne kütüphanesi: `F.lexo/F.LEXA` karakterlerini 16:9'da deneme (tek sahne render, `--format 16:9`); karakter ölçek/konum standardı belirle.
-2. Pilot senaryosu: Kutsal Yolculuk S10 ilk 3–4 bölüm → yatay sahne listesi; ses/zaman: season-10.audio.json.
-3. fZKlRxjxhdU (en iyi video) incele.
-4. PC'de edge-tts ES ve AR ses adaylarını dene; Behçet seçsin.
-5. ES/AR metin çevirisi (pilot bölümleri).
-6. YouTube dil bazlı oynatma listeleri + açıklama şablonu; Shorts açıklamalarına Full Season linki.
-7. 2–3 hafta sonra ölç.
+## 7. Sahne üretim stratejisi (en büyük iş yükü)
+- Yük: 1 kısım = 5 bölüm ≈ 20 dk animasyon. Hız için **hikâye başına "mekân/prop kiti"** (örn. H1: gemi güvertesi, kamara, ada, mağara; H2: durak şehirleri; H3: Endülüs mekânları) + yatay sahne yardımcıları (üçte bir kuralı, karakter yerleşimi, geniş arka planlar). `ornek-s10e01/props.js` + `film.js` kalıbı genişletilir.
+- Karakter/mekân kuralları: KARAKTER_TASARIM.md (her hikâyede), Hikâye 2/3 için DINI_INCELEME ve kutsal şahsiyet kuralı (§12).
+- Sıra: kısım n sahnesi yazılırken n−1 çevrilip n−2 render/yüklenir (boru hattı).
 
-## 7. Notlar
-- vidIQ kredisi: George EN sesi kredi harcar; ES/AR için edge-tts kullanılacak (kredisiz).
-- Hikâye 2 TR sesi (S11–S18) vidIQ krediyle Ocak'ta planlıydı; bu proje TR video yapmıyor, kitap TR sesi ayrı iş.
-- Tüm Lexo & Lexa içerik kuralları (kutsal şahsiyet çizilmez, savaş/şiddet yok, 9+) aynen geçerli.
+## 8. YouTube yayın şablonu
+- Başlık: `[Hikâye adı] — Season X, Part 1 (Episodes 1–5) | Learn <Dil> with Lexo & Lexa` (dilde yerelleştir, 12 dil).
+- Açıklama (sabit, profesyonel): 2 cümle özet + bölüm zaman damgaları (chapters) + o kısmın 5 kelimesi + uygulama linki (lexiswords.com) + "A Lexis Production" + Shorts'taki hikâyeye çağrı. Dil başına ayrı metin.
+- Video dili: ses diline göre ayarla. Oynatma listesi: dil başına 1 ("Lexo & Lexa — Full Story (<Dil>)"); gerekirse hikâye bazlı alt liste.
+- Kapak: motorun `stills` ile yatay kapak; üstte dilde başlık + Lexo/Lexa.
+- Yapay zekâ/değiştirilmiş içerik etiketi: YouTube formunda uygun şekilde işaretle.
+- Shorts açıklamalarına "Full Season" linkini sonra ekle (huni).
+- Final kartı (video sonu): 5 hedef kelime; **kelime videonun dilinde, anlam İngilizce** (öneri; bkz. §10-2).
+
+## 9. Müzik
+- Çizgi film kuralı: yalnızca 3 telifsiz parça (hidden-agenda, sneaky-adventure, ghostly-gathering; `yayin-kuyrugu/_uretim/muzik/`), bölüme göre seç, 20 dk için döngü + yumuşak geçişler, loudnorm -20, ses sidechain.
+- UYARI: Kelime Shorts videolarında eski müzik YouTube telif ihlali aldı; 6 Aralık'ta orada tek parça `lexis-track.mp3` kullanılmaya başlandı. Uzun videolar telif nedeniyle monetize edilemezse tüm izlenme saati boşa gider → ilk 2–3 videodan sonra YouTube Studio "Telif" durumunu kontrol et; sorun çıkarsa `lexis-track.mp3`'e geç (karar §10-3).
+
+## 10. Açık kararlar (yeni sohbette Behçet'ten alınacak)
+1. Yayın modu: Shorts'ta "Yayınla" serbest (30 Kasım kararı). Uzun videolar için de doğrudan yayın mı, ilk 3 video taslak mı? (Öneri: ilk 3 taslak → onay → sonra serbest.)
+2. Final kartı: kelime videonun dilinde, anlam İngilizce (öneri). Alternatif: kaynak dil seçimi/iki dilli.
+3. Müzik: 3 telifsiz parça (çizgi film kuralı) mı, `lexis-track.mp3` mü?
+4. Dil kuyruğu: sıralı (öneri) mı, kaydırmalı mı (§4)?
+5. Yayın saati (günlük) ve render zamanlaması: bilgisayar geceleri kapalı olabiliyor → 20 dk video render'ı 1–2 saat; üretimi önceden (2 gün ilerde) yap.
+6. Bölüm başlık kartları (her bölüm girişinde 3 sn) ve "A Lexis Production" girişi uzun videolara eklensin mi?
+7. Çeviri doğrulama: ilk dillerde ana dili konuşan biri kontrol etsin mi?
+
+## 11. Sıradaki adımlar (yeni sohbet)
+1. §10 kararlarını al (varsayılanları öner).
+2. Yatay motor altyapısı: `lang/` yapısı, `ANIM_LANG`, çok dilli `score.js`, fontlar (CJK/Kiril), RTL, CJK chunk. Test: `ornek-s10e01` metnini ES/AR/ZH/JA ile tek sahnede çiz (sheet).
+3. `ses_uret_uzun.py` + PC'de 12 dil için ses seçimi (Behçet dinler).
+4. İlk kısım: **Hikâye 1, Sezon 1, Kısım 1 (S1E1–E5, 17,7 dk EN)**: sahneler + EN → 11 dil çeviri; EN ve ES ile pilot yayın; ölç.
+5. Defter + yükleme şablonu; planlı görevi kur (Behçet).
+6. İlerleyen: 12 günde bir yeni kısım sahnesi (boru hattı), Hikâye 4–5 ekleme.
+
+## 12. Planlı görev taslağı (Behçet kuracak)
+Günlük görev adımları: (a) `yayin-defteri.json` + bugünkü dil → sıradaki kısmı seç; (b) çeviri/ses/sahne hazır mı kontrol et, hazır değilse raporla ve atla; (c) PC'de render + mix (veya önceden render edilmiş dosyayı al); (d) YouTube'a yükle (§8 şablonu, §10-1 modu); (e) defteri güncelle ve kısa rapor ver. Klasör bağlantısı: PROJELER\lexis\lexis (repo) görevine bağlı olmalı.
+
+## 13. Değişmez içerik kuralları (tüm hikâyeler)
+- Peygamberler ve kutsal şahsiyetler (imam/evliya dahil) çizilmez/silüet/ses olmaz; mekân, ışık, ses ile anlatılır. Savaş/şiddet/ölüm gösterilmez; 9+; ibadetle şaka yok; camilerde giyim kuralı (Lexo ihramlı, Lexa başörtülü vb.). Hikâye 2/3 metinleri DINI_INCELEME/DOGRULAMA listelerine göre.
+- Çizgi film videolarında gömülü altyazı yok.
+- Hikâye 4/5 (Balkanlar S28–S36, Özbekistan S37–S45) ayrı sohbetlerde; tamamlanınca bu kuyruğa eklenecek (`balkanlar/PROJE.md`, `ozbekistan/PROJE.md`).
+
+## 14. Ölçüm (başlangıç 6 Aralık)
+Toplam izlenme süresi (3 ayda ~213 dk), uzun video ortalama izlenme süresi/%, dil bazlı izlenme, Shorts → uzun video geçişi, aramadan gelen izlenme, abone (3). 2–3 hafta sonra vidIQ ile yeniden ölç.
