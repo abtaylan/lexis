@@ -98,6 +98,8 @@ C = [
     person("Sevara", "Jasur'un kizi, ~15 yas, kagit atolyesi (S41 yerel dost)", "S41", skin="b", kid=True, body="#2f7f8a", hair="#2a1f1c", hairStyle="braids"),
     person("Usta Kerim", "sapka/takke ustasi, ~70 yas, beyaz biyik, kalin gozluk (S42 yerel dost)", "S42", skin="b", kid=False, body="#3b5b8a", hair="#e8e6e0", hairStyle="short"),
     person("Zarina", "Usta Kerim'in torunu, ~13 yas, kirmizi esarp, kulak arkasinda kalem (S42 yerel dost)", "S42", skin="b", kid=True, body="#b8433a", hair="#2a1f1c", hairStyle="braids"),
+    person("Nodira", "eczaci, ~60 yas, uzun yesil palto, buyutec (S43 yerel dost)", "S43", skin="b", kid=False, body="#2f6b4f", hair="#cfcac0", hairStyle="bun"),
+    person("Farrukh", "Nodira'nin cirag'i, ~14 yas, sessiz, demlik tasir (S43 yerel dost)", "S43", skin="b", kid=True, body="#8a6a3b", hair="#1d1713", hairStyle="short"),
 ]
 
 (OUT / "karakterler").mkdir(exist_ok=True)

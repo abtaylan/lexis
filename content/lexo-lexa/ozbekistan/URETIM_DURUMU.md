@@ -6,8 +6,8 @@ Kural (Behçet, 6 Aralık 2026): Endülüs'ün sistemdeki hâli örnek alınır.
 | Parça | Dosya / yer | Durum |
 |---|---|---|
 | Plan ve kurallar | `SERI_BELGESI.md`, `SEZON_PLANI.md`, `DOGRULAMA_LISTESI.md`, `KARAKTER_TASARIM.md`, `SES_VE_ALTYAZI_PLANI.md` | tamam |
-| Metin EN + TR (hizalı) | `season-37.txt`, `season-37.tr.txt` | **S37–S42 tamam** (her biri 10 bölüm, 0 uyarı, TAMAM); S43–S45 bekliyor |
-| Kitap JSON (EN, TR) | `season-37.json`, `season-37.tr.json` | S37–S42 üretildi |
+| Metin EN + TR (hizalı) | `season-37.txt`, `season-37.tr.txt` | **S37–S43 tamam** (her biri 10 bölüm, 0 uyarı, TAMAM); S44–S45 bekliyor |
+| Kitap JSON (EN, TR) | `season-37.json`, `season-37.tr.json` | S37–S43 üretildi |
 | Üretim betikleri | `build_tr.py`, `tr_check.py`, `ses_uret_ozbekistan.py`, `yukle_ozbekistan.py`, `oyun_icerik_ozbekistan.py` | hazır (ses/yükleme/oyun yazımı çalıştırılmadı) |
 | Karakterler | `gorseller/karakterler/*.svg` (Dede, Rustam, Dilnoza, Kitap bekçisi, Zulfiya, Anvar, Bahodir, Madina), `karakterler.html` | S37 kadrosu hazır; her yeni sezonda `karakterler_uret.py` içindeki `C = [...]` listesine eklenir |
 | Backend | `backend/app/api/routes/cartoon.py::STORIES`: Hikâye 4 `balkanlar` (S28–36) ve Hikâye 5 `ozbekistan` (S37–45); Hikâye Sırası oyunu yayındaki kitap bölümlerini de sayar | eklendi |

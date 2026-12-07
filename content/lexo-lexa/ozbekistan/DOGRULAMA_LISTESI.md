@@ -76,3 +76,11 @@ Moğol akını, Timur seferleri ve fetih tarihçesi; Uluğ Bey'in sonu; Sovyet d
 - **Chor Minor:** 1807, tüccar Halif Niyazkul; yıkılmış medresenin giriş yapısı; üç kule depo, biri merdiven. Dört kule yorumları "teori, kimse bilmiyor" diye hedge'lendi; "pasta" şakası Lexo'nundur.
 - **Kurgusal:** Usta Kerim, Zarina, Bakhtiyor, hancı ve kervansaray kurgusaldır; deve hörgücü bilgisi genel (yağ deposu).
 
+## S43 Buhara II — kaynak kontrolü (7 Aralık 2026, web)
+- **Lab-i Hauz:** ~1620, vezir Nadir Divan-Beghi (Wikipedia, Orexca); "havuzun kıyısında" (Farsça); Nasreddin heykeli. Havuz boyutu kaynaklarda değişir (36x42 / 46x36 m) → metinde verilmedi. Yahudi dul hikâyesi ve "zorla yapılan havuz" lakabı KULLANILMADI. Nasreddin "bilge budala" olarak halk figürü.
+- **İbn Sina:** ~980 doğum (plan notunda doğrulanmış), Şifa Kitabı (ansiklopedik felsefe/bilim), Tıbbın Kanunu (Latince çeviri, Avrupa üniversitelerinde ders kitabı). Hükümdarı iyileştirme ve kütüphane hikâyesi "ünlü hikâye, ayrıntıları kim bilir" diye hedge'lendi; 16 yaşında doktorların danıştığı bilgisi ve "tıp zor değildi" sözü geleneksel anlatı → "söylerdi" ifadesi. Kitap sayısı verilmedi.
+- **Ark:** tepe 16–20 m; katmanlar ~20 m derin (Wikipedia, Advantour); ilk yapanın bilinmediği (Welcome.kz, Narshakhi tarihçesi 10. yy). Cengiz/1920 bombalama anlatıları KULLANILMADI. Müzeler ve taht odası genel ifade; sergilenen parçalar (paralar, anahtarlar) genel/kurgusal örnek.
+- **Samani Türbesi:** 892–943 arası tahminler, İslam dünyasının ayakta kalan en eski kubbeli türbesi (Leiden). Duvarlar ~2 m kalın (Lonely Planet). "Kum/alüvyon altında kalıp korundu" yalnızca "insanların anlattığı hikâye" diye. İçeri girilmedi.
+- **Magoki Attari:** adı "eczacıların/ot satıcılarının çukuru" (otpusk.uz; romeartlover); sokak seviyesinin ~4,5 m altında; altında daha eski ibadet yerlerinin izleri (Archnet, Lonely Planet); halı müzesi (1991'den). Önceki inançlar nötr dille "farklı inançlardan insanlar" olarak anıldı.
+- **Kurgusal:** Nodira, Rustam, Anvar, el yazması ve gece bahçesi kurgusal; bitki bilgileri genel (papatya/nane çayı) ve doz/doktor uyarısıyla verildi.
+
