@@ -28,6 +28,16 @@ class GameMode(str, Enum):
     # BAĞLI DEĞİL -- her zaman game_grammar_sentences'tan beslenir (bkz.
     # 092_topic_translation_practice.sql modül notu).
     grammar_sentence = "grammar_sentence"
+    # "Telaffuz" (Aralik 2026, kullanici istegi: Duolingo benzeri sesli
+    # konusma) -- ikisi de typing/listening ile AYNI next-word/attempt
+    # akisini kullanir (ek uc nokta yok); fark: cevap yazilmak yerine
+    # cihazin konusma tanimasiyla SOYLENIR ve is_correct istemcide
+    # hesaplanip /attempt'e gonderilir. Ses kaydi sunucuya GITMEZ.
+    #   speaking     -> kelime seslendirilir (expo-speech), kullanici tekrar eder
+    #   speak_recall -> anlam gosterilir, kullanici hedef dildeki kelimeyi soyler
+    # Bkz. 142_speaking_game_modes.sql ve docs/telaffuz-plani.md.
+    speaking = "speaking"
+    speak_recall = "speak_recall"
 
 
 class PoolSource(str, Enum):
