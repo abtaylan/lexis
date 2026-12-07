@@ -84,6 +84,13 @@
           "cameraPermission": "Görsel Tara özelliğiyle bir metni fotoğraflayıp çevirmek için kameraya erişim izni gerekiyor."
         }
       ],
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Telaffuz etkinliklerinde söylediğin kelimeyi değerlendirmek için mikrofona erişim izni gerekiyor. Ses cihazından çıkmaz ve kaydedilmez.",
+          "speechRecognitionPermission": "Telaffuz etkinliklerinde söylediğin kelimeyi yazıya çevirmek için konuşma tanıma izni gerekiyor. Tanıma cihaz üzerinde yapılır."
+        }
+      ],
       "./plugins/withStripAudioBackgroundMode.js"
     ],
     "experiments": {

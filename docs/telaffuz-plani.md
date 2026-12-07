@@ -1,7 +1,7 @@
 # Lexis — Telaffuz Bölümü Planı
 
 **Tarih:** 7 Aralık 2026
-**Durum:** Aşama 1 backend hazır (bu branch). Mobil/web arayüz sonraki adım.
+**Durum:** Aşama 1 backend + mobil ekran yazıldı (bu branch), gerçek cihazda test edilmedi. Web arayüzü ve 13 dillik metinler sonraki adım.
 **İlke:** Duolingo modeli — kelimeyi dinle, söyle, anında geri bildirim al. Ücretsiz çalışsın, ses kaydı sunucuya gitmesin.
 
 ## 1. Kararlar
@@ -43,7 +43,15 @@ Yeni mod eklemenin sabit izi (Lingo ile aynı desen): migration → `GameMode` e
 
 **Deploy sırası:** önce migration (Supabase), sonra backend. `ALTER TYPE ... ADD VALUE` değerleri ayrı çalıştırılmalı; aynı transaction içinde yeni değer kullanılmaz (bu migration kullanmıyor).
 
-## 4. Mobil (sonraki adım)
+## 4. Mobil
+
+**Yazıldı (test edilmedi):** `mobile/src/app/(app)/telaffuz.tsx` (tek dosyalık ekran: Dinle ve seç, Dinle ve söyle, Gör ve söyle), `mobile/src/lib/speechScore.ts` (puanlama, birim testleri geçti), `game.tsx` mod listesinde "Telaffuz" kartı, `expo-speech-recognition ~57.1.1` + `app.json` plugin/izin metinleri. `tsc --noEmit` yeni hata vermiyor (dashboard.tsx ve BadgeShowcase.tsx'teki 2 eski hata duruyor). Ekran şu an yalnızca TR/EN metin içerir; diğer diller İngilizceye düşer.
+
+**Tasarım kararları:** Her kelimede yalnızca ilk deneme sunucuya gider; sonraki denemeler serbest pratiktir (XP kuralı). Ses tanıma cihaz içi zorunlu; desteklenmiyorsa konuşma etkinlikleri kapalı. Yaş cevabı yoksa ya da çocuk ise kapalı. "Dinle ve seç" mevcut `multiple_choice` oturumunu kullanır (yeni backend modu gerekmez).
+
+**Kalan işler:** web sürümü, 13 dil metni, `lexo-listen` (çocuk oyunu) ekranı, cümle okuma, sesli düello, gerçek cihaz testi (TR/EN, izin reddi, uçak modu).
+
+### 4.1 Ayrıntılar (plan)
 
 **Paket ve izinler (native, mağaza sürümü gerekir):**
 - `mobile/package.json`: `expo-speech-recognition` ekle.

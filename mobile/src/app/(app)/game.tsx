@@ -2,7 +2,7 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { ActivityIndicator, Pressable, ScrollView, StyleSheet, Text, TextInput, View, useWindowDimensions } from 'react-native';
 import { router, useLocalSearchParams } from 'expo-router';
 import * as Speech from 'expo-speech';
-import { Volume2, CheckSquare, Puzzle, Type, Timer, Shuffle, AlignLeft, PencilLine, Scale, Link2, Gamepad2, Grid3x3 } from 'lucide-react-native';
+import { Volume2, CheckSquare, Puzzle, Type, Timer, Shuffle, AlignLeft, PencilLine, Scale, Link2, Gamepad2, Grid3x3, Mic } from 'lucide-react-native';
 import { BackButton, HomeButton } from '@/components/ui/NavActions';
 import Svg, { Rect } from 'react-native-svg';
 import { LinearGradient } from 'expo-linear-gradient';
@@ -127,6 +127,12 @@ function buildClozeText(example: string, word: string): string {
 // çoğu cihazda ya hiç okumuyor ya da sessizce hata veriyordu (bkz. aşağıdaki
 // speakWord — artık öğrenilen dile göre BCP-47 kodu geçiliyor). Desteklenen
 // öğrenme dilleri (supabase/seeds/001_languages.sql) ile birebir.
+// Telaffuz kartı etiketi (Aralık 2026) -- 13 dillik gameStrings'e dokunmadan tek yerde tutulur.
+const TELAFFUZ_LABEL: Record<string, string> = {
+  tr: 'Telaffuz', en: 'Pronunciation', es: 'Pronunciación', fr: 'Prononciation', de: 'Aussprache',
+  it: 'Pronuncia', pt: 'Pronúncia', nl: 'Uitspraak', ru: 'Произношение', ja: '発音', ko: '발음', zh: '发音', ar: 'النطق',
+};
+
 const SPEECH_LANG_MAP: Record<string, string> = {
   en: 'en-US',
   tr: 'tr-TR',
@@ -1325,6 +1331,15 @@ export default function GameScreen() {
             bg={c.accentSoft}
             fg={c.accent}
             onPress={() => router.push('/(app)/crossword')}
+          />
+          {/* "Telaffuz" (Aralık 2026) -- Çengel Bulmaca gibi kendi ekranına (telaffuz.tsx) yönlendirir:
+              dinle-seç, dinle-söyle, gör-söyle etkinlikleri; bkz. docs/telaffuz-plani.md. */}
+          <ModeCard
+            title={TELAFFUZ_LABEL[locale] ?? TELAFFUZ_LABEL.en}
+            icon={Mic}
+            bg={c.primarySoft}
+            fg={c.primary}
+            onPress={() => router.push('/(app)/telaffuz')}
           />
         </View>
         </View>
