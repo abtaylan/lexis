@@ -391,6 +391,27 @@ async def run_send_app_update_notification(
     return {"status": "ok", "result": result}
 
 
+# 7 Aralik 2026 -- kullanici istegi: iOS kullanicilarina Lexo & Lexa yenilikler
+# bildirimi (genel baslik + alt ozellikler). SADECE elle (workflow_dispatch),
+# already_ran_today korumasi YOK. Script: backend/send_ios_lexo_lexa_features_notification.py.
+@router.post("/send-ios-lexo-lexa-features-notification")
+async def run_send_ios_lexo_lexa_features_notification(
+    x_cron_secret: str | None = Header(default=None, alias="X-Cron-Secret"),
+):
+    _check_secret(x_cron_secret)
+
+    def _run() -> dict:
+        import send_ios_lexo_lexa_features_notification
+
+        with job_run("send_ios_lexo_lexa_features_notification") as run:
+            result = send_ios_lexo_lexa_features_notification.main()
+            run.detail = result
+        return result
+
+    result = await run_in_threadpool(_run)
+    return {"status": "ok", "result": result}
+
+
 # Kullanici istegi (18 Eylul 2026) -- iOS App Store'da 1.0.2 (acilis cokmesi
 # duzeltmesi) yayina girdiginde tum kayitli iOS push token'larina tek seferlik
 # "yeni surum yayinda, hemen guncelleyin" bildirimi. Yukaridaki job'larla ayni
