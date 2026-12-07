@@ -68,3 +68,11 @@ Moğol akını, Timur seferleri ve fetih tarihçesi; Uluğ Bey'in sonu; Sovyet d
 - **Bibi Hanım Camii:** 1399–1404 (UW Silk Road, Orexca); 1897 depremi portal çöküşü (Wikipedia); 20. yy restorasyon. "Kraliçe sürprizi" hikâyesi doğrulanamaz olarak işaretlendi. Fil/sefer bilgisi KULLANILMADI. Taş kitap sehpası "kitap için dev taş sehpa" diye anıldı (Kur'an adı verilmedi).
 - **Şah-ı Zinde:** "yaşayan kral" adı; 11.–15. yy katmanları, ~40 basamak (Orexca; diğer kaynaklarda 36–40 aralığı geçer → "yaklaşık kırk"). Kusam bin Abbas ve şehadet anlatısı ANLATILMADI; yalnızca dıştan, ziyaretçi kuralları (eşarp, sessizlik, küçük odalara girilmez). Kobalt mavisi ve sır teknikleri genel bilgi.
 - **Ayrıntı doğrulanmadı:** Şah-ı Zinde'deki kitabelerin içeriği ("dua ya da şiir, bazıları ustanın adı") genel ifade.
+
+## S42 Buhara I — kaynak kontrolü (7 Aralık 2026, web)
+- **Kalyan Minaresi:** 1127, Karahanlı hükümdarı Arslan Han; yaklaşık 45,6–46,5 m, tabanda ~9 m, tepede ~6 m; pişmiş tuğla, ~14 süs bandı, mukarnaslı taç. Metinde "yaklaşık kırk altı", "on dört bant". İçine girilemez diye yazıldı. "Ölüm Kulesi/idam" anlatısı KULLANILMADI.
+- **Kalyan Camii / Mir-i Arab:** 16. yy; Mir-i Arab hâlâ medrese, yalnızca dıştan gezilir; öğrenci hayatı genel ifadeyle.
+- **Tokiler:** 16. yy (Abdullah Han II), Zargaron (kuyumcular, ~36 atölye), Telpak Furuşon, Sarrofon. "Dört yüz elli yıl" yaklaşık; havalandırma genel anlatıldı.
+- **Chor Minor:** 1807, tüccar Halif Niyazkul; yıkılmış medresenin giriş yapısı; üç kule depo, biri merdiven. Dört kule yorumları "teori, kimse bilmiyor" diye hedge'lendi; "pasta" şakası Lexo'nundur.
+- **Kurgusal:** Usta Kerim, Zarina, Bakhtiyor, hancı ve kervansaray kurgusaldır; deve hörgücü bilgisi genel (yağ deposu).
+
