@@ -6,7 +6,7 @@ Kural (Behçet, 6 Aralık 2026): Endülüs'ün sistemdeki hâli örnek alınır.
 | Parça | Dosya / yer | Durum |
 |---|---|---|
 | Plan ve kurallar | `SERI_BELGESI.md`, `SEZON_PLANI.md`, `DOGRULAMA_LISTESI.md`, `KARAKTER_TASARIM.md`, `SES_VE_ALTYAZI_PLANI.md` | tamam |
-| Metin EN + TR (hizalı) | `season-37.txt`, `season-37.tr.txt` | **S37–S44 tamam** (her biri 10 bölüm, 0 uyarı, TAMAM); S45 bekliyor |
+| Metin EN + TR (hizalı) | `season-37.txt`, `season-37.tr.txt` | **S37–S45 tamam (tüm metin bitti)** (her biri 10 bölüm, 0 uyarı, TAMAM); ses/video/oyun/DB bekliyor |
 | Kitap JSON (EN, TR) | `season-37.json`, `season-37.tr.json` | S37–S43 üretildi |
 | Üretim betikleri | `build_tr.py`, `tr_check.py`, `ses_uret_ozbekistan.py`, `yukle_ozbekistan.py`, `oyun_icerik_ozbekistan.py` | hazır (ses/yükleme/oyun yazımı çalıştırılmadı) |
 | Karakterler | `gorseller/karakterler/*.svg` (Dede, Rustam, Dilnoza, Kitap bekçisi, Zulfiya, Anvar, Bahodir, Madina), `karakterler.html` | S37 kadrosu hazır; her yeni sezonda `karakterler_uret.py` içindeki `C = [...]` listesine eklenir |

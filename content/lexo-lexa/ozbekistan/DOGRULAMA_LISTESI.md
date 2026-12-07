@@ -92,3 +92,9 @@ Moğol akını, Timur seferleri ve fetih tarihçesi; Uluğ Bey'in sonu; Sovyet d
 - **İslam Hoca Minaresi:** 1908–1910; Orta Asya'nın en yüksek minarelerinden biri (kesin yükseklik verilmedi).
 - **Medrese-otel:** Muhammed Emin Han medresesi, bugün otel; tartışma nötr dille.
 - **Kurgusal:** Shavkat, Gulnora, fener gecesi geleneği, gizli kutu, ses/pazarlık sahneleri kurgusal; safran ve kavun bilgileri genel.
+
+## S45 (Hive II ve Harezm, final) kaynak kontrolü
+- **El-Harezmi:** yaklaşık 780–850; doğum yeri kesin değil, adı Harezm'den gelişi düşündürür (metinde "adı bu topraklardan bir aileyi düşündürüyor"); Bağdat'ta Hikmet Evi, halife Me'mun (St Andrews, Britannica). El-cebir kitabı: "tamamlama ve dengeleme" (el-cebir, el-mukabele); 12. yy'da Latince (Robert of Chester, 1145 tarihi metinde verilmedi); "algebra" el-cebirden, "algorism/algorithm" Latinleşmiş adı Algoritmi'den (Britannica, Wikipedia).
+- **El-Biruni:** 973, Kath yakını Harezm, bugün Beruniy; ufuk düşmesi + trigonometri ile yer yarıçapı (~6340 km, modern değerden %1'den az sapma); yer Nandana (bugünkü Pakistan) metinde anılmadı. "Yüzden fazla kitap" kayıtlara dayalı (hedge: "kayıtların söylediği kadarıyla").
+- **Pehlivan Mahmud:** 1247–1326; şair, güreşçi, şifacı; metinde "yaklaşık yedi yüz yıl önce, kayıtların dediğine göre"; külliye avludan ve kapıdan görüldü, türbeye girilmedi; "koruyucu ermiş" insanların dediği diye. Güncel yapı 19. yy ağırlıklı (metinde tarih verilmedi).
+- **Heykel:** El-Harezmi heykeli eski batı kapısı yakınında (genel ifade). **Dört defter:** renkleri (eski/yumuşak, yeşil, kırmızı, koyu mavi) önceki hikâyelerle uyumlu genel tanım; adlar verilmedi. **Kurgusal:** Aziz, Laylo, ninesi, pilav algoritması, terazi dersi, kervan gecesi, Dede mektubu ve boş beyaz defter (sonraki hikâye kapısı, yer adı verilmedi).
