@@ -84,3 +84,11 @@ Moğol akını, Timur seferleri ve fetih tarihçesi; Uluğ Bey'in sonu; Sovyet d
 - **Magoki Attari:** adı "eczacıların/ot satıcılarının çukuru" (otpusk.uz; romeartlover); sokak seviyesinin ~4,5 m altında; altında daha eski ibadet yerlerinin izleri (Archnet, Lonely Planet); halı müzesi (1991'den). Önceki inançlar nötr dille "farklı inançlardan insanlar" olarak anıldı.
 - **Kurgusal:** Nodira, Rustam, Anvar, el yazması ve gece bahçesi kurgusal; bitki bilgileri genel (papatya/nane çayı) ve doz/doktor uyarısıyla verildi.
 
+
+## S44 (Hive I) kaynak kontrolü
+- **İçan Kale:** surlar ~10 m yüksek, ~5 m kalın, çevre 6 km+; dört kapı; kervanların çöl öncesi son durağı. Kalta Minor: Muhammed Emin Han, planlanan 80 m+, ulaşılan ~26 m; "neden bitmedi" yalnızca tahmin (speculate) olarak anlatıldı.
+- **Cuma Camii:** 212 sütun (çoğu sayıma göre), 17 sıra; bazı sütunların çok eski olabileceği "insanlar söyler" diye; kalanı 18. yy.
+- **Taş Hauli DÜZELTME:** plandaki "1863–1871, 119 oda" kullanılmadı; aramalara göre yapım 1830–1838 (Allakuli Han), yaklaşık sekiz yıl; oda sayısı verilmedi.
+- **İslam Hoca Minaresi:** 1908–1910; Orta Asya'nın en yüksek minarelerinden biri (kesin yükseklik verilmedi).
+- **Medrese-otel:** Muhammed Emin Han medresesi, bugün otel; tartışma nötr dille.
+- **Kurgusal:** Shavkat, Gulnora, fener gecesi geleneği, gizli kutu, ses/pazarlık sahneleri kurgusal; safran ve kavun bilgileri genel.

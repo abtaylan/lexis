@@ -6,7 +6,7 @@ Bu dosya yeni sohbetlerde devam etmek için devir belgesidir. Yeni sohbete şunu
 - Repo: `C:\Users\ytt\OneDrive\Masaüstü\PROJELER\lexis\lexis` (GitHub `abtaylan/lexis`), klasör: `content/lexo-lexa/ozbekistan/`.
 - HAZIR (commit 41c5ea5, pushlandı): `SERI_BELGESI.md`, `SEZON_PLANI.md` (9 sezon × 10 bölüm başlık/olay + Ek A Türk devletleri izleri), `DOGRULAMA_LISTESI.md`.
 - HAZIR (6 Aralık 2026, gece, henüz commit edilmediyse commitlenecek): `season-37.txt/.tr.txt/.json/.tr.json` (S37 Taşkent tam), üretim betikleri (`build_tr.py`, `tr_check.py`, `ses_uret_ozbekistan.py`, `yukle_ozbekistan.py`, `oyun_icerik_ozbekistan.py`), `KARAKTER_TASARIM.md`, `SES_VE_ALTYAZI_PLANI.md`, `URETIM_DURUMU.md`, karakter SVG'leri, kapak `web/public/book-covers/ozbekistan.svg`, backend `STORIES` (4. ve 5. hikâye), migration 140, Dijital Kitap vitrin kartı. Ayrıntı: URETIM_DURUMU.md.
-- YOK: S38–S45 metinleri; ses/video/oyun yazımı (zamanı gelince); Lexo & Lexa video ekranı/landing sekmeleri.
+- YOK: S45 metni; ses/video/oyun yazımı (zamanı gelince); Lexo & Lexa video ekranı/landing sekmeleri.
 - Yazım kuralı değişti (Behçet, 6 Aralık 2026): Hikâye 5 metni (EN+TR) Hikâye 4 beklemeden yazılır; ses/video/oyun "zamanı gelince". S37E1, Balkan finali (S36E10) kesinleşince gerekirse uyarlanır. Canlıya çıkış: Hikâye 3, 4 ve 5 birlikte.
 
 ## 2. Özet
@@ -47,7 +47,7 @@ Referans: `content/lexo-lexa/endulus/`, `kutsal-yolculuk/`, `kitap/`.
 7. Yayın: Hikâye 3–5 birlikte; OTA staging → test → `eas-promote-production.yml`; Railway ve Vercel deploy.
 
 ## 6. Sıradaki adımlar
-1. S44 Hive I (C1+, İçan Kale, Kalta Minor, Cuma Camii ahşap sütunlar, Tash Hauli) yaz (S38–S43 tamam: EN+TR+json, 0 uyarı): `season-44.txt`, `season-44.tr.txt`, sonra `python ..\kitap\build_book.py season-44.txt`, `python tr_check.py 44`, `python build_tr.py 44`. Aynı döngü; sonra S45 (Hive II ve Harezm, C2, final). S43 ipucu: kil duvarlı, yüz ahşap sütunlu şehir (Hive); Zarina'nın amcası orada yaşar.
+1. S45 Hive II ve Harezm (C2, final: Harezmli bilgin/algebra-algoritma, Biruni, Pahlavan Mahmud türbesi dıştan, Dede ve dört defter) yaz; önce olguları doğrula (Harezmi, algebra/algoritma kökeni, Biruni). Aynı döngü: `season-45.txt`, `season-45.tr.txt`, `python ..\kitap\build_book.py season-45.txt`, `python tr_check.py 45`, `python build_tr.py 45`. S44 tamam (EN+TR+json, 0 uyarı): Hive, Shavkat ve Gulnora; sayfa "Gizli bir sütun da çatıyı taşır."; ipucu: adı her bilgisayarın tanıdığı kelimenin içinde saklı bilgin (Harezmi).
 2. Her sezondan önce DOGRULAMA_LISTESI.md'deki ilgili "doğrulanacak" maddeleri web'den kontrol et ve kaydet (S37 için yapıldı).
 3. Her sezonda karakter SVG'lerine yeni yerel dostları ekle (`gorseller/karakterler_uret.py`), kelime tekrarı uyarısı 0 olana kadar düzelt, hassasiyet listesini (SERI_BELGESI §8) işaretle.
 4. Balkan S36E10 yazılınca S37E1 geçişini eşle; Behçet kararları (§4) önerilenlerle sürer.
