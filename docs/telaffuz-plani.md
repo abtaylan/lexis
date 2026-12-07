@@ -45,7 +45,9 @@ Yeni mod eklemenin sabit izi (Lingo ile aynı desen): migration → `GameMode` e
 
 ## 4. Mobil
 
-**Yazıldı (test edilmedi):** `mobile/src/app/(app)/telaffuz.tsx` (tek dosyalık ekran: Dinle ve seç, Dinle ve söyle, Gör ve söyle), `mobile/src/lib/speechScore.ts` (puanlama, birim testleri geçti), `game.tsx` mod listesinde "Telaffuz" kartı, `expo-speech-recognition ~57.1.1` + `app.json` plugin/izin metinleri. `tsc --noEmit` yeni hata vermiyor (dashboard.tsx ve BadgeShowcase.tsx'teki 2 eski hata duruyor). Ekran şu an yalnızca TR/EN metin içerir; diğer diller İngilizceye düşer.
+**Yazıldı (test edilmedi):** `mobile/src/app/(app)/telaffuz.tsx` (tek dosyalık ekran: Dinle ve seç, Dinle ve söyle, Gör ve söyle), `mobile/src/lib/speechScore.ts` (puanlama, birim testleri geçti), `game.tsx` mod listesinde "Telaffuz" kartı, `expo-speech-recognition ~57.1.1` + `app.json` plugin/izin metinleri. `tsc --noEmit` yeni hata vermiyor (dashboard.tsx ve BadgeShowcase.tsx'teki 2 eski hata duruyor). Ekran metinleri 13 arayüz dilinin hepsinde var (`mobile/src/i18n/telaffuzStrings.ts`, ilk sürüm çeviri; ana dil konuşuru gözden geçirmeli).
+
+**Dil kuralı (7 Aralık 2026, kullanıcı kararı):** Özellik her dilde görünür. Öğrenilen dilde konuşma tanıma henüz yoksa kart gizlenmez ya da silikleştirilmez; "Yakında" rozeti ve açıklama gösterilir. Şu an konuşma etkinlikleri yalnızca Türkçe ve İngilizce öğrenenlere açık; diğer 11 dil "Yakında" görür. "Dinle ve seç" tüm dillerde çalışır. Çocuk hesabı ve cihaz desteği yokluğu dilden bağımsız engellerdir, kartı kapatır.
 
 **Tasarım kararları:** Her kelimede yalnızca ilk deneme sunucuya gider; sonraki denemeler serbest pratiktir (XP kuralı). Ses tanıma cihaz içi zorunlu; desteklenmiyorsa konuşma etkinlikleri kapalı. Yaş cevabı yoksa ya da çocuk ise kapalı. "Dinle ve seç" mevcut `multiple_choice` oturumunu kullanır (yeni backend modu gerekmez).
 

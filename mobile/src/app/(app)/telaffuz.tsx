@@ -24,6 +24,7 @@ import { BackBar } from '@/components/lexo/BackBar';
 import { gamesApi } from '@/api/games';
 import { getAgeGateAnswer } from '@/lib/ageGate';
 import { judgeSpeech, type SpeechJudgement } from '@/lib/speechScore';
+import { telaffuzT } from '@/i18n/telaffuzStrings';
 import type { GameFinishResult, GameMode, NextWordResult } from '@/api/types';
 
 type Activity = 'listen_pick' | 'speaking' | 'speak_recall';
@@ -38,47 +39,10 @@ const TTS_LOCALE: Record<string, string> = {
   ar: 'ar-SA', ru: 'ru-RU', pt: 'pt-PT', nl: 'nl-NL', ko: 'ko-KR', zh: 'zh-CN',
 };
 
-const STR = {
-  tr: {
-    title: 'Telaffuz', sub: 'Dinle, söyle, anında geri bildirim al.',
-    listenPick: 'Dinle ve seç', listenPickDesc: 'Kelimeyi duy, anlamını bul. Mikrofon gerekmez.',
-    speaking: 'Dinle ve söyle', speakingDesc: 'Kelimeyi duy ve sen de söyle.',
-    speakRecall: 'Gör ve söyle', speakRecallDesc: 'Anlamı gör, kelimeyi söyle. Daha zor.',
-    soon: 'Bu dil için konuşma etkinliği yakında. Şimdilik Türkçe ve İngilizce.',
-    childOff: 'Konuşma etkinlikleri bu hesapta kapalı.',
-    noSupport: 'Bu cihaz cihaz içi konuşma tanımayı desteklemiyor.',
-    tapMic: 'Mikrofona dokun ve söyle', listening: 'Dinliyorum…', heard: 'Duyduğum',
-    again: 'Tekrar dene (pratik)', next: 'Sonraki', skip: 'Geç', hear: 'Dinle',
-    good: 'Harika!', miss: 'Neredeyse', answerWas: 'Doğrusu', scoreLbl: 'Puan',
-    noHear: 'Seni duyamadım, tekrar dene.', denied: 'Mikrofon veya konuşma tanıma izni gerekli. Ayarlardan açabilirsin.',
-    langNo: 'Bu dil cihazında çevrimdışı desteklenmiyor.', genericErr: 'Bir sorun oluştu.',
-    practiceNote: 'Bu deneme pratik, puana yazılmaz.',
-    doneTitle: 'Tamamlandı', doneScore: 'Doğru', doneXp: 'Kazanılan XP', playAgain: 'Tekrar oyna', menu: 'Menü',
-    loading: 'Hazırlanıyor…', retry: 'Tekrar dene',
-  },
-  en: {
-    title: 'Pronunciation', sub: 'Listen, speak, get instant feedback.',
-    listenPick: 'Listen & choose', listenPickDesc: 'Hear the word, find its meaning. No microphone needed.',
-    speaking: 'Listen & speak', speakingDesc: 'Hear the word and say it yourself.',
-    speakRecall: 'See & speak', speakRecallDesc: 'See the meaning, say the word. Harder.',
-    soon: 'Speaking activities for this language are coming soon. English and Turkish for now.',
-    childOff: 'Speaking activities are turned off for this account.',
-    noSupport: 'This device does not support on-device speech recognition.',
-    tapMic: 'Tap the microphone and speak', listening: 'Listening…', heard: 'I heard',
-    again: 'Try again (practice)', next: 'Next', skip: 'Skip', hear: 'Listen',
-    good: 'Great!', miss: 'Almost', answerWas: 'Correct', scoreLbl: 'Score',
-    noHear: 'I could not hear you, try again.', denied: 'Microphone and speech recognition permission is required. You can enable it in Settings.',
-    langNo: 'This language is not supported offline on your device.', genericErr: 'Something went wrong.',
-    practiceNote: 'This try is practice only and is not scored.',
-    doneTitle: 'Finished', doneScore: 'Correct', doneXp: 'XP earned', playAgain: 'Play again', menu: 'Menu',
-    loading: 'Getting ready…', retry: 'Try again',
-  },
-} as const;
-type Strings = Record<keyof (typeof STR)['en'], string>;
 
 export default function TelaffuzScreen() {
   const { locale } = useLocale();
-  const t: Strings = locale === 'tr' ? STR.tr : STR.en;
+  const t = telaffuzT(locale);
   const c = useThemeColors();
   const { user } = useAuth();
   const queryClient = useQueryClient();
@@ -103,6 +67,7 @@ export default function TelaffuzScreen() {
   const [judgement, setJudgement] = useState<SpeechJudgement | null>(null);
   const [submitted, setSubmitted] = useState(false); // bu kelimenin SONUCU sunucuya gitti mi (ilk deneme)
   const [message, setMessage] = useState('');
+  const [notice, setNotice] = useState(''); // menüde 'yakında' / bilgi mesajı
   // dinle ve seç
   const [selectedText, setSelectedText] = useState<string | null>(null);
 
@@ -121,8 +86,6 @@ export default function TelaffuzScreen() {
       setOnDevice(false);
     }
   }, []);
-
-  const speakingAvailable = !childBlocked && onDevice && !!recogLocale;
 
   const speak = useCallback((text: string) => {
     if (!text) return;
@@ -182,6 +145,7 @@ export default function TelaffuzScreen() {
   }, [speak]);
 
   const start = async (act: Activity) => {
+    setNotice('');
     setActivity(act);
     setStage('loading');
     setRound(0); setCorrectCount(0); setXp(0); setFinish(null); setCurrent(null);
@@ -266,7 +230,7 @@ export default function TelaffuzScreen() {
   };
 
   // ───────────────────────── render ─────────────────────────
-  const Tile = ({ icon, title, desc, disabled, onPress }: { icon: React.ReactNode; title: string; desc: string; disabled?: boolean; onPress: () => void }) => (
+  const Tile = ({ icon, title, desc, disabled, badge, onPress }: { icon: React.ReactNode; title: string; desc: string; disabled?: boolean; badge?: string; onPress: () => void }) => (
     <Pressable onPress={onPress} disabled={disabled} style={{ opacity: disabled ? 0.45 : 1 }}>
       <Card style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.md, marginBottom: spacing.sm }}>
         <View style={{ width: 44, height: 44, borderRadius: radius.lg, backgroundColor: c.primarySoft ?? c.surface, alignItems: 'center', justifyContent: 'center' }}>{icon}</View>
@@ -274,6 +238,11 @@ export default function TelaffuzScreen() {
           <Text style={{ color: c.text, fontWeight: '800', fontSize: 15 }}>{title}</Text>
           <Text style={{ color: c.textMuted, fontSize: 12, marginTop: 2 }}>{desc}</Text>
         </View>
+        {badge ? (
+          <View style={{ backgroundColor: c.primarySoft, borderRadius: radius.full, paddingHorizontal: 10, paddingVertical: 4 }}>
+            <Text style={{ color: c.primary, fontSize: 11, fontWeight: '800' }}>{badge}</Text>
+          </View>
+        ) : null}
       </Card>
     </Pressable>
   );
@@ -281,15 +250,30 @@ export default function TelaffuzScreen() {
   const backBar = <BackBar fallback="/(app)/game" onPress={stage === 'menu' ? undefined : () => { Speech.stop(); setStage('menu'); }} />;
 
   if (stage === 'menu') {
-    const speakNote = childBlocked ? t.childOff : !recogLocale ? t.soon : !onDevice ? t.noSupport : '';
+    // KURAL: özellik her dilde görünür. Öğrenilen dilde konuşma tanıma henüz yoksa kart silikleştirilmez,
+    // "Yakında" rozeti gösterilir ve dokununca açıklama çıkar. Yalnızca çocuk hesabı / cihaz desteği
+    // yokluğu gibi dilden bağımsız engeller kartı kapatır.
+    const langSoon = !recogLocale;
+    const blockNote = childBlocked ? t.childOff : !langSoon && !onDevice ? t.noSupport : '';
+    const speakTile = (act: Activity, title: string, desc: string) => (
+      <Tile
+        icon={<Mic color={c.primary} size={22} />}
+        title={title}
+        desc={desc}
+        badge={langSoon && !childBlocked ? t.soonBadge : undefined}
+        disabled={childBlocked || (!langSoon && !onDevice)}
+        onPress={() => (langSoon ? setNotice(t.soonMsg) : start(act))}
+      />
+    );
     return (
       <ScreenContainer>
         <Text style={{ color: c.text, fontSize: 22, fontWeight: '800' }}>{t.title}</Text>
         <Text style={{ color: c.textMuted, fontSize: 13, marginBottom: spacing.md }}>{t.sub}</Text>
         <Tile icon={<Volume2 color={c.primary} size={22} />} title={t.listenPick} desc={t.listenPickDesc} onPress={() => start('listen_pick')} />
-        <Tile icon={<Mic color={c.primary} size={22} />} title={t.speaking} desc={t.speakingDesc} disabled={!speakingAvailable} onPress={() => start('speaking')} />
-        <Tile icon={<Mic color={c.primary} size={22} />} title={t.speakRecall} desc={t.speakRecallDesc} disabled={!speakingAvailable} onPress={() => start('speak_recall')} />
-        {speakNote ? <Text style={{ color: c.textMuted, fontSize: 12, marginTop: spacing.xs }}>{speakNote}</Text> : null}
+        {speakTile('speaking', t.speaking, t.speakingDesc)}
+        {speakTile('speak_recall', t.speakRecall, t.speakRecallDesc)}
+        {notice ? <Text style={{ color: c.text, fontSize: 13, marginTop: spacing.xs }}>{notice}</Text> : null}
+        {blockNote ? <Text style={{ color: c.textMuted, fontSize: 12, marginTop: spacing.xs }}>{blockNote}</Text> : null}
         {backBar}
       </ScreenContainer>
     );
