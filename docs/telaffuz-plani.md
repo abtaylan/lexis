@@ -1,7 +1,7 @@
 # Lexis — Telaffuz Bölümü Planı
 
 **Tarih:** 7 Aralık 2026
-**Durum:** Aşama 1 backend + mobil ekran yazıldı (bu branch), gerçek cihazda test edilmedi. Web arayüzü ve 13 dillik metinler sonraki adım.
+**Durum:** Aşama 1 backend + mobil ekran + web sayfası + Lexo & Lexa "Dinle ve Bul" oyunu yazıldı (bu branch), gerçek cihaz/tarayıcıda test edilmedi. Cümle okuma, sesli düello ve sesli rol yapma (Aşama 2/3) yapılmadı.
 **İlke:** Duolingo modeli — kelimeyi dinle, söyle, anında geri bildirim al. Ücretsiz çalışsın, ses kaydı sunucuya gitmesin.
 
 ## 1. Kararlar
@@ -51,7 +51,11 @@ Yeni mod eklemenin sabit izi (Lingo ile aynı desen): migration → `GameMode` e
 
 **Tasarım kararları:** Her kelimede yalnızca ilk deneme sunucuya gider; sonraki denemeler serbest pratiktir (XP kuralı). Ses tanıma cihaz içi zorunlu; desteklenmiyorsa konuşma etkinlikleri kapalı. Yaş cevabı yoksa ya da çocuk ise kapalı. "Dinle ve seç" mevcut `multiple_choice` oturumunu kullanır (yeni backend modu gerekmez).
 
-**Kalan işler:** web sürümü, 13 dil metni, `lexo-listen` (çocuk oyunu) ekranı, cümle okuma, sesli düello, gerçek cihaz testi (TR/EN, izin reddi, uçak modu).
+**Web (yazıldı, test edilmedi):** `web/src/app/(app)/telaffuz/page.tsx`, Web Speech API. Web'de cihaz içi tanıma garantisi yok (Chrome sesi sağlayıcının sunucusuna gönderebilir); bu yüzden konuşma etkinliklerinden önce bilgilendirme + "13 yaşında veya daha büyüğüm" onayı alınır (localStorage `lexis_speech_consent_v1`). Web'de yaş kapısı olmadığı için bu onay mobildeki yaş ekranının yerini tutan zayıf bir önlemdir; hukuki/mağaza değerlendirmesinde gözden geçirilmeli. Firefox'ta konuşma tanıma yoktur, tarayıcı notu gösterilir. `web/src/lib/speechScore.ts` ve `telaffuzStrings.ts` mobil dosyaların kopyasıdır; ortak değişiklikte ikisini birlikte güncelle.
+
+**Lexo & Lexa "Dinle ve Bul" (yazıldı):** `mobile/.../lexo-listen.tsx` ve `web/.../lexo-games/listen/page.tsx`; cihaz TTS'i (İngilizce), 6 tur, mikrofon yok. `listen` oyunu `cartoon.py::GAME_IDS` içine eklendi; bu, "tüm oyunları oyna" rozetini (`lexo_all_games`) kazanmak için bu oyunun da oynanmasını gerektirir (mevcut rozetler etkilenmez). `gamesT` yalnızca TR/EN metin içerir (mevcut yapı).
+
+**Kalan işler:** cümle okuma, sesli düello, sesli rol yapma (Aşama 2/3), gerçek cihaz ve tarayıcı testi (TR/EN, izin reddi, uçak modu), mağaza gizlilik formları, çevirilerin ana dil gözden geçirmesi.
 
 ### 4.1 Ayrıntılar (plan)
 
