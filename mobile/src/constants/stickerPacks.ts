@@ -2,7 +2,7 @@
 // Dosyalar web/public/stickers/ altında; "<file>.jpg" önizleme, "<file>.<ext>" indirilen dosya.
 // Yeni paket eklemek için: dosyaları web/public/stickers/'a koy, PACKS'e satır ekle (mobil kopyası: mobile/src/constants/stickerPacks.ts).
 export type StickerKind = 'sticker' | 'words' | 'bookmark' | 'cards' | 'coloring' | 'stamps' | 'mosques' | 'wallpaper';
-export interface StickerItem { kind: StickerKind; file: string; ext: 'pdf' | 'jpg' }
+export interface StickerItem { kind: StickerKind; file: string; ext: 'pdf' | 'jpg'; tag?: string }
 export interface StickerPack { id: string; en: string; tr: string; items: StickerItem[] }
 
 export const STICKER_BASE_URL = 'https://lexiswords.com/stickers';
@@ -37,6 +37,18 @@ export const PACKS: StickerPack[] = [
         "kind": "coloring",
         "file": "pirate-coloring",
         "ext": "pdf"
+      },
+      {
+        "kind": "words",
+        "file": "pirate-words-all",
+        "ext": "pdf",
+        "tag": "S1–S9"
+      },
+      {
+        "kind": "bookmark",
+        "file": "pirate-bookmarks-all",
+        "ext": "pdf",
+        "tag": "S1–S9"
       }
     ]
   },
@@ -69,6 +81,18 @@ export const PACKS: StickerPack[] = [
         "kind": "coloring",
         "file": "holy-coloring",
         "ext": "pdf"
+      },
+      {
+        "kind": "words",
+        "file": "holy-words-all",
+        "ext": "pdf",
+        "tag": "S10–S18"
+      },
+      {
+        "kind": "bookmark",
+        "file": "holy-bookmarks-all",
+        "ext": "pdf",
+        "tag": "S10–S18"
       }
     ]
   },
@@ -91,6 +115,18 @@ export const PACKS: StickerPack[] = [
         "kind": "coloring",
         "file": "andalusia-coloring",
         "ext": "pdf"
+      },
+      {
+        "kind": "words",
+        "file": "andalusia-words-all",
+        "ext": "pdf",
+        "tag": "S19–S27"
+      },
+      {
+        "kind": "bookmark",
+        "file": "andalusia-bookmarks-all",
+        "ext": "pdf",
+        "tag": "S19–S27"
       }
     ]
   },
@@ -113,6 +149,18 @@ export const PACKS: StickerPack[] = [
         "kind": "coloring",
         "file": "balkans-coloring",
         "ext": "pdf"
+      },
+      {
+        "kind": "words",
+        "file": "balkans-words-all",
+        "ext": "pdf",
+        "tag": "S28–S36"
+      },
+      {
+        "kind": "bookmark",
+        "file": "balkans-bookmarks-all",
+        "ext": "pdf",
+        "tag": "S28–S36"
       }
     ]
   },
@@ -135,6 +183,18 @@ export const PACKS: StickerPack[] = [
         "kind": "coloring",
         "file": "uzbekistan-coloring",
         "ext": "pdf"
+      },
+      {
+        "kind": "words",
+        "file": "uzbekistan-words-all",
+        "ext": "pdf",
+        "tag": "S37–S45"
+      },
+      {
+        "kind": "bookmark",
+        "file": "uzbekistan-bookmarks-all",
+        "ext": "pdf",
+        "tag": "S37–S45"
       }
     ]
   }

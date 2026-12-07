@@ -49,7 +49,7 @@ export default function LexoStickersScreen() {
           <View key={p.id} style={{ marginBottom: spacing.md }}>
             <Text style={{ color: c.text, fontSize: 16, fontWeight: '800', marginBottom: spacing.sm }}>{locale === 'tr' ? p.tr : p.en}</Text>
             <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between' }}>
-              {p.items.map((it) => <ItemCard key={it.file} item={it} label={t[it.kind]} dl={t.download} />)}
+              {p.items.map((it) => <ItemCard key={it.file} item={it} label={it.tag ? `${t[it.kind]} · ${it.tag}` : t[it.kind]} dl={t.download} />)}
             </View>
           </View>
         ))}

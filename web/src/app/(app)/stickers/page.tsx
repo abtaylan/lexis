@@ -50,7 +50,7 @@ export default function StickersPage() {
         <section key={p.id} className="space-y-3">
           <h2 className="text-lg font-extrabold text-gray-900 dark:text-white">{locale === 'tr' ? p.tr : p.en}</h2>
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
-            {p.items.map((it) => <Card key={it.file} item={it} label={t[it.kind]} dl={t.download} />)}
+            {p.items.map((it) => <Card key={it.file} item={it} label={it.tag ? `${t[it.kind]} · ${it.tag}` : t[it.kind]} dl={t.download} />)}
           </div>
         </section>
       ))}
