@@ -94,6 +94,8 @@ C = [
     person("Bahodir", "Cinici (mozaik ustasi), Semerkant (S39 yerel dost; mavi boya lekeli elleri)", "S39", skin="b", body="#3f6f9a", hair="#3a2a22", hairStyle="short", extra=("mustache", "eyebrows"), head="doppi", headColor="#1f2f66", apron="#d8c9a8"),
     person("Madina", "Bahodir'in kizi, ~12 yas, iki uzun orgu (S39 yerel dost)", "S39", skin="b", kid=True, body="#e0a030", hair="#2a1f1c", hairStyle="braids"),
     person("Kamola", "Astronomi ogretmeni, Semerkant (S40 yerel dost; kisa gri sac, mavi ceket, omzunda kucuk teleskop)", "S40", skin="b", body="#3f6f9a", hair="#9a9a9a", hairStyle="short"),
+    person("Jasur", "Kagit ustasi, Konigil (S41 yerel dost; gri onluk)", "S41", skin="b", body="#7a8a6a", hair="#4a3a30", hairStyle="short", extra=("mustache", "eyebrows"), head="doppi", headColor="#1f2f66", apron="#9a9a9a"),
+    person("Sevara", "Jasur'un kizi, ~15 yas, kagit atolyesi (S41 yerel dost)", "S41", skin="b", kid=True, body="#2f7f8a", hair="#2a1f1c", hairStyle="braids"),
 ]
 
 (OUT / "karakterler").mkdir(exist_ok=True)

@@ -62,3 +62,9 @@ Moğol akını, Timur seferleri ve fetih tarihçesi; Uluğ Bey'in sonu; Sovyet d
 - **Âlim sayısı:** "yaklaşık altmış" yaygın söylenir; kaynaklarda 60–70 aralığı geçer (kesin değil). Yay üzerindeki ışık deliği/ölçek işleyişi "tarihçiler inanıyor" diye yumuşatıldı.
 - **El-Kâşî:** 1424 "Çevre Üzerine Risale", pi 16 ondalık (MacTutor, Britannica). Altmışlık sistemle çalışması doğru; Uluğ Bey'in övgüsü genel ifadeyle verildi.
 - **Doğrulanmadı / dikkat:** Uluğ Bey'in gençken ziyaret ettiği "başka ülkedeki rasathane" adı verilmedi. Ay krateri "Ulugh Beg" gerçek (IAU adı). Gur-i Emir ve Şah-ı Zinde kullanılmadı (sonraki sezon adayı).
+
+## S41 Semerkant III — kaynak kontrolü (7 Aralık 2026, web)
+- **Semerkant kâğıdı:** 8. yy'da başladığı (Wikipedia, UNESCO, Advantour); Çinli ustalardan öğrenildiği "iyi bilinen hikâye/efsane" (tarihçiler ayrıntıda anlaşmıyor) → metinde hedge'li, savaş/esir anlatısı çıkarıldı. Dut kabuğu, su çarkı ile çalışan çekiç, agat taşıyla cilalama; 19. yy'da unutuldu, 1990'larda Konigil Meros'ta canlandırıldı (Orexca, Phys.org). Kurgusal usta Jasur gerçek kişi değildir; "yüzlerce değirmen" (IWPR: 400) "hikâyeye göre" diye yumuşatıldı.
+- **Bibi Hanım Camii:** 1399–1404 (UW Silk Road, Orexca); 1897 depremi portal çöküşü (Wikipedia); 20. yy restorasyon. "Kraliçe sürprizi" hikâyesi doğrulanamaz olarak işaretlendi. Fil/sefer bilgisi KULLANILMADI. Taş kitap sehpası "kitap için dev taş sehpa" diye anıldı (Kur'an adı verilmedi).
+- **Şah-ı Zinde:** "yaşayan kral" adı; 11.–15. yy katmanları, ~40 basamak (Orexca; diğer kaynaklarda 36–40 aralığı geçer → "yaklaşık kırk"). Kusam bin Abbas ve şehadet anlatısı ANLATILMADI; yalnızca dıştan, ziyaretçi kuralları (eşarp, sessizlik, küçük odalara girilmez). Kobalt mavisi ve sır teknikleri genel bilgi.
+- **Ayrıntı doğrulanmadı:** Şah-ı Zinde'deki kitabelerin içeriği ("dua ya da şiir, bazıları ustanın adı") genel ifade.
