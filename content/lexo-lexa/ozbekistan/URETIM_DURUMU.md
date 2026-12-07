@@ -33,4 +33,5 @@ Kural (Behçet, 6 Aralık 2026): Endülüs'ün sistemdeki hâli örnek alınır.
 9. **Kapak:** `ozbekistan.svg` geçici; kesin kapak (ipek, yıldız, Registan/Hive silüeti) çizim aşamasında.
 
 ## Açık kararlar (Behçet; önerilenler geçerli)
-SERI_BELGESI.md §9 maddeleri. Hikâye 4'ün S36E10'u yazılınca S37E1 ile eşlenecek: S37E1 "Mostar'dan bir hafta sonra postacı ipek sarılı paketi getirir" kurgusuyla yazıldı (Dede notu; paket Taşkent'ten gelir).
+SERI_BELGESI.md §9 maddeleri. Hikâye 4'ün S36E10'u yazılınca S37E1 ile eşlenecek: S37E1 7 Aralık'ta S36E10 ile uyumlandı (paket Mostar'da Dede'den alınır, bir hafta sonra evde açılır; ipek koyu mavi-pembe-altın).
+- 7 Aralık 2026: rozetler Supabase'e uygulandı (migration 140, lexo_season_28–45 = 18 satır; 141 kapsandığı için gereksiz). STORIES backend'de 5 hikâye olarak zaten var.

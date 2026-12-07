@@ -47,7 +47,7 @@ Referans: `content/lexo-lexa/endulus/`, `kutsal-yolculuk/`, `kitap/`.
 7. Yayın: Hikâye 3–5 birlikte; OTA staging → test → `eas-promote-production.yml`; Railway ve Vercel deploy.
 
 ## 6. Sıradaki adımlar
-1. TÜM METİN BİTTİ (S37–S45: EN+TR+json, 0 uyarı, TAMAM). S45: Aziz ve Laylo, el-Harezmi (algebra/algoritma), el-Biruni, Pehlivan Mahmud (dıştan), dört defter, Dede, boş beyaz defter. Sıradaki işler, zamanı gelince: ses (EN edge-tts, TR vidIQ Derya), DB yükleme, oyun kelimeleri `--yaz`, STORIES ve rozetler (migration 140), landing/video sekmeleri, final kapak. (S37E1 Balkan S36E10 ile uyumlandı: paket Mostar'da Dede'den alınır, evde açılır; ipek koyu mavi-pembe-altın.)
+1. TÜM METİN BİTTİ (S37–S45: EN+TR+json, 0 uyarı, TAMAM). S45: Aziz ve Laylo, el-Harezmi (algebra/algoritma), el-Biruni, Pehlivan Mahmud (dıştan), dört defter, Dede, boş beyaz defter. Sıradaki işler, zamanı gelince: ses (EN edge-tts, TR vidIQ Derya), DB yükleme, oyun kelimeleri `--yaz`, landing/video sekmeleri, final kapak. (S37E1 Balkan S36E10 ile uyumlandı: paket Mostar'da Dede'den alınır, evde açılır; ipek koyu mavi-pembe-altın.)
 2. Her sezondan önce DOGRULAMA_LISTESI.md'deki ilgili "doğrulanacak" maddeleri web'den kontrol et ve kaydet (S37 için yapıldı).
 3. Her sezonda karakter SVG'lerine yeni yerel dostları ekle (`gorseller/karakterler_uret.py`), kelime tekrarı uyarısı 0 olana kadar düzelt, hassasiyet listesini (SERI_BELGESI §8) işaretle.
 4. Balkan S36E10 yazılınca S37E1 geçişini eşle; Behçet kararları (§4) önerilenlerle sürer.
