@@ -239,6 +239,7 @@ export default function AppTabsLayout() {
       <Tabs.Screen name="word-cards" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="lexo-games" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="lexo-roadmap" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="lexo-stickers" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="lexo-daily" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="lexo-treasure" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="lexo-kitchen" options={{ href: null, headerShown: false }} />

@@ -16,6 +16,7 @@ import { useLocale, type Locale } from '@/lib/i18n';
 import { WORD_CARDS_NAV_LABEL } from '@/lib/wordCardsLocale';
 import { XPBar } from '@/components/layout/XPBar';
 import { ThemeSwitch } from '@/components/ui';
+import { stickerT } from '@/lib/stickerPacks';
 
 // Merkezi i18n.tsx sözlüğüne dokunmadan yerel çeviri (forgot-password/reset-password/
 // verify-otp sayfalarında kullanılan güvenli desenle aynı yaklaşım).
@@ -307,7 +308,7 @@ const NAV_GROUP_HREFS: Record<string, string[]> = {
   learn: ['/words', '/word-cards', '/flashcards', '/quiz', '/game', '/image-scan', '/roleplay'],
   exam: ['/exam-prep', '/roadmap', '/study-notes', '/schedule'],
   social: ['/duels', '/league', '/quests', '/friends'],
-  lexo: ['/lexo-lexa', '/digital-book', '/lexo-games'],
+  lexo: ['/lexo-lexa', '/digital-book', '/lexo-games', '/stickers'],
   progress: ['/report', '/stats', '/rewards'],
   account: ['/profile', '/organizations'],
 };
@@ -401,6 +402,7 @@ export function Sidebar() {
         { href: '/lexo-lexa', label: LEXO_CARTOON_LABEL[locale], icon: Clapperboard },
         { href: '/digital-book', label: LEXO_BOOK_LABEL[locale], icon: BookMarked },
         { href: '/lexo-games', label: LEXO_GAMES_LABEL[locale], icon: Gamepad2 },
+        { href: '/stickers', label: stickerT(locale).title, icon: Printer },
       ],
     },
     {

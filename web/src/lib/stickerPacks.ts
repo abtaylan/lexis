@@ -1,0 +1,363 @@
+// Sticker & Atölye (7 Aralık 2026): yazdırılabilir sticker, ayraç, kart, boyama ve duvar kâğıtları.
+// Dosyalar web/public/stickers/ altında; "<file>.jpg" önizleme, "<file>.<ext>" indirilen dosya.
+// Yeni paket eklemek için: dosyaları web/public/stickers/'a koy, PACKS'e satır ekle (mobil kopyası: mobile/src/constants/stickerPacks.ts).
+export type StickerKind = 'sticker' | 'words' | 'bookmark' | 'cards' | 'coloring' | 'stamps' | 'mosques' | 'wallpaper';
+export interface StickerItem { kind: StickerKind; file: string; ext: 'pdf' | 'jpg' }
+export interface StickerPack { id: string; en: string; tr: string; items: StickerItem[] }
+
+export const STICKER_BASE_URL = 'https://lexiswords.com/stickers';
+
+export const PACKS: StickerPack[] = [
+  {
+    "id": "pirate",
+    "en": "Pirate Crew",
+    "tr": "Korsan Mürettebatı",
+    "items": [
+      {
+        "kind": "sticker",
+        "file": "pirate-sticker-1",
+        "ext": "pdf"
+      },
+      {
+        "kind": "words",
+        "file": "pirate-words",
+        "ext": "pdf"
+      },
+      {
+        "kind": "bookmark",
+        "file": "pirate-bookmark",
+        "ext": "pdf"
+      },
+      {
+        "kind": "cards",
+        "file": "pirate-cards",
+        "ext": "pdf"
+      },
+      {
+        "kind": "coloring",
+        "file": "pirate-coloring",
+        "ext": "pdf"
+      }
+    ]
+  },
+  {
+    "id": "holy",
+    "en": "Holy Lands: Olive Branch Road",
+    "tr": "Kutsal Topraklar'da: Zeytin Dallarının Yolu",
+    "items": [
+      {
+        "kind": "sticker",
+        "file": "holy-sticker",
+        "ext": "pdf"
+      },
+      {
+        "kind": "mosques",
+        "file": "holy-mosques",
+        "ext": "pdf"
+      },
+      {
+        "kind": "stamps",
+        "file": "holy-stamps",
+        "ext": "pdf"
+      },
+      {
+        "kind": "bookmark",
+        "file": "holy-bookmark",
+        "ext": "pdf"
+      },
+      {
+        "kind": "coloring",
+        "file": "holy-coloring",
+        "ext": "pdf"
+      }
+    ]
+  },
+  {
+    "id": "andalusia",
+    "en": "Andalusia",
+    "tr": "Endülüs'te",
+    "items": [
+      {
+        "kind": "sticker",
+        "file": "andalusia-sticker",
+        "ext": "pdf"
+      },
+      {
+        "kind": "bookmark",
+        "file": "andalusia-bookmark",
+        "ext": "pdf"
+      },
+      {
+        "kind": "coloring",
+        "file": "andalusia-coloring",
+        "ext": "pdf"
+      }
+    ]
+  },
+  {
+    "id": "balkans",
+    "en": "Balkans",
+    "tr": "Balkanlar",
+    "items": [
+      {
+        "kind": "sticker",
+        "file": "balkans-sticker",
+        "ext": "pdf"
+      },
+      {
+        "kind": "bookmark",
+        "file": "balkans-bookmark",
+        "ext": "pdf"
+      },
+      {
+        "kind": "coloring",
+        "file": "balkans-coloring",
+        "ext": "pdf"
+      }
+    ]
+  },
+  {
+    "id": "uzbekistan",
+    "en": "Uzbekistan",
+    "tr": "Özbekistan",
+    "items": [
+      {
+        "kind": "sticker",
+        "file": "uzbekistan-sticker",
+        "ext": "pdf"
+      },
+      {
+        "kind": "bookmark",
+        "file": "uzbekistan-bookmark",
+        "ext": "pdf"
+      },
+      {
+        "kind": "coloring",
+        "file": "uzbekistan-coloring",
+        "ext": "pdf"
+      }
+    ]
+  }
+];
+
+export const WALLPAPERS: StickerItem[] = [
+  {
+    "kind": "wallpaper",
+    "file": "wallpaper-lexo",
+    "ext": "jpg"
+  },
+  {
+    "kind": "wallpaper",
+    "file": "wallpaper-lexa",
+    "ext": "jpg"
+  },
+  {
+    "kind": "wallpaper",
+    "file": "wallpaper-lexo-lexa",
+    "ext": "jpg"
+  }
+];
+
+export const STICKER_STRINGS: Record<string, Record<string, string>> = {
+  "title": {
+    "tr": "Sticker & Atölye",
+    "en": "Stickers & Crafts",
+    "ko": "스티커 & 공작",
+    "zh": "贴纸与手工",
+    "nl": "Stickers & Knutselen",
+    "ar": "ملصقات وأشغال",
+    "ru": "Стикеры и поделки",
+    "de": "Sticker & Basteln",
+    "fr": "Stickers & Bricolage",
+    "es": "Stickers y manualidades",
+    "it": "Sticker e Laboratorio",
+    "ja": "ステッカー＆工作",
+    "pt": "Adesivos e Artesanato"
+  },
+  "sub": {
+    "tr": "Çıktı al, kes, boya, topla!",
+    "en": "Print, cut, color, collect!",
+    "ko": "인쇄하고, 오리고, 색칠하고, 모아요!",
+    "zh": "打印、剪裁、涂色、收集！",
+    "nl": "Print, knip, kleur, verzamel!",
+    "ar": "اطبع، قص، لوّن، واجمع!",
+    "ru": "Распечатай, вырежи, раскрась, собирай!",
+    "de": "Drucken, ausschneiden, ausmalen, sammeln!",
+    "fr": "Imprime, découpe, colorie, collectionne !",
+    "es": "¡Imprime, recorta, colorea y colecciona!",
+    "it": "Stampa, ritaglia, colora, colleziona!",
+    "ja": "印刷して、切って、塗って、集めよう！",
+    "pt": "Imprima, recorte, pinte, colecione!"
+  },
+  "download": {
+    "tr": "İndir",
+    "en": "Download",
+    "ko": "다운로드",
+    "zh": "下载",
+    "nl": "Downloaden",
+    "ar": "تنزيل",
+    "ru": "Скачать",
+    "de": "Herunterladen",
+    "fr": "Télécharger",
+    "es": "Descargar",
+    "it": "Scarica",
+    "ja": "ダウンロード",
+    "pt": "Baixar"
+  },
+  "tip": {
+    "tr": "A4 kâğıda, gerçek boyut (%100) ayarıyla yazdır.",
+    "en": "Print on A4 paper at 100% scale.",
+    "ko": "A4 용지에 100% 배율로 인쇄하세요.",
+    "zh": "请以 100% 比例打印在 A4 纸上。",
+    "nl": "Print op A4-papier op 100% schaal.",
+    "ar": "اطبع على ورق A4 بمقياس 100٪.",
+    "ru": "Печатай на A4 в масштабе 100%.",
+    "de": "Auf A4 mit 100 % Skalierung drucken.",
+    "fr": "Imprime sur du papier A4 à 100 %.",
+    "es": "Imprime en papel A4 al 100 % de escala.",
+    "it": "Stampa su carta A4 al 100%.",
+    "ja": "A4用紙に100％の倍率で印刷してください。",
+    "pt": "Imprima em papel A4 em escala de 100%."
+  },
+  "sticker": {
+    "tr": "Sticker sayfası",
+    "en": "Sticker sheet",
+    "ko": "스티커 시트",
+    "zh": "贴纸页",
+    "nl": "Stickervel",
+    "ar": "ورقة ملصقات",
+    "ru": "Лист стикеров",
+    "de": "Stickerbogen",
+    "fr": "Planche de stickers",
+    "es": "Hoja de stickers",
+    "it": "Foglio di sticker",
+    "ja": "ステッカーシート",
+    "pt": "Cartela de adesivos"
+  },
+  "words": {
+    "tr": "Kelime rozetleri",
+    "en": "Word badges",
+    "ko": "단어 배지",
+    "zh": "单词徽章",
+    "nl": "Woordbadges",
+    "ar": "شارات الكلمات",
+    "ru": "Значки слов",
+    "de": "Wort-Abzeichen",
+    "fr": "Badges de mots",
+    "es": "Insignias de palabras",
+    "it": "Badge delle parole",
+    "ja": "単語バッジ",
+    "pt": "Distintivos de palavras"
+  },
+  "bookmark": {
+    "tr": "Kitap ayracı",
+    "en": "Bookmarks",
+    "ko": "책갈피",
+    "zh": "书签",
+    "nl": "Boekenleggers",
+    "ar": "فواصل كتب",
+    "ru": "Закладки",
+    "de": "Lesezeichen",
+    "fr": "Marque-pages",
+    "es": "Marcapáginas",
+    "it": "Segnalibri",
+    "ja": "しおり",
+    "pt": "Marcadores de página"
+  },
+  "cards": {
+    "tr": "Koleksiyon kartları",
+    "en": "Collector cards",
+    "ko": "수집 카드",
+    "zh": "收藏卡",
+    "nl": "Verzamelkaarten",
+    "ar": "بطاقات للجمع",
+    "ru": "Коллекционные карточки",
+    "de": "Sammelkarten",
+    "fr": "Cartes à collectionner",
+    "es": "Cartas coleccionables",
+    "it": "Carte da collezione",
+    "ja": "コレクションカード",
+    "pt": "Cartas colecionáveis"
+  },
+  "coloring": {
+    "tr": "Boyama sayfası",
+    "en": "Coloring page",
+    "ko": "색칠 공부",
+    "zh": "涂色页",
+    "nl": "Kleurplaat",
+    "ar": "صفحة تلوين",
+    "ru": "Раскраска",
+    "de": "Ausmalbild",
+    "fr": "Coloriage",
+    "es": "Página para colorear",
+    "it": "Pagina da colorare",
+    "ja": "ぬりえ",
+    "pt": "Página para colorir"
+  },
+  "stamps": {
+    "tr": "Yolculuk damgaları",
+    "en": "Journey stamps",
+    "ko": "여행 도장",
+    "zh": "旅行印章",
+    "nl": "Reisstempels",
+    "ar": "أختام الرحلة",
+    "ru": "Штампы путешествия",
+    "de": "Reisestempel",
+    "fr": "Tampons de voyage",
+    "es": "Sellos del viaje",
+    "it": "Timbri del viaggio",
+    "ja": "旅のスタンプ",
+    "pt": "Carimbos da jornada"
+  },
+  "mosques": {
+    "tr": "Mescitler & kutsal yerler",
+    "en": "Mosques & holy places",
+    "ko": "모스크와 성지",
+    "zh": "清真寺与圣地",
+    "nl": "Moskeeën & heilige plaatsen",
+    "ar": "المساجد والأماكن المقدسة",
+    "ru": "Мечети и святые места",
+    "de": "Moscheen & heilige Orte",
+    "fr": "Mosquées et lieux saints",
+    "es": "Mezquitas y lugares santos",
+    "it": "Moschee e luoghi santi",
+    "ja": "モスクと聖地",
+    "pt": "Mesquitas e lugares sagrados"
+  },
+  "wallpaper": {
+    "tr": "Telefon duvar kâğıdı",
+    "en": "Phone wallpaper",
+    "ko": "휴대폰 배경화면",
+    "zh": "手机壁纸",
+    "nl": "Telefoonachtergrond",
+    "ar": "خلفية الهاتف",
+    "ru": "Обои для телефона",
+    "de": "Handy-Hintergrund",
+    "fr": "Fond d'écran",
+    "es": "Fondo de pantalla",
+    "it": "Sfondo per telefono",
+    "ja": "スマホ壁紙",
+    "pt": "Papel de parede"
+  },
+  "wallpapers": {
+    "tr": "Duvar kâğıtları",
+    "en": "Wallpapers",
+    "ko": "배경화면",
+    "zh": "壁纸",
+    "nl": "Achtergronden",
+    "ar": "خلفيات",
+    "ru": "Обои",
+    "de": "Hintergründe",
+    "fr": "Fonds d'écran",
+    "es": "Fondos de pantalla",
+    "it": "Sfondi",
+    "ja": "壁紙",
+    "pt": "Papéis de parede"
+  }
+};
+
+export function stickerT(locale: string) {
+  const out: Record<string, string> = {};
+  for (const k of Object.keys(STICKER_STRINGS)) out[k] = STICKER_STRINGS[k][locale] ?? STICKER_STRINGS[k].en;
+  return out;
+}
