@@ -89,6 +89,14 @@ export const SERIES: SeriesMeta[] = [
     mascot: false,
     cover: '/book-covers/balkanlar.svg',
   },
+  {
+    slug: 'ozbekistan',
+    title: { tr: 'Özbekistan\'da: İpeğin ve Yıldızların Yolu', en: 'Uzbekistan: The Road of Silk and Stars' },
+    tagline: { tr: 'Taşkent · Fergana · Semerkant · Buhara · Hive', en: 'Tashkent · Fergana · Samarkand · Bukhara · Khiva' },
+    gradient: 'from-blue-900 via-indigo-700 to-amber-500',
+    mascot: false,
+    cover: '/book-covers/ozbekistan.svg',
+  },
 ];
 
 export const T = {

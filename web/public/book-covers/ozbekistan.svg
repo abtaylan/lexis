@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 520" width="360" height="520" role="img" aria-label="Özbekistan'da: İpeğin ve Yıldızların Yolu — Lexo ve Lexa">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e1c3a"/><stop offset=".6" stop-color="#2a4a8f"/><stop offset="1" stop-color="#e8b86a"/></linearGradient>
+    <linearGradient id="silk" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c8423f"/><stop offset=".5" stop-color="#f2c14e"/><stop offset="1" stop-color="#2a8fb0"/></linearGradient>
+    <pattern id="tile" width="24" height="24" patternUnits="userSpaceOnUse"><rect width="24" height="24" fill="#1f6f8f"/><path d="M12 2 L22 12 L12 22 L2 12Z" fill="none" stroke="#f6e7b8" stroke-width="2"/><circle cx="12" cy="12" r="3" fill="#f6e7b8"/></pattern>
+  </defs>
+  <rect width="360" height="520" rx="18" fill="url(#sky)"/>
+  <g fill="#fff4cf">
+    <circle cx="60" cy="170" r="2.5"/><circle cx="120" cy="150" r="2"/><circle cx="196" cy="168" r="3"/><circle cx="300" cy="150" r="2.5"/><circle cx="330" cy="200" r="2"/><circle cx="40" cy="220" r="2"/>
+    <path d="M262 176 l4 10 l11 1 l-8 7 l3 11 l-10 -6 l-10 6 l3 -11 l-8 -7 l11 -1Z"/>
+  </g>
+  <g stroke="#2b2230" stroke-width="3">
+    <path d="M0 340 Q90 310 180 336 Q270 360 360 322 V520 H0Z" fill="#c99a52"/>
+    <path d="M60 420 V300 H150 V420Z" fill="#e6c88a"/>
+    <path d="M70 300 Q105 240 140 300Z" fill="#2a8fb0"/>
+    <path d="M86 420 V332 Q105 312 124 332 V420Z" fill="#3a2a22"/>
+    <rect x="176" y="260" width="28" height="160" fill="#e6c88a"/><path d="M176 260 H204 L198 244 H182Z" fill="#2a8fb0"/>
+    <path d="M224 420 V312 H300 V420Z" fill="#e6c88a"/><path d="M230 312 Q262 262 294 312Z" fill="#2a8fb0"/>
+    <path d="M246 420 V338 Q262 322 278 338 V420Z" fill="#3a2a22"/>
+    <rect x="0" y="420" width="360" height="100" fill="url(#tile)"/>
+  </g>
+  <path d="M-10 452 C60 410 120 490 190 450 S300 410 370 448" fill="none" stroke="url(#silk)" stroke-width="22" stroke-linecap="round"/>
+  <g transform="translate(180 470) rotate(-5)"><rect x="-36" y="-24" width="72" height="48" rx="6" fill="#1f2f66" stroke="#2b2230" stroke-width="3"/><circle cx="-16" cy="-8" r="2" fill="#fff4cf"/><circle cx="6" cy="-14" r="1.6" fill="#fff4cf"/><circle cx="22" cy="-4" r="2" fill="#fff4cf"/><rect x="-36" y="4" width="72" height="8" fill="#f2c14e"/><text x="0" y="20" font-family="Georgia,serif" font-size="8" fill="#f6e7b8" text-anchor="middle">Silk and Stars</text></g>
+  <rect x="26" y="26" width="308" height="112" rx="14" fill="#0a1430" opacity=".8"/>
+  <text x="180" y="64" font-family="Georgia,serif" font-weight="700" font-size="30" fill="#fff4cf" text-anchor="middle">Özbekistan'da</text>
+  <text x="180" y="98" font-family="Georgia,serif" font-size="19" fill="#f6d28a" text-anchor="middle">İpeğin ve Yıldızların Yolu</text>
+  <text x="180" y="124" font-family="Arial,sans-serif" font-size="13" letter-spacing="3" fill="#cfe3ff" text-anchor="middle">LEXO &amp; LEXA</text>
+</svg>

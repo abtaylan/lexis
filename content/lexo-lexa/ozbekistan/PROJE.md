@@ -5,8 +5,9 @@ Bu dosya yeni sohbetlerde devam etmek için devir belgesidir. Yeni sohbete şunu
 ## 1. Durum (6 Aralık 2026)
 - Repo: `C:\Users\ytt\OneDrive\Masaüstü\PROJELER\lexis\lexis` (GitHub `abtaylan/lexis`), klasör: `content/lexo-lexa/ozbekistan/`.
 - HAZIR (commit 41c5ea5, pushlandı): `SERI_BELGESI.md`, `SEZON_PLANI.md` (9 sezon × 10 bölüm başlık/olay + Ek A Türk devletleri izleri), `DOGRULAMA_LISTESI.md`.
-- YOK: hiçbir `season-NN.txt` / `.tr.txt` yazılmadı; backend/mobil/web entegrasyonu yapılmadı.
-- Hikâye 4 (Balkanlar) bitmeden Hikâye 5 yazımı başlamaz (S36E10 geçişi Balkan finaline bağlı). Canlıya çıkış: Hikâye 3, 4 ve 5 birlikte, hepsi bitince.
+- HAZIR (6 Aralık 2026, gece, henüz commit edilmediyse commitlenecek): `season-37.txt/.tr.txt/.json/.tr.json` (S37 Taşkent tam), üretim betikleri (`build_tr.py`, `tr_check.py`, `ses_uret_ozbekistan.py`, `yukle_ozbekistan.py`, `oyun_icerik_ozbekistan.py`), `KARAKTER_TASARIM.md`, `SES_VE_ALTYAZI_PLANI.md`, `URETIM_DURUMU.md`, karakter SVG'leri, kapak `web/public/book-covers/ozbekistan.svg`, backend `STORIES` (4. ve 5. hikâye), migration 140, Dijital Kitap vitrin kartı. Ayrıntı: URETIM_DURUMU.md.
+- YOK: S38–S45 metinleri; ses/video/oyun yazımı (zamanı gelince); Lexo & Lexa video ekranı/landing sekmeleri.
+- Yazım kuralı değişti (Behçet, 6 Aralık 2026): Hikâye 5 metni (EN+TR) Hikâye 4 beklemeden yazılır; ses/video/oyun "zamanı gelince". S37E1, Balkan finali (S36E10) kesinleşince gerekirse uyarlanır. Canlıya çıkış: Hikâye 3, 4 ve 5 birlikte.
 
 ## 2. Özet
 Mostar'daki Balkan finalinde (S36E10) Dede'den ipek sarılı bir paket gelir; içinde dördüncü defter *The Book of Silk and Stars*. Lexo ve Lexa Taşkent'ten başlayıp Fergana Vadisi, Semerkant, Buhara ve Hive'de ipeğin, kâğıdın, yıldızların ve bilginin izini sürer; final Hive/Harezm'de (algebra, algoritma, Harezmi). Çatı sembolleri: ipek (zanaat, sabır) ve yıldız (bilgi). Her sezonda en az bir ipek ve bir yıldız bölümü.
@@ -46,15 +47,17 @@ Referans: `content/lexo-lexa/endulus/`, `kutsal-yolculuk/`, `kitap/`.
 7. Yayın: Hikâye 3–5 birlikte; OTA staging → test → `eas-promote-production.yml`; Railway ve Vercel deploy.
 
 ## 6. Sıradaki adımlar
-**Güncelleme (6 Aralık 2026, gece):** S37 Taşkent kaynak kontrolü yapıldı → `DOGRULAMA_LISTESI.md` sonundaki "S37 Taşkent — kaynak kontrolü" bölümü (ekmek, Çorsu, metro, Kükeldaş, Hazreti İmam). Yazım hâlâ BEKLİYOR: Hikâye 4'ten yalnızca `balkanlar/season-28.txt` var; S36E10 yazılmadan S37 başlamaz. Kalan: "doppi" doğrulaması. §4 kararları için önerilen seçenekler geçerli (Behçet itiraz etmedi).
+1. S39 Semerkant (A2+/B1) yaz (S38 tamam: EN+TR+json, 0 uyarı): EN+TR (`season-39.txt`, `season-39.tr.txt`), sonra `python ..\kitap\build_book.py season-39.txt`, `python tr_check.py 39`, `python build_tr.py 39`. Her sezonda aynı döngü; sonra S40…S45.
+2. Her sezondan önce DOGRULAMA_LISTESI.md'deki ilgili "doğrulanacak" maddeleri web'den kontrol et ve kaydet (S37 için yapıldı).
+3. Her sezonda karakter SVG'lerine yeni yerel dostları ekle (`gorseller/karakterler_uret.py`), kelime tekrarı uyarısı 0 olana kadar düzelt, hassasiyet listesini (SERI_BELGESI §8) işaretle.
+4. Balkan S36E10 yazılınca S37E1 geçişini eşle; Behçet kararları (§4) önerilenlerle sürer.
+5. Zamanı gelince: ses, yükleme, oyun, video, okuyucu sahneleri (URETIM_DURUMU.md).
 
-1. Hikâye 4 finali netleşince S36E10 (paket) metnini S37E1 ile eşle.
-2. Karar maddelerini netleştir (§4).
-3. S37 Taşkent için kaynak kontrolü (Kükeldaş, Hazreti İmam külliyesi, metro, Çorsu) ve yerel kelime doğrulaması ("non", "doppi" vb.).
-4. S37'yi yaz (10 bölüm EN + TR, A2), sonra sırayla S38…S45; her sezondan sonra hizalama/kelime kontrolü ve git komutları.
-5. Hassasiyet kontrol listesi (SERI_BELGESI.md §8) her sezonda işaretlenir.
+**S37 notları:** E7 başlığı planda "The School with Blue Doors" idi; kapı rengi doğrulanamadığı için "The Big Old School" oldu. Metro bölümü Kosmonavtlar istasyonunda (yıldız teması). Doppi: dört köşeli nakışlı takke, hediye olarak E2'de; Zeytin'e küçüğü E10'da. E9'da yalnızca "çok eski bir kitap" dili.
 
 ## 7. Çalışma notları
 - Behçet Türkçe konuşur; tam dosya yolları, PowerShell git komutları; onay sormadan ilerle; yeni büyük iş yeni sohbette.
 - Endülüs ve Balkan yazımı ayrı sohbetlerde; aynı dosyalara dokunma.
-- Son commit: 41c5ea5.
+- Son commit: bkz. `git log -- content/lexo-lexa/ozbekistan`.
+
+**S38 notları:** Fergana: E1 tren/tünel, E2 ipek böceği (Zulfiya, Margilan), E3 atölye (kozayı kaynatma, bitkisel boya, tezgâh), E4 ikat (önce boya sonra dokuma), E5 Rişton kili/çömlekçi çarkı/fırın (Anvar), E6 mavi sırlı tabak (ishkor = yabani bitki külü; marka adı yok), E7 Kokand Cami (Cuma) Camii: ahşap sütunlar, cami kuralı, E8 Hudayar Han Sarayı (yedi avlu, 100+ oda, bugün müze; taht orada olmadığı için işlenmedi), E9 pilav (aile içi "en yaşlı başlar" kuralı yalnızca bu aile için), E10 sayfa "Sabır, bir ipliği kumaş yapar" + ipucu: mavi çini + yıldızlara bakan kubbe (Semerkant). Yerel dostlar Zulfiya ve Anvar karakter listesine eklendi.

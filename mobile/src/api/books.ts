@@ -77,6 +77,13 @@ export const SERIES: SeriesMeta[] = [
     colors: ['#0284C7', '#10B981'],
     mascot: false,
   },
+  {
+    slug: 'ozbekistan',
+    title: { tr: 'Özbekistan\'da: İpeğin ve Yıldızların Yolu', en: 'Uzbekistan: The Road of Silk and Stars' },
+    tagline: { tr: 'Taşkent · Fergana · Semerkant · Buhara · Hive', en: 'Tashkent · Fergana · Samarkand · Bukhara · Khiva' },
+    colors: ['#1E3A8A', '#F59E0B'],
+    mascot: false,
+  },
 ];
 
 export const BOOK_STRINGS = {
