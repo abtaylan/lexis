@@ -9,7 +9,7 @@ T = {  # baslik parcalari: kisim adi, sezon/kisim etiketi, "<dil> ogren"
  'en': ('High Seas', 'Season 1, Part 1 (Episodes 1–5)', 'Learn English with Lexo & Lexa'),
  'es': ('Alta mar', 'Temporada 1, Parte 1 (Episodios 1–5)', 'Aprende español con Lexo & Lexa'),
  'de': ('Auf hoher See', 'Staffel 1, Teil 1 (Folgen 1–5)', 'Deutsch lernen mit Lexo & Lexa'),
- 'fr': ('En haute mer', 'Saison 1, Partie 1 (Épisodes 1–5)', 'Apprendre le français avec Lexo & Lexa'),
+ 'fr': ('En haute mer', 'Saison 1, Partie 1 (Ép. 1–5)', 'Apprendre le français avec Lexo & Lexa'),
  'it': ('Alto mare', 'Stagione 1, Parte 1 (Episodi 1–5)', "Impara l'italiano con Lexo & Lexa"),
  'pt': ('Alto-mar', 'Temporada 1, Parte 1 (Episódios 1–5)', 'Aprenda português com Lexo & Lexa'),
  'ru': ('В открытом море', 'Сезон 1, часть 1 (серии 1–5)', 'Учим русский с Lexo & Lexa'),
