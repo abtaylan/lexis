@@ -48,6 +48,7 @@ def main():
     ap.add_argument("--sezon", type=int, nargs="*", default=list(range(37, 46)))
     ap.add_argument("--yayinla", action="store_true")
     ap.add_argument("--ses-yok", action="store_true")
+    ap.add_argument("--tr-ses", action="store_true", help="TR seslendirmeyi de yukle (varsayilan: yuklenmez, TR yalniz metin)")
     a = ap.parse_args()
     if not URL or not KEY:
         sys.exit("SUPABASE_URL ve SUPABASE_SERVICE_KEY ortam degiskenleri gerekli.")
@@ -78,7 +79,11 @@ def main():
                    "words": c["words"], "paragraphs": c["paragraphs"], "quiz": c["quiz"],
                    "stats": c["stats"], "level": c["level"], **({"is_published": True} if a.yayinla else {}),
                    "title_tr": t["title"], "paragraphs_tr": t["paragraphs"], "words_tr": t["words"], "quiz_tr": t["quiz"]}
+            if not a.tr_ses:  # TR yalniz metin: ses alanlarini bosalt (onceki yuklemeyi de temizler)
+                row["audio_path_tr"] = None; row["timeline_tr"] = None; row["audio_duration_ms_tr"] = None
             for lang, sfx in (("en", ""), ("tr", "_tr")):
+                if lang == "tr" and not a.tr_ses:
+                    continue
                 m = meta[lang].get(tag)
                 if not m:
                     continue
