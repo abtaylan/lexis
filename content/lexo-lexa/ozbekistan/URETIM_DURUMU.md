@@ -6,10 +6,10 @@ Kural (Behçet, 6 Aralık 2026): Endülüs'ün sistemdeki hâli örnek alınır.
 | Parça | Dosya / yer | Durum |
 |---|---|---|
 | Plan ve kurallar | `SERI_BELGESI.md`, `SEZON_PLANI.md`, `DOGRULAMA_LISTESI.md`, `KARAKTER_TASARIM.md`, `SES_VE_ALTYAZI_PLANI.md` | tamam |
-| Metin EN + TR (hizalı) | `season-37.txt`, `season-37.tr.txt` | **S37, S38 tamam** (her biri 10 bölüm, 0 uyarı, TAMAM); S39–S45 bekliyor |
-| Kitap JSON (EN, TR) | `season-37.json`, `season-37.tr.json` | S37, S38 üretildi |
+| Metin EN + TR (hizalı) | `season-37.txt`, `season-37.tr.txt` | **S37–S40 tamam** (her biri 10 bölüm, 0 uyarı, TAMAM); S41–S45 bekliyor |
+| Kitap JSON (EN, TR) | `season-37.json`, `season-37.tr.json` | S37–S40 üretildi |
 | Üretim betikleri | `build_tr.py`, `tr_check.py`, `ses_uret_ozbekistan.py`, `yukle_ozbekistan.py`, `oyun_icerik_ozbekistan.py` | hazır (ses/yükleme/oyun yazımı çalıştırılmadı) |
-| Karakterler | `gorseller/karakterler/*.svg` (Dede, Rustam, Dilnoza, Kitap bekçisi, Zulfiya, Anvar), `karakterler.html` | S37 kadrosu hazır; her yeni sezonda `karakterler_uret.py` içindeki `C = [...]` listesine eklenir |
+| Karakterler | `gorseller/karakterler/*.svg` (Dede, Rustam, Dilnoza, Kitap bekçisi, Zulfiya, Anvar, Bahodir, Madina), `karakterler.html` | S37 kadrosu hazır; her yeni sezonda `karakterler_uret.py` içindeki `C = [...]` listesine eklenir |
 | Backend | `backend/app/api/routes/cartoon.py::STORIES`: Hikâye 4 `balkanlar` (S28–36) ve Hikâye 5 `ozbekistan` (S37–45); Hikâye Sırası oyunu yayındaki kitap bölümlerini de sayar | eklendi |
 | Rozetler | `supabase/migrations/140_lexo_story_badges_4_5.sql` (`lexo_season_28..45`) | **yazıldı, Supabase'e henüz uygulanmadı** |
 | Dijital Kitap vitrini | `web/src/lib/bookApi.ts`, `mobile/src/api/books.ts`: Özbekistan kartı; kapak `web/public/book-covers/ozbekistan.svg` (geçici tasarım) | eklendi, DB'de yayında kitap olmadığı için "Yakında" |

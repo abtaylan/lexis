@@ -50,3 +50,15 @@ Moğol akını, Timur seferleri ve fetih tarihçesi; Uluğ Bey'in sonu; Sovyet d
 - **Rişton:** Özbekistan'ın en ünlü ve en eski çömlek merkezlerinden biri; altındaki kırmızımsı-sarı kil işlemeden kullanılabilir; **ishkor** sırı yabani bitki (kyrk-bugin) külünden ve mineral pigmentten; turkuaz/koyu mavi/kahve desenler, süt beyazı zemin; karışım aile sırrı (Wikipedia, Eurasia.travel, Orexca, Euronews). Metin "mavi-turkuaz" ve "bitki külü" ile sınırlı.
 - **Kokand:** Jami (Cuma) Camii 1812–1822 arası Umar Han döneminde; ahşap sütunlu boyalı eyvan (onlarca sütun), ~22 m minare (Wikipedia, Lonely Planet). Hudayar Han Sarayı 1863–1874 (inşa tamamı ~1870), yedi avlu ve 119 oda, çinili cephede Arapça kitabe, bugün yerel tarih müzesi; orijinal tahtı Hermitage'da (bu yüzden tahta değinilmedi). Savaş/Rus fethi/hanın zalimliği gibi konular işlenmedi. "Yüz elli yıldan eski" doğrudur.
 - **Pilav:** Cam bölümdeki "en yaşlı başlar" kuralı yalnızca "bu ailede" diye yazıldı (genel iddia değil). Pilav tarifi (et, soğan, havuç, pirinç; büyük kazan) genel bilgidir.
+
+## S39 Semerkant I — kaynak kontrolü (7 Aralık 2026, web)
+- **Registan:** Üç medrese: Uluğ Bey 1417–1420, Şir-Dor 1619–1636, Tilla-Kari 1646–1660 (Wikipedia, Archnet). Şir-Dor "aslanlı" demek; portalda güneşi sırtında taşıyan iki büyük kedi mozaiği (kaplan/aslan çizgisi tartışmalı, metinde "kimse bilmiyor") (Orexca, Centralasia-travel). Tilla-Kari = "yaldızlı", hem medrese hem cami; ana salon bol yaldızlı. Uluğ Bey medresesinde Uluğ Bey'in bizzat ders verdiği söylenir.
+- **Uluğ Bey:** Rasathane 1424–1429 arası; yıldız kataloğu 1018 yıldız (MacTutor, arXiv 1206.0628). S40'ta kullanılacak; metinde "binden fazla yıldız".
+- **Registan köken bilgisi:** "kum yeri" yaygın açıklama (Farsça reg = kum); ayrıca kaynakla doğrulanmadı. "Haberler yüksek sesle duyurulurdu" ifadesi "birçok kişi söyler" diye yumuşatıldı.
+- **Kullanılmadı / ertelendi:** Semerkant kâğıdı (dut kabuğu, Konigil Meros; 8.–19. yy, 20. yy sonunda canlandırıldı) → S41–S44 için aday bölüm.
+
+## S40 Semerkant II — kaynak kontrolü (7 Aralık 2026, web)
+- **Rasathane:** 1420'lerde Uluğ Bey; 1449'da yıkıldı; 1908'de Vyatkin buldu; yalnızca dev meridyen yayının yeraltı hendeği kalır (yarıçap ≈40 m, hendek ≈10 m); yanında müze (Orexca, Atlas Obscura, Archnet). Yıl uzunluğu ~25 sn doğrulukla (Atlas Obscura). Katalog 1018 yıldız.
+- **Âlim sayısı:** "yaklaşık altmış" yaygın söylenir; kaynaklarda 60–70 aralığı geçer (kesin değil). Yay üzerindeki ışık deliği/ölçek işleyişi "tarihçiler inanıyor" diye yumuşatıldı.
+- **El-Kâşî:** 1424 "Çevre Üzerine Risale", pi 16 ondalık (MacTutor, Britannica). Altmışlık sistemle çalışması doğru; Uluğ Bey'in övgüsü genel ifadeyle verildi.
+- **Doğrulanmadı / dikkat:** Uluğ Bey'in gençken ziyaret ettiği "başka ülkedeki rasathane" adı verilmedi. Ay krateri "Ulugh Beg" gerçek (IAU adı). Gur-i Emir ve Şah-ı Zinde kullanılmadı (sonraki sezon adayı).

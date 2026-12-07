@@ -91,6 +91,9 @@ C = [
  person("Kitap bekcisi", "Kutuphane-muze gorevlisi kadin (adi yok), S37E9", "S37", skin="b", body="#4a6f6a", hair="#3a2a22", hairStyle="short", head="scarf", headColor="#e8e0cf"),
     person("Zulfiya", "Ipek ustasi, Margilan (S38 yerel dost)", "S38", skin="b", body="#b8326a", hair="#2a1f1c", hairStyle="braids", head="scarf", headColor="#f2c14e"),
     person("Anvar", "Comlekci, Rishtan (S38 yerel dost; kirmizi toz)", "S38", skin="b", body="#a85a3c", hair="#3a2a22", hairStyle="short", extra=("mustache", "eyebrows"), head="doppi", headColor="#1f4f9a", apron="#c9a77a"),
+    person("Bahodir", "Cinici (mozaik ustasi), Semerkant (S39 yerel dost; mavi boya lekeli elleri)", "S39", skin="b", body="#3f6f9a", hair="#3a2a22", hairStyle="short", extra=("mustache", "eyebrows"), head="doppi", headColor="#1f2f66", apron="#d8c9a8"),
+    person("Madina", "Bahodir'in kizi, ~12 yas, iki uzun orgu (S39 yerel dost)", "S39", skin="b", kid=True, body="#e0a030", hair="#2a1f1c", hairStyle="braids"),
+    person("Kamola", "Astronomi ogretmeni, Semerkant (S40 yerel dost; kisa gri sac, mavi ceket, omzunda kucuk teleskop)", "S40", skin="b", body="#3f6f9a", hair="#9a9a9a", hairStyle="short"),
 ]
 
 (OUT / "karakterler").mkdir(exist_ok=True)

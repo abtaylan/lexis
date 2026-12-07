@@ -47,7 +47,7 @@ Referans: `content/lexo-lexa/endulus/`, `kutsal-yolculuk/`, `kitap/`.
 7. Yayın: Hikâye 3–5 birlikte; OTA staging → test → `eas-promote-production.yml`; Railway ve Vercel deploy.
 
 ## 6. Sıradaki adımlar
-1. S39 Semerkant (A2+/B1) yaz (S38 tamam: EN+TR+json, 0 uyarı): EN+TR (`season-39.txt`, `season-39.tr.txt`), sonra `python ..\kitap\build_book.py season-39.txt`, `python tr_check.py 39`, `python build_tr.py 39`. Her sezonda aynı döngü; sonra S40…S45.
+1. S41 yaz (S38, S39, S40 tamam: EN+TR+json, 0 uyarı): EN+TR (`season-41.txt`, `season-41.tr.txt`), sonra `python ..\kitap\build_book.py season-41.txt`, `python tr_check.py 41`, `python build_tr.py 41`. Her sezonda aynı döngü; sonra S42…S45. S40 ipucu: dut ağacından kâğıt yapan usta (Konigil Meros kâğıt atölyesi).
 2. Her sezondan önce DOGRULAMA_LISTESI.md'deki ilgili "doğrulanacak" maddeleri web'den kontrol et ve kaydet (S37 için yapıldı).
 3. Her sezonda karakter SVG'lerine yeni yerel dostları ekle (`gorseller/karakterler_uret.py`), kelime tekrarı uyarısı 0 olana kadar düzelt, hassasiyet listesini (SERI_BELGESI §8) işaretle.
 4. Balkan S36E10 yazılınca S37E1 geçişini eşle; Behçet kararları (§4) önerilenlerle sürer.
@@ -61,3 +61,7 @@ Referans: `content/lexo-lexa/endulus/`, `kutsal-yolculuk/`, `kitap/`.
 - Son commit: bkz. `git log -- content/lexo-lexa/ozbekistan`.
 
 **S38 notları:** Fergana: E1 tren/tünel, E2 ipek böceği (Zulfiya, Margilan), E3 atölye (kozayı kaynatma, bitkisel boya, tezgâh), E4 ikat (önce boya sonra dokuma), E5 Rişton kili/çömlekçi çarkı/fırın (Anvar), E6 mavi sırlı tabak (ishkor = yabani bitki külü; marka adı yok), E7 Kokand Cami (Cuma) Camii: ahşap sütunlar, cami kuralı, E8 Hudayar Han Sarayı (yedi avlu, 100+ oda, bugün müze; taht orada olmadığı için işlenmedi), E9 pilav (aile içi "en yaşlı başlar" kuralı yalnızca bu aile için), E10 sayfa "Sabır, bir ipliği kumaş yapar" + ipucu: mavi çini + yıldızlara bakan kubbe (Semerkant). Yerel dostlar Zulfiya ve Anvar karakter listesine eklendi.
+
+**S39 notları:** Semerkant I Registan (B1). Yerel dostlar Bahodir (çinici) ve Madina (kızı). E2 "Registan = kum yeri" yaygın köken bilgisi (ayrıca doğrulanmadı), E5 Şir-Dor portalındaki çizgili "aslanlar" (kaynaklarda kaplan/aslan ayrımı tartışmalı; metin "kimse bilmiyor" diyor), E6 Tilla-Kari hem medrese hem cami (cami kuralı uygulandı), E7 çarşıya özel isim verilmedi (Siyob adı doğrulanmadı), E8 yankı kısmı kurgusal (gerçek iddia değil, "çocuklar söyler"), E9 çini bulmacası (sekiz uç = 45°), E10 sayfa "Güzellik, bilginin kapısıdır" + ipucu: yıldızlar için yapılmış ev (Uluğ Bey Rasathanesi; büyük kısmı yer altında).
+
+**S40 notları:** Semerkant II Rasathane (B1+). Yerel dost Kamola (astronomi öğretmeni). E1 rasathane 1420'ler, 1908'de Vyatkin buldu, yalnızca yeraltı hendeği kaldı; E2 Uluğ Bey valiydi, "yaklaşık altmış âlim" (kaynaklarda 60–70 aralığı), E3 yıl uzunluğu ~25 sn hata, E4 eğri yarıçapı ~40 m (tarihçiler "inanıyor" diye yumuşatıldı), E5 1018 yıldız, E6 Ay'daki Ulugh Beg krateri, E7 takvim (dini takvim şakası yok), E8 Zeytin kaybolur, Kutup Yıldızı rehber, E9 el-Kâşî 1424'te pi (16 ondalık), E10 sayfa "Bakmak ve yazmak, bilmenin yarısıdır" + ipucu: dut ağacından sayfa yapan usta.
