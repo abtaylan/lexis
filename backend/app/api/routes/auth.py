@@ -672,6 +672,7 @@ async def get_me(current_user=Depends(get_current_user)):
             "created_at": data.get("created_at", ""),
             "is_premium": data.get("is_premium", False),
             "premium_until": data.get("premium_until"),
+            "premium_tier": data.get("premium_tier"),
             "referral_code": data.get("referral_code"),
         }
     except Exception as e:
@@ -980,5 +981,6 @@ async def update_profile(data: ProfileUpdate, current_user=Depends(get_current_u
         "created_at": d.get("created_at", ""),
         "is_premium": d.get("is_premium", False),
         "premium_until": d.get("premium_until"),
+        "premium_tier": d.get("premium_tier"),
         "referral_code": d.get("referral_code"),
     }

@@ -5,6 +5,7 @@ import { useRouter, usePathname } from 'next/navigation';
 import { Sidebar } from '@/components/layout/Sidebar';
 import { useAuth } from '@/store/auth';
 import { AdBanner } from '@/components/ads/AdBanner';
+import { PremiumLimitModal } from '@/components/layout/PremiumLimitModal';
 import { BackHomeBar } from '@/components/layout/BackHomeBar';
 import { AnimatedSplash } from '@/components/AnimatedSplash';
 import { FeatureAnnounceModal } from '@/components/layout/FeatureAnnounceModal';
@@ -85,6 +86,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
       */}
       <main className="flex-1 md:ml-60 min-h-screen overflow-y-auto pt-14 md:pt-0">
         {children}
+        <PremiumLimitModal />
         {showBackHomeBar && <BackHomeBar />}
         {/*
           Tüm (app) sayfalarının altında tek noktadan reklam gösterimi.

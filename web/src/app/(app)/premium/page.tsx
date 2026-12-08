@@ -9,6 +9,7 @@ import { useAuth } from '@/store/auth';
 import { subscriptionApi } from '@/lib/api';
 import type { SubscriptionStatus } from '@/types';
 import { useLocale, type Locale } from '@/lib/i18n';
+import { PremiumProgramSection } from '@/components/premium/PremiumProgramSection';
 
 // Yerel tarih biçimi için toLocaleDateString hedef locale'i — interfaceLanguageLabel
 // vb. gibi ayrı bir sözlük anahtarı gerektirmiyor, sadece Intl için doğru kodu seçiyor.
@@ -193,6 +194,7 @@ export default function PremiumPage() {
           </p>
         </>
       )}
+      <PremiumProgramSection />
     </div>
   );
 }

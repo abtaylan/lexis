@@ -12,6 +12,10 @@ declare global {
 
 const ADSENSE_CLIENT_ID = process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID || '';
 
+// KULLANICI KARARI (8 Aralık 2026): WEB'DE HİÇBİR KULLANICIYA REKLAM ÇIKMAZ. Premium özellik kuralları
+// (kota/kilit) web'de de aynen geçerli; sadece reklam pasif. Mobil reklamlar etkilenmez.
+const WEB_ADS_ENABLED = false;
+
 let scriptInjected = false;
 
 function ensureAdsenseScript() {
@@ -50,7 +54,7 @@ export function AdBanner({ slot, format = 'auto', className = '' }: AdBannerProp
   const insRef = useRef<HTMLModElement>(null);
   const pushedRef = useRef(false);
 
-  const isPremium = !!user?.is_premium;
+  const isPremium = !WEB_ADS_ENABLED || !!user?.is_premium;
   const hasAdConsent = consentLoaded && consent === 'accepted';
 
   useEffect(() => {

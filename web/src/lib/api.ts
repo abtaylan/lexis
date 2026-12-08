@@ -177,6 +177,11 @@ api.interceptors.response.use(
       // eslint-disable-next-line @next/next/no-location-assign-relative-destination -- axios interceptor React ağacının dışında çalışıyor (useRouter() burada yok); 401'de auth state'in (React Query cache, store) tam sıfırlanması için kasıtlı tam sayfa yenilemesi
       window.location.href = `/login${next}`;
     }
+    // Premium kilidi / kota dolu: tek noktadan modal göster (components/layout/PremiumLimitModal.tsx)
+    const d = error.response?.data?.detail;
+    if (error.response?.status === 403 && d && typeof d === 'object' && (d.code === 'premium_required' || d.code === 'quota_exceeded') && typeof window !== 'undefined') {
+      window.dispatchEvent(new CustomEvent('lexis:premium-limit', { detail: d }));
+    }
     return Promise.reject(error);
   }
 );
@@ -2309,4 +2314,31 @@ export const articlesApi = {
   addWords: async (slug: string) => (await api.post(`/articles/${slug}/words`)).data as { added: string[]; skipped: string[] },
   publicGet: async (slug: string, level: string, lang = 'en') =>
     (await api.get(`/articles/public/${slug}`, { params: { level, lang } })).data,
+};
+
+
+// ── Premium programı (seviyeler, kurum kodu, sosyal medya doğrulama) ─────────
+export interface PremiumProgramStatus {
+  tier: 'bronze' | 'silver' | 'gold' | null;
+  until: string | null;
+  source: string | null;
+  features: Record<string, { limit?: number | null; used?: number; period?: string; unlocked?: boolean; min_tier?: string }>;
+  redemption: { status: string; org_name: string; tier: string; require_social: boolean } | null;
+  claims: Record<string, { status: string; note?: string | null }>;
+}
+export const premiumProgramApi = {
+  me: async (): Promise<PremiumProgramStatus> => (await api.get('/premium-program/me')).data,
+  redeem: async (code: string) => (await api.post('/premium-program/redeem', { code })).data,
+  submitClaim: async (platform: 'youtube' | 'instagram', handle: string, proof: File) => {
+    const fd = new FormData();
+    fd.append('handle', handle);
+    fd.append('proof', proof);
+    return (await api.post(`/premium-program/social/${platform}`, fd)).data;
+  },
+  adminCreateCodes: async (body: { org_name: string; tier: string; count: number; max_uses: number; duration_days?: number; require_social?: boolean; expires_at?: string | null; prefix?: string }) =>
+    (await api.post('/premium-program/admin/codes', body)).data as { codes: string[] },
+  adminListCodes: async () => (await api.get('/premium-program/admin/codes')).data as { items: Array<{ id: string; code: string; org_name: string; tier: string; max_uses: number; used_count: number; active: boolean; require_social: boolean; created_at: string }> },
+  adminSetActive: async (id: string, active: boolean) => (await api.post(`/premium-program/admin/codes/${id}/active`, null, { params: { active } })).data,
+  adminListClaims: async (status = 'pending') => (await api.get('/premium-program/admin/claims', { params: { status } })).data as { items: Array<{ id: string; user_id: string; platform: string; handle: string; proof_url: string | null; status: string; user: { username?: string } }> },
+  adminReview: async (id: string, approve: boolean, note?: string) => (await api.post(`/premium-program/admin/claims/${id}/review`, { approve, note })).data as { premium_activated: boolean },
 };
