@@ -19,7 +19,22 @@
    ],
    "tr": "Neredeyse on yıldır denizin kıyısında yaşıyorum",
    "check": false,
-   "blanks": []
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "lived",
+     "distractors": [
+      "lost",
+      "loved",
+      "looked"
+     ],
+     "pause_at": 11.32,
+     "resume_from": 11.32,
+     "word_end": 11.74
+    }
+   ],
+   "start": 9.56,
+   "end": 15.18
   },
   {
    "i": 2,
@@ -32,7 +47,22 @@
    ],
    "tr": "Şimdiki kadar özgür hissetmemiştim",
    "check": false,
-   "blanks": []
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "free",
+     "distractors": [
+      "fresh",
+      "tree",
+      "fast"
+     ],
+     "pause_at": 17.66,
+     "resume_from": 17.66,
+     "word_end": 17.94
+    }
+   ],
+   "start": 15.48,
+   "end": 19.32
   },
   {
    "i": 3,
@@ -45,7 +75,22 @@
    ],
    "tr": "Yazın gelirsen sana buraları gezdireceğim",
    "check": false,
-   "blanks": []
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "summer",
+     "distractors": [
+      "winter",
+      "spring",
+      "morning"
+     ],
+     "pause_at": 21.4,
+     "resume_from": 21.4,
+     "word_end": 21.82
+    }
+   ],
+   "start": 19.32,
+   "end": 24.52
   },
   {
    "i": 4,
@@ -58,7 +103,22 @@
    ],
    "tr": "O yüzden bana mektup yaz, planlarını anlat",
    "check": false,
-   "blanks": []
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "letter",
+     "distractors": [
+      "later",
+      "ladder",
+      "lecture"
+     ],
+     "pause_at": 26.5,
+     "resume_from": 26.5,
+     "word_end": 26.84
+    }
+   ],
+   "start": 24.52,
+   "end": 29.52
   },
   {
    "i": 5,
@@ -71,7 +131,22 @@
    ],
    "tr": "Gelgit dönene kadar cevabını bekleyeceğim",
    "check": false,
-   "blanks": []
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "answer",
+     "distractors": [
+      "anger",
+      "order",
+      "ocean"
+     ],
+     "pause_at": 32.76,
+     "resume_from": 32.76,
+     "word_end": 33.16
+    }
+   ],
+   "start": 30.52,
+   "end": 34.98
   },
   {
    "i": 6,
@@ -84,7 +159,22 @@
    ],
    "tr": "Kış uzun, geceler soğuk olsa da",
    "check": false,
-   "blanks": []
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "winter",
+     "distractors": [
+      "water",
+      "window",
+      "wonder"
+     ],
+     "pause_at": 36.54,
+     "resume_from": 36.54,
+     "word_end": 36.92
+    }
+   ],
+   "start": 35.82,
+   "end": 39.76
   },
   {
    "i": 7,
@@ -97,7 +187,22 @@
    ],
    "tr": "Sözünü kalbimde güvende tuttum",
    "check": false,
-   "blanks": []
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "promise",
+     "distractors": [
+      "problem",
+      "picture",
+      "present"
+     ],
+     "pause_at": 41.58,
+     "resume_from": 41.58,
+     "word_end": 42.3
+    }
+   ],
+   "start": 40.44,
+   "end": 44.82
   },
   {
    "i": 8,
@@ -110,13 +215,524 @@
    ],
    "tr": "O yüzden bana mektup yaz, planlarını anlat",
    "check": false,
-   "blanks": []
+   "blanks": [
+    {
+     "word_index": 8,
+     "answer": "your",
+     "distractors": [
+      "plates",
+      "planes",
+      "plants"
+     ],
+     "pause_at": 48.84,
+     "resume_from": 48.84,
+     "word_end": 49.12
+    }
+   ],
+   "start": 44.82,
+   "end": 49.82
   }
  ],
- "words": [],
+ "words": [
+  {
+   "w": "I",
+   "line": 1,
+   "start": 9.56,
+   "end": 10.44
+  },
+  {
+   "w": "have",
+   "line": 1,
+   "start": 10.44,
+   "end": 11.32
+  },
+  {
+   "w": "lived",
+   "line": 1,
+   "start": 11.32,
+   "end": 11.74
+  },
+  {
+   "w": "by",
+   "line": 1,
+   "start": 11.74,
+   "end": 12.3
+  },
+  {
+   "w": "the",
+   "line": 1,
+   "start": 12.3,
+   "end": 12.52
+  },
+  {
+   "w": "sea",
+   "line": 1,
+   "start": 12.52,
+   "end": 12.88
+  },
+  {
+   "w": "for",
+   "line": 1,
+   "start": 12.88,
+   "end": 13.32
+  },
+  {
+   "w": "almost",
+   "line": 1,
+   "start": 13.32,
+   "end": 13.76
+  },
+  {
+   "w": "ten",
+   "line": 1,
+   "start": 13.92,
+   "end": 14.22
+  },
+  {
+   "w": "years",
+   "line": 1,
+   "start": 14.38,
+   "end": 15.18
+  },
+  {
+   "w": "I",
+   "line": 2,
+   "start": 15.48,
+   "end": 16.02
+  },
+  {
+   "w": "have",
+   "line": 2,
+   "start": 16.02,
+   "end": 16.3
+  },
+  {
+   "w": "never",
+   "line": 2,
+   "start": 16.3,
+   "end": 16.72
+  },
+  {
+   "w": "felt",
+   "line": 2,
+   "start": 16.72,
+   "end": 17.18
+  },
+  {
+   "w": "as",
+   "line": 2,
+   "start": 17.18,
+   "end": 17.66
+  },
+  {
+   "w": "free",
+   "line": 2,
+   "start": 17.66,
+   "end": 17.94
+  },
+  {
+   "w": "as",
+   "line": 2,
+   "start": 17.94,
+   "end": 18.28
+  },
+  {
+   "w": "I",
+   "line": 2,
+   "start": 18.28,
+   "end": 18.48
+  },
+  {
+   "w": "do",
+   "line": 2,
+   "start": 18.48,
+   "end": 18.82
+  },
+  {
+   "w": "now",
+   "line": 2,
+   "start": 18.82,
+   "end": 19.32
+  },
+  {
+   "w": "If",
+   "line": 3,
+   "start": 19.32,
+   "end": 20.58
+  },
+  {
+   "w": "you",
+   "line": 3,
+   "start": 20.58,
+   "end": 20.76
+  },
+  {
+   "w": "come",
+   "line": 3,
+   "start": 20.76,
+   "end": 21.1
+  },
+  {
+   "w": "in",
+   "line": 3,
+   "start": 21.1,
+   "end": 21.4
+  },
+  {
+   "w": "summer",
+   "line": 3,
+   "start": 21.4,
+   "end": 21.82
+  },
+  {
+   "w": "I",
+   "line": 3,
+   "start": 22.03,
+   "end": 22.45
+  },
+  {
+   "w": "will",
+   "line": 3,
+   "start": 22.45,
+   "end": 22.87
+  },
+  {
+   "w": "show",
+   "line": 3,
+   "start": 23.08,
+   "end": 23.36
+  },
+  {
+   "w": "you",
+   "line": 3,
+   "start": 23.36,
+   "end": 23.72
+  },
+  {
+   "w": "around",
+   "line": 3,
+   "start": 23.98,
+   "end": 24.52
+  },
+  {
+   "w": "So",
+   "line": 4,
+   "start": 24.52,
+   "end": 25.04
+  },
+  {
+   "w": "write",
+   "line": 4,
+   "start": 25.04,
+   "end": 25.58
+  },
+  {
+   "w": "me",
+   "line": 4,
+   "start": 25.84,
+   "end": 26.16
+  },
+  {
+   "w": "a",
+   "line": 4,
+   "start": 26.24,
+   "end": 26.42
+  },
+  {
+   "w": "letter",
+   "line": 4,
+   "start": 26.5,
+   "end": 26.84
+  },
+  {
+   "w": "and",
+   "line": 4,
+   "start": 26.84,
+   "end": 28.16
+  },
+  {
+   "w": "tell",
+   "line": 4,
+   "start": 28.16,
+   "end": 28.36
+  },
+  {
+   "w": "me",
+   "line": 4,
+   "start": 28.36,
+   "end": 28.62
+  },
+  {
+   "w": "your",
+   "line": 4,
+   "start": 28.62,
+   "end": 28.94
+  },
+  {
+   "w": "plans",
+   "line": 4,
+   "start": 28.94,
+   "end": 29.52
+  },
+  {
+   "w": "I",
+   "line": 5,
+   "start": 30.52,
+   "end": 31.18
+  },
+  {
+   "w": "will",
+   "line": 5,
+   "start": 31.18,
+   "end": 31.4
+  },
+  {
+   "w": "wait",
+   "line": 5,
+   "start": 31.4,
+   "end": 31.98
+  },
+  {
+   "w": "for",
+   "line": 5,
+   "start": 31.98,
+   "end": 32.4
+  },
+  {
+   "w": "your",
+   "line": 5,
+   "start": 32.4,
+   "end": 32.76
+  },
+  {
+   "w": "answer",
+   "line": 5,
+   "start": 32.76,
+   "end": 33.16
+  },
+  {
+   "w": "until",
+   "line": 5,
+   "start": 33.32,
+   "end": 33.64
+  },
+  {
+   "w": "the",
+   "line": 5,
+   "start": 33.8,
+   "end": 33.98
+  },
+  {
+   "w": "tide",
+   "line": 5,
+   "start": 33.98,
+   "end": 34.36
+  },
+  {
+   "w": "turns",
+   "line": 5,
+   "start": 34.36,
+   "end": 34.98
+  },
+  {
+   "w": "Although",
+   "line": 6,
+   "start": 35.82,
+   "end": 36.24
+  },
+  {
+   "w": "the",
+   "line": 6,
+   "start": 36.24,
+   "end": 36.54
+  },
+  {
+   "w": "winter",
+   "line": 6,
+   "start": 36.54,
+   "end": 36.92
+  },
+  {
+   "w": "was",
+   "line": 6,
+   "start": 36.92,
+   "end": 37.38
+  },
+  {
+   "w": "long",
+   "line": 6,
+   "start": 37.38,
+   "end": 37.84
+  },
+  {
+   "w": "and",
+   "line": 6,
+   "start": 37.84,
+   "end": 38.24
+  },
+  {
+   "w": "the",
+   "line": 6,
+   "start": 38.24,
+   "end": 38.42
+  },
+  {
+   "w": "nights",
+   "line": 6,
+   "start": 38.42,
+   "end": 38.78
+  },
+  {
+   "w": "were",
+   "line": 6,
+   "start": 38.78,
+   "end": 39.06
+  },
+  {
+   "w": "cold",
+   "line": 6,
+   "start": 39.06,
+   "end": 39.76
+  },
+  {
+   "w": "I",
+   "line": 7,
+   "start": 40.44,
+   "end": 40.96
+  },
+  {
+   "w": "kept",
+   "line": 7,
+   "start": 40.96,
+   "end": 41.28
+  },
+  {
+   "w": "your",
+   "line": 7,
+   "start": 41.28,
+   "end": 41.58
+  },
+  {
+   "w": "promise",
+   "line": 7,
+   "start": 41.58,
+   "end": 42.3
+  },
+  {
+   "w": "safe",
+   "line": 7,
+   "start": 42.3,
+   "end": 43.14
+  },
+  {
+   "w": "inside",
+   "line": 7,
+   "start": 43.14,
+   "end": 43.72
+  },
+  {
+   "w": "my",
+   "line": 7,
+   "start": 43.72,
+   "end": 44.06
+  },
+  {
+   "w": "heart",
+   "line": 7,
+   "start": 44.31,
+   "end": 44.82
+  },
+  {
+   "w": "So",
+   "line": 8,
+   "start": 44.82,
+   "end": 45.32
+  },
+  {
+   "w": "write",
+   "line": 8,
+   "start": 45.32,
+   "end": 45.83
+  },
+  {
+   "w": "me",
+   "line": 8,
+   "start": 46.08,
+   "end": 46.42
+  },
+  {
+   "w": "a",
+   "line": 8,
+   "start": 46.5,
+   "end": 46.68
+  },
+  {
+   "w": "letter",
+   "line": 8,
+   "start": 46.76,
+   "end": 47.06
+  },
+  {
+   "w": "and",
+   "line": 8,
+   "start": 47.06,
+   "end": 48.38
+  },
+  {
+   "w": "tell",
+   "line": 8,
+   "start": 48.38,
+   "end": 48.58
+  },
+  {
+   "w": "me",
+   "line": 8,
+   "start": 48.58,
+   "end": 48.84
+  },
+  {
+   "w": "your",
+   "line": 8,
+   "start": 48.84,
+   "end": 49.12
+  },
+  {
+   "w": "plans",
+   "line": 8,
+   "start": 49.12,
+   "end": 49.82
+  }
+ ],
  "game": {
   "type": "pause_and_choose",
   "pause_before_word": true
  },
- "glossary": {}
+ "glossary": {
+  "lived": "yaşadım",
+  "sea": "deniz",
+  "almost": "neredeyse",
+  "years": "yıllar",
+  "never": "asla",
+  "felt": "hissettim",
+  "free": "özgür",
+  "summer": "yaz",
+  "show": "göstermek",
+  "around": "etrafında",
+  "write": "yazmak",
+  "letter": "mektup",
+  "tell": "söylemek",
+  "plans": "planlar",
+  "wait": "beklemek",
+  "answer": "cevap",
+  "tide": "gelgit",
+  "although": "-e rağmen",
+  "winter": "kış",
+  "nights": "geceler",
+  "cold": "soğuk",
+  "kept": "sakladım",
+  "promise": "söz",
+  "safe": "güvende",
+  "inside": "içinde",
+  "heart": "kalp"
+ }
 }
