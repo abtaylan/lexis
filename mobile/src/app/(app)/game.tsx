@@ -2,7 +2,7 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { ActivityIndicator, Pressable, ScrollView, StyleSheet, Text, TextInput, View, useWindowDimensions } from 'react-native';
 import { router, useLocalSearchParams } from 'expo-router';
 import * as Speech from 'expo-speech';
-import { Volume2, CheckSquare, Puzzle, Type, Timer, Shuffle, AlignLeft, PencilLine, Scale, Link2, Gamepad2, Grid3x3, AudioLines } from 'lucide-react-native';
+import { Volume2, CheckSquare, Puzzle, Type, Timer, Shuffle, AlignLeft, PencilLine, Scale, Link2, Gamepad2, Grid3x3, AudioLines, Music2 } from 'lucide-react-native';
 import { BackButton, HomeButton } from '@/components/ui/NavActions';
 import Svg, { Rect } from 'react-native-svg';
 import { LinearGradient } from 'expo-linear-gradient';
@@ -127,6 +127,10 @@ function buildClozeText(example: string, word: string): string {
 // çoğu cihazda ya hiç okumuyor ya da sessizce hata veriyordu (bkz. aşağıdaki
 // speakWord — artık öğrenilen dile göre BCP-47 kodu geçiliyor). Desteklenen
 // öğrenme dilleri (supabase/seeds/001_languages.sql) ile birebir.
+// "Müzikle Öğren" (Lexis Clip, Aralık 2026) kart etiketi -- web/src/app/(app)/game/page.tsx'teki CLIP_LABEL ile AYNI.
+const CLIP_LABEL: Record<string, string> = {
+  tr: 'Müzikle Öğren', en: 'Learn with Music', es: 'Aprende con música', fr: 'Apprendre en musique', de: 'Mit Musik lernen', it: 'Impara con la musica', pt: 'Aprenda com música', nl: 'Leer met muziek', ru: 'Учись с музыкой', ja: '音楽で学ぶ', ko: '음악으로 배우기', zh: '用音乐学习', ar: 'تعلّم بالموسيقى',
+};
 // Telaffuz kartı etiketi (Aralık 2026) -- 13 dillik gameStrings'e dokunmadan tek yerde tutulur.
 const TELAFFUZ_LABEL: Record<string, string> = {
   tr: "Haydi Konuşalım", en: "Let's Talk", es: "Hablemos", fr: "Parlons !", de: "Lass uns sprechen", it: "Parliamo!", pt: "Vamos falar", nl: "Laten we praten", ru: "Давай поговорим", ja: "話してみよう", ko: "같이 말해요", zh: "开口说", ar: "هيا نتحدث",
@@ -1339,6 +1343,14 @@ export default function GameScreen() {
             bg={c.primarySoft}
             fg={c.primary}
             onPress={() => router.push('/(app)/telaffuz')}
+          />
+          {/* "Müzikle Öğren" (Lexis Clip) -- kendi ekranına (clip.tsx) yönlendirir; bkz. content/muzikle-ogrenme/PROJE.md. */}
+          <ModeCard
+            title={CLIP_LABEL[locale] ?? CLIP_LABEL.en}
+            icon={Music2}
+            bg={c.primarySoft}
+            fg={c.primary}
+            onPress={() => router.push('/(app)/clip' as never)}
           />
         </View>
         </View>

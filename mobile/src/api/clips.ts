@@ -7,13 +7,14 @@ export type ClipDifficulty = 'basic' | 'normal' | 'advance' | 'extreme' | 'pro';
 /** 1 Durdurmalı · 2 Akışlı · 3 Karaoke · 4 Sıralama · 5 Eşleştirme · 6 Dinle-yaz */
 export type ClipModel = 1 | 2 | 3 | 4 | 5 | 6;
 
-export interface ClipSong { id: string; slug: string; lang: string; level: SongLevel; title: string; duration_sec: number | null; audio_url: string }
+export interface ClipSong { id: string; slug: string; lang: string; level: SongLevel; title: string; duration_sec: number | null; audio_url: string; is_published?: boolean }
 export interface ClipWord { w: string; line: number; start: number; end: number }
 export interface ClipBlank { word_index: number; answer: string; distractors: string[]; pause_at: number; resume_from: number; word_end: number }
 export interface ClipLine { i: number; section: string; start: number; end: number; text: string; tr?: string; target_words?: string[]; blanks?: ClipBlank[] }
 export interface ClipLyrics { id: string; lang: string; level: SongLevel; title: string; lines: ClipLine[]; words: ClipWord[]; glossary: Record<string, string> }
 export interface ClipSongDetail extends ClipSong { lyrics: ClipLyrics }
 export interface ClipLives { premium: boolean; max: number | null; left: number | null }
+export interface ClipContinueOffer { n: number; method: 'ad' | 'xp'; cost: number; allowed: boolean; balance: number }
 export interface ClipPlayResult { xp_gained: number; multiplier: number; flawless: boolean; first_today: boolean }
 
 /** Oyun zorluğu (şarkı seviyesinden bağımsız). Sunucu çarpanı kendisi hesaplar; bu tablo yalnızca arayüz içindir. */
