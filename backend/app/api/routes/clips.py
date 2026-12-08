@@ -20,18 +20,19 @@ from pydantic import BaseModel, Field
 
 from app.core.auth import _is_premium, get_current_user
 from app.core.database import supabase_admin
+from app.services.clip_rules import (
+    FREE_LIVES,
+    MAX_QUESTIONS,
+    MULTIPLIER,
+    compute_reward,
+    lives_left,
+    next_used,
+)
 from app.services.xp_service import award_xp
 
 router = APIRouter()
 
 _TZ = ZoneInfo("Europe/Istanbul")
-FREE_LIVES = 5
-XP_PER_CORRECT = 10
-MAX_QUESTIONS = 200
-LEVELS = ("A1", "A2", "B1", "B2", "C1", "C2")  # sarki seviyesi (clip_songs.level)
-MULTIPLIER = {"basic": 2, "normal": 4, "advance": 6, "extreme": 8, "pro": 10}  # oyun zorlugu
-# Karaoke (3) soru icermez; diger tum puanli modlarda hatasiz bitis carpan kazandirir.
-MULT_MODELS = (1, 2, 4, 5, 6)
 
 
 def _today():
@@ -54,7 +55,7 @@ def _lives_state(user_id: str) -> dict:
     return {
         "premium": premium,
         "max": None if premium else FREE_LIVES,
-        "left": None if premium else max(0, FREE_LIVES - used),
+        "left": lives_left(used, premium),
     }
 
 
@@ -108,8 +109,7 @@ async def consume_life(body: LifeLoss, current_user=Depends(get_current_user)):
     st = _lives_state(current_user.id)
     if st["premium"]:
         return st
-    used = FREE_LIVES - st["left"] + body.count
-    used = min(used, FREE_LIVES)
+    used = next_used(FREE_LIVES - st["left"], body.count)
     supabase_admin.table("clip_lives").upsert(
         {"user_id": current_user.id, "day": str(_today()), "used": used}
     ).execute()
@@ -155,9 +155,8 @@ async def save_play(body: PlayResult, current_user=Depends(get_current_user)):
     )
     first_today = not prior.data  # ayni sarki+mod+zorluk icin gunde ILK oyun XP verir
 
-    flawless = body.total > 0 and body.good == body.total
-    mult = MULTIPLIER[body.difficulty] if (flawless and body.model in MULT_MODELS) else 1
-    xp = body.good * XP_PER_CORRECT * mult if first_today else 0
+    reward = compute_reward(body.difficulty, body.model, body.good, body.total, first_today)
+    flawless, mult, xp = reward["flawless"], reward["multiplier"], reward["xp"]
 
     supabase_admin.table("clip_plays").insert(
         {

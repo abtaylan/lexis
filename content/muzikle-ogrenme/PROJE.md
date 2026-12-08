@@ -129,7 +129,10 @@ Puanlama: doğru cevap XP, seri (streak), günlük görev entegrasyonu; her şar
 - `supabase/migrations/143_lexis_clip.sql`: `clip_songs` (lyrics jsonb, license_status), `clip_plays`, `clip_lives` (günlük can), XP kaynağı `clip_play`, `clip-audio` storage bucket.
 - `backend/app/api/routes/clips.py` (`/api/v1/clips`): `GET /songs`, `GET /songs/{id}`, `GET /lives`, `POST /lives/consume`, `POST /plays`. Çarpan ve XP sunucuda hesaplanır (10 XP/doğru; hatasız + Model 1/2'de seviye çarpanı; aynı şarkı+mod+zorluk için günde İLK oyun XP verir).
 - Kural: `license_status='prototype_noncommercial'` şarkılar yayına (is_published) ALINMAZ; yalnız Suno Pro ile üretilenler `commercial_ok` olur.
-- Sıradaki: mobil ekranlar (geri butonu standardı), tüm dillerde veya "yakında gelecek" gizleme.
+- Puan/can kuralları `backend/app/services/clip_rules.py` içinde (saf fonksiyonlar), testi `backend/tests/test_clip_rules.py` (12 test geçti).
+- Şarkı yükleme: `python content/muzikle-ogrenme/tools/seed_songs.py` (kuru çalışma) / `--apply` (migration 143 uygulandıktan sonra; ses → `clip-audio` bucket, satır → `clip_songs`). Prototip lisanslı şarkılar yüklenir ama `is_published=false` kalır; yayın için meta.json `status: commercial_ok`.
+- Mobil API istemcisi: `mobile/src/api/clips.ts` (tipler, zorluk tablosu, `clipsApi`). Ekranlar prototip testleri bitince yapılacak (geri butonu standardı: mavi, tam genişlik, altta, önceki ekrana; dil yoksa "yakında gelecek").
+- Dikkat: yayınlanmamış şarkıları uygulamada test etmek için admin/test bayrağı gerekecek (şimdilik liste sadece is_published şarkıları döndürür).
 
 ## 5. Teknik taslak
 
