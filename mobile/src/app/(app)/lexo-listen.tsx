@@ -3,6 +3,7 @@
 import React, { useCallback, useEffect, useState } from 'react';
 import { Pressable, Text, View } from 'react-native';
 import * as Speech from 'expo-speech';
+import { speakWord, warmUpTts } from '@/lib/tts';
 import { useQuery } from '@tanstack/react-query';
 import { Volume2 } from 'lucide-react-native';
 import { useLocale } from '@/i18n';
@@ -26,17 +27,9 @@ export default function ListenScreen() {
   const cur = rounds[idx];
   const over = rounds.length > 0 && idx >= rounds.length;
 
-  const speak = useCallback(async (text: string) => {
-    if (!text) return;
-    try {
-      // iOS: stop() hemen ardindan speak() ilk heceyi yutuyor; yalnizca konusuyorsa durdur ve kisa bekle.
-      if (await Speech.isSpeakingAsync()) {
-        Speech.stop();
-        await new Promise<void>((r) => setTimeout(r, 250));
-      }
-      Speech.speak(text, { language: 'en-US' });
-    } catch { /* sessiz */ }
-  }, []);
+  const speak = useCallback((text: string) => { void speakWord(text, 'en-US'); }, []);
+
+  useEffect(() => { void warmUpTts('en-US'); }, []);
 
   // Her yeni turda kelimeyi otomatik bir kez seslendir.
   useEffect(() => {

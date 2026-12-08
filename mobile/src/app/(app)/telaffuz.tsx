@@ -11,6 +11,7 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { ActivityIndicator, Platform, Pressable, Text, View } from 'react-native';
 import * as Speech from 'expo-speech';
+import { speakWord, warmUpTts } from '@/lib/tts';
 import { ExpoSpeechRecognitionModule, useSpeechRecognitionEvent } from 'expo-speech-recognition';
 import { useQueryClient } from '@tanstack/react-query';
 import { AudioWaveform, BookOpen, Ear, Globe, MessageCircleQuestion, Mic, Volume2 } from 'lucide-react-native';
@@ -89,17 +90,10 @@ export default function TelaffuzScreen() {
     }
   }, []);
 
-  const speak = useCallback(async (text: string) => {
-    if (!text) return;
-    try {
-      // iOS: stop() hemen ardindan speak() ilk heceyi yutuyor; yalnizca konusuyorsa durdur ve kisa bekle.
-      if (await Speech.isSpeakingAsync()) {
-        Speech.stop();
-        await new Promise<void>((r) => setTimeout(r, 250));
-      }
-      Speech.speak(text, { language: ttsLocale, onError: () => { try { Speech.speak(text); } catch { /* sessiz */ } } });
-    } catch { /* sessiz */ }
-  }, [ttsLocale]);
+  const speak = useCallback((text: string) => { void speakWord(text, ttsLocale, () => { try { Speech.speak(text); } catch { /* sessiz */ } }); }, [ttsLocale]);
+
+  // Ekran açılırken ses oturumunu ısıt: ilk kelimenin başı kesilmesin.
+  useEffect(() => { void warmUpTts(ttsLocale); }, [ttsLocale]);
 
   // ── konuşma tanıma olayları ──
   const spokenRef = useRef<(alts: string[]) => void>(() => {});
