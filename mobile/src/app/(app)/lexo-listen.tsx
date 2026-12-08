@@ -3,6 +3,7 @@
 import React, { useCallback, useEffect, useState } from 'react';
 import { Pressable, Text, View } from 'react-native';
 import * as Speech from 'expo-speech';
+import { prepareTtsSession, releaseTtsSession, speakWord } from '@/lib/tts';
 import { useQuery } from '@tanstack/react-query';
 import { Volume2 } from 'lucide-react-native';
 import { useLocale } from '@/i18n';
@@ -26,23 +27,13 @@ export default function ListenScreen() {
   const cur = rounds[idx];
   const over = rounds.length > 0 && idx >= rounds.length;
 
-  const speak = useCallback(async (text: string) => {
-    if (!text) return;
-    try {
-      // iOS: stop() hemen ardindan speak() ilk heceyi yutuyor; yalnizca konusuyorsa durdur ve kisa bekle.
-      if (await Speech.isSpeakingAsync()) {
-        Speech.stop();
-        await new Promise<void>((r) => setTimeout(r, 250));
-      }
-      Speech.speak(text, { language: 'en-US' });
-    } catch { /* sessiz */ }
-  }, []);
+  const speak = useCallback((text: string) => { void speakWord(text, 'en-US'); }, []);
 
-  // Her yeni turda kelimeyi otomatik bir kez seslendir.
-  useEffect(() => {
-    if (cur) speak(cur.tts_text);
-    return () => { try { Speech.stop(); } catch { /* sessiz */ } };
-  }, [cur, speak]);
+  // Ekran açıkken iOS ses oturumunu açık tut: ilk kelimenin başı kesilmesin (bkz. lib/tts.ts).
+  useEffect(() => { void prepareTtsSession(); return () => releaseTtsSession(); }, []);
+
+  // Seslendirme OTOMATİK başlamaz; kullanıcı ses ikonuna dokununca çalar (8 Aralık 2026 kararı).
+  useEffect(() => () => { try { Speech.stop(); } catch { /* sessiz */ } }, [cur]);
 
   const pick = (opt: string) => {
     if (!cur || picked) return;
