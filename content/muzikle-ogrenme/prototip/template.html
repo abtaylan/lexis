@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lexis Clip - Prototip</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#fff;background:#0b1530;overflow:hidden}
+.app{position:relative;height:100%;max-width:480px;margin:0 auto;display:flex;flex-direction:column;overflow:hidden;background:linear-gradient(180deg,#1b3a8a 0%,#f59e0b 120%)}
+.bg{position:absolute;inset:0;z-index:0;overflow:hidden}
+.sun{position:absolute;left:50%;top:14%;width:190px;height:190px;margin-left:-95px;border-radius:50%;background:radial-gradient(circle,#fff6b0 0%,#ffd23f 55%,#ff9f1c 100%);box-shadow:0 0 90px 30px rgba(255,200,60,.55);animation:pulse 2.4s ease-in-out infinite;opacity:.9}
+.paused .sun{animation-play-state:paused}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+.hills{position:absolute;left:0;right:0;bottom:0;height:34%;background:linear-gradient(180deg,#3aa655,#1d6b34)}
+.top{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:14px 16px;font-size:14px}
+.title b{display:block;font-size:16px}
+.title span{opacity:.8;font-size:12px}
+.xp{background:rgba(0,0,0,.35);padding:6px 12px;border-radius:999px;font-weight:700}
+.stage{position:relative;z-index:2;flex:1;display:flex;align-items:center;justify-content:center;padding:0 14px;min-height:0}
+.lyrics{height:100%;width:100%;overflow:hidden;position:relative;-webkit-mask-image:linear-gradient(180deg,transparent,#000 22%,#000 78%,transparent);mask-image:linear-gradient(180deg,transparent,#000 22%,#000 78%,transparent)}
+.lines{transition:transform .45s ease;padding:40vh 0}
+.line{font-size:25px;line-height:1.35;font-weight:700;text-align:center;padding:10px 4px;opacity:.38;transition:opacity .3s,transform .3s;text-shadow:0 2px 8px rgba(0,0,0,.45)}
+.line.cur{opacity:1;transform:scale(1.04)}
+.line small{display:block;font-size:13px;font-weight:500;opacity:.85;margin-top:3px}
+.w{display:inline-block;margin:0 3px;transition:color .15s}
+.w.on{color:#ffe066}
+.w.done{color:#fff}
+.w.blank{border-bottom:3px solid #ffe066;min-width:64px;color:transparent;text-shadow:none}
+.w.ok{color:#7CFFB2}
+.w.bad{color:#ff8a8a;text-decoration:line-through}
+.panel{position:relative;z-index:3;padding:10px 14px 8px}
+.choices{display:none;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}
+.choices.show{display:grid}
+.choices button{padding:16px 8px;font-size:20px;font-weight:800;border-radius:16px;border:0;background:#fff;color:#12306e;box-shadow:0 4px 0 #b9c6e6;cursor:pointer}
+.choices button:active{transform:translateY(2px);box-shadow:0 2px 0 #b9c6e6}
+.choices button.right{background:#7CFFB2;box-shadow:0 4px 0 #2fb36b}
+.choices button.wrong{background:#ff9a9a;box-shadow:0 4px 0 #c24b4b}
+.hint{text-align:center;font-size:13px;opacity:.9;margin-bottom:8px;min-height:18px}
+.row{display:flex;gap:8px;margin-bottom:10px}
+.row button{flex:1;padding:10px;border-radius:12px;border:0;background:rgba(0,0,0,.35);color:#fff;font-size:13px;font-weight:600;cursor:pointer}
+.row button.act{background:#fff;color:#12306e}
+.bar{height:5px;background:rgba(255,255,255,.3);border-radius:3px;margin-bottom:10px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:#ffe066}
+.back{display:block;width:100%;padding:16px;border:0;border-radius:14px;background:#2563eb;color:#fff;font-size:17px;font-weight:700;cursor:pointer}
+.overlay{position:absolute;inset:0;z-index:5;background:rgba(8,16,40,.82);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:24px}
+.overlay h1{font-size:28px}
+.overlay p{opacity:.9;max-width:320px;line-height:1.45}
+.overlay button{padding:15px 34px;font-size:18px;font-weight:800;border:0;border-radius:999px;background:#ffd23f;color:#3b2a00;cursor:pointer}
+.hidden{display:none!important}
+.stars{font-size:38px;letter-spacing:6px}
+</style>
+</head>
+<body>
+<div class="app paused" id="app">
+  <div class="bg"><div class="sun"></div><div class="hills"></div></div>
+  <div class="top">
+    <div class="title"><b id="ttl"></b><span id="sub"></span></div>
+    <div class="xp" id="xp">0 XP</div>
+  </div>
+  <div class="stage"><div class="lyrics" id="lyr"><div class="lines" id="lines"></div></div></div>
+  <div class="panel">
+    <div class="hint" id="hint"></div>
+    <div class="choices" id="choices"></div>
+    <div class="bar"><i id="prog"></i></div>
+    <div class="row">
+      <button id="bSlow">Yavaş 0.75x</button>
+      <button id="bTr" class="act">Çeviri açık</button>
+      <button id="bRe">Baştan</button>
+    </div>
+    <button class="back" onclick="history.back()">Geri</button>
+  </div>
+  <div class="overlay" id="startOv">
+    <h1>Lexis Clip</h1>
+    <p>Şarkıyı dinle, sözler akarken boşluktaki kelimeyi bul. Boşluğa gelince müzik durur, 4 şıktan doğrusunu seç.</p>
+    <button id="bStart">Başla</button>
+  </div>
+  <div class="overlay hidden" id="endOv">
+    <div class="stars" id="stars"></div>
+    <h1 id="endTitle"></h1>
+    <p id="endTxt"></p>
+    <button id="bAgain">Tekrar oyna</button>
+  </div>
+</div>
+<audio id="au" preload="auto" src="../en/en-a1-001-morning/audio.mp3"></audio>
+<script>
+const DATA = /*DATA*/null/*END*/;
+const au = document.getElementById('au');
+const $ = id => document.getElementById(id);
+const norm = s => s.toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
+let xp = 0, showTr = true, waiting = false, done = new Set(), results = {}, lastLine = -1, raf = 0;
+const lastEnd = Math.max(...DATA.lines.map(l=>l.end)) + 2;
+const firstStart = Math.min(...DATA.lines.map(l=>l.start));
+
+$('ttl').textContent = DATA.title;
+$('sub').textContent = DATA.lang.toUpperCase() + ' · ' + DATA.level;
+
+// satirlari ciz
+const linesEl = $('lines');
+DATA.lines.forEach((ln, li) => {
+  const div = document.createElement('div');
+  div.className = 'line'; div.dataset.i = li;
+  const ws = DATA.words.filter(w => w.line === ln.i);
+  let k = 0;
+  ln.text.split(/\s+/).forEach(tok => {
+    const sp = document.createElement('span');
+    sp.className = 'w'; sp.textContent = tok;
+    if (norm(tok)) { sp._w = ws[k]; sp._k = k; k++; }
+    div.appendChild(sp);
+  });
+  const b = (ln.blanks||[])[0];
+  if (b) {
+    const sp = [...div.children].find(s => s._k === b.word_index);
+    if (sp) { sp.classList.add('blank'); sp._blank = b; b._el = sp; b._orig = sp.textContent; sp.textContent = sp.textContent.replace(/[\p{L}\p{N}]/gu,'_'); }
+  }
+  if (ln.tr) { const t = document.createElement('small'); t.className = 'tr'; t.textContent = ln.tr; div.appendChild(t); }
+  linesEl.appendChild(div);
+});
+
+function setTr(on){ showTr = on; document.querySelectorAll('.tr').forEach(e=>e.style.display = on?'block':'none'); $('bTr').classList.toggle('act', on); $('bTr').textContent = on?'Çeviri açık':'Çeviri kapalı'; }
+
+function frame(){
+  const t = au.currentTime;
+  // aktif satir + kelime
+  let cur = -1;
+  DATA.lines.forEach((ln,i)=>{ if (t >= ln.start - 0.2 && t < ln.end + 0.3) cur = i; });
+  document.querySelectorAll('.line').forEach((el,i)=>el.classList.toggle('cur', i===cur));
+  document.querySelectorAll('.w').forEach(sp=>{
+    if (!sp._w || sp.classList.contains('blank')) return;
+    sp.classList.toggle('on', t>=sp._w.start && t<sp._w.end);
+    sp.classList.toggle('done', t>=sp._w.end);
+  });
+  if (cur !== lastLine && cur >= 0){
+    lastLine = cur;
+    const el = linesEl.children[cur];
+    const off = el.offsetTop + el.offsetHeight/2 - $('lyr').clientHeight/2;
+    linesEl.style.transform = 'translateY(' + (-off) + 'px)';
+  }
+  $('prog').style.width = Math.min(100, (t/lastEnd)*100) + '%';
+  // bosluk kontrolu
+  if (!waiting){
+    for (const ln of DATA.lines){
+      for (const b of (ln.blanks||[])){
+        if (done.has(b) ) continue;
+        if (t >= b.pause_at - 0.03 && t < b.pause_at + 0.6){ ask(b); return; }
+      }
+    }
+  }
+  if (t >= lastEnd || au.ended){ finish(); return; }
+  raf = requestAnimationFrame(frame);
+}
+
+function ask(b){
+  waiting = true; au.pause(); $('app').classList.add('paused');
+  au.currentTime = b.pause_at;
+  const opts = [b.answer, ...b.distractors].sort(()=>Math.random()-.5);
+  const box = $('choices'); box.innerHTML = '';
+  opts.forEach(o=>{
+    const btn = document.createElement('button'); btn.textContent = o;
+    btn.onclick = ()=>pick(b, o, btn, box);
+    box.appendChild(btn);
+  });
+  box.classList.add('show'); $('hint').textContent = 'Doğru kelimeyi seç';
+}
+
+function pick(b, o, btn, box){
+  if (!waiting) return;
+  const ok = norm(o) === norm(b.answer);
+  results[b.answer] = ok;
+  done.add(b);
+  [...box.children].forEach(x=>{ x.disabled = true; if (norm(x.textContent)===norm(b.answer)) x.classList.add('right'); });
+  if (!ok) btn.classList.add('wrong');
+  b._el.classList.remove('blank');
+  b._el.textContent = b._orig;
+  b._el.classList.add(ok?'ok':'bad');
+  if (ok){ xp += 10; $('xp').textContent = xp + ' XP'; $('hint').textContent = 'Doğru! +10 XP'; }
+  else { $('hint').textContent = 'Doğrusu: ' + b.answer; }
+  setTimeout(()=>{
+    box.classList.remove('show'); $('hint').textContent = '';
+    waiting = false; $('app').classList.remove('paused');
+    au.play(); raf = requestAnimationFrame(frame);
+  }, ok ? 650 : 1500);
+}
+
+function finish(){
+  cancelAnimationFrame(raf); au.pause();
+  const total = DATA.lines.reduce((a,l)=>a+(l.blanks||[]).length,0);
+  const good = Object.values(results).filter(Boolean).length;
+  $('stars').textContent = good===total ? '★★★' : good>=total*0.6 ? '★★☆' : '★☆☆';
+  $('endTitle').textContent = good + ' / ' + total + ' doğru';
+  $('endTxt').textContent = xp + ' XP kazandın.' + (good<total ? ' Yanlış bildiklerini tekrar dene.' : ' Harika!');
+  $('endOv').classList.remove('hidden');
+}
+
+function reset(){
+  cancelAnimationFrame(raf); au.pause(); au.currentTime = Math.max(0, firstStart - 3);
+  done = new Set(); results = {}; xp = 0; waiting = false; lastLine = -1;
+  $('xp').textContent = '0 XP'; $('choices').classList.remove('show'); $('hint').textContent='';
+  document.querySelectorAll('.w').forEach(sp=>{
+    sp.classList.remove('on','done','ok','bad');
+    if (sp._blank){ sp.classList.add('blank'); sp.textContent = sp._blank._orig.replace(/[\p{L}\p{N}]/gu,'_'); }
+  });
+  linesEl.style.transform = 'translateY(0)';
+}
+
+function start(){
+  reset(); $('startOv').classList.add('hidden'); $('endOv').classList.add('hidden');
+  $('app').classList.remove('paused');
+  au.playbackRate = $('bSlow').classList.contains('act') ? 0.75 : 1;
+  au.play().then(()=>{ raf = requestAnimationFrame(frame); }).catch(e=>{ $('hint').textContent = 'Ses açılamadı: ' + e.message; });
+}
+
+$('bStart').onclick = start;
+$('bAgain').onclick = start;
+$('bRe').onclick = start;
+$('bTr').onclick = ()=>setTr(!showTr);
+$('bSlow').onclick = ()=>{ const b=$('bSlow'); b.classList.toggle('act'); au.playbackRate = b.classList.contains('act')?0.75:1; };
+setTr(true);
+</script>
+</body>
+</html>
