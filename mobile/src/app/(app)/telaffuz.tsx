@@ -13,7 +13,7 @@ import { ActivityIndicator, Platform, Pressable, Text, View } from 'react-native
 import * as Speech from 'expo-speech';
 import { ExpoSpeechRecognitionModule, useSpeechRecognitionEvent } from 'expo-speech-recognition';
 import { useQueryClient } from '@tanstack/react-query';
-import { AudioWaveform, Ear, MessageCircleQuestion, Mic, Volume2 } from 'lucide-react-native';
+import { AudioWaveform, BookOpen, Ear, Globe, MessageCircleQuestion, Mic, Volume2 } from 'lucide-react-native';
 import { useLocale } from '@/i18n';
 import { useAuth } from '@/store/auth';
 import { useThemeColors } from '@/hooks/useThemeColors';
@@ -25,10 +25,10 @@ import { gamesApi } from '@/api/games';
 import { getAgeGateAnswer } from '@/lib/ageGate';
 import { judgeSpeech, type SpeechJudgement } from '@/lib/speechScore';
 import { telaffuzT } from '@/i18n/telaffuzStrings';
-import type { GameFinishResult, GameMode, NextWordResult } from '@/api/types';
+import type { GameFinishResult, GameMode, NextWordResult, PoolSource } from '@/api/types';
 
 type Activity = 'listen_pick' | 'speaking' | 'speak_recall';
-type Stage = 'menu' | 'loading' | 'playing' | 'done' | 'error';
+type Stage = 'menu' | 'pool' | 'loading' | 'playing' | 'done' | 'error';
 
 const ROUNDS = 10;
 
@@ -41,7 +41,7 @@ const TTS_LOCALE: Record<string, string> = {
 
 
 export default function TelaffuzScreen() {
-  const { locale } = useLocale();
+  const { locale, gt } = useLocale();
   const t = telaffuzT(locale);
   const c = useThemeColors();
   const { user } = useAuth();
@@ -68,6 +68,8 @@ export default function TelaffuzScreen() {
   const [submitted, setSubmitted] = useState(false); // bu kelimenin SONUCU sunucuya gitti mi (ilk deneme)
   const [message, setMessage] = useState('');
   const [notice, setNotice] = useState(''); // menüde 'yakında' / bilgi mesajı
+  const [poolSource, setPoolSource] = useState<PoolSource>('general');
+  const [errorMsg, setErrorMsg] = useState('');
   // dinle ve seç
   const [selectedText, setSelectedText] = useState<string | null>(null);
 
@@ -116,7 +118,7 @@ export default function TelaffuzScreen() {
     else if (e.error !== 'aborted') setMessage(t.genericErr);
   });
 
-  const loadNext = useCallback(async (sid: string, nextRound: number, act: Activity) => {
+  const loadNext = useCallback(async (sid: string, nextRound: number, act: Activity, pool: PoolSource) => {
     try {
       if (nextRound >= ROUNDS) {
         const fin = await gamesApi.finishSession(sid);
@@ -127,6 +129,12 @@ export default function TelaffuzScreen() {
       }
       const nw = await gamesApi.nextWord(sid);
       if (!alive.current) return;
+      if ((nw.finished || !nw.word) && nextRound === 0) {
+        // Hiç soru gelmedi: havuz boş (ör. henüz kelime eklenmemiş).
+        setErrorMsg(pool === 'own' ? gt.ownEmptyError : gt.generalEmptyError);
+        setStage('error');
+        return;
+      }
       if (nw.finished || !nw.word) {
         const fin = await gamesApi.finishSession(sid);
         if (!alive.current) return;
@@ -150,19 +158,21 @@ export default function TelaffuzScreen() {
     } catch {
       if (alive.current) setStage('error');
     }
-  }, [speak]);
+  }, [speak, gt]);
 
-  const start = async (act: Activity) => {
+  const start = async (act: Activity, pool: PoolSource) => {
     setNotice('');
+    setErrorMsg('');
     setActivity(act);
+    setPoolSource(pool);
     setStage('loading');
     setRound(0); setCorrectCount(0); setXp(0); setFinish(null); setCurrent(null);
     const mode: GameMode = act === 'listen_pick' ? 'multiple_choice' : act;
     const direction = act === 'listen_pick' ? 'word_to_meaning' : 'meaning_to_word';
     try {
-      const session = await gamesApi.createSession(mode, 'general', direction);
+      const session = await gamesApi.createSession(mode, pool, direction);
       setSessionId(session.id);
-      await loadNext(session.id, 0, act);
+      await loadNext(session.id, 0, act, pool);
     } catch {
       setStage('error');
     }
@@ -187,7 +197,7 @@ export default function TelaffuzScreen() {
 
   const goNext = () => {
     if (!sessionId || !activity) return;
-    loadNext(sessionId, round + 1, activity);
+    loadNext(sessionId, round + 1, activity, poolSource);
   };
 
   // Konuşma sonucu: SADECE ilk deneme sunucuya gider; sonrakiler serbest pratik.
@@ -255,6 +265,8 @@ export default function TelaffuzScreen() {
     </Pressable>
   );
 
+  const choosePool = (act: Activity) => { setNotice(''); setActivity(act); setStage('pool'); };
+
   const backBar = <BackBar fallback="/(app)/game" onPress={stage === 'menu' ? undefined : () => { Speech.stop(); setStage('menu'); }} />;
 
   if (stage === 'menu') {
@@ -270,18 +282,29 @@ export default function TelaffuzScreen() {
         desc={desc}
         badge={langSoon && !childBlocked ? t.soonBadge : undefined}
         disabled={childBlocked || (!langSoon && !onDevice)}
-        onPress={() => (langSoon ? setNotice(t.soonMsg) : start(act))}
+        onPress={() => (langSoon ? setNotice(t.soonMsg) : choosePool(act))}
       />
     );
     return (
       <ScreenContainer>
         <Text style={{ color: c.text, fontSize: 22, fontWeight: '800' }}>{t.title}</Text>
         <Text style={{ color: c.textMuted, fontSize: 13, marginBottom: spacing.md }}>{t.sub}</Text>
-        <Tile icon={<Ear color={c.primary} size={22} />} title={t.listenPick} desc={t.listenPickDesc} onPress={() => start('listen_pick')} />
+        <Tile icon={<Ear color={c.primary} size={22} />} title={t.listenPick} desc={t.listenPickDesc} onPress={() => choosePool('listen_pick')} />
         {speakTile('speaking', t.speaking, t.speakingDesc, AudioWaveform)}
         {speakTile('speak_recall', t.speakRecall, t.speakRecallDesc, MessageCircleQuestion)}
         {notice ? <Text style={{ color: c.text, fontSize: 13, marginTop: spacing.xs }}>{notice}</Text> : null}
         {blockNote ? <Text style={{ color: c.textMuted, fontSize: 12, marginTop: spacing.xs }}>{blockNote}</Text> : null}
+        {backBar}
+      </ScreenContainer>
+    );
+  }
+
+  if (stage === 'pool') {
+    return (
+      <ScreenContainer>
+        <Text style={{ color: c.text, fontSize: 22, fontWeight: '800', marginBottom: spacing.md }}>{t.title}</Text>
+        <Tile icon={<BookOpen color={c.primary} size={22} />} title={gt.poolOwnLabel} desc={gt.poolOwnDesc} onPress={() => activity && start(activity, 'own')} />
+        <Tile icon={<Globe color={c.primary} size={22} />} title={gt.poolGeneralLabel} desc={gt.poolGeneralDesc} onPress={() => activity && start(activity, 'general')} />
         {backBar}
       </ScreenContainer>
     );
@@ -301,8 +324,8 @@ export default function TelaffuzScreen() {
   if (stage === 'error') {
     return (
       <ScreenContainer>
-        <Text style={{ color: c.danger, textAlign: 'center', marginVertical: spacing.lg }}>{t.genericErr}</Text>
-        <Pressable onPress={() => activity && start(activity)} style={{ backgroundColor: c.primary, borderRadius: radius.lg, paddingVertical: 14, alignItems: 'center' }}>
+        <Text style={{ color: c.danger, textAlign: 'center', marginVertical: spacing.lg }}>{errorMsg || t.genericErr}</Text>
+        <Pressable onPress={() => activity && start(activity, poolSource)} style={{ backgroundColor: c.primary, borderRadius: radius.lg, paddingVertical: 14, alignItems: 'center' }}>
           <Text style={{ color: '#FFFFFF', fontWeight: '800' }}>{t.retry}</Text>
         </Pressable>
         {backBar}
@@ -319,7 +342,7 @@ export default function TelaffuzScreen() {
           <Text style={{ color: c.textMuted }}>{t.doneScore}</Text>
           <Text style={{ color: c.success, fontWeight: '800', marginTop: spacing.md }}>+{finish?.xp_earned ?? xp} {t.doneXp}</Text>
         </Card>
-        <Pressable onPress={() => activity && start(activity)} style={{ backgroundColor: c.primary, borderRadius: radius.lg, paddingVertical: 14, alignItems: 'center', marginTop: spacing.md }}>
+        <Pressable onPress={() => activity && start(activity, poolSource)} style={{ backgroundColor: c.primary, borderRadius: radius.lg, paddingVertical: 14, alignItems: 'center', marginTop: spacing.md }}>
           <Text style={{ color: '#FFFFFF', fontWeight: '800' }}>{t.playAgain}</Text>
         </Pressable>
         {backBar}
