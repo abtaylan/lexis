@@ -30,9 +30,18 @@ import { PremiumProgramSection } from '@/components/premium/PremiumProgramSectio
 // Ağustos'ta aktive edilecek). Ürün ID'leri aşağıda PLACEHOLDER'dır — store
 // panellerinde TAM OLARAK bu ID'lerle abonelik ürünü oluşturulmalı, aksi
 // halde fetchProducts boş döner.
-const PRODUCT_MONTHLY = 'app.lexis.mobile.premium.monthly';
-const PRODUCT_YEARLY = 'app.lexis.mobile.premium.yearly';
-const PRODUCT_IDS = [PRODUCT_MONTHLY, PRODUCT_YEARLY];
+// Seviye x periyot ürünleri (Aralık 2026). Mağaza panellerinde TAM bu ID'lerle açılır.
+// Hedef fiyatlar (TL): Bronz 69,99 / 599,99 · Gümüş 99,99 / 899,99 · Altın 149,99 / 1.299,99
+const TIERS = ['bronze', 'silver', 'gold'] as const;
+type TierKey = (typeof TIERS)[number];
+const sku = (tier: TierKey, per: 'monthly' | 'yearly') => `app.lexis.mobile.premium.${tier}.${per}`;
+const PRODUCT_IDS = TIERS.flatMap((tier) => [sku(tier, 'monthly'), sku(tier, 'yearly')]);
+const TIER_RANK: Record<string, number> = { bronze: 1, silver: 2, gold: 3 };
+const TIER_UI: Record<TierKey, { tr: string; en: string; trLines: string[]; enLines: string[] }> = {
+  bronze: { tr: 'Bronz', en: 'Bronze', trLines: ['2 kat günlük limit', 'Reklamsız', 'Tüm seviyelerde makale + arşiv', 'Özel lig kurma'], enLines: ['2x daily limits', 'No ads', 'All article levels + archive', 'Create private leagues'] },
+  silver: { tr: 'Gümüş', en: 'Silver', trLines: ['4 kat günlük limit', 'Görsel Tara', 'Tam deneme sınavları', 'Bronz’un tüm özellikleri'], enLines: ['4x daily limits', 'Scan Image', 'Full mock exams', 'Everything in Bronze'] },
+  gold: { tr: 'Altın', en: 'Gold', trLines: ['Sınırsız kullanım', 'Diyalog (yapay zekâ)', 'Gümüş’ün tüm özellikleri'], enLines: ['Unlimited use', 'AI Roleplay', 'Everything in Silver'] },
+};
 
 // Store'un kendi abonelik yönetim sayfası — gerçek iptal işlemi APP'TEN
 // DEĞİL, buradan yapılır (Apple/Google kuralı). "Aboneliği İptal Et" butonu
@@ -57,10 +66,9 @@ const IAP_UI = {
 
 export default function PremiumScreen() {
   const { t, locale } = useLocale();
-  const { updateUser } = useAuth();
+  const { updateUser, user } = useAuth();
   const c = useThemeColors();
 
-  const FEATURES = [t('premiumFeature1'), t('premiumFeature2'), t('premiumFeature3'), t('premiumFeature4')];
 
   const [subStatus, setSubStatus] = useState<SubscriptionStatus | null>(null);
   const [loadingStatus, setLoadingStatus] = useState(true);
@@ -157,6 +165,7 @@ export default function PremiumScreen() {
   };
 
   const isPremium = !!subStatus?.is_premium;
+  const currentRank = isPremium ? (TIER_RANK[user?.premium_tier ?? 'gold'] ?? 3) : 0;
 
   if (loadingStatus) {
     return (
@@ -188,7 +197,7 @@ export default function PremiumScreen() {
         </Card>
       ) : null}
 
-      {isPremium ? (
+      {isPremium && (
         <Card style={{ marginBottom: spacing.md }}>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.md, marginBottom: spacing.md }}>
             <View style={[styles.crownAvatar, { backgroundColor: c.warningSoft }]}>
@@ -205,31 +214,50 @@ export default function PremiumScreen() {
           </View>
           <Button title={IAP_UI.manageBtn} variant="secondary" onPress={openStoreSubscriptionSettings} />
         </Card>
-      ) : (
+      )}
+
+      {(!isPremium || currentRank < TIER_RANK.gold) && (
         <>
           <View style={styles.plansGrid}>
-            {subscriptions.map((plan) => (
-              <Card key={plan.id} style={styles.planCard}>
-                <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6, marginBottom: spacing.xs, flexWrap: 'wrap' }}>
-                  <Crown color={c.warning} size={14} />
-                  <Text style={{ color: c.textMuted, fontSize: 12, fontWeight: '600' }}>{plan.title}</Text>
-                  {plan.id === PRODUCT_YEARLY && (
-                    <View style={[styles.badge, { backgroundColor: c.warningSoft }]}>
-                      <Text style={{ color: c.warning, fontSize: 10, fontWeight: '700' }}>{t('premiumBestValueBadge')}</Text>
+            {TIERS.filter((tier) => TIER_RANK[tier] > currentRank).map((tier) => {
+              const ui = TIER_UI[tier];
+              const lines = locale === 'tr' ? ui.trLines : ui.enLines;
+              const monthly = subscriptions.find((p) => p.id === sku(tier, 'monthly'));
+              const yearly = subscriptions.find((p) => p.id === sku(tier, 'yearly'));
+              return (
+                <Card key={tier} style={styles.planCard}>
+                  <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6, marginBottom: spacing.xs }}>
+                    <Crown color={tier === 'gold' ? c.warning : c.textMuted} size={14} />
+                    <Text style={{ color: c.text, fontSize: 16, fontWeight: '800' }}>{locale === 'tr' ? ui.tr : ui.en}</Text>
+                  </View>
+                  {lines.map((l) => (
+                    <View key={l} style={styles.featureRow}>
+                      <Check color={c.success} size={14} style={{ marginTop: 1 }} />
+                      <Text style={{ color: c.textSecondary, fontSize: 12.5, flex: 1 }}>{l}</Text>
                     </View>
-                  )}
-                </View>
-                <Text style={{ color: c.text, fontSize: 26, fontWeight: '700', marginBottom: spacing.md }}>
-                  {plan.displayPrice}
-                </Text>
-                <Button
-                  title={t('premiumSubscribeBtnTpl').replace('{interval}', plan.title)}
-                  loading={purchasingSku === plan.id}
-                  disabled={!!purchasingSku}
-                  onPress={() => handleSubscribe(plan.id)}
-                />
-              </Card>
-            ))}
+                  ))}
+                  <View style={{ gap: spacing.sm, marginTop: spacing.sm }}>
+                    {yearly && (
+                      <Button
+                        title={`${locale === 'tr' ? 'Yıllık' : 'Yearly'} · ${yearly.displayPrice}`}
+                        loading={purchasingSku === yearly.id}
+                        disabled={!!purchasingSku}
+                        onPress={() => handleSubscribe(yearly.id)}
+                      />
+                    )}
+                    {monthly && (
+                      <Button
+                        title={`${locale === 'tr' ? 'Aylık' : 'Monthly'} · ${monthly.displayPrice}`}
+                        variant="secondary"
+                        loading={purchasingSku === monthly.id}
+                        disabled={!!purchasingSku}
+                        onPress={() => handleSubscribe(monthly.id)}
+                      />
+                    )}
+                  </View>
+                </Card>
+              );
+            })}
             {connected && subscriptions.length === 0 && (
               <Text style={{ color: c.textMuted, fontSize: 12, textAlign: 'center' }}>{IAP_UI.notConfigured}</Text>
             )}
@@ -239,20 +267,6 @@ export default function PremiumScreen() {
             {restoring ? <ActivityIndicator color={c.primary} size="small" /> : <RefreshCw color={c.primary} size={14} />}
             <Text style={{ color: c.primary, fontSize: 13, fontWeight: '600' }}>{IAP_UI.restoreBtn}</Text>
           </Pressable>
-
-          <Card>
-            <Text style={{ color: c.text, fontWeight: '700', fontSize: 14, marginBottom: spacing.md }}>{t('premiumFeaturesTitle')}</Text>
-            {FEATURES.map((f, i) => (
-              <View key={i} style={styles.featureRow}>
-                <Check color={c.success} size={15} style={{ marginTop: 1 }} />
-                <Text style={{ color: c.textSecondary, fontSize: 13, flex: 1 }}>{f}</Text>
-              </View>
-            ))}
-            <View style={styles.featureRow}>
-              <X color={c.textMuted} size={15} style={{ marginTop: 1 }} />
-              <Text style={{ color: c.textMuted, fontSize: 13, flex: 1 }}>{t('premiumNoAdsNegative')}</Text>
-            </View>
-          </Card>
         </>
       )}
 

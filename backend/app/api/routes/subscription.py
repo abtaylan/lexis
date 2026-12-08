@@ -89,12 +89,26 @@ async def get_plans():
 
 
 
-def _grant_store_premium(user_id: str, period_end) -> None:
-    """Mağaza/iyzico aboneliği Altın verir. Mevcut premium_until daha ileriyse (ör. hediye yıl)
-    ÜZERİNE YAZILMAZ: bitiş tarihi iki tarihin geç olanıdır."""
-    cur = supabase_admin.table("profiles").select("premium_until, premium_source").eq("id", user_id).single().execute().data or {}
+_TIER_RANK = {"bronze": 1, "silver": 2, "gold": 3}
+
+# Mağaza ürünleri (App Store Connect / Play Console'da TAM bu ID'lerle açılmalı).
+# Eski tek-seviye ürünler (…premium.monthly / …premium.yearly) Altın sayılır.
+IAP_PRODUCTS: dict[str, tuple[str, str]] = {
+    f"app.lexis.mobile.premium.{_t}.{_p}": (_t, _p)
+    for _t in ("bronze", "silver", "gold") for _p in ("monthly", "yearly")
+}
+IAP_PRODUCTS[settings.IAP_PRODUCT_MONTHLY] = ("gold", "monthly")
+IAP_PRODUCTS[settings.IAP_PRODUCT_YEARLY] = ("gold", "yearly")
+
+
+def _grant_store_premium(user_id: str, period_end, tier: str = "gold") -> None:
+    """Mağaza/iyzico aboneliği verir (varsayılan Altın). Mevcut premium_until daha ileriyse (ör. hediye yıl)
+    ÜZERİNE YAZILMAZ: bitiş tarihi iki tarihin geç olanıdır. Hâlâ geçerli bir premium varsa
+    seviye, mevcut ve satın alınan seviyenin yükseği olur (hediye Altın, Bronz alımıyla düşmez)."""
+    cur = supabase_admin.table("profiles").select("premium_until, premium_source, premium_tier, is_premium").eq("id", user_id).single().execute().data or {}
     new_until = period_end
     keep_source = None
+    new_tier = tier
     old = cur.get("premium_until")
     if old:
         try:
@@ -102,11 +116,15 @@ def _grant_store_premium(user_id: str, period_end) -> None:
             if period_end is None or old_dt > period_end:
                 new_until = old_dt
                 keep_source = cur.get("premium_source")
+            if cur.get("is_premium") and old_dt > datetime.now(UTC):
+                old_tier = cur.get("premium_tier") or "gold"
+                if _TIER_RANK.get(old_tier, 0) > _TIER_RANK.get(tier, 0):
+                    new_tier = old_tier
         except ValueError:
             pass
     supabase_admin.table("profiles").update({
         "is_premium": True,
-        "premium_tier": "gold",
+        "premium_tier": new_tier,
         "premium_source": keep_source or "store",
         "premium_until": new_until.isoformat() if new_until else None,
     }).eq("id", user_id).execute()
@@ -362,7 +380,8 @@ async def verify_purchase(req: VerifyPurchaseRequest, current_user=Depends(get_c
     if req.platform not in ("ios", "android"):
         raise HTTPException(status_code=400, detail="Geçersiz platform.")
 
-    plan_code = "yearly" if req.product_id == settings.IAP_PRODUCT_YEARLY else "monthly"
+    if req.product_id not in IAP_PRODUCTS:
+        raise HTTPException(status_code=400, detail="Bilinmeyen abonelik ürünü.")
 
     try:
         if req.platform == "ios":
@@ -394,6 +413,11 @@ async def verify_purchase(req: VerifyPurchaseRequest, current_user=Depends(get_c
 
     if product_id and product_id != req.product_id:
         print(f"IAP UYARI: gönderilen product_id ({req.product_id}) doğrulanan ({product_id}) ile uyuşmuyor.")
+    # Seviye/plan, istemcinin değil mağazanın doğruladığı ürün kimliğinden alınır.
+    effective_product = product_id or req.product_id
+    if effective_product not in IAP_PRODUCTS:
+        raise HTTPException(status_code=400, detail="Bilinmeyen abonelik ürünü.")
+    iap_tier, plan_code = IAP_PRODUCTS[effective_product]
 
     # Aynı transaction_id daha önce işlendiyse (ör. purchaseUpdatedListener'ın
     # tekrar tetiklenmesi) tekrar satır oluşturmak yerine güncelle.
@@ -419,7 +443,7 @@ async def verify_purchase(req: VerifyPurchaseRequest, current_user=Depends(get_c
     else:
         supabase_admin.table("subscriptions").insert(row_data).execute()
 
-    _grant_store_premium(current_user.id, period_end)
+    _grant_store_premium(current_user.id, period_end, iap_tier)
 
     return VerifyPurchaseResponse(
         is_premium=True,
