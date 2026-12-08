@@ -35,10 +35,8 @@ export default function ListenGame() {
   }, []);
 
   // Her yeni turda kelimeyi otomatik bir kez seslendir (tarayıcı otomatik oynatmayı engellerse düğme kullanılır).
-  useEffect(() => {
-    if (cur) speak(cur.tts_text);
-    return () => { try { window.speechSynthesis?.cancel(); } catch { /* sessiz */ } };
-  }, [cur, speak]);
+  // Seslendirme otomatik başlamaz; ses ikonuna tıklayınca çalar (mobil ile aynı, 8 Aralık 2026).
+  useEffect(() => () => { try { window.speechSynthesis?.cancel(); } catch { /* sessiz */ } }, [cur]);
 
   const pick = (opt: string) => {
     if (!cur || picked) return;

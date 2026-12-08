@@ -147,11 +147,11 @@ export default function TelaffuzPage() {
       setMessage('');
       startedAt.current = nowMs();
       setStage('playing');
-      if (act !== 'speak_recall') speak(nw.word);
+      // Seslendirme otomatik başlamaz; ses ikonuna tıklayınca çalar (mobil ile aynı, 8 Aralık 2026).
     } catch {
       if (alive.current) setStage('error');
     }
-  }, [speak, pt]);
+  }, [pt]);
 
   const start = async (act: Activity, pool: PoolSource) => {
     setNotice('');

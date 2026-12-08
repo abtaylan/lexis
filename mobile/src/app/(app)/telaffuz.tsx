@@ -145,15 +145,11 @@ export default function TelaffuzScreen() {
       setMessage('');
       startedAt.current = Date.now();
       setStage('playing');
-      // Kart ekrana gelirken ses hemen başlarsa baştaki hece kesiliyor; kısa bir gecikmeyle çal.
-      if (act !== 'speak_recall') {
-        const w = nw.word;
-        setTimeout(() => { if (alive.current) speak(w); }, 700);
-      }
+      // Seslendirme OTOMATİK başlamaz; kullanıcı ses ikonuna dokununca çalar (8 Aralık 2026 kararı).
     } catch {
       if (alive.current) setStage('error');
     }
-  }, [speak, gt]);
+  }, [gt]);
 
   const start = async (act: Activity, pool: PoolSource) => {
     setNotice('');

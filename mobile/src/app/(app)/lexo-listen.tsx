@@ -32,11 +32,8 @@ export default function ListenScreen() {
   // Ekran açıkken iOS ses oturumunu açık tut: ilk kelimenin başı kesilmesin (bkz. lib/tts.ts).
   useEffect(() => { void prepareTtsSession(); return () => releaseTtsSession(); }, []);
 
-  // Her yeni turda kelimeyi otomatik bir kez seslendir.
-  useEffect(() => {
-    if (cur) speak(cur.tts_text);
-    return () => { try { Speech.stop(); } catch { /* sessiz */ } };
-  }, [cur, speak]);
+  // Seslendirme OTOMATİK başlamaz; kullanıcı ses ikonuna dokununca çalar (8 Aralık 2026 kararı).
+  useEffect(() => () => { try { Speech.stop(); } catch { /* sessiz */ } }, [cur]);
 
   const pick = (opt: string) => {
     if (!cur || picked) return;
