@@ -11,16 +11,16 @@
 // her kelimede yalnızca İLK deneme sunucuya gider, sonrakiler serbest pratiktir.
 // Özellik her dilde görünür; konuşma tanıma o öğrenme dilinde henüz yoksa "Yakında" rozeti gösterilir.
 import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from 'react';
-import { AudioWaveform, Ear, Loader2, MessageCircleQuestion, Mic, Volume2 } from 'lucide-react';
+import { AudioWaveform, BookOpen, Ear, Globe, Loader2, MessageCircleQuestion, Mic, Volume2 } from 'lucide-react';
 import { useQueryClient } from '@tanstack/react-query';
 import { useLocale } from '@/lib/i18n';
 import { useAuth } from '@/store/auth';
-import { gamesApi, type GameFinishResult, type GameMode, type NextWordResult } from '@/lib/api';
+import { gamesApi, type GameFinishResult, type GameMode, type NextWordResult, type PoolSource } from '@/lib/api';
 import { judgeSpeech, type SpeechJudgement } from '@/lib/speechScore';
-import { telaffuzT } from '@/lib/telaffuzStrings';
+import { poolT, telaffuzT } from '@/lib/telaffuzStrings';
 
 type Activity = 'listen_pick' | 'speaking' | 'speak_recall';
-type Stage = 'menu' | 'loading' | 'playing' | 'done' | 'error';
+type Stage = 'menu' | 'pool' | 'loading' | 'playing' | 'done' | 'error';
 
 const ROUNDS = 10;
 const CONSENT_KEY = 'lexis_speech_consent_v1';
@@ -61,6 +61,7 @@ function Tile({ icon, title, desc, disabled, badge, onClick }: { icon: React.Rea
 export default function TelaffuzPage() {
   const { locale } = useLocale();
   const t = telaffuzT(locale);
+  const pt = poolT(locale);
   const { user } = useAuth();
   const queryClient = useQueryClient();
 
@@ -87,6 +88,8 @@ export default function TelaffuzPage() {
   const [submitted, setSubmitted] = useState(false);
   const [message, setMessage] = useState('');
   const [notice, setNotice] = useState('');
+  const [poolSource, setPoolSource] = useState<PoolSource>('general');
+  const [errorMsg, setErrorMsg] = useState('');
   const [selectedText, setSelectedText] = useState<string | null>(null);
 
   const startedAt = useRef(0);
@@ -112,7 +115,7 @@ export default function TelaffuzPage() {
     } catch { /* sessiz */ }
   }, [ttsLocale]);
 
-  const loadNext = useCallback(async (sid: string, nextRound: number, act: Activity) => {
+  const loadNext = useCallback(async (sid: string, nextRound: number, act: Activity, pool: PoolSource) => {
     try {
       if (nextRound >= ROUNDS) {
         const fin = await gamesApi.finishSession(sid);
@@ -123,6 +126,12 @@ export default function TelaffuzPage() {
       }
       const nw = await gamesApi.nextWord(sid);
       if (!alive.current) return;
+      if ((nw.finished || !nw.word) && nextRound === 0) {
+        // Hiç soru gelmedi: havuz boş (ör. henüz kelime eklenmemiş).
+        setErrorMsg(pool === 'own' ? pt.ownEmptyError : pt.generalEmptyError);
+        setStage('error');
+        return;
+      }
       if (nw.finished || !nw.word) {
         const fin = await gamesApi.finishSession(sid);
         if (!alive.current) return;
@@ -142,29 +151,33 @@ export default function TelaffuzPage() {
     } catch {
       if (alive.current) setStage('error');
     }
-  }, [speak]);
+  }, [speak, pt]);
 
-  const start = async (act: Activity) => {
+  const start = async (act: Activity, pool: PoolSource) => {
     setNotice('');
+    setErrorMsg('');
     setActivity(act);
+    setPoolSource(pool);
     setStage('loading');
     setRound(0); setCorrectCount(0); setXp(0); setFinish(null); setCurrent(null);
     const mode: GameMode = act === 'listen_pick' ? 'multiple_choice' : act;
     const direction = act === 'listen_pick' ? 'word_to_meaning' : 'meaning_to_word';
     try {
-      const session = await gamesApi.createSession(mode, 'general', direction);
+      const session = await gamesApi.createSession(mode, pool, direction);
       setSessionId(session.id);
-      await loadNext(session.id, 0, act);
+      await loadNext(session.id, 0, act, pool);
     } catch {
       setStage('error');
     }
   };
 
+  const choosePool = (act: Activity) => { setNotice(''); setActivity(act); setStage('pool'); };
+
   const requestSpeaking = (act: Activity) => {
     if (!recogLocale) { setNotice(t.soonMsg); return; }
     if (!browserOk) { setNotice(t.browserNo); return; }
     if (!consent) { setPendingAct(act); return; }
-    start(act);
+    choosePool(act);
   };
 
   const acceptConsent = () => {
@@ -173,7 +186,7 @@ export default function TelaffuzPage() {
     setConsent(true);
     const act = pendingAct;
     setPendingAct(null);
-    if (act) start(act);
+    if (act) choosePool(act);
   };
 
   const submit = async (isCorrect: boolean) => {
@@ -195,7 +208,7 @@ export default function TelaffuzPage() {
 
   const goNext = () => {
     if (!sessionId || !activity) return;
-    loadNext(sessionId, round + 1, activity);
+    loadNext(sessionId, round + 1, activity, poolSource);
   };
 
   // Sonuç: SADECE ilk deneme sunucuya gider; sonraki denemeler serbest pratik.
@@ -270,7 +283,7 @@ export default function TelaffuzPage() {
       <div className="max-w-xl mx-auto space-y-3 pb-10">
         <h1 className="text-xl font-extrabold text-gray-900 dark:text-white">{t.title}</h1>
         <p className="text-sm text-gray-500 dark:text-slate-400 mb-2">{t.sub}</p>
-        <Tile icon={<Ear size={20} />} title={t.listenPick} desc={t.listenPickDesc} onClick={() => start('listen_pick')} />
+        <Tile icon={<Ear size={20} />} title={t.listenPick} desc={t.listenPickDesc} onClick={() => choosePool('listen_pick')} />
         <Tile icon={<AudioWaveform size={20} />} title={t.speaking} desc={t.speakingDesc} badge={langSoon ? t.soonBadge : undefined} disabled={!langSoon && !browserOk} onClick={() => requestSpeaking('speaking')} />
         <Tile icon={<MessageCircleQuestion size={20} />} title={t.speakRecall} desc={t.speakRecallDesc} badge={langSoon ? t.soonBadge : undefined} disabled={!langSoon && !browserOk} onClick={() => requestSpeaking('speak_recall')} />
         {notice ? <p className="text-sm text-gray-800 dark:text-slate-200">{notice}</p> : null}
@@ -290,6 +303,17 @@ export default function TelaffuzPage() {
     );
   }
 
+  if (stage === 'pool') {
+    return (
+      <div className="max-w-xl mx-auto space-y-3 pb-10">
+        <h1 className="text-xl font-extrabold text-gray-900 dark:text-white mb-2">{t.title}</h1>
+        <Tile icon={<BookOpen size={20} />} title={pt.poolOwnLabel} desc={pt.poolOwnDesc} onClick={() => activity && start(activity, 'own')} />
+        <Tile icon={<Globe size={20} />} title={pt.poolGeneralLabel} desc={pt.poolGeneralDesc} onClick={() => activity && start(activity, 'general')} />
+        <button onClick={() => setStage('menu')} className="w-full text-sm font-bold text-gray-500">{t.title}</button>
+      </div>
+    );
+  }
+
   if (stage === 'loading') {
     return (
       <div className="max-w-xl mx-auto flex items-center justify-center gap-2 py-16 text-sm text-gray-400">
@@ -301,8 +325,8 @@ export default function TelaffuzPage() {
   if (stage === 'error') {
     return (
       <div className="max-w-xl mx-auto space-y-4 py-10 text-center">
-        <p className="text-sm text-red-500">{t.genericErr}</p>
-        <button onClick={() => (activity ? start(activity) : setStage('menu'))} className={primaryBtn}>{t.retry}</button>
+        <p className="text-sm text-red-500">{errorMsg || t.genericErr}</p>
+        <button onClick={() => (activity ? start(activity, poolSource) : setStage('menu'))} className={primaryBtn}>{t.retry}</button>
       </div>
     );
   }
@@ -316,7 +340,7 @@ export default function TelaffuzPage() {
           <p className="text-sm text-gray-500">{t.doneScore}</p>
           <p className="text-sm font-extrabold text-green-600 mt-3">+{finish?.xp_earned ?? xp} {t.doneXp}</p>
         </div>
-        <button onClick={() => activity && start(activity)} className={`${primaryBtn} w-full`}>{t.playAgain}</button>
+        <button onClick={() => activity && start(activity, poolSource)} className={`${primaryBtn} w-full`}>{t.playAgain}</button>
         <button onClick={() => setStage('menu')} className="w-full text-sm font-bold text-gray-500">{t.title}</button>
       </div>
     );
