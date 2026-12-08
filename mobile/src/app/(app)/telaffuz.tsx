@@ -13,7 +13,7 @@ import { ActivityIndicator, Platform, Pressable, Text, View } from 'react-native
 import * as Speech from 'expo-speech';
 import { ExpoSpeechRecognitionModule, useSpeechRecognitionEvent } from 'expo-speech-recognition';
 import { useQueryClient } from '@tanstack/react-query';
-import { Mic, Volume2 } from 'lucide-react-native';
+import { AudioWaveform, Ear, MessageCircleQuestion, Mic, Volume2 } from 'lucide-react-native';
 import { useLocale } from '@/i18n';
 import { useAuth } from '@/store/auth';
 import { useThemeColors } from '@/hooks/useThemeColors';
@@ -259,9 +259,9 @@ export default function TelaffuzScreen() {
     // yokluğu gibi dilden bağımsız engeller kartı kapatır.
     const langSoon = !recogLocale;
     const blockNote = childBlocked ? t.childOff : !langSoon && !onDevice ? t.noSupport : '';
-    const speakTile = (act: Activity, title: string, desc: string) => (
+    const speakTile = (act: Activity, title: string, desc: string, Icon: typeof Mic) => (
       <Tile
-        icon={<Mic color={c.primary} size={22} />}
+        icon={<Icon color={c.primary} size={22} />}
         title={title}
         desc={desc}
         badge={langSoon && !childBlocked ? t.soonBadge : undefined}
@@ -273,9 +273,9 @@ export default function TelaffuzScreen() {
       <ScreenContainer>
         <Text style={{ color: c.text, fontSize: 22, fontWeight: '800' }}>{t.title}</Text>
         <Text style={{ color: c.textMuted, fontSize: 13, marginBottom: spacing.md }}>{t.sub}</Text>
-        <Tile icon={<Volume2 color={c.primary} size={22} />} title={t.listenPick} desc={t.listenPickDesc} onPress={() => start('listen_pick')} />
-        {speakTile('speaking', t.speaking, t.speakingDesc)}
-        {speakTile('speak_recall', t.speakRecall, t.speakRecallDesc)}
+        <Tile icon={<Ear color={c.primary} size={22} />} title={t.listenPick} desc={t.listenPickDesc} onPress={() => start('listen_pick')} />
+        {speakTile('speaking', t.speaking, t.speakingDesc, AudioWaveform)}
+        {speakTile('speak_recall', t.speakRecall, t.speakRecallDesc, MessageCircleQuestion)}
         {notice ? <Text style={{ color: c.text, fontSize: 13, marginTop: spacing.xs }}>{notice}</Text> : null}
         {blockNote ? <Text style={{ color: c.textMuted, fontSize: 12, marginTop: spacing.xs }}>{blockNote}</Text> : null}
         {backBar}

@@ -11,7 +11,7 @@
 // her kelimede yalnızca İLK deneme sunucuya gider, sonrakiler serbest pratiktir.
 // Özellik her dilde görünür; konuşma tanıma o öğrenme dilinde henüz yoksa "Yakında" rozeti gösterilir.
 import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from 'react';
-import { Loader2, Mic, Volume2 } from 'lucide-react';
+import { AudioWaveform, Ear, Loader2, MessageCircleQuestion, Mic, Volume2 } from 'lucide-react';
 import { useQueryClient } from '@tanstack/react-query';
 import { useLocale } from '@/lib/i18n';
 import { useAuth } from '@/store/auth';
@@ -270,9 +270,9 @@ export default function TelaffuzPage() {
       <div className="max-w-xl mx-auto space-y-3 pb-10">
         <h1 className="text-xl font-extrabold text-gray-900 dark:text-white">{t.title}</h1>
         <p className="text-sm text-gray-500 dark:text-slate-400 mb-2">{t.sub}</p>
-        <Tile icon={<Volume2 size={20} />} title={t.listenPick} desc={t.listenPickDesc} onClick={() => start('listen_pick')} />
-        <Tile icon={<Mic size={20} />} title={t.speaking} desc={t.speakingDesc} badge={langSoon ? t.soonBadge : undefined} disabled={!langSoon && !browserOk} onClick={() => requestSpeaking('speaking')} />
-        <Tile icon={<Mic size={20} />} title={t.speakRecall} desc={t.speakRecallDesc} badge={langSoon ? t.soonBadge : undefined} disabled={!langSoon && !browserOk} onClick={() => requestSpeaking('speak_recall')} />
+        <Tile icon={<Ear size={20} />} title={t.listenPick} desc={t.listenPickDesc} onClick={() => start('listen_pick')} />
+        <Tile icon={<AudioWaveform size={20} />} title={t.speaking} desc={t.speakingDesc} badge={langSoon ? t.soonBadge : undefined} disabled={!langSoon && !browserOk} onClick={() => requestSpeaking('speaking')} />
+        <Tile icon={<MessageCircleQuestion size={20} />} title={t.speakRecall} desc={t.speakRecallDesc} badge={langSoon ? t.soonBadge : undefined} disabled={!langSoon && !browserOk} onClick={() => requestSpeaking('speak_recall')} />
         {notice ? <p className="text-sm text-gray-800 dark:text-slate-200">{notice}</p> : null}
         {browserBlock ? <p className="text-xs text-gray-500 dark:text-slate-400">{browserBlock}</p> : null}
 

@@ -17,10 +17,10 @@ export interface TelaffuzStrings {
 }
 
 const tr: TelaffuzStrings = {
-  title: 'Telaffuz', sub: 'Dinle, söyle, anında geri bildirim al.',
-  listenPick: 'Dinle ve seç', listenPickDesc: 'Kelimeyi duy, anlamını bul. Mikrofon gerekmez.',
-  speaking: 'Dinle ve söyle', speakingDesc: 'Kelimeyi duy ve sen de söyle.',
-  speakRecall: 'Gör ve söyle', speakRecallDesc: 'Anlamı gör, kelimeyi söyle. Daha zor.',
+  title: 'Haydi Konuşalım', sub: 'Dinle, söyle, anında geri bildirim al.',
+  listenPick: 'Duy ve Bul', listenPickDesc: 'Kelimeyi duy, anlamını bul. Mikrofon gerekmez.',
+  speaking: 'Yankı', speakingDesc: 'Kelimeyi duy ve sen de söyle.',
+  speakRecall: 'Dilin Ucunda', speakRecallDesc: 'Anlamı gör, kelimeyi söyle. Daha zor.',
   soonBadge: 'Yakında', soonMsg: 'Bu dil için konuşma etkinliği yakında gelecek. Şimdilik Türkçe ve İngilizce öğrenenlere açık.',
   childOff: 'Konuşma etkinlikleri bu hesapta kapalı.', noSupport: 'Bu cihaz cihaz içi konuşma tanımayı desteklemiyor.',
   tapMic: 'Mikrofona dokun ve söyle', listening: 'Dinliyorum…', heard: 'Duyduğum',
@@ -33,10 +33,10 @@ const tr: TelaffuzStrings = {
 };
 
 const en: TelaffuzStrings = {
-  title: 'Pronunciation', sub: 'Listen, speak, get instant feedback.',
-  listenPick: 'Listen & choose', listenPickDesc: 'Hear the word, find its meaning. No microphone needed.',
-  speaking: 'Listen & speak', speakingDesc: 'Hear the word and say it yourself.',
-  speakRecall: 'See & speak', speakRecallDesc: 'See the meaning, say the word. Harder.',
+  title: 'Let’s Talk', sub: 'Listen, speak, get instant feedback.',
+  listenPick: 'Hear & Find', listenPickDesc: 'Hear the word, find its meaning. No microphone needed.',
+  speaking: 'Echo', speakingDesc: 'Hear the word and say it yourself.',
+  speakRecall: 'On the Tip of Your Tongue', speakRecallDesc: 'See the meaning, say the word. Harder.',
   soonBadge: 'Coming soon', soonMsg: 'Speaking activities for this language are coming soon. For now they are available when learning English or Turkish.',
   childOff: 'Speaking activities are turned off for this account.', noSupport: 'This device does not support on-device speech recognition.',
   tapMic: 'Tap the microphone and speak', listening: 'Listening…', heard: 'I heard',
@@ -49,10 +49,10 @@ const en: TelaffuzStrings = {
 };
 
 const es: TelaffuzStrings = {
-  title: 'Pronunciación', sub: 'Escucha, habla y recibe comentarios al instante.',
-  listenPick: 'Escucha y elige', listenPickDesc: 'Oye la palabra y encuentra su significado. No necesitas micrófono.',
-  speaking: 'Escucha y habla', speakingDesc: 'Oye la palabra y dila tú.',
-  speakRecall: 'Mira y habla', speakRecallDesc: 'Mira el significado y di la palabra. Más difícil.',
+  title: 'Hablemos', sub: 'Escucha, habla y recibe comentarios al instante.',
+  listenPick: 'Oye y encuentra', listenPickDesc: 'Oye la palabra y encuentra su significado. No necesitas micrófono.',
+  speaking: 'Eco', speakingDesc: 'Oye la palabra y dila tú.',
+  speakRecall: 'En la punta de la lengua', speakRecallDesc: 'Mira el significado y di la palabra. Más difícil.',
   soonBadge: 'Próximamente', soonMsg: 'Las actividades de habla para este idioma llegarán pronto. Por ahora están disponibles al aprender inglés o turco.',
   childOff: 'Las actividades de habla están desactivadas en esta cuenta.', noSupport: 'Este dispositivo no admite el reconocimiento de voz en el dispositivo.',
   tapMic: 'Toca el micrófono y habla', listening: 'Escuchando…', heard: 'Entendí',
@@ -65,10 +65,10 @@ const es: TelaffuzStrings = {
 };
 
 const fr: TelaffuzStrings = {
-  title: 'Prononciation', sub: 'Écoute, parle et reçois un retour immédiat.',
-  listenPick: 'Écouter et choisir', listenPickDesc: 'Écoute le mot et trouve son sens. Pas besoin de micro.',
-  speaking: 'Écouter et dire', speakingDesc: 'Écoute le mot et dis-le toi-même.',
-  speakRecall: 'Voir et dire', speakRecallDesc: 'Vois le sens et dis le mot. Plus difficile.',
+  title: 'Parlons !', sub: 'Écoute, parle et reçois un retour immédiat.',
+  listenPick: 'Écoute et trouve', listenPickDesc: 'Écoute le mot et trouve son sens. Pas besoin de micro.',
+  speaking: 'Écho', speakingDesc: 'Écoute le mot et dis-le toi-même.',
+  speakRecall: 'Sur le bout de la langue', speakRecallDesc: 'Vois le sens et dis le mot. Plus difficile.',
   soonBadge: 'Bientôt', soonMsg: "Les activités orales pour cette langue arrivent bientôt. Pour l'instant, elles sont disponibles pour l'anglais et le turc.",
   childOff: 'Les activités orales sont désactivées pour ce compte.', noSupport: "Cet appareil ne prend pas en charge la reconnaissance vocale sur l'appareil.",
   tapMic: 'Touche le micro et parle', listening: "J'écoute…", heard: "J'ai entendu",
@@ -81,10 +81,10 @@ const fr: TelaffuzStrings = {
 };
 
 const de: TelaffuzStrings = {
-  title: 'Aussprache', sub: 'Hören, sprechen, sofort Feedback erhalten.',
-  listenPick: 'Hören und wählen', listenPickDesc: 'Höre das Wort und finde die Bedeutung. Kein Mikrofon nötig.',
-  speaking: 'Hören und sprechen', speakingDesc: 'Höre das Wort und sprich es nach.',
-  speakRecall: 'Sehen und sprechen', speakRecallDesc: 'Sieh die Bedeutung und sprich das Wort. Schwieriger.',
+  title: 'Lass uns sprechen', sub: 'Hören, sprechen, sofort Feedback erhalten.',
+  listenPick: 'Hören und finden', listenPickDesc: 'Höre das Wort und finde die Bedeutung. Kein Mikrofon nötig.',
+  speaking: 'Echo', speakingDesc: 'Höre das Wort und sprich es nach.',
+  speakRecall: 'Auf der Zunge', speakRecallDesc: 'Sieh die Bedeutung und sprich das Wort. Schwieriger.',
   soonBadge: 'Bald verfügbar', soonMsg: 'Sprechaufgaben für diese Sprache kommen bald. Derzeit sind sie beim Lernen von Englisch oder Türkisch verfügbar.',
   childOff: 'Sprechaufgaben sind für dieses Konto deaktiviert.', noSupport: 'Dieses Gerät unterstützt keine Spracherkennung auf dem Gerät.',
   tapMic: 'Tippe auf das Mikrofon und sprich', listening: 'Ich höre zu…', heard: 'Verstanden',
@@ -97,10 +97,10 @@ const de: TelaffuzStrings = {
 };
 
 const it: TelaffuzStrings = {
-  title: 'Pronuncia', sub: 'Ascolta, parla e ricevi un riscontro immediato.',
-  listenPick: 'Ascolta e scegli', listenPickDesc: 'Ascolta la parola e trova il significato. Non serve il microfono.',
-  speaking: 'Ascolta e parla', speakingDesc: 'Ascolta la parola e ripetila.',
-  speakRecall: 'Guarda e parla', speakRecallDesc: 'Guarda il significato e di’ la parola. Più difficile.',
+  title: 'Parliamo!', sub: 'Ascolta, parla e ricevi un riscontro immediato.',
+  listenPick: 'Ascolta e trova', listenPickDesc: 'Ascolta la parola e trova il significato. Non serve il microfono.',
+  speaking: 'Eco', speakingDesc: 'Ascolta la parola e ripetila.',
+  speakRecall: 'Sulla punta della lingua', speakRecallDesc: 'Guarda il significato e di’ la parola. Più difficile.',
   soonBadge: 'In arrivo', soonMsg: "Le attività di conversazione per questa lingua arriveranno presto. Per ora sono disponibili per chi studia inglese o turco.",
   childOff: 'Le attività di conversazione sono disattivate per questo account.', noSupport: 'Questo dispositivo non supporta il riconoscimento vocale sul dispositivo.',
   tapMic: 'Tocca il microfono e parla', listening: 'Ascolto…', heard: 'Ho sentito',
@@ -113,10 +113,10 @@ const it: TelaffuzStrings = {
 };
 
 const pt: TelaffuzStrings = {
-  title: 'Pronúncia', sub: 'Ouça, fale e receba feedback na hora.',
-  listenPick: 'Ouça e escolha', listenPickDesc: 'Ouça a palavra e encontre o significado. Não precisa de microfone.',
-  speaking: 'Ouça e fale', speakingDesc: 'Ouça a palavra e repita.',
-  speakRecall: 'Veja e fale', speakRecallDesc: 'Veja o significado e diga a palavra. Mais difícil.',
+  title: 'Vamos falar', sub: 'Ouça, fale e receba feedback na hora.',
+  listenPick: 'Ouça e encontre', listenPickDesc: 'Ouça a palavra e encontre o significado. Não precisa de microfone.',
+  speaking: 'Eco', speakingDesc: 'Ouça a palavra e repita.',
+  speakRecall: 'Na ponta da língua', speakRecallDesc: 'Veja o significado e diga a palavra. Mais difícil.',
   soonBadge: 'Em breve', soonMsg: 'As atividades de fala para este idioma chegam em breve. Por enquanto, estão disponíveis para quem aprende inglês ou turco.',
   childOff: 'As atividades de fala estão desativadas nesta conta.', noSupport: 'Este dispositivo não oferece reconhecimento de voz no próprio aparelho.',
   tapMic: 'Toque no microfone e fale', listening: 'Ouvindo…', heard: 'Entendi',
@@ -129,10 +129,10 @@ const pt: TelaffuzStrings = {
 };
 
 const nl: TelaffuzStrings = {
-  title: 'Uitspraak', sub: 'Luister, spreek en krijg direct feedback.',
-  listenPick: 'Luister en kies', listenPickDesc: 'Hoor het woord en vind de betekenis. Geen microfoon nodig.',
-  speaking: 'Luister en spreek', speakingDesc: 'Hoor het woord en zeg het zelf.',
-  speakRecall: 'Kijk en spreek', speakRecallDesc: 'Zie de betekenis en zeg het woord. Moeilijker.',
+  title: 'Laten we praten', sub: 'Luister, spreek en krijg direct feedback.',
+  listenPick: 'Hoor en vind', listenPickDesc: 'Hoor het woord en vind de betekenis. Geen microfoon nodig.',
+  speaking: 'Echo', speakingDesc: 'Hoor het woord en zeg het zelf.',
+  speakRecall: 'Op het puntje van mijn tong', speakRecallDesc: 'Zie de betekenis en zeg het woord. Moeilijker.',
   soonBadge: 'Binnenkort', soonMsg: 'Spreekoefeningen voor deze taal komen binnenkort. Nu zijn ze beschikbaar bij het leren van Engels of Turks.',
   childOff: 'Spreekoefeningen staan uit voor dit account.', noSupport: 'Dit apparaat ondersteunt geen spraakherkenning op het apparaat.',
   tapMic: 'Tik op de microfoon en spreek', listening: 'Ik luister…', heard: 'Ik hoorde',
@@ -145,10 +145,10 @@ const nl: TelaffuzStrings = {
 };
 
 const ru: TelaffuzStrings = {
-  title: 'Произношение', sub: 'Слушайте, говорите и сразу получайте оценку.',
-  listenPick: 'Слушай и выбирай', listenPickDesc: 'Услышьте слово и найдите его значение. Микрофон не нужен.',
-  speaking: 'Слушай и говори', speakingDesc: 'Услышьте слово и повторите его.',
-  speakRecall: 'Смотри и говори', speakRecallDesc: 'Посмотрите значение и скажите слово. Сложнее.',
+  title: 'Давай поговорим', sub: 'Слушайте, говорите и сразу получайте оценку.',
+  listenPick: 'Услышь и найди', listenPickDesc: 'Услышьте слово и найдите его значение. Микрофон не нужен.',
+  speaking: 'Эхо', speakingDesc: 'Услышьте слово и повторите его.',
+  speakRecall: 'На кончике языка', speakRecallDesc: 'Посмотрите значение и скажите слово. Сложнее.',
   soonBadge: 'Скоро', soonMsg: 'Речевые задания для этого языка скоро появятся. Пока они доступны при изучении английского или турецкого.',
   childOff: 'Речевые задания отключены для этого аккаунта.', noSupport: 'Это устройство не поддерживает распознавание речи на устройстве.',
   tapMic: 'Нажмите на микрофон и говорите', listening: 'Слушаю…', heard: 'Я услышал',
@@ -161,10 +161,10 @@ const ru: TelaffuzStrings = {
 };
 
 const ja: TelaffuzStrings = {
-  title: '発音', sub: '聞いて、話して、すぐにフィードバック。',
-  listenPick: '聞いて選ぶ', listenPickDesc: '単語を聞いて意味を選びます。マイクは不要です。',
-  speaking: '聞いて話す', speakingDesc: '単語を聞いて、自分でも言ってみましょう。',
-  speakRecall: '見て話す', speakRecallDesc: '意味を見て単語を言います。やや難しめ。',
+  title: '話してみよう', sub: '聞いて、話して、すぐにフィードバック。',
+  listenPick: '聞いて探す', listenPickDesc: '単語を聞いて意味を選びます。マイクは不要です。',
+  speaking: 'エコー', speakingDesc: '単語を聞いて、自分でも言ってみましょう。',
+  speakRecall: 'のどまで出かかった', speakRecallDesc: '意味を見て単語を言います。やや難しめ。',
   soonBadge: '近日公開', soonMsg: 'この言語の会話アクティビティは近日公開予定です。現在は英語またはトルコ語を学習中の方が利用できます。',
   childOff: 'このアカウントでは会話アクティビティはオフです。', noSupport: 'この端末は端末内の音声認識に対応していません。',
   tapMic: 'マイクをタップして話してください', listening: '聞き取り中…', heard: '認識結果',
@@ -177,10 +177,10 @@ const ja: TelaffuzStrings = {
 };
 
 const ko: TelaffuzStrings = {
-  title: '발음', sub: '듣고, 말하고, 바로 피드백을 받으세요.',
-  listenPick: '듣고 고르기', listenPickDesc: '단어를 듣고 뜻을 찾으세요. 마이크가 필요 없습니다.',
-  speaking: '듣고 말하기', speakingDesc: '단어를 듣고 직접 말해 보세요.',
-  speakRecall: '보고 말하기', speakRecallDesc: '뜻을 보고 단어를 말하세요. 더 어렵습니다.',
+  title: '같이 말해요', sub: '듣고, 말하고, 바로 피드백을 받으세요.',
+  listenPick: '듣고 찾기', listenPickDesc: '단어를 듣고 뜻을 찾으세요. 마이크가 필요 없습니다.',
+  speaking: '메아리', speakingDesc: '단어를 듣고 직접 말해 보세요.',
+  speakRecall: '혀끝에서 맴돌아요', speakRecallDesc: '뜻을 보고 단어를 말하세요. 더 어렵습니다.',
   soonBadge: '곧 제공', soonMsg: '이 언어의 말하기 활동은 곧 제공될 예정입니다. 현재는 영어 또는 터키어를 배울 때 사용할 수 있습니다.',
   childOff: '이 계정에서는 말하기 활동이 꺼져 있습니다.', noSupport: '이 기기는 기기 내 음성 인식을 지원하지 않습니다.',
   tapMic: '마이크를 누르고 말하세요', listening: '듣는 중…', heard: '인식된 말',
@@ -193,10 +193,10 @@ const ko: TelaffuzStrings = {
 };
 
 const zh: TelaffuzStrings = {
-  title: '发音', sub: '听、说，即时获得反馈。',
-  listenPick: '听音选义', listenPickDesc: '听单词，找出它的意思。无需麦克风。',
-  speaking: '听后跟读', speakingDesc: '听单词，然后自己说一遍。',
-  speakRecall: '看义说词', speakRecallDesc: '看释义，说出单词。难度更高。',
+  title: '开口说', sub: '听、说，即时获得反馈。',
+  listenPick: '听音找词', listenPickDesc: '听单词，找出它的意思。无需麦克风。',
+  speaking: '回声', speakingDesc: '听单词，然后自己说一遍。',
+  speakRecall: '脱口而出', speakRecallDesc: '看释义，说出单词。难度更高。',
   soonBadge: '即将推出', soonMsg: '该语言的口语练习即将推出。目前学习英语或土耳其语时可用。',
   childOff: '此账号已关闭口语练习。', noSupport: '此设备不支持设备端语音识别。',
   tapMic: '点击麦克风并开口说', listening: '正在听…', heard: '识别到',
@@ -209,10 +209,10 @@ const zh: TelaffuzStrings = {
 };
 
 const ar: TelaffuzStrings = {
-  title: 'النطق', sub: 'استمع وتحدث واحصل على ملاحظات فورية.',
-  listenPick: 'استمع واختر', listenPickDesc: 'استمع إلى الكلمة واعثر على معناها. لا حاجة إلى الميكروفون.',
-  speaking: 'استمع وتحدث', speakingDesc: 'استمع إلى الكلمة ثم انطقها بنفسك.',
-  speakRecall: 'انظر وتحدث', speakRecallDesc: 'انظر إلى المعنى وانطق الكلمة. أصعب.',
+  title: 'هيا نتحدث', sub: 'استمع وتحدث واحصل على ملاحظات فورية.',
+  listenPick: 'استمع وابحث', listenPickDesc: 'استمع إلى الكلمة واعثر على معناها. لا حاجة إلى الميكروفون.',
+  speaking: 'صدى', speakingDesc: 'استمع إلى الكلمة ثم انطقها بنفسك.',
+  speakRecall: 'على طرف اللسان', speakRecallDesc: 'انظر إلى المعنى وانطق الكلمة. أصعب.',
   soonBadge: 'قريبًا', soonMsg: 'أنشطة التحدث لهذه اللغة قادمة قريبًا. هي متاحة حاليًا عند تعلّم الإنجليزية أو التركية.',
   childOff: 'أنشطة التحدث متوقفة لهذا الحساب.', noSupport: 'هذا الجهاز لا يدعم التعرف على الكلام داخل الجهاز.',
   tapMic: 'اضغط على الميكروفون وتحدث', listening: 'جارٍ الاستماع…', heard: 'سمعتُ',

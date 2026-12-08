@@ -2,7 +2,7 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { ActivityIndicator, Pressable, ScrollView, StyleSheet, Text, TextInput, View, useWindowDimensions } from 'react-native';
 import { router, useLocalSearchParams } from 'expo-router';
 import * as Speech from 'expo-speech';
-import { Volume2, CheckSquare, Puzzle, Type, Timer, Shuffle, AlignLeft, PencilLine, Scale, Link2, Gamepad2, Grid3x3, Mic } from 'lucide-react-native';
+import { Volume2, CheckSquare, Puzzle, Type, Timer, Shuffle, AlignLeft, PencilLine, Scale, Link2, Gamepad2, Grid3x3, AudioLines } from 'lucide-react-native';
 import { BackButton, HomeButton } from '@/components/ui/NavActions';
 import Svg, { Rect } from 'react-native-svg';
 import { LinearGradient } from 'expo-linear-gradient';
@@ -129,8 +129,7 @@ function buildClozeText(example: string, word: string): string {
 // öğrenme dilleri (supabase/seeds/001_languages.sql) ile birebir.
 // Telaffuz kartı etiketi (Aralık 2026) -- 13 dillik gameStrings'e dokunmadan tek yerde tutulur.
 const TELAFFUZ_LABEL: Record<string, string> = {
-  tr: 'Telaffuz', en: 'Pronunciation', es: 'Pronunciación', fr: 'Prononciation', de: 'Aussprache',
-  it: 'Pronuncia', pt: 'Pronúncia', nl: 'Uitspraak', ru: 'Произношение', ja: '発音', ko: '발음', zh: '发音', ar: 'النطق',
+  tr: "Haydi Konuşalım", en: "Let's Talk", es: "Hablemos", fr: "Parlons !", de: "Lass uns sprechen", it: "Parliamo!", pt: "Vamos falar", nl: "Laten we praten", ru: "Давай поговорим", ja: "話してみよう", ko: "같이 말해요", zh: "开口说", ar: "هيا نتحدث",
 };
 
 const SPEECH_LANG_MAP: Record<string, string> = {
@@ -1336,7 +1335,7 @@ export default function GameScreen() {
               dinle-seç, dinle-söyle, gör-söyle etkinlikleri; bkz. docs/telaffuz-plani.md. */}
           <ModeCard
             title={TELAFFUZ_LABEL[locale] ?? TELAFFUZ_LABEL.en}
-            icon={Mic}
+            icon={AudioLines}
             bg={c.primarySoft}
             fg={c.primary}
             onPress={() => router.push('/(app)/telaffuz')}

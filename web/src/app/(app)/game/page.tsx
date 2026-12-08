@@ -26,7 +26,7 @@ import {
   Scale,
   Link2,
   Grid3x3,
-  Mic,
+  AudioLines,
 } from 'lucide-react';
 import {
   gamesApi,
@@ -1795,8 +1795,7 @@ type Stage = 'mode' | 'direction' | 'fillvariant' | 'setup' | 'loading' | 'playi
 // Telaffuz kartı etiketi (Aralık 2026) -- 13 dillik gameStrings'e dokunmadan tek yerde tutulur
 // (mobile/src/app/(app)/game.tsx'teki TELAFFUZ_LABEL ile AYNI).
 const TELAFFUZ_LABEL: Record<string, string> = {
-  tr: 'Telaffuz', en: 'Pronunciation', es: 'Pronunciación', fr: 'Prononciation', de: 'Aussprache',
-  it: 'Pronuncia', pt: 'Pronúncia', nl: 'Uitspraak', ru: 'Произношение', ja: '発音', ko: '발음', zh: '发音', ar: 'النطق',
+  tr: "Haydi Konuşalım", en: "Let's Talk", es: "Hablemos", fr: "Parlons !", de: "Lass uns sprechen", it: "Parliamo!", pt: "Vamos falar", nl: "Laten we praten", ru: "Давай поговорим", ja: "話してみよう", ko: "같이 말해요", zh: "开口说", ar: "هيا نتحدث",
 };
 
 export default function GamePage() {
@@ -3049,7 +3048,7 @@ export default function GamePage() {
               className="w-full flex items-center gap-3 text-left border-2 border-gray-200 dark:border-slate-700 hover:border-[#378ADD] hover:bg-[#E6F1FB] rounded-xl px-4 py-3.5 transition-all"
             >
               <div className="w-9 h-9 shrink-0 rounded-lg bg-[#E6F1FB] flex items-center justify-center">
-                <Mic className="w-4 h-4 text-[#378ADD]" />
+                <AudioLines className="w-4 h-4 text-[#378ADD]" />
               </div>
               <div>
                 <p className="text-sm font-semibold text-gray-800 dark:text-slate-200">{TELAFFUZ_LABEL[locale] ?? TELAFFUZ_LABEL.en}</p>
