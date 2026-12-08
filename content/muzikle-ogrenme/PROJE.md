@@ -208,3 +208,5 @@ Puanlama: doğru cevap XP, seri (streak), günlük görev entegrasyonu; her şar
 
 - Yeni büyük iş: yeni sohbette, bu dosyayı okuyarak başla.
 - Kapsam, Telaffuz/konuşma bölümü ve uzun-video projesindeki devir dosyası düzenini izler.
+
+- (8 Aralık) Test bayrağı: `GET /clips/songs?include_unpublished=true` ve `GET /clips/songs/{id}` yalnız admin/admin_readonly rolünde yayınlanmamış (prototype_noncommercial) şarkıları döndürür; admin bu şarkılarda oyun sonucu da kaydedebilir. Normal kullanıcı yalnız yayınlanmışları görür.

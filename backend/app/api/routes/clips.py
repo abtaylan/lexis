@@ -18,7 +18,7 @@ from zoneinfo import ZoneInfo
 from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel, Field
 
-from app.core.auth import _is_premium, get_current_user
+from app.core.auth import ADMIN_ROLES, _get_role, _is_premium, get_current_user
 from app.core.database import supabase_admin
 from app.services.clip_rules import (
     FREE_LIVES,
@@ -37,6 +37,11 @@ _TZ = ZoneInfo("Europe/Istanbul")
 
 def _today():
     return datetime.now(_TZ).date()
+
+
+def _is_admin(user_id: str) -> bool:
+    """Yayinlanmamis (prototype_noncommercial) sarkilari sadece admin test icin gorebilir."""
+    return _get_role(user_id) in ADMIN_ROLES
 
 
 def _lives_state(user_id: str) -> dict:
@@ -63,15 +68,17 @@ def _lives_state(user_id: str) -> dict:
 async def list_songs(
     lang: str | None = Query(None),
     level: str | None = Query(None),
+    include_unpublished: bool = Query(False),
     current_user=Depends(get_current_user),
 ):
     q = (
         supabase_admin.table("clip_songs")
-        .select("id, slug, lang, level, title, duration_sec, audio_url")
-        .eq("is_published", True)
+        .select("id, slug, lang, level, title, duration_sec, audio_url, is_published")
         .order("level")
         .order("slug")
     )
+    if not (include_unpublished and _is_admin(current_user.id)):
+        q = q.eq("is_published", True)
     if lang:
         q = q.eq("lang", lang)
     if level:
@@ -81,14 +88,14 @@ async def list_songs(
 
 @router.get("/songs/{song_id}")
 async def get_song(song_id: str, current_user=Depends(get_current_user)):
-    res = (
+    q = (
         supabase_admin.table("clip_songs")
-        .select("id, slug, lang, level, title, duration_sec, audio_url, lyrics")
+        .select("id, slug, lang, level, title, duration_sec, audio_url, lyrics, is_published")
         .eq("id", song_id)
-        .eq("is_published", True)
-        .limit(1)
-        .execute()
     )
+    if not _is_admin(current_user.id):
+        q = q.eq("is_published", True)
+    res = q.limit(1).execute()
     if not res.data:
         raise HTTPException(status_code=404, detail="Şarkı bulunamadı.")
     return res.data[0]
@@ -130,14 +137,10 @@ async def save_play(body: PlayResult, current_user=Depends(get_current_user)):
         raise HTTPException(status_code=400, detail="Geçersiz zorluk.")
     if body.good > body.total:
         raise HTTPException(status_code=400, detail="Doğru sayısı toplamdan büyük olamaz.")
-    song = (
-        supabase_admin.table("clip_songs")
-        .select("id")
-        .eq("id", body.song_id)
-        .eq("is_published", True)
-        .limit(1)
-        .execute()
-    )
+    sq = supabase_admin.table("clip_songs").select("id").eq("id", body.song_id)
+    if not _is_admin(current_user.id):
+        sq = sq.eq("is_published", True)
+    song = sq.limit(1).execute()
     if not song.data:
         raise HTTPException(status_code=404, detail="Şarkı bulunamadı.")
 

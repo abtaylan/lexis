@@ -27,8 +27,13 @@ export const CLIP_DIFFICULTIES: Record<ClipDifficulty, { multiplier: number; bla
 export const CLIP_ANSWER_WINDOW_SEC = 60;
 
 export const clipsApi = {
-  songs: async (lang?: string, level?: SongLevel) =>
-    (await api.get<{ songs: ClipSong[] }>('/clips/songs', { params: { lang, level } })).data.songs,
+  // includeUnpublished: sadece admin hesapta etkili (prototype sarkilari test icin)
+  songs: async (lang?: string, level?: SongLevel, includeUnpublished?: boolean) =>
+    (
+      await api.get<{ songs: ClipSong[] }>('/clips/songs', {
+        params: { lang, level, include_unpublished: includeUnpublished || undefined },
+      })
+    ).data.songs,
   song: async (id: string) => (await api.get<ClipSongDetail>(`/clips/songs/${id}`)).data,
   lives: async () => (await api.get<ClipLives>('/clips/lives')).data,
   /** Yanlış cevap / süre dolması / hatalı kontrol = can kaybı (premium'da düşmez). */
