@@ -85,6 +85,8 @@
 ## 8c. İlerleme
 
 - [x] `lyrics.json` / `meta.json` şeması + ilk deneme sözleri: `en/en-a1-001-morning/` (sözler taslak, müzik YOK, zaman damgası YOK).
+- [x] ES + DE deneme sözleri taslağı: `es/es-a1-001-manana/`, `de/de-a1-001-morgen/` (anadil kontrolü bekliyor)
+- [x] Zaman damgası betiği: `tools/align.py` (faster-whisper; `python content/muzikle-ogrenme/tools/align.py <şarkı klasörü>`)
 - [ ] Suno'da şarkı üret → indir (kaydı `meta.json`'a yaz) → `audio.mp3` olarak koy.
 - [ ] Whisper ile zaman damgası çıkar → `lyrics.json` doldur.
 - [ ] Anadilinden dinleme kontrolü.
