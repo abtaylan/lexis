@@ -1,0 +1,838 @@
+{
+ "id": "en-a2-101-five-pillars",
+ "lang": "en",
+ "level": "A2",
+ "title": "Five Pillars",
+ "title_tr": "Beş Şart",
+ "theme": "islam",
+ "audio": "audio.mp3",
+ "lines": [
+  {
+   "i": 0,
+   "text": "Yesterday I learned about the five pillars",
+   "tr": "Dün beş şartı öğrendim",
+   "start": 12.98,
+   "end": 16.64,
+   "check": false,
+   "target_words": [
+    "learned",
+    "five",
+    "pillars"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "learned",
+     "distractors": [
+      "mecca",
+      "make",
+      "first"
+     ],
+     "pause_at": 14.02,
+     "resume_from": 14.02,
+     "word_end": 14.32
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "First, I say that God is one",
+   "tr": "Birincisi, Allah'ın bir olduğunu söylerim",
+   "start": 16.9,
+   "end": 20.66,
+   "check": false,
+   "target_words": [
+    "first",
+    "say",
+    "god"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "god",
+     "distractors": [
+      "dinner",
+      "second",
+      "fifth"
+     ],
+     "pause_at": 19.24,
+     "resume_from": 19.24,
+     "word_end": 19.66
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "Second, I pray at the mosque with my father",
+   "tr": "İkincisi, babamla camide namaz kılarım",
+   "start": 21.05,
+   "end": 24.88,
+   "check": false,
+   "target_words": [
+    "pray",
+    "mosque",
+    "father"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "pray",
+     "distractors": [
+      "none",
+      "food",
+      "last"
+     ],
+     "pause_at": 22.36,
+     "resume_from": 22.36,
+     "word_end": 22.82
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "Third, I give food to people who have none",
+   "tr": "Üçüncüsü, yemeği olmayanlara yemek veririm",
+   "start": 25.22,
+   "end": 29.08,
+   "check": false,
+   "target_words": [
+    "give",
+    "food",
+    "people"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "people",
+     "distractors": [
+      "dinner",
+      "five",
+      "second"
+     ],
+     "pause_at": 27.06,
+     "resume_from": 27.06,
+     "word_end": 27.54
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "Fourth, in Ramadan we fast all day",
+   "tr": "Dördüncüsü, Ramazan'da bütün gün oruç tutarız",
+   "start": 29.08,
+   "end": 33.26,
+   "check": false,
+   "target_words": [
+    "ramadan",
+    "fast"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "ramadan",
+     "distractors": [
+      "father",
+      "shared",
+      "neighbor"
+     ],
+     "pause_at": 30.78,
+     "resume_from": 30.78,
+     "word_end": 31.28
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "Fifth, one day I will travel to Mecca",
+   "tr": "Beşincisi, bir gün Mekke'ye gideceğim",
+   "start": 33.26,
+   "end": 37.8,
+   "check": false,
+   "target_words": [
+    "travel",
+    "mecca"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 7,
+     "answer": "mecca",
+     "distractors": [
+      "pray",
+      "food",
+      "ramadan"
+     ],
+     "pause_at": 36.82,
+     "resume_from": 36.82,
+     "word_end": 37.8
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "Five pillars, five pillars, they make my heart strong",
+   "tr": "Beş şart, beş şart, kalbimi güçlendirir",
+   "start": 37.8,
+   "end": 45.4,
+   "check": false,
+   "target_words": [
+    "pillars",
+    "five",
+    "make"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "pillars",
+     "distractors": [
+      "fourth",
+      "fifth",
+      "give"
+     ],
+     "pause_at": 39.06,
+     "resume_from": 39.06,
+     "word_end": 39.78
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "I will keep them, I will keep them, all my life long",
+   "tr": "Onları koruyacağım, koruyacağım, bütün hayatım boyunca",
+   "start": 46.08,
+   "end": 53.42,
+   "check": false,
+   "target_words": [
+    "keep",
+    "life",
+    "long"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 10,
+     "answer": "life",
+     "distractors": [
+      "pray",
+      "ramadan",
+      "travel"
+     ],
+     "pause_at": 52.16,
+     "resume_from": 52.16,
+     "word_end": 52.64
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "Last Ramadan we shared our dinner with a neighbor",
+   "tr": "Geçen Ramazan'da yemeğimizi komşumuzla paylaştık",
+   "start": 54.42,
+   "end": 59.72,
+   "check": false,
+   "target_words": [
+    "ramadan",
+    "shared",
+    "dinner"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "ramadan",
+     "distractors": [
+      "fast",
+      "first",
+      "second"
+     ],
+     "pause_at": 55.22,
+     "resume_from": 55.22,
+     "word_end": 55.88
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "text": "Five pillars, five pillars, they make my heart strong",
+   "tr": "Beş şart, beş şart, kalbimi güçlendirir",
+   "start": 61.26,
+   "end": 68.3,
+   "check": false,
+   "target_words": [
+    "pillars",
+    "five",
+    "make"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "make",
+     "distractors": [
+      "third",
+      "mecca",
+      "food"
+     ],
+     "pause_at": 66.2,
+     "resume_from": 66.2,
+     "word_end": 66.56
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "w": "Yesterday",
+   "line": 0,
+   "start": 12.98,
+   "end": 13.44
+  },
+  {
+   "w": "I",
+   "line": 0,
+   "start": 13.44,
+   "end": 14.02
+  },
+  {
+   "w": "learned",
+   "line": 0,
+   "start": 14.02,
+   "end": 14.32
+  },
+  {
+   "w": "about",
+   "line": 0,
+   "start": 14.32,
+   "end": 14.74
+  },
+  {
+   "w": "the",
+   "line": 0,
+   "start": 14.74,
+   "end": 15.02
+  },
+  {
+   "w": "five",
+   "line": 0,
+   "start": 15.02,
+   "end": 15.84
+  },
+  {
+   "w": "pillars",
+   "line": 0,
+   "start": 15.84,
+   "end": 16.64
+  },
+  {
+   "w": "First",
+   "line": 1,
+   "start": 16.9,
+   "end": 17.5
+  },
+  {
+   "w": "I",
+   "line": 1,
+   "start": 17.5,
+   "end": 18.16
+  },
+  {
+   "w": "say",
+   "line": 1,
+   "start": 18.16,
+   "end": 18.62
+  },
+  {
+   "w": "that",
+   "line": 1,
+   "start": 18.62,
+   "end": 19.24
+  },
+  {
+   "w": "God",
+   "line": 1,
+   "start": 19.24,
+   "end": 19.66
+  },
+  {
+   "w": "is",
+   "line": 1,
+   "start": 19.66,
+   "end": 20.28
+  },
+  {
+   "w": "one",
+   "line": 1,
+   "start": 20.28,
+   "end": 20.66
+  },
+  {
+   "w": "Second",
+   "line": 2,
+   "start": 21.05,
+   "end": 21.83
+  },
+  {
+   "w": "I",
+   "line": 2,
+   "start": 22.22,
+   "end": 22.36
+  },
+  {
+   "w": "pray",
+   "line": 2,
+   "start": 22.36,
+   "end": 22.82
+  },
+  {
+   "w": "at",
+   "line": 2,
+   "start": 22.82,
+   "end": 23.2
+  },
+  {
+   "w": "the",
+   "line": 2,
+   "start": 23.2,
+   "end": 23.4
+  },
+  {
+   "w": "mosque",
+   "line": 2,
+   "start": 23.4,
+   "end": 23.94
+  },
+  {
+   "w": "with",
+   "line": 2,
+   "start": 23.94,
+   "end": 24.22
+  },
+  {
+   "w": "my",
+   "line": 2,
+   "start": 24.22,
+   "end": 24.46
+  },
+  {
+   "w": "father",
+   "line": 2,
+   "start": 24.46,
+   "end": 24.88
+  },
+  {
+   "w": "Third",
+   "line": 3,
+   "start": 25.22,
+   "end": 25.92
+  },
+  {
+   "w": "I",
+   "line": 3,
+   "start": 26.26,
+   "end": 26.36
+  },
+  {
+   "w": "give",
+   "line": 3,
+   "start": 26.36,
+   "end": 26.52
+  },
+  {
+   "w": "food",
+   "line": 3,
+   "start": 26.52,
+   "end": 26.82
+  },
+  {
+   "w": "to",
+   "line": 3,
+   "start": 26.82,
+   "end": 27.06
+  },
+  {
+   "w": "people",
+   "line": 3,
+   "start": 27.06,
+   "end": 27.54
+  },
+  {
+   "w": "who",
+   "line": 3,
+   "start": 27.54,
+   "end": 27.96
+  },
+  {
+   "w": "have",
+   "line": 3,
+   "start": 27.96,
+   "end": 28.5
+  },
+  {
+   "w": "none",
+   "line": 3,
+   "start": 28.5,
+   "end": 29.08
+  },
+  {
+   "w": "Fourth",
+   "line": 4,
+   "start": 29.08,
+   "end": 30.2
+  },
+  {
+   "w": "in",
+   "line": 4,
+   "start": 30.64,
+   "end": 30.78
+  },
+  {
+   "w": "Ramadan",
+   "line": 4,
+   "start": 30.78,
+   "end": 31.28
+  },
+  {
+   "w": "we",
+   "line": 4,
+   "start": 31.28,
+   "end": 31.78
+  },
+  {
+   "w": "fast",
+   "line": 4,
+   "start": 31.78,
+   "end": 32.2
+  },
+  {
+   "w": "all",
+   "line": 4,
+   "start": 32.2,
+   "end": 32.82
+  },
+  {
+   "w": "day",
+   "line": 4,
+   "start": 32.82,
+   "end": 33.26
+  },
+  {
+   "w": "Fifth",
+   "line": 5,
+   "start": 33.26,
+   "end": 34.22
+  },
+  {
+   "w": "one",
+   "line": 5,
+   "start": 34.78,
+   "end": 34.94
+  },
+  {
+   "w": "day",
+   "line": 5,
+   "start": 34.94,
+   "end": 35.34
+  },
+  {
+   "w": "I",
+   "line": 5,
+   "start": 35.34,
+   "end": 35.78
+  },
+  {
+   "w": "will",
+   "line": 5,
+   "start": 35.78,
+   "end": 35.96
+  },
+  {
+   "w": "travel",
+   "line": 5,
+   "start": 35.96,
+   "end": 36.42
+  },
+  {
+   "w": "to",
+   "line": 5,
+   "start": 36.42,
+   "end": 36.82
+  },
+  {
+   "w": "Mecca",
+   "line": 5,
+   "start": 36.82,
+   "end": 37.8
+  },
+  {
+   "w": "Five",
+   "line": 6,
+   "start": 37.8,
+   "end": 39.06
+  },
+  {
+   "w": "pillars",
+   "line": 6,
+   "start": 39.06,
+   "end": 39.78
+  },
+  {
+   "w": "five",
+   "line": 6,
+   "start": 40.44,
+   "end": 41.02
+  },
+  {
+   "w": "pillars",
+   "line": 6,
+   "start": 41.02,
+   "end": 41.98
+  },
+  {
+   "w": "they",
+   "line": 6,
+   "start": 41.98,
+   "end": 43.28
+  },
+  {
+   "w": "make",
+   "line": 6,
+   "start": 43.28,
+   "end": 43.54
+  },
+  {
+   "w": "my",
+   "line": 6,
+   "start": 43.54,
+   "end": 43.82
+  },
+  {
+   "w": "heart",
+   "line": 6,
+   "start": 43.82,
+   "end": 44.16
+  },
+  {
+   "w": "strong",
+   "line": 6,
+   "start": 44.16,
+   "end": 45.4
+  },
+  {
+   "w": "I",
+   "line": 7,
+   "start": 46.08,
+   "end": 46.96
+  },
+  {
+   "w": "will",
+   "line": 7,
+   "start": 46.96,
+   "end": 47.32
+  },
+  {
+   "w": "keep",
+   "line": 7,
+   "start": 47.32,
+   "end": 47.8
+  },
+  {
+   "w": "them",
+   "line": 7,
+   "start": 47.8,
+   "end": 48.4
+  },
+  {
+   "w": "I",
+   "line": 7,
+   "start": 48.62,
+   "end": 49.04
+  },
+  {
+   "w": "will",
+   "line": 7,
+   "start": 49.04,
+   "end": 49.42
+  },
+  {
+   "w": "keep",
+   "line": 7,
+   "start": 49.42,
+   "end": 49.88
+  },
+  {
+   "w": "them",
+   "line": 7,
+   "start": 49.88,
+   "end": 50.94
+  },
+  {
+   "w": "all",
+   "line": 7,
+   "start": 50.94,
+   "end": 51.92
+  },
+  {
+   "w": "my",
+   "line": 7,
+   "start": 51.92,
+   "end": 52.16
+  },
+  {
+   "w": "life",
+   "line": 7,
+   "start": 52.16,
+   "end": 52.64
+  },
+  {
+   "w": "long",
+   "line": 7,
+   "start": 52.64,
+   "end": 53.42
+  },
+  {
+   "w": "Last",
+   "line": 8,
+   "start": 54.42,
+   "end": 55.22
+  },
+  {
+   "w": "Ramadan",
+   "line": 8,
+   "start": 55.22,
+   "end": 55.88
+  },
+  {
+   "w": "we",
+   "line": 8,
+   "start": 55.88,
+   "end": 56.64
+  },
+  {
+   "w": "shared",
+   "line": 8,
+   "start": 56.64,
+   "end": 57.38
+  },
+  {
+   "w": "our",
+   "line": 8,
+   "start": 57.38,
+   "end": 57.86
+  },
+  {
+   "w": "dinner",
+   "line": 8,
+   "start": 57.86,
+   "end": 58.3
+  },
+  {
+   "w": "with",
+   "line": 8,
+   "start": 58.3,
+   "end": 58.74
+  },
+  {
+   "w": "a",
+   "line": 8,
+   "start": 58.74,
+   "end": 59.06
+  },
+  {
+   "w": "neighbor",
+   "line": 8,
+   "start": 59.06,
+   "end": 59.72
+  },
+  {
+   "w": "Five",
+   "line": 9,
+   "start": 61.26,
+   "end": 61.92
+  },
+  {
+   "w": "pillars",
+   "line": 9,
+   "start": 61.92,
+   "end": 62.82
+  },
+  {
+   "w": "five",
+   "line": 9,
+   "start": 63.4,
+   "end": 64.04
+  },
+  {
+   "w": "pillars",
+   "line": 9,
+   "start": 64.04,
+   "end": 64.94
+  },
+  {
+   "w": "they",
+   "line": 9,
+   "start": 64.94,
+   "end": 66.2
+  },
+  {
+   "w": "make",
+   "line": 9,
+   "start": 66.2,
+   "end": 66.56
+  },
+  {
+   "w": "my",
+   "line": 9,
+   "start": 66.56,
+   "end": 66.84
+  },
+  {
+   "w": "heart",
+   "line": 9,
+   "start": 66.84,
+   "end": 67.58
+  },
+  {
+   "w": "strong",
+   "line": 9,
+   "start": 67.58,
+   "end": 68.3
+  }
+ ],
+ "glossary": {
+  "learned": "öğrendi",
+  "five": "beş",
+  "pillars": "sütunlar, şartlar",
+  "first": "ilk",
+  "say": "söylemek",
+  "god": "Tanrı",
+  "pray": "dua etmek",
+  "mosque": "cami",
+  "father": "baba",
+  "give": "vermek",
+  "food": "yiyecek",
+  "people": "insanlar",
+  "ramadan": "Ramazan",
+  "fast": "hızlı",
+  "travel": "seyahat etmek",
+  "mecca": "Mekke",
+  "make": "yapmak",
+  "keep": "tutmak, sürdürmek",
+  "life": "hayat",
+  "long": "uzun",
+  "shared": "paylaştı",
+  "dinner": "akşam yemeği"
+ },
+ "game": {
+  "type": "pause_and_choose",
+  "pause_before_word": true
+ },
+ "ui_translations": [
+  "tr"
+ ]
+}

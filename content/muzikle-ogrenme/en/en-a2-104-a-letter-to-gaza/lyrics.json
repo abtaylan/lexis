@@ -1,0 +1,886 @@
+{
+ "id": "en-a2-104-a-letter-to-gaza",
+ "lang": "en",
+ "level": "A2",
+ "title": "A Letter to Gaza",
+ "title_tr": "Gazze'ye Mektup",
+ "theme": "gaza",
+ "audio": "audio.mp3",
+ "lines": [
+  {
+   "i": 0,
+   "text": "Yesterday I wrote a letter to a child in Gaza",
+   "tr": "Dün Gazze'deki bir çocuğa mektup yazdım",
+   "start": 16.28,
+   "end": 23.72,
+   "check": false,
+   "target_words": [
+    "wrote",
+    "letter",
+    "child"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "wrote",
+     "distractors": [
+      "dear",
+      "think",
+      "warm"
+     ],
+     "pause_at": 18.94,
+     "resume_from": 18.94,
+     "word_end": 19.26
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "I wrote, \"I do not know you, but I think of you\"",
+   "tr": "\"Seni tanımıyorum ama seni düşünüyorum\" yazdım",
+   "start": 27.9,
+   "end": 33.86,
+   "check": false,
+   "target_words": [
+    "wrote",
+    "know",
+    "think"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "know",
+     "distractors": [
+      "dear",
+      "play",
+      "family"
+     ],
+     "pause_at": 29.58,
+     "resume_from": 29.58,
+     "word_end": 30.02
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "I wrote, \"I hope you have water and a warm bed\"",
+   "tr": "\"Umarım suyun ve sıcak bir yatağın vardır\" yazdım",
+   "start": 36.68,
+   "end": 41.6,
+   "check": false,
+   "target_words": [
+    "wrote",
+    "hope",
+    "water"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "wrote",
+     "distractors": [
+      "class",
+      "dear",
+      "play"
+     ],
+     "pause_at": 37.36,
+     "resume_from": 37.36,
+     "word_end": 37.58
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "I sent a little money to help a family",
+   "tr": "Bir aileye yardım için biraz para gönderdim",
+   "start": 43.9,
+   "end": 48.92,
+   "check": false,
+   "target_words": [
+    "sent",
+    "little",
+    "money"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "money",
+     "distractors": [
+      "class",
+      "think",
+      "friend"
+     ],
+     "pause_at": 45.36,
+     "resume_from": 45.36,
+     "word_end": 46.02
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "I told my class about the children, and we were quiet",
+   "tr": "Sınıfıma çocukları anlattım ve sustuk",
+   "start": 52.36,
+   "end": 60.56,
+   "check": false,
+   "target_words": [
+    "told",
+    "class",
+    "children"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "told",
+     "distractors": [
+      "play",
+      "money",
+      "water"
+     ],
+     "pause_at": 53.76,
+     "resume_from": 53.76,
+     "word_end": 54.08
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "Tomorrow I will write again",
+   "tr": "Yarın tekrar yazacağım",
+   "start": 63.42,
+   "end": 68.38,
+   "check": false,
+   "target_words": [
+    "write"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "write",
+     "distractors": [
+      "calm",
+      "wrote",
+      "know"
+     ],
+     "pause_at": 66.54,
+     "resume_from": 66.54,
+     "word_end": 67.0
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "Dear friend, dear friend, you are not alone",
+   "tr": "Sevgili dost, sevgili dost, yalnız değilsin",
+   "start": 72.56,
+   "end": 85.26,
+   "check": false,
+   "target_words": [
+    "friend",
+    "dear",
+    "alone"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "friend",
+     "distractors": [
+      "gaza",
+      "little",
+      "family"
+     ],
+     "pause_at": 73.96,
+     "resume_from": 73.96,
+     "word_end": 75.06
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "Dear friend, dear friend, I pray for peace",
+   "tr": "Sevgili dost, sevgili dost, barış için dua ediyorum",
+   "start": 87.66,
+   "end": 100.84,
+   "check": false,
+   "target_words": [
+    "friend",
+    "dear",
+    "pray"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "pray",
+     "distractors": [
+      "know",
+      "told",
+      "family"
+     ],
+     "pause_at": 97.96,
+     "resume_from": 97.96,
+     "word_end": 98.5
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "One day the sea will be calm, and the children will play",
+   "tr": "Bir gün deniz sakin olacak ve çocuklar oynayacak",
+   "start": 118.18,
+   "end": 129.92,
+   "check": false,
+   "target_words": [
+    "calm",
+    "children",
+    "play"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 6,
+     "answer": "calm",
+     "distractors": [
+      "dear",
+      "child",
+      "peace"
+     ],
+     "pause_at": 121.16,
+     "resume_from": 121.16,
+     "word_end": 122.2
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "text": "Dear friend, dear friend, you are not alone",
+   "tr": "Sevgili dost, sevgili dost, yalnız değilsin",
+   "start": 135.4,
+   "end": 148.68,
+   "check": false,
+   "target_words": [
+    "friend",
+    "dear",
+    "alone"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "dear",
+     "distractors": [
+      "hope",
+      "sent",
+      "pray"
+     ],
+     "pause_at": 139.2,
+     "resume_from": 139.2,
+     "word_end": 140.72
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "w": "Yesterday",
+   "line": 0,
+   "start": 16.28,
+   "end": 17.68
+  },
+  {
+   "w": "I",
+   "line": 0,
+   "start": 17.68,
+   "end": 18.94
+  },
+  {
+   "w": "wrote",
+   "line": 0,
+   "start": 18.94,
+   "end": 19.26
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "start": 19.26,
+   "end": 19.5
+  },
+  {
+   "w": "letter",
+   "line": 0,
+   "start": 19.5,
+   "end": 19.78
+  },
+  {
+   "w": "to",
+   "line": 0,
+   "start": 19.78,
+   "end": 21.12
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "start": 21.12,
+   "end": 21.48
+  },
+  {
+   "w": "child",
+   "line": 0,
+   "start": 21.48,
+   "end": 22.3
+  },
+  {
+   "w": "in",
+   "line": 0,
+   "start": 22.3,
+   "end": 23.04
+  },
+  {
+   "w": "Gaza",
+   "line": 0,
+   "start": 23.04,
+   "end": 23.72
+  },
+  {
+   "w": "I",
+   "line": 1,
+   "start": 27.9,
+   "end": 28.58
+  },
+  {
+   "w": "wrote",
+   "line": 1,
+   "start": 28.58,
+   "end": 28.84
+  },
+  {
+   "w": "\"I",
+   "line": 1,
+   "start": 28.84,
+   "end": 29.08
+  },
+  {
+   "w": "do",
+   "line": 1,
+   "start": 29.08,
+   "end": 29.3
+  },
+  {
+   "w": "not",
+   "line": 1,
+   "start": 29.3,
+   "end": 29.58
+  },
+  {
+   "w": "know",
+   "line": 1,
+   "start": 29.58,
+   "end": 30.02
+  },
+  {
+   "w": "you",
+   "line": 1,
+   "start": 30.02,
+   "end": 30.66
+  },
+  {
+   "w": "but",
+   "line": 1,
+   "start": 31.4,
+   "end": 31.9
+  },
+  {
+   "w": "I",
+   "line": 1,
+   "start": 31.9,
+   "end": 32.12
+  },
+  {
+   "w": "think",
+   "line": 1,
+   "start": 32.12,
+   "end": 32.62
+  },
+  {
+   "w": "of",
+   "line": 1,
+   "start": 32.62,
+   "end": 32.94
+  },
+  {
+   "w": "you\"",
+   "line": 1,
+   "start": 32.94,
+   "end": 33.86
+  },
+  {
+   "w": "I",
+   "line": 2,
+   "start": 36.68,
+   "end": 37.36
+  },
+  {
+   "w": "wrote",
+   "line": 2,
+   "start": 37.36,
+   "end": 37.58
+  },
+  {
+   "w": "\"I",
+   "line": 2,
+   "start": 37.58,
+   "end": 37.84
+  },
+  {
+   "w": "hope",
+   "line": 2,
+   "start": 37.84,
+   "end": 38.18
+  },
+  {
+   "w": "you",
+   "line": 2,
+   "start": 38.18,
+   "end": 38.48
+  },
+  {
+   "w": "have",
+   "line": 2,
+   "start": 38.48,
+   "end": 38.8
+  },
+  {
+   "w": "water",
+   "line": 2,
+   "start": 38.8,
+   "end": 39.4
+  },
+  {
+   "w": "and",
+   "line": 2,
+   "start": 39.4,
+   "end": 40.4
+  },
+  {
+   "w": "a",
+   "line": 2,
+   "start": 40.4,
+   "end": 40.62
+  },
+  {
+   "w": "warm",
+   "line": 2,
+   "start": 40.62,
+   "end": 40.9
+  },
+  {
+   "w": "bed\"",
+   "line": 2,
+   "start": 40.9,
+   "end": 41.6
+  },
+  {
+   "w": "I",
+   "line": 3,
+   "start": 43.9,
+   "end": 44.58
+  },
+  {
+   "w": "sent",
+   "line": 3,
+   "start": 44.66,
+   "end": 44.84
+  },
+  {
+   "w": "a",
+   "line": 3,
+   "start": 44.92,
+   "end": 45.18
+  },
+  {
+   "w": "little",
+   "line": 3,
+   "start": 45.18,
+   "end": 45.36
+  },
+  {
+   "w": "money",
+   "line": 3,
+   "start": 45.36,
+   "end": 46.02
+  },
+  {
+   "w": "to",
+   "line": 3,
+   "start": 46.02,
+   "end": 47.58
+  },
+  {
+   "w": "help",
+   "line": 3,
+   "start": 47.58,
+   "end": 47.94
+  },
+  {
+   "w": "a",
+   "line": 3,
+   "start": 47.94,
+   "end": 48.18
+  },
+  {
+   "w": "family",
+   "line": 3,
+   "start": 48.18,
+   "end": 48.92
+  },
+  {
+   "w": "I",
+   "line": 4,
+   "start": 52.36,
+   "end": 53.76
+  },
+  {
+   "w": "told",
+   "line": 4,
+   "start": 53.76,
+   "end": 54.08
+  },
+  {
+   "w": "my",
+   "line": 4,
+   "start": 54.08,
+   "end": 54.48
+  },
+  {
+   "w": "class",
+   "line": 4,
+   "start": 54.48,
+   "end": 55.16
+  },
+  {
+   "w": "about",
+   "line": 4,
+   "start": 55.16,
+   "end": 55.58
+  },
+  {
+   "w": "the",
+   "line": 4,
+   "start": 55.58,
+   "end": 55.84
+  },
+  {
+   "w": "children",
+   "line": 4,
+   "start": 55.84,
+   "end": 56.64
+  },
+  {
+   "w": "and",
+   "line": 4,
+   "start": 56.76,
+   "end": 56.98
+  },
+  {
+   "w": "we",
+   "line": 4,
+   "start": 57.1,
+   "end": 58.24
+  },
+  {
+   "w": "were",
+   "line": 4,
+   "start": 58.24,
+   "end": 59.68
+  },
+  {
+   "w": "quiet",
+   "line": 4,
+   "start": 59.68,
+   "end": 60.56
+  },
+  {
+   "w": "Tomorrow",
+   "line": 5,
+   "start": 63.42,
+   "end": 64.82
+  },
+  {
+   "w": "I",
+   "line": 5,
+   "start": 64.82,
+   "end": 65.84
+  },
+  {
+   "w": "will",
+   "line": 5,
+   "start": 65.84,
+   "end": 66.54
+  },
+  {
+   "w": "write",
+   "line": 5,
+   "start": 66.54,
+   "end": 67.0
+  },
+  {
+   "w": "again",
+   "line": 5,
+   "start": 67.0,
+   "end": 68.38
+  },
+  {
+   "w": "Dear",
+   "line": 6,
+   "start": 72.56,
+   "end": 73.96
+  },
+  {
+   "w": "friend",
+   "line": 6,
+   "start": 73.96,
+   "end": 75.06
+  },
+  {
+   "w": "dear",
+   "line": 6,
+   "start": 76.9,
+   "end": 78.08
+  },
+  {
+   "w": "friend",
+   "line": 6,
+   "start": 78.08,
+   "end": 79.48
+  },
+  {
+   "w": "you",
+   "line": 6,
+   "start": 79.48,
+   "end": 83.44
+  },
+  {
+   "w": "are",
+   "line": 6,
+   "start": 83.44,
+   "end": 83.74
+  },
+  {
+   "w": "not",
+   "line": 6,
+   "start": 83.74,
+   "end": 84.1
+  },
+  {
+   "w": "alone",
+   "line": 6,
+   "start": 84.1,
+   "end": 85.26
+  },
+  {
+   "w": "Dear",
+   "line": 7,
+   "start": 87.66,
+   "end": 89.06
+  },
+  {
+   "w": "friend",
+   "line": 7,
+   "start": 89.06,
+   "end": 89.94
+  },
+  {
+   "w": "dear",
+   "line": 7,
+   "start": 90.96,
+   "end": 91.86
+  },
+  {
+   "w": "friend",
+   "line": 7,
+   "start": 91.86,
+   "end": 94.04
+  },
+  {
+   "w": "I",
+   "line": 7,
+   "start": 94.58,
+   "end": 97.96
+  },
+  {
+   "w": "pray",
+   "line": 7,
+   "start": 97.96,
+   "end": 98.5
+  },
+  {
+   "w": "for",
+   "line": 7,
+   "start": 98.5,
+   "end": 99.34
+  },
+  {
+   "w": "peace",
+   "line": 7,
+   "start": 99.34,
+   "end": 100.84
+  },
+  {
+   "w": "One",
+   "line": 8,
+   "start": 118.18,
+   "end": 119.26
+  },
+  {
+   "w": "day",
+   "line": 8,
+   "start": 119.26,
+   "end": 119.7
+  },
+  {
+   "w": "the",
+   "line": 8,
+   "start": 119.7,
+   "end": 119.94
+  },
+  {
+   "w": "sea",
+   "line": 8,
+   "start": 119.94,
+   "end": 120.48
+  },
+  {
+   "w": "will",
+   "line": 8,
+   "start": 120.48,
+   "end": 120.94
+  },
+  {
+   "w": "be",
+   "line": 8,
+   "start": 120.94,
+   "end": 121.16
+  },
+  {
+   "w": "calm",
+   "line": 8,
+   "start": 121.16,
+   "end": 122.2
+  },
+  {
+   "w": "and",
+   "line": 8,
+   "start": 122.62,
+   "end": 127.24
+  },
+  {
+   "w": "the",
+   "line": 8,
+   "start": 127.24,
+   "end": 127.44
+  },
+  {
+   "w": "children",
+   "line": 8,
+   "start": 127.44,
+   "end": 127.98
+  },
+  {
+   "w": "will",
+   "line": 8,
+   "start": 127.98,
+   "end": 129.04
+  },
+  {
+   "w": "play",
+   "line": 8,
+   "start": 129.04,
+   "end": 129.92
+  },
+  {
+   "w": "Dear",
+   "line": 9,
+   "start": 135.4,
+   "end": 136.8
+  },
+  {
+   "w": "friend",
+   "line": 9,
+   "start": 136.8,
+   "end": 138.02
+  },
+  {
+   "w": "dear",
+   "line": 9,
+   "start": 139.2,
+   "end": 140.72
+  },
+  {
+   "w": "friend",
+   "line": 9,
+   "start": 140.72,
+   "end": 143.08
+  },
+  {
+   "w": "you",
+   "line": 9,
+   "start": 143.1,
+   "end": 146.6
+  },
+  {
+   "w": "are",
+   "line": 9,
+   "start": 146.6,
+   "end": 146.94
+  },
+  {
+   "w": "not",
+   "line": 9,
+   "start": 146.94,
+   "end": 147.54
+  },
+  {
+   "w": "alone",
+   "line": 9,
+   "start": 147.54,
+   "end": 148.68
+  }
+ ],
+ "glossary": {
+  "wrote": "yazdı",
+  "letter": "mektup",
+  "child": "çocuk",
+  "know": "bilmek",
+  "think": "düşünmek",
+  "hope": "umut",
+  "water": "su",
+  "sent": "gönderdi",
+  "little": "küçük",
+  "money": "para",
+  "told": "anlattı",
+  "class": "sınıf",
+  "children": "çocuklar",
+  "write": "yazmak",
+  "friend": "arkadaş",
+  "dear": "sevgili",
+  "alone": "yalnız",
+  "pray": "dua etmek",
+  "calm": "sakin",
+  "play": "oynamak",
+  "yesterday": "dün",
+  "gaza": "Gazze"
+ },
+ "game": {
+  "type": "pause_and_choose",
+  "pause_before_word": true
+ },
+ "ui_translations": [
+  "tr"
+ ]
+}

@@ -1,0 +1,590 @@
+{
+ "id": "en-a1-101-islam-is-peace",
+ "lang": "en",
+ "level": "A1",
+ "title": "Islam Is Peace",
+ "title_tr": "İslam Barıştır",
+ "theme": "islam",
+ "audio": "audio.mp3",
+ "lines": [
+  {
+   "i": 0,
+   "text": "I am a Muslim, and I am happy",
+   "tr": "Ben Müslümanım ve mutluyum",
+   "start": 1.86,
+   "end": 6.18,
+   "check": false,
+   "target_words": [
+    "muslim",
+    "happy"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "muslim",
+     "distractors": [
+      "mother",
+      "good",
+      "pray"
+     ],
+     "pause_at": 3.48,
+     "resume_from": 3.48,
+     "word_end": 4.02
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "I say \"Bismillah\" when I eat",
+   "tr": "Yemek yerken \"Bismillah\" derim",
+   "start": 6.18,
+   "end": 10.28,
+   "check": false,
+   "target_words": [
+    "bismillah"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "bismillah",
+     "distractors": [
+      "muslim",
+      "mother",
+      "friend"
+     ],
+     "pause_at": 7.34,
+     "resume_from": 7.34,
+     "word_end": 8.76
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "I pray five times every day",
+   "tr": "Her gün beş vakit namaz kılarım",
+   "start": 10.28,
+   "end": 14.26,
+   "check": false,
+   "target_words": [
+    "pray",
+    "five",
+    "times"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "pray",
+     "distractors": [
+      "light",
+      "mother",
+      "happy"
+     ],
+     "pause_at": 11.12,
+     "resume_from": 11.12,
+     "word_end": 11.5
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "I help my mother, I help my friend",
+   "tr": "Anneme yardım ederim, arkadaşıma yardım ederim",
+   "start": 14.26,
+   "end": 18.22,
+   "check": false,
+   "target_words": [
+    "help",
+    "mother",
+    "friend"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "help",
+     "distractors": [
+      "learn",
+      "islam",
+      "muslim"
+     ],
+     "pause_at": 17.34,
+     "resume_from": 17.34,
+     "word_end": 17.62
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "Islam is peace, Islam is love",
+   "tr": "İslam barıştır, İslam sevgidir",
+   "start": 18.22,
+   "end": 22.28,
+   "check": false,
+   "target_words": [
+    "peace",
+    "islam",
+    "love"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "peace",
+     "distractors": [
+      "friend",
+      "help",
+      "pray"
+     ],
+     "pause_at": 19.84,
+     "resume_from": 19.84,
+     "word_end": 20.24
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "Islam is kind, Islam is light",
+   "tr": "İslam naziktir, İslam ışıktır",
+   "start": 22.28,
+   "end": 26.42,
+   "check": false,
+   "target_words": [
+    "kind",
+    "islam",
+    "light"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "islam",
+     "distractors": [
+      "mother",
+      "pray",
+      "help"
+     ],
+     "pause_at": 24.76,
+     "resume_from": 24.76,
+     "word_end": 25.34
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "I read, I learn, I try to be good",
+   "tr": "Okurum, öğrenirim, iyi olmaya çalışırım",
+   "start": 26.42,
+   "end": 30.68,
+   "check": false,
+   "target_words": [
+    "read",
+    "learn",
+    "good"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "read",
+     "distractors": [
+      "friend",
+      "muslim",
+      "islam"
+     ],
+     "pause_at": 27.12,
+     "resume_from": 27.12,
+     "word_end": 27.58
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "Islam is peace, Islam is love",
+   "tr": "İslam barıştır, İslam sevgidir",
+   "start": 30.68,
+   "end": 36.26,
+   "check": false,
+   "target_words": [
+    "peace",
+    "islam",
+    "love"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "islam",
+     "distractors": [
+      "light",
+      "kind",
+      "times"
+     ],
+     "pause_at": 33.86,
+     "resume_from": 33.86,
+     "word_end": 34.7
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "w": "I",
+   "line": 0,
+   "start": 1.86,
+   "end": 2.94
+  },
+  {
+   "w": "am",
+   "line": 0,
+   "start": 2.94,
+   "end": 3.26
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "start": 3.26,
+   "end": 3.48
+  },
+  {
+   "w": "Muslim",
+   "line": 0,
+   "start": 3.48,
+   "end": 4.02
+  },
+  {
+   "w": "and",
+   "line": 0,
+   "start": 4.02,
+   "end": 5.0
+  },
+  {
+   "w": "I",
+   "line": 0,
+   "start": 5.0,
+   "end": 5.32
+  },
+  {
+   "w": "am",
+   "line": 0,
+   "start": 5.32,
+   "end": 5.5
+  },
+  {
+   "w": "happy",
+   "line": 0,
+   "start": 5.5,
+   "end": 6.18
+  },
+  {
+   "w": "I",
+   "line": 1,
+   "start": 6.18,
+   "end": 7.0
+  },
+  {
+   "w": "say",
+   "line": 1,
+   "start": 7.0,
+   "end": 7.34
+  },
+  {
+   "w": "\"Bismillah\"",
+   "line": 1,
+   "start": 7.34,
+   "end": 8.76
+  },
+  {
+   "w": "when",
+   "line": 1,
+   "start": 8.76,
+   "end": 9.46
+  },
+  {
+   "w": "I",
+   "line": 1,
+   "start": 9.46,
+   "end": 9.66
+  },
+  {
+   "w": "eat",
+   "line": 1,
+   "start": 9.66,
+   "end": 10.28
+  },
+  {
+   "w": "I",
+   "line": 2,
+   "start": 10.28,
+   "end": 11.12
+  },
+  {
+   "w": "pray",
+   "line": 2,
+   "start": 11.12,
+   "end": 11.5
+  },
+  {
+   "w": "five",
+   "line": 2,
+   "start": 11.5,
+   "end": 12.0
+  },
+  {
+   "w": "times",
+   "line": 2,
+   "start": 12.0,
+   "end": 13.24
+  },
+  {
+   "w": "every",
+   "line": 2,
+   "start": 13.24,
+   "end": 13.68
+  },
+  {
+   "w": "day",
+   "line": 2,
+   "start": 13.68,
+   "end": 14.26
+  },
+  {
+   "w": "I",
+   "line": 3,
+   "start": 14.26,
+   "end": 15.26
+  },
+  {
+   "w": "help",
+   "line": 3,
+   "start": 15.26,
+   "end": 15.54
+  },
+  {
+   "w": "my",
+   "line": 3,
+   "start": 15.54,
+   "end": 15.8
+  },
+  {
+   "w": "mother",
+   "line": 3,
+   "start": 15.8,
+   "end": 16.48
+  },
+  {
+   "w": "I",
+   "line": 3,
+   "start": 16.52,
+   "end": 17.34
+  },
+  {
+   "w": "help",
+   "line": 3,
+   "start": 17.34,
+   "end": 17.62
+  },
+  {
+   "w": "my",
+   "line": 3,
+   "start": 17.62,
+   "end": 17.84
+  },
+  {
+   "w": "friend",
+   "line": 3,
+   "start": 17.84,
+   "end": 18.22
+  },
+  {
+   "w": "Islam",
+   "line": 4,
+   "start": 18.22,
+   "end": 19.12
+  },
+  {
+   "w": "is",
+   "line": 4,
+   "start": 19.12,
+   "end": 19.84
+  },
+  {
+   "w": "peace",
+   "line": 4,
+   "start": 19.84,
+   "end": 20.24
+  },
+  {
+   "w": "Islam",
+   "line": 4,
+   "start": 20.5,
+   "end": 21.28
+  },
+  {
+   "w": "is",
+   "line": 4,
+   "start": 21.28,
+   "end": 21.86
+  },
+  {
+   "w": "love",
+   "line": 4,
+   "start": 21.86,
+   "end": 22.28
+  },
+  {
+   "w": "Islam",
+   "line": 5,
+   "start": 22.28,
+   "end": 23.3
+  },
+  {
+   "w": "is",
+   "line": 5,
+   "start": 23.3,
+   "end": 23.96
+  },
+  {
+   "w": "kind",
+   "line": 5,
+   "start": 23.96,
+   "end": 24.44
+  },
+  {
+   "w": "Islam",
+   "line": 5,
+   "start": 24.76,
+   "end": 25.34
+  },
+  {
+   "w": "is",
+   "line": 5,
+   "start": 25.34,
+   "end": 25.98
+  },
+  {
+   "w": "light",
+   "line": 5,
+   "start": 25.98,
+   "end": 26.42
+  },
+  {
+   "w": "I",
+   "line": 6,
+   "start": 26.42,
+   "end": 27.12
+  },
+  {
+   "w": "read",
+   "line": 6,
+   "start": 27.12,
+   "end": 27.58
+  },
+  {
+   "w": "I",
+   "line": 6,
+   "start": 28.16,
+   "end": 28.18
+  },
+  {
+   "w": "learn",
+   "line": 6,
+   "start": 28.18,
+   "end": 28.68
+  },
+  {
+   "w": "I",
+   "line": 6,
+   "start": 28.8,
+   "end": 29.16
+  },
+  {
+   "w": "try",
+   "line": 6,
+   "start": 29.16,
+   "end": 29.52
+  },
+  {
+   "w": "to",
+   "line": 6,
+   "start": 29.52,
+   "end": 29.96
+  },
+  {
+   "w": "be",
+   "line": 6,
+   "start": 29.96,
+   "end": 30.26
+  },
+  {
+   "w": "good",
+   "line": 6,
+   "start": 30.26,
+   "end": 30.68
+  },
+  {
+   "w": "Islam",
+   "line": 7,
+   "start": 30.68,
+   "end": 31.5
+  },
+  {
+   "w": "is",
+   "line": 7,
+   "start": 31.5,
+   "end": 32.22
+  },
+  {
+   "w": "peace",
+   "line": 7,
+   "start": 32.22,
+   "end": 33.24
+  },
+  {
+   "w": "Islam",
+   "line": 7,
+   "start": 33.86,
+   "end": 34.7
+  },
+  {
+   "w": "is",
+   "line": 7,
+   "start": 34.7,
+   "end": 35.3
+  },
+  {
+   "w": "love",
+   "line": 7,
+   "start": 35.3,
+   "end": 36.26
+  }
+ ],
+ "glossary": {
+  "muslim": "Müslüman",
+  "happy": "mutlu",
+  "bismillah": "Allah'ın adıyla",
+  "pray": "dua etmek",
+  "five": "beş",
+  "times": "zamanlar",
+  "help": "yardım",
+  "mother": "anne",
+  "friend": "arkadaş",
+  "peace": "barış",
+  "islam": "İslam",
+  "love": "sevgi",
+  "kind": "nazik",
+  "light": "ışık",
+  "read": "okumak",
+  "learn": "öğrenmek",
+  "good": "iyi"
+ },
+ "game": {
+  "type": "pause_and_choose",
+  "pause_before_word": true
+ },
+ "ui_translations": [
+  "tr"
+ ]
+}

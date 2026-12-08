@@ -1,0 +1,1046 @@
+{
+ "id": "en-b1-103-between-two-seas",
+ "lang": "en",
+ "level": "B1",
+ "title": "Between Two Seas",
+ "title_tr": "İki Deniz Arasında",
+ "theme": "turkiye",
+ "audio": "audio.mp3",
+ "lines": [
+  {
+   "i": 0,
+   "text": "I have lived in Istanbul for most of my life",
+   "tr": "Hayatımın çoğunu İstanbul'da geçirdim",
+   "start": 12.84,
+   "end": 22.0,
+   "check": false,
+   "target_words": [
+    "lived",
+    "istanbul",
+    "life"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "lived",
+     "distractors": [
+      "city",
+      "ferry",
+      "across"
+     ],
+     "pause_at": 15.64,
+     "resume_from": 15.64,
+     "word_end": 16.06
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "Every morning I take the ferry across the water",
+   "tr": "Her sabah vapurla karşıya geçerim",
+   "start": 22.95,
+   "end": 29.28,
+   "check": false,
+   "target_words": [
+    "morning",
+    "take",
+    "ferry"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "ferry",
+     "distractors": [
+      "seagulls",
+      "city",
+      "lived"
+     ],
+     "pause_at": 25.72,
+     "resume_from": 25.72,
+     "word_end": 26.24
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "The seagulls follow the boat, and the tea is always hot",
+   "tr": "Martılar vapuru izler, çay hep sıcaktır",
+   "start": 30.0,
+   "end": 37.4,
+   "check": false,
+   "target_words": [
+    "seagulls",
+    "follow",
+    "boat"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "seagulls",
+     "distractors": [
+      "watched",
+      "morning",
+      "shore"
+     ],
+     "pause_at": 30.78,
+     "resume_from": 30.78,
+     "word_end": 31.84
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "I have never seen a city with so many stories",
+   "tr": "Bu kadar çok hikâyesi olan bir şehir görmedim",
+   "start": 38.0,
+   "end": 45.74,
+   "check": false,
+   "target_words": [
+    "seen",
+    "city",
+    "many"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 8,
+     "answer": "many",
+     "distractors": [
+      "worlds",
+      "turn",
+      "take"
+     ],
+     "pause_at": 43.88,
+     "resume_from": 43.88,
+     "word_end": 44.48
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "If you come in spring, the trees along the Bosphorus turn pink and purple",
+   "tr": "Baharda gelirsen Boğaz boyundaki ağaçlar pembeye ve mora döner",
+   "start": 46.74,
+   "end": 58.0,
+   "check": false,
+   "target_words": [
+    "come",
+    "spring",
+    "trees"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "come",
+     "distractors": [
+      "city",
+      "shore",
+      "seen"
+     ],
+     "pause_at": 48.1,
+     "resume_from": 48.1,
+     "word_end": 48.44
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "One shore is Europe, the other shore is Asia",
+   "tr": "Bir kıyı Avrupa, öbür kıyı Asya",
+   "start": 58.74,
+   "end": 66.56,
+   "check": false,
+   "target_words": [
+    "shore",
+    "europe",
+    "other"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "other",
+     "distractors": [
+      "city",
+      "water",
+      "lived"
+     ],
+     "pause_at": 63.42,
+     "resume_from": 63.42,
+     "word_end": 63.72
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "Between two seas, between two worlds",
+   "tr": "İki deniz arasında, iki dünya arasında",
+   "start": 67.56,
+   "end": 74.38,
+   "check": false,
+   "target_words": [
+    "seas",
+    "worlds"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "seas",
+     "distractors": [
+      "morning",
+      "turn",
+      "follow"
+     ],
+     "pause_at": 69.32,
+     "resume_from": 69.32,
+     "word_end": 69.92
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "This is the place where I belong",
+   "tr": "Burası ait olduğum yer",
+   "start": 75.56,
+   "end": 82.22,
+   "check": false,
+   "target_words": [
+    "place",
+    "belong"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 6,
+     "answer": "belong",
+     "distractors": [
+      "bridge",
+      "lived",
+      "ferry"
+     ],
+     "pause_at": 81.4,
+     "resume_from": 81.4,
+     "word_end": 82.22
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "I have watched the sunset from the old bridge more than a hundred times",
+   "tr": "Gün batımını eski köprüden yüzden fazla kez izledim",
+   "start": 107.66,
+   "end": 117.5,
+   "check": false,
+   "target_words": [
+    "watched",
+    "sunset",
+    "bridge"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "watched",
+     "distractors": [
+      "seas",
+      "seagulls",
+      "water"
+     ],
+     "pause_at": 109.1,
+     "resume_from": 109.1,
+     "word_end": 109.56
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "text": "And it has never looked the same twice",
+   "tr": "Ve hiçbiri bir diğerine benzemedi",
+   "start": 117.5,
+   "end": 123.76,
+   "check": false,
+   "target_words": [
+    "looked",
+    "twice"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 7,
+     "answer": "twice",
+     "distractors": [
+      "sunset",
+      "watched",
+      "stories"
+     ],
+     "pause_at": 122.16,
+     "resume_from": 122.16,
+     "word_end": 123.76
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "text": "Between two seas, between two worlds",
+   "tr": "İki deniz arasında, iki dünya arasında",
+   "start": 124.5,
+   "end": 131.48,
+   "check": false,
+   "target_words": [
+    "seas",
+    "worlds"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "seas",
+     "distractors": [
+      "sunset",
+      "turn",
+      "morning"
+     ],
+     "pause_at": 126.22,
+     "resume_from": 126.22,
+     "word_end": 126.98
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "text": "This is the place where I belong",
+   "tr": "Burası ait olduğum yer",
+   "start": 132.5,
+   "end": 138.86,
+   "check": false,
+   "target_words": [
+    "place",
+    "belong"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 6,
+     "answer": "belong",
+     "distractors": [
+      "pink",
+      "stories",
+      "many"
+     ],
+     "pause_at": 138.3,
+     "resume_from": 138.3,
+     "word_end": 138.86
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "w": "I",
+   "line": 0,
+   "start": 12.84,
+   "end": 14.24
+  },
+  {
+   "w": "have",
+   "line": 0,
+   "start": 14.24,
+   "end": 15.64
+  },
+  {
+   "w": "lived",
+   "line": 0,
+   "start": 15.64,
+   "end": 16.06
+  },
+  {
+   "w": "in",
+   "line": 0,
+   "start": 16.06,
+   "end": 16.72
+  },
+  {
+   "w": "Istanbul",
+   "line": 0,
+   "start": 16.72,
+   "end": 17.66
+  },
+  {
+   "w": "for",
+   "line": 0,
+   "start": 17.66,
+   "end": 18.6
+  },
+  {
+   "w": "most",
+   "line": 0,
+   "start": 18.6,
+   "end": 19.7
+  },
+  {
+   "w": "of",
+   "line": 0,
+   "start": 19.7,
+   "end": 20.06
+  },
+  {
+   "w": "my",
+   "line": 0,
+   "start": 20.06,
+   "end": 20.48
+  },
+  {
+   "w": "life",
+   "line": 0,
+   "start": 20.48,
+   "end": 22.0
+  },
+  {
+   "w": "Every",
+   "line": 1,
+   "start": 22.95,
+   "end": 23.58
+  },
+  {
+   "w": "morning",
+   "line": 1,
+   "start": 23.58,
+   "end": 24.12
+  },
+  {
+   "w": "I",
+   "line": 1,
+   "start": 24.12,
+   "end": 24.62
+  },
+  {
+   "w": "take",
+   "line": 1,
+   "start": 24.62,
+   "end": 25.28
+  },
+  {
+   "w": "the",
+   "line": 1,
+   "start": 25.28,
+   "end": 25.72
+  },
+  {
+   "w": "ferry",
+   "line": 1,
+   "start": 25.72,
+   "end": 26.24
+  },
+  {
+   "w": "across",
+   "line": 1,
+   "start": 26.24,
+   "end": 28.02
+  },
+  {
+   "w": "the",
+   "line": 1,
+   "start": 28.02,
+   "end": 28.84
+  },
+  {
+   "w": "water",
+   "line": 1,
+   "start": 28.84,
+   "end": 29.28
+  },
+  {
+   "w": "The",
+   "line": 2,
+   "start": 30.0,
+   "end": 30.78
+  },
+  {
+   "w": "seagulls",
+   "line": 2,
+   "start": 30.78,
+   "end": 31.84
+  },
+  {
+   "w": "follow",
+   "line": 2,
+   "start": 31.84,
+   "end": 32.2
+  },
+  {
+   "w": "the",
+   "line": 2,
+   "start": 32.2,
+   "end": 32.58
+  },
+  {
+   "w": "boat",
+   "line": 2,
+   "start": 32.58,
+   "end": 33.16
+  },
+  {
+   "w": "and",
+   "line": 2,
+   "start": 33.16,
+   "end": 34.66
+  },
+  {
+   "w": "the",
+   "line": 2,
+   "start": 34.66,
+   "end": 34.84
+  },
+  {
+   "w": "tea",
+   "line": 2,
+   "start": 34.84,
+   "end": 35.34
+  },
+  {
+   "w": "is",
+   "line": 2,
+   "start": 35.34,
+   "end": 35.98
+  },
+  {
+   "w": "always",
+   "line": 2,
+   "start": 35.98,
+   "end": 36.6
+  },
+  {
+   "w": "hot",
+   "line": 2,
+   "start": 36.6,
+   "end": 37.4
+  },
+  {
+   "w": "I",
+   "line": 3,
+   "start": 38.0,
+   "end": 38.7
+  },
+  {
+   "w": "have",
+   "line": 3,
+   "start": 38.7,
+   "end": 38.96
+  },
+  {
+   "w": "never",
+   "line": 3,
+   "start": 38.96,
+   "end": 39.4
+  },
+  {
+   "w": "seen",
+   "line": 3,
+   "start": 39.4,
+   "end": 40.24
+  },
+  {
+   "w": "a",
+   "line": 3,
+   "start": 40.24,
+   "end": 41.14
+  },
+  {
+   "w": "city",
+   "line": 3,
+   "start": 41.14,
+   "end": 41.56
+  },
+  {
+   "w": "with",
+   "line": 3,
+   "start": 41.56,
+   "end": 42.82
+  },
+  {
+   "w": "so",
+   "line": 3,
+   "start": 42.82,
+   "end": 43.88
+  },
+  {
+   "w": "many",
+   "line": 3,
+   "start": 43.88,
+   "end": 44.48
+  },
+  {
+   "w": "stories",
+   "line": 3,
+   "start": 44.48,
+   "end": 45.74
+  },
+  {
+   "w": "If",
+   "line": 4,
+   "start": 46.74,
+   "end": 47.86
+  },
+  {
+   "w": "you",
+   "line": 4,
+   "start": 47.86,
+   "end": 48.1
+  },
+  {
+   "w": "come",
+   "line": 4,
+   "start": 48.1,
+   "end": 48.44
+  },
+  {
+   "w": "in",
+   "line": 4,
+   "start": 48.44,
+   "end": 48.7
+  },
+  {
+   "w": "spring",
+   "line": 4,
+   "start": 48.7,
+   "end": 49.2
+  },
+  {
+   "w": "the",
+   "line": 4,
+   "start": 49.82,
+   "end": 51.1
+  },
+  {
+   "w": "trees",
+   "line": 4,
+   "start": 51.1,
+   "end": 51.72
+  },
+  {
+   "w": "along",
+   "line": 4,
+   "start": 51.72,
+   "end": 52.6
+  },
+  {
+   "w": "the",
+   "line": 4,
+   "start": 52.6,
+   "end": 53.22
+  },
+  {
+   "w": "Bosphorus",
+   "line": 4,
+   "start": 53.46,
+   "end": 53.92
+  },
+  {
+   "w": "turn",
+   "line": 4,
+   "start": 54.16,
+   "end": 55.0
+  },
+  {
+   "w": "pink",
+   "line": 4,
+   "start": 55.0,
+   "end": 55.76
+  },
+  {
+   "w": "and",
+   "line": 4,
+   "start": 55.76,
+   "end": 57.16
+  },
+  {
+   "w": "purple",
+   "line": 4,
+   "start": 57.16,
+   "end": 58.0
+  },
+  {
+   "w": "One",
+   "line": 5,
+   "start": 58.74,
+   "end": 60.12
+  },
+  {
+   "w": "shore",
+   "line": 5,
+   "start": 60.12,
+   "end": 60.66
+  },
+  {
+   "w": "is",
+   "line": 5,
+   "start": 60.66,
+   "end": 61.28
+  },
+  {
+   "w": "Europe",
+   "line": 5,
+   "start": 61.28,
+   "end": 61.88
+  },
+  {
+   "w": "the",
+   "line": 5,
+   "start": 62.7,
+   "end": 63.42
+  },
+  {
+   "w": "other",
+   "line": 5,
+   "start": 63.42,
+   "end": 63.72
+  },
+  {
+   "w": "shore",
+   "line": 5,
+   "start": 63.72,
+   "end": 64.48
+  },
+  {
+   "w": "is",
+   "line": 5,
+   "start": 64.48,
+   "end": 65.5
+  },
+  {
+   "w": "Asia",
+   "line": 5,
+   "start": 65.5,
+   "end": 66.56
+  },
+  {
+   "w": "Between",
+   "line": 6,
+   "start": 67.56,
+   "end": 68.6
+  },
+  {
+   "w": "two",
+   "line": 6,
+   "start": 68.6,
+   "end": 69.32
+  },
+  {
+   "w": "seas",
+   "line": 6,
+   "start": 69.32,
+   "end": 69.92
+  },
+  {
+   "w": "between",
+   "line": 6,
+   "start": 70.3,
+   "end": 72.7
+  },
+  {
+   "w": "two",
+   "line": 6,
+   "start": 72.7,
+   "end": 73.4
+  },
+  {
+   "w": "worlds",
+   "line": 6,
+   "start": 73.4,
+   "end": 74.38
+  },
+  {
+   "w": "This",
+   "line": 7,
+   "start": 75.56,
+   "end": 76.66
+  },
+  {
+   "w": "is",
+   "line": 7,
+   "start": 76.66,
+   "end": 77.12
+  },
+  {
+   "w": "the",
+   "line": 7,
+   "start": 77.12,
+   "end": 77.56
+  },
+  {
+   "w": "place",
+   "line": 7,
+   "start": 77.56,
+   "end": 78.76
+  },
+  {
+   "w": "where",
+   "line": 7,
+   "start": 78.76,
+   "end": 80.68
+  },
+  {
+   "w": "I",
+   "line": 7,
+   "start": 80.68,
+   "end": 81.4
+  },
+  {
+   "w": "belong",
+   "line": 7,
+   "start": 81.4,
+   "end": 82.22
+  },
+  {
+   "w": "I",
+   "line": 8,
+   "start": 107.66,
+   "end": 108.84
+  },
+  {
+   "w": "have",
+   "line": 8,
+   "start": 108.84,
+   "end": 109.1
+  },
+  {
+   "w": "watched",
+   "line": 8,
+   "start": 109.1,
+   "end": 109.56
+  },
+  {
+   "w": "the",
+   "line": 8,
+   "start": 109.56,
+   "end": 109.9
+  },
+  {
+   "w": "sunset",
+   "line": 8,
+   "start": 109.9,
+   "end": 110.52
+  },
+  {
+   "w": "from",
+   "line": 8,
+   "start": 110.52,
+   "end": 111.7
+  },
+  {
+   "w": "the",
+   "line": 8,
+   "start": 111.7,
+   "end": 112.24
+  },
+  {
+   "w": "old",
+   "line": 8,
+   "start": 112.24,
+   "end": 113.0
+  },
+  {
+   "w": "bridge",
+   "line": 8,
+   "start": 113.0,
+   "end": 113.74
+  },
+  {
+   "w": "more",
+   "line": 8,
+   "start": 113.74,
+   "end": 114.56
+  },
+  {
+   "w": "than",
+   "line": 8,
+   "start": 114.56,
+   "end": 115.06
+  },
+  {
+   "w": "a",
+   "line": 8,
+   "start": 115.06,
+   "end": 115.3
+  },
+  {
+   "w": "hundred",
+   "line": 8,
+   "start": 115.3,
+   "end": 115.86
+  },
+  {
+   "w": "times",
+   "line": 8,
+   "start": 115.86,
+   "end": 117.5
+  },
+  {
+   "w": "And",
+   "line": 9,
+   "start": 117.5,
+   "end": 118.36
+  },
+  {
+   "w": "it",
+   "line": 9,
+   "start": 118.36,
+   "end": 118.6
+  },
+  {
+   "w": "has",
+   "line": 9,
+   "start": 118.6,
+   "end": 119.26
+  },
+  {
+   "w": "never",
+   "line": 9,
+   "start": 119.26,
+   "end": 119.68
+  },
+  {
+   "w": "looked",
+   "line": 9,
+   "start": 119.68,
+   "end": 120.68
+  },
+  {
+   "w": "the",
+   "line": 9,
+   "start": 120.68,
+   "end": 121.26
+  },
+  {
+   "w": "same",
+   "line": 9,
+   "start": 121.26,
+   "end": 122.16
+  },
+  {
+   "w": "twice",
+   "line": 9,
+   "start": 122.16,
+   "end": 123.76
+  },
+  {
+   "w": "Between",
+   "line": 10,
+   "start": 124.5,
+   "end": 125.52
+  },
+  {
+   "w": "two",
+   "line": 10,
+   "start": 125.52,
+   "end": 126.22
+  },
+  {
+   "w": "seas",
+   "line": 10,
+   "start": 126.22,
+   "end": 126.98
+  },
+  {
+   "w": "between",
+   "line": 10,
+   "start": 127.2,
+   "end": 129.6
+  },
+  {
+   "w": "two",
+   "line": 10,
+   "start": 129.6,
+   "end": 130.38
+  },
+  {
+   "w": "worlds",
+   "line": 10,
+   "start": 130.38,
+   "end": 131.48
+  },
+  {
+   "w": "This",
+   "line": 11,
+   "start": 132.5,
+   "end": 133.56
+  },
+  {
+   "w": "is",
+   "line": 11,
+   "start": 133.56,
+   "end": 134.06
+  },
+  {
+   "w": "the",
+   "line": 11,
+   "start": 134.06,
+   "end": 134.46
+  },
+  {
+   "w": "place",
+   "line": 11,
+   "start": 134.46,
+   "end": 135.26
+  },
+  {
+   "w": "where",
+   "line": 11,
+   "start": 135.26,
+   "end": 137.56
+  },
+  {
+   "w": "I",
+   "line": 11,
+   "start": 137.56,
+   "end": 138.3
+  },
+  {
+   "w": "belong",
+   "line": 11,
+   "start": 138.3,
+   "end": 138.86
+  }
+ ],
+ "glossary": {
+  "lived": "yaşadı",
+  "istanbul": "İstanbul",
+  "life": "hayat",
+  "morning": "sabah",
+  "take": "almak",
+  "ferry": "vapur",
+  "seagulls": "martılar",
+  "follow": "takip etmek",
+  "boat": "tekne",
+  "seen": "görülmüş",
+  "city": "şehir",
+  "many": "çok",
+  "come": "gelmek",
+  "spring": "bahar",
+  "trees": "ağaçlar",
+  "shore": "kıyı",
+  "europe": "Avrupa",
+  "other": "diğer",
+  "seas": "denizler",
+  "worlds": "dünyalar",
+  "place": "yer",
+  "belong": "ait olmak",
+  "watched": "izledi",
+  "sunset": "gün batımı",
+  "bridge": "köprü",
+  "looked": "baktı",
+  "twice": "iki kez"
+ },
+ "game": {
+  "type": "pause_and_choose",
+  "pause_before_word": true
+ },
+ "ui_translations": [
+  "tr"
+ ]
+}

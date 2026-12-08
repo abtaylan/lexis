@@ -1,0 +1,1080 @@
+{
+ "id": "en-b1-105-the-old-silk-road",
+ "lang": "en",
+ "level": "B1",
+ "title": "The Old Silk Road",
+ "title_tr": "Eski İpek Yolu",
+ "theme": "east-turkestan",
+ "audio": "audio.mp3",
+ "lines": [
+  {
+   "i": 0,
+   "text": "I have read about the cities of the Silk Road",
+   "tr": "İpek Yolu'nun şehirlerini okudum",
+   "start": 12.86,
+   "end": 19.78,
+   "check": false,
+   "target_words": [
+    "read",
+    "cities",
+    "silk"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "read",
+     "distractors": [
+      "songs",
+      "hear",
+      "world"
+     ],
+     "pause_at": 15.26,
+     "resume_from": 15.26,
+     "word_end": 15.88
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "Kashgar, Khotan, markets full of fruit and music",
+   "tr": "Kaşgar, Hotan, meyve ve müzik dolu pazarlar",
+   "start": 19.78,
+   "end": 26.54,
+   "check": false,
+   "target_words": [
+    "khotan",
+    "markets",
+    "full"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "full",
+     "distractors": [
+      "silk",
+      "listen",
+      "speak"
+     ],
+     "pause_at": 24.3,
+     "resume_from": 24.3,
+     "word_end": 24.64
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "The people there have kept their songs for a thousand years",
+   "tr": "Oradaki insanlar şarkılarını bin yıldır koruyor",
+   "start": 27.68,
+   "end": 35.02,
+   "check": false,
+   "target_words": [
+    "people",
+    "kept",
+    "songs"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "people",
+     "distractors": [
+      "share",
+      "silk",
+      "wish"
+     ],
+     "pause_at": 28.68,
+     "resume_from": 28.68,
+     "word_end": 29.04
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "If you listen carefully, you can hear the dutar",
+   "tr": "Dikkatle dinlersen dutarın sesini duyarsın",
+   "start": 35.02,
+   "end": 42.36,
+   "check": false,
+   "target_words": [
+    "listen",
+    "carefully",
+    "hear"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 6,
+     "answer": "hear",
+     "distractors": [
+      "music",
+      "also",
+      "years"
+     ],
+     "pause_at": 39.26,
+     "resume_from": 39.26,
+     "word_end": 40.2
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "But I have also heard that many families have been torn apart",
+   "tr": "Ama birçok ailenin parçalandığını da duydum",
+   "start": 42.98,
+   "end": 50.26,
+   "check": false,
+   "target_words": [
+    "also",
+    "heard",
+    "many"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "also",
+     "distractors": [
+      "years",
+      "khotan",
+      "full"
+     ],
+     "pause_at": 44.48,
+     "resume_from": 44.48,
+     "word_end": 44.9
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "Many say they are not free to speak and pray as they wish",
+   "tr": "Birçoğu istedikleri gibi konuşup dua etmekte özgür olmadıklarını söylüyor",
+   "start": 50.26,
+   "end": 57.48,
+   "check": false,
+   "target_words": [
+    "free",
+    "speak",
+    "pray"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 9,
+     "answer": "pray",
+     "distractors": [
+      "dutar",
+      "story",
+      "hear"
+     ],
+     "pause_at": 55.04,
+     "resume_from": 55.04,
+     "word_end": 55.84
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "Old Silk Road, old Silk Road, remember your people",
+   "tr": "Eski İpek Yolu, eski İpek Yolu, halkını hatırla",
+   "start": 59.84,
+   "end": 71.56,
+   "check": true,
+   "target_words": [
+    "silk",
+    "road",
+    "remember"
+   ],
+   "section": "verse1"
+  },
+  {
+   "i": 7,
+   "text": "Let the music play again, let the markets fill again",
+   "tr": "Müzik yeniden çalsın, pazarlar yeniden dolsun",
+   "start": 71.56,
+   "end": 81.9,
+   "check": false,
+   "target_words": [
+    "music",
+    "play",
+    "markets"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "play",
+     "distractors": [
+      "silk",
+      "kept",
+      "also"
+     ],
+     "pause_at": 74.94,
+     "resume_from": 74.94,
+     "word_end": 75.64
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "I have promised that I will learn their story",
+   "tr": "Hikâyelerini öğreneceğime söz verdim",
+   "start": 112.04,
+   "end": 116.78,
+   "check": false,
+   "target_words": [
+    "promised",
+    "learn",
+    "story"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "promised",
+     "distractors": [
+      "khotan",
+      "carefully",
+      "markets"
+     ],
+     "pause_at": 112.4,
+     "resume_from": 112.4,
+     "word_end": 113.3
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "text": "And if I can, I will share it with the world",
+   "tr": "Ve elimden gelirse dünyayla paylaşacağım",
+   "start": 117.82,
+   "end": 123.82,
+   "check": false,
+   "target_words": [
+    "share",
+    "world"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 10,
+     "answer": "world",
+     "distractors": [
+      "people",
+      "road",
+      "read"
+     ],
+     "pause_at": 123.16,
+     "resume_from": 123.16,
+     "word_end": 123.82
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "text": "Old Silk Road, old Silk Road, remember your people",
+   "tr": "Eski İpek Yolu, eski İpek Yolu, halkını hatırla",
+   "start": 125.82,
+   "end": 138.08,
+   "check": true,
+   "target_words": [
+    "silk",
+    "road",
+    "remember"
+   ],
+   "section": "verse1"
+  },
+  {
+   "i": 11,
+   "text": "Let the music play again, let the markets fill again",
+   "tr": "Müzik yeniden çalsın, pazarlar yeniden dolsun",
+   "start": 138.82,
+   "end": 148.54,
+   "check": false,
+   "target_words": [
+    "music",
+    "play",
+    "markets"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 7,
+     "answer": "markets",
+     "distractors": [
+      "kept",
+      "road",
+      "people"
+     ],
+     "pause_at": 143.86,
+     "resume_from": 143.86,
+     "word_end": 145.6
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "w": "I",
+   "line": 0,
+   "start": 12.86,
+   "end": 14.06
+  },
+  {
+   "w": "have",
+   "line": 0,
+   "start": 14.06,
+   "end": 15.26
+  },
+  {
+   "w": "read",
+   "line": 0,
+   "start": 15.26,
+   "end": 15.88
+  },
+  {
+   "w": "about",
+   "line": 0,
+   "start": 15.88,
+   "end": 16.44
+  },
+  {
+   "w": "the",
+   "line": 0,
+   "start": 16.44,
+   "end": 17.04
+  },
+  {
+   "w": "cities",
+   "line": 0,
+   "start": 17.04,
+   "end": 17.64
+  },
+  {
+   "w": "of",
+   "line": 0,
+   "start": 17.64,
+   "end": 18.24
+  },
+  {
+   "w": "the",
+   "line": 0,
+   "start": 18.24,
+   "end": 18.52
+  },
+  {
+   "w": "Silk",
+   "line": 0,
+   "start": 18.52,
+   "end": 18.94
+  },
+  {
+   "w": "Road",
+   "line": 0,
+   "start": 18.94,
+   "end": 19.78
+  },
+  {
+   "w": "Kashgar",
+   "line": 1,
+   "start": 19.78,
+   "end": 22.06
+  },
+  {
+   "w": "Khotan",
+   "line": 1,
+   "start": 22.2,
+   "end": 22.92
+  },
+  {
+   "w": "markets",
+   "line": 1,
+   "start": 22.92,
+   "end": 23.66
+  },
+  {
+   "w": "full",
+   "line": 1,
+   "start": 24.3,
+   "end": 24.64
+  },
+  {
+   "w": "of",
+   "line": 1,
+   "start": 24.64,
+   "end": 24.92
+  },
+  {
+   "w": "fruit",
+   "line": 1,
+   "start": 24.92,
+   "end": 25.42
+  },
+  {
+   "w": "and",
+   "line": 1,
+   "start": 25.42,
+   "end": 25.84
+  },
+  {
+   "w": "music",
+   "line": 1,
+   "start": 25.84,
+   "end": 26.54
+  },
+  {
+   "w": "The",
+   "line": 2,
+   "start": 27.68,
+   "end": 28.68
+  },
+  {
+   "w": "people",
+   "line": 2,
+   "start": 28.68,
+   "end": 29.04
+  },
+  {
+   "w": "there",
+   "line": 2,
+   "start": 29.04,
+   "end": 29.7
+  },
+  {
+   "w": "have",
+   "line": 2,
+   "start": 29.7,
+   "end": 30.04
+  },
+  {
+   "w": "kept",
+   "line": 2,
+   "start": 30.04,
+   "end": 30.32
+  },
+  {
+   "w": "their",
+   "line": 2,
+   "start": 30.32,
+   "end": 30.78
+  },
+  {
+   "w": "songs",
+   "line": 2,
+   "start": 30.78,
+   "end": 32.0
+  },
+  {
+   "w": "for",
+   "line": 2,
+   "start": 32.0,
+   "end": 32.44
+  },
+  {
+   "w": "a",
+   "line": 2,
+   "start": 32.44,
+   "end": 32.7
+  },
+  {
+   "w": "thousand",
+   "line": 2,
+   "start": 32.7,
+   "end": 33.64
+  },
+  {
+   "w": "years",
+   "line": 2,
+   "start": 33.64,
+   "end": 35.02
+  },
+  {
+   "w": "If",
+   "line": 3,
+   "start": 35.02,
+   "end": 35.94
+  },
+  {
+   "w": "you",
+   "line": 3,
+   "start": 35.94,
+   "end": 36.12
+  },
+  {
+   "w": "listen",
+   "line": 3,
+   "start": 36.12,
+   "end": 36.58
+  },
+  {
+   "w": "carefully",
+   "line": 3,
+   "start": 36.58,
+   "end": 37.6
+  },
+  {
+   "w": "you",
+   "line": 3,
+   "start": 37.6,
+   "end": 38.92
+  },
+  {
+   "w": "can",
+   "line": 3,
+   "start": 38.92,
+   "end": 39.26
+  },
+  {
+   "w": "hear",
+   "line": 3,
+   "start": 39.26,
+   "end": 40.2
+  },
+  {
+   "w": "the",
+   "line": 3,
+   "start": 40.2,
+   "end": 40.48
+  },
+  {
+   "w": "dutar",
+   "line": 3,
+   "start": 41.1,
+   "end": 42.36
+  },
+  {
+   "w": "But",
+   "line": 4,
+   "start": 42.98,
+   "end": 43.98
+  },
+  {
+   "w": "I",
+   "line": 4,
+   "start": 43.98,
+   "end": 44.26
+  },
+  {
+   "w": "have",
+   "line": 4,
+   "start": 44.26,
+   "end": 44.48
+  },
+  {
+   "w": "also",
+   "line": 4,
+   "start": 44.48,
+   "end": 44.9
+  },
+  {
+   "w": "heard",
+   "line": 4,
+   "start": 44.9,
+   "end": 45.44
+  },
+  {
+   "w": "that",
+   "line": 4,
+   "start": 45.44,
+   "end": 45.72
+  },
+  {
+   "w": "many",
+   "line": 4,
+   "start": 45.72,
+   "end": 46.08
+  },
+  {
+   "w": "families",
+   "line": 4,
+   "start": 46.08,
+   "end": 46.78
+  },
+  {
+   "w": "have",
+   "line": 4,
+   "start": 46.78,
+   "end": 47.74
+  },
+  {
+   "w": "been",
+   "line": 4,
+   "start": 47.74,
+   "end": 48.16
+  },
+  {
+   "w": "torn",
+   "line": 4,
+   "start": 48.16,
+   "end": 48.78
+  },
+  {
+   "w": "apart",
+   "line": 4,
+   "start": 48.78,
+   "end": 50.26
+  },
+  {
+   "w": "Many",
+   "line": 5,
+   "start": 50.26,
+   "end": 51.26
+  },
+  {
+   "w": "say",
+   "line": 5,
+   "start": 51.26,
+   "end": 51.66
+  },
+  {
+   "w": "they",
+   "line": 5,
+   "start": 51.66,
+   "end": 52.04
+  },
+  {
+   "w": "are",
+   "line": 5,
+   "start": 52.04,
+   "end": 52.24
+  },
+  {
+   "w": "not",
+   "line": 5,
+   "start": 52.24,
+   "end": 52.44
+  },
+  {
+   "w": "free",
+   "line": 5,
+   "start": 52.44,
+   "end": 53.0
+  },
+  {
+   "w": "to",
+   "line": 5,
+   "start": 53.0,
+   "end": 53.3
+  },
+  {
+   "w": "speak",
+   "line": 5,
+   "start": 53.3,
+   "end": 54.04
+  },
+  {
+   "w": "and",
+   "line": 5,
+   "start": 54.04,
+   "end": 55.04
+  },
+  {
+   "w": "pray",
+   "line": 5,
+   "start": 55.04,
+   "end": 55.84
+  },
+  {
+   "w": "as",
+   "line": 5,
+   "start": 55.84,
+   "end": 56.5
+  },
+  {
+   "w": "they",
+   "line": 5,
+   "start": 56.5,
+   "end": 56.84
+  },
+  {
+   "w": "wish",
+   "line": 5,
+   "start": 56.84,
+   "end": 57.48
+  },
+  {
+   "w": "Old",
+   "line": 6,
+   "start": 59.84,
+   "end": 61.16
+  },
+  {
+   "w": "Silk",
+   "line": 6,
+   "start": 61.16,
+   "end": 61.78
+  },
+  {
+   "w": "Road",
+   "line": 6,
+   "start": 61.78,
+   "end": 63.12
+  },
+  {
+   "w": "old",
+   "line": 6,
+   "start": 63.74,
+   "end": 64.98
+  },
+  {
+   "w": "Silk",
+   "line": 6,
+   "start": 64.98,
+   "end": 66.22
+  },
+  {
+   "w": "Road",
+   "line": 6,
+   "start": 66.22,
+   "end": 67.46
+  },
+  {
+   "w": "remember",
+   "line": 6,
+   "start": 68.08,
+   "end": 69.4
+  },
+  {
+   "w": "your",
+   "line": 6,
+   "start": 69.4,
+   "end": 70.72
+  },
+  {
+   "w": "people",
+   "line": 6,
+   "start": 70.72,
+   "end": 71.56
+  },
+  {
+   "w": "Let",
+   "line": 7,
+   "start": 71.56,
+   "end": 73.82
+  },
+  {
+   "w": "the",
+   "line": 7,
+   "start": 73.82,
+   "end": 74.26
+  },
+  {
+   "w": "music",
+   "line": 7,
+   "start": 74.26,
+   "end": 74.94
+  },
+  {
+   "w": "play",
+   "line": 7,
+   "start": 74.94,
+   "end": 75.64
+  },
+  {
+   "w": "again",
+   "line": 7,
+   "start": 75.64,
+   "end": 76.58
+  },
+  {
+   "w": "let",
+   "line": 7,
+   "start": 76.72,
+   "end": 77.36
+  },
+  {
+   "w": "the",
+   "line": 7,
+   "start": 77.36,
+   "end": 77.72
+  },
+  {
+   "w": "markets",
+   "line": 7,
+   "start": 77.72,
+   "end": 78.56
+  },
+  {
+   "w": "fill",
+   "line": 7,
+   "start": 78.56,
+   "end": 80.38
+  },
+  {
+   "w": "again",
+   "line": 7,
+   "start": 80.38,
+   "end": 81.9
+  },
+  {
+   "w": "I",
+   "line": 8,
+   "start": 112.04,
+   "end": 112.04
+  },
+  {
+   "w": "have",
+   "line": 8,
+   "start": 112.04,
+   "end": 112.4
+  },
+  {
+   "w": "promised",
+   "line": 8,
+   "start": 112.4,
+   "end": 113.3
+  },
+  {
+   "w": "that",
+   "line": 8,
+   "start": 113.3,
+   "end": 114.3
+  },
+  {
+   "w": "I",
+   "line": 8,
+   "start": 114.3,
+   "end": 114.78
+  },
+  {
+   "w": "will",
+   "line": 8,
+   "start": 114.78,
+   "end": 115.16
+  },
+  {
+   "w": "learn",
+   "line": 8,
+   "start": 115.16,
+   "end": 115.64
+  },
+  {
+   "w": "their",
+   "line": 8,
+   "start": 115.64,
+   "end": 116.02
+  },
+  {
+   "w": "story",
+   "line": 8,
+   "start": 116.02,
+   "end": 116.78
+  },
+  {
+   "w": "And",
+   "line": 9,
+   "start": 117.82,
+   "end": 118.78
+  },
+  {
+   "w": "if",
+   "line": 9,
+   "start": 118.78,
+   "end": 119.02
+  },
+  {
+   "w": "I",
+   "line": 9,
+   "start": 119.02,
+   "end": 119.48
+  },
+  {
+   "w": "can",
+   "line": 9,
+   "start": 119.48,
+   "end": 120.04
+  },
+  {
+   "w": "I",
+   "line": 9,
+   "start": 120.52,
+   "end": 121.0
+  },
+  {
+   "w": "will",
+   "line": 9,
+   "start": 121.0,
+   "end": 121.22
+  },
+  {
+   "w": "share",
+   "line": 9,
+   "start": 121.22,
+   "end": 121.68
+  },
+  {
+   "w": "it",
+   "line": 9,
+   "start": 121.68,
+   "end": 122.12
+  },
+  {
+   "w": "with",
+   "line": 9,
+   "start": 122.12,
+   "end": 122.6
+  },
+  {
+   "w": "the",
+   "line": 9,
+   "start": 122.6,
+   "end": 123.16
+  },
+  {
+   "w": "world",
+   "line": 9,
+   "start": 123.16,
+   "end": 123.82
+  },
+  {
+   "w": "Old",
+   "line": 10,
+   "start": 125.82,
+   "end": 127.22
+  },
+  {
+   "w": "Silk",
+   "line": 10,
+   "start": 127.22,
+   "end": 127.92
+  },
+  {
+   "w": "Road",
+   "line": 10,
+   "start": 127.92,
+   "end": 129.04
+  },
+  {
+   "w": "old",
+   "line": 10,
+   "start": 129.66,
+   "end": 130.92
+  },
+  {
+   "w": "Silk",
+   "line": 10,
+   "start": 130.92,
+   "end": 132.16
+  },
+  {
+   "w": "Road",
+   "line": 10,
+   "start": 132.16,
+   "end": 133.42
+  },
+  {
+   "w": "remember",
+   "line": 10,
+   "start": 134.04,
+   "end": 135.44
+  },
+  {
+   "w": "your",
+   "line": 10,
+   "start": 135.44,
+   "end": 136.84
+  },
+  {
+   "w": "people",
+   "line": 10,
+   "start": 136.84,
+   "end": 138.08
+  },
+  {
+   "w": "Let",
+   "line": 11,
+   "start": 138.82,
+   "end": 139.88
+  },
+  {
+   "w": "the",
+   "line": 11,
+   "start": 139.88,
+   "end": 140.36
+  },
+  {
+   "w": "music",
+   "line": 11,
+   "start": 140.36,
+   "end": 141.02
+  },
+  {
+   "w": "play",
+   "line": 11,
+   "start": 141.02,
+   "end": 141.84
+  },
+  {
+   "w": "again",
+   "line": 11,
+   "start": 141.84,
+   "end": 142.74
+  },
+  {
+   "w": "let",
+   "line": 11,
+   "start": 142.74,
+   "end": 143.42
+  },
+  {
+   "w": "the",
+   "line": 11,
+   "start": 143.42,
+   "end": 143.86
+  },
+  {
+   "w": "markets",
+   "line": 11,
+   "start": 143.86,
+   "end": 145.6
+  },
+  {
+   "w": "fill",
+   "line": 11,
+   "start": 145.6,
+   "end": 146.78
+  },
+  {
+   "w": "again",
+   "line": 11,
+   "start": 146.78,
+   "end": 148.54
+  }
+ ],
+ "glossary": {
+  "read": "okumak",
+  "cities": "şehirler",
+  "silk": "ipek",
+  "khotan": "Hotan",
+  "markets": "pazarlar",
+  "full": "dolu",
+  "people": "insanlar",
+  "kept": "tuttu",
+  "songs": "şarkılar",
+  "listen": "dinlemek",
+  "carefully": "dikkatle",
+  "hear": "duymak",
+  "also": "ayrıca",
+  "heard": "duydu",
+  "many": "çok",
+  "free": "özgür",
+  "speak": "konuşmak",
+  "pray": "dua etmek",
+  "music": "müzik",
+  "play": "oynamak",
+  "promised": "söz verdi",
+  "learn": "öğrenmek",
+  "story": "hikâye",
+  "share": "paylaşmak",
+  "world": "dünya"
+ },
+ "game": {
+  "type": "pause_and_choose",
+  "pause_before_word": true
+ },
+ "ui_translations": [
+  "tr"
+ ]
+}

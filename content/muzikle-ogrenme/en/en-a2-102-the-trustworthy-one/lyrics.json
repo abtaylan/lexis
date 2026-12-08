@@ -1,0 +1,829 @@
+{
+ "id": "en-a2-102-the-trustworthy-one",
+ "lang": "en",
+ "level": "A2",
+ "title": "The Trustworthy One",
+ "title_tr": "Güvenilir Olan",
+ "theme": "prophet",
+ "audio": "audio.mp3",
+ "lines": [
+  {
+   "i": 0,
+   "text": "Long ago, in Mecca, there lived a man",
+   "tr": "Çok eskiden Mekke'de bir adam yaşardı",
+   "start": 1.88,
+   "end": 8.2,
+   "check": false,
+   "target_words": [
+    "mecca",
+    "lived"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "mecca",
+     "distractors": [
+      "people",
+      "gave",
+      "think"
+     ],
+     "pause_at": 4.54,
+     "resume_from": 4.54,
+     "word_end": 5.14
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "People called him \"the Trustworthy\"",
+   "tr": "İnsanlar ona \"Güvenilir\" derdi",
+   "start": 9.64,
+   "end": 14.08,
+   "check": false,
+   "target_words": [
+    "called",
+    "trustworthy"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "trustworthy",
+     "distractors": [
+      "muhammad",
+      "everyone",
+      "mountain"
+     ],
+     "pause_at": 13.36,
+     "resume_from": 13.36,
+     "word_end": 14.08
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "He sold things in the market, and he never lied",
+   "tr": "Pazarda bir şeyler satardı ve asla yalan söylemezdi",
+   "start": 16.23,
+   "end": 23.0,
+   "check": false,
+   "target_words": [
+    "sold",
+    "things",
+    "market"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "sold",
+     "distractors": [
+      "pray",
+      "true",
+      "cave"
+     ],
+     "pause_at": 16.86,
+     "resume_from": 16.86,
+     "word_end": 17.16
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "People left their gold with him, and he kept it safe",
+   "tr": "İnsanlar altınlarını ona bırakırdı, o da onları korurdu",
+   "start": 23.29,
+   "end": 28.82,
+   "check": false,
+   "target_words": [
+    "left",
+    "gold",
+    "kept"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 8,
+     "answer": "kept",
+     "distractors": [
+      "market",
+      "kind",
+      "upon"
+     ],
+     "pause_at": 27.5,
+     "resume_from": 27.5,
+     "word_end": 27.9
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "He walked to a mountain cave to think and to pray",
+   "tr": "Düşünmek ve dua etmek için bir dağ mağarasına yürürdü",
+   "start": 28.82,
+   "end": 35.82,
+   "check": false,
+   "target_words": [
+    "walked",
+    "mountain",
+    "cave"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "walked",
+     "distractors": [
+      "orphans",
+      "left",
+      "kind"
+     ],
+     "pause_at": 30.06,
+     "resume_from": 30.06,
+     "word_end": 30.78
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "He was kind to the orphans and gave them food",
+   "tr": "Yetimlere nazikti ve onlara yemek verirdi",
+   "start": 35.82,
+   "end": 43.18,
+   "check": false,
+   "target_words": [
+    "kind",
+    "orphans",
+    "gave"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 7,
+     "answer": "gave",
+     "distractors": [
+      "name",
+      "sold",
+      "walked"
+     ],
+     "pause_at": 40.7,
+     "resume_from": 40.7,
+     "word_end": 41.46
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "Everyone in the city knew his name",
+   "tr": "Şehirde herkes onun adını bilirdi",
+   "start": 43.82,
+   "end": 49.68,
+   "check": false,
+   "target_words": [
+    "city",
+    "knew"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "city",
+     "distractors": [
+      "left",
+      "peace",
+      "things"
+     ],
+     "pause_at": 46.12,
+     "resume_from": 46.12,
+     "word_end": 46.42
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "Muhammad, the Trustworthy, peace be upon him",
+   "tr": "Güvenilir Muhammed, ona selam olsun",
+   "start": 50.82,
+   "end": 57.31,
+   "check": false,
+   "target_words": [
+    "trustworthy",
+    "upon"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "upon",
+     "distractors": [
+      "gentle",
+      "lied",
+      "name"
+     ],
+     "pause_at": 56.12,
+     "resume_from": 56.12,
+     "word_end": 56.62
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "He was honest, he was gentle, he was true",
+   "tr": "O dürüsttü, o yumuşak huyluydu, o doğruydu",
+   "start": 57.31,
+   "end": 62.81,
+   "check": false,
+   "target_words": [
+    "honest",
+    "gentle",
+    "true"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "honest",
+     "distractors": [
+      "mountain",
+      "orphans",
+      "people"
+     ],
+     "pause_at": 58.47,
+     "resume_from": 58.47,
+     "word_end": 59.21
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "text": "Muhammad, the Trustworthy, peace be upon him",
+   "tr": "Güvenilir Muhammed, ona selam olsun",
+   "start": 65.25,
+   "end": 73.45,
+   "check": false,
+   "target_words": [
+    "trustworthy",
+    "upon"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "upon",
+     "distractors": [
+      "city",
+      "people",
+      "gold"
+     ],
+     "pause_at": 71.23,
+     "resume_from": 71.23,
+     "word_end": 72.15
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "w": "Long",
+   "line": 0,
+   "start": 1.88,
+   "end": 3.14
+  },
+  {
+   "w": "ago",
+   "line": 0,
+   "start": 3.14,
+   "end": 3.78
+  },
+  {
+   "w": "in",
+   "line": 0,
+   "start": 3.78,
+   "end": 4.54
+  },
+  {
+   "w": "Mecca",
+   "line": 0,
+   "start": 4.54,
+   "end": 5.14
+  },
+  {
+   "w": "there",
+   "line": 0,
+   "start": 5.14,
+   "end": 6.28
+  },
+  {
+   "w": "lived",
+   "line": 0,
+   "start": 6.28,
+   "end": 6.8
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "start": 6.8,
+   "end": 7.14
+  },
+  {
+   "w": "man",
+   "line": 0,
+   "start": 7.14,
+   "end": 8.2
+  },
+  {
+   "w": "People",
+   "line": 1,
+   "start": 9.64,
+   "end": 10.28
+  },
+  {
+   "w": "called",
+   "line": 1,
+   "start": 10.28,
+   "end": 11.08
+  },
+  {
+   "w": "him",
+   "line": 1,
+   "start": 11.08,
+   "end": 12.28
+  },
+  {
+   "w": "\"the",
+   "line": 1,
+   "start": 12.28,
+   "end": 13.36
+  },
+  {
+   "w": "Trustworthy\"",
+   "line": 1,
+   "start": 13.36,
+   "end": 14.08
+  },
+  {
+   "w": "He",
+   "line": 2,
+   "start": 16.23,
+   "end": 16.86
+  },
+  {
+   "w": "sold",
+   "line": 2,
+   "start": 16.86,
+   "end": 17.16
+  },
+  {
+   "w": "things",
+   "line": 2,
+   "start": 17.16,
+   "end": 17.84
+  },
+  {
+   "w": "in",
+   "line": 2,
+   "start": 17.84,
+   "end": 18.3
+  },
+  {
+   "w": "the",
+   "line": 2,
+   "start": 18.3,
+   "end": 18.48
+  },
+  {
+   "w": "market",
+   "line": 2,
+   "start": 18.48,
+   "end": 19.22
+  },
+  {
+   "w": "and",
+   "line": 2,
+   "start": 19.22,
+   "end": 20.0
+  },
+  {
+   "w": "he",
+   "line": 2,
+   "start": 20.0,
+   "end": 20.38
+  },
+  {
+   "w": "never",
+   "line": 2,
+   "start": 20.38,
+   "end": 20.86
+  },
+  {
+   "w": "lied",
+   "line": 2,
+   "start": 20.86,
+   "end": 23.0
+  },
+  {
+   "w": "People",
+   "line": 3,
+   "start": 23.29,
+   "end": 23.92
+  },
+  {
+   "w": "left",
+   "line": 3,
+   "start": 23.92,
+   "end": 24.38
+  },
+  {
+   "w": "their",
+   "line": 3,
+   "start": 24.38,
+   "end": 24.82
+  },
+  {
+   "w": "gold",
+   "line": 3,
+   "start": 24.82,
+   "end": 25.24
+  },
+  {
+   "w": "with",
+   "line": 3,
+   "start": 25.24,
+   "end": 25.64
+  },
+  {
+   "w": "him",
+   "line": 3,
+   "start": 25.64,
+   "end": 26.06
+  },
+  {
+   "w": "and",
+   "line": 3,
+   "start": 26.06,
+   "end": 26.68
+  },
+  {
+   "w": "he",
+   "line": 3,
+   "start": 26.68,
+   "end": 27.5
+  },
+  {
+   "w": "kept",
+   "line": 3,
+   "start": 27.5,
+   "end": 27.9
+  },
+  {
+   "w": "it",
+   "line": 3,
+   "start": 27.9,
+   "end": 28.28
+  },
+  {
+   "w": "safe",
+   "line": 3,
+   "start": 28.28,
+   "end": 28.82
+  },
+  {
+   "w": "He",
+   "line": 4,
+   "start": 28.82,
+   "end": 30.06
+  },
+  {
+   "w": "walked",
+   "line": 4,
+   "start": 30.06,
+   "end": 30.78
+  },
+  {
+   "w": "to",
+   "line": 4,
+   "start": 30.78,
+   "end": 31.78
+  },
+  {
+   "w": "a",
+   "line": 4,
+   "start": 31.78,
+   "end": 32.02
+  },
+  {
+   "w": "mountain",
+   "line": 4,
+   "start": 32.02,
+   "end": 32.48
+  },
+  {
+   "w": "cave",
+   "line": 4,
+   "start": 32.64,
+   "end": 32.96
+  },
+  {
+   "w": "to",
+   "line": 4,
+   "start": 33.12,
+   "end": 33.52
+  },
+  {
+   "w": "think",
+   "line": 4,
+   "start": 33.52,
+   "end": 34.18
+  },
+  {
+   "w": "and",
+   "line": 4,
+   "start": 34.18,
+   "end": 34.98
+  },
+  {
+   "w": "to",
+   "line": 4,
+   "start": 34.98,
+   "end": 35.26
+  },
+  {
+   "w": "pray",
+   "line": 4,
+   "start": 35.26,
+   "end": 35.82
+  },
+  {
+   "w": "He",
+   "line": 5,
+   "start": 35.82,
+   "end": 36.98
+  },
+  {
+   "w": "was",
+   "line": 5,
+   "start": 36.98,
+   "end": 37.22
+  },
+  {
+   "w": "kind",
+   "line": 5,
+   "start": 37.22,
+   "end": 38.02
+  },
+  {
+   "w": "to",
+   "line": 5,
+   "start": 38.02,
+   "end": 38.76
+  },
+  {
+   "w": "the",
+   "line": 5,
+   "start": 38.76,
+   "end": 39.06
+  },
+  {
+   "w": "orphans",
+   "line": 5,
+   "start": 39.06,
+   "end": 40.28
+  },
+  {
+   "w": "and",
+   "line": 5,
+   "start": 40.28,
+   "end": 40.7
+  },
+  {
+   "w": "gave",
+   "line": 5,
+   "start": 40.7,
+   "end": 41.46
+  },
+  {
+   "w": "them",
+   "line": 5,
+   "start": 41.46,
+   "end": 42.24
+  },
+  {
+   "w": "food",
+   "line": 5,
+   "start": 42.24,
+   "end": 43.18
+  },
+  {
+   "w": "Everyone",
+   "line": 6,
+   "start": 43.82,
+   "end": 45.22
+  },
+  {
+   "w": "in",
+   "line": 6,
+   "start": 45.22,
+   "end": 45.86
+  },
+  {
+   "w": "the",
+   "line": 6,
+   "start": 45.86,
+   "end": 46.12
+  },
+  {
+   "w": "city",
+   "line": 6,
+   "start": 46.12,
+   "end": 46.42
+  },
+  {
+   "w": "knew",
+   "line": 6,
+   "start": 46.42,
+   "end": 47.32
+  },
+  {
+   "w": "his",
+   "line": 6,
+   "start": 47.32,
+   "end": 47.72
+  },
+  {
+   "w": "name",
+   "line": 6,
+   "start": 47.72,
+   "end": 49.68
+  },
+  {
+   "w": "Muhammad",
+   "line": 7,
+   "start": 50.82,
+   "end": 51.86
+  },
+  {
+   "w": "the",
+   "line": 7,
+   "start": 52.72,
+   "end": 53.08
+  },
+  {
+   "w": "Trustworthy",
+   "line": 7,
+   "start": 53.08,
+   "end": 53.66
+  },
+  {
+   "w": "peace",
+   "line": 7,
+   "start": 53.66,
+   "end": 55.48
+  },
+  {
+   "w": "be",
+   "line": 7,
+   "start": 55.48,
+   "end": 56.12
+  },
+  {
+   "w": "upon",
+   "line": 7,
+   "start": 56.12,
+   "end": 56.62
+  },
+  {
+   "w": "him",
+   "line": 7,
+   "start": 56.62,
+   "end": 57.31
+  },
+  {
+   "w": "He",
+   "line": 8,
+   "start": 57.31,
+   "end": 58.17
+  },
+  {
+   "w": "was",
+   "line": 8,
+   "start": 58.17,
+   "end": 58.47
+  },
+  {
+   "w": "honest",
+   "line": 8,
+   "start": 58.47,
+   "end": 59.21
+  },
+  {
+   "w": "he",
+   "line": 8,
+   "start": 59.85,
+   "end": 59.93
+  },
+  {
+   "w": "was",
+   "line": 8,
+   "start": 59.93,
+   "end": 60.17
+  },
+  {
+   "w": "gentle",
+   "line": 8,
+   "start": 60.17,
+   "end": 60.75
+  },
+  {
+   "w": "he",
+   "line": 8,
+   "start": 61.27,
+   "end": 61.45
+  },
+  {
+   "w": "was",
+   "line": 8,
+   "start": 61.45,
+   "end": 61.83
+  },
+  {
+   "w": "true",
+   "line": 8,
+   "start": 61.83,
+   "end": 62.81
+  },
+  {
+   "w": "Muhammad",
+   "line": 9,
+   "start": 65.25,
+   "end": 65.95
+  },
+  {
+   "w": "the",
+   "line": 9,
+   "start": 67.19,
+   "end": 67.25
+  },
+  {
+   "w": "Trustworthy",
+   "line": 9,
+   "start": 67.25,
+   "end": 68.11
+  },
+  {
+   "w": "peace",
+   "line": 9,
+   "start": 68.11,
+   "end": 70.53
+  },
+  {
+   "w": "be",
+   "line": 9,
+   "start": 70.53,
+   "end": 71.23
+  },
+  {
+   "w": "upon",
+   "line": 9,
+   "start": 71.23,
+   "end": 72.15
+  },
+  {
+   "w": "him",
+   "line": 9,
+   "start": 72.15,
+   "end": 73.45
+  }
+ ],
+ "glossary": {
+  "mecca": "Mekke",
+  "lived": "yaşadı",
+  "called": "çağrıldı, adı verilen",
+  "trustworthy": "güvenilir",
+  "sold": "sattı",
+  "things": "şeyler",
+  "market": "pazar",
+  "left": "ayrıldı, sol",
+  "gold": "altın",
+  "kept": "tuttu",
+  "walked": "yürüdü",
+  "mountain": "dağ",
+  "cave": "mağara",
+  "kind": "nazik",
+  "orphans": "yetimler",
+  "gave": "verdi",
+  "city": "şehir",
+  "knew": "bildi",
+  "upon": "üzerinde",
+  "honest": "dürüst",
+  "gentle": "nazik",
+  "true": "doğru"
+ },
+ "game": {
+  "type": "pause_and_choose",
+  "pause_before_word": true
+ },
+ "ui_translations": [
+  "tr"
+ ]
+}

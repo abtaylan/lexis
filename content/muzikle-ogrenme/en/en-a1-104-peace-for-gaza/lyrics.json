@@ -1,0 +1,589 @@
+{
+ "id": "en-a1-104-peace-for-gaza",
+ "lang": "en",
+ "level": "A1",
+ "title": "Peace for Gaza",
+ "title_tr": "Gazze İçin Barış",
+ "theme": "gaza",
+ "audio": "audio.mp3",
+ "lines": [
+  {
+   "i": 0,
+   "text": "In Gaza, there are children",
+   "tr": "Gazze'de çocuklar var",
+   "start": 13.68,
+   "end": 20.02,
+   "check": false,
+   "target_words": [
+    "gaza",
+    "children"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "gaza",
+     "distractors": [
+      "learn",
+      "home",
+      "need"
+     ],
+     "pause_at": 15.08,
+     "resume_from": 15.08,
+     "word_end": 16.48
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "They want to play, they want to learn",
+   "tr": "Oynamak istiyorlar, öğrenmek istiyorlar",
+   "start": 20.02,
+   "end": 27.38,
+   "check": false,
+   "target_words": [
+    "want",
+    "play",
+    "learn"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "want",
+     "distractors": [
+      "bread",
+      "water",
+      "home"
+     ],
+     "pause_at": 25.82,
+     "resume_from": 25.82,
+     "word_end": 26.12
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "They need water, they need bread",
+   "tr": "Suya ihtiyaçları var, ekmeğe ihtiyaçları var",
+   "start": 27.38,
+   "end": 34.56,
+   "check": false,
+   "target_words": [
+    "need",
+    "water",
+    "bread"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "need",
+     "distractors": [
+      "help",
+      "want",
+      "gaza"
+     ],
+     "pause_at": 29.66,
+     "resume_from": 29.66,
+     "word_end": 30.12
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "They need a home, they need peace",
+   "tr": "Bir eve ihtiyaçları var, barışa ihtiyaçları var",
+   "start": 34.56,
+   "end": 41.78,
+   "check": false,
+   "target_words": [
+    "need",
+    "home",
+    "peace"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "need",
+     "distractors": [
+      "gaza",
+      "help",
+      "pray"
+     ],
+     "pause_at": 40.6,
+     "resume_from": 40.6,
+     "word_end": 41.08
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "I am sad, but I do not forget",
+   "tr": "Üzgünüm ama unutmuyorum",
+   "start": 43.18,
+   "end": 48.7,
+   "check": false,
+   "target_words": [
+    "forget"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 7,
+     "answer": "forget",
+     "distractors": [
+      "need",
+      "want",
+      "help"
+     ],
+     "pause_at": 47.82,
+     "resume_from": 47.82,
+     "word_end": 48.7
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "I pray for Gaza, I help when I can",
+   "tr": "Gazze için dua ederim, elimden geldiğinde yardım ederim",
+   "start": 48.7,
+   "end": 57.52,
+   "check": false,
+   "target_words": [
+    "pray",
+    "gaza",
+    "help"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "gaza",
+     "distractors": [
+      "play",
+      "need",
+      "water"
+     ],
+     "pause_at": 52.12,
+     "resume_from": 52.12,
+     "word_end": 52.74
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "Peace for Gaza, peace for the children",
+   "tr": "Gazze için barış, çocuklar için barış",
+   "start": 59.78,
+   "end": 66.5,
+   "check": false,
+   "target_words": [
+    "gaza",
+    "children"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "gaza",
+     "distractors": [
+      "home",
+      "play",
+      "bread"
+     ],
+     "pause_at": 61.92,
+     "resume_from": 61.92,
+     "word_end": 62.6
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "Peace for Gaza, peace for all",
+   "tr": "Gazze için barış, herkes için barış",
+   "start": 66.5,
+   "end": 75.8,
+   "check": false,
+   "target_words": [
+    "gaza"
+   ],
+   "section": "verse1",
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "gaza",
+     "distractors": [
+      "water",
+      "home",
+      "want"
+     ],
+     "pause_at": 69.16,
+     "resume_from": 69.16,
+     "word_end": 69.9
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "w": "In",
+   "line": 0,
+   "start": 13.68,
+   "end": 15.08
+  },
+  {
+   "w": "Gaza",
+   "line": 0,
+   "start": 15.08,
+   "end": 16.48
+  },
+  {
+   "w": "there",
+   "line": 0,
+   "start": 18.04,
+   "end": 18.88
+  },
+  {
+   "w": "are",
+   "line": 0,
+   "start": 18.88,
+   "end": 19.08
+  },
+  {
+   "w": "children",
+   "line": 0,
+   "start": 19.08,
+   "end": 20.02
+  },
+  {
+   "w": "They",
+   "line": 1,
+   "start": 20.02,
+   "end": 22.16
+  },
+  {
+   "w": "want",
+   "line": 1,
+   "start": 22.16,
+   "end": 22.56
+  },
+  {
+   "w": "to",
+   "line": 1,
+   "start": 22.56,
+   "end": 22.84
+  },
+  {
+   "w": "play",
+   "line": 1,
+   "start": 22.84,
+   "end": 23.4
+  },
+  {
+   "w": "they",
+   "line": 1,
+   "start": 24.22,
+   "end": 25.82
+  },
+  {
+   "w": "want",
+   "line": 1,
+   "start": 25.82,
+   "end": 26.12
+  },
+  {
+   "w": "to",
+   "line": 1,
+   "start": 26.12,
+   "end": 26.54
+  },
+  {
+   "w": "learn",
+   "line": 1,
+   "start": 26.54,
+   "end": 27.38
+  },
+  {
+   "w": "They",
+   "line": 2,
+   "start": 27.38,
+   "end": 29.66
+  },
+  {
+   "w": "need",
+   "line": 2,
+   "start": 29.66,
+   "end": 30.12
+  },
+  {
+   "w": "water",
+   "line": 2,
+   "start": 30.12,
+   "end": 30.74
+  },
+  {
+   "w": "they",
+   "line": 2,
+   "start": 31.96,
+   "end": 33.34
+  },
+  {
+   "w": "need",
+   "line": 2,
+   "start": 33.34,
+   "end": 33.8
+  },
+  {
+   "w": "bread",
+   "line": 2,
+   "start": 33.8,
+   "end": 34.56
+  },
+  {
+   "w": "They",
+   "line": 3,
+   "start": 34.56,
+   "end": 36.66
+  },
+  {
+   "w": "need",
+   "line": 3,
+   "start": 36.66,
+   "end": 37.16
+  },
+  {
+   "w": "a",
+   "line": 3,
+   "start": 37.16,
+   "end": 37.46
+  },
+  {
+   "w": "home",
+   "line": 3,
+   "start": 37.46,
+   "end": 38.42
+  },
+  {
+   "w": "they",
+   "line": 3,
+   "start": 40.36,
+   "end": 40.6
+  },
+  {
+   "w": "need",
+   "line": 3,
+   "start": 40.6,
+   "end": 41.08
+  },
+  {
+   "w": "peace",
+   "line": 3,
+   "start": 41.08,
+   "end": 41.78
+  },
+  {
+   "w": "I",
+   "line": 4,
+   "start": 43.18,
+   "end": 44.42
+  },
+  {
+   "w": "am",
+   "line": 4,
+   "start": 44.42,
+   "end": 44.78
+  },
+  {
+   "w": "sad",
+   "line": 4,
+   "start": 44.78,
+   "end": 45.5
+  },
+  {
+   "w": "but",
+   "line": 4,
+   "start": 46.22,
+   "end": 46.92
+  },
+  {
+   "w": "I",
+   "line": 4,
+   "start": 46.92,
+   "end": 47.3
+  },
+  {
+   "w": "do",
+   "line": 4,
+   "start": 47.3,
+   "end": 47.52
+  },
+  {
+   "w": "not",
+   "line": 4,
+   "start": 47.52,
+   "end": 47.82
+  },
+  {
+   "w": "forget",
+   "line": 4,
+   "start": 47.82,
+   "end": 48.7
+  },
+  {
+   "w": "I",
+   "line": 5,
+   "start": 48.7,
+   "end": 51.34
+  },
+  {
+   "w": "pray",
+   "line": 5,
+   "start": 51.34,
+   "end": 51.78
+  },
+  {
+   "w": "for",
+   "line": 5,
+   "start": 51.78,
+   "end": 52.12
+  },
+  {
+   "w": "Gaza",
+   "line": 5,
+   "start": 52.12,
+   "end": 52.74
+  },
+  {
+   "w": "I",
+   "line": 5,
+   "start": 53.84,
+   "end": 54.2
+  },
+  {
+   "w": "help",
+   "line": 5,
+   "start": 54.2,
+   "end": 54.74
+  },
+  {
+   "w": "when",
+   "line": 5,
+   "start": 54.74,
+   "end": 55.38
+  },
+  {
+   "w": "I",
+   "line": 5,
+   "start": 55.38,
+   "end": 55.9
+  },
+  {
+   "w": "can",
+   "line": 5,
+   "start": 55.9,
+   "end": 57.52
+  },
+  {
+   "w": "Peace",
+   "line": 6,
+   "start": 59.78,
+   "end": 61.18
+  },
+  {
+   "w": "for",
+   "line": 6,
+   "start": 61.18,
+   "end": 61.92
+  },
+  {
+   "w": "Gaza",
+   "line": 6,
+   "start": 61.92,
+   "end": 62.6
+  },
+  {
+   "w": "peace",
+   "line": 6,
+   "start": 62.6,
+   "end": 64.72
+  },
+  {
+   "w": "for",
+   "line": 6,
+   "start": 64.72,
+   "end": 65.38
+  },
+  {
+   "w": "the",
+   "line": 6,
+   "start": 65.38,
+   "end": 65.56
+  },
+  {
+   "w": "children",
+   "line": 6,
+   "start": 65.56,
+   "end": 66.5
+  },
+  {
+   "w": "Peace",
+   "line": 7,
+   "start": 66.5,
+   "end": 68.34
+  },
+  {
+   "w": "for",
+   "line": 7,
+   "start": 68.34,
+   "end": 69.16
+  },
+  {
+   "w": "Gaza",
+   "line": 7,
+   "start": 69.16,
+   "end": 69.9
+  },
+  {
+   "w": "peace",
+   "line": 7,
+   "start": 69.9,
+   "end": 72.38
+  },
+  {
+   "w": "for",
+   "line": 7,
+   "start": 72.38,
+   "end": 74.82
+  },
+  {
+   "w": "all",
+   "line": 7,
+   "start": 74.82,
+   "end": 75.8
+  }
+ ],
+ "glossary": {
+  "gaza": "Gazze",
+  "children": "çocuklar",
+  "want": "istemek",
+  "play": "oynamak",
+  "learn": "öğrenmek",
+  "need": "ihtiyaç",
+  "water": "su",
+  "bread": "ekmek",
+  "home": "ev, yuva",
+  "peace": "barış",
+  "forget": "unutmak",
+  "pray": "dua etmek",
+  "help": "yardım"
+ },
+ "game": {
+  "type": "pause_and_choose",
+  "pause_before_word": true
+ },
+ "ui_translations": [
+  "tr"
+ ]
+}
