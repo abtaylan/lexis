@@ -9,6 +9,7 @@ import { WordsTabIcon, GameTabIcon, DashboardTabIcon } from '@/components/icons/
 import { useNotificationsSetup } from '@/hooks/useNotificationsSetup';
 import { openStoreReview } from '@/components/ReviewPromptModal';
 import { router } from 'expo-router';
+import { PremiumLimitModal } from '@/components/PremiumLimitModal';
 
 // Alt sekme çubuğu — telefon ekranlarında 5 sekmenin metin etiketiyle sığmaması
 // (tablet için tasarlanmış "Dashboard" gibi uzun etiketler dar ekranlarda
@@ -107,6 +108,8 @@ export default function AppTabsLayout() {
   }, []);
 
   return (
+    <>
+    <PremiumLimitModal />
     <Tabs
       screenOptions={{
         headerShown: false,
@@ -243,6 +246,7 @@ export default function AppTabsLayout() {
       <Tabs.Screen name="lexo-games" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="lexo-roadmap" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="lexo-stickers" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="social" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="lexo-daily" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="lexo-treasure" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="lexo-kitchen" options={{ href: null, headerShown: false }} />
@@ -257,5 +261,6 @@ export default function AppTabsLayout() {
       <Tabs.Screen name="lexo-story" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="lexo-listen" options={{ href: null, headerShown: false }} />
     </Tabs>
+    </>
   );
 }

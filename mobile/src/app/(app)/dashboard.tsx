@@ -2,7 +2,8 @@ import React, { useCallback, useEffect, useState } from 'react';
 import { Alert, Pressable, StyleSheet, Text, View } from 'react-native';
 import { router, useFocusEffect } from 'expo-router';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
-import { BookOpen, Plus, Clock, Play, Zap, Layers, BarChart3, Users, GraduationCap, ChevronRight, CalendarDays, Swords, Trophy, Map, FileBarChart2, MessagesSquare, NotebookPen, ScanText, Lightbulb, Printer, Newspaper } from 'lucide-react-native';
+import { BookOpen, Plus, Clock, Play, Zap, Layers, BarChart3, Users, GraduationCap, ChevronRight, CalendarDays, Swords, Trophy, Map, FileBarChart2, MessagesSquare, NotebookPen, ScanText, Lightbulb, Printer, Newspaper, Share2 } from 'lucide-react-native';
+import { socialT } from '@/constants/socialLinks';
 import { useLocale } from '@/i18n';
 import type { Locale } from '@/i18n/locales';
 import { FRIENDS_STRINGS } from '@/i18n/friendsStrings';
@@ -663,6 +664,14 @@ export default function DashboardScreen() {
               onPress={() => router.push('/(app)/lexo-lexa-hub')}
               bg={c.primarySoft}
               fg={c.primary}
+            />
+            {/* "Sosyal Medya" (8 Aralık 2026): hesap ikonu + adı kutuları (bkz. social.tsx). */}
+            <ActionTile
+              icon={Share2}
+              label={socialT(locale).title}
+              onPress={() => router.push('/(app)/social')}
+              bg={c.warningSoft}
+              fg={c.warning}
             />
             {/* "Çengel Bulmaca" dashboard kısayolu 20 Kasım 2026'da
                 kaldırıldı (kullanıcı isteği): ayrı bir özellikmiş gibi

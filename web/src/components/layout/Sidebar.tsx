@@ -8,7 +8,7 @@ import {
   LayoutDashboard, BookOpen, Layers, HelpCircle, Gamepad2,
   CalendarDays, ShieldCheck, LogOut, User, BarChart3, Crown,
   Menu, X, Users, GraduationCap, Swords, Trophy, Map, Award, FileBarChart2,
-  Building2, MessagesSquare, Route, NotebookPen, ScanText, ChevronDown, Printer, Clapperboard, BookMarked, Sparkles, Newspaper,
+  Building2, MessagesSquare, Route, NotebookPen, ScanText, ChevronDown, Printer, Clapperboard, BookMarked, Sparkles, Newspaper, Share2,
 } from 'lucide-react';
 import { useAuth } from '@/store/auth';
 import { organizationsApi } from '@/lib/api';
@@ -17,6 +17,7 @@ import { WORD_CARDS_NAV_LABEL } from '@/lib/wordCardsLocale';
 import { XPBar } from '@/components/layout/XPBar';
 import { ThemeSwitch } from '@/components/ui';
 import { stickerT } from '@/lib/stickerPacks';
+import { socialT } from '@/lib/socialLinks';
 
 // Merkezi i18n.tsx sözlüğüne dokunmadan yerel çeviri (forgot-password/reset-password/
 // verify-otp sayfalarında kullanılan güvenli desenle aynı yaklaşım).
@@ -310,7 +311,7 @@ const NAV_GROUP_HREFS: Record<string, string[]> = {
   social: ['/duels', '/league', '/quests', '/friends'],
   lexo: ['/lexo-lexa', '/digital-book', '/lexo-games', '/stickers'],
   progress: ['/report', '/stats', '/rewards'],
-  account: ['/profile', '/organizations'],
+  account: ['/profile', '/social', '/organizations'],
 };
 
 function findGroupForPath(path: string): string | null {
@@ -423,6 +424,7 @@ export function Sidebar() {
       icon: User,
       items: [
         { href: '/profile', label: t('profile'), icon: User },
+        { href: '/social', label: socialT(locale).title, icon: Share2 },
         // Sadece zaten bir kurumun üyesi olan kullanıcıya görünür (yukarıdaki effect).
         ...(hasOrganizations ? [{ href: '/organizations', label: ORGANIZATIONS_LABEL[locale], icon: Building2 }] : []),
       ],
