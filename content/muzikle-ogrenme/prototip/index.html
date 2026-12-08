@@ -3,220 +3,449 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Lexis Clip - Prototip</title>
+<title>Lexis Clip - Oyun Modelleri Prototipi</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%}
 body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#fff;background:#0b1530;overflow:hidden}
-.app{position:relative;height:100%;max-width:480px;margin:0 auto;display:flex;flex-direction:column;overflow:hidden;background:linear-gradient(180deg,#1b3a8a 0%,#f59e0b 120%)}
-.bg{position:absolute;inset:0;z-index:0;overflow:hidden}
-.sun{position:absolute;left:50%;top:14%;width:190px;height:190px;margin-left:-95px;border-radius:50%;background:radial-gradient(circle,#fff6b0 0%,#ffd23f 55%,#ff9f1c 100%);box-shadow:0 0 90px 30px rgba(255,200,60,.55);animation:pulse 2.4s ease-in-out infinite;opacity:.9}
-.paused .sun{animation-play-state:paused}
+.app{position:relative;height:100%;max-width:480px;margin:0 auto;display:flex;flex-direction:column;overflow:hidden;background:linear-gradient(180deg,#1b3a8a 0%,#f59e0b 130%)}
+.bg{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.sun{position:absolute;left:50%;top:18%;width:170px;height:170px;margin-left:-85px;border-radius:50%;background:radial-gradient(circle,#fff6b0 0%,#ffd23f 55%,#ff9f1c 100%);box-shadow:0 0 90px 30px rgba(255,200,60,.5);animation:pulse 2.4s ease-in-out infinite;opacity:.85}
 @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
-.hills{position:absolute;left:0;right:0;bottom:0;height:34%;background:linear-gradient(180deg,#3aa655,#1d6b34)}
-.top{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:14px 16px;font-size:14px}
-.title b{display:block;font-size:16px}
-.title span{opacity:.8;font-size:12px}
-.xp{background:rgba(0,0,0,.35);padding:6px 12px;border-radius:999px;font-weight:700}
-.stage{position:relative;z-index:2;flex:1;display:flex;align-items:center;justify-content:center;padding:0 14px;min-height:0}
-.lyrics{height:100%;width:100%;overflow:hidden;position:relative;-webkit-mask-image:linear-gradient(180deg,transparent,#000 22%,#000 78%,transparent);mask-image:linear-gradient(180deg,transparent,#000 22%,#000 78%,transparent)}
-.lines{transition:transform .45s ease;padding:40vh 0}
-.line{font-size:25px;line-height:1.35;font-weight:700;text-align:center;padding:10px 4px;opacity:.38;transition:opacity .3s,transform .3s;text-shadow:0 2px 8px rgba(0,0,0,.45)}
+.hills{position:absolute;left:0;right:0;bottom:0;height:30%;background:linear-gradient(180deg,#3aa655,#1d6b34)}
+.top{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:10px 14px 4px;font-size:14px}
+.title b{display:block;font-size:15px}.title span{opacity:.8;font-size:11px}
+.hud{display:flex;gap:8px;align-items:center}
+.pill{background:rgba(0,0,0,.38);padding:5px 10px;border-radius:999px;font-weight:700;font-size:13px}
+.tabs{position:relative;z-index:2;display:flex;gap:6px;overflow-x:auto;padding:4px 12px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:0 0 auto;padding:7px 11px;border:0;border-radius:999px;background:rgba(0,0,0,.35);color:#fff;font-size:12px;font-weight:700;cursor:pointer;white-space:nowrap}
+.tabs button.act{background:#fff;color:#12306e}
+.set{position:relative;z-index:2;display:flex;gap:6px;padding:4px 12px 6px;flex-wrap:wrap;font-size:12px;align-items:center}
+.set button,.set select{padding:5px 9px;border:0;border-radius:8px;background:rgba(0,0,0,.35);color:#fff;font-size:12px;font-weight:600;cursor:pointer}
+.set button.act{background:#fff;color:#12306e}
+.set select{padding:5px 6px}.set select option{color:#000}
+#main{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;min-height:0}
+.stage{flex:1;min-height:0;padding:0 14px}
+.lyrics{height:100%;overflow:hidden;position:relative;-webkit-mask-image:linear-gradient(180deg,transparent,#000 20%,#000 80%,transparent);mask-image:linear-gradient(180deg,transparent,#000 20%,#000 80%,transparent)}
+.lines{position:relative;transition:transform .45s ease;padding:30vh 0}
+.line{font-size:24px;line-height:1.35;font-weight:700;text-align:center;padding:9px 4px;opacity:.38;transition:opacity .3s,transform .3s;text-shadow:0 2px 8px rgba(0,0,0,.45)}
 .line.cur{opacity:1;transform:scale(1.04)}
 .line small{display:block;font-size:13px;font-weight:500;opacity:.85;margin-top:3px}
 .w{display:inline-block;margin:0 3px;transition:color .15s}
-.w.on{color:#ffe066}
-.w.done{color:#fff}
+.w.on{color:#ffe066}.w.done{color:#fff}
 .w.blank{border-bottom:3px solid #ffe066;min-width:64px;color:transparent;text-shadow:none}
-.w.ok{color:#7CFFB2}
-.w.bad{color:#ff8a8a;text-decoration:line-through}
-.panel{position:relative;z-index:3;padding:10px 14px 8px}
-.choices{display:none;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}
-.choices.show{display:grid}
-.choices button{padding:16px 8px;font-size:20px;font-weight:800;border-radius:16px;border:0;background:#fff;color:#12306e;box-shadow:0 4px 0 #b9c6e6;cursor:pointer}
-.choices button:active{transform:translateY(2px);box-shadow:0 2px 0 #b9c6e6}
+.w.mask{opacity:.35;letter-spacing:2px}
+.w.ok{color:#7CFFB2}.w.bad{color:#ff8a8a;text-decoration:line-through}
+.tap .w{cursor:pointer;border-bottom:1px dotted rgba(255,255,255,.4)}
+.sub{padding:6px 14px}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:6px 0}
+.choices button{padding:14px 6px;font-size:19px;font-weight:800;border-radius:14px;border:0;background:#fff;color:#12306e;box-shadow:0 4px 0 #b9c6e6;cursor:pointer}
 .choices button.right{background:#7CFFB2;box-shadow:0 4px 0 #2fb36b}
 .choices button.wrong{background:#ff9a9a;box-shadow:0 4px 0 #c24b4b}
-.hint{text-align:center;font-size:13px;opacity:.9;margin-bottom:8px;min-height:18px}
-.row{display:flex;gap:8px;margin-bottom:10px}
-.row button{flex:1;padding:10px;border-radius:12px;border:0;background:rgba(0,0,0,.35);color:#fff;font-size:13px;font-weight:600;cursor:pointer}
-.row button.act{background:#fff;color:#12306e}
-.bar{height:5px;background:rgba(255,255,255,.3);border-radius:3px;margin-bottom:10px;overflow:hidden}
+.hint{text-align:center;font-size:13px;min-height:18px;margin:2px 0}
+.bar{height:6px;background:rgba(255,255,255,.3);border-radius:3px;overflow:hidden}
 .bar i{display:block;height:100%;width:0;background:#ffe066}
-.back{display:block;width:100%;padding:16px;border:0;border-radius:14px;background:#2563eb;color:#fff;font-size:17px;font-weight:700;cursor:pointer}
-.overlay{position:absolute;inset:0;z-index:5;background:rgba(8,16,40,.82);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:24px}
-.overlay h1{font-size:28px}
-.overlay p{opacity:.9;max-width:320px;line-height:1.45}
-.overlay button{padding:15px 34px;font-size:18px;font-weight:800;border:0;border-radius:999px;background:#ffd23f;color:#3b2a00;cursor:pointer}
+.tbar i{background:#ff7a59;transition:width .2s linear}
+.qcard{background:rgba(8,16,40,.55);border-radius:16px;padding:10px 12px;margin-bottom:4px}
+.qtop{display:flex;justify-content:space-between;font-size:13px;font-weight:700;margin-bottom:6px}
+.meter{display:flex;align-items:center;gap:6px;margin-bottom:6px;font-size:12px}
+.pips{display:flex;gap:3px;flex:1}.pips i{flex:1;height:9px;border-radius:3px;background:rgba(255,255,255,.28)}.pips i.f{background:#7CFFB2}
+.mult{background:#ffd23f;color:#3b2a00;padding:3px 8px;border-radius:999px;font-weight:800}
 .hidden{display:none!important}
-.stars{font-size:38px;letter-spacing:6px}
+.ov{position:absolute;inset:0;z-index:6;background:rgba(8,16,40,.82);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:22px}
+.ov h1{font-size:26px}.ov p{opacity:.92;max-width:330px;line-height:1.45;font-size:14px}
+.ov button,.btn{padding:13px 30px;font-size:17px;font-weight:800;border:0;border-radius:999px;background:#ffd23f;color:#3b2a00;cursor:pointer}
+.pad{padding:8px 16px;overflow:auto;flex:1}
+.pad h2{font-size:20px;margin-bottom:4px}.mut{opacity:.85;font-size:13px;margin-bottom:10px}
+.item{display:flex;gap:8px;align-items:center;background:rgba(255,255,255,.92);color:#12306e;border-radius:12px;padding:8px 10px;margin-bottom:7px;font-weight:700;font-size:15px}
+.item .t{flex:1;cursor:pointer}.item .pl{border:0;border-radius:8px;background:#2563eb;color:#fff;padding:6px 10px;font-weight:700;cursor:pointer}
+.item.ok{background:#b9f6d3}.item.bad{background:#ffc1c1}.item.used{opacity:.35}
+.row2{display:flex;gap:8px;margin:10px 0}.row2 button{flex:1;padding:11px;border:0;border-radius:12px;background:#fff;color:#12306e;font-weight:800;cursor:pointer}
+.pairs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pairs button{padding:13px 6px;border:0;border-radius:12px;background:#fff;color:#12306e;font-weight:800;font-size:16px;cursor:pointer}
+.pairs button.sel{background:#ffd23f}.pairs button.done{background:#7CFFB2;opacity:.6}.pairs button.no{background:#ff9a9a}
+.pad input{width:100%;padding:12px;border-radius:12px;border:0;font-size:17px;margin:8px 0}
+.good{color:#7CFFB2;font-weight:800}.miss{color:#ff8a8a;font-weight:800}
+.wcard{background:rgba(8,16,40,.6);border-radius:14px;padding:10px 12px;display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:50px;font-size:15px}
+.wcard button{border:0;border-radius:10px;background:#ffd23f;color:#3b2a00;font-weight:800;padding:8px 10px;cursor:pointer}
+.back{position:relative;z-index:3;display:block;width:calc(100% - 28px);margin:6px 14px 12px;padding:15px;border:0;border-radius:14px;background:#2563eb;color:#fff;font-size:17px;font-weight:700;cursor:pointer}
+.cfg{width:100%;max-width:340px;text-align:left;font-size:13px}
+.cfg b{display:block;margin:8px 0 4px;opacity:.9}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.ov .chips button{padding:7px 11px;font-size:13px;font-weight:800;border-radius:999px;background:rgba(255,255,255,.2);color:#fff}
+.ov .chips button.sel{background:#ffd23f;color:#3b2a00}
+.ov .chips button:disabled{opacity:.3;cursor:not-allowed}
+.dinfo{margin-top:8px;font-size:12px;opacity:.85}
 </style>
 </head>
 <body>
-<div class="app paused" id="app">
+<div class="app" id="app">
   <div class="bg"><div class="sun"></div><div class="hills"></div></div>
   <div class="top">
-    <div class="title"><b id="ttl"></b><span id="sub"></span></div>
-    <div class="xp" id="xp">0 XP</div>
+    <div class="title"><b id="ttl"></b><span id="sub0"></span></div>
+    <div class="hud"><span class="pill" id="lives"></span><span class="pill" id="xp">0 XP</span></div>
   </div>
-  <div class="stage"><div class="lyrics" id="lyr"><div class="lines" id="lines"></div></div></div>
-  <div class="panel">
-    <div class="hint" id="hint"></div>
-    <div class="choices" id="choices"></div>
-    <div class="bar"><i id="prog"></i></div>
-    <div class="row">
-      <button id="bSlow">Yavaş 0.75x</button>
-      <button id="bTr" class="act">Çeviri açık</button>
-      <button id="bRe">Baştan</button>
-    </div>
-    <button class="back" onclick="history.back()">Geri</button>
+  <div class="tabs" id="tabs"></div>
+  <div class="set">
+    <button id="bPrem">Premium: kapalı</button>
+    <button id="bTr" class="act">Çeviri açık</button>
+    <button id="bSlow">Yavaş 0.75x</button>
+    <button id="bLives">Canları yenile</button>
+    <span id="tinfo" class="pill"></span>
   </div>
-  <div class="overlay" id="startOv">
-    <h1>Lexis Clip</h1>
-    <p>Şarkıyı dinle, sözler akarken boşluktaki kelimeyi bul. Boşluğa gelince müzik durur, 4 şıktan doğrusunu seç.</p>
-    <button id="bStart">Başla</button>
-  </div>
-  <div class="overlay hidden" id="endOv">
-    <div class="stars" id="stars"></div>
-    <h1 id="endTitle"></h1>
-    <p id="endTxt"></p>
-    <button id="bAgain">Tekrar oyna</button>
-  </div>
+  <div id="main"></div>
+  <button class="back" onclick="history.back()">Geri</button>
 </div>
-<audio id="au" preload="auto" src="../en/en-a1-001-morning/audio.mp3"></audio>
+<audio id="au" preload="auto"></audio>
 <script>
-const DATA = {"id": "en-a1-001-morning", "lang": "en", "level": "A1", "title": "Good Morning, Sun", "audio": "audio.mp3", "ui_translations": ["tr"], "lines": [{"i": 1, "section": "verse1", "start": 16.86, "end": 22.2, "text": "Good morning, sun, I wake up now", "target_words": ["morning", "sun", "wake"], "tr": "Günaydın güneş, şimdi uyanıyorum", "check": false, "blanks": [{"word_index": 4, "answer": "wake", "distractors": ["sleep", "walk", "wait"], "pause_at": 20.7, "resume_from": 20.7, "word_end": 21.08}]}, {"i": 2, "section": "verse1", "start": 22.2, "end": 26.86, "text": "I wash my face, I drink some milk", "target_words": ["wash", "face", "drink", "milk"], "tr": "Yüzümü yıkarım, biraz süt içerim", "check": false, "blanks": [{"word_index": 5, "answer": "drink", "distractors": ["eat", "read", "cook"], "pause_at": 25.22, "resume_from": 25.22, "word_end": 25.62}]}, {"i": 3, "section": "verse1", "start": 26.86, "end": 31.76, "text": "I eat my bread, I eat my egg", "target_words": ["eat", "bread", "egg"], "tr": "Ekmeğimi yerim, yumurtamı yerim", "check": false, "blanks": [{"word_index": 3, "answer": "bread", "distractors": ["rice", "apple", "fish"], "pause_at": 28.76, "resume_from": 28.76, "word_end": 29.34}]}, {"i": 4, "section": "verse1", "start": 31.76, "end": 36.22, "text": "Good morning, sun, good morning, day", "target_words": ["morning", "sun", "day"], "tr": "Günaydın güneş, günaydın gün", "check": false, "blanks": [{"word_index": 2, "answer": "sun", "distractors": ["moon", "star", "rain"], "pause_at": 33.14, "resume_from": 33.14, "word_end": 33.88}]}, {"i": 5, "section": "chorus", "start": 36.22, "end": 40.76, "text": "Good morning, good morning, hello, new day", "target_words": ["morning", "hello", "new", "day"], "tr": "Günaydın, günaydın, merhaba yeni gün", "check": false, "blanks": [{"word_index": 4, "answer": "hello", "distractors": ["goodbye", "thanks", "please"], "pause_at": 39.08, "resume_from": 39.08, "word_end": 39.42}]}, {"i": 6, "section": "chorus", "start": 40.76, "end": 45.22, "text": "I smile, I sing, I go to school", "target_words": ["smile", "sing", "school"], "tr": "Gülümserim, şarkı söylerim, okula giderim", "check": false, "blanks": [{"word_index": 7, "answer": "school", "distractors": ["home", "shop", "park"], "pause_at": 44.7, "resume_from": 44.7, "word_end": 45.22}]}, {"i": 7, "section": "chorus", "start": 45.42, "end": 50.14, "text": "Good morning, good morning, hello, new day", "target_words": ["morning", "hello", "new", "day"], "tr": "Günaydın, günaydın, merhaba yeni gün", "check": false, "blanks": [{"word_index": 5, "answer": "new", "distractors": ["old", "big", "hot"], "pause_at": 48.76, "resume_from": 48.76, "word_end": 49.46}]}, {"i": 8, "section": "chorus", "start": 50.14, "end": 53.4, "text": "Good morning, sun, I am okay", "target_words": ["sun", "okay"], "tr": "Günaydın güneş, ben iyiyim", "check": false, "blanks": [{"word_index": 5, "answer": "okay", "distractors": ["sad", "tired", "hungry"], "pause_at": 52.8, "resume_from": 52.8, "word_end": 53.4}]}], "words": [{"w": "Good", "line": 1, "start": 16.86, "end": 17.98}, {"w": "morning", "line": 1, "start": 17.98, "end": 19.1}, {"w": "sun", "line": 1, "start": 19.1, "end": 19.88}, {"w": "I", "line": 1, "start": 20.2, "end": 20.7}, {"w": "wake", "line": 1, "start": 20.7, "end": 21.08}, {"w": "up", "line": 1, "start": 21.08, "end": 21.7}, {"w": "now", "line": 1, "start": 21.7, "end": 22.2}, {"w": "I", "line": 2, "start": 22.2, "end": 22.94}, {"w": "wash", "line": 2, "start": 22.94, "end": 23.3}, {"w": "my", "line": 2, "start": 23.3, "end": 23.9}, {"w": "face", "line": 2, "start": 23.9, "end": 24.54}, {"w": "I", "line": 2, "start": 25.0, "end": 25.22}, {"w": "drink", "line": 2, "start": 25.22, "end": 25.62}, {"w": "some", "line": 2, "start": 25.62, "end": 26.18}, {"w": "milk", "line": 2, "start": 26.18, "end": 26.86}, {"w": "I", "line": 3, "start": 26.86, "end": 27.84}, {"w": "eat", "line": 3, "start": 27.84, "end": 28.3}, {"w": "my", "line": 3, "start": 28.3, "end": 28.76}, {"w": "bread", "line": 3, "start": 28.76, "end": 29.34}, {"w": "I", "line": 3, "start": 29.98, "end": 30.16}, {"w": "eat", "line": 3, "start": 30.16, "end": 30.68}, {"w": "my", "line": 3, "start": 30.68, "end": 31.06}, {"w": "egg", "line": 3, "start": 31.06, "end": 31.76}, {"w": "Good", "line": 4, "start": 31.76, "end": 32.36}, {"w": "morning", "line": 4, "start": 32.36, "end": 33.14}, {"w": "sun", "line": 4, "start": 33.14, "end": 33.88}, {"w": "good", "line": 4, "start": 34.24, "end": 34.4}, {"w": "morning", "line": 4, "start": 34.4, "end": 35.42}, {"w": "day", "line": 4, "start": 35.42, "end": 36.22}, {"w": "Good", "line": 5, "start": 36.22, "end": 36.92}, {"w": "morning", "line": 5, "start": 36.92, "end": 37.62}, {"w": "good", "line": 5, "start": 37.92, "end": 38.06}, {"w": "morning", "line": 5, "start": 38.06, "end": 38.82}, {"w": "hello", "line": 5, "start": 39.08, "end": 39.42}, {"w": "new", "line": 5, "start": 39.42, "end": 40.12}, {"w": "day", "line": 5, "start": 40.12, "end": 40.76}, {"w": "I", "line": 6, "start": 40.76, "end": 41.46}, {"w": "smile", "line": 6, "start": 41.46, "end": 41.84}, {"w": "I", "line": 6, "start": 42.48, "end": 42.56}, {"w": "sing", "line": 6, "start": 42.56, "end": 43.04}, {"w": "I", "line": 6, "start": 43.4, "end": 43.7}, {"w": "go", "line": 6, "start": 43.7, "end": 44.2}, {"w": "to", "line": 6, "start": 44.2, "end": 44.7}, {"w": "school", "line": 6, "start": 44.7, "end": 45.22}, {"w": "Good", "line": 7, "start": 45.42, "end": 46.06}, {"w": "morning", "line": 7, "start": 46.06, "end": 46.74}, {"w": "good", "line": 7, "start": 47.0, "end": 47.08}, {"w": "morning", "line": 7, "start": 47.08, "end": 48.02}, {"w": "hello", "line": 7, "start": 48.36, "end": 48.76}, {"w": "new", "line": 7, "start": 48.76, "end": 49.46}, {"w": "day", "line": 7, "start": 49.46, "end": 50.14}, {"w": "Good", "line": 8, "start": 50.14, "end": 50.76}, {"w": "morning", "line": 8, "start": 50.76, "end": 51.42}, {"w": "sun", "line": 8, "start": 51.42, "end": 51.9}, {"w": "I", "line": 8, "start": 52.14, "end": 52.42}, {"w": "am", "line": 8, "start": 52.42, "end": 52.8}, {"w": "okay", "line": 8, "start": 52.8, "end": 53.4}], "game": {"type": "pause_and_choose", "pause_before_word": true}};
-const au = document.getElementById('au');
+const SONGS = {"A1": {"id": "en-a1-001-morning", "lang": "en", "level": "A1", "title": "Good Morning, Sun", "audio": "audio.mp3", "ui_translations": ["tr"], "lines": [{"i": 1, "section": "verse1", "start": 16.86, "end": 22.2, "text": "Good morning, sun, I wake up now", "target_words": ["morning", "sun", "wake"], "tr": "Günaydın güneş, şimdi uyanıyorum", "check": false, "blanks": [{"word_index": 4, "answer": "wake", "distractors": ["sleep", "walk", "wait"], "pause_at": 20.7, "resume_from": 20.7, "word_end": 21.08}]}, {"i": 2, "section": "verse1", "start": 22.2, "end": 26.86, "text": "I wash my face, I drink some milk", "target_words": ["wash", "face", "drink", "milk"], "tr": "Yüzümü yıkarım, biraz süt içerim", "check": false, "blanks": [{"word_index": 5, "answer": "drink", "distractors": ["eat", "read", "cook"], "pause_at": 25.22, "resume_from": 25.22, "word_end": 25.62}]}, {"i": 3, "section": "verse1", "start": 26.86, "end": 31.76, "text": "I eat my bread, I eat my egg", "target_words": ["eat", "bread", "egg"], "tr": "Ekmeğimi yerim, yumurtamı yerim", "check": false, "blanks": [{"word_index": 3, "answer": "bread", "distractors": ["rice", "apple", "fish"], "pause_at": 28.76, "resume_from": 28.76, "word_end": 29.34}]}, {"i": 4, "section": "verse1", "start": 31.76, "end": 36.22, "text": "Good morning, sun, good morning, day", "target_words": ["morning", "sun", "day"], "tr": "Günaydın güneş, günaydın gün", "check": false, "blanks": [{"word_index": 2, "answer": "sun", "distractors": ["moon", "star", "rain"], "pause_at": 33.14, "resume_from": 33.14, "word_end": 33.88}]}, {"i": 5, "section": "chorus", "start": 36.22, "end": 40.76, "text": "Good morning, good morning, hello, new day", "target_words": ["morning", "hello", "new", "day"], "tr": "Günaydın, günaydın, merhaba yeni gün", "check": false, "blanks": [{"word_index": 4, "answer": "hello", "distractors": ["goodbye", "thanks", "please"], "pause_at": 39.08, "resume_from": 39.08, "word_end": 39.42}]}, {"i": 6, "section": "chorus", "start": 40.76, "end": 45.22, "text": "I smile, I sing, I go to school", "target_words": ["smile", "sing", "school"], "tr": "Gülümserim, şarkı söylerim, okula giderim", "check": false, "blanks": [{"word_index": 7, "answer": "school", "distractors": ["home", "shop", "park"], "pause_at": 44.7, "resume_from": 44.7, "word_end": 45.22}]}, {"i": 7, "section": "chorus", "start": 45.42, "end": 50.14, "text": "Good morning, good morning, hello, new day", "target_words": ["morning", "hello", "new", "day"], "tr": "Günaydın, günaydın, merhaba yeni gün", "check": false, "blanks": [{"word_index": 5, "answer": "new", "distractors": ["old", "big", "hot"], "pause_at": 48.76, "resume_from": 48.76, "word_end": 49.46}]}, {"i": 8, "section": "chorus", "start": 50.14, "end": 53.4, "text": "Good morning, sun, I am okay", "target_words": ["sun", "okay"], "tr": "Günaydın güneş, ben iyiyim", "check": false, "blanks": [{"word_index": 5, "answer": "okay", "distractors": ["sad", "tired", "hungry"], "pause_at": 52.8, "resume_from": 52.8, "word_end": 53.4}]}], "words": [{"w": "Good", "line": 1, "start": 16.86, "end": 17.98}, {"w": "morning", "line": 1, "start": 17.98, "end": 19.1}, {"w": "sun", "line": 1, "start": 19.1, "end": 19.88}, {"w": "I", "line": 1, "start": 20.2, "end": 20.7}, {"w": "wake", "line": 1, "start": 20.7, "end": 21.08}, {"w": "up", "line": 1, "start": 21.08, "end": 21.7}, {"w": "now", "line": 1, "start": 21.7, "end": 22.2}, {"w": "I", "line": 2, "start": 22.2, "end": 22.94}, {"w": "wash", "line": 2, "start": 22.94, "end": 23.3}, {"w": "my", "line": 2, "start": 23.3, "end": 23.9}, {"w": "face", "line": 2, "start": 23.9, "end": 24.54}, {"w": "I", "line": 2, "start": 25.0, "end": 25.22}, {"w": "drink", "line": 2, "start": 25.22, "end": 25.62}, {"w": "some", "line": 2, "start": 25.62, "end": 26.18}, {"w": "milk", "line": 2, "start": 26.18, "end": 26.86}, {"w": "I", "line": 3, "start": 26.86, "end": 27.84}, {"w": "eat", "line": 3, "start": 27.84, "end": 28.3}, {"w": "my", "line": 3, "start": 28.3, "end": 28.76}, {"w": "bread", "line": 3, "start": 28.76, "end": 29.34}, {"w": "I", "line": 3, "start": 29.98, "end": 30.16}, {"w": "eat", "line": 3, "start": 30.16, "end": 30.68}, {"w": "my", "line": 3, "start": 30.68, "end": 31.06}, {"w": "egg", "line": 3, "start": 31.06, "end": 31.76}, {"w": "Good", "line": 4, "start": 31.76, "end": 32.36}, {"w": "morning", "line": 4, "start": 32.36, "end": 33.14}, {"w": "sun", "line": 4, "start": 33.14, "end": 33.88}, {"w": "good", "line": 4, "start": 34.24, "end": 34.4}, {"w": "morning", "line": 4, "start": 34.4, "end": 35.42}, {"w": "day", "line": 4, "start": 35.42, "end": 36.22}, {"w": "Good", "line": 5, "start": 36.22, "end": 36.92}, {"w": "morning", "line": 5, "start": 36.92, "end": 37.62}, {"w": "good", "line": 5, "start": 37.92, "end": 38.06}, {"w": "morning", "line": 5, "start": 38.06, "end": 38.82}, {"w": "hello", "line": 5, "start": 39.08, "end": 39.42}, {"w": "new", "line": 5, "start": 39.42, "end": 40.12}, {"w": "day", "line": 5, "start": 40.12, "end": 40.76}, {"w": "I", "line": 6, "start": 40.76, "end": 41.46}, {"w": "smile", "line": 6, "start": 41.46, "end": 41.84}, {"w": "I", "line": 6, "start": 42.48, "end": 42.56}, {"w": "sing", "line": 6, "start": 42.56, "end": 43.04}, {"w": "I", "line": 6, "start": 43.4, "end": 43.7}, {"w": "go", "line": 6, "start": 43.7, "end": 44.2}, {"w": "to", "line": 6, "start": 44.2, "end": 44.7}, {"w": "school", "line": 6, "start": 44.7, "end": 45.22}, {"w": "Good", "line": 7, "start": 45.42, "end": 46.06}, {"w": "morning", "line": 7, "start": 46.06, "end": 46.74}, {"w": "good", "line": 7, "start": 47.0, "end": 47.08}, {"w": "morning", "line": 7, "start": 47.08, "end": 48.02}, {"w": "hello", "line": 7, "start": 48.36, "end": 48.76}, {"w": "new", "line": 7, "start": 48.76, "end": 49.46}, {"w": "day", "line": 7, "start": 49.46, "end": 50.14}, {"w": "Good", "line": 8, "start": 50.14, "end": 50.76}, {"w": "morning", "line": 8, "start": 50.76, "end": 51.42}, {"w": "sun", "line": 8, "start": 51.42, "end": 51.9}, {"w": "I", "line": 8, "start": 52.14, "end": 52.42}, {"w": "am", "line": 8, "start": 52.42, "end": 52.8}, {"w": "okay", "line": 8, "start": 52.8, "end": 53.4}], "game": {"type": "pause_and_choose", "pause_before_word": true}, "glossary": {"morning": "sabah", "sun": "güneş", "wake": "uyanmak", "wash": "yıkamak", "face": "yüz", "drink": "içmek", "milk": "süt", "eat": "yemek", "bread": "ekmek", "egg": "yumurta", "day": "gün", "hello": "merhaba", "new": "yeni", "smile": "gülümsemek", "sing": "şarkı söylemek", "school": "okul", "okay": "iyi, tamam", "good": "iyi", "now": "şimdi", "my": "benim", "some": "biraz", "go": "gitmek", "up": "yukarı", "am": "-im (ben iyiyim)", "i": "ben", "to": "-e, -a (yönelme)"}, "audio_path": "../en/en-a1-001-morning/audio.mp3"}};
 const $ = id => document.getElementById(id);
-const norm = s => s.toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
-let xp = 0, showTr = true, waiting = false, done = new Set(), results = {}, lastLine = -1, raf = 0;
-const lastEnd = Math.max(...DATA.lines.map(l=>l.end)) + 2;
-const firstStart = Math.min(...DATA.lines.map(l=>l.start));
+const au = $('au');
+const N = s => (s||'').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
+const shuffle = a => a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1]);
+// Iki bagimsiz eksen: SARKI SEVIYESI (A1-C2, kelime/dil bilgisi) ve OYUN ZORLUGU (basic..pro).
+const LEVELS=['A1','A2','B1','B2','C1','C2'];
+const DIFFS = {
+  basic:  {label:'Basic',  bpl:1, speed:1.0,  hide:false, showTr:true,  mult:2,  ord:4, pairs:4, timer:0,  dictN:3, listens:0, hint:'first', slowOk:true,  pass:.5, kmask:0,  kperm:false, ordText:'full',   info:'1 boşluk/satır · hız 1.0x · çeviri açık · çarpan X2'},
+  normal: {label:'Normal', bpl:2, speed:1.0,  hide:false, showTr:true,  mult:4,  ord:5, pairs:5, timer:0,  dictN:3, listens:0, hint:'count', slowOk:true,  pass:.6, kmask:0,  kperm:false, ordText:'full',   info:'2 boşluk/satır · hız 1.0x · çarpan X4'},
+  advance:{label:'Advance',bpl:3, speed:1.15, hide:false, showTr:true,  mult:6,  ord:6, pairs:6, timer:0,  dictN:4, listens:3, hint:'none',  slowOk:true,  pass:.6, kmask:.3, kperm:false, ordText:'full',   info:'3 boşluk/satır · hız 1.15x · çarpan X6'},
+  extreme:{label:'Extreme',bpl:4, speed:1.3,  hide:false, showTr:false, mult:8,  ord:8, pairs:8, timer:60, dictN:5, listens:2, hint:'none',  slowOk:false, pass:.7, kmask:.6, kperm:false, ordText:'part',   info:'4 boşluk/satır · hız 1.3x · çeviri yok · çarpan X8'},
+  pro:    {label:'Pro',    bpl:2, speed:1.5,  hide:true,  showTr:false, mult:10, ord:8, pairs:8, timer:60, dictN:6, listens:1, hint:'none',  slowOk:false, pass:.8, kmask:1,  kperm:true,  ordText:'letters',info:'söz YOK, kulaktan · hız 1.5x · çarpan X10'}
+};
+const STOP = new Set(['the','and','but','you','are','for','not','this','that','with','have','from','was','were','who','his','her','she','our','your','its','all','can','will','now','too','very','just','some','one','out','get']);
+let D=null, lastEnd=0, firstStart=0, POOL=[];
+const todayKey = () => new Date().toISOString().slice(0,10);
+function loadLives(){ try{ const s=JSON.parse(localStorage.getItem('lexisClipLives')||'{}'); return s.d===todayKey()?s.n:5; }catch(e){ return 5; } }
+function saveLives(){ try{ localStorage.setItem('lexisClipLives', JSON.stringify({d:todayKey(),n:S.lives})); }catch(e){} }
+const S = {mode:1, xp:0, lives:loadLives(), premium:false, song:LEVELS.find(l=>SONGS[l])||'A1', diff:'basic', tr:true, slow:false, deck:[]};
+let raf=0, iv=0, segT=0;
+const T = () => DIFFS[S.diff];
+function loadSong(){
+  if(!SONGS[S.song]) S.song=LEVELS.find(l=>SONGS[l]);
+  D=SONGS[S.song];
+  lastEnd=Math.max(...D.lines.map(l=>l.end))+2; firstStart=Math.min(...D.lines.map(l=>l.start));
+  POOL=[...new Set(D.words.map(w=>N(w.w)).filter(n=>n.length>=3 && !STOP.has(n)))];
+  if(au.getAttribute('src')!==D.audio_path) au.setAttribute('src',D.audio_path);
+}
 
-$('ttl').textContent = DATA.title;
-$('sub').textContent = DATA.lang.toUpperCase() + ' · ' + DATA.level;
+function hud(){
+  $('lives').textContent = S.premium ? '❤ ∞' : '❤ ' + S.lives + '/5';
+  $('xp').textContent = S.xp + ' XP';
+  $('tinfo').textContent = S.song+' · '+T().label+' · X'+T().mult;
+}
+function rate(){ au.playbackRate = S.slow ? 0.75 : (S.mode<=3 ? T().speed : 1); }
+function cleanup(){ cancelAnimationFrame(raf); clearInterval(iv); clearTimeout(segT); try{au.pause();}catch(e){} try{au.currentTime=0;}catch(e){} }
 
-// satirlari ciz
-const linesEl = $('lines');
-DATA.lines.forEach((ln, li) => {
-  const div = document.createElement('div');
-  div.className = 'line'; div.dataset.i = li;
-  const ws = DATA.words.filter(w => w.line === ln.i);
-  let k = 0;
-  ln.text.split(/\s+/).forEach(tok => {
-    const sp = document.createElement('span');
-    sp.className = 'w'; sp.textContent = tok;
-    if (norm(tok)) { sp._w = ws[k]; sp._k = k; k++; }
-    div.appendChild(sp);
+// ---------- baslangic ekrani: sarki seviyesi + oyun zorlugu ----------
+function cfgHTML(){
+  return '<div class="cfg"><b>Şarkı seviyesi (kelimeler)</b><div class="chips" id="cl">'+LEVELS.map(l=>'<button data-l="'+l+'" class="'+(S.song===l?'sel':'')+'"'+(SONGS[l]?'':' disabled title="müzik hazır değil"')+'>'+l+'</button>').join('')+'</div>'
+   +'<b>Oyun zorluğu</b><div class="chips" id="cd">'+Object.keys(DIFFS).map(k=>'<button data-d="'+k+'" class="'+(S.diff===k?'sel':'')+'">'+DIFFS[k].label+'</button>').join('')+'</div><div class="dinfo">'+T().info+'</div></div>';
+}
+function intro(title,desc,fn){
+  ov('<h1>'+title+'</h1><p>'+desc+'</p>'+cfgHTML(),'Başla',fn);
+  document.querySelectorAll('#cl button').forEach(b=>b.onclick=()=>{ S.song=b.dataset.l; enter(S.mode); });
+  document.querySelectorAll('#cd button').forEach(b=>b.onclick=()=>{ S.diff=b.dataset.d; enter(S.mode); });
+}
+function shell(){ $('main').innerHTML='<div class="pad" id="padx"></div><div class="ov" id="ov"></div>'; }
+// tum puanli modlarda hatasiz bitis = carpan
+function applyMult(base, flawless){ const m=T().mult; return flawless? base*m : base; }
+
+// ---------- can sistemi (tum soru modlarinda) ----------
+function noLives(){ return !S.premium && S.lives<=0; }
+function loseLife(){ if(S.premium) return false; S.lives=Math.max(0,S.lives-1); saveLives(); hud(); return S.lives<=0; }
+function noLivesOv(extra){ ov('<h1>Canların bitti</h1><p>'+(extra||'')+'Ücretsiz sürümde günde 5 can var, premium sınırsız. (Test için "Canları yenile".)</p>',null); }
+
+// ---------- soru uretimi (zorluga gore) ----------
+function distract(ans){
+  const a=N(ans);
+  return shuffle(POOL.filter(p=>p!==a)).sort((x,y)=>Math.abs(x.length-a.length)-Math.abs(y.length-a.length)).slice(0,3);
+}
+function buildQs(){
+  const out=[];
+  D.lines.forEach(ln=>{
+    const ws=D.words.filter(w=>w.line===ln.i);
+    const toks=ln.text.split(/\s+/).filter(t=>N(t));
+    const preset=(ln.blanks||[])[0];
+    const picks=[]; if(preset) picks.push(preset.word_index);
+    const cand=[]; toks.forEach((t,k)=>{ const n=N(t); if(n.length>=3 && !STOP.has(n) && !picks.includes(k) && ws[k]) cand.push(k); });
+    const need=Math.max(0, Math.min(T().bpl, picks.length+cand.length) - picks.length);
+    for(let j=0;j<need;j++) picks.push(cand[Math.floor((j+0.5)*cand.length/need)]);
+    picks.sort((a,b)=>a-b);
+    picks.forEach(k=>{
+      if(preset && preset.word_index===k) out.push(Object.assign({}, preset, {line:ln.i, k}));
+      else { const w=ws[k], ans=toks[k].replace(/[^\p{L}\p{N}']/gu,''); out.push({line:ln.i, k, answer:ans, distractors:distract(ans), pause_at:w.start, word_end:w.end, resume_from:w.end}); }
+    });
   });
-  const b = (ln.blanks||[])[0];
-  if (b) {
-    const sp = [...div.children].find(s => s._k === b.word_index);
-    if (sp) { sp.classList.add('blank'); sp._blank = b; b._el = sp; b._orig = sp.textContent; sp.textContent = sp.textContent.replace(/[\p{L}\p{N}]/gu,'_'); }
-  }
-  if (ln.tr) { const t = document.createElement('small'); t.className = 'tr'; t.textContent = ln.tr; div.appendChild(t); }
-  linesEl.appendChild(div);
-});
+  return out.sort((a,b)=>a.pause_at-b.pause_at);
+}
 
-function setTr(on){ showTr = on; document.querySelectorAll('.tr').forEach(e=>e.style.display = on?'block':'none'); $('bTr').classList.toggle('act', on); $('bTr').textContent = on?'Çeviri açık':'Çeviri kapalı'; }
-
-function frame(){
-  const t = au.currentTime;
-  // aktif satir + kelime
-  let cur = -1;
-  DATA.lines.forEach((ln,i)=>{ if (t >= ln.start - 0.2 && t < ln.end + 0.3) cur = i; });
-  document.querySelectorAll('.line').forEach((el,i)=>el.classList.toggle('cur', i===cur));
-  document.querySelectorAll('.w').forEach(sp=>{
-    if (!sp._w || sp.classList.contains('blank')) return;
+// ---------- ortak: akan sozler ----------
+function lyricsView(opts){
+  const hide=!!opts.hide, qs=opts.qs||[];
+  $('main').innerHTML = '<div class="stage"><div class="lyrics" id="lyr"><div class="lines'+(opts.tap?' tap':'')+'" id="lines"></div></div></div><div class="sub" id="sub"></div><div class="ov" id="ov"></div>';
+  const L = $('lines'), R = {blankEl:new Map(), last:-1};
+  D.lines.forEach(ln=>{
+    const div = document.createElement('div'); div.className='line';
+    const ws = D.words.filter(w=>w.line===ln.i); let k=0;
+    ln.text.split(/\s+/).forEach(tok=>{
+      const sp = document.createElement('span'); sp.className='w'; sp.textContent=tok;
+      if (N(tok)) { sp._w=ws[k]; sp._k=k; sp._tok=tok; k++; }
+      div.appendChild(sp);
+    });
+    [...div.children].forEach(sp=>{
+      if(sp._k===undefined) return;
+      const q = qs.find(x=>x.line===ln.i && x.k===sp._k);
+      if(q){ sp.classList.add('blank'); sp._orig=sp.textContent; sp.textContent=sp.textContent.replace(/[\p{L}\p{N}]/gu,'_'); R.blankEl.set(q,sp); }
+      else if(hide){ sp.classList.add('mask'); sp.textContent='•••'; }
+      else if(opts.kmask && ((ln.i*31+sp._k*17)%10)/10 < opts.kmask){ sp._kmask=true; sp.classList.add('mask'); sp.textContent='•••'; }
+    });
+    if (ln.tr && !hide && T().showTr){ const t=document.createElement('small'); t.className='tr'; t.textContent=ln.tr; t.style.display=S.tr?'block':'none'; div.appendChild(t); }
+    L.appendChild(div);
+  });
+  R.lines = [...L.children];
+  return R;
+}
+function hl(R, t){
+  let cur=-1; D.lines.forEach((ln,i)=>{ if(t>=ln.start-0.2 && t<ln.end+0.3) cur=i; });
+  R.lines.forEach((el,i)=>el.classList.toggle('cur', i===cur));
+  R.lines.forEach(el=>[...el.querySelectorAll('.w')].forEach(sp=>{
+    if(sp._kmask && (sp._rev || (!T().kperm && t>=sp._w.end))){ sp._kmask=false; sp.classList.remove('mask'); sp.textContent=sp._tok; }
+    if(!sp._w || sp._kmask || sp.classList.contains('mask') || sp.classList.contains('blank')||sp.classList.contains('ok')||sp.classList.contains('bad')) return;
     sp.classList.toggle('on', t>=sp._w.start && t<sp._w.end);
     sp.classList.toggle('done', t>=sp._w.end);
-  });
-  if (cur !== lastLine && cur >= 0){
-    lastLine = cur;
-    const el = linesEl.children[cur];
-    const off = el.offsetTop + el.offsetHeight/2 - $('lyr').clientHeight/2;
-    linesEl.style.transform = 'translateY(' + (-off) + 'px)';
+  }));
+  if (cur!==R.last && cur>=0){
+    R.last=cur; const el=R.lines[cur];
+    const off=el.offsetTop+el.offsetHeight/2-$('lyr').clientHeight/2;
+    $('lines').style.transform='translateY('+(-off)+'px)';
   }
-  $('prog').style.width = Math.min(100, (t/lastEnd)*100) + '%';
-  // bosluk kontrolu
-  if (!waiting){
-    for (const ln of DATA.lines){
-      for (const b of (ln.blanks||[])){
-        if (done.has(b) ) continue;
-        if (t >= b.pause_at - 0.03 && t < b.pause_at + 0.6){ ask(b); return; }
-      }
+}
+function ov(html, btn, fn){ const o=$('ov'); o.classList.remove('hidden'); o.innerHTML=html+(btn?'<button id="ovb">'+btn+'</button>':''); if(btn) $('ovb').onclick=()=>{ o.classList.add('hidden'); fn(); }; }
+function resetBlanks(R){ R.blankEl.forEach((sp,b)=>{ sp.className='w blank'; sp.textContent=sp._orig.replace(/[\p{L}\p{N}]/gu,'_'); }); R.last=-1; $('lines').style.transform='translateY(0)'; }
+function fillBlank(R,b,ok){ const sp=R.blankEl.get(b); if(!sp) return; sp.classList.remove('blank'); sp.textContent=sp._orig; sp.classList.add(ok?'ok':'bad'); }
+function startAudio(from){ rate(); try{au.currentTime=from;}catch(e){} const p=au.play(); if(p&&p.catch) p.catch(e=>{ const h=$('hint'); if(h) h.textContent='Ses açılamadı: '+e.message; }); }
+
+// ---------- ortak: carpan kotasi (art arda dogru) ----------
+function meterHTML(){ return '<div class="meter"><span>Çarpan kotası</span><div class="pips" id="pips"></div><span class="mult" id="mult"></span></div>'; }
+function meterInit(total){ const p=$('pips'); for(let i=0;i<total;i++) p.appendChild(document.createElement('i')); }
+function meterSet(streak){ [...$('pips').children].forEach((p,i)=>p.classList.toggle('f', i<streak)); $('mult').textContent='X'+T().mult; }
+function finalOv(good,total,again){
+  const full = good===total, mult=T().mult, base=S.xp, fx=full?base*mult:base; S.xp=fx; hud();
+  ov('<h1>'+good+' / '+total+' doğru</h1><p>'+(full?'Hatasız! Çarpan X'+mult+': '+base+' → <b>'+fx+' XP</b>':'Kota dolmadı (art arda doğru gerekir), çarpan yok. '+base+' XP kazandın.')+'</p>','Tekrar oyna',again);
+}
+
+// ---------- MODEL 1: durdurmali ----------
+function m1(){
+  const qs=buildQs(), total=qs.length;
+  const R=lyricsView({qs, hide:T().hide});
+  $('sub').innerHTML=meterHTML()+'<div class="hint" id="hint"></div><div class="choices hidden" id="ch"></div><div class="bar"><i id="prog"></i></div>';
+  meterInit(total); meterSet(0);
+  intro('Model 1: Durdurmalı','Sözler akar, boşluğa gelince müzik durur. 4 şıktan doğrusunu seç. Yanlış = 1 can. Hiç hata yapmadan bitirirsen puan çarpanla katlanır.'+(T().hide?' <b>Pro: söz görünmez, duyduğunu seç.</b>':''),start);
+  let done=new Set(), waiting=false, good=0, streak=0;
+  function start(){
+    if(noLives()){ noLivesOv(); return; }
+    resetBlanks(R); done=new Set(); waiting=false; good=0; streak=0; S.xp=0; hud(); meterSet(0); startAudio(Math.max(0,firstStart-3)); raf=requestAnimationFrame(loop);
+  }
+  function loop(){
+    const t=au.currentTime; hl(R,t); $('prog').style.width=Math.min(100,t/lastEnd*100)+'%';
+    if(!waiting) for(const b of qs){ if(done.has(b)) continue; if(t>=b.pause_at-0.03 && t<b.pause_at+0.6){ ask(b); return; } }
+    if(t>=lastEnd||au.ended){ fin(); return; }
+    raf=requestAnimationFrame(loop);
+  }
+  function ask(b){
+    waiting=true; au.pause(); try{au.currentTime=b.pause_at;}catch(e){}
+    const box=$('ch'); box.innerHTML=''; box.classList.remove('hidden');
+    shuffle([b.answer,...b.distractors]).forEach(o=>{ const x=document.createElement('button'); x.textContent=o; x.onclick=()=>pick(b,o,x,box); box.appendChild(x); });
+    $('hint').textContent='Doğru kelimeyi seç';
+  }
+  function pick(b,o,x,box){
+    if(!waiting) return; const ok=N(o)===N(b.answer); done.add(b);
+    [...box.children].forEach(c=>{ c.disabled=true; if(N(c.textContent)===N(b.answer)) c.classList.add('right'); });
+    let dead=false;
+    if(!ok){ x.classList.add('wrong'); streak=0; dead=loseLife(); } else { good++; streak++; S.xp+=10; hud(); }
+    meterSet(streak);
+    fillBlank(R,b,ok); $('hint').textContent=ok?'Doğru! +10 XP':'Doğrusu: '+b.answer+(S.premium?'':' (-1 can)');
+    setTimeout(()=>{
+      box.classList.add('hidden'); $('hint').textContent='';
+      if(dead){ cleanup(); ov('<h1>Canların bitti</h1><p>'+good+' doğru, '+S.xp+' XP. Premium ile can sınırsız.</p>',null); return; }
+      waiting=false; au.play(); raf=requestAnimationFrame(loop);
+    }, ok?650:1500);
+  }
+  function fin(){ cancelAnimationFrame(raf); au.pause(); finalOv(good,total,start); }
+}
+
+// ---------- MODEL 2: akisli, 60 sn, can, carpan ----------
+function m2(){
+  const qs=buildQs(), total=qs.length;
+  const R=lyricsView({qs, hide:T().hide});
+  $('sub').innerHTML=meterHTML()
+   +'<div class="qcard hidden" id="q"><div class="qtop"><span id="qcnt"></span><span id="qt"></span></div><div class="bar tbar"><i id="tb"></i></div><div class="choices" id="ch"></div></div><div class="hint" id="hint"></div>';
+  meterInit(total); meterSet(0);
+  let pending=[], trig=new Set(), streak=0, songEnded=false, over=false, good=0;
+  intro('Model 2: Akışlı','Şarkı durmaz. Boşluk kelimesi söylenince 60 saniyen başlar. Yanlış veya süre dolması = 1 can (ücretsiz: günde 5). Art arda hatasız doğru bilirsen çarpan kotası dolar.'+(T().hide?' <b>Pro: söz görünmez.</b>':''),start);
+  function start(){
+    if(noLives()){ noLivesOv(); return; }
+    resetBlanks(R); pending=[]; trig=new Set(); streak=0; songEnded=false; over=false; good=0; S.xp=0; hud(); meterSet(0); showQ();
+    startAudio(Math.max(0,firstStart-3)); raf=requestAnimationFrame(loop); iv=setInterval(tick,200);
+  }
+  function loop(){
+    const t=au.currentTime; hl(R,t);
+    for(const b of qs){ if(!trig.has(b) && t>=b.pause_at){ trig.add(b); pending.push({b,dl:performance.now()+60000,opts:shuffle([b.answer,...b.distractors])}); showQ(); } }
+    if(t>=lastEnd||au.ended){ songEnded=true; au.pause(); return; }
+    raf=requestAnimationFrame(loop);
+  }
+  function showQ(){
+    const q=pending[0], card=$('q');
+    if(!q){ card.classList.add('hidden'); return; }
+    card.classList.remove('hidden'); $('qcnt').textContent='Soru'+(pending.length>1?' (+'+(pending.length-1)+' bekliyor)':'');
+    const box=$('ch'); box.innerHTML='';
+    q.opts.forEach(o=>{ const x=document.createElement('button'); x.textContent=o; x.onclick=()=>answer(q,o,x); box.appendChild(x); });
+  }
+  function tick(){
+    const now=performance.now();
+    pending.slice().forEach(q=>{ if(now>q.dl) answer(q,null,null); });
+    const q=pending[0]; if(q){ const left=Math.max(0,q.dl-now); $('qt').textContent=Math.ceil(left/1000)+' sn'; $('tb').style.width=(left/600)+'%'; }
+    if(songEnded && pending.length===0 && !over) fin();
+  }
+  function answer(q,o,x){
+    if(!pending.includes(q)||over) return;
+    const ok = o!==null && N(o)===N(q.b.answer);
+    pending=pending.filter(p=>p!==q);
+    fillBlank(R,q.b,ok);
+    let dead=false;
+    if(ok){ good++; S.xp+=10; streak++; $('hint').textContent='Doğru! +10 XP'; }
+    else { streak=0; $('hint').textContent=(o===null?'Süre doldu. ':'Yanlış. ')+'Doğrusu: '+q.b.answer+(S.premium?'':' (-1 can)'); dead=loseLife(); }
+    hud(); meterSet(streak); showQ();
+    if(dead){ over=true; cleanup(); ov('<h1>Canların bitti</h1><p>'+good+' doğru, '+S.xp+' XP. Premium ile can sınırsız.</p>',null); }
+  }
+  function fin(){ over=true; clearInterval(iv); finalOv(good,total,start); }
+}
+
+// ---------- MODEL 3: karaoke + dokun-cevir (zorluk = maskeli kelime orani, hiz, ceviri) ----------
+function m3(){
+  const R=lyricsView({tap:true, kmask:T().kmask});
+  $('sub').innerHTML='<div class="wcard" id="wc"><span>Bir kelimeye dokun, anlamını gör.</span></div><div class="hint" id="hint">Defterim: <b id="dn">'+S.deck.length+'</b> kelime</div><div class="bar"><i id="prog"></i></div>';
+  R.lines.forEach(el=>el.querySelectorAll('.w').forEach(sp=>{ sp.onclick=()=>{
+    if(sp._kmask){ sp._rev=true; sp._kmask=false; sp.classList.remove('mask'); sp.textContent=sp._tok; }
+    const k=N(sp._tok); const m=(D.glossary||{})[k]; const wc=$('wc');
+    wc.innerHTML='<span><b>'+sp._tok.replace(/[,.!?]/g,'')+'</b> = '+(m||'(sözlükte yok)')+'</span>'+(m?'<button id="add">'+(S.deck.includes(k)?'Defterde ✓':'Deftere ekle')+'</button>':'');
+    if(m) $('add').onclick=()=>{ if(!S.deck.includes(k)) S.deck.push(k); $('add').textContent='Defterde ✓'; $('dn').textContent=S.deck.length; }; }; }));
+  intro('Karaoke + Dokun-çevir','Sözler müzikle akar, söylenen kelime yanar. Kelimeye dokununca anlamı çıkar. Zorlukla bazı kelimeler gizlenir (söylenince açılır); Pro\'da hepsi gizli, sadece dokununca açılır. Soru yok, can gitmez.',start);
+  function start(){ R.last=-1; startAudio(Math.max(0,firstStart-3)); raf=requestAnimationFrame(loop); }
+  function loop(){ const t=au.currentTime; hl(R,t); $('prog').style.width=Math.min(100,t/lastEnd*100)+'%'; if(t>=lastEnd||au.ended){ au.pause(); ov('<h1>Bitti</h1><p>Defterinde '+S.deck.length+' kelime var.</p>','Tekrar',()=>enter(3)); return; } raf=requestAnimationFrame(loop); }
+}
+
+// ---------- segment cal ----------
+function playSeg(ln, slow){ clearTimeout(segT); au.playbackRate=slow?0.6:(S.slow?0.75:T().speed); try{au.currentTime=Math.max(0,ln.start-0.1);}catch(e){} const p=au.play(); if(p&&p.catch) p.catch(()=>{}); segT=setTimeout(()=>au.pause(), (ln.end-ln.start+0.25)*1000/au.playbackRate); }
+function playWord(w){ clearTimeout(segT); au.playbackRate=S.slow?0.75:T().speed; try{au.currentTime=Math.max(0,w.start-0.05);}catch(e){} const p=au.play(); if(p&&p.catch) p.catch(()=>{}); segT=setTimeout(()=>au.pause(), (w.end-w.start+0.3)*1000/au.playbackRate); }
+function endOv(title,html,again){ ov('<h1>'+title+'</h1><p>'+html+'</p>','Tekrar',again||(()=>enter(S.mode))); }
+
+// ---------- 4: satir siralama (zorluk = satir sayisi, metin gorunurlugu) ----------
+function m4(){
+  shell();
+  intro('Satırları sırala','Satırları ▶ ile dinle, doğru sıraya diz. Tüm sıra doğruysa puanın çarpanla katlanır; hatalı kontrol = 1 can. Zorlukla satır sayısı artar, Extreme\'de satırların yalnız başı, Pro\'da sadece ses (A, B, C…) görünür.',begin);
+  function begin(){
+    if(noLives()){ noLivesOv(); return; }
+    const n=Math.min(T().ord, D.lines.length), st=Math.floor(Math.random()*(D.lines.length-n+1));
+    const win=D.lines.slice(st,st+n); let items=shuffle(win.slice()), chosen=[], checked=false;
+    const label=(ln,idx)=> T().ordText==='letters' ? 'Satır '+String.fromCharCode(65+idx) : T().ordText==='part' ? ln.text.split(/\s+/).slice(0,2).join(' ')+' …' : ln.text;
+    const tag=new Map(items.map((l,i)=>[l,i]));
+    function draw(){
+      $('main').innerHTML='<div class="pad"><h2>Satırları sırala</h2><p class="mut">▶ ile dinle, tıklayarak doğru sıraya diz.</p><div id="pool"></div><h2 style="font-size:16px;margin-top:8px">Sıran</h2><div id="ans"></div><div class="row2"><button id="chk">Kontrol et</button><button id="rst">Sıfırla</button></div><div class="mut" id="res"></div></div><div class="ov hidden" id="ov"></div>';
+      items.forEach(ln=>{ const d=document.createElement('div'); d.className='item'+(chosen.includes(ln)?' used':''); d.innerHTML='<button class="pl">▶</button><span class="t"></span>'; d.querySelector('.t').textContent=label(ln,tag.get(ln)); d.querySelector('.pl').onclick=()=>playSeg(ln,false); d.querySelector('.t').onclick=()=>{ if(!checked&&!chosen.includes(ln)){ chosen.push(ln); draw(); } }; $('pool').appendChild(d); });
+      chosen.forEach((ln,i)=>{ const d=document.createElement('div'); d.className='item'+(checked?(ln===win[i]?' ok':' bad'):''); d.innerHTML='<b>'+(i+1)+'.</b><span class="t"></span>'; d.querySelector('.t').textContent=checked?ln.text:label(ln,tag.get(ln)); d.querySelector('.t').onclick=()=>{ if(!checked){ chosen.splice(i,1); draw(); } }; $('ans').appendChild(d); });
+      $('rst').onclick=()=>{ items=shuffle(win.slice()); chosen=[]; checked=false; draw(); };
+      $('chk').onclick=()=>{
+        if(checked){ enter(4); return; }
+        if(chosen.length<win.length){ $('res').textContent='Önce tüm satırları diz.'; return; }
+        checked=true; const g=chosen.filter((l,i)=>l===win[i]).length, perfect=g===win.length;
+        const base=g*10, gain=applyMult(base,perfect); S.xp+=gain; if(!perfect) loseLife(); hud(); draw();
+        $('res').textContent=g+' / '+win.length+' doğru yerde. +'+gain+' XP'+(perfect?' (çarpan X'+T().mult+')':(S.premium?'':' (-1 can)'));
+        $('chk').textContent='Yeni tur';
+      };
+    }
+    draw();
+  }
+}
+
+// ---------- 5: kelime eslestirme (zorluk = cift sayisi, sure, Pro'da sesli) ----------
+function m5(){
+  shell();
+  intro('Kelime eşleştirme','Soldaki kelimeyi sağdaki anlamıyla eşleştir. Yanlış çift = 1 can; hatasız bitirirsen puan çarpanla katlanır. Extreme/Pro\'da 60 sn süre var (dolunca can gider); Pro\'da kelimeler yazılı değil, şarkıdan duyduğun kelimedir (🔊).',begin);
+  function begin(){
+    if(noLives()){ noLivesOv(); return; }
+    const g=D.glossary||{};
+    const pool=Object.keys(g).filter(w=>w.length>=3 && !STOP.has(w) && D.words.some(x=>N(x.w)===w));
+    const pick=shuffle(pool).slice(0,Math.min(T().pairs,pool.length)); let selL=null, selR=null, mist=0, left=pick.length, finished=false;
+    const L=shuffle(pick), Rr=shuffle(pick), audio=T().hide;
+    $('main').innerHTML='<div class="pad"><h2>Kelime eşleştirme</h2><p class="mut" id="tm"></p><div class="pairs" id="pr"></div><div class="mut" id="res" style="margin-top:10px"></div></div><div class="ov hidden" id="ov"></div>';
+    const bl={}, br={}; const grid=$('pr');
+    for(let i=0;i<pick.length;i++){
+      const a=document.createElement('button'); a.textContent=audio?'🔊 '+(i+1):L[i]; bl[L[i]]=a;
+      a.onclick=()=>{ if(finished||a.classList.contains('done')) return; selL=L[i]; if(audio) playWord(D.words.find(x=>N(x.w)===L[i])); mark(); try_(); };
+      const b=document.createElement('button'); b.textContent=g[Rr[i]]; br[Rr[i]]=b; b.onclick=()=>{ if(finished||b.classList.contains('done')) return; selR=Rr[i]; mark(); try_(); };
+      grid.appendChild(a); grid.appendChild(b);
+    }
+    let sec=T().timer;
+    if(sec){ $('tm').textContent='Süre: '+sec+' sn'; iv=setInterval(()=>{ sec--; $('tm').textContent='Süre: '+sec+' sn'; if(sec<=0){ clearInterval(iv); finish(false,true); } },1000); }
+    function mark(){ Object.keys(bl).forEach(k=>{ if(!bl[k].classList.contains('done')) bl[k].classList.toggle('sel',k===selL); }); Object.keys(br).forEach(k=>{ if(!br[k].classList.contains('done')) br[k].classList.toggle('sel',k===selR); }); }
+    function finish(win,timeout){
+      if(finished) return; finished=true; clearInterval(iv);
+      if(timeout) loseLife();
+      const base=(pick.length-left)*10, perfect=win&&mist===0, gain=applyMult(base,perfect); S.xp+=gain; hud();
+      endOv(win?'Bitti!':(timeout?'Süre doldu':'Canların bitti'), (pick.length-left)+' / '+pick.length+' çift, '+mist+' yanlış. +'+gain+' XP'+(perfect?' (çarpan X'+T().mult+')':'')+(timeout&&!S.premium?' (-1 can)':''), ()=>enter(5));
+    }
+    function try_(){
+      if(selL===null||selR===null) return;
+      if(selL===selR){ bl[selL].className='done'; br[selR].className='done'; left--; }
+      else { mist++; const dead=loseLife(); const a=bl[selL], b=br[selR]; a.classList.add('no'); b.classList.add('no'); setTimeout(()=>{ a.classList.remove('no','sel'); b.classList.remove('no','sel'); },500); if(dead){ selL=null; selR=null; finish(false,false); return; } }
+      selL=null; selR=null; mark();
+      if(left===0) finish(true,false);
     }
   }
-  if (t >= lastEnd || au.ended){ finish(); return; }
-  raf = requestAnimationFrame(frame);
 }
 
-function ask(b){
-  waiting = true; au.pause(); $('app').classList.add('paused');
-  au.currentTime = b.pause_at;
-  const opts = [b.answer, ...b.distractors].sort(()=>Math.random()-.5);
-  const box = $('choices'); box.innerHTML = '';
-  opts.forEach(o=>{
-    const btn = document.createElement('button'); btn.textContent = o;
-    btn.onclick = ()=>pick(b, o, btn, box);
-    box.appendChild(btn);
-  });
-  box.classList.add('show'); $('hint').textContent = 'Doğru kelimeyi seç';
+// ---------- 6: dinle-yaz (zorluk = satir sayisi, ipucu, dinleme hakki, gecme esigi) ----------
+function m6(){
+  shell();
+  intro('Dinle ve yaz','Satırı dinle, duyduğunu yaz. Doğru oranı eşiğin altındaysa 1 can gider; tüm satırlar %100 doğruysa puan çarpanla katlanır. Zorlukla ipucu azalır, dinleme hakkı kısıtlanır (Pro: 1 kez).',begin);
+  function begin(){
+    if(noLives()){ noLivesOv(); return; }
+    const qs=shuffle(D.lines.slice()).slice(0,Math.min(T().dictN,D.lines.length)).sort((a,b)=>a.i-b.i); let idx=0, tot=0, allPerfect=true;
+    function hintOf(ln){ const ws=ln.text.split(/\s+/); if(T().hint==='first') return ws.map(w=>w[0]+'_'.repeat(Math.max(1,N(w).length-1))).join(' '); if(T().hint==='count') return ws.length+' kelime'; return ''; }
+    function draw(){
+      if(idx>=qs.length){ const gain=applyMult(tot,allPerfect); S.xp+=gain-tot; hud(); endOv('Bitti', tot+' XP'+(allPerfect?' → çarpan X'+T().mult+': <b>'+gain+' XP</b>':'. Tüm satırlar %100 olmadığı için çarpan yok.'), ()=>enter(6)); return; }
+      const ln=qs[idx]; let listens=0;
+      $('main').innerHTML='<div class="pad"><h2>Dinle ve yaz ('+(idx+1)+'/'+qs.length+')</h2><p class="mut">'+hintOf(ln)+'</p><div class="row2"><button id="p1">▶ Dinle</button>'+(T().slowOk?'<button id="p2">▶ Yavaş</button>':'')+'</div><p class="mut" id="ls"></p><input id="inp" placeholder="Duyduğun cümle..." autocomplete="off"><div class="row2"><button id="ck">Kontrol et</button></div><div id="res"></div></div><div class="ov hidden" id="ov"></div>';
+      const lim=T().listens; function ls(){ $('ls').textContent=lim?('Dinleme hakkı: '+(lim-listens)+'/'+lim):''; } ls();
+      function play(slow){ if(lim && listens>=lim) return; listens++; ls(); playSeg(ln,slow); }
+      $('p1').onclick=()=>play(false); if($('p2')) $('p2').onclick=()=>play(true);
+      $('ck').onclick=()=>{
+        const ans=ln.text.split(/\s+/), user=$('inp').value.split(/\s+/).map(N).filter(Boolean); const pool=user.slice(); let ok=0;
+        const html=ans.map(w=>{ const i=pool.indexOf(N(w)); if(i>=0){ pool.splice(i,1); ok++; return '<span class="good">'+w+'</span>'; } return '<span class="miss">'+w+'</span>'; }).join(' ');
+        const ratio=ok/ans.length, pts=Math.round(10*ratio); S.xp+=pts; tot+=pts; if(ratio<1) allPerfect=false;
+        const lost=ratio<T().pass; let dead=false; if(lost) dead=loseLife(); hud();
+        $('res').innerHTML='<p>'+html+'</p><p class="mut">'+ok+' / '+ans.length+' kelime doğru. +'+pts+' XP'+(lost&&!S.premium?' (-1 can)':'')+'</p><div class="row2"><button id="nx">'+(dead?'Bitir':(idx+1<qs.length?'Sonraki':'Bitir'))+'</button></div>';
+        $('nx').onclick=()=>{ if(dead){ noLivesOv(); return; } idx++; draw(); }; $('ck').disabled=true;
+      };
+    }
+    draw();
+  }
 }
 
-function pick(b, o, btn, box){
-  if (!waiting) return;
-  const ok = norm(o) === norm(b.answer);
-  results[b.answer] = ok;
-  done.add(b);
-  [...box.children].forEach(x=>{ x.disabled = true; if (norm(x.textContent)===norm(b.answer)) x.classList.add('right'); });
-  if (!ok) btn.classList.add('wrong');
-  b._el.classList.remove('blank');
-  b._el.textContent = b._orig;
-  b._el.classList.add(ok?'ok':'bad');
-  if (ok){ xp += 10; $('xp').textContent = xp + ' XP'; $('hint').textContent = 'Doğru! +10 XP'; }
-  else { $('hint').textContent = 'Doğrusu: ' + b.answer; }
-  setTimeout(()=>{
-    box.classList.remove('show'); $('hint').textContent = '';
-    waiting = false; $('app').classList.remove('paused');
-    au.play(); raf = requestAnimationFrame(frame);
-  }, ok ? 650 : 1500);
-}
+// ---------- menu ----------
+const MODES=[[1,'1 Durdurmalı',m1],[2,'2 Akışlı',m2],[3,'3 Karaoke',m3],[4,'4 Sıralama',m4],[5,'5 Eşleştirme',m5],[6,'6 Dinle-yaz',m6]];
+function enter(n){ cleanup(); S.mode=n; loadSong(); [...$('tabs').children].forEach((b,i)=>b.classList.toggle('act', MODES[i][0]===n)); MODES.find(m=>m[0]===n)[2](); hud(); }
+MODES.forEach(m=>{ const b=document.createElement('button'); b.textContent=m[1]; b.onclick=()=>enter(m[0]); $('tabs').appendChild(b); });
+loadSong();
+$('ttl').textContent='Lexis Clip'; $('sub0').textContent='prototip (ticari değil) · ses: '+D.title;
+$('bPrem').onclick=()=>{ S.premium=!S.premium; $('bPrem').classList.toggle('act',S.premium); $('bPrem').textContent='Premium: '+(S.premium?'açık':'kapalı'); hud(); };
+$('bTr').onclick=()=>{ S.tr=!S.tr; $('bTr').classList.toggle('act',S.tr); $('bTr').textContent='Çeviri '+(S.tr?'açık':'kapalı'); document.querySelectorAll('.tr').forEach(e=>e.style.display=S.tr?'block':'none'); };
+$('bSlow').onclick=()=>{ S.slow=!S.slow; $('bSlow').classList.toggle('act',S.slow); rate(); };
+$('bLives').onclick=()=>{ S.lives=5; saveLives(); hud(); enter(S.mode); };
+enter(1);
 
-function finish(){
-  cancelAnimationFrame(raf); au.pause();
-  const total = DATA.lines.reduce((a,l)=>a+(l.blanks||[]).length,0);
-  const good = Object.values(results).filter(Boolean).length;
-  $('stars').textContent = good===total ? '★★★' : good>=total*0.6 ? '★★☆' : '★☆☆';
-  $('endTitle').textContent = good + ' / ' + total + ' doğru';
-  $('endTxt').textContent = xp + ' XP kazandın.' + (good<total ? ' Yanlış bildiklerini tekrar dene.' : ' Harika!');
-  $('endOv').classList.remove('hidden');
-}
-
-function reset(){
-  cancelAnimationFrame(raf); au.pause(); au.currentTime = Math.max(0, firstStart - 3);
-  done = new Set(); results = {}; xp = 0; waiting = false; lastLine = -1;
-  $('xp').textContent = '0 XP'; $('choices').classList.remove('show'); $('hint').textContent='';
-  document.querySelectorAll('.w').forEach(sp=>{
-    sp.classList.remove('on','done','ok','bad');
-    if (sp._blank){ sp.classList.add('blank'); sp.textContent = sp._blank._orig.replace(/[\p{L}\p{N}]/gu,'_'); }
-  });
-  linesEl.style.transform = 'translateY(0)';
-}
-
-function start(){
-  reset(); $('startOv').classList.add('hidden'); $('endOv').classList.add('hidden');
-  $('app').classList.remove('paused');
-  au.playbackRate = $('bSlow').classList.contains('act') ? 0.75 : 1;
-  au.play().then(()=>{ raf = requestAnimationFrame(frame); }).catch(e=>{ $('hint').textContent = 'Ses açılamadı: ' + e.message; });
-}
-
-$('bStart').onclick = start;
-$('bAgain').onclick = start;
-$('bRe').onclick = start;
-$('bTr').onclick = ()=>setTr(!showTr);
-$('bSlow').onclick = ()=>{ const b=$('bSlow'); b.classList.toggle('act'); au.playbackRate = b.classList.contains('act')?0.75:1; };
-setTr(true);
 </script>
 </body>
 </html>

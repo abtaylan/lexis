@@ -1,0 +1,122 @@
+{
+ "id": "en-b1-001-letter",
+ "lang": "en",
+ "level": "B1",
+ "title": "A Letter From the Coast",
+ "audio": "audio.mp3",
+ "ui_translations": [
+  "tr"
+ ],
+ "lines": [
+  {
+   "i": 1,
+   "section": "verse1",
+   "text": "I have lived by the sea for almost ten years",
+   "target_words": [
+    "lived",
+    "almost",
+    "years"
+   ],
+   "tr": "Neredeyse on yıldır denizin kıyısında yaşıyorum",
+   "check": false,
+   "blanks": []
+  },
+  {
+   "i": 2,
+   "section": "verse1",
+   "text": "I have never felt as free as I do now",
+   "target_words": [
+    "never",
+    "felt",
+    "free"
+   ],
+   "tr": "Şimdiki kadar özgür hissetmemiştim",
+   "check": false,
+   "blanks": []
+  },
+  {
+   "i": 3,
+   "section": "verse1",
+   "text": "If you come in summer, I will show you around",
+   "target_words": [
+    "summer",
+    "show",
+    "around"
+   ],
+   "tr": "Yazın gelirsen sana buraları gezdireceğim",
+   "check": false,
+   "blanks": []
+  },
+  {
+   "i": 4,
+   "section": "chorus",
+   "text": "So write me a letter and tell me your plans",
+   "target_words": [
+    "write",
+    "letter",
+    "plans"
+   ],
+   "tr": "O yüzden bana mektup yaz, planlarını anlat",
+   "check": false,
+   "blanks": []
+  },
+  {
+   "i": 5,
+   "section": "chorus",
+   "text": "I will wait for your answer until the tide turns",
+   "target_words": [
+    "wait",
+    "answer",
+    "tide"
+   ],
+   "tr": "Gelgit dönene kadar cevabını bekleyeceğim",
+   "check": false,
+   "blanks": []
+  },
+  {
+   "i": 6,
+   "section": "verse2",
+   "text": "Although the winter was long and the nights were cold",
+   "target_words": [
+    "although",
+    "winter",
+    "cold"
+   ],
+   "tr": "Kış uzun, geceler soğuk olsa da",
+   "check": false,
+   "blanks": []
+  },
+  {
+   "i": 7,
+   "section": "verse2",
+   "text": "I kept your promise safe inside my heart",
+   "target_words": [
+    "kept",
+    "promise",
+    "heart"
+   ],
+   "tr": "Sözünü kalbimde güvende tuttum",
+   "check": false,
+   "blanks": []
+  },
+  {
+   "i": 8,
+   "section": "chorus",
+   "text": "So write me a letter and tell me your plans",
+   "target_words": [
+    "write",
+    "letter",
+    "plans"
+   ],
+   "tr": "O yüzden bana mektup yaz, planlarını anlat",
+   "check": false,
+   "blanks": []
+  }
+ ],
+ "words": [],
+ "game": {
+  "type": "pause_and_choose",
+  "pause_before_word": true
+ },
+ "glossary": {}
+}

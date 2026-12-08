@@ -1,0 +1,118 @@
+{
+ "id": "en-b2-001-different",
+ "lang": "en",
+ "level": "B2",
+ "title": "If Things Were Different",
+ "audio": "audio.mp3",
+ "ui_translations": [
+  "tr"
+ ],
+ "lines": [
+  {
+   "i": 1,
+   "section": "verse1",
+   "text": "If I had known how hard it would be, I might have stayed",
+   "target_words": [
+    "known",
+    "hard",
+    "stayed"
+   ],
+   "tr": "Ne kadar zor olacağını bilseydim, belki kalırdım",
+   "check": false,
+   "blanks": []
+  },
+  {
+   "i": 2,
+   "section": "verse1",
+   "text": "But people who regret too much never move ahead",
+   "target_words": [
+    "regret",
+    "move",
+    "ahead"
+   ],
+   "tr": "Ama çok pişmanlık duyanlar asla ilerlemez",
+   "check": false,
+   "blanks": []
+  },
+  {
+   "i": 3,
+   "section": "verse1",
+   "text": "This city has been built on borrowed dreams and noise",
+   "target_words": [
+    "built",
+    "borrowed",
+    "noise"
+   ],
+   "tr": "Bu şehir ödünç hayallerle ve gürültüyle kurulmuş",
+   "check": false,
+   "blanks": []
+  },
+  {
+   "i": 4,
+   "section": "chorus",
+   "text": "If things were different, would I be braver now?",
+   "target_words": [
+    "different",
+    "braver"
+   ],
+   "tr": "Her şey farklı olsaydı, şimdi daha cesur olur muydum?",
+   "check": false,
+   "blanks": []
+  },
+  {
+   "i": 5,
+   "section": "chorus",
+   "text": "Compared to yesterday, I am stronger than I thought",
+   "target_words": [
+    "compared",
+    "stronger",
+    "thought"
+   ],
+   "tr": "Düne kıyasla, düşündüğümden daha güçlüyüm",
+   "check": false,
+   "blanks": []
+  },
+  {
+   "i": 6,
+   "section": "verse2",
+   "text": "What matters most is not what we were told",
+   "target_words": [
+    "matters",
+    "told"
+   ],
+   "tr": "En önemli olan bize söylenenler değil",
+   "check": false,
+   "blanks": []
+  },
+  {
+   "i": 7,
+   "section": "verse2",
+   "text": "But what we decide when nobody is watching",
+   "target_words": [
+    "decide",
+    "watching"
+   ],
+   "tr": "Kimse bakmazken neye karar verdiğimizdir",
+   "check": false,
+   "blanks": []
+  },
+  {
+   "i": 8,
+   "section": "chorus",
+   "text": "If things were different, would I be braver now?",
+   "target_words": [
+    "different",
+    "braver"
+   ],
+   "tr": "Her şey farklı olsaydı, şimdi daha cesur olur muydum?",
+   "check": false,
+   "blanks": []
+  }
+ ],
+ "words": [],
+ "game": {
+  "type": "pause_and_choose",
+  "pause_before_word": true
+ },
+ "glossary": {}
+}

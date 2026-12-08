@@ -1,0 +1,119 @@
+{
+ "id": "en-a2-001-saturday",
+ "lang": "en",
+ "level": "A2",
+ "title": "Saturday Market",
+ "audio": "audio.mp3",
+ "ui_translations": [
+  "tr"
+ ],
+ "lines": [
+  {
+   "i": 1,
+   "section": "verse1",
+   "text": "Yesterday I walked to the market",
+   "target_words": [
+    "yesterday",
+    "walked",
+    "market"
+   ],
+   "tr": "Dün pazara yürüyerek gittim",
+   "check": false,
+   "blanks": []
+  },
+  {
+   "i": 2,
+   "section": "verse1",
+   "text": "I bought some apples and a little cake",
+   "target_words": [
+    "bought",
+    "apples",
+    "cake"
+   ],
+   "tr": "Biraz elma ve küçük bir kek aldım",
+   "check": false,
+   "blanks": []
+  },
+  {
+   "i": 3,
+   "section": "verse1",
+   "text": "My friend was there, she was going to buy shoes",
+   "target_words": [
+    "friend",
+    "going",
+    "shoes"
+   ],
+   "tr": "Arkadaşım oradaydı, ayakkabı alacaktı",
+   "check": false,
+   "blanks": []
+  },
+  {
+   "i": 4,
+   "section": "verse1",
+   "text": "We talked and laughed for a long time",
+   "target_words": [
+    "talked",
+    "laughed",
+    "long"
+   ],
+   "tr": "Uzun süre konuştuk ve güldük",
+   "check": false,
+   "blanks": []
+  },
+  {
+   "i": 5,
+   "section": "chorus",
+   "text": "Saturday, Saturday, I love the weekend",
+   "target_words": [
+    "Saturday",
+    "weekend"
+   ],
+   "tr": "Cumartesi, cumartesi, hafta sonunu seviyorum",
+   "check": false,
+   "blanks": []
+  },
+  {
+   "i": 6,
+   "section": "chorus",
+   "text": "Cheap and cheerful, the market is my friend",
+   "target_words": [
+    "cheap",
+    "cheerful"
+   ],
+   "tr": "Ucuz ve neşeli, pazar benim dostum",
+   "check": false,
+   "blanks": []
+  },
+  {
+   "i": 7,
+   "section": "verse2",
+   "text": "Tomorrow I am going to visit my aunt",
+   "target_words": [
+    "tomorrow",
+    "visit",
+    "aunt"
+   ],
+   "tr": "Yarın teyzemi ziyaret edeceğim",
+   "check": false,
+   "blanks": []
+  },
+  {
+   "i": 8,
+   "section": "chorus",
+   "text": "Saturday, Saturday, I love the weekend",
+   "target_words": [
+    "Saturday",
+    "weekend"
+   ],
+   "tr": "Cumartesi, cumartesi, hafta sonunu seviyorum",
+   "check": false,
+   "blanks": []
+  }
+ ],
+ "words": [],
+ "game": {
+  "type": "pause_and_choose",
+  "pause_before_word": true
+ },
+ "glossary": {}
+}

@@ -98,6 +98,8 @@ XPSourceType = Literal[
     # Lexo & Lexa oyunları (4 Aralık 2026): sıradan oyun (günlük sınırlı) ve Günlük Macera (günde 1).
     "cartoon_game",
     "cartoon_daily",
+    # Lexis Clip -- muzikle ogrenme (8 Aralik 2026), api/routes/clips.py; miktar sunucuda hesaplanir.
+    "clip_play",
     # "Roleplay/diyalog botu" (24 Eylul 2026 ilk surum; 25 Kasim 2026'da
     # dallanan diyalog agacina gecis) -- roleplay_service.py'nin
     # choose_option()'inda, oturum senaryonun DOGAL SONUNA ulastiginda
@@ -209,6 +211,7 @@ XP_AMOUNTS: dict[str, int] = {
     "cartoon_quiz": 10,
     "cartoon_game": 2,
     "cartoon_daily": 10,
+    "clip_play": 10,
     # Referral: davet eden 30 (yüksek değerli, seyrek bir aksiyon — leaderboard_
     # reward/duel_win'in (20) biraz üstü), davet edilen 15 (game_wordle (15)
     # ile aynı, bir "hoş geldin" bonusu). process_referral_rewards.py bu iki

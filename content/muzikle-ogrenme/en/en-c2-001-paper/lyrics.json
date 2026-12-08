@@ -1,0 +1,119 @@
+{
+ "id": "en-c2-001-paper",
+ "lang": "en",
+ "level": "C2",
+ "title": "Paper Kingdoms",
+ "audio": "audio.mp3",
+ "ui_translations": [
+  "tr"
+ ],
+ "lines": [
+  {
+   "i": 1,
+   "section": "verse1",
+   "text": "Ephemeral crowns on a ledger of ash",
+   "target_words": [
+    "ephemeral",
+    "ledger",
+    "ash"
+   ],
+   "tr": "Küllerden bir defterin üzerinde geçici taçlar",
+   "check": false,
+   "blanks": []
+  },
+  {
+   "i": 2,
+   "section": "verse1",
+   "text": "We bartered our silence for a seat at the table",
+   "target_words": [
+    "bartered",
+    "silence",
+    "table"
+   ],
+   "tr": "Masada bir yer için sessizliğimizi takas ettik",
+   "check": false,
+   "blanks": []
+  },
+  {
+   "i": 3,
+   "section": "verse1",
+   "text": "The ink was a gilded cage, so we wrote ourselves out",
+   "target_words": [
+    "gilded",
+    "cage",
+    "ink"
+   ],
+   "tr": "Mürekkep yaldızlı bir kafesti, biz de kendimizi dışarı yazdık",
+   "check": false,
+   "blanks": []
+  },
+  {
+   "i": 4,
+   "section": "chorus",
+   "text": "Paper kingdoms fold when the wind speaks plainly",
+   "target_words": [
+    "kingdoms",
+    "fold",
+    "plainly"
+   ],
+   "tr": "Rüzgâr açık konuşunca kâğıt krallıklar katlanır",
+   "check": false,
+   "blanks": []
+  },
+  {
+   "i": 5,
+   "section": "chorus",
+   "text": "Every empire is a rumour with a good publicist",
+   "target_words": [
+    "empire",
+    "rumour"
+   ],
+   "tr": "Her imparatorluk, iyi bir halkla ilişkiler uzmanı olan bir dedikodudur",
+   "check": false,
+   "blanks": []
+  },
+  {
+   "i": 6,
+   "section": "verse2",
+   "text": "Nuance is the last currency worth the saving",
+   "target_words": [
+    "nuance",
+    "currency"
+   ],
+   "tr": "İnce ayrım, biriktirmeye değer son para birimi",
+   "check": false,
+   "blanks": []
+  },
+  {
+   "i": 7,
+   "section": "verse2",
+   "text": "So I weigh every word like it might be my last",
+   "target_words": [
+    "weigh",
+    "every word"
+   ],
+   "tr": "Bu yüzden her kelimeyi son sözümmüş gibi tartarım",
+   "check": false,
+   "blanks": []
+  },
+  {
+   "i": 8,
+   "section": "chorus",
+   "text": "Paper kingdoms fold when the wind speaks plainly",
+   "target_words": [
+    "kingdoms",
+    "fold",
+    "plainly"
+   ],
+   "tr": "Rüzgâr açık konuşunca kâğıt krallıklar katlanır",
+   "check": false,
+   "blanks": []
+  }
+ ],
+ "words": [],
+ "game": {
+  "type": "pause_and_choose",
+  "pause_before_word": true
+ },
+ "glossary": {}
+}

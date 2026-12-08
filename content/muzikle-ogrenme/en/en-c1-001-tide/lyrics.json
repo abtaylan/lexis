@@ -1,0 +1,114 @@
+{
+ "id": "en-c1-001-tide",
+ "lang": "en",
+ "level": "C1",
+ "title": "Against the Tide",
+ "audio": "audio.mp3",
+ "ui_translations": [
+  "tr"
+ ],
+ "lines": [
+  {
+   "i": 1,
+   "section": "verse1",
+   "text": "We kept putting off the things that mattered",
+   "target_words": [
+    "putting off",
+    "mattered"
+   ],
+   "tr": "Önemli olan şeyleri hep erteleyip durduk",
+   "check": false,
+   "blanks": []
+  },
+  {
+   "i": 2,
+   "section": "verse1",
+   "text": "Until the silence between us turned to stone",
+   "target_words": [
+    "silence",
+    "stone"
+   ],
+   "tr": "Aramızdaki sessizlik taşa dönene kadar",
+   "check": false,
+   "blanks": []
+  },
+  {
+   "i": 3,
+   "section": "verse1",
+   "text": "Looking back, I should have called it off sooner",
+   "target_words": [
+    "looking back",
+    "called it off"
+   ],
+   "tr": "Dönüp bakınca, bunu daha önce bitirmeliydim",
+   "check": false,
+   "blanks": []
+  },
+  {
+   "i": 4,
+   "section": "chorus",
+   "text": "Hardly anyone stands up against the tide",
+   "target_words": [
+    "hardly",
+    "tide"
+   ],
+   "tr": "Neredeyse hiç kimse akıntıya karşı durmaz",
+   "check": false,
+   "blanks": []
+  },
+  {
+   "i": 5,
+   "section": "chorus",
+   "text": "Not until the water reaches to their knees",
+   "target_words": [
+    "reaches",
+    "knees"
+   ],
+   "tr": "Su dizlerine ulaşana kadar değil",
+   "check": false,
+   "blanks": []
+  },
+  {
+   "i": 6,
+   "section": "verse2",
+   "text": "Had I listened closely, I would have heard you",
+   "target_words": [
+    "listened",
+    "closely"
+   ],
+   "tr": "Dikkatle dinleseydim, seni duyardım",
+   "check": false,
+   "blanks": []
+  },
+  {
+   "i": 7,
+   "section": "verse2",
+   "text": "Between the lines, the truth was wearing thin",
+   "target_words": [
+    "between the lines",
+    "wearing thin"
+   ],
+   "tr": "Satır aralarında gerçek aşınıyordu",
+   "check": false,
+   "blanks": []
+  },
+  {
+   "i": 8,
+   "section": "chorus",
+   "text": "Hardly anyone stands up against the tide",
+   "target_words": [
+    "hardly",
+    "tide"
+   ],
+   "tr": "Neredeyse hiç kimse akıntıya karşı durmaz",
+   "check": false,
+   "blanks": []
+  }
+ ],
+ "words": [],
+ "game": {
+  "type": "pause_and_choose",
+  "pause_before_word": true
+ },
+ "glossary": {}
+}

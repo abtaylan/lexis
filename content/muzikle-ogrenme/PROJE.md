@@ -85,6 +85,20 @@ Puanlama: doğru cevap XP, seri (streak), günlük görev entegrasyonu; her şar
 - Veri gereksinimi (`lyrics.json`): her satırda `blanks[]` = {word_index, start, end, answer, distractors[3]}. Müzik tam `start` zamanında duraklatılır (`words[]` zaman damgası şart). Boşluk kelimeleri `target_words`'tan seçilir.
 - Çoğu oyun bu akışın varyantı: karaoke (boşluk yok), yazarak doldurma (şık yok), sıralama vb.
 
+
+### 4c-2. Model 2 — "Akışlı" (Behçet'in tarifi, 8 Aralık 2026)
+
+- Şarkı DURMAZ, akmaya devam eder. Boşluk kelimesi söylendiği an o soru için **60 saniye** süre başlar; oyuncu bu sürede 4 şıktan doğrusunu seçer. Süre dolarsa yanlış sayılır (varsayım).
+- **Can sistemi:** yanlış şık (veya süre dolması) = 1 can kaybı. Ücretsiz sürümde günde **5 can**; premium'da **sınırsız**. Canlar bitince oyun biter (günlük yenilenir).
+- **Çarpan kotası:** şarkı boyunca hatasız ilerledikçe kota dolar (sayaç gibi). Hata yapılırsa kota **sıfırlanır**. Şarkı sonunda kota dolu (hiç hata yok) ise puan çarpanla katlanır.
+- **Çarpan seviyeye göre** (öneri tablo; "zor seviyelerde X4, X6, X8, X10" isteğinden): A1–A2 = X2, B1 = X4, B2 = X6, C1 = X8, C2 = X10.
+- Birden fazla soru aynı anda bekleyebilir (şarkı aktıkça sorular birikir); her sorunun 60 sn'si kendi anından başlar.
+- **KARARLAR (Behçet, 8 Aralık 2026):** (1) süre dolması 1 can götürür; (2) kota = "art arda doğru": çarpan yalnız tüm şarkı hatasız bitirilirse uygulanır; (3) can TÜM soru modellerinde geçerli (Model 1 yanlış = −1; eşleştirme yanlış çift = −1; sıralama hatalı kontrol = −1; dinle-yaz %60 altı = −1; karaoke soru içermez); (4) aynı anda birden çok bekleyen soru serbest; (5) çarpanlar X2–X10; sonradan netleşti: çarpan şarkı seviyesine değil OYUN ZORLUĞUNA bağlı (bkz. §4e).
+
+### 4c-3. Prototip (test aşaması)
+
+`prototip/index.html` içinde 6 mod birlikte test edilir: Model 1 durdurmalı, Model 2 akışlı (can + çarpan), karaoke + dokun-çevir, satır sıralama, kelime eşleştirme, dinle-yaz. Test bitince şarkı üretimine ve genel yapıya (DB, backend, mobil/web) geçilir.
+
 ## 4d. Şarkı videosu / akan yazı formatı
 
 İki ayrı çıktı var:
@@ -93,6 +107,29 @@ Puanlama: doğru cevap XP, seri (streak), günlük görev entegrasyonu; her şar
 2. **Sosyal medya klipleri (tanıtım):** aynı `lyrics.json`'dan 9:16 karaoke videosu üretilir (akan satırlar, kelime kelime vurgu, arka plan görseli). Üretim: kod tabanlı (Remotion/HyperFrames benzeri) şablon, `start/end` zamanlarından otomatik; elle video editleme yok. Her şarkıdan 15–30 sn'lik nakarat klibi.
 - Akan yazı için `lyrics.json` gereksinimi: satır + kelime zaman damgası (`words[]`), vurgulanacak hedef kelimeler (`target_words`), çeviri satırı. Mevcut şema bunu karşılıyor; `align.py` doldurur.
 - Görsel stil: Lexo & Lexa karakterli arka planlar (marka tutarlılığı); karakter/IP kullanımı mevcut çizgi film kurallarına uyar.
+
+## 4e. İki bağımsız eksen: şarkı seviyesi × oyun zorluğu (8 Aralık 2026, Behçet'in düzeltmesi)
+- **Şarkı seviyesi (A1–C2):** şarkıdaki kelime/dil bilgisi seviyesi. Sadece içeriği belirler.
+- **Oyun zorluğu (Basic · Normal · Advance · Extreme · Pro):** oyunun ne kadar zor oynandığı. Kullanıcı HER oyunun başlangıç ekranında ikisini ayrı seçer; örn. A1 şarkıda Pro oynayıp tüm sözleri gizleyerek yarışabilir. **Çarpan zorluğa bağlıdır** (şarkı seviyesine değil).
+
+| Zorluk | Çarpan | Model 1–2 boşluk/satır | Şarkı hızı | Çeviri | Karaoke maske | Sıralama | Eşleştirme | Dinle-yaz |
+|---|---|---|---|---|---|---|---|---|
+| Basic | X2 | 1 | 1.0x | var | yok | 4 satır, tam metin | 4 çift | 3 satır, ipucu: ilk harfler, sınırsız dinleme, eşik %50 |
+| Normal | X4 | 2 | 1.0x | var | yok | 5 satır | 5 çift | 3 satır, ipucu: kelime sayısı, eşik %60 |
+| Advance | X6 | 3 | 1.15x | var | %30 gizli | 6 satır | 6 çift | 4 satır, ipucu yok, 3 dinleme, eşik %60 |
+| Extreme | X8 | 4 | 1.3x | yok | %60 gizli | 8 satır, yalnız ilk 2 kelime | 8 çift, 60 sn | 5 satır, 2 dinleme, yavaş yok, eşik %70 |
+| Pro | X10 | 2 soru/satır, **söz yok** | 1.5x | yok | hepsi gizli (dokununca açılır) | 8 satır, yalnız ses (A, B, C…) | 8 çift, 60 sn, kelimeler sesli (🔊) | 6 satır, 1 dinleme, eşik %80 |
+
+- Tüm puanlı modlarda (1,2,4,5,6) hatasız bitiş = çarpan; karaoke soru içermediği için can/çarpan yok. 60 sn kuralı Model 1–2'de tüm zorluklarda geçerli.
+- Can tüm soru modlarında geçerli; süre dolması da can götürür (Model 2, eşleştirme Extreme/Pro).
+- Ek boşlukların çeldiricileri şarkının kendi kelime havuzundan benzer uzunlukta seçilir; ilk boşluk elle kürate edilmiştir (üretimde daha çok kürate boşluk eklenecek).
+- Açık: C2/Pro'da cevaplanan kelime ekranda açılıyor (geri bildirim); tam gizleme istenirse kapatılır.
+
+## 4f. Altyapı (8 Aralık 2026) — kuruldu, canlıya ALINMADI
+- `supabase/migrations/143_lexis_clip.sql`: `clip_songs` (lyrics jsonb, license_status), `clip_plays`, `clip_lives` (günlük can), XP kaynağı `clip_play`, `clip-audio` storage bucket.
+- `backend/app/api/routes/clips.py` (`/api/v1/clips`): `GET /songs`, `GET /songs/{id}`, `GET /lives`, `POST /lives/consume`, `POST /plays`. Çarpan ve XP sunucuda hesaplanır (10 XP/doğru; hatasız + Model 1/2'de seviye çarpanı; aynı şarkı+mod+zorluk için günde İLK oyun XP verir).
+- Kural: `license_status='prototype_noncommercial'` şarkılar yayına (is_published) ALINMAZ; yalnız Suno Pro ile üretilenler `commercial_ok` olur.
+- Sıradaki: mobil ekranlar (geri butonu standardı), tüm dillerde veya "yakında gelecek" gizleme.
 
 ## 5. Teknik taslak
 
