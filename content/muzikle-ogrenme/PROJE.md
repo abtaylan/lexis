@@ -40,6 +40,49 @@
 - Ücretsiz/premium: günlük sınırlı ücretsiz şarkı, premium sınırsız (mevcut abonelik yapısına uyumlu; kesin model sonra).
 - Platform: mobil (Expo) + web.
 
+
+## 4b. Seviye planı: her seviyeden şarkı (8 Aralık 2026)
+
+Her dilde A1→C2 şarkı olacak. Seviye, söz zorluğunu, tempoyu ve türü belirler. Sözler her zaman orijinal, gerçek şarkıya benzemeyen metinler (Suno bunu telif filtresiyle de kontrol ediyor).
+
+| Seviye | Söz içeriği | Dilbilgisi | Tempo / tür | Süre |
+|---|---|---|---|---|
+| A1 | günlük rutin, renkler, aile, yemek; çok tekrar | şimdiki/geniş zaman, "I am/I have" | yavaş-orta, çocuk pop | 1:00–1:30 |
+| A2 | alışveriş, hobi, hafta sonu, geçmiş basit | geçmiş zaman, "going to" | orta, neşeli pop | 1:30–2:00 |
+| B1 | olay anlatımı, plan, deneyim | present perfect, "will", bağlaçlar | orta, pop/folk | 2:00–2:30 |
+| B2 | fikir bildirme, karşılaştırma, hayaller | koşul cümleleri, pasif | orta-hızlı, pop/rock | 2:30–3:00 |
+| C1 | soyut konular, deyimler, phrasal verbs | karmaşık yapılar, devrik cümle | indie/akustik | 3:00 |
+| C2 | nadir kelime, söz oyunu, mecaz | ince anlam farkları, edebi yapı | rap/şiirsel baladlar | 3:00 |
+
+- Hedef: dil başına seviye başına en az 3 şarkı (18 şarkı/dil). MVP: önce A1, A2, B1 (3 dil × 3 seviye × 2-3 şarkı).
+- Hedef kelimeler mevcut Lexis kelime listesinin o seviyesinden seçilir; şarkı sözü bu kelimeleri tekrar edecek şekilde yazılır.
+- Üst seviyelerde (C1–C2) söz kalitesi riski yüksek: anadil kontrolü zorunlu, doğal olmayan söz yayınlanmaz.
+- Telif/lisans notu: Gemini (Lyria) ve Suno ücretsiz çıktıları prototiptir; yayın için Suno Pro (indirilen şarkı) kullanılacak.
+
+## 4c. Clip modunda oyunlar
+
+Bir şarkı oynarken veya bittikten sonra seçilen mod:
+
+1. **Boşluk doldurma** (çekirdek): şarkı çalarken satırdaki eksik kelimeyi seç (kolay) veya yaz (zor). Boşluk sayısı seviyeye göre: A1 satır başına 1, C2 satır başına 3+.
+2. **Karaoke / takip**: akan sözler, şarkıcının söylediği kelime vurgulanır, çeviri aç/kapat.
+3. **Dokun-çevir**: kelimeye dokun → anlam + kelime defterine ekle (SM-2 tekrarına düşer).
+4. **Satır sıralama**: karışık satırları doğru sıraya diz (dinleme + hafıza).
+5. **Kelime eşleştirme**: şarkıdaki hedef kelimeler ↔ anlamlar (kısa mini oyun, şarkı sonrası).
+6. **Dinle-yaz** (B1+): çalan satırı dinleyip yaz (dikte); yazım ve dinleme.
+7. **Söyle / telaffuz** (sonra): mikrofonla söyleme; Telaffuz bölümüyle birleşir.
+8. **Yardımcılar**: yavaşlatma (0.75x), satır tekrarı (loop), çeviri açık/kapalı, ipucu.
+
+Puanlama: doğru cevap XP, seri (streak), günlük görev entegrasyonu; her şarkı sonunda 5 sorulu mini quiz.
+
+## 4d. Şarkı videosu / akan yazı formatı
+
+İki ayrı çıktı var:
+
+1. **Uygulama içi oynatıcı (esas):** video dosyası YOK. Ses (`audio.mp3`) + `lyrics.json` ile uygulama sözleri kendisi çizer: akan satırlar, aktif kelime renk/boyut vurgusu, kelimeye dokunma. Böylece çeviri dili, seviye ve oyun modu anında değişir; her dil için ayrı video üretmek gerekmez.
+2. **Sosyal medya klipleri (tanıtım):** aynı `lyrics.json`'dan 9:16 karaoke videosu üretilir (akan satırlar, kelime kelime vurgu, arka plan görseli). Üretim: kod tabanlı (Remotion/HyperFrames benzeri) şablon, `start/end` zamanlarından otomatik; elle video editleme yok. Her şarkıdan 15–30 sn'lik nakarat klibi.
+- Akan yazı için `lyrics.json` gereksinimi: satır + kelime zaman damgası (`words[]`), vurgulanacak hedef kelimeler (`target_words`), çeviri satırı. Mevcut şema bunu karşılıyor; `align.py` doldurur.
+- Görsel stil: Lexo & Lexa karakterli arka planlar (marka tutarlılığı); karakter/IP kullanımı mevcut çizgi film kurallarına uyar.
+
 ## 5. Teknik taslak
 
 - İçerik üretimi (offline pipeline, repo içinde `content/muzikle-ogrenme/<dil>/<sarki-id>/`):
@@ -90,6 +133,13 @@
 - [ ] Suno'da şarkı üret → indir (kaydı `meta.json`'a yaz) → `audio.mp3` olarak koy.
 - [ ] Whisper ile zaman damgası çıkar → `lyrics.json` doldur.
 - [ ] Anadilinden dinleme kontrolü.
+
+
+## 8d. vidIQ müzik seçeneği (8 Aralık 2026 — fiyat teyit edildi, lisans HÂLÂ doğrulanmadı)
+
+- vidIQ `vidiq_audio_generate`: Lyria 3 Pro = 25 kredi/şarkı (10-180 sn, kendi sözlerimizi alır), MiniMax Music 2.6 = 40 kredi/şarkı. Hesap bakiyesi 8 Aralık'ta 730 kredi (~29 Lyria şarkısı); yenilenen kısım 2 Ocak 2027'de sıfırlanıyor.
+- Lyria çıktıları SynthID filigranlı; Google çıktının sahipliğini üstlenmediğini söylüyor ama bu açık bir ticari lisans değil. vidIQ üzerinden üretilen şarkının ticari/uygulama içi kullanım şartı vidIQ'nun kendi şartlarından ayrıca doğrulanmalı.
+- Karar: lisans netleşmeden vidIQ ile ÜRETİM yapılmaz (kredi harcanmaz). Suno Pro ana plan olarak kalır; vidIQ yalnızca iç prototip/dinleme denemesi için düşünülebilir (yayına girmez).
 
 ## 9. Sonraki adımlar
 
