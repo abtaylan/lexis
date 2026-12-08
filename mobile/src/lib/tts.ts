@@ -1,36 +1,59 @@
-// mobile/src/lib/tts.ts — iOS'ta ilk seslendirmenin başı kesiliyor (ses oturumu "soğuk" başlıyor);
-// ikinci dokunuşta düzgün çıkması bu yüzden. Çözüm: gerçek kelimeden ÖNCE sessiz (volume 0) bir ön ısıtma
-// konuşması yapıp ses oturumunun açılmasını beklemek. Bir süre kullanılmadıysa tekrar ısıtılır.
+// mobile/src/lib/tts.ts — iOS'ta ilk seslendirmenin başı kesiliyordu (Aralık 2026).
+//
+// KÖK NEDEN: AVSpeechSynthesizer uygulamanın ses oturumunu (AVAudioSession) ancak
+// konuşma BAŞLARKEN etkinleştiriyor. Oturum kapalıyken bu etkinleştirme + ses yolunun
+// (hoparlör / Bluetooth) açılması ilk ~200-400 ms'yi yutuyor; konuşma bitince oturum
+// birkaç saniye açık kaldığı için ikinci dokunuş düzgün çıkıyordu. Ses seviyesi 0 olan
+// "ısıtma" konuşması işe yaramadı: iOS sessiz ifadede çıkışı hiç açmıyor.
+//
+// ÇÖZÜM: ekran açılınca oturumu biz açıyoruz ve ekran boyunca açık tutuyoruz:
+//   category = playback (sessiz modda da duyulur), mode = spokenAudio.
+// Bunun için zaten build'de olan expo-speech-recognition yerel modülünün
+// setCategoryIOS / setAudioSessionActiveIOS fonksiyonları kullanılıyor (yeni native yok).
+// Konuşma tanıma oturumu playAndRecord + measurement moduna çeviriyor (ses kısılır);
+// tanıma bitince prepareTtsSession() tekrar çağrılarak çalma moduna dönülür.
 import * as Speech from 'expo-speech';
 import { Platform } from 'react-native';
-
-const IDLE_MS = 6000;     // bu kadar süre sessizlikten sonra oturum tekrar soğur
-const WARM_WAIT_MS = 400; // ısıtma konuşmasının oturumu açması için bekleme
-let lastSpokeAt = 0;
+import { ExpoSpeechRecognitionModule } from 'expo-speech-recognition';
 
 const sleep = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
+let sessionReady = false;
 
-/** Ses oturumunu önceden aç (ekran açılırken çağır). Sessizdir. */
-export async function warmUpTts(language?: string): Promise<void> {
+/** Ses oturumunu çalma için aç ve açık tut. Ekran açılınca ve konuşma tanıma bitince çağır. */
+export async function prepareTtsSession(): Promise<void> {
   if (Platform.OS !== 'ios') return;
   try {
-    Speech.speak('a', { language, volume: 0, rate: 2 });
-    await sleep(WARM_WAIT_MS);
-    lastSpokeAt = Date.now();
-  } catch { /* sessiz */ }
+    ExpoSpeechRecognitionModule.setCategoryIOS({
+      category: 'playback',
+      categoryOptions: ['duckOthers'],
+      mode: 'spokenAudio',
+    });
+    ExpoSpeechRecognitionModule.setAudioSessionActiveIOS(true);
+    // Ses yolunun (özellikle Bluetooth) uyanması için kısa bekleme.
+    await sleep(300);
+    sessionReady = true;
+  } catch {
+    sessionReady = false;
+  }
 }
 
-/** Kelimeyi seslendir. Çalan bir konuşma varsa durdurur; oturum soğuksa önce ısıtır. */
+/** Ekrandan çıkarken oturumu bırak; arka plandaki müzik vb. geri gelsin. */
+export function releaseTtsSession(): void {
+  if (Platform.OS !== 'ios') return;
+  sessionReady = false;
+  try { Speech.stop(); } catch { /* sessiz */ }
+  try { ExpoSpeechRecognitionModule.setAudioSessionActiveIOS(false, { notifyOthersOnDeactivation: true }); } catch { /* sessiz */ }
+}
+
+/** Kelimeyi seslendir. Çalan bir konuşma varsa önce durdurur. */
 export async function speakWord(text: string, language?: string, onError?: () => void): Promise<void> {
   if (!text) return;
   try {
+    if (Platform.OS === 'ios' && !sessionReady) await prepareTtsSession();
     if (await Speech.isSpeakingAsync()) {
       Speech.stop();
-      await sleep(250);
-    } else if (Platform.OS === 'ios' && Date.now() - lastSpokeAt > IDLE_MS) {
-      await warmUpTts(language);
+      await sleep(200);
     }
-    Speech.speak(text, { language, onError });
-    lastSpokeAt = Date.now();
+    Speech.speak(text, { language, onError, useApplicationAudioSession: true });
   } catch { /* sessiz */ }
 }

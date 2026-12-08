@@ -3,7 +3,7 @@
 import React, { useCallback, useEffect, useState } from 'react';
 import { Pressable, Text, View } from 'react-native';
 import * as Speech from 'expo-speech';
-import { speakWord, warmUpTts } from '@/lib/tts';
+import { prepareTtsSession, releaseTtsSession, speakWord } from '@/lib/tts';
 import { useQuery } from '@tanstack/react-query';
 import { Volume2 } from 'lucide-react-native';
 import { useLocale } from '@/i18n';
@@ -29,7 +29,8 @@ export default function ListenScreen() {
 
   const speak = useCallback((text: string) => { void speakWord(text, 'en-US'); }, []);
 
-  useEffect(() => { void warmUpTts('en-US'); }, []);
+  // Ekran açıkken iOS ses oturumunu açık tut: ilk kelimenin başı kesilmesin (bkz. lib/tts.ts).
+  useEffect(() => { void prepareTtsSession(); return () => releaseTtsSession(); }, []);
 
   // Her yeni turda kelimeyi otomatik bir kez seslendir.
   useEffect(() => {
