@@ -138,7 +138,11 @@ export default function TelaffuzScreen() {
       setMessage('');
       startedAt.current = Date.now();
       setStage('playing');
-      if (act !== 'speak_recall') speak(nw.word);
+      // Kart ekrana gelirken ses hemen başlarsa baştaki hece kesiliyor; kısa bir gecikmeyle çal.
+      if (act !== 'speak_recall') {
+        const w = nw.word;
+        setTimeout(() => { if (alive.current) speak(w); }, 700);
+      }
     } catch {
       if (alive.current) setStage('error');
     }
