@@ -2,8 +2,11 @@ import React, { useCallback, useEffect, useState } from 'react';
 import { Alert, Pressable, StyleSheet, Text, View } from 'react-native';
 import { router, useFocusEffect } from 'expo-router';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
-import { BookOpen, Plus, Clock, Play, Zap, Layers, BarChart3, Users, GraduationCap, ChevronRight, CalendarDays, Swords, Trophy, Map, FileBarChart2, MessagesSquare, NotebookPen, ScanText, Lightbulb, Printer, Newspaper, Share2 } from 'lucide-react-native';
+import { BookOpen, Plus, Clock, Play, Zap, Layers, BarChart3, Users, GraduationCap, ChevronRight, CalendarDays, Swords, Trophy, Map, FileBarChart2, MessagesSquare, NotebookPen, ScanText, Lightbulb, Printer, Newspaper, Share2, Music, Award, BookMarked, Gamepad2, Sticker, GraduationCap as GradCap } from 'lucide-react-native';
 import { socialT } from '@/constants/socialLinks';
+import { DashboardMenu, type MenuGroup } from '@/components/DashboardMenu';
+import { clipT } from '@/i18n/clipStrings';
+import { REWARDS_STRINGS } from '@/i18n/rewardsStrings';
 import { useLocale } from '@/i18n';
 import type { Locale } from '@/i18n/locales';
 import { FRIENDS_STRINGS } from '@/i18n/friendsStrings';
@@ -379,20 +382,54 @@ export default function DashboardScreen() {
     })();
   }, []);
 
-  // Hızlı işlemler grid'i — onaylanan tasarım canvas'ındaki (Main.dc.html) 3
-  // sütunlu, ikon-üstte/etiket-altta düzeniyle birebir aynı 6 kısayol.
-  // Mesajlar ve Premium artık ayrı kart kısayolu değil — Mesajlar başlıktaki
-  // (DashboardHeader) simgeden, Premium ise profil sekmesinden erişiliyor.
-  const quickActions: QuickAction[] = [
-    { key: 'addWord', icon: Plus, label: t('addWordBtn'), route: '/(app)/words', bg: 'primarySoft', fg: 'primary' },
-    { key: 'game', icon: Play, label: t('startBtn'), route: '/(app)/game', bg: 'accentSoft', fg: 'accent' },
-    { key: 'quiz', icon: Zap, label: t('quiz'), route: '/(app)/quiz', bg: 'warningSoft', fg: 'warning' },
-    { key: 'flashcards', icon: Layers, label: t('flashcards'), route: '/(app)/flashcards', bg: 'successSoft', fg: 'success' },
-    { key: 'stats', icon: BarChart3, label: t('stats'), route: '/(app)/stats', bg: 'primarySoft', fg: 'primary' },
-    { key: 'friends', icon: Users, label: fs.title, route: '/(app)/friends', bg: 'accentSoft', fg: 'accent' },
-    { key: 'articles', icon: Newspaper, label: locale === 'tr' ? 'Makaleler' : 'Articles', route: '/(app)/articles' as QuickAction['route'], bg: 'primarySoft', fg: 'primary' },
-    { key: 'wordCards', icon: Printer, label: locale === 'tr' ? 'Kelime Kartları' : 'Word Cards', route: '/(app)/word-cards', bg: 'warningSoft', fg: 'warning' },
+  // Gruplu menü (8 Aralık 2026): taç = premium kilitli, ölçer = günlük sınırlı.
+  const tr = locale === 'tr';
+  const L = (trT: string, enT: string) => (tr ? trT : enT);
+  const mk = (key: string, icon: MenuGroup['items'][number]['icon'], label: string, route: string, bg: ColorKey, fg: ColorKey, badge?: 'crown' | 'gauge') =>
+    ({ key, icon, label, route, bg: c[bg] as string, fg: c[fg] as string, badge });
+  const menuGroups: MenuGroup[] = [
+    { key: 'start', title: L('Hızlı başlat', 'Quick start'), mascots: [{ who: 'lexo', pose: 'merhaba' }], items: [
+      mk('addWord', Plus, t('addWordBtn'), '/(app)/words', 'primarySoft', 'primary'),
+      mk('game', Play, t('startBtn'), '/(app)/game', 'accentSoft', 'accent', 'gauge'),
+      mk('quiz', Zap, t('quiz'), '/(app)/quiz', 'warningSoft', 'warning', 'gauge'),
+      mk('flashcards', Layers, t('flashcards'), '/(app)/flashcards', 'successSoft', 'success'),
+    ] },
+    { key: 'learn', title: L('Öğren', 'Learn'), mascots: [{ who: 'lexa', pose: 'dusunuyor' }], items: [
+      mk('articles', Newspaper, L('Makaleler', 'Articles'), '/(app)/articles', 'primarySoft', 'primary', 'crown'),
+      mk('clip', Music, clipT(locale).title, '/(app)/clip', 'accentSoft', 'accent', 'gauge'),
+      mk('notes', NotebookPen, L('Çalışma Notlarım', 'Study Notes'), '/(app)/study-notes', 'accentSoft', 'accent', 'gauge'),
+      mk('scan', ScanText, L('Görsel Tara', 'Scan Image'), '/(app)/image-scan', 'warningSoft', 'warning', 'crown'),
+      mk('roleplay', MessagesSquare, L('Diyalog', 'Roleplay'), '/(app)/roleplay', 'primarySoft', 'primary', 'crown'),
+      mk('wordCards', Printer, L('Kelime Kartları', 'Word Cards'), '/(app)/word-cards', 'warningSoft', 'warning'),
+    ] },
+    { key: 'exam', title: L('Sınava hazırlan', 'Exam prep'), mascots: [{ who: 'lexo', pose: 'bekliyor' }], items: [
+      mk('tactics', Lightbulb, et.examTacticsPageTitle, '/(app)/exam-tactics', 'successSoft', 'success'),
+      mk('examPrep', GradCap, L('Sınav Hazırlık', 'Exam Prep'), '/(app)/exam-prep', 'primarySoft', 'primary'),
+    ] },
+    { key: 'compete', title: L('Yarış ve arkadaşlar', 'Compete & friends'), mascots: [{ who: 'lexa', pose: 'mutlu' }], items: [
+      mk('duels', Swords, ds.title, '/(app)/duels', 'primarySoft', 'primary', 'gauge'),
+      mk('league', Trophy, lgs.title, '/(app)/league', 'warningSoft', 'warning', 'crown'),
+      mk('quests', Map, qs.title, '/(app)/quests', 'accentSoft', 'accent'),
+      mk('friends', Users, fs.title, '/(app)/friends', 'accentSoft', 'accent'),
+    ] },
+    { key: 'progress', title: L('İlerleme', 'Progress'), mascots: [{ who: 'lexo', pose: 'mutlu' }], items: [
+      mk('stats', BarChart3, t('stats'), '/(app)/stats', 'primarySoft', 'primary'),
+      mk('report', FileBarChart2, rs.title, '/(app)/report', 'successSoft', 'success'),
+      mk('rewards', Award, (REWARDS_STRINGS[locale] ?? REWARDS_STRINGS.en ?? REWARDS_STRINGS.tr).title, '/(app)/rewards', 'warningSoft', 'warning'),
+    ] },
+    { key: 'lexolexa', title: 'Lexo & Lexa', mascots: [{ who: 'lexo', pose: 'merhaba' }, { who: 'lexa', pose: 'merhaba' }], items: [
+      mk('hub', LexoTileIcon, cartoonT(locale).tile, '/(app)/lexo-lexa-hub', 'primarySoft', 'primary'),
+      mk('book', BookMarked, L('Dijital Kitap', 'Digital Book'), '/(app)/digital-book', 'accentSoft', 'accent'),
+      mk('lexoGames', Gamepad2, L('Lexo Oyunları', 'Lexo Games'), '/(app)/lexo-games', 'successSoft', 'success'),
+      mk('stickers', Sticker, L('Çıkartmalar', 'Stickers'), '/(app)/lexo-stickers', 'warningSoft', 'warning'),
+    ] },
   ];
+  const menuSocial = {
+    title: socialT(locale).title,
+    all: L('Tümü', 'All'),
+    legendCrown: L('Premium özellik', 'Premium feature'),
+    legendGauge: L('Günlük sınırlı', 'Daily limit'),
+  };
 
   const greetingText = t(greetingKeyForHour(new Date().getHours()));
 
@@ -585,100 +622,7 @@ export default function DashboardScreen() {
           </Pressable>
         )}
 
-        <View>
-          <Text style={[styles.sectionLabel, { color: c.textMuted }]}>{t('quickActions')}</Text>
-          <View style={styles.actionsGrid}>
-            {quickActions.map((a) => (
-              <ActionTile
-                key={a.key}
-                icon={a.icon}
-                label={a.label}
-                onPress={() => router.push(a.route)}
-                bg={c[a.bg]}
-                fg={c[a.fg]}
-              />
-            ))}
-          </View>
-        </View>
-
-        {/* Sıralama (leaderboard) artık burada değil, kendi alt-sekmesinde
-            (bkz. (app)/leaderboard.tsx, (app)/_layout.tsx) — 31 Ağustos 2026
-            kullanıcı talebi. Burada açılan boşluk V2 §6.3 Faz 3'e (10 Eylül
-            2026): Düello/Lig/Görev Haritası kısayolları — friends.tsx'teki
-            gibi kendi alt-sekmeleri yok, buradan açılıyorlar. */}
-        <View>
-          <Text style={[styles.sectionLabel, { color: c.textMuted }]}>{mt('phase3SectionLabel')}</Text>
-          <View style={styles.actionsGrid}>
-            <ActionTile icon={Swords} label={ds.title} onPress={() => router.push('/(app)/duels')} bg={c.primarySoft} fg={c.primary} />
-            <ActionTile icon={Trophy} label={lgs.title} onPress={() => router.push('/(app)/league')} bg={c.warningSoft} fg={c.warning} />
-            <ActionTile icon={Map} label={qs.title} onPress={() => router.push('/(app)/quests')} bg={c.accentSoft} fg={c.accent} />
-            <ActionTile icon={FileBarChart2} label={rs.title} onPress={() => router.push('/(app)/report')} bg={c.successSoft} fg={c.success} />
-            {/* Roleplay/diyalog botu (24 Eylül 2026, Madde 2 -- ikinci
-                seçim) -- diğerleriyle AYNI kısayol grid'i. */}
-            <ActionTile
-              icon={MessagesSquare}
-              label={locale === 'tr' ? 'Diyalog' : 'Roleplay'}
-              onPress={() => router.push('/(app)/roleplay')}
-              bg={c.primarySoft}
-              fg={c.primary}
-            />
-            {/* "Çalışma Notlarım" (16 Ekim 2026 kullanıcı isteği: "Çalışma
-                notlarım bölümü mobile gelmeli, Sosyal rekabet bölümüne
-                ekleyelim") — Diyalog ile AYNI desen: kendi sekmesi yok,
-                buradan açılıyor (bkz. study-notes.tsx, _layout.tsx). */}
-            <ActionTile
-              icon={NotebookPen}
-              label={locale === 'tr' ? 'Çalışma Notlarım' : 'Study Notes'}
-              onPress={() => router.push('/(app)/study-notes')}
-              bg={c.accentSoft}
-              fg={c.accent}
-            />
-            {/* "Görsel Tara" — premium özellik (10 Kasım 2026 kullanıcı
-                isteği, Behçet): bir görseldeki metni okur, çevirir, kelime
-                listesi çıkarır. Çalışma Notlarım ile AYNI desen: kendi
-                sekmesi yok, buradan açılıyor (bkz. image-scan.tsx). Premium
-                kilidi ekranın kendisinde (is_premium=false ise upsell kartı
-                gösteriliyor) — tile'ın kendisi her zaman görünür. */}
-            <ActionTile
-              icon={ScanText}
-              label={locale === 'tr' ? 'Görsel Tara' : 'Scan Image'}
-              onPress={() => router.push('/(app)/image-scan')}
-              bg={c.warningSoft}
-              fg={c.warning}
-            />
-            {/* "Sınav Taktikleri" (2 Aralık 2026 kullanıcı isteği): alt sekme
-                çubuğundaki 7. (kırık ikonlu) sekme kaldırıldı, bölüm artık
-                Görsel Tara'nın yanındaki bu kutucuktan açılıyor. */}
-            <ActionTile
-              icon={Lightbulb}
-              label={et.examTacticsPageTitle}
-              onPress={() => router.push('/(app)/exam-tactics')}
-              bg={c.successSoft}
-              fg={c.success}
-            />
-            {/* "Lexo & Lexa" çizgi film bölümü (3 Aralık 2026): bölüm listesi,
-                bölüm kelimeleri + listeme ekle, mini quiz (bkz. lexo-lexa.tsx). */}
-            <ActionTile
-              icon={LexoTileIcon}
-              label={cartoonT(locale).tile}
-              onPress={() => router.push('/(app)/lexo-lexa-hub')}
-              bg={c.primarySoft}
-              fg={c.primary}
-            />
-            {/* "Sosyal Medya" (8 Aralık 2026): hesap ikonu + adı kutuları (bkz. social.tsx). */}
-            <ActionTile
-              icon={Share2}
-              label={socialT(locale).title}
-              onPress={() => router.push('/(app)/social')}
-              bg={c.warningSoft}
-              fg={c.warning}
-            />
-            {/* "Çengel Bulmaca" dashboard kısayolu 20 Kasım 2026'da
-                kaldırıldı (kullanıcı isteği): ayrı bir özellikmiş gibi
-                burada durmamalı, sadece Oyunlar sekmesindeki 11. mod
-                olarak kalmalı (bkz. game.tsx). */}
-          </View>
-        </View>
+        <DashboardMenu groups={menuGroups} social={menuSocial} />
 
         <AdBanner style={{ marginTop: spacing.sm }} />
       </View>

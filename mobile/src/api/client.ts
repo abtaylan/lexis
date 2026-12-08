@@ -14,7 +14,7 @@
 //    refresh_token zaten saklanıyordu ama hiçbir yerde kullanılmıyordu.
 import axios from 'axios';
 import Constants from 'expo-constants';
-import { Platform } from 'react-native';
+import { DeviceEventEmitter, Platform } from 'react-native';
 import { secureStorage } from '@/utils/storage';
 
 // admin panelde "kayit platformu" + kullanici bazli giris istatistikleri
@@ -159,6 +159,13 @@ api.interceptors.response.use(
       await secureStorage.removeItem(TOKEN_KEY);
       await secureStorage.removeItem(REFRESH_TOKEN_KEY);
       unauthorizedHandler?.();
+    }
+    // Premium kilidi / kota dolu: tek noktadan modal göster (components/PremiumLimitModal.tsx).
+    // Ekranlar detail'i metin sanıp basabildiği için nesne metne çevrilir.
+    const pd = error.response?.data?.detail;
+    if (error.response?.status === 403 && pd && typeof pd === 'object' && (pd.code === 'premium_required' || pd.code === 'quota_exceeded')) {
+      DeviceEventEmitter.emit('lexis:premium-limit', pd);
+      error.response.data.detail = pd.code === 'quota_exceeded' ? 'Günlük kullanım hakkın doldu.' : 'Bu özellik için üyelik seviyen yeterli değil.';
     }
     return Promise.reject(error);
   }

@@ -55,6 +55,7 @@ from app.api.routes.grammar import _topic_number_map
 from app.api.routes.schedule import _get_learning_lang, _roadmap_slot_content
 from app.core.auth import get_current_user
 from app.core.database import supabase_admin
+from app.services import entitlements as ent
 
 router = APIRouter()
 
@@ -332,6 +333,15 @@ async def upsert_study_note(data: StudyNoteUpsert, current_user=Depends(get_curr
         "content": data.content,
         "updated_at": datetime.now(UTC).isoformat(),
     }
+    # Ücretsiz/Bronz/Gümüş için toplam not sınırı (yeni not eklenirken; var olan not güncellenirken sayılmaz).
+    exists = (
+        supabase_admin.table("study_notes").select("user_id", count="exact")
+        .eq("user_id", current_user.id).eq("date", data.date).eq("source", data.source).eq("topic_slug", data.topic_slug)
+        .execute()
+    )
+    if not (exists.count or 0):
+        total = supabase_admin.table("study_notes").select("user_id", count="exact").eq("user_id", current_user.id).execute()
+        ent.require_total(current_user.id, "study_notes", total.count or 0)
     try:
         result = (
             supabase_admin.table("study_notes")

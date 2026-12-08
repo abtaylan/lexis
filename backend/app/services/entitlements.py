@@ -137,3 +137,18 @@ def quota_snapshot(user_id: str) -> dict:
         else:
             out[name] = {"limit": None if tier == "gold" else f["limit"] * (QUOTA_MULT[tier] or 1)}
     return {"tier": tier, "features": out}
+
+
+def require_total(user_id: str, feature: str, current_count: int) -> None:
+    """Toplam sayı sınırı (kind='total', ör. çalışma notu): mevcut sayı sınıra ulaştıysa 403 quota_exceeded."""
+    f = FEATURES[feature]
+    tier = get_tier(user_id)
+    mult = QUOTA_MULT[tier]
+    if mult is None:
+        return
+    limit = f["limit"] * mult
+    if current_count >= limit:
+        raise HTTPException(
+            status_code=403,
+            detail={"code": "quota_exceeded", "feature": feature, "tier": tier, "limit": limit, "used": current_count, "period": "total"},
+        )

@@ -16,6 +16,7 @@ export interface User {
   created_at: string;
   is_premium?: boolean;
   premium_until?: string;
+  premium_tier?: 'bronze' | 'silver' | 'gold' | null;
   // Referans/Davet Programı (V2 öncelik #8) — trigger'da otomatik atanır,
   // bkz. supabase/migrations/069_referral_program.sql.
   referral_code?: string;

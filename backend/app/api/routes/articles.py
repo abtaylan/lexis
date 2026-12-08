@@ -17,6 +17,7 @@ from pydantic import BaseModel, Field
 
 from app.core.auth import get_current_admin, get_current_admin_full, get_current_user
 from app.core.database import supabase_admin
+from app.services import entitlements as ent
 from app.services.xp_service import award_xp
 
 router = APIRouter()
@@ -126,10 +127,21 @@ async def public_article(slug: str, level: str = Query("A2"), lang: str = Query(
     return _shape(res.data[0], lang, _norm_level(level), "tr", lines_limit=PUBLIC_LINES) | {"public": True}
 
 
+
+def _gate_level(user_id: str, requested: str | None, my_level: str) -> None:
+    """Kendi seviyesi dışındaki seviyeyi okumak Bronz+ özelliğidir."""
+    if requested and _norm_level(requested) != my_level:
+        ent.require_feature(user_id, "article_levels")
+
+
+def _is_free(user_id: str) -> bool:
+    return ent.get_tier(user_id) is None
+
 # ---------------------------------------------------------------- kullanici
 @router.get("/current")
 async def current_article(level: str | None = Query(None), current_user=Depends(get_current_user)):
     ctx = _user_ctx(current_user.id)
+    _gate_level(current_user.id, level, ctx["level"])
     res = _published().limit(1).execute()
     if not res.data:
         return {"available": False, "my_level": ctx["level"]}
@@ -164,6 +176,9 @@ async def archive(
         query = query.lte("publish_date", str(date_to))
     if topic and topic != "Hepsi":
         query = query.eq("topic", topic)
+    if _is_free(current_user.id):
+        from datetime import timedelta
+        query = query.gte("publish_date", str(_today() - timedelta(weeks=ent.ARTICLE_FREE_ARCHIVE_WEEKS)))
     rows = query.execute().data or []
     reads = {
         r["article_id"]
@@ -190,6 +205,11 @@ async def get_article(slug: str, level: str | None = Query(None), current_user=D
     if not res.data:
         raise HTTPException(404, "Makale bulunamadi")
     art = res.data[0]
+    _gate_level(current_user.id, level, ctx["level"])
+    if _is_free(current_user.id):
+        from datetime import timedelta
+        if date.fromisoformat(str(art["publish_date"])[:10]) < _today() - timedelta(weeks=ent.ARTICLE_FREE_ARCHIVE_WEEKS):
+            ent.require_feature(current_user.id, "article_levels")  # tam arşiv Bronz+
     lv = _norm_level(level) if level else ctx["level"]
     read = (
         supabase_admin.table("weekly_article_reads").select("quiz_score").eq("user_id", current_user.id).eq("article_id", art["id"]).execute()

@@ -88,6 +88,29 @@ async def get_plans():
     return PLANS
 
 
+
+def _grant_store_premium(user_id: str, period_end) -> None:
+    """Mağaza/iyzico aboneliği Altın verir. Mevcut premium_until daha ileriyse (ör. hediye yıl)
+    ÜZERİNE YAZILMAZ: bitiş tarihi iki tarihin geç olanıdır."""
+    cur = supabase_admin.table("profiles").select("premium_until, premium_source").eq("id", user_id).single().execute().data or {}
+    new_until = period_end
+    keep_source = None
+    old = cur.get("premium_until")
+    if old:
+        try:
+            old_dt = datetime.fromisoformat(str(old).replace("Z", "+00:00"))
+            if period_end is None or old_dt > period_end:
+                new_until = old_dt
+                keep_source = cur.get("premium_source")
+        except ValueError:
+            pass
+    supabase_admin.table("profiles").update({
+        "is_premium": True,
+        "premium_tier": "gold",
+        "premium_source": keep_source or "store",
+        "premium_until": new_until.isoformat() if new_until else None,
+    }).eq("id", user_id).execute()
+
 @router.get("/me", response_model=SubscriptionStatus)
 async def get_my_subscription(current_user=Depends(get_current_user)):
     profile = (
@@ -238,10 +261,7 @@ async def checkout_callback(request: Request, sub_id: str):
             "current_period_end": period_end.isoformat(),
         }).eq("id", sub_id).execute()
 
-        supabase_admin.table("profiles").update({
-            "is_premium": True,
-            "premium_until": period_end.isoformat(),
-        }).eq("id", sub_row["user_id"]).execute()
+        _grant_store_premium(sub_row["user_id"], period_end)
 
         return RedirectResponse(frontend_ok_url)
 
@@ -282,9 +302,7 @@ async def iyzico_webhook(request: Request):
         supabase_admin.table("subscriptions").update({
             "status": "active", "current_period_end": period_end.isoformat(),
         }).eq("id", sub_row["id"]).execute()
-        supabase_admin.table("profiles").update({
-            "is_premium": True, "premium_until": period_end.isoformat(),
-        }).eq("id", sub_row["user_id"]).execute()
+        _grant_store_premium(sub_row["user_id"], period_end)
 
     return {"status": "ok"}
 
@@ -401,10 +419,7 @@ async def verify_purchase(req: VerifyPurchaseRequest, current_user=Depends(get_c
     else:
         supabase_admin.table("subscriptions").insert(row_data).execute()
 
-    supabase_admin.table("profiles").update({
-        "is_premium": True,
-        "premium_until": period_end.isoformat() if period_end else None,
-    }).eq("id", current_user.id).execute()
+    _grant_store_premium(current_user.id, period_end)
 
     return VerifyPurchaseResponse(
         is_premium=True,

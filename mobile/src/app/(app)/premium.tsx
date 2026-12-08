@@ -12,6 +12,8 @@ import { ScreenContainer } from '@/components/ui/ScreenContainer';
 import { ScreenNavBar } from '@/components/ui/ScreenNavBar';
 import { Card } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
+import { BackBar } from '@/components/lexo/BackBar';
+import { PremiumProgramSection } from '@/components/premium/PremiumProgramSection';
 
 // ── Premium — web'deki app/(app)/premium/page.tsx'in mobil karşılığı.
 // KULLANICI KARARI (bkz. backlog Bölüm 1/2): web'de iyzico kalıyor, mobilde
@@ -253,6 +255,9 @@ export default function PremiumScreen() {
           </Card>
         </>
       )}
+
+      <PremiumProgramSection />
+      <BackBar fallback="/(app)/profile" />
     </ScreenContainer>
   );
 }
