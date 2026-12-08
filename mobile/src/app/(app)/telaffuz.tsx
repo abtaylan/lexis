@@ -87,10 +87,14 @@ export default function TelaffuzScreen() {
     }
   }, []);
 
-  const speak = useCallback((text: string) => {
+  const speak = useCallback(async (text: string) => {
     if (!text) return;
     try {
-      Speech.stop();
+      // iOS: stop() hemen ardindan speak() ilk heceyi yutuyor; yalnizca konusuyorsa durdur ve kisa bekle.
+      if (await Speech.isSpeakingAsync()) {
+        Speech.stop();
+        await new Promise<void>((r) => setTimeout(r, 250));
+      }
       Speech.speak(text, { language: ttsLocale, onError: () => { try { Speech.speak(text); } catch { /* sessiz */ } } });
     } catch { /* sessiz */ }
   }, [ttsLocale]);

@@ -26,9 +26,16 @@ export default function ListenScreen() {
   const cur = rounds[idx];
   const over = rounds.length > 0 && idx >= rounds.length;
 
-  const speak = useCallback((text: string) => {
+  const speak = useCallback(async (text: string) => {
     if (!text) return;
-    try { Speech.stop(); Speech.speak(text, { language: 'en-US' }); } catch { /* sessiz */ }
+    try {
+      // iOS: stop() hemen ardindan speak() ilk heceyi yutuyor; yalnizca konusuyorsa durdur ve kisa bekle.
+      if (await Speech.isSpeakingAsync()) {
+        Speech.stop();
+        await new Promise<void>((r) => setTimeout(r, 250));
+      }
+      Speech.speak(text, { language: 'en-US' });
+    } catch { /* sessiz */ }
   }, []);
 
   // Her yeni turda kelimeyi otomatik bir kez seslendir.
