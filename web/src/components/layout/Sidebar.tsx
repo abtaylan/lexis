@@ -8,7 +8,7 @@ import {
   LayoutDashboard, BookOpen, Layers, HelpCircle, Gamepad2,
   CalendarDays, ShieldCheck, LogOut, User, BarChart3, Crown,
   Menu, X, Users, GraduationCap, Swords, Trophy, Map, Award, FileBarChart2,
-  Building2, MessagesSquare, Route, NotebookPen, ScanText, ChevronDown, Printer, Clapperboard, BookMarked, Sparkles,
+  Building2, MessagesSquare, Route, NotebookPen, ScanText, ChevronDown, Printer, Clapperboard, BookMarked, Sparkles, Newspaper,
 } from 'lucide-react';
 import { useAuth } from '@/store/auth';
 import { organizationsApi } from '@/lib/api';
@@ -305,7 +305,7 @@ const ACCOUNT_GROUP_LABEL: Record<Locale, string> = {
 // seviyesinde tutulup pathname değişince hangi grubun otomatik açılacağını
 // bulmak için kullanılıyor (bkz. aşağıdaki openGroup state'i).
 const NAV_GROUP_HREFS: Record<string, string[]> = {
-  learn: ['/words', '/word-cards', '/flashcards', '/quiz', '/game', '/image-scan', '/roleplay'],
+  learn: ['/words', '/word-cards', '/flashcards', '/quiz', '/game', '/image-scan', '/roleplay', '/articles'],
   exam: ['/exam-prep', '/roadmap', '/study-notes', '/schedule'],
   social: ['/duels', '/league', '/quests', '/friends'],
   lexo: ['/lexo-lexa', '/digital-book', '/lexo-games', '/stickers'],
@@ -366,6 +366,8 @@ export function Sidebar() {
         { href: '/game', label: GAME_LABEL[locale], icon: Gamepad2 },
         { href: '/image-scan', label: IMAGE_SCAN_LABEL[locale], icon: ScanText },
         { href: '/roleplay', label: ROLEPLAY_LABEL[locale], icon: MessagesSquare },
+        // Haftalık Makale (Aralık 2026) — şimdilik TR + EN etiket; diğer dillerde sayfa "yakında" gösterir.
+        { href: '/articles', label: locale === 'tr' ? 'Makaleler' : 'Articles', icon: Newspaper },
       ],
     },
     {

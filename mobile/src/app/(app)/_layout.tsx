@@ -226,6 +226,7 @@ export default function AppTabsLayout() {
           düzeltmesinin AYNI uyarısı geçerli -- burada listelenmezse Expo
           Router sekme çubuğuna varsayılan ikonlu, istenmeyen bir sekme ekler. */}
       <Tabs.Screen name="crossword" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="clip" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="crossword-puzzle" options={{ href: null, headerShown: false }} />
       {/* "Sınav Taktikleri" (2 Aralık 2026): exam-tactics.tsx listelenmediği için
           Expo Router alt çubuğa varsayılan (kırık ikonlu) 7. bir sekme ekliyordu.
@@ -237,6 +238,8 @@ export default function AppTabsLayout() {
       <Tabs.Screen name="digital-book" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="digital-book-reader" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="word-cards" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="articles" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="articles-archive" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="lexo-games" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="lexo-roadmap" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="lexo-stickers" options={{ href: null, headerShown: false }} />
