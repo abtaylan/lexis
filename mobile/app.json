@@ -2,7 +2,7 @@
   "expo": {
     "name": "Lexis",
     "slug": "lexis",
-    "version": "1.0.10",
+    "version": "1.1.0",
     "orientation": "portrait",
     "icon": "./assets/app-icon.png",
     "scheme": "lexis",
@@ -82,6 +82,13 @@
         {
           "photosPermission": "Çalışma notlarına görsel eklemek için fotoğraflarına erişim izni gerekiyor.",
           "cameraPermission": "Görsel Tara özelliğiyle bir metni fotoğraflayıp çevirmek için kameraya erişim izni gerekiyor."
+        }
+      ],
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Telaffuz etkinliklerinde söylediğin kelimeyi değerlendirmek için mikrofona erişim izni gerekiyor. Ses cihazından çıkmaz ve kaydedilmez.",
+          "speechRecognitionPermission": "Telaffuz etkinliklerinde söylediğin kelimeyi yazıya çevirmek için konuşma tanıma izni gerekiyor. Tanıma cihaz üzerinde yapılır."
         }
       ],
       "./plugins/withStripAudioBackgroundMode.js"

@@ -15,7 +15,7 @@ Girdi JSON: {"lang":"es","part":"s01-k1","chapters":[{"season":1,"episode":1,"ti
 Cikti zaman cizelgesi: kind=chapter (baslik karti, >=3 sn) | sentence (c=bolum indeksi, p, s). Bolumler arasi 1.5 sn sessizlik.
 Okunus sozlugu (diller.js 'say'): Lexo/Lexa SESTE fonetik yazilir; ekranda orijinal ad kalir.
 """
-import asyncio, json, pathlib, re, shutil, subprocess, sys, tempfile
+import hashlib, asyncio, json, pathlib, re, shutil, subprocess, sys, tempfile
 
 HERE = pathlib.Path(__file__).resolve().parent
 RATE = "-8%"
@@ -61,16 +61,31 @@ def say(text, cfg):
         if ph != name: text = re.sub(rf"(?<![\w]){re.escape(name)}(?![\w])", ph, text)
     return text
 
+ALT_VOICE = {'ru-RU-SvetlanaNeural': 'ru-RU-DariyaNeural'}
+
+def key(txt, dry):
+    return hashlib.md5((("dry:" if dry else "") + txt).encode()).hexdigest()[:8]
+
 async def tts(text, path, voice, dry):
     if dry:
         run("ffmpeg", "-y", "-f", "lavfi", "-i", f"sine=frequency=330:duration={max(0.8, len(text)/14):.2f}", "-ar", str(SR), "-ac", "1", "-c:a", "libmp3lame", "-b:a", BR, str(path)); return
     import edge_tts
-    for attempt in range(4):
+    # 6 deneme, artan bekleme; 3. denemeden sonra metin sadelestirilir (tirnak/ozel isaretler) — servis bazen belirli metinde sessizce kapatiyor
+    def simple(x): return re.sub(r'\s+', ' ', re.sub(r'["\u201c\u201d\u201e\u00ab\u00bb\u300c\u300d\u300e\u300f]', '', x)).strip()
+    def variants(x):
+        s1 = simple(x)
+        s2 = re.sub(r'(?<=\w)[-\u2010\u2011\u2013](?=\w)', ' ', s1)          # kelime ici tire -> bosluk
+        s3 = re.sub(r'[?!\u2026]+$', '.', s2)                                  # sondaki ?/!/... -> nokta
+        return [x, x, x, s1, s2, s3, s1, s1, s3, s3]
+    vs = variants(text)
+    for attempt in range(10):
         try:
-            await edge_tts.Communicate(text, voice, rate=RATE).save(str(path)); return
-        except Exception:
-            if attempt == 3: raise
-            await asyncio.sleep(2 * (attempt + 1))
+            await edge_tts.Communicate(vs[attempt], voice, rate=RATE).save(str(path))
+            if attempt >= 3: print(f"  not: {attempt+1}. denemede sadelestirilmis metinle uretildi: {vs[attempt]!r}")
+            return
+        except Exception as e:
+            if attempt == 9: raise RuntimeError(f"edge-tts basarisiz ({voice}): {text[:80]!r} -> {type(e).__name__}") from e
+            w = min(15 * (attempt + 1), 90); print(f"  bekleniyor {w} sn (deneme {attempt+1}/10): {text[:50]!r}"); await asyncio.sleep(w)
 
 async def list_voices(D, only):
     import edge_tts
@@ -96,7 +111,7 @@ async def make_part(src, dry):
     lang, part = data["lang"], data["part"]; cfg = D["DILLER"][lang]; voice = cfg["voice"]
     outdir = HERE.parent / "ses" / lang; outdir.mkdir(parents=True, exist_ok=True)
     final = outdir / f"{part}.mp3"
-    tmp = pathlib.Path(tempfile.mkdtemp(prefix=part)); pieces, timeline, t = [], [], 0.0
+    tmp = outdir / f"_tmp_{part}"; tmp.mkdir(exist_ok=True); pieces, timeline, t = [], [], 0.0
     def add(path):
         nonlocal t
         d = dur(path); pieces.append(path); t += d; return d
@@ -105,7 +120,9 @@ async def make_part(src, dry):
         if ci:
             g = tmp / f"gc{ci}.mp3"; silence(g, GAP_CHAPTER); add(g)
         start = t
-        p = tmp / f"t{ci}.mp3"; await tts(say(ch.get("spoken_title", ch["title"]), cfg), p, voice, dry); add(p)
+        txt = say(ch.get("spoken_title", ch["title"]), cfg); p = tmp / f"t{ci}_{key(txt, dry)}.mp3"
+        if not (p.exists() and p.stat().st_size > 0): await tts(txt, p, voice, dry)
+        add(p)
         if t - start < CARD_MIN:
             g = tmp / f"gt{ci}.mp3"; silence(g, CARD_MIN - (t - start)); add(g)
         timeline.append(dict(kind="chapter", c=ci, season=ch["season"], episode=ch["episode"], start=round(start, 3), end=round(t, 3)))
@@ -113,7 +130,8 @@ async def make_part(src, dry):
         for pi, par in enumerate(ch["paragraphs"]):
             for si, s in enumerate(par):
                 n += 1
-                p = tmp / f"s{n:04d}.mp3"; await tts(say(s["text"], cfg), p, voice, dry)
+                txt = say(s["text"], cfg); p = tmp / f"s{n:04d}_{key(txt, dry)}.mp3"
+                if not (p.exists() and p.stat().st_size > 0): await tts(txt, p, voice, dry)
                 st = t; add(p)
                 timeline.append(dict(kind="sentence", c=ci, p=pi, s=si, start=round(st, 3), end=round(t, 3)))
                 g = tmp / f"g{n:04d}.mp3"; silence(g, GAP_PAR if si == len(par) - 1 else GAP_SENT); add(g)

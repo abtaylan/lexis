@@ -677,7 +677,10 @@ export type GameMode =
   // Lingo (26 Kasım 2026, Behçet'in kullanıcı isteği) -- TRT1 "Lingo
   // Türkiye" uyarlaması: tam kelime tahmini + Wordle tarzı geri bildirim
   // + kilitli harf mekaniği (bkz. backend games.py docstring'i).
-  | 'lingo';
+  | 'lingo'
+  // Telaffuz (Aralık 2026) -- cihaz içi konuşma tanıma; bkz. docs/telaffuz-plani.md.
+  | 'speaking'
+  | 'speak_recall';
 export type PoolSource = 'own' | 'general';
 export type Direction = 'word_to_meaning' | 'meaning_to_word' | 'definition_to_word';
 

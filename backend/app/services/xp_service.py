@@ -34,6 +34,10 @@ XPSourceType = Literal[
     "game_matching",
     "game_listening",
     "game_sprint",
+    # Telaffuz modlari (Aralik 2026) -- games.py dinamik f"game_{mode}"
+    # deseniyle uretilir, bkz. 142_speaking_game_modes.sql.
+    "game_speaking",
+    "game_speak_recall",
     # "Cümle Kurma" (24 Eylül 2026, Madde 2 — üçüncü seçim) — games.py'nin
     # dinamik f"game_{session['mode']}" deseniyle (submit_attempt) otomatik
     # üretilir, diğer oyun modlarıyla AYNI şekilde.
@@ -159,6 +163,10 @@ XP_AMOUNTS: dict[str, int] = {
     "game_typing": 8,
     "game_matching": 6,
     "game_listening": 8,
+    # Telaffuz: dinleyip TEKRAR etmek (uretim, listening'den bir tik ustte);
+    # anlamdan hedef kelimeyi SOYLEMEK (hatirlama + uretim, en zoru).
+    "game_speaking": 10,
+    "game_speak_recall": 12,
     "game_sprint": 4,
     # Cümle Kurma — game_typing (8) ile aynı büyüklükte: tek kelimelik
     # modlardan (multiple_choice/matching/sprint) daha fazla dil üretimi/

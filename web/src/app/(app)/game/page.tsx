@@ -26,6 +26,7 @@ import {
   Scale,
   Link2,
   Grid3x3,
+  AudioLines,
 } from 'lucide-react';
 import {
   gamesApi,
@@ -1791,6 +1792,12 @@ type MatchingItem = {
 
 type Stage = 'mode' | 'direction' | 'fillvariant' | 'setup' | 'loading' | 'playing' | 'error' | 'done';
 
+// Telaffuz kartı etiketi (Aralık 2026) -- 13 dillik gameStrings'e dokunmadan tek yerde tutulur
+// (mobile/src/app/(app)/game.tsx'teki TELAFFUZ_LABEL ile AYNI).
+const TELAFFUZ_LABEL: Record<string, string> = {
+  tr: "Haydi Konuşalım", en: "Let's Talk", es: "Hablemos", fr: "Parlons !", de: "Lass uns sprechen", it: "Parliamo!", pt: "Vamos falar", nl: "Laten we praten", ru: "Давай поговорим", ja: "話してみよう", ko: "같이 말해요", zh: "开口说", ar: "هيا نتحدث",
+};
+
 export default function GamePage() {
   const { locale } = useLocale();
   const t = STRINGS[locale];
@@ -3032,6 +3039,19 @@ export default function GamePage() {
               <div>
                 <p className="text-sm font-semibold text-gray-800 dark:text-slate-200">{t.modeCrosswordLabel}</p>
                 <p className="text-xs text-gray-500 dark:text-slate-400 mt-0.5">{t.modeCrosswordDesc}</p>
+              </div>
+            </button>
+            {/* "Telaffuz" (Aralık 2026) -- Çengel Bulmaca gibi kendi sayfasına (/telaffuz) yönlendirir:
+                dinle-seç, dinle-söyle, gör-söyle; bkz. docs/telaffuz-plani.md. */}
+            <button
+              onClick={() => router.push('/telaffuz')}
+              className="w-full flex items-center gap-3 text-left border-2 border-gray-200 dark:border-slate-700 hover:border-[#378ADD] hover:bg-[#E6F1FB] rounded-xl px-4 py-3.5 transition-all"
+            >
+              <div className="w-9 h-9 shrink-0 rounded-lg bg-[#E6F1FB] flex items-center justify-center">
+                <AudioLines className="w-4 h-4 text-[#378ADD]" />
+              </div>
+              <div>
+                <p className="text-sm font-semibold text-gray-800 dark:text-slate-200">{TELAFFUZ_LABEL[locale] ?? TELAFFUZ_LABEL.en}</p>
               </div>
             </button>
           </div>

@@ -1,0 +1,57 @@
+# EAS Build arşivi (Aralık 2026): depo kökü yüklendiği için 12 GB'a çıkıyordu (sınır 2 GB).
+# .easignore VARSA EAS .gitignore'u KULLANMAZ; bu yüzden gizli/geçici dosyalar burada da açıkça dışlanır.
+# Mobil derleme yalnızca /mobile klasörüne ihtiyaç duyar; diğer her şey dışarıda.
+
+# Mobil dışındaki projeler ve içerikler
+/backend/
+/web/
+/landing/
+/content/
+/docs/
+/supabase/
+/.appstore_tmp/
+/.github/
+/.claude/
+/Claude outputs/
+/LEXIS_XP_YENI_KURALLAR.md
+/README.md
+
+# Bağımlılıklar ve üretilen dosyalar
+node_modules/
+.expo/
+dist/
+web-build/
+mobile/web-export/
+expo-env.d.ts
+.kotlin/
+*.tsbuildinfo
+/mobile/ios/
+/mobile/android/
+
+# Python / sanal ortam (varsa)
+.venv/
+venv/
+__pycache__/
+
+# Gizli anahtarlar ve yerel ortam dosyaları (yüklenmez; EAS ortam değişkenleri kullanılır)
+.env
+.env*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.pem
+
+# Geçici / büyük medya
+_to_delete/
+*.mp4
+*.mov
+*.zip
+*.tgz
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

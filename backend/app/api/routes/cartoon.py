@@ -199,9 +199,8 @@ async def game_story(current_user=Depends(get_current_user)):
 
 @router.get("/game/listen")
 async def game_listen(count: int = 6, current_user=Depends(get_current_user)):
-    """Dinle ve Bul — ALTYAPI (Telaffuz/ses bölümü gelince açılacak).
-    Şimdilik `audio_url` her zaman null; istemci `tts_text` ile cihaz TTS'i
-    kullanabilir ya da ses dosyaları eklenince `audio_url` doldurulur."""
+    """Dinle ve Bul (7 Aralık 2026'da açıldı). `audio_url` şimdilik null; istemci
+    `tts_text` ile cihaz TTS'i (İngilizce) kullanır, ses dosyaları eklenince `audio_url` dolar."""
     count = max(3, min(count, 10))
     words = _word_pool()
     if len(words) < 4:
@@ -217,7 +216,7 @@ async def game_listen(count: int = 6, current_user=Depends(get_current_user)):
 # ---------------------------------------------------------------------------
 # Oyun ödülleri + Günlük Macera (4 Aralık 2026)
 # ---------------------------------------------------------------------------
-GAME_IDS = {"treasure", "kitchen", "memory", "hat", "search", "spell", "balloon", "train", "rain", "cloze", "story"}
+GAME_IDS = {"treasure", "kitchen", "memory", "hat", "search", "spell", "balloon", "train", "rain", "cloze", "story", "listen"}
 GAME_XP_PLAYS_PER_DAY = 5  # günde en fazla 5 oyun XP verir (istemci skoru güvenilmez → düşük tavan)
 DAILY_BADGE = "lexo_daily_7"
 SEASON_EPISODES = 10

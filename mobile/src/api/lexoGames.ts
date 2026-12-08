@@ -46,7 +46,7 @@ export const GAMES: GameMeta[] = [
   { id: 'rain', route: '/(app)/lexo-rain', emoji: '🌧️', from: '#0E7490', section: 'speed', who: 'lexo', pose: 'bekliyor', name: 'rainName', desc: 'rainDesc' },
   { id: 'cloze', route: '/(app)/lexo-cloze', emoji: '✏️', from: '#047857', section: 'story', who: 'lexa', pose: 'dusunuyor', name: 'clozeName', desc: 'clozeDesc' },
   { id: 'story', route: '/(app)/lexo-story', emoji: '📖', from: '#6D28D9', section: 'story', who: 'lexo', pose: 'mutlu', name: 'storyName', desc: 'storyDesc' },
-  { id: 'listen', route: '/(app)/lexo-listen', emoji: '🎧', from: '#334155', section: 'story', who: 'lexa', pose: 'bekliyor', name: 'listenName', desc: 'listenDesc', soon: true },
+  { id: 'listen', route: '/(app)/lexo-listen', emoji: '🎧', from: '#334155', section: 'story', who: 'lexa', pose: 'bekliyor', name: 'listenName', desc: 'listenDesc' },
 ];
 
 export function shuffle<T>(arr: T[]): T[] {
@@ -128,6 +128,7 @@ const TR: Str = {
   clozeName: 'Cümleyi Tamamla', clozeDesc: 'Bölümden bir cümle: eksik kelimeyi bul.',
   storyName: 'Hikâye Sırası', storyDesc: 'Bölümdeki olayları doğru sıraya diz.',
   listenName: 'Dinle ve Bul', listenDesc: 'Duyduğun kelimeyi bul.', soon: 'Yakında',
+  listenPrompt: 'Ne duydun? Doğru kelimeyi seç.', listenDone: 'Kulakların çok iyi!', hearAgain: 'Tekrar dinle',
   secWords: 'Kelime oyunları', secSpeed: 'Hız oyunları', secStory: 'Cümle ve hikâye',
   moves: 'Hamle', time: 'Süre', seconds: 'sn', lives: 'Can', streak: 'Seri', best: 'En iyi seri',
   memoryDone: 'Hepsini eşleştirdin!', hatDone: 'Şapkadan hepsi çıktı!', balloonDone: 'Tüm balonlar patladı!',
@@ -165,6 +166,7 @@ const EN: Str = {
   clozeName: 'Complete the Sentence', clozeDesc: 'A line from the episode: find the missing word.',
   storyName: 'Story Order', storyDesc: 'Put the events of the episode in order.',
   listenName: 'Listen & Find', listenDesc: 'Find the word you hear.', soon: 'Soon',
+  listenPrompt: 'What did you hear? Pick the word.', listenDone: 'Sharp ears!', hearAgain: 'Listen again',
   secWords: 'Word games', secSpeed: 'Speed games', secStory: 'Sentences and stories',
   moves: 'Moves', time: 'Time', seconds: 's', lives: 'Lives', streak: 'Streak', best: 'Best streak',
   memoryDone: 'You matched them all!', hatDone: 'All words out of the hat!', balloonDone: 'All balloons popped!',
