@@ -1,0 +1,139 @@
+"""
+services/entitlements.py — Premium seviye (bronz/gümüş/altın) ve özellik kotası katmanı.
+
+TEK YERDEN YÖNETİM: aşağıdaki FEATURES sözlüğü hangi özelliğin ücretsiz kotasını ve
+hangi seviyeden itibaren açıldığını belirler. Rakamları değiştirmek için sadece burayı düzenle.
+
+Seviye kuralları:
+  - is_premium=false (veya süresi dolmuş) => None (ücretsiz)
+  - is_premium=true ve premium_tier boş     => 'gold' (mağaza aboneliği / eski kayıtlar)
+  - Bronz kota x2, Gümüş kota x4, Altın sınırsız. Her premium seviyede reklam yok (is_premium).
+"""
+from datetime import datetime
+from zoneinfo import ZoneInfo
+
+from fastapi import HTTPException
+
+from app.core.database import supabase_admin
+
+TR = ZoneInfo("Europe/Istanbul")
+TIER_RANK = {None: 0, "bronze": 1, "silver": 2, "gold": 3}
+QUOTA_MULT = {None: 1, "bronze": 2, "silver": 4, "gold": None}  # None => sınırsız
+
+# kind="quota": ücretsiz kota (limit, period) | kind="lock": min_tier altında tamamen kapalı
+FEATURES: dict[str, dict] = {
+    "quiz_rounds":     {"kind": "quota", "limit": 20, "period": "day"},    # Quiz ve kelime oyunları
+    "lexo_rounds":     {"kind": "quota", "limit": 20, "period": "day"},    # Lexo oyunları (her oyunun günlük turu)
+    "telaffuz":        {"kind": "quota", "limit": 5,  "period": "day"},
+    "exam_questions":  {"kind": "quota", "limit": 20, "period": "day"},    # Sınav hazırlık soruları
+    "duels":           {"kind": "quota", "limit": 3,  "period": "day"},
+    "roleplay":        {"kind": "lock",  "min_tier": "gold"},               # Tamamen premium (yapay zekâ)
+    "image_scan":      {"kind": "lock",  "min_tier": "silver"},
+    "exam_full_mock":  {"kind": "lock",  "min_tier": "silver"},             # Tam deneme sınavları
+    "detailed_report": {"kind": "lock",  "min_tier": "silver"},
+    "league_create":   {"kind": "lock",  "min_tier": "bronze"},
+    "study_notes":     {"kind": "total", "limit": 10},                      # toplam not sayısı (sayım çağıran yerde)
+    "article_levels":  {"kind": "lock",  "min_tier": "bronze"},             # alt/üst seviye makale + tam arşiv
+}
+ARTICLE_FREE_ARCHIVE_WEEKS = 4
+
+
+def get_tier(user_id: str) -> str | None:
+    r = (
+        supabase_admin.table("profiles")
+        .select("is_premium, premium_tier, premium_until")
+        .eq("id", user_id)
+        .single()
+        .execute()
+    )
+    d = r.data or {}
+    if not d.get("is_premium"):
+        return None
+    until = d.get("premium_until")
+    if until:
+        try:
+            if datetime.fromisoformat(until.replace("Z", "+00:00")) < datetime.now(TR):
+                return None
+        except ValueError:
+            pass
+    return d.get("premium_tier") or "gold"
+
+
+def _period_key(period: str) -> str:
+    now = datetime.now(TR)
+    if period == "week":
+        y, w, _ = now.isocalendar()
+        return f"{y}-W{w:02d}"
+    return now.date().isoformat()
+
+
+def _limit_for(feature: str, tier: str | None) -> int | None:
+    f = FEATURES[feature]
+    mult = QUOTA_MULT[tier]
+    if mult is None:
+        return None
+    return f["limit"] * mult
+
+
+def _deny(feature: str, tier: str | None, **extra):
+    raise HTTPException(
+        status_code=403,
+        detail={"code": "premium_required", "feature": feature, "tier": tier, **extra},
+    )
+
+
+def require_feature(user_id: str, feature: str) -> str | None:
+    """Kilitli (lock) özellik için seviye kontrolü. Yetki yoksa 403 premium_required."""
+    f = FEATURES[feature]
+    tier = get_tier(user_id)
+    if f["kind"] == "lock" and TIER_RANK[tier] < TIER_RANK[f["min_tier"]]:
+        _deny(feature, tier, min_tier=f["min_tier"])
+    return tier
+
+
+def consume(user_id: str, feature: str, amount: int = 1) -> dict:
+    """Kotalı özellik: kullanım hakkı varsa sayacı artırır, yoksa 403 quota_exceeded."""
+    f = FEATURES[feature]
+    tier = get_tier(user_id)
+    limit = _limit_for(feature, tier)
+    if limit is None:
+        return {"tier": tier, "limit": None, "used": 0}
+    key = _period_key(f["period"])
+    row = (
+        supabase_admin.table("feature_usage").select("used")
+        .eq("user_id", user_id).eq("feature", feature).eq("period_key", key)
+        .execute().data
+    )
+    used = row[0]["used"] if row else 0
+    if used + amount > limit:
+        raise HTTPException(
+            status_code=403,
+            detail={"code": "quota_exceeded", "feature": feature, "tier": tier,
+                    "limit": limit, "used": used, "period": f["period"]},
+        )
+    supabase_admin.table("feature_usage").upsert(
+        {"user_id": user_id, "feature": feature, "period_key": key, "used": used + amount}
+    ).execute()
+    return {"tier": tier, "limit": limit, "used": used + amount}
+
+
+def quota_snapshot(user_id: str) -> dict:
+    tier = get_tier(user_id)
+    out: dict = {}
+    for name, f in FEATURES.items():
+        if f["kind"] == "quota":
+            limit = _limit_for(name, tier)
+            used = 0
+            if limit is not None:
+                row = (
+                    supabase_admin.table("feature_usage").select("used")
+                    .eq("user_id", user_id).eq("feature", name).eq("period_key", _period_key(f["period"]))
+                    .execute().data
+                )
+                used = row[0]["used"] if row else 0
+            out[name] = {"limit": limit, "used": used, "period": f["period"]}
+        elif f["kind"] == "lock":
+            out[name] = {"unlocked": TIER_RANK[tier] >= TIER_RANK[f["min_tier"]], "min_tier": f["min_tier"]}
+        else:
+            out[name] = {"limit": None if tier == "gold" else f["limit"] * (QUOTA_MULT[tier] or 1)}
+    return {"tier": tier, "features": out}

@@ -9,6 +9,7 @@ disinda bekleme yok; choose_option/finish_session sadece award_xp icin
 async).
 """
 
+from app.services import entitlements
 from fastapi import APIRouter, Depends, HTTPException
 
 from app.core.auth import get_current_user
@@ -68,6 +69,7 @@ async def list_categories():
 
 @router.post("/sessions", response_model=RoleplaySessionResponse)
 async def start_session(body: RoleplaySessionStart, current_user=Depends(get_current_user)):
+    entitlements.require_feature(current_user.id, "roleplay")  # tamamen premium (gold/ücretli)
     learning_lang, native_lang = _get_profile_langs(current_user.id)
     try:
         result = roleplay_service.start_session(

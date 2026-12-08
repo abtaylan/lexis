@@ -35,6 +35,7 @@ from datetime import UTC, datetime, timedelta
 
 from fastapi import APIRouter, Depends, HTTPException
 
+from app.services import entitlements
 from app.core.auth import get_current_admin, get_current_admin_full, get_current_user
 from app.core.database import supabase_admin
 from app.schemas.exams import (
@@ -312,6 +313,8 @@ async def list_exam_types(current_user=Depends(get_current_user)):
 
 @router.post("/sessions", response_model=ExamSessionResponse, status_code=201)
 async def create_session(session_in: ExamSessionCreate, current_user=Depends(get_current_user)):
+    if session_in.exam_type.value != "placement" and session_in.session_mode.value == "timed_mock":
+        entitlements.require_feature(current_user.id, "exam_full_mock")  # tam deneme: gümüş ve üzeri
     if not _exam_area_enabled(current_user.id):
         raise HTTPException(
             status_code=403,
@@ -457,6 +460,9 @@ async def submit_attempt(
     session = _get_session(session_id, current_user.id)
     if session.get("ended_at"):
         raise HTTPException(status_code=400, detail="Oturum zaten bitmiş.")
+    # Ücretsiz: pratik sorularda günde 20 (seviye tespit serbest; tam deneme zaten kilitli)
+    if session.get("exam_type") != "placement" and session.get("session_mode") != "timed_mock":
+        entitlements.consume(current_user.id, "exam_questions")
 
     question_result = (
         supabase_admin.table("exam_questions")

@@ -19,7 +19,8 @@ doğrudan o mevcut uç noktaya yapılan bir çağrı.
 
 from fastapi import APIRouter, Depends, File, HTTPException, UploadFile
 
-from app.core.auth import get_current_premium_user
+from app.core.auth import get_current_user
+from app.services import entitlements
 from app.core.database import supabase_admin
 from app.schemas.image_scan import ImageScanResponse
 from app.services.image_scan_service import (
@@ -35,8 +36,9 @@ router = APIRouter()
 @router.post("", response_model=ImageScanResponse)
 async def scan_image(
     file: UploadFile = File(...),
-    current_user=Depends(get_current_premium_user),
+    current_user=Depends(get_current_user),
 ):
+    entitlements.require_feature(current_user.id, "image_scan")  # gümüş ve üzeri
     content_type = file.content_type or ""
     if content_type not in ALLOWED_IMAGE_CONTENT_TYPES:
         raise HTTPException(

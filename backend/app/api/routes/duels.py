@@ -31,6 +31,7 @@ from datetime import UTC, datetime, timedelta
 from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel
 
+from app.services import entitlements
 from app.core.auth import get_current_user
 from app.core.database import supabase_admin
 from app.schemas.duels import (
@@ -1099,6 +1100,7 @@ async def create_duel(
     duel_in: DuelCreate,
     current_user=Depends(get_current_user),
 ):
+    entitlements.consume(current_user.id, "duels")  # ücretsiz: günde 3 düello
     """Yeni düello odası aç. Oluşturan kullanıcı otomatik olarak ilk
     katılımcı olarak eklenir."""
     learning_lang = duel_in.learning_lang or _get_learning_lang(current_user.id)

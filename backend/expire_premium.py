@@ -29,7 +29,7 @@ def main() -> int:
     rows = expired.data or []
 
     for row in rows:
-        supabase_admin.table("profiles").update({"is_premium": False}).eq("id", row["id"]).execute()
+        supabase_admin.table("profiles").update({"is_premium": False, "premium_tier": None, "premium_source": None}).eq("id", row["id"]).execute()
         supabase_admin.table("subscriptions").update({"status": "expired"}).eq(
             "user_id", row["id"]
         ).eq("status", "active").execute()
