@@ -74,6 +74,17 @@ Bir şarkı oynarken veya bittikten sonra seçilen mod:
 
 Puanlama: doğru cevap XP, seri (streak), günlük görev entegrasyonu; her şarkı sonunda 5 sorulu mini quiz.
 
+
+### 4c-1. Ana oyun akışı: "müzik durur, boşluğu bul" (Behçet'in tarifi, 8 Aralık 2026)
+
+- Arkada şarkı klibi/görsel çalar; önde söz satırları akar.
+- Bulunacak kelimenin yerinde boş alt çizgi (____) görünür.
+- Şarkı tam o kelimeye gelince **müzik durur**, ekranda **4 şık** çıkar; oyuncu doğru kelimeyi seçer.
+- Doğruysa müzik kaldığı yerden devam eder (kelime yerine oturur, XP); yanlışsa kısa geri bildirim, doğrusu gösterilir ve şarkı devam eder (veya satır tekrarlanır).
+- Zorluk seviyeye göre: A1 satır başına en fazla 1 boşluk, ipucu/çeviri açık; üst seviyelerde çok boşluk, şık tuzakları (benzer ses/yazım), çeviri kapalı.
+- Veri gereksinimi (`lyrics.json`): her satırda `blanks[]` = {word_index, start, end, answer, distractors[3]}. Müzik tam `start` zamanında duraklatılır (`words[]` zaman damgası şart). Boşluk kelimeleri `target_words`'tan seçilir.
+- Çoğu oyun bu akışın varyantı: karaoke (boşluk yok), yazarak doldurma (şık yok), sıralama vb.
+
 ## 4d. Şarkı videosu / akan yazı formatı
 
 İki ayrı çıktı var:
@@ -130,8 +141,10 @@ Puanlama: doğru cevap XP, seri (streak), günlük görev entegrasyonu; her şar
 - [x] `lyrics.json` / `meta.json` şeması + ilk deneme sözleri: `en/en-a1-001-morning/` (sözler taslak, müzik YOK, zaman damgası YOK).
 - [x] ES + DE deneme sözleri taslağı: `es/es-a1-001-manana/`, `de/de-a1-001-morgen/` (anadil kontrolü bekliyor)
 - [x] Zaman damgası betiği: `tools/align.py` (faster-whisper; `python content/muzikle-ogrenme/tools/align.py <şarkı klasörü>`)
-- [ ] Suno'da şarkı üret → indir (kaydı `meta.json`'a yaz) → `audio.mp3` olarak koy.
-- [ ] Whisper ile zaman damgası çıkar → `lyrics.json` doldur.
+- [x] Prototip ses: `en/en-a1-001-morning/audio.mp3` (Gemini ücretsiz, 8 Aralık; ticari DEĞİL, yayına girmez). Suno denemesi telif filtresine takıldı, bekletiliyor.
+- [ ] (yayın için) Suno Pro'da şarkı üret → indir (kaydı `meta.json`'a yaz) → `audio.mp3` olarak koy.
+- [x] Whisper ile zaman damgası çıkarıldı (8 Aralık, Behçet'in PC'sinde): EN A1 deneme şarkısı, 57 kelime, %100 eşleşme. Not: `av<17` gerekli (av 19, faster-whisper 1.2.1 ile uyumsuz); `python -m pip` kullan (venv launcher bozuk). Ses 130 sn, sözler 16.9–53.4 sn arası; kalan kısım büyük olasılıkla tekrar/enstrümantal.
+- [x] `blanks[]` eklendi (satır başına 1 boşluk + 3 çeldirici, `pause_at` = kelimenin başlangıcı). Sıradaki: Clip oyun prototipi.
 - [ ] Anadilinden dinleme kontrolü.
 
 

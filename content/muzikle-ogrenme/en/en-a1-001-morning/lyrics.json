@@ -4,40 +4,583 @@
   "level": "A1",
   "title": "Good Morning, Sun",
   "audio": "audio.mp3",
-  "ui_translations": ["tr"],
-  "lines": [
-    {"i": 1, "section": "verse1", "start": null, "end": null,
-     "text": "Good morning, sun, I wake up now",
-     "target_words": ["morning", "sun", "wake"],
-     "tr": "Günaydın güneş, şimdi uyanıyorum"},
-    {"i": 2, "section": "verse1", "start": null, "end": null,
-     "text": "I wash my face, I drink some milk",
-     "target_words": ["wash", "face", "drink", "milk"],
-     "tr": "Yüzümü yıkarım, biraz süt içerim"},
-    {"i": 3, "section": "verse1", "start": null, "end": null,
-     "text": "I eat my bread, I eat my egg",
-     "target_words": ["eat", "bread", "egg"],
-     "tr": "Ekmeğimi yerim, yumurtamı yerim"},
-    {"i": 4, "section": "verse1", "start": null, "end": null,
-     "text": "Good morning, sun, good morning, day",
-     "target_words": ["morning", "sun", "day"],
-     "tr": "Günaydın güneş, günaydın gün"},
-    {"i": 5, "section": "chorus", "start": null, "end": null,
-     "text": "Good morning, good morning, hello, new day",
-     "target_words": ["morning", "hello", "new", "day"],
-     "tr": "Günaydın, günaydın, merhaba yeni gün"},
-    {"i": 6, "section": "chorus", "start": null, "end": null,
-     "text": "I smile, I sing, I go to school",
-     "target_words": ["smile", "sing", "school"],
-     "tr": "Gülümserim, şarkı söylerim, okula giderim"},
-    {"i": 7, "section": "chorus", "start": null, "end": null,
-     "text": "Good morning, good morning, hello, new day",
-     "target_words": ["morning", "hello", "new", "day"],
-     "tr": "Günaydın, günaydın, merhaba yeni gün"},
-    {"i": 8, "section": "chorus", "start": null, "end": null,
-     "text": "Good morning, sun, I am okay",
-     "target_words": ["sun", "okay"],
-     "tr": "Günaydın güneş, ben iyiyim"}
+  "ui_translations": [
+    "tr"
   ],
-  "words": []
+  "lines": [
+    {
+      "i": 1,
+      "section": "verse1",
+      "start": 16.86,
+      "end": 22.2,
+      "text": "Good morning, sun, I wake up now",
+      "target_words": [
+        "morning",
+        "sun",
+        "wake"
+      ],
+      "tr": "Günaydın güneş, şimdi uyanıyorum",
+      "check": false,
+      "blanks": [
+        {
+          "word_index": 4,
+          "answer": "wake",
+          "distractors": [
+            "sleep",
+            "walk",
+            "wait"
+          ],
+          "pause_at": 20.7,
+          "resume_from": 20.7,
+          "word_end": 21.08
+        }
+      ]
+    },
+    {
+      "i": 2,
+      "section": "verse1",
+      "start": 22.2,
+      "end": 26.86,
+      "text": "I wash my face, I drink some milk",
+      "target_words": [
+        "wash",
+        "face",
+        "drink",
+        "milk"
+      ],
+      "tr": "Yüzümü yıkarım, biraz süt içerim",
+      "check": false,
+      "blanks": [
+        {
+          "word_index": 5,
+          "answer": "drink",
+          "distractors": [
+            "eat",
+            "read",
+            "cook"
+          ],
+          "pause_at": 25.22,
+          "resume_from": 25.22,
+          "word_end": 25.62
+        }
+      ]
+    },
+    {
+      "i": 3,
+      "section": "verse1",
+      "start": 26.86,
+      "end": 31.76,
+      "text": "I eat my bread, I eat my egg",
+      "target_words": [
+        "eat",
+        "bread",
+        "egg"
+      ],
+      "tr": "Ekmeğimi yerim, yumurtamı yerim",
+      "check": false,
+      "blanks": [
+        {
+          "word_index": 3,
+          "answer": "bread",
+          "distractors": [
+            "rice",
+            "apple",
+            "fish"
+          ],
+          "pause_at": 28.76,
+          "resume_from": 28.76,
+          "word_end": 29.34
+        }
+      ]
+    },
+    {
+      "i": 4,
+      "section": "verse1",
+      "start": 31.76,
+      "end": 36.22,
+      "text": "Good morning, sun, good morning, day",
+      "target_words": [
+        "morning",
+        "sun",
+        "day"
+      ],
+      "tr": "Günaydın güneş, günaydın gün",
+      "check": false,
+      "blanks": [
+        {
+          "word_index": 2,
+          "answer": "sun",
+          "distractors": [
+            "moon",
+            "star",
+            "rain"
+          ],
+          "pause_at": 33.14,
+          "resume_from": 33.14,
+          "word_end": 33.88
+        }
+      ]
+    },
+    {
+      "i": 5,
+      "section": "chorus",
+      "start": 36.22,
+      "end": 40.76,
+      "text": "Good morning, good morning, hello, new day",
+      "target_words": [
+        "morning",
+        "hello",
+        "new",
+        "day"
+      ],
+      "tr": "Günaydın, günaydın, merhaba yeni gün",
+      "check": false,
+      "blanks": [
+        {
+          "word_index": 4,
+          "answer": "hello",
+          "distractors": [
+            "goodbye",
+            "thanks",
+            "please"
+          ],
+          "pause_at": 39.08,
+          "resume_from": 39.08,
+          "word_end": 39.42
+        }
+      ]
+    },
+    {
+      "i": 6,
+      "section": "chorus",
+      "start": 40.76,
+      "end": 45.22,
+      "text": "I smile, I sing, I go to school",
+      "target_words": [
+        "smile",
+        "sing",
+        "school"
+      ],
+      "tr": "Gülümserim, şarkı söylerim, okula giderim",
+      "check": false,
+      "blanks": [
+        {
+          "word_index": 7,
+          "answer": "school",
+          "distractors": [
+            "home",
+            "shop",
+            "park"
+          ],
+          "pause_at": 44.7,
+          "resume_from": 44.7,
+          "word_end": 45.22
+        }
+      ]
+    },
+    {
+      "i": 7,
+      "section": "chorus",
+      "start": 45.42,
+      "end": 50.14,
+      "text": "Good morning, good morning, hello, new day",
+      "target_words": [
+        "morning",
+        "hello",
+        "new",
+        "day"
+      ],
+      "tr": "Günaydın, günaydın, merhaba yeni gün",
+      "check": false,
+      "blanks": [
+        {
+          "word_index": 5,
+          "answer": "new",
+          "distractors": [
+            "old",
+            "big",
+            "hot"
+          ],
+          "pause_at": 48.76,
+          "resume_from": 48.76,
+          "word_end": 49.46
+        }
+      ]
+    },
+    {
+      "i": 8,
+      "section": "chorus",
+      "start": 50.14,
+      "end": 53.4,
+      "text": "Good morning, sun, I am okay",
+      "target_words": [
+        "sun",
+        "okay"
+      ],
+      "tr": "Günaydın güneş, ben iyiyim",
+      "check": false,
+      "blanks": [
+        {
+          "word_index": 5,
+          "answer": "okay",
+          "distractors": [
+            "sad",
+            "tired",
+            "hungry"
+          ],
+          "pause_at": 52.8,
+          "resume_from": 52.8,
+          "word_end": 53.4
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "w": "Good",
+      "line": 1,
+      "start": 16.86,
+      "end": 17.98
+    },
+    {
+      "w": "morning",
+      "line": 1,
+      "start": 17.98,
+      "end": 19.1
+    },
+    {
+      "w": "sun",
+      "line": 1,
+      "start": 19.1,
+      "end": 19.88
+    },
+    {
+      "w": "I",
+      "line": 1,
+      "start": 20.2,
+      "end": 20.7
+    },
+    {
+      "w": "wake",
+      "line": 1,
+      "start": 20.7,
+      "end": 21.08
+    },
+    {
+      "w": "up",
+      "line": 1,
+      "start": 21.08,
+      "end": 21.7
+    },
+    {
+      "w": "now",
+      "line": 1,
+      "start": 21.7,
+      "end": 22.2
+    },
+    {
+      "w": "I",
+      "line": 2,
+      "start": 22.2,
+      "end": 22.94
+    },
+    {
+      "w": "wash",
+      "line": 2,
+      "start": 22.94,
+      "end": 23.3
+    },
+    {
+      "w": "my",
+      "line": 2,
+      "start": 23.3,
+      "end": 23.9
+    },
+    {
+      "w": "face",
+      "line": 2,
+      "start": 23.9,
+      "end": 24.54
+    },
+    {
+      "w": "I",
+      "line": 2,
+      "start": 25.0,
+      "end": 25.22
+    },
+    {
+      "w": "drink",
+      "line": 2,
+      "start": 25.22,
+      "end": 25.62
+    },
+    {
+      "w": "some",
+      "line": 2,
+      "start": 25.62,
+      "end": 26.18
+    },
+    {
+      "w": "milk",
+      "line": 2,
+      "start": 26.18,
+      "end": 26.86
+    },
+    {
+      "w": "I",
+      "line": 3,
+      "start": 26.86,
+      "end": 27.84
+    },
+    {
+      "w": "eat",
+      "line": 3,
+      "start": 27.84,
+      "end": 28.3
+    },
+    {
+      "w": "my",
+      "line": 3,
+      "start": 28.3,
+      "end": 28.76
+    },
+    {
+      "w": "bread",
+      "line": 3,
+      "start": 28.76,
+      "end": 29.34
+    },
+    {
+      "w": "I",
+      "line": 3,
+      "start": 29.98,
+      "end": 30.16
+    },
+    {
+      "w": "eat",
+      "line": 3,
+      "start": 30.16,
+      "end": 30.68
+    },
+    {
+      "w": "my",
+      "line": 3,
+      "start": 30.68,
+      "end": 31.06
+    },
+    {
+      "w": "egg",
+      "line": 3,
+      "start": 31.06,
+      "end": 31.76
+    },
+    {
+      "w": "Good",
+      "line": 4,
+      "start": 31.76,
+      "end": 32.36
+    },
+    {
+      "w": "morning",
+      "line": 4,
+      "start": 32.36,
+      "end": 33.14
+    },
+    {
+      "w": "sun",
+      "line": 4,
+      "start": 33.14,
+      "end": 33.88
+    },
+    {
+      "w": "good",
+      "line": 4,
+      "start": 34.24,
+      "end": 34.4
+    },
+    {
+      "w": "morning",
+      "line": 4,
+      "start": 34.4,
+      "end": 35.42
+    },
+    {
+      "w": "day",
+      "line": 4,
+      "start": 35.42,
+      "end": 36.22
+    },
+    {
+      "w": "Good",
+      "line": 5,
+      "start": 36.22,
+      "end": 36.92
+    },
+    {
+      "w": "morning",
+      "line": 5,
+      "start": 36.92,
+      "end": 37.62
+    },
+    {
+      "w": "good",
+      "line": 5,
+      "start": 37.92,
+      "end": 38.06
+    },
+    {
+      "w": "morning",
+      "line": 5,
+      "start": 38.06,
+      "end": 38.82
+    },
+    {
+      "w": "hello",
+      "line": 5,
+      "start": 39.08,
+      "end": 39.42
+    },
+    {
+      "w": "new",
+      "line": 5,
+      "start": 39.42,
+      "end": 40.12
+    },
+    {
+      "w": "day",
+      "line": 5,
+      "start": 40.12,
+      "end": 40.76
+    },
+    {
+      "w": "I",
+      "line": 6,
+      "start": 40.76,
+      "end": 41.46
+    },
+    {
+      "w": "smile",
+      "line": 6,
+      "start": 41.46,
+      "end": 41.84
+    },
+    {
+      "w": "I",
+      "line": 6,
+      "start": 42.48,
+      "end": 42.56
+    },
+    {
+      "w": "sing",
+      "line": 6,
+      "start": 42.56,
+      "end": 43.04
+    },
+    {
+      "w": "I",
+      "line": 6,
+      "start": 43.4,
+      "end": 43.7
+    },
+    {
+      "w": "go",
+      "line": 6,
+      "start": 43.7,
+      "end": 44.2
+    },
+    {
+      "w": "to",
+      "line": 6,
+      "start": 44.2,
+      "end": 44.7
+    },
+    {
+      "w": "school",
+      "line": 6,
+      "start": 44.7,
+      "end": 45.22
+    },
+    {
+      "w": "Good",
+      "line": 7,
+      "start": 45.42,
+      "end": 46.06
+    },
+    {
+      "w": "morning",
+      "line": 7,
+      "start": 46.06,
+      "end": 46.74
+    },
+    {
+      "w": "good",
+      "line": 7,
+      "start": 47.0,
+      "end": 47.08
+    },
+    {
+      "w": "morning",
+      "line": 7,
+      "start": 47.08,
+      "end": 48.02
+    },
+    {
+      "w": "hello",
+      "line": 7,
+      "start": 48.36,
+      "end": 48.76
+    },
+    {
+      "w": "new",
+      "line": 7,
+      "start": 48.76,
+      "end": 49.46
+    },
+    {
+      "w": "day",
+      "line": 7,
+      "start": 49.46,
+      "end": 50.14
+    },
+    {
+      "w": "Good",
+      "line": 8,
+      "start": 50.14,
+      "end": 50.76
+    },
+    {
+      "w": "morning",
+      "line": 8,
+      "start": 50.76,
+      "end": 51.42
+    },
+    {
+      "w": "sun",
+      "line": 8,
+      "start": 51.42,
+      "end": 51.9
+    },
+    {
+      "w": "I",
+      "line": 8,
+      "start": 52.14,
+      "end": 52.42
+    },
+    {
+      "w": "am",
+      "line": 8,
+      "start": 52.42,
+      "end": 52.8
+    },
+    {
+      "w": "okay",
+      "line": 8,
+      "start": 52.8,
+      "end": 53.4
+    }
+  ],
+  "game": {
+    "type": "pause_and_choose",
+    "pause_before_word": true
+  }
 }

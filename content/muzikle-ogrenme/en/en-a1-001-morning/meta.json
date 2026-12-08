@@ -5,11 +5,17 @@
   "title": "Good Morning, Sun",
   "lyrics_author": "Lexis (original, Claude-assisted draft)",
   "music": {
-    "tool": null, "plan": null, "generated_at": null,
+    "tool": "Gemini app (Lyria 3), ücretsiz hesap",
+    "plan": "free",
+    "generated_at": "2026-12-08",
     "prompt": "upbeat simple children's pop, clear female vocal, slow-medium tempo, very clear pronunciation, repetitive chorus",
-    "download_proof": null
+    "download_proof": "Gemini sohbeti 'Children Morning Song', Good_morning_sun.mp3 (Yalnızca ses / MP3)"
   },
-  "status": "lyrics_draft",
-  "native_review": {"done": false, "reviewer": null, "date": null},
+  "status": "prototype_noncommercial",
+  "native_review": {
+    "done": false,
+    "reviewer": null,
+    "date": null
+  },
   "ai_disclosure": true
 }
