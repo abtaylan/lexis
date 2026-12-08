@@ -73,6 +73,22 @@
 4. Ücretsiz/premium sınırı ne olsun?
 5. Başlangıç şarkı sayısı ve türü (çocuk şarkısı tarzı mı, pop mu, ritmik tekrar mı?).
 
+
+## 8b. Varsayılan kararlar (7 Aralık 2026 — itiraz yoksa bunlarla devam)
+
+1. **İlk 3 dil:** EN, ES, DE (kelime/içerik altyapısı en olgun olanlar).
+2. **Müzik aracı:** Suno Pro ile başla. Teyit (Aralık 2026): Pro ayda 20, Premier ayda 60 indirme; ticari hak yalnızca Suno'dan İNDİRİLEN şarkılarda, ücretsiz plan = 7 ömür boyu deneme indirmesi, ticari değil. Plan: 3 dil × 5 şarkı = 15 indirme → tek Pro ayına sığar; 13 dile genişlemede Premier veya aylara yayma. İndirme kanıtı `meta.json > music.download_proof` alanına.
+3. **Senkron zamanlama:** Whisper tabanlı kelime zaman damgası (word timestamps) + elle düzeltme; sonuç `lyrics.json > lines[].start/end` ve `words[]` alanlarına yazılır. Elle düzeltme aracı gerekirse sonra.
+4. **Ücretsiz/premium:** günde 2 şarkı ücretsiz, premium sınırsız (taslak; abonelik yapısına göre netleşir).
+5. **Şarkı türü:** önce çocuk-şarkısı tarzı, ritmik tekrarlı, A1–A2 (telaffuz net, hedef kelime tekrarı yüksek); pop tarzı sonra.
+
+## 8c. İlerleme
+
+- [x] `lyrics.json` / `meta.json` şeması + ilk deneme sözleri: `en/en-a1-001-morning/` (sözler taslak, müzik YOK, zaman damgası YOK).
+- [ ] Suno'da şarkı üret → indir (kaydı `meta.json`'a yaz) → `audio.mp3` olarak koy.
+- [ ] Whisper ile zaman damgası çıkar → `lyrics.json` doldur.
+- [ ] Anadilinden dinleme kontrolü.
+
 ## 9. Sonraki adımlar
 
 1. Açık kararları (§8) netleştir.
