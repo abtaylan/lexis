@@ -129,3 +129,9 @@ Günlük görev adımları: (a) `yayin-defteri.json` + bugünkü dil → sırada
 
 ## 14. Ölçüm (başlangıç 6 Aralık)
 Toplam izlenme süresi (3 ayda ~213 dk), uzun video ortalama izlenme süresi/%, dil bazlı izlenme, Shorts → uzun video geçişi, aramadan gelen izlenme, abone (3). 2–3 hafta sonra vidIQ ile yeniden ölç.
+
+## 11c. YouTube açıklama/etiket kuralı (7 Aralık 2026, Behçet onayı; vidIQ açıklama puanı 100)
+- Her <kisim>-aciklama.md'de `TAGS:` satırı olur: en az 10 etiket, VİDEONUN DİLİNDE (kanalın varsayılan Türkçe etiketlerini silip bunları gir): learn <dil>, <dil> vocabulary, <dil> story, learn <dil> with stories, <dil> listening practice, seviye (B1…), language learning, vocabulary, animated story for learners, Lexo and Lexa, Lexis (dile çevrilmiş biçimleriyle).
+- Açıklamanın İLK 200 KARAKTERİNDE bu etiketlerden anahtar kelimeler geçer (örn. "Learn English vocabulary with a story! …"). Sonra bölüm zaman damgaları, 5 kelime, linkler, hashtag'ler.
+- Başlık değişmez (§8 şablonu aynen kalır); vidIQ "çok uzun/duygu yok" uyarısı yok sayılır.
+- Yükleme görevi (adım 4) etiketleri de Studio'da girer.
