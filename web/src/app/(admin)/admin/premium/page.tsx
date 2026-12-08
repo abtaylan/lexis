@@ -16,7 +16,7 @@ export default function AdminPremiumPage() {
   const [tier, setTier] = useState('silver');
   const [count, setCount] = useState(1);
   const [maxUses, setMaxUses] = useState(100);
-  const [requireSocial, setRequireSocial] = useState(true);
+  const [requireSocial, setRequireSocial] = useState(false);
   const [made, setMade] = useState<string[]>([]);
   const [msg, setMsg] = useState('');
 

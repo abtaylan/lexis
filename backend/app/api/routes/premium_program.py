@@ -163,7 +163,7 @@ class CodeCreate(BaseModel):
     count: int = Field(default=1, ge=1, le=500)       # kaç ayrı kod üretilsin
     max_uses: int = Field(default=100, ge=1, le=100000)  # her kod kaç kişi kullanabilir
     duration_days: int = Field(default=365, ge=30, le=730)
-    require_social: bool = True
+    require_social: bool = False
     expires_at: str | None = None
     prefix: str | None = Field(default=None, max_length=8)
 

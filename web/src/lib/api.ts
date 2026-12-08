@@ -181,6 +181,8 @@ api.interceptors.response.use(
     const d = error.response?.data?.detail;
     if (error.response?.status === 403 && d && typeof d === 'object' && (d.code === 'premium_required' || d.code === 'quota_exceeded') && typeof window !== 'undefined') {
       window.dispatchEvent(new CustomEvent('lexis:premium-limit', { detail: d }));
+      // Sayfalar detail'i metin sanıp ekrana basıyor; nesne kalırsa React çöker. Modal olay aldı, artık metne çevir.
+      error.response.data.detail = d.code === 'quota_exceeded' ? 'Günlük kullanım hakkın doldu.' : 'Bu özellik için üyelik seviyen yeterli değil.';
     }
     return Promise.reject(error);
   }
