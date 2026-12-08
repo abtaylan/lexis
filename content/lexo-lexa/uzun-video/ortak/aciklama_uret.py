@@ -48,6 +48,23 @@ L = {  # chapters, words, cta, daily, subscribe, shorts, app, ai
  'zh': ('章节', '这个故事里的5个词', '暂停视频，找出高亮的词，并在评论里用其中一个造句吧！', '每天一个全新的完整故事，12种语言。', '订阅频道，不错过任何故事：', '观看每日 Lexo & Lexa Shorts：', '用 Lexis 应用真正学会这些词：间隔重复、游戏和考试备考，支持12种语言。', '由 AI 工具辅助制作。'),
 }
 TAG = {'en': '#LearnEnglish #EnglishVocabulary', 'es': '#AprenderEspañol #VocabularioEspañol', 'de': '#DeutschLernen #DeutschWortschatz', 'fr': '#ApprendreLeFrançais #VocabulaireFrançais', 'it': '#ImparareItaliano #VocabolarioItaliano', 'pt': '#AprenderPortuguês #VocabulárioPortuguês', 'ru': '#РусскийЯзык #УчимРусский', 'ar': '#تعلم_العربية #مفردات_عربية', 'nl': '#NederlandsLeren #NederlandseWoorden', 'ja': '#日本語学習 #日本語の勉強', 'ko': '#한국어공부 #한국어어휘', 'zh': '#学中文 #中文词汇'}
+
+# §11c: videonun dilinde etiketler (TAGS satiri) + aciklamanin ilk cumlesinde anahtar kelimeler
+KW = {'en': 'Learn English vocabulary with a story!', 'es': '¡Aprende vocabulario de español con una historia!', 'de': 'Deutsch lernen mit einer Geschichte: neuer Wortschatz!', 'fr': 'Apprends le vocabulaire français avec une histoire !', 'it': 'Impara il vocabolario italiano con una storia!', 'pt': 'Aprenda vocabulário de português com uma história!', 'ru': 'Учите русские слова с помощью истории!', 'ar': 'تعلّم مفردات العربية مع قصة!', 'nl': 'Leer Nederlandse woordenschat met een verhaal!', 'ja': '物語で日本語の語彙を学ぼう！', 'ko': '이야기로 한국어 어휘를 배워요!', 'zh': '用故事学中文词汇！'}
+TAGS = {
+ 'en': 'learn english, english vocabulary, english story, learn english with stories, english listening practice, B1 english, language learning, vocabulary, animated story for learners, Lexo and Lexa, Lexis',
+ 'es': 'aprender español, vocabulario en español, historia en español, aprender español con historias, comprensión auditiva español, español B1, aprendizaje de idiomas, vocabulario, historia animada para estudiantes, Lexo y Lexa, Lexis',
+ 'de': 'Deutsch lernen, deutscher Wortschatz, Geschichte auf Deutsch, Deutsch lernen mit Geschichten, Deutsch Hörverstehen, Deutsch B1, Sprachen lernen, Vokabeln, animierte Geschichte für Lernende, Lexo und Lexa, Lexis',
+ 'fr': 'apprendre le français, vocabulaire français, histoire en français, apprendre le français avec des histoires, compréhension orale français, français B1, apprentissage des langues, vocabulaire, histoire animée pour apprenants, Lexo et Lexa, Lexis',
+ 'it': "imparare l'italiano, vocabolario italiano, storia in italiano, imparare l'italiano con le storie, ascolto italiano, italiano B1, imparare le lingue, vocabolario, storia animata per chi studia, Lexo e Lexa, Lexis",
+ 'pt': 'aprender português, vocabulário em português, história em português, aprender português com histórias, compreensão auditiva português, português B1, aprender idiomas, vocabulário, história animada para estudantes, Lexo e Lexa, Lexis',
+ 'ru': 'учить русский язык, русский словарный запас, история на русском, учить русский с историями, аудирование русский, русский B1, изучение языков, словарный запас, анимационная история для изучающих, Лексо и Лекса, Lexis',
+ 'ar': 'تعلم العربية, مفردات عربية, قصة بالعربية, تعلم العربية بالقصص, الاستماع بالعربية, عربية B1, تعلم اللغات, مفردات, قصة متحركة للمتعلمين, ليكسو وليكسا, Lexis',
+ 'nl': 'Nederlands leren, Nederlandse woordenschat, verhaal in het Nederlands, Nederlands leren met verhalen, Nederlands luisteren oefenen, Nederlands B1, talen leren, woordenschat, geanimeerd verhaal voor leerders, Lexo en Lexa, Lexis',
+ 'ja': '日本語学習, 日本語 語彙, 日本語のお話, 物語で日本語を学ぶ, 日本語 リスニング, 日本語 B1, 語学学習, 語彙, 学習者向けアニメ, レクソとレクサ, Lexis',
+ 'ko': '한국어 공부, 한국어 어휘, 한국어 이야기, 이야기로 배우는 한국어, 한국어 듣기 연습, 한국어 B1, 언어 학습, 어휘, 학습자를 위한 애니메이션, 렉소와 렉사, Lexis',
+ 'zh': '学中文, 中文词汇, 中文故事, 用故事学中文, 中文听力练习, 中文 B1, 语言学习, 词汇, 学习者动画故事, Lexo和Lexa, Lexis',
+}
 def ts(s):
     s = int(s); h, m, x = s // 3600, s % 3600 // 60, s % 60
     return f'{h}:{m:02d}:{x:02d}' if h else f'{m}:{x:02d}'
@@ -70,7 +87,7 @@ def main():
         assert len(title) <= 100, (lang, len(title))
         chap = '\n'.join(f'{ts(s)} {i + 1}. {t}' for i, (s, t) in enumerate(zip(starts, titles)))
         wl = '\n'.join(f'• {w}' + ('' if lang == 'en' else f' = {e}') + f' — {d}' for w, e, d in zip(words, en_words, defs))
-        body = f"""{SUM[lang]}
+        body = f"""{KW[lang]} {SUM[lang]}
 
 A Lexis Production.
 
@@ -95,6 +112,6 @@ A Lexis Production.
 #LexoAndLexa #Lexis {TAG[lang]} #AnimatedStory
 """
         out = os.path.join(ROOT, 'yayin-kuyrugu', lang); os.makedirs(out, exist_ok=True)
-        open(os.path.join(out, kisim + '-aciklama.md'), 'w', encoding='utf-8').write(f'TITLE: {title}\nLANGUAGE: {lang}\n---\n{body}')
+        open(os.path.join(out, kisim + '-aciklama.md'), 'w', encoding='utf-8').write(f'TITLE: {title}\nLANGUAGE: {lang}\nTAGS: {TAGS[lang]}\n---\n{body}')
         print(lang, len(title), 'karakter baslik |', chap.splitlines()[1])
 if __name__ == '__main__': main()
