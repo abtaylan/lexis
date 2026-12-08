@@ -46,7 +46,21 @@ CREATE TABLE IF NOT EXISTS public.clip_lives (
   PRIMARY KEY (user_id, day)
 );
 
+-- Can bitince devam: ayni gun+sarki icin 1. = reklam, sonrakiler artan XP bedeli
+CREATE TABLE IF NOT EXISTS public.clip_continues (
+  id        bigserial PRIMARY KEY,
+  user_id   uuid NOT NULL REFERENCES auth.users(id) ON DELETE CASCADE,
+  song_id   uuid NOT NULL REFERENCES public.clip_songs(id) ON DELETE CASCADE,
+  day       date NOT NULL,
+  n         int  NOT NULL CHECK (n >= 1),
+  method    text NOT NULL CHECK (method IN ('ad','xp')),
+  xp_spent  int  NOT NULL DEFAULT 0 CHECK (xp_spent >= 0),
+  created_at timestamptz NOT NULL DEFAULT now()
+);
+CREATE INDEX IF NOT EXISTS idx_clip_continues_user ON public.clip_continues(user_id, song_id, day);
+
 ALTER TABLE public.clip_songs ENABLE ROW LEVEL SECURITY;
+ALTER TABLE public.clip_continues ENABLE ROW LEVEL SECURITY;
 ALTER TABLE public.clip_plays ENABLE ROW LEVEL SECURITY;
 ALTER TABLE public.clip_lives ENABLE ROW LEVEL SECURITY;
 
@@ -56,6 +70,9 @@ DROP POLICY IF EXISTS clip_plays_own ON public.clip_plays;
 CREATE POLICY clip_plays_own ON public.clip_plays FOR SELECT TO authenticated USING (user_id = auth.uid());
 DROP POLICY IF EXISTS clip_lives_own ON public.clip_lives;
 CREATE POLICY clip_lives_own ON public.clip_lives FOR SELECT TO authenticated USING (user_id = auth.uid());
+
+DROP POLICY IF EXISTS clip_continues_own ON public.clip_continues;
+CREATE POLICY clip_continues_own ON public.clip_continues FOR SELECT TO authenticated USING (user_id = auth.uid());
 
 -- XP kaynagi (Python tarafi: xp_service.py XPSourceType + XP_AMOUNTS ile BIRLIKTE)
 ALTER TYPE public.xp_source_type ADD VALUE IF NOT EXISTS 'clip_play';

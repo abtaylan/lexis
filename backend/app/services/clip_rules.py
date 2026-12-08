@@ -6,6 +6,8 @@ Tasarim: content/muzikle-ogrenme/PROJE.md §4e. Cagiran: api/routes/clips.py.
 """
 
 FREE_LIVES = 5
+CONTINUE_LIVES = 3   # devam hakkiyla verilen can
+CONTINUE_XP_STEP = 25  # 2. devam 25 XP, 3. devam 50 XP ... (her seferinde artar)
 XP_PER_CORRECT = 10
 MAX_QUESTIONS = 200
 SONG_LEVELS = ("A1", "A2", "B1", "B2", "C1", "C2")  # sarkinin dil seviyesi
@@ -38,3 +40,17 @@ def compute_reward(difficulty: str, model: int, good: int, total: int, first_tod
     mult = MULTIPLIER[difficulty] if (flawless and model in MULT_MODELS) else 1
     xp = good * XP_PER_CORRECT * mult if first_today else 0
     return {"xp": xp, "multiplier": mult, "flawless": flawless}
+
+
+def continue_plan(n: int, xp_balance: int) -> dict:
+    """Canlar bitince sarkiya devam: ayni sarkida 1. devam = reklam (XP 0), sonrakiler
+    CONTINUE_XP_STEP * (n-1) XP (her seferinde artar). Bakiye yetmezse devam yok, sarkidan cikilir."""
+    if n < 1:
+        raise ValueError("gecersiz devam sayisi")
+    cost = 0 if n == 1 else CONTINUE_XP_STEP * (n - 1)
+    return {
+        "n": n,
+        "method": "ad" if n == 1 else "xp",
+        "cost": cost,
+        "allowed": xp_balance >= cost,
+    }

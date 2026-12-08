@@ -23,7 +23,7 @@ function m4(){
   shell();
   intro('Satırları sırala','Satırları ▶ ile dinle, doğru sıraya diz. Tüm sıra doğruysa puanın çarpanla katlanır; hatalı kontrol = 1 can. Zorlukla satır sayısı artar, Extreme\'de satırların yalnız başı, Pro\'da sadece ses (A, B, C…) görünür.',begin);
   function begin(){
-    if(noLives()){ noLivesOv(); return; }
+    if(noLives()){ lifeOut(begin,''); return; }
     const n=Math.min(T().ord, D.lines.length), st=Math.floor(Math.random()*(D.lines.length-n+1));
     const win=D.lines.slice(st,st+n); let items=shuffle(win.slice()), chosen=[], checked=false;
     const label=(ln,idx)=> T().ordText==='letters' ? 'Satır '+String.fromCharCode(65+idx) : T().ordText==='part' ? ln.text.split(/\s+/).slice(0,2).join(' ')+' …' : ln.text;
@@ -51,7 +51,7 @@ function m5(){
   shell();
   intro('Kelime eşleştirme','Soldaki kelimeyi sağdaki anlamıyla eşleştir. Yanlış çift = 1 can; hatasız bitirirsen puan çarpanla katlanır. Extreme/Pro\'da 60 sn süre var (dolunca can gider); Pro\'da kelimeler yazılı değil, şarkıdan duyduğun kelimedir (🔊).',begin);
   function begin(){
-    if(noLives()){ noLivesOv(); return; }
+    if(noLives()){ lifeOut(begin,''); return; }
     const g=D.glossary||{};
     const pool=Object.keys(g).filter(w=>w.length>=3 && !STOP.has(w) && D.words.some(x=>N(x.w)===w));
     const pick=shuffle(pool).slice(0,Math.min(T().pairs,pool.length)); let selL=null, selR=null, mist=0, left=pick.length, finished=false;
@@ -65,18 +65,23 @@ function m5(){
       grid.appendChild(a); grid.appendChild(b);
     }
     let sec=T().timer;
-    if(sec){ $('tm').textContent='Süre: '+sec+' sn'; iv=setInterval(()=>{ sec--; $('tm').textContent='Süre: '+sec+' sn'; if(sec<=0){ clearInterval(iv); finish(false,true); } },1000); }
+    function startTimer(){ if(!T().timer) return; clearInterval(iv); $('tm').textContent='Süre: '+sec+' sn'; iv=setInterval(()=>{ sec--; $('tm').textContent='Süre: '+sec+' sn'; if(sec<=0){ clearInterval(iv); timeUp(); } },1000); }
+    startTimer();
+    function timeUp(){
+      if(finished) return; const dead=loseLife();
+      if(dead){ lifeOut(()=>{ sec=T().timer; startTimer(); }, (pick.length-left)+' / '+pick.length+' çift.'); return; }
+      finish(false,true,true);
+    }
     function mark(){ Object.keys(bl).forEach(k=>{ if(!bl[k].classList.contains('done')) bl[k].classList.toggle('sel',k===selL); }); Object.keys(br).forEach(k=>{ if(!br[k].classList.contains('done')) br[k].classList.toggle('sel',k===selR); }); }
-    function finish(win,timeout){
+    function finish(win,timeout,lifeDone){
       if(finished) return; finished=true; clearInterval(iv);
-      if(timeout) loseLife();
       const base=(pick.length-left)*10, perfect=win&&mist===0, gain=applyMult(base,perfect); S.xp+=gain; hud();
       endOv(win?'Bitti!':(timeout?'Süre doldu':'Canların bitti'), (pick.length-left)+' / '+pick.length+' çift, '+mist+' yanlış. +'+gain+' XP'+(perfect?' (çarpan X'+T().mult+')':'')+(timeout&&!S.premium?' (-1 can)':''), ()=>enter(5));
     }
     function try_(){
       if(selL===null||selR===null) return;
       if(selL===selR){ bl[selL].className='done'; br[selR].className='done'; left--; }
-      else { mist++; const dead=loseLife(); const a=bl[selL], b=br[selR]; a.classList.add('no'); b.classList.add('no'); setTimeout(()=>{ a.classList.remove('no','sel'); b.classList.remove('no','sel'); },500); if(dead){ selL=null; selR=null; finish(false,false); return; } }
+      else { mist++; const dead=loseLife(); const a=bl[selL], b=br[selR]; a.classList.add('no'); b.classList.add('no'); setTimeout(()=>{ a.classList.remove('no','sel'); b.classList.remove('no','sel'); },500); if(dead){ selL=null; selR=null; mark(); clearInterval(iv); lifeOut(()=>{ startTimer(); }, (pick.length-left)+' / '+pick.length+' çift, '+mist+' yanlış.'); return; } }
       selL=null; selR=null; mark();
       if(left===0) finish(true,false);
     }
@@ -88,7 +93,7 @@ function m6(){
   shell();
   intro('Dinle ve yaz','Satırı dinle, duyduğunu yaz. Doğru oranı eşiğin altındaysa 1 can gider; tüm satırlar %100 doğruysa puan çarpanla katlanır. Zorlukla ipucu azalır, dinleme hakkı kısıtlanır (Pro: 1 kez).',begin);
   function begin(){
-    if(noLives()){ noLivesOv(); return; }
+    if(noLives()){ lifeOut(begin,''); return; }
     const qs=shuffle(D.lines.slice()).slice(0,Math.min(T().dictN,D.lines.length)).sort((a,b)=>a.i-b.i); let idx=0, tot=0, allPerfect=true;
     function hintOf(ln){ const ws=ln.text.split(/\s+/); if(T().hint==='first') return ws.map(w=>w[0]+'_'.repeat(Math.max(1,N(w).length-1))).join(' '); if(T().hint==='count') return ws.length+' kelime'; return ''; }
     function draw(){
@@ -104,7 +109,7 @@ function m6(){
         const ratio=ok/ans.length, pts=Math.round(10*ratio); S.xp+=pts; tot+=pts; if(ratio<1) allPerfect=false;
         const lost=ratio<T().pass; let dead=false; if(lost) dead=loseLife(); hud();
         $('res').innerHTML='<p>'+html+'</p><p class="mut">'+ok+' / '+ans.length+' kelime doğru. +'+pts+' XP'+(lost&&!S.premium?' (-1 can)':'')+'</p><div class="row2"><button id="nx">'+(dead?'Bitir':(idx+1<qs.length?'Sonraki':'Bitir'))+'</button></div>';
-        $('nx').onclick=()=>{ if(dead){ noLivesOv(); return; } idx++; draw(); }; $('ck').disabled=true;
+        $('nx').onclick=()=>{ if(dead){ lifeOut(()=>{ idx++; draw(); }, tot+' XP.'); return; } idx++; draw(); }; $('ck').disabled=true;
       };
     }
     draw();
@@ -113,12 +118,12 @@ function m6(){
 
 // ---------- menu ----------
 const MODES=[[1,'1 Durdurmalı',m1],[2,'2 Akışlı',m2],[3,'3 Karaoke',m3],[4,'4 Sıralama',m4],[5,'5 Eşleştirme',m5],[6,'6 Dinle-yaz',m6]];
-function enter(n){ cleanup(); S.mode=n; loadSong(); [...$('tabs').children].forEach((b,i)=>b.classList.toggle('act', MODES[i][0]===n)); MODES.find(m=>m[0]===n)[2](); hud(); }
+function enter(n){ cleanup(); bankXp(); S.mode=n; loadSong(); [...$('tabs').children].forEach((b,i)=>b.classList.toggle('act', MODES[i][0]===n)); MODES.find(m=>m[0]===n)[2](); hud(); }
 MODES.forEach(m=>{ const b=document.createElement('button'); b.textContent=m[1]; b.onclick=()=>enter(m[0]); $('tabs').appendChild(b); });
 loadSong();
 $('ttl').textContent='Lexis Clip'; $('sub0').textContent='prototip (ticari değil) · ses: '+D.title;
 $('bPrem').onclick=()=>{ S.premium=!S.premium; $('bPrem').classList.toggle('act',S.premium); $('bPrem').textContent='Premium: '+(S.premium?'açık':'kapalı'); hud(); };
 $('bTr').onclick=()=>{ S.tr=!S.tr; $('bTr').classList.toggle('act',S.tr); $('bTr').textContent='Çeviri '+(S.tr?'açık':'kapalı'); document.querySelectorAll('.tr').forEach(e=>e.style.display=S.tr?'block':'none'); };
 $('bSlow').onclick=()=>{ S.slow=!S.slow; $('bSlow').classList.toggle('act',S.slow); rate(); };
-$('bLives').onclick=()=>{ S.lives=5; saveLives(); hud(); enter(S.mode); };
+$('bLives').onclick=()=>{ S.lives=5; S.cont={}; saveLives(); hud(); enter(S.mode); };
 enter(1);

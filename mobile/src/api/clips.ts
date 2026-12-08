@@ -38,6 +38,14 @@ export const clipsApi = {
   lives: async () => (await api.get<ClipLives>('/clips/lives')).data,
   /** Yanlış cevap / süre dolması / hatalı kontrol = can kaybı (premium'da düşmez). */
   loseLife: async (count = 1) => (await api.post<ClipLives>('/clips/lives/consume', { count })).data,
+  /** Canlar bitince devam teklifi: 1. reklam, sonrakiler artan XP; allowed=false ise şarkıdan çıkılır. */
+  continueOffer: async (songId: string) =>
+    (await api.get<{ n: number; method: 'ad' | 'xp'; cost: number; allowed: boolean; balance: number }>(
+      '/clips/lives/continue', { params: { song_id: songId } })).data,
+  /** adWatched: 1. devamda reklam bitince true. Dönüş: yeni can durumu. */
+  continueSong: async (songId: string, adWatched = false) =>
+    (await api.post<ClipLives & { xp_spent: number; n: number }>(
+      '/clips/lives/continue', { song_id: songId, ad_watched: adWatched })).data,
   savePlay: async (p: { song_id: string; model: ClipModel; difficulty: ClipDifficulty; good: number; total: number }) =>
     (await api.post<ClipPlayResult>('/clips/plays', p)).data,
 };

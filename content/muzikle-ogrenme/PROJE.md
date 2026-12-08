@@ -210,3 +210,10 @@ Puanlama: doğru cevap XP, seri (streak), günlük görev entegrasyonu; her şar
 - Kapsam, Telaffuz/konuşma bölümü ve uzun-video projesindeki devir dosyası düzenini izler.
 
 - (8 Aralık) Test bayrağı: `GET /clips/songs?include_unpublished=true` ve `GET /clips/songs/{id}` yalnız admin/admin_readonly rolünde yayınlanmamış (prototype_noncommercial) şarkıları döndürür; admin bu şarkılarda oyun sonucu da kaydedebilir. Normal kullanıcı yalnız yayınlanmışları görür.
+
+## 4g. Can bitince devam + Akışlı mod (8 Aralık, kullanıcı kararı)
+- **Devam hakkı (ücretsiz hesap, tüm modlarda):** Canlar bitince şarkı yarım kalır; kullanıcı devam etmek isterse 1. kez **reklam** izler (3 can verilir). Tekrar bitip devam isterse **25 XP**, sonra **50 XP**, **75 XP**… (her seferinde bir öncekinden fazla). XP yetmezse devam yok, **şarkıdan çıkmak zorunda**. Sayaç gün + şarkı bazında. Premium'da can bitmez.
+- Sunucu: `GET/POST /clips/lives/continue`, tablo `clip_continues` (migration 143), kural `clip_rules.continue_plan`. Prototipte reklam 5 sn sahte geri sayım; XP bakiyesi test için localStorage.
+- **Model 2 Akışlı = durdurmalı mantık:** müzik akar, boşluktaki kelime söylenir, **sonraki kelime başlarken müzik durur** ve 60 sn başlar (süre dolarsa can gider). Model 1'den farkı: Model 1 kelimeden ÖNCE durur (süre yok), Model 2 kelime söylendikten SONRA durur (60 sn).
+- Oyun açılışında "çarpan kotası" yazısı yok; yerine ilerleme çubuğu (yeşil doğru, kırmızı yanlış, n/toplam). Çarpan yalnız hatasız bitişte.
+- Prototipteki "TEST: can doldur" düğmesi gerçek üründe olmayacak (sadece test için canı 5'e doldurur ve devam sayacını sıfırlar).

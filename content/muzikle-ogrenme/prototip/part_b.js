@@ -16,7 +16,9 @@ let D=null, lastEnd=0, firstStart=0, POOL=[];
 const todayKey = () => new Date().toISOString().slice(0,10);
 function loadLives(){ try{ const s=JSON.parse(localStorage.getItem('lexisClipLives')||'{}'); return s.d===todayKey()?s.n:5; }catch(e){ return 5; } }
 function saveLives(){ try{ localStorage.setItem('lexisClipLives', JSON.stringify({d:todayKey(),n:S.lives})); }catch(e){} }
-const S = {mode:1, xp:0, lives:loadLives(), premium:false, song:LEVELS.find(l=>SONGS[l])||'A1', diff:'basic', tr:true, slow:false, deck:[]};
+function loadBank(){ try{ const n=parseInt(localStorage.getItem('lexisClipBank')); return isNaN(n)?300:n; }catch(e){ return 300; } }
+function saveBank(){ try{ localStorage.setItem('lexisClipBank', String(S.bank)); }catch(e){} }
+const S = {mode:1, xp:0, bank:loadBank(), cont:{}, lives:loadLives(), premium:false, song:LEVELS.find(l=>SONGS[l])||'A1', diff:'basic', tr:true, slow:false, deck:[]};
 let raf=0, iv=0, segT=0;
 const T = () => DIFFS[S.diff];
 function loadSong(){
@@ -29,7 +31,7 @@ function loadSong(){
 
 function hud(){
   $('lives').textContent = S.premium ? '❤ ∞' : '❤ ' + S.lives + '/5';
-  $('xp').textContent = S.xp + ' XP';
+  $('xp').textContent = (S.bank + S.xp) + ' XP';
   $('tinfo').textContent = S.song+' · '+T().label+' · X'+T().mult;
 }
 function rate(){ au.playbackRate = S.slow ? 0.75 : (S.mode<=3 ? T().speed : 1); }
@@ -52,7 +54,32 @@ function applyMult(base, flawless){ const m=T().mult; return flawless? base*m : 
 // ---------- can sistemi (tum soru modlarinda) ----------
 function noLives(){ return !S.premium && S.lives<=0; }
 function loseLife(){ if(S.premium) return false; S.lives=Math.max(0,S.lives-1); saveLives(); hud(); return S.lives<=0; }
-function noLivesOv(extra){ ov('<h1>Canların bitti</h1><p>'+(extra||'')+'Ücretsiz sürümde günde 5 can var, premium sınırsız. (Test için "Canları yenile".)</p>',null); }
+// ---------- devam hakki: 1. reklam, sonraki her seferde ARTAN XP; XP yetmezse sarkidan cikilir ----------
+const CONT_STEP=25, CONT_LIVES=3;
+function bankXp(){ S.bank+=S.xp; S.xp=0; saveBank(); hud(); }
+function contN(){ return (S.cont[S.song]||0)+1; }
+function contCost(n){ return n<=1 ? 0 : CONT_STEP*(n-1); }
+function ovRaw(html){ const o=$('ov'); o.classList.remove('hidden'); o.innerHTML=html; return o; }
+function grantCont(n,cost,resume){ S.cont[S.song]=n; S.bank-=cost; S.lives=CONT_LIVES; saveLives(); saveBank(); hud(); $('ov').classList.add('hidden'); resume(); }
+function exitSong(stats){ cleanup(); ov('<h1>Şarkıdan çıktın</h1><p>'+stats+'</p>','Tekrar oyna',()=>enter(S.mode)); }
+function lifeOut(resume, stats){
+  stats=stats?stats+' ':'';
+  const n=contN(), cost=contCost(n), exitBtn='<button id="ovx" class="alt">Şarkıdan çık</button>';
+  if(n===1){
+    ovRaw('<h1>Canların bitti</h1><p>'+stats+'Kısa bir reklam izleyip '+CONT_LIVES+' canla kaldığın yerden devam edebilirsin.</p><button id="ovb">▶ Reklam izle ve devam et</button>'+exitBtn);
+    $('ovx').onclick=()=>exitSong(stats);
+    $('ovb').onclick=()=>{ let s=5; ovRaw('<h1>Reklam</h1><p>(test: gerçekte video reklam oynar)</p><h1 id="adt">'+s+'</h1>'); const t=setInterval(()=>{ s--; if($('adt')) $('adt').textContent=s; if(s<=0){ clearInterval(t); grantCont(n,0,resume); } },1000); };
+    return;
+  }
+  if(S.bank>=cost){
+    ovRaw('<h1>Canların yine bitti</h1><p>'+stats+'Devam etmek için <b>'+cost+' XP</b> harcayabilirsin (bakiyen: '+S.bank+' XP). Her devamda bedel artar.</p><button id="ovb">'+cost+' XP harca ve devam et</button>'+exitBtn);
+    $('ovx').onclick=()=>exitSong(stats);
+    $('ovb').onclick=()=>grantCont(n,cost,resume);
+  } else {
+    ovRaw('<h1>Canların bitti</h1><p>'+stats+'Devam için '+cost+' XP gerekiyor, bakiyen '+S.bank+' XP. Şarkıdan çıkman gerekiyor.</p>'+exitBtn);
+    $('ovx').onclick=()=>exitSong(stats);
+  }
+}
 
 // ---------- soru uretimi (zorluga gore) ----------
 function distract(ans){
@@ -124,13 +151,14 @@ function resetBlanks(R){ R.blankEl.forEach((sp,b)=>{ sp.className='w blank'; sp.
 function fillBlank(R,b,ok){ const sp=R.blankEl.get(b); if(!sp) return; sp.classList.remove('blank'); sp.textContent=sp._orig; sp.classList.add(ok?'ok':'bad'); }
 function startAudio(from){ rate(); try{au.currentTime=from;}catch(e){} const p=au.play(); if(p&&p.catch) p.catch(e=>{ const h=$('hint'); if(h) h.textContent='Ses açılamadı: '+e.message; }); }
 
-// ---------- ortak: carpan kotasi (art arda dogru) ----------
-function meterHTML(){ return '<div class="meter"><span>Çarpan kotası</span><div class="pips" id="pips"></div><span class="mult" id="mult"></span></div>'; }
-function meterInit(total){ const p=$('pips'); for(let i=0;i<total;i++) p.appendChild(document.createElement('i')); }
-function meterSet(streak){ [...$('pips').children].forEach((p,i)=>p.classList.toggle('f', i<streak)); $('mult').textContent='X'+T().mult; }
+// ---------- ortak: ilerleme (cubuk + sayac) ----------
+function meterHTML(){ return '<div class="meter"><div class="pips" id="pips"></div><span id="pcnt" class="pcnt"></span></div>'; }
+let _tot=0;
+function meterInit(total){ _tot=total; const p=$('pips'); p.innerHTML=''; for(let i=0;i<total;i++) p.appendChild(document.createElement('i')); $('pcnt').textContent='0/'+total; }
+function meterMark(idx,ok){ const p=$('pips').children[idx]; if(p) p.classList.add(ok?'f':'x'); $('pcnt').textContent=(idx+1)+'/'+_tot; }
 function finalOv(good,total,again){
   const full = good===total, mult=T().mult, base=S.xp, fx=full?base*mult:base; S.xp=fx; hud();
-  ov('<h1>'+good+' / '+total+' doğru</h1><p>'+(full?'Hatasız! Çarpan X'+mult+': '+base+' → <b>'+fx+' XP</b>':'Kota dolmadı (art arda doğru gerekir), çarpan yok. '+base+' XP kazandın.')+'</p>','Tekrar oyna',again);
+  ov('<h1>'+good+' / '+total+' doğru</h1><p>'+(full?'Hatasız! Çarpan X'+mult+': '+base+' → <b>'+fx+' XP</b>':'Hatasız bitirmediğin için çarpan yok. '+base+' XP kazandın.')+'</p>','Tekrar oyna',again);
 }
 
 // ---------- MODEL 1: durdurmali ----------
@@ -138,12 +166,12 @@ function m1(){
   const qs=buildQs(), total=qs.length;
   const R=lyricsView({qs, hide:T().hide});
   $('sub').innerHTML=meterHTML()+'<div class="hint" id="hint"></div><div class="choices hidden" id="ch"></div><div class="bar"><i id="prog"></i></div>';
-  meterInit(total); meterSet(0);
-  intro('Model 1: Durdurmalı','Sözler akar, boşluğa gelince müzik durur. 4 şıktan doğrusunu seç. Yanlış = 1 can. Hiç hata yapmadan bitirirsen puan çarpanla katlanır.'+(T().hide?' <b>Pro: söz görünmez, duyduğunu seç.</b>':''),start);
+  meterInit(total);
+  intro('Model 1: Durdurmalı','Sözler akar, boşluğa gelince müzik durur. 4 şıktan doğrusunu seç. Yanlış = 1 can. Hiç hata yapmadan bitirirsen puan çarpanla katlanır. Canların bitince reklam izleyip devam edebilirsin.'+(T().hide?' <b>Pro: söz görünmez, duyduğunu seç.</b>':''),start);
   let done=new Set(), waiting=false, good=0, streak=0;
   function start(){
-    if(noLives()){ noLivesOv(); return; }
-    resetBlanks(R); done=new Set(); waiting=false; good=0; streak=0; S.xp=0; hud(); meterSet(0); startAudio(Math.max(0,firstStart-3)); raf=requestAnimationFrame(loop);
+    if(noLives()){ lifeOut(start,''); return; }
+    bankXp(); resetBlanks(R); done=new Set(); waiting=false; good=0; streak=0; S.xp=0; hud(); meterInit(total); startAudio(Math.max(0,firstStart-3)); raf=requestAnimationFrame(loop);
   }
   function loop(){
     const t=au.currentTime; hl(R,t); $('prog').style.width=Math.min(100,t/lastEnd*100)+'%';
@@ -162,60 +190,61 @@ function m1(){
     [...box.children].forEach(c=>{ c.disabled=true; if(N(c.textContent)===N(b.answer)) c.classList.add('right'); });
     let dead=false;
     if(!ok){ x.classList.add('wrong'); streak=0; dead=loseLife(); } else { good++; streak++; S.xp+=10; hud(); }
-    meterSet(streak);
+    meterMark(done.size-1,ok);
     fillBlank(R,b,ok); $('hint').textContent=ok?'Doğru! +10 XP':'Doğrusu: '+b.answer+(S.premium?'':' (-1 can)');
     setTimeout(()=>{
       box.classList.add('hidden'); $('hint').textContent='';
-      if(dead){ cleanup(); ov('<h1>Canların bitti</h1><p>'+good+' doğru, '+S.xp+' XP. Premium ile can sınırsız.</p>',null); return; }
-      waiting=false; au.play(); raf=requestAnimationFrame(loop);
+      const go=()=>{ waiting=false; au.play(); raf=requestAnimationFrame(loop); };
+      if(dead){ lifeOut(go, good+' doğru, '+S.xp+' XP.'); return; }
+      go();
     }, ok?650:1500);
   }
   function fin(){ cancelAnimationFrame(raf); au.pause(); finalOv(good,total,start); }
 }
 
-// ---------- MODEL 2: akisli, 60 sn, can, carpan ----------
+// ---------- MODEL 2: akisli (kelime soylenir, SONRAKI kelime baslarken muzik durur, 60 sn) ----------
 function m2(){
   const qs=buildQs(), total=qs.length;
   const R=lyricsView({qs, hide:T().hide});
   $('sub').innerHTML=meterHTML()
-   +'<div class="qcard hidden" id="q"><div class="qtop"><span id="qcnt"></span><span id="qt"></span></div><div class="bar tbar"><i id="tb"></i></div><div class="choices" id="ch"></div></div><div class="hint" id="hint"></div>';
-  meterInit(total); meterSet(0);
-  let pending=[], trig=new Set(), streak=0, songEnded=false, over=false, good=0;
-  intro('Model 2: Akışlı','Şarkı durmaz. Boşluk kelimesi söylenince 60 saniyen başlar. Yanlış veya süre dolması = 1 can (ücretsiz: günde 5). Art arda hatasız doğru bilirsen çarpan kotası dolar.'+(T().hide?' <b>Pro: söz görünmez.</b>':''),start);
+   +'<div class="qcard hidden" id="q"><div class="qtop"><span>Kelimeyi bul</span><span id="qt"></span></div><div class="bar tbar"><i id="tb"></i></div><div class="choices" id="ch"></div></div><div class="hint" id="hint"></div><div class="bar"><i id="prog"></i></div>';
+  meterInit(total);
+  let done=new Set(), waiting=false, good=0, cur=null, dl=0;
+  intro('Model 2: Akışlı','Müzik akar; boşluktaki kelime söylenir, sonraki kelime başlarken müzik durur ve 60 saniyen başlar. Duyduğun kelimeyi bul. Yanlış veya süre dolması = 1 can. Hatasız bitirirsen puan çarpanla katlanır. Canların bitince reklam izleyip devam edebilirsin.'+(T().hide?' <b>Pro: söz görünmez.</b>':''),start);
+  const trig=b=>(b.word_end!=null?b.word_end:b.pause_at+0.4);
   function start(){
-    if(noLives()){ noLivesOv(); return; }
-    resetBlanks(R); pending=[]; trig=new Set(); streak=0; songEnded=false; over=false; good=0; S.xp=0; hud(); meterSet(0); showQ();
-    startAudio(Math.max(0,firstStart-3)); raf=requestAnimationFrame(loop); iv=setInterval(tick,200);
+    if(noLives()){ lifeOut(start,''); return; }
+    bankXp(); resetBlanks(R); done=new Set(); waiting=false; good=0; cur=null; S.xp=0; hud(); meterInit(total); $('q').classList.add('hidden');
+    startAudio(Math.max(0,firstStart-3)); raf=requestAnimationFrame(loop);
   }
   function loop(){
-    const t=au.currentTime; hl(R,t);
-    for(const b of qs){ if(!trig.has(b) && t>=b.pause_at){ trig.add(b); pending.push({b,dl:performance.now()+60000,opts:shuffle([b.answer,...b.distractors])}); showQ(); } }
-    if(t>=lastEnd||au.ended){ songEnded=true; au.pause(); return; }
+    const t=au.currentTime; hl(R,t); $('prog').style.width=Math.min(100,t/lastEnd*100)+'%';
+    if(!waiting) for(const b of qs){ if(done.has(b)) continue; const tt=trig(b); if(t>=tt-0.03 && t<tt+0.6){ ask(b); return; } }
+    if(t>=lastEnd||au.ended){ fin(); return; }
     raf=requestAnimationFrame(loop);
   }
-  function showQ(){
-    const q=pending[0], card=$('q');
-    if(!q){ card.classList.add('hidden'); return; }
-    card.classList.remove('hidden'); $('qcnt').textContent='Soru'+(pending.length>1?' (+'+(pending.length-1)+' bekliyor)':'');
+  function ask(b){
+    waiting=true; au.pause(); cur=b; dl=performance.now()+60000;
     const box=$('ch'); box.innerHTML='';
-    q.opts.forEach(o=>{ const x=document.createElement('button'); x.textContent=o; x.onclick=()=>answer(q,o,x); box.appendChild(x); });
+    shuffle([b.answer,...b.distractors]).forEach(o=>{ const x=document.createElement('button'); x.textContent=o; x.onclick=()=>answer(o,x); box.appendChild(x); });
+    $('q').classList.remove('hidden'); $('hint').textContent='Müzik durdu. Söylenen kelime hangisiydi?';
+    clearInterval(iv); iv=setInterval(tick,200); tick();
   }
-  function tick(){
-    const now=performance.now();
-    pending.slice().forEach(q=>{ if(now>q.dl) answer(q,null,null); });
-    const q=pending[0]; if(q){ const left=Math.max(0,q.dl-now); $('qt').textContent=Math.ceil(left/1000)+' sn'; $('tb').style.width=(left/600)+'%'; }
-    if(songEnded && pending.length===0 && !over) fin();
-  }
-  function answer(q,o,x){
-    if(!pending.includes(q)||over) return;
-    const ok = o!==null && N(o)===N(q.b.answer);
-    pending=pending.filter(p=>p!==q);
-    fillBlank(R,q.b,ok);
+  function tick(){ const left=Math.max(0,dl-performance.now()); $('qt').textContent=Math.ceil(left/1000)+' sn'; $('tb').style.width=(left/600)+'%'; if(left<=0) answer(null,null); }
+  function answer(o,x){
+    if(!waiting) return; waiting=false; clearInterval(iv);
+    const b=cur, ok=o!==null&&N(o)===N(b.answer); done.add(b);
+    [...$('ch').children].forEach(c=>{ c.disabled=true; if(N(c.textContent)===N(b.answer)) c.classList.add('right'); });
     let dead=false;
-    if(ok){ good++; S.xp+=10; streak++; $('hint').textContent='Doğru! +10 XP'; }
-    else { streak=0; $('hint').textContent=(o===null?'Süre doldu. ':'Yanlış. ')+'Doğrusu: '+q.b.answer+(S.premium?'':' (-1 can)'); dead=loseLife(); }
-    hud(); meterSet(streak); showQ();
-    if(dead){ over=true; cleanup(); ov('<h1>Canların bitti</h1><p>'+good+' doğru, '+S.xp+' XP. Premium ile can sınırsız.</p>',null); }
+    if(!ok){ if(x) x.classList.add('wrong'); dead=loseLife(); } else { good++; S.xp+=10; hud(); }
+    meterMark(done.size-1,ok); fillBlank(R,b,ok);
+    $('hint').textContent=ok?'Doğru! +10 XP':(o===null?'Süre doldu. ':'Yanlış. ')+'Doğrusu: '+b.answer+(S.premium?'':' (-1 can)');
+    setTimeout(()=>{
+      $('q').classList.add('hidden'); $('hint').textContent='';
+      const go=()=>{ au.play(); raf=requestAnimationFrame(loop); };
+      if(dead){ lifeOut(go, good+' doğru, '+S.xp+' XP.'); return; }
+      go();
+    }, ok?650:1500);
   }
-  function fin(){ over=true; clearInterval(iv); finalOv(good,total,start); }
+  function fin(){ cancelAnimationFrame(raf); au.pause(); clearInterval(iv); finalOv(good,total,start); }
 }

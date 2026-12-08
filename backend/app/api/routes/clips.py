@@ -21,10 +21,12 @@ from pydantic import BaseModel, Field
 from app.core.auth import ADMIN_ROLES, _get_role, _is_premium, get_current_user
 from app.core.database import supabase_admin
 from app.services.clip_rules import (
+    CONTINUE_LIVES,
     FREE_LIVES,
     MAX_QUESTIONS,
     MULTIPLIER,
     compute_reward,
+    continue_plan,
     lives_left,
     next_used,
 )
@@ -121,6 +123,70 @@ async def consume_life(body: LifeLoss, current_user=Depends(get_current_user)):
         {"user_id": current_user.id, "day": str(_today()), "used": used}
     ).execute()
     return {"premium": False, "max": FREE_LIVES, "left": FREE_LIVES - used}
+
+
+def _continue_state(user_id: str, song_id: str) -> dict:
+    cnt = (
+        supabase_admin.table("clip_continues")
+        .select("id", count="exact")
+        .eq("user_id", user_id)
+        .eq("song_id", song_id)
+        .eq("day", str(_today()))
+        .execute()
+    )
+    prof = (
+        supabase_admin.table("profiles").select("total_xp").eq("id", user_id).single().execute()
+    )
+    balance = int((prof.data or {}).get("total_xp") or 0)
+    return {"balance": balance, **continue_plan((cnt.count or 0) + 1, balance)}
+
+
+@router.get("/lives/continue")
+async def continue_offer(song_id: str = Query(...), current_user=Depends(get_current_user)):
+    """Canlar bitince: devam teklifi. 1. = reklam, sonrakiler artan XP; yetersizse allowed=false."""
+    if _lives_state(current_user.id)["premium"]:
+        raise HTTPException(status_code=400, detail="Premium'da can bitmez.")
+    return _continue_state(current_user.id, song_id)
+
+
+class ContinueBody(BaseModel):
+    song_id: str
+    ad_watched: bool = False
+
+
+@router.post("/lives/continue")
+async def continue_song(body: ContinueBody, current_user=Depends(get_current_user)):
+    """Devam et: 1. seferde reklam izlendiyse (ad_watched), sonrakilerde XP duser; CONTINUE_LIVES can verir."""
+    uid = current_user.id
+    st = _lives_state(uid)
+    if st["premium"]:
+        raise HTTPException(status_code=400, detail="Premium'da can bitmez.")
+    if st["left"] > 0:
+        raise HTTPException(status_code=400, detail="Canın bitmedi.")
+    plan = _continue_state(uid, body.song_id)
+    if plan["method"] == "ad" and not body.ad_watched:
+        raise HTTPException(status_code=400, detail="Önce reklamı izle.")
+    if not plan["allowed"]:
+        raise HTTPException(status_code=402, detail="Devam için XP yetersiz; şarkıdan çıkman gerekiyor.")
+    if plan["cost"] > 0:
+        supabase_admin.table("profiles").update(
+            {"total_xp": plan["balance"] - plan["cost"]}
+        ).eq("id", uid).execute()
+    supabase_admin.table("clip_continues").insert(
+        {
+            "user_id": uid,
+            "song_id": body.song_id,
+            "day": str(_today()),
+            "n": plan["n"],
+            "method": plan["method"],
+            "xp_spent": plan["cost"],
+        }
+    ).execute()
+    used = FREE_LIVES - CONTINUE_LIVES
+    supabase_admin.table("clip_lives").upsert(
+        {"user_id": uid, "day": str(_today()), "used": used}
+    ).execute()
+    return {"premium": False, "max": FREE_LIVES, "left": CONTINUE_LIVES, "xp_spent": plan["cost"], "n": plan["n"]}
 
 
 class PlayResult(BaseModel):

@@ -50,8 +50,7 @@ body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#fff;b
 .qcard{background:rgba(8,16,40,.55);border-radius:16px;padding:10px 12px;margin-bottom:4px}
 .qtop{display:flex;justify-content:space-between;font-size:13px;font-weight:700;margin-bottom:6px}
 .meter{display:flex;align-items:center;gap:6px;margin-bottom:6px;font-size:12px}
-.pips{display:flex;gap:3px;flex:1}.pips i{flex:1;height:9px;border-radius:3px;background:rgba(255,255,255,.28)}.pips i.f{background:#7CFFB2}
-.mult{background:#ffd23f;color:#3b2a00;padding:3px 8px;border-radius:999px;font-weight:800}
+.pips{display:flex;gap:3px;flex:1}.pips i{flex:1;height:9px;border-radius:3px;background:rgba(255,255,255,.28)}.pips i.f{background:#7CFFB2}.pips i.x{background:#ff8a8a}.pcnt{font-weight:800;font-size:12px;min-width:34px;text-align:right}.ov button.alt{background:rgba(255,255,255,.18);color:#fff}
 .hidden{display:none!important}
 .ov{position:absolute;inset:0;z-index:6;background:rgba(8,16,40,.82);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:22px}
 .ov h1{font-size:26px}.ov p{opacity:.92;max-width:330px;line-height:1.45;font-size:14px}
@@ -91,7 +90,7 @@ body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#fff;b
     <button id="bPrem">Premium: kapalı</button>
     <button id="bTr" class="act">Çeviri açık</button>
     <button id="bSlow">Yavaş 0.75x</button>
-    <button id="bLives">Canları yenile</button>
+    <button id="bLives" title="Sadece test: canları 5'e doldurur ve devam sayacını sıfırlar">TEST: can doldur</button>
     <span id="tinfo" class="pill"></span>
   </div>
   <div id="main"></div>
