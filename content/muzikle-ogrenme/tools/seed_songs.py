@@ -37,6 +37,9 @@ def songs(only):
             continue
         d = json.loads(lyr.read_text(encoding="utf-8"))
         meta = json.loads((folder / "meta.json").read_text(encoding="utf-8")) if (folder / "meta.json").exists() else {}
+        if meta.get("status") != "commercial_ok":
+            print(f"- atlandi (lisans commercial_ok degil): {folder.name}")
+            continue
         if not d.get("words") or not (folder / "audio.mp3").exists():
             print(f"- atlandi (hizalama/ses yok): {folder.name}")
             continue
