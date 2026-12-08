@@ -2297,3 +2297,16 @@ export const wordCardsApi = {
     downloadBlobResponse(res.data, `lexis-kelime-kartlari-${kind}-${body.start}-${end}-${body.template}.pdf`);
   },
 };
+
+// ── Haftalık Makale (Aralık 2026) — backend/app/api/routes/articles.py ──
+export const articlesApi = {
+  current: async (level?: string) => (await api.get('/articles/current', { params: level ? { level } : {} })).data,
+  get: async (slug: string, level?: string) => (await api.get(`/articles/${slug}`, { params: level ? { level } : {} })).data,
+  archive: async (params: { q?: string; date_from?: string; date_to?: string; topic?: string }) =>
+    (await api.get('/articles', { params })).data as { items: any[]; total: number; my_level: string },
+  complete: async (slug: string, level: string, quiz_score: number | null) =>
+    (await api.post(`/articles/${slug}/complete`, { level, quiz_score })).data as { xp_gained: number; already: boolean },
+  addWords: async (slug: string) => (await api.post(`/articles/${slug}/words`)).data as { added: string[]; skipped: string[] },
+  publicGet: async (slug: string, level: string, lang = 'en') =>
+    (await api.get(`/articles/public/${slug}`, { params: { level, lang } })).data,
+};

@@ -7,6 +7,7 @@ from app.api.routes import (
     admin,
     admin_platform,
     ads,
+    articles,
     auth,
     books,
     cron,
@@ -102,6 +103,7 @@ app.include_router(leagues.router, prefix="/api/v1/leagues", tags=["Leagues"])
 # V2 Faz 3c — görev haritası, sunucu taraflı ilerleme (bkz. quests.py modül docstring'i).
 app.include_router(quests.router, prefix="/api/v1/quests", tags=["Quests"])
 # Lexo & Lexa çizgi film entegrasyonu (3 Aralık 2026)
+app.include_router(articles.router, prefix="/api/v1/articles", tags=["Articles"])
 app.include_router(cartoon.router, prefix="/api/v1/cartoon", tags=["Cartoon"])
 # Lexis Clip — müzikle dil öğrenme (8 Aralık 2026, bkz. content/muzikle-ogrenme/PROJE.md)
 app.include_router(clips.router, prefix="/api/v1/clips", tags=["Clips"])
