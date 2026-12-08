@@ -172,7 +172,7 @@ function Lyrics({ song, t, tokState, onTap, showTr }: {
         <View key={ln.i} onLayout={(e) => { ys.current[i] = { y: e.nativeEvent.layout.y, h: e.nativeEvent.layout.height }; }} style={{ paddingVertical: 6, opacity: i === cur ? 1 : 0.45 }}>
           <Text style={{ textAlign: 'center', fontSize: 18, fontWeight: '700', color: '#fff', lineHeight: 26 }}>
             {lineTokens(lyr, ln).map((tk, idx) => {
-              if (tk.k === null) return <Text key={idx}>{tk.text}</Text>;
+              if (tk.k === null) return <Text key={idx}>{idx > 0 ? ' ' : ''}{tk.text}</Text>;
               const st = tokState(ln.i, tk.k);
               const sung = tk.w && t >= tk.w.start && t < tk.w.end;
               const done = tk.w && t >= tk.w.end;
@@ -183,7 +183,10 @@ function Lyrics({ song, t, tokState, onTap, showTr }: {
               else if (st === 'bad') { color = '#fda4af'; deco = 'line-through'; }
               else if (st === 'mask') { color = 'rgba(255,255,255,0.4)'; txt = '•••'; }
               return (
-                <Text key={idx} onPress={onTap ? () => onTap(tk.text) : undefined} style={{ color, textDecorationLine: deco }}>{txt}</Text>
+                <Text key={idx}>
+                  {idx > 0 ? ' ' : ''}
+                  <Text onPress={onTap ? () => onTap(tk.text) : undefined} style={{ color, textDecorationLine: deco }}>{txt}</Text>
+                </Text>
               );
             })}
           </Text>
