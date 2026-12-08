@@ -34,7 +34,9 @@ import { PremiumProgramSection } from '@/components/premium/PremiumProgramSectio
 // Hedef fiyatlar (TL): Bronz 69,99 / 599,99 · Gümüş 99,99 / 899,99 · Altın 149,99 / 1.299,99
 const TIERS = ['bronze', 'silver', 'gold'] as const;
 type TierKey = (typeof TIERS)[number];
-const sku = (tier: TierKey, per: 'monthly' | 'yearly') => `app.lexis.mobile.premium.${tier}.${per}`;
+// Altın = mevcut (onaylı, aktif abonelerin kullandığı) eski ürünler; Bronz/Gümüş yeni ürünler.
+const sku = (tier: TierKey, per: 'monthly' | 'yearly') =>
+  tier === 'gold' ? `app.lexis.mobile.premium.${per}` : `app.lexis.mobile.premium.${tier}.${per}`;
 const PRODUCT_IDS = TIERS.flatMap((tier) => [sku(tier, 'monthly'), sku(tier, 'yearly')]);
 const TIER_RANK: Record<string, number> = { bronze: 1, silver: 2, gold: 3 };
 const TIER_UI: Record<TierKey, { tr: string; en: string; trLines: string[]; enLines: string[] }> = {

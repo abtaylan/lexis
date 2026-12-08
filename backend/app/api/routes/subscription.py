@@ -92,7 +92,8 @@ async def get_plans():
 _TIER_RANK = {"bronze": 1, "silver": 2, "gold": 3}
 
 # Mağaza ürünleri (App Store Connect / Play Console'da TAM bu ID'lerle açılmalı).
-# Eski tek-seviye ürünler (…premium.monthly / …premium.yearly) Altın sayılır.
+# Altın = mevcut ürünler (…premium.monthly / …premium.yearly, App Store/Play'de onaylı ve aktif abonelerde);
+# Bronz/Gümüş = …premium.bronze.* / …premium.silver.*. (gold.* ID'leri kullanılmıyor, zararsız yedek.)
 IAP_PRODUCTS: dict[str, tuple[str, str]] = {
     f"app.lexis.mobile.premium.{_t}.{_p}": (_t, _p)
     for _t in ("bronze", "silver", "gold") for _p in ("monthly", "yearly")
