@@ -3,6 +3,7 @@ import { Hero } from '@/components/Hero';
 import { Features } from '@/components/Features';
 import { Games } from '@/components/Games';
 import { LexoLexa } from '@/components/LexoLexa';
+import { WordLab } from '@/components/WordLab';
 import { ExamPrep } from '@/components/ExamPrep';
 import { MoreFeatures } from '@/components/MoreFeatures';
 import { Showcase } from '@/components/Showcase';
@@ -25,6 +26,7 @@ export default function HomePage() {
         <Features />
         <Games />
         <LexoLexa />
+        <WordLab />
         <ExamPrep />
         <MoreFeatures />
         <Showcase />
