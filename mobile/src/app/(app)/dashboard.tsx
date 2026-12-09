@@ -6,6 +6,8 @@ import { BookOpen, Plus, Clock, Play, Zap, Layers, BarChart3, Users, GraduationC
 import { socialT } from '@/constants/socialLinks';
 import { DashboardMenu, type MenuGroup } from '@/components/DashboardMenu';
 import { clipT } from '@/i18n/clipStrings';
+import { wordLabT } from '@/i18n/wordLabStrings';
+import { WLCardIcon, WLGhostIcon, WLGroupIcon, WLMapIcon, WLRadioIcon, WLTeachIcon } from '@/components/wordlab/WLIcons';
 import { REWARDS_STRINGS } from '@/i18n/rewardsStrings';
 import { useLocale } from '@/i18n';
 import type { Locale } from '@/i18n/locales';
@@ -401,6 +403,13 @@ export default function DashboardScreen() {
       mk('scan', ScanText, L('Görsel Tara', 'Scan Image'), '/(app)/image-scan', 'warningSoft', 'warning', 'crown'),
       mk('roleplay', MessagesSquare, L('Diyalog', 'Roleplay'), '/(app)/roleplay', 'primarySoft', 'primary', 'crown'),
       mk('wordCards', Printer, L('Kelime Kartları', 'Word Cards'), '/(app)/word-cards', 'warningSoft', 'warning'),
+    ] },
+    { key: 'wordlab', title: wordLabT(locale).group, mascots: [], icon: WLGroupIcon, iconBg: c.primarySoft as string, iconFg: c.primary as string, items: [
+      mk('wlTeach', WLTeachIcon, wordLabT(locale).teachTitle, '/(app)/word-lab-teach', 'primarySoft', 'primary'),
+      mk('wlMap', WLMapIcon, wordLabT(locale).mapTitle, '/(app)/word-lab-map', 'accentSoft', 'accent'),
+      mk('wlGhost', WLGhostIcon, wordLabT(locale).ghostTitle, '/(app)/word-lab-ghost', 'warningSoft', 'warning'),
+      mk('wlRadio', WLRadioIcon, wordLabT(locale).radioTitle, '/(app)/word-lab-radio', 'successSoft', 'success'),
+      mk('wlCard', WLCardIcon, wordLabT(locale).cardTitle, '/(app)/word-lab-card', 'primarySoft', 'primary'),
     ] },
     { key: 'exam', title: L('Sınava hazırlan', 'Exam prep'), mascots: [{ who: 'lexo', pose: 'bekliyor' }], items: [
       mk('tactics', Lightbulb, et.examTacticsPageTitle, '/(app)/exam-tactics', 'successSoft', 'success'),

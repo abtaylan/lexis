@@ -25,6 +25,10 @@ export interface MenuGroup {
   key: string;
   title: string;
   mascots: { who: MascotWho; pose: MascotPose }[];
+  /** İsteğe bağlı: başlığın solunda renkli kutu içinde ikon (mascots boşsa). */
+  icon?: React.ComponentType<{ color?: string; size?: number }>;
+  iconBg?: string;
+  iconFg?: string;
   items: MenuItem[];
 }
 
@@ -47,6 +51,11 @@ export function DashboardMenu({
       {groups.map((g) => (
         <View key={g.key}>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6, marginBottom: spacing.xs }}>
+            {g.icon && (
+              <View style={{ width: 28, height: 28, borderRadius: radius.md, backgroundColor: g.iconBg, alignItems: 'center', justifyContent: 'center' }}>
+                <g.icon color={g.iconFg} size={18} />
+              </View>
+            )}
             <View style={{ flexDirection: 'row', alignItems: 'flex-end' }}>
               {g.mascots.map((m) => (
                 <LexoLexaMascot key={m.who} who={m.who} pose={m.pose} size={26} />

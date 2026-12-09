@@ -41,6 +41,7 @@ from app.api.routes import (
     subscription,
     user_languages,
     word_cards,
+    word_lab,
     words,
 )
 from app.core.config import settings
@@ -109,6 +110,7 @@ app.include_router(premium_program.router, prefix="/api/v1/premium-program", tag
 app.include_router(cartoon.router, prefix="/api/v1/cartoon", tags=["Cartoon"])
 # Lexis Clip — müzikle dil öğrenme (8 Aralık 2026, bkz. content/muzikle-ogrenme/PROJE.md)
 app.include_router(clips.router, prefix="/api/v1/clips", tags=["Clips"])
+app.include_router(word_lab.router, prefix="/api/v1/word-lab", tags=["WordLab"])
 # Dijital Kitap okuma uc noktalari (mobil, 4 Aralik 2026)
 app.include_router(books.router, prefix="/api/v1/books", tags=["Books"])
 # V2 Faz 3d — B2B/kurumsal ligler, en dusuk oncelik (bkz. organizations.py modül docstring'i).

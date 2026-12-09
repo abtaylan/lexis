@@ -18,6 +18,8 @@ import { XPBar } from '@/components/layout/XPBar';
 import { ThemeSwitch } from '@/components/ui';
 import { stickerT } from '@/lib/stickerPacks';
 import { socialT } from '@/lib/socialLinks';
+import { wordLabT } from '@/lib/wordLabStrings';
+import { WLCardIcon, WLGhostIcon, WLGroupIcon, WLMapIcon, WLRadioIcon, WLTeachIcon } from '@/components/wordlab/WLIcons';
 
 // Merkezi i18n.tsx sözlüğüne dokunmadan yerel çeviri (forgot-password/reset-password/
 // verify-otp sayfalarında kullanılan güvenli desenle aynı yaklaşım).
@@ -307,6 +309,7 @@ const ACCOUNT_GROUP_LABEL: Record<Locale, string> = {
 // bulmak için kullanılıyor (bkz. aşağıdaki openGroup state'i).
 const NAV_GROUP_HREFS: Record<string, string[]> = {
   learn: ['/words', '/word-cards', '/flashcards', '/quiz', '/game', '/image-scan', '/roleplay', '/articles'],
+  wordlab: ['/word-lab'],
   exam: ['/exam-prep', '/roadmap', '/study-notes', '/schedule'],
   social: ['/duels', '/league', '/quests', '/friends'],
   lexo: ['/lexo-lexa', '/digital-book', '/lexo-games', '/stickers'],
@@ -369,6 +372,19 @@ export function Sidebar() {
         { href: '/roleplay', label: ROLEPLAY_LABEL[locale], icon: MessagesSquare },
         // Haftalık Makale (Aralık 2026) — şimdilik TR + EN etiket; diğer dillerde sayfa "yakında" gösterir.
         { href: '/articles', label: locale === 'tr' ? 'Makaleler' : 'Articles', icon: Newspaper },
+      ],
+    },
+    {
+      // Kelime Atölyesi (9 Aralık 2026) -- zayıf kelimelerden 5 özellik; mobilde dashboard'daki yatay kayar menü grubu.
+      id: 'wordlab',
+      label: wordLabT(locale).group,
+      icon: WLGroupIcon,
+      items: [
+        { href: '/word-lab/teach', label: wordLabT(locale).teachTitle, icon: WLTeachIcon },
+        { href: '/word-lab/map', label: wordLabT(locale).mapTitle, icon: WLMapIcon },
+        { href: '/word-lab/ghost', label: wordLabT(locale).ghostTitle, icon: WLGhostIcon },
+        { href: '/word-lab/radio', label: wordLabT(locale).radioTitle, icon: WLRadioIcon },
+        { href: '/word-lab/card', label: wordLabT(locale).cardTitle, icon: WLCardIcon },
       ],
     },
     {

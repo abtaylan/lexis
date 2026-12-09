@@ -230,6 +230,11 @@ export default function AppTabsLayout() {
           Router sekme çubuğuna varsayılan ikonlu, istenmeyen bir sekme ekler. */}
       <Tabs.Screen name="crossword" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="clip" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="word-lab-teach" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="word-lab-map" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="word-lab-ghost" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="word-lab-radio" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="word-lab-card" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="crossword-puzzle" options={{ href: null, headerShown: false }} />
       {/* "Sınav Taktikleri" (2 Aralık 2026): exam-tactics.tsx listelenmediği için
           Expo Router alt çubuğa varsayılan (kırık ikonlu) 7. bir sekme ekliyordu.
