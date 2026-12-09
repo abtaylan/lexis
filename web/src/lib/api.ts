@@ -2364,5 +2364,7 @@ export const premiumProgramApi = {
   adminSetActive: async (id: string, active: boolean) => (await api.post(`/premium-program/admin/codes/${id}/active`, null, { params: { active } })).data,
   adminListClaims: async (status = 'pending') => (await api.get('/premium-program/admin/claims', { params: { status } })).data as { items: Array<{ id: string; user_id: string; platform: string; handle: string; proof_url: string | null; status: string; user: { username?: string } }> },
   adminReview: async (id: string, approve: boolean, note?: string) => (await api.post(`/premium-program/admin/claims/${id}/review`, { approve, note })).data as { premium_activated: boolean },
+  adminRevokePremium: async (userId: string, resetCode = true) =>
+    (await api.post(`/premium-program/admin/subscribers/${userId}/revoke`, { reset_code: resetCode })).data as { ok: boolean; store_active: boolean; reset: { redemptions: number; claims: number } },
   adminSubscribers: async (params: { q?: string; tier?: string; source?: string; state?: string } = {}) => (await api.get('/premium-program/admin/subscribers', { params })).data as AdminSubscribersResponse,
 };

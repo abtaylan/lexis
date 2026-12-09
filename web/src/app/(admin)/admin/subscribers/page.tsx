@@ -1,8 +1,8 @@
 'use client';
 
 // app/(admin)/admin/subscribers/page.tsx — Abone (premium) kullanıcıları görüntüleme ve kontrol sayfası.
-// Premium Kodları ve Takip Onayları sayfasının (admin/premium) yanında; salt-okunur.
-// Backend: GET /api/v1/premium-program/admin/subscribers (get_current_admin — salt-okunur admin de görebilir).
+// Premium Kodları ve Takip Onayları sayfasının (admin/premium) yanında.
+// Backend: GET /api/v1/premium-program/admin/subscribers (görüntüleme), POST .../{user_id}/revoke (üyeliği kaldır — tam yetkili admin).
 import { useCallback, useEffect, useState } from 'react';
 import Link from 'next/link';
 import { premiumProgramApi, type AdminSubscriber, type AdminSubscribersResponse } from '@/lib/api';
@@ -40,6 +40,7 @@ export default function AdminSubscribersPage() {
   const [loading, setLoading] = useState(true);
   const [msg, setMsg] = useState('');
   const [open, setOpen] = useState<string | null>(null);
+  const [revoking, setRevoking] = useState<string | null>(null);
 
   const load = useCallback(async () => {
     setLoading(true); setMsg('');
@@ -54,6 +55,20 @@ export default function AdminSubscribersPage() {
     const t = setTimeout(load, 250);
     return () => clearTimeout(t);
   }, [load]);
+
+  const revoke = async (userId: string, name: string) => {
+    if (!window.confirm(`${name} kullanıcısının premium üyeliği kaldırılsın mı?\n\nKurum kodu kaydı ve takip kanıtları da silinir (kod yeniden kullanılabilir).`)) return;
+    setRevoking(userId); setMsg('');
+    try {
+      const r = await premiumProgramApi.adminRevokePremium(userId, true);
+      setMsg(r.store_active
+        ? 'Üyelik kaldırıldı. Not: mağaza aboneliği mağazada yenilenmeye devam eder; mağazadan iptal edilmeli.'
+        : 'Üyelik kaldırıldı.');
+      await load();
+    } catch {
+      setMsg('Üyelik kaldırılamadı (yetki?).');
+    } finally { setRevoking(null); }
+  };
 
   const box = 'rounded-xl border border-slate-200 dark:border-slate-700 p-4 bg-white dark:bg-slate-900';
   const inp = 'rounded-lg border border-slate-200 dark:border-slate-700 bg-transparent px-3 py-2 text-sm';
@@ -176,6 +191,15 @@ export default function AdminSubscribersPage() {
                               {' '}· kullanım: {fmtDate(i.redemption.redeemed_at)} · açılış: {fmtDate(i.redemption.activated_at)}
                             </p>
                           ) : <p><b>Kurum kodu:</b> yok</p>}
+                          <div className="pt-2">
+                            <button
+                              onClick={() => revoke(i.user_id, i.display_name || i.username || i.email || i.user_id.slice(0, 8))}
+                              disabled={revoking === i.user_id}
+                              className="px-3 py-1.5 rounded-lg bg-red-600 text-white text-xs font-semibold disabled:opacity-60"
+                            >
+                              {revoking === i.user_id ? 'Kaldırılıyor…' : 'Üyeliği kaldır'}
+                            </button>
+                          </div>
                         </td>
                       </tr>
                     ) : null}
@@ -185,7 +209,7 @@ export default function AdminSubscribersPage() {
             </tbody>
           </table>
         </div>
-        <p className="text-xs text-slate-500 mt-3">Salt-okunur görünüm. Kod üretimi ve takip kanıtı onayı için “Premium Kodları” sayfasını kullan. En fazla 500 kayıt gösterilir.</p>
+        <p className="text-xs text-slate-500 mt-3">Kod üretimi ve takip kanıtı onayı için “Premium Kodları” sayfasını kullan. En fazla 500 kayıt gösterilir.</p>
       </section>
     </div>
   );

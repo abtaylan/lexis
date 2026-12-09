@@ -230,6 +230,59 @@ async def admin_review_claim(claim_id: str, body: ReviewBody, admin=Depends(get_
     return {"ok": True, "premium_activated": activated}
 
 
+class RevokeBody(BaseModel):
+    # True: kurum kodu kaydı ve takip kanıtları da silinir (kod tekrar kullanılabilir,
+    # kullanıcı baştan test edebilir). False: sadece premium kapatılır.
+    reset_code: bool = True
+
+
+@router.post("/admin/subscribers/{user_id}/revoke")
+async def admin_revoke_premium(user_id: str, body: RevokeBody, admin=Depends(get_current_admin_full)):
+    """Test/destek için kullanıcının premium'unu admin panelinden kaldırır.
+
+    NOT: Mağaza (App Store/Google Play) aboneliği varsa mağazada yenilenmeye devam eder;
+    burada yalnızca Lexis tarafındaki kayıt kapatılır (store_active uyarısı döner).
+    """
+    prof = supabase_admin.table("profiles").select("id").eq("id", user_id).execute().data
+    if not prof:
+        raise HTTPException(404, "Kullanıcı yok.")
+    supabase_admin.table("profiles").update(
+        {"is_premium": False, "premium_until": None, "premium_tier": None, "premium_source": None}
+    ).eq("id", user_id).execute()
+
+    active_subs = (
+        supabase_admin.table("subscriptions").select("id, store")
+        .eq("user_id", user_id).eq("status", "active").execute().data
+    ) or []
+    if active_subs:
+        supabase_admin.table("subscriptions").update(
+            {"status": "cancelled", "cancelled_at": _now().isoformat()}
+        ).eq("user_id", user_id).eq("status", "active").execute()
+    store_active = any(sb.get("store") in ("ios", "android") for sb in active_subs)
+
+    reset = {"redemptions": 0, "claims": 0}
+    if body.reset_code:
+        reds = supabase_admin.table("code_redemptions").select("id, code_id").eq("user_id", user_id).execute().data or []
+        for r in reds:
+            code = supabase_admin.table("institution_codes").select("used_count").eq("id", r["code_id"]).execute().data
+            if code:
+                supabase_admin.table("institution_codes").update(
+                    {"used_count": max(0, (code[0].get("used_count") or 0) - 1)}
+                ).eq("id", r["code_id"]).execute()
+            supabase_admin.table("code_redemptions").delete().eq("id", r["id"]).execute()
+        reset["redemptions"] = len(reds)
+        claims = supabase_admin.table("social_claims").select("id, proof_path").eq("user_id", user_id).execute().data or []
+        for c in claims:
+            if c.get("proof_path"):
+                try:
+                    supabase_admin.storage.from_(BUCKET).remove([c["proof_path"]])
+                except Exception:
+                    pass
+            supabase_admin.table("social_claims").delete().eq("id", c["id"]).execute()
+        reset["claims"] = len(claims)
+    return {"ok": True, "store_active": store_active, "reset": reset}
+
+
 @router.get("/admin/subscribers")
 async def admin_list_subscribers(
     q: str = "",
