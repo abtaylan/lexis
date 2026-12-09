@@ -6,7 +6,7 @@ import { Crown, Check, X, Smartphone } from 'lucide-react';
 import { PageHeader } from '@/components/layout/PageHeader';
 import { Button, Card, Spinner } from '@/components/ui';
 import { useAuth } from '@/store/auth';
-import { subscriptionApi } from '@/lib/api';
+import { subscriptionApi, premiumProgramApi } from '@/lib/api';
 import type { SubscriptionStatus } from '@/types';
 import { useLocale, type Locale } from '@/lib/i18n';
 import { PremiumProgramSection } from '@/components/premium/PremiumProgramSection';
@@ -69,6 +69,8 @@ export default function PremiumPage() {
   const [subStatus, setSubStatus] = useState<SubscriptionStatus | null>(null);
   const [loading, setLoading] = useState(true);
   const [cancelling, setCancelling] = useState(false);
+  // Kurum kodu / hediye ile açılan premium'un iptal edilecek bir aboneliği yok.
+  const [codeManaged, setCodeManaged] = useState(false);
   const [error, setError] = useState('');
 
   useEffect(() => {
@@ -77,6 +79,10 @@ export default function PremiumPage() {
         const statusRes = await subscriptionApi.getStatus();
         setSubStatus(statusRes);
         updateUser({ is_premium: statusRes.is_premium, premium_until: statusRes.premium_until });
+        try {
+          const prog = await premiumProgramApi.me();
+          setCodeManaged(prog.source === 'institution' && !statusRes.store);
+        } catch { /* durum alınamazsa iptal butonu eskisi gibi görünür */ }
       } catch {
         setError(t('premiumPlansLoadError'));
       } finally {
@@ -145,10 +151,15 @@ export default function PremiumPage() {
                 </p>
               </div>
             </div>
-            {!isMobileManaged && (
+            {!isMobileManaged && !codeManaged && (
               <Button variant="outline" loading={cancelling} onClick={handleCancel}>{t('premiumCancelBtn')}</Button>
             )}
           </div>
+          {codeManaged && (
+            <p className="mt-4 pt-4 border-t border-slate-100 dark:border-slate-800 text-sm text-slate-500 dark:text-slate-400">
+              Bu üyelik kurum koduyla açıldı; iptal edilecek bir abonelik yok, dönem sonunda kendiliğinden biter.
+            </p>
+          )}
           {isMobileManaged && (
             <p className="mt-4 pt-4 border-t border-slate-100 dark:border-slate-800 text-sm text-slate-500 dark:text-slate-400 flex items-start gap-2">
               <Smartphone className="w-4 h-4 mt-0.5 shrink-0" />
