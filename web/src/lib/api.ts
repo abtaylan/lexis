@@ -2354,7 +2354,9 @@ export const premiumProgramApi = {
     const fd = new FormData();
     fd.append('handle', handle);
     fd.append('proof', proof);
-    return (await api.post(`/premium-program/social/${platform}`, fd)).data;
+    return (await api.post(`/premium-program/social/${platform}`, fd, {
+      headers: { 'Content-Type': 'multipart/form-data' },
+    })).data;
   },
   adminCreateCodes: async (body: { org_name: string; tier: string; count: number; max_uses: number; duration_days?: number; require_social?: boolean; expires_at?: string | null; prefix?: string }) =>
     (await api.post('/premium-program/admin/codes', body)).data as { codes: string[] },
