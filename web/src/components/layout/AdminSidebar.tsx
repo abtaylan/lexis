@@ -6,7 +6,7 @@ import { usePathname, useRouter } from 'next/navigation';
 import {
   Users, BarChart3, ArrowLeft, LogOut, ShieldCheck, Activity, CreditCard,
   BookOpen, Share2, Bell, Gamepad2, History, Smartphone, Eye, LayoutDashboard,
-  GraduationCap, FileBarChart, Building2, Menu, X, Flag, Crown,
+  GraduationCap, FileBarChart, Building2, Menu, X, Flag, Crown, UserCheck,
 } from 'lucide-react';
 import { useAuth } from '@/store/auth';
 
@@ -23,6 +23,7 @@ const adminNav = [
   { href: '/admin/system-health', label: 'Sistem Sağlığı', icon: Activity },
   { href: '/admin/payments', label: 'Ödemeler', icon: CreditCard },
   { href: '/admin/premium', label: 'Premium Kodları', icon: Crown },
+  { href: '/admin/subscribers', label: 'Aboneler', icon: UserCheck },
   { href: '/admin/content', label: 'Kelime Havuzu', icon: BookOpen },
   { href: '/admin/exam-questions', label: 'Sınav Soruları', icon: GraduationCap },
   { href: '/admin/question-reports', label: 'Hata Bildirimleri', icon: Flag },

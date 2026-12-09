@@ -2328,6 +2328,25 @@ export interface PremiumProgramStatus {
   redemption: { status: string; org_name: string; tier: string; require_social: boolean } | null;
   claims: Record<string, { status: string; note?: string | null }>;
 }
+export interface AdminSubscriber {
+  user_id: string;
+  username: string | null;
+  display_name: string | null;
+  email: string;
+  created_at: string | null;
+  tier: 'bronze' | 'silver' | 'gold' | null;
+  source: string | null;
+  premium_until: string | null;
+  state: 'active' | 'expiring' | 'expired';
+  subscription: { store: string | null; plan_code: string | null; status: string | null; product_id: string | null; current_period_end: string | null; cancelled_at: string | null; created_at: string | null } | null;
+  subscription_count: number;
+  redemption: { status: string; redeemed_at: string | null; activated_at: string | null; code: string | null; org_name: string | null } | null;
+}
+export interface AdminSubscribersResponse {
+  items: AdminSubscriber[];
+  summary: { total: number; active: number; expiring: number; expired: number; by_tier: Record<string, number>; by_source: Record<string, number> };
+}
+
 export const premiumProgramApi = {
   me: async (): Promise<PremiumProgramStatus> => (await api.get('/premium-program/me')).data,
   redeem: async (code: string) => (await api.post('/premium-program/redeem', { code })).data,
@@ -2343,4 +2362,5 @@ export const premiumProgramApi = {
   adminSetActive: async (id: string, active: boolean) => (await api.post(`/premium-program/admin/codes/${id}/active`, null, { params: { active } })).data,
   adminListClaims: async (status = 'pending') => (await api.get('/premium-program/admin/claims', { params: { status } })).data as { items: Array<{ id: string; user_id: string; platform: string; handle: string; proof_url: string | null; status: string; user: { username?: string } }> },
   adminReview: async (id: string, approve: boolean, note?: string) => (await api.post(`/premium-program/admin/claims/${id}/review`, { approve, note })).data as { premium_activated: boolean },
+  adminSubscribers: async (params: { q?: string; tier?: string; source?: string; state?: string } = {}) => (await api.get('/premium-program/admin/subscribers', { params })).data as AdminSubscribersResponse,
 };

@@ -14,8 +14,9 @@ from datetime import UTC, datetime, timedelta
 from fastapi import APIRouter, Depends, File, Form, HTTPException, UploadFile
 from pydantic import BaseModel, Field
 
-from app.core.auth import get_current_admin_full, get_current_user
+from app.core.auth import get_current_admin, get_current_admin_full, get_current_user
 from app.core.database import supabase_admin
+from app.services.auth_users import list_all_auth_users
 from app.services import entitlements as ent
 
 router = APIRouter()
@@ -227,3 +228,140 @@ async def admin_review_claim(claim_id: str, body: ReviewBody, admin=Depends(get_
     }).eq("id", claim_id).execute()
     activated = try_activate(c[0]["user_id"]) if body.approve else False
     return {"ok": True, "premium_activated": activated}
+
+
+@router.get("/admin/subscribers")
+async def admin_list_subscribers(
+    q: str = "",
+    tier: str = "",
+    source: str = "",
+    state: str = "all",
+    admin=Depends(get_current_admin),
+):
+    """Premium/abone kullanıcıların salt-okunur listesi (mağaza aboneliği, kurum kodu, elle verilen).
+
+    state: all | active | expiring (14 gün içinde bitecek) | expired
+    Kaynak: profiles.is_premium/premium_until/premium_tier/premium_source + subscriptions (mağaza)
+    + code_redemptions/institution_codes (kurum kodu). Botlar hariç.
+    """
+    now = _now()
+    soon = now + timedelta(days=14)
+
+    subs = (
+        supabase_admin.table("subscriptions").select("*")
+        .order("created_at", desc=True).limit(2000).execute().data
+    ) or []
+    subs_by_user: dict[str, list[dict]] = {}
+    for sb in subs:
+        subs_by_user.setdefault(sb["user_id"], []).append(sb)
+
+    prem = (
+        supabase_admin.table("profiles")
+        .select("id, username, display_name, created_at, is_premium, premium_until, premium_tier, premium_source, is_bot")
+        .eq("is_premium", True).limit(2000).execute().data
+    ) or []
+    seen = {p["id"] for p in prem}
+    extra_ids = [uid for uid in subs_by_user if uid not in seen]
+    if extra_ids:
+        extra = (
+            supabase_admin.table("profiles")
+            .select("id, username, display_name, created_at, is_premium, premium_until, premium_tier, premium_source, is_bot")
+            .in_("id", extra_ids).execute().data
+        ) or []
+        prem += extra
+    prem = [p for p in prem if not p.get("is_bot")]
+
+    ids = [p["id"] for p in prem]
+    redemptions: dict[str, dict] = {}
+    if ids:
+        reds = (
+            supabase_admin.table("code_redemptions").select("user_id, status, redeemed_at, activated_at, code_id")
+            .in_("user_id", ids).execute().data
+        ) or []
+        code_ids = list({r["code_id"] for r in reds})
+        codes = {}
+        if code_ids:
+            for c in (
+                supabase_admin.table("institution_codes").select("id, code, org_name, tier")
+                .in_("id", code_ids).execute().data
+            ) or []:
+                codes[c["id"]] = c
+        for r in reds:
+            c = codes.get(r["code_id"]) or {}
+            redemptions[r["user_id"]] = {
+                "status": r["status"], "redeemed_at": r["redeemed_at"], "activated_at": r["activated_at"],
+                "code": c.get("code"), "org_name": c.get("org_name"),
+            }
+
+    email_map: dict[str, str] = {}
+    try:
+        for u in list_all_auth_users():
+            email_map[u.id] = u.email or ""
+    except Exception:
+        pass
+
+    items = []
+    for p in prem:
+        until = None
+        if p.get("premium_until"):
+            try:
+                until = datetime.fromisoformat(p["premium_until"].replace("Z", "+00:00"))
+            except ValueError:
+                until = None
+        active = bool(p.get("is_premium")) and (until is None or until > now)
+        expiring = active and until is not None and until <= soon
+        st = "expiring" if expiring else ("active" if active else "expired")
+        usubs = subs_by_user.get(p["id"], [])
+        last_sub = usubs[0] if usubs else None
+        src = p.get("premium_source") or ("store" if last_sub else None)
+        items.append({
+            "user_id": p["id"],
+            "username": p.get("username"),
+            "display_name": p.get("display_name"),
+            "email": email_map.get(p["id"], ""),
+            "created_at": p.get("created_at"),
+            "tier": p.get("premium_tier") or ("gold" if p.get("is_premium") else None),
+            "source": src,
+            "premium_until": p.get("premium_until"),
+            "state": st,
+            "subscription": ({
+                "store": last_sub.get("store"), "plan_code": last_sub.get("plan_code"),
+                "status": last_sub.get("status"), "product_id": last_sub.get("iap_product_id"),
+                "current_period_end": last_sub.get("current_period_end"),
+                "cancelled_at": last_sub.get("cancelled_at"), "created_at": last_sub.get("created_at"),
+            } if last_sub else None),
+            "subscription_count": len(usubs),
+            "redemption": redemptions.get(p["id"]),
+        })
+
+    summary = {
+        "total": len(items),
+        "active": sum(1 for i in items if i["state"] in ("active", "expiring")),
+        "expiring": sum(1 for i in items if i["state"] == "expiring"),
+        "expired": sum(1 for i in items if i["state"] == "expired"),
+        "by_tier": {}, "by_source": {},
+    }
+    for i in items:
+        if i["state"] == "expired":
+            continue
+        summary["by_tier"][i["tier"] or "-"] = summary["by_tier"].get(i["tier"] or "-", 0) + 1
+        summary["by_source"][i["source"] or "-"] = summary["by_source"].get(i["source"] or "-", 0) + 1
+
+    ql = q.strip().lower()
+    out = []
+    for i in items:
+        if tier and i["tier"] != tier:
+            continue
+        if source and i["source"] != source:
+            continue
+        if state == "active" and i["state"] not in ("active", "expiring"):
+            continue
+        if state == "expiring" and i["state"] != "expiring":
+            continue
+        if state == "expired" and i["state"] != "expired":
+            continue
+        if ql and ql not in f"{i['username'] or ''} {i['display_name'] or ''} {i['email'] or ''}".lower():
+            continue
+        out.append(i)
+    out.sort(key=lambda i: (i["state"] == "expired", i["premium_until"] or "9999"))
+    return {"items": out[:500], "summary": summary}

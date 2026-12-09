@@ -3,6 +3,7 @@
 // app/(admin)/admin/premium/page.tsx — Premium kurum kodları + sosyal medya takip kanıtı onay kuyruğu.
 // Backend: /api/v1/premium-program/admin/* (get_current_admin_full).
 import { useCallback, useEffect, useState } from 'react';
+import Link from 'next/link';
 import { premiumProgramApi } from '@/lib/api';
 
 const TIER_TR: Record<string, string> = { bronze: 'Bronz', silver: 'Gümüş', gold: 'Altın' };
@@ -45,7 +46,10 @@ export default function AdminPremiumPage() {
   const inp = 'rounded-lg border border-slate-200 dark:border-slate-700 bg-transparent px-3 py-2 text-sm';
   return (
     <div className="p-6 max-w-5xl space-y-6">
-      <h1 className="text-xl font-bold text-slate-800 dark:text-slate-100">Premium Kodları ve Takip Onayları</h1>
+      <div className="flex items-center justify-between gap-3 flex-wrap">
+        <h1 className="text-xl font-bold text-slate-800 dark:text-slate-100">Premium Kodları ve Takip Onayları</h1>
+        <Link href="/admin/subscribers" className="text-sm font-semibold text-indigo-600 underline">Aboneleri gör →</Link>
+      </div>
       {msg && <p className="text-sm text-indigo-600">{msg}</p>}
 
       <section className={box}>
