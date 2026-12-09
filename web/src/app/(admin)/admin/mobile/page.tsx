@@ -181,9 +181,9 @@ export default function MobileAppPage() {
     {
       icon: Apple,
       platform: 'iOS',
-      badge: 'Aktif — 1.0.3',
+      badge: 'Aktif',
       badgeClass: 'bg-[#EAF3DE] text-[#3B6D11]',
-      desc: 'App Store’da "Ready for Distribution" durumunda, yayında ve indirilebilir.',
+      desc: 'App Store’da yayında ve indirilebilir. Yayındaki tam sürüm için App Store Connect’e bakın; son EAS build’i aşağıdaki Sürüm takibi kartındadır.',
     },
     {
       icon: Smartphone,
