@@ -91,7 +91,8 @@
           "speechRecognitionPermission": "Telaffuz etkinliklerinde söylediğin kelimeyi yazıya çevirmek için konuşma tanıma izni gerekiyor. Tanıma cihaz üzerinde yapılır."
         }
       ],
-      "./plugins/withStripAudioBackgroundMode.js"
+      "./plugins/withStripAudioBackgroundMode.js",
+      "./plugins/withAndroidMinify.js"
     ],
     "experiments": {
       "typedRoutes": true,
