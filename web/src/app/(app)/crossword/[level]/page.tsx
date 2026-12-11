@@ -23,7 +23,6 @@ import Link from 'next/link';
 import { AxiosError } from 'axios';
 import {
   ArrowDown,
-  ArrowLeft,
   ArrowRight,
   CheckCircle2,
   Delete,
@@ -584,12 +583,6 @@ export default function CrosswordPuzzlePage() {
   return (
     <div className="max-w-3xl mx-auto px-4 py-6 flex flex-col gap-5 relative">
       <div className="flex items-center gap-3">
-        <Link
-          href={`/crossword?mode=${mode}`}
-          className="w-9 h-9 rounded-full flex items-center justify-center bg-gray-50 dark:bg-slate-800 text-gray-500 dark:text-slate-400 hover:bg-gray-100 dark:hover:bg-slate-700"
-        >
-          <ArrowLeft className="w-4.5 h-4.5" />
-        </Link>
         <div>
           <h1 className="text-lg font-bold text-gray-900 dark:text-slate-100">
             {t.levelLabel} {puzzle.level}

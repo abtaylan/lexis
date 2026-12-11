@@ -3,7 +3,7 @@ import { ActivityIndicator, Pressable, ScrollView, StyleSheet, Text, TextInput, 
 import { router, useLocalSearchParams } from 'expo-router';
 import * as Speech from 'expo-speech';
 import { Volume2, CheckSquare, Puzzle, Type, Timer, Shuffle, AlignLeft, PencilLine, Scale, Link2, Gamepad2, Grid3x3, AudioLines, Music2 } from 'lucide-react-native';
-import { BackButton, HomeButton } from '@/components/ui/NavActions';
+import { useScreenBack } from '@/lib/navBack';
 import Svg, { Rect } from 'react-native-svg';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useQueryClient } from '@tanstack/react-query';
@@ -1169,6 +1169,42 @@ export default function GameScreen() {
   // hook'lar kosulsuz, erken return'lerden ONCE cagrilmali.
   const { width: windowWidth } = useWindowDimensions();
 
+  // Geri kuralı (12 Aralık 2026): alttaki mavi Geri çubuğu bir ÜST aşamaya döner.
+  // Oyun (mod listesi) → yön/havuz → oyun. Mod listesi sekme kökü: Geri çubuğu yok.
+  useScreenBack({
+    visible: stage !== 'mode',
+    handler: () => {
+      if (stage === 'mode') return false;
+      if (stage === 'direction' || stage === 'fillvariant') { setStage('mode'); return true; }
+      if (stage === 'setup') {
+        setStage(gameMode === 'multiple_choice' ? 'direction' : gameMode === 'fill_blank' ? 'fillvariant' : 'mode');
+        return true;
+      }
+      setStage('mode');
+      return true;
+    },
+  });
+
+  // Seçilen oyunun gerçek adı (Adam Asmaca, Çoktan Seçmeli…); önceden yön/havuz
+  // ekranlarında her oyunda "Kelime Oyunu" yazıyordu.
+  const modeTitleOf = (m: GameMode): string => {
+    switch (m) {
+      case 'wordle': return gt.modeWordleLabel;
+      case 'multiple_choice': return gt.modeMultipleLabel;
+      case 'typing': return gt.modeTypingLabel;
+      case 'matching': return gt.modeMatchingLabel;
+      case 'listening': return gt.modeListeningLabel;
+      case 'sprint': return gt.modeSprintLabel;
+      case 'sentence_building': return gt.modeSentenceLabel;
+      case 'grammar_sentence': return gt.modeGrammarLabel;
+      case 'fill_blank': return gt.modeFillBlankLabel;
+      case 'true_false': return gt.modeTrueFalseLabel;
+      case 'word_chain': return gt.modeChainLabel;
+      case 'lingo': return gt.modeLingoLabel;
+      default: return gt.pageTitle;
+    }
+  };
+
   // ── Mod seçimi ──
   if (stage === 'mode') {
     return (
@@ -1362,12 +1398,11 @@ export default function GameScreen() {
   if (stage === 'direction') {
     return (
       <CenterScreen>
-        <Title c={c}>{gt.pageTitle}</Title>
+        <Title c={c}>{gt.modeMultipleLabel}</Title>
         <Subtitle c={c}>{gt.chooseDirectionTitle}</Subtitle>
         <OptionButton title={gt.dirWordToMeaningLabel} desc={gt.dirWordToMeaningDesc} onPress={() => { setDirection('word_to_meaning'); setStage('setup'); }} />
         <OptionButton title={gt.dirMeaningToWordLabel} desc={gt.dirMeaningToWordDesc} onPress={() => { setDirection('meaning_to_word'); setStage('setup'); }} />
         <OptionButton title={gt.dirDefinitionToWordLabel} desc={gt.dirDefinitionToWordDesc} onPress={() => { setDirection('definition_to_word'); setStage('setup'); }} />
-        <BackLink label={gt.backBtn} onPress={() => setStage('mode')} />
       </CenterScreen>
     );
   }
@@ -1381,7 +1416,6 @@ export default function GameScreen() {
         <OptionButton title={fb.choiceLabel} desc={fb.choiceDesc} onPress={() => { setFillVariant('choice'); setStage('setup'); }} />
         <OptionButton title={fb.lettersLabel} desc={fb.lettersDesc} onPress={() => { setFillVariant('letters'); setStage('setup'); }} />
         <OptionButton title={fb.typingLabel} desc={fb.typingDesc} onPress={() => { setFillVariant('typing'); setStage('setup'); }} />
-        <BackLink label={gt.backBtn} onPress={() => setStage('mode')} />
       </CenterScreen>
     );
   }
@@ -1390,7 +1424,7 @@ export default function GameScreen() {
   if (stage === 'setup' || stage === 'loading') {
     return (
       <CenterScreen>
-        <Title c={c}>{gt.pageTitle}</Title>
+        <Title c={c}>{modeTitleOf(gameMode)}</Title>
         <Subtitle c={c}>{gt.choosePoolTitle}</Subtitle>
         {stage === 'loading' ? (
           <View style={{ paddingVertical: spacing.xl, alignItems: 'center' }}>
@@ -1418,7 +1452,6 @@ export default function GameScreen() {
                 onPress={() => start('grammar_sentence', 'general', direction)}
               />
             )}
-            <BackLink label={gt.backBtn} onPress={() => setStage(gameMode === 'multiple_choice' ? 'direction' : gameMode === 'fill_blank' ? 'fillvariant' : 'mode')} />
           </>
         )}
       </CenterScreen>
@@ -1459,7 +1492,6 @@ export default function GameScreen() {
             gidiyordu, iki düğme aynı işi yapıyordu). */}
         <Button title={gt.playAgainBtn} onPress={() => start(gameMode, poolSource, direction)} />
         <View style={{ height: spacing.sm }} />
-        <HomeButton withLabel fullWidth label={gt.backToDashboardBtn} onPress={() => setStage('mode')} />
         <AdBanner style={{ marginTop: spacing.md }} />
       </CenterScreen>
     );
@@ -2608,9 +2640,6 @@ function OptionButton({
   );
 }
 
-function BackLink({ label, onPress }: { label: string; onPress: () => void }) {
-  return <BackButton onPress={onPress} withLabel label={label} style={{ marginTop: spacing.md }} />;
-}
 
 const gmStyles = StyleSheet.create({
   hero: {

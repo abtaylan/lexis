@@ -4,7 +4,6 @@
 // Lexo kazı yapar: her turda bir kelimenin doğru tanımı seçilir; doğru = kazı
 // derinleşir ve altın çıkar, yanlış = Lexo şaşırır. Tur sonunda sandık açılır.
 import { useState } from 'react';
-import Link from 'next/link';
 import { useQuery } from '@tanstack/react-query';
 import { Loader2 } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
@@ -114,7 +113,6 @@ export default function TreasureHunt() {
           <p className="text-sm text-gray-500 dark:text-slate-400">{g.score.replace('{c}', String(score)).replace('{t}', String(rounds.length))}</p>
           <RewardLine g={g} game="treasure" score={score} total={rounds.length} />
           <button onClick={again} className="w-full rounded-2xl py-3 text-sm font-bold text-white" style={{ background: 'linear-gradient(120deg,#7B5CD6,#534AB7)' }}>{g.again}</button>
-          <Link href="/lexo-games" className="block text-sm text-gray-500 dark:text-slate-400 py-1">{g.back}</Link>
         </div>
       )}
     </div>

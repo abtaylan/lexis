@@ -7,10 +7,10 @@
 // seçimi -> sabit/dallanan sohbet -> bitiş. Sesli/mikrofon girişi YOK.
 
 import { useEffect, useRef, useState } from 'react';
-import Link from 'next/link';
+import { useBackHandler } from '@/lib/navBack';
 import { AxiosError } from 'axios';
 import {
-  ArrowLeft, Loader2, Sparkles, Flag, Check, Minus, X, MessagesSquare,
+  Loader2, Sparkles, Flag, Check, Minus, X, MessagesSquare,
   Plane, Utensils, ShoppingBag, Home, Briefcase, GraduationCap, Users, Heart,
   Stethoscope, Landmark, Headphones, Ticket, FileText, Car,
 } from 'lucide-react';
@@ -117,6 +117,15 @@ export default function RoleplayPage() {
 
   const scrollRef = useRef<HTMLDivElement>(null);
 
+  // Geri kuralı (12 Aralık 2026): alttaki Geri butonu bir ÜST aşamaya döner.
+  // kategori listesi → senaryo seçimi → sohbet. En üstte (kategoriler) Dashboard.
+  useBackHandler(() => {
+    if (stage === 'pick') { setStage('categories'); return true; }
+    if (stage === 'chat') { setStage(selectedCategory ? 'pick' : 'categories'); return true; }
+    if (stage === 'finished') { setStage('categories'); return true; }
+    return false;
+  });
+
   useEffect(() => {
     roleplayApi
       .listCategories()
@@ -214,21 +223,6 @@ export default function RoleplayPage() {
       }`}
     >
       <div className="flex items-center gap-3">
-        {stage === 'pick' ? (
-          <button
-            onClick={() => setStage('categories')}
-            className="w-9 h-9 rounded-full flex items-center justify-center bg-gray-50 dark:bg-slate-800 text-gray-500 dark:text-slate-400 hover:bg-gray-100 dark:hover:bg-slate-700"
-          >
-            <ArrowLeft className="w-4.5 h-4.5" />
-          </button>
-        ) : (
-          <Link
-            href="/dashboard"
-            className="w-9 h-9 rounded-full flex items-center justify-center bg-gray-50 dark:bg-slate-800 text-gray-500 dark:text-slate-400 hover:bg-gray-100 dark:hover:bg-slate-700"
-          >
-            <ArrowLeft className="w-4.5 h-4.5" />
-          </Link>
-        )}
         <h1 className="text-lg font-bold text-gray-900 dark:text-slate-100 flex-1">
           {stage === 'pick' && selectedCategory
             ? locale === 'tr'

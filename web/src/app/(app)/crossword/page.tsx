@@ -15,7 +15,7 @@
 
 import { useCallback, useEffect, useState } from 'react';
 import Link from 'next/link';
-import { ArrowLeft, BookMarked, CheckCircle2, Lock, Loader2, Puzzle, Repeat } from 'lucide-react';
+import { BookMarked, CheckCircle2, Lock, Loader2, Puzzle, Repeat } from 'lucide-react';
 import { crosswordApi } from '@/lib/api';
 import type { CrosswordLevelsResponse, CrosswordMode } from '@/types';
 import { useLocale, type Locale } from '@/lib/i18n';
@@ -136,12 +136,6 @@ export default function CrosswordLevelsPage() {
   return (
     <div className="max-w-3xl mx-auto px-4 py-6 flex flex-col gap-5">
       <div className="flex items-center gap-3">
-        <Link
-          href="/game"
-          className="w-9 h-9 rounded-full flex items-center justify-center bg-gray-50 dark:bg-slate-800 text-gray-500 dark:text-slate-400 hover:bg-gray-100 dark:hover:bg-slate-700"
-        >
-          <ArrowLeft className="w-4.5 h-4.5" />
-        </Link>
         <div className="flex items-center gap-2">
           <Puzzle className="w-5 h-5 text-[#534AB7] dark:text-[#8B82E8]" />
           <h1 className="text-lg font-bold text-gray-900 dark:text-slate-100">{t.title}</h1>

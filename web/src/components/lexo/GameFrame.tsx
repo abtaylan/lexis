@@ -3,7 +3,6 @@
 // components/lexo/GameFrame.tsx — Lexo & Lexa oyunları için ortak çerçeve ve sonuç kartı
 // (geri bağlantısı, başlık, yükleniyor/hata/boş durumları, tur sonu kartı).
 import { useEffect, useRef, useState, type ReactNode } from 'react';
-import Link from 'next/link';
 import { Loader2 } from 'lucide-react';
 import { Mascot } from '@/components/Mascot';
 import { lexoGamesApi } from '@/lib/lexoGames';
@@ -58,7 +57,6 @@ export function ResultCard({ g, emoji, title, lines, gradient, onAgain, game, sc
       {lines.map((l, i) => <p key={i} className="text-sm text-gray-500 dark:text-slate-400">{l}</p>)}
       {game && score !== undefined && total !== undefined && <RewardLine g={g} game={game} score={score} total={total} />}
       <button onClick={onAgain} className="w-full rounded-2xl py-3 text-sm font-bold text-white" style={{ background: gradient }}>{g.again}</button>
-      <Link href="/lexo-games" className="block text-sm text-gray-500 dark:text-slate-400 py-1">{g.back}</Link>
     </div>
   );
 }

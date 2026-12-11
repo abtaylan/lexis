@@ -2,7 +2,6 @@ import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { ActivityIndicator, Pressable, StyleSheet, Text, View } from 'react-native';
 import { router, useLocalSearchParams } from 'expo-router';
 import { ChevronDown, ChevronUp, RefreshCw, Trophy } from 'lucide-react-native';
-import { BackButton } from '@/components/ui/NavActions';
 import { leaguesApi } from '@/api/leagues';
 import type { LeagueOverviewGroup, LeagueStatusResponse } from '@/api/types';
 import { LEAGUE_STRINGS, LEAGUE_TIER_NAMES, formatDateRange } from '@/i18n/leagueStrings';
@@ -86,7 +85,6 @@ export default function LeagueDetailScreen() {
       <ScreenNavBar showBack={false} />
       <View style={styles.headerRow}>
         <View style={styles.headerLeft}>
-          <BackButton />
           <View style={[styles.headerIcon, { backgroundColor: c.warningSoft }]}>
             <Trophy color={c.warning} size={18} />
           </View>

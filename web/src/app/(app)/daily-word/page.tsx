@@ -13,9 +13,8 @@
 // -- klasik Wordle'in emoji-özet panoya kopyalama deseni.
 
 import { useEffect, useState } from 'react';
-import Link from 'next/link';
 import { AxiosError } from 'axios';
-import { ArrowLeft, Heart, Flame, Loader2, Share2, Check } from 'lucide-react';
+import { Heart, Flame, Loader2, Share2, Check } from 'lucide-react';
 import { dailyChallengeApi, type DailyChallengeState } from '@/lib/api';
 import { useLocale, type Locale } from '@/lib/i18n';
 
@@ -176,12 +175,6 @@ export default function DailyWordPage() {
   return (
     <div className="max-w-md mx-auto px-4 py-6 flex flex-col gap-5">
       <div className="flex items-center gap-3">
-        <Link
-          href="/dashboard"
-          className="w-9 h-9 rounded-full flex items-center justify-center bg-gray-50 dark:bg-slate-800 text-gray-500 dark:text-slate-400 hover:bg-gray-100 dark:hover:bg-slate-700"
-        >
-          <ArrowLeft className="w-4.5 h-4.5" />
-        </Link>
         <h1 className="text-lg font-bold text-gray-900 dark:text-slate-100">{t.title}</h1>
       </div>
 

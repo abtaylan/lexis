@@ -14,13 +14,14 @@ import {
   Plane, Utensils, ShoppingBag, GraduationCap, Users, Heart, Stethoscope,
   Landmark, Headphones, Ticket, FileText, Car, Briefcase,
 } from 'lucide-react-native';
-import { BackButton, HomeButton } from '@/components/ui/NavActions';
 import { useLocale } from '@/i18n';
 import { roleplayApi } from '@/api/roleplay';
 import type { RoleplayCategory, RoleplayOption } from '@/api/types';
 import { useThemeColors } from '@/hooks/useThemeColors';
 import { radius, spacing } from '@/constants/theme';
 import { router } from 'expo-router';
+import { BackBar } from '@/components/lexo/BackBar';
+import { useScreenBack } from '@/lib/navBack';
 import { useQuery } from '@tanstack/react-query';
 
 // roleplay_data.py::CATEGORIES içindeki icon alanıyla birebir eşleşir
@@ -109,6 +110,16 @@ export default function RoleplayScreen() {
   });
 
   const [stage, setStage] = useState<Stage>('categories');
+
+  // Geri kuralı (12 Aralık 2026): alttaki Geri çubuğu bir ÜST aşamaya döner;
+  // kategori listesinde ise bir üst ekrana (Dashboard).
+  useScreenBack({
+    handler: () => {
+      if (stage === 'categories') return false;
+      setStage(stage === 'chat' ? 'pick' : 'categories');
+      return true;
+    },
+  });
   const [selectedCategory, setSelectedCategory] = useState<RoleplayCategory | null>(null);
   const [error, setError] = useState('');
   const [starting, setStarting] = useState<string | null>(null);
@@ -206,7 +217,6 @@ export default function RoleplayScreen() {
     <SafeAreaView style={[styles.flex, { backgroundColor: c.background }]} edges={['top']}>
       <KeyboardAvoidingView style={styles.flex} behavior={Platform.OS === 'ios' ? 'padding' : 'height'}>
         <View style={[styles.header, { borderBottomColor: c.border }]}>
-          <BackButton onPress={() => (stage === 'pick' ? setStage('categories') : router.back())} />
           <Text style={{ color: c.text, fontSize: 15, fontWeight: '700', flex: 1 }}>{headerTitle}</Text>
           {stage === 'chat' && (
             <Pressable
@@ -223,7 +233,6 @@ export default function RoleplayScreen() {
               <Text style={{ color: c.textMuted, fontSize: 12, fontWeight: '600' }}>{t.finishBtn}</Text>
             </Pressable>
           )}
-          <HomeButton />
         </View>
 
         {!!error && (
@@ -359,6 +368,7 @@ export default function RoleplayScreen() {
           </View>
         )}
       </KeyboardAvoidingView>
+      <BackBar />
     </SafeAreaView>
   );
 }

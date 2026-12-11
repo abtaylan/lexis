@@ -28,7 +28,6 @@ import type React from 'react';
 import { useEffect, useMemo, useState } from 'react';
 import { useParams, useRouter, useSearchParams } from 'next/navigation';
 import {
-  ArrowLeft,
   Check,
   Copy,
   Download,
@@ -811,12 +810,6 @@ export default function StudyNoteDetailPage() {
   return (
     <div className="p-6 space-y-5 max-w-3xl">
       <div>
-        <button
-          onClick={() => router.push('/study-notes')}
-          className="inline-flex items-center gap-1.5 text-sm font-semibold text-gray-500 dark:text-slate-400 hover:text-gray-900 dark:hover:text-slate-100 mb-3"
-        >
-          <ArrowLeft className="w-4 h-4" /> Çalışma Notlarım
-        </button>
         <h1 className="text-xl font-bold text-gray-900 dark:text-slate-100">{formatDateTr(date)}</h1>
         {activities.length > 0 && (
           <div className="flex flex-wrap gap-1.5 mt-2">

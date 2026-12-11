@@ -5,8 +5,8 @@ import {
 } from 'react-native';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { router, useLocalSearchParams } from 'expo-router';
+import { BackBar } from '@/components/lexo/BackBar';
 import { Send } from 'lucide-react-native';
-import { BackButton, HomeButton } from '@/components/ui/NavActions';
 import { socialApi } from '@/api/social';
 import type { MessageItem } from '@/api/types';
 import { MESSAGES_STRINGS } from '@/i18n/messagesStrings';
@@ -93,9 +93,8 @@ export default function MessageThreadScreen() {
               {notFound ? ms.notFound : blocked ? ms.blockedError : ms.threadError}
             </Text>
           </View>
-          <BackButton onPress={goBack} withLabel label={ms.threadBack} style={{ marginTop: spacing.md }} />
-          <HomeButton withLabel style={{ marginTop: spacing.sm }} />
         </View>
+        <BackBar />
       </SafeAreaView>
     );
   }
@@ -118,7 +117,6 @@ export default function MessageThreadScreen() {
         keyboardVerticalOffset={Platform.OS === 'ios' ? 8 : 0}
       >
         <View style={[styles.header, { borderBottomColor: c.border }]}>
-          <BackButton onPress={goBack} />
           <Pressable
             onPress={() => other.username && router.push({ pathname: '/(app)/user-profile', params: { username: other.username } })}
             style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.sm, flex: 1 }}
@@ -128,7 +126,6 @@ export default function MessageThreadScreen() {
             </View>
             <Text style={{ color: c.text, fontSize: 15, fontWeight: '700' }} numberOfLines={1}>{otherName}</Text>
           </Pressable>
-          <HomeButton />
         </View>
 
         {reversedMessages.length === 0 ? (
@@ -188,6 +185,7 @@ export default function MessageThreadScreen() {
           </Pressable>
         </View>
       </KeyboardAvoidingView>
+      <BackBar />
     </SafeAreaView>
   );
 }

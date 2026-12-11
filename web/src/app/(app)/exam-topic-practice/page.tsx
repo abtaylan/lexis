@@ -10,7 +10,7 @@
 import { useEffect, useState } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { useQuery } from '@tanstack/react-query';
-import { ArrowLeft, CheckCircle2, Eye, EyeOff, Loader2, XCircle } from 'lucide-react';
+import { CheckCircle2, Eye, EyeOff, Loader2, XCircle } from 'lucide-react';
 import { examsApi, studyProgramApi } from '@/lib/api';
 import { useLocale, type Locale } from '@/lib/i18n';
 import { safeBack } from '@/lib/navBack';
@@ -245,18 +245,6 @@ export default function ExamTopicPracticePage() {
 
   return (
     <div className="p-6 max-w-xl mx-auto">
-      <button
-        // Kullanıcı raporu (25 Ekim 2026, bkz. lib/navBack.ts): sayfa
-        // doğrudan bir linkten/yeni sekmede açıldığında düz router.back()
-        // hiçbir şey yapmıyordu — artık geri gidilecek uygulama-içi sayfa
-        // yoksa Sınav Hazırlık ana sayfasına (buraya her zaman oradan veya
-        // bir gramer konusundan girilir) düşüyor.
-        onClick={() => safeBack(router, '/exam-prep')}
-        className="flex items-center gap-1.5 text-sm font-semibold text-gray-500 dark:text-slate-400 hover:text-gray-700 dark:hover:text-slate-200 mb-4"
-      >
-        <ArrowLeft className="w-4 h-4" />
-        {t.back}
-      </button>
 
       <h1 className="text-xl font-bold text-gray-900 dark:text-slate-100">
         {isWeeklyQuiz

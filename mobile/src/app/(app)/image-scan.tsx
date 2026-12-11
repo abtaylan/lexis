@@ -28,7 +28,6 @@ import { ScreenContainer } from '@/components/ui/ScreenContainer';
 import { ScreenNavBar } from '@/components/ui/ScreenNavBar';
 import { Card } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
-import { HomeButton } from '@/components/ui/NavActions';
 
 // Telefon kamerasiyla cekilen fotograflar (ozellikle bir kitap/metin sayfasi gibi
 // genis kadrajlar) ImagePicker'in quality:0.8 ayarina ragmen kolayca 6-15MB'a
@@ -193,7 +192,6 @@ export default function ImageScanScreen() {
     return (
       <ScreenContainer>
         <ScreenNavBar />
-        <HomeButton withLabel label="Panele Dön" style={{ marginBottom: spacing.sm }} />
         <Text style={{ fontSize: 18, fontWeight: '700', color: c.text, marginBottom: spacing.md }}>Görsel Tara</Text>
         <Card style={{ alignItems: 'center', paddingVertical: spacing.xl, backgroundColor: c.warningSoft }}>
           <Crown color={c.warning} size={28} />
@@ -226,7 +224,6 @@ export default function ImageScanScreen() {
   return (
     <ScreenContainer>
       <ScreenNavBar />
-      <HomeButton withLabel label="Panele Dön" style={{ marginBottom: spacing.sm }} />
       <Text style={{ fontSize: 18, fontWeight: '700', color: c.text }}>Görsel Tara</Text>
       <Text style={{ fontSize: 13, color: c.textSecondary, marginTop: 2, marginBottom: spacing.md }}>
         Bir fotoğraf çek ya da galeriden seç — içindeki metni okuyup çevirelim, kelimeleri de tek dokunuşla kelime

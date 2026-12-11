@@ -1,7 +1,8 @@
 'use client';
 
 import { useEffect, useState, useCallback, useRef } from 'react';
-import { CheckCircle2, XCircle, RotateCcw, Loader2, Layers, ChevronRight, BookPlus, ArrowLeft, Volume2 } from 'lucide-react';
+import { useBackHandler } from '@/lib/navBack';
+import { CheckCircle2, XCircle, RotateCcw, Loader2, Layers, ChevronRight, BookPlus, Volume2 } from 'lucide-react';
 import { wordsApi, languagesApi } from '@/lib/api';
 import { useRouter } from 'next/navigation';
 import { useAuth } from '@/store/auth';
@@ -107,6 +108,13 @@ export default function FlashcardsPage() {
   const [done, setDone] = useState(false);
   const [correct, setCorrect] = useState(0);
   const [error, setError] = useState('');
+
+  // Geri kuralı (12 Aralık 2026): oturum sürerken çıkış onayı; onaylanırsa bir üst sayfaya
+  // (Dashboard), onaylanmazsa sayfada kalınır.
+  useBackHandler(() => {
+    if (!done && index > 0) return !window.confirm(t('exitConfirmMsg'));
+    return false;
+  });
   const sessionStartRef = useRef<number>(0); // ilk gerçek değer loadCards içinde (mount'ta çalışır) atanır -- render sırasında Date.now() çağırmamak için
 
   // ── Ses dalga formu (Madde 3, 24 Eylül 2026) — telaffuz TTS çalarken
@@ -282,16 +290,6 @@ export default function FlashcardsPage() {
       {/* Üst bar */}
       <div className="w-full flex items-center justify-between">
         <div className="flex items-center gap-2">
-          <button
-            type="button"
-            onClick={() => {
-              if (window.confirm(t('exitConfirmMsg'))) router.push('/dashboard');
-            }}
-            className="flex items-center justify-center w-8 h-8 rounded-xl text-gray-400 dark:text-slate-500 hover:bg-gray-50 hover:dark:bg-slate-800 hover:text-gray-600 hover:dark:text-slate-300 transition-colors"
-            title={t('exitBtn')}
-          >
-            <ArrowLeft className="w-4 h-4" />
-          </button>
           <div className="w-8 h-8 rounded-xl bg-[#E6F1FB] flex items-center justify-center">
             <Layers className="w-4 h-4 text-[#185FA5]" />
           </div>

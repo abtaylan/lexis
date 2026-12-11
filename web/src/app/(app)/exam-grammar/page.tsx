@@ -15,7 +15,6 @@ import { useRouter } from 'next/navigation';
 import { useQuery } from '@tanstack/react-query';
 import { AnimatePresence, motion } from 'framer-motion';
 import {
-  ArrowLeft,
   ChevronRight,
   Loader2,
   CheckCircle2,
@@ -193,13 +192,6 @@ export default function ExamGrammarPage() {
 
   return (
     <div className="p-6 max-w-xl mx-auto">
-      <button
-        onClick={() => router.push('/exam-prep')}
-        className="flex items-center gap-1.5 text-sm font-semibold text-gray-500 dark:text-slate-400 hover:text-gray-700 dark:hover:text-slate-200 mb-4"
-      >
-        <ArrowLeft className="w-4 h-4" />
-        {t.back}
-      </button>
 
       <h1 className="text-lg font-bold text-gray-900 dark:text-slate-100">{t.title}</h1>
       <p className="text-sm text-gray-500 dark:text-slate-400 mt-2 leading-relaxed">{t.subtitle}</p>

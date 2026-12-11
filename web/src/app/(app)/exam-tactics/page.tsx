@@ -19,7 +19,7 @@
 import { useMemo } from 'react';
 import { useRouter } from 'next/navigation';
 import { useQuery } from '@tanstack/react-query';
-import { ArrowLeft, Loader2, Sparkles } from 'lucide-react';
+import { Loader2, Sparkles } from 'lucide-react';
 import { examsApi } from '@/lib/api';
 import { useLocale, type Locale } from '@/lib/i18n';
 import type { ExamTacticItem } from '@/types';
@@ -123,13 +123,6 @@ export default function ExamTacticsPage() {
 
   return (
     <div className="p-6 max-w-xl mx-auto">
-      <button
-        onClick={() => router.push('/exam-prep')}
-        className="flex items-center gap-1.5 text-sm font-semibold text-gray-500 dark:text-slate-400 hover:text-gray-700 dark:hover:text-slate-200 mb-4"
-      >
-        <ArrowLeft className="w-4 h-4" />
-        {t.back}
-      </button>
 
       <div className="flex items-center gap-2 mb-1">
         <div className="w-8 h-8 rounded-xl bg-[#FAEEDA] flex items-center justify-center">

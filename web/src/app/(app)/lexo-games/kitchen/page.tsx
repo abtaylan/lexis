@@ -4,7 +4,6 @@
 // Tarif kartında kelimenin tanımı görünür; harf malzemelerine dokunarak kelime
 // kazana dizilir. Doğruysa yemek pişer (buhar + Lexa sevinir), yanlışsa kazan sallanır.
 import { useMemo, useState } from 'react';
-import Link from 'next/link';
 import { useQuery } from '@tanstack/react-query';
 import { Loader2 } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
@@ -142,7 +141,6 @@ export default function LexaKitchen() {
           <p className="text-sm text-gray-500 dark:text-slate-400">{g.score.replace('{c}', String(cooked)).replace('{t}', String(rounds.length))}</p>
           <RewardLine g={g} game="kitchen" score={cooked} total={rounds.length} />
           <button onClick={again} className="w-full rounded-2xl py-3 text-sm font-bold text-white" style={{ background: 'linear-gradient(120deg,#2FB8A8,#1F8C80)' }}>{g.again}</button>
-          <Link href="/lexo-games" className="block text-sm text-gray-500 dark:text-slate-400 py-1">{g.back}</Link>
         </div>
       )}
     </div>

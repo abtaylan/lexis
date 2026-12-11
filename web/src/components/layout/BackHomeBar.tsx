@@ -1,50 +1,58 @@
 'use client';
 
-// Kullanici istegi (22 Eylul 2026): "hem mobil hem web, her bolumun ve alt
-// sayfanin mutlaka bir 'geri don' ve bir 'ana menuye don' butonu olmali."
-// Web tarafinda Sidebar zaten kalici bir ana menu sagliyor, ama mobil
-// genislikte (md altinda) varsayilan olarak gizli/off-canvas (bkz.
-// Sidebar.tsx) -- bu yuzden sayfa icerigine de kucuk, tutarli bir geri/ana
-// menu satiri eklendi. (app)/layout.tsx icinde TEK noktadan render edilir,
-// boylece 30+ sayfanin her birine ayri ayri eklemek gerekmez.
+// Alttaki Geri / Ana Menü çubuğu — web uygulamasında TEK geri mekanizması.
+// Sayfaların üstünde ayrıca küçük "←" Geri butonu/linki KONMAZ (kullanıcı kuralı).
 //
-// GUNCELLEME (24 Eylul 2026, kullanici geri bildirimi + ekran goruntusu):
-// "butonlar sayfanin USTUNDE degil ALTINDA ve ORTADA olsun, Dashboard'da
-// hic olmasin, Gorev Haritasi'nda da olmasin (o kendi tam ekran duzenini
-// zaten kendi hallediyor)." Bu bilesen artik (app)/layout.tsx'te children'dan
-// SONRA, sayfa altinda, iki butonu ORTALAYARAK render ediliyor; hangi
-// rotalarda hic gosterilmeyecegi de layout.tsx'te (usePathname ile) kontrol
-// ediliyor -- bu dosyanin kendisi kosulsuz her zaman ayni gorunumde render
-// eder, "nerede gorunsun" karari tamamen cagiran tarafta.
+// GERİ KURALI (12 Aralık 2026): Geri = o sayfanın bir ÜST sayfası (menü
+// hiyerarşisi: lib/navParent.ts). Tarayıcı geçmişine bakılmaz; Dashboard →
+// Kelime Oyunu → Adam Asmaca iken Geri, Dashboard'a değil Kelime Oyunu'na döner.
+// Sayfa içi aşamalar (örn. /game mod listesi → havuz) için lib/navBack.ts →
+// useBackHandler(). Ana Menü her zaman Dashboard'a gider.
+//
+// (app)/layout.tsx içinde TEK noktadan, children'dan SONRA render edilir.
 import Link from 'next/link';
-import { useRouter } from 'next/navigation';
+import { usePathname, useRouter } from 'next/navigation';
 import { ArrowLeft, Home } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
-import { safeBack } from '@/lib/navBack';
+import { runBackHandler } from '@/lib/navBack';
+import { getHomeRoute, getParentRoute } from '@/lib/navParent';
+
+// 13 dil — bir özellik tüm dillerde olmalı (kullanıcı kuralı).
+const BACK_LABEL: Record<string, string> = {
+  tr: 'Geri', en: 'Back', es: 'Atrás', fr: 'Retour', de: 'Zurück', it: 'Indietro', pt: 'Voltar',
+  nl: 'Terug', ru: 'Назад', ja: '戻る', ko: '뒤로', zh: '返回', ar: 'رجوع',
+};
+const HOME_LABEL: Record<string, string> = {
+  tr: 'Ana Menü', en: 'Home', es: 'Inicio', fr: 'Accueil', de: 'Startseite', it: 'Home', pt: 'Início',
+  nl: 'Start', ru: 'Главная', ja: 'ホーム', ko: '홈', zh: '主页', ar: 'الرئيسية',
+};
 
 export function BackHomeBar() {
   const router = useRouter();
+  const pathname = usePathname();
   const { locale } = useLocale();
 
-  const backLabel = locale === 'tr' ? 'Geri' : 'Back';
-  const homeLabel = locale === 'tr' ? 'Ana Menü' : 'Home';
+  const backLabel = BACK_LABEL[locale] ?? BACK_LABEL.en;
+  const homeLabel = HOME_LABEL[locale] ?? HOME_LABEL.en;
+
+  const onBack = () => {
+    // Sayfa içi bir üst aşama varsa önce o (rota değişmez).
+    if (runBackHandler()) return;
+    router.push(getParentRoute(pathname));
+  };
 
   return (
     <div className="flex items-center justify-center gap-3 px-6 py-5 mt-6 border-t border-slate-200 dark:border-slate-800">
       <button
         type="button"
-        // Kullanıcı raporu (25 Ekim 2026, bkz. lib/navBack.ts): sayfa doğrudan
-        // bir linkten/yeni sekmede açıldığında düz router.back() hiçbir şey
-        // yapmıyordu (ya da uygulama dışına çıkıyordu) — artık geri gidilecek
-        // uygulama-içi sayfa yoksa Ana Menü'ye düşüyor.
-        onClick={() => safeBack(router, '/dashboard')}
+        onClick={onBack}
         className="flex items-center gap-1.5 rounded-full border border-slate-200 px-4 py-2 text-sm font-semibold text-slate-500 hover:text-slate-700 hover:border-slate-300 dark:border-slate-700 dark:text-slate-400 dark:hover:text-slate-200"
       >
         <ArrowLeft size={16} />
         {backLabel}
       </button>
       <Link
-        href="/dashboard"
+        href={getHomeRoute(pathname)}
         className="flex items-center gap-1.5 rounded-full border border-slate-200 px-4 py-2 text-sm font-semibold text-slate-500 hover:text-slate-700 hover:border-slate-300 dark:border-slate-700 dark:text-slate-400 dark:hover:text-slate-200"
       >
         <Home size={16} />

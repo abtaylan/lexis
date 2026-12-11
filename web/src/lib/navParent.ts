@@ -1,0 +1,80 @@
+// Geri butonu kuralı (12 Aralık 2026, Behçet'in tarifi):
+// Geri butonu HER ZAMAN o sayfanın bir ÜST sayfasına döner — tarayıcı geçmişine
+// ya da Dashboard'a değil. Örn: Dashboard → Kelime Oyunu → Adam Asmaca: Geri →
+// Kelime Oyunu. Dashboard → Kelime Oyunu iken Diyalog Pratiği açılırsa, Diyalog'un
+// üstü Dashboard'dur (geçmişe değil, menü hiyerarşisine bakılır).
+//
+// Bu dosya menü ağacının (üst sayfa) TEK kaynağıdır. Yeni bir sayfa eklenince
+// buraya bir kural eklenmezse varsayılan davranış: yolun son parçası atılır,
+// kalan yok ise /dashboard.
+//
+// Sayfa İÇİ aşamalar (örn. /game içinde mod listesi → havuz seçimi) için bkz.
+// lib/navBack.ts → useBackHandler().
+
+type Rule = [RegExp, string | ((m: RegExpMatchArray) => string)];
+
+const RULES: Rule[] = [
+  // Dashboard'un kendisi: üstü yok
+  [/^\/dashboard\/?$/, '/dashboard'],
+
+  // Kelime Oyunu ailesi
+  [/^\/crossword\/[^/]+\/?$/, '/crossword'],
+  [/^\/crossword\/?$/, '/game'],
+  [/^\/clip\/?$/, '/game'],
+  [/^\/telaffuz\/?$/, '/game'],
+
+  // Makaleler
+  [/^\/articles\/archive\/?$/, '/articles'],
+
+  // Kelime Atölyesi
+  [/^\/word-lab\/[^/]+\/?$/, '/word-lab'],
+
+  // Sınav Çalışmaları
+  [/^\/exam-grammar\/[^/]+\/?$/, '/exam-grammar'],
+  [/^\/exam-grammar\/?$/, '/exam-prep'],
+  [/^\/exam-tactics\/?$/, '/exam-prep'],
+  [/^\/exam-suggest\/?$/, '/exam-prep'],
+  [/^\/exam-topic-practice\/?$/, '/exam-prep'],
+  [/^\/study-notes\/[^/]+\/?$/, '/study-notes'],
+
+  // Sosyal & Yarışma
+  [/^\/duels\/[^/]+\/?$/, '/duels'],
+  [/^\/league\/custom\/[^/]+\/?$/, '/league/custom'],
+  [/^\/league\/custom\/?$/, '/league'],
+  [/^\/league\/[^/]+\/?$/, '/league'],
+  [/^\/messages\/[^/]+\/?$/, '/messages'],
+  [/^\/u\/[^/]+\/?$/, '/friends'],
+
+  // Lexo & Lexa
+  [/^\/lexo-lexa\/roadmap\/?$/, '/lexo-lexa'],
+  [/^\/lexo-games\/[^/]+\/?$/, '/lexo-games'],
+  [/^\/digital-book\/([^/]+)\/([^/]+)\/[^/]+\/?$/, (m) => `/digital-book/${m[1]}/${m[2]}`],
+  [/^\/digital-book\/([^/]+)\/[^/]+\/?$/, (m) => `/digital-book/${m[1]}`],
+  [/^\/digital-book\/[^/]+\/?$/, '/digital-book'],
+
+  // Kurumlar
+  [/^\/organizations\/([^/]+)\/[^/]+\/?$/, (m) => `/organizations/${m[1]}`],
+  [/^\/organizations\/[^/]+\/?$/, '/organizations'],
+
+  // Yönetim paneli
+  [/^\/admin\/overview\/?$/, '/dashboard'],
+  [/^\/admin\/?$/, '/dashboard'],
+  [/^\/admin\/[^/]+\/?$/, '/admin/overview'],
+];
+
+/** Verilen yolun bir üst sayfası (menü hiyerarşisine göre). */
+export function getParentRoute(pathname: string | null | undefined): string {
+  const p = (pathname || '/dashboard').split('?')[0];
+  for (const [re, target] of RULES) {
+    const m = p.match(re);
+    if (m) return typeof target === 'function' ? target(m) : target;
+  }
+  // Varsayılan: ana menü ögeleri (Kelimeler, Quiz, Düello, Profil…) Dashboard'un altındadır.
+  return '/dashboard';
+}
+
+/** Ana Menü butonunun hedefi. */
+export function getHomeRoute(pathname: string | null | undefined): string {
+  const p = pathname || '';
+  return p.startsWith('/admin') ? '/admin/overview' : '/dashboard';
+}

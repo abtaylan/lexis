@@ -11,7 +11,7 @@ import { useParams, useRouter } from 'next/navigation';
 import Link from 'next/link';
 import { AxiosError } from 'axios';
 import {
-  UserPlus, Check, X, Loader2, ArrowLeft, BookOpen, Flame,
+  UserPlus, Check, X, Loader2, BookOpen, Flame,
   Users, Trophy, CalendarDays, MessageCircle, Ban, Swords,
 } from 'lucide-react';
 import { socialApi } from '@/lib/api';
@@ -394,9 +394,6 @@ export default function PublicProfilePage() {
     return (
       <div className="p-6 max-w-lg">
         <p className="text-sm text-gray-500 dark:text-slate-400 bg-gray-50 dark:bg-slate-800 rounded-xl px-4 py-3">{t.notFound}</p>
-        <button onClick={() => router.push('/friends')} className="mt-3 flex items-center gap-1.5 text-sm text-blue-600 dark:text-blue-400 hover:text-blue-700 hover:dark:text-blue-400">
-          <ArrowLeft className="w-4 h-4" />{t.back}
-        </button>
       </div>
     );
   }
@@ -410,9 +407,6 @@ export default function PublicProfilePage() {
 
   return (
     <div className="p-6 max-w-2xl space-y-4">
-      <Link href="/friends" className="flex items-center gap-1.5 text-sm text-gray-400 dark:text-slate-500 hover:text-gray-600 hover:dark:text-slate-400 w-fit">
-        <ArrowLeft className="w-4 h-4" />{t.back}
-      </Link>
 
       {actionError && <p className="text-sm text-red-600 dark:text-red-400 bg-red-50 dark:bg-red-500/10 rounded-xl px-3 py-2">{actionError}</p>}
 

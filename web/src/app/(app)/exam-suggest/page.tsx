@@ -6,8 +6,7 @@
 // kadar havuzda görünmez). exam-prep/page.tsx'in sınav türü seçim ekranındaki
 // "Soru Öner" linkinden açılır.
 import { useEffect, useState } from 'react';
-import { useRouter } from 'next/navigation';
-import { CheckCircle2, ChevronLeft } from 'lucide-react';
+import { CheckCircle2 } from 'lucide-react';
 import { examsApi } from '@/lib/api';
 import { useLocale, type Locale } from '@/lib/i18n';
 import type { ExamType } from '@/types';
@@ -177,7 +176,6 @@ const SUGGEST_STRINGS: Partial<Record<Locale, SuggestStrings>> = {
 };
 
 export default function ExamSuggestPage() {
-  const router = useRouter();
   const { locale } = useLocale();
   const st = SUGGEST_STRINGS[locale] ?? SUGGEST_STRINGS.tr!;
 
@@ -264,12 +262,6 @@ export default function ExamSuggestPage() {
             >
               {st.anotherBtn}
             </button>
-            <button
-              onClick={() => router.push('/exam-prep')}
-              className="w-full py-3 rounded-xl border border-gray-200 dark:border-slate-700 text-gray-700 dark:text-slate-200 font-semibold text-sm"
-            >
-              {st.backBtn}
-            </button>
           </div>
         </div>
       </div>
@@ -278,13 +270,6 @@ export default function ExamSuggestPage() {
 
   return (
     <div className="p-6 max-w-xl mx-auto">
-      <button
-        onClick={() => router.push('/exam-prep')}
-        className="flex items-center gap-1 text-sm text-gray-400 dark:text-slate-500 hover:text-gray-600 dark:hover:text-slate-300 mb-3"
-      >
-        <ChevronLeft className="w-4 h-4" />
-        {st.backBtn}
-      </button>
 
       <h1 className="text-lg font-bold text-gray-900 dark:text-slate-100">{st.title}</h1>
       <p className="text-sm text-gray-500 dark:text-slate-400 mt-2 leading-relaxed">{st.subtitle}</p>

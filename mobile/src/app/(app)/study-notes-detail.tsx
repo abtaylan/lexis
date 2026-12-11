@@ -41,7 +41,6 @@ import { ScreenContainer } from '@/components/ui/ScreenContainer';
 import { ScreenNavBar } from '@/components/ui/ScreenNavBar';
 import { Card } from '@/components/ui/Card';
 import { TextField } from '@/components/ui/TextField';
-import { BackButton } from '@/components/ui/NavActions';
 
 function formatDateTr(dateIso: string): string {
   return new Date(dateIso + 'T00:00:00').toLocaleDateString('tr-TR', {
@@ -604,7 +603,6 @@ export default function StudyNoteDetailScreen() {
     <ScreenContainer>
       <ScreenNavBar />
 
-      <BackButton withLabel label="Çalışma Notlarım" onPress={() => router.push('/(app)/study-notes')} style={{ marginBottom: spacing.sm }} />
       <Text style={{ fontSize: 18, fontWeight: '700', color: c.text }}>{formatDateTr(date)}</Text>
       {activities.length > 0 && (
         <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 6, marginTop: spacing.xs }}>

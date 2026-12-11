@@ -11,6 +11,7 @@
 // her kelimede yalnızca İLK deneme sunucuya gider, sonrakiler serbest pratiktir.
 // Özellik her dilde görünür; konuşma tanıma o öğrenme dilinde henüz yoksa "Yakında" rozeti gösterilir.
 import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from 'react';
+import { useBackHandler } from '@/lib/navBack';
 import { AudioWaveform, BookOpen, Ear, Globe, Loader2, MessageCircleQuestion, Mic, Volume2 } from 'lucide-react';
 import { useQueryClient } from '@tanstack/react-query';
 import { useLocale } from '@/lib/i18n';
@@ -70,6 +71,13 @@ export default function TelaffuzPage() {
   const ttsLocale = TTS_LOCALE[learningLang];
 
   const [stage, setStage] = useState<Stage>('menu');
+
+  // Geri kuralı (12 Aralık 2026): alttaki Geri butonu bir ÜST aşamaya döner (menü → havuz → etkinlik).
+  useBackHandler(() => {
+    if (stage === 'menu') return false;
+    setStage(stage === 'playing' || stage === 'loading' || stage === 'done' || stage === 'error' ? 'pool' : 'menu');
+    return true;
+  });
   const [activity, setActivity] = useState<Activity | null>(null);
   const [sessionId, setSessionId] = useState<string | null>(null);
   const [current, setCurrent] = useState<NextWordResult | null>(null);

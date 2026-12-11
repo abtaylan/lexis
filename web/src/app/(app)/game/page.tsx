@@ -3,6 +3,7 @@
 import { useState, useCallback, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import { useRouter, useSearchParams } from 'next/navigation';
+import { useBackHandler } from '@/lib/navBack';
 import {
   CheckCircle2,
   XCircle,
@@ -10,7 +11,6 @@ import {
   RotateCcw,
   Gamepad2,
   Sparkles,
-  ArrowLeft,
   Heart,
   ListChecks,
   Keyboard,
@@ -2838,6 +2838,49 @@ export default function GamePage() {
   }, [gameMode, stage, current?.word]);
 
   // ── Mod seçimi ──
+  // Geri kuralı (12 Aralık 2026): alttaki Geri butonu bir ÜST aşamaya döner.
+  // Kelime Oyunu (mod listesi) → oyun/yön/havuz aşamaları → Geri → Kelime Oyunu.
+  // Mod listesindeyken (en üst aşama) false döner; BackHomeBar Dashboard'a gider.
+  useBackHandler(() => {
+    if (challengeId) {
+      // Arkadaş meydan okumasından gelindi: üst sayfa Arkadaşlar.
+      router.push('/friends');
+      return true;
+    }
+    if (stage === 'mode') return false;
+    if (stage === 'direction' || stage === 'fillvariant') {
+      setStage('mode');
+      return true;
+    }
+    if (stage === 'setup') {
+      setStage(gameMode === 'multiple_choice' ? 'direction' : gameMode === 'fill_blank' ? 'fillvariant' : 'mode');
+      return true;
+    }
+    if (stage === 'playing' && !window.confirm(t.exitConfirmMsg)) return true;
+    setStage('mode');
+    return true;
+  });
+
+  // Seçilen oyunun gerçek adı (Adam Asmaca, Çoktan Seçmeli…). Önceden yön/havuz
+  // ekranlarında her oyunda "Kelime Oyunu" yazıyordu.
+  const modeTitleOf = (m: GameMode): string => {
+    switch (m) {
+      case 'wordle': return t.modeWordleLabel;
+      case 'multiple_choice': return t.modeMultipleLabel;
+      case 'typing': return t.modeTypingLabel;
+      case 'matching': return t.modeMatchingLabel;
+      case 'listening': return t.modeListeningLabel;
+      case 'sprint': return t.modeSprintLabel;
+      case 'sentence_building': return t.modeSentenceLabel;
+      case 'grammar_sentence': return t.modeGrammarLabel;
+      case 'fill_blank': return t.modeFillBlankLabel;
+      case 'true_false': return t.modeTrueFalseLabel;
+      case 'word_chain': return t.modeChainLabel;
+      case 'lingo': return t.modeLingoLabel;
+      default: return t.pageTitle;
+    }
+  };
+
   if (stage === 'mode') {
     return (
       <div className="p-6 flex flex-col items-center justify-center min-h-[70vh]">
@@ -3117,13 +3160,6 @@ export default function GamePage() {
               <p className="text-xs text-gray-500 dark:text-slate-400 mt-0.5">{t.fbTypingDesc}</p>
             </button>
           </div>
-          <button
-            onClick={() => setStage('mode')}
-            className="w-full flex items-center justify-center gap-2 text-xs text-gray-400 dark:text-slate-500 hover:text-gray-600 hover:dark:text-slate-400 mt-5"
-          >
-            <ArrowLeft className="w-3.5 h-3.5" />
-            {t.backBtn}
-          </button>
         </div>
       </div>
     );
@@ -3137,7 +3173,7 @@ export default function GamePage() {
           <div className="w-14 h-14 rounded-2xl bg-[#EEEDFE] flex items-center justify-center mx-auto mb-4">
             <ArrowLeftRight className="w-7 h-7 text-[#534AB7]" />
           </div>
-          <h1 className="text-2xl font-bold text-gray-900 dark:text-slate-100">{t.pageTitle}</h1>
+          <h1 className="text-2xl font-bold text-gray-900 dark:text-slate-100">{t.modeMultipleLabel}</h1>
           <p className="text-sm text-gray-500 dark:text-slate-400 mt-1 mb-6">{t.chooseDirectionTitle}</p>
           <div className="flex flex-col gap-3">
             <button
@@ -3171,13 +3207,6 @@ export default function GamePage() {
               <p className="text-xs text-gray-500 dark:text-slate-400 mt-0.5">{t.dirDefinitionToWordDesc}</p>
             </button>
           </div>
-          <button
-            onClick={() => setStage('mode')}
-            className="w-full flex items-center justify-center gap-2 text-xs text-gray-400 dark:text-slate-500 hover:text-gray-600 hover:dark:text-slate-400 mt-5"
-          >
-            <ArrowLeft className="w-3.5 h-3.5" />
-            {t.backBtn}
-          </button>
         </div>
       </div>
     );
@@ -3191,7 +3220,7 @@ export default function GamePage() {
           <div className="w-14 h-14 rounded-2xl bg-[#EEEDFE] flex items-center justify-center mx-auto mb-4">
             <Gamepad2 className="w-7 h-7 text-[#534AB7]" />
           </div>
-          <h1 className="text-2xl font-bold text-gray-900 dark:text-slate-100">{t.pageTitle}</h1>
+          <h1 className="text-2xl font-bold text-gray-900 dark:text-slate-100">{modeTitleOf(gameMode)}</h1>
           <p className="text-sm text-gray-500 dark:text-slate-400 mt-1 mb-6">{t.choosePoolTitle}</p>
 
           {stage === 'loading' ? (
@@ -3236,13 +3265,6 @@ export default function GamePage() {
                   </button>
                 )}
               </div>
-              <button
-                onClick={() => setStage(gameMode === 'multiple_choice' ? 'direction' : gameMode === 'fill_blank' ? 'fillvariant' : 'mode')}
-                className="w-full flex items-center justify-center gap-2 text-xs text-gray-400 dark:text-slate-500 hover:text-gray-600 hover:dark:text-slate-400 mt-5"
-              >
-                <ArrowLeft className="w-3.5 h-3.5" />
-                {t.backBtn}
-              </button>
             </>
           )}
         </div>
@@ -3340,16 +3362,6 @@ export default function GamePage() {
       <div className="p-6 flex flex-col items-center gap-6 max-w-2xl mx-auto">
         <div className="w-full flex items-center justify-between">
           <div className="flex items-center gap-2">
-            <button
-              type="button"
-              onClick={() => {
-                if (window.confirm(t.exitConfirmMsg)) router.push('/dashboard');
-              }}
-              className="flex items-center justify-center w-8 h-8 rounded-xl text-gray-400 dark:text-slate-500 hover:bg-gray-50 hover:dark:bg-slate-800 hover:text-gray-600 hover:dark:text-slate-300 transition-colors"
-              title={t.backBtn}
-            >
-              <ArrowLeft className="w-4 h-4" />
-            </button>
             <div className="w-8 h-8 rounded-xl bg-[#EEEDFE] flex items-center justify-center">
               <Gamepad2 className="w-4 h-4 text-[#534AB7]" />
             </div>
@@ -3470,16 +3482,6 @@ export default function GamePage() {
     <div className="p-6 flex flex-col items-center gap-6 max-w-2xl mx-auto">
       <div className="w-full flex items-center justify-between">
         <div className="flex items-center gap-2">
-          <button
-            type="button"
-            onClick={() => {
-              if (window.confirm(t.exitConfirmMsg)) router.push('/dashboard');
-            }}
-            className="flex items-center justify-center w-8 h-8 rounded-xl text-gray-400 dark:text-slate-500 hover:bg-gray-50 hover:dark:bg-slate-800 hover:text-gray-600 hover:dark:text-slate-300 transition-colors"
-            title={t.backBtn}
-          >
-            <ArrowLeft className="w-4 h-4" />
-          </button>
           <div className="w-8 h-8 rounded-xl bg-[#EEEDFE] flex items-center justify-center">
             <Gamepad2 className="w-4 h-4 text-[#534AB7]" />
           </div>

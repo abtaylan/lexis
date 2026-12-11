@@ -57,3 +57,43 @@ export function safeBack(router: { back: () => void; push: (href: string) => voi
     router.push(fallbackHref);
   }
 }
+// ─────────────────────────────────────────────────────────────────────────────
+// 12 Aralık 2026 — Geri butonu "bir üst sayfa" kuralı: sayfa İÇİ aşamalar.
+// Bazı sayfalar (örn. /game: mod listesi → havuz seçimi → oyun) tek bir rota
+// içinde birden çok "seviye" barındırır. Alttaki Geri butonu (BackHomeBar) önce
+// sayfanın kaydettiği işleyiciyi çağırır; işleyici bir üst aşamaya geçtiyse
+// true döner ve rota değişmez. false dönerse (veya işleyici yoksa) BackHomeBar
+// lib/navParent.ts'teki üst rotaya gider.
+//
+// Kullanım (sayfada):
+//   useBackHandler(() => {
+//     if (stage === 'mode') return false;      // en üst aşama → rota üstüne git
+//     setStage('mode');                        // bir üst aşamaya çık
+//     return true;
+//   });
+import { useEffect, useRef } from 'react';
+
+type BackHandler = () => boolean;
+let currentBackHandler: BackHandler | null = null;
+
+export function runBackHandler(): boolean {
+  try {
+    return currentBackHandler ? currentBackHandler() === true : false;
+  } catch {
+    return false;
+  }
+}
+
+export function useBackHandler(handler: BackHandler) {
+  const ref = useRef(handler);
+  useEffect(() => {
+    ref.current = handler;
+  });
+  useEffect(() => {
+    const wrapper: BackHandler = () => ref.current();
+    currentBackHandler = wrapper;
+    return () => {
+      if (currentBackHandler === wrapper) currentBackHandler = null;
+    };
+  }, []);
+}

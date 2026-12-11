@@ -8,7 +8,7 @@ import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { useParams, useRouter, useSearchParams } from 'next/navigation';
 import { useMutation, useQuery } from '@tanstack/react-query';
-import { ArrowLeft, BookOpen, CheckCircle2, Loader2, Plus, RefreshCw, XCircle, Languages, HelpCircle } from 'lucide-react';
+import { BookOpen, CheckCircle2, Loader2, Plus, RefreshCw, XCircle, Languages, HelpCircle } from 'lucide-react';
 import { grammarApi, wordsApi } from '@/lib/api';
 import { useLocale, type Locale } from '@/lib/i18n';
 import { markTopicVisited } from '@/lib/grammarProgress';
@@ -440,13 +440,6 @@ export default function ExamGrammarDetailPage() {
 
   return (
     <div className="p-6 max-w-xl mx-auto">
-      <button
-        onClick={() => router.push('/exam-grammar')}
-        className="flex items-center gap-1.5 text-sm font-semibold text-gray-500 dark:text-slate-400 hover:text-gray-700 dark:hover:text-slate-200 mb-4"
-      >
-        <ArrowLeft className="w-4 h-4" />
-        {t.back}
-      </button>
 
       {isLoading ? (
         <div className="flex items-center justify-center py-20 text-gray-400 dark:text-slate-500">

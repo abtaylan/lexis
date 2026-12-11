@@ -9,10 +9,11 @@
 // merkezi lib/i18n.tsx sözlüğüne dokunmadan yerel çeviri (Sidebar.tsx'teki
 // GAME_LABEL / dashboard'daki MSG_LABELS ile aynı yaklaşım).
 import { useEffect, useState } from 'react';
+import { useBackHandler } from '@/lib/navBack';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { useQuery } from '@tanstack/react-query';
 import {
-  BookOpen, CheckCircle2, XCircle, Clock, Plus, Loader2, GraduationCap, ChevronLeft, Map, Lightbulb, ChevronRight, Sparkles,
+  BookOpen, CheckCircle2, XCircle, Clock, Plus, Loader2, GraduationCap, Map, Lightbulb, ChevronRight, Sparkles,
 } from 'lucide-react';
 import { examsApi } from '@/lib/api';
 import { useLocale, type Locale } from '@/lib/i18n';
@@ -472,6 +473,18 @@ export default function ExamPrepPage() {
     }
   }
 
+  // Geri kuralı (12 Aralık 2026): alttaki Geri butonu bir ÜST aşamaya döner.
+  // sınav türü seçimi → mod seçimi → sınav → sonuç. En üstte (tür seçimi) Dashboard.
+  useBackHandler(() => {
+    if (stage === 'select-mode') { setStage('select-type'); return true; }
+    if (stage === 'playing') {
+      if (window.confirm(et.exitConfirmMsg)) resetToStart();
+      return true;
+    }
+    if (stage === 'result' || stage === 'error') { resetToStart(); return true; }
+    return false;
+  });
+
   function resetToStart() {
     setExamType(null);
     setSession(null);
@@ -659,13 +672,6 @@ export default function ExamPrepPage() {
             {busy && <Loader2 className="w-4 h-4 animate-spin" />}
             {et.startBtn}
           </button>
-          <button
-            onClick={() => setStage('select-type')}
-            className="w-full flex items-center justify-center gap-1 text-gray-500 dark:text-slate-400 rounded-xl py-2.5 text-sm font-medium transition-colors hover:text-gray-700 dark:hover:text-slate-200"
-          >
-            <ChevronLeft className="w-4 h-4" />
-            {et.backBtn}
-          </button>
         </div>
       </div>
     );
@@ -678,16 +684,6 @@ export default function ExamPrepPage() {
     return (
       <div className="p-6 max-w-xl mx-auto">
         <div className="flex items-center justify-between mb-4">
-          <button
-            type="button"
-            onClick={() => {
-              if (window.confirm(et.exitConfirmMsg)) router.push('/dashboard');
-            }}
-            className="flex items-center gap-1 text-sm font-semibold text-gray-500 dark:text-slate-400 hover:text-gray-700 hover:dark:text-slate-200 transition-colors"
-          >
-            <ChevronLeft className="w-4 h-4" />
-            {et.backBtn}
-          </button>
           <span className="text-sm font-semibold text-gray-500 dark:text-slate-400">
             {question?.question_index && session
               ? et.questionCounterTpl.replace('{current}', String(question.question_index)).replace('{total}', String(session.total_questions))

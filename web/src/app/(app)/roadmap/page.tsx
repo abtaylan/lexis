@@ -12,8 +12,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import {
   Loader2, MapPin, ChevronDown, ChevronUp, Calendar, Clock,
-  ExternalLink, Sparkles, RefreshCw, ArrowLeft,
-} from 'lucide-react';
+  ExternalLink, Sparkles, RefreshCw, } from 'lucide-react';
 import { scheduleApi } from '@/lib/api';
 import { getErrorMessage } from '@/lib/errors';
 import type { RoadmapWeek, RoadmapProgress } from '@/types';
@@ -253,9 +252,6 @@ export default function RoadmapPage() {
     <div className="p-6 space-y-6">
       <div className="flex items-center justify-between flex-wrap gap-3">
         <div>
-          <Link href="/schedule" className="inline-flex items-center gap-1.5 text-xs text-gray-400 dark:text-slate-500 hover:text-gray-600 dark:hover:text-slate-300 mb-1">
-            <ArrowLeft className="w-3.5 h-3.5" />Programa Dön
-          </Link>
           <h1 className="text-2xl font-bold text-gray-900 dark:text-slate-100">Program Haritası</h1>
           <p className="text-sm text-gray-500 dark:text-slate-400 mt-0.5">
             YÖKDİL hazırlık programının tamamı — Gramer Rehberi sırasına göre haftalık birden çok konu, okuma ve kelime tekrarıyla.

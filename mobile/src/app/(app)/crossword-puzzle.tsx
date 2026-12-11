@@ -17,7 +17,6 @@ import Svg, { Line } from 'react-native-svg';
 import { router, useLocalSearchParams } from 'expo-router';
 import * as Speech from 'expo-speech';
 import { ArrowDown, ArrowRight, CheckCircle2, Delete, Lightbulb, Shuffle, Sparkles, Trophy, Volume2 } from 'lucide-react-native';
-import { BackButton } from '@/components/ui/NavActions';
 import { useLocale } from '@/i18n';
 import { useAuth } from '@/store/auth';
 import { crosswordApi } from '@/api/crossword';
@@ -607,7 +606,6 @@ export default function CrosswordPuzzleScreen() {
     return (
       <ScreenContainer>
         <ScreenNavBar />
-        <BackButton style={{ marginBottom: spacing.sm }} />
         <Text style={{ color: c.danger, textAlign: 'center', marginTop: spacing.md }}>{error}</Text>
       </ScreenContainer>
     );
@@ -620,7 +618,6 @@ export default function CrosswordPuzzleScreen() {
   return (
     <ScreenContainer>
       <ScreenNavBar />
-      <BackButton style={{ marginBottom: spacing.sm }} />
       <View style={styles.headerRow}>
         <Text style={[styles.h1, { color: c.text }]}>
           {t.levelLabel} {puzzle.level}
@@ -652,7 +649,6 @@ export default function CrosswordPuzzleScreen() {
             ) : (
               <Text style={{ color: c.success, textAlign: 'center', fontWeight: '600' }}>{t.allDoneTitle}</Text>
             )}
-            <BackButton withLabel fullWidth label={t.backToListBtn} />
           </View>
         </Card>
       )}

@@ -6,6 +6,7 @@
 import React, { useEffect, useState } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import { Link, router, useLocalSearchParams } from 'expo-router';
+import { useScreenBack } from '@/lib/navBack';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { BookOpen, CheckCircle2, Clock, Flag, Plus, XCircle } from 'lucide-react-native';
 import { useLocale } from '@/i18n';
@@ -26,7 +27,6 @@ import { Card } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
 import { ReportQuestionModal } from '@/components/ReportQuestionModal';
 import { examDisplayName, selectableExamTypes } from '@/constants/examLabels';
-import { BackButton, HomeButton } from '@/components/ui/NavActions';
 
 type Stage = 'loading' | 'disabled' | 'select-type' | 'select-mode' | 'playing' | 'result' | 'error';
 
@@ -207,6 +207,15 @@ export default function ExamPrepScreen() {
   }
 
   // ── Yükleniyor / kullanılamaz durumları ──────────────────────────────
+  // Geri kuralı (12 Aralık 2026): bir ÜST aşama; en üstte (tür seçimi) Dashboard.
+  useScreenBack({
+    handler: () => {
+      if (stage === 'select-mode') { setStage('select-type'); return true; }
+      if (stage === 'playing' || stage === 'result' || stage === 'error') { resetToStart(); return true; }
+      return false;
+    },
+  });
+
   if (stage === 'loading') {
     return (
       <ScreenContainer>
@@ -224,7 +233,6 @@ export default function ExamPrepScreen() {
           <BookOpen color={c.textMuted} size={32} />
           <Text style={[styles.bodyText, { color: c.textSecondary, marginTop: spacing.md }]}>{et.disabledMessage}</Text>
           <View style={{ marginTop: spacing.lg, width: '100%' }}>
-            <HomeButton withLabel fullWidth label={et.backToDashboardBtn} onPress={() => router.back()} />
           </View>
         </Card>
       </ScreenContainer>
@@ -238,7 +246,6 @@ export default function ExamPrepScreen() {
         <Card style={styles.centerCard}>
           <Text style={[styles.bodyText, { color: c.danger }]}>{et.genericError}</Text>
           <View style={{ marginTop: spacing.lg, width: '100%' }}>
-            <BackButton withLabel fullWidth label={et.backBtn} onPress={resetToStart} />
           </View>
         </Card>
       </ScreenContainer>
@@ -325,7 +332,6 @@ export default function ExamPrepScreen() {
         </View>
         <View style={{ marginTop: spacing.xl, gap: spacing.sm }}>
           <Button title={et.startBtn} onPress={() => handleStart()} loading={busy} />
-          <BackButton withLabel fullWidth label={et.backBtn} onPress={() => setStage('select-type')} />
         </View>
       </ScreenContainer>
     );
@@ -515,12 +521,6 @@ export default function ExamPrepScreen() {
           )}
           <View style={{ marginTop: spacing.xl, width: '100%', gap: spacing.sm }}>
             {!isPlacement && <Button title={et.playAgainBtn} onPress={resetToStart} />}
-            <HomeButton
-              withLabel
-              fullWidth
-              label={et.backToDashboardBtn}
-              onPress={() => (isPlacement ? router.replace('/(app)/dashboard') : router.back())}
-            />
           </View>
         </Card>
       </ScreenContainer>

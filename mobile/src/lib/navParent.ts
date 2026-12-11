@@ -1,0 +1,84 @@
+// Geri butonu kuralı (12 Aralık 2026, Behçet'in tarifi) — MOBİL.
+// Geri butonu HER ZAMAN o ekranın bir ÜST ekranına döner: geçmişe (router.back)
+// ya da ana menüye değil. Örn: Dashboard → Oyun → Adam Asmaca iken Geri → Oyun
+// (mod listesi). Dashboard → Oyun açıkken Diyalog Pratiği açılırsa, Diyalog'un
+// üstü Dashboard'dur.
+//
+// Bu dosya ekran ağacının (üst ekran) TEK kaynağıdır. Anahtar: ekran dosya adı
+// (app/(app)/<ad>.tsx). Listede olmayan ekranın üstü Dashboard'dur.
+// Web karşılığı: web/src/lib/navParent.ts (aynı hiyerarşi).
+
+const PARENT: Record<string, string> = {
+  // Öğren
+  'articles-archive': 'articles',
+  clip: 'game',
+  telaffuz: 'game',
+  crossword: 'game',
+  'crossword-puzzle': 'crossword',
+  'daily-word': 'dashboard',
+  // Sınav Çalışmaları
+  'exam-grammar': 'exam-prep',
+  'exam-grammar-detail': 'exam-grammar',
+  'exam-tactics': 'exam-prep',
+  'exam-suggest': 'exam-prep',
+  'exam-topic-practice': 'exam-prep',
+  roadmap: 'schedule',
+  'study-notes-detail': 'study-notes',
+  // Sosyal & Yarışma
+  'duel-room': 'duels',
+  'league-detail': 'league',
+  'custom-leagues': 'league',
+  'custom-league-detail': 'custom-leagues',
+  'message-thread': 'messages',
+  'user-profile': 'friends',
+  // Lexo & Lexa
+  'lexo-lexa': 'lexo-lexa-hub',
+  'lexo-games': 'lexo-lexa-hub',
+  'lexo-roadmap': 'lexo-lexa-hub',
+  'lexo-stickers': 'lexo-lexa-hub',
+  'digital-book': 'lexo-lexa-hub',
+  'digital-book-reader': 'digital-book',
+  'lexo-balloon': 'lexo-games',
+  'lexo-cloze': 'lexo-games',
+  'lexo-daily': 'lexo-games',
+  'lexo-hat': 'lexo-games',
+  'lexo-kitchen': 'lexo-games',
+  'lexo-listen': 'lexo-games',
+  'lexo-memory': 'lexo-games',
+  'lexo-rain': 'lexo-games',
+  'lexo-search': 'lexo-games',
+  'lexo-spell': 'lexo-games',
+  'lexo-story': 'lexo-games',
+  'lexo-train': 'lexo-games',
+  'lexo-treasure': 'lexo-games',
+  // Hesap
+  premium: 'profile',
+  rewards: 'profile',
+};
+
+/** Pathname'den ekran adını çıkarır: '/duels' → 'duels'. */
+export function screenNameOf(pathname: string | null | undefined): string {
+  const parts = (pathname || '').split('?')[0].split('/').filter(Boolean);
+  return parts.length ? parts[parts.length - 1] : 'dashboard';
+}
+
+/** Verilen ekranın bir üst ekranı (expo-router yolu). */
+export function getParentRoute(pathname: string | null | undefined): string {
+  const name = screenNameOf(pathname);
+  return `/(app)/${PARENT[name] ?? 'dashboard'}`;
+}
+
+/**
+ * Altta Geri çubuğunu OTOMATİK gösteren ekranlar (ScreenContainer ekler).
+ * Kendi <BackBar/>'ı olan ekranlar (Lexo & Lexa, Makaleler, Premium, Kelime
+ * Atölyesi…) burada YOK — çift buton olmasın. Sekme ekranları (dashboard,
+ * words, game kökü, leaderboard, schedule, profile) burada yok: geri gerekmez.
+ */
+export const AUTO_BACK_SCREENS = new Set<string>([
+  'crossword', 'crossword-puzzle', 'custom-leagues', 'custom-league-detail', 'daily-word',
+  'duel-room', 'duels', 'exam-grammar', 'exam-grammar-detail', 'exam-tactics', 'exam-prep',
+  'exam-suggest', 'exam-topic-practice', 'flashcards', 'friends', 'image-scan', 'league',
+  'league-detail', 'messages', 'notifications', 'quests', 'quiz', 'report',
+  'rewards', 'roadmap', 'stats', 'study-focus-topics', 'study-notes',
+  'study-notes-detail', 'user-profile', 'weak-difficulty',
+]);

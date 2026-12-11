@@ -4,9 +4,10 @@
 // Liste (sezon sekmeleri + bölümler) -> bölüm detayı (YouTube'da izle, kelimeler + "listeme ekle", mini quiz).
 // Quiz bölüm başına İLK tamamlamada XP + "Lexo & Lexa Hayranı" rozeti verir.
 import { useState } from 'react';
+import { useBackHandler } from '@/lib/navBack';
 import Link from 'next/link';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
-import { ArrowLeft, Check, Loader2, Play, Plus } from 'lucide-react';
+import { Check, Loader2, Play, Plus } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
 import { cartoonApi, cartoonT, cartoonStoryT, storyTitle, storyOfSeason, SEASONS_PER_STORY, youtubeId, type CartoonEpisode, type CartoonQuizResult } from '@/lib/cartoonApi';
 import { Mascot } from '@/components/Mascot';
@@ -22,9 +23,17 @@ export default function LexoLexaPage() {
   const [storySel, setStorySel] = useState<number | null>(null);
   const [seasonSel, setSeasonSel] = useState<number | null>(null);
 
+  // Geri kuralı (12 Aralık 2026): bölüm → sezon listesi → hikâye listesi → Dashboard.
+  useBackHandler(() => {
+    if (openId) { setOpenId(null); return true; }
+    if (seasonSel !== null) { setSeasonSel(null); return true; }
+    if (storySel !== null) { setStorySel(null); return true; }
+    return false;
+  });
+
   const list = useQuery({ queryKey: ['cartoon-episodes'], queryFn: cartoonApi.list });
 
-  if (openId) return <EpisodeView id={openId} onBack={() => setOpenId(null)} />;
+  if (openId) return <EpisodeView id={openId} />;
 
   const items = list.data?.items ?? [];
   const latest = items[0];
@@ -163,7 +172,7 @@ function EpisodeCard({ ep, s, featured, onOpen }: { ep: CartoonEpisode; s: Recor
   );
 }
 
-function EpisodeView({ id, onBack }: { id: string; onBack: () => void }) {
+function EpisodeView({ id }: { id: string }) {
   const { locale } = useLocale();
   const s = cartoonT(locale);
   const qc = useQueryClient();
@@ -183,7 +192,6 @@ function EpisodeView({ id, onBack }: { id: string; onBack: () => void }) {
 
   return (
     <div className="max-w-2xl mx-auto space-y-5 pb-10">
-      <button onClick={onBack} className="flex items-center gap-1 text-sm text-gray-500 dark:text-slate-400"><ArrowLeft size={16} /> {s.back}</button>
       <div>
         <p className="text-xs text-gray-400">{s.season} {episode.season} · {s.ep} {episode.episode} · {episode.level}</p>
         <h1 className="text-xl font-extrabold text-gray-900 dark:text-white">{episode.title}</h1>

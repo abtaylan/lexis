@@ -8,10 +8,10 @@
 // Backend: /api/v1/social/conversations/{username} (bkz. messaging_service.py)
 
 import { useEffect, useRef, useState } from 'react';
-import { useParams, useRouter } from 'next/navigation';
+import { useParams } from 'next/navigation';
 import Link from 'next/link';
 import { AxiosError } from 'axios';
-import { ArrowLeft, Send, Loader2 } from 'lucide-react';
+import { Send, Loader2 } from 'lucide-react';
 import { socialApi } from '@/lib/api';
 import { useAuth } from '@/store/auth';
 import { useLocale, type Locale } from '@/lib/i18n';
@@ -97,7 +97,6 @@ function initial(name: string): string {
 export default function MessageThreadPage() {
   const params = useParams<{ username: string }>();
   const username = decodeURIComponent(params.username);
-  const router = useRouter();
   const { locale } = useLocale();
   const { user } = useAuth();
   const t = L[locale] ?? L.en;
@@ -171,9 +170,6 @@ export default function MessageThreadPage() {
     return (
       <div className="p-6 max-w-lg">
         <p className="text-sm text-gray-500 dark:text-slate-400 bg-gray-50 dark:bg-slate-800 rounded-xl px-4 py-3">{t.notFound}</p>
-        <button onClick={() => router.push('/messages')} className="mt-3 flex items-center gap-1.5 text-sm text-blue-600 dark:text-blue-400 hover:text-blue-700 hover:dark:text-blue-400">
-          <ArrowLeft className="w-4 h-4" />{t.back}
-        </button>
       </div>
     );
   }
@@ -182,9 +178,6 @@ export default function MessageThreadPage() {
     return (
       <div className="p-6 max-w-lg">
         <p className="text-sm text-red-600 dark:text-red-400 bg-red-50 dark:bg-red-500/10 rounded-xl px-4 py-3">{t.blockedError}</p>
-        <button onClick={() => router.push('/messages')} className="mt-3 flex items-center gap-1.5 text-sm text-blue-600 dark:text-blue-400 hover:text-blue-700 hover:dark:text-blue-400">
-          <ArrowLeft className="w-4 h-4" />{t.back}
-        </button>
       </div>
     );
   }
@@ -199,9 +192,6 @@ export default function MessageThreadPage() {
   return (
     <div className="p-6 max-w-2xl h-[calc(100vh-2rem)] flex flex-col">
       <div className="flex items-center gap-3 mb-4">
-        <Link href="/messages" className="text-gray-400 dark:text-slate-500 hover:text-gray-600 hover:dark:text-slate-400 shrink-0">
-          <ArrowLeft className="w-5 h-5" />
-        </Link>
         <Link href={other.username ? `/u/${other.username}` : '#'} className="flex items-center gap-2.5 min-w-0">
           <div className="w-8 h-8 rounded-full bg-blue-600 flex items-center justify-center text-white text-sm font-semibold shrink-0">
             {initial(otherName)}

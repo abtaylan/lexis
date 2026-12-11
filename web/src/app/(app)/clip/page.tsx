@@ -8,6 +8,7 @@
 // günde yalnız ilk oyun XP verir; yanlış/süre dolması = 1 can; canlar bitince 1. devam reklam, sonrakiler artan XP.
 // Özellik her dilde görünür; o dilde şarkı yoksa "Yakında" gösterilir. Geri çubuğu (app)/layout.tsx'ten gelir.
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useBackHandler } from '@/lib/navBack';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { Heart, Loader2, Music2, Play } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
@@ -533,6 +534,13 @@ export default function ClipPage() {
   const admin = !!user?.is_admin;
 
   const [stage, setStage] = useState<Stage>('songs');
+
+  // Geri kuralı (12 Aralık 2026): alttaki Geri butonu bir ÜST aşamaya döner (şarkı listesi → hazırlık → oyun → sonuç).
+  useBackHandler(() => {
+    if (stage === 'songs') return false;
+    setStage(stage === 'setup' || stage === 'result' || stage === 'exited' ? 'songs' : 'setup');
+    return true;
+  });
   const [level, setLevel] = useState<SongLevel | 'all'>('all');
   const [pickedSong, setPickedSong] = useState<ClipSong | null>(null);
   const [song, setSong] = useState<ClipSongDetail | null>(null);

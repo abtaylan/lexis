@@ -15,7 +15,7 @@
 import { useEffect, useState, useCallback, useRef } from 'react';
 import { useParams, useRouter } from 'next/navigation';
 import { AxiosError } from 'axios';
-import { Users2, ArrowLeft, Loader2, RefreshCw, UserPlus, Trash2, LogOut, Search, Crown, ArrowRightLeft } from 'lucide-react';
+import { Users2, Loader2, RefreshCw, UserPlus, Trash2, LogOut, Search, Crown, ArrowRightLeft } from 'lucide-react';
 import { customLeaguesApi, socialApi } from '@/lib/api';
 import { useLocale, type Locale } from '@/lib/i18n';
 import { useAuth } from '@/store/auth';
@@ -293,14 +293,6 @@ export default function CustomLeagueDetailPage() {
 
   return (
     <div className="max-w-3xl mx-auto p-4 md:p-8 space-y-5">
-      <button
-        type="button"
-        onClick={() => router.push('/league/custom')}
-        className="flex items-center gap-1.5 text-sm text-gray-400 hover:text-gray-700 dark:text-slate-500 dark:hover:text-slate-200 transition-colors"
-      >
-        <ArrowLeft className="w-4 h-4" />
-        {t.back}
-      </button>
 
       {loading && <p className="text-sm text-gray-400 dark:text-slate-500 py-8 text-center">{t.loading}</p>}
       {!loading && notFound && <p className="text-sm text-red-400 dark:text-red-300 py-8 text-center">{t.notFound}</p>}

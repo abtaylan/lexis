@@ -20,7 +20,6 @@ import { Button } from '@/components/ui/Button';
 import { TextField } from '@/components/ui/TextField';
 import { ChipSelect } from '@/components/ui/ChipSelect';
 import { examDisplayName, selectableExamTypes } from '@/constants/examLabels';
-import { BackButton } from '@/components/ui/NavActions';
 
 const DEFAULT_EXAM_TYPES: ExamType[] = ['yds', 'yokdil', 'ielts', 'toefl'];
 const OPTION_LETTERS = ['a', 'b', 'c', 'd'];
@@ -110,7 +109,6 @@ export default function ExamSuggestScreen() {
           )}
           <View style={{ marginTop: spacing.xl, width: '100%', gap: spacing.sm }}>
             <Button title={et.suggestAnotherBtn} onPress={resetForm} />
-            <BackButton withLabel fullWidth label={et.backBtn} />
           </View>
         </Card>
       </ScreenContainer>
@@ -185,7 +183,6 @@ export default function ExamSuggestScreen() {
 
         <View style={{ marginTop: spacing.sm, marginBottom: spacing.xl, gap: spacing.sm }}>
           <Button title={et.suggestSubmitBtn} onPress={handleSubmit} loading={busy} />
-          <BackButton withLabel fullWidth label={et.backBtn} />
         </View>
       </ScrollView>
     </ScreenContainer>

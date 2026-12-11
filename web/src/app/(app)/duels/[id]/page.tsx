@@ -26,7 +26,7 @@
 import { useEffect, useState, useCallback, useRef } from 'react';
 import { useParams, useRouter } from 'next/navigation';
 import { AxiosError } from 'axios';
-import { Swords, Loader2, Play, LogOut, Check, X, Trophy, ArrowLeft, Heart } from 'lucide-react';
+import { Swords, Loader2, Play, LogOut, Check, X, Trophy, Heart } from 'lucide-react';
 import { duelsApi } from '@/lib/api';
 import { useAuth } from '@/store/auth';
 import { useLocale, type Locale } from '@/lib/i18n';
@@ -518,14 +518,6 @@ export default function DuelRoomPage() {
   return (
     <div className="max-w-2xl mx-auto p-4 md:p-8 space-y-6">
       <div className="flex items-center gap-3">
-        <button
-          type="button"
-          onClick={() => router.push('/duels')}
-          className="flex items-center justify-center w-9 h-9 rounded-xl text-gray-400 dark:text-slate-500 hover:bg-gray-50 hover:dark:bg-slate-800 hover:text-gray-600 hover:dark:text-slate-300 transition-colors shrink-0"
-          title={t.backToListBtn}
-        >
-          <ArrowLeft className="w-4 h-4" />
-        </button>
         <div className="w-11 h-11 rounded-xl bg-blue-50 dark:bg-blue-500/10 flex items-center justify-center shrink-0">
           <Swords className="w-5 h-5 text-blue-600 dark:text-blue-400" />
         </div>
