@@ -308,13 +308,13 @@ const ACCOUNT_GROUP_LABEL: Record<Locale, string> = {
 // seviyesinde tutulup pathname değişince hangi grubun otomatik açılacağını
 // bulmak için kullanılıyor (bkz. aşağıdaki openGroup state'i).
 const NAV_GROUP_HREFS: Record<string, string[]> = {
-  learn: ['/words', '/word-cards', '/flashcards', '/quiz', '/game', '/image-scan', '/roleplay', '/articles'],
+  learn: ['/hub/learn', '/words', '/word-cards', '/flashcards', '/quiz', '/game', '/image-scan', '/roleplay', '/articles'],
   wordlab: ['/word-lab'],
-  exam: ['/exam-prep', '/roadmap', '/study-notes', '/schedule'],
-  social: ['/duels', '/league', '/quests', '/friends'],
-  lexo: ['/lexo-lexa', '/digital-book', '/lexo-games', '/stickers'],
-  progress: ['/report', '/stats', '/rewards'],
-  account: ['/profile', '/social', '/organizations'],
+  exam: ['/hub/exam', '/exam-prep', '/roadmap', '/study-notes', '/schedule'],
+  social: ['/hub/social', '/duels', '/league', '/quests', '/friends'],
+  lexo: ['/hub/lexo', '/lexo-lexa', '/digital-book', '/lexo-games', '/stickers'],
+  progress: ['/hub/progress', '/report', '/stats', '/rewards'],
+  account: ['/hub/account', '/profile', '/social', '/organizations'],
 };
 
 function findGroupForPath(path: string): string | null {
@@ -324,12 +324,14 @@ function findGroupForPath(path: string): string | null {
   return null;
 }
 
-export function Sidebar() {
-  const pathname = usePathname();
-  const router = useRouter();
-  const { user, logout } = useAuth();
+// Ana menü gruplarının (Öğren, Kelime Atölyesi, Sınav Çalışmaları…) TEK tanımı.
+// Hem sol menü hem de grup giriş sayfaları (app/(app)/hub/[group]/page.tsx,
+// /word-lab) bunu kullanır. `hub` = grubun giriş sayfası (12 Aralık 2026,
+// Behçet'in isteği): grup başlığına tıklayınca sayfa AÇILMAZ, alt menüler
+// açılır; alt sayfadan Geri'ye basınca bu giriş sayfası gelir
+// (bkz. lib/navParent.ts).
+export function useNavGroups() {
   const { t, locale } = useLocale();
-  const [mobileOpen, setMobileOpen] = useState(false);
   // "Kurumlarım" artık self-serve değil (13 Eylül 2026, B2B satış
   // paketi kapsamı netleşirken kapatıldı) — kurum oluşturma admin-only'e
   // taşındı (bkz. backend routes/organizations.py POST /organizations),
@@ -343,23 +345,10 @@ export function Sidebar() {
       .catch(() => setHasOrganizations(false));
   }, []);
 
-  // Sayfa değiştiğinde mobil menüyü otomatik kapat — render sırasında state
-  // ayarlama (React'ın "adjusting state during render" deseni), effect içinde
-  // setState'ten kaçınmak için (bkz. react-hooks/set-state-in-effect kuralı).
-  const [prevPathname, setPrevPathname] = useState(pathname);
-  const [openGroup, setOpenGroup] = useState<string | null>(() => findGroupForPath(pathname));
-  if (pathname !== prevPathname) {
-    setPrevPathname(pathname);
-    setMobileOpen(false);
-    const matchedGroup = findGroupForPath(pathname);
-    if (matchedGroup) setOpenGroup(matchedGroup);
-  }
-
-  const dashboardItem = { href: '/dashboard', label: t('dashboard'), icon: LayoutDashboard };
-
   const navGroups = [
     {
       id: 'learn',
+      hub: '/hub/learn',
       label: LEARN_GROUP_LABEL[locale],
       icon: Layers,
       items: [
@@ -377,6 +366,7 @@ export function Sidebar() {
     {
       // Kelime Atölyesi (9 Aralık 2026) -- zayıf kelimelerden 5 özellik; mobilde dashboard'daki yatay kayar menü grubu.
       id: 'wordlab',
+      hub: '/word-lab',
       label: wordLabT(locale).group,
       icon: WLGroupIcon,
       items: [
@@ -393,6 +383,7 @@ export function Sidebar() {
       // Notlarım/Program (Takvim) de aynı YDS/YÖKDİL hazırlık akışının
       // parçası olduğu için aynı grupta.
       id: 'exam',
+      hub: '/hub/exam',
       label: EXAM_GROUP_LABEL[locale],
       icon: GraduationCap,
       items: [
@@ -404,6 +395,7 @@ export function Sidebar() {
     },
     {
       id: 'social',
+      hub: '/hub/social',
       label: SOCIAL_GROUP_LABEL[locale],
       icon: Swords,
       items: [
@@ -415,6 +407,7 @@ export function Sidebar() {
     },
     {
       id: 'lexo',
+      hub: '/hub/lexo',
       label: 'Lexo & Lexa',
       icon: Sparkles,
       items: [
@@ -426,6 +419,7 @@ export function Sidebar() {
     },
     {
       id: 'progress',
+      hub: '/hub/progress',
       label: PROGRESS_GROUP_LABEL[locale],
       icon: BarChart3,
       items: [
@@ -436,6 +430,7 @@ export function Sidebar() {
     },
     {
       id: 'account',
+      hub: '/hub/account',
       label: ACCOUNT_GROUP_LABEL[locale],
       icon: User,
       items: [
@@ -446,6 +441,31 @@ export function Sidebar() {
       ],
     },
   ];
+  return { navGroups };
+}
+
+export function Sidebar() {
+  const pathname = usePathname();
+  const router = useRouter();
+  const { user, logout } = useAuth();
+  const { t, locale } = useLocale();
+  const [mobileOpen, setMobileOpen] = useState(false);
+
+  // Sayfa değiştiğinde mobil menüyü otomatik kapat — render sırasında state
+  // ayarlama (React'ın "adjusting state during render" deseni), effect içinde
+  // setState'ten kaçınmak için (bkz. react-hooks/set-state-in-effect kuralı).
+  const [prevPathname, setPrevPathname] = useState(pathname);
+  const [openGroup, setOpenGroup] = useState<string | null>(() => findGroupForPath(pathname));
+  if (pathname !== prevPathname) {
+    setPrevPathname(pathname);
+    setMobileOpen(false);
+    const matchedGroup = findGroupForPath(pathname);
+    if (matchedGroup) setOpenGroup(matchedGroup);
+  }
+
+  const dashboardItem = { href: '/dashboard', label: t('dashboard'), icon: LayoutDashboard };
+
+  const { navGroups } = useNavGroups();
 
   const handleLogout = () => { logout(); router.push('/login'); };
 

@@ -27,7 +27,7 @@ const RULES: Rule[] = [
   [/^\/articles\/archive\/?$/, '/articles'],
 
   // Kelime Atölyesi
-  [/^\/word-lab\/[^/]+\/?$/, '/word-lab'],
+  [/^\/word-lab\/[^/]+\/?$/, '/word-lab'], // Kelime Atölyesi giriş sayfası
 
   // Sınav Çalışmaları
   [/^\/exam-grammar\/[^/]+\/?$/, '/exam-grammar'],
@@ -55,6 +55,15 @@ const RULES: Rule[] = [
   // Kurumlar
   [/^\/organizations\/([^/]+)\/[^/]+\/?$/, (m) => `/organizations/${m[1]}`],
   [/^\/organizations\/[^/]+\/?$/, '/organizations'],
+
+  // Ana menü grupları: grubun alt sayfalarının üstü, o grubun giriş sayfasıdır
+  // (hub). Sol menüdeki NAV grupları ile aynı liste (components/layout/Sidebar.tsx).
+  [/^\/(words|word-cards|flashcards|quiz|game|image-scan|roleplay|articles)\/?$/, '/hub/learn'],
+  [/^\/(exam-prep|roadmap|study-notes|schedule)\/?$/, '/hub/exam'],
+  [/^\/(duels|league|quests|friends|messages)\/?$/, '/hub/social'],
+  [/^\/(lexo-lexa|digital-book|lexo-games|stickers)\/?$/, '/hub/lexo'],
+  [/^\/(report|stats|rewards)\/?$/, '/hub/progress'],
+  [/^\/(profile|social|organizations)\/?$/, '/hub/account'],
 
   // Yönetim paneli
   [/^\/admin\/overview\/?$/, '/dashboard'],
