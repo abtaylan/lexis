@@ -1,11 +1,79 @@
 'use client';
 
-import { useEffect, useState, useRef } from 'react';
+// (auth)/layout.tsx — giriş/kayıt ortak çatısı (13 Aralık 2026 yeniden tasarım): landing ile aynı koyu tema,
+// solda yavaş kayan dünya haritası + 13 dilde yazılan selamlama, sağda form kartı. Form bileşenleri `dark:` sınıflarını
+// kullandığı için sayfa `data-theme="dark"` ile sarılır. Hareket prefers-reduced-motion'a uyar.
+import { useEffect, useMemo, useState, useRef } from 'react';
 import { useRouter } from 'next/navigation';
 import Image from 'next/image';
-import { Globe, ChevronDown, Sparkles } from 'lucide-react';
+import { Globe, ChevronDown } from 'lucide-react';
 import { useAuth } from '@/store/auth';
 import { useLocale, LOCALE_META } from '@/lib/i18n';
+import { WORLD_BORDERS } from '@/lib/worldBorders';
+
+const GREETINGS: [string, string][] = [
+  ['Merhaba', 'Türkçe'], ['Hello', 'English'], ['Привет', 'Русский'], ['你好', '中文'], ['Hola', 'Español'],
+  ['مرحبا', 'العربية'], ['Bonjour', 'Français'], ['こんにちは', '日本語'], ['Ciao', 'Italiano'], ['Hallo', 'Deutsch'],
+  ['안녕', '한국어'], ['Olá', 'Português'], ['Hallo', 'Nederlands'],
+];
+
+/** 13 dilde sırayla yazılıp silinen selamlama. Hareket azaltılmışsa ilk kelime sabit kalır. */
+function Greeting() {
+  const [view, setView] = useState({ i: 0, j: GREETINGS[0][0].length });
+
+  useEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    let i = 0;
+    let j = GREETINGS[0][0].length;
+    let dir = -1;
+    let hold = 14;
+    const id = window.setInterval(() => {
+      if (hold > 0) { hold -= 1; return; }
+      const word = GREETINGS[i][0];
+      j += dir;
+      if (dir > 0 && j >= word.length) { j = word.length; dir = -1; hold = 14; }
+      else if (dir < 0 && j <= 0) { j = 0; dir = 1; i = (i + 1) % GREETINGS.length; }
+      setView({ i, j });
+    }, 110);
+    return () => window.clearInterval(id);
+  }, []);
+
+  const [word, lang] = GREETINGS[view.i];
+  return (
+    <div aria-hidden>
+      <div className="min-h-[1.15em] text-5xl font-bold leading-tight tracking-tight text-[#6f8cff] xl:text-7xl">
+        {word.slice(0, view.j)}
+        <span className="ms-1 inline-block h-[0.85em] w-[3px] translate-y-[0.08em] animate-pulse bg-[#6f8cff]" />
+      </div>
+      <div className="mt-1.5 min-h-[1.25em] text-sm text-white/55">{lang}</div>
+    </div>
+  );
+}
+
+/** Ülke sınırlarından (isimsiz) oluşan, yavaşça kayan arka plan. */
+function WorldMap() {
+  const d = useMemo(() => {
+    let s = '';
+    for (const line of WORLD_BORDERS) {
+      for (let k = 0; k < line.length; k += 2) {
+        s += (k === 0 ? 'M' : 'L') + (line[k] + 180).toFixed(1) + ' ' + (90 - line[k + 1]).toFixed(1);
+      }
+    }
+    return s;
+  }, []);
+  return (
+    <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden opacity-[0.13]">
+      <div className="flex h-full w-[200%] motion-safe:animate-[authDrift_90s_linear_infinite]">
+        {[0, 1].map((k) => (
+          <svg key={k} viewBox="0 0 360 180" preserveAspectRatio="xMidYMid slice" className="h-full w-1/2 shrink-0">
+            <path d={d} fill="none" stroke="#a5beff" strokeWidth="0.35" vectorEffect="non-scaling-stroke" />
+          </svg>
+        ))}
+      </div>
+      <style>{'@keyframes authDrift{to{transform:translateX(-50%)}}'}</style>
+    </div>
+  );
+}
 
 function LanguageSwitcher() {
   const { uiLocale, setLocale, t } = useLocale();
@@ -27,22 +95,22 @@ function LanguageSwitcher() {
         type="button"
         onClick={() => setOpen((o) => !o)}
         title={t('interfaceLanguageLabel')}
-        className="flex items-center gap-1.5 rounded-full bg-white/90 backdrop-blur-sm border border-slate-200 dark:border-slate-700 shadow-sm px-3 py-1.5 text-xs font-medium text-slate-600 dark:text-slate-300 hover:bg-white hover:dark:bg-slate-900 hover:border-slate-300 transition-colors"
+        className="flex items-center gap-1.5 rounded-full border border-white/10 bg-white px-3 py-1.5 text-xs font-medium text-[#374151] shadow-sm transition-colors hover:bg-white/90"
       >
-        <Globe size={13} className="text-slate-400" />
+        <Globe size={13} className="text-[#9CA3AF]" />
         <span>{current.flag}</span>
         <span>{current.label}</span>
-        <ChevronDown size={12} className={`text-slate-400 transition-transform ${open ? 'rotate-180' : ''}`} />
+        <ChevronDown size={12} className={`text-[#9CA3AF] transition-transform ${open ? 'rotate-180' : ''}`} />
       </button>
       {open && (
-        <div className="absolute right-0 mt-2 w-44 max-h-72 overflow-y-auto bg-white dark:bg-slate-900 rounded-xl border border-slate-100 dark:border-slate-800 shadow-lg py-1.5 z-50">
+        <div className="absolute right-0 z-50 mt-2 max-h-72 w-44 overflow-y-auto rounded-xl border border-[#F3F4F6] bg-white py-1.5 shadow-lg">
           {LOCALE_META.map((l) => (
             <button
               key={l.code}
               type="button"
               onClick={() => { setLocale(l.code); setOpen(false); }}
-              className={`w-full flex items-center gap-2 px-3 py-2 text-sm text-left transition-colors ${
-                l.code === uiLocale ? 'bg-sky-50 dark:bg-sky-500/10 text-sky-700 dark:text-sky-400 font-medium' : 'text-slate-600 dark:text-slate-300 hover:bg-slate-50 hover:dark:bg-slate-800'
+              className={`flex w-full items-center gap-2 px-3 py-2 text-left text-sm transition-colors ${
+                l.code === uiLocale ? 'bg-sky-50 font-medium text-sky-700' : 'text-[#4B5563] hover:bg-[#F9FAFB]'
               }`}
             >
               <span>{l.flag}</span>
@@ -67,67 +135,51 @@ export default function AuthLayout({ children }: { children: React.ReactNode }) 
   }, [isAuthenticated, isLoading, router]);
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-sky-50 via-white to-slate-50 flex">
-      {/* Left panel — branding */}
-      <div className="hidden lg:flex lg:w-1/2 bg-gradient-to-br from-sky-500 to-sky-700 text-white flex-col justify-between p-12 relative overflow-hidden">
-        {/* Background decoration */}
-        <div className="absolute inset-0 opacity-10">
-          <div className="absolute top-20 left-10 w-64 h-64 rounded-full bg-white dark:bg-slate-900 blur-3xl" />
-          <div className="absolute bottom-20 right-10 w-48 h-48 rounded-full bg-white dark:bg-slate-900 blur-3xl" />
-        </div>
-        <div className="absolute inset-0 opacity-[0.07]" style={{
-          backgroundImage: 'radial-gradient(circle, white 1px, transparent 1px)',
-          backgroundSize: '28px 28px',
-        }} />
+    <div data-theme="dark" className="flex min-h-screen bg-[#060b1f]">
+      {/* Sol panel — marka */}
+      <div className="relative hidden flex-col justify-between overflow-hidden bg-[radial-gradient(900px_600px_at_20%_10%,rgba(76,111,255,0.22),transparent_60%),radial-gradient(700px_500px_at_90%_90%,rgba(123,92,250,0.18),transparent_60%)] p-12 text-white lg:flex lg:w-[52%]">
+        <WorldMap />
 
-        {/* Logo */}
-        <div className="flex items-center gap-3 relative">
-          <div className="w-10 h-10 bg-white/20 rounded-xl flex items-center justify-center backdrop-blur-sm p-1.5">
+        <div className="relative flex items-center gap-3">
+          <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-[#0d1638] p-1.5">
             <Image src="/logo-icon.png" alt="Lexis" width={28} height={28} />
           </div>
           <span className="text-2xl font-bold tracking-tight">Lexis</span>
         </div>
 
-        {/* Headline */}
-        <div className="relative">
-          <div className="inline-flex items-center gap-1.5 bg-white/15 backdrop-blur-sm rounded-full px-3 py-1 text-xs font-medium text-sky-50 mb-5">
-            <Sparkles size={12} />
-            {t('statLanguagesValue')}
-          </div>
-          <h2 className="text-3xl font-bold leading-tight mb-4">
+        <div className="relative max-w-lg">
+          <Greeting />
+          <h2 className="mt-7 text-3xl font-bold leading-tight tracking-tight">
             {t('brandHeadlineLine1')}<br />{t('brandHeadlineLine2')}
           </h2>
-          <p className="text-sky-100 text-lg leading-relaxed">
-            {t('brandSubtitle')}
-          </p>
+          <p className="mt-4 text-lg leading-relaxed text-white/70">{t('brandSubtitle')}</p>
 
-          {/* Stats */}
-          <div className="mt-10 grid grid-cols-3 gap-4">
+          <div className="mt-8 grid grid-cols-3 gap-3">
             {[
               { label: t('statAlgorithmLabel'), value: 'SM-2' },
               { label: t('statLanguagesLabel'), value: t('statLanguagesValue') },
               { label: t('statPlanLabel'), value: t('statPlanValue') },
             ].map((s) => (
-              <div key={s.label} className="bg-white/10 rounded-xl p-4 backdrop-blur-sm border border-white/10">
-                <p className="text-xl font-bold leading-tight">{s.value}</p>
-                <p className="text-sky-200 text-sm mt-0.5">{s.label}</p>
+              <div key={s.label} className="rounded-2xl border border-white/10 bg-white/[0.05] p-4">
+                <p className="text-lg font-bold leading-tight">{s.value}</p>
+                <p className="mt-0.5 text-sm text-white/55">{s.label}</p>
               </div>
             ))}
           </div>
         </div>
 
-        <p className="text-sky-200 text-sm relative">
+        <p className="relative text-sm text-white/45">
           {t('copyrightTpl').replace('{year}', String(new Date().getFullYear()))}
         </p>
       </div>
 
-      {/* Right panel — form */}
-      <div className="flex-1 flex flex-col p-6">
-        <div className="flex justify-end mb-4 lg:mb-2">
+      {/* Sağ panel — form */}
+      <div className="flex flex-1 flex-col bg-[#080e26] p-6">
+        <div className="mb-4 flex justify-end lg:mb-2">
           <LanguageSwitcher />
         </div>
-        <div className="flex-1 flex items-center justify-center">
-          <div className="w-full max-w-md animate-fade-in" dir={dir}>
+        <div className="flex flex-1 items-center justify-center">
+          <div className="animate-fade-in w-full max-w-md" dir={dir}>
             {children}
           </div>
         </div>

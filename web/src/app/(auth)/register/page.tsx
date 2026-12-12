@@ -6,6 +6,7 @@ import { useRouter, useSearchParams } from 'next/navigation';
 import { Eye, EyeOff, User, Lock, Mail, Globe, GraduationCap, Zap, Gift } from 'lucide-react';
 import { authApi, languagesApi } from '@/lib/api';
 import { Button, Input, Card } from '@/components/ui';
+import { AuthTabs } from '@/components/AuthTabs';
 import { useLocale, LOCALE_META, type Locale } from '@/lib/i18n';
 import type { Language } from '@/types';
 import { AppleSignInButton } from '@/components/AppleSignInButton';
@@ -159,7 +160,8 @@ function RegisterContent() {
   };
 
   return (
-    <Card padding="lg" className="border-0 shadow-xl shadow-slate-200/60">
+    <Card padding="lg" className="border-0 shadow-xl shadow-slate-200/60 dark:border dark:border-white/10 dark:bg-[#0d1638] dark:shadow-[0_40px_90px_-40px_rgba(76,111,255,0.55)]">
+      <AuthTabs active="register" />
       <div className="mb-8 flex items-center gap-3">
         <div className="w-11 h-11 bg-sky-500 rounded-xl flex items-center justify-center shrink-0">
           <Zap size={20} className="text-white" strokeWidth={2.5} />
@@ -289,7 +291,7 @@ function RegisterContent() {
           </div>
         )}
 
-        <Button type="submit" className="w-full mt-2" size="lg" loading={loading}>
+        <Button type="submit" className="w-full mt-2 bg-gradient-to-r from-[#4C6FFF] to-[#7B5CFA] hover:brightness-110" size="lg" loading={loading}>
           {t('createAccountBtn')}
         </Button>
       </form>

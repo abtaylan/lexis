@@ -9,6 +9,7 @@ import { authApi } from '@/lib/api';
 import { useAuth } from '@/store/auth';
 import type { User as UserType } from '@/types';
 import { Button, Input, Card } from '@/components/ui';
+import { AuthTabs } from '@/components/AuthTabs';
 import { useLocale } from '@/lib/i18n';
 import { getErrorMessage } from '@/lib/errors';
 import { AppleSignInButton } from '@/components/AppleSignInButton';
@@ -102,7 +103,8 @@ function LoginForm() {
   };
 
   return (
-    <Card padding="lg" className="border-0 shadow-xl shadow-slate-200/60">
+    <Card padding="lg" className="border-0 shadow-xl shadow-slate-200/60 dark:border dark:border-white/10 dark:bg-[#0d1638] dark:shadow-[0_40px_90px_-40px_rgba(76,111,255,0.55)]">
+      <AuthTabs active="login" />
       <div className="mb-8 flex items-center gap-3">
         <div className="w-11 h-11 bg-sky-500 rounded-xl flex items-center justify-center shrink-0 p-2">
           <Image src="/logo-icon.png" alt="Lexis" width={28} height={28} />
@@ -162,7 +164,7 @@ function LoginForm() {
           </div>
         )}
 
-        <Button type="submit" className="w-full mt-2" size="lg" loading={loading}>
+        <Button type="submit" className="w-full mt-2 bg-gradient-to-r from-[#4C6FFF] to-[#7B5CFA] hover:brightness-110" size="lg" loading={loading}>
           {loading ? t('loggingInBtn') : t('loginBtnText')}
         </Button>
       </form>
