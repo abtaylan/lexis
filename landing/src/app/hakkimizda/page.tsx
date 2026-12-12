@@ -7,7 +7,7 @@ import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import { SpotlightLayer } from '@/components/SpotlightLayer';
 import { WorldBackdrop } from '@/components/WorldBackdrop';
-import { APP_STORE_URL, COMPANY_INFO, PLAY_STORE_URL, REGISTER_URL } from '@/lib/config';
+import { COMPANY_INFO } from '@/lib/config';
 
 export const metadata: Metadata = {
   title: 'Hakkımızda — Lexis',
@@ -39,21 +39,14 @@ export default function AboutPage() {
       <SpotlightLayer />
       <Header alwaysDark />
       <main className="relative overflow-hidden">
-        <WorldBackdrop opacity={0.12} />
+        <WorldBackdrop className="absolute inset-0" opacity={0.12} />
 
-        <section className="relative mx-auto max-w-5xl px-5 pb-10 pt-20 sm:pt-28">
-          <h1 className="display max-w-3xl text-4xl font-bold tracking-tight text-white sm:text-6xl">
-            Kelimeleri ezberlemek yerine, oynayarak öğren.
-          </h1>
-          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/70">
+        <section className="relative mx-auto max-w-5xl px-5 pb-6 pt-14 sm:pt-16">
+          <h1 className="display text-4xl font-bold tracking-tight text-white sm:text-5xl">Hakkımızda</h1>
+          <p className="mt-5 max-w-2xl text-lg leading-relaxed text-white/70">
             Lexis; kişisel kelime listeni, günlük çalışma programını ve arkadaşlarınla yarışabildiğin oyunları tek bir yerde
             birleştiren bir dil öğrenme uygulamasıdır. iOS, Android ve web&apos;de aynı hesapla kullanılır.
           </p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <a href={REGISTER_URL} className="rounded-full bg-white px-6 py-3 text-sm font-semibold text-[var(--navy-900)] transition hover:bg-white/90">Ücretsiz başla</a>
-            <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer" className="rounded-full border border-white/20 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/10">App Store</a>
-            <a href={PLAY_STORE_URL} target="_blank" rel="noopener noreferrer" className="rounded-full border border-white/20 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/10">Google Play</a>
-          </div>
         </section>
 
         <section className="relative mx-auto max-w-5xl px-5 py-8">
