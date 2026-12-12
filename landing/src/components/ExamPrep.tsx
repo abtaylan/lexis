@@ -9,14 +9,26 @@ import { REGISTER_URL } from '@/lib/config';
 import { Reveal } from './Reveal';
 import { MagneticButton } from './MagneticButton';
 
+// "12.000+", "12,000+", "12 000+" gibi binlik ayraçlı değerleri doğru sayar: tüm rakamlar tek sayı, ayraç korunur.
+function parseStat(value: string) {
+  const m = /^(\D*?)(\d[\d.,\u00a0\u202f ]*\d|\d)(.*)$/.exec(value.trim());
+  if (!m) return null;
+  const sepMatch = /[^\d]/.exec(m[2]);
+  return { pre: m[1], target: parseInt(m[2].replace(/\D/g, ''), 10), sep: sepMatch ? sepMatch[0] : '', post: m[3] };
+}
+function fmt(n: number, sep: string) {
+  const s = String(n);
+  return sep ? s.replace(/\B(?=(\d{3})+(?!\d))/g, sep) : s;
+}
+
 function CountUp({ value }: { value: string }) {
-  const m = /^(\D*)(\d+)(.*)$/.exec(value.trim());
-  const target = m ? parseInt(m[2], 10) : 0;
+  const parsed = parseStat(value);
+  const target = parsed ? parsed.target : 0;
   const [n, setN] = useState(target);
   const ref = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    if (!m || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    if (!target || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const el = ref.current;
     if (!el) return;
     let raf = 0;
@@ -25,7 +37,7 @@ function CountUp({ value }: { value: string }) {
       io.disconnect();
       const t0 = performance.now();
       const step = (now: number) => {
-        const p = Math.min(1, (now - t0) / 1100);
+        const p = Math.min(1, (now - t0) / 1200);
         setN(Math.round(target * (1 - Math.pow(1 - p, 3))));
         if (p < 1) raf = requestAnimationFrame(step);
       };
@@ -34,9 +46,15 @@ function CountUp({ value }: { value: string }) {
     });
     io.observe(el);
     return () => { io.disconnect(); cancelAnimationFrame(raf); };
-  }, [m, target]);
+  }, [target]);
 
-  return <div ref={ref} className="display text-3xl font-bold text-white sm:text-4xl">{m ? `${m[1]}${n}${m[3]}` : value}</div>;
+  // Sayı olmayan değerler ("Kişiye özel") sayılmaz; daha küçük punto ve satır sonu ile sığar.
+  const text = parsed ? `${parsed.pre}${fmt(n, parsed.sep)}${parsed.post}` : value;
+  return (
+    <div ref={ref} aria-label={value} className={`display font-bold leading-tight text-white tabular-nums ${parsed ? 'text-3xl sm:text-4xl' : 'text-2xl sm:text-3xl break-words'}`}>
+      {text}
+    </div>
+  );
 }
 
 
