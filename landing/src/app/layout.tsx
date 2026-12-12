@@ -6,7 +6,7 @@ import { AnimatedSplash } from '@/components/AnimatedSplash';
 
 const TITLE = 'Lexis — Kelime, program ve oyunla dil öğren';
 const DESCRIPTION =
-  'Lexis; kişisel kelime listeni, günlük çalışma programını ve arkadaşlarınla yarışabildiğin oyunları tek bir yerde birleştiren, 12 dilde arayüz sunan ücretsiz dil öğrenme uygulaması.';
+  'Lexis; kişisel kelime listeni, günlük çalışma programını ve arkadaşlarınla yarışabildiğin oyunları tek bir yerde birleştiren, 13 dilde arayüz sunan ücretsiz dil öğrenme uygulaması.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

@@ -1,20 +1,93 @@
 'use client';
 
+// ExamPrep.tsx — Sınav hazırlık (20 sınav) bölümü, 13 Aralık 2026 yeniden tasarım: sınav adları iki yönde kayan şerit,
+// sayılar görününce yukarı sayar, üç destek maddesi ışıklı kart. Metinler eski anahtarlardan; hareket reduced-motion'a uyar.
+import { useEffect, useRef, useState } from 'react';
 import { ClipboardCheck, BookOpenCheck, Target, ArrowRight } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
 import { REGISTER_URL } from '@/lib/config';
 import { Reveal } from './Reveal';
-import { RibbonMotif } from './RibbonMotif';
 import { MagneticButton } from './MagneticButton';
 
-/**
- * Sınav Hazırlık (20 sınav, 12 dil) tanıtım bölümü — Cta.tsx'teki lacivert
- * "spotlight" kartıyla aynı dilde (RibbonMotif + navy-900), ama daha büyük:
- * rozet + başlık + 4 istatistik + sınav listesi + 3 madde + CTA. Uygulamanın büyüyen
- * özellik setini (soru bankası, gramer rehberi, kişiselleştirilmiş öneri)
- * anlatmak için Features/Showcase'den sonra, Header nav + Footer'a da
- * bağlı ("Sınav Hazırlık").
- */
+function CountUp({ value }: { value: string }) {
+  const m = /^(\D*)(\d+)(.*)$/.exec(value.trim());
+  const target = m ? parseInt(m[2], 10) : 0;
+  const [n, setN] = useState(target);
+  const ref = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!m || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const el = ref.current;
+    if (!el) return;
+    let raf = 0;
+    const io = new IntersectionObserver(([en]) => {
+      if (!en.isIntersecting) return;
+      io.disconnect();
+      const t0 = performance.now();
+      const step = (now: number) => {
+        const p = Math.min(1, (now - t0) / 1100);
+        setN(Math.round(target * (1 - Math.pow(1 - p, 3))));
+        if (p < 1) raf = requestAnimationFrame(step);
+      };
+      setN(0);
+      raf = requestAnimationFrame(step);
+    });
+    io.observe(el);
+    return () => { io.disconnect(); cancelAnimationFrame(raf); };
+  }, [m, target]);
+
+  return <div ref={ref} className="display text-3xl font-bold text-white sm:text-4xl">{m ? `${m[1]}${n}${m[3]}` : value}</div>;
+}
+
+
+/** Örnek sınav sorusu (etkileşimli): seçince doğru/yanlış gösterir, 2,2 sn sonra sıfırlanır. İçerik uygulamanın örnek ekranıdır, çevrilmez. */
+function ExamMock() {
+  const OPTIONS = ['postpone', 'postponed', 'postponing', 'to postpone'];
+  const CORRECT = 1;
+  const [picked, setPicked] = useState<number | null>(null);
+
+  useEffect(() => {
+    if (picked === null) return;
+    const id = window.setTimeout(() => setPicked(null), 2200);
+    return () => window.clearTimeout(id);
+  }, [picked]);
+
+  return (
+    <div className="relative rounded-[28px] border border-white/10 bg-[#0d1638] p-6 shadow-[0_30px_80px_-30px_rgba(76,111,255,0.55)]">
+      <div className="flex items-center justify-between text-xs font-semibold text-white/60">
+        <span className="rounded-full bg-white/10 px-3 py-1 text-white/85">YDS · Grammar</span>
+        <span>7 / 20</span>
+        <span className="rounded-full bg-white/10 px-3 py-1">12:40</span>
+      </div>
+      <div className="mt-4 h-1.5 rounded-full bg-white/10"><div className="h-full w-[35%] rounded-full bg-gradient-to-r from-[#4C6FFF] to-[#7B5CFA]" /></div>
+      <p className="display mt-6 text-xl font-semibold leading-snug text-white">
+        Despite the heavy rain, the match was not <span className="mx-1 inline-block min-w-[92px] border-b-2 border-dashed border-white/40 text-center text-[#9BB0FF]">{picked !== null ? OPTIONS[picked] : '\u00a0'}</span>.
+      </p>
+      <ul className="mt-5 grid gap-2.5 sm:grid-cols-2">
+        {OPTIONS.map((o, i) => {
+          const done = picked !== null;
+          const right = done && i === CORRECT;
+          const wrong = done && picked === i && i !== CORRECT;
+          return (
+            <li key={o}>
+              <button
+                type="button"
+                disabled={done}
+                onClick={() => setPicked(i)}
+                className={`flex w-full items-center justify-between rounded-2xl border px-4 py-3 text-start text-sm font-medium transition ${right ? 'border-[#5FD08B] bg-[#5FD08B]/20 text-white' : wrong ? 'border-[#F27B7B] bg-[#F27B7B]/20 text-white' : 'border-white/10 bg-white/[0.04] text-white/85 hover:border-white/30 hover:bg-white/[0.09]'}`}
+              >
+                <span><b className="mr-2 text-white/40">{String.fromCharCode(65 + i)}</b>{o}</span>
+                {right && <span aria-hidden>✓</span>}
+                {wrong && <span aria-hidden>✕</span>}
+              </button>
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  );
+}
+
 export function ExamPrep() {
   const { t } = useLocale();
 
@@ -24,84 +97,68 @@ export function ExamPrep() {
     { value: t('examStat3Value'), label: t('examStat3Label') },
     { value: t('examStat4Value'), label: t('examStat4Label') },
   ];
-
-  // Soru bankasındaki 20 sınav (placement hariç) — adlar tüm dillerde aynı, yalnızca
-  // Arapça yeterlilik sınavının adı yerelleştiriliyor.
   const exams = [
     'YDS', 'YÖKDİL', 'TOEFL', 'IELTS', 'DELF', 'TCF', 'DELE', 'SIELE', 'Goethe', 'TestDaF',
     'CELI', 'CILS', 'CAPLE', 'Celpe-Bras', 'JLPT', 'TOPIK', 'TORFL', 'HSK', 'NT2', t('examArabicName'),
   ];
-
   const points = [
     { icon: ClipboardCheck, title: t('examPoint1Title'), desc: t('examPoint1Desc') },
     { icon: BookOpenCheck, title: t('examPoint2Title'), desc: t('examPoint2Desc') },
     { icon: Target, title: t('examPoint3Title'), desc: t('examPoint3Desc') },
   ];
+  const rowA = exams.slice(0, 10);
+  const rowB = exams.slice(10);
+  const chip = (name: string, k: string) => (
+    <span key={k} className="whitespace-nowrap rounded-full border border-white/15 bg-white/[0.06] px-5 py-2.5 text-sm font-semibold text-white/85 transition hover:border-[#9BB0FF] hover:text-white">{name}</span>
+  );
 
   return (
-    <section id="exam-prep" className="mx-auto max-w-6xl px-5 py-20">
-      <Reveal variant="scale">
-        <div className="relative overflow-hidden rounded-[32px] bg-[var(--navy-900)] px-8 py-14 sm:px-14 sm:py-16">
-          <RibbonMotif className="absolute right-[-60px] top-[-90px] h-[460px] w-[280px]" opacity={0.45} />
-          <div className="absolute left-[-110px] bottom-[-120px] h-[420px] w-[260px] rotate-180">
-            <RibbonMotif className="h-full w-full" opacity={0.18} />
-          </div>
-
-          <div className="relative">
-            <div className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.06] px-3.5 py-1.5 text-xs font-semibold text-white/80">
-              {t('examBadge')}
-            </div>
-
-            <h2 className="display mt-5 max-w-2xl text-3xl sm:text-4xl font-bold tracking-tight text-white">
-              {t('examTitle')}
-            </h2>
-            <p className="mt-4 max-w-2xl text-lg text-white/70">{t('examSubtitle')}</p>
-
-            <div className="mt-9 grid grid-cols-2 sm:grid-cols-4 gap-x-6 gap-y-5 max-w-2xl border-t border-white/10 pt-7">
+    <section id="exam-prep" className="relative overflow-hidden py-24" style={{ background: 'linear-gradient(180deg, transparent, rgba(76,111,255,0.08) 40%, transparent)' }}>
+      <div className="mx-auto max-w-6xl px-5">
+        <div className="grid items-center gap-12 lg:grid-cols-[1.05fr_1fr]">
+          <div>
+            <Reveal>
+              <span className="inline-flex rounded-full border border-white/15 bg-white/[0.06] px-3.5 py-1.5 text-xs font-semibold text-white/80">{t('examBadge')}</span>
+              <h2 className="display mt-5 text-3xl font-bold tracking-tight text-white sm:text-5xl">{t('examTitle')}</h2>
+              <p className="mt-4 max-w-xl text-lg text-white/70">{t('examSubtitle')}</p>
+            </Reveal>
+            <div className="mt-8 grid grid-cols-2 gap-6 border-y border-white/10 py-7">
               {stats.map((s) => (
                 <div key={s.label}>
-                  <div className="display text-2xl sm:text-3xl font-bold text-white">{s.value}</div>
-                  <div className="text-xs text-white/55 mt-1 leading-snug">{s.label}</div>
+                  <CountUp value={s.value} />
+                  <div className="mt-1 text-xs leading-snug text-white/55">{s.label}</div>
                 </div>
               ))}
             </div>
-
-            <div className="mt-9">
-              <div className="text-xs font-semibold uppercase tracking-wide text-white/55">{t('examListTitle')}</div>
-              <div className="mt-3 flex flex-wrap gap-2">
-                {exams.map((name) => (
-                  <span
-                    key={name}
-                    className="rounded-full border border-white/15 bg-white/[0.06] px-3 py-1 text-xs font-medium text-white/80"
-                  >
-                    {name}
-                  </span>
-                ))}
-              </div>
-            </div>
-
-            <div className="mt-10 grid gap-8 sm:grid-cols-3">
-              {points.map((p) => (
-                <div key={p.title}>
-                  <div className="w-11 h-11 rounded-xl bg-white/[0.08] text-white flex items-center justify-center">
-                    <p.icon className="w-5 h-5" />
-                  </div>
-                  <h3 className="mt-4 text-base font-semibold text-white">{p.title}</h3>
-                  <p className="mt-2 text-sm text-white/60 leading-relaxed">{p.desc}</p>
-                </div>
-              ))}
-            </div>
-
-            <MagneticButton
-              href={REGISTER_URL}
-              className="relative mt-11 items-center gap-2 rounded-full bg-white text-[var(--navy-900)] font-semibold px-6 py-3.5 shadow-lg"
-            >
-              {t('examCta')}
-              <ArrowRight className="w-4 h-4 rtl:rotate-180" />
-            </MagneticButton>
           </div>
+          <Reveal variant="scale"><ExamMock /></Reveal>
         </div>
-      </Reveal>
+      </div>
+
+      <div className="mt-10 grid gap-3 overflow-hidden" aria-label={t('examListTitle')}>
+        <div className="lx-track flex w-max gap-3">{[...rowA, ...rowA].map((n, k) => chip(n, `a${k}`))}</div>
+        <div className="lx-track lx-rev flex w-max gap-3">{[...rowB, ...rowB, ...rowB].map((n, k) => chip(n, `b${k}`))}</div>
+      </div>
+
+      <div className="mx-auto mt-12 max-w-6xl px-5">
+        <div className="grid gap-4 sm:grid-cols-3">
+          {points.map((p, i) => (
+            <Reveal key={p.title} delay={i * 80}>
+              <div className="spot h-full rounded-3xl p-6">
+                <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-[#4C6FFF] to-[#7B5CFA] text-white">
+                  <p.icon className="h-5 w-5" />
+                </div>
+                <h3 className="mt-4 text-base font-semibold text-white">{p.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-white/60">{p.desc}</p>
+              </div>
+            </Reveal>
+          ))}
+        </div>
+        <MagneticButton href={REGISTER_URL} className="mt-10 items-center gap-2 rounded-full bg-white px-7 py-3.5 font-semibold text-[var(--navy-900)] shadow-lg">
+          {t('examCta')}
+          <ArrowRight className="h-4 w-4 rtl:rotate-180" />
+        </MagneticButton>
+      </div>
     </section>
   );
 }

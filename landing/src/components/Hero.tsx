@@ -1,23 +1,34 @@
 'use client';
 
-import { useEffect, useRef } from 'react';
-import Image from 'next/image';
-import { Sparkles, ArrowRight } from 'lucide-react';
+// Hero.tsx — yeniden tasarım (12 Aralık 2026): sol tarafta 13 dilde yazılıp silinen kelime + başlık + CTA,
+// sağda ülke sınırlı dünya (WorldGlobe); şeritteki bir çipe dokununca aynı kelimenin 13 dildeki karşılığı kartı açılır.
+// Ekran görüntüleri artık Showcase bölümünde. Hareket: prefers-reduced-motion'a uyar (bkz. WordGlobe/TypedWord).
+import { useEffect, useState } from 'react';
+import { ArrowRight, MousePointerClick, X } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
 import { LOGIN_URL, REGISTER_URL } from '@/lib/config';
-import { RibbonMotif } from './RibbonMotif';
+import { GLOBE_LANGS, GLOBE_WORDS } from '@/lib/globeWords';
+import { GLOBE_STRINGS, FEATURE_CHIPS, FEATURE_ANCHORS } from '@/lib/globeStrings';
 import { MagneticButton } from './MagneticButton';
+import { WorldGlobe } from './WorldGlobe';
+import { KIDS_LANDING } from '@/lib/kidsLandingStrings';
+import { TypedWord } from './TypedWord';
 
 export function Hero() {
   const { t, locale } = useLocale();
-  const parallaxRef = useRef<HTMLDivElement>(null);
+  const g = GLOBE_STRINGS[locale] ?? GLOBE_STRINGS.en;
+  const [sel, setSel] = useState<number | null>(null);
+  const [tag, setTag] = useState<string | undefined>(undefined);
+  const kl = KIDS_LANDING[locale] ?? KIDS_LANDING.en;
+  const games = [kl.g1, kl.g2, kl.g3, kl.g4, kl.g5, kl.g6];
+  const uiLang = Math.max(0, GLOBE_LANGS.findIndex((l) => l.code === locale));
 
-  // Lexis 13 dilde çalışıyor; ekran görüntüleri ise bunlardan 8'i için ayrı
-  // çekildi (en/de/fr/es/it/ru/ar/ja). tr, pt, zh, ko ve nl bilinçli olarak kök/
-  // varsayılan sete (`public/screenshots/*.png`) düşer.
-  const LOCALIZED_SCREENSHOTS = ['en', 'de', 'fr', 'es', 'it', 'ru', 'ar', 'ja'];
-  const screenshotSrc = (name: string) =>
-    LOCALIZED_SCREENSHOTS.includes(locale) ? `/screenshots/${locale}/${name}.png` : `/screenshots/${name}.png`;
+  useEffect(() => {
+    if (sel === null) return;
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setSel(null);
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [sel]);
 
   const stats = [
     { value: t('heroStat1Value'), label: t('heroStat1Label') },
@@ -25,123 +36,91 @@ export function Hero() {
     { value: t('heroStat3Value'), label: t('heroStat3Label') },
   ];
 
-  // Ekran görüntüsü çerçevesine hafif bir scroll-parallax uygular — sayfa
-  // kaydırıldıkça görsel, çevresine göre biraz daha yavaş hareket eder.
-  // prefers-reduced-motion'da tamamen devre dışı kalır.
-  useEffect(() => {
-    const el = parallaxRef.current;
-    if (!el) return;
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-
-    let raf = 0;
-    const onScroll = () => {
-      if (raf) return;
-      raf = requestAnimationFrame(() => {
-        raf = 0;
-        const rect = el.getBoundingClientRect();
-        const progress = (window.innerHeight - rect.top) / (window.innerHeight + rect.height);
-        const clamped = Math.min(1, Math.max(0, progress));
-        el.style.transform = `translateY(${(clamped - 0.5) * -32}px)`;
-      });
-    };
-    window.addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
-    return () => {
-      window.removeEventListener('scroll', onScroll);
-      if (raf) cancelAnimationFrame(raf);
-    };
-  }, []);
-
   return (
-    <section id="top" className="relative overflow-hidden bg-[var(--navy-900)]">
-      <RibbonMotif className="absolute right-[-40px] top-[-60px] h-[680px] w-[400px] hidden sm:block" />
-      <div
-        aria-hidden
-        className="pointer-events-none absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[var(--navy-900)] to-transparent"
-      />
+    <section id="top" className="hero-sky relative overflow-hidden bg-[var(--navy-900)]">
+      <div className="relative mx-auto grid max-w-6xl items-center gap-4 px-5 pt-14 pb-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)] lg:pt-10 lg:pb-12">
+        <div className="relative z-10">
+          <TypedWord />
+          <h1 className="display mt-6 text-4xl font-bold leading-[1.06] tracking-tight text-white sm:text-5xl">{t('heroTitle')}</h1>
+          <p className="mt-5 max-w-md text-lg text-white/70">{t('heroSubtitle')}</p>
 
-      <div className="relative mx-auto max-w-6xl px-5 pt-16 pb-24 sm:pt-24">
-        <div className="grid items-center gap-12 lg:grid-cols-2">
-          <div>
+          <div className="mt-8 flex flex-wrap items-center gap-3">
+            <MagneticButton
+              href={REGISTER_URL}
+              className="items-center gap-2 rounded-full bg-white px-6 py-3.5 font-semibold text-[var(--navy-900)] shadow-lg hover:bg-white/90"
+            >
+              {t('heroCtaPrimary')}
+              <ArrowRight className="h-4 w-4 rtl:rotate-180" />
+            </MagneticButton>
+            <MagneticButton
+              href={LOGIN_URL}
+              className="items-center gap-2 rounded-full border border-white/20 px-6 py-3.5 font-semibold text-white hover:border-white/40"
+            >
+              {t('heroCtaSecondary')}
+            </MagneticButton>
+          </div>
+
+          <dl className="mt-10 grid max-w-md grid-cols-3 gap-4">
+            {stats.map((s) => (
+              <div key={s.label}>
+                <dt className="sr-only">{s.label}</dt>
+                <dd className="display text-2xl font-bold text-white">{s.value}</dd>
+                <div aria-hidden className="mt-0.5 text-xs leading-snug text-white/55">{s.label}</div>
+              </div>
+            ))}
+          </dl>
+        </div>
+
+        <div className="relative h-[460px] sm:h-[560px] lg:h-[640px]">
+          <WorldGlobe
+            selected={sel}
+            onSelect={(c, tg) => { setSel(c); setTag(tg); }}
+            onFeature={(i) => document.querySelector(FEATURE_ANCHORS[i])?.scrollIntoView({ behavior: 'smooth' })}
+            label={g.globeLabel}
+            uiLang={uiLang}
+            games={games}
+            features={FEATURE_CHIPS[locale] ?? FEATURE_CHIPS.en}
+          />
+          <div className="pointer-events-none absolute inset-x-0 bottom-1 flex justify-center">
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.06] px-3 py-1.5 text-xs font-medium text-white/70 backdrop-blur">
+              <MousePointerClick className="h-3.5 w-3.5" aria-hidden />
+              {g.hint}
+            </span>
+          </div>
+
+          {sel !== null && (
             <div
-              className="animate-fade-in inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.06] px-3.5 py-1.5 text-xs font-semibold text-white/80"
+              role="dialog"
+              aria-label={g.sameWord}
+              className="globe-card absolute bottom-10 right-0 z-20 w-full max-w-[19rem] rounded-2xl border border-white/15 bg-[var(--navy-800)]/90 p-4 shadow-2xl backdrop-blur-md sm:right-2"
             >
-              <Sparkles className="w-3.5 h-3.5 text-[var(--brand-400)]" />
-              {t('heroBadge')}
-            </div>
-
-            <h1 className="display mask-reveal mt-6 text-4xl sm:text-6xl font-bold tracking-tight text-white leading-[1.05]">
-              <span style={{ animationDelay: '120ms' }}>{t('heroTitle')}</span>
-            </h1>
-
-            <p
-              className="animate-fade-in mt-5 text-lg text-white/70 max-w-lg"
-              style={{ animationDelay: '260ms' }}
-            >
-              {t('heroSubtitle')}
-            </p>
-
-            <div
-              className="animate-fade-in mt-8 flex flex-wrap items-center gap-3"
-              style={{ animationDelay: '360ms' }}
-            >
-              <MagneticButton
+              <button
+                type="button"
+                onClick={() => setSel(null)}
+                aria-label={g.close}
+                className="absolute right-2.5 top-2.5 rounded-full p-1 text-white/60 hover:bg-white/10 hover:text-white"
+              >
+                <X className="h-4 w-4" />
+              </button>
+              <div className="text-xs font-medium text-white/55">{tag ? `${tag} · ${g.sameWord}` : g.sameWord}</div>
+              <div className="display mt-0.5 text-2xl font-bold text-white">{GLOBE_WORDS[sel][uiLang]}</div>
+              <ul className="mt-3 grid grid-cols-2 gap-x-3 gap-y-1.5">
+                {GLOBE_LANGS.map((l, i) => (
+                  <li key={l.code} className="flex items-baseline gap-2 text-sm">
+                    <span aria-hidden className="h-1.5 w-1.5 shrink-0 translate-y-[-1px] rounded-full" style={{ background: l.color }} />
+                    <span className="min-w-0 truncate text-white" lang={l.code}>{GLOBE_WORDS[sel][i]}</span>
+                  </li>
+                ))}
+              </ul>
+              <a
                 href={REGISTER_URL}
-                className="items-center gap-2 rounded-full bg-white hover:bg-white/90 text-[var(--navy-900)] font-semibold px-6 py-3.5 shadow-lg"
+                className="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-full bg-[var(--brand-500)] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[var(--brand-600)]"
               >
-                {t('heroCtaPrimary')}
-                <ArrowRight className="w-4 h-4 rtl:rotate-180" />
-              </MagneticButton>
-              <MagneticButton
-                href={LOGIN_URL}
-                className="items-center gap-2 rounded-full border border-white/20 hover:border-white/40 text-white font-semibold px-6 py-3.5"
-              >
-                {t('heroCtaSecondary')}
-              </MagneticButton>
+                {g.learn}
+                <ArrowRight className="h-4 w-4 rtl:rotate-180" />
+              </a>
             </div>
-
-            <div
-              className="animate-fade-in mt-10 grid grid-cols-3 gap-4 max-w-md"
-              style={{ animationDelay: '440ms' }}
-            >
-              {stats.map((s) => (
-                <div key={s.label}>
-                  <div className="display text-2xl font-bold text-white">{s.value}</div>
-                  <div className="text-xs text-white/55 mt-0.5 leading-snug">{s.label}</div>
-                </div>
-              ))}
-            </div>
-          </div>
-
-          <div className="relative animate-float">
-            <div ref={parallaxRef} className="relative mx-auto max-w-xl">
-              <div
-                className="relative rounded-[24px] p-3"
-                style={{ background: 'rgba(255,255,255,0.03)', boxShadow: 'var(--shadow-navy-glow)', border: '1px solid rgba(255,255,255,0.08)' }}
-              >
-                <Image
-                  src={screenshotSrc('dashboard')}
-                  alt="Lexis Dashboard"
-                  width={900}
-                  height={577}
-                  className="rounded-2xl w-full h-auto"
-                  priority
-                />
-              </div>
-              <div
-                aria-hidden
-                className="absolute -bottom-6 -left-6 hidden sm:flex items-center gap-2 rounded-2xl bg-white border border-gray-100 shadow-lg px-4 py-3"
-              >
-                <div className="w-8 h-8 rounded-full bg-[var(--accent-50)] flex items-center justify-center">
-                  <Sparkles className="w-4 h-4 text-[var(--accent-600)]" />
-                </div>
-                <div className="text-xs">
-                  <div className="font-semibold text-gray-900">+120 XP</div>
-                  <div className="text-gray-400">Bugün</div>
-                </div>
-              </div>
-            </div>
-          </div>
+          )}
         </div>
       </div>
     </section>

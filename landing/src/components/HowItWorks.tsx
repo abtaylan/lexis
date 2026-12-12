@@ -31,7 +31,7 @@ export function HowItWorks() {
       <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
         {steps.map((step, i) => (
           <Reveal key={step.title} delay={i * 90} variant={i % 2 === 0 ? 'left' : 'right'}>
-            <div className="relative">
+            <div className="spot relative h-full rounded-2xl p-5">
               <div className="flex items-center gap-3">
                 <div className="step-icon w-11 h-11 rounded-xl bg-[var(--brand-50)] text-[var(--brand-600)] flex items-center justify-center shrink-0">
                   <step.icon className="w-5 h-5" />

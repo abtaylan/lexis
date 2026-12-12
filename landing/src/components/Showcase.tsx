@@ -32,7 +32,7 @@ export function Showcase() {
   ];
 
   return (
-    <section className="bg-gray-50 border-y border-gray-100 py-24">
+    <section className="bg-white/[0.03] border-y border-white/10 py-24">
       <div className="mx-auto max-w-5xl px-5">
         <Reveal className="max-w-2xl mx-auto text-center">
           <h2 className="display text-3xl sm:text-4xl font-bold tracking-tight text-gray-900">{t('showcaseTitle')}</h2>
@@ -47,8 +47,8 @@ export function Showcase() {
               onClick={() => setActive(i)}
               className={`rounded-full px-4 py-2 text-sm font-semibold transition-colors ${
                 active === i
-                  ? 'bg-[var(--navy-900)] text-white shadow-sm'
-                  : 'bg-white text-gray-600 border border-gray-200 hover:border-gray-300 hover:text-gray-900'
+                  ? 'bg-[var(--brand-500)] text-white shadow-sm'
+                  : 'bg-white/5 text-white/70 border border-white/10 hover:border-white/30 hover:text-white'
               }`}
             >
               {item.label}
@@ -57,8 +57,8 @@ export function Showcase() {
         </Reveal>
 
         <Reveal variant="scale" delay={80} className="mt-8">
-          <div className="mx-auto max-w-3xl overflow-hidden rounded-[24px] border border-gray-200 bg-white shadow-2xl ring-1 ring-black/5">
-            <div className="flex items-center gap-1.5 border-b border-gray-100 bg-gray-50 px-4 py-3">
+          <div className="mx-auto max-w-3xl overflow-hidden rounded-[24px] border border-white/10 bg-[#0e1737] shadow-2xl ring-1 ring-white/5">
+            <div className="flex items-center gap-1.5 border-b border-white/10 bg-white/5 px-4 py-3">
               <span className="w-2.5 h-2.5 rounded-full bg-[#ff5f57]" />
               <span className="w-2.5 h-2.5 rounded-full bg-[#febc2e]" />
               <span className="w-2.5 h-2.5 rounded-full bg-[#28c840]" />

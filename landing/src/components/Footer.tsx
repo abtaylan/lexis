@@ -31,12 +31,15 @@ const ICONS = {
   pinterest: PinterestLogoIcon,
 };
 
+import { WorldBackdrop } from './WorldBackdrop';
+
 export function Footer() {
   const { t } = useLocale();
 
   return (
-    <footer id="contact" className="border-t border-gray-100 bg-white">
-      <div className="mx-auto max-w-6xl px-5 py-14">
+    <footer id="contact" className="relative overflow-hidden border-t border-gray-100 bg-white">
+      <WorldBackdrop className="absolute inset-x-0 top-0 h-[420px]" opacity={0.08} />
+      <div className="relative mx-auto max-w-6xl px-5 pt-14">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-5">
           <div className="lg:col-span-2">
             <div className="flex items-center gap-2">
@@ -119,6 +122,7 @@ export function Footer() {
         <div className="mt-6 pt-6 border-t border-gray-100 text-xs text-gray-400 flex flex-col sm:flex-row items-center justify-between gap-2">
           <span>© {new Date().getFullYear()} Lexis. {t('footerRights')}</span>
         </div>
+        <div aria-hidden className="display pointer-events-none select-none text-center font-bold leading-none tracking-tighter text-white/[0.06]" style={{ fontSize: 'clamp(96px, 24vw, 300px)', marginBottom: '-0.12em' }}>Lexis</div>
       </div>
     </footer>
   );

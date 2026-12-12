@@ -1,7 +1,8 @@
 'use client';
 
-import { Swords, Map, Award, BarChart3 } from 'lucide-react';
+import { Swords, Map, Award, BarChart3, Sparkles } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
+import { PEKISTIR_TITLE, PEKISTIR_DESC } from '@/lib/landingPlus';
 import { Reveal } from './Reveal';
 
 /**
@@ -11,13 +12,14 @@ import { Reveal } from './Reveal';
  * nokta" dilini takip eder (bkz. globals.css .feature-dot).
  */
 export function MoreFeatures() {
-  const { t } = useLocale();
+  const { t, locale } = useLocale();
 
   const items = [
     { icon: Swords, title: t('m1Title'), desc: t('m1Desc') },
     { icon: Map, title: t('m2Title'), desc: t('m2Desc') },
     { icon: Award, title: t('m3Title'), desc: t('m3Desc') },
     { icon: BarChart3, title: t('m4Title'), desc: t('m4Desc') },
+    { icon: Sparkles, title: PEKISTIR_TITLE[locale] ?? PEKISTIR_TITLE.en, desc: PEKISTIR_DESC[locale] ?? PEKISTIR_DESC.en },
   ];
 
   return (
@@ -31,10 +33,10 @@ export function MoreFeatures() {
           hale getirdik, ama kullanıcı çizgileri tamamen kaldırmayı tercih
           etti ("kartlar arasındaki çizgiler kalksın"). Artık ayırma işini
           tamamen grid `gap` boşluğu yapıyor, border yok. */}
-      <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:items-stretch">
+      <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-5 lg:items-stretch">
         {items.map((item, i) => (
           <Reveal key={item.title} delay={i * 80} variant={i % 2 === 0 ? 'left' : 'right'} className="h-full">
-            <div className="flex h-full flex-col gap-3">
+            <div className="spot flex h-full flex-col gap-3 rounded-2xl p-5">
               <span className="feature-dot" />
               <div className="w-12 h-12 rounded-xl bg-[var(--brand-50)] text-[var(--brand-600)] flex items-center justify-center">
                 <item.icon className="w-6 h-6" />

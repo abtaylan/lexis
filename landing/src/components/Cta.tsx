@@ -6,6 +6,7 @@ import { REGISTER_URL } from '@/lib/config';
 import { Reveal } from './Reveal';
 import { RibbonMotif } from './RibbonMotif';
 import { MagneticButton } from './MagneticButton';
+import { WorldBackdrop } from './WorldBackdrop';
 
 export function Cta() {
   const { t } = useLocale();
@@ -14,6 +15,7 @@ export function Cta() {
     <section className="mx-auto max-w-6xl px-5 py-20">
       <Reveal variant="scale">
         <div className="relative overflow-hidden rounded-[32px] bg-[var(--navy-900)] px-8 py-20 text-center sm:px-16">
+          <WorldBackdrop className="absolute inset-0" opacity={0.2} />
           <RibbonMotif className="absolute right-[-60px] top-[-80px] h-[420px] w-[260px]" opacity={0.5} />
           <div className="absolute left-[-100px] bottom-[-100px] h-[420px] w-[260px] rotate-180">
             <RibbonMotif className="h-full w-full" opacity={0.25} />

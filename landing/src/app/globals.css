@@ -330,3 +330,102 @@ a, button, [class*="transition"] {
   color: var(--gray-600);
 }
 .legal-prose th { background: var(--gray-50); color: var(--gray-800); font-weight: 600; }
+
+/* ---- 12 Aralık 2026: yeni Hero (kelime küresi) + çocuk sayfası ---- */
+.hero-sky {
+  background:
+    radial-gradient(1200px 520px at 78% 40%, rgba(76,111,255,0.20), transparent 60%),
+    radial-gradient(700px 400px at 10% 0%, rgba(123,92,250,0.14), transparent 60%),
+    var(--navy-900);
+}
+@keyframes caretBlink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+.caret { animation: caretBlink 1s steps(1) infinite; }
+@keyframes globeCardIn { from { opacity: 0; transform: translateY(12px) scale(0.98); } to { opacity: 1; transform: none; } }
+.globe-card { animation: globeCardIn 260ms var(--ease-premium) both; }
+@media (prefers-reduced-motion: reduce) {
+  .caret, .globe-card { animation: none; }
+}
+
+/* Çocuk sayfası (/cocuk) */
+.kids-page { font-family: var(--font-nunito), 'IBM Plex Sans', system-ui, sans-serif; background: #fff; }
+.kids-page .kid-display { font-family: var(--font-baloo), var(--font-nunito), system-ui, sans-serif; }
+.kid-btn { box-shadow: 0 6px 0 #C85F1F; transition: transform 120ms var(--ease-premium), box-shadow 120ms var(--ease-premium); }
+.kid-btn:hover { transform: translateY(2px); box-shadow: 0 4px 0 #C85F1F; }
+.kid-btn:active { transform: translateY(6px); box-shadow: 0 0 0 #C85F1F; }
+.kid-btn-dark { box-shadow: 0 5px 0 #0A1642; }
+
+/* /cocuk balonları ve fare paralaksı */
+.kid-bubble { will-change: transform; cursor: pointer; border: 0; }
+.kid-bubble:focus-visible { outline: 4px solid #14286E; outline-offset: 3px; }
+.kid-bubble-pop { opacity: 0; scale: 1.5; transition: opacity 260ms ease-out, scale 260ms ease-out; pointer-events: none; }
+@keyframes kidSaid { from { transform: translateY(8px); opacity: 0; } to { transform: none; opacity: 1; } }
+.kid-said { animation: kidSaid 220ms var(--ease-premium) both; }
+.kid-parallax { transform: translate(calc(var(--mx, 0) * 16px), calc(var(--my, 0) * 10px)); transition: transform 180ms ease-out; }
+@media (prefers-reduced-motion: reduce) {
+  .kid-parallax { transform: none; transition: none; }
+  .kid-said { animation: none; }
+  .kid-bubble-pop { transition: none; }
+}
+
+/* ===== Yetişkin sayfası koyu tema (13 Aralık 2026) ===== */
+.dark-page { background: #060b1f; color: #e8ecff; }
+.dark-page .text-gray-900 { color: #fff; }
+.dark-page .text-gray-800, .dark-page .text-gray-700 { color: rgba(255,255,255,.88); }
+.dark-page .text-gray-600 { color: rgba(255,255,255,.72); }
+.dark-page .text-gray-500 { color: rgba(255,255,255,.62); }
+.dark-page .text-gray-400, .dark-page .text-gray-300 { color: rgba(255,255,255,.45); }
+.dark-page .border-gray-100, .dark-page .border-gray-200 { border-color: rgba(255,255,255,.1); }
+.dark-page .bg-gray-50, .dark-page .bg-gray-100 { background-color: rgba(255,255,255,.04); }
+.dark-page .bg-\[var\(--brand-50\)\] { background-color: rgba(76,111,255,.16); }
+.dark-page .text-\[var\(--brand-600\)\] { color: #9db3ff; }
+.dark-page main .bg-\[var\(--navy-900\)\]:not(.hero-sky) { background-color: #0d1638; box-shadow: inset 0 0 0 1px rgba(255,255,255,.08); }
+.dark-page footer { background: #060b1f; border-color: rgba(255,255,255,.08); }
+
+/* imleci izleyen ışıklı kart */
+.spot { position: relative; isolation: isolate; border: 1px solid rgba(255,255,255,.08); background: rgba(255,255,255,.03); transition: border-color .25s; }
+.spot::before { content: ''; position: absolute; inset: 0; border-radius: inherit; z-index: -1; opacity: 0; transition: opacity .25s;
+  background: radial-gradient(260px circle at var(--sx, 50%) var(--sy, 50%), rgba(109,140,255,.22), transparent 70%); }
+.spot:hover { border-color: rgba(143,163,255,.35); }
+.spot:hover::before { opacity: 1; }
+
+/* dil şeridi ve dünya deseni */
+@keyframes marquee { to { transform: translateX(-50%); } }
+.marquee-track { animation: marquee 48s linear infinite; }
+.marquee-rev { animation-direction: reverse; }
+.marquee-row:hover .marquee-track { animation-play-state: paused; }
+@keyframes worldDrift { to { transform: translateX(-50%); } }
+.world-drift { animation: worldDrift 140s linear infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track, .world-drift { animation: none; }
+  .spot::before { display: none; }
+}
+
+/* /cocuk hikâye kartı eğilmesi ve rozet zıplaması */
+.kid-tilt { transform: perspective(700px) rotateY(calc(var(--rx, 0) * 1deg)) rotateX(calc(var(--ry, 0) * 1deg)); transition: transform .15s ease-out; }
+@keyframes kidBadgePop { 0% { transform: scale(.7) rotate(-8deg); } 55% { transform: scale(1.14) rotate(5deg); } 100% { transform: none; } }
+.kid-badge-pop { animation: kidBadgePop .45s var(--ease-premium) both; }
+@media (prefers-reduced-motion: reduce) { .kid-tilt { transform: none; } .kid-badge-pop { animation: none; } }
+
+/* 13 Aralık 2026 — tam sayfa yeniden tasarım yardımcıları */
+@keyframes lxPulse { 0%,100% { transform: scale(1); opacity: .85; } 50% { transform: scale(1.18); opacity: 1; } }
+@keyframes lxRise { from { transform: scaleY(.55); } to { transform: scaleY(1); } }
+@keyframes lxBob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+@keyframes lxMarquee { to { transform: translateX(-50%); } }
+@keyframes lxPanelIn { from { opacity: 0; transform: translateY(10px) scale(.985); } to { opacity: 1; transform: none; } }
+.lx-anim { transform-origin: bottom center; }
+.lx-track { animation: lxMarquee 46s linear infinite; }
+.lx-track.lx-rev { animation-direction: reverse; animation-duration: 58s; }
+.lx-track:hover { animation-play-state: paused; }
+.lx-panel { animation: lxPanelIn .35s var(--ease-premium, ease-out) both; }
+@media (prefers-reduced-motion: reduce) { .lx-anim, .lx-track, .lx-panel { animation: none !important; } .lx-track { flex-wrap: wrap; width: auto; } }
+
+/* /cocuk oyun alanı: gece gökyüzü, roket, gezegen */
+.kid-sky { background: radial-gradient(1.5px 1.5px at 12% 18%, #fff 50%, transparent 52%), radial-gradient(1.5px 1.5px at 34% 72%, #fff 50%, transparent 52%), radial-gradient(2px 2px at 58% 28%, #fff 50%, transparent 52%), radial-gradient(1.5px 1.5px at 78% 62%, #fff 50%, transparent 52%), radial-gradient(2px 2px at 90% 16%, #FFE08A 50%, transparent 52%), radial-gradient(1.5px 1.5px at 46% 90%, #fff 50%, transparent 52%), linear-gradient(180deg, #14286E 0%, #2B3F8F 60%, #3F62F5 100%); }
+@keyframes kidFlame { 0%,100% { transform: scaleY(1); } 50% { transform: scaleY(1.5); } }
+.kid-flame { transform-origin: 50% 78%; animation: kidFlame .35s ease-in-out infinite; }
+@keyframes kidRocketFly { 0% { transform-origin: center; opacity: 1; } 100% { opacity: 0; translate: 0 -380px; } }
+.kid-rocket-fly { animation: kidRocketFly 1.3s ease-in both; pointer-events: none; }
+@keyframes kidPlanetSpin { 0% { rotate: 0deg; } 100% { rotate: 360deg; } }
+.kid-planet-spin { animation: kidPlanetSpin .9s ease-in-out; }
+@media (prefers-reduced-motion: reduce) { .kid-flame, .kid-rocket-fly, .kid-planet-spin { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .lx-dup { display: none; } }

@@ -6,9 +6,10 @@ import { Menu, X } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
 import { LOGIN_URL, REGISTER_URL } from '@/lib/config';
 import { LanguageSwitcher } from './LanguageSwitcher';
+import { KIDS_ENTRY_LABEL } from '@/lib/kidsLandingStrings';
 
-export function Header() {
-  const { t } = useLocale();
+export function Header({ alwaysDark = false }: { alwaysDark?: boolean }) {
+  const { t, locale } = useLocale();
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   // Koyu (lacivert) Hero'nun üstündeyken şeffaf/açık renkli, Hero'yu geçince
@@ -41,7 +42,7 @@ export function Header() {
     { href: '#contact', label: t('navContact') },
   ];
 
-  const dark = overHero;
+  const dark = alwaysDark || overHero;
 
   return (
     <header
@@ -72,6 +73,12 @@ export function Header() {
         </nav>
 
         <div className="hidden md:flex items-center gap-3">
+          <a
+            href="/cocuk"
+            className="rounded-full bg-[#FFC83D] px-3.5 py-2 text-sm font-bold text-[#14286E] shadow-sm transition-transform hover:-translate-y-0.5"
+          >
+            {KIDS_ENTRY_LABEL[locale]}
+          </a>
           <LanguageSwitcher />
           <a
             href={LOGIN_URL}
@@ -116,6 +123,7 @@ export function Header() {
               {item.label}
             </a>
           ))}
+          <a href="/cocuk" className="inline-block rounded-full bg-[#FFC83D] px-4 py-2 text-sm font-bold text-[#14286E]">{KIDS_ENTRY_LABEL[locale]}</a>
           <div className="flex items-center justify-between pt-2 border-t border-gray-100">
             <LanguageSwitcher />
             <div className="flex items-center gap-2">

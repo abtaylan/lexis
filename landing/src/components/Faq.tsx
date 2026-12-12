@@ -26,7 +26,7 @@ export function Faq() {
   ];
 
   return (
-    <section id="faq" className="relative bg-gray-50 border-y border-gray-100 py-20 overflow-hidden">
+    <section id="faq" className="relative bg-white/[0.03] border-y border-white/10 py-20 overflow-hidden">
       <RibbonMotif className="absolute -left-28 top-0 hidden w-72 h-[520px] sm:block" opacity={0.06} />
 
       <div className="relative mx-auto max-w-3xl px-5">
@@ -42,7 +42,7 @@ export function Faq() {
               <Reveal key={item.q} delay={i * 50} variant={i % 2 === 0 ? 'left' : 'right'}>
                 <div
                   className={`rounded-2xl border shadow-sm overflow-hidden transition-colors duration-500 ${
-                    isOpen ? 'border-[var(--brand-200)] bg-[var(--brand-50)]' : 'border-gray-100 bg-white'
+                    isOpen ? 'border-[var(--brand-200)] bg-[var(--brand-50)]' : 'border-white/10 bg-white/[0.04]'
                   }`}
                 >
                   <button

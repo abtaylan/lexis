@@ -7,6 +7,7 @@ import {
   LEXO_LEXA_LANDING, LEXO_LEXA_STORY, LEXO_LEXA_TRAILER_ID, LEXO_LEXA_YOUTUBE_URL,
 } from '@/lib/lexoLexaStrings';
 import { Reveal } from './Reveal';
+import { WorldBackdrop } from './WorldBackdrop';
 
 /**
  * "Lexo & Lexa ile tanış" — çizgi film serisi tanıtım bölümü.
@@ -50,7 +51,8 @@ export function LexoLexa() {
 
   return (
     <section id="lexo-lexa" className="relative overflow-hidden py-24" style={{ background: 'linear-gradient(160deg, #0B1E46 0%, #081A3D 100%)' }}>
-      <div className="mx-auto max-w-5xl px-5">
+      <WorldBackdrop className="pointer-events-none absolute inset-0" opacity={0.1} />
+      <div className="relative mx-auto max-w-5xl px-5">
         <Reveal className="mx-auto max-w-2xl text-center">
           <span className="inline-block rounded-full border border-sky-400/40 bg-sky-400/10 px-3 py-1 text-[11px] font-bold tracking-wider text-sky-300">{s.kicker}</span>
           <h2 className="display mt-4 text-3xl font-bold tracking-tight text-white sm:text-4xl">{s.title}</h2>
@@ -129,7 +131,7 @@ export function LexoLexa() {
               ))}
             </div>
 
-            <div className="flex min-h-[220px] flex-col gap-3 rounded-3xl border border-white/10 bg-white/5 p-6">
+            <div className="spot flex min-h-[220px] flex-col gap-3 rounded-3xl p-6">
               <div className="flex items-baseline justify-between gap-3">
                 <p className="display text-2xl font-extrabold text-white">{known ? known.title : seasonLabel(num)}</p>
                 {known?.level && (
