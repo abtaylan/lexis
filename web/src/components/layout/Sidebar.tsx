@@ -353,14 +353,14 @@ export function useNavGroups() {
       icon: Layers,
       items: [
         { href: '/words', label: t('words'), icon: BookOpen },
-        { href: '/word-cards', label: WORD_CARDS_NAV_LABEL[locale], icon: Printer },
         { href: '/flashcards', label: t('flashcards'), icon: Layers },
         { href: '/quiz', label: t('quiz'), icon: HelpCircle },
         { href: '/game', label: GAME_LABEL[locale], icon: Gamepad2 },
-        { href: '/image-scan', label: IMAGE_SCAN_LABEL[locale], icon: ScanText },
         { href: '/roleplay', label: ROLEPLAY_LABEL[locale], icon: MessagesSquare },
         // Haftalık Makale (Aralık 2026) — şimdilik TR + EN etiket; diğer dillerde sayfa "yakında" gösterir.
         { href: '/articles', label: locale === 'tr' ? 'Makaleler' : 'Articles', icon: Newspaper },
+        { href: '/image-scan', label: IMAGE_SCAN_LABEL[locale], icon: ScanText },
+        { href: '/word-cards', label: WORD_CARDS_NAV_LABEL[locale], icon: Printer },
       ],
     },
     {
@@ -375,22 +375,6 @@ export function useNavGroups() {
         { href: '/word-lab/ghost', label: wordLabT(locale).ghostTitle, icon: WLGhostIcon },
         { href: '/word-lab/radio', label: wordLabT(locale).radioTitle, icon: WLRadioIcon },
         { href: '/word-lab/card', label: wordLabT(locale).cardTitle, icon: WLCardIcon },
-      ],
-    },
-    {
-      // V2 Yol Haritası §1.1 (9 Eylül 2026) -- Sınav Hazırlık Alanı artık bu
-      // grubun ilk maddesi (giriş noktası), Program Haritası/Çalışma
-      // Notlarım/Program (Takvim) de aynı YDS/YÖKDİL hazırlık akışının
-      // parçası olduğu için aynı grupta.
-      id: 'exam',
-      hub: '/hub/exam',
-      label: EXAM_GROUP_LABEL[locale],
-      icon: GraduationCap,
-      items: [
-        { href: '/exam-prep', label: EXAM_PREP_LABEL[locale], icon: GraduationCap },
-        { href: '/roadmap', label: ROADMAP_LABEL[locale], icon: Route },
-        { href: '/study-notes', label: STUDY_NOTES_LABEL[locale], icon: NotebookPen },
-        { href: '/schedule', label: t('schedule'), icon: CalendarDays },
       ],
     },
     {
@@ -415,6 +399,22 @@ export function useNavGroups() {
         { href: '/digital-book', label: LEXO_BOOK_LABEL[locale], icon: BookMarked },
         { href: '/lexo-games', label: LEXO_GAMES_LABEL[locale], icon: Gamepad2 },
         { href: '/stickers', label: stickerT(locale).title, icon: Printer },
+      ],
+    },
+    {
+      // V2 Yol Haritası §1.1 (9 Eylül 2026) -- Sınav Hazırlık Alanı artık bu
+      // grubun ilk maddesi (giriş noktası), Program Haritası/Çalışma
+      // Notlarım/Program (Takvim) de aynı YDS/YÖKDİL hazırlık akışının
+      // parçası olduğu için aynı grupta.
+      id: 'exam',
+      hub: '/hub/exam',
+      label: EXAM_GROUP_LABEL[locale],
+      icon: GraduationCap,
+      items: [
+        { href: '/exam-prep', label: EXAM_PREP_LABEL[locale], icon: GraduationCap },
+        { href: '/roadmap', label: ROADMAP_LABEL[locale], icon: Route },
+        { href: '/study-notes', label: STUDY_NOTES_LABEL[locale], icon: NotebookPen },
+        { href: '/schedule', label: t('schedule'), icon: CalendarDays },
       ],
     },
     {

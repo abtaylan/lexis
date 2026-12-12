@@ -14,7 +14,7 @@ export interface WordLabStrings {
 }
 
 const tr: WordLabStrings = {
-  group: 'Kelime Atölyesi', groupSub: 'Zayıf kelimelerinden üretilen oyunlar ve içerikler.', loading: 'Yükleniyor…', retry: 'Tekrar dene',
+  group: 'Pekiştir', groupSub: 'Zayıf kelimelerinden üretilen oyunlar ve içerikler.', loading: 'Yükleniyor…', retry: 'Tekrar dene',
   err: 'Bir sorun oluştu.', empty: 'Henüz yeterli kelimen yok.', emptyHint: 'Birkaç kelime ekleyip tekrar yaptıktan sonra buraya dön.',
   teachTitle: "Lexo'ya Öğret", teachSub: 'Kelimeyi Lexo\'ya sen anlat; öğretirken sen öğrenirsin.', teachAsk: "Lexo bu kelimeyi bilmiyor: ne anlama geliyor?",
   teachPlaceholder: 'Anlamını yaz…', teachSend: "Lexo'ya öğret", teachNext: 'Sıradaki kelime',
@@ -29,7 +29,7 @@ const tr: WordLabStrings = {
 };
 
 const en: WordLabStrings = {
-  group: 'Word Lab', groupSub: 'Games and content made from your weak words.', loading: 'Loading…', retry: 'Try again',
+  group: 'Reinforce', groupSub: 'Games and content made from your weak words.', loading: 'Loading…', retry: 'Try again',
   err: 'Something went wrong.', empty: "You don't have enough words yet.", emptyHint: 'Add a few words, practise, then come back.',
   teachTitle: 'Teach Lexo', teachSub: 'Explain the word to Lexo — teaching is learning.', teachAsk: "Lexo doesn't know this word. What does it mean?",
   teachPlaceholder: 'Type the meaning…', teachSend: 'Teach Lexo', teachNext: 'Next word',
@@ -44,7 +44,7 @@ const en: WordLabStrings = {
 };
 
 const ko: WordLabStrings = {
-  group: "단어 공방",
+  group: "다지기",
   groupSub: "약한 단어로 만든 게임과 콘텐츠.",
   loading: "불러오는 중…",
   retry: "다시 시도",
@@ -94,7 +94,7 @@ const ko: WordLabStrings = {
 };
 
 const zh: WordLabStrings = {
-  group: "单词工坊",
+  group: "巩固",
   groupSub: "用你的薄弱单词生成的游戏和内容。",
   loading: "加载中…",
   retry: "重试",
@@ -144,7 +144,7 @@ const zh: WordLabStrings = {
 };
 
 const nl: WordLabStrings = {
-  group: "Woordenwerkplaats",
+  group: "Versterken",
   groupSub: "Spellen en content gemaakt van je zwakke woorden.",
   loading: "Laden…",
   retry: "Opnieuw proberen",
@@ -194,7 +194,7 @@ const nl: WordLabStrings = {
 };
 
 const ar: WordLabStrings = {
-  group: "ورشة الكلمات",
+  group: "تثبيت",
   groupSub: "ألعاب ومحتوى مصنوع من كلماتك الضعيفة.",
   loading: "جارٍ التحميل…",
   retry: "حاول مرة أخرى",
@@ -244,7 +244,7 @@ const ar: WordLabStrings = {
 };
 
 const ru: WordLabStrings = {
-  group: "Мастерская слов",
+  group: "Закрепить",
   groupSub: "Игры и материалы из твоих слабых слов.",
   loading: "Загрузка…",
   retry: "Повторить",
@@ -294,7 +294,7 @@ const ru: WordLabStrings = {
 };
 
 const de: WordLabStrings = {
-  group: "Wort-Werkstatt",
+  group: "Festigen",
   groupSub: "Spiele und Inhalte aus deinen schwachen Wörtern.",
   loading: "Lädt…",
   retry: "Erneut versuchen",
@@ -344,7 +344,7 @@ const de: WordLabStrings = {
 };
 
 const fr: WordLabStrings = {
-  group: "Atelier des mots",
+  group: "Renforcer",
   groupSub: "Des jeux et contenus créés à partir de tes mots faibles.",
   loading: "Chargement…",
   retry: "Réessayer",
@@ -394,7 +394,7 @@ const fr: WordLabStrings = {
 };
 
 const es: WordLabStrings = {
-  group: "Taller de palabras",
+  group: "Reforzar",
   groupSub: "Juegos y contenidos hechos con tus palabras débiles.",
   loading: "Cargando…",
   retry: "Reintentar",
@@ -444,7 +444,7 @@ const es: WordLabStrings = {
 };
 
 const it: WordLabStrings = {
-  group: "Officina delle parole",
+  group: "Rinforza",
   groupSub: "Giochi e contenuti creati con le tue parole deboli.",
   loading: "Caricamento…",
   retry: "Riprova",
@@ -494,7 +494,7 @@ const it: WordLabStrings = {
 };
 
 const ja: WordLabStrings = {
-  group: "単語ワークショップ",
+  group: "定着",
   groupSub: "苦手な単語から作るゲームとコンテンツ。",
   loading: "読み込み中…",
   retry: "再試行",
@@ -544,7 +544,7 @@ const ja: WordLabStrings = {
 };
 
 const pt: WordLabStrings = {
-  group: "Oficina de Palavras",
+  group: "Reforçar",
   groupSub: "Jogos e conteúdos feitos com as suas palavras fracas.",
   loading: "Carregando…",
   retry: "Tentar de novo",

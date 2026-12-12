@@ -397,11 +397,11 @@ export default function DashboardScreen() {
       mk('flashcards', Layers, t('flashcards'), '/(app)/flashcards', 'successSoft', 'success'),
     ] },
     { key: 'learn', title: L('Öğren', 'Learn'), mascots: [{ who: 'lexa', pose: 'dusunuyor' }], items: [
+      mk('roleplay', MessagesSquare, L('Diyalog', 'Roleplay'), '/(app)/roleplay', 'primarySoft', 'primary', 'crown'),
       mk('articles', Newspaper, L('Makaleler', 'Articles'), '/(app)/articles', 'primarySoft', 'primary', 'crown'),
       mk('clip', Music, clipT(locale).title, '/(app)/clip', 'accentSoft', 'accent', 'gauge'),
-      mk('notes', NotebookPen, L('Çalışma Notlarım', 'Study Notes'), '/(app)/study-notes', 'accentSoft', 'accent', 'gauge'),
       mk('scan', ScanText, L('Görsel Tara', 'Scan Image'), '/(app)/image-scan', 'warningSoft', 'warning', 'crown'),
-      mk('roleplay', MessagesSquare, L('Diyalog', 'Roleplay'), '/(app)/roleplay', 'primarySoft', 'primary', 'crown'),
+      mk('notes', NotebookPen, L('Çalışma Notlarım', 'Study Notes'), '/(app)/study-notes', 'accentSoft', 'accent', 'gauge'),
       mk('wordCards', Printer, L('Kelime Kartları', 'Word Cards'), '/(app)/word-cards', 'warningSoft', 'warning'),
     ] },
     { key: 'wordlab', title: wordLabT(locale).group, mascots: [], icon: WLGroupIcon, iconBg: c.primarySoft as string, iconFg: c.primary as string, items: [
@@ -411,26 +411,26 @@ export default function DashboardScreen() {
       mk('wlRadio', WLRadioIcon, wordLabT(locale).radioTitle, '/(app)/word-lab-radio', 'successSoft', 'success'),
       mk('wlCard', WLCardIcon, wordLabT(locale).cardTitle, '/(app)/word-lab-card', 'primarySoft', 'primary'),
     ] },
-    { key: 'exam', title: L('Sınava hazırlan', 'Exam prep'), mascots: [{ who: 'lexo', pose: 'bekliyor' }], items: [
-      mk('tactics', Lightbulb, et.examTacticsPageTitle, '/(app)/exam-tactics', 'successSoft', 'success'),
-      mk('examPrep', GradCap, L('Sınav Hazırlık', 'Exam Prep'), '/(app)/exam-prep', 'primarySoft', 'primary'),
-    ] },
     { key: 'compete', title: L('Yarış ve arkadaşlar', 'Compete & friends'), mascots: [{ who: 'lexa', pose: 'mutlu' }], items: [
       mk('duels', Swords, ds.title, '/(app)/duels', 'primarySoft', 'primary', 'gauge'),
       mk('league', Trophy, lgs.title, '/(app)/league', 'warningSoft', 'warning', 'crown'),
       mk('quests', Map, qs.title, '/(app)/quests', 'accentSoft', 'accent'),
       mk('friends', Users, fs.title, '/(app)/friends', 'accentSoft', 'accent'),
     ] },
-    { key: 'progress', title: L('İlerleme', 'Progress'), mascots: [{ who: 'lexo', pose: 'mutlu' }], items: [
-      mk('stats', BarChart3, t('stats'), '/(app)/stats', 'primarySoft', 'primary'),
-      mk('report', FileBarChart2, rs.title, '/(app)/report', 'successSoft', 'success'),
-      mk('rewards', Award, (REWARDS_STRINGS[locale] ?? REWARDS_STRINGS.en ?? REWARDS_STRINGS.tr).title, '/(app)/rewards', 'warningSoft', 'warning'),
-    ] },
     { key: 'lexolexa', title: 'Lexo & Lexa', mascots: [{ who: 'lexo', pose: 'merhaba' }, { who: 'lexa', pose: 'merhaba' }], items: [
       mk('hub', LexoTileIcon, cartoonT(locale).tile, '/(app)/lexo-lexa-hub', 'primarySoft', 'primary'),
       mk('book', BookMarked, L('Dijital Kitap', 'Digital Book'), '/(app)/digital-book', 'accentSoft', 'accent'),
       mk('lexoGames', Gamepad2, L('Lexo Oyunları', 'Lexo Games'), '/(app)/lexo-games', 'successSoft', 'success'),
       mk('stickers', Sticker, L('Çıkartmalar', 'Stickers'), '/(app)/lexo-stickers', 'warningSoft', 'warning'),
+    ] },
+    { key: 'exam', title: L('Sınava hazırlan', 'Exam prep'), mascots: [{ who: 'lexo', pose: 'bekliyor' }], items: [
+      mk('tactics', Lightbulb, et.examTacticsPageTitle, '/(app)/exam-tactics', 'successSoft', 'success'),
+      mk('examPrep', GradCap, L('Sınav Hazırlık', 'Exam Prep'), '/(app)/exam-prep', 'primarySoft', 'primary'),
+    ] },
+    { key: 'progress', title: L('İlerleme', 'Progress'), mascots: [{ who: 'lexo', pose: 'mutlu' }], items: [
+      mk('stats', BarChart3, t('stats'), '/(app)/stats', 'primarySoft', 'primary'),
+      mk('report', FileBarChart2, rs.title, '/(app)/report', 'successSoft', 'success'),
+      mk('rewards', Award, (REWARDS_STRINGS[locale] ?? REWARDS_STRINGS.en ?? REWARDS_STRINGS.tr).title, '/(app)/rewards', 'warningSoft', 'warning'),
     ] },
   ];
   const menuSocial = {
