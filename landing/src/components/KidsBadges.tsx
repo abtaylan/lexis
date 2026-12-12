@@ -39,11 +39,11 @@ export function KidsBadges() {
                   <span
                     key={String(on)}
                     className={`flex h-28 w-28 items-center justify-center rounded-full transition-colors duration-300 ${on ? 'kid-badge-pop' : ''}`}
-                    style={{ background: on ? b.color : '#E4E1D4', color: on ? '#fff' : '#A8A493', boxShadow: on ? '0 7px 0 rgba(20,40,110,0.28)' : '0 5px 0 #CFCBB8' }}
+                    style={{ background: on ? b.color : '#fff', color: on ? '#fff' : b.color, border: `4px solid ${b.color}`, boxShadow: on ? '0 7px 0 rgba(20,40,110,0.28)' : `0 5px 0 ${b.color}55` }}
                   >
                     <Icon aria-hidden className="h-12 w-12" />
                   </span>
-                  <span className="kid-display text-lg font-extrabold text-[#14286E]">{k[b.key]}</span>
+                  <span className="kid-display text-lg font-extrabold" style={{ color: b.color }}>{k[b.key]}</span>
                 </button>
               </li>
             );

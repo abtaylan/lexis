@@ -41,12 +41,12 @@ export function KidsGames() {
       <div className="mx-auto max-w-6xl px-5">
         <h2 className="kid-display text-center text-3xl font-extrabold text-[#14286E] sm:text-4xl">{k.gamesTitle}</h2>
       </div>
-      <div className="mt-10 grid gap-8">
+      <div className="mt-10 grid grid-cols-[minmax(0,1fr)] gap-8">
         {rows.map((r) => {
           // Az kartlı satırlar şeridi doldursun diye kopyalanır; ilk kopya dışındakiler ekran okuyuculardan gizlenir.
           const reps = Math.max(2, Math.ceil(12 / r.cards.length));
           return (
-            <div key={r.title}>
+            <div key={r.title} className="min-w-0 overflow-hidden pb-2">
               <div className="mx-auto mb-3 flex max-w-6xl items-center gap-3 px-5">
                 <span className="h-4 w-4 rounded-full" style={{ background: r.color }} />
                 <h3 className="kid-display text-xl font-extrabold text-[#14286E]">{r.title}</h3>

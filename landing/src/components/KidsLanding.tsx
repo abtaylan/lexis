@@ -162,12 +162,44 @@ export function KidsLanding() {
         </section>
 
         {/* İNDİR */}
-        <section className="bg-[#FFC83D] px-5 py-16 text-center">
-          <h2 className="kid-display text-3xl font-extrabold text-[#14286E] sm:text-4xl">{k.ctaTitle}</h2>
-          <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
-            <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer" className="kid-btn-dark rounded-full bg-[#14286E] px-7 py-3.5 text-base font-extrabold text-white">App Store</a>
-            <a href={PLAY_STORE_URL} target="_blank" rel="noopener noreferrer" className="kid-btn-dark rounded-full bg-[#14286E] px-7 py-3.5 text-base font-extrabold text-white">Google Play</a>
-            <a href={REGISTER_URL} className="rounded-full bg-white px-7 py-3.5 text-base font-extrabold text-[#14286E] shadow-[0_5px_0_rgba(20,40,110,0.25)]">{k.ctaBtn} · Web</a>
+        <section className="overflow-hidden bg-[#FFC83D] px-5 py-16">
+          <div className="mx-auto grid max-w-5xl items-center gap-10 md:grid-cols-2">
+            <div className="text-center md:text-start">
+              <h2 className="kid-display text-3xl font-extrabold text-[#14286E] sm:text-4xl">{k.ctaTitle}</h2>
+              <div className="mt-8 flex flex-wrap items-center justify-center gap-3 md:justify-start">
+                <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer" className="kid-btn-dark rounded-full bg-[#14286E] px-7 py-3.5 text-base font-extrabold text-white">App Store</a>
+                <a href={PLAY_STORE_URL} target="_blank" rel="noopener noreferrer" className="kid-btn-dark rounded-full bg-[#14286E] px-7 py-3.5 text-base font-extrabold text-white">Google Play</a>
+                <a href={REGISTER_URL} className="rounded-full bg-white px-7 py-3.5 text-base font-extrabold text-[#14286E] shadow-[0_5px_0_rgba(20,40,110,0.25)]">{k.ctaBtn} · Web</a>
+              </div>
+            </div>
+            <div aria-hidden className="relative mx-auto h-[330px] w-full max-w-[470px]">
+              {/* Tablet */}
+              <div className="absolute start-0 top-6 h-[270px] w-[380px] max-w-[82%] rounded-[26px] bg-[#14286E] p-2.5 shadow-[0_12px_0_rgba(20,40,110,0.28)]">
+                <div className="relative h-full w-full overflow-hidden rounded-[18px] bg-gradient-to-b from-[#8EC8FF] to-[#E3F2FF]">
+                  <div className="absolute left-4 top-3 flex gap-1.5">
+                    <span className="rounded-full bg-white/90 px-2.5 py-1 text-[11px] font-extrabold text-[#14286E]">⭐ 12</span>
+                    <span className="rounded-full bg-white/90 px-2.5 py-1 text-[11px] font-extrabold text-[#14286E]">🔥 5</span>
+                  </div>
+                  <div className="absolute right-4 top-14 grid grid-cols-2 gap-2">
+                    {['🎈', '🧩', '🎧', '💎'].map((e, i) => (
+                      <span key={e} className="flex h-12 w-12 items-center justify-center rounded-2xl text-2xl text-white" style={{ background: ['#FF8A3D', '#7B5CFA', '#2FB8A8', '#3F62F5'][i] }}>{e}</span>
+                    ))}
+                  </div>
+                  <Image src="/mascots/lexo-merhaba.png" alt="" width={150} height={150} className="absolute bottom-0 left-2 h-auto w-[34%]" />
+                  <Image src="/mascots/lexa-mutlu.png" alt="" width={150} height={150} className="absolute bottom-0 left-[30%] h-auto w-[30%]" />
+                </div>
+              </div>
+              {/* Telefon */}
+              <div className="absolute bottom-0 end-0 h-[300px] w-[150px] rounded-[30px] bg-[#14286E] p-2 shadow-[0_12px_0_rgba(20,40,110,0.3)]">
+                <div className="relative h-full w-full overflow-hidden rounded-[23px] bg-gradient-to-b from-[#FFE9A8] to-[#FFF6DB]">
+                  <span className="absolute left-1/2 top-1.5 h-1.5 w-12 -translate-x-1/2 rounded-full bg-[#14286E]/70" />
+                  <Image src="/mascots/lexa-mutlu.png" alt="" width={120} height={120} className="mx-auto mt-8 h-auto w-[62%]" />
+                  <div className="mx-3 mt-2 rounded-2xl bg-[#3F62F5] px-2 py-2 text-center text-[13px] font-extrabold text-white">Hello! 👋</div>
+                  <div className="mx-3 mt-2 rounded-2xl bg-[#FF8A3D] px-2 py-2 text-center text-[13px] font-extrabold text-white">🎈 Balloon</div>
+                  <div className="mx-3 mt-2 rounded-2xl bg-[#2FB8A8] px-2 py-2 text-center text-[13px] font-extrabold text-white">🎧 Listen</div>
+                </div>
+              </div>
+            </div>
           </div>
         </section>
       </main>
