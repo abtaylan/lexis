@@ -14,9 +14,11 @@ interface ScreenContainerProps {
   refreshing?: boolean;
   onRefresh?: () => void;
   padded?: boolean;
+  /** Dışarıdan kaydırmaya erişim (ör. tanıtım turu hedefi ekrana getirmek için). */
+  scrollRef?: React.Ref<ScrollView>;
 }
 
-export function ScreenContainer({ children, scroll = true, refreshing, onRefresh, padded = true }: ScreenContainerProps) {
+export function ScreenContainer({ children, scroll = true, refreshing, onRefresh, padded = true, scrollRef }: ScreenContainerProps) {
   const c = useThemeColors();
   // Geri kuralı (12 Aralık 2026): listedeki ekranlarda (veya ekran useScreenBack({visible}) ile
   // isterse) en altta mavi, tam genişlik Geri çubuğu OTOMATİK eklenir; bir ÜST ekrana döner.
@@ -35,6 +37,7 @@ export function ScreenContainer({ children, scroll = true, refreshing, onRefresh
     <SafeAreaView style={[styles.flex, { backgroundColor: c.background }]} edges={['top']}>
       {scroll ? (
         <ScrollView
+          ref={scrollRef}
           contentContainerStyle={styles.scrollContent}
           keyboardShouldPersistTaps="handled"
           refreshControl={onRefresh ? <RefreshControl refreshing={!!refreshing} onRefresh={onRefresh} /> : undefined}

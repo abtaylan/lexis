@@ -469,6 +469,18 @@ export function Sidebar() {
 
   const handleLogout = () => { logout(); router.push('/login'); };
 
+  // Tanıtım turu (12 Aralık 2026): OnboardingTour, adım değiştikçe 'lexis:tour' olayıyla
+  // ilgili grubu açtırır ve dar ekranda çekmeceyi (drawer) açıp kapatır.
+  useEffect(() => {
+    function onTour(e: Event) {
+      const d = (e as CustomEvent<{ group?: string | null; drawer?: boolean }>).detail ?? {};
+      if (d.group !== undefined) setOpenGroup(d.group);
+      if (d.drawer !== undefined) setMobileOpen(d.drawer);
+    }
+    window.addEventListener('lexis:tour', onTour);
+    return () => window.removeEventListener('lexis:tour', onTour);
+  }, []);
+
   const displayName = user?.display_name || user?.username || user?.email?.split('@')[0] || 'Kullanıcı';
   const avatarLetter = displayName[0].toUpperCase();
 
@@ -543,7 +555,7 @@ export function Sidebar() {
           const groupActive = group.items.some((item) => pathname.startsWith(item.href));
           const expanded = openGroup === group.id;
           return (
-            <div key={group.id}>
+            <div key={group.id} data-tour={`nav-${group.id}`}>
               <button
                 type="button"
                 onClick={() => setOpenGroup((cur) => (cur === group.id ? null : group.id))}

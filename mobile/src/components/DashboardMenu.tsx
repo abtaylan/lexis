@@ -10,6 +10,7 @@ import { LexoLexaMascot, type MascotPose, type MascotWho } from '@/components/Le
 import { useThemeColors } from '@/hooks/useThemeColors';
 import { radius, spacing } from '@/constants/theme';
 import { SOCIAL_ACCOUNTS } from '@/constants/socialLinks';
+import { registerTourTarget } from '@/lib/tourRegistry';
 
 export type MenuBadge = 'crown' | 'gauge';
 export interface MenuItem {
@@ -49,7 +50,7 @@ export function DashboardMenu({
   return (
     <View style={{ gap: spacing.md }}>
       {groups.map((g) => (
-        <View key={g.key}>
+        <View key={g.key} ref={(n) => registerTourTarget(`menu-${g.key}`, n)} collapsable={false}>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6, marginBottom: spacing.xs }}>
             {g.icon && (
               <View style={{ width: 28, height: 28, borderRadius: radius.md, backgroundColor: g.iconBg, alignItems: 'center', justifyContent: 'center' }}>

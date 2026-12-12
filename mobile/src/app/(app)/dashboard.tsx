@@ -1,4 +1,5 @@
-import React, { useCallback, useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
+import type { ScrollView } from 'react-native';
 import { Alert, Pressable, StyleSheet, Text, View } from 'react-native';
 import { router, useFocusEffect } from 'expo-router';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
@@ -35,6 +36,7 @@ import { MascotGreeting } from '@/components/MascotGreeting';
 import { LexoTileIcon } from '@/components/LexoLexaMascot';
 import { cartoonT } from '@/api/cartoon';
 import { OnboardingTour } from '@/components/OnboardingTour';
+import { registerTourScroller } from '@/lib/tourRegistry';
 import { FeatureAnnounceModal } from '@/components/FeatureAnnounceModal';
 import { ReviewPromptModal } from '@/components/ReviewPromptModal';
 import { AdBanner } from '@/components/ads/AdBanner';
@@ -208,6 +210,12 @@ const RECHECK_BANNER_STRINGS: Partial<Record<Locale, { title: string; message: s
 const RECHECK_DISMISSED_KEY = 'lexis_recheck_dismissed_at';
 
 export default function DashboardScreen() {
+  // Tanıtım turu (12 Aralık 2026): hedef menü grubunu ekrana kaydırabilsin diye ScrollView ref'i kaydedilir
+  const tourScrollRef = useRef<ScrollView>(null);
+  useEffect(() => {
+    registerTourScroller(tourScrollRef);
+    return () => registerTourScroller(null);
+  }, []);
   const { t, mt, locale, et } = useLocale();
   const c = useThemeColors();
   const { user } = useAuth();
@@ -443,14 +451,14 @@ export default function DashboardScreen() {
   const greetingText = t(greetingKeyForHour(new Date().getHours()));
 
   return (
-    <ScreenContainer refreshing={isRefetching} onRefresh={refetch} padded={false}>
+    <ScreenContainer refreshing={isRefetching} onRefresh={refetch} padded={false} scrollRef={tourScrollRef}>
       {/* Kullanıcı geri bildirimi (24 Eylül 2026): dashboard zaten ana
           ekran olduğu için üstteki Geri/Ana Menü satırı (ScreenNavBar)
           ve tanıtım turu "?" ikonu buraya yakışmıyordu — ikisi de
           kaldırıldı. Onboarding turu ilk ziyarette hâlâ otomatik açılıyor
           (showTrigger={false} sadece görünür ikonu gizliyor, bkz.
           OnboardingTour.tsx), sadece elle yeniden açma yolu şimdilik yok. */}
-      <OnboardingTour showTrigger={false} />
+      <OnboardingTour showTrigger={false} groups={menuGroups.map((g) => ({ key: g.key, title: g.title }))} />
       <FeatureAnnounceModal />
       <ReviewPromptModal />
       <DashboardHeader
