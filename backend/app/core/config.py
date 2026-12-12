@@ -135,6 +135,10 @@ class Settings(BaseSettings):
     ANTHROPIC_API_KEY: str = ""
     ANTHROPIC_MODEL: str = "claude-sonnet-5"
 
+    # Görsel Tara (OCR+çeviri) Anthropic token harcar. 12 Aralık 2026: gelirler
+    # artana kadar KAPALI ("Yakında"). Açmak için ortam değişkeni IMAGE_SCAN_ENABLED=true.
+    IMAGE_SCAN_ENABLED: bool = False
+
     class Config:
         env_file = ".env"
         case_sensitive = True
