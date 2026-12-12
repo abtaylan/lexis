@@ -429,3 +429,12 @@ a, button, [class*="transition"] {
 .kid-planet-spin { animation: kidPlanetSpin .9s ease-in-out; }
 @media (prefers-reduced-motion: reduce) { .kid-flame, .kid-rocket-fly, .kid-planet-spin { animation: none; } }
 @media (prefers-reduced-motion: reduce) { .lx-dup { display: none; } }
+
+/* Yasal sayfalar koyu temada (13 Aralık 2026) */
+.dark-page .legal-prose h2 { color: #fff; }
+.dark-page .legal-prose h3 { color: rgba(255,255,255,.92); }
+.dark-page .legal-prose p, .dark-page .legal-prose ul, .dark-page .legal-prose ol, .dark-page .legal-prose li { color: rgba(255,255,255,.72); }
+.dark-page .legal-prose strong { color: #fff; }
+.dark-page .legal-prose a { color: #9db3ff; }
+.dark-page .legal-prose th, .dark-page .legal-prose td { border-color: rgba(255,255,255,.14); }
+.dark-page .legal-prose th { background: rgba(255,255,255,.06); color: #fff; }
