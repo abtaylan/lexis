@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import Image from 'next/image';
+import { usePathname } from 'next/navigation';
 import { Menu, X } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
 import { LOGIN_URL, REGISTER_URL } from '@/lib/config';
@@ -10,6 +11,8 @@ import { KIDS_ENTRY_LABEL } from '@/lib/kidsLandingStrings';
 
 export function Header({ alwaysDark = false }: { alwaysDark?: boolean }) {
   const { t, locale } = useLocale();
+  // Ana sayfa dışındaki sayfalarda (Hakkımızda, yasal sayfalar) #bölüm bağlantıları ana sayfaya gitmeli.
+  const base = usePathname() === '/' ? '' : '/';
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   // Koyu (lacivert) Hero'nun üstündeyken şeffaf/açık renkli, Hero'yu geçince
@@ -35,11 +38,11 @@ export function Header({ alwaysDark = false }: { alwaysDark?: boolean }) {
   }, []);
 
   const navItems = [
-    { href: '#features', label: t('navFeatures') },
-    { href: '#exam-prep', label: t('navExam') },
-    { href: '#how', label: t('navHow') },
-    { href: '#faq', label: t('navFaq') },
-    { href: '#contact', label: t('navContact') },
+    { href: `${base}#features`, label: t('navFeatures') },
+    { href: `${base}#exam-prep`, label: t('navExam') },
+    { href: `${base}#how`, label: t('navHow') },
+    { href: `${base}#faq`, label: t('navFaq') },
+    { href: `${base}#contact`, label: t('navContact') },
   ];
 
   const dark = alwaysDark || overHero;
@@ -53,7 +56,7 @@ export function Header({ alwaysDark = false }: { alwaysDark?: boolean }) {
       }`}
     >
       <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-3.5">
-        <a href="#top" className="flex items-center gap-2 shrink-0">
+        <a href={`${base}#top`} className="flex items-center gap-2 shrink-0">
           <Image src="/logo-icon.png" alt="Lexis" width={32} height={32} className="rounded-lg" />
           <span className={`display text-lg font-bold ${dark ? 'text-white' : 'text-gray-900'}`}>Lexis</span>
         </a>
@@ -112,22 +115,22 @@ export function Header({ alwaysDark = false }: { alwaysDark?: boolean }) {
       </div>
 
       {open && (
-        <div className="md:hidden border-t border-gray-100 bg-white px-5 py-4 space-y-3">
+        <div className="md:hidden border-t border-[#F3F4F6] bg-white px-5 py-4 space-y-3">
           {navItems.map((item) => (
             <a
               key={item.href}
               href={item.href}
               onClick={() => setOpen(false)}
-              className="block text-sm font-medium text-gray-700 py-1.5"
+              className="block text-sm font-medium text-[#374151] py-1.5"
             >
               {item.label}
             </a>
           ))}
           <a href="/cocuk" className="inline-block rounded-full bg-[#FFC83D] px-4 py-2 text-sm font-bold text-[#14286E]">{KIDS_ENTRY_LABEL[locale]}</a>
-          <div className="flex items-center justify-between pt-2 border-t border-gray-100">
+          <div className="flex items-center justify-between pt-2 border-t border-[#F3F4F6]">
             <LanguageSwitcher />
             <div className="flex items-center gap-2">
-              <a href={LOGIN_URL} className="text-sm font-medium text-gray-600 px-3 py-2">{t('navLogin')}</a>
+              <a href={LOGIN_URL} className="text-sm font-medium text-[#4B5563] px-3 py-2">{t('navLogin')}</a>
               <a href={REGISTER_URL} className="text-sm font-semibold text-white bg-[var(--brand-500)] rounded-full px-4 py-2">
                 {t('navRegister')}
               </a>

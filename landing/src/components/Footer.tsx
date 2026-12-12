@@ -1,6 +1,7 @@
 'use client';
 
 import Image from 'next/image';
+import { usePathname } from 'next/navigation';
 import { Mail, Send } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
 import { LOGIN_URL, REGISTER_URL, CONTACT_EMAIL, SOCIAL_LINKS, LEGAL_URLS } from '@/lib/config';
@@ -35,6 +36,7 @@ import { WorldBackdrop } from './WorldBackdrop';
 
 export function Footer() {
   const { t } = useLocale();
+  const base = usePathname() === '/' ? '' : '/';
 
   return (
     <footer id="contact" className="relative overflow-hidden border-t border-gray-100 bg-white">
@@ -91,9 +93,9 @@ export function Footer() {
             <ul className="space-y-2.5 text-sm">
               <li><a href={LOGIN_URL} className="text-gray-600 hover:text-gray-900 transition-colors">{t('footerLinkLogin')}</a></li>
               <li><a href={REGISTER_URL} className="text-gray-600 hover:text-gray-900 transition-colors">{t('footerLinkRegister')}</a></li>
-              <li><a href="#features" className="text-gray-600 hover:text-gray-900 transition-colors">{t('footerLinkFeatures')}</a></li>
-              <li><a href="#how" className="text-gray-600 hover:text-gray-900 transition-colors">{t('footerLinkHow')}</a></li>
-              <li><a href="#exam-prep" className="text-gray-600 hover:text-gray-900 transition-colors">{t('footerLinkExam')}</a></li>
+              <li><a href={`${base}#features`} className="text-gray-600 hover:text-gray-900 transition-colors">{t('footerLinkFeatures')}</a></li>
+              <li><a href={`${base}#how`} className="text-gray-600 hover:text-gray-900 transition-colors">{t('footerLinkHow')}</a></li>
+              <li><a href={`${base}#exam-prep`} className="text-gray-600 hover:text-gray-900 transition-colors">{t('footerLinkExam')}</a></li>
             </ul>
           </div>
 
@@ -101,7 +103,7 @@ export function Footer() {
             <div className="text-xs font-semibold uppercase tracking-wide text-gray-400 mb-3">{t('footerCompanyHeading')}</div>
             <ul className="space-y-2.5 text-sm">
               <li><a href={LEGAL_URLS.about} className="text-gray-600 hover:text-gray-900 transition-colors">Hakkımızda</a></li>
-              <li><a href="#faq" className="text-gray-600 hover:text-gray-900 transition-colors">{t('footerLinkFaq')}</a></li>
+              <li><a href={`${base}#faq`} className="text-gray-600 hover:text-gray-900 transition-colors">{t('footerLinkFaq')}</a></li>
               <li><a href={`mailto:${CONTACT_EMAIL}`} className="text-gray-600 hover:text-gray-900 transition-colors">{t('footerLinkContact')}</a></li>
             </ul>
           </div>
