@@ -33,13 +33,13 @@ export function KidShell({ children, backBar }: { children: React.ReactNode; bac
 
   const items: { href: string; label: string; icon: React.ReactNode }[] = [
     { href: '/kids', label: t.menuLearn, icon: <BookOpen size={20} /> },
-    { href: '/flashcards', label: t.menuReinforce, icon: <Repeat2 size={20} /> },
+    { href: '/kids/reinforce', label: t.menuReinforce, icon: <Repeat2 size={20} /> },
     { href: '/game', label: t.menuGames, icon: <Gamepad2 size={20} /> },
     { href: '/lexo-lexa', label: t.menuLexo, icon: <Mascot who="lexo" pose="mutlu" size={20} /> },
     { href: '/stats', label: t.menuProgress, icon: <BarChart3 size={20} /> },
   ];
-  const isActive = (href: string) => pathname === href || pathname?.startsWith(`${href}/`);
-  const onKids = pathname === '/kids';
+  const isActive = (href: string) => (href === '/kids' ? pathname === '/kids' : pathname === href || !!pathname?.startsWith(`${href}/`));
+  const onKids = pathname === '/kids' || !!pathname?.startsWith('/kids/');
 
   return (
     <div className="min-h-screen bg-[#14286E]">

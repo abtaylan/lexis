@@ -1,6 +1,6 @@
 import React, { useEffect, useRef } from 'react';
 import { AppState, Linking } from 'react-native';
-import { Tabs } from 'expo-router';
+import { Tabs, useSegments } from 'expo-router';
 import * as Notifications from 'expo-notifications';
 import { CalendarDays, Trophy, User } from 'lucide-react-native';
 import { useLocale } from '@/i18n';
@@ -10,6 +10,8 @@ import { useNotificationsSetup } from '@/hooks/useNotificationsSetup';
 import { openStoreReview } from '@/components/ReviewPromptModal';
 import { router } from 'expo-router';
 import { PremiumLimitModal } from '@/components/PremiumLimitModal';
+import { KidTabBar } from '@/components/kids/KidTabBar';
+import { isKidAllowedScreen, useKidMode } from '@/store/kidMode';
 
 // Alt sekme çubuğu — telefon ekranlarında 5 sekmenin metin etiketiyle sığmaması
 // (tablet için tasarlanmış "Dashboard" gibi uzun etiketler dar ekranlarda
@@ -20,6 +22,15 @@ export default function AppTabsLayout() {
   const { t, mt, lbLabels } = useLocale();
   const c = useThemeColors();
   const { requestPermissionAndRegister } = useNotificationsSetup();
+
+  // Çocuk modu (12 Aralık 2026): açıkken yalnızca izinli ekranlar (isKidAllowedScreen) açılır; diğerleri
+  // 'kids' ana ekranına döner. Alt sekme çubuğu KidTabBar ile değişir, premium penceresi gösterilmez.
+  const { kidMode, kidReady } = useKidMode();
+  const segments = useSegments();
+  const screenName = segments[segments.length - 1];
+  useEffect(() => {
+    if (kidReady && kidMode && !isKidAllowedScreen(screenName)) router.replace('/(app)/kids' as Parameters<typeof router.replace>[0]);
+  }, [kidReady, kidMode, screenName]);
 
   // KULLANICI İSTEĞİ (8 Eylül 2026): "bu kullanıcıların tamamına bildirim
   // gitmeli, her seferinde ben sana ios kullanıcı geldikçe bildirmeme gerek
@@ -109,8 +120,9 @@ export default function AppTabsLayout() {
 
   return (
     <>
-    <PremiumLimitModal />
+    {!kidMode && <PremiumLimitModal />}
     <Tabs
+      tabBar={kidMode ? () => <KidTabBar /> : undefined}
       screenOptions={{
         headerShown: false,
         tabBarShowLabel: false,
@@ -145,6 +157,8 @@ export default function AppTabsLayout() {
         name="profile"
         options={{ title: t('profile'), tabBarIcon: ({ color, size }) => <User color={color} size={size ?? 24} /> }}
       />
+      <Tabs.Screen name="kids" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="kids-reinforce" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="notifications" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="quiz" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="flashcards" options={{ href: null, headerShown: false }} />

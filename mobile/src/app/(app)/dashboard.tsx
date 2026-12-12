@@ -33,6 +33,7 @@ import { StudyProgramCard } from '@/components/StudyProgramCard';
 import { LevelGoalCard } from '@/components/LevelGoalCard';
 import { DailyWordCard } from '@/components/DailyWordCard';
 import { MascotGreeting } from '@/components/MascotGreeting';
+import { KidModeEntryCard } from '@/components/kids/KidModeEntryCard';
 import { LexoTileIcon } from '@/components/LexoLexaMascot';
 import { cartoonT } from '@/api/cartoon';
 import { OnboardingTour } from '@/components/OnboardingTour';
@@ -470,6 +471,8 @@ export default function DashboardScreen() {
         {/* Maskot karşılama (24 Eylül 2026, Madde 3c) — günün durumuna göre
             ruh hali değişen bir maskot + konuşma balonu. Kendi veri
             çekmiyor, bu ekranın zaten sahip olduğu `stats`'ı kullanıyor. */}
+        <KidModeEntryCard />
+
         {!isLoading && stats && (
           <MascotGreeting
             streak={stats.current_streak}

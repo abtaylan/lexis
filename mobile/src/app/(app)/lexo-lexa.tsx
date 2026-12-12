@@ -3,6 +3,7 @@
 // (YouTube uygulamasına yönlendirir, kelimeler + "listeme ekle", mini quiz).
 import React, { useState } from 'react';
 import { ActivityIndicator, Alert, Linking, Modal, Pressable, ScrollView, Text, View } from 'react-native';
+import { router, useLocalSearchParams } from 'expo-router';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { useLocale } from '@/i18n';
 import { cartoonApi, cartoonT, cartoonStoryT, storyTitle, storyOfSeason, SEASONS_PER_STORY, type CartoonEpisode, type CartoonQuizResult } from '@/api/cartoon';
@@ -18,13 +19,16 @@ export default function LexoLexaScreen() {
   const { locale } = useLocale();
   const s = cartoonT(locale);
   const c = useThemeColors();
-  const [openId, setOpenId] = useState<string | null>(null);
+  // Çocuk modu yolundan (kids) gelen ?ep=<id> ile bölüm doğrudan açılır; geri 'kids' ekranına döner.
+  const { ep } = useLocalSearchParams<{ ep?: string }>();
+  const [openId, setOpenId] = useState<string | null>(typeof ep === 'string' && ep ? ep : null);
+  const fromKids = typeof ep === 'string' && !!ep;
   const st = cartoonStoryT(locale);
   const [storySel, setStorySel] = useState<number | null>(null);
   const [seasonSel, setSeasonSel] = useState<number | null>(null);
   const list = useQuery({ queryKey: ['cartoon-episodes'], queryFn: cartoonApi.list });
 
-  if (openId) return <EpisodeView id={openId} onBack={() => setOpenId(null)} />;
+  if (openId) return <EpisodeView id={openId} onBack={() => (fromKids ? router.replace('/(app)/kids' as Parameters<typeof router.replace>[0]) : setOpenId(null))} />;
   const items = list.data?.items ?? [];
   // Hikâye (1: S1–S9, 2: S10–S18) -> sezon sekmeleri (hepsi gösterilir, yayında olmayanlar soluk) -> bölümler.
   const published = new Set(items.map((e) => e.season));

@@ -24,6 +24,16 @@ try {
 }
 
 let isChildFlag = false;
+// Çocuk modu (12 Aralık 2026): açıkken geçiş/ödüllü/banner reklamlar HİÇ gösterilmez.
+let kidNoAds = false;
+
+export function setAdsKidMode(on: boolean) {
+  kidNoAds = on;
+}
+
+export function getAdsKidMode(): boolean {
+  return kidNoAds;
+}
 
 /** adsInit.ts tarafından, nötr yaş ekranı cevabı bilindiğinde bir kere çağrılır. */
 export function setAdsChildFlag(isChild: boolean) {
@@ -100,7 +110,7 @@ export function preloadAds() {
 
 /** Bir oyun/quiz turu bittiğinde çağır. Premium ise hiçbir şey yapmaz. */
 export function onRoundCompleted(isPremium: boolean) {
-  if (!ads || isPremium) return;
+  if (!ads || isPremium || kidNoAds) return;
   completedRounds += 1;
   if (completedRounds % INTERSTITIAL_EVERY !== 0) return;
   if (Date.now() - lastInterstitialAt < INTERSTITIAL_MIN_GAP_MS) return;
@@ -141,13 +151,13 @@ function loadRewarded() {
 }
 
 export function isRewardedAvailable(): boolean {
-  return !!ads && rewardedLoaded;
+  return !!ads && rewardedLoaded && !kidNoAds;
 }
 
 /** Ödüllü reklamı gösterir; kullanıcı ödülü kazandıysa true döner. */
 export function showRewardedAd(): Promise<boolean> {
   return new Promise((resolve) => {
-    if (!ads || !rewarded || !rewardedLoaded) {
+    if (kidNoAds || !ads || !rewarded || !rewardedLoaded) {
       loadRewarded();
       resolve(false);
       return;

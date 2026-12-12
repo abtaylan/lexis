@@ -14,6 +14,7 @@ import { getAgeGateAnswer } from '@/lib/ageGate';
 import { AgeGateScreen } from '@/components/AgeGateScreen';
 import { useOtaUpdates } from '@/lib/useOtaUpdates';
 import { AuthProvider, useAuth } from '@/store/auth';
+import { KidModeProvider } from '@/store/kidMode';
 import { LocaleProvider } from '@/i18n';
 import { ThemeProvider, useThemeMode } from '@/store/theme';
 import { AppErrorBoundary } from '@/components/AppErrorBoundary';
@@ -216,11 +217,13 @@ export default function RootLayout() {
           <ThemeProvider>
             <LocaleProvider>
               <AuthProvider>
+               <KidModeProvider>
                 {ageGateStatus === 'needed' ? (
                   <AgeGateScreen onAnswered={handleAgeGateAnswered} />
                 ) : ageGateStatus === 'resolved' ? (
                   <RootNavigator />
                 ) : null}
+               </KidModeProvider>
               </AuthProvider>
             </LocaleProvider>
           </ThemeProvider>

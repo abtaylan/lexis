@@ -29,6 +29,7 @@ import { Platform, StyleSheet, View } from 'react-native';
 import Constants from 'expo-constants';
 import { useAuth } from '@/store/auth';
 import { getAdsChildFlag } from '@/lib/adsManager';
+import { useKidMode } from '@/store/kidMode';
 
 type GoogleMobileAdsModule = {
   BannerAd: typeof import('react-native-google-mobile-ads').BannerAd;
@@ -71,8 +72,9 @@ interface AdBannerProps {
 export function AdBanner({ style }: AdBannerProps) {
   const { user, isLoading } = useAuth();
   const isPremium = !!user?.is_premium;
+  const { kidMode } = useKidMode();
 
-  if (isLoading || isPremium || !adsModule) return null;
+  if (isLoading || isPremium || kidMode || !adsModule) return null;
 
   const { BannerAd, BannerAdSize } = adsModule;
 
