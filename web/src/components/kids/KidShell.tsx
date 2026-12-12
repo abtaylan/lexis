@@ -1,0 +1,118 @@
+'use client';
+
+// components/kids/KidShell.tsx — çocuk modu çerçevesi (12 Aralık 2026): solda beyaz menü (mobilde alt çubuk),
+// lacivert zemin. Reklam, premium/duyuru pencereleri ve sosyal rotalar bu çerçevede YOK.
+// Ebeveyn düğmesi PIN sorar; doğrulanınca çocuk modu kapanıp dashboard'a dönülür.
+import { useEffect, useState } from 'react';
+import Link from 'next/link';
+import { usePathname, useRouter } from 'next/navigation';
+import { BarChart3, BookOpen, Gamepad2, Lock, Repeat2 } from 'lucide-react';
+import { useLocale } from '@/lib/i18n';
+import { kidT } from '@/lib/kidStrings';
+import { useKidMode } from '@/store/kidMode';
+import { Mascot } from '@/components/Mascot';
+import { KidPinDialog } from '@/components/kids/KidPinDialog';
+
+export function KidShell({ children, backBar }: { children: React.ReactNode; backBar?: React.ReactNode }) {
+  const { locale } = useLocale();
+  const t = kidT(locale);
+  const pathname = usePathname();
+  const router = useRouter();
+  const { leaveKidMode } = useKidMode();
+  const [pinOpen, setPinOpen] = useState(false);
+
+  // Çocuk modunda tema her zaman açık: iç sayfaların koyu tema sınıfları açık panelde okunmaz olmasın.
+  useEffect(() => {
+    const root = document.documentElement;
+    const prev = root.getAttribute('data-theme');
+    root.setAttribute('data-theme', 'light');
+    return () => {
+      if (prev) root.setAttribute('data-theme', prev);
+    };
+  }, []);
+
+  const items: { href: string; label: string; icon: React.ReactNode }[] = [
+    { href: '/kids', label: t.menuLearn, icon: <BookOpen size={20} /> },
+    { href: '/flashcards', label: t.menuReinforce, icon: <Repeat2 size={20} /> },
+    { href: '/game', label: t.menuGames, icon: <Gamepad2 size={20} /> },
+    { href: '/lexo-lexa', label: t.menuLexo, icon: <Mascot who="lexo" pose="mutlu" size={20} /> },
+    { href: '/stats', label: t.menuProgress, icon: <BarChart3 size={20} /> },
+  ];
+  const isActive = (href: string) => pathname === href || pathname?.startsWith(`${href}/`);
+  const onKids = pathname === '/kids';
+
+  return (
+    <div className="min-h-screen bg-[#14286E]">
+      <aside className="fixed inset-y-0 left-0 z-30 hidden w-56 flex-col rounded-r-3xl bg-white p-3 md:flex">
+        <div className="flex items-center gap-2 px-2 py-3">
+          <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#4C6FFF] text-base font-extrabold text-white" aria-hidden="true">L</span>
+          <span className="text-lg font-extrabold text-[#14286E]">Lexis</span>
+        </div>
+        <nav aria-label={t.modeName} className="mt-3 flex flex-1 flex-col gap-1">
+          {items.map((it) => (
+            <Link
+              key={it.href}
+              href={it.href}
+              aria-current={isActive(it.href) ? 'page' : undefined}
+              className={`flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#4C6FFF] ${isActive(it.href) ? 'bg-[#E8EDFF] font-extrabold text-[#14286E]' : 'font-semibold text-[#6B76A8] hover:bg-slate-50'}`}
+            >
+              {it.icon}
+              {it.label}
+            </Link>
+          ))}
+        </nav>
+        <button
+          type="button"
+          onClick={() => setPinOpen(true)}
+          className="flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-bold text-[#6B76A8] hover:bg-slate-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#4C6FFF]"
+        >
+          <Lock size={20} />
+          {t.menuParent}
+        </button>
+      </aside>
+
+      <nav aria-label={t.modeName} className="fixed inset-x-0 bottom-0 z-30 flex items-stretch justify-around rounded-t-3xl bg-white px-1 pb-[env(safe-area-inset-bottom)] pt-1 md:hidden">
+        {items.map((it) => (
+          <Link
+            key={it.href}
+            href={it.href}
+            aria-current={isActive(it.href) ? 'page' : undefined}
+            className={`flex min-w-0 flex-1 flex-col items-center gap-0.5 rounded-xl px-1 py-2 text-[10px] ${isActive(it.href) ? 'bg-[#E8EDFF] font-extrabold text-[#14286E]' : 'font-semibold text-[#6B76A8]'}`}
+          >
+            {it.icon}
+            <span className="max-w-full truncate">{it.label}</span>
+          </Link>
+        ))}
+        <button type="button" onClick={() => setPinOpen(true)} className="flex min-w-0 flex-1 flex-col items-center gap-0.5 rounded-xl px-1 py-2 text-[10px] font-semibold text-[#6B76A8]">
+          <Lock size={20} />
+          <span className="max-w-full truncate">{t.menuParent}</span>
+        </button>
+      </nav>
+
+      <main className="min-h-screen pb-24 md:ml-56 md:pb-6">
+        {onKids ? (
+          children
+        ) : (
+          <div className="p-2 md:p-4">
+            <div className="min-h-[calc(100vh-1rem)] overflow-hidden rounded-3xl bg-slate-50 text-gray-900">
+              {children}
+              {backBar}
+            </div>
+          </div>
+        )}
+      </main>
+
+      {pinOpen && (
+        <KidPinDialog
+          mode="verify"
+          onCancel={() => setPinOpen(false)}
+          onDone={() => {
+            leaveKidMode();
+            setPinOpen(false);
+            router.replace('/dashboard');
+          }}
+        />
+      )}
+    </div>
+  );
+}

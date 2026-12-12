@@ -12,13 +12,15 @@ import { FeatureAnnounceModal } from '@/components/layout/FeatureAnnounceModal';
 import { ReviewPromptModal } from '@/components/layout/ReviewPromptModal';
 import { LexoLexaAnnounceModal } from '@/components/layout/LexoLexaAnnounceModal';
 import { markAppNavReset, markAppNavStep } from '@/lib/navBack';
+import { KidShell } from '@/components/kids/KidShell';
+import { isKidAllowedPath, useKidMode } from '@/store/kidMode';
 
 // Kullanıcı geri bildirimi (24 Eylül 2026): Dashboard zaten ana ekran
 // olduğu için Geri/Ana Menü'ye hiç gerek yok; Görev Haritası da kendi tam
 // ekran/canvas düzenini kullanıyor, alt kısımda bir gezinme çubuğu oraya
 // yakışmıyor. Her iki rota da (ve varsa alt sayfaları) BackHomeBar'dan
 // muaf.
-const BACK_HOME_BAR_EXCLUDED_PREFIXES = ['/dashboard', '/quests'];
+const BACK_HOME_BAR_EXCLUDED_PREFIXES = ['/dashboard', '/quests', '/kids'];
 
 export default function AppLayout({ children }: { children: React.ReactNode }) {
   const { isAuthenticated, isLoading } = useAuth();
@@ -33,6 +35,17 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
       router.replace('/login');
     }
   }, [isAuthenticated, isLoading, router]);
+
+  // Çocuk modu (12 Aralık 2026): açıkken yalnızca izinli sayfalar (isKidAllowedPath) açılır, diğer rotalar
+  // /kids'e döner; kapalıyken /kids çağrılırsa dashboard'a döner. Kabuk/reklam/duyuru farkı aşağıda.
+  const { kidMode, kidReady } = useKidMode();
+  const kidBlocked = kidMode && !isKidAllowedPath(pathname);
+  const kidPageWithoutMode = !kidMode && (pathname === '/kids' || pathname?.startsWith('/kids/'));
+  useEffect(() => {
+    if (!isAuthenticated || !kidReady) return;
+    if (kidBlocked) router.replace('/kids');
+    else if (kidPageWithoutMode) router.replace('/dashboard');
+  }, [isAuthenticated, kidReady, kidBlocked, kidPageWithoutMode, router]);
 
   // Kullanıcı raporu (25 Ekim 2026) — bkz. lib/navBack.ts. Bu layout, (app)
   // rota grubundaki sayfalar arasında SPA geçişlerinde remount OLMUYOR
@@ -58,11 +71,16 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
   // Sweep) gösteriyoruz -- böylece siteye her girişte (kök sayfa /dashboard'a
   // yönlendiriyor, oradan da giriş yapılmamışsa /login'e) kısa bir an için
   // de olsa markalı, profesyonel bir açılış görülüyor; boş spinner yerine.
-  if (isLoading) {
+  if (isLoading || (isAuthenticated && (!kidReady || kidBlocked || kidPageWithoutMode))) {
     return <AnimatedSplash />;
   }
 
   if (!isAuthenticated) return null;
+
+  // Çocuk modu: sade kabuk — Sidebar, reklam, premium/duyuru/değerlendirme pencereleri yok.
+  if (kidMode) {
+    return <KidShell backBar={showBackHomeBar ? <BackHomeBar /> : null}>{children}</KidShell>;
+  }
 
   return (
     <div className="flex min-h-screen bg-slate-50">

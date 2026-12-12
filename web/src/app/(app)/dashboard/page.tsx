@@ -21,6 +21,7 @@ import { MascotGreeting } from '@/components/layout/MascotGreeting';
 import { Mascot } from '@/components/Mascot';
 import { cartoonT } from '@/lib/cartoonApi';
 import { OnboardingTour } from '@/components/layout/OnboardingTour';
+import { KidModeEntryCard } from '@/components/kids/KidModeEntryCard';
 import type { Stats, Word, DailyProgress, Language, UserLanguage, ConversationItem, StudyProgram } from '@/types';
 
 // Kullanici geri bildirimi (10 Eylul 2026 -- "bir dashboard'a bu saate
@@ -614,6 +615,9 @@ export default function DashboardPage() {
         todayAdded={stats?.today_added ?? 0}
         dailyGoal={stats?.daily_goal ?? 0}
       />
+
+      {/* Çocuk modu giriş kartı (12 Aralık 2026) — ebeveyn PIN'i ile korunur. */}
+      <KidModeEntryCard />
 
       {/* CEFR rozeti (24 Eylül 2026) — Adaptif Öğrenme Motoru'nun sürekli
           güncellediği güncel A1-C2 seviyesini görünür kılar; veri yoksa

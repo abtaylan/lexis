@@ -4,6 +4,7 @@
 // Liste (sezon sekmeleri + bölümler) -> bölüm detayı (YouTube'da izle, kelimeler + "listeme ekle", mini quiz).
 // Quiz bölüm başına İLK tamamlamada XP + "Lexo & Lexa Hayranı" rozeti verir.
 import { useState } from 'react';
+import { useRouter } from 'next/navigation';
 import { useBackHandler } from '@/lib/navBack';
 import Link from 'next/link';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
@@ -18,14 +19,20 @@ const ACCENT = '#534AB7';
 export default function LexoLexaPage() {
   const { locale } = useLocale();
   const s = cartoonT(locale);
-  const [openId, setOpenId] = useState<string | null>(null);
+  const router = useRouter();
+  // 12 Aralık 2026: çocuk modu yolundan `/lexo-lexa?ep=<id>` ile doğrudan bölüm açılır (sayfa yalnızca
+  // oturum yüklendikten sonra render edildiği için window'a burada güvenle bakılır).
+  const [openId, setOpenId] = useState<string | null>(() =>
+    typeof window === 'undefined' ? null : new URLSearchParams(window.location.search).get('ep'),
+  );
+  const [fromKids] = useState(() => typeof window !== 'undefined' && new URLSearchParams(window.location.search).has('ep'));
   const st = cartoonStoryT(locale);
   const [storySel, setStorySel] = useState<number | null>(null);
   const [seasonSel, setSeasonSel] = useState<number | null>(null);
 
   // Geri kuralı (12 Aralık 2026): bölüm → sezon listesi → hikâye listesi → Dashboard.
   useBackHandler(() => {
-    if (openId) { setOpenId(null); return true; }
+    if (openId) { if (fromKids) { router.push('/kids'); } else { setOpenId(null); } return true; }
     if (seasonSel !== null) { setSeasonSel(null); return true; }
     if (storySel !== null) { setStorySel(null); return true; }
     return false;
