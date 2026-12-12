@@ -2,10 +2,11 @@ import React, { useState } from 'react';
 import { Alert, Modal, Pressable, ScrollView, Share, StyleSheet, Text, View } from 'react-native';
 import Constants from 'expo-constants';
 import * as Application from 'expo-application';
+import { bulkStorage } from '@/utils/storage';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { LinearGradient } from 'expo-linear-gradient';
 import { router } from 'expo-router';
-import { Gift, Mail, ShieldCheck, Info, Globe, Sun, Moon, Smartphone, LogOut, Trash2, RotateCcw, Languages as LanguagesIcon, Crown, ChevronRight } from 'lucide-react-native';
+import { Gift, Mail, ShieldCheck, Info, Globe, Sun, Moon, Smartphone, LogOut, Trash2, RotateCcw, CircleHelp, Languages as LanguagesIcon, Crown, ChevronRight } from 'lucide-react-native';
 import { useLocale, LOCALE_META } from '@/i18n';
 import { authApi } from '@/api/auth';
 import { languagesApi, userLanguagesApi } from '@/api/languages';
@@ -23,6 +24,22 @@ import { Card } from '@/components/ui/Card';
 import { TextField } from '@/components/ui/TextField';
 import { Button } from '@/components/ui/Button';
 import { ChipSelect } from '@/components/ui/ChipSelect';
+
+const TOUR_RESTART_LABEL: Record<string, string> = {
+  tr: 'Tanıtım turunu yeniden başlat',
+  en: 'Restart the app tour',
+  ar: 'إعادة تشغيل الجولة التعريفية',
+  ru: 'Запустить обзор приложения заново',
+  de: 'App-Rundgang neu starten',
+  fr: 'Relancer la visite guidée',
+  es: 'Reiniciar el recorrido de la app',
+  it: 'Riavvia il tour dell\'app',
+  ja: 'アプリツアーをもう一度見る',
+  pt: 'Reiniciar o tour do app',
+  nl: 'App-rondleiding opnieuw starten',
+  ko: '앱 투어 다시 시작',
+  zh: '重新开始应用导览',
+};
 
 export default function ProfileScreen() {
   const { t, mt, locale, uiLocale, setLocale } = useLocale();
@@ -377,6 +394,20 @@ export default function ProfileScreen() {
           })}
         </View>
       </Card>
+
+      <Pressable
+        onPress={async () => {
+          await bulkStorage.removeItem('lexis_onboarding_tour_v2_seen');
+          router.replace('/(app)/dashboard');
+        }}
+        style={[styles.dangerRow, { borderColor: c.border, marginBottom: spacing.md }]}
+      >
+        <CircleHelp color={c.primary} size={16} />
+        <Text style={{ color: c.text, fontWeight: '700', fontSize: 14, flex: 1, marginLeft: spacing.sm }}>
+          {TOUR_RESTART_LABEL[uiLocale] ?? TOUR_RESTART_LABEL.en}
+        </Text>
+        <ChevronRight color={c.textSecondary} size={16} />
+      </Pressable>
 
       {/* "Tehlikeli Bölge" — çıkış/hesap silme aksiyonları görsel olarak
           ayrıştırılıp ikonlu hale getirildi (27 Eylül 2026); davranış/mutasyon

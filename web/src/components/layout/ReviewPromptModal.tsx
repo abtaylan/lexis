@@ -21,7 +21,7 @@ import { useLocale } from '@/lib/i18n';
 import { REVIEW_PROMPT_STRINGS } from '@/lib/reviewPromptStrings';
 
 const STATE_KEY = 'lexis_review_prompt_v1';
-const ONBOARDING_SEEN_KEY = 'lexis_onboarding_tour_seen';
+const ONBOARDING_SEEN_KEY = 'lexis_onboarding_tour_v2_seen';
 const FEATURE_ANNOUNCE_SEEN_KEY = 'lexis_feature_announce_lingo_update_v1_seen';
 
 const MIN_AGE_MS = 3 * 24 * 3600 * 1000;

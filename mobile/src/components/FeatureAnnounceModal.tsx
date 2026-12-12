@@ -22,7 +22,7 @@ import { radius, spacing } from '@/constants/theme';
 import { bulkStorage } from '@/utils/storage';
 
 const SEEN_KEY = 'lexis_feature_announce_lingo_update_v1_seen';
-const ONBOARDING_SEEN_KEY = 'lexis_onboarding_tour_seen';
+const ONBOARDING_SEEN_KEY = 'lexis_onboarding_tour_v2_seen';
 
 const NAVY_DARK = '#081A3D';
 const NAVY = '#0B1E46';

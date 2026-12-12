@@ -14,7 +14,7 @@ import { Mascot } from '@/components/Mascot';
 import { LEXO_LEXA_STRINGS, LEXO_LEXA_YOUTUBE_URL } from '@/lib/lexoLexaAnnounceStrings';
 
 const SEEN_KEY = 'lexis_lexo_lexa_announce_v1_seen';
-const ONBOARDING_SEEN_KEY = 'lexis_onboarding_tour_seen';
+const ONBOARDING_SEEN_KEY = 'lexis_onboarding_tour_v2_seen';
 const FEATURE_ANNOUNCE_SEEN_KEY = 'lexis_feature_announce_lingo_update_v1_seen';
 
 const NAVY_DARK = '#081A3D';

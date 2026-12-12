@@ -24,7 +24,7 @@ import { useLocale } from '@/lib/i18n';
 import { FEATURE_ANNOUNCE_STRINGS } from '@/lib/featureAnnounceStrings';
 
 const SEEN_KEY = 'lexis_feature_announce_lingo_update_v1_seen';
-const ONBOARDING_SEEN_KEY = 'lexis_onboarding_tour_seen';
+const ONBOARDING_SEEN_KEY = 'lexis_onboarding_tour_v2_seen';
 
 const NAVY_DARK = '#081A3D';
 const NAVY = '#0B1E46';

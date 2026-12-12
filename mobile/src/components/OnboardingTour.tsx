@@ -10,6 +10,7 @@
 // Görüldü bilgisi: utils/storage.ts::bulkStorage (AsyncStorage).
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { AccessibilityInfo, Animated, Easing, Modal, Pressable, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
+import { useFocusEffect } from 'expo-router';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { X, CircleHelp } from 'lucide-react-native';
 import { AnimatedMascot } from '@/components/lexo/AnimatedMascot';
@@ -20,7 +21,7 @@ import { radius, spacing } from '@/constants/theme';
 import { bulkStorage } from '@/utils/storage';
 import { getTourScroller, getTourTarget } from '@/lib/tourRegistry';
 
-const SEEN_KEY = 'lexis_onboarding_tour_seen';
+const SEEN_KEY = 'lexis_onboarding_tour_v2_seen';
 const PAD = 6;
 
 interface Step {
@@ -151,11 +152,23 @@ export function OnboardingTour({
     AccessibilityInfo.isReduceMotionEnabled().then((v) => {
       reduced.current = v;
     });
-    bulkStorage.getItem(SEEN_KEY).then((seen) => {
-      // Menü ölçülebilsin diye dashboard yerleşince aç
-      if (!seen) setTimeout(() => setVisible(true), 900);
-    });
   }, []);
+
+  // Dashboard her odaklandığında (ilk açılış + profilden "Turu yeniden başlat" sonrası dönüş)
+  // bayrağı yeniden kontrol et; yoksa menü yerleşince turu aç.
+  useFocusEffect(
+    useCallback(() => {
+      let timer: ReturnType<typeof setTimeout> | undefined;
+      let cancelled = false;
+      bulkStorage.getItem(SEEN_KEY).then((seen) => {
+        if (!seen && !cancelled) timer = setTimeout(() => setVisible(true), 900);
+      });
+      return () => {
+        cancelled = true;
+        if (timer) clearTimeout(timer);
+      };
+    }, []),
+  );
 
   const close = useCallback(() => {
     bulkStorage.setItem(SEEN_KEY, '1');

@@ -8,7 +8,7 @@
 // DOM'da olmayan grup (ör. koşullu menü) turdan otomatik çıkar. Başlık, menünün kendi (13 dilde
 // çevrili) etiketinden okunur; açıklamalar tr/en, diğer diller İngilizce gösterir.
 //
-// Tamamen istemci taraflı: `lexis_onboarding_tour_seen` bayrağı yoksa ilk ziyarette otomatik
+// Tamamen istemci taraflı: `lexis_onboarding_tour_v2_seen` bayrağı yoksa ilk ziyarette otomatik
 // açılır; üstteki "?" butonuyla tekrar başlatılır. "Atla" (veya Esc) turu her an kapatır.
 'use client';
 
@@ -17,7 +17,7 @@ import { X, HelpCircle } from 'lucide-react';
 import { Mascot, type MascotPose } from '@/components/Mascot';
 import { useLocale, type Locale } from '@/lib/i18n';
 
-const SEEN_KEY = 'lexis_onboarding_tour_seen';
+const SEEN_KEY = 'lexis_onboarding_tour_v2_seen';
 const PAD = 6;
 
 interface Step {
