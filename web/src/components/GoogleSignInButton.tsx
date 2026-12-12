@@ -139,6 +139,7 @@ export function GoogleSignInButton({ locale, onError }: GoogleSignInButtonProps)
             olduğunda gerçek OAuth tıklamasını bu katman yönetir. */}
         <div
           ref={containerRef}
+          style={{ clipPath: 'inset(0)', contain: 'paint' }}
           className="absolute inset-0 w-full h-11 overflow-hidden opacity-0 flex items-center justify-center [&>div]:w-full [&_iframe]:!w-full [&_iframe]:!h-full"
         />
       </div>

@@ -178,7 +178,7 @@ function LoginForm() {
         <GoogleSignInButton locale={locale} onError={handleSocialError} />
       </div>
 
-      <p className="text-center text-sm text-slate-400 mt-6">
+      <p className="relative z-10 text-center text-sm text-slate-400 mt-6">
         {t('noAccountQuestion')}{' '}
         <Link href="/register" className="text-sky-600 dark:text-sky-400 font-medium hover:underline">
           {t('registerLinkText')}
