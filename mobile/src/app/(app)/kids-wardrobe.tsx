@@ -33,21 +33,22 @@ export default function KidsWardrobeScreen() {
   const cur = outfits[who] ?? {};
   return (
     <SafeAreaView style={{ flex: 1, backgroundColor: themeC.background }} edges={['top']}>
-      <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 32, gap: 12 }}>
+      <View style={{ paddingHorizontal: 16, paddingTop: 8, paddingBottom: 8, gap: 8, borderBottomWidth: 2, borderBottomColor: 'rgba(255,255,255,0.12)' }}>
         <Text accessibilityRole="header" style={{ color: '#fff', fontSize: 24, fontWeight: '800' }}>{t.title}</Text>
-        <Text style={{ color: '#AEBBEA', fontSize: 13 }}>{t.sub}</Text>
         <View style={{ alignSelf: 'flex-start', flexDirection: 'row', alignItems: 'center', gap: 6, backgroundColor: '#FFC83D', borderRadius: 999, paddingHorizontal: 14, paddingVertical: 6 }}>
           <Text style={{ fontSize: 16 }}>🪙</Text>
           <Text style={{ color: '#3B2A00', fontWeight: '900', fontSize: 15 }}>{sh.bal}: {balance} XP</Text>
         </View>
-        <Text style={{ color: '#AEBBEA', fontSize: 12 }}>{sh.note}</Text>
-        <View style={{ flexDirection: 'row', justifyContent: 'center', gap: 12 }}>
+                <View style={{ flexDirection: 'row', justifyContent: 'center', gap: 12 }}>
           {(['lexo', 'lexa'] as const).map((w) => (
             <Pressable key={w} accessibilityRole="button" accessibilityLabel={w} onPress={() => setWho(w)} style={{ borderRadius: 20, padding: 8, backgroundColor: who === w ? '#4C6FFF' : '#1F3A8F', borderWidth: 3, borderColor: who === w ? '#FFC83D' : 'transparent' }}>
-              <DressedMascot who={w} size={who === w ? 150 : 100} outfit={outfits[w]} />
+              <DressedMascot who={w} size={who === w ? 100 : 70} outfit={outfits[w]} />
             </Pressable>
           ))}
         </View>
+      </View>
+      <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 32, gap: 12 }}>
+        <Text style={{ color: '#AEBBEA', fontSize: 12 }}>{sh.note}</Text>
         {SLOTS.map((slot: Slot) => (
           <View key={slot} style={{ gap: 6 }}>
             <Text style={{ color: '#FFC83D', fontSize: 14, fontWeight: '900' }}>{t[slot]}</Text>

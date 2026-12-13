@@ -70,9 +70,17 @@ const KID_PARENT: Record<string, string> = {
   'kids-play': 'kids-reinforce',
   'kids-wardrobe': 'kids-me',
   'kids-board': 'kids-me',
+  stats: 'kids-me',
+  'kids-reinforce': 'kids',
+  'kids-songs': 'kids',
+  'kids-cartoon': 'kids',
+  'kids-me': 'kids',
 };
+/** Çocuk modunda listede olmayan her ekran (quiz, kartlar, oyunlar, Lexo oyunları, Kelime Atölyesi…) "Oyayarak Pekiştir"den açılır; Geri → Pekiştir. */
 export function getKidParentRoute(pathname: string | null | undefined): string {
-  return `/(app)/${KID_PARENT[screenNameOf(pathname)] ?? 'kids'}`;
+  const n = screenNameOf(pathname);
+  if (n === 'kids') return '/(app)/kids';
+  return `/(app)/${KID_PARENT[n] ?? 'kids-reinforce'}`;
 }
 
 /** Verilen ekranın bir üst ekranı (expo-router yolu). */
