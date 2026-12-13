@@ -15,8 +15,11 @@ import { kidTourApi } from '@/lib/kidTourApi';
 import { useWardrobe } from '@/lib/kidWardrobe';
 import { kidMeT } from '@/lib/kidMeStrings';
 import { kidPremT } from '@/lib/kidPremiumStrings';
+import { setKidTint } from '@/lib/kidTint';
 import { KidAvatar } from '@/components/kids/KidAvatar';
 import { KidPinDialog } from '@/components/kids/KidPinDialog';
+import { replayKidTour } from '@/components/kids/KidTour';
+import { kidOnboardT } from '@/lib/kidOnboardStrings';
 import { KidBackBar } from '@/components/kids/KidBackBar';
 
 function Tile({ emoji, value, label, color }: { emoji: string; value: string; label: string; color: string }) {
@@ -80,17 +83,22 @@ export default function KidsMePage() {
         {tier !== 'gold' && <span aria-hidden="true">🔒</span>}
       </button>
 
-      <Link href="/kids/wardrobe" className="mt-3 flex items-center gap-3 rounded-2xl border-b-[5px] border-black/25 bg-[#E0457B] p-3.5 text-white focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#FFC83D]">
+      <Link href="/kids/wardrobe" onClick={() => setKidTint('#E0457B')} className="mt-3 flex items-center gap-3 rounded-2xl border-b-[5px] border-black/25 bg-[#E0457B] p-3.5 text-white focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#FFC83D]">
         <span className="text-3xl" aria-hidden="true">👗</span>
         <span className="flex-1">
           <b className="block text-[17px] font-extrabold">{t.dress}</b>
           <small className="text-xs opacity-90">{t.hint}</small>
         </span>
       </Link>
-      <Link href="/kids/board" className="mt-3 flex items-center gap-3 rounded-2xl border-b-[5px] border-black/25 bg-[#E8731F] p-3.5 text-white focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#FFC83D]">
+      <Link href="/kids/board" onClick={() => setKidTint('#E8731F')} className="mt-3 flex items-center gap-3 rounded-2xl border-b-[5px] border-black/25 bg-[#E8731F] p-3.5 text-white focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#FFC83D]">
         <span className="text-3xl" aria-hidden="true">🏆</span>
         <b className="flex-1 text-[17px] font-extrabold">{t.board}</b>
       </Link>
+
+      <button type="button" onClick={replayKidTour} className="mt-3 flex w-full items-center gap-3 rounded-2xl border-b-[5px] border-black/25 bg-[#3B4A8F] p-3.5 text-left text-white focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#FFC83D]">
+        <span className="text-3xl" aria-hidden="true">🎬</span>
+        <b className="flex-1 text-[17px] font-extrabold">{kidOnboardT(locale).wt}</b>
+      </button>
 
       <KidBackBar href="/kids" />
 

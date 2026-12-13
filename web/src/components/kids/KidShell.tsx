@@ -12,6 +12,7 @@ import { kidT } from '@/lib/kidStrings';
 import { kidTourT } from '@/lib/kidTourStrings';
 import { useKidMode } from '@/store/kidMode';
 import { KidPinDialog } from '@/components/kids/KidPinDialog';
+import { kidBg, resetKidTint, useKidTint } from '@/lib/kidTint';
 import { KidTour } from '@/components/kids/KidTour';
 import { KidPremiumModal } from '@/components/kids/KidPremiumModal';
 
@@ -48,10 +49,13 @@ export function KidShell({ children, backBar }: { children: React.ReactNode; bac
     if (href === '/kids/me') return !!pathname && (pathname.startsWith('/kids/me') || pathname.startsWith('/kids/wardrobe') || pathname.startsWith('/kids/board'));
     return pathname === href || !!pathname?.startsWith(`${href}/`);
   };
+  const tint = useKidTint();
+  const mainTab = ['/kids', '/kids/cartoon', '/kids/reinforce', '/kids/songs', '/kids/me'].includes(pathname ?? '');
+  useEffect(() => { if (mainTab) resetKidTint(); }, [mainTab]);
   const onKids = pathname === '/kids' || !!pathname?.startsWith('/kids/');
 
   return (
-    <div className="min-h-screen bg-[#14286E]">
+    <div className="min-h-screen transition-colors duration-300" style={{ background: kidBg(tint) }}>
       <aside className="fixed inset-y-0 left-0 z-30 hidden w-56 flex-col rounded-r-3xl bg-white p-3 md:flex">
         <div className="flex items-center gap-2 px-2 py-3">
           <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#4C6FFF] text-base font-extrabold text-white" aria-hidden="true">L</span>

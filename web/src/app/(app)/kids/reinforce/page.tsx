@@ -11,6 +11,7 @@ import { kidT } from '@/lib/kidStrings';
 import { GAMES, gamesT, lexoGamesApi } from '@/lib/lexoGames';
 import { wordLabT } from '@/lib/wordLabStrings';
 import { parkT } from '@/lib/kidParkStrings';
+import { setKidTint } from '@/lib/kidTint';
 import { Mascot } from '@/components/Mascot';
 
 interface Act { href: string; emoji: string; from: string; title: string; sub?: string }
@@ -19,6 +20,7 @@ function ActCard({ a }: { a: Act }) {
   return (
     <Link
       href={a.href}
+      onClick={() => setKidTint(a.from)}
       className="flex items-center gap-3 rounded-2xl p-3 text-white shadow-sm transition active:translate-y-0.5 hover:brightness-110"
       style={{ background: a.from, borderBottom: '4px solid rgba(0,0,0,0.25)' }}
     >

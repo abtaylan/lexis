@@ -15,6 +15,7 @@ import { statsApi } from '@/lib/api';
 import { cartoonApi, type RoadmapSeason, type RoadmapStory } from '@/lib/cartoonApi';
 import { kidT, type KidStrings } from '@/lib/kidStrings';
 import { kidTourT } from '@/lib/kidTourStrings';
+import { setKidTint } from '@/lib/kidTint';
 import { playKid } from '@/lib/kidSounds';
 
 const W = 360; // yol çizim alanı genişliği (viewBox)
@@ -141,7 +142,7 @@ function SeasonPath({ season, open, idByEp, t, label }: { season: RoadmapSeason;
               {n.state === 'locked' ? (
                 <button type="button" className={cls} style={pos} aria-label={`${lab} — ${t.soon}`} onClick={() => playKid('locked')}>{icon}</button>
               ) : (
-                <Link href={id ? `/lexo-lexa?ep=${id}` : '/lexo-lexa'} onClick={() => playKid('pop')} className={`${cls} z-10 transition active:translate-y-0.5`} style={pos} aria-label={lab}>{icon}</Link>
+                <Link href={id ? `/lexo-lexa?ep=${id}` : '/lexo-lexa'} onClick={() => { playKid('pop'); setKidTint('#7A2BC0'); }} className={`${cls} z-10 transition active:translate-y-0.5`} style={pos} aria-label={lab}>{icon}</Link>
               )}
             </div>
           );

@@ -10,6 +10,7 @@ import { useAuth } from '@/store/auth';
 import { clipsApi, type ClipSong } from '@/lib/clipsApi';
 import { kidTourT } from '@/lib/kidTourStrings';
 import { parkT } from '@/lib/kidParkStrings';
+import { setKidTint } from '@/lib/kidTint';
 import { playKid } from '@/lib/kidSounds';
 import { Mascot } from '@/components/Mascot';
 
@@ -21,7 +22,7 @@ function SongCard({ s, color }: { s: ClipSong; color: string }) {
   return (
     <Link
       href={`/clip?song=${s.id}`}
-      onClick={() => playKid('pop')}
+      onClick={() => { playKid('pop'); setKidTint(color); }}
       className="flex items-center gap-3 rounded-2xl border-b-[5px] border-black/25 p-3 text-white transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#FFC83D] active:translate-y-0.5"
       style={{ background: color }}
     >
