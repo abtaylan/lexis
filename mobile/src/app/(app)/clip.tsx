@@ -672,8 +672,11 @@ export default function ClipScreen() {
   // Alttaki mavi geri çubuğu: şarkı listesinde oyunlara, diğer aşamalarda şarkı listesine döner.
   const onBack = () => {
     if (stage === 'songs') { router.navigate((songParam || kidMode ? '/(app)/kids-songs' : '/(app)/game') as never); return; }
-    setLifeOut(null); setStage('songs');
+    setLifeOut(null);
+    if (kidMode) { router.navigate('/(app)/kids-songs' as never); return; } // çocuk modunda yetişkin şarkı listesine ASLA düşme
+    setStage('songs');
   };
+  const toSongs = () => (kidMode ? router.navigate('/(app)/kids-songs' as never) : setStage('songs'));
 
   return (
     <ScreenContainer>
@@ -728,7 +731,7 @@ export default function ClipScreen() {
             <Card>
               <Text style={{ color: c.textMuted, fontSize: 12 }}>{s.songLevelLbl}: <Text style={{ fontWeight: '800' }}>{pickedSong.level}</Text></Text>
               <Text style={{ color: c.text, fontSize: 18, fontWeight: '800' }}>{pickedSong.title}</Text>
-              <Pressable onPress={() => setStage('songs')}><Text style={{ color: PRIMARY, fontWeight: '700', fontSize: 12, marginTop: 4 }}>{s.changeSong}</Text></Pressable>
+              <Pressable onPress={toSongs}><Text style={{ color: PRIMARY, fontWeight: '700', fontSize: 12, marginTop: 4 }}>{s.changeSong}</Text></Pressable>
             </Card>
             <View>
               <Text style={{ color: c.text, fontWeight: '700', marginBottom: 6 }}>{s.gameDiffLbl}</Text>
@@ -788,7 +791,7 @@ export default function ClipScreen() {
             ) : <Text style={{ color: c.textMuted }}>{s.karaokeDone}</Text>}
             <View style={{ flexDirection: 'row', gap: 8, marginTop: 4 }}>
               <Btn small label={s.playAgain} onPress={() => void start()} />
-              <Btn small ghost label={s.otherSong} onPress={() => setStage('songs')} />
+              <Btn small ghost label={s.otherSong} onPress={toSongs} />
             </View>
           </Card>
         ) : null}
