@@ -6,7 +6,7 @@
 // Geri butonu standardı: BackBar (altta, mavi, önceki ekrana). expo-audio STATİK import EDİLMEZ (lib/questSounds.ts notu).
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ActivityIndicator, Pressable, ScrollView, Text, TextInput, View } from 'react-native';
-import { useRouter } from 'expo-router';
+import { useLocalSearchParams, useRouter } from 'expo-router';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { Heart, Music2 } from 'lucide-react-native';
 import { useLocale } from '@/i18n';
@@ -585,6 +585,8 @@ export default function ClipScreen() {
   const s = clipT(locale);
   const c = useThemeColors();
   const router = useRouter();
+  const { song: songParam } = useLocalSearchParams<{ song?: string }>();
+  const consumedParam = useRef<string | null>(null);
   const { user } = useAuth();
   const qc = useQueryClient();
   const lang = user?.learning_lang ?? 'en';
@@ -605,6 +607,15 @@ export default function ClipScreen() {
   const [lastArg, setLastArg] = useState<FinishArg>({ good: 0, total: 0 });
 
   const songsQ = useQuery({ queryKey: ['clip-songs', lang, admin], queryFn: () => clipsApi.songs(lang, undefined, admin) });
+  useEffect(() => {
+    if (!songParam || consumedParam.current === songParam || !songsQ.data) return;
+    const hit = songsQ.data.find((x) => x.id === songParam);
+    if (hit) {
+      consumedParam.current = songParam;
+      setPickedSong(hit);
+      setStage('setup');
+    }
+  }, [songParam, songsQ.data]);
   const shown = (songsQ.data ?? []).filter((x) => level === 'all' || x.level === level);
 
   const livesQ = useQuery({ queryKey: ['clip-lives'], queryFn: () => clipsApi.lives() });
@@ -651,7 +662,7 @@ export default function ClipScreen() {
 
   // Alttaki mavi geri çubuğu: şarkı listesinde oyunlara, diğer aşamalarda şarkı listesine döner.
   const onBack = () => {
-    if (stage === 'songs') { router.navigate('/(app)/game' as never); return; }
+    if (stage === 'songs') { router.navigate((songParam ? '/(app)/kids-songs' : '/(app)/game') as never); return; }
     setLifeOut(null); setStage('songs');
   };
 

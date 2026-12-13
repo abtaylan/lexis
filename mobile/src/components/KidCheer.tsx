@@ -49,13 +49,16 @@ function Particle({ angle, dist, color, delay, size }: { angle: number; dist: nu
 }
 
 /** Havai fişek: birkaç noktada art arda patlayan renkli parçacıklar. */
-export function Fireworks({ bursts = 3, height = 150 }: { bursts?: number; height?: number }) {
-  const spots = [
+export function Fireworks({ bursts = 3, height = 150, fast = false }: { bursts?: number; height?: number; fast?: boolean }) {
+  const spots = (fast ? [
+    { x: -30, y: -10, d: 0 },
+    { x: 36, y: 6, d: 350 },
+  ] : [
     { x: 0, y: 0, d: 700 },
     { x: -60, y: -18, d: 1150 },
     { x: 62, y: -10, d: 1650 },
     { x: -22, y: 22, d: 2100 },
-  ].slice(0, bursts);
+  ]).slice(0, bursts);
   return (
     <View pointerEvents="none" style={{ position: 'absolute', left: 0, right: 0, top: 0, height, alignItems: 'center', justifyContent: 'center' }}>
       {spots.map((s, bi) => (
@@ -114,7 +117,7 @@ export function CheerBurst({ good, who, text, fireworks = true, big = false }: {
   const size = big ? 120 : 84;
   return (
     <View pointerEvents="none" style={{ alignItems: 'center', justifyContent: 'flex-end', height: big ? 190 : 150, alignSelf: 'stretch' }}>
-      {good && fireworks ? <Fireworks height={big ? 190 : 150} /> : null}
+      {good && fireworks ? (big ? <Fireworks height={190} /> : <Fireworks bursts={2} fast height={150} />) : null}
       {text ? (
         <Animated.View style={[{ maxWidth: '92%', marginBottom: 2, borderRadius: 16, backgroundColor: good ? '#FFF6D6' : '#EAF0FF', borderWidth: 2, borderColor: good ? '#FFC83D' : '#9DB2F5', paddingHorizontal: 12, paddingVertical: 5 }, bubbleStyle]}>
           <Text style={{ fontSize: 14, fontWeight: '800', color: '#14286E', textAlign: 'center' }}>{text}</Text>

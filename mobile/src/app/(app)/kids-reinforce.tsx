@@ -11,6 +11,7 @@ import { kidT } from '@/lib/kidStrings';
 import { GAMES, gamesT, lexoGamesApi } from '@/api/lexoGames';
 import { wordLabT } from '@/i18n/wordLabStrings';
 import { LexoLexaMascot } from '@/components/LexoLexaMascot';
+import { parkT } from '@/lib/kidParkStrings';
 
 interface Act { route: string; emoji: string; color: string; title: string; sub?: string }
 
@@ -38,6 +39,7 @@ export default function KidsReinforceScreen() {
   const t = kidT(locale);
   const g = gamesT(locale) as unknown as Record<string, string>;
   const wl = wordLabT(locale);
+  const pk = parkT(locale);
   const status = useQuery({ queryKey: ['lexo-game-status'], queryFn: () => lexoGamesApi.status(), staleTime: 30_000 });
   const done = status.data?.daily_done ?? false;
 
@@ -48,6 +50,12 @@ export default function KidsReinforceScreen() {
     { route: '/(app)/word-lab-map', emoji: '🗺️', color: '#0EA5E9', title: wl.mapTitle },
     { route: '/(app)/word-lab-radio', emoji: '📻', color: '#F59E0B', title: wl.radioTitle },
     { route: '/(app)/word-lab-card', emoji: '🩹', color: '#EC4899', title: wl.cardTitle },
+  ];
+  const fresh: Act[] = [
+    { route: '/(app)/kids-play?mode=picture', emoji: '🖼️', color: '#E0457B', title: pk.picture, sub: pk.pictureSub },
+    { route: '/(app)/kids-play?mode=listen', emoji: '👂', color: '#9A4CF0', title: pk.listen, sub: pk.listenSub },
+    { route: '/(app)/kids-play?mode=type', emoji: '⌨️', color: '#0E9FB5', title: pk.type, sub: pk.typeSub },
+    { route: '/(app)/kids-play?mode=mix', emoji: '🎲', color: '#E8731F', title: pk.mix, sub: pk.mixSub },
   ];
   const play: Act[] = GAMES.filter((x) => (x.section === 'words' || x.section === 'story') && !x.soon).map((x) => ({
     route: x.route,
@@ -82,6 +90,9 @@ export default function KidsReinforceScreen() {
             <Text style={{ color: 'rgba(255,255,255,0.9)', fontSize: 12 }}>{done ? g.todayDone : g.dailyDesc}</Text>
           </View>
         </Pressable>
+
+        <Text style={{ marginTop: 8, color: '#FFC83D', fontSize: 12, fontWeight: '800', letterSpacing: 1, textTransform: 'uppercase' }}>{pk.section}</Text>
+        {fresh.map((a) => <ActCard key={a.route} a={a} />)}
 
         <Text style={{ marginTop: 8, color: '#AEBBEA', fontSize: 12, fontWeight: '800', letterSpacing: 1, textTransform: 'uppercase' }}>{t.secReview}</Text>
         {review.map((a) => <ActCard key={a.route} a={a} />)}

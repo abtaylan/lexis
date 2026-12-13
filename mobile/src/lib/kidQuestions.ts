@@ -109,3 +109,21 @@ export function buildChestQuestions(lang: string, topics: TourTopic[]): KQ[] {
 export function norm(s: string): string {
   return s.trim().toLowerCase().replace(/[.,!?;:'"«»¿¡]/g, '');
 }
+
+export type GameMode = 'picture' | 'listen' | 'type' | 'mix';
+export const GAME_MODES: GameMode[] = ['picture', 'listen', 'type', 'mix'];
+
+/** Oyun Parkı: aynı soru modellerinden n soruluk oyun. `round` her yeni turda farklı kelimeler çıksın diye. */
+export function buildGameQuestions(lang: string, mode: GameMode, n = 10, round = 0): KQ[] {
+  const out: KQ[] = [];
+  for (let i = 0; i < n; i++) {
+    const seed = hash(`${mode}-${round}-${i}`) + i * 3;
+    const pic = pictureQ(lang, seed);
+    const kind: GameMode = mode === 'mix' ? (['picture', 'listen', 'type'] as GameMode[])[i % 3] : mode;
+    if (kind === 'picture') out.push(pic);
+    else if (kind === 'listen') out.push(listenPickFromPicture(pic, seed));
+    else if (TYPEABLE.has(lang)) out.push({ kind: 'listenType', say: pic.say, answer: pic.say });
+    else out.push(listenPickFromPicture(pic, seed + 1));
+  }
+  return out;
+}

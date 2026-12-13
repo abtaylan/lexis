@@ -15,7 +15,9 @@ import { cartoonApi, type RoadmapSeason, type RoadmapStory } from '@/api/cartoon
 import { statsApi } from '@/api/stats';
 import { kidT, type KidStrings } from '@/lib/kidStrings';
 import { kidTourT } from '@/lib/kidTourStrings';
+import { LinearGradient } from 'expo-linear-gradient';
 import { LexoLexaMascot } from '@/components/LexoLexaMascot';
+import { RoadMascot, StarRow } from '@/components/KidCheer';
 
 const W = 360; // yol çizim alanı genişliği (viewBox)
 const STEP = 96; // taşlar arası dikey aralık
@@ -52,10 +54,10 @@ function pickSeason(story: RoadmapStory): RoadmapSeason | undefined {
 }
 
 const STYLE: Record<NodeState, { bg: string; shadow: string }> = {
-  done: { bg: '#4C6FFF', shadow: '#2E4FD0' },
+  done: { bg: '#FFFFFF', shadow: 'rgba(0,0,0,0.3)' },
   perfect: { bg: '#FFC83D', shadow: '#C99A10' },
   active: { bg: '#FF8A3D', shadow: '#C85F1F' },
-  locked: { bg: '#2B3F8F', shadow: '#0D1B4F' },
+  locked: { bg: 'rgba(10,20,70,0.55)', shadow: 'rgba(0,0,0,0.3)' },
 };
 
 function StoryCard({ story, season, title, t, locked, onPress }: { story: RoadmapStory; season?: RoadmapSeason; title: string; t: KidStrings; locked?: boolean; onPress?: () => void }) {
@@ -169,7 +171,8 @@ export default function KidsCartoonScreen() {
   const streak = (stats.data as { current_streak?: number } | undefined)?.current_streak;
 
   return (
-    <SafeAreaView style={{ flex: 1, backgroundColor: '#14286E' }} edges={['top']}>
+    <LinearGradient colors={['#14286E', '#7A2BC0', '#E0457B']} style={{ flex: 1 }}>
+    <SafeAreaView style={{ flex: 1 }} edges={['top']}>
       <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 32 }}>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
           <Text accessibilityRole="header" style={{ flex: 1, fontSize: 24, fontWeight: '800', color: '#fff' }}>{tt.menuCartoon}</Text>
@@ -204,9 +207,12 @@ export default function KidsCartoonScreen() {
         {nodes.length > 0 && (
           <View style={{ alignSelf: 'center', marginTop: 8, width: boxW, height: H * k }}>
             <Svg width={boxW} height={H * k} viewBox={`0 0 ${W} ${H}`}>
-              <Path d={pathD} fill="none" stroke="#1F3A8F" strokeWidth={26} strokeLinecap="round" />
-              <Path d={pathD} fill="none" stroke="#4C6FFF" strokeWidth={2} strokeDasharray="2 9" strokeLinecap="round" />
+              <Path d={pathD} fill="none" stroke="#000" strokeOpacity={0.18} strokeWidth={30} strokeLinecap="round" />
+              <Path d={pathD} fill="none" stroke="#FFE08A" strokeWidth={4} strokeDasharray="2 12" strokeLinecap="round" />
             </Svg>
+            {nodes.filter((_, i) => i % 4 === 1).map((n, j) => (
+              <RoadMascot key={`rm-${n.ep}`} who={j % 2 === 0 ? 'lexo' : 'lexa'} pose={n.state === 'locked' ? 'uykulu' : n.state === 'active' ? 'dusunuyor' : 'mutlu'} size={52} variant={j} style={{ left: j % 2 === 0 ? 0 : boxW - 52, top: (n.y + STEP / 2) * k - 26 }} />
+            ))}
             {nodes.map((n) => {
               const st = STYLE[n.state];
               const id = season ? idByEp.get(`${season.season}-${n.ep}`) : undefined;
@@ -216,12 +222,17 @@ export default function KidsCartoonScreen() {
               const label = `${t.episode} ${n.ep}`;
               const common = { position: 'absolute' as const, left: cx - d / 2, top: cy - d / 2, width: d, height: d, borderRadius: d / 2, alignItems: 'center' as const, justifyContent: 'center' as const, backgroundColor: st.bg, borderBottomWidth: 5, borderBottomColor: st.shadow };
               const icon =
-                n.state === 'done' ? <Check size={d * 0.5} color="#fff" strokeWidth={3.5} /> :
+                n.state === 'done' ? <Check size={d * 0.5} color="#9A4CF0" strokeWidth={3.8} /> :
                 n.state === 'perfect' ? <Star size={d * 0.5} color="#fff" fill="#fff" /> :
                 n.state === 'active' ? <Play size={d * 0.45} color="#fff" fill="#fff" /> :
                 <Lock size={d * 0.4} color="#AEBBEA" />;
               return (
                 <React.Fragment key={n.ep}>
+                  {(n.state === 'done' || n.state === 'perfect') && (
+                    <View pointerEvents="none" style={{ position: 'absolute', left: cx - 40, top: cy - d / 2 - 22 * k, width: 80, alignItems: 'center', zIndex: 2 }}>
+                      <StarRow count={n.state === 'perfect' ? 3 : 2} size={15} />
+                    </View>
+                  )}
                   {n.state === 'active' && <Ping size={d + 14 * k} left={cx} top={cy} />}
                   {n.state === 'active' && (
                     <View pointerEvents="none" style={{ position: 'absolute', left: cx - 40, top: cy - d / 2 - 34 * k, width: 80, alignItems: 'center', zIndex: 2 }}>
@@ -260,5 +271,6 @@ export default function KidsCartoonScreen() {
         </View>
       </ScrollView>
     </SafeAreaView>
+    </LinearGradient>
   );
 }
