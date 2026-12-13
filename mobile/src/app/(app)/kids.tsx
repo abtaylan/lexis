@@ -15,6 +15,7 @@ import { kidTourT, type KidTourStrings } from '@/lib/kidTourStrings';
 import { getTour, TOUR_LANGS, type TourLesson, type TourQuestion, type TourTheme } from '@/lib/kidTourData';
 import { useKidTourProgress } from '@/lib/kidTourProgress';
 import { lessonText } from '@/lib/kidTourI18n';
+import { themeName, themeSub } from '@/lib/kidTourThemes';
 
 const COL = ['#4C6FFF', '#E8731F', '#17996B', '#9A4CF0', '#C28A00', '#E0457B', '#0E9FB5'];
 const STEP = 104;
@@ -133,7 +134,7 @@ function ChestSheet({ theme, locale, rtl, t, onClose, onComplete }: { theme: Tou
   const [fin, setFin] = useState(false);
   const cur = qs[i];
   return (
-    <SheetFrame title={`${t.themeQuiz} · ${locale === 'tr' ? theme.tr : theme.en}`} onClose={onClose}>
+    <SheetFrame title={`${t.themeQuiz} · ${themeName(theme, locale)}`} onClose={onClose}>
       {fin || !cur ? (
         <View style={{ alignItems: 'center', paddingVertical: 24 }}>
           <Star size={48} color="#FFC83D" fill="#FFC83D" />
@@ -262,14 +263,14 @@ export default function KidsTourScreen() {
       dPath += `${i ? '' : `M${a[0]} ${a[1]} `}C${a[0]} ${a[1] + 52} ${b[0]} ${b[1] - 52} ${b[0]} ${b[1]} `;
     }
     return (
-      <View key={th.id} style={{ marginBottom: 8 }} accessibilityLabel={uiTr ? th.tr : th.en}>
+      <View key={th.id} style={{ marginBottom: 8 }} accessibilityLabel={themeName(th, locale)}>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12, borderRadius: 16, paddingHorizontal: 14, paddingVertical: 12, backgroundColor: COL[ti % COL.length], borderBottomWidth: 5, borderBottomColor: 'rgba(0,0,0,0.28)' }}>
           <View style={{ width: 40, height: 40, borderRadius: 12, alignItems: 'center', justifyContent: 'center', backgroundColor: 'rgba(255,255,255,0.25)' }}>
             <Text style={{ fontSize: 20, fontWeight: '800', color: '#fff' }}>{ti + 1}</Text>
           </View>
           <View style={{ flex: 1 }}>
-            <Text style={{ fontSize: 17, fontWeight: '800', color: '#fff' }}>{th.en}</Text>
-            <Text style={{ fontSize: 12, fontWeight: '600', color: 'rgba(255,255,255,0.9)' }}>{th.tr}</Text>
+            <Text style={{ fontSize: 17, fontWeight: '800', color: '#fff' }}>{themeName(th, locale)}</Text>
+            <Text style={{ fontSize: 12, fontWeight: '600', color: 'rgba(255,255,255,0.9)' }}>{themeSub(th, locale)}</Text>
           </View>
         </View>
         <View style={{ width: boxW, height: H, alignSelf: 'center' }}>
@@ -330,8 +331,8 @@ export default function KidsTourScreen() {
             </View>
 
             <View style={{ marginTop: 16, borderRadius: 16, backgroundColor: '#1F3A8F', padding: 14 }}>
-              <Text style={{ fontSize: 16, fontWeight: '800', color: '#fff' }}>{tour.source === 'meb' ? `MEB · ${level.label}. ${uiTr ? 'Sınıf' : 'Grade'}` : `CEFR · ${level.label}`}</Text>
-              <Text style={{ marginTop: 4, fontSize: 12, lineHeight: 17, color: '#AEBBEA' }}>{tour.source === 'meb' ? t.subMeb : t.subCefr}</Text>
+              <Text style={{ fontSize: 16, fontWeight: '800', color: '#fff' }}>{/^\d+$/.test(level.id) ? `MEB · ${level.label}. ${uiTr ? 'Sınıf' : 'Grade'}` : `CEFR · ${level.label}`}</Text>
+              <Text style={{ marginTop: 4, fontSize: 12, lineHeight: 17, color: '#AEBBEA' }}>{/^\d+$/.test(level.id) ? t.subMeb : t.subCefr}</Text>
               <View style={{ marginTop: 10, height: 10, borderRadius: 5, backgroundColor: '#0D1B4F', overflow: 'hidden' }}>
                 <View style={{ height: 10, width: `${flat.length ? Math.round((doneCount / flat.length) * 100) : 0}%`, backgroundColor: '#FFC83D' }} />
               </View>

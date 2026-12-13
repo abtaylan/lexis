@@ -13,6 +13,7 @@ import { kidTourT, type KidTourStrings } from '@/lib/kidTourStrings';
 import { getTour, TOUR_LANGS, type TourLesson, type TourQuestion, type TourTheme } from '@/lib/kidTourData';
 import { useKidTourProgress } from '@/lib/kidTourProgress';
 import { lessonText } from '@/lib/kidTourI18n';
+import { themeName, themeSub } from '@/lib/kidTourThemes';
 
 const COL = ['#4C6FFF', '#E8731F', '#17996B', '#9A4CF0', '#C28A00', '#E0457B', '#0E9FB5'];
 const STEP = 104;
@@ -253,12 +254,12 @@ export default function KidsTourPage() {
       d += `${i ? '' : `M${ax} ${a[1]} `}C${ax} ${a[1] + 52} ${bx} ${b[1] - 52} ${bx} ${b[1]} `;
     }
     return (
-      <section key={th.id} className="mb-2" aria-label={uiTr ? th.tr : th.en}>
+      <section key={th.id} className="mb-2" aria-label={themeName(th, locale)}>
         <div className="flex items-center gap-3 rounded-2xl px-3.5 py-3 text-white" style={{ background: COL[ti % COL.length], boxShadow: '0 5px 0 rgba(0,0,0,.28)' }}>
           <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white/25 text-xl font-extrabold">{ti + 1}</span>
           <span className="min-w-0">
-            <b className="block text-[17px] font-extrabold leading-tight">{th.en}</b>
-            <span className="block text-xs font-semibold opacity-90">{th.tr}</span>
+            <b className="block text-[17px] font-extrabold leading-tight">{themeName(th, locale)}</b>
+            <span className="block text-xs font-semibold opacity-90">{themeSub(th, locale)}</span>
           </span>
         </div>
         <div className="relative" style={{ height: H }}>
@@ -318,8 +319,8 @@ export default function KidsTourPage() {
           </div>
 
           <div className="mt-4 rounded-2xl bg-[#1F3A8F] p-3.5">
-            <b className="block text-base font-extrabold">{tour.source === 'meb' ? `MEB · ${level.label}. ${uiTr ? 'Sınıf' : 'Grade'}` : `CEFR · ${level.label}`}</b>
-            <p className="mt-1 text-xs leading-snug text-[#AEBBEA]">{tour.source === 'meb' ? t.subMeb : t.subCefr}</p>
+            <b className="block text-base font-extrabold">{/^\d+$/.test(level.id) ? `MEB · ${level.label}. ${uiTr ? 'Sınıf' : 'Grade'}` : `CEFR · ${level.label}`}</b>
+            <p className="mt-1 text-xs leading-snug text-[#AEBBEA]">{/^\d+$/.test(level.id) ? t.subMeb : t.subCefr}</p>
             <div className="mt-2.5 h-2.5 overflow-hidden rounded-full bg-[#0D1B4F]" aria-hidden="true">
               <i className="block h-full rounded-full bg-gradient-to-r from-[#FFC83D] to-[#FF8A3D] transition-all" style={{ width: `${flat.length ? Math.round((doneCount / flat.length) * 100) : 0}%` }} />
             </div>

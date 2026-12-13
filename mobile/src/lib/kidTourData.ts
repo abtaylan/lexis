@@ -5,6 +5,7 @@
 import { KIDS_GRAMMAR, KIDS_GRAMMAR_GRADES } from '@/lib/kidsGrammar';
 import { TOUR_LANG_ROWS, type TourRow } from '@/lib/kidTourLangs';
 import { TOUR_LANG_ROWS_HI } from '@/lib/kidTourLangsHi';
+import { TOUR_ROWS_HI_EXTRA, EN_BASE_ROWS } from '@/lib/kidTourLangsExtra';
 import { CONCEPTS_HI, CEFR_THEMES_HI } from '@/lib/kidTourHiConcepts';
 
 export interface TourQuestion {
@@ -216,7 +217,7 @@ const CEFR_LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
 function cefrTour(lang: string, baseRows: TourRow[]): Tour {
   // 36 satır = A1–B1; Hi dosyasındaki 36 satır daha = B2–C2 (12 satır = 1 seviye).
-  const rows = [...baseRows, ...(TOUR_LANG_ROWS_HI[lang] ?? [])];
+  const rows = [...baseRows, ...(TOUR_LANG_ROWS_HI[lang] ?? TOUR_ROWS_HI_EXTRA[lang] ?? [])];
   const levels: TourLevel[] = CEFR_LEVELS.slice(0, rows.length / 12).map((id, li) => ({
     id,
     label: id,
@@ -253,7 +254,8 @@ function enTour(): Tour {
       topics: th.topics.map((tp, i) => ({ key: `en-${g}-${th.mebUnit}-${tp.id}`, lesson: enLesson(tp, i + th.mebUnit) })),
     })),
   }));
-  return { lang: 'en', source: 'meb', levels };
+  // İngilizce: MEB 2–8. sınıflardan sonra CEFR A1–C2 seviyeleri de açılır.
+  return { lang: 'en', source: 'meb', levels: [...levels, ...cefrTour('en', EN_BASE_ROWS).levels] };
 }
 
 const cache: Record<string, Tour> = {};
