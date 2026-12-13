@@ -15,7 +15,7 @@ import { kidT } from '@/lib/kidStrings';
 import { kidTourT } from '@/lib/kidTourStrings';
 import { useKidMode } from '@/store/kidMode';
 import { KidPinDialog } from '@/components/kids/KidPinDialog';
-import { kidBg, resetKidTint, useKidTint } from '@/lib/kidTint';
+import { kidBg, mixHex, resetKidTint, useKidTint } from '@/lib/kidTint';
 import { KidTour } from '@/components/kids/KidTour';
 import { KidPremiumModal } from '@/components/kids/KidPremiumModal';
 
@@ -27,6 +27,17 @@ function kidParent(pathname: string | null): string {
   const p = getParentRoute(pathname);
   if (p.startsWith('/kids')) return p;
   return '/kids/reinforce';
+}
+
+// Mobil kidPalette(tint) karşılığı: sayfaların kullandığı CSS değişkenlerini çocuk paletiyle ezer.
+function kidVars(tint: string | null): React.CSSProperties {
+  const night = '#0A1240';
+  const ok = !!tint && /^#[0-9a-fA-F]{6}$/.test(tint);
+  const bg = ok ? mixHex(tint as string, night, 0.62) : '#14286E';
+  const surface = ok ? mixHex(tint as string, night, 0.38) : '#1F3A8F';
+  const border = ok ? mixHex(tint as string, '#FFFFFF', 0.28) : '#3B5BB5';
+  const muted = ok ? mixHex(tint as string, '#FFFFFF', 0.6) : '#AEBBEA';
+  return { '--bg': bg, '--bg-card': surface, '--border': border, '--text': '#FFFFFF', '--text-muted': muted } as React.CSSProperties;
 }
 
 const TAB_COLOR: Record<string, string> = { '/kids': '#4C6FFF', '/kids/cartoon': '#9A4CF0', '/kids/reinforce': '#E8731F', '/kids/songs': '#E0457B', '/kids/me': '#17996B' };
@@ -42,15 +53,16 @@ export function KidShell({ children }: { children: React.ReactNode; backBar?: Re
   const { leaveKidMode } = useKidMode();
   const [pinOpen, setPinOpen] = useState(false);
 
-  // Çocuk modunda tema her zaman açık: iç sayfaların koyu tema sınıfları açık panelde okunmaz olmasın.
+  const onKids = pathname === '/kids' || !!pathname?.startsWith('/kids/');
+  // Mobildeki gibi: çocuk menüsündeki sayfalar kendi renkleriyle çizilir; paylaşılan (yetişkin) sayfalar çocuk paletiyle KOYU temada açılır.
   useEffect(() => {
     const root = document.documentElement;
     const prev = root.getAttribute('data-theme');
-    root.setAttribute('data-theme', 'light');
+    root.setAttribute('data-theme', onKids ? 'light' : 'dark');
     return () => {
       if (prev) root.setAttribute('data-theme', prev);
     };
-  }, []);
+  }, [onKids]);
 
   const items: { href: string; label: string; icon: React.ReactNode }[] = [
     { href: '/kids', label: tt.menuTour, icon: <Globe2 size={18} /> },
@@ -67,12 +79,12 @@ export function KidShell({ children }: { children: React.ReactNode; backBar?: Re
     if (href === '/kids/me') return !!pathname && (pathname.startsWith('/kids/me') || pathname.startsWith('/kids/wardrobe') || pathname.startsWith('/kids/board'));
     return pathname === href || !!pathname?.startsWith(`${href}/`);
   };
-  const tint = useKidTint();
+  const tintState = useKidTint();
+  const tint = tintState ?? (pathname?.startsWith('/lexo-lexa') ? '#7A2BC0' : pathname?.startsWith('/clip') ? '#E0457B' : null);
   const mainTab = ['/kids', '/kids/cartoon', '/kids/reinforce', '/kids/songs', '/kids/me'].includes(pathname ?? '');
   useEffect(() => { if (mainTab) resetKidTint(); }, [mainTab]);
   const inCartoon = pathname === '/kids/cartoon' || !!pathname?.startsWith('/lexo-lexa');
   const shellBg = pathname === '/kids' ? 'linear-gradient(180deg,#14286E,#2A1F7E,#4A2A8F)' : inCartoon ? 'linear-gradient(180deg,#14286E,#7A2BC0,#E0457B)' : kidBg(tint);
-  const onKids = pathname === '/kids' || !!pathname?.startsWith('/kids/');
 
   return (
     <div className="min-h-screen transition-colors duration-300" style={{ background: shellBg, backgroundAttachment: 'fixed' }}>
@@ -132,10 +144,10 @@ export function KidShell({ children }: { children: React.ReactNode; backBar?: Re
         {onKids ? (
           children
         ) : (
-          <div className="p-2 md:p-4">
-            <div className="min-h-[calc(100vh-1rem)] overflow-hidden rounded-3xl bg-slate-50 pt-4 text-gray-900">
+          <div className="min-h-screen" style={{ ...kidVars(tint), background: 'var(--bg)', color: 'var(--text)' }}>
+            <div className="mx-auto max-w-4xl px-3 pt-4 md:px-6">
               {children}
-              <div className="px-4 pb-4"><KidBackBar href={kidParent(pathname)} onClick={(e) => { if (runBackHandler()) e.preventDefault(); }} /></div>
+              <div className="pb-4"><KidBackBar href={kidParent(pathname)} onClick={(e) => { if (runBackHandler()) e.preventDefault(); }} /></div>
             </div>
           </div>
         )}
