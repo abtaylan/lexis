@@ -3,7 +3,7 @@ import { ActivityIndicator, Pressable, StyleSheet, Text, View } from 'react-nati
 import { Brain, CircleCheckBig, CircleX, RotateCcw, Trophy } from 'lucide-react-native';
 import { router } from 'expo-router';
 import { useQueryClient } from '@tanstack/react-query';
-import { useLocale } from '@/i18n';
+import { useLocale, upperT } from '@/i18n';
 import { wordsApi } from '@/api/words';
 import type { Word } from '@/api/types';
 import { useThemeColors } from '@/hooks/useThemeColors';
@@ -174,7 +174,7 @@ export default function QuizScreen() {
       </View>
 
       <Card style={{ alignItems: 'center', marginTop: spacing.md, marginBottom: spacing.md }}>
-        <Text style={{ color: c.textMuted, fontSize: 11, fontWeight: '600', textTransform: 'uppercase', marginBottom: spacing.sm }}>
+        <Text style={{ color: c.textMuted, fontSize: 11, fontWeight: '600', textTransform: upperT(), marginBottom: spacing.sm }}>
           {t('quizQuestionPrompt')}
         </Text>
         <Text style={{ color: c.text, fontSize: 26, fontWeight: '700', textAlign: 'center' }}>{current.word.word}</Text>

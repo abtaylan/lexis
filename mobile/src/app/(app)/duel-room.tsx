@@ -6,7 +6,7 @@ import { Swords, Play, LogOut, Check, X, Trophy } from 'lucide-react-native';
 import { duelsApi } from '@/api/duels';
 import type { DuelAnswerResponse, DuelGuessLetterResponse, DuelLingoGuessResponse, DuelRoundPublic, DuelStatusResponse } from '@/api/types';
 import { DUELS_STRINGS } from '@/i18n/duelsStrings';
-import { useLocale } from '@/i18n';
+import { useLocale, upperT } from '@/i18n';
 import { useAuth } from '@/store/auth';
 import { useThemeColors } from '@/hooks/useThemeColors';
 import { radius, spacing } from '@/constants/theme';
@@ -514,7 +514,7 @@ export default function DuelRoomScreen() {
                   çeviri yoksa kutu hiç gösterilmez. */}
               {round.meaning && (
                 <Card style={{ alignItems: 'center' }}>
-                  <Text style={{ color: c.textMuted, fontSize: 11, fontWeight: '600', marginBottom: 4, textTransform: 'uppercase' }}>
+                  <Text style={{ color: c.textMuted, fontSize: 11, fontWeight: '600', marginBottom: 4, textTransform: upperT() }}>
                     {t.lingoMeaningLabel}
                   </Text>
                   <Text style={{ color: c.text, fontSize: 16, fontWeight: '600', textAlign: 'center' }}>{round.meaning}</Text>

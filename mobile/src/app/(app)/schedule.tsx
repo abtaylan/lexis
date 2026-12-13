@@ -9,7 +9,7 @@ import {
   AlertTriangle, CheckCircle2, Map as MapIcon,
 } from 'lucide-react-native';
 import { router } from 'expo-router';
-import { useLocale } from '@/i18n';
+import { useLocale, upperT } from '@/i18n';
 import { scheduleApi } from '@/api/schedule';
 import { examReminderApi } from '@/api/examReminders';
 import type { ScheduleCreate, ScheduleItem, ScheduleTemplate, ExamReminder, ScheduleMiss } from '@/api/types';
@@ -1008,7 +1008,7 @@ function TemplateModal({
           <View style={{ marginTop: spacing.md }}>
             <View style={styles.customHeader}>
               <UserIcon color={c.textMuted} size={14} />
-              <Text style={{ color: c.textMuted, fontSize: 11, fontWeight: '700', textTransform: 'uppercase', letterSpacing: 0.4 }}>
+              <Text style={{ color: c.textMuted, fontSize: 11, fontWeight: '700', textTransform: upperT(), letterSpacing: 0.4 }}>
                 {t('myTemplatesLabel')}
               </Text>
             </View>

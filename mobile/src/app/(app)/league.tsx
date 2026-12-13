@@ -5,7 +5,7 @@ import { router } from 'expo-router';
 import { Trophy, ChevronUp, ChevronDown, Users2 } from 'lucide-react-native';
 import { leaguesApi } from '@/api/leagues';
 import { LEAGUE_STRINGS, LEAGUE_TIER_NAMES } from '@/i18n/leagueStrings';
-import { useLocale } from '@/i18n';
+import { useLocale, upperT } from '@/i18n';
 import { useThemeColors } from '@/hooks/useThemeColors';
 import { radius, spacing } from '@/constants/theme';
 import { ScreenContainer } from '@/components/ui/ScreenContainer';
@@ -151,7 +151,7 @@ export default function LeagueScreen() {
           >
             <ChevronDown color={c.textMuted} size={14} />
             <View style={{ minWidth: 0 }}>
-              <Text style={{ color: c.textMuted, fontSize: 9, fontWeight: '700', textTransform: 'uppercase' }}>{t.prevLeagueLabel}</Text>
+              <Text style={{ color: c.textMuted, fontSize: 9, fontWeight: '700', textTransform: upperT() }}>{t.prevLeagueLabel}</Text>
               <Text style={{ color: c.text, fontSize: 13, fontWeight: '700' }} numberOfLines={1}>
                 {prevTierGroup ? (tierNames[prevTierGroup.tier_slug] ?? prevTierGroup.tier_slug) : '—'}
               </Text>
@@ -168,7 +168,7 @@ export default function LeagueScreen() {
             ]}
           >
             <View style={{ minWidth: 0, alignItems: 'flex-end' }}>
-              <Text style={{ color: c.textMuted, fontSize: 9, fontWeight: '700', textTransform: 'uppercase' }}>{t.nextLeagueLabel}</Text>
+              <Text style={{ color: c.textMuted, fontSize: 9, fontWeight: '700', textTransform: upperT() }}>{t.nextLeagueLabel}</Text>
               <Text style={{ color: c.text, fontSize: 13, fontWeight: '700' }} numberOfLines={1}>
                 {nextTierGroup ? (tierNames[nextTierGroup.tier_slug] ?? nextTierGroup.tier_slug) : '—'}
               </Text>

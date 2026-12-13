@@ -7,7 +7,7 @@ import { useScreenBack } from '@/lib/navBack';
 import Svg, { Rect } from 'react-native-svg';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useQueryClient } from '@tanstack/react-query';
-import { useLocale } from '@/i18n';
+import { useLocale, upperT } from '@/i18n';
 import { getFillBlankStrings } from '@/i18n/fillBlankStrings';
 import { useAuth } from '@/store/auth';
 import { gamesApi } from '@/api/games';
@@ -1531,7 +1531,7 @@ export default function GameScreen() {
           </Card>
         )}
 
-        <Text style={{ color: c.textMuted, fontSize: 11, fontWeight: '600', textAlign: 'center', textTransform: 'uppercase', marginBottom: spacing.md }}>
+        <Text style={{ color: c.textMuted, fontSize: 11, fontWeight: '600', textAlign: 'center', textTransform: upperT(), marginBottom: spacing.md }}>
           {gt.matchingPromptLabel}
         </Text>
 
@@ -1724,7 +1724,7 @@ export default function GameScreen() {
       {isTrueFalse && (
         <>
           <Card style={{ alignItems: 'center', marginBottom: spacing.md }}>
-            <Text style={{ color: c.textMuted, fontSize: 11, fontWeight: '600', marginBottom: spacing.sm, textTransform: 'uppercase' }}>
+            <Text style={{ color: c.textMuted, fontSize: 11, fontWeight: '600', marginBottom: spacing.sm, textTransform: upperT() }}>
               {gt.trueFalsePromptLabel}
             </Text>
             <Text style={{ color: c.text, fontSize: 26, fontWeight: '700', textAlign: 'center' }}>{current.word}</Text>
@@ -1785,7 +1785,7 @@ export default function GameScreen() {
       {isWordle && letterGuessSupported && (
         <>
           <Card style={{ alignItems: 'center', marginBottom: spacing.md }}>
-            <Text style={{ color: c.textMuted, fontSize: 11, fontWeight: '600', marginBottom: 4, textTransform: 'uppercase' }}>
+            <Text style={{ color: c.textMuted, fontSize: 11, fontWeight: '600', marginBottom: 4, textTransform: upperT() }}>
               {gt.hangmanHintLabel}
             </Text>
             <Text style={{ color: c.text, fontSize: 16, fontWeight: '600', textAlign: 'center' }}>{current.meaning}</Text>
@@ -1899,7 +1899,7 @@ export default function GameScreen() {
           )}
 
           <Card style={{ alignItems: 'center', marginBottom: spacing.md }}>
-            <Text style={{ color: c.textMuted, fontSize: 11, fontWeight: '600', marginBottom: 4, textTransform: 'uppercase' }}>
+            <Text style={{ color: c.textMuted, fontSize: 11, fontWeight: '600', marginBottom: 4, textTransform: upperT() }}>
               {gt.lingoHintLabel}
             </Text>
             <Text style={{ color: c.text, fontSize: 16, fontWeight: '600', textAlign: 'center' }}>{current.meaning}</Text>
@@ -2309,7 +2309,7 @@ export default function GameScreen() {
       {isListening && (
         <>
           <Card style={{ alignItems: 'center', marginBottom: spacing.md }}>
-            <Text style={{ color: c.textMuted, fontSize: 11, fontWeight: '600', marginBottom: spacing.md, textTransform: 'uppercase' }}>
+            <Text style={{ color: c.textMuted, fontSize: 11, fontWeight: '600', marginBottom: spacing.md, textTransform: upperT() }}>
               {gt.listeningPromptLabel}
             </Text>
             <Pressable
@@ -2404,7 +2404,7 @@ export default function GameScreen() {
       {isSentence && (
         <>
           <Card style={{ alignItems: 'center', marginBottom: spacing.md }}>
-            <Text style={{ color: c.textMuted, fontSize: 11, fontWeight: '600', marginBottom: spacing.sm, textTransform: 'uppercase' }}>
+            <Text style={{ color: c.textMuted, fontSize: 11, fontWeight: '600', marginBottom: spacing.sm, textTransform: upperT() }}>
               {gt.sentencePromptLabel}
             </Text>
             <Text style={{ color: c.textMuted, fontSize: 14, textAlign: 'center' }}>{current.meaning}</Text>
@@ -2480,7 +2480,7 @@ export default function GameScreen() {
       {isGrammarSentence && (
         <>
           <Card style={{ alignItems: 'center', marginBottom: spacing.md }}>
-            <Text style={{ color: c.textMuted, fontSize: 11, fontWeight: '600', marginBottom: spacing.sm, textTransform: 'uppercase' }}>
+            <Text style={{ color: c.textMuted, fontSize: 11, fontWeight: '600', marginBottom: spacing.sm, textTransform: upperT() }}>
               {gt.grammarPromptLabel}
             </Text>
             <Text style={{ color: c.text, fontSize: 18, fontWeight: '700', textAlign: 'center', lineHeight: 24 }}>
@@ -2570,7 +2570,7 @@ function Subtitle({ children, c }: { children: React.ReactNode; c: ReturnType<ty
   return <Text style={{ fontSize: 13, color: c.textSecondary, textAlign: 'center', marginTop: 4, marginBottom: spacing.lg }}>{children}</Text>;
 }
 function SectionLabel({ children, c }: { children: React.ReactNode; c: ReturnType<typeof useThemeColors> }) {
-  return <Text style={{ fontSize: 11, fontWeight: '700', color: c.textMuted, textTransform: 'uppercase', alignSelf: 'flex-start', marginBottom: spacing.sm }}>{children}</Text>;
+  return <Text style={{ fontSize: 11, fontWeight: '700', color: c.textMuted, textTransform: upperT(), alignSelf: 'flex-start', marginBottom: spacing.sm }}>{children}</Text>;
 }
 
 // 25 Eylül 2026 -- Bento Modern/Gamified canvas'ı (GameModes.dc.html)

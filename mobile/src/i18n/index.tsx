@@ -58,9 +58,18 @@ interface LocaleContextType {
 
 const LocaleContext = createContext<LocaleContextType | null>(null);
 
+/** Render sırasında güncel arayüz dili (stil nesnelerinde kullanılır; hook çağıramayan yerler için). */
+let activeLocale: string = DEFAULT_LOCALE;
+/**
+ * Etiketler için textTransform: Türkçe/Azerice'de 'uppercase' i→I, ı→I hatası verir (İ/ı kuralı uygulanmaz); bu dillerde dönüşüm yapılmaz.
+ * Yalnız render içinde çağır (StyleSheet.create içinde değil).
+ */
+export const upperT = (): 'uppercase' | 'none' => (activeLocale === 'tr' || activeLocale === 'az' ? 'none' : 'uppercase');
+
 export function LocaleProvider({ children }: { children: React.ReactNode }) {
   const [uiLocale, setLocaleState] = useState<UiLocale>(DEFAULT_LOCALE);
   const locale = toEffectiveLocale(uiLocale);
+  activeLocale = locale;
   const [loaded, setLoaded] = useState(false);
 
   useEffect(() => {

@@ -24,7 +24,7 @@ import React from 'react';
 import { ActivityIndicator, Text, View } from 'react-native';
 import { router } from 'expo-router';
 import { useQuery } from '@tanstack/react-query';
-import { useLocale } from '@/i18n';
+import { useLocale, upperT } from '@/i18n';
 import { examsApi } from '@/api/exams';
 import type { ExamTacticItem } from '@/api/types';
 import { useThemeColors } from '@/hooks/useThemeColors';
@@ -71,7 +71,7 @@ export default function ExamTacticsScreen() {
         <>
           {generalTactics.length > 0 && (
             <>
-              <Text style={{ fontSize: 13, fontWeight: '700', marginTop: spacing.lg, marginBottom: spacing.sm, textTransform: 'uppercase', color: c.textMuted }}>
+              <Text style={{ fontSize: 13, fontWeight: '700', marginTop: spacing.lg, marginBottom: spacing.sm, textTransform: upperT(), color: c.textMuted }}>
                 {et.examTacticsGeneralGroupLabel}
               </Text>
               <View style={{ gap: spacing.sm }}>
@@ -91,7 +91,7 @@ export default function ExamTacticsScreen() {
 
           {topicTactics.length > 0 && (
             <>
-              <Text style={{ fontSize: 13, fontWeight: '700', marginTop: spacing.lg, marginBottom: spacing.sm, textTransform: 'uppercase', color: c.textMuted }}>
+              <Text style={{ fontSize: 13, fontWeight: '700', marginTop: spacing.lg, marginBottom: spacing.sm, textTransform: upperT(), color: c.textMuted }}>
                 {et.examTacticsTopicGroupLabel}
               </Text>
               <View style={{ gap: spacing.sm }}>

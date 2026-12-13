@@ -18,7 +18,7 @@ import { ActivityIndicator, Pressable, StyleSheet, Text, View } from 'react-nati
 import { router, useLocalSearchParams } from 'expo-router';
 import { useQuery } from '@tanstack/react-query';
 import { CheckCircle2, Eye, EyeOff, Flag, XCircle } from 'lucide-react-native';
-import { useLocale } from '@/i18n';
+import { useLocale, upperT } from '@/i18n';
 import { examsApi } from '@/api/exams';
 import { studyProgramApi } from '@/api/studyProgram';
 import type { ExamPracticeQuestionItem, TopicTranslationQuestionItem } from '@/api/types';
@@ -296,7 +296,7 @@ export default function ExamTopicPracticeScreen() {
             </Text>
             {currentTranslation.grammar_note && (
               <View style={{ backgroundColor: c.background, borderRadius: radius.md, borderLeftWidth: 3, borderLeftColor: c.warning, paddingVertical: spacing.sm, paddingHorizontal: spacing.md, marginBottom: spacing.sm }}>
-                <Text style={{ color: c.warning, fontSize: 11, fontWeight: '700', textTransform: 'uppercase', letterSpacing: 0.5 }}>{et.grammarNoteLabel}</Text>
+                <Text style={{ color: c.warning, fontSize: 11, fontWeight: '700', textTransform: upperT(), letterSpacing: 0.5 }}>{et.grammarNoteLabel}</Text>
                 <Text style={{ color: c.textSecondary, fontSize: 12, marginTop: 4, lineHeight: 17 }}>{currentTranslation.grammar_note}</Text>
               </View>
             )}

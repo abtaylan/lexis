@@ -2,7 +2,7 @@
 // Geri butonu standardı: BackBar (altta, mavi, önceki ekrana = dashboard menüsü).
 import React from 'react';
 import { ActivityIndicator, Pressable, Text, View } from 'react-native';
-import { useLocale } from '@/i18n';
+import { useLocale, upperT } from '@/i18n';
 import { wordLabT } from '@/i18n/wordLabStrings';
 import { useThemeColors } from '@/hooks/useThemeColors';
 import { radius, spacing } from '@/constants/theme';
@@ -17,7 +17,7 @@ export function WLShell({ title, sub, loading, error, onRetry, empty, children }
   const s = wordLabT(locale);
   return (
     <ScreenContainer>
-      <Text style={{ fontSize: 11, fontWeight: '800', color: c.primary, letterSpacing: 0.5, textTransform: 'uppercase' }}>{s.group}</Text>
+      <Text style={{ fontSize: 11, fontWeight: '800', color: c.primary, letterSpacing: 0.5, textTransform: upperT() }}>{s.group}</Text>
       <Text style={{ fontSize: 22, fontWeight: '800', color: c.text, marginTop: 2 }}>{title}</Text>
       <Text style={{ fontSize: 13, color: c.textMuted, marginTop: 4, marginBottom: spacing.md }}>{sub}</Text>
       {loading ? (
