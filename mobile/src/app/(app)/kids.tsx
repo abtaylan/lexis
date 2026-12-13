@@ -401,6 +401,9 @@ export default function KidsTourScreen() {
                 <Text style={{ color: '#fff', fontWeight: '700', fontSize: 14 }}>{streakDays}</Text>
               </View>
             )}
+            <Pressable accessibilityRole="button" accessibilityLabel="👗" onPress={() => router.push('/(app)/kids-wardrobe' as never)} style={{ borderRadius: 999, backgroundColor: 'rgba(255,255,255,0.16)', paddingHorizontal: 12, paddingVertical: 6 }}>
+              <Text style={{ fontSize: 16 }}>👗</Text>
+            </Pressable>
             <Pressable accessibilityRole="button" accessibilityLabel="🏆" onPress={() => router.push('/(app)/kids-board' as never)} style={{ borderRadius: 999, backgroundColor: 'rgba(255,255,255,0.16)', paddingHorizontal: 12, paddingVertical: 6 }}>
               <Text style={{ fontSize: 16 }}>🏆</Text>
             </Pressable>

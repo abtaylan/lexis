@@ -2,7 +2,8 @@
 // Backend: api/routes/kid_tour.py, tablo kid_tour_progress (migration 146).
 import { api } from './client';
 
-export interface KidTourRemote { done: string[]; chests: string[]; stars: Record<string, number>; xp: number; cefr_level: string | null; meb_level: string | null }
+export type Outfits = Record<string, Record<string, string>>;
+export interface KidTourRemote { done: string[]; chests: string[]; stars: Record<string, number>; xp: number; cefr_level: string | null; meb_level: string | null; outfit?: Outfits }
 export interface KidBoardRow { rank: number; name: string; xp: number; stars: number; cefr_level: string | null; me: boolean }
 export interface KidBoard { top: KidBoardRow[]; me: { rank: number | null; xp: number; stars: number } | null }
 

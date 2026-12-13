@@ -26,6 +26,7 @@ class KidTourState(BaseModel):
     xp: int = 0
     cefr_level: str | None = None
     meb_level: str | None = None
+    outfit: dict[str, dict[str, str]] | None = None
 
 
 def _row(user_id: str) -> dict:
@@ -41,6 +42,7 @@ def _out(r: dict) -> dict:
         "xp": r.get("xp") or 0,
         "cefr_level": r.get("cefr_level"),
         "meb_level": r.get("meb_level"),
+        "outfit": r.get("outfit") or {},
     }
 
 
@@ -64,6 +66,7 @@ async def put_kid_tour(data: KidTourState, current_user=Depends(get_current_user
         "star_total": sum(stars.values()),
         "cefr_level": data.cefr_level or old.get("cefr_level"),
         "meb_level": data.meb_level or old.get("meb_level"),
+        "outfit": data.outfit if data.outfit is not None else (old.get("outfit") or {}),
         "updated_at": datetime.now(timezone.utc).isoformat(),
     }
     supabase_admin.table(T).upsert(row, on_conflict="user_id").execute()
