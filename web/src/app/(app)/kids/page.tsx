@@ -303,7 +303,6 @@ export default function KidsTourPage() {
   const streakDays = (stats.data as { current_streak?: number } | undefined)?.current_streak;
   const sheetWho: MascotWho = sheet && sheet.theme.id.length % 2 === 0 ? 'lexo' : 'lexa';
   const chipCls = 'inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-1.5 text-sm font-bold text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFC83D]';
-  const isMeb = !!level && /^\d+$/.test(level.id);
 
   return (
     <div className="mx-auto max-w-lg px-4 pb-10 pt-6 text-white">
@@ -341,8 +340,8 @@ export default function KidsTourPage() {
       {tour && level ? (
         <>
           <div className="mt-4 rounded-2xl bg-white/15 p-3.5">
-            <b className="block text-base font-extrabold">{isMeb ? `MEB · ${level.label}` : `CEFR · ${level.label}`}</b>
-            <p className="mt-1 text-xs leading-snug text-white/80">{isMeb ? t.subMeb : t.subCefr}</p>
+            <b className="block text-base font-extrabold">{`CEFR · ${cefrOf(level)}`}</b>
+            <p className="mt-1 text-xs leading-snug text-white/80">{t.subCefr}</p>
             <div className="mt-2.5 h-2.5 overflow-hidden rounded-full bg-black/25" aria-hidden="true">
               <i className="block h-full rounded-full bg-gradient-to-r from-[#FFC83D] to-[#FF8A3D] transition-all" style={{ width: `${levelFlat.length ? Math.round((doneCount / levelFlat.length) * 100) : 0}%` }} />
             </div>

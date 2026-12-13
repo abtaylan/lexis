@@ -61,16 +61,21 @@ export function KidShell({ children }: { children: React.ReactNode; backBar?: Re
   ];
   const isActive = (href: string) => {
     if (href === '/kids') return pathname === '/kids';
+    if (href === '/kids/cartoon') return pathname === href || !!pathname?.startsWith('/kids/cartoon/') || !!pathname?.startsWith('/lexo-lexa');
+    if (href === '/kids/songs') return pathname === href || !!pathname?.startsWith('/kids/songs/') || !!pathname?.startsWith('/clip');
+    if (href === '/kids/reinforce') return pathname === href || !!pathname?.startsWith('/kids/reinforce/') || !!pathname?.startsWith('/kids/play') || ['/flashcards', '/quiz', '/word-lab', '/lexo-games', '/game', '/word-cards', '/daily-word'].some((q) => !!pathname && (pathname === q || pathname.startsWith(`${q}/`)));
     if (href === '/kids/me') return !!pathname && (pathname.startsWith('/kids/me') || pathname.startsWith('/kids/wardrobe') || pathname.startsWith('/kids/board'));
     return pathname === href || !!pathname?.startsWith(`${href}/`);
   };
   const tint = useKidTint();
   const mainTab = ['/kids', '/kids/cartoon', '/kids/reinforce', '/kids/songs', '/kids/me'].includes(pathname ?? '');
   useEffect(() => { if (mainTab) resetKidTint(); }, [mainTab]);
+  const inCartoon = pathname === '/kids/cartoon' || !!pathname?.startsWith('/lexo-lexa');
+  const shellBg = pathname === '/kids' ? 'linear-gradient(180deg,#14286E,#2A1F7E,#4A2A8F)' : inCartoon ? 'linear-gradient(180deg,#14286E,#7A2BC0,#E0457B)' : kidBg(tint);
   const onKids = pathname === '/kids' || !!pathname?.startsWith('/kids/');
 
   return (
-    <div className="min-h-screen transition-colors duration-300" style={{ background: pathname === '/kids' ? 'linear-gradient(180deg,#14286E,#2A1F7E,#4A2A8F)' : kidBg(tint), backgroundAttachment: 'fixed' }}>
+    <div className="min-h-screen transition-colors duration-300" style={{ background: shellBg, backgroundAttachment: 'fixed' }}>
       <aside className="fixed inset-y-0 left-0 z-30 hidden w-56 flex-col rounded-r-3xl bg-white p-3 md:flex">
         <div className="flex items-center gap-2 px-2 py-3">
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -128,7 +133,7 @@ export function KidShell({ children }: { children: React.ReactNode; backBar?: Re
           children
         ) : (
           <div className="p-2 md:p-4">
-            <div className="min-h-[calc(100vh-1rem)] overflow-hidden rounded-3xl bg-slate-50 text-gray-900">
+            <div className="min-h-[calc(100vh-1rem)] overflow-hidden rounded-3xl bg-slate-50 pt-4 text-gray-900">
               {children}
               <div className="px-4 pb-4"><KidBackBar href={kidParent(pathname)} onClick={(e) => { if (runBackHandler()) e.preventDefault(); }} /></div>
             </div>

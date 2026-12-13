@@ -32,7 +32,7 @@ export default function LexoLexaPage() {
 
   // Geri kuralı (12 Aralık 2026): bölüm → sezon listesi → hikâye listesi → Dashboard.
   useBackHandler(() => {
-    if (openId) { if (fromKids) { router.push('/kids'); } else { setOpenId(null); } return true; }
+    if (openId) { if (fromKids) { router.push('/kids/cartoon'); } else { setOpenId(null); } return true; }
     if (seasonSel !== null) { setSeasonSel(null); return true; }
     if (storySel !== null) { setStorySel(null); return true; }
     return false;
