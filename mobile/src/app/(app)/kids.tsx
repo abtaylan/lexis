@@ -21,7 +21,7 @@ import { lessonText } from '@/lib/kidTourI18n';
 import { themeName, themeSub } from '@/lib/kidTourThemes';
 import { buildChestQuestions, buildTopicQuestions, norm, TTS_LOCALE, type KQ } from '@/lib/kidQuestions';
 import { cheerT, pickLine, type CheerPack } from '@/lib/kidCheerStrings';
-import { playKid } from '@/lib/kidSounds';
+import { playCorrect, playKid } from '@/lib/kidSounds';
 import { prepareTtsSession, releaseTtsSession, speakWord } from '@/lib/tts';
 import { LexoLexaMascot, type MascotPose, type MascotWho } from '@/components/LexoLexaMascot';
 import { CheerBurst, Fireworks, RoadMascot, StarRow } from '@/components/KidCheer';
@@ -249,7 +249,7 @@ function QuizRunner({
     onXp(xp);
     streak.current = firstTry ? streak.current + 1 : 0;
     const isStreak = firstTry && streak.current > 0 && streak.current % 3 === 0;
-    playKid('correct');
+    playCorrect();
     later(() => playKid('star'), 220);
     if (firstTry) later(() => playKid('firework'), 380);
     if (isStreak) later(() => playKid('streak'), 2300);
@@ -306,15 +306,16 @@ function QuizRunner({
 
 type Walk = { n: number; ax: number; ay: number; bx: number; by: number; who: MascotWho };
 
-/** Bölüm bitince maskot yol üzerinden (aynı bezier eğrisi) sıradaki taşa yürür/zıplar ve orada bekler. */
+/** Bölüm bitince maskot yol üzerinden (aynı bezier eğrisi) kaydıraktan kayar gibi sıradaki taşa iner ve orada bekler. */
 function WalkMascot({ w }: { w: Walk }) {
   const t = useSharedValue(0);
-  const hop = useSharedValue(0);
+  const wob = useSharedValue(0);
   useEffect(() => {
     t.value = 0;
-    t.value = withDelay(600, withTiming(1, { duration: 2200, easing: Easing.inOut(Easing.quad) }));
-    hop.value = withDelay(600, withRepeat(withSequence(withTiming(1, { duration: 170 }), withTiming(0, { duration: 170 })), 7, false));
-  }, [w.n, t, hop]);
+    // kaydırak: yavaş başlar, hızlanır, sonda hafif yavaşlar
+    t.value = withDelay(600, withTiming(1, { duration: 2200, easing: Easing.bezier(0.55, 0.05, 0.6, 0.95) }));
+    wob.value = withDelay(600, withRepeat(withSequence(withTiming(1, { duration: 180 }), withTiming(0, { duration: 180 })), 6, false));
+  }, [w.n, t, wob]);
   const st = useAnimatedStyle(() => {
     const u = t.value;
     const v = 1 - u;
@@ -322,7 +323,10 @@ function WalkMascot({ w }: { w: Walk }) {
     const c2y = w.by - 52;
     const x = v * v * v * w.ax + 3 * v * v * u * w.ax + 3 * v * u * u * w.bx + u * u * u * w.bx;
     const y = v * v * v * w.ay + 3 * v * v * u * c1y + 3 * v * u * u * c2y + u * u * u * w.by;
-    return { transform: [{ translateX: x - 28 }, { translateY: y - 30 - hop.value * 14 }] };
+    const dx = 6 * v * u * (w.bx - w.ax);
+    const dy = 3 * v * v * (c1y - w.ay) + 6 * v * u * (c2y - c1y) + 3 * u * u * (w.by - c2y);
+    const tilt = u > 0 && u < 1 ? (Math.atan2(dx, dy) * 180) / Math.PI : 0; // gidiş yönüne doğru yatar
+    return { transform: [{ translateX: x - 28 }, { translateY: y - 30 - wob.value * 4 }, { rotate: `${-tilt * 0.8 + (wob.value - 0.5) * 8}deg` }] };
   });
   return (
     <Animated.View pointerEvents="none" style={[{ position: 'absolute', left: 0, top: 0, zIndex: 20 }, st]}>
@@ -467,6 +471,7 @@ export default function KidsTourScreen() {
     const b = stonePos(to);
     if (!a || !b) return;
     scrollRef.current?.scrollTo({ y: Math.max(0, contY.current + b.y - 280), animated: true });
+    setTimeout(() => playKid('slide'), 600);
     setWalk({ n: Date.now(), ax: a.x, ay: a.y, bx: b.x, by: b.y, who: sh.theme.id.length % 2 === 0 ? 'lexo' : 'lexa' });
   };
   useEffect(() => {

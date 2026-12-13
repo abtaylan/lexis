@@ -1,6 +1,7 @@
 // mobile/src/lib/kidSounds.ts — Dünya Turu ses efektleri (13 Aralık 2026). Programatik üretilmiş, lisans gerektirmeyen sesler (assets/sounds/kid).
 // expo-audio require() ile try/catch içinde yüklenir (questSounds.ts ile aynı güvenlik deseni): native modül yoksa sessizce kapalı kalır.
-type AudioPlayerLike = { playing: boolean; volume: number; play: () => void; pause: () => void; seekTo: (s: number) => void };
+// Her çalışta YENİ oynatıcı oluşturulur (aynı oynatıcıyı başa sarıp tekrar çalmak ikinci seferde sessiz kalabiliyordu), kısa süre sonra serbest bırakılır.
+type AudioPlayerLike = { play: () => void; remove?: () => void };
 let expoAudio: { createAudioPlayer: (source: number) => AudioPlayerLike } | null = null;
 try {
   expoAudio = require('expo-audio');
@@ -8,28 +9,41 @@ try {
   expoAudio = null;
 }
 
-export type KidSound = 'correct' | 'wrong' | 'star' | 'firework' | 'streak' | 'fanfare';
+export type KidSound = 'correct1' | 'correct2' | 'correct3' | 'correct4' | 'wrong' | 'star' | 'firework' | 'streak' | 'fanfare' | 'slide';
 const SRC: Record<KidSound, number> = {
-  correct: require('../../assets/sounds/kid/correct.mp3'),
+  correct1: require('../../assets/sounds/kid/correct1.mp3'),
+  correct2: require('../../assets/sounds/kid/correct2.mp3'),
+  correct3: require('../../assets/sounds/kid/correct3.mp3'),
+  correct4: require('../../assets/sounds/kid/correct4.mp3'),
   wrong: require('../../assets/sounds/kid/wrong.mp3'),
   star: require('../../assets/sounds/kid/star.mp3'),
   firework: require('../../assets/sounds/kid/firework.mp3'),
   streak: require('../../assets/sounds/kid/streak.mp3'),
   fanfare: require('../../assets/sounds/kid/fanfare.mp3'),
+  slide: require('../../assets/sounds/kid/slide.mp3'),
 };
-const players: Partial<Record<KidSound, AudioPlayerLike>> = {};
+const RELEASE_MS: Partial<Record<KidSound, number>> = { firework: 7000, slide: 4000 };
 
 export function playKid(key: KidSound): void {
   if (!expoAudio) return;
   try {
-    let p = players[key];
-    if (!p) {
-      p = expoAudio.createAudioPlayer(SRC[key]);
-      players[key] = p;
-    }
-    p.seekTo(0);
+    const p = expoAudio.createAudioPlayer(SRC[key]);
     p.play();
+    setTimeout(() => {
+      try {
+        p.remove?.();
+      } catch {
+        // no-op
+      }
+    }, RELEASE_MS[key] ?? 3000);
   } catch {
     // ses opsiyonel — akışı bozma
   }
+}
+
+let correctN = 0;
+/** 4 farklı başarı melodisini sırayla çalar (her doğru cevapta bir sonraki). */
+export function playCorrect(): void {
+  const keys = ['correct1', 'correct2', 'correct3', 'correct4'] as const;
+  playKid(keys[correctN++ % keys.length]);
 }
