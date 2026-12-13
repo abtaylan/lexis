@@ -6,16 +6,17 @@
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
-import { BarChart3, BookOpen, Gamepad2, Lock, Repeat2 } from 'lucide-react';
+import { Globe2, Film, Gamepad2, Lock, Music2, UserRound } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
 import { kidT } from '@/lib/kidStrings';
+import { kidTourT } from '@/lib/kidTourStrings';
 import { useKidMode } from '@/store/kidMode';
-import { Mascot } from '@/components/Mascot';
 import { KidPinDialog } from '@/components/kids/KidPinDialog';
 
 export function KidShell({ children, backBar }: { children: React.ReactNode; backBar?: React.ReactNode }) {
   const { locale } = useLocale();
   const t = kidT(locale);
+  const tt = kidTourT(locale);
   const pathname = usePathname();
   const router = useRouter();
   const { leaveKidMode } = useKidMode();
@@ -32,11 +33,11 @@ export function KidShell({ children, backBar }: { children: React.ReactNode; bac
   }, []);
 
   const items: { href: string; label: string; icon: React.ReactNode }[] = [
-    { href: '/kids', label: t.menuLearn, icon: <BookOpen size={20} /> },
-    { href: '/kids/reinforce', label: t.menuReinforce, icon: <Repeat2 size={20} /> },
-    { href: '/game', label: t.menuGames, icon: <Gamepad2 size={20} /> },
-    { href: '/lexo-lexa', label: t.menuLexo, icon: <Mascot who="lexo" pose="mutlu" size={20} /> },
-    { href: '/stats', label: t.menuProgress, icon: <BarChart3 size={20} /> },
+    { href: '/kids', label: tt.menuTour, icon: <Globe2 size={20} /> },
+    { href: '/kids/cartoon', label: tt.menuCartoon, icon: <Film size={20} /> },
+    { href: '/kids/reinforce', label: tt.menuPark, icon: <Gamepad2 size={20} /> },
+    { href: '/kids/songs', label: tt.menuSongs, icon: <Music2 size={20} /> },
+    { href: '/stats', label: tt.menuMe, icon: <UserRound size={20} /> },
   ];
   const isActive = (href: string) => (href === '/kids' ? pathname === '/kids' : pathname === href || !!pathname?.startsWith(`${href}/`));
   const onKids = pathname === '/kids' || !!pathname?.startsWith('/kids/');
