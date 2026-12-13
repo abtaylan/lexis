@@ -19,6 +19,7 @@ export interface TourLesson {
   gloss?: string; // tr
   glossEn?: string;
   q?: TourQuestion;
+  cid?: string; // kavram kimliği: 'e:<kavram>' (MEB) veya 'c:<sıra>' (CEFR); çeviri için kidTourI18n.ts
 }
 export interface TourTopic {
   key: string;
@@ -140,10 +141,11 @@ const EN_ID_TO_CONCEPT: Record<string, string> = {};
 Object.entries(EN_MAP).forEach(([c, ids]) => ids.forEach((id) => (EN_ID_TO_CONCEPT[id] = c)));
 
 function enLesson(topic: { id: string; title: string; structure: string }, seed: number): TourLesson {
-  const c = EN_CONCEPTS[EN_ID_TO_CONCEPT[topic.id]];
+  const cid = EN_ID_TO_CONCEPT[topic.id];
+  const c = EN_CONCEPTS[cid];
   if (!c) return { title: topic.title, titleEn: topic.structure, ex: topic.structure, rule: 'Yapıyı incele ve örneği yüksek sesle oku.', ruleEn: 'Study the structure and read the example aloud.' };
   const [rule, ruleEn, ex, ans, w1, w2] = c;
-  return { title: topic.title, titleEn: topic.structure, rule, ruleEn, ex, q: mkQ([ex, ans, w1, w2], seed) };
+  return { title: topic.title, titleEn: topic.structure, rule, ruleEn, ex, q: mkQ([ex, ans, w1, w2], seed), cid: `e:${cid}` };
 }
 
 // ─────────────── CEFR iskeleti (diğer 12 dil) ───────────────
@@ -225,7 +227,7 @@ function cefrTour(lang: string, rows: TourRow[]): Tour {
           const r = rows[ci];
           return {
             key: `${lang}-c${ci + 1}`,
-            lesson: { title: c.tr, titleEn: c.en, ex: r[0], gloss: c.gloss, glossEn: c.glossEn, q: mkQ(r, ci) },
+            lesson: { title: c.tr, titleEn: c.en, ex: r[0], gloss: c.gloss, glossEn: c.glossEn, q: mkQ(r, ci), cid: `c:${ci}` },
           };
         }),
       };

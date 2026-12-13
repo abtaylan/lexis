@@ -14,6 +14,7 @@ import { userLanguagesApi } from '@/api/languages';
 import { kidTourT, type KidTourStrings } from '@/lib/kidTourStrings';
 import { getTour, TOUR_LANGS, type TourLesson, type TourQuestion, type TourTheme } from '@/lib/kidTourData';
 import { useKidTourProgress } from '@/lib/kidTourProgress';
+import { lessonText } from '@/lib/kidTourI18n';
 
 const COL = ['#4C6FFF', '#E8731F', '#17996B', '#9A4CF0', '#C28A00', '#E0457B', '#0E9FB5'];
 const STEP = 104;
@@ -95,11 +96,9 @@ function SheetFrame({ title, onClose, children }: { title: string; onClose: () =
   );
 }
 
-function LessonSheet({ lesson, rtl, uiTr, t, onClose, onComplete }: { lesson: TourLesson; rtl: boolean; uiTr: boolean; t: KidTourStrings; onClose: () => void; onComplete: () => void }) {
+function LessonSheet({ lesson, rtl, locale, t, onClose, onComplete }: { lesson: TourLesson; rtl: boolean; locale: string; t: KidTourStrings; onClose: () => void; onComplete: () => void }) {
   const [step, setStep] = useState(0);
-  const title = uiTr ? lesson.title : lesson.titleEn;
-  const rule = uiTr ? lesson.rule : lesson.ruleEn;
-  const gloss = uiTr ? lesson.gloss : lesson.glossEn;
+  const { title, rule, gloss } = lessonText(lesson, locale);
   const finish = () => {
     onComplete();
     onClose();
@@ -128,13 +127,13 @@ function LessonSheet({ lesson, rtl, uiTr, t, onClose, onComplete }: { lesson: To
   );
 }
 
-function ChestSheet({ theme, uiTr, rtl, t, onClose, onComplete }: { theme: TourTheme; uiTr: boolean; rtl: boolean; t: KidTourStrings; onClose: () => void; onComplete: () => void }) {
+function ChestSheet({ theme, locale, rtl, t, onClose, onComplete }: { theme: TourTheme; locale: string; rtl: boolean; t: KidTourStrings; onClose: () => void; onComplete: () => void }) {
   const qs = useMemo(() => theme.topics.filter((tp) => tp.lesson.q).slice(0, 5), [theme]);
   const [i, setI] = useState(0);
   const [fin, setFin] = useState(false);
   const cur = qs[i];
   return (
-    <SheetFrame title={`${t.themeQuiz} · ${uiTr ? theme.tr : theme.en}`} onClose={onClose}>
+    <SheetFrame title={`${t.themeQuiz} · ${locale === 'tr' ? theme.tr : theme.en}`} onClose={onClose}>
       {fin || !cur ? (
         <View style={{ alignItems: 'center', paddingVertical: 24 }}>
           <Star size={48} color="#FFC83D" fill="#FFC83D" />
@@ -155,7 +154,7 @@ function ChestSheet({ theme, uiTr, rtl, t, onClose, onComplete }: { theme: TourT
           <QuestionView
             key={cur.key}
             q={cur.lesson.q as TourQuestion}
-            gloss={uiTr ? cur.lesson.gloss : cur.lesson.glossEn}
+            gloss={lessonText(cur.lesson, locale).gloss}
             rtl={rtl}
             t={t}
             last={i === qs.length - 1}
@@ -218,7 +217,7 @@ export default function KidsTourScreen() {
         if (state !== 'locked') onPress = () => setSheet({ kind: 'chest', key: chestKey, theme: th });
       } else {
         const tp = th.topics[i];
-        label = uiTr ? tp.lesson.title : tp.lesson.titleEn;
+        label = lessonText(tp.lesson, locale).title;
         state = prog.done.has(tp.key) ? 'done' : tp.key === activeKey ? 'active' : 'locked';
         if (state !== 'locked') onPress = () => setSheet({ kind: 'lesson', key: tp.key, lesson: tp.lesson });
       }
@@ -349,10 +348,10 @@ export default function KidsTourScreen() {
       </ScrollView>
 
       {sheet?.kind === 'lesson' && (
-        <LessonSheet key={sheet.key} lesson={sheet.lesson} rtl={rtl} uiTr={uiTr} t={t} onClose={() => setSheet(null)} onComplete={() => prog.completeTopic(sheet.key)} />
+        <LessonSheet key={sheet.key} lesson={sheet.lesson} rtl={rtl} locale={locale} t={t} onClose={() => setSheet(null)} onComplete={() => prog.completeTopic(sheet.key)} />
       )}
       {sheet?.kind === 'chest' && (
-        <ChestSheet key={sheet.key} theme={sheet.theme} rtl={rtl} uiTr={uiTr} t={t} onClose={() => setSheet(null)} onComplete={() => prog.completeChest(sheet.key)} />
+        <ChestSheet key={sheet.key} theme={sheet.theme} rtl={rtl} locale={locale} t={t} onClose={() => setSheet(null)} onComplete={() => prog.completeChest(sheet.key)} />
       )}
     </SafeAreaView>
   );
