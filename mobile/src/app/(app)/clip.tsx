@@ -26,6 +26,7 @@ import {
   type ClipDifficulty, type ClipModel, type ELine, type EWord, type Q, type SongLevel,
 } from '@/lib/clipEngine';
 import { clipT, fmt, type ClipStrings } from '@/i18n/clipStrings';
+import { kidPremT } from '@/lib/kidPremiumStrings';
 
 type Stage = 'songs' | 'setup' | 'loading' | 'play' | 'result' | 'exited';
 type FinishArg = { good: number; total: number };
@@ -539,7 +540,8 @@ function DictPlay({ ctx }: { ctx: Ctx }) {
 }
 
 // ───────────────────────── can bitti: devam teklifi ─────────────────────────
-function LifeOut({ songId, stats, s, onGranted, onExit }: { songId: string; stats: string; s: ClipStrings; onGranted: () => void; onExit: () => void }) {
+function LifeOut({ songId, stats, s, onGranted, onExit, kid }: { songId: string; stats: string; s: ClipStrings; onGranted: () => void; onExit: () => void; kid?: boolean }) {
+  const kp = kidPremT(useLocale().locale);
   const [offer, setOffer] = useState<ClipContinueOffer | null>(null);
   const [err, setErr] = useState('');
   const [busy, setBusy] = useState(false);
@@ -567,7 +569,10 @@ function LifeOut({ songId, stats, s, onGranted, onExit }: { songId: string; stat
       {stats ? <Text style={{ color: 'rgba(255,255,255,0.8)', fontSize: 13 }}>{stats}</Text> : null}
       {!offer && !err ? <ActivityIndicator color="#fff" /> : null}
       {adLeft !== null ? (<><Text style={{ color: '#fff', fontSize: 13 }}>{s.adWait}</Text><Text style={{ color: '#fff', fontSize: 32, fontWeight: '800' }}>{adLeft}</Text></>) : null}
-      {offer && adLeft === null ? (offer.method === 'ad' ? (
+      {offer && adLeft === null ? (offer.method === 'ad' && kid ? (
+        // Çocuk modunda reklam yok: yer tutucu bekleme ile bedava can VERİLMEZ; hak ana hesabın premium durumuna bağlı.
+        <Text style={{ color: '#fff', fontSize: 14, textAlign: 'center' }}>{kp.lifeOut}</Text>
+      ) : offer.method === 'ad' ? (
         <>
           <Text style={{ color: '#fff', fontSize: 14, textAlign: 'center' }}>{s.lifeOutAd}</Text>
           <Btn label={`▶ ${s.lifeOutAdBtn}`} disabled={busy} onPress={() => void watchAd()} />
@@ -765,7 +770,7 @@ export default function ClipScreen() {
         {stage === 'play' && ctx ? (
           <View style={{ gap: spacing.md }} key={runKey}>
             {lifeOut ? (
-              <LifeOut songId={ctx.song.id} stats={lifeOut.stats} s={s}
+              <LifeOut songId={ctx.song.id} stats={lifeOut.stats} s={s} kid={kidMode}
                 onGranted={() => { const r = lifeOut.resume; setLifeOut(null); void refreshLives().then(r); }}
                 onExit={() => { setLifeOut(null); ctx.exit(lastArg); }} />
             ) : null}

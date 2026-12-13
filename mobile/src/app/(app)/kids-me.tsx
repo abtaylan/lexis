@@ -2,6 +2,7 @@
 // Gardırop ve Liderlik kısayolları. Yetişkin istatistik sayfasının (stats) yerine çocuk sekmesi buraya bağlıdır.
 import React from 'react';
 import { Pressable, ScrollView, Text, View } from 'react-native';
+import { useState } from 'react';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { router } from 'expo-router';
 import { useQuery } from '@tanstack/react-query';
@@ -15,6 +16,9 @@ import { useWardrobe } from '@/lib/kidWardrobe';
 import { kidMeT } from '@/lib/kidMeStrings';
 import { setKidTint, useResetKidTint } from '@/store/kidTint';
 import { DressedMascot } from '@/components/DressedMascot';
+import { kidPremT } from '@/lib/kidPremiumStrings';
+import { useKidMode } from '@/store/kidMode';
+import { KidPinModal } from '@/components/kids/KidPinModal';
 
 function Tile({ emoji, value, label, color, i }: { emoji: string; value: string; label: string; color: string; i: number }) {
   return (
@@ -39,6 +43,13 @@ export default function KidsMeScreen() {
   const starTotal = Object.values(prog.stars).reduce((a, b) => a + b, 0);
   const streak = (stats.data as { current_streak?: number } | undefined)?.current_streak ?? 0;
   const rank = board.data?.me?.rank;
+  const kp = kidPremT(locale);
+  const { leaveKidMode } = useKidMode();
+  const [pinOpen, setPinOpen] = useState(false);
+  // Premium ANA HESABA bağlı: sunucu is_premium/premium_tier/premium_until'e göre kota ve kilitleri uygular.
+  const expired = !!user?.premium_until && new Date(user.premium_until).getTime() < Date.now();
+  const tier = user?.is_premium && !expired ? (user.premium_tier ?? 'gold') : null;
+  const tierName = tier ? kp[tier] : kp.free;
   const go = (route: string, color: string) => { setKidTint(color); router.push(route as never); };
 
   return (
@@ -62,6 +73,14 @@ export default function KidsMeScreen() {
           <Tile i={5} emoji="🏆" value={rank ? `#${rank}` : '-'} label={t.rank} color="#0E9FB5" />
         </View>
 
+        <Pressable accessibilityRole="button" disabled={tier === 'gold'} onPress={() => setPinOpen(true)} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, borderRadius: 20, padding: 14, backgroundColor: tier ? '#17996B' : '#3B4FA8', borderBottomWidth: 5, borderBottomColor: 'rgba(0,0,0,0.28)' }}>
+          <Text style={{ fontSize: 30 }}>👑</Text>
+          <View style={{ flex: 1 }}>
+            <Text style={{ color: '#fff', fontSize: 17, fontWeight: '800' }}>{kp.member}: {tierName}</Text>
+            <Text style={{ color: 'rgba(255,255,255,0.9)', fontSize: 12 }}>{tier ? kp.noAds : kp.parentHint}</Text>
+          </View>
+          {tier !== 'gold' ? <Text style={{ fontSize: 20 }}>🔒</Text> : null}
+        </Pressable>
         <Pressable accessibilityRole="button" onPress={() => go('/(app)/kids-wardrobe', '#E0457B')} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, borderRadius: 20, padding: 14, backgroundColor: '#E0457B', borderBottomWidth: 5, borderBottomColor: 'rgba(0,0,0,0.28)' }}>
           <Text style={{ fontSize: 30 }}>👗</Text>
           <View style={{ flex: 1 }}>
@@ -74,6 +93,7 @@ export default function KidsMeScreen() {
           <Text style={{ flex: 1, color: '#fff', fontSize: 17, fontWeight: '800' }}>{t.board}</Text>
         </Pressable>
       </ScrollView>
+      {pinOpen && <KidPinModal mode="verify" onCancel={() => setPinOpen(false)} onDone={async () => { setPinOpen(false); await leaveKidMode(); router.replace('/(app)/premium' as never); }} />}
     </SafeAreaView>
   );
 }

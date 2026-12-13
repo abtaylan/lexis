@@ -11,6 +11,7 @@ import { openStoreReview } from '@/components/ReviewPromptModal';
 import { router } from 'expo-router';
 import { PremiumLimitModal } from '@/components/PremiumLimitModal';
 import { KidTabBar } from '@/components/kids/KidTabBar';
+import { KidPremiumModal } from '@/components/kids/KidPremiumModal';
 import { isKidAllowedScreen, useKidMode } from '@/store/kidMode';
 
 // Alt sekme çubuğu — telefon ekranlarında 5 sekmenin metin etiketiyle sığmaması
@@ -120,7 +121,7 @@ export default function AppTabsLayout() {
 
   return (
     <>
-    {!kidMode && <PremiumLimitModal />}
+    {kidMode ? <KidPremiumModal /> : <PremiumLimitModal />}
     <Tabs
       tabBar={kidMode ? () => <KidTabBar /> : undefined}
       screenOptions={{
