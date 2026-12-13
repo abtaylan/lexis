@@ -32,6 +32,10 @@ function findTarget(name: string): DOMRect | null {
   return el ? el.getBoundingClientRect() : null;
 }
 
+const REPLAY = 'lexis:kid-tour-replay';
+/** Ben sayfasındaki "turu yeniden izle" düğmesi bunu çağırır. */
+export const replayKidTour = () => window.dispatchEvent(new Event(REPLAY));
+
 export function KidTour() {
   const { locale } = useLocale();
   const s = kidOnboardT(locale);
@@ -49,6 +53,12 @@ export function KidTour() {
     if (seen) return;
     const timer = setTimeout(() => setVisible(true), 1200);
     return () => clearTimeout(timer);
+  }, []);
+
+  useEffect(() => {
+    const h = () => { setIdx(0); setBox(null); setVisible(true); };
+    window.addEventListener(REPLAY, h);
+    return () => window.removeEventListener(REPLAY, h);
   }, []);
 
   const close = useCallback(() => {

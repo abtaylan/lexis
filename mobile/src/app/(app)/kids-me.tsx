@@ -19,6 +19,8 @@ import { DressedMascot } from '@/components/DressedMascot';
 import { kidPremT } from '@/lib/kidPremiumStrings';
 import { useKidMode } from '@/store/kidMode';
 import { KidPinModal } from '@/components/kids/KidPinModal';
+import { replayKidTour } from '@/components/kids/KidTour';
+import { kidOnboardT } from '@/lib/kidOnboardStrings';
 
 function Tile({ emoji, value, label, color, i }: { emoji: string; value: string; label: string; color: string; i: number }) {
   return (
@@ -87,6 +89,10 @@ export default function KidsMeScreen() {
             <Text style={{ color: '#fff', fontSize: 17, fontWeight: '800' }}>{t.dress}</Text>
             <Text style={{ color: 'rgba(255,255,255,0.9)', fontSize: 12 }}>{t.hint}</Text>
           </View>
+        </Pressable>
+        <Pressable accessibilityRole="button" onPress={replayKidTour} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, borderRadius: 20, padding: 14, backgroundColor: '#3B4A8F', borderBottomWidth: 5, borderBottomColor: 'rgba(0,0,0,0.28)' }}>
+          <Text style={{ fontSize: 30 }}>🎬</Text>
+          <Text style={{ flex: 1, color: '#fff', fontSize: 17, fontWeight: '800' }}>{kidOnboardT(locale).wt}</Text>
         </Pressable>
         <Pressable accessibilityRole="button" onPress={() => go('/(app)/kids-board', '#E8731F')} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, borderRadius: 20, padding: 14, backgroundColor: '#E8731F', borderBottomWidth: 5, borderBottomColor: 'rgba(0,0,0,0.28)' }}>
           <Text style={{ fontSize: 30 }}>🏆</Text>

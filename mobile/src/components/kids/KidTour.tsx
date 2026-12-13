@@ -3,7 +3,7 @@
 // "Anladım" ile sıradaki menüye animasyonlu geçilir. Hedefler KidTabBar'da lib/tourRegistry.ts'e `kidtab-<ad>` ile kaydedilir.
 // Görüldü bilgisi: bulkStorage 'lexis_kid_tour_seen_v1'. Metinler 13 dilde: lib/kidOnboardStrings.ts.
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { AccessibilityInfo, Animated, Easing, Modal, Pressable, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
+import { AccessibilityInfo, DeviceEventEmitter, Animated, Easing, Modal, Pressable, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { X } from 'lucide-react-native';
 import { AnimatedMascot } from '@/components/lexo/AnimatedMascot';
@@ -30,6 +30,10 @@ const STEPS: Step[] = [
   { who: 'lexa', pose: 'mutlu' },
 ];
 
+const REPLAY = 'lexis:kid-tour-replay';
+/** Ben sayfasındaki "turu yeniden izle" düğmesi bunu çağırır. */
+export const replayKidTour = () => DeviceEventEmitter.emit(REPLAY);
+
 export function KidTour({ ready }: { ready: boolean }) {
   const { locale } = useLocale();
   const s = kidOnboardT(locale);
@@ -48,6 +52,10 @@ export function KidTour({ ready }: { ready: boolean }) {
   const fade = useRef(new Animated.Value(0)).current;
   const cur = STEPS[idx];
 
+  useEffect(() => {
+    const sub = DeviceEventEmitter.addListener(REPLAY, () => { setIdx(0); setBox(null); setVisible(true); });
+    return () => sub.remove();
+  }, []);
   useEffect(() => { AccessibilityInfo.isReduceMotionEnabled().then((v) => { reduced.current = v; }); }, []);
   useEffect(() => {
     if (!ready) return;

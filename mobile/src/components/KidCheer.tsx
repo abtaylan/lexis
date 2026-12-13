@@ -4,6 +4,7 @@
 // - RoadMascot: yol kenarında şaklabanlık yapan maskot.
 // - StarRow: 1–3 yıldızlık satır.
 import React, { useEffect, useState } from 'react';
+import { KidMascot } from '@/components/KidMascot';
 import { Text, View, type StyleProp, type ViewStyle } from 'react-native';
 import Animated, {
   cancelAnimation,
@@ -147,7 +148,7 @@ export function RoadMascot({ who, pose = 'merhaba', size = 56, variant = 0, styl
   });
   return (
     <Animated.View pointerEvents="none" style={[{ position: 'absolute' }, style, st]}>
-      <LexoLexaMascot who={who} pose={pose} size={size} />
+      <KidMascot who={who} size={size} />
     </Animated.View>
   );
 }

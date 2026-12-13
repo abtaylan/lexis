@@ -28,6 +28,7 @@ import { playCorrect, playKid } from '@/lib/kidSounds';
 import { prepareTtsSession, releaseTtsSession, speakWord } from '@/lib/tts';
 import { LexoLexaMascot, type MascotPose, type MascotWho } from '@/components/LexoLexaMascot';
 import { RoadMascot, StarRow } from '@/components/KidCheer';
+import { KidMascot } from '@/components/KidMascot';
 import { PrimaryBtn, QuizRunner, SpeakBtn } from '@/components/KidQuiz';
 
 // Komşu renkler birbirinden ayrık; bölüm arası geçişte gradient kullanılır.
@@ -70,7 +71,7 @@ function WalkMascot({ w }: { w: Walk }) {
   });
   return (
     <Animated.View pointerEvents="none" style={[{ position: 'absolute', left: 0, top: 0, zIndex: 20 }, st]}>
-      <LexoLexaMascot who={w.who} pose="mutlu" size={56} />
+      <KidMascot who={w.who} size={56} />
     </Animated.View>
   );
 }
@@ -108,7 +109,7 @@ function LessonBody({
       {step === 0 ? (
         <View>
           <View style={{ alignItems: 'center', marginBottom: 6 }}>
-            <LexoLexaMascot who={who} pose="merhaba" size={84} />
+            <KidMascot who={who} size={84} />
           </View>
           {rule ? (
             <View style={{ borderRadius: 16, backgroundColor: '#F3F6FF', padding: 16 }}>

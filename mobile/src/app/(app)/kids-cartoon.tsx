@@ -16,7 +16,7 @@ import { statsApi } from '@/api/stats';
 import { kidT, type KidStrings } from '@/lib/kidStrings';
 import { kidTourT } from '@/lib/kidTourStrings';
 import { LinearGradient } from 'expo-linear-gradient';
-import { LexoLexaMascot } from '@/components/LexoLexaMascot';
+import { KidMascot } from '@/components/KidMascot';
 import { playKid } from '@/lib/kidSounds';
 import { setKidTint, useResetKidTint } from '@/store/kidTint';
 import { RoadMascot, StarRow } from '@/components/KidCheer';
@@ -164,7 +164,7 @@ function WalkMascotC({ nodes, walk, k, d, onDone }: { nodes: PathNode[]; walk: W
   const top = t.interpolate({ inputRange: input, outputRange: pts.map((p) => p.y * k - d / 2 - 44) });
   return (
     <Animated.View pointerEvents="none" style={{ position: 'absolute', left, top, zIndex: 6 }}>
-      <LexoLexaMascot who="lexa" pose="mutlu" size={52} />
+      <KidMascot who="lexa" size={52} />
     </Animated.View>
   );
 }
@@ -350,8 +350,8 @@ export default function KidsCartoonScreen() {
         })}
 
         <View style={{ marginTop: 24, flexDirection: 'row', justifyContent: 'center', gap: 4 }}>
-          <LexoLexaMascot who="lexo" pose="merhaba" size={64} />
-          <LexoLexaMascot who="lexa" pose="merhaba" size={64} />
+          <KidMascot who="lexo" size={64} />
+          <KidMascot who="lexa" size={64} />
         </View>
       </ScrollView>
     </SafeAreaView>

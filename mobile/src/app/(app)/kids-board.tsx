@@ -8,7 +8,7 @@ import { Star } from 'lucide-react-native';
 import { useLocale } from '@/i18n';
 import { kidTourApi } from '@/api/kidTour';
 import { boardT } from '@/lib/kidBoardStrings';
-import { LexoLexaMascot } from '@/components/LexoLexaMascot';
+import { KidMascot } from '@/components/KidMascot';
 import { BackBar } from '@/components/lexo/BackBar';
 import { useThemeColors } from '@/hooks/useThemeColors';
 
@@ -24,7 +24,7 @@ export default function KidsBoardScreen() {
     <SafeAreaView style={{ flex: 1, backgroundColor: themeC.background }} edges={['top']}>
       <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 32, gap: 8 }}>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
-          <LexoLexaMascot who="lexa" pose="mutlu" size={56} />
+          <KidMascot who="lexa" size={56} />
           <View style={{ flex: 1 }}>
             <Text accessibilityRole="header" style={{ color: '#fff', fontSize: 24, fontWeight: '800' }}>{t.title}</Text>
             <Text style={{ color: '#AEBBEA', fontSize: 13 }}>{t.sub}</Text>
