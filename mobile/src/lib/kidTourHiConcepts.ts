@@ -1,0 +1,58 @@
+// Çocuk modu "Dünya Turu": B2–C2 kavramları ve temaları (CONCEPTS[36..71], CEFR_THEMES[12..23]).
+// [başlık tr, başlık en, örnek cümlenin anlamı en, örnek cümlenin anlamı tr]
+export type HiConcept = [string, string, string, string];
+
+export const CONCEPTS_HI: HiConcept[] = [
+  ['Dolaylı anlatım', 'Reported speech', 'She said that she was tired.', 'Yorgun olduğunu söyledi.'],
+  ['Edilgen çatı', 'Passive voice', 'The window was broken by the ball.', 'Cam top tarafından kırıldı.'],
+  ['İlgi cümlesi', 'Relative clauses', 'This is the book I told you about.', 'Bu sana anlattığım kitap.'],
+  ['Fikir bildirme', 'Giving opinions', 'I think reading is fun.', 'Bence okumak eğlenceli.'],
+  ['Karşıtlık', 'Contrast', 'Although it was raining, we went out.', 'Yağmur yağsa da dışarı çıktık.'],
+  ['Neden söyleme', 'Reasons', 'He was late because of the traffic.', 'Trafik yüzünden geç kaldı.'],
+  ['Ya olursa?', 'What if…?', 'If I had more time, I would learn the drums.', 'Daha çok vaktim olsaydı davul öğrenirdim.'],
+  ['-mezse', 'Unless', 'If you do not hurry, you will miss the bus.', 'Acele etmezsen otobüsü kaçırırsın.'],
+  ['Amaç', 'Purpose', 'I study hard to pass the exam.', 'Sınavı geçmek için çok çalışıyorum.'],
+  ['Daha önce olanlar', 'Before something', 'When I arrived, the film had already started.', 'Vardığımda film çoktan başlamıştı.'],
+  ['Ne kadardır?', 'For how long', 'I have been learning English for two years.', 'İki yıldır İngilizce öğreniyorum.'],
+  ['Olayların sırası', 'Order of events', 'First we ate, then we played, finally we slept.', 'Önce yedik, sonra oynadık, sonunda uyuduk.'],
+  ['Çıkarım yapma', 'Deduction', 'He must be at home; the light is on.', 'Evde olmalı; ışık yanıyor.'],
+  ['Pişmanlık', 'Regrets', 'I should have studied more.', 'Daha çok çalışmalıydım.'],
+  ['İhtimal', 'Possibility', 'It might rain tomorrow.', 'Yarın yağmur yağabilir.'],
+  ['-e rağmen', 'Despite', 'Despite the cold, we played outside.', 'Soğuğa rağmen dışarıda oynadık.'],
+  ['Sadece … değil, aynı zamanda', 'Not only… but also', 'She is not only smart but also kind.', 'O sadece zeki değil, aynı zamanda nazik.'],
+  ['Bu yüzden', 'Therefore', 'It was late, so we went home.', 'Geç olmuştu, bu yüzden eve gittik.'],
+  ['Bile', 'Even', 'Even the teacher was surprised.', 'Öğretmen bile şaşırdı.'],
+  ['Çoğu', 'Most of', 'Most children like music.', 'Çocukların çoğu müziği sever.'],
+  ['Ne kadar … o kadar', 'The more… the more', 'The more you read, the better you write.', 'Ne kadar çok okursan o kadar iyi yazarsın.'],
+  ['Fiil özne olunca', 'Verbs as subjects', 'Reading every day improves your vocabulary.', 'Her gün okumak kelime hazneni geliştirir.'],
+  ['Ancak', 'However', 'The test was hard. However, I passed.', 'Sınav zordu. Ancak geçtim.'],
+  ['Öneri sunma', 'Making suggestions', 'I suggest that we plant a tree.', 'Bir ağaç dikmemizi öneriyorum.'],
+  ['Öyle görünüyor', 'It seems', 'It seems that the shop is closed.', 'Dükkân kapalı görünüyor.'],
+  ['Beklenti', 'Expectations', 'You are supposed to wait here.', 'Burada beklemen gerekiyor.'],
+  ['Oldukça', 'Quite and rather', 'The film was rather long.', 'Film oldukça uzundu.'],
+  ['Resmî rica', 'Formal requests', 'I would be grateful if you could help me.', 'Bana yardım edebilirseniz minnettar olurum.'],
+  ['… ile ilgili', 'Regarding', 'I am writing regarding your invitation.', 'Davetinizle ilgili yazıyorum.'],
+  ['Nazik ret', 'Polite refusal', 'Unfortunately, I cannot attend.', 'Maalesef katılamıyorum.'],
+  ['Uzun süredir', 'Long before', 'She had been waiting for hours.', 'Saatlerdir bekliyordu.'],
+  ['Sanki', 'As if', 'He talks as if he knew everything.', 'Her şeyi biliyormuş gibi konuşuyor.'],
+  ['Daha … ki', 'Hardly… when', 'I had hardly sat down when the bell rang.', 'Daha oturmuştum ki zil çaldı.'],
+  ['O zamana kadar', 'By then', 'By 2030, we will have planted a thousand trees.', '2030’a kadar bin ağaç dikmiş olacağız.'],
+  ['Önemlidir ki', 'It is important that', 'It is important that everyone has a voice.', 'Herkesin söz hakkı olması önemlidir.'],
+  ['Her kim', 'Whoever', 'Whoever works hard will succeed.', 'Çok çalışan başarır.'],
+];
+
+// [en, tr] — B2 (4 tema), C1 (4 tema), C2 (4 tema)
+export const CEFR_THEMES_HI: [string, string][] = [
+  ['In the News', 'Haberlerde'],
+  ['My Opinion', 'Düşüncelerim'],
+  ['What If?', 'Ya Olursa?'],
+  ['Before and After', 'Önce ve Sonra'],
+  ['Precision', 'Kesinlik'],
+  ['Making Connections', 'Bağlantı Kurma'],
+  ['Emphasis', 'Vurgu'],
+  ['Ideas and Society', 'Fikirler ve Toplum'],
+  ['Shades of Meaning', 'Anlam İnceliği'],
+  ['Formal Language', 'Resmî Dil'],
+  ['Story Craft', 'Hikâye Sanatı'],
+  ['Big Ideas', 'Büyük Fikirler'],
+];

@@ -4,6 +4,8 @@
 // Soru biçimi: örnek cümlede bir kelime boşaltılır, 3 seçenekten doğrusu seçilir. Cümlenin anlamı (gloss) altta gösterilir.
 import { KIDS_GRAMMAR, KIDS_GRAMMAR_GRADES } from '@/lib/kidsGrammar';
 import { TOUR_LANG_ROWS, type TourRow } from '@/lib/kidTourLangs';
+import { TOUR_LANG_ROWS_HI } from '@/lib/kidTourLangsHi';
+import { CONCEPTS_HI, CEFR_THEMES_HI } from '@/lib/kidTourHiConcepts';
 
 export interface TourQuestion {
   stem: string;
@@ -208,10 +210,14 @@ const CEFR_THEMES: [string, string][] = [
   ['Wishes', 'Dilekler'],
   ['Connecting Ideas', 'Fikirleri Bağlama'],
 ];
-const CEFR_LEVELS = ['A1', 'A2', 'B1'];
+CONCEPTS.push(...CONCEPTS_HI.map(([tr, en, glossEn, gloss]) => C(tr, en, glossEn, gloss)));
+CEFR_THEMES.push(...CEFR_THEMES_HI);
+const CEFR_LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
-function cefrTour(lang: string, rows: TourRow[]): Tour {
-  const levels: TourLevel[] = CEFR_LEVELS.map((id, li) => ({
+function cefrTour(lang: string, baseRows: TourRow[]): Tour {
+  // 36 satır = A1–B1; Hi dosyasındaki 36 satır daha = B2–C2 (12 satır = 1 seviye).
+  const rows = [...baseRows, ...(TOUR_LANG_ROWS_HI[lang] ?? [])];
+  const levels: TourLevel[] = CEFR_LEVELS.slice(0, rows.length / 12).map((id, li) => ({
     id,
     label: id,
     themes: [0, 1, 2, 3].map((k) => {
@@ -255,7 +261,7 @@ export function getTour(lang: string): Tour | null {
   if (cache[lang]) return cache[lang];
   let tour: Tour | null = null;
   if (lang === 'en') tour = enTour();
-  else if (TOUR_LANG_ROWS[lang] && TOUR_LANG_ROWS[lang].length === CONCEPTS.length) tour = cefrTour(lang, TOUR_LANG_ROWS[lang]);
+  else if (TOUR_LANG_ROWS[lang] && TOUR_LANG_ROWS[lang].length === 36) tour = cefrTour(lang, TOUR_LANG_ROWS[lang]);
   if (tour) cache[lang] = tour;
   return tour;
 }
