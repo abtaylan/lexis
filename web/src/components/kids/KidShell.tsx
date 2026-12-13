@@ -12,6 +12,10 @@ import { kidT } from '@/lib/kidStrings';
 import { kidTourT } from '@/lib/kidTourStrings';
 import { useKidMode } from '@/store/kidMode';
 import { KidPinDialog } from '@/components/kids/KidPinDialog';
+import { KidTour } from '@/components/kids/KidTour';
+import { KidPremiumModal } from '@/components/kids/KidPremiumModal';
+
+const tabName = (href: string) => (href === '/kids' ? 'kids' : href.slice(1).replace('/', '-'));
 
 export function KidShell({ children, backBar }: { children: React.ReactNode; backBar?: React.ReactNode }) {
   const { locale } = useLocale();
@@ -58,6 +62,7 @@ export function KidShell({ children, backBar }: { children: React.ReactNode; bac
             <Link
               key={it.href}
               href={it.href}
+              data-kidtab={tabName(it.href)}
               aria-current={isActive(it.href) ? 'page' : undefined}
               className={`flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#4C6FFF] ${isActive(it.href) ? 'bg-[#E8EDFF] font-extrabold text-[#14286E]' : 'font-semibold text-[#6B76A8] hover:bg-slate-50'}`}
             >
@@ -68,6 +73,7 @@ export function KidShell({ children, backBar }: { children: React.ReactNode; bac
         </nav>
         <button
           type="button"
+          data-kidtab="parent"
           onClick={() => setPinOpen(true)}
           className="flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-bold text-[#6B76A8] hover:bg-slate-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#4C6FFF]"
         >
@@ -81,6 +87,7 @@ export function KidShell({ children, backBar }: { children: React.ReactNode; bac
           <Link
             key={it.href}
             href={it.href}
+            data-kidtab={tabName(it.href)}
             aria-current={isActive(it.href) ? 'page' : undefined}
             className={`flex min-w-0 flex-1 flex-col items-center gap-0.5 rounded-xl px-1 py-2 text-[10px] ${isActive(it.href) ? 'bg-[#E8EDFF] font-extrabold text-[#14286E]' : 'font-semibold text-[#6B76A8]'}`}
           >
@@ -88,7 +95,7 @@ export function KidShell({ children, backBar }: { children: React.ReactNode; bac
             <span className="max-w-full truncate">{it.label}</span>
           </Link>
         ))}
-        <button type="button" onClick={() => setPinOpen(true)} className="flex min-w-0 flex-1 flex-col items-center gap-0.5 rounded-xl px-1 py-2 text-[10px] font-semibold text-[#6B76A8]">
+        <button type="button" data-kidtab="parent" onClick={() => setPinOpen(true)} className="flex min-w-0 flex-1 flex-col items-center gap-0.5 rounded-xl px-1 py-2 text-[10px] font-semibold text-[#6B76A8]">
           <Lock size={20} />
           <span className="max-w-full truncate">{t.menuParent}</span>
         </button>
@@ -107,6 +114,8 @@ export function KidShell({ children, backBar }: { children: React.ReactNode; bac
         )}
       </main>
 
+      <KidPremiumModal />
+      <KidTour />
       {pinOpen && (
         <KidPinDialog
           mode="verify"
