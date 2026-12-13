@@ -159,6 +159,8 @@ export default function AppTabsLayout() {
       />
       <Tabs.Screen name="kids" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="kids-reinforce" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="kids-cartoon" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="kids-songs" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="notifications" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="quiz" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="flashcards" options={{ href: null, headerShown: false }} />

@@ -1,262 +1,359 @@
-// src/app/(app)/kids.tsx — Çocuk modu ana ekranı: "Öğrenme planı" (12 Aralık 2026).
-// Web karşılığı: web/src/app/(app)/kids/page.tsx. Veri: Lexo & Lexa yol haritası (cartoonApi.roadmap) + bölüm listesi.
-// Aktif hikâyenin ilerleme sezonundaki bölümler kıvrımlı yolda taş olarak dizilir: tamamlanan (mavi ✓) /
-// tam puan (sarı ★) / aktif (turuncu ▶ + "Devam et") / kilitli. Taşa basınca bölüm doğrudan açılır
-// (lexo-lexa ?ep=<id>). Bu ekranda BackBar YOK: çocuk modunun ana sayfası (alt çubuğu KidTabBar).
-import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { AccessibilityInfo, ActivityIndicator, Animated, Easing, Pressable, ScrollView, Text, View, useWindowDimensions } from 'react-native';
+// src/app/(app)/kids.tsx — Çocuk modu ana ekranı: "Dünya Turu" (13 Aralık 2026). Web karşılığı: web/src/app/(app)/kids/page.tsx.
+// İngilizce: MEB 2–8. sınıf temaları; diğer 12 dil: CEFR A1–B1 (lib/kidTourData.ts). Her tema bir ada, her gramer konusu
+// adada bir taş; tema sonunda sandık (tema sınavı). İlerleme cihazda tutulur. Çizgi film yolu kids-cartoon ekranında.
+// Bu ekranda BackBar YOK: çocuk modunun ana sekmesi (alt çubuğu KidTabBar).
+import React, { useMemo, useState } from 'react';
+import { ActivityIndicator, Modal, Pressable, ScrollView, Text, View, useWindowDimensions } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { router } from 'expo-router';
 import Svg, { Path } from 'react-native-svg';
 import { useQuery } from '@tanstack/react-query';
-import { Check, Flame, Lock, MapPin, Play, Star } from 'lucide-react-native';
+import { Check, Flame, Lock, Play, Star, X } from 'lucide-react-native';
 import { useLocale } from '@/i18n';
-import { cartoonApi, type RoadmapSeason, type RoadmapStory } from '@/api/cartoon';
 import { statsApi } from '@/api/stats';
-import { kidT, type KidStrings } from '@/lib/kidStrings';
-import { LexoLexaMascot } from '@/components/LexoLexaMascot';
+import { userLanguagesApi } from '@/api/languages';
+import { kidTourT, type KidTourStrings } from '@/lib/kidTourStrings';
+import { getTour, TOUR_LANGS, type TourLesson, type TourQuestion, type TourTheme } from '@/lib/kidTourData';
+import { useKidTourProgress } from '@/lib/kidTourProgress';
 
-const W = 360; // yol çizim alanı genişliği (viewBox)
-const STEP = 96; // taşlar arası dikey aralık
-const TOP = 56;
-const R = 28; // taş yarıçapı
+const COL = ['#4C6FFF', '#E8731F', '#17996B', '#9A4CF0', '#C28A00', '#E0457B', '#0E9FB5'];
+const STEP = 104;
+const R = 28;
 
-type NodeState = 'done' | 'perfect' | 'active' | 'locked';
-interface PathNode { ep: number; state: NodeState; x: number; y: number }
+type Sheet = { kind: 'lesson'; key: string; lesson: TourLesson } | { kind: 'chest'; key: string; theme: TourTheme } | null;
 
-function buildNodes(season: RoadmapSeason): PathNode[] {
-  const nodes: PathNode[] = [];
-  let activeAssigned = false;
-  for (let ep = 1; ep <= season.total; ep++) {
-    const sticker = season.stickers.find((s) => s.episode === ep)?.state ?? 'none';
-    let state: NodeState = 'locked';
-    if (sticker === 'perfect') state = 'perfect';
-    else if (sticker === 'done') state = 'done';
-    else if (!activeAssigned && ep <= season.published) {
-      state = 'active';
-      activeAssigned = true;
-    }
-    const i = ep - 1;
-    nodes.push({ ep, state, x: Math.round(W / 2 + 74 * Math.sin(i * 1.1)), y: TOP + i * STEP });
-  }
-  return nodes;
-}
-
-function pickSeason(story: RoadmapStory): RoadmapSeason | undefined {
+function PrimaryBtn({ label, onPress }: { label: string; onPress: () => void }) {
   return (
-    story.seasons.find((s) => s.published > 0 && s.done < s.total) ??
-    [...story.seasons].reverse().find((s) => s.published > 0) ??
-    story.seasons[0]
+    <Pressable accessibilityRole="button" onPress={onPress} style={{ marginTop: 16, borderRadius: 16, backgroundColor: '#FF8A3D', borderBottomWidth: 4, borderBottomColor: '#C85F1F', paddingVertical: 13, alignItems: 'center' }}>
+      <Text style={{ fontSize: 16, fontWeight: '800', color: '#fff' }}>{label}</Text>
+    </Pressable>
   );
 }
 
-const STYLE: Record<NodeState, { bg: string; shadow: string }> = {
-  done: { bg: '#4C6FFF', shadow: '#2E4FD0' },
-  perfect: { bg: '#FFC83D', shadow: '#C99A10' },
-  active: { bg: '#FF8A3D', shadow: '#C85F1F' },
-  locked: { bg: '#2B3F8F', shadow: '#0D1B4F' },
-};
-
-function StoryCard({ story, season, title, t, locked, onPress }: { story: RoadmapStory; season?: RoadmapSeason; title: string; t: KidStrings; locked?: boolean; onPress?: () => void }) {
-  const pct = story.total > 0 ? Math.round((story.done / story.total) * 100) : 0;
-  const body = (
-    <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12, borderRadius: 16, padding: 12, backgroundColor: locked ? '#1A2F7E' : '#1F3A8F', borderBottomWidth: 4, borderBottomColor: '#0D1B4F' }}>
-      <View style={{ width: 40, height: 40, borderRadius: 12, alignItems: 'center', justifyContent: 'center', backgroundColor: locked ? '#2B3F8F' : '#4C6FFF' }}>
-        {locked ? <Lock size={18} color="#AEBBEA" /> : <MapPin size={18} color="#fff" />}
+function QuestionView({ q, gloss, rtl, t, last, onDone }: { q: TourQuestion; gloss?: string; rtl: boolean; t: KidTourStrings; last: boolean; onDone: () => void }) {
+  const [wrong, setWrong] = useState<number[]>([]);
+  const [ok, setOk] = useState(false);
+  const dirStyle = { writingDirection: (rtl ? 'rtl' : 'ltr') as 'rtl' | 'ltr', textAlign: 'center' as const };
+  const pick = (i: number) => {
+    if (ok || wrong.includes(i)) return;
+    if (i === q.ans) setOk(true);
+    else setWrong((w) => [...w, i]);
+  };
+  return (
+    <View>
+      <View style={{ borderRadius: 16, backgroundColor: '#E8EDFF', paddingHorizontal: 16, paddingVertical: 16 }}>
+        <Text style={[{ fontSize: 22, fontWeight: '800', color: '#14286E' }, dirStyle]}>{q.stem}</Text>
       </View>
-      <View style={{ flex: 1 }}>
-        <Text numberOfLines={1} style={{ fontSize: 15, fontWeight: '800', color: locked ? '#AEBBEA' : '#fff' }}>{title}</Text>
-        <Text style={{ fontSize: 12, color: '#AEBBEA' }}>
-          {t.story} {story.story + 1}
-          {season && !locked ? ` · ${t.season} ${season.local_season ?? season.season}` : ''}
-        </Text>
+      {gloss ? <Text style={{ marginTop: 8, textAlign: 'center', fontSize: 14, fontWeight: '600', color: '#6B76A8' }}>{gloss}</Text> : null}
+      <View style={{ marginTop: 14, gap: 8 }}>
+        {q.opts.map((o, i) => {
+          const isWrong = wrong.includes(i);
+          const isRight = ok && i === q.ans;
+          return (
+            <Pressable
+              key={`${i}-${o}`}
+              accessibilityRole="button"
+              accessibilityState={{ selected: isRight, disabled: isWrong }}
+              onPress={() => pick(i)}
+              disabled={isWrong}
+              style={{
+                borderRadius: 16,
+                borderWidth: 2,
+                paddingVertical: 12,
+                paddingHorizontal: 16,
+                borderColor: isRight ? '#17996B' : isWrong ? '#FCA5A5' : '#D5DCF5',
+                backgroundColor: isRight ? '#E3F7EE' : isWrong ? '#FEF2F2' : '#fff',
+              }}
+            >
+              <Text style={[{ fontSize: 19, fontWeight: '700', color: isRight ? '#0E6B49' : isWrong ? '#F87171' : '#14286E', textDecorationLine: isWrong ? 'line-through' : 'none' }, dirStyle]}>{o}</Text>
+            </Pressable>
+          );
+        })}
       </View>
-      {locked ? (
-        <View style={{ borderRadius: 999, backgroundColor: '#2B3F8F', paddingHorizontal: 12, paddingVertical: 4 }}>
-          <Text style={{ fontSize: 12, fontWeight: '700', color: '#AEBBEA' }}>{t.soon}</Text>
-        </View>
-      ) : (
-        <View style={{ width: 80 }}>
-          <Text style={{ fontSize: 12, fontWeight: '700', color: '#fff', textAlign: 'right' }}>{story.done} / {story.total}</Text>
-          <View style={{ marginTop: 4, height: 6, borderRadius: 3, backgroundColor: '#14286E', overflow: 'hidden' }}>
-            <View style={{ height: 6, width: `${pct}%`, backgroundColor: '#FFC83D' }} />
-          </View>
-        </View>
-      )}
+      <Text accessibilityLiveRegion="polite" style={{ marginTop: 10, minHeight: 22, textAlign: 'center', fontSize: 14, fontWeight: '800', color: ok ? '#0E6B49' : '#EF4444' }}>
+        {ok ? t.correct : wrong.length > 0 ? t.tryAgain : ''}
+      </Text>
+      {ok ? <PrimaryBtn label={last ? t.cont : t.next} onPress={onDone} /> : null}
     </View>
   );
-  return onPress ? <Pressable accessibilityRole="button" onPress={onPress}>{body}</Pressable> : body;
 }
 
-function Ping({ size, left, top }: { size: number; left: number; top: number }) {
-  const v = useRef(new Animated.Value(0)).current;
-  useEffect(() => {
-    let loop: Animated.CompositeAnimation | null = null;
-    let cancelled = false;
-    AccessibilityInfo.isReduceMotionEnabled().then((reduced) => {
-      if (cancelled || reduced) return;
-      loop = Animated.loop(Animated.timing(v, { toValue: 1, duration: 1400, easing: Easing.out(Easing.ease), useNativeDriver: true }));
-      loop.start();
-    });
-    return () => {
-      cancelled = true;
-      loop?.stop();
-    };
-  }, [v]);
+function SheetFrame({ title, onClose, children }: { title: string; onClose: () => void; children: React.ReactNode }) {
   return (
-    <Animated.View
-      pointerEvents="none"
-      style={{
-        position: 'absolute',
-        left: left - size / 2,
-        top: top - size / 2,
-        width: size,
-        height: size,
-        borderRadius: size / 2,
-        backgroundColor: '#FF8A3D',
-        opacity: v.interpolate({ inputRange: [0, 1], outputRange: [0.4, 0] }),
-        transform: [{ scale: v.interpolate({ inputRange: [0, 1], outputRange: [1, 1.6] }) }],
-      }}
-    />
+    <Modal visible transparent animationType="slide" onRequestClose={onClose}>
+      <Pressable accessibilityLabel="×" onPress={onClose} style={{ flex: 1, backgroundColor: 'rgba(0,0,0,0.5)', justifyContent: 'flex-end' }}>
+        <Pressable onPress={() => {}} style={{ maxHeight: '90%', borderTopLeftRadius: 28, borderTopRightRadius: 28, backgroundColor: '#fff', padding: 20 }}>
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12, marginBottom: 12 }}>
+            <Text accessibilityRole="header" style={{ flex: 1, fontSize: 18, fontWeight: '800', color: '#14286E' }}>{title}</Text>
+            <Pressable accessibilityRole="button" accessibilityLabel="×" onPress={onClose} style={{ width: 36, height: 36, borderRadius: 18, alignItems: 'center', justifyContent: 'center', backgroundColor: '#E8EDFF' }}>
+              <X size={18} color="#14286E" />
+            </Pressable>
+          </View>
+          <ScrollView keyboardShouldPersistTaps="handled">{children}</ScrollView>
+        </Pressable>
+      </Pressable>
+    </Modal>
   );
 }
 
-export default function KidsScreen() {
-  const { locale } = useLocale();
-  const t = kidT(locale);
-  const { width } = useWindowDimensions();
-  const boxW = Math.min(width - 32, W);
-  const k = boxW / W;
-  const [sel, setSel] = useState<number | null>(null);
+function LessonSheet({ lesson, rtl, uiTr, t, onClose, onComplete }: { lesson: TourLesson; rtl: boolean; uiTr: boolean; t: KidTourStrings; onClose: () => void; onComplete: () => void }) {
+  const [step, setStep] = useState(0);
+  const title = uiTr ? lesson.title : lesson.titleEn;
+  const rule = uiTr ? lesson.rule : lesson.ruleEn;
+  const gloss = uiTr ? lesson.gloss : lesson.glossEn;
+  const finish = () => {
+    onComplete();
+    onClose();
+  };
+  return (
+    <SheetFrame title={title} onClose={onClose}>
+      {step === 0 || !lesson.q ? (
+        <View>
+          {rule ? (
+            <View style={{ borderRadius: 16, backgroundColor: '#F3F6FF', padding: 16 }}>
+              <Text style={{ fontSize: 12, fontWeight: '800', color: '#6B76A8' }}>{t.rule}</Text>
+              <Text style={{ marginTop: 4, fontSize: 16, fontWeight: '600', color: '#14286E' }}>{rule}</Text>
+            </View>
+          ) : null}
+          <View style={{ marginTop: 12, borderRadius: 16, backgroundColor: '#FFF6E5', padding: 16 }}>
+            <Text style={{ fontSize: 12, fontWeight: '800', color: '#A56A00' }}>{t.example}</Text>
+            <Text style={{ marginTop: 4, fontSize: 21, fontWeight: '800', color: '#14286E', writingDirection: rtl ? 'rtl' : 'ltr', textAlign: rtl ? 'right' : 'left' }}>{lesson.ex}</Text>
+            {gloss ? <Text style={{ marginTop: 4, fontSize: 14, fontWeight: '600', color: '#6B76A8' }}>{gloss}</Text> : null}
+          </View>
+          <PrimaryBtn label={t.gotIt} onPress={lesson.q ? () => setStep(1) : finish} />
+        </View>
+      ) : (
+        <QuestionView q={lesson.q} gloss={gloss} rtl={rtl} t={t} last onDone={finish} />
+      )}
+    </SheetFrame>
+  );
+}
 
-  const roadmap = useQuery({ queryKey: ['cartoon-roadmap'], queryFn: cartoonApi.roadmap, staleTime: 0 });
-  const episodes = useQuery({ queryKey: ['cartoon-episodes'], queryFn: cartoonApi.list });
+function ChestSheet({ theme, uiTr, rtl, t, onClose, onComplete }: { theme: TourTheme; uiTr: boolean; rtl: boolean; t: KidTourStrings; onClose: () => void; onComplete: () => void }) {
+  const qs = useMemo(() => theme.topics.filter((tp) => tp.lesson.q).slice(0, 5), [theme]);
+  const [i, setI] = useState(0);
+  const [fin, setFin] = useState(false);
+  const cur = qs[i];
+  return (
+    <SheetFrame title={`${t.themeQuiz} · ${uiTr ? theme.tr : theme.en}`} onClose={onClose}>
+      {fin || !cur ? (
+        <View style={{ alignItems: 'center', paddingVertical: 24 }}>
+          <Star size={48} color="#FFC83D" fill="#FFC83D" />
+          <Text style={{ marginTop: 8, fontSize: 18, fontWeight: '800', color: '#14286E' }}>{t.quizDone}</Text>
+          <View style={{ alignSelf: 'stretch' }}>
+            <PrimaryBtn
+              label={t.cont}
+              onPress={() => {
+                onComplete();
+                onClose();
+              }}
+            />
+          </View>
+        </View>
+      ) : (
+        <View>
+          <Text style={{ marginBottom: 8, textAlign: 'center', fontSize: 12, fontWeight: '700', color: '#6B76A8' }}>{i + 1} / {qs.length}</Text>
+          <QuestionView
+            key={cur.key}
+            q={cur.lesson.q as TourQuestion}
+            gloss={uiTr ? cur.lesson.gloss : cur.lesson.glossEn}
+            rtl={rtl}
+            t={t}
+            last={i === qs.length - 1}
+            onDone={() => (i === qs.length - 1 ? setFin(true) : setI(i + 1))}
+          />
+        </View>
+      )}
+    </SheetFrame>
+  );
+}
+
+export default function KidsTourScreen() {
+  const { locale } = useLocale();
+  const t = kidTourT(locale);
+  const uiTr = locale === 'tr';
+  const { width } = useWindowDimensions();
+  const boxW = Math.min(width - 32, 480);
+  const prog = useKidTourProgress();
+  const [pickedLang, setPickedLang] = useState<string | null>(null);
+  const [levelByLang, setLevelByLang] = useState<Record<string, string>>({});
+  const [sheet, setSheet] = useState<Sheet>(null);
+
+  const langsQ = useQuery({ queryKey: ['kid-my-languages'], queryFn: userLanguagesApi.getAll, staleTime: 60_000 });
   const stats = useQuery({ queryKey: ['kids-stats'], queryFn: statsApi.getSummary });
 
-  const stories: RoadmapStory[] = useMemo(() => {
-    const d = roadmap.data;
-    if (!d) return [];
-    return d.stories ?? [{ story: 0, key: 'lexo', title: { tr: "Lexo'nun Hikâyesi", en: "Lexo's Story" }, published: 0, total: 90, done: 0, badges: 0, seasons: d.seasons }];
-  }, [roadmap.data]);
+  const activeCode = langsQ.data?.find((l) => l.is_active)?.learning_lang;
+  const lang = pickedLang ?? (activeCode && TOUR_LANGS.some((l) => l.code === activeCode) ? activeCode : 'en');
+  const rtl = !!TOUR_LANGS.find((l) => l.code === lang)?.rtl;
+  const tour = getTour(lang);
+  const level = tour ? tour.levels.find((l) => l.id === levelByLang[lang]) ?? tour.levels[0] : undefined;
 
-  const defaultStory = [...stories].reverse().find((s) => s.done > 0) ?? stories.find((s) => s.published > 0) ?? stories[0];
-  const active = stories.find((s) => s.story === sel) ?? defaultStory;
-  const next = active ? stories.find((s) => s.story === active.story + 1) : undefined;
-  const prev = active ? stories.find((s) => s.story === active.story - 1 && s.published > 0) : undefined;
-  const season = active ? pickSeason(active) : undefined;
-  const nodes = useMemo(() => (season && active && active.published > 0 ? buildNodes(season) : []), [season, active]);
-  const titleOf = (s: RoadmapStory) => s.title[locale] ?? s.title.en ?? s.key;
+  const flat = level ? level.themes.flatMap((th) => th.topics.map((tp) => ({ th, tp }))) : [];
+  const doneCount = flat.filter((x) => prog.done.has(x.tp.key)).length;
+  const activeKey = flat.find((x) => !prog.done.has(x.tp.key))?.tp.key;
+  const streak = (stats.data as { current_streak?: number } | undefined)?.current_streak;
 
-  const idByEp = useMemo(() => {
-    const m = new Map<string, string>();
-    (episodes.data?.items ?? []).forEach((e) => m.set(`${e.season}-${e.episode}`, e.id));
-    return m;
-  }, [episodes.data]);
-
-  const H = nodes.length > 0 ? TOP + (nodes.length - 1) * STEP + 70 : 0;
-  let pathD = '';
-  nodes.forEach((n, i) => {
-    if (i === 0) pathD = `M ${n.x} ${n.y}`;
-    else {
-      const p = nodes[i - 1];
-      const ym = (p.y + n.y) / 2;
-      pathD += ` C ${p.x} ${ym}, ${n.x} ${ym}, ${n.x} ${n.y}`;
+  const themeBlocks = level?.themes.map((th, ti) => {
+    const n = th.topics.length + 1;
+    const H = n * STEP + 30;
+    const chestKey = `chest-${th.id}`;
+    const allDone = th.topics.every((tp) => prog.done.has(tp.key));
+    const chestDone = prog.chests.has(chestKey);
+    const pts: [number, number][] = [];
+    const stones: React.ReactNode[] = [];
+    for (let i = 0; i < n; i++) {
+      const xp = i % 2 === 0 ? 0.38 : 0.62;
+      const x = xp * boxW;
+      const y = 60 + i * STEP;
+      pts.push([xp * 360, y]);
+      const chest = i === th.topics.length;
+      const left = xp < 0.5;
+      let label = '';
+      let sub = '';
+      let state: 'done' | 'active' | 'locked' = 'locked';
+      let onPress: (() => void) | undefined;
+      if (chest) {
+        label = t.themeQuiz;
+        sub = `${Math.min(5, th.topics.filter((tp) => tp.lesson.q).length)} ${t.questions}`;
+        state = chestDone ? 'done' : allDone ? 'active' : 'locked';
+        if (state !== 'locked') onPress = () => setSheet({ kind: 'chest', key: chestKey, theme: th });
+      } else {
+        const tp = th.topics[i];
+        label = uiTr ? tp.lesson.title : tp.lesson.titleEn;
+        state = prog.done.has(tp.key) ? 'done' : tp.key === activeKey ? 'active' : 'locked';
+        if (state !== 'locked') onPress = () => setSheet({ kind: 'lesson', key: tp.key, lesson: tp.lesson });
+      }
+      const bg = chest && state === 'done' ? '#FFC83D' : state === 'done' ? '#4C6FFF' : state === 'active' ? '#FF8A3D' : '#2B3F8F';
+      const sh = chest && state === 'done' ? '#C99A10' : state === 'done' ? '#2E4FD0' : state === 'active' ? '#C85F1F' : '#0D1B4F';
+      const d = R * 2;
+      const icon =
+        state === 'locked' ? <Lock size={22} color="#AEBBEA" /> :
+        chest ? <Star size={26} color="#fff" fill="#fff" /> :
+        state === 'done' ? <Check size={26} color="#fff" strokeWidth={3.4} /> :
+        <Play size={24} color="#fff" fill="#fff" />;
+      stones.push(
+        <React.Fragment key={`${th.id}-${i}`}>
+          {state === 'active' && (
+            <View pointerEvents="none" style={{ position: 'absolute', left: x - 40, top: y - d / 2 - 34, width: 80, alignItems: 'center', zIndex: 2 }}>
+              <View style={{ borderRadius: 12, backgroundColor: '#fff', paddingHorizontal: 12, paddingVertical: 4 }}>
+                <Text style={{ fontSize: 12, fontWeight: '800', color: '#14286E' }}>{t.cont}</Text>
+              </View>
+            </View>
+          )}
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel={label}
+            accessibilityState={{ disabled: !onPress }}
+            disabled={!onPress}
+            onPress={onPress}
+            style={{ position: 'absolute', left: x - d / 2, top: y - d / 2, width: d, height: d, borderRadius: d / 2, alignItems: 'center', justifyContent: 'center', backgroundColor: bg, borderBottomWidth: 5, borderBottomColor: sh, zIndex: 3 }}
+          >
+            {icon}
+          </Pressable>
+          <View pointerEvents="none" style={{ position: 'absolute', top: y - 16, maxWidth: boxW * 0.34, ...(left ? { left: x + d / 2 + 10 } : { right: boxW - x + d / 2 + 10 }) }}>
+            <Text style={{ fontSize: 13, fontWeight: '800', lineHeight: 16, color: '#fff', textAlign: left ? 'left' : 'right' }}>{label}</Text>
+            {sub ? <Text style={{ fontSize: 11, fontWeight: '600', color: '#AEBBEA', textAlign: left ? 'left' : 'right' }}>{sub}</Text> : null}
+          </View>
+        </React.Fragment>,
+      );
     }
+    let dPath = '';
+    for (let i = 0; i < pts.length - 1; i++) {
+      const a = pts[i];
+      const b = pts[i + 1];
+      dPath += `${i ? '' : `M${a[0]} ${a[1]} `}C${a[0]} ${a[1] + 52} ${b[0]} ${b[1] - 52} ${b[0]} ${b[1]} `;
+    }
+    return (
+      <View key={th.id} style={{ marginBottom: 8 }} accessibilityLabel={uiTr ? th.tr : th.en}>
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12, borderRadius: 16, paddingHorizontal: 14, paddingVertical: 12, backgroundColor: COL[ti % COL.length], borderBottomWidth: 5, borderBottomColor: 'rgba(0,0,0,0.28)' }}>
+          <View style={{ width: 40, height: 40, borderRadius: 12, alignItems: 'center', justifyContent: 'center', backgroundColor: 'rgba(255,255,255,0.25)' }}>
+            <Text style={{ fontSize: 20, fontWeight: '800', color: '#fff' }}>{ti + 1}</Text>
+          </View>
+          <View style={{ flex: 1 }}>
+            <Text style={{ fontSize: 17, fontWeight: '800', color: '#fff' }}>{th.en}</Text>
+            <Text style={{ fontSize: 12, fontWeight: '600', color: 'rgba(255,255,255,0.9)' }}>{th.tr}</Text>
+          </View>
+        </View>
+        <View style={{ width: boxW, height: H, alignSelf: 'center' }}>
+          <Svg width={boxW} height={H} viewBox={`0 0 360 ${H}`} preserveAspectRatio="none" style={{ position: 'absolute', left: 0, top: 0 }}>
+            <Path d={dPath} fill="none" stroke="#2B3F8F" strokeWidth={8} strokeLinecap="round" strokeDasharray="2 16" />
+          </Svg>
+          {stones}
+        </View>
+      </View>
+    );
   });
 
-  const streak = (stats.data as { current_streak?: number } | undefined)?.current_streak;
+  const chip = (selected: boolean, big?: boolean) => ({
+    height: 40,
+    minWidth: big ? 40 : undefined,
+    borderRadius: 20,
+    paddingHorizontal: big ? 14 : 16,
+    alignItems: 'center' as const,
+    justifyContent: 'center' as const,
+    backgroundColor: selected ? (big ? '#FF8A3D' : '#FFC83D') : '#1F3A8F',
+  });
 
   return (
     <SafeAreaView style={{ flex: 1, backgroundColor: '#14286E' }} edges={['top']}>
       <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 32 }}>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
-          <Text accessibilityRole="header" style={{ flex: 1, fontSize: 24, fontWeight: '800', color: '#fff' }}>{t.planTitle}</Text>
+          <Text accessibilityRole="header" style={{ flex: 1, fontSize: 24, fontWeight: '800', color: '#fff' }}>{t.menuTour}</Text>
           {typeof streak === 'number' && (
             <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6, borderRadius: 999, backgroundColor: '#1F3A8F', paddingHorizontal: 12, paddingVertical: 6 }}>
               <Flame size={16} color="#FF8A3D" />
-              <Text style={{ color: '#fff', fontWeight: '700', fontSize: 14 }}>{streak} {t.days}</Text>
+              <Text style={{ color: '#fff', fontWeight: '700', fontSize: 14 }}>{streak}</Text>
             </View>
           )}
-          {season?.level ? (
-            <View style={{ borderRadius: 999, backgroundColor: '#1F3A8F', paddingHorizontal: 12, paddingVertical: 6 }}>
-              <Text style={{ color: '#fff', fontWeight: '700', fontSize: 14 }}>{season.level}</Text>
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6, borderRadius: 999, backgroundColor: '#1F3A8F', paddingHorizontal: 12, paddingVertical: 6 }}>
+            <Star size={16} color="#FFC83D" fill="#FFC83D" />
+            <Text style={{ color: '#fff', fontWeight: '700', fontSize: 14 }}>{prog.xp}</Text>
+          </View>
+        </View>
+
+        <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ marginTop: 16, marginHorizontal: -16 }} contentContainerStyle={{ paddingHorizontal: 16, gap: 8 }}>
+          {TOUR_LANGS.map((l) => (
+            <Pressable key={l.code} accessibilityRole="button" accessibilityState={{ selected: l.code === lang }} onPress={() => setPickedLang(l.code)} style={chip(l.code === lang)}>
+              <Text style={{ fontSize: 15, fontWeight: '800', color: l.code === lang ? '#14286E' : '#fff' }}>{l.name}</Text>
+            </Pressable>
+          ))}
+        </ScrollView>
+
+        {langsQ.isLoading && <ActivityIndicator color="#AEBBEA" style={{ marginTop: 12 }} />}
+
+        {tour && level ? (
+          <>
+            <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: 12 }}>
+              {tour.levels.map((lv) => (
+                <Pressable key={lv.id} accessibilityRole="button" accessibilityState={{ selected: lv.id === level.id }} onPress={() => setLevelByLang((m) => ({ ...m, [lang]: lv.id }))} style={chip(lv.id === level.id, true)}>
+                  <Text style={{ fontSize: 16, fontWeight: '800', color: lv.id === level.id ? '#fff' : '#AEBBEA' }}>{lv.label}</Text>
+                </Pressable>
+              ))}
             </View>
-          ) : null}
-        </View>
 
-        {(roadmap.isLoading || episodes.isLoading) && <ActivityIndicator color="#AEBBEA" style={{ marginTop: 24 }} />}
-        {roadmap.isError && <Text accessibilityRole="alert" style={{ marginTop: 24, color: '#FCA5A5' }}>{t.loadError}</Text>}
+            <View style={{ marginTop: 16, borderRadius: 16, backgroundColor: '#1F3A8F', padding: 14 }}>
+              <Text style={{ fontSize: 16, fontWeight: '800', color: '#fff' }}>{tour.source === 'meb' ? `MEB · ${level.label}. ${uiTr ? 'Sınıf' : 'Grade'}` : `CEFR · ${level.label}`}</Text>
+              <Text style={{ marginTop: 4, fontSize: 12, lineHeight: 17, color: '#AEBBEA' }}>{tour.source === 'meb' ? t.subMeb : t.subCefr}</Text>
+              <View style={{ marginTop: 10, height: 10, borderRadius: 5, backgroundColor: '#0D1B4F', overflow: 'hidden' }}>
+                <View style={{ height: 10, width: `${flat.length ? Math.round((doneCount / flat.length) * 100) : 0}%`, backgroundColor: '#FFC83D' }} />
+              </View>
+              <Text style={{ marginTop: 6, fontSize: 12, fontWeight: '800', color: '#fff' }}>{doneCount} / {flat.length} {t.topicsDone}</Text>
+            </View>
 
-        {prev && (
-          <View style={{ marginTop: 20 }}>
-            <StoryCard story={prev} season={pickSeason(prev)} title={titleOf(prev)} t={t} onPress={() => setSel(prev.story)} />
+            <View style={{ marginTop: 16 }}>{themeBlocks}</View>
+          </>
+        ) : (
+          <View style={{ marginTop: 40, borderRadius: 16, backgroundColor: '#1F3A8F', paddingHorizontal: 16, paddingVertical: 40 }}>
+            <Text style={{ textAlign: 'center', fontSize: 16, fontWeight: '800', color: '#AEBBEA' }}>{t.langSoon}</Text>
           </View>
         )}
-        {active && (
-          <View style={{ marginTop: 20 }}>
-            <StoryCard story={active} season={season} title={titleOf(active)} t={t} />
-          </View>
-        )}
-        {active && active.published === 0 && <Text style={{ marginTop: 24, textAlign: 'center', fontSize: 14, color: '#AEBBEA' }}>{t.storySoon}</Text>}
-
-        {nodes.length > 0 && (
-          <View style={{ alignSelf: 'center', marginTop: 8, width: boxW, height: H * k }}>
-            <Svg width={boxW} height={H * k} viewBox={`0 0 ${W} ${H}`}>
-              <Path d={pathD} fill="none" stroke="#1F3A8F" strokeWidth={26} strokeLinecap="round" />
-              <Path d={pathD} fill="none" stroke="#4C6FFF" strokeWidth={2} strokeDasharray="2 9" strokeLinecap="round" />
-            </Svg>
-            {nodes.map((n) => {
-              const st = STYLE[n.state];
-              const id = season ? idByEp.get(`${season.season}-${n.ep}`) : undefined;
-              const d = R * 2 * k;
-              const cx = n.x * k;
-              const cy = n.y * k;
-              const label = `${t.episode} ${n.ep}`;
-              const common = { position: 'absolute' as const, left: cx - d / 2, top: cy - d / 2, width: d, height: d, borderRadius: d / 2, alignItems: 'center' as const, justifyContent: 'center' as const, backgroundColor: st.bg, borderBottomWidth: 5, borderBottomColor: st.shadow };
-              const icon =
-                n.state === 'done' ? <Check size={d * 0.5} color="#fff" strokeWidth={3.5} /> :
-                n.state === 'perfect' ? <Star size={d * 0.5} color="#fff" fill="#fff" /> :
-                n.state === 'active' ? <Play size={d * 0.45} color="#fff" fill="#fff" /> :
-                <Lock size={d * 0.4} color="#AEBBEA" />;
-              return (
-                <React.Fragment key={n.ep}>
-                  {n.state === 'active' && <Ping size={d + 14 * k} left={cx} top={cy} />}
-                  {n.state === 'active' && (
-                    <View pointerEvents="none" style={{ position: 'absolute', left: cx - 40, top: cy - d / 2 - 34 * k, width: 80, alignItems: 'center', zIndex: 2 }}>
-                      <View style={{ borderRadius: 12, backgroundColor: '#fff', paddingHorizontal: 12, paddingVertical: 4 }}>
-                        <Text style={{ fontSize: 12, fontWeight: '800', color: '#14286E' }}>{t.cont}</Text>
-                      </View>
-                    </View>
-                  )}
-                  {n.state === 'locked' ? (
-                    <View accessible accessibilityLabel={`${label} — ${t.soon}`} style={common}>{icon}</View>
-                  ) : (
-                    <Pressable
-                      accessibilityRole="button"
-                      accessibilityLabel={label}
-                      onPress={() => router.push((id ? { pathname: '/(app)/lexo-lexa', params: { ep: id } } : '/(app)/lexo-lexa') as Parameters<typeof router.push>[0])}
-                      style={[common, { zIndex: 3 }]}
-                    >
-                      {icon}
-                    </Pressable>
-                  )}
-                </React.Fragment>
-              );
-            })}
-          </View>
-        )}
-
-        {next && (
-          <View style={{ marginTop: 24 }}>
-            <StoryCard story={next} season={pickSeason(next)} title={titleOf(next)} t={t} locked={next.published === 0} onPress={next.published > 0 ? () => setSel(next.story) : undefined} />
-          </View>
-        )}
-
-        <View style={{ marginTop: 24, flexDirection: 'row', justifyContent: 'center', gap: 4 }}>
-          <LexoLexaMascot who="lexo" pose="merhaba" size={64} />
-          <LexoLexaMascot who="lexa" pose="merhaba" size={64} />
-        </View>
       </ScrollView>
+
+      {sheet?.kind === 'lesson' && (
+        <LessonSheet key={sheet.key} lesson={sheet.lesson} rtl={rtl} uiTr={uiTr} t={t} onClose={() => setSheet(null)} onComplete={() => prog.completeTopic(sheet.key)} />
+      )}
+      {sheet?.kind === 'chest' && (
+        <ChestSheet key={sheet.key} theme={sheet.theme} rtl={rtl} uiTr={uiTr} t={t} onClose={() => setSheet(null)} onComplete={() => prog.completeChest(sheet.key)} />
+      )}
     </SafeAreaView>
   );
 }

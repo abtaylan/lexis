@@ -1,15 +1,15 @@
 // src/components/kids/KidTabBar.tsx — çocuk modunda alt sekme çubuğu (12 Aralık 2026). Normal sekme çubuğunun
-// yerine (app)/_layout.tsx'te takılır: Öğren, Pekiştir, Oyunlar, Lexo ve Lexa, İlerleme + kilitli "Ebeveyn".
+// yerine (app)/_layout.tsx'te takılır: Dünya Turu, Çizgi Film, Oyun Parkı, Şarkılar, Ben + kilitli "Ebeveyn".
 // Ebeveyn düğmesi PIN sorar; doğrulanınca çocuk modu kapanır ve dashboard'a dönülür.
 import React, { useState } from 'react';
 import { Pressable, Text, View } from 'react-native';
 import { router, useSegments } from 'expo-router';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { BarChart3, BookOpen, Gamepad2, Lock, Repeat2 } from 'lucide-react-native';
+import { Film, Gamepad2, Globe2, Lock, Music2, UserRound } from 'lucide-react-native';
 import { useLocale } from '@/i18n';
 import { kidT } from '@/lib/kidStrings';
+import { kidTourT } from '@/lib/kidTourStrings';
 import { useKidMode } from '@/store/kidMode';
-import { LexoLexaMascot } from '@/components/LexoLexaMascot';
 import { KidPinModal } from '@/components/kids/KidPinModal';
 
 type Href = Parameters<typeof router.navigate>[0];
@@ -17,6 +17,7 @@ type Href = Parameters<typeof router.navigate>[0];
 export function KidTabBar() {
   const { locale } = useLocale();
   const t = kidT(locale);
+  const tt = kidTourT(locale);
   const segments = useSegments();
   const insets = useSafeAreaInsets();
   const { leaveKidMode } = useKidMode();
@@ -24,11 +25,11 @@ export function KidTabBar() {
   const current = segments[segments.length - 1];
 
   const items: { name: string; href: string; label: string; icon: (color: string) => React.ReactNode }[] = [
-    { name: 'kids', href: '/(app)/kids', label: t.menuLearn, icon: (c) => <BookOpen size={22} color={c} /> },
-    { name: 'kids-reinforce', href: '/(app)/kids-reinforce', label: t.menuReinforce, icon: (c) => <Repeat2 size={22} color={c} /> },
-    { name: 'game', href: '/(app)/game', label: t.menuGames, icon: (c) => <Gamepad2 size={22} color={c} /> },
-    { name: 'lexo-lexa', href: '/(app)/lexo-lexa', label: t.menuLexo, icon: () => <LexoLexaMascot who="lexo" pose="mutlu" size={22} /> },
-    { name: 'stats', href: '/(app)/stats', label: t.menuProgress, icon: (c) => <BarChart3 size={22} color={c} /> },
+    { name: 'kids', href: '/(app)/kids', label: tt.menuTour, icon: (c) => <Globe2 size={22} color={c} /> },
+    { name: 'kids-cartoon', href: '/(app)/kids-cartoon', label: tt.menuCartoon, icon: (c) => <Film size={22} color={c} /> },
+    { name: 'kids-reinforce', href: '/(app)/kids-reinforce', label: tt.menuPark, icon: (c) => <Gamepad2 size={22} color={c} /> },
+    { name: 'kids-songs', href: '/(app)/kids-songs', label: tt.menuSongs, icon: (c) => <Music2 size={22} color={c} /> },
+    { name: 'stats', href: '/(app)/stats', label: tt.menuMe, icon: (c) => <UserRound size={22} color={c} /> },
   ];
 
   return (
