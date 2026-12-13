@@ -16,6 +16,7 @@ from app.api.routes import (
     custom_leagues,
     cartoon,
     clips,
+    kid_tour,
     daily_challenge,
     dictionary,
     duels,
@@ -119,6 +120,7 @@ app.include_router(referrals.router, prefix="/api/v1/referrals", tags=["Referral
 app.include_router(ads.router, prefix="/api/v1/ads", tags=["Ads"])
 app.include_router(roleplay.router, prefix="/api/v1/roleplay", tags=["Roleplay"])
 app.include_router(study_program.router, prefix="/api/v1/study-program", tags=["Study Program"])
+app.include_router(kid_tour.router, prefix="/api/v1/me/kid-tour", tags=["Kid Tour"])
 app.include_router(level_goal.router, prefix="/api/v1/me/level-goal", tags=["Level Goal"])
 app.include_router(study_notes.router, prefix="/api/v1/study-notes", tags=["Study Notes"])
 # Premium özellik (10 Kasım 2026 kullanıcı isteği) — görsel metin tarama:

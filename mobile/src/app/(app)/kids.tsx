@@ -6,6 +6,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { ActivityIndicator, Keyboard, KeyboardAvoidingView, Modal, Platform, Pressable, ScrollView, Text, TextInput, View, useWindowDimensions } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import { router } from 'expo-router';
 import { LinearGradient } from 'expo-linear-gradient';
 import Animated, { Easing, FadeInDown, SlideInRight, useAnimatedStyle, useSharedValue, withDelay, withRepeat, withSequence, withTiming, ZoomIn } from 'react-native-reanimated';
 import Svg, { Path } from 'react-native-svg';
@@ -16,6 +17,7 @@ import { statsApi } from '@/api/stats';
 import { userLanguagesApi } from '@/api/languages';
 import { kidTourT, type KidTourStrings } from '@/lib/kidTourStrings';
 import { getTour, TOUR_LANGS, type TourLesson, type TourLevel, type TourTheme } from '@/lib/kidTourData';
+import { kidTourApi } from '@/api/kidTour';
 import { useKidTourProgress } from '@/lib/kidTourProgress';
 import { lessonText } from '@/lib/kidTourI18n';
 import { themeName, themeSub } from '@/lib/kidTourThemes';
@@ -167,6 +169,13 @@ export default function KidsTourScreen() {
   const activeKey = levels.flatMap((lv) => lv.themes.flatMap((th) => th.topics)).find((tp) => !prog.done.has(tp.key))?.key;
   const levelFlat = level ? level.themes.flatMap((th) => th.topics) : [];
   const doneCount = levelFlat.filter((tp) => prog.done.has(tp.key)).length;
+  // Güncel CEFR/MEB seviyesini DB'ye yaz (seviye değişince; hata sessiz).
+  const lvId = level?.id;
+  useEffect(() => {
+    if (!lvId) return;
+    const isMeb = /^\d+$/.test(lvId);
+    kidTourApi.put({ cefr_level: isMeb ? MEB_TO_CEFR[lvId] ?? null : lvId, meb_level: isMeb ? lvId : null }).catch(() => {});
+  }, [lvId]);
   const streakDays = (stats.data as { current_streak?: number } | undefined)?.current_streak;
 
   /** Tüm turda (seviye sınırını da aşarak) sıradaki bitmemiş konu/sandık. */
@@ -392,6 +401,9 @@ export default function KidsTourScreen() {
                 <Text style={{ color: '#fff', fontWeight: '700', fontSize: 14 }}>{streakDays}</Text>
               </View>
             )}
+            <Pressable accessibilityRole="button" accessibilityLabel="🏆" onPress={() => router.push('/(app)/kids-board' as never)} style={{ borderRadius: 999, backgroundColor: 'rgba(255,255,255,0.16)', paddingHorizontal: 12, paddingVertical: 6 }}>
+              <Text style={{ fontSize: 16 }}>🏆</Text>
+            </Pressable>
             <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6, borderRadius: 999, backgroundColor: 'rgba(255,255,255,0.16)', paddingHorizontal: 12, paddingVertical: 6 }}>
               <Star size={16} color="#FFC83D" fill="#FFC83D" />
               <Text style={{ color: '#fff', fontWeight: '700', fontSize: 14 }}>{prog.xp} XP</Text>

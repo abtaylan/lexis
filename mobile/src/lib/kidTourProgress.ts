@@ -3,6 +3,7 @@
 // Modül düzeyinde tek durum + useSyncExternalStore.
 import { useCallback, useEffect, useMemo, useSyncExternalStore } from 'react';
 import { bulkStorage } from '@/utils/storage';
+import { kidTourApi } from '@/api/kidTour';
 
 const KEY = 'lexis_kid_tour_v1';
 
@@ -55,14 +56,47 @@ function load() {
         stars,
       };
       emit();
+      pullOnce();
     })
     .catch(() => {});
+}
+
+let syncTimer: ReturnType<typeof setTimeout> | null = null;
+let pulled = false;
+/** Sunucuya birleştirerek gönder (3 sn gecikmeli, art arda yazmalar tek istekte). Hata sessiz: cihaz verisi kaybolmaz. */
+function pushSoon() {
+  if (syncTimer) clearTimeout(syncTimer);
+  syncTimer = setTimeout(() => {
+    syncTimer = null;
+    kidTourApi.put({ done: state.done, chests: state.chests, stars: state.stars, xp: state.xp }).catch(() => {});
+  }, 3000);
+}
+/** Girişte bir kez: sunucudaki ilerlemeyi cihazla birleştir (başka cihazdan oynanan kayıt gelir). */
+function pullOnce() {
+  if (pulled) return;
+  pulled = true;
+  kidTourApi
+    .get()
+    .then((r) => {
+      const stars = { ...state.stars };
+      for (const [k, v] of Object.entries(r.stars ?? {})) stars[k] = Math.max(stars[k] ?? 0, Math.min(3, Math.max(1, v)));
+      write({
+        done: Array.from(new Set([...state.done, ...(r.done ?? [])])),
+        chests: Array.from(new Set([...state.chests, ...(r.chests ?? [])])),
+        xp: Math.max(state.xp, r.xp ?? 0),
+        stars,
+      });
+    })
+    .catch(() => {
+      pulled = false;
+    });
 }
 
 function write(next: Stored) {
   state = next;
   emit();
   bulkStorage.setItem(KEY, JSON.stringify(next)).catch(() => {});
+  pushSoon();
 }
 
 function subscribe(cb: () => void) {
