@@ -2,6 +2,8 @@
 // API istemcisi, yardımcılar ve ekran metinleri (3 Aralık 2026).
 import { api } from '@/lib/api';
 import type { Locale } from '@/lib/i18n';
+import { GAMES_AR, GAMES_RU, GAMES_DE, GAMES_FR, GAMES_ES } from '@/lib/lexoGamesStringsA';
+import { GAMES_IT, GAMES_JA, GAMES_PT, GAMES_NL, GAMES_KO, GAMES_ZH } from '@/lib/lexoGamesStringsB';
 
 export interface GameRound { word_id: string; word: string; definition: string; options: string[] }
 
@@ -190,5 +192,10 @@ const EN: Str = {
   xpGained: '+{n} XP', xpCapped: "Today's game XP limit is reached.", newBadge: 'You earned a new badge!', question: 'Question', sentenceQ: 'Pick the missing word', meaningQ: 'What does this word mean?',
   streakLine: 'Streak', todayScore: "Today's score",
 };
-export const GAME_STRINGS: Partial<Record<Locale, Str>> = { tr: TR, en: EN };
+// 13 dil: tr/en burada, diğer 11 dil lexoGamesStringsA/B.ts içinde (mobil ile aynı metinler). Eksik anahtar İngilizceye düşer.
+export const GAME_STRINGS: Partial<Record<Locale, Str>> = {
+  tr: TR, en: EN,
+  ar: { ...EN, ...GAMES_AR }, ru: { ...EN, ...GAMES_RU }, de: { ...EN, ...GAMES_DE }, fr: { ...EN, ...GAMES_FR }, es: { ...EN, ...GAMES_ES },
+  it: { ...EN, ...GAMES_IT }, ja: { ...EN, ...GAMES_JA }, pt: { ...EN, ...GAMES_PT }, nl: { ...EN, ...GAMES_NL }, ko: { ...EN, ...GAMES_KO }, zh: { ...EN, ...GAMES_ZH },
+};
 export function gamesT(locale: Locale): Str { return GAME_STRINGS[locale] ?? EN; }
