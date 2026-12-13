@@ -6,6 +6,7 @@ import { T_IT, T_JA, T_PT, T_NL, T_KO, T_ZH } from '@/lib/kidTourI18nB';
 import { HI_AR, HI_RU, HI_DE, HI_FR, HI_ES, type TourI18nHi } from '@/lib/kidTourI18nHiA';
 import { HI_IT, HI_JA, HI_PT, HI_NL, HI_KO, HI_ZH } from '@/lib/kidTourI18nHiB';
 import type { TourLesson } from '@/lib/kidTourData';
+import { exGloss } from '@/lib/kidExGloss';
 
 // EN_CONCEPTS (kidTourData.ts) ile aynı sıra.
 export const RULE_KEYS = [
@@ -29,8 +30,9 @@ export interface LessonText {
 
 /** Dersin başlık, kural ve cümle anlamını arayüz diline göre verir. */
 export function lessonText(lesson: TourLesson, locale: string): LessonText {
-  if (locale === 'tr') return { title: lesson.title, rule: lesson.rule, gloss: lesson.gloss };
-  const base: LessonText = { title: lesson.titleEn, rule: lesson.ruleEn, gloss: lesson.glossEn };
+  const conceptId = lesson.cid?.startsWith('e:') ? lesson.cid.slice(2) : undefined; // MEB/İngilizce: örnek cümle çevirisi kidExGloss.ts'te
+  if (locale === 'tr') return { title: lesson.title, rule: lesson.rule, gloss: lesson.gloss ?? (conceptId ? exGloss(conceptId, 'tr') : undefined) };
+  const base: LessonText = { title: lesson.titleEn, rule: lesson.ruleEn, gloss: lesson.glossEn ?? (conceptId ? exGloss(conceptId, locale) : undefined) };
   const pack = TOUR_I18N[locale];
   if (!pack || !lesson.cid) return base;
   const [kind, id] = lesson.cid.split(':');

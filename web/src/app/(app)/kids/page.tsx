@@ -14,56 +14,14 @@ import { getTour, TOUR_LANGS, type TourLesson, type TourQuestion, type TourTheme
 import { useKidTourProgress } from '@/lib/kidTourProgress';
 import { lessonText } from '@/lib/kidTourI18n';
 import { themeName, themeSub } from '@/lib/kidTourThemes';
+import { buildChestQuestions, buildTopicQuestions } from '@/lib/kidQuestions';
+import { playKid } from '@/lib/kidSounds';
+import { QuizRunner } from '@/components/kids/QuizRunner';
 
 const COL = ['#4C6FFF', '#E8731F', '#17996B', '#9A4CF0', '#C28A00', '#E0457B', '#0E9FB5'];
 const STEP = 104;
 
 type Sheet = { kind: 'lesson'; key: string; lesson: TourLesson } | { kind: 'chest'; key: string; theme: TourTheme } | null;
-
-function QuestionView({ q, gloss, rtl, t, last, onDone }: { q: TourQuestion; gloss?: string; rtl: boolean; t: KidTourStrings; last: boolean; onDone: () => void }) {
-  const [wrong, setWrong] = useState<number[]>([]);
-  const [ok, setOk] = useState(false);
-  const pick = (i: number) => {
-    if (ok || wrong.includes(i)) return;
-    if (i === q.ans) setOk(true);
-    else setWrong((w) => [...w, i]);
-  };
-  return (
-    <div>
-      <p dir={rtl ? 'rtl' : 'ltr'} className="rounded-2xl bg-[#E8EDFF] px-4 py-4 text-center text-xl font-extrabold text-[#14286E]">{q.stem}</p>
-      {gloss && <p className="mt-2 text-center text-sm font-semibold text-[#6B76A8]">{gloss}</p>}
-      <div className="mt-4 grid gap-2">
-        {q.opts.map((o, i) => {
-          const isWrong = wrong.includes(i);
-          const isRight = ok && i === q.ans;
-          return (
-            <button
-              key={`${i}-${o}`}
-              type="button"
-              dir={rtl ? 'rtl' : 'ltr'}
-              onClick={() => pick(i)}
-              disabled={isWrong}
-              aria-pressed={isRight}
-              className={`rounded-2xl border-2 px-4 py-3 text-lg font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#4C6FFF] ${
-                isRight ? 'border-[#17996B] bg-[#E3F7EE] text-[#0E6B49]' : isWrong ? 'border-red-300 bg-red-50 text-red-400 line-through' : 'border-[#D5DCF5] bg-white text-[#14286E] hover:bg-[#F3F6FF]'
-              }`}
-            >
-              {o}
-            </button>
-          );
-        })}
-      </div>
-      <p role="status" aria-live="polite" className={`mt-3 min-h-6 text-center text-sm font-extrabold ${ok ? 'text-[#0E6B49]' : 'text-red-500'}`}>
-        {ok ? t.correct : wrong.length > 0 ? t.tryAgain : ''}
-      </p>
-      {ok && (
-        <button type="button" onClick={onDone} className="mt-2 w-full rounded-2xl bg-[#FF8A3D] py-3 text-base font-extrabold text-white shadow-[0_4px_0_#C85F1F] active:translate-y-0.5">
-          {last ? t.cont : t.next}
-        </button>
-      )}
-    </div>
-  );
-}
 
 function SheetFrame({ title, onClose, children }: { title: string; onClose: () => void; children: React.ReactNode }) {
   const ref = useRef<HTMLButtonElement>(null);
@@ -90,16 +48,13 @@ function SheetFrame({ title, onClose, children }: { title: string; onClose: () =
   );
 }
 
-function LessonSheet({ lesson, rtl, locale, t, onClose, onComplete }: { lesson: TourLesson; rtl: boolean; locale: string; t: KidTourStrings; onClose: () => void; onComplete: () => void }) {
+function LessonSheet({ lesson, topicKey, lang, rtl, locale, t, onClose, prog }: { lesson: TourLesson; topicKey: string; lang: string; rtl: boolean; locale: string; t: KidTourStrings; onClose: () => void; prog: ReturnType<typeof useKidTourProgress> }) {
   const [step, setStep] = useState(0);
   const { title, rule, gloss } = lessonText(lesson, locale);
-  const finish = () => {
-    onComplete();
-    onClose();
-  };
+  const items = useMemo(() => buildTopicQuestions(lang, lesson, topicKey), [lang, lesson, topicKey]);
   return (
     <SheetFrame title={title} onClose={onClose}>
-      {step === 0 || !lesson.q ? (
+      {step === 0 ? (
         <div>
           {rule && (
             <div className="rounded-2xl bg-[#F3F6FF] p-4">
@@ -112,57 +67,22 @@ function LessonSheet({ lesson, rtl, locale, t, onClose, onComplete }: { lesson: 
             <p dir={rtl ? 'rtl' : 'ltr'} className="mt-1 text-xl font-extrabold">{lesson.ex}</p>
             {gloss && <p className="mt-1 text-sm font-semibold text-[#6B76A8]">{gloss}</p>}
           </div>
-          <button
-            type="button"
-            onClick={lesson.q ? () => setStep(1) : finish}
-            className="mt-4 w-full rounded-2xl bg-[#FF8A3D] py-3 text-base font-extrabold text-white shadow-[0_4px_0_#C85F1F] active:translate-y-0.5"
-          >
+          <button type="button" onClick={() => { playKid('pop'); setStep(1); }} className="mt-4 w-full rounded-2xl bg-[#FF8A3D] py-3 text-base font-extrabold text-white shadow-[0_4px_0_#C85F1F] active:translate-y-0.5">
             {t.gotIt}
           </button>
         </div>
       ) : (
-        <QuestionView q={lesson.q} gloss={gloss} rtl={rtl} t={t} last onDone={finish} />
+        <QuizRunner items={items} lang={lang} rtl={rtl} t={t} gloss={gloss} onXp={prog.addXp} onComplete={(st) => prog.completeTopic(topicKey, st)} onContinue={onClose} />
       )}
     </SheetFrame>
   );
 }
 
-function ChestSheet({ theme, locale, rtl, t, onClose, onComplete }: { theme: TourTheme; locale: string; rtl: boolean; t: KidTourStrings; onClose: () => void; onComplete: () => void }) {
-  const qs = useMemo(() => theme.topics.filter((tp) => tp.lesson.q).slice(0, 5), [theme]);
-  const [i, setI] = useState(0);
-  const [fin, setFin] = useState(false);
-  const cur = qs[i];
+function ChestSheet({ theme, chestKey, lang, locale, rtl, t, onClose, prog }: { theme: TourTheme; chestKey: string; lang: string; locale: string; rtl: boolean; t: KidTourStrings; onClose: () => void; prog: ReturnType<typeof useKidTourProgress> }) {
+  const items = useMemo(() => buildChestQuestions(lang, theme.topics), [lang, theme]);
   return (
     <SheetFrame title={`${t.themeQuiz} · ${locale === 'tr' ? theme.tr : theme.en}`} onClose={onClose}>
-      {fin || !cur ? (
-        <div className="py-6 text-center">
-          <Star className="mx-auto h-12 w-12 text-[#FFC83D]" fill="currentColor" />
-          <p className="mt-2 text-lg font-extrabold">{t.quizDone}</p>
-          <button
-            type="button"
-            onClick={() => {
-              onComplete();
-              onClose();
-            }}
-            className="mt-4 w-full rounded-2xl bg-[#FF8A3D] py-3 text-base font-extrabold text-white shadow-[0_4px_0_#C85F1F]"
-          >
-            {t.cont}
-          </button>
-        </div>
-      ) : (
-        <div>
-          <p className="mb-2 text-center text-xs font-bold text-[#6B76A8]">{i + 1} / {qs.length}</p>
-          <QuestionView
-            key={cur.key}
-            q={cur.lesson.q as TourQuestion}
-            gloss={lessonText(cur.lesson, locale).gloss}
-            rtl={rtl}
-            t={t}
-            last={i === qs.length - 1}
-            onDone={() => (i === qs.length - 1 ? setFin(true) : setI(i + 1))}
-          />
-        </div>
-      )}
+      <QuizRunner items={items} lang={lang} rtl={rtl} t={t} onXp={prog.addXp} onComplete={(st) => prog.completeChest(chestKey, st)} onContinue={onClose} />
     </SheetFrame>
   );
 }
@@ -211,12 +131,14 @@ export default function KidsTourPage() {
         label = t.themeQuiz;
         sub = `${Math.min(5, th.topics.filter((tp) => tp.lesson.q).length)} ${t.questions}`;
         state = chestDone ? 'done' : allDone ? 'active' : 'locked';
-        if (state !== 'locked') onClick = () => setSheet({ kind: 'chest', key: chestKey, theme: th });
+        if (chestDone && prog.stars[chestKey]) sub = '★'.repeat(prog.stars[chestKey]);
+        if (state !== 'locked') onClick = () => { playKid('pop'); setSheet({ kind: 'chest', key: chestKey, theme: th }); };
       } else {
         const tp = th.topics[i];
         label = lessonText(tp.lesson, locale).title;
         state = prog.done.has(tp.key) ? 'done' : tp.key === activeKey ? 'active' : 'locked';
-        if (state !== 'locked') onClick = () => setSheet({ kind: 'lesson', key: tp.key, lesson: tp.lesson });
+        if (state === 'done' && prog.stars[tp.key]) sub = '★'.repeat(prog.stars[tp.key]);
+        if (state !== 'locked') onClick = () => { playKid('pop'); setSheet({ kind: 'lesson', key: tp.key, lesson: tp.lesson }); };
       }
       const bg = state === 'done' ? '#4C6FFF' : state === 'active' ? '#FF8A3D' : '#2B3F8F';
       const sh = state === 'done' ? '#2E4FD0' : state === 'active' ? '#C85F1F' : '#0D1B4F';
@@ -230,10 +152,10 @@ export default function KidsTourPage() {
           )}
           <button
             type="button"
-            disabled={!onClick}
-            onClick={onClick}
+            aria-disabled={!onClick}
+            onClick={onClick ?? (() => playKid('locked'))}
             aria-label={label}
-            className="absolute z-10 flex h-14 w-14 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full transition active:translate-y-[-48%] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#FFC83D] disabled:cursor-not-allowed"
+            className="absolute z-10 flex h-14 w-14 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full transition active:translate-y-[-48%] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#FFC83D] aria-disabled:cursor-not-allowed"
             style={{ left: `${x}%`, top: y, background: chest && state === 'done' ? '#FFC83D' : bg, boxShadow: `0 5px 0 ${chest && state === 'done' ? '#C99A10' : sh}` }}
           >
             <Icon size={26} className={state === 'locked' ? 'text-[#AEBBEA]' : 'text-white'} fill={chest || state === 'active' ? 'currentColor' : 'none'} strokeWidth={state === 'done' && !chest ? 3.4 : 2.2} />
@@ -334,10 +256,10 @@ export default function KidsTourPage() {
       )}
 
       {sheet?.kind === 'lesson' && (
-        <LessonSheet key={sheet.key} lesson={sheet.lesson} rtl={rtl} locale={locale} t={t} onClose={() => setSheet(null)} onComplete={() => prog.completeTopic(sheet.key)} />
+        <LessonSheet key={sheet.key} lesson={sheet.lesson} topicKey={sheet.key} lang={lang} rtl={rtl} locale={locale} t={t} onClose={() => setSheet(null)} prog={prog} />
       )}
       {sheet?.kind === 'chest' && (
-        <ChestSheet key={sheet.key} theme={sheet.theme} rtl={rtl} locale={locale} t={t} onClose={() => setSheet(null)} onComplete={() => prog.completeChest(sheet.key)} />
+        <ChestSheet key={sheet.key} theme={sheet.theme} chestKey={sheet.key} lang={lang} rtl={rtl} locale={locale} t={t} onClose={() => setSheet(null)} prog={prog} />
       )}
     </div>
   );
