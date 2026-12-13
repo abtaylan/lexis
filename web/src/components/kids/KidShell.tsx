@@ -144,7 +144,7 @@ export function KidShell({ children }: { children: React.ReactNode; backBar?: Re
         {onKids ? (
           children
         ) : (
-          <div className="min-h-screen" style={{ ...kidVars(tint), background: 'var(--bg)', color: 'var(--text)' }}>
+          <div className="min-h-screen" style={{ ...kidVars(tint), background: inCartoon ? 'transparent' : 'var(--bg)', color: 'var(--text)' }}>
             <div className="mx-auto max-w-4xl px-3 pt-4 md:px-6">
               {children}
               <div className="pb-4"><KidBackBar href={kidParent(pathname)} onClick={(e) => { if (runBackHandler()) e.preventDefault(); }} /></div>

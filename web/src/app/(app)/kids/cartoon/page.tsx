@@ -7,8 +7,8 @@
 // tamamlanan (mavi ✓) / tam puan (sarı ★) / aktif (turuncu ▶ + "Devam et") / kilitli.
 // Taşa basınca /lexo-lexa?ep=<id> ile bölüm doğrudan açılır. Renkler: lacivert marka + turuncu/sarı vurgu.
 import { useEffect, useMemo } from 'react';
-import Link from 'next/link';
-import { useQuery } from '@tanstack/react-query';
+import { useRouter } from 'next/navigation';
+import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { Check, Flame, Loader2, Lock, MapPin, Play, Star } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
 import { statsApi } from '@/lib/api';
@@ -99,7 +99,23 @@ function StoryCard({ story, season, title, t, locked, onClick }: { story: Roadma
 }
 
 function SeasonPath({ season, open, idByEp, t, label }: { season: RoadmapSeason; open: boolean; idByEp: Map<string, string>; t: KidStrings; label: string }) {
+  const router = useRouter();
+  const qc = useQueryClient();
   const nodes = useMemo(() => buildNodes(season, open), [season, open]);
+  // Bölüm kimliği henüz yüklenmediyse yüklenmesini bekler; doğrudan bölüm açılır (liste ekranına düşmez).
+  const openEp = async (ep: number) => {
+    playKid('pop');
+    setKidTint('#7A2BC0');
+    let id = idByEp.get(`${season.season}-${ep}`);
+    if (!id) {
+      try {
+        const d = await qc.fetchQuery({ queryKey: ['cartoon-episodes'], queryFn: cartoonApi.list, staleTime: 0 });
+        id = d.items.find((e) => e.season === season.season && e.episode === ep)?.id;
+      } catch { /* sessiz */ }
+    }
+    if (id) router.push(`/lexo-lexa?ep=${id}`);
+    else playKid('locked');
+  };
   const H = nodes.length > 0 ? TOP + (nodes.length - 1) * STEP + 70 : 0;
   let pathD = '';
   nodes.forEach((n, i) => {
@@ -155,7 +171,7 @@ function SeasonPath({ season, open, idByEp, t, label }: { season: RoadmapSeason;
               {n.state === 'locked' ? (
                 <button type="button" className={cls} style={pos} aria-label={`${lab} — ${t.soon}`} onClick={() => playKid('locked')}>{icon}</button>
               ) : (
-                <Link href={id ? `/lexo-lexa?ep=${id}` : '/lexo-lexa'} onClick={() => { playKid('pop'); setKidTint('#7A2BC0'); }} className={`${cls} z-10 transition active:translate-y-0.5`} style={pos} aria-label={lab}>{icon}</Link>
+                <button type="button" className={`${cls} z-10 transition active:translate-y-0.5`} style={pos} aria-label={lab} onClick={() => openEp(n.ep)}>{icon}</button>
               )}
             </div>
           );
