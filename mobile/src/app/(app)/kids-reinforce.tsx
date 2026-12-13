@@ -12,6 +12,7 @@ import { GAMES, gamesT, lexoGamesApi } from '@/api/lexoGames';
 import { wordLabT } from '@/i18n/wordLabStrings';
 import { LexoLexaMascot } from '@/components/LexoLexaMascot';
 import { parkT } from '@/lib/kidParkStrings';
+import { upper } from '@/lib/kidText';
 
 interface Act { route: string; emoji: string; color: string; title: string; sub?: string }
 
@@ -91,13 +92,12 @@ export default function KidsReinforceScreen() {
           </View>
         </Pressable>
 
-        <Text style={{ marginTop: 8, color: '#FFC83D', fontSize: 12, fontWeight: '800', letterSpacing: 1, textTransform: 'uppercase' }}>{pk.section}</Text>
         {fresh.map((a) => <ActCard key={a.route} a={a} />)}
 
-        <Text style={{ marginTop: 8, color: '#AEBBEA', fontSize: 12, fontWeight: '800', letterSpacing: 1, textTransform: 'uppercase' }}>{t.secReview}</Text>
+        <Text style={{ marginTop: 8, color: '#AEBBEA', fontSize: 12, fontWeight: '800', letterSpacing: 1 }}>{upper(t.secReview, locale)}</Text>
         {review.map((a) => <ActCard key={a.route} a={a} />)}
 
-        <Text style={{ marginTop: 8, color: '#AEBBEA', fontSize: 12, fontWeight: '800', letterSpacing: 1, textTransform: 'uppercase' }}>{t.secPlay}</Text>
+        <Text style={{ marginTop: 8, color: '#AEBBEA', fontSize: 12, fontWeight: '800', letterSpacing: 1 }}>{upper(t.secPlay, locale)}</Text>
         {play.map((a) => <ActCard key={a.route} a={a} />)}
       </ScrollView>
     </SafeAreaView>

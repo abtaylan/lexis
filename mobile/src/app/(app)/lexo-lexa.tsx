@@ -227,7 +227,6 @@ function EpisodeView({ id, onBack }: { id: string; onBack: () => void }) {
           }}
         />
       </Modal>
-      <BackBar fallback="/(app)/lexo-lexa-hub" />
       <BackBar onPress={onBack} />
     </ScreenContainer>
   );

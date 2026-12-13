@@ -1,7 +1,10 @@
-import { colors, type ThemeColors } from '@/constants/theme';
+import { colors, kidColors, type ThemeColors } from '@/constants/theme';
 import { useThemeMode } from '@/store/theme';
+import { useIsKidMode } from '@/store/kidMode';
 
+/** Çocuk modunda tüm ekranlar (alt menüler dahil) çocuk paletini kullanır. */
 export function useThemeColors(): ThemeColors {
   const { scheme } = useThemeMode();
-  return colors[scheme];
+  const kid = useIsKidMode();
+  return kid ? kidColors : colors[scheme];
 }

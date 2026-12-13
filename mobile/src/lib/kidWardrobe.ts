@@ -4,24 +4,19 @@ import { useCallback, useEffect, useSyncExternalStore } from 'react';
 import { bulkStorage } from '@/utils/storage';
 import { kidTourApi, type Outfits } from '@/api/kidTour';
 
-export type Slot = 'hat' | 'glasses' | 'neck' | 'extra';
+export type Slot = 'hat' | 'glasses' | 'neck' | 'top' | 'shoes' | 'extra' | 'pet' | 'bg';
 export interface Item { id: string; slot: Slot; emoji: string; xp: number }
-export const SLOTS: Slot[] = ['hat', 'glasses', 'neck', 'extra'];
+export const SLOTS: Slot[] = ['hat', 'glasses', 'neck', 'top', 'shoes', 'extra', 'pet', 'bg'];
+const I = (slot: Slot, list: [string, string, number][]): Item[] => list.map(([id, emoji, xp]) => ({ id, slot, emoji, xp }));
 export const ITEMS: Item[] = [
-  { id: 'cap', slot: 'hat', emoji: '🧢', xp: 0 },
-  { id: 'cowboy', slot: 'hat', emoji: '🤠', xp: 100 },
-  { id: 'grad', slot: 'hat', emoji: '🎓', xp: 150 },
-  { id: 'top', slot: 'hat', emoji: '🎩', xp: 250 },
-  { id: 'crown', slot: 'hat', emoji: '👑', xp: 400 },
-  { id: 'shades', slot: 'glasses', emoji: '🕶️', xp: 30 },
-  { id: 'glasses', slot: 'glasses', emoji: '👓', xp: 80 },
-  { id: 'goggles', slot: 'glasses', emoji: '🥽', xp: 200 },
-  { id: 'bow', slot: 'neck', emoji: '🎀', xp: 20 },
-  { id: 'scarf', slot: 'neck', emoji: '🧣', xp: 90 },
-  { id: 'medal', slot: 'neck', emoji: '🏅', xp: 220 },
-  { id: 'bag', slot: 'extra', emoji: '🎒', xp: 60 },
-  { id: 'wand', slot: 'extra', emoji: '🪄', xp: 300 },
-  { id: 'rocket', slot: 'extra', emoji: '🚀', xp: 500 },
+  ...I('hat', [['cap', '🧢', 0], ['sunhat', '👒', 60], ['cowboy', '🤠', 100], ['grad', '🎓', 150], ['top', '🎩', 250], ['santa', '🎅', 350], ['crown', '👑', 400], ['helmet', '🪖', 500]]),
+  ...I('glasses', [['shades', '🕶️', 30], ['glasses', '👓', 80], ['goggles', '🥽', 200]]),
+  ...I('neck', [['bow', '🎀', 20], ['scarf', '🧣', 90], ['ribbon', '🎗️', 120], ['beads', '📿', 150], ['medal', '🏅', 220]]),
+  ...I('top', [['tshirt', '👕', 40], ['jacket', '🧥', 120], ['dress', '👗', 160], ['kimono', '🥋', 260], ['vest', '🦺', 330]]),
+  ...I('shoes', [['sneaker', '👟', 25], ['boot', '👢', 110], ['hiking', '🥾', 200], ['skate', '⛸️', 380]]),
+  ...I('extra', [['ball', '⚽', 40], ['bag', '🎒', 60], ['paint', '🎨', 100], ['books', '📚', 130], ['skateboard', '🛹', 180], ['kite', '🪁', 220], ['wand', '🪄', 300], ['guitar', '🎸', 350], ['telescope', '🔭', 400], ['rocket', '🚀', 500], ['trophy', '🏆', 600]]),
+  ...I('pet', [['dog', '🐶', 70], ['cat', '🐱', 70], ['bird', '🐦', 140], ['turtle', '🐢', 210], ['butterfly', '🦋', 300], ['unicorn', '🦄', 800]]),
+  ...I('bg', [['cloud', '☁️', 30], ['sparkle', '✨', 50], ['star', '🌟', 100], ['rainbow', '🌈', 150], ['balloon', '🎈', 200], ['blossom', '🌸', 250], ['fire', '🔥', 450]]),
 ];
 export const itemById = (id?: string) => ITEMS.find((i) => i.id === id);
 

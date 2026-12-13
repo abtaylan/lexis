@@ -112,3 +112,8 @@ export function useKidMode(): KidModeContextType {
   if (!ctx) throw new Error('useKidMode must be used inside KidModeProvider');
   return ctx;
 }
+
+/** Provider dışında da güvenli: çocuk modu açık mı (tema paleti için). */
+export function useIsKidMode(): boolean {
+  return useContext(KidModeContext)?.kidMode ?? false;
+}

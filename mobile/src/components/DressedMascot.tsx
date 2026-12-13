@@ -12,10 +12,14 @@ export function DressedMascot({ who, size, pose = 'mutlu', outfit }: Props) {
     e ? <Text style={{ position: 'absolute', top: size * top, left: size * left, fontSize: size * scale }}>{e}</Text> : null;
   return (
     <View style={{ width: size, height: size }}>
+      {f('bg') ? <Text style={{ position: 'absolute', top: size * 0.02, left: size * 0.05, fontSize: size * 0.9, opacity: 0.35 }}>{f('bg')}</Text> : null}
       <LexoLexaMascot who={who} pose={pose} size={size} />
+      {put(f('top'), 0.5, 0.33, 0.36)}
+      {put(f('shoes'), 0.84, 0.3, 0.3)}
+      {put(f('pet'), 0.68, -0.08, 0.34)}
       {put(f('hat'), -0.12, 0.3, 0.38)}
       {put(f('glasses'), 0.2, 0.3, 0.38)}
-      {put(f('neck'), 0.6, 0.35, 0.3)}
+      {put(f('neck'), 0.62, 0.38, 0.28)}
       {put(f('extra'), 0.55, 0.72, 0.34)}
     </View>
   );

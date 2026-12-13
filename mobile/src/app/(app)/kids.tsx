@@ -34,6 +34,8 @@ const COL = ['#4C6FFF', '#9A4CF0', '#E0457B', '#E8731F', '#C28A00', '#17996B', '
 const STEP = 104;
 const R = 28;
 const MEB_TO_CEFR: Record<string, string> = { '2': 'A1', '3': 'A1', '4': 'A1', '5': 'A2', '6': 'A2', '7': 'B1', '8': 'B1' };
+/** Dil çipleri sırası: önce arayüz (ana) dili, sonra İngilizce, sonra diğerleri. */
+const langRank = (code: string, locale: string) => (code === locale ? 0 : code === 'en' ? 1 : 2);
 const cefrOf = (lv: TourLevel) => MEB_TO_CEFR[lv.id] ?? lv.id;
 
 type Sheet =
@@ -116,7 +118,7 @@ function LessonBody({
           <View style={{ marginTop: 12, borderRadius: 16, backgroundColor: '#FFF6E5', padding: 16 }}>
             <Text style={{ fontSize: 12, fontWeight: '800', color: '#A56A00' }}>{t.example}</Text>
             <Text style={{ marginTop: 4, fontSize: 21, fontWeight: '800', color: '#14286E', writingDirection: rtl ? 'rtl' : 'ltr', textAlign: rtl ? 'right' : 'left' }}>{lesson.ex}</Text>
-            {gloss ? <Text style={{ marginTop: 4, fontSize: 14, fontWeight: '600', color: '#6B76A8' }}>{gloss}</Text> : null}
+            {gloss ? <Text style={{ marginTop: 6, fontSize: 17, fontWeight: '700', color: '#A56A00', writingDirection: locale === 'ar' ? 'rtl' : 'ltr' }}>{gloss}</Text> : null}
             <View style={{ marginTop: 10, alignItems: 'flex-start' }}>
               <SpeakBtn text={lesson.ex} lang={lang} size={44} />
             </View>
@@ -293,11 +295,7 @@ export default function KidsTourScreen() {
         stones.push(
           <React.Fragment key={`${th.id}-${i}`}>
             {state === 'active' && (
-              <View pointerEvents="none" style={{ position: 'absolute', left: x - 40, top: y - d / 2 - 34, width: 80, alignItems: 'center', zIndex: 2 }}>
-                <View style={{ borderRadius: 12, backgroundColor: '#fff', paddingHorizontal: 12, paddingVertical: 4 }}>
-                  <Text style={{ fontSize: 12, fontWeight: '800', color: '#14286E' }}>{t.cont}</Text>
-                </View>
-              </View>
+              <RoadMascot who="lexo" pose="merhaba" size={50} variant={0} style={{ left: x - 25, top: y - d / 2 - 54, zIndex: 4 }} />
             )}
             {state === 'done' && starCount > 0 && (
               <View pointerEvents="none" style={{ position: 'absolute', left: x - 40, top: y - d / 2 - 26, width: 80, alignItems: 'center', zIndex: 2 }}>
@@ -414,7 +412,7 @@ export default function KidsTourScreen() {
           </View>
 
           <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ marginTop: 16, marginHorizontal: -16 }} contentContainerStyle={{ paddingHorizontal: 16, gap: 8 }}>
-            {TOUR_LANGS.map((l) => (
+            {[...TOUR_LANGS].sort((a, b) => langRank(a.code, locale) - langRank(b.code, locale)).map((l) => (
               <Pressable key={l.code} accessibilityRole="button" accessibilityState={{ selected: l.code === lang }} onPress={() => setPickedLang(l.code)} style={chip(l.code === lang)}>
                 <Text style={{ fontSize: 15, fontWeight: '800', color: l.code === lang ? '#14286E' : '#fff' }}>{l.name}</Text>
               </Pressable>

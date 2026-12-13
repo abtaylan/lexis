@@ -46,5 +46,27 @@ export const colors = {
 
 export type ThemeColors = typeof colors.light;
 
+/** Çocuk modu paleti (13 Aralık 2026): çocuk ana menüleri (lacivert/canlı) ile alt ekranların (Clip, Quiz, Lexo-Lexa bölümü...) aynı görünmesi için. */
+export const kidColors: ThemeColors = {
+  background: '#14286E',
+  surface: '#1F3A8F',
+  border: '#2E4FB0',
+  text: '#FFFFFF',
+  textSecondary: '#C9D3F5',
+  textMuted: '#9AA9E0',
+  primary: '#4C6FFF',
+  primaryPressed: '#3A58D8',
+  primarySoft: '#2B3F8F',
+  accent: '#B07CFF',
+  accentSoft: '#3A2F8F',
+  success: '#3DDC97',
+  successSoft: '#145A55',
+  warning: '#FFC83D',
+  warningSoft: '#4A3F1A',
+  danger: '#FF7A7A',
+  dangerSoft: '#4A2646',
+  amber: '#FFC83D',
+};
+
 export const radius = { sm: 8, md: 12, lg: 16, xl: 20, full: 999 };
 export const spacing = { xs: 4, sm: 8, md: 12, lg: 16, xl: 24, xxl: 32 };

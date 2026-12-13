@@ -684,7 +684,7 @@ export default function ClipScreen() {
         </View>
 
         {stage === 'songs' ? (
-          songsQ.isLoading ? <ActivityIndicator color={PRIMARY} /> :
+          songsQ.isLoading || (songParam && consumedParam.current !== songParam) ? <ActivityIndicator color={PRIMARY} /> :
           (songsQ.data ?? []).length === 0 ? (
             <Card style={{ alignItems: 'center', gap: 6 }}>
               <Text style={{ backgroundColor: '#fef3c7', color: '#b45309', fontWeight: '800', fontSize: 12, paddingHorizontal: 10, paddingVertical: 2, borderRadius: 999, overflow: 'hidden' }}>{s.soonBadge}</Text>

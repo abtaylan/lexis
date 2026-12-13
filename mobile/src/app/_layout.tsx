@@ -14,7 +14,7 @@ import { getAgeGateAnswer } from '@/lib/ageGate';
 import { AgeGateScreen } from '@/components/AgeGateScreen';
 import { useOtaUpdates } from '@/lib/useOtaUpdates';
 import { AuthProvider, useAuth } from '@/store/auth';
-import { KidModeProvider } from '@/store/kidMode';
+import { KidModeProvider, useIsKidMode } from '@/store/kidMode';
 import { LocaleProvider } from '@/i18n';
 import { ThemeProvider, useThemeMode } from '@/store/theme';
 import { AppErrorBoundary } from '@/components/AppErrorBoundary';
@@ -236,6 +236,7 @@ export default function RootLayout() {
 function RootNavigator() {
   const { isLoading, isAuthenticated } = useAuth();
   const { scheme } = useThemeMode();
+  const kidTheme = useIsKidMode();
   const [minTimeElapsed, setMinTimeElapsed] = useState(false);
 
   useEffect(() => {
@@ -251,7 +252,7 @@ function RootNavigator() {
 
   return (
     <>
-      <StatusBar style={scheme === 'dark' ? 'light' : 'dark'} />
+      <StatusBar style={scheme === 'dark' || kidTheme ? 'light' : 'dark'} />
       {!isLoading && (
         <Stack screenOptions={{ headerShown: false }}>
           <Stack.Protected guard={!isAuthenticated}>
