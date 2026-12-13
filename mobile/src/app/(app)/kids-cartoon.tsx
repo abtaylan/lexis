@@ -3,10 +3,10 @@
 // Aktif hikâyenin ilerleme sezonundaki bölümler kıvrımlı yolda taş olarak dizilir: tamamlanan (mavi ✓) /
 // tam puan (sarı ★) / aktif (turuncu ▶ + zıplayan maskot) / kilitli. TÜM hikâyeler ve sezonlar alt alta görünür; bir önceki bitmeden sonraki kilitli. Taşa basınca bölüm doğrudan açılır
 // (lexo-lexa ?ep=<id>). Bu ekranda BackBar YOK: çocuk modunun ana sayfası (alt çubuğu KidTabBar).
-import React, { useEffect, useMemo, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { AccessibilityInfo, ActivityIndicator, Animated, Easing, Pressable, ScrollView, Text, View, useWindowDimensions } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { router } from 'expo-router';
+import { router, useFocusEffect } from 'expo-router';
 import Svg, { Path } from 'react-native-svg';
 import { useQuery } from '@tanstack/react-query';
 import { Check, Flame, Lock, MapPin, Play, Star } from 'lucide-react-native';
@@ -17,6 +17,7 @@ import { kidT, type KidStrings } from '@/lib/kidStrings';
 import { kidTourT } from '@/lib/kidTourStrings';
 import { LinearGradient } from 'expo-linear-gradient';
 import { LexoLexaMascot } from '@/components/LexoLexaMascot';
+import { playKid } from '@/lib/kidSounds';
 import { RoadMascot, StarRow } from '@/components/KidCheer';
 
 const W = 360; // yol çizim alanı genişliği (viewBox)
@@ -125,7 +126,49 @@ function Ping({ size, left, top }: { size: number; left: number; top: number }) 
 }
 
 
-function SeasonPath({ season, open, idByEp, boxW, k, t, label }: { season: RoadmapSeason; open: boolean; idByEp: Map<string, string>; boxW: number; k: number; t: KidStrings; label: string }) {
+/** Bu oturumda her sezonda son görülen aktif bölüm: bölüm bitip yeni aktif bölüm açılınca maskot yeni taşa yürür. */
+const lastActive: Record<string, number> = {};
+interface WalkInfo { from: number; to: number }
+
+/** Maskot eski aktif taştan yeni aktif taşa, yolun eğrisi boyunca kayar (kaydırak gibi); ses: slide. */
+function WalkMascotC({ nodes, walk, k, d, onDone }: { nodes: PathNode[]; walk: WalkInfo; k: number; d: number; onDone: () => void }) {
+  const t = useRef(new Animated.Value(0)).current;
+  const pts = useMemo(() => {
+    const out: { x: number; y: number }[] = [];
+    for (let i = walk.from; i < walk.to; i++) {
+      const p = nodes[i - 1], n = nodes[i];
+      if (!p || !n) continue;
+      const ym = (p.y + n.y) / 2;
+      for (let j = 0; j <= 10; j++) {
+        const u = j / 10, v = 1 - u;
+        // kübik Bezier: P0=(p.x,p.y) P1=(p.x,ym) P2=(n.x,ym) P3=(n.x,n.y)
+        out.push({ x: v * v * v * p.x + 3 * v * v * u * p.x + 3 * v * u * u * n.x + u * u * u * n.x, y: v * v * v * p.y + 3 * v * v * u * ym + 3 * v * u * u * ym + u * u * u * n.y });
+      }
+    }
+    return out;
+  }, [nodes, walk]);
+  useEffect(() => {
+    if (pts.length < 2) { onDone(); return; }
+    const timer = setTimeout(() => playKid('slide'), 500);
+    Animated.sequence([
+      Animated.delay(500),
+      Animated.timing(t, { toValue: 1, duration: 1000 + 700 * (walk.to - walk.from), easing: Easing.bezier(0.55, 0.05, 0.6, 0.95), useNativeDriver: false }),
+    ]).start(() => onDone());
+    return () => clearTimeout(timer);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+  if (pts.length < 2) return null;
+  const input = pts.map((_, i) => i / (pts.length - 1));
+  const left = t.interpolate({ inputRange: input, outputRange: pts.map((p) => p.x * k - 26) });
+  const top = t.interpolate({ inputRange: input, outputRange: pts.map((p) => p.y * k - d / 2 - 44) });
+  return (
+    <Animated.View pointerEvents="none" style={{ position: 'absolute', left, top, zIndex: 6 }}>
+      <LexoLexaMascot who="lexa" pose="mutlu" size={52} />
+    </Animated.View>
+  );
+}
+
+function SeasonPath({ season, open, idByEp, boxW, k, t, label, walk, onWalkDone }: { season: RoadmapSeason; open: boolean; idByEp: Map<string, string>; boxW: number; k: number; t: KidStrings; label: string; walk?: WalkInfo; onWalkDone: () => void }) {
   const nodes = useMemo(() => buildNodes(season, open), [season, open]);
   const H = TOP + (nodes.length - 1) * STEP + 70;
   let pathD = '';
@@ -152,6 +195,7 @@ function SeasonPath({ season, open, idByEp, boxW, k, t, label }: { season: Roadm
         {nodes.filter((_, i) => i % 5 === 1).map((n, j) => (
           <RoadMascot key={`rm-${n.ep}`} who={j % 2 === 0 ? 'lexo' : 'lexa'} pose={n.state === 'locked' ? 'uykulu' : n.state === 'active' ? 'dusunuyor' : 'mutlu'} size={52} variant={j} style={{ left: j % 2 === 0 ? 0 : boxW - 52, top: (n.y + STEP / 2) * k - 26 }} />
         ))}
+        {walk && <WalkMascotC nodes={nodes} walk={walk} k={k} d={R * 2 * k} onDone={onWalkDone} />}
         {nodes.map((n) => {
           const st = STYLE[n.state];
           const id = idByEp.get(`${season.season}-${n.ep}`);
@@ -206,6 +250,10 @@ export default function KidsCartoonScreen() {
   const scrolled = useRef(false);
 
   const roadmap = useQuery({ queryKey: ['cartoon-roadmap'], queryFn: cartoonApi.roadmap, staleTime: 0 });
+  const [walk, setWalk] = useState<{ key: string; info: WalkInfo } | null>(null);
+  // Bölümden dönünce ilerleme tazelensin; yeni aktif bölüm açıldıysa maskot oraya yürür.
+  useFocusEffect(useCallback(() => { roadmap.refetch(); episodes.refetch(); // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []));
   const episodes = useQuery({ queryKey: ['cartoon-episodes'], queryFn: cartoonApi.list });
   const stats = useQuery({ queryKey: ['kids-stats'], queryFn: statsApi.getSummary });
 
@@ -237,6 +285,21 @@ export default function KidsCartoonScreen() {
     return undefined;
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [stories]);
+
+  useEffect(() => {
+    if (!activeKey) return;
+    const se = stories.flatMap((st) => st.seasons.map((x) => ({ key: `${st.story}-${x.season}`, x }))).find((o) => o.key === activeKey)?.x;
+    if (!se) return;
+    const ep = buildNodes(se, true).find((n) => n.state === 'active')?.ep;
+    if (!ep) return;
+    const prev = lastActive[activeKey];
+    lastActive[activeKey] = ep;
+    if (prev !== undefined && prev < ep) {
+      setWalk({ key: activeKey, info: { from: prev, to: ep } });
+      const y = blockY.current[activeKey];
+      if (y !== undefined) scrollRef.current?.scrollTo({ y: Math.max(0, y - 20), animated: true });
+    }
+  }, [stories, activeKey]);
 
   const maybeScroll = () => {
     if (scrolled.current || !activeKey || blockY.current[activeKey] === undefined) return;
@@ -276,7 +339,7 @@ export default function KidsCartoonScreen() {
                 const key = `${st.story}-${se.season}`;
                 return (
                   <View key={key} onLayout={(e) => { blockY.current[key] = e.nativeEvent.layout.y; if (key === activeKey) maybeScroll(); }}>
-                    <SeasonPath season={se} open={open} idByEp={idByEp} boxW={boxW} k={k} t={t} label={`${t.season} ${se.local_season ?? se.season}`} />
+                    <SeasonPath season={se} open={open} idByEp={idByEp} boxW={boxW} k={k} t={t} label={`${t.season} ${se.local_season ?? se.season}`} walk={walk?.key === key ? walk.info : undefined} onWalkDone={() => setWalk(null)} />
                   </View>
                 );
               })}
