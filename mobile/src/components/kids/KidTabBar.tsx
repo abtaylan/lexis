@@ -11,6 +11,8 @@ import { kidT } from '@/lib/kidStrings';
 import { kidTourT } from '@/lib/kidTourStrings';
 import { useKidMode } from '@/store/kidMode';
 import { KidPinModal } from '@/components/kids/KidPinModal';
+import { KidTour } from '@/components/kids/KidTour';
+import { registerTourTarget } from '@/lib/tourRegistry';
 
 type Href = Parameters<typeof router.navigate>[0];
 
@@ -41,6 +43,8 @@ export function KidTabBar() {
           return (
             <Pressable
               key={it.name}
+              ref={(n) => registerTourTarget(`kidtab-${it.name}`, n)}
+              collapsable={false}
               accessibilityRole="button"
               accessibilityState={{ selected: active }}
               accessibilityLabel={it.label}
@@ -54,6 +58,8 @@ export function KidTabBar() {
         })}
         <Pressable
           accessibilityRole="button"
+          ref={(n) => registerTourTarget('kidtab-parent', n)}
+          collapsable={false}
           accessibilityLabel={t.menuParent}
           onPress={() => setPinOpen(true)}
           style={{ flex: 1, alignItems: 'center', gap: 2, paddingVertical: 6 }}
@@ -62,6 +68,7 @@ export function KidTabBar() {
           <Text numberOfLines={1} style={{ fontSize: 10, fontWeight: '600', color: '#6B76A8' }}>{t.menuParent}</Text>
         </Pressable>
       </View>
+      <KidTour ready />
       {pinOpen && (
         <KidPinModal
           mode="verify"
