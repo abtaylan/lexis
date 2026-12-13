@@ -218,7 +218,7 @@ export const GAME_STRINGS: Record<Locale, GameStrings> = {
     lingoInputPlaceholder: '{n} harfli kelimeyi yaz…',
     lingoSubmitBtn: 'Tahmin Et',
     lingoWonTitle: 'Kelimeyi buldun! 🎉',
-    lingoLostTitle: 'Kasa bitti',
+    lingoLostTitle: 'Bu kelimeyi bilemedin',
     lingoInvalidLengthTpl: 'Tahminin {n} harfli olmalı.',
     lingoBonusLabel: 'Bonus Kelime — 2 katı ödül!',
     lingoTimeLeftTpl: '{s} sn',

@@ -45,6 +45,10 @@ export const gamesApi = {
   },
   // 27 Kasım 2026 -- kullanıcı kendi 10 sn'lik deneme süresi (final dışı)
   // ya da finalin ortak 120 sn'lik saati dolduğunda çağrılır.
+  lingoSkip: async (sessionId: string): Promise<LingoGuessResult> => {
+    const res = await api.post<LingoGuessResult>(`/games/sessions/${sessionId}/lingo/skip`, {});
+    return res.data;
+  },
   lingoTimeout: async (sessionId: string): Promise<LingoGuessResult> => {
     const res = await api.post<LingoGuessResult>(`/games/sessions/${sessionId}/lingo/timeout`, {});
     return res.data;

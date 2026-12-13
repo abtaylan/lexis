@@ -978,7 +978,7 @@ export default function GameScreen() {
       } else if (res.is_game_over) {
         setRoundResult('lost');
         setRevealedWord(res.word ?? null);
-        setTimeout(() => sessionId && loadNext(sessionId, true, poolSource), 2000);
+        setTimeout(() => sessionId && loadNext(sessionId, true, poolSource), 3500);
       } else {
         lingoTimeoutFiredRef.current = false;
       }
@@ -1013,7 +1013,7 @@ export default function GameScreen() {
       if (res.is_game_over) {
         setRoundResult('lost');
         setRevealedWord(res.word ?? null);
-        setTimeout(() => sessionId && loadNext(sessionId, true, poolSource), 2000);
+        setTimeout(() => sessionId && loadNext(sessionId, true, poolSource), 3500);
       } else {
         lingoTimeoutFiredRef.current = false;
       }
@@ -1051,11 +1051,23 @@ export default function GameScreen() {
     }
   };
 
-  const handleLingoSkip = () => {
+  // Lingo'da kelime istemciye gönderilmediği için pas geçişte doğru kelimeyi
+  // sunucudan alıyoruz (kullanıcı bilemediği kelimeyi öğrenebilsin).
+  const handleLingoSkip = async () => {
     if (lingoBusy || roundResult || !sessionId) return;
+    setLingoBusy(true);
+    let word: string | null = current?.word ?? null;
+    try {
+      const res = await gamesApi.lingoSkip(sessionId);
+      word = res.word ?? word;
+    } catch {
+      /* final bölümü vb. -- eski akışla devam */
+    } finally {
+      setLingoBusy(false);
+    }
     setRoundResult('lost');
-    setRevealedWord(current?.word ?? null);
-    setTimeout(() => sessionId && loadNext(sessionId, true, poolSource), 1800);
+    setRevealedWord(word);
+    setTimeout(() => sessionId && loadNext(sessionId, true, poolSource), 3500);
   };
 
   const handleFinish = async () => {
@@ -2037,7 +2049,7 @@ export default function GameScreen() {
                 autoCorrect={false}
                 spellCheck={false}
                 maxLength={lingoWordLength}
-                placeholder={gt.lingoInputPlaceholder}
+                placeholder={gt.lingoInputPlaceholder.replace('{n}', String(lingoWordLength))}
                 placeholderTextColor={c.textMuted}
                 style={[styles.typingInput, { marginTop: spacing.sm }]}
               />

@@ -1977,6 +1977,84 @@ async def lingo_timeout(
 
 
 @router.post(
+    "/sessions/{session_id}/lingo/skip",
+    response_model=LingoGuessResponse,
+    status_code=201,
+)
+async def lingo_skip(
+    session_id: str,
+    current_user=Depends(get_current_user),
+):
+    """Kullanici 'Pas Gec' dediginde turu bitirir (kasa/XP cezasi yok,
+    attempt YANLIS kaydedilir) ve ogrenebilmesi icin dogru kelimeyi doner.
+    Final bolumunde desteklenmez (istemci kendi akisini surdurur)."""
+    session = _get_session(session_id, current_user.id)
+    if session.get("ended_at"):
+        raise HTTPException(status_code=400, detail="Oturum zaten bitmiş.")
+    if session["mode"] != GameMode.lingo.value:
+        raise HTTPException(status_code=400, detail="Bu endpoint sadece lingo modu içindir.")
+
+    state = session.get("state") or {}
+    if state.get("lingo_awaiting_final_choice"):
+        raise HTTPException(status_code=400, detail="Önce final seçiminizi yapın.")
+    word_id = state.get("current_word_id")
+    general_word_id = state.get("current_general_word_id")
+    if not word_id and not general_word_id:
+        raise HTTPException(status_code=400, detail="Aktif bir tur yok.")
+
+    word_index_for_segment = max(int(state.get("lingo_word_index", 1)) - 1, 0)
+    is_final, _ = _lingo_segment(word_index_for_segment)
+    if is_final:
+        raise HTTPException(status_code=400, detail="Final bölümünde pas geçilemez.")
+
+    word_text = _fetch_word_text(word_id, general_word_id)
+    guesses = list(state.get("lingo_guesses", []))
+    pot = int(state.get("lingo_pot", LINGO_START_POT))
+
+    supabase_admin.table("game_attempts").insert(
+        {
+            "session_id": session_id,
+            "word_id": word_id,
+            "general_word_id": general_word_id,
+            "is_correct": False,
+            "attempts_count": len(guesses),
+            "xp_awarded": 0,
+        }
+    ).execute()
+    _sync_word_progress(current_user.id, word_id, general_word_id, False)
+
+    new_state = {**state}
+    new_state["current_word_id"] = None
+    new_state["current_general_word_id"] = None
+    new_state.pop("lingo_attempt_ends_at", None)
+    supabase_admin.table("game_sessions").update({"state": new_state}).eq(
+        "id", session_id
+    ).execute()
+
+    return LingoGuessResponse(
+        guess="",
+        feedback=["absent"] * len(word_text),
+        locked=[None] * len(word_text),
+        guesses_used=len(guesses),
+        max_guesses=LINGO_MAX_GUESSES,
+        pot=pot,
+        is_complete=False,
+        is_game_over=True,
+        word=word_text,
+        xp_awarded=0,
+        leveled_up=False,
+        new_level=None,
+        lingo_is_bonus=bool(state.get("lingo_is_bonus", False)),
+        lingo_attempt_ends_at=None,
+        lingo_is_final=False,
+        lingo_final_pot=None,
+        lingo_final_clock_ends_at=None,
+        lingo_awaiting_final_choice=False,
+        lingo_final_result=None,
+    )
+
+
+@router.post(
     "/sessions/{session_id}/lingo/final/choice",
     response_model=LingoGuessResponse,
     status_code=201,

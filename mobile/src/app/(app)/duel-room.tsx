@@ -636,7 +636,7 @@ export default function DuelRoomScreen() {
                     autoCorrect={false}
                     spellCheck={false}
                     maxLength={round.lingo_word_length ?? 0}
-                    placeholder={t.lingoInputPlaceholder}
+                    placeholder={t.lingoInputPlaceholder.replace('{n}', String(round.lingo_word_length ?? 5))}
                     placeholderTextColor={c.textMuted}
                     style={[styles.lingoInput, { borderColor: c.border, backgroundColor: c.surface, color: c.text }]}
                   />
