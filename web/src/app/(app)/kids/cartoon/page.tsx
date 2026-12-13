@@ -17,6 +17,7 @@ import { kidT, type KidStrings } from '@/lib/kidStrings';
 import { kidTourT } from '@/lib/kidTourStrings';
 import { setKidTint } from '@/lib/kidTint';
 import { playKid } from '@/lib/kidSounds';
+import { KidMascot, RoadMascot, StarRow } from '@/components/kids/KidCheer';
 
 const W = 360; // yol çizim alanı genişliği (viewBox)
 const STEP = 96; // taşlar arası dikey aralık
@@ -58,10 +59,10 @@ function pickSeason(story: RoadmapStory): RoadmapSeason | undefined {
 }
 
 const STYLE: Record<NodeState, { bg: string; shadow: string }> = {
-  done: { bg: '#4C6FFF', shadow: '#2E4FD0' },
+  done: { bg: '#FFFFFF', shadow: 'rgba(0,0,0,0.3)' },
   perfect: { bg: '#FFC83D', shadow: '#C99A10' },
   active: { bg: '#FF8A3D', shadow: '#C85F1F' },
-  locked: { bg: '#2B3F8F', shadow: '#0D1B4F' },
+  locked: { bg: 'rgba(10,20,70,0.55)', shadow: 'rgba(0,0,0,0.3)' },
 };
 
 function StoryCard({ story, season, title, t, locked, onClick }: { story: RoadmapStory; season?: RoadmapSeason; title: string; t: KidStrings; locked?: boolean; onClick?: () => void }) {
@@ -111,21 +112,27 @@ function SeasonPath({ season, open, idByEp, t, label }: { season: RoadmapSeason;
   });
   return (
     <section className="mt-5" aria-label={label}>
-      <div className={`flex items-center justify-between rounded-2xl px-4 py-2.5 ${open ? 'bg-white text-[#14286E]' : 'bg-[#1A2F7E] text-[#AEBBEA]'}`}>
-        <b className="text-[15px] font-black">{label}{season.level ? ` · ${season.level}` : ''}</b>
-        <span className="text-xs font-extrabold">{season.done}/{season.total}</span>
+      <div className="flex justify-center">
+        <div className={`inline-flex items-center gap-2 rounded-full px-4 py-1.5 ${open ? 'bg-[#FFC83D] text-[#14286E]' : 'bg-[#2B3F8F] text-[#AEBBEA]'}`}>
+          {!open && <Lock size={14} aria-hidden="true" />}
+          <b className="text-[15px] font-black">{label}{season.level ? ` · ${season.level}` : ''}</b>
+          <span className="text-xs font-extrabold">{season.done}/{season.total}</span>
+        </div>
       </div>
       <div className="relative mx-auto mt-2 w-full max-w-[360px]">
         <svg viewBox={`0 0 ${W} ${H}`} className="block h-auto w-full" aria-hidden="true">
-          <path d={pathD} fill="none" stroke="#1F3A8F" strokeWidth="26" strokeLinecap="round" opacity={open ? 1 : 0.5} />
-          <path d={pathD} fill="none" stroke="#4C6FFF" strokeWidth="2" strokeDasharray="2 9" strokeLinecap="round" />
+          <path d={pathD} fill="none" stroke="#000" strokeOpacity="0.18" strokeWidth="30" strokeLinecap="round" />
+          <path d={pathD} fill="none" stroke="#FFE08A" strokeWidth="4" strokeDasharray="2 12" strokeLinecap="round" />
         </svg>
+        {nodes.filter((_, i) => i % 5 === 1).map((n, j) => (
+          <RoadMascot key={`rm-${n.ep}`} who={j % 2 === 0 ? 'lexo' : 'lexa'} size={52} variant={j} style={{ position: 'absolute', ...(j % 2 === 0 ? { left: 0 } : { right: 0 }), top: `${((n.y + STEP / 2) / H) * 100}%`, transform: 'translateY(-50%)' }} />
+        ))}
         {nodes.map((n) => {
           const st = STYLE[n.state];
           const id = idByEp.get(`${season.season}-${n.ep}`);
           const pos: React.CSSProperties = { left: `${(n.x / W) * 100}%`, top: `${(n.y / H) * 100}%`, width: `${((R * 2) / W) * 100}%`, background: st.bg, boxShadow: `0 5px 0 ${st.shadow}` };
           const icon =
-            n.state === 'done' ? <Check className="h-1/2 w-1/2 text-white" strokeWidth={3.5} /> :
+            n.state === 'done' ? <Check className="h-1/2 w-1/2 text-[#9A4CF0]" strokeWidth={3.8} /> :
             n.state === 'perfect' ? <Star className="h-1/2 w-1/2 text-white" fill="currentColor" /> :
             n.state === 'active' ? <Play className="h-1/2 w-1/2 text-white" fill="currentColor" /> :
             <Lock className="h-[40%] w-[40%] text-[#AEBBEA]" />;
@@ -133,8 +140,14 @@ function SeasonPath({ season, open, idByEp, t, label }: { season: RoadmapSeason;
           const cls = 'absolute flex aspect-square -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#FFC83D]';
           return (
             <div key={n.ep}>
+              {(n.state === 'done' || n.state === 'perfect') && (
+                <div className="pointer-events-none absolute z-[2] flex w-20 -translate-x-1/2 justify-center" style={{ left: pos.left, top: `${((n.y - R - 22) / H) * 100}%` }}>
+                  <StarRow count={n.state === 'perfect' ? 3 : 2} size={15} />
+                </div>
+              )}
               {n.state === 'active' && (
                 <>
+                  <RoadMascot who="lexo" size={46} variant={0} style={{ position: 'absolute', left: pos.left, top: `${((n.y - R - 50) / H) * 100}%`, transform: 'translateX(-50%)', zIndex: 4 }} />
                   <span className="pointer-events-none absolute aspect-square -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#FF8A3D]/40 motion-safe:animate-ping" style={{ left: pos.left, top: pos.top, width: `${((R * 2 + 14) / W) * 100}%` }} aria-hidden="true" />
                   <span className="pointer-events-none absolute z-10 -translate-x-1/2 whitespace-nowrap rounded-xl bg-white px-3 py-1 text-xs font-extrabold text-[#14286E]" style={{ left: pos.left, top: `${((n.y - R - 30) / H) * 100}%` }}>{t.cont}</span>
                 </>
@@ -194,7 +207,7 @@ export default function KidsHomePage() {
   const streak = stats.data?.current_streak;
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-[#14286E] via-[#7A2BC0] to-[#E0457B]">
+    <div className="min-h-screen">
       <div className="mx-auto max-w-md px-4 pb-10 pt-6 text-white">
         <header className="flex items-center gap-3">
           <h1 className="flex-1 text-2xl font-extrabold">{tt.menuCartoon}</h1>
@@ -228,6 +241,10 @@ export default function KidsHomePage() {
             </div>
           );
         })}
+        <div className="mt-6 flex justify-center gap-1">
+          <KidMascot who="lexo" size={64} />
+          <KidMascot who="lexa" size={64} />
+        </div>
       </div>
     </div>
   );
