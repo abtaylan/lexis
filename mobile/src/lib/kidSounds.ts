@@ -9,7 +9,7 @@ try {
   expoAudio = null;
 }
 
-export type KidSound = 'correct1' | 'correct2' | 'correct3' | 'correct4' | 'wrong' | 'star' | 'firework' | 'streak' | 'fanfare' | 'slide';
+export type KidSound = 'correct1' | 'correct2' | 'correct3' | 'correct4' | 'wrong' | 'star' | 'firework' | 'streak' | 'fanfare' | 'slide' | 'pop' | 'locked';
 const SRC: Record<KidSound, number> = {
   correct1: require('../../assets/sounds/kid/correct1.mp3'),
   correct2: require('../../assets/sounds/kid/correct2.mp3'),
@@ -21,6 +21,8 @@ const SRC: Record<KidSound, number> = {
   streak: require('../../assets/sounds/kid/streak.mp3'),
   fanfare: require('../../assets/sounds/kid/fanfare.mp3'),
   slide: require('../../assets/sounds/kid/slide.mp3'),
+  pop: require('../../assets/sounds/kid/pop.mp3'),
+  locked: require('../../assets/sounds/kid/locked.mp3'),
 };
 const RELEASE_MS: Partial<Record<KidSound, number>> = { firework: 7000, slide: 4000 };
 

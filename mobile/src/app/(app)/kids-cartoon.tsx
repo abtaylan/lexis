@@ -220,12 +220,12 @@ function SeasonPath({ season, open, idByEp, boxW, k, t, label, walk, onWalkDone 
               {n.state === 'active' && <Ping size={d + 14 * k} left={cx} top={cy} />}
               {n.state === 'active' && <RoadMascot who="lexo" pose="merhaba" size={46} variant={0} style={{ left: cx - 23, top: cy - d / 2 - 50 * k, zIndex: 4 }} />}
               {n.state === 'locked' ? (
-                <View accessible accessibilityLabel={`${lab} — ${t.soon}`} style={common}>{icon}</View>
+                <Pressable accessibilityRole="button" accessibilityLabel={`${lab} — ${t.soon}`} onPress={() => playKid('locked')} style={common}>{icon}</Pressable>
               ) : (
                 <Pressable
                   accessibilityRole="button"
                   accessibilityLabel={lab}
-                  onPress={() => { setKidTint('#7A2BC0'); router.push((id ? { pathname: '/(app)/lexo-lexa', params: { ep: id } } : '/(app)/lexo-lexa') as Parameters<typeof router.push>[0]); }}
+                  onPress={() => { playKid('pop'); setKidTint('#7A2BC0'); router.push((id ? { pathname: '/(app)/lexo-lexa', params: { ep: id } } : '/(app)/lexo-lexa') as Parameters<typeof router.push>[0]); }}
                   style={[common, { zIndex: 3 }]}
                 >
                   {icon}

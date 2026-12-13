@@ -308,8 +308,7 @@ export default function KidsTourScreen() {
               accessibilityRole="button"
               accessibilityLabel={label}
               accessibilityState={{ disabled: !onPress }}
-              disabled={!onPress}
-              onPress={onPress}
+              onPress={() => { if (onPress) { playKid('pop'); onPress(); } else playKid('locked'); }}
               style={{ position: 'absolute', left: x - d / 2, top: y - d / 2, width: d, height: d, borderRadius: d / 2, alignItems: 'center', justifyContent: 'center', backgroundColor: bg, borderWidth: 3, borderColor: 'rgba(255,255,255,0.45)', borderBottomWidth: 6, borderBottomColor: 'rgba(0,0,0,0.3)', zIndex: 3 }}
             >
               {icon}
