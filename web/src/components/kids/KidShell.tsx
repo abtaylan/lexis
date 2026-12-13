@@ -37,9 +37,13 @@ export function KidShell({ children, backBar }: { children: React.ReactNode; bac
     { href: '/kids/cartoon', label: tt.menuCartoon, icon: <Film size={20} /> },
     { href: '/kids/reinforce', label: tt.menuPark, icon: <Gamepad2 size={20} /> },
     { href: '/kids/songs', label: tt.menuSongs, icon: <Music2 size={20} /> },
-    { href: '/stats', label: tt.menuMe, icon: <UserRound size={20} /> },
+    { href: '/kids/me', label: tt.menuMe, icon: <UserRound size={20} /> },
   ];
-  const isActive = (href: string) => (href === '/kids' ? pathname === '/kids' : pathname === href || !!pathname?.startsWith(`${href}/`));
+  const isActive = (href: string) => {
+    if (href === '/kids') return pathname === '/kids';
+    if (href === '/kids/me') return !!pathname && (pathname.startsWith('/kids/me') || pathname.startsWith('/kids/wardrobe') || pathname.startsWith('/kids/board'));
+    return pathname === href || !!pathname?.startsWith(`${href}/`);
+  };
   const onKids = pathname === '/kids' || !!pathname?.startsWith('/kids/');
 
   return (
