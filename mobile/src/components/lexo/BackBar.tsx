@@ -13,7 +13,7 @@ import { ChevronLeft } from 'lucide-react-native';
 import { useLocale } from '@/i18n';
 import { useThemeColors } from '@/hooks/useThemeColors';
 import { radius, spacing } from '@/constants/theme';
-import { getParentRoute } from '@/lib/navParent';
+import { getParentRoute, getKidParentRoute } from '@/lib/navParent';
 import { runBackHandler } from '@/lib/navBack';
 import { useIsKidMode } from '@/store/kidMode';
 
@@ -35,6 +35,12 @@ export function BackBar({ fallback, onPress }: { fallback?: BackTarget; onPress?
           if (onPress) return onPress();
           // Ekran içi bir üst aşama varsa önce o (ekran değişmez); yoksa bir ÜST EKRAN.
           if (runBackHandler()) return;
+          if (kid) {
+            // Çocuk modunda yetişkin rotasına asla gitme: fallback çocuk ekranı değilse çocuk hiyerarşisinden bir üst ekran.
+            const f = typeof fallback === 'string' ? fallback : fallback?.pathname;
+            router.navigate((f && f.startsWith('/(app)/kids') ? fallback : getKidParentRoute(pathname)) as never);
+            return;
+          }
           router.navigate((fallback ?? getParentRoute(pathname)) as never);
         }}
         accessibilityRole="button"

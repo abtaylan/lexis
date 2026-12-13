@@ -54,7 +54,7 @@ export default function KidsBoardScreen() {
             <Text style={{ color: '#FFC83D', fontWeight: '800', minWidth: 64, textAlign: 'right' }}>{r.xp} {t.xp}</Text>
           </View>
         ))}
-        <BackBar fallback="/(app)/kids" />
+        <BackBar fallback="/(app)/kids-me" />
       </ScrollView>
     </SafeAreaView>
   );

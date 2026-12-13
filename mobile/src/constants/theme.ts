@@ -71,7 +71,7 @@ export const kidColors: ThemeColors = {
 export const radius = { sm: 8, md: 12, lg: 16, xl: 20, full: 999 };
 export const spacing = { xs: 4, sm: 8, md: 12, lg: 16, xl: 24, xxl: 32 };
 
-const mixHex = (a: string, b: string, t: number) => {
+export const mixHex = (a: string, b: string, t: number) => {
   const p = (h: string) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
   const [r1, g1, b1] = p(a), [r2, g2, b2] = p(b);
   const f = (x: number, y: number) => Math.round(x + (y - x) * t).toString(16).padStart(2, '0');

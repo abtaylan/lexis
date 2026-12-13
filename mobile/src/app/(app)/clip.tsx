@@ -12,7 +12,9 @@ import { Heart, Music2 } from 'lucide-react-native';
 import { useLocale } from '@/i18n';
 import { useAuth } from '@/store/auth';
 import { useThemeColors } from '@/hooks/useThemeColors';
-import { radius, spacing } from '@/constants/theme';
+import { radius, spacing, mixHex } from '@/constants/theme';
+import { useIsKidMode } from '@/store/kidMode';
+import { useKidTint } from '@/store/kidTint';
 import { ScreenContainer } from '@/components/ui/ScreenContainer';
 import { Card } from '@/components/ui/Card';
 import { BackBar } from '@/components/lexo/BackBar';
@@ -27,8 +29,11 @@ import { clipT, fmt, type ClipStrings } from '@/i18n/clipStrings';
 
 type Stage = 'songs' | 'setup' | 'loading' | 'play' | 'result' | 'exited';
 type FinishArg = { good: number; total: number };
-const STAGE_BG = '#1d3d8c';
-const PRIMARY = '#378ADD';
+// Çocuk modunda şarkı kartının rengi (kidTint) bu iki rengi ve diğer mavileri belirler; Clip() her render'da günceller.
+let STAGE_BG = '#1d3d8c';
+let PRIMARY = '#378ADD';
+let ACCENT_BTN = '#2563eb';
+let SOFT_BADGE = '#E6F1FB';
 
 // ───────────────────────── ses (expo-audio, isteğe bağlı yükleme) ─────────────────────────
 type AudioPlayerLike = {
@@ -382,7 +387,7 @@ function OrderPlay({ ctx }: { ctx: Ctx }) {
       <Text style={{ color: '#fff', fontSize: 12 }}>{s.sortInfo}</Text>
       {mixed.map((ln) => (
         <View key={ln.i} style={{ flexDirection: 'row', alignItems: 'center', gap: 8, backgroundColor: 'rgba(255,255,255,0.95)', borderRadius: radius.md, padding: 8, opacity: chosen.includes(ln) ? 0.3 : 1 }}>
-          <Pressable onPress={() => audio.range(ln.start, ln.end, rate)} style={{ backgroundColor: '#2563eb', borderRadius: 8, paddingHorizontal: 10, paddingVertical: 6 }}><Text style={{ color: '#fff' }}>▶</Text></Pressable>
+          <Pressable onPress={() => audio.range(ln.start, ln.end, rate)} style={{ backgroundColor: ACCENT_BTN, borderRadius: 8, paddingHorizontal: 10, paddingVertical: 6 }}><Text style={{ color: '#fff' }}>▶</Text></Pressable>
           <Pressable style={{ flex: 1 }} disabled={checked || chosen.includes(ln)} onPress={() => setChosen((c) => [...c, ln])}>
             <Text style={{ color: '#12306e', fontWeight: '700' }}>{orderLabel(diff, ln, tag.get(ln) ?? 0)}</Text>
           </Pressable>
@@ -584,6 +589,10 @@ export default function ClipScreen() {
   const { locale } = useLocale();
   const s = clipT(locale);
   const c = useThemeColors();
+  const kidMode = useIsKidMode();
+  const kidTint = useKidTint();
+  if (kidMode && kidTint) { STAGE_BG = mixHex(kidTint, '#0A1240', 0.45); PRIMARY = mixHex(kidTint, '#FFFFFF', 0.05); ACCENT_BTN = mixHex(kidTint, '#0A1240', 0.2); SOFT_BADGE = mixHex(kidTint, '#FFFFFF', 0.82); }
+  else { STAGE_BG = '#1d3d8c'; PRIMARY = '#378ADD'; ACCENT_BTN = '#2563eb'; SOFT_BADGE = '#E6F1FB'; }
   const router = useRouter();
   const { song: songParam } = useLocalSearchParams<{ song?: string }>();
   const consumedParam = useRef<string | null>(null);
@@ -662,7 +671,7 @@ export default function ClipScreen() {
 
   // Alttaki mavi geri çubuğu: şarkı listesinde oyunlara, diğer aşamalarda şarkı listesine döner.
   const onBack = () => {
-    if (stage === 'songs') { router.navigate((songParam ? '/(app)/kids-songs' : '/(app)/game') as never); return; }
+    if (stage === 'songs') { router.navigate((songParam || kidMode ? '/(app)/kids-songs' : '/(app)/game') as never); return; }
     setLifeOut(null); setStage('songs');
   };
 
@@ -677,9 +686,9 @@ export default function ClipScreen() {
             </View>
             <Text style={{ color: c.textMuted, fontSize: 13 }}>{s.sub}</Text>
           </View>
-          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 4, backgroundColor: '#ffe4e6', borderRadius: 999, paddingHorizontal: 12, paddingVertical: 5 }}>
-            <Heart size={14} color="#e11d48" />
-            <Text style={{ color: '#e11d48', fontWeight: '800' }}>{premium ? '∞' : lives ?? '–'}</Text>
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 4, backgroundColor: kidMode ? c.surface : '#ffe4e6', borderRadius: 999, paddingHorizontal: 12, paddingVertical: 5 }}>
+            <Heart size={14} color={kidMode ? c.accent : '#e11d48'} />
+            <Text style={{ color: kidMode ? c.text : '#e11d48', fontWeight: '800' }}>{premium ? '∞' : lives ?? '–'}</Text>
           </View>
         </View>
 
@@ -703,7 +712,7 @@ export default function ClipScreen() {
               {shown.map((sg) => (
                 <Pressable key={sg.id} onPress={() => { setPickedSong(sg); setStage('setup'); setError(''); }}>
                   <Card style={{ flexDirection: 'row', alignItems: 'center', gap: 10, paddingVertical: 12 }}>
-                    <Text style={{ backgroundColor: '#E6F1FB', color: PRIMARY, fontWeight: '800', paddingHorizontal: 10, paddingVertical: 3, borderRadius: 8, overflow: 'hidden' }}>{sg.level}</Text>
+                    <Text style={{ backgroundColor: SOFT_BADGE, color: PRIMARY, fontWeight: '800', paddingHorizontal: 10, paddingVertical: 3, borderRadius: 8, overflow: 'hidden' }}>{sg.level}</Text>
                     <Text style={{ flex: 1, color: c.text, fontWeight: '600' }}>{sg.title}</Text>
                     {sg.is_published === false ? <Text style={{ color: '#d97706', fontSize: 11, fontWeight: '700' }}>{s.adminTest}</Text> : null}
                   </Card>
@@ -784,7 +793,7 @@ export default function ClipScreen() {
           </Card>
         ) : null}
 
-        <BackBar fallback="/(app)/game" onPress={onBack} />
+        <BackBar fallback={kidMode ? "/(app)/kids-songs" : "/(app)/game"} onPress={onBack} />
       </View>
     </ScreenContainer>
   );

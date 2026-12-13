@@ -28,7 +28,7 @@ export default function LexoLexaScreen() {
   const [seasonSel, setSeasonSel] = useState<number | null>(null);
   const list = useQuery({ queryKey: ['cartoon-episodes'], queryFn: cartoonApi.list });
 
-  if (openId) return <EpisodeView id={openId} onBack={() => (fromKids ? router.replace('/(app)/kids' as Parameters<typeof router.replace>[0]) : setOpenId(null))} />;
+  if (openId) return <EpisodeView id={openId} onBack={() => (fromKids ? router.replace('/(app)/kids-cartoon' as Parameters<typeof router.replace>[0]) : setOpenId(null))} />;
   const items = list.data?.items ?? [];
   // Hikâye (1: S1–S9, 2: S10–S18) -> sezon sekmeleri (hepsi gösterilir, yayında olmayanlar soluk) -> bölümler.
   const published = new Set(items.map((e) => e.season));

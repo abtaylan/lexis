@@ -62,6 +62,19 @@ export function screenNameOf(pathname: string | null | undefined): string {
   return parts.length ? parts[parts.length - 1] : 'dashboard';
 }
 
+/** ÇOCUK MODU üst ekranları (Geri = bir üst menü). Listede yoksa çocuk ana sayfası (Dünya Turu). */
+const KID_PARENT: Record<string, string> = {
+  clip: 'kids-songs',
+  'lexo-lexa': 'kids-cartoon',
+  'lexo-lexa-hub': 'kids-cartoon',
+  'kids-play': 'kids-reinforce',
+  'kids-wardrobe': 'kids-me',
+  'kids-board': 'kids-me',
+};
+export function getKidParentRoute(pathname: string | null | undefined): string {
+  return `/(app)/${KID_PARENT[screenNameOf(pathname)] ?? 'kids'}`;
+}
+
 /** Verilen ekranın bir üst ekranı (expo-router yolu). */
 export function getParentRoute(pathname: string | null | undefined): string {
   const name = screenNameOf(pathname);

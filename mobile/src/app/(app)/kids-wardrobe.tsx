@@ -49,7 +49,7 @@ export default function KidsWardrobeScreen() {
             </View>
           </View>
         ))}
-        <BackBar fallback="/(app)/kids" />
+        <BackBar fallback="/(app)/kids-me" />
       </ScrollView>
     </SafeAreaView>
   );
