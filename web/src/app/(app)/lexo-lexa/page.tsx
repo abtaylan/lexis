@@ -3,8 +3,8 @@
 // app/(app)/lexo-lexa/page.tsx — "Lexo & Lexa" bölüm ekranı (3 Aralık 2026).
 // Liste (sezon sekmeleri + bölümler) -> bölüm detayı (YouTube'da izle, kelimeler + "listeme ekle", mini quiz).
 // Quiz bölüm başına İLK tamamlamada XP + "Lexo & Lexa Hayranı" rozeti verir.
-import { useState } from 'react';
-import { useRouter } from 'next/navigation';
+import { useEffect, useState } from 'react';
+import { useRouter, useSearchParams } from 'next/navigation';
 import { useBackHandler } from '@/lib/navBack';
 import Link from 'next/link';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
@@ -26,6 +26,9 @@ export default function LexoLexaPage() {
     typeof window === 'undefined' ? null : new URLSearchParams(window.location.search).get('ep'),
   );
   const [fromKids] = useState(() => typeof window !== 'undefined' && new URLSearchParams(window.location.search).has('ep'));
+  // ?ep= sonradan değişirse (aynı sayfada gezinme) bölüm yine doğrudan açılır.
+  const epParam = useSearchParams().get('ep');
+  useEffect(() => { if (epParam) setOpenId(epParam); }, [epParam]);
   const st = cartoonStoryT(locale);
   const [storySel, setStorySel] = useState<number | null>(null);
   const [seasonSel, setSeasonSel] = useState<number | null>(null);
