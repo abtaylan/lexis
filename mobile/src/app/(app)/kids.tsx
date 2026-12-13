@@ -7,6 +7,7 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { ActivityIndicator, Keyboard, KeyboardAvoidingView, Modal, Platform, Pressable, ScrollView, Text, TextInput, View, useWindowDimensions } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { router } from 'expo-router';
+import { useResetKidTint } from '@/store/kidTint';
 import { LinearGradient } from 'expo-linear-gradient';
 import Animated, { Easing, FadeInDown, SlideInRight, useAnimatedStyle, useSharedValue, withDelay, withRepeat, withSequence, withTiming, ZoomIn } from 'react-native-reanimated';
 import Svg, { Path } from 'react-native-svg';
@@ -133,6 +134,7 @@ function LessonBody({
 }
 
 export default function KidsTourScreen() {
+  useResetKidTint();
   const { locale } = useLocale();
   const t = kidTourT(locale);
   const ct = cheerT(locale);

@@ -15,10 +15,12 @@ import { useKidTourProgress } from '@/lib/kidTourProgress';
 import { QuizRunner } from '@/components/KidQuiz';
 import { LexoLexaMascot } from '@/components/LexoLexaMascot';
 import { BackBar } from '@/components/lexo/BackBar';
+import { useThemeColors } from '@/hooks/useThemeColors';
 
 export default function KidsPlayScreen() {
   const { locale } = useLocale();
   const p = parkT(locale);
+  const c = useThemeColors();
   const ct = cheerT(locale);
   const params = useLocalSearchParams<{ mode?: string }>();
   const mode: GameMode = GAME_MODES.includes(params.mode as GameMode) ? (params.mode as GameMode) : 'mix';
@@ -33,7 +35,7 @@ export default function KidsPlayScreen() {
   const title = { picture: p.picture, listen: p.listen, type: p.type, mix: p.mix }[mode];
   const sub = { picture: p.pictureSub, listen: p.listenSub, type: p.typeSub, mix: p.mixSub }[mode];
   return (
-    <SafeAreaView style={{ flex: 1, backgroundColor: '#14286E' }} edges={['top']}>
+    <SafeAreaView style={{ flex: 1, backgroundColor: c.background }} edges={['top']}>
       <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 32 }} keyboardShouldPersistTaps="handled">
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
           <LexoLexaMascot who={round % 2 === 0 ? 'lexo' : 'lexa'} pose="mutlu" size={52} />

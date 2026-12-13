@@ -31,7 +31,7 @@ export function KidTabBar() {
     { name: 'kids-cartoon', href: '/(app)/kids-cartoon', label: tt.menuCartoon, icon: (c) => <Film size={22} color={c} /> },
     { name: 'kids-reinforce', href: '/(app)/kids-reinforce', label: tt.menuPark, icon: (c) => <Gamepad2 size={22} color={c} /> },
     { name: 'kids-songs', href: '/(app)/kids-songs', label: tt.menuSongs, icon: (c) => <Music2 size={22} color={c} /> },
-    { name: 'stats', href: '/(app)/stats', label: tt.menuMe, icon: (c) => <UserRound size={22} color={c} /> },
+    { name: 'kids-me', href: '/(app)/kids-me', label: tt.menuMe, icon: (c) => <UserRound size={22} color={c} /> },
   ];
 
   return (

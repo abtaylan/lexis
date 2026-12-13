@@ -9,16 +9,18 @@ import { ITEMS, SLOTS, useWardrobe, type Slot } from '@/lib/kidWardrobe';
 import { wardT } from '@/lib/kidWardrobeStrings';
 import { DressedMascot } from '@/components/DressedMascot';
 import { BackBar } from '@/components/lexo/BackBar';
+import { useThemeColors } from '@/hooks/useThemeColors';
 
 export default function KidsWardrobeScreen() {
   const { locale } = useLocale();
+  const themeC = useThemeColors();
   const t = wardT(locale);
   const prog = useKidTourProgress();
   const { outfits, toggle } = useWardrobe();
   const [who, setWho] = useState<'lexo' | 'lexa'>('lexo');
   const cur = outfits[who] ?? {};
   return (
-    <SafeAreaView style={{ flex: 1, backgroundColor: '#14286E' }} edges={['top']}>
+    <SafeAreaView style={{ flex: 1, backgroundColor: themeC.background }} edges={['top']}>
       <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 32, gap: 12 }}>
         <Text accessibilityRole="header" style={{ color: '#fff', fontSize: 24, fontWeight: '800' }}>{t.title}</Text>
         <Text style={{ color: '#AEBBEA', fontSize: 13 }}>{t.sub} · {prog.xp} XP</Text>

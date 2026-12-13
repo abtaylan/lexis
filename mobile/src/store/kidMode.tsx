@@ -19,7 +19,7 @@ function randomSalt(): string {
 
 // Çocuk modunda açılabilen ekranlar. Sosyal/mesaj/lig/düello/premium/profil/kurum ekranları yok:
 // oralara gidilirse (app)/_layout.tsx çocuğu 'kids' ekranına geri yollar.
-const KID_ALLOWED = new Set(['kids', 'kids-reinforce', 'kids-cartoon', 'kids-songs', 'kids-play', 'kids-board', 'kids-wardrobe', 'clip', 'quiz', 'flashcards', 'game', 'lexo-lexa', 'word-cards', 'stats', 'daily-word']);
+const KID_ALLOWED = new Set(['kids', 'kids-reinforce', 'kids-cartoon', 'kids-songs', 'kids-play', 'kids-board', 'kids-me', 'kids-wardrobe', 'clip', 'quiz', 'flashcards', 'game', 'lexo-lexa', 'word-cards', 'stats', 'daily-word']);
 
 export function isKidAllowedScreen(name: string | undefined): boolean {
   if (!name) return false;

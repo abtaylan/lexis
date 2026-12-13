@@ -18,6 +18,7 @@ import { kidTourT } from '@/lib/kidTourStrings';
 import { LinearGradient } from 'expo-linear-gradient';
 import { LexoLexaMascot } from '@/components/LexoLexaMascot';
 import { playKid } from '@/lib/kidSounds';
+import { setKidTint, useResetKidTint } from '@/store/kidTint';
 import { RoadMascot, StarRow } from '@/components/KidCheer';
 
 const W = 360; // yol çizim alanı genişliği (viewBox)
@@ -224,7 +225,7 @@ function SeasonPath({ season, open, idByEp, boxW, k, t, label, walk, onWalkDone 
                 <Pressable
                   accessibilityRole="button"
                   accessibilityLabel={lab}
-                  onPress={() => router.push((id ? { pathname: '/(app)/lexo-lexa', params: { ep: id } } : '/(app)/lexo-lexa') as Parameters<typeof router.push>[0])}
+                  onPress={() => { setKidTint('#7A2BC0'); router.push((id ? { pathname: '/(app)/lexo-lexa', params: { ep: id } } : '/(app)/lexo-lexa') as Parameters<typeof router.push>[0]); }}
                   style={[common, { zIndex: 3 }]}
                 >
                   {icon}
@@ -239,6 +240,7 @@ function SeasonPath({ season, open, idByEp, boxW, k, t, label, walk, onWalkDone 
 }
 
 export default function KidsCartoonScreen() {
+  useResetKidTint();
   const { locale } = useLocale();
   const t = kidT(locale);
   const tt = kidTourT(locale);

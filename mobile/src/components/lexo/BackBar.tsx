@@ -1,5 +1,5 @@
 // src/components/lexo/BackBar.tsx — MOBİL STANDART GERİ BUTONU (güncelleme: 6 Aralık 2026).
-// KURAL (mobilde HER YERDE): geri butonu MAVİ (c.primary), tam genişlikte kutu; sayfanın ALTINDA durur
+// KURAL (mobilde HER YERDE): geri butonu MAVİ (c.primary; ÇOCUK MODUNDA turuncu — tema mavisiyle karışmasın, 13 Aralık 2026), tam genişlikte kutu; sayfanın ALTINDA durur
 // (üstte ayrı beyaz "Geri" hapı/ikon konmaz); basınca ANA MENÜYE değil, gelinen ÖNCEKİ EKRANA döner
 // (ör. kitap okuyucu → sezon bölüm listesi). Önceki ekran parametre gerektiriyorsa `fallback` nesne olarak verilir:
 // { pathname, params }. Yeni ekranlarda NavActions.tsx'deki BackButton/HomeButton kullanılmaz, BackBar kullanılır.
@@ -15,6 +15,7 @@ import { useThemeColors } from '@/hooks/useThemeColors';
 import { radius, spacing } from '@/constants/theme';
 import { getParentRoute } from '@/lib/navParent';
 import { runBackHandler } from '@/lib/navBack';
+import { useIsKidMode } from '@/store/kidMode';
 
 const LABEL: Record<string, string> = { tr: 'Geri', en: 'Back', es: 'Atrás', fr: 'Retour', de: 'Zurück', it: 'Indietro', pt: 'Voltar', nl: 'Terug', ru: 'Назад', ja: '戻る', ko: '뒤로', zh: '返回', ar: 'رجوع' };
 
@@ -25,6 +26,7 @@ export function BackBar({ fallback, onPress }: { fallback?: BackTarget; onPress?
   const pathname = usePathname();
   const { locale } = useLocale();
   const c = useThemeColors();
+  const kid = useIsKidMode(); // çocuk modunda tema mavisiyle karışmasın diye turuncu
   const label = LABEL[locale] ?? LABEL.en;
   return (
     <View style={{ marginTop: spacing.xl, marginBottom: spacing.lg }}>
@@ -39,7 +41,8 @@ export function BackBar({ fallback, onPress }: { fallback?: BackTarget; onPress?
         accessibilityLabel={label}
         style={({ pressed }) => ({
           flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 6, paddingVertical: 14,
-          borderRadius: radius.lg, backgroundColor: c.primary, opacity: pressed ? 0.8 : 1,
+          borderRadius: radius.lg, backgroundColor: kid ? '#FF8A3D' : c.primary, opacity: pressed ? 0.8 : 1,
+          ...(kid ? { borderBottomWidth: 5, borderBottomColor: '#C85F1F' } : null),
         })}
       >
         <ChevronLeft size={20} color="#FFFFFF" />

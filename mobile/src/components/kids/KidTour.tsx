@@ -25,7 +25,7 @@ const STEPS: Step[] = [
   { target: 'kids-cartoon', who: 'lexo', pose: 'merhaba' },
   { target: 'kids-reinforce', who: 'lexa', pose: 'mutlu' },
   { target: 'kids-songs', who: 'lexo', pose: 'mutlu' },
-  { target: 'stats', who: 'lexa', pose: 'dusunuyor' },
+  { target: 'kids-me', who: 'lexa', pose: 'dusunuyor' },
   { target: 'parent', who: 'lexo', pose: 'bekliyor' },
   { who: 'lexa', pose: 'mutlu' },
 ];
@@ -85,7 +85,7 @@ export function KidTour({ ready }: { ready: boolean }) {
   if (!visible || !cur) return null;
   const last = idx >= STEPS.length - 1;
   const first = idx === 0;
-  const labels: Record<string, string> = { kids: tt.menuTour, 'kids-cartoon': tt.menuCartoon, 'kids-reinforce': tt.menuPark, 'kids-songs': tt.menuSongs, stats: tt.menuMe, parent: t.menuParent };
+  const labels: Record<string, string> = { kids: tt.menuTour, 'kids-cartoon': tt.menuCartoon, 'kids-reinforce': tt.menuPark, 'kids-songs': tt.menuSongs, 'kids-me': tt.menuMe, parent: t.menuParent };
   const title = first ? s.wt : last ? s.ft : labels[cur.target ?? ''];
   const line = first ? s.wl : last ? s.fl : s.l[idx - 1];
   const dim = 'rgba(6,12,40,0.78)';

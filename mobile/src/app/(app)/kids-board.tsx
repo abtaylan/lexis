@@ -10,16 +10,18 @@ import { kidTourApi } from '@/api/kidTour';
 import { boardT } from '@/lib/kidBoardStrings';
 import { LexoLexaMascot } from '@/components/LexoLexaMascot';
 import { BackBar } from '@/components/lexo/BackBar';
+import { useThemeColors } from '@/hooks/useThemeColors';
 
 const MEDAL = ['🥇', '🥈', '🥉'];
 
 export default function KidsBoardScreen() {
   const { locale } = useLocale();
+  const themeC = useThemeColors();
   const t = boardT(locale);
   const q = useQuery({ queryKey: ['kid-board'], queryFn: kidTourApi.board, staleTime: 30_000 });
   const top = q.data?.top ?? [];
   return (
-    <SafeAreaView style={{ flex: 1, backgroundColor: '#14286E' }} edges={['top']}>
+    <SafeAreaView style={{ flex: 1, backgroundColor: themeC.background }} edges={['top']}>
       <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 32, gap: 8 }}>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
           <LexoLexaMascot who="lexa" pose="mutlu" size={56} />

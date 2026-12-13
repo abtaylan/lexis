@@ -70,3 +70,29 @@ export const kidColors: ThemeColors = {
 
 export const radius = { sm: 8, md: 12, lg: 16, xl: 20, full: 999 };
 export const spacing = { xs: 4, sm: 8, md: 12, lg: 16, xl: 24, xxl: 32 };
+
+const mixHex = (a: string, b: string, t: number) => {
+  const p = (h: string) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+  const [r1, g1, b1] = p(a), [r2, g2, b2] = p(b);
+  const f = (x: number, y: number) => Math.round(x + (y - x) * t).toString(16).padStart(2, '0');
+  return `#${f(r1, r2)}${f(g1, g2)}${f(b1, b2)}`;
+};
+
+/** Çocuk modu: girilen menünün kutu rengine (tint) göre renkli palet; tint yoksa lacivert. */
+export function kidPalette(tint?: string | null): ThemeColors {
+  if (!tint || !/^#[0-9a-fA-F]{6}$/.test(tint)) return kidColors;
+  const night = '#0A1240';
+  return {
+    ...kidColors,
+    background: mixHex(tint, night, 0.62),
+    surface: mixHex(tint, night, 0.38),
+    border: mixHex(tint, '#FFFFFF', 0.28),
+    primary: mixHex(tint, '#FFFFFF', 0.12),
+    primaryPressed: tint,
+    primarySoft: mixHex(tint, night, 0.5),
+    accent: mixHex(tint, '#FFFFFF', 0.55),
+    accentSoft: mixHex(tint, night, 0.45),
+    textSecondary: mixHex(tint, '#FFFFFF', 0.8),
+    textMuted: mixHex(tint, '#FFFFFF', 0.6),
+  };
+}

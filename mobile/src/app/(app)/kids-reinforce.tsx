@@ -5,6 +5,7 @@ import React from 'react';
 import { Pressable, ScrollView, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { router } from 'expo-router';
+import { setKidTint, useResetKidTint } from '@/store/kidTint';
 import { useQuery } from '@tanstack/react-query';
 import { useLocale } from '@/i18n';
 import { kidT } from '@/lib/kidStrings';
@@ -21,7 +22,7 @@ function ActCard({ a }: { a: Act }) {
     <Pressable
       accessibilityRole="button"
       accessibilityLabel={a.title}
-      onPress={() => router.push(a.route as never)}
+      onPress={() => { setKidTint(a.color); router.push(a.route as never); }}
       style={{ flexDirection: 'row', alignItems: 'center', gap: 12, borderRadius: 16, padding: 12, backgroundColor: a.color, borderBottomWidth: 4, borderBottomColor: 'rgba(0,0,0,0.25)' }}
     >
       <View style={{ width: 48, height: 48, borderRadius: 12, alignItems: 'center', justifyContent: 'center', backgroundColor: 'rgba(255,255,255,0.2)' }}>
@@ -36,6 +37,7 @@ function ActCard({ a }: { a: Act }) {
 }
 
 export default function KidsReinforceScreen() {
+  useResetKidTint();
   const { locale } = useLocale();
   const t = kidT(locale);
   const g = gamesT(locale) as unknown as Record<string, string>;

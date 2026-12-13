@@ -291,6 +291,7 @@ function QuizSheet({ episodeId, onClose }: { episodeId: string; onClose: () => v
               />
             </View>
           ) : null}
+          {!result && <BackBar onPress={onClose} />}
         </ScrollView>
       </View>
     </View>

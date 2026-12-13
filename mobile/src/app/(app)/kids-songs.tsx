@@ -5,6 +5,7 @@ import React from 'react';
 import { ActivityIndicator, Pressable, ScrollView, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { router } from 'expo-router';
+import { setKidTint, useResetKidTint } from '@/store/kidTint';
 import { useQuery } from '@tanstack/react-query';
 import { Music2 } from 'lucide-react-native';
 import { useLocale } from '@/i18n';
@@ -24,7 +25,7 @@ function SongCard({ s, color }: { s: ClipSong; color: string }) {
     <Pressable
       accessibilityRole="button"
       accessibilityLabel={s.title}
-      onPress={() => router.push({ pathname: '/(app)/clip', params: { song: s.id } } as never)}
+      onPress={() => { setKidTint(color); router.push({ pathname: '/(app)/clip', params: { song: s.id } } as never); }}
       style={{ flexDirection: 'row', alignItems: 'center', gap: 12, borderRadius: 18, padding: 12, backgroundColor: color, borderBottomWidth: 5, borderBottomColor: 'rgba(0,0,0,0.28)' }}
     >
       <View style={{ width: 48, height: 48, borderRadius: 14, alignItems: 'center', justifyContent: 'center', backgroundColor: 'rgba(255,255,255,0.25)' }}>
@@ -40,6 +41,7 @@ function SongCard({ s, color }: { s: ClipSong; color: string }) {
 }
 
 export default function KidsSongsScreen() {
+  useResetKidTint();
   const { locale } = useLocale();
   const t = kidTourT(locale);
   const p = parkT(locale);
