@@ -4,10 +4,10 @@
 // Doğru cevapta maskot konuşma baloncuğuyla iltifat eder, ses + havai fişek; seri yapınca ekstra iltifat; yanlışta teselli.
 // Bölüm renkleri başlıktan yol arka planına aynıdır ve sonraki bölüme doğru geçiş yapar. Bu ekranda BackBar YOK (çocuk modunun ana sekmesi).
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { ActivityIndicator, Modal, Pressable, ScrollView, Text, TextInput, View, useWindowDimensions } from 'react-native';
+import { ActivityIndicator, Keyboard, KeyboardAvoidingView, Modal, Platform, Pressable, ScrollView, Text, TextInput, View, useWindowDimensions } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { LinearGradient } from 'expo-linear-gradient';
-import Animated, { FadeInDown, SlideInRight, ZoomIn } from 'react-native-reanimated';
+import Animated, { Easing, FadeInDown, SlideInRight, useAnimatedStyle, useSharedValue, withDelay, withRepeat, withSequence, withTiming, ZoomIn } from 'react-native-reanimated';
 import Svg, { Path } from 'react-native-svg';
 import { useQuery } from '@tanstack/react-query';
 import { Check, Flame, Lock, Play, Star, Volume2, X } from 'lucide-react-native';
@@ -31,6 +31,7 @@ const COL = ['#4C6FFF', '#9A4CF0', '#E0457B', '#E8731F', '#C28A00', '#17996B', '
 const STEP = 104;
 const R = 28;
 const CHEER_MS = 1600;
+const CHEER_FIREWORK_MS = 2700;
 const MEB_TO_CEFR: Record<string, string> = { '2': 'A1', '3': 'A1', '4': 'A1', '5': 'A2', '6': 'A2', '7': 'B1', '8': 'B1' };
 const cefrOf = (lv: TourLevel) => MEB_TO_CEFR[lv.id] ?? lv.id;
 
@@ -100,12 +101,14 @@ function QItem({
   const check = () => {
     if (item.kind !== 'listenType' || ok || !typed.trim()) return;
     if (norm(typed) === norm(item.answer)) {
+      Keyboard.dismiss();
       setOk(true);
       onRight(typeWrong === 0);
     } else {
       setTypeWrong((n) => n + 1);
       onWrong();
       if (typeWrong + 1 >= 3) {
+        Keyboard.dismiss();
         setTyped(item.answer);
         setOk(true);
         onRight(false);
@@ -171,47 +174,64 @@ function QItem({
   );
 }
 
-/** Soru serisi: ilerleme, canlı yıldız, ses/animasyon geri bildirimi, otomatik devam, final. */
+/** Büyük yıldız satırı: yıldızlar tek tek belirir (ses + zıplama). */
+function BigStars({ count }: { count: number }) {
+  useEffect(() => {
+    const hs = Array.from({ length: count }).map((_, i) => setTimeout(() => playKid('star'), 500 + i * 450));
+    return () => hs.forEach(clearTimeout);
+  }, [count]);
+  return (
+    <View style={{ flexDirection: 'row', gap: 6, alignItems: 'center', justifyContent: 'center', marginVertical: 8 }}>
+      {[0, 1, 2].map((i) => (
+        <Animated.View key={i} entering={ZoomIn.delay(500 + i * 450).springify().damping(7)}>
+          <Star size={i === 1 ? 64 : 52} color={i < count ? '#FFC83D' : '#C8CFEA'} fill={i < count ? '#FFC83D' : 'transparent'} strokeWidth={2.2} />
+        </Animated.View>
+      ))}
+    </View>
+  );
+}
+
+/** Soru serisi: ilerleme, canlı yıldız, ses/animasyon geri bildirimi, otomatik soru geçişi, final (yıldız özeti; devam için dokun). */
 function QuizRunner({
-  items, lang, rtl, locale, ct, who, glossOf, streak, onXp, onComplete, bigFinale,
+  items, lang, rtl, ct, who, glossOf, streak, bonus, onXp, onComplete, onContinue,
 }: {
-  items: KQ[]; lang: string; rtl: boolean; locale: string; ct: CheerPack; who: MascotWho;
-  glossOf?: (q: KQ) => string | undefined; streak: React.MutableRefObject<number>;
-  onXp: (n: number) => void; onComplete: (stars: number) => void; bigFinale?: boolean;
+  items: KQ[]; lang: string; rtl: boolean; ct: CheerPack; who: MascotWho;
+  glossOf?: (q: KQ) => string | undefined; streak: React.MutableRefObject<number>; bonus: number;
+  onXp: (n: number) => void; onComplete: (stars: number) => void; onContinue: () => void;
 }) {
-  void locale;
   const [i, setI] = useState(0);
   const [mist, setMist] = useState(0);
   const [done, setDone] = useState(false);
-  const [fb, setFb] = useState<{ good: boolean; n: number; text: string; big?: boolean } | null>(null);
+  const [kbd, setKbd] = useState(false);
+  const [fb, setFb] = useState<{ good: boolean; n: number; text: string; big?: boolean; fw?: boolean } | null>(null);
   const timers = useRef<ReturnType<typeof setTimeout>[]>([]);
   const mistRef = useRef(0);
+  const xpRef = useRef(0);
   const completed = useRef(false);
+  const bonusRef = useRef(bonus);
 
   useEffect(() => {
     prepareTtsSession().catch(() => {});
     const list = timers.current;
+    const s1 = Keyboard.addListener('keyboardDidShow', () => setKbd(true));
+    const s2 = Keyboard.addListener('keyboardDidHide', () => setKbd(false));
     return () => {
       list.forEach(clearTimeout);
+      s1.remove();
+      s2.remove();
       releaseTtsSession();
     };
   }, []);
   const later = (fn: () => void, ms: number) => {
     timers.current.push(setTimeout(fn, ms));
   };
-
-  const finish = (stars: number) => {
-    if (completed.current) return;
-    completed.current = true;
-    onComplete(stars);
-  };
   const stars = starsFor(mist);
 
   useEffect(() => {
-    if (!done) return;
+    if (!done || completed.current) return;
+    completed.current = true;
     playKid('fanfare');
-    const h = setTimeout(() => finish(starsFor(mistRef.current)), 3000);
-    return () => clearTimeout(h);
+    onComplete(starsFor(mistRef.current)); // ilerleme hemen kaydedilir; ilerlemek için çocuk "devam"a dokunur
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [done]);
 
@@ -225,34 +245,38 @@ function QuizRunner({
   };
   const onRight = (firstTry: boolean) => {
     const xp = firstTry ? 3 : 1;
+    xpRef.current += xp;
     onXp(xp);
     streak.current = firstTry ? streak.current + 1 : 0;
     const isStreak = firstTry && streak.current > 0 && streak.current % 3 === 0;
     playKid('correct');
     later(() => playKid('star'), 220);
     if (firstTry) later(() => playKid('firework'), 380);
-    if (isStreak) later(() => playKid('streak'), 700);
+    if (isStreak) later(() => playKid('streak'), 2300);
     setFb({
       good: true,
       n: Date.now(),
       text: `${isStreak ? pickLine(ct.streak, streak.current) : pickLine(ct.good, i + streak.current)}  +${xp} XP`,
       big: isStreak,
+      fw: firstTry,
     });
     later(() => {
       setFb(null);
       if (i === items.length - 1) setDone(true);
       else setI((n) => n + 1);
-    }, CHEER_MS);
+    }, firstTry ? CHEER_FIREWORK_MS : CHEER_MS);
   };
 
   if (done) {
     return (
       <Animated.View entering={ZoomIn.springify()} style={{ alignItems: 'center', paddingVertical: 8 }}>
-        <CheerBurst good big who={who} text={ct.good[0]} />
-        <StarRow count={stars} size={46} onDark={false} style={{ marginTop: 6 }} />
-        {bigFinale ? <Fireworks bursts={4} height={220} /> : null}
+        <View style={{ alignSelf: 'stretch', alignItems: 'center', justifyContent: 'flex-end', minHeight: 200 }}>
+          <Fireworks bursts={4} height={200} />
+          <CheerBurst good big who={who} text={`${stars}/3 ⭐  +${xpRef.current + bonusRef.current} XP`} fireworks={false} />
+        </View>
+        <BigStars count={stars} />
         <View style={{ alignSelf: 'stretch' }}>
-          <PrimaryBtn label="▶" onPress={() => finish(stars)} />
+          <PrimaryBtn label="▶" onPress={onContinue} />
         </View>
       </Animated.View>
     );
@@ -260,15 +284,19 @@ function QuizRunner({
 
   const cur = items[i];
   const cheerWho: MascotWho = i % 2 === 0 ? who : who === 'lexo' ? 'lexa' : 'lexo';
+  const compact = kbd && cur.kind === 'listenType';
   return (
     <View>
       <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
         <Text style={{ fontSize: 12, fontWeight: '800', color: '#6B76A8' }}>{i + 1} / {items.length}</Text>
         <StarRow count={stars} size={20} onDark={false} />
       </View>
-      <View style={{ height: 150, alignItems: 'center', justifyContent: 'flex-end' }}>
-        {fb ? <CheerBurst key={fb.n} good={fb.good} who={cheerWho} text={fb.text} big={fb.big} /> : <LexoLexaMascot who={cheerWho} pose="dusunuyor" size={84} />}
-      </View>
+      {!compact && (
+        <View style={{ height: 150, alignItems: 'center', justifyContent: 'flex-end' }}>
+          {fb ? <CheerBurst key={fb.n} good={fb.good} who={cheerWho} text={fb.text} big={fb.big} fireworks={fb.fw} /> : <LexoLexaMascot who={cheerWho} pose="dusunuyor" size={84} />}
+        </View>
+      )}
+      {compact && fb ? <Text style={{ marginVertical: 6, textAlign: 'center', fontSize: 14, fontWeight: '800', color: fb.good ? '#0E6B49' : '#B45309' }}>{fb.text}</Text> : null}
       <Animated.View key={i} entering={SlideInRight.duration(280)}>
         <QItem item={cur} lang={lang} rtl={rtl} ct={ct} gloss={glossOf?.(cur)} onWrong={onWrong} onRight={onRight} />
       </Animated.View>
@@ -276,29 +304,57 @@ function QuizRunner({
   );
 }
 
+type Walk = { n: number; ax: number; ay: number; bx: number; by: number; who: MascotWho };
+
+/** Bölüm bitince maskot yol üzerinden (aynı bezier eğrisi) sıradaki taşa yürür/zıplar ve orada bekler. */
+function WalkMascot({ w }: { w: Walk }) {
+  const t = useSharedValue(0);
+  const hop = useSharedValue(0);
+  useEffect(() => {
+    t.value = 0;
+    t.value = withDelay(600, withTiming(1, { duration: 2200, easing: Easing.inOut(Easing.quad) }));
+    hop.value = withDelay(600, withRepeat(withSequence(withTiming(1, { duration: 170 }), withTiming(0, { duration: 170 })), 7, false));
+  }, [w.n, t, hop]);
+  const st = useAnimatedStyle(() => {
+    const u = t.value;
+    const v = 1 - u;
+    const c1y = w.ay + 52;
+    const c2y = w.by - 52;
+    const x = v * v * v * w.ax + 3 * v * v * u * w.ax + 3 * v * u * u * w.bx + u * u * u * w.bx;
+    const y = v * v * v * w.ay + 3 * v * v * u * c1y + 3 * v * u * u * c2y + u * u * u * w.by;
+    return { transform: [{ translateX: x - 28 }, { translateY: y - 30 - hop.value * 14 }] };
+  });
+  return (
+    <Animated.View pointerEvents="none" style={[{ position: 'absolute', left: 0, top: 0, zIndex: 20 }, st]}>
+      <LexoLexaMascot who={w.who} pose="mutlu" size={56} />
+    </Animated.View>
+  );
+}
+
 function SheetFrame({ title, onClose, children }: { title: string; onClose: () => void; children: React.ReactNode }) {
   return (
     <Modal visible transparent animationType="slide" onRequestClose={onClose}>
-      <Pressable accessibilityLabel="×" onPress={onClose} style={{ flex: 1, backgroundColor: 'rgba(0,0,0,0.5)', justifyContent: 'flex-end' }}>
-        <Pressable onPress={() => {}} style={{ maxHeight: '94%', borderTopLeftRadius: 28, borderTopRightRadius: 28, backgroundColor: '#fff', padding: 20 }}>
+      <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined} style={{ flex: 1, backgroundColor: 'rgba(0,0,0,0.5)', justifyContent: 'flex-end' }}>
+        <Pressable accessibilityLabel="×" onPress={onClose} style={{ flex: 1 }} />
+        <View style={{ maxHeight: '94%', borderTopLeftRadius: 28, borderTopRightRadius: 28, backgroundColor: '#fff', padding: 20, paddingBottom: 12 }}>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12, marginBottom: 12 }}>
             <Text accessibilityRole="header" style={{ flex: 1, fontSize: 18, fontWeight: '800', color: '#14286E' }}>{title}</Text>
             <Pressable accessibilityRole="button" accessibilityLabel="×" onPress={onClose} style={{ width: 36, height: 36, borderRadius: 18, alignItems: 'center', justifyContent: 'center', backgroundColor: '#E8EDFF' }}>
               <X size={18} color="#14286E" />
             </Pressable>
           </View>
-          <ScrollView keyboardShouldPersistTaps="handled">{children}</ScrollView>
-        </Pressable>
-      </Pressable>
+          <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={{ paddingBottom: 12 }}>{children}</ScrollView>
+        </View>
+      </KeyboardAvoidingView>
     </Modal>
   );
 }
 
 function LessonBody({
-  lesson, topicKey, lang, rtl, locale, t, ct, who, streak, onXp, onComplete,
+  lesson, topicKey, lang, rtl, locale, t, ct, who, streak, bonus, onXp, onComplete, onContinue,
 }: {
   lesson: TourLesson; topicKey: string; lang: string; rtl: boolean; locale: string; t: KidTourStrings; ct: CheerPack; who: MascotWho;
-  streak: React.MutableRefObject<number>; onXp: (n: number) => void; onComplete: (stars: number) => void;
+  streak: React.MutableRefObject<number>; bonus: number; onXp: (n: number) => void; onComplete: (stars: number) => void; onContinue: () => void;
 }) {
   const [step, setStep] = useState(0);
   const { rule, gloss } = lessonText(lesson, locale);
@@ -327,7 +383,7 @@ function LessonBody({
           <PrimaryBtn label={t.gotIt} onPress={() => setStep(1)} />
         </View>
       ) : (
-        <QuizRunner items={items} lang={lang} rtl={rtl} locale={locale} ct={ct} who={who} glossOf={(q) => (q.kind === 'cloze' ? gloss : undefined)} streak={streak} onXp={onXp} onComplete={onComplete} />
+        <QuizRunner items={items} lang={lang} rtl={rtl} ct={ct} who={who} glossOf={(q) => (q.kind === 'cloze' ? gloss : undefined)} streak={streak} bonus={bonus} onXp={onXp} onComplete={onComplete} onContinue={onContinue} />
       )}
     </Animated.View>
   );
@@ -348,6 +404,9 @@ export default function KidsTourScreen() {
   const scrollRef = useRef<ScrollView>(null);
   const contY = useRef(0);
   const scrolledFor = useRef<string | null>(null);
+  const posRef = useRef<Record<string, { themeId: string; x: number; y: number; left: boolean }>>({});
+  const blockY = useRef<Record<string, number>>({});
+  const [walk, setWalk] = useState<Walk | null>(null);
 
   const langsQ = useQuery({ queryKey: ['kid-my-languages'], queryFn: userLanguagesApi.getAll, staleTime: 60_000 });
   const stats = useQuery({ queryKey: ['kids-stats'], queryFn: statsApi.getSummary });
@@ -383,18 +442,36 @@ export default function KidsTourScreen() {
     }
     return null;
   };
-  const finishLesson = (key: string, th: TourTheme, stars: number) => {
-    prog.completeTopic(key, stars);
-    const idx = th.topics.findIndex((x) => x.key === key);
-    const nxt = th.topics[idx + 1];
-    if (nxt) setSheet({ kind: 'lesson', key: nxt.key, lesson: nxt.lesson, theme: th });
-    else if (!prog.chests.has(`chest-${th.id}`)) setSheet({ kind: 'chest', key: `chest-${th.id}`, theme: th });
-    else setSheet(findNext(th.id));
+  /** Bölüm bitince sıradaki taşın anahtarı (konu → sonraki konu → sandık → sonraki tema). */
+  const nextTargetKey = (sh: NonNullable<Sheet>): string | null => {
+    if (sh.kind === 'lesson') {
+      const idx = sh.theme.topics.findIndex((x) => x.key === sh.key);
+      const nxt = sh.theme.topics[idx + 1];
+      if (nxt) return nxt.key;
+      if (!prog.chests.has(`chest-${sh.theme.id}`)) return `chest-${sh.theme.id}`;
+    }
+    return findNext(sh.theme.id)?.key ?? null;
   };
-  const finishChest = (key: string, th: TourTheme, stars: number) => {
-    prog.completeChest(key, stars);
-    setSheet(findNext(th.id));
+  const stonePos = (k: string) => {
+    const p = posRef.current[k];
+    const by = p ? blockY.current[p.themeId] : undefined;
+    if (!p || by == null) return null;
+    return { x: p.x + (p.left ? -1 : 1) * (R + 34), y: by + 64 + p.y - 22 };
   };
+  /** Final ekranındaki "devam"a dokununca: sheet kapanır, maskot sıradaki taşa yürür; çocuk o taşa dokunup girer. */
+  const continueFrom = (sh: NonNullable<Sheet>) => {
+    const to = nextTargetKey(sh);
+    setSheet(null);
+    if (!to) return;
+    const a = stonePos(sh.key);
+    const b = stonePos(to);
+    if (!a || !b) return;
+    scrollRef.current?.scrollTo({ y: Math.max(0, contY.current + b.y - 280), animated: true });
+    setWalk({ n: Date.now(), ax: a.x, ay: a.y, bx: b.x, by: b.y, who: sh.theme.id.length % 2 === 0 ? 'lexo' : 'lexa' });
+  };
+  useEffect(() => {
+    if (sheet) setWalk(null);
+  }, [sheet]);
 
   // Aktif temanın global sırası (maskotlar yalnız yakın temalarda oynatılır; performans)
   const allThemes = levels.flatMap((lv) => lv.themes);
@@ -457,6 +534,7 @@ export default function KidsTourScreen() {
           if (state !== 'locked') onPress = () => setSheet({ kind: 'lesson', key: tp.key, lesson: tp.lesson, theme: th });
         }
         const bg = chest && state === 'done' ? '#FFC83D' : state === 'done' ? '#FFFFFF' : state === 'active' ? '#FF8A3D' : 'rgba(10,20,70,0.55)';
+        posRef.current[chest ? chestKey : th.topics[i].key] = { themeId: th.id, x, y, left };
         const d = R * 2;
         const icon =
           state === 'locked' ? <Lock size={22} color="#C9D3FF" /> :
@@ -510,6 +588,7 @@ export default function KidsTourScreen() {
           key={th.id}
           accessibilityLabel={themeName(th, locale)}
           onLayout={(e) => {
+            blockY.current[th.id] = e.nativeEvent.layout.y;
             if (isActiveTheme && scrolledFor.current !== lang) {
               scrolledFor.current = lang;
               const y = e.nativeEvent.layout.y;
@@ -600,7 +679,7 @@ export default function KidsTourScreen() {
                 <Text style={{ marginTop: 6, fontSize: 12, fontWeight: '800', color: '#fff' }}>{doneCount} / {levelFlat.length} {t.topicsDone}</Text>
               </View>
 
-              <View style={{ marginTop: 16 }} onLayout={(e) => { contY.current = e.nativeEvent.layout.y; }}>{blocks}</View>
+              <View style={{ marginTop: 16 }} onLayout={(e) => { contY.current = e.nativeEvent.layout.y; }}>{blocks}{walk ? <WalkMascot w={walk} /> : null}</View>
             </>
           ) : (
             <View style={{ marginTop: 40, borderRadius: 16, backgroundColor: 'rgba(255,255,255,0.14)', paddingHorizontal: 16, paddingVertical: 40 }}>
@@ -623,13 +702,15 @@ export default function KidsTourScreen() {
                   ct={ct}
                   who={sheetWho}
                   streak={streak}
+                  bonus={prog.done.has(sheet.key) ? 0 : 10}
                   onXp={prog.addXp}
-                  onComplete={(s) => finishLesson(sheet.key, sheet.theme, s)}
+                  onComplete={(st) => prog.completeTopic(sheet.key, st)}
+                  onContinue={() => continueFrom(sheet)}
                 />
               </Animated.View>
             ) : (
               <Animated.View key={sheet.key} entering={SlideInRight.duration(300)}>
-                <QuizRunner items={chestItems} lang={lang} rtl={rtl} locale={locale} ct={ct} who={sheetWho} streak={streak} onXp={prog.addXp} onComplete={(s) => finishChest(sheet.key, sheet.theme, s)} bigFinale />
+                <QuizRunner items={chestItems} lang={lang} rtl={rtl} ct={ct} who={sheetWho} streak={streak} bonus={prog.chests.has(sheet.key) ? 0 : 20} onXp={prog.addXp} onComplete={(st) => prog.completeChest(sheet.key, st)} onContinue={() => continueFrom(sheet)} />
               </Animated.View>
             )}
           </SheetFrame>

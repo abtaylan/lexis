@@ -34,7 +34,7 @@ const FW_COLORS = ['#FFC83D', '#FF5C8A', '#4CE0B3', '#6EA8FF', '#FF8A3D', '#C58B
 function Particle({ angle, dist, color, delay, size }: { angle: number; dist: number; color: string; delay: number; size: number }) {
   const p = useSharedValue(0);
   useEffect(() => {
-    p.value = withDelay(delay, withTiming(1, { duration: 1000, easing: Easing.out(Easing.cubic) }));
+    p.value = withDelay(delay, withTiming(1, { duration: 1500, easing: Easing.out(Easing.cubic) }));
     return () => cancelAnimation(p);
   }, [p, delay]);
   const st = useAnimatedStyle(() => ({
@@ -51,17 +51,17 @@ function Particle({ angle, dist, color, delay, size }: { angle: number; dist: nu
 /** Havai fişek: birkaç noktada art arda patlayan renkli parçacıklar. */
 export function Fireworks({ bursts = 3, height = 150 }: { bursts?: number; height?: number }) {
   const spots = [
-    { x: 0, y: 0, d: 0 },
-    { x: -60, y: -18, d: 260 },
-    { x: 62, y: -10, d: 480 },
-    { x: -22, y: 22, d: 700 },
+    { x: 0, y: 0, d: 700 },
+    { x: -60, y: -18, d: 1150 },
+    { x: 62, y: -10, d: 1650 },
+    { x: -22, y: 22, d: 2100 },
   ].slice(0, bursts);
   return (
     <View pointerEvents="none" style={{ position: 'absolute', left: 0, right: 0, top: 0, height, alignItems: 'center', justifyContent: 'center' }}>
       {spots.map((s, bi) => (
         <View key={bi} style={{ position: 'absolute', left: '50%', top: '50%', marginLeft: s.x, marginTop: s.y }}>
-          {Array.from({ length: 14 }).map((_, i) => (
-            <Particle key={i} angle={(i / 14) * Math.PI * 2} dist={46 + (i % 3) * 14} color={FW_COLORS[(i + bi) % FW_COLORS.length]} delay={s.d} size={i % 2 ? 7 : 5} />
+          {Array.from({ length: 18 }).map((_, i) => (
+            <Particle key={i} angle={(i / 18) * Math.PI * 2} dist={46 + (i % 3) * 14} color={FW_COLORS[(i + bi) % FW_COLORS.length]} delay={s.d} size={i % 2 ? 7 : 5} />
           ))}
         </View>
       ))}
