@@ -1,6 +1,8 @@
 // src/api/lexoGames.ts — Lexo & Lexa oyunları (Hazine Avı, Lexa'nın Mutfağı), 3 Aralık 2026.
 // Backend: GET /cartoon/game/rounds. Web karşılığı: web/src/lib/lexoGames.ts.
 import { api } from './client';
+import { GAMES_AR, GAMES_RU, GAMES_DE, GAMES_FR, GAMES_ES } from './lexoGamesStringsA';
+import { GAMES_IT, GAMES_JA, GAMES_PT, GAMES_NL, GAMES_KO, GAMES_ZH } from './lexoGamesStringsB';
 
 export interface GameRound { word_id: string; word: string; definition: string; options: string[] }
 
@@ -186,4 +188,13 @@ const EN: Str = {
   xpGained: '+{n} XP', xpCapped: "Today's game XP limit is reached.", newBadge: 'You earned a new badge!', question: 'Question', sentenceQ: 'Pick the missing word', meaningQ: 'What does this word mean?',
   streakLine: 'Streak', todayScore: "Today's score",
 };
-export function gamesT(locale: string): Str { return locale === 'tr' ? TR : EN; }
+const EXTRA: Record<string, Str> = {
+  ar: GAMES_AR, ru: GAMES_RU, de: GAMES_DE, fr: GAMES_FR, es: GAMES_ES,
+  it: GAMES_IT, ja: GAMES_JA, pt: GAMES_PT, nl: GAMES_NL, ko: GAMES_KO, zh: GAMES_ZH,
+};
+// 13 dil: tr/en kendi tablosundan, diğer 11 dil lexoGamesStringsA/B.ts'den; eksik anahtar İngilizceye düşer.
+export function gamesT(locale: string): Str {
+  if (locale === 'tr') return TR;
+  const x = EXTRA[locale];
+  return x ? { ...EN, ...x } : EN;
+}
