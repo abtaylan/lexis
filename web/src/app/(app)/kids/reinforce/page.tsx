@@ -10,6 +10,7 @@ import { useLocale } from '@/lib/i18n';
 import { kidT } from '@/lib/kidStrings';
 import { GAMES, gamesT, lexoGamesApi } from '@/lib/lexoGames';
 import { wordLabT } from '@/lib/wordLabStrings';
+import { parkT } from '@/lib/kidParkStrings';
 import { Mascot } from '@/components/Mascot';
 
 interface Act { href: string; emoji: string; from: string; title: string; sub?: string }
@@ -35,6 +36,7 @@ export default function KidsReinforcePage() {
   const t = kidT(locale);
   const g = gamesT(locale);
   const wl = wordLabT(locale);
+  const pk = parkT(locale);
   const status = useQuery({ queryKey: ['lexo-game-status'], queryFn: () => lexoGamesApi.status(), staleTime: 30_000 });
   const done = status.data?.daily_done ?? false;
 
@@ -47,6 +49,12 @@ export default function KidsReinforcePage() {
     { href: '/word-lab/card', emoji: '🩹', from: '#EC4899', title: wl.cardTitle },
   ];
   // Oyunla pekiştir: kelime + hikâye/cümle bölümleri (hız oyunları "Oyunlar" menüsünde).
+  const park: Act[] = [
+    { href: '/kids/play?mode=picture', emoji: '🖼️', from: '#E0457B', title: pk.picture, sub: pk.pictureSub },
+    { href: '/kids/play?mode=listen', emoji: '👂', from: '#9A4CF0', title: pk.listen, sub: pk.listenSub },
+    { href: '/kids/play?mode=type', emoji: '⌨️', from: '#0E9FB5', title: pk.type, sub: pk.typeSub },
+    { href: '/kids/play?mode=mix', emoji: '🎲', from: '#E8731F', title: pk.mix, sub: pk.mixSub },
+  ];
   const play: Act[] = GAMES.filter((x) => (x.section === 'words' || x.section === 'story') && !x.soon).map((x) => ({
     href: x.href,
     emoji: x.emoji,
@@ -89,7 +97,7 @@ export default function KidsReinforcePage() {
 
       <section aria-labelledby="kid-play" className="space-y-3">
         <h2 id="kid-play" className="text-xs font-extrabold uppercase tracking-wider text-[#AEBBEA]">{t.secPlay}</h2>
-        <div className="grid gap-3 sm:grid-cols-2">{play.map((a) => <ActCard key={a.href} a={a} />)}</div>
+        <div className="grid gap-3 sm:grid-cols-2">{[...park, ...play].map((a) => <ActCard key={a.href} a={a} />)}</div>
       </section>
     </div>
   );

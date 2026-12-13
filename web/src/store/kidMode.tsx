@@ -73,7 +73,7 @@ function randomSalt(): string {
 
 // Çocuk modunda açılabilen sayfalar. Sosyal/mesajlaşma/lig/düello/premium/profil/kurum sayfaları
 // bilerek yok: bu rotalara gidilirse layout çocuğu /kids'e geri yollar.
-const KID_ALLOWED = ['/kids', '/quiz', '/flashcards', '/game', '/lexo-games', '/lexo-lexa', '/word-cards', '/word-lab', '/stats', '/daily-word'];
+const KID_ALLOWED = ['/kids', '/quiz', '/flashcards', '/game', '/lexo-games', '/lexo-lexa', '/word-cards', '/word-lab', '/stats', '/daily-word', '/clip'];
 
 export function isKidAllowedPath(pathname: string | null): boolean {
   if (!pathname) return false;

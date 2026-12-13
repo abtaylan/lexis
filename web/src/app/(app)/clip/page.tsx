@@ -8,6 +8,7 @@
 // günde yalnız ilk oyun XP verir; yanlış/süre dolması = 1 can; canlar bitince 1. devam reklam, sonrakiler artan XP.
 // Özellik her dilde görünür; o dilde şarkı yoksa "Yakında" gösterilir. Geri çubuğu (app)/layout.tsx'ten gelir.
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useRouter } from 'next/navigation';
 import { useBackHandler } from '@/lib/navBack';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { Heart, Loader2, Music2, Play } from 'lucide-react';
@@ -536,7 +537,13 @@ export default function ClipPage() {
   const [stage, setStage] = useState<Stage>('songs');
 
   // Geri kuralı (12 Aralık 2026): alttaki Geri butonu bir ÜST aşamaya döner (şarkı listesi → hazırlık → oyun → sonuç).
+  // Çocuk Şarkılar listesinden ?song=<id> ile gelindiyse: şarkı hazırlık aşamasında açılır, geri her zaman /kids/songs'a döner.
+  const [songParam, setSongParam] = useState<string | null>(null);
+  const consumedParam = useRef<string | null>(null);
+  useEffect(() => { setSongParam(new URLSearchParams(window.location.search).get('song')); }, []);
+  const router = useRouter();
   useBackHandler(() => {
+    if (songParam && stage !== 'play') { router.push('/kids/songs'); return true; }
     if (stage === 'songs') return false;
     setStage(stage === 'setup' || stage === 'result' || stage === 'exited' ? 'songs' : 'setup');
     return true;
@@ -562,6 +569,13 @@ export default function ClipPage() {
   const refreshLives = useCallback(async () => {
     try { const r = await refetchLives(); if (r.data) setLives(r.data.premium ? null : r.data.left); } catch { /* sessiz */ }
   }, [refetchLives]);
+
+  useEffect(() => {
+    if (!songParam || consumedParam.current === songParam || !songsQ.data) return;
+    const hit = songsQ.data.find((x) => x.id === songParam);
+    consumedParam.current = songParam;
+    if (hit) { setPickedSong(hit); setStage('setup'); setError(''); }
+  }, [songParam, songsQ.data]);
 
   const openSong = async (sg: ClipSong) => {
     setPickedSong(sg); setStage('setup'); setError('');
