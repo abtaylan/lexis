@@ -13,6 +13,7 @@ const PARENT: Record<string, string> = {
   'articles-archive': 'articles',
   clip: 'game',
   telaffuz: 'game',
+  harf: 'game',
   crossword: 'game',
   'crossword-puzzle': 'crossword',
   'daily-word': 'dashboard',

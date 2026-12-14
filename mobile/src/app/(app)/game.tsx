@@ -2,12 +2,13 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { ActivityIndicator, Pressable, ScrollView, StyleSheet, Text, TextInput, View, useWindowDimensions } from 'react-native';
 import { router, useLocalSearchParams } from 'expo-router';
 import * as Speech from 'expo-speech';
-import { Volume2, CheckSquare, Puzzle, Type, Timer, Shuffle, AlignLeft, PencilLine, Scale, Link2, Gamepad2, Grid3x3, AudioLines, Music2 } from 'lucide-react-native';
+import { Volume2, CheckSquare, Puzzle, Type, Timer, Shuffle, AlignLeft, PencilLine, Scale, Link2, Gamepad2, Grid3x3, AudioLines, Music2, CircleDot } from 'lucide-react-native';
 import { useScreenBack } from '@/lib/navBack';
 import Svg, { Rect } from 'react-native-svg';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useQueryClient } from '@tanstack/react-query';
 import { useLocale, upperT } from '@/i18n';
+import { HARF_STRINGS } from '@/i18n/harfStrings';
 import { getFillBlankStrings } from '@/i18n/fillBlankStrings';
 import { useAuth } from '@/store/auth';
 import { gamesApi } from '@/api/games';
@@ -1391,6 +1392,14 @@ export default function GameScreen() {
             bg={c.primarySoft}
             fg={c.primary}
             onPress={() => router.push('/(app)/telaffuz')}
+          />
+          {/* "Harf Çemberi" (15 Aralık 2026) -- A'dan Z'ye çember, kendi ekranına (harf.tsx) yönlendirir. */}
+          <ModeCard
+            title={HARF_STRINGS[locale]?.nav ?? HARF_STRINGS.en.nav}
+            icon={CircleDot}
+            bg={c.accentSoft}
+            fg={c.accent}
+            onPress={() => router.push('/(app)/harf' as never)}
           />
           {/* "Müzikle Öğren" (Lexis Clip) -- kendi ekranına (clip.tsx) yönlendirir; bkz. content/muzikle-ogrenme/PROJE.md. */}
           <ModeCard
