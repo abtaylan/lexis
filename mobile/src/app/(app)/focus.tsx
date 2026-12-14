@@ -3,9 +3,11 @@
 // Geri standardı: altta mavi BackBar (bir üst ekran). Karakterler şimdilik 2D yer tutucu (3D sonraki aşama).
 import React, { useEffect, useState } from 'react';
 import { ActivityIndicator, Pressable, ScrollView, Text, View } from 'react-native';
-import Svg, { Circle, Ellipse, Path, Rect } from 'react-native-svg';
 import { useLocale } from '@/i18n';
-import { FOCUS_STRINGS, fillN } from '@/i18n/focusStrings';
+import { FOCUS_STRINGS, ROOM_SIZES, ROOM_SIZE_STRINGS, fillN } from '@/i18n/focusStrings';
+import { CHARACTER_STRINGS } from '@/i18n/characterStrings';
+import { RoomView } from '@/components/focus/RoomView';
+import { router } from 'expo-router';
 import { focusApi, type FocusSeat } from '@/api/focus';
 import { useFocusSession } from '@/store/focusSession';
 import { useThemeColors } from '@/hooks/useThemeColors';
@@ -20,22 +22,6 @@ const fmt = (sec: number) => {
   return `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
 };
 
-function Avatar({ name, state, me }: { name: string; state: 'focus' | 'break'; me: boolean }) {
-  let h = 0;
-  for (let i = 0; i < name.length; i++) h = (h * 31 + name.charCodeAt(i)) % 360;
-  return (
-    <Svg width={52} height={52} viewBox="0 0 64 64" opacity={me ? 1 : 0.95}>
-      <Rect x={14} y={34} width={36} height={24} rx={10} fill={`hsl(${h}, 65%, 55%)`} />
-      <Circle cx={32} cy={24} r={13} fill="#FFD9B8" />
-      <Circle cx={27} cy={23} r={1.8} fill="#1f2937" />
-      <Circle cx={37} cy={23} r={1.8} fill="#1f2937" />
-      {state === 'break'
-        ? <Ellipse cx={32} cy={30} rx={3} ry={2.2} fill="#b45309" />
-        : <Path d="M28 30 Q32 33 36 30" stroke="#1f2937" strokeWidth={1.6} fill="none" strokeLinecap="round" />}
-    </Svg>
-  );
-}
-
 export default function FocusScreen() {
   const { locale } = useLocale();
   const c = useThemeColors();
@@ -43,6 +29,9 @@ export default function FocusScreen() {
   const f = useFocusSession();
   const { phase, room, remaining, myState, xp, busy, setWatching, refetch } = f;
   const [minutes, setMinutes] = useState(25);
+  const [size, setSize] = useState<number>(8);
+  const rs = ROOM_SIZE_STRINGS[locale] ?? ROOM_SIZE_STRINGS.en;
+  const ct = CHARACTER_STRINGS[locale] ?? CHARACTER_STRINGS.en;
   const [msg, setMsg] = useState('');
   const [stats, setStats] = useState<{ focused_today: number; online_now: number } | null>(null);
   const [menuFor, setMenuFor] = useState<string | null>(null);
@@ -52,7 +41,7 @@ export default function FocusScreen() {
   useEffect(() => { setWatching(true); return () => setWatching(false); }, [setWatching]);
   useEffect(() => { focusApi.statsToday().then(setStats).catch(() => {}); }, [f.statsVersion]);
 
-  const join = () => f.join(minutes);
+  const join = () => f.join(minutes, size);
   const toggleBreak = () => f.toggleBreak();
   const leave = () => f.leave();
 
@@ -95,8 +84,20 @@ export default function FocusScreen() {
                 </Pressable>
               ))}
             </View>
+            <Text style={{ color: c.textMuted, fontSize: 12, fontWeight: '700' }}>{rs.roomSize}</Text>
+            <View style={{ flexDirection: 'row', gap: spacing.sm }}>
+              {ROOM_SIZES.map((n) => (
+                <Pressable key={n} onPress={() => setSize(n)}
+                  style={{ flex: 1, alignItems: 'center', paddingVertical: 10, borderRadius: radius.md, borderWidth: 1.5, borderColor: n === size ? c.primary : c.border, backgroundColor: n === size ? c.primarySoft : c.surface }}>
+                  <Text style={{ color: c.text, fontSize: 14, fontWeight: '700' }}>{fillN(rs.seatsOf, n)}</Text>
+                </Pressable>
+              ))}
+            </View>
             <Pressable onPress={join} disabled={busy} style={{ ...btn(c.primary), opacity: busy ? 0.6 : 1 }}>
               {busy ? <ActivityIndicator color="#fff" /> : <Text style={{ color: '#fff', fontWeight: '800' }}>{t.join}</Text>}
+            </Pressable>
+            <Pressable onPress={() => router.push('/(app)/character' as never)} style={{ ...btn(c.primarySoft as string) }}>
+              <Text style={{ color: c.text, fontWeight: '800' }}>🧑‍🎨  {ct.nav}</Text>
             </Pressable>
           </View>
         )}
@@ -117,25 +118,24 @@ export default function FocusScreen() {
               </View>
             </View>
 
-            <View style={{ ...card, flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm }}>
-              {room.seats.map((s) => (
-                <View key={s.public_id} style={{ width: '30%', flexGrow: 1, alignItems: 'center', padding: spacing.xs, borderRadius: radius.md, backgroundColor: s.is_me ? c.primarySoft : 'transparent' }}>
-                  <Avatar name={s.nickname} state={s.state} me={s.is_me} />
-                  <View style={{ flexDirection: 'row', alignItems: 'center', gap: 4, marginTop: 2 }}>
+            <View style={{ ...card, padding: spacing.xs }}>
+              <RoomView seats={room.seats} capacity={room.room.capacity} you={t.you} />
+            </View>
+            <View style={{ ...card, gap: spacing.xs }}>
+              {room.seats.filter((s) => !s.is_me).map((s) => (
+                <View key={s.public_id}>
+                  <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
                     <View style={{ width: 8, height: 8, borderRadius: 4, backgroundColor: s.state === 'focus' ? '#10B981' : '#FBBF24' }} />
-                    <Text numberOfLines={1} style={{ color: c.text, fontSize: 12, fontWeight: '700', maxWidth: 80 }}>{s.is_me ? t.you : s.nickname}</Text>
-                  </View>
-                  <Text style={{ color: c.textMuted, fontSize: 11 }}>{s.state === 'focus' ? t.focusing : t.onBreak}</Text>
-                  {!s.is_me && (
-                    <Pressable onPress={() => setMenuFor(menuFor === s.public_id ? null : s.public_id)} hitSlop={8} accessibilityLabel={`${t.report} / ${t.block}`}
-                      style={{ position: 'absolute', top: 0, right: 4 }}>
-                      <Text style={{ color: c.textMuted, fontSize: 18 }}>⋯</Text>
+                    <Text numberOfLines={1} style={{ color: c.text, fontSize: 13, fontWeight: '700', flex: 1 }}>{s.nickname}</Text>
+                    <Text style={{ color: c.textMuted, fontSize: 12 }}>{s.state === 'focus' ? t.focusing : t.onBreak}</Text>
+                    <Pressable onPress={() => setMenuFor(menuFor === s.public_id ? null : s.public_id)} hitSlop={10} accessibilityLabel={`${t.report} / ${t.block}`}>
+                      <Text style={{ color: c.textMuted, fontSize: 20, paddingHorizontal: 6 }}>⋯</Text>
                     </Pressable>
-                  )}
+                  </View>
                   {menuFor === s.public_id && (
-                    <View style={{ flexDirection: 'row', gap: 6, marginTop: 4 }}>
-                      <Pressable onPress={() => act('report', s)}><Text style={{ color: '#B45309', fontSize: 12, fontWeight: '700' }}>{t.report}</Text></Pressable>
-                      <Pressable onPress={() => act('block', s)}><Text style={{ color: '#B91C1C', fontSize: 12, fontWeight: '700' }}>{t.block}</Text></Pressable>
+                    <View style={{ flexDirection: 'row', gap: 16, marginTop: 4, marginLeft: 16 }}>
+                      <Pressable onPress={() => act('report', s)}><Text style={{ color: '#B45309', fontSize: 13, fontWeight: '700' }}>{t.report}</Text></Pressable>
+                      <Pressable onPress={() => act('block', s)}><Text style={{ color: '#B91C1C', fontSize: 13, fontWeight: '700' }}>{t.block}</Text></Pressable>
                     </View>
                   )}
                 </View>

@@ -62,3 +62,13 @@ E. Mağaza ekran görüntüsü ve landing kartı
 - Mobil oda ekranı: tamam (`focus.tsx`, 4 sn polling, BackBar, dashboard "Yarış ve arkadaşlar") — `d75b6e3`
 - Çocuk modu: web+mobil "Pekiştir" merkezine giriş; takma ad (username), sohbet yok, rapor/engel var.
 - Sıradaki: 3D kütüphane testi (kullanıcı cihazda test edecek), yeni 3D karakterler, XP kuralları gözden geçirme, landing/mağaza kartı, müzik (Suno, en son).
+
+
+## Güncel durum (14 Aralık 2026, akşam)
+- Ad: **Birlikte Çalış**, menü grubu Pekiştir (web + mobil + çocuk modu kartı).
+- Oturum uygulama genelinde yaşar (layout seviyesinde provider + üst süre göstergesi).
+- Oda boyutu katılırken seçilir: **4 / 8 / 12 kişilik** (en fazla 12). Aynı boyuttaki odalar eşleşir. Boş koltuklar boş masa olarak görünür.
+- Web: 3D kütüphane odası (yazı tahtası, öğretmen masası, boş masalar). Karakterler Karakterim'den gelir (`focus_presence.outfit`).
+- Mobil: 2D SVG oda görünümü (RoomView) + Karakterim editörü; native 3D (expo-gl) eklenmedi (cihaz testi/yeni build riski) — istenirse sonraki aşama.
+- Karakterim: migration 150, `/api/v1/character`, web+mobil editör, 13 dil, XP kilitleri.
+- Kalan: canlı doğrulama (Railway), XP kuralları gözden geçirme, landing kartları, müzik (Suno, en son).

@@ -3,7 +3,7 @@ import type { ScrollView } from 'react-native';
 import { Alert, Pressable, StyleSheet, Text, View } from 'react-native';
 import { router, useFocusEffect } from 'expo-router';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
-import { BookOpen, Plus, Clock, Play, Zap, Layers, BarChart3, Users, GraduationCap, ChevronRight, CalendarDays, Swords, Trophy, Map, FileBarChart2, MessagesSquare, NotebookPen, ScanText, Lightbulb, Printer, Newspaper, Share2, Music, Award, BookMarked, Gamepad2, Sticker, Timer, GraduationCap as GradCap } from 'lucide-react-native';
+import { BookOpen, Plus, Clock, Play, Zap, Layers, BarChart3, Users, GraduationCap, ChevronRight, CalendarDays, Swords, Trophy, Map, FileBarChart2, MessagesSquare, NotebookPen, ScanText, Lightbulb, Printer, Newspaper, Share2, Music, Award, BookMarked, Gamepad2, Sticker, Timer, UserRound, GraduationCap as GradCap } from 'lucide-react-native';
 import { socialT } from '@/constants/socialLinks';
 import { DashboardMenu, type MenuGroup } from '@/components/DashboardMenu';
 import { clipT } from '@/i18n/clipStrings';
@@ -15,6 +15,7 @@ import type { Locale } from '@/i18n/locales';
 import { FRIENDS_STRINGS } from '@/i18n/friendsStrings';
 import { DUELS_STRINGS } from '@/i18n/duelsStrings';
 import { FOCUS_STRINGS } from '@/i18n/focusStrings';
+import { CHARACTER_STRINGS } from '@/i18n/characterStrings';
 import { LEAGUE_STRINGS } from '@/i18n/leagueStrings';
 import { QUESTS_STRINGS } from '@/i18n/questsStrings';
 import { REPORT_STRINGS } from '@/i18n/reportStrings';
@@ -421,6 +422,7 @@ export default function DashboardScreen() {
       mk('wlRadio', WLRadioIcon, wordLabT(locale).radioTitle, '/(app)/word-lab-radio', 'successSoft', 'success'),
       mk('wlCard', WLCardIcon, wordLabT(locale).cardTitle, '/(app)/word-lab-card', 'primarySoft', 'primary'),
       mk('focus', Timer, (FOCUS_STRINGS[locale] ?? FOCUS_STRINGS.en).nav, '/(app)/focus', 'successSoft', 'success'),
+      mk('character', UserRound, (CHARACTER_STRINGS[locale] ?? CHARACTER_STRINGS.en).nav, '/(app)/character', 'successSoft', 'success'),
     ] },
     { key: 'compete', title: L('Yarış ve arkadaşlar', 'Compete & friends'), mascots: [{ who: 'lexa', pose: 'mutlu' }], items: [
       mk('duels', Swords, ds.title, '/(app)/duels', 'primarySoft', 'primary', 'gauge'),
