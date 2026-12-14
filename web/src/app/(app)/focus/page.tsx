@@ -54,7 +54,7 @@ export default function FocusPage() {
   const [myState, setMyState] = useState<'focus' | 'break'>('focus');
   const [xp, setXp] = useState<number | null>(null);
   const [menuFor, setMenuFor] = useState<string | null>(null);
-  const [view3d, setView3d] = useState(false);
+  const [view3d, setView3d] = useState(true);
   const hbSec = useRef(20);
   const completing = useRef(false);
 
