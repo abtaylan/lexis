@@ -113,7 +113,7 @@ function AppLayoutInner({ children }: { children: React.ReactNode }) {
         56px'lik kısım çubuğun arkasında kalır. İkisi de sadece md altında
         (mobilde) devreye giriyor; md ve üstünde (masaüstü) davranış aynı kaldı.
       */}
-      <main className="flex-1 md:ml-60 min-h-screen overflow-y-auto pt-14 md:pt-0">
+      <main className="flex-1 md:ml-60 min-h-screen overflow-y-clip pt-14 md:pt-0">
         <FocusBanner />
         {children}
         <PremiumLimitModal />

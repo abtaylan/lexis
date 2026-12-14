@@ -51,7 +51,7 @@ export default function CharacterPage() {
         <h1 className="display text-2xl font-bold text-gray-900 dark:text-white">{t.title}</h1>
         <p className="text-sm text-gray-500 dark:text-gray-400">{t.subtitle}</p>
       </div>
-      <div className="sticky top-0 z-20 -mx-4 bg-white/95 px-4 pb-2 pt-2 backdrop-blur dark:bg-gray-950/95 sm:-mx-6 sm:px-6">
+      <div className="sticky top-14 md:top-0 z-20 -mx-4 bg-white/95 px-4 pb-2 pt-2 backdrop-blur dark:bg-gray-950/95 sm:-mx-6 sm:px-6">
         <Preview config={cfg} dark={dark} />
         <p className="mt-1 text-center text-xs text-gray-400">
           {t.hint} · {t.yourXp.replace('{n}', String(xp))}
