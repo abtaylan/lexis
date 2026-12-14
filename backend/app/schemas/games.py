@@ -60,6 +60,8 @@ class GameSessionCreate(BaseModel):
     mode: GameMode
     pool_source: PoolSource = PoolSource.general
     direction: Direction = Direction.word_to_meaning
+    # Sınav Listesi (15 Aralık 2026): yds/yokdil/ielts/toefl — yalnızca pool_source=general ile
+    exam: str | None = None
 
 
 class GameSessionResponse(BaseModel):

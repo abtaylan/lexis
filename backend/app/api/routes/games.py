@@ -102,11 +102,11 @@ LEXIS_XP_YENI_KURALLAR.md
 import logging
 import random
 import re
+from contextvars import ContextVar
 from datetime import UTC, datetime, timedelta
 
 from fastapi import APIRouter, Depends, HTTPException
 
-from app.services import entitlements
 from app.core.auth import get_current_user
 from app.core.database import supabase_admin
 from app.schemas.games import (
@@ -128,6 +128,7 @@ from app.schemas.games import (
     WeakDifficultyItem,
     WeakDifficultyResult,
 )
+from app.services import entitlements
 from app.services.dictionary_providers.pos_labels import localize_pos
 from app.services.spaced_repetition import calculate_next_review
 from app.services.streak import update_streak
@@ -137,6 +138,23 @@ from app.services.xp_service import award_xp
 logger = logging.getLogger(__name__)
 
 router = APIRouter()
+
+
+# --- Sınav Listesi (15 Aralık 2026): sınav kelimeleri general_word_pool'da is_active=false + exam_tags ile durur.
+# Oturumun `exam` değeri varsa havuz sorguları yalnızca o sınavın kelimelerini, yoksa yalnızca aktif genel havuzu görür.
+EXAM_POOL_CODES = {"yds", "yokdil", "ielts", "toefl"}
+EXAM_UNSUPPORTED_MODES = {"sentence_building", "fill_blank"}  # örnek cümle gerektirir; sınav kartlarında örnek yok
+_EXAM: ContextVar[str | None] = ContextVar("games_exam", default=None)
+
+
+def _act() -> bool:
+    return _EXAM.get() is None
+
+
+def _tags() -> list[str]:
+    e = _EXAM.get()
+    return [e] if e else []
+
 
 # Tek seferde çekilecek aday kelime sayısı üst sınırı (performans içindir,
 # oyunun toplam kelime sayısını SINIRLAMAZ — havuzdaki her kelime, session
@@ -335,7 +353,7 @@ def _general_pool_query(learning_lang: str, native_lang: str, attempted: list[st
         .select("id, word, meaning, example, definition, difficulty_level, cefr_level, part_of_speech")
         .eq("source_lang", learning_lang)
         .eq("target_lang", native_lang)
-        .eq("is_active", True)
+        .eq("is_active", _act()).contains("exam_tags", _tags())
     )
     if attempted:
         query = query.not_.in_("id", attempted)
@@ -353,7 +371,7 @@ def _band_count(
         .select("id", count="exact")
         .eq("source_lang", learning_lang)
         .eq("target_lang", native_lang)
-        .eq("is_active", True)
+        .eq("is_active", _act()).contains("exam_tags", _tags())
     )
     if attempted:
         query = query.not_.in_("id", attempted)
@@ -471,7 +489,7 @@ def _choose_sentence_word(learning_lang: str, native_lang: str, attempted: list[
         .select("id, word, meaning, example")
         .eq("source_lang", learning_lang)
         .eq("target_lang", native_lang)
-        .eq("is_active", True)
+        .eq("is_active", _act()).contains("exam_tags", _tags())
         .not_.is_("example", "null")
         .not_.like("example", "%/%")
         .not_.like("example", "%(%")
@@ -485,7 +503,7 @@ def _choose_sentence_word(learning_lang: str, native_lang: str, attempted: list[
         .select("id", count="exact")
         .eq("source_lang", learning_lang)
         .eq("target_lang", native_lang)
-        .eq("is_active", True)
+        .eq("is_active", _act()).contains("exam_tags", _tags())
         .not_.is_("example", "null")
         .not_.like("example", "%/%")
         .not_.like("example", "%(%")
@@ -883,9 +901,23 @@ async def create_session(
     # yazilmiyordu (uretimde son 30 gunun 202 oturumunun 0'inda dolu).
     # level_assessment_service.py oyun dogrulugunu TAM bu kolona gore
     # filtreledigi icin dinamik seviye degerlendirmesi hic veri bulamiyordu.
-    learning_lang, _ = _get_profile_langs(current_user.id)
+    learning_lang, native_for_exam = _get_profile_langs(current_user.id)
+    exam = (session_in.exam or "").lower() or None
+    if exam:
+        if exam not in EXAM_POOL_CODES or session_in.pool_source != PoolSource.general:
+            raise HTTPException(status_code=422, detail="Geçersiz sınav listesi.")
+        if session_in.mode.value in EXAM_UNSUPPORTED_MODES or session_in.mode == GameMode.word_chain:
+            raise HTTPException(status_code=422, detail="Bu oyun modu sınav listesiyle kullanılamaz.")
+        have = (
+            supabase_admin.table("general_word_pool").select("id", count="exact")
+            .eq("source_lang", learning_lang).eq("target_lang", native_for_exam)
+            .eq("is_active", False).contains("exam_tags", [exam]).limit(1).execute().count or 0
+        )
+        if have < 20:
+            raise HTTPException(status_code=409, detail="Bu dil için sınav listesi yakında.")
     row = {
         "user_id": current_user.id,
+        "exam": exam,
         "mode": session_in.mode.value,
         "pool_source": session_in.pool_source.value,
         "direction": session_in.direction.value,
@@ -907,6 +939,7 @@ async def next_word(
     session = _get_session(session_id, current_user.id)
     if session.get("ended_at"):
         raise HTTPException(status_code=400, detail="Oturum zaten bitmiş.")
+    _EXAM.set(session.get("exam") or None)
 
     try:
         pool_source = session["pool_source"]
@@ -1213,6 +1246,7 @@ async def next_word(
                             .select("id, word")
                             .eq("source_lang", learning_lang)
                             .eq("target_lang", native_lang)
+                            .eq("is_active", _act()).contains("exam_tags", _tags())
                             .eq("part_of_speech", chosen_pos)
                             .neq("id", chosen["id"])
                             .limit(DISTRACTOR_FETCH_LIMIT)
@@ -1225,6 +1259,7 @@ async def next_word(
                             .select("id, word")
                             .eq("source_lang", learning_lang)
                             .eq("target_lang", native_lang)
+                            .eq("is_active", _act()).contains("exam_tags", _tags())
                             .neq("id", chosen["id"])
                             .limit(DISTRACTOR_FETCH_LIMIT)
                         )
@@ -1265,6 +1300,7 @@ async def next_word(
                             .select("id, meaning")
                             .eq("source_lang", learning_lang)
                             .eq("target_lang", native_lang)
+                            .eq("is_active", _act()).contains("exam_tags", _tags())
                             .eq("part_of_speech", chosen_pos)
                             .neq("id", chosen["id"])
                             .limit(DISTRACTOR_FETCH_LIMIT)
@@ -1277,6 +1313,7 @@ async def next_word(
                             .select("id, meaning")
                             .eq("source_lang", learning_lang)
                             .eq("target_lang", native_lang)
+                            .eq("is_active", _act()).contains("exam_tags", _tags())
                             .neq("id", chosen["id"])
                             .limit(DISTRACTOR_FETCH_LIMIT)
                         )
@@ -2220,3 +2257,18 @@ async def weak_difficulty_levels(
     items = [WeakDifficultyItem(**item) for item in raw_items]
 
     return WeakDifficultyResult(period_days=days, items=items)
+
+
+@router.get("/exam-pool")
+async def exam_pool(current_user=Depends(get_current_user)):
+    """Oyun havuzu ekranı için: kullanıcının dil çiftinde hangi sınav listelerinin (ve kaç kelimenin) var olduğu."""
+    learning_lang, native_lang = _get_profile_langs(current_user.id)
+    out: dict[str, int] = {}
+    for code in sorted(EXAM_POOL_CODES):
+        out[code] = (
+            supabase_admin.table("general_word_pool").select("id", count="exact")
+            .eq("source_lang", learning_lang).eq("target_lang", native_lang)
+            .eq("is_active", False).contains("exam_tags", [code]).limit(1).execute().count or 0
+        )
+    return {"learning_lang": learning_lang, "native_lang": native_lang, "counts": out,
+            "unsupported_modes": sorted(EXAM_UNSUPPORTED_MODES) + ["word_chain"]}
