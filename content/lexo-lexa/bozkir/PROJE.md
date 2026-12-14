@@ -8,6 +8,8 @@ Bu dosya yeni sohbetlerde devam etmek için devir belgesidir. Yeni sohbete şunu
 - YOK: hiçbir sezon metni (EN/TR), ses, video, oyun, DB yükleme, karakter SVG'leri, kapak.
 - Kural (Özbekistan'dan devralınan): önce metin (EN+TR), sonra EN ses ve DB yükleme (kapalı), yayın günü birlikte açılış. TR ses yok, videoda altyazı yok.
 
+**Kapsam ve süreç (Hikâye 2–5 ile birebir; ana/alt başlıklar ve durum): `KAPSAM_SUREC.md`.**
+
 ## 2. Özet
 Hive'deki Özbekistan finalinden (S45E10) sonra Dede'nin beşinci defteri açılır. Lexo ve Lexa doğuya, Oş'tan Tanrı Dağları'na, Kaşgar'a, Balasagun'a, Talas ve Taraz'a, Otrar'a ve Türkistan şehrine gider; Sırderya bozkırında yurt sofrasıyla kapanır, ardından Pamir'e (Hikâye 7) dönülür. Tema **dil, söz ve ilim**: Divanü Lügati't-Türk, Kutadgu Bilig, Farabi, Ahmed Yesevi'nin hikmetleri. Lexa yolculuk boyunca çok dilli kendi sözlüğünü yazar.
 
