@@ -54,3 +54,21 @@ export const FOCUS_DESC: Record<Locale, string> = {
   ko: '조용한 3D 교실에서 실제 사람들과 함께 집중하세요. 시간과 방 크기를 고르고 캐릭터를 꾸미며 XP를 모으세요.',
   zh: '在安静的3D教室里与真实的人一起专注。自选时长和房间人数，设计你的角色，学习即可赚取XP。',
 };
+
+// Çocuk landing — "Birlikte Çalış" maddesi (14 Aralık 2026). Çocuk modunda yalnızca takma ad görünür, sohbet yoktur.
+export const KIDS_FOCUS_T: Record<Locale, string> = FOCUS_TITLE;
+export const KIDS_FOCUS_D: Record<Locale, string> = {
+  tr: 'Sessiz bir sınıfta arkadaşlarla birlikte çalış. Sohbet yok, sadece takma ad görünür; çalıştıkça XP kazanırsın.',
+  en: 'Study with friends in a quiet classroom. There is no chat and only nicknames are shown; you earn XP as you work.',
+  ar: 'ادرس مع أصدقائك في فصل هادئ. لا توجد محادثة ولا تظهر سوى الأسماء المستعارة، وتكسب نقاط XP أثناء الدراسة.',
+  ru: 'Занимайся с друзьями в тихом классе. Чата нет, видны только никнеймы; за занятия получаешь XP.',
+  de: 'Lerne mit Freunden in einem ruhigen Klassenzimmer. Es gibt keinen Chat, nur Spitznamen sind sichtbar; beim Lernen sammelst du XP.',
+  fr: 'Travaille avec des amis dans une classe calme. Pas de chat, seuls les pseudos sont visibles ; tu gagnes des XP en travaillant.',
+  es: 'Estudia con amigos en un aula tranquila. No hay chat y solo se ven los apodos; ganas XP mientras trabajas.',
+  it: 'Studia con gli amici in un’aula tranquilla. Niente chat, si vedono solo i soprannomi; guadagni XP mentre lavori.',
+  ja: '静かな教室でみんなといっしょに勉強。チャットはなく、ニックネームだけが表示されます。勉強するとXPがもらえます。',
+  pt: 'Estude com amigos em uma sala tranquila. Não há chat e só os apelidos aparecem; você ganha XP enquanto estuda.',
+  nl: 'Studeer met vrienden in een rustig klaslokaal. Er is geen chat en alleen bijnamen zijn zichtbaar; je verdient XP terwijl je werkt.',
+  ko: '조용한 교실에서 친구들과 함께 공부해요. 채팅은 없고 닉네임만 보이며, 공부하면 XP를 얻어요.',
+  zh: '在安静的教室里和朋友一起学习。没有聊天，只显示昵称；学习就能获得XP。',
+};

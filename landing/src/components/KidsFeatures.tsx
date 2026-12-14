@@ -3,14 +3,15 @@
 // KidsFeatures.tsx — /cocuk "Lexo & Lexa dünyasında neler var?" bölümü (13 Aralık 2026): solda fragman (dokununca oynar),
 // sağda dizinin özellikleri. Fragman kimliği ve kanal bağlantısı yetişkin sayfasıyla ortak (lexoLexaStrings).
 import { useState } from 'react';
-import { BarChart3, Film, Layers, Music2, Play } from 'lucide-react';
+import { BarChart3, Film, Layers, Music2, Play, Users } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
 import { KIDS_PLUS } from '@/lib/kidsPlus';
+import { KIDS_FOCUS_D, KIDS_FOCUS_T } from '@/lib/landingPlus';
 import { LEXO_LEXA_LANDING, LEXO_LEXA_STORY, LEXO_LEXA_TRAILER_ID, LEXO_LEXA_YOUTUBE_URL } from '@/lib/lexoLexaStrings';
 import { Reveal } from './Reveal';
 
-const COLORS = ['#3F62F5', '#2FB8A8', '#EC4899', '#FF8A3D', '#7B5CFA'];
-const ICONS = [Film, BarChart3, Layers, Play, Music2];
+const COLORS = ['#3F62F5', '#2FB8A8', '#EC4899', '#FF8A3D', '#7B5CFA', '#17996B'];
+const ICONS = [Film, BarChart3, Layers, Play, Music2, Users];
 
 export function KidsFeatures() {
   const { locale } = useLocale();
@@ -20,6 +21,7 @@ export function KidsFeatures() {
   const [playing, setPlaying] = useState(false);
   const items = [
     { t: p.f1t, d: p.f1d }, { t: p.f2t, d: p.f2d }, { t: p.f3t, d: p.f3d }, { t: p.f4t, d: p.f4d }, { t: p.f5t, d: p.f5d },
+    { t: KIDS_FOCUS_T[locale] ?? KIDS_FOCUS_T.en, d: KIDS_FOCUS_D[locale] ?? KIDS_FOCUS_D.en },
   ];
 
   return (
