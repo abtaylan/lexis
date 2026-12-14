@@ -216,7 +216,7 @@ async def game_listen(count: int = 6, current_user=Depends(get_current_user)):
 # ---------------------------------------------------------------------------
 # Oyun ödülleri + Günlük Macera (4 Aralık 2026)
 # ---------------------------------------------------------------------------
-GAME_IDS = {"treasure", "kitchen", "memory", "hat", "search", "spell", "balloon", "train", "rain", "cloze", "story", "listen"}
+GAME_IDS = {"treasure", "kitchen", "memory", "hat", "harf", "search", "spell", "balloon", "train", "rain", "cloze", "story", "listen"}
 GAME_XP_PLAYS_PER_DAY = 5  # günde en fazla 5 oyun XP verir (istemci skoru güvenilmez → düşük tavan)
 DAILY_BADGE = "lexo_daily_7"
 SEASON_EPISODES = 10
