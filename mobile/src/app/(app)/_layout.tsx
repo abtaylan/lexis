@@ -198,6 +198,7 @@ export default function AppTabsLayout() {
           açılıyor (bkz. dashboard.tsx). */}
       <Tabs.Screen name="duels" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="duel-room" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="focus" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="league" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="league-detail" options={{ href: null, headerShown: false }} />
       {/* V2 Faz 3 devami (10 Eylul 2026 -- "kendi arkadaslarimdan olusan
