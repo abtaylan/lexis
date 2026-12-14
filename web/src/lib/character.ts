@@ -18,13 +18,13 @@ const sw = (list: number[]): Opt[] => list.map((c, i) => o(String(i), '#' + c.to
 // label: renk ise '#rrggbb', değilse emoji
 export const OPTIONS: Record<Slot, Opt[]> = {
   skin: sw(SKIN),
-  hairStyle: [o('short', '✂️'), o('long', '💇‍♀️'), o('bun', '🍙'), o('twin', '🎀'), o('curly', '🌀'), o('bald', '🥚')],
+  hairStyle: [o('short', '✂️'), o('long', '💇‍♀️'), o('bun', '🍙'), o('twin', '🐴'), o('curly', '🌀'), o('bald', '🥚')],
   hairColor: sw(HAIR),
-  topStyle: [o('tee', '👕'), o('hoodie', '🧥'), o('sweater', '🧶', 150), o('jacket', '🥼', 600), o('vest', '🦺', 1000)],
+  topStyle: [o('tee', '👕'), o('hoodie', '👚'), o('sweater', '🧶', 150), o('jacket', '🧥', 600), o('vest', '👔', 1000)],
   topColor: sw(TOP),
-  hat: [o('none', '∅'), o('cap', '🧢'), o('beanie', '🧶', 200), o('sunhat', '👒', 500), o('crown', '👑', 3000)],
+  hat: [o('none', '∅'), o('cap', '🧢'), o('beanie', '🧶', 200), o('sunhat', '🪣', 500), o('crown', '🎓', 3000)],
   glasses: [o('none', '∅'), o('round', '👓'), o('square', '🔲', 100), o('shades', '🕶️', 400)],
-  ears: [o('none', '∅'), o('headphones', '🎧', 300), o('catears', '🐱', 1000)],
+  ears: [o('none', '∅'), o('headphones', '🎧', 300), o('catears', '🎧', 1000)],
   deskItem: [o('none', '∅'), o('plant', '🌿'), o('mug', '☕'), o('cactus', '🌵', 250), o('globe', '🌍', 800)],
 };
 

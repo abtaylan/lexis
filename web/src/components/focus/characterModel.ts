@@ -79,15 +79,20 @@ export function makeCharacter(s: Scene3DSeat, label: string | null) {
   torso.add(body);
   if (cfg.topStyle === 'hoodie') { torso.add(ball(0.2, darkCloth, 0, 1.3, -0.17, 1.3, 0.9, 0.8)); torso.add(box(0.36, 0.14, 0.04, darkCloth, 0, 0.82, 0.24)); }
   if (cfg.topStyle === 'sweater') { const c = new THREE.Mesh(new THREE.TorusGeometry(0.17, 0.05, 8, 18), darkCloth); c.position.set(0, 1.3, 0.02); c.rotation.x = Math.PI / 2; torso.add(c); torso.add(box(0.62, 0.07, 0.4, darkCloth, 0, 0.72, 0)); }
-  if (cfg.topStyle === 'jacket') { torso.add(box(0.05, 0.62, 0.04, std(0xf1f5f9), 0, 1.0, 0.25)); torso.add(box(0.2, 0.08, 0.05, std(0xf1f5f9), -0.12, 1.28, 0.24), box(0.2, 0.08, 0.05, std(0xf1f5f9), 0.12, 1.28, 0.24)); }
-  if (cfg.topStyle === 'vest') { torso.add(box(0.5, 0.5, 0.02, std(0xf8fafc), 0, 1.0, 0.24)); }
+  const shirt = std(0xf1f5f9, { roughness: 0.6 });
+  if (cfg.topStyle === 'jacket') {
+    body.material = darkCloth;
+    torso.add(box(0.13, 0.5, 0.03, shirt, 0, 1.02, 0.235));
+    for (const x of [-1, 1]) { const l = box(0.1, 0.36, 0.03, std(topCol.clone().multiplyScalar(0.55)), x * 0.1, 1.04, 0.24); l.rotation.z = -x * 0.28; torso.add(l); }
+  }
+  if (cfg.topStyle === 'vest') { body.material = darkCloth; torso.add(box(0.1, 0.46, 0.03, shirt, 0, 1.02, 0.235)); }
   g.add(torso);
   for (const x of [-0.16, 0.16]) { // oturan bacaklar
     const leg = capsule(0.11, 0.38, std(0x334155), x, 0.58, 0.28);
     leg.rotation.x = Math.PI / 2;
     g.add(leg, capsule(0.09, 0.3, std(0x334155), x, 0.28, 0.5));
   }
-  const sleeve = cfg.topStyle === 'vest' ? skinMat : clothMat;
+  const sleeve = cfg.topStyle === 'vest' ? shirt : cfg.topStyle === 'jacket' ? darkCloth : clothMat;
   const mkArm = (x: number) => {
     const pivot = new THREE.Group();
     pivot.position.set(x, 1.22, 0.02);
@@ -123,59 +128,63 @@ export function makeCharacter(s: Scene3DSeat, label: string | null) {
   const smile = new THREE.Mesh(new THREE.TorusGeometry(0.06, 0.012, 6, 14, Math.PI), new THREE.MeshBasicMaterial({ color: 0x7c2d12 }));
   smile.position.set(0, -0.09, 0.285); smile.rotation.z = Math.PI; head.add(smile);
 
-  // saç (şapka varsa üst kısmı gizlenir)
-  const cap = (r = 0.325) => {
-    const m = shadowed(new THREE.Mesh(new THREE.SphereGeometry(r, 24, 14, 0, Math.PI * 2, 0, Math.PI * 0.56), hairMat));
-    m.position.set(0, 0.02, -0.02); m.rotation.x = -0.12; return m;
+  // saç (şapka varsa üst kısmı gizlenir) — alın ve gözler açık kalır
+  const cap = (r = 0.318) => {
+    const m = shadowed(new THREE.Mesh(new THREE.SphereGeometry(r, 28, 16, 0, Math.PI * 2, 0, Math.PI * 0.46), hairMat));
+    m.position.set(0, 0.025, -0.025); m.rotation.x = -0.42; return m;
   };
   const hatOn = cfg.hat !== 'none';
   switch (cfg.hairStyle) {
     case 'short': if (!hatOn) head.add(cap()); break;
-    case 'long': if (!hatOn) head.add(cap()); head.add(capsule(0.2, 0.3, hairMat, 0, -0.12, -0.2)); break;
-    case 'bun': if (!hatOn) head.add(cap()); head.add(ball(0.12, hairMat, 0, hatOn ? 0.3 : 0.36, -0.12)); break;
-    case 'twin': if (!hatOn) head.add(cap(0.33)); head.add(ball(0.1, hairMat, -0.3, 0.12, -0.02), ball(0.1, hairMat, 0.3, 0.12, -0.02)); break;
-    case 'curly': for (let i = 0; i < 11; i++) { const a = (i / 11) * Math.PI * 2; head.add(ball(0.11, hairMat, Math.sin(a) * 0.26, 0.17 + (i % 2) * 0.08, Math.cos(a) * 0.2 - 0.04)); } if (!hatOn) head.add(ball(0.16, hairMat, 0, 0.3, -0.02)); break;
+    case 'long': if (!hatOn) head.add(cap()); head.add(capsule(0.2, 0.34, hairMat, 0, -0.14, -0.18)); break;
+    case 'bun': if (!hatOn) head.add(cap()); head.add(ball(0.11, hairMat, 0, hatOn ? 0.3 : 0.37, -0.14)); break;
+    case 'twin': { if (!hatOn) head.add(cap()); const pt = capsule(0.07, 0.3, hairMat, 0, -0.12, -0.33); pt.rotation.x = 0.25; head.add(pt, ball(0.05, std(0x1f2937), 0, 0.04, -0.3)); break; }
+    case 'curly': for (let i = 0; i < 9; i++) { const a2 = (i / 9) * Math.PI * 1.5 - Math.PI * 0.75; head.add(ball(0.1, hairMat, Math.sin(a2) * 0.25, 0.2 + (i % 2) * 0.05, -0.06 - Math.cos(a2) * 0.1)); } if (!hatOn) head.add(cap(0.31)); break;
     default: break; // bald
   }
 
-  // şapka
-  const hatCol = std(topCol.clone().offsetHSL(0.5, 0, 0));
+  // şapka (sade, mat tonlar)
+  const navy = std(0x1f2a44, { roughness: 0.85 });
   if (cfg.hat === 'cap') {
-    const dome = shadowed(new THREE.Mesh(new THREE.SphereGeometry(0.335, 24, 14, 0, Math.PI * 2, 0, Math.PI * 0.5), hatCol)); dome.position.set(0, 0.06, -0.01);
-    const brim = shadowed(new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.2, 0.025, 20, 1, false, -Math.PI / 2, Math.PI), hatCol)); brim.position.set(0, 0.07, 0.3); brim.rotation.y = Math.PI;
+    const dome = shadowed(new THREE.Mesh(new THREE.SphereGeometry(0.33, 24, 14, 0, Math.PI * 2, 0, Math.PI * 0.46), navy)); dome.position.set(0, 0.06, -0.02); dome.rotation.x = -0.15;
+    const brim = shadowed(new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.2, 0.02, 20, 1, false, -Math.PI / 2, Math.PI), navy)); brim.position.set(0, 0.13, 0.3); brim.rotation.set(0.12, Math.PI, 0);
     head.add(dome, brim);
   } else if (cfg.hat === 'beanie') {
-    const dome = shadowed(new THREE.Mesh(new THREE.SphereGeometry(0.34, 24, 14, 0, Math.PI * 2, 0, Math.PI * 0.55), std(0xef4444))); dome.position.set(0, 0.05, -0.01);
-    const band = new THREE.Mesh(new THREE.TorusGeometry(0.32, 0.05, 8, 24), std(0xfecaca)); band.rotation.x = Math.PI / 2; band.position.set(0, 0.1, -0.01);
-    head.add(dome, band, ball(0.07, std(0xfecaca), 0, 0.4, -0.01));
-  } else if (cfg.hat === 'sunhat') {
-    const brim = shadowed(new THREE.Mesh(new THREE.CylinderGeometry(0.55, 0.55, 0.03, 28), std(0xf5d38a))); brim.position.set(0, 0.17, 0);
-    const dome = shadowed(new THREE.Mesh(new THREE.CylinderGeometry(0.27, 0.3, 0.2, 24), std(0xf5d38a))); dome.position.set(0, 0.28, 0);
-    const rib = new THREE.Mesh(new THREE.TorusGeometry(0.29, 0.025, 6, 24), std(0xe11d48)); rib.rotation.x = Math.PI / 2; rib.position.set(0, 0.2, 0);
-    head.add(brim, dome, rib);
-  } else if (cfg.hat === 'crown') {
-    const gold = std(0xfacc15, { metalness: 0.7, roughness: 0.3, emissive: 0x7a5a00, emissiveIntensity: 0.3 });
-    const ring = shadowed(new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.24, 0.12, 20), gold)); ring.position.set(0, 0.33, 0); head.add(ring);
-    for (let i = 0; i < 5; i++) { const a = (i / 5) * Math.PI * 2; const sp = shadowed(new THREE.Mesh(new THREE.ConeGeometry(0.06, 0.16, 8), gold)); sp.position.set(Math.sin(a) * 0.2, 0.46, Math.cos(a) * 0.2); head.add(sp); }
+    const dome = shadowed(new THREE.Mesh(new THREE.SphereGeometry(0.335, 24, 14, 0, Math.PI * 2, 0, Math.PI * 0.5), std(0x475569, { roughness: 1 }))); dome.position.set(0, 0.06, -0.015); dome.rotation.x = -0.2;
+    const band = new THREE.Mesh(new THREE.TorusGeometry(0.315, 0.04, 8, 28), std(0x334155, { roughness: 1 })); band.rotation.x = Math.PI / 2 - 0.2; band.position.set(0, 0.15, -0.02);
+    head.add(dome, band);
+  } else if (cfg.hat === 'sunhat') { // bucket şapka
+    const felt = std(0xc9b79a, { roughness: 0.95 });
+    const brim = shadowed(new THREE.Mesh(new THREE.CylinderGeometry(0.43, 0.43, 0.02, 28), felt)); brim.position.set(0, 0.17, 0);
+    const dome = shadowed(new THREE.Mesh(new THREE.CylinderGeometry(0.27, 0.31, 0.2, 26), felt)); dome.position.set(0, 0.27, 0);
+    head.add(brim, dome);
+  } else if (cfg.hat === 'crown') { // mezuniyet şapkası
+    const blk = std(0x111827, { roughness: 0.7 });
+    const base = shadowed(new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.25, 0.14, 22), blk)); base.position.set(0, 0.25, 0);
+    const board = box(0.62, 0.035, 0.62, blk, 0, 0.35, 0); board.rotation.y = Math.PI / 4;
+    const tass = std(0xd4a017, { roughness: 0.5 });
+    const cord = box(0.012, 0.012, 0.3, tass, 0.12, 0.37, 0.15); cord.rotation.y = -0.6;
+    head.add(base, board, cord, ball(0.03, tass, 0.24, 0.35, 0.3), capsule(0.012, 0.1, tass, 0.24, 0.28, 0.3));
   }
 
-  // gözlük
+  // gözlük (ince çerçeve)
   if (cfg.glasses !== 'none') {
-    const fr = new THREE.MeshBasicMaterial({ color: 0x111827 });
+    const fr = new THREE.MeshBasicMaterial({ color: cfg.glasses === 'shades' ? 0x0b0f19 : 0x1f2937 });
     for (const x of [-0.11, 0.11]) {
-      if (cfg.glasses === 'round') { const r = new THREE.Mesh(new THREE.TorusGeometry(0.075, 0.01, 8, 18), fr); r.position.set(x, 0.05, 0.285); head.add(r); }
-      else if (cfg.glasses === 'square') { head.add(box(0.15, 0.1, 0.012, fr, x, 0.05, 0.288).scale.set(1, 1, 1) as unknown as THREE.Object3D); const gl = new THREE.Mesh(new THREE.PlaneGeometry(0.12, 0.07), new THREE.MeshBasicMaterial({ color: 0xcfeaff, transparent: true, opacity: 0.55 })); gl.position.set(x, 0.05, 0.296); head.add(gl); }
-      else { head.add(box(0.16, 0.09, 0.02, fr, x, 0.05, 0.288)); }
+      if (cfg.glasses === 'round') { const r = new THREE.Mesh(new THREE.TorusGeometry(0.07, 0.008, 8, 20), fr); r.position.set(x, 0.05, 0.285); head.add(r); }
+      else if (cfg.glasses === 'square') { for (const [w, h2, dx, dy] of [[0.15, 0.01, 0, 0.04], [0.15, 0.01, 0, -0.04], [0.01, 0.09, -0.075, 0], [0.01, 0.09, 0.075, 0]] as const) head.add(box(w, h2, 0.01, fr, x + dx, 0.05 + dy, 0.288)); }
+      else { const lens = new THREE.Mesh(new THREE.CircleGeometry(0.075, 20), new THREE.MeshBasicMaterial({ color: 0x1f2937, transparent: true, opacity: 0.88 })); lens.position.set(x, 0.05, 0.29); head.add(lens); const r = new THREE.Mesh(new THREE.TorusGeometry(0.075, 0.008, 8, 20), fr); r.position.set(x, 0.05, 0.29); head.add(r); }
     }
-    head.add(box(0.06, 0.012, 0.012, fr, 0, 0.06, 0.29));
+    head.add(box(0.06, 0.01, 0.01, fr, 0, 0.06, 0.29));
   }
-  // kulaklık / kedi kulağı
+  // kulaklık / kablosuz kulaklık
   if (cfg.ears === 'headphones') {
-    const hp = std(0x1f2937);
-    const band = new THREE.Mesh(new THREE.TorusGeometry(0.33, 0.025, 8, 24, Math.PI), hp); band.rotation.z = 0; band.position.set(0, 0.03, 0); head.add(band);
-    for (const x of [-0.33, 0.33]) { const cup = shadowed(new THREE.Mesh(new THREE.CylinderGeometry(0.1, 0.1, 0.07, 16), std(0xef4444))); cup.rotation.z = Math.PI / 2; cup.position.set(x, 0.03, 0); head.add(cup); }
-  } else if (cfg.ears === 'catears') {
-    for (const x of [-0.18, 0.18]) { const e = shadowed(new THREE.Mesh(new THREE.ConeGeometry(0.1, 0.2, 4), hairMat)); e.position.set(x, 0.33, -0.02); e.rotation.z = x < 0 ? 0.25 : -0.25; head.add(e); }
+    const hp = std(0x1f2937, { roughness: 0.5 });
+    const band = new THREE.Mesh(new THREE.TorusGeometry(0.325, 0.018, 8, 28, Math.PI), hp); band.position.set(0, 0.03, -0.02); head.add(band);
+    for (const x of [-0.325, 0.325]) { const cup = shadowed(new THREE.Mesh(new THREE.CylinderGeometry(0.085, 0.085, 0.06, 18), hp)); cup.rotation.z = Math.PI / 2; cup.position.set(x, 0.03, -0.02); head.add(cup); }
+  } else if (cfg.ears === 'catears') { // kablosuz kulaklık
+    const w = std(0xf8fafc, { roughness: 0.35 });
+    for (const x of [-1, 1]) { head.add(ball(0.03, w, x * 0.305, -0.03, 0.04, 0.8, 1.1, 1), capsule(0.012, 0.07, w, x * 0.3, -0.09, 0.04)); }
   }
   g.add(head);
 
