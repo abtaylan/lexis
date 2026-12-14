@@ -9,6 +9,7 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { useQueryClient } from '@tanstack/react-query';
 import { useLocale, upperT } from '@/i18n';
 import { HARF_STRINGS } from '@/i18n/harfStrings';
+import { EXAM_POOL_STR, EXAM_POOL_CODES, EXAM_POOL_NAMES, EXAM_UNSUPPORTED_MODES } from '@/i18n/examPoolStrings';
 import { getFillBlankStrings } from '@/i18n/fillBlankStrings';
 import { useAuth } from '@/store/auth';
 import { gamesApi } from '@/api/games';
@@ -182,6 +183,8 @@ export default function GameScreen() {
   const [gameMode, setGameMode] = useState<GameMode>('multiple_choice');
   const [direction, setDirection] = useState<Direction>('word_to_meaning');
   const [poolSource, setPoolSource] = useState<PoolSource>('general');
+  const [examCounts, setExamCounts] = useState<Record<string, number> | null>(null);
+  useEffect(() => { gamesApi.examPool().then((r) => setExamCounts(r.counts)).catch(() => setExamCounts({})); }, []);
   const [sessionId, setSessionId] = useState<string | null>(null);
   const [current, setCurrent] = useState<NextWordResult | null>(null);
 
@@ -563,7 +566,7 @@ export default function GameScreen() {
     }
   };
 
-  const start = async (mode: GameMode, pool: PoolSource, dir: Direction) => {
+  const start = async (mode: GameMode, pool: PoolSource, dir: Direction, exam: string | null = null) => {
     setGameMode(mode);
     setPoolSource(pool);
     setStage('loading');
@@ -585,7 +588,7 @@ export default function GameScreen() {
       setMatchingMeaningSlots([]);
     }
     try {
-      const session = await gamesApi.createSession(mode, pool, dir);
+      const session = await gamesApi.createSession(mode, pool, dir, exam);
       setSessionId(session.id);
       if (mode === 'matching') {
         await loadMatchingBatch(session.id, false, pool);
@@ -1456,6 +1459,18 @@ export default function GameScreen() {
           <>
             {gameMode !== 'word_chain' && (
               <OptionButton title={gt.poolGeneralLabel} desc={gt.poolGeneralDesc} onPress={() => start(gameMode, 'general', direction)} />
+            )}
+            {!EXAM_UNSUPPORTED_MODES.includes(gameMode) && examCounts !== null && (
+              <View style={{ gap: spacing.xs }}>
+                <OptionButton
+                  title={`🎓 ${(EXAM_POOL_STR[locale] ?? EXAM_POOL_STR.en).label}`}
+                  desc={Math.max(0, ...EXAM_POOL_CODES.map((k) => examCounts[k] ?? 0)) > 0 ? (EXAM_POOL_STR[locale] ?? EXAM_POOL_STR.en).desc : (EXAM_POOL_STR[locale] ?? EXAM_POOL_STR.en).soon}
+                  onPress={() => {}}
+                />
+                {EXAM_POOL_CODES.filter((k) => (examCounts[k] ?? 0) >= 20).map((k) => (
+                  <OptionButton key={k} title={EXAM_POOL_NAMES[k]} desc={`${examCounts[k]} ${(EXAM_POOL_STR[locale] ?? EXAM_POOL_STR.en).words}`} onPress={() => start(gameMode, 'general', direction, k)} />
+                ))}
+              </View>
             )}
             {direction !== 'definition_to_word' && gameMode !== 'sentence_building' && (
               <OptionButton title={gt.poolOwnLabel} desc={gt.poolOwnDesc} onPress={() => start(gameMode, 'own', direction)} />

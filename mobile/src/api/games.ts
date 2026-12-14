@@ -13,10 +13,12 @@ import type {
 } from './types';
 
 export const gamesApi = {
-  createSession: async (mode: GameMode, pool_source: PoolSource, direction: Direction = 'word_to_meaning'): Promise<GameSession> => {
-    const res = await api.post<GameSession>('/games/sessions', { mode, pool_source, direction });
+  createSession: async (mode: GameMode, pool_source: PoolSource, direction: Direction = 'word_to_meaning', exam: string | null = null): Promise<GameSession> => {
+    const res = await api.post<GameSession>('/games/sessions', { mode, pool_source, direction, ...(exam ? { exam } : {}) });
     return res.data;
   },
+  examPool: async (): Promise<{ learning_lang: string; native_lang: string; counts: Record<string, number> }> =>
+    (await api.get('/games/exam-pool')).data,
   nextWord: async (sessionId: string): Promise<NextWordResult> => {
     const res = await api.get<NextWordResult>(`/games/sessions/${sessionId}/next-word`);
     return res.data;
