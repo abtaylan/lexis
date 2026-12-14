@@ -1,9 +1,11 @@
 'use client';
 
 // Sınav Sonuç Analizi (15 Aralık 2026): deneme sınavlarının ve pratik sınavların sonuçlarından kişiye yol gösteren analiz.
+import { useState } from 'react';
 import Link from 'next/link';
 import { useQuery } from '@tanstack/react-query';
-import { Loader2, Target, TrendingUp, Trophy } from 'lucide-react';
+import { BarChart3, ChevronDown, Loader2, Medal, Target, TrendingUp, Trophy } from 'lucide-react';
+import { Delta, Legend, LineChart, PALETTE, Radar, Sparkline } from '@/components/exams/charts';
 import { mockApi } from '@/lib/api';
 import { examDisplayName } from '@/lib/examLabels';
 import { useLocale } from '@/lib/i18n';
@@ -11,6 +13,13 @@ import { useLocale } from '@/lib/i18n';
 const T = {
   tr: {
     dTitle: 'Bugünün sınav planı', dReview: 'Kelime tekrarı', dReviewSub: 'Bugün tekrar zamanı gelen kelimeler', dWrong: 'Hata tekrarı (10 soru)', dWrongSub: 'Önceki denemelerde yanlış yaptığın sorular', dWrongEmpty: 'Henüz yanlış soru yok; bir deneme çöz', dShort: 'Kısa deneme', dShortSub: 'Sıradaki deneme için 20 soru', dDone: 'Bugün tamamlandı', dGo: 'Başla',
+    tabOverview: 'Genel bakış', tabExams: 'Sınavlarım', tabTopics: 'Konu ve pratik',
+    kpiAvgPct: 'Ort. yüzdelik', kpiAvgPctNote: 'Katılımcıların önünde olduğun oran', kpiPractice: 'Pratik doğruluğu',
+    scoreTrend: 'Puan gelişimi', radarTitle: 'Soru türü haritası', examsTitle: 'Sınav sınav sonuçların', rankTitle: 'Sıralama gelişimi (yüzdelik)', rankNote: 'Yüksek = katılımcıların daha büyük kısmını geçtin',
+    colExam: 'Sınav', colScore: 'Puan', colCorrect: 'Doğru', colTime: 'Süre', colRank: 'Sıralama', change: 'Önceki sınava göre', top: 'ilk %', noRank: 'Sıralama yok',
+    live: 'Canlı', mock: 'Deneme', shortTag: 'kısa', fullTag: 'tam', details: 'Tür bazlı sonuç', noExams: 'Henüz çözülmüş sınav yok.',
+    practiceTrend: 'Pratik sınav doğruluğu (zaman içinde)', catTrends: 'Soru türü gelişimi', topicTrends: 'Konu bazlı haftalık gelişim', vsPrev: 'önceki haftaya göre',
+    noPractice: 'Konu bazlı pratik çözdükçe grafikler burada oluşur.', sessionsN: 'oturum', questionsN: 'soru', practiceNow: 'Pratik yap',
     title: 'Sınav Sonuç Analizi', empty: 'Henüz deneme sınavı çözmedin. İlk denemeni çözünce analiz burada görünür.',
     start: 'YDS denemesine başla', est: 'Tahmini puan', estNote: 'Son 5 sınavın ortalaması', level: 'Seviye', best: 'En iyi', count: 'Sınav sayısı',
     trend: 'Puan eğilimi', weak: 'Öncelikli çalışman gerekenler', weakNote: 'Soru türlerine göre en düşük doğruluğun',
@@ -39,6 +48,13 @@ const T = {
   },
   en: {
     dTitle: "Today's exam plan", dReview: 'Word review', dReviewSub: 'Words due for review today', dWrong: 'Mistake review (10 questions)', dWrongSub: 'Questions you got wrong in earlier mocks', dWrongEmpty: 'No mistakes yet; take a mock first', dShort: 'Short mock', dShortSub: '20 questions from your next mock', dDone: 'Done today', dGo: 'Start',
+    tabOverview: 'Overview', tabExams: 'My exams', tabTopics: 'Topics & practice',
+    kpiAvgPct: 'Avg. percentile', kpiAvgPctNote: 'Share of participants you beat', kpiPractice: 'Practice accuracy',
+    scoreTrend: 'Score progress', radarTitle: 'Question-type map', examsTitle: 'Your results, exam by exam', rankTitle: 'Ranking progress (percentile)', rankNote: 'Higher = you beat more of the participants',
+    colExam: 'Exam', colScore: 'Score', colCorrect: 'Correct', colTime: 'Time', colRank: 'Rank', change: 'vs previous exam', top: 'top ', noRank: 'No ranking',
+    live: 'Live', mock: 'Mock', shortTag: 'short', fullTag: 'full', details: 'Result by type', noExams: 'No exam taken yet.',
+    practiceTrend: 'Practice accuracy over time', catTrends: 'Question-type progress', topicTrends: 'Weekly progress by topic', vsPrev: 'vs previous week',
+    noPractice: 'Charts appear here as you do topic-based practice.', sessionsN: 'sessions', questionsN: 'questions', practiceNow: 'Practise',
     title: 'Exam Result Analysis', empty: 'You have not taken a mock exam yet. Your analysis will appear here after your first one.',
     start: 'Start a YDS mock', est: 'Estimated score', estNote: 'Average of your last 5 exams', level: 'Level', best: 'Best', count: 'Exams taken',
     trend: 'Score trend', weak: 'What to work on first', weakNote: 'Your lowest accuracy by question type',
@@ -75,141 +91,264 @@ function Bar({ pct }: { pct: number }) {
   );
 }
 
+const fmtTime = (s: number | null) => (s == null ? '-' : `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`);
+type Tab = 'overview' | 'exams' | 'topics';
+
 export default function ExamResultsPage() {
   const { locale } = useLocale();
   const t = locale === 'tr' ? T.tr : T.en;
   const { data, isLoading } = useQuery({ queryKey: ['mock-analysis'], queryFn: mockApi.analysis });
   const { data: daily } = useQuery({ queryKey: ['mock-daily'], queryFn: mockApi.daily });
+  const [tab, setTab] = useState<Tab>('overview');
+  const [open, setOpen] = useState<string | null>(null);
   const card = 'rounded-2xl border border-gray-100 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900';
+  const dateOf = (iso: string) => new Date(iso).toLocaleDateString(locale === 'tr' ? 'tr-TR' : 'en-GB', { day: 'numeric', month: 'short' });
 
   if (isLoading) return <div className="flex min-h-[60vh] items-center justify-center"><Loader2 className="h-6 w-6 animate-spin text-gray-400" /></div>;
   const hasMock = !!data && data.mock_count > 0;
-  const hasPractice = !!data && (data.practice_by_type.length > 0 || data.weak_topics.length > 0);
+  const hasPractice = !!data && (data.practice_by_type.length > 0 || data.weak_topics.length > 0 || data.practice_series.length > 0);
+  const examTitle = (e: { exam_type: string; field: string | null; kind: string; mock_no: number | null; live: boolean }) =>
+    `${e.exam_type === 'yds' ? 'YDS' : `YÖKDİL${e.field ? ` ${e.field === 'fen' ? (locale === 'tr' ? 'Fen' : 'Natural') : e.field === 'saglik' ? (locale === 'tr' ? 'Sağlık' : 'Health') : (locale === 'tr' ? 'Sosyal' : 'Social')}` : ''}`} ${e.live ? t.live : `${t.mock} ${e.mock_no}`}${e.live ? '' : ` · ${e.kind === 'short' ? t.shortTag : t.fullTag}`}`;
 
-  const pts = data?.trend ?? [];
-  const W = 300, H = 80;
-  const path = pts.length > 1 ? pts.map((p, i) => `${i ? 'L' : 'M'}${(i / (pts.length - 1)) * W},${H - (p.score / 100) * H}`).join(' ') : '';
+  const chrono = data ? [...data.exams].reverse() : [];
+  const types = Array.from(new Set(chrono.map((e) => e.exam_type)));
+  const scoreSeries = types.map((ty, k) => ({ name: ty === 'yds' ? 'YDS' : 'YÖKDİL', color: PALETTE[k], points: chrono.map((e) => (e.exam_type === ty ? e.score : null)) }));
+  const withRank = chrono.filter((e) => (e.participants ?? 0) > 1 && e.percentile !== undefined);
+  const avgPct = withRank.length ? Math.round(withRank.reduce((a, e) => a + (e.percentile ?? 0), 0) / withRank.length) : null;
+  const practiceTotal = data ? data.practice_by_type.reduce((a, p) => a + p.total, 0) : 0;
+  const practiceAcc = data && practiceTotal ? Math.round(data.practice_by_type.reduce((a, p) => a + p.correct, 0) * 100 / practiceTotal) : null;
+  const prevOf = (i: number) => { const cur = data!.exams[i]; return data!.exams.slice(i + 1).find((x) => x.exam_type === cur.exam_type && x.field === cur.field); };
+
+  const tabBtn = (id: Tab, label: string) => (
+    <button key={id} onClick={() => setTab(id)} className={`flex-1 rounded-lg px-3 py-2 text-sm font-semibold transition-colors ${tab === id ? 'bg-white text-[#378ADD] shadow-sm dark:bg-slate-900' : 'text-gray-500'}`}>{label}</button>
+  );
 
   return (
-    <div className="mx-auto max-w-3xl p-4 sm:p-6">
-      <h1 className="text-xl font-extrabold text-gray-900 dark:text-white">{t.title}</h1>
+    <div className="mx-auto max-w-4xl p-4 sm:p-6">
+      <h1 className="flex items-center gap-2 text-xl font-extrabold text-gray-900 dark:text-white"><BarChart3 className="h-5 w-5 text-[#378ADD]" />{t.title}</h1>
+
       {daily && (
         <div className={`${card} mt-4`}>
           <h2 className="mb-3 text-sm font-bold">{t.dTitle}</h2>
-          <div className="flex flex-col gap-2">
+          <div className="grid gap-2 sm:grid-cols-3">
             {[
               { href: '/flashcards', title: t.dReview, sub: t.dReviewSub, ok: true, done: false },
               { href: '/mock/yds?daily=1', title: t.dWrong, sub: daily.wrong_pool > 0 || daily.done_today ? t.dWrongSub : t.dWrongEmpty, ok: daily.wrong_pool > 0 && !daily.done_today, done: daily.done_today },
               { href: daily.next_short_mock ? `/mock/yds?short=${daily.next_short_mock}` : '/mock/yds', title: t.dShort, sub: t.dShortSub, ok: true, done: false },
             ].map((x) => (
-              <Link key={x.title} href={x.ok ? x.href : '#'} className={`flex items-center justify-between rounded-xl border border-gray-100 px-3 py-2.5 text-sm dark:border-slate-800 ${x.ok ? '' : 'pointer-events-none opacity-50'}`}>
+              <Link key={x.title} href={x.ok ? x.href : '#'} className={`flex items-center justify-between rounded-xl border border-gray-100 px-3 py-2.5 text-sm dark:border-slate-800 ${x.ok ? 'hover:border-[#378ADD]/50' : 'pointer-events-none opacity-50'}`}>
                 <span><span className="block font-semibold">{x.title}</span><span className="text-xs text-gray-400">{x.sub}</span></span>
-                <span className="text-xs font-bold text-[#378ADD]">{x.done ? t.dDone : t.dGo}</span>
+                <span className="ml-2 shrink-0 text-xs font-bold text-[#378ADD]">{x.done ? t.dDone : t.dGo}</span>
               </Link>
             ))}
           </div>
         </div>
       )}
+
       {!hasMock && !hasPractice && (
         <div className={`${card} mt-4 text-center`}>
           <p className="text-sm text-gray-500">{t.empty}</p>
           <Link href="/mock/yds" className="mt-4 inline-block rounded-xl bg-[#378ADD] px-5 py-2.5 text-sm font-semibold text-white">{t.start}</Link>
         </div>
       )}
-      {hasMock && data && (
-        <>
-          <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-4">
-            <div className={card}><Target className="mb-1 h-4 w-4 text-[#378ADD]" /><p className="text-2xl font-extrabold">{data.estimated_score ?? '-'}</p><p className="text-xs text-gray-400">{t.est}</p></div>
-            <div className={card}><TrendingUp className="mb-1 h-4 w-4 text-emerald-500" /><p className="text-2xl font-extrabold">{data.estimated_level ?? '-'}</p><p className="text-xs text-gray-400">{t.level}</p></div>
-            <div className={card}><Trophy className="mb-1 h-4 w-4 text-amber-500" /><p className="text-2xl font-extrabold">{data.best_score ?? '-'}</p><p className="text-xs text-gray-400">{t.best}</p></div>
-            <div className={card}><p className="text-2xl font-extrabold">{data.mock_count}</p><p className="text-xs text-gray-400">{t.count}</p></div>
-          </div>
-          <p className="mt-1 text-xs text-gray-400">{t.estNote}</p>
 
-          {path && (
-            <div className={`${card} mt-4`}>
-              <h2 className="mb-2 text-sm font-bold">{t.trend}</h2>
-              <svg viewBox={`0 0 ${W} ${H}`} className="h-24 w-full" preserveAspectRatio="none"><path d={path} fill="none" stroke="#378ADD" strokeWidth="2" vectorEffect="non-scaling-stroke" /></svg>
-            </div>
+      {(hasMock || hasPractice) && data && (
+        <>
+          <div className="mt-4 flex gap-1 rounded-xl bg-gray-100 p-1 dark:bg-slate-800">
+            {tabBtn('overview', t.tabOverview)}{tabBtn('exams', t.tabExams)}{tabBtn('topics', t.tabTopics)}
+          </div>
+
+          {tab === 'overview' && (
+            <>
+              <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+                <div className={card}><Target className="mb-1 h-4 w-4 text-[#378ADD]" /><p className="text-2xl font-extrabold">{data.estimated_score ?? '-'}</p><p className="text-xs text-gray-400">{t.est}</p></div>
+                <div className={card}><TrendingUp className="mb-1 h-4 w-4 text-emerald-500" /><p className="text-2xl font-extrabold">{data.estimated_level ?? '-'}</p><p className="text-xs text-gray-400">{t.level}</p></div>
+                <div className={card}><Trophy className="mb-1 h-4 w-4 text-amber-500" /><p className="text-2xl font-extrabold">{data.best_score ?? '-'}</p><p className="text-xs text-gray-400">{t.best}</p></div>
+                <div className={card}><p className="mb-1 text-xs">📝</p><p className="text-2xl font-extrabold">{data.mock_count}</p><p className="text-xs text-gray-400">{t.count}</p></div>
+                <div className={card}><Medal className="mb-1 h-4 w-4 text-violet-500" /><p className="text-2xl font-extrabold">{avgPct !== null ? `%${avgPct}` : '-'}</p><p className="text-xs text-gray-400" title={t.kpiAvgPctNote}>{t.kpiAvgPct}</p></div>
+                <div className={card}><p className="mb-1 text-xs">🎯</p><p className="text-2xl font-extrabold">{practiceAcc !== null ? `%${practiceAcc}` : '-'}</p><p className="text-xs text-gray-400">{t.kpiPractice}</p></div>
+              </div>
+              <p className="mt-1 text-xs text-gray-400">{t.estNote}</p>
+
+              {chrono.length > 0 && (
+                <div className={`${card} mt-4`}>
+                  <h2 className="mb-2 text-sm font-bold">{t.scoreTrend}</h2>
+                  <LineChart series={scoreSeries} labels={chrono.map((e) => dateOf(e.at))} />
+                  <Legend series={scoreSeries} />
+                </div>
+              )}
+
+              {data.categories.length > 0 && (
+                <div className="mt-4 grid gap-4 md:grid-cols-2">
+                  <div className={card}>
+                    <h2 className="mb-2 text-sm font-bold">{t.radarTitle}</h2>
+                    <Radar items={data.categories.map((c) => ({ label: t.cats[c.category] ?? c.category, pct: c.pct }))} />
+                  </div>
+                  <div className={card}>
+                    <h2 className="text-sm font-bold">{t.levels}</h2>
+                    <p className="mb-3 text-xs text-gray-400">{t.levelsNote}</p>
+                    {([
+                      ['weak', t.lvWeak, 'text-red-600', (p: number) => p < 40],
+                      ['mid', t.lvMid, 'text-amber-600', (p: number) => p >= 40 && p < 70],
+                      ['good', t.lvGood, 'text-emerald-600', (p: number) => p >= 70],
+                    ] as const).map(([k, title, color, test]) => {
+                      const list = data.categories.filter((c) => test(c.pct));
+                      if (!list.length) return null;
+                      return (
+                        <div key={k} className="mb-4 last:mb-0">
+                          <h3 className={`mb-2 text-xs font-bold uppercase ${color}`}>{title} ({list.length})</h3>
+                          <div className="flex flex-col gap-3">
+                            {list.map((c) => (
+                              <div key={c.category}>
+                                <div className="mb-1 flex justify-between text-sm"><span className="font-semibold">{t.cats[c.category] ?? c.category}</span><span>{c.pct}% · {c.correct}/{c.total}</span></div>
+                                <Bar pct={c.pct} />
+                                {k !== 'good' && <p className="mt-1.5 text-xs text-gray-600 dark:text-slate-400"><b>{t.advice}:</b> {t.tips[c.category]}</p>}
+                              </div>
+                            ))}
+                          </div>
+                        </div>
+                      );
+                    })}
+                    <div className="mt-4 flex flex-wrap gap-2">
+                      <Link href="/exam-grammar" className="rounded-lg bg-blue-50 px-3 py-1.5 text-xs font-semibold text-[#378ADD] dark:bg-blue-500/10">{t.grammarMap}</Link>
+                      <Link href="/exam-tactics" className="rounded-lg bg-amber-50 px-3 py-1.5 text-xs font-semibold text-amber-800 dark:bg-amber-500/10 dark:text-amber-300">{t.tactics}</Link>
+                      <Link href="/mock/yds" className="rounded-lg bg-gray-100 px-3 py-1.5 text-xs font-semibold dark:bg-slate-800">{t.mockBtn}</Link>
+                    </div>
+                  </div>
+                </div>
+              )}
+            </>
           )}
 
-          <div className={`${card} mt-4`}>
-            <h2 className="text-sm font-bold">{t.levels}</h2>
-            <p className="mb-3 text-xs text-gray-400">{t.levelsNote}</p>
-            {([
-              ['weak', t.lvWeak, 'text-red-600', (p: number) => p < 40],
-              ['mid', t.lvMid, 'text-amber-600', (p: number) => p >= 40 && p < 70],
-              ['good', t.lvGood, 'text-emerald-600', (p: number) => p >= 70],
-            ] as const).map(([k, title, color, test]) => {
-              const list = data.categories.filter((c) => test(c.pct));
-              if (!list.length) return null;
-              return (
-                <div key={k} className="mb-4 last:mb-0">
-                  <h3 className={`mb-2 text-xs font-bold uppercase ${color}`}>{title} ({list.length})</h3>
-                  <div className="flex flex-col gap-3">
-                    {list.map((c) => (
-                      <div key={c.category}>
-                        <div className="mb-1 flex justify-between text-sm"><span className="font-semibold">{t.cats[c.category] ?? c.category}</span><span>{c.pct}% · {c.correct}/{c.total}</span></div>
-                        <Bar pct={c.pct} />
-                        {k !== 'good' && <p className="mt-1.5 text-xs text-gray-600 dark:text-slate-400"><b>{t.advice}:</b> {t.tips[c.category]}</p>}
+          {tab === 'exams' && (
+            <>
+              {withRank.length > 1 && (
+                <div className={`${card} mt-4`}>
+                  <h2 className="text-sm font-bold">{t.rankTitle}</h2>
+                  <p className="mb-2 text-xs text-gray-400">{t.rankNote}</p>
+                  <LineChart series={[{ name: '%', color: '#7B5CFA', points: withRank.map((e) => e.percentile ?? null) }]} labels={withRank.map((e) => dateOf(e.at))} height={160} />
+                </div>
+              )}
+              <div className={`${card} mt-4`}>
+                <h2 className="mb-3 text-sm font-bold">{t.examsTitle}</h2>
+                {data.exams.length === 0 && <p className="text-sm text-gray-500">{t.noExams}</p>}
+                <div className="flex flex-col divide-y divide-gray-100 dark:divide-slate-800">
+                  {data.exams.map((e, i) => {
+                    const prev = prevOf(i);
+                    const isOpen = open === e.id;
+                    return (
+                      <div key={e.id} className="py-3">
+                        <button onClick={() => setOpen(isOpen ? null : e.id)} className="grid w-full grid-cols-[1fr_auto] items-center gap-3 text-left sm:grid-cols-[1.6fr_.7fr_.7fr_.7fr_1fr_auto]">
+                          <span><span className="block text-sm font-bold">{examTitle(e)}</span><span className="text-xs text-gray-400">{dateOf(e.at)}</span></span>
+                          <span className="text-right sm:text-left"><span className="block text-lg font-extrabold">{e.score}</span><Delta value={prev ? e.score - prev.score : null} /></span>
+                          <span className="hidden text-sm sm:block">{e.correct}/{e.total}</span>
+                          <span className="hidden text-sm sm:block">{fmtTime(e.elapsed_sec)}</span>
+                          <span className="hidden sm:block">
+                            {e.rank ? <span className="rounded-full bg-violet-50 px-2 py-0.5 text-xs font-bold text-violet-700 dark:bg-violet-500/10 dark:text-violet-300">#{e.rank}/{e.participants} · {t.top}{Math.max(1, Math.round(100 - (e.percentile ?? 0)))}</span> : <span className="text-xs text-gray-400">{t.noRank}</span>}
+                          </span>
+                          <ChevronDown className={`h-4 w-4 text-gray-400 transition-transform ${isOpen ? 'rotate-180' : ''}`} />
+                        </button>
+                        {isOpen && (
+                          <div className="mt-3 rounded-xl bg-gray-50 p-3 dark:bg-slate-800/50">
+                            <div className="mb-2 flex flex-wrap gap-3 text-xs text-gray-500 sm:hidden">
+                              <span>{e.correct}/{e.total}</span><span>{fmtTime(e.elapsed_sec)}</span>
+                              {e.rank ? <span>#{e.rank}/{e.participants}</span> : null}
+                            </div>
+                            <p className="mb-2 text-xs font-bold text-gray-500">{t.details}</p>
+                            <div className="grid gap-2 sm:grid-cols-2">
+                              {Object.entries(e.by_category).map(([c, v]) => {
+                                const pct = v.total ? Math.round((100 * v.correct) / v.total) : 0;
+                                return (
+                                  <div key={c}>
+                                    <div className="mb-1 flex justify-between text-xs"><span>{t.cats[c] ?? c}</span><span className="font-semibold">{v.correct}/{v.total}</span></div>
+                                    <Bar pct={pct} />
+                                  </div>
+                                );
+                              })}
+                            </div>
+                          </div>
+                        )}
+                      </div>
+                    );
+                  })}
+                </div>
+              </div>
+            </>
+          )}
+
+          {tab === 'topics' && (
+            <>
+              {data.practice_series.length > 1 && (() => {
+                const ts = Array.from(new Set(data.practice_series.map((p) => p.exam_type)));
+                const sr = ts.map((ty, k) => ({ name: examDisplayName(ty), color: PALETTE[k % PALETTE.length], points: data.practice_series.map((p) => (p.exam_type === ty ? p.pct : null)) }));
+                return (
+                  <div className={`${card} mt-4`}>
+                    <h2 className="mb-2 text-sm font-bold">{t.practiceTrend}</h2>
+                    <LineChart series={sr} labels={data.practice_series.map((p) => dateOf(p.at))} />
+                    <Legend series={sr} />
+                  </div>
+                );
+              })()}
+
+              {Object.keys(data.category_trends).length > 0 && (
+                <div className={`${card} mt-4`}>
+                  <h2 className="mb-3 text-sm font-bold">{t.catTrends}</h2>
+                  <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                    {Object.entries(data.category_trends).map(([c, pts]) => {
+                      const vals = pts.map((p) => p.pct);
+                      const last = vals[vals.length - 1];
+                      const prev = vals.length > 1 ? vals[vals.length - 2] : null;
+                      return (
+                        <div key={c} className="rounded-xl border border-gray-100 p-3 dark:border-slate-800">
+                          <p className="text-xs font-semibold text-gray-600 dark:text-slate-300">{t.cats[c] ?? c}</p>
+                          <div className="flex items-end justify-between"><span className="text-xl font-extrabold">{last}%</span><Delta value={prev === null ? null : last - prev} suffix="%" /></div>
+                          <Sparkline values={vals} color={last >= 70 ? '#10B981' : last >= 40 ? '#F59E0B' : '#EF4444'} />
+                        </div>
+                      );
+                    })}
+                  </div>
+                </div>
+              )}
+
+              <div className={`${card} mt-4`}>
+                <h2 className="mb-3 text-sm font-bold">{t.topicTrends}</h2>
+                {data.topic_trends.length === 0 ? <p className="text-sm text-gray-500">{t.noPractice}</p> : (
+                  <div className="grid gap-3 sm:grid-cols-2">
+                    {data.topic_trends.map((tp) => {
+                      const vals = tp.series.map((x) => x.pct);
+                      const last = vals[vals.length - 1];
+                      const prev = vals.length > 1 ? vals[vals.length - 2] : null;
+                      return (
+                        <div key={tp.topic_tag} className="rounded-xl border border-gray-100 p-3 dark:border-slate-800">
+                          <div className="flex items-start justify-between gap-2">
+                            <p className="text-sm font-semibold capitalize">{tp.topic_tag.replace(/-/g, ' ')}</p>
+                            <Link href={`/exam-topic-practice?topic_tag=${encodeURIComponent(tp.topic_tag)}`} className="shrink-0 text-xs font-bold text-[#378ADD]">{t.practiceNow} ›</Link>
+                          </div>
+                          <div className="flex items-end justify-between"><span className="text-xl font-extrabold">{last}%</span><span className="text-right"><Delta value={prev === null ? null : last - prev} suffix="%" /><span className="block text-[10px] text-gray-400">{vals.length > 1 ? t.vsPrev : `${tp.total} ${t.questionsN}`}</span></span></div>
+                          <Sparkline values={vals} color={last >= 70 ? '#10B981' : last >= 40 ? '#F59E0B' : '#EF4444'} />
+                        </div>
+                      );
+                    })}
+                  </div>
+                )}
+              </div>
+
+              {data.practice_by_type.length > 0 && (
+                <div className={`${card} mt-4`}>
+                  <h2 className="mb-3 text-sm font-bold">{t.practice}</h2>
+                  <div className="flex flex-col gap-2.5">
+                    {data.practice_by_type.map((p) => (
+                      <div key={p.exam_type}>
+                        <div className="mb-1 flex justify-between text-xs"><span>{examDisplayName(p.exam_type)}</span><span className="font-semibold">{p.pct}% · {p.correct}/{p.total}</span></div>
+                        <Bar pct={p.pct} />
                       </div>
                     ))}
                   </div>
                 </div>
-              );
-            })}
-            <div className="mt-4 flex flex-wrap gap-2">
-              <Link href="/exam-grammar" className="rounded-lg bg-blue-50 px-3 py-1.5 text-xs font-semibold text-[#378ADD] dark:bg-blue-500/10">{t.grammarMap}</Link>
-              <Link href="/exam-tactics" className="rounded-lg bg-amber-50 px-3 py-1.5 text-xs font-semibold text-amber-800 dark:bg-amber-500/10 dark:text-amber-300">{t.tactics}</Link>
-              <Link href="/mock/yds" className="rounded-lg bg-gray-100 px-3 py-1.5 text-xs font-semibold dark:bg-slate-800">{t.mockBtn}</Link>
-            </div>
-          </div>
-        </>
-      )}
-
-      {hasPractice && data && (
-        <>
-          {data.practice_by_type.length > 0 && (
-            <div className={`${card} mt-4`}>
-              <h2 className="mb-3 text-sm font-bold">{t.practice}</h2>
-              <div className="flex flex-col gap-2.5">
-                {data.practice_by_type.map((p) => (
-                  <div key={p.exam_type}>
-                    <div className="mb-1 flex justify-between text-xs"><span>{examDisplayName(p.exam_type as never)}</span><span className="font-semibold">{p.pct}% · {p.correct}/{p.total}</span></div>
-                    <Bar pct={p.pct} />
-                  </div>
-                ))}
-              </div>
-            </div>
-          )}
-          {data.weak_topics.length > 0 && (
-            <div className={`${card} mt-4`}>
-              <h2 className="mb-3 text-sm font-bold">{t.topics}</h2>
-              <div className="flex flex-col gap-2">
-                {data.weak_topics.map((w) => (
-                  <div key={w.topic_tag} className="flex items-center justify-between gap-2 text-sm">
-                    <span className="min-w-0 truncate">{w.topic_tag.replace(/-/g, ' ')} <span className="text-xs text-gray-400">({w.pct}% · {w.correct}/{w.total})</span></span>
-                    <Link href={`/exam-topic-practice?topic_tag=${encodeURIComponent(w.topic_tag)}`} className="shrink-0 rounded-lg bg-blue-50 px-2.5 py-1 text-xs font-semibold text-[#378ADD] dark:bg-blue-500/10">{t.practiceBtn}</Link>
-                  </div>
-                ))}
-              </div>
-            </div>
+              )}
+            </>
           )}
         </>
-      )}
-
-      {hasMock && data && data.recent.length > 0 && (
-        <div className={`${card} mt-4`}>
-          <h2 className="mb-3 text-sm font-bold">{t.recent}</h2>
-          <div className="flex flex-col gap-2 text-sm">
-            {data.recent.map((r) => (
-              <Link key={r.id} href={`/mock/${r.exam_type}`} className="flex justify-between">
-                <span>{r.exam_type.toUpperCase()}{r.field ? ` · ${r.field}` : ''} · #{r.mock_no ?? '-'} · {r.kind}</span>
-                <span className="font-bold">{r.score}</span>
-              </Link>
-            ))}
-          </div>
-        </div>
       )}
     </div>
   );

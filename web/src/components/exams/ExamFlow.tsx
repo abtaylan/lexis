@@ -26,7 +26,7 @@ import type {
   ExamType,
   NextQuestionResult,
 } from '@/types';
-import { examDisplayName, selectableExamTypes } from '@/lib/examLabels';
+import { examDisplayName, otherExamTypes } from '@/lib/examLabels';
 
 type Stage = 'loading' | 'disabled' | 'select-type' | 'select-mode' | 'playing' | 'result' | 'error';
 
@@ -564,36 +564,41 @@ export default function ExamFlow({ variant }: { variant: 'resources' | 'exams' }
           </div>
           <h1 className="text-lg font-bold text-gray-900 dark:text-slate-100">{variant === 'exams' ? otherExamsLabel(locale) : et.pageTitle}</h1>
         </div>
-        {variant === 'exams' && <p className="text-sm text-gray-500 dark:text-slate-400 mt-2 leading-relaxed">{et.pageSubtitle}</p>}
-
-        {variant === 'exams' && (
-        <div className="mt-6 flex flex-col gap-3">
-          {selectableExamTypes(examTypes).map((type) => {
-            const info = examTypes?.find((t) => t.exam_type === type);
-            const available = !!info?.available;
-            const label = examDisplayName(type);
-            return (
-              <button
-                key={type}
-                disabled={!available}
-                onClick={() => {
-                  setExamType(type);
-                  setStage('select-mode');
-                }}
-                className={`w-full text-left bg-white dark:bg-slate-900 rounded-2xl border border-gray-100 dark:border-slate-800 shadow-sm p-5 transition-all ${
-                  available ? 'hover:border-gray-200 dark:hover:border-slate-700 hover:shadow-md cursor-pointer' : 'opacity-50 cursor-not-allowed'
-                }`}
-              >
-                <p className="text-base font-bold text-gray-900 dark:text-slate-100">{label}</p>
-                <p className="text-sm text-gray-400 dark:text-slate-500 mt-1">
-                  {available ? et.questionCountTpl.replace('{count}', String(info?.question_count ?? 0)) : et.comingSoonLabel}
-                </p>
-              </button>
-            );
-          })}
-        </div>
-
-        )}
+        {variant === 'exams' && (() => {
+          const list = otherExamTypes(examTypes);
+          const total = list.reduce((a, ty) => a + (examTypes?.find((x) => x.exam_type === ty)?.question_count ?? 0), 0);
+          const hues = ['#378ADD', '#7B5CFA', '#10B981', '#F59E0B', '#EF4444', '#06B6D4', '#EC4899', '#84CC16'];
+          return (
+            <>
+              <p className="mt-2 text-sm text-gray-500 dark:text-slate-400">{list.length} · {total.toLocaleString()} {locale === 'tr' ? 'soru' : 'questions'}</p>
+              <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-2">
+                {list.map((type, idx) => {
+                  const info = examTypes?.find((t) => t.exam_type === type);
+                  const available = !!info?.available;
+                  const label = examDisplayName(type);
+                  const hue = hues[idx % hues.length];
+                  return (
+                    <button
+                      key={type}
+                      disabled={!available}
+                      onClick={() => { setExamType(type); setStage('select-mode'); }}
+                      className={`group flex items-center gap-3 rounded-2xl border border-gray-100 bg-white p-4 text-left shadow-sm transition-all dark:border-slate-800 dark:bg-slate-900 ${available ? 'cursor-pointer hover:-translate-y-0.5 hover:shadow-md' : 'cursor-not-allowed opacity-50'}`}
+                    >
+                      <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl text-xs font-extrabold text-white" style={{ background: hue }}>{label.replace(/[^A-Za-z0-9ÇĞİÖŞÜçğıöşü]/g, '').slice(0, 3).toUpperCase()}</span>
+                      <span className="min-w-0 flex-1">
+                        <span className="block truncate text-sm font-bold text-gray-900 dark:text-slate-100">{label}</span>
+                        <span className="block text-xs text-gray-400 dark:text-slate-500">
+                          {available ? et.questionCountTpl.replace('{count}', String(info?.question_count ?? 0)) : et.comingSoonLabel}
+                        </span>
+                      </span>
+                      <ChevronRight className="h-4 w-4 shrink-0 text-gray-300 transition-transform group-hover:translate-x-0.5 dark:text-slate-600" />
+                    </button>
+                  );
+                })}
+              </div>
+            </>
+          );
+        })()}
         {variant === 'resources' && (
         <div className="mt-6 grid grid-cols-2 gap-3">
           <button

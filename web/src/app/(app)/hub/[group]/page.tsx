@@ -9,10 +9,21 @@ import Link from 'next/link';
 import { notFound, useParams } from 'next/navigation';
 import { useNavGroups } from '@/components/layout/Sidebar';
 import { WL_CARD } from '@/components/wordlab/WLPage';
+import { useLocale } from '@/lib/i18n';
+
+// Sınavlar grubu kartlarının kısa açıklamaları (tr/en; diğer dillerde açıklama gösterilmez).
+const DESC: Record<string, { tr: string; en: string }> = {
+  '/live-exams': { tr: 'Herkesle aynı anda, sabit saatte sınav', en: 'Sit the exam with everyone at the same time' },
+  '/mock/yds': { tr: '25 deneme · 80 soru · 180 dk', en: '25 mocks · 80 questions · 180 min' },
+  '/mock/yokdil': { tr: 'Fen, Sağlık, Sosyal alanları', en: 'Natural, Health, Social fields' },
+  '/exams': { tr: 'IELTS, TOEFL ve diğer sınavlar', en: 'IELTS, TOEFL and other exams' },
+  '/exam-results': { tr: 'Grafikler, sıralama ve gelişimin', en: 'Charts, ranking and your progress' },
+};
 
 export default function GroupHub() {
   const { group } = useParams<{ group: string }>();
   const { navGroups } = useNavGroups();
+  const { locale } = useLocale();
   const g = navGroups.find((x) => x.hub === `/hub/${group}`);
   if (!g) {
     // Bilinmeyen grup adı (id'ler sabit; yükleme sırasında da grup listesi hemen hazır).
@@ -33,7 +44,10 @@ export default function GroupHub() {
             <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-blue-50 text-[#378ADD] dark:bg-blue-500/10">
               <Icon className="h-5 w-5" />
             </span>
-            <span className="font-extrabold text-gray-900 dark:text-white">{label}</span>
+            <span className="min-w-0">
+              <span className="block font-extrabold text-gray-900 dark:text-white">{label}</span>
+              {(locale === 'tr' || locale === 'en') && DESC[href] && <span className="block text-xs text-gray-400">{DESC[href][locale]}</span>}
+            </span>
           </Link>
         ))}
       </div>

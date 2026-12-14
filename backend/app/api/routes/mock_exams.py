@@ -341,13 +341,46 @@ def _chunks(items: list, n: int = 200):
         yield items[i : i + n]
 
 
+def _ranks_for(sessions: list[dict], uid: str) -> dict[str, dict]:
+    """Oturum başına sıralama (grup başına tek sorgu). Henüz bitmemiş canlı sınavlar için sıralama verilmez."""
+    from app.services.live_state import refresh
+
+    live_ok: dict[str, bool] = {}
+    out: dict[str, dict] = {}
+    groups: dict[tuple, list[dict]] = {}
+    for s in sessions:
+        if s["live_exam_id"]:
+            if s["live_exam_id"] not in live_ok:
+                le = supabase_admin.table("live_exams").select("*").eq("id", s["live_exam_id"]).execute().data
+                live_ok[s["live_exam_id"]] = bool(le and refresh(le[0])["status"] == "finished")
+            if not live_ok[s["live_exam_id"]]:
+                continue
+        groups.setdefault((s["exam_type"], s["lang"], s["field"], s["kind"], s["live_exam_id"], s["mock_no"]), []).append(s)
+    for (et, lang, field, kind, live_id, mock_no), mine in groups.items():
+        q = supabase_admin.table("mock_sessions").select("score,elapsed_sec,user_id").eq("status", "finished").eq("exam_type", et).eq("lang", lang).eq("kind", kind)
+        q = q.eq("field", field) if field else q.is_("field", "null")
+        q = q.eq("live_exam_id", live_id) if live_id else q.eq("mock_no", mock_no)
+        rows = q.limit(100000).execute().data or []
+        best: dict[str, tuple] = {}
+        for r in rows:
+            cur = (float(r["score"] or 0), -(r["elapsed_sec"] or 0))
+            if r["user_id"] not in best or cur > best[r["user_id"]]:
+                best[r["user_id"]] = cur
+        n = max(len(best), 1)
+        for s in mine:
+            me = (float(s["score"] or 0), -(s["elapsed_sec"] or 0))
+            better = sum(1 for u, v in best.items() if v > me and u != uid)
+            out[s["id"]] = {"rank": better + 1, "participants": n, "percentile": round(100.0 * (n - better - 1) / n, 1) if n > 1 else 100.0}
+    return out
+
+
 @router.get("/analysis")
 def analysis(current_user=Depends(get_current_user)):
     """Kişiye yol gösteren analiz: deneme sonuçları (tür bazlı doğruluk, eğilim, seviye) + pratik sınav konu zayıflıkları."""
     uid = current_user.id
     sess = (
         supabase_admin.table("mock_sessions")
-        .select("id,exam_type,field,kind,mock_no,live_exam_id,score,correct,total,elapsed_sec,by_category,started_at")
+        .select("id,exam_type,lang,field,kind,mock_no,live_exam_id,score,correct,total,elapsed_sec,by_category,started_at")
         .eq("user_id", uid).eq("status", "finished").order("started_at").limit(500).execute().data or []
     )
     by_cat: dict[str, dict] = {}
@@ -364,6 +397,20 @@ def analysis(current_user=Depends(get_current_user)):
         key=lambda x: x["pct"],
     )
     sess = [s for s in sess if s["mock_no"] != 0]
+    cat_series: dict[str, list] = {}
+    for s in sess:
+        for c, v in (s.get("by_category") or {}).items():
+            if v.get("total"):
+                cat_series.setdefault(c, []).append({"at": s["started_at"], "pct": round(100 * v["correct"] / v["total"])})
+    ranks = _ranks_for(sess[-60:], uid)
+    exams_list = [
+        {
+            "id": s["id"], "exam_type": s["exam_type"], "field": s["field"], "kind": s["kind"], "mock_no": s["mock_no"],
+            "live": bool(s["live_exam_id"]), "score": float(s["score"] or 0), "correct": s["correct"], "total": s["total"],
+            "elapsed_sec": s["elapsed_sec"], "at": s["started_at"], "by_category": s.get("by_category") or {}, **ranks.get(s["id"], {}),
+        }
+        for s in reversed(sess[-60:])
+    ]
     full = [s for s in sess if s["kind"] in ("full", "live")]
     avg_full = round(sum(float(s["score"] or 0) for s in full) / len(full), 1) if full else None
     last_five = [float(s["score"] or 0) for s in sess[-5:]]
@@ -374,7 +421,7 @@ def analysis(current_user=Depends(get_current_user)):
     type_of = {p["id"]: p["exam_type"] for p in psess}
     attempts: list[dict] = []
     for ch in _chunks(list(type_of)):
-        attempts += supabase_admin.table("exam_attempts").select("session_id,question_id,is_correct").in_("session_id", ch).limit(20000).execute().data or []
+        attempts += supabase_admin.table("exam_attempts").select("session_id,question_id,is_correct,created_at").in_("session_id", ch).limit(20000).execute().data or []
     qids = list({a["question_id"] for a in attempts})
     tag_of: dict[str, str | None] = {}
     for ch in _chunks(qids):
@@ -395,6 +442,35 @@ def analysis(current_user=Depends(get_current_user)):
         ({"topic_tag": k, "correct": v["correct"], "total": v["total"], "pct": round(100 * v["correct"] / v["total"])} for k, v in by_tag.items() if v["total"] >= 3),
         key=lambda x: x["pct"],
     )[:8]
+    # Konu bazlı haftalık eğilim (en çok çözülen 6 konu)
+    wk: dict[str, dict[str, list]] = {}
+    for a in attempts:
+        tag = tag_of.get(a["question_id"])
+        if not tag or not a.get("created_at"):
+            continue
+        d = datetime.fromisoformat(a["created_at"])
+        y, w, _ = d.isocalendar()
+        b = wk.setdefault(tag, {}).setdefault(f"{y}-W{w:02d}", [0, 0])
+        b[0] += bool(a["is_correct"])
+        b[1] += 1
+    top_tags = sorted(wk, key=lambda k: -sum(v[1] for v in wk[k].values()))[:6]
+    topic_trends = [
+        {
+            "topic_tag": k, "total": sum(v[1] for v in wk[k].values()),
+            "pct": round(100 * sum(v[0] for v in wk[k].values()) / max(sum(v[1] for v in wk[k].values()), 1)),
+            "series": [{"week": w, "pct": round(100 * c / n), "n": n} for w, (c, n) in sorted(wk[k].items())][-12:],
+        }
+        for k in top_tags if sum(v[1] for v in wk[k].values()) >= 3
+    ]
+    psess_rows = (
+        supabase_admin.table("exam_sessions").select("id,exam_type,session_mode,total_questions,score,started_at")
+        .eq("user_id", uid).not_.is_("ended_at", "null").order("started_at").limit(300).execute().data or []
+    )
+    practice_series = [
+        {"at": r["started_at"], "exam_type": r["exam_type"], "mode": r["session_mode"], "total": r["total_questions"],
+         "pct": round(100 * (r["score"] or 0) / r["total_questions"]) if r["total_questions"] else 0}
+        for r in psess_rows if r["total_questions"]
+    ][-60:]
     practice = [{"exam_type": k, "correct": v["correct"], "total": v["total"], "pct": round(100 * v["correct"] / v["total"]) if v["total"] else 0} for k, v in by_type.items()]
 
     return {
@@ -403,6 +479,7 @@ def analysis(current_user=Depends(get_current_user)):
         "best_score": max((float(s["score"] or 0) for s in sess), default=None),
         "trend": trend[-30:], "categories": cats, "weakest_categories": cats[:3],
         "practice_by_type": practice, "weak_topics": weak_tags,
+        "exams": exams_list, "category_trends": cat_series, "topic_trends": topic_trends, "practice_series": practice_series,
         "recent": [{"id": s["id"], "exam_type": s["exam_type"], "field": s["field"], "kind": s["kind"], "mock_no": s["mock_no"], "score": s["score"], "correct": s["correct"], "total": s["total"], "at": s["started_at"]} for s in reversed(sess[-10:])],
     }
 
