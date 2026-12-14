@@ -84,6 +84,13 @@ export const SERIES: SeriesMeta[] = [
     colors: ['#1E3A8A', '#F59E0B'],
     mascot: false,
   },
+  {
+    slug: 'bozkir',
+    title: { tr: 'Bozkır Yolunda: Söz ve Rüzgârın Kitabı', en: 'On the Steppe Road: The Book of Words and Wind' },
+    tagline: { tr: 'Oş · Naryn · Kaşgar · Hotan · Balasagun · Talas · Otrar · Türkistan · Bozkır', en: 'Osh · Naryn · Kashgar · Khotan · Balasagun · Talas · Otrar · Turkestan · The Steppe' },
+    colors: ['#075985', '#D97706'],
+    mascot: false,
+  },
 ];
 
 export const BOOK_STRINGS = {
