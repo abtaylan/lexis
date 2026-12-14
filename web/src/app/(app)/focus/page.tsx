@@ -4,17 +4,16 @@
 // Canlılık: Supabase Realtime (focus_presence) "uyandırır", asıl veri REST'ten çekilir; 5 sn polling güvenlik ağı.
 // Alt Geri / Ana Menü çubuğu (app)/layout.tsx'ten gelir; sayfaya ayrıca geri butonu konmaz.
 // Karakterler şimdilik 2D yer tutucu; 3D yeni karakterler sonraki aşamada gelecek.
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
 import dynamic from 'next/dynamic';
 import { Timer, Coffee, Play, LogOut, Flag, Ban, Users, Loader2 } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
-import { focusApi, type FocusRoomState, type FocusSeat } from '@/lib/api';
-import { supabase } from '@/lib/supabase';
+import { focusApi, type FocusSeat } from '@/lib/api';
+import { useFocusSession } from '@/store/focusSession';
 import { FOCUS_STRINGS, fillN } from '@/lib/focusStrings';
 
 const FocusScene3D = dynamic(() => import('@/components/focus/FocusScene3D'), { ssr: false });
 const MINUTES = [15, 25, 45] as const;
-type Phase = 'lobby' | 'room' | 'done';
 
 const fmt = (sec: number) => {
   const s = Math.max(0, sec);
@@ -41,118 +40,27 @@ function Avatar({ name, state, me }: { name: string; state: 'focus' | 'break'; m
 export default function FocusPage() {
   const { locale } = useLocale();
   const t = FOCUS_STRINGS[locale] ?? FOCUS_STRINGS.en;
-  const [phase, setPhase] = useState<Phase>('lobby');
+  const f = useFocusSession();
+  const { phase, room, remaining, myState, xp, busy, setWatching, refetch } = f;
   const [minutes, setMinutes] = useState<number>(25);
-  const [busy, setBusy] = useState(false);
-  const [err, setErr] = useState('');
   const [msg, setMsg] = useState('');
   const [stats, setStats] = useState<{ focused_today: number; online_now: number } | null>(null);
-  const [room, setRoom] = useState<FocusRoomState | null>(null);
-  const [sessionId, setSessionId] = useState<string | null>(null);
-  const [endsAt, setEndsAt] = useState(0);
-  const [now, setNow] = useState(() => Date.now());
-  const [myState, setMyState] = useState<'focus' | 'break'>('focus');
-  const [xp, setXp] = useState<number | null>(null);
   const [menuFor, setMenuFor] = useState<string | null>(null);
   const [view3d, setView3d] = useState(true);
-  const hbSec = useRef(20);
-  const completing = useRef(false);
+  const err = f.error ? t.error : '';
 
-  const loadStats = useCallback(async () => {
-    try { setStats(await focusApi.statsToday()); } catch { /* sessiz */ }
-  }, []);
+  // Oturum uygulama genelinde (store/focusSession.tsx) yaşar; bu sayfa yalnızca izler.
+  useEffect(() => { setWatching(true); return () => setWatching(false); }, [setWatching]);
 
   useEffect(() => {
     let cancelled = false;
     focusApi.statsToday().then((s) => { if (!cancelled) setStats(s); }).catch(() => {});
     return () => { cancelled = true; };
-  }, []);
+  }, [f.statsVersion]);
 
-  const refetch = useCallback(async () => {
-    if (!room || !sessionId) return;
-    try { setRoom(await focusApi.room(room.room.id, sessionId)); } catch { /* sessiz */ }
-  }, [room, sessionId]);
-
-  const roomId = room?.room.id;
-
-  // Saniye sayacı
-  useEffect(() => {
-    if (phase !== 'room') return;
-    const id = setInterval(() => setNow(Date.now()), 1000);
-    return () => clearInterval(id);
-  }, [phase]);
-
-  // Heartbeat
-  useEffect(() => {
-    if (phase !== 'room' || !sessionId) return;
-    const id = setInterval(() => { focusApi.heartbeat(sessionId).catch(() => {}); }, hbSec.current * 1000);
-    return () => clearInterval(id);
-  }, [phase, sessionId]);
-
-  // Realtime uyandırma + polling güvenlik ağı
-  useEffect(() => {
-    if (phase !== 'room' || !roomId) return;
-    const ch = supabase
-      .channel(`focus-room-${roomId}`)
-      .on('postgres_changes', { event: '*', schema: 'public', table: 'focus_presence', filter: `room_id=eq.${roomId}` }, () => { refetch(); })
-      .subscribe();
-    const poll = setInterval(refetch, 5000);
-    return () => { clearInterval(poll); supabase.removeChannel(ch); };
-  }, [phase, roomId, refetch]);
-
-  const remaining = Math.round((endsAt - now) / 1000);
-
-  const finish = useCallback(async () => {
-    if (!sessionId || completing.current) return;
-    completing.current = true;
-    try {
-      const r = await focusApi.complete(sessionId);
-      setXp(r.xp_awarded ?? 0);
-    } catch { setXp(0); }
-    setPhase('done');
-    loadStats();
-  }, [sessionId, loadStats]);
-
-  useEffect(() => {
-    if (phase === 'room' && remaining <= 0) {
-      const id = setTimeout(() => { finish(); }, 0);
-      return () => clearTimeout(id);
-    }
-  }, [phase, remaining, finish]);
-
-  // Sayfadan çıkarken oturumu kapat
-  useEffect(() => {
-    return () => {
-      if (sessionId && phase === 'room') focusApi.leave(sessionId).catch(() => {});
-    };
-  }, [sessionId, phase]);
-
-  const join = async () => {
-    setBusy(true); setErr('');
-    try {
-      const r = await focusApi.join(minutes);
-      hbSec.current = r.heartbeat_interval || 20;
-      setSessionId(r.session_id);
-      setRoom(r);
-      setEndsAt(new Date(r.started_at).getTime() + r.planned_min * 60_000);
-      setNow(Date.now());
-      setMyState('focus'); setXp(null); completing.current = false;
-      setPhase('room');
-    } catch { setErr(t.error); }
-    setBusy(false);
-  };
-
-  const toggleBreak = async () => {
-    if (!sessionId) return;
-    const next = myState === 'focus' ? 'break' : 'focus';
-    setMyState(next);
-    try { await focusApi.setState(sessionId, next); refetch(); } catch { setMyState(myState); }
-  };
-
-  const leave = async () => {
-    if (sessionId) await focusApi.leave(sessionId).catch(() => {});
-    setPhase('lobby'); setRoom(null); setSessionId(null); loadStats();
-  };
+  const join = () => f.join(minutes);
+  const toggleBreak = () => f.toggleBreak();
+  const leave = () => f.leave();
 
   const act = async (kind: 'report' | 'block', s: FocusSeat) => {
     setMenuFor(null);
@@ -257,7 +165,7 @@ export default function FocusPage() {
           <div className="text-4xl">🎯</div>
           <h2 className="mt-2 text-lg font-bold text-slate-900 dark:text-white">{t.doneTitle}</h2>
           <p className="mt-1 text-sm text-slate-500">{xp && xp > 0 ? fillN(t.doneXp, xp) : t.doneNoXp}</p>
-          <button type="button" onClick={() => { setPhase('lobby'); setRoom(null); setSessionId(null); }}
+          <button type="button" onClick={f.reset}
             className="mt-4 rounded-xl bg-indigo-600 px-5 py-2.5 font-semibold text-white hover:bg-indigo-700">{t.again}</button>
         </section>
       )}

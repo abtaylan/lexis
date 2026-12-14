@@ -14,6 +14,8 @@ import { LexoLexaAnnounceModal } from '@/components/layout/LexoLexaAnnounceModal
 import { markAppNavReset, markAppNavStep } from '@/lib/navBack';
 import { KidShell } from '@/components/kids/KidShell';
 import { isKidAllowedPath, useKidMode } from '@/store/kidMode';
+import { FocusSessionProvider } from '@/store/focusSession';
+import { FocusBanner } from '@/components/focus/FocusBanner';
 
 // Kullanıcı geri bildirimi (24 Eylül 2026): Dashboard zaten ana ekran
 // olduğu için Geri/Ana Menü'ye hiç gerek yok; Görev Haritası da kendi tam
@@ -22,7 +24,16 @@ import { isKidAllowedPath, useKidMode } from '@/store/kidMode';
 // muaf.
 const BACK_HOME_BAR_EXCLUDED_PREFIXES = ['/dashboard', '/quests', '/kids'];
 
+// Birlikte Çalış oturumu sayfalar arasında kopmasın diye sağlayıcı layout seviyesinde (14 Aralık 2026).
 export default function AppLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <FocusSessionProvider>
+      <AppLayoutInner>{children}</AppLayoutInner>
+    </FocusSessionProvider>
+  );
+}
+
+function AppLayoutInner({ children }: { children: React.ReactNode }) {
   const { isAuthenticated, isLoading } = useAuth();
   const router = useRouter();
   const pathname = usePathname();
@@ -79,7 +90,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
 
   // Çocuk modu: sade kabuk — Sidebar, reklam, premium/duyuru/değerlendirme pencereleri yok.
   if (kidMode) {
-    return <KidShell backBar={showBackHomeBar ? <BackHomeBar /> : null}>{children}</KidShell>;
+    return <KidShell backBar={showBackHomeBar ? <BackHomeBar /> : null}><FocusBanner />{children}</KidShell>;
   }
 
   return (
@@ -103,6 +114,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
         (mobilde) devreye giriyor; md ve üstünde (masaüstü) davranış aynı kaldı.
       */}
       <main className="flex-1 md:ml-60 min-h-screen overflow-y-auto pt-14 md:pt-0">
+        <FocusBanner />
         {children}
         <PremiumLimitModal />
         {showBackHomeBar && <BackHomeBar />}
