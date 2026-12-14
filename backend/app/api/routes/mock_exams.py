@@ -1,0 +1,323 @@
+"""YDS / YÖKDİL deneme sınavları (15 Aralık 2026).
+
+Kısa test (20 soru, 45 dk) ücretsiz; tam deneme (80 soru, 180 dk) premium. Cevaplar yalnızca sunucuda;
+sorular doğru şık olmadan gönderilir. Süre sunucuda tutulur (ends_at); bitişte puan 100 üzerinden
+(doğru / toplam), yanlış doğruyu götürmez (ÖSYM kuralı). Sıralama: aynı deneme + aynı tür (kısa/tam).
+Canlı sınavlar: bkz. live_exams.py.
+"""
+from __future__ import annotations
+
+from datetime import UTC, datetime, timedelta
+
+from fastapi import APIRouter, BackgroundTasks, Depends, HTTPException
+from pydantic import BaseModel
+
+from app.core.auth import _is_premium, get_current_admin_full, get_current_user
+from app.core.database import supabase_admin
+from app.services.mock_blueprints import (
+    CATEGORY_HELP,
+    DURATION_MIN,
+    FIELDS,
+    MOCKS_PER_TYPE,
+    SHORT_DURATION_MIN,
+    TOTAL,
+    blueprint_for,
+    short_quota,
+)
+
+router = APIRouter()
+GRACE_SEC = 90  # ağ gecikmesi payı
+
+
+class StartBody(BaseModel):
+    exam_type: str
+    lang: str = "en"
+    field: str | None = None
+    mock_no: int
+    kind: str  # short | full
+
+
+class FinishBody(BaseModel):
+    answers: dict[str, str | None]
+
+
+def _check(exam_type: str, field: str | None) -> None:
+    if exam_type not in ("yds", "yokdil"):
+        raise HTTPException(400, "Geçersiz sınav türü")
+    if exam_type == "yokdil" and field not in FIELDS:
+        raise HTTPException(400, "YÖKDİL için alan seçin: fen, saglik, sosyal")
+    if exam_type == "yds" and field:
+        raise HTTPException(400, "YDS için alan seçilmez")
+
+
+def _public_q(q: dict, pos: int) -> dict:
+    return {
+        "id": q["id"], "position": pos, "category": q["category"], "passage": q.get("passage"),
+        "group_key": q.get("group_key"), "question_text": q["question_text"], "options": q["options"],
+    }
+
+
+def build_session_questions(exam_type: str, lang: str, field: str | None, mock_no: int, kind: str) -> list[dict]:
+    q = (
+        supabase_admin.table("mock_questions")
+        .select("*")
+        .eq("exam_type", exam_type).eq("lang", lang).eq("pool", "practice").eq("mock_no", mock_no)
+        .eq("status", "verified")
+    )
+    q = q.eq("field", field) if field else q.is_("field", "null")
+    rows = sorted(q.execute().data or [], key=lambda r: r["position"] or 0)
+    if len(rows) < TOTAL:
+        raise HTTPException(404, "Bu deneme henüz hazır değil")
+    if kind == "full":
+        return rows
+    quota = short_quota(exam_type)
+    taken: dict[str, int] = {}
+    picked = []
+    for r in rows:
+        c = r["category"]
+        if taken.get(c, 0) < quota.get(c, 0):
+            taken[c] = taken.get(c, 0) + 1
+            picked.append(r)
+    return picked
+
+
+@router.get("/catalog")
+def catalog(lang: str = "en", current_user=Depends(get_current_user)):
+    """Her tür/alan için hazır denemeler (80 doğrulanmış soru) ve kullanıcının en iyi puanı."""
+    rows = (
+        supabase_admin.table("mock_questions")
+        .select("exam_type,field,mock_no")
+        .eq("lang", lang).eq("pool", "practice").eq("status", "verified").limit(100000).execute().data or []
+    )
+    counts: dict[tuple, int] = {}
+    for r in rows:
+        k = (r["exam_type"], r["field"], r["mock_no"])
+        counts[k] = counts.get(k, 0) + 1
+    mine = (
+        supabase_admin.table("mock_sessions")
+        .select("exam_type,field,mock_no,kind,score")
+        .eq("user_id", current_user.id).eq("lang", lang).eq("status", "finished").neq("kind", "live")
+        .execute().data or []
+    )
+    best: dict[tuple, float] = {}
+    for s in mine:
+        k = (s["exam_type"], s["field"], s["mock_no"], s["kind"])
+        best[k] = max(best.get(k, 0.0), float(s["score"] or 0))
+    out = []
+    for et, fields in (("yds", [None]), ("yokdil", list(FIELDS))):
+        for f in fields:
+            mocks = []
+            for n in range(1, MOCKS_PER_TYPE + 1):
+                ready = counts.get((et, f, n), 0) >= TOTAL
+                mocks.append({
+                    "mock_no": n, "ready": ready,
+                    "best_short": best.get((et, f, n, "short")), "best_full": best.get((et, f, n, "full")),
+                })
+            out.append({"exam_type": et, "field": f, "ready_count": sum(1 for m in mocks if m["ready"]), "mocks": mocks})
+    bp = {et: [{"category": c, "count": n, "help": CATEGORY_HELP[c]} for c, n, _ in blueprint_for(et)] for et in ("yds", "yokdil")}
+    return {
+        "lang": lang, "total": TOTAL, "duration_min": DURATION_MIN, "short_total": 20, "short_duration_min": SHORT_DURATION_MIN,
+        "blueprint": bp, "groups": out, "is_premium": _is_premium(current_user.id),
+    }
+
+
+@router.post("/start")
+def start(body: StartBody, current_user=Depends(get_current_user)):
+    _check(body.exam_type, body.field)
+    if body.kind not in ("short", "full"):
+        raise HTTPException(400, "kind short veya full olmalı")
+    if not 1 <= body.mock_no <= MOCKS_PER_TYPE:
+        raise HTTPException(400, "Geçersiz deneme numarası")
+    if body.kind == "full" and not _is_premium(current_user.id):
+        raise HTTPException(402, "Tam deneme (80 soru) premium üyelere açıktır")
+    # devam eden oturum varsa onu döndür (sayfa yenilemede süre sıfırlanmasın)
+    active = (
+        supabase_admin.table("mock_sessions").select("*").eq("user_id", current_user.id)
+        .eq("status", "active").eq("exam_type", body.exam_type).eq("kind", body.kind).eq("mock_no", body.mock_no)
+        .execute().data or []
+    )
+    for a in active:
+        same = (a["field"] or None) == (body.field or None) and a["lang"] == body.lang
+        if same and datetime.fromisoformat(a["ends_at"]) + timedelta(seconds=GRACE_SEC) > datetime.now(UTC):
+            return _session_payload(a)
+    rows = build_session_questions(body.exam_type, body.lang, body.field, body.mock_no, body.kind)
+    minutes = DURATION_MIN if body.kind == "full" else SHORT_DURATION_MIN
+    now = datetime.now(UTC)
+    sess = (
+        supabase_admin.table("mock_sessions").insert({
+            "user_id": current_user.id, "exam_type": body.exam_type, "lang": body.lang, "field": body.field,
+            "kind": body.kind, "mock_no": body.mock_no, "question_ids": [r["id"] for r in rows],
+            "started_at": now.isoformat(), "ends_at": (now + timedelta(minutes=minutes)).isoformat(),
+        }).execute().data[0]
+    )
+    return _session_payload(sess, rows)
+
+
+def _session_payload(sess: dict, rows: list[dict] | None = None) -> dict:
+    if rows is None:
+        data = supabase_admin.table("mock_questions").select("*").in_("id", sess["question_ids"]).execute().data or []
+        by_id = {r["id"]: r for r in data}
+        rows = [by_id[i] for i in sess["question_ids"] if i in by_id]
+    return {
+        "session_id": sess["id"], "exam_type": sess["exam_type"], "field": sess["field"], "kind": sess["kind"],
+        "mock_no": sess["mock_no"], "started_at": sess["started_at"], "ends_at": sess["ends_at"],
+        "server_now": datetime.now(UTC).isoformat(),
+        "questions": [_public_q(r, i + 1) for i, r in enumerate(rows)],
+    }
+
+
+def finish_session(sess: dict, answers: dict[str, str | None]) -> dict:
+    """Ortak puanlama (deneme + canlı). Süre dolduktan sonra gelen cevaplar da puanlanır ama 'late' işaretlenir."""
+    data = supabase_admin.table("mock_questions").select("id,category,correct_option").in_("id", sess["question_ids"]).execute().data or []
+    by_id = {r["id"]: r for r in data}
+    correct = 0
+    cat: dict[str, dict] = {}
+    ans_rows = []
+    for qid in sess["question_ids"]:
+        q = by_id.get(qid)
+        if not q:
+            continue
+        sel = (answers.get(qid) or None)
+        ok = bool(sel and sel == q["correct_option"])
+        correct += ok
+        c = cat.setdefault(q["category"], {"correct": 0, "total": 0})
+        c["total"] += 1
+        c["correct"] += ok
+        ans_rows.append({"session_id": sess["id"], "question_id": qid, "selected": sel, "is_correct": ok})
+    total = len(sess["question_ids"])
+    now = datetime.now(UTC)
+    elapsed = int((now - datetime.fromisoformat(sess["started_at"])).total_seconds())
+    late = now > datetime.fromisoformat(sess["ends_at"]) + timedelta(seconds=GRACE_SEC)
+    score = round(100.0 * correct / total, 1) if total else 0.0
+    if ans_rows:
+        supabase_admin.table("mock_answers").upsert(ans_rows).execute()
+    upd = {
+        "status": "finished", "finished_at": now.isoformat(), "correct": correct, "total": total,
+        "score": score, "elapsed_sec": min(elapsed, (DURATION_MIN if sess["kind"] != "short" else SHORT_DURATION_MIN) * 60), "by_category": cat,
+    }
+    supabase_admin.table("mock_sessions").update(upd).eq("id", sess["id"]).execute()
+    return {**upd, "late": late}
+
+
+def rank_of(sess: dict) -> dict:
+    q = (
+        supabase_admin.table("mock_sessions").select("score,elapsed_sec,user_id")
+        .eq("status", "finished").eq("exam_type", sess["exam_type"]).eq("lang", sess["lang"]).eq("kind", sess["kind"])
+    )
+    q = q.eq("field", sess["field"]) if sess["field"] else q.is_("field", "null")
+    q = q.eq("live_exam_id", sess["live_exam_id"]) if sess.get("live_exam_id") else q.eq("mock_no", sess["mock_no"])
+    rows = q.limit(100000).execute().data or []
+    # kullanıcı başına en iyi sonuç sayılır
+    best: dict[str, tuple] = {}
+    for r in rows:
+        cur = (float(r["score"] or 0), -(r["elapsed_sec"] or 0))
+        if r["user_id"] not in best or cur > best[r["user_id"]]:
+            best[r["user_id"]] = cur
+    mine = (float(sess["score"] or 0), -(sess["elapsed_sec"] or 0))
+    better = sum(1 for u, v in best.items() if v > mine and u != sess["user_id"])
+    n = max(len(best), 1)
+    return {"rank": better + 1, "participants": n, "percentile": round(100.0 * (n - better - 1) / n, 1) if n > 1 else 100.0}
+
+
+@router.post("/sessions/{session_id}/finish")
+def finish(session_id: str, body: FinishBody, current_user=Depends(get_current_user)):
+    s = supabase_admin.table("mock_sessions").select("*").eq("id", session_id).eq("user_id", current_user.id).execute().data
+    if not s:
+        raise HTTPException(404, "Oturum bulunamadı")
+    sess = s[0]
+    if sess["status"] == "finished":
+        return result(session_id, current_user)
+    finish_session(sess, body.answers)
+    return result(session_id, current_user)
+
+
+@router.get("/sessions/{session_id}/result")
+def result(session_id: str, current_user=Depends(get_current_user)):
+    s = supabase_admin.table("mock_sessions").select("*").eq("id", session_id).eq("user_id", current_user.id).execute().data
+    if not s:
+        raise HTTPException(404, "Oturum bulunamadı")
+    sess = s[0]
+    if sess["status"] != "finished":
+        raise HTTPException(409, "Sınav henüz bitmedi")
+    if sess.get("live_exam_id"):
+        le = supabase_admin.table("live_exams").select("status").eq("id", sess["live_exam_id"]).execute().data
+        if le and le[0]["status"] == "live":
+            # canlı sınav bitmeden soru/cevap sızmasın: yalnız toplam puan
+            return {"session_id": session_id, "kind": "live", "score": sess["score"], "correct": sess["correct"], "total": sess["total"], "review_locked": True}
+    qs = supabase_admin.table("mock_questions").select("*").in_("id", sess["question_ids"]).execute().data or []
+    by_id = {r["id"]: r for r in qs}
+    ans = {a["question_id"]: a for a in (supabase_admin.table("mock_answers").select("*").eq("session_id", session_id).execute().data or [])}
+    review = []
+    for i, qid in enumerate(sess["question_ids"]):
+        q = by_id.get(qid)
+        if not q:
+            continue
+        a = ans.get(qid) or {}
+        review.append({
+            **_public_q(q, i + 1), "correct_option": q["correct_option"], "selected": a.get("selected"),
+            "is_correct": bool(a.get("is_correct")), "explanation": q.get("explanation"), "topic_tag": q.get("topic_tag"),
+        })
+    return {
+        "session_id": session_id, "exam_type": sess["exam_type"], "field": sess["field"], "kind": sess["kind"],
+        "mock_no": sess["mock_no"], "score": sess["score"], "correct": sess["correct"], "total": sess["total"],
+        "elapsed_sec": sess["elapsed_sec"], "by_category": sess["by_category"], "review": review, **rank_of(sess),
+    }
+
+
+@router.get("/history")
+def history(limit: int = 50, current_user=Depends(get_current_user)):
+    rows = (
+        supabase_admin.table("mock_sessions")
+        .select("id,exam_type,field,kind,mock_no,live_exam_id,score,correct,total,elapsed_sec,started_at,status")
+        .eq("user_id", current_user.id).eq("status", "finished").order("started_at", desc=True).limit(min(limit, 200)).execute().data or []
+    )
+    return rows
+
+
+# ── Admin: soru üretimi (Anthropic kredisi harcar; yalnız admin tetikler) ──────────────────────────
+class GenerateBody(BaseModel):
+    exam_type: str
+    lang: str = "en"
+    field: str | None = None
+    mock_nos: list[int]
+
+
+_JOB: dict = {"running": False, "done": [], "current": None, "error": None}
+
+
+def _run_generation(body: GenerateBody) -> None:
+    from app.services.mock_generator import generate_mock
+
+    _JOB.update(running=True, done=[], current=None, error=None)
+    try:
+        for n in body.mock_nos:
+            _JOB["current"] = n
+            stats = generate_mock(body.exam_type, body.lang, body.field, n)
+            _JOB["done"].append({"mock_no": n, **stats})
+    except Exception as exc:
+        _JOB["error"] = f"{type(exc).__name__}: {exc}"
+    finally:
+        _JOB.update(running=False, current=None)
+
+
+@router.post("/admin/generate")
+def admin_generate(body: GenerateBody, background: BackgroundTasks, admin=Depends(get_current_admin_full)):
+    _check(body.exam_type, body.field)
+    if _JOB["running"]:
+        raise HTTPException(409, "Bir üretim işi zaten çalışıyor")
+    nos = [n for n in body.mock_nos if 1 <= n <= MOCKS_PER_TYPE][:5]  # tek istekte en fazla 5 deneme
+    if not nos:
+        raise HTTPException(400, "mock_nos boş")
+    background.add_task(_run_generation, GenerateBody(exam_type=body.exam_type, lang=body.lang, field=body.field, mock_nos=nos))
+    return {"started": True, "mock_nos": nos}
+
+
+@router.get("/admin/status")
+def admin_status(admin=Depends(get_current_admin_full)):
+    rows = supabase_admin.table("mock_questions").select("exam_type,lang,field,mock_no,status").eq("pool", "practice").limit(200000).execute().data or []
+    agg: dict[str, dict] = {}
+    for r in rows:
+        k = f"{r['exam_type']}/{r['lang']}/{r['field'] or '-'}/{r['mock_no']}"
+        a = agg.setdefault(k, {"verified": 0, "other": 0})
+        a["verified" if r["status"] == "verified" else "other"] += 1
+    return {"job": _JOB, "mocks": agg}
