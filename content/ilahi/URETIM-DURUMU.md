@@ -105,3 +105,22 @@ Notlar: 035 EN iki varyant da 3:00 altı (ek kıta/uzatma gerekir); 033 EN ve 03
 | 060 | 3:19/3:12 | 3:53/4:12 |
 
 Notlar: 059 EN iki varyant da 3:00 altı (★ yeniden üret/uzat); 044, 048, 049, 050, 056, 058 EN'de birer varyant 3:00 altı, diğeri uygun. TR hepsi ≥ 3:46. Siyer ilahilerinde "Peygamberimiz" ifadesi geçiyor, bilgin incelemesinde özellikle bakılmalı. Sıradaki: Parti 6 — 061–100 (061 pilot, atlanır).
+
+## Parti 6 — 062–071 (15 Aralık 2026)
+
+Suno: İlahi EN 144 / İlahi TR 144 şarkı (liste sayacı). 062–071 her numara, her dilde 2 varyant; 062 TR için ek 2 varyant var (toplam 4). Tüm lyrics hash kontrolü OK.
+
+| No | EN süreler | TR süreler |
+|----|-----------|-----------|
+| 062 | — | 4:02 (+3 varyant) |
+| 063 | 2:37 / 2:40 ⚠ ikisi de 3:00 altı | — |
+| 064 | 3:08 / — | 3:47 / 3:57 |
+| 065 | 3:51 / 2:55 ⚠ | 3:37 / 4:02 |
+| 066 | 3:52 / 2:57 ⚠ | 3:52 / 3:54 |
+| 067 | 3:46 / 3:37 | 4:04 / 4:10 |
+| 068 | 2:50 / 2:52 ⚠ ikisi de 3:00 altı | 3:53 / 4:06 |
+| 069 | 3:05 / 2:43 ⚠ | 3:51 / 3:49 |
+| 070 | 3:41 / 3:34 | 4:01 / 3:37 |
+| 071 | 2:53 / 2:49 ⚠ ikisi de 3:00 altı | 3:42 / 3:47 |
+
+Not: "—" ekranda görülmeyen süre. 3:00 altı EN varyantlar: 063, 068, 071 (ikisi de), 065/066/069 (bir varyant). TR hepsi 3:37 üstü.
