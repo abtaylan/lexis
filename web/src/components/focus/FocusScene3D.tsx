@@ -164,7 +164,7 @@ export default function FocusScene3D({ seats, dark, capacity = 12 }: { seats: Sc
     scene.add(box(5.0, 0.07, 0.18, std(0x6b4a2f), 0, 1.92, -S + 0.2), box(0.22, 0.04, 0.07, std(0xf8fafc), -1.3, 1.97, -S + 0.2), box(0.16, 0.04, 0.06, std(0xfde68a), -0.9, 1.97, -S + 0.2));
     const tDesk = new THREE.Group();
     const tWood = std(0xa9774b, { roughness: 0.55 }), tDark = std(0x5b4030);
-    tDesk.add(box(2.2, 0.09, 1.0, tWood, 0, 0.85, 0), box(2.2, 0.7, 0.06, tDark, 0, 0.45, -0.44));
+    tDesk.add(box(2.2, 0.09, 1.0, tWood, 0, 0.85, 0), box(2.2, 0.7, 0.06, tDark, 0, 0.45, 0.44));
     for (const sx of [-1, 1]) tDesk.add(box(0.08, 0.8, 0.9, tDark, sx * 1.05, 0.4, 0));
     tDesk.add(box(0.42, 0.06, 0.3, std(0x2563eb), -0.7, 0.92, 0.1), box(0.4, 0.05, 0.28, std(0xf59e0b), -0.7, 0.975, 0.1), box(0.4, 0.05, 0.28, std(0xe11d48), -0.68, 1.02, 0.1));
     const apple = new THREE.Mesh(new THREE.SphereGeometry(0.07, 14, 12), std(0xdc2626)); apple.position.set(0.7, 0.97, 0.15); apple.castShadow = true; tDesk.add(apple);
@@ -198,17 +198,8 @@ export default function FocusScene3D({ seats, dark, capacity = 12 }: { seats: Sc
     clock.position.set(0, 4.55, -S + 0.12); scene.add(clock);
 
     // ── halı + sarkıt lamba ──
-    const rugTex = canvasTex(512, 512, (g) => {
-      const cx = 256, rings = [['#6d5bd0', 256], ['#8f80ec', 232], ['#f3e9d6', 214], ['#6d5bd0', 200], ['#a595f5', 150], ['#6d5bd0', 100], ['#f3e9d6', 60], ['#8f80ec', 48]] as const;
-      g.clearRect(0, 0, 512, 512);
-      for (const [col, r] of rings) { g.fillStyle = col; g.beginPath(); g.arc(cx, cx, r, 0, Math.PI * 2); g.fill(); }
-      g.fillStyle = 'rgba(255,255,255,0.35)'; for (let i = 0; i < 24; i++) { const a = (i / 24) * Math.PI * 2; g.beginPath(); g.arc(cx + Math.sin(a) * 175, cx - Math.cos(a) * 175, 7, 0, Math.PI * 2); g.fill(); }
-    });
-    const rug = new THREE.Mesh(new THREE.CircleGeometry(4.9, 64), std(0xffffff, { map: rugTex, transparent: true, roughness: 1 }));
-    rug.rotation.x = -Math.PI / 2; rug.position.y = 0.012; rug.receiveShadow = true; scene.add(rug);
     const lampShade = new THREE.Mesh(new THREE.ConeGeometry(0.75, 0.55, 24, 1, true), new THREE.MeshStandardMaterial({ color: 0xfde68a, emissive: 0xfbbf24, emissiveIntensity: 0.7, side: THREE.DoubleSide }));
     lampShade.position.set(0, 4.3, 0);
-    scene.add(lampShade, box(0.03, 0.9, 0.03, std(0x374151), 0, 4.95, 0));
     const pl = new THREE.PointLight(0xffe0a0, dark ? 45 : 16, 15);
     pl.position.set(0, 3.9, 0); scene.add(pl);
 
@@ -230,12 +221,14 @@ export default function FocusScene3D({ seats, dark, capacity = 12 }: { seats: Sc
       const cap = Math.max(capRef.current, list.length, 1);
       const bySeat = new Map<number, Scene3DSeat>();
       list.forEach((s, i) => bySeat.set(s.seat ?? i, s));
-      const r = cap <= 4 ? 2.8 : cap <= 8 ? 3.4 : 4.1;
+      // Sınıf düzeni: masalar tahtaya dönük, sıralar art arda (4→2x2, 8→4x2, 12→4x3). Koltuk 0 = tahtaya en yakın sıranın solu.
+      const cols = cap <= 4 ? 2 : 4;
+      const gapX = cap <= 4 ? 3.4 : 3.1, gapZ = 2.7, z0 = cap <= 4 ? -3.6 : -4.1;
       for (let i = 0; i < cap; i++) {
-        const a = (i / cap) * Math.PI * 2 + Math.PI / 2;
+        const col = i % cols, row = Math.floor(i / cols);
         const holder = new THREE.Group();
-        holder.position.set(Math.sin(a) * r, 0, Math.cos(a) * r);
-        holder.rotation.y = a + Math.PI;
+        holder.position.set((col - (cols - 1) / 2) * gapX, 0, z0 + row * gapZ);
+        holder.rotation.y = Math.PI;
         const s = bySeat.get(i);
         if (s) {
           const ch = makeCharacter(s, s.is_me ? '★ ' + s.nickname : s.nickname);
@@ -268,10 +261,10 @@ export default function FocusScene3D({ seats, dark, capacity = 12 }: { seats: Sc
       const sway = dragging ? 0 : Math.sin(t * 0.15) * 0.2;
       const ang = Math.max(-1, Math.min(1, yaw + sway));
       const few = capRef.current <= 4;
-      camR += ((few ? 9.5 : 11.5) - camR) * 0.05;
-      camH += ((few ? 6 : 7.4) - camH) * 0.05;
-      camera.position.set(Math.sin(ang) * camR, camH, Math.cos(ang) * camR);
-      camera.lookAt(0, 1.0, 0);
+      camR += ((few ? 8.4 : 11.5) - camR) * 0.05;
+      camH += ((few ? 5.4 : 7.4) - camH) * 0.05;
+      camera.position.set(Math.sin(ang) * camR, camH, Math.cos(ang) * camR - 1.2);
+      camera.lookAt(0, 1.0, -2.2);
 
       for (const r of rigs) {
         const p = t + r.phase;
