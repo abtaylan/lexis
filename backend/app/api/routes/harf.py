@@ -18,7 +18,6 @@ from __future__ import annotations
 import logging
 import random
 import unicodedata
-from concurrent.futures import ThreadPoolExecutor
 from datetime import UTC, datetime, timedelta
 from typing import Literal
 from zoneinfo import ZoneInfo
@@ -167,7 +166,7 @@ def _fetch_candidates(source: str, exam: str | None, learning: str, native: str,
             supabase_admin.table("words")
             .select("id,word,meaning_native,meaning,word_type")
             .eq("user_id", user_id)
-            .eq("target_lang", learning)
+            .eq("source_lang", learning)
             .ilike("word", pat)
             .limit(80)
         )
@@ -179,21 +178,57 @@ def _fetch_candidates(source: str, exam: str | None, learning: str, native: str,
     return [c for c in out if _ok_word(c["word"]) and (c["meaning"] or c["definition"])]
 
 
+def _exam_pool(exam: str | None, learning: str, native: str) -> list[dict]:
+    """Sınav kartlarını sayfa sayfa (1000'lik) tek seferde çeker; harfe göre sonra gruplanır."""
+    out: list[dict] = []
+    start = 0
+    while True:
+        q = (
+            supabase_admin.table("exam_word_cards")
+            .select("id,word,pos,definition,meanings")
+            .eq("lang", learning).eq("is_active", True)
+            .order("id").range(start, start + 999)
+        )
+        if exam:
+            q = q.contains("exams", [exam])
+        rows = q.execute().data or []
+        for r in rows:
+            m = r.get("meanings") or {}
+            meaning = m.get(native) or m.get("en") or ""
+            if not meaning and not r.get("definition"):
+                continue
+            out.append({"src": "exam", "id": r["id"], "word": r["word"], "meaning": meaning,
+                        "definition": r.get("definition") or "", "pos": r.get("pos") or ""})
+        if len(rows) < 1000:
+            break
+        start += 1000
+    return [c for c in out if _ok_word(c["word"])]
+
+
 def _build_items(source: str, exam: str | None, learning: str, native: str, user_id: str) -> list[dict]:
     alphabet = ALPHABETS[learning]
-
-    def one(letter: str) -> dict | None:
-        cands = [c for c in _fetch_candidates(source, exam, learning, native, user_id, letter)
-                 if _initial(c["word"], alphabet) == letter]
+    by_letter: dict[str, list[dict]] = {}
+    if source == "exam":
+        for c in _exam_pool(exam, learning, native):
+            L = _initial(c["word"], alphabet)
+            if L:
+                by_letter.setdefault(L, []).append(c)
+    else:
+        # Aynı veritabanı istemcisi iş parçacıkları arasında paylaşılmasın: sırayla sorgula.
+        for letter in alphabet:
+            cands = [c for c in _fetch_candidates(source, exam, learning, native, user_id, letter)
+                     if _initial(c["word"], alphabet) == letter]
+            if cands:
+                by_letter[letter] = cands
+    items = []
+    for letter in alphabet:
+        cands = by_letter.get(letter)
         if not cands:
-            return None
+            continue
         c = random.choice(cands)
-        return {"letter": letter, "src": c["src"], "id": c["id"], "word": _clean_word(c["word"]),
-                "meaning": c["meaning"], "definition": c["definition"], "pos": c["pos"], "status": "pending"}
-
-    with ThreadPoolExecutor(max_workers=8) as ex:
-        res = list(ex.map(one, alphabet))
-    return [r for r in res if r]
+        items.append({"letter": letter, "src": c["src"], "id": c["id"], "word": _clean_word(c["word"]),
+                      "meaning": c["meaning"], "definition": c["definition"], "pos": c["pos"], "status": "pending"})
+    return items
 
 
 # ------------------------------------------------------------------ durum
@@ -304,14 +339,19 @@ async def options(current_user=Depends(get_current_user)):
         exams: dict[str, int] = {}
         total = 0
         if supported:
-            rows = (
-                supabase_admin.table("exam_word_cards").select("exams")
-                .eq("lang", learning).eq("is_active", True).limit(5000).execute().data or []
-            )
-            total = len(rows)
-            for r in rows:
-                for e in r.get("exams") or []:
-                    exams[e] = exams.get(e, 0) + 1
+            start = 0
+            while True:
+                rows = (
+                    supabase_admin.table("exam_word_cards").select("exams")
+                    .eq("lang", learning).eq("is_active", True).order("id").range(start, start + 999).execute().data or []
+                )
+                total += len(rows)
+                for r in rows:
+                    for e in r.get("exams") or []:
+                        exams[e] = exams.get(e, 0) + 1
+                if len(rows) < 1000:
+                    break
+                start += 1000
         return {"total": total, "exams": exams}
 
     c = await run_in_threadpool(counts)
