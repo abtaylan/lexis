@@ -61,3 +61,13 @@ Bu kural sömürüyü kapatsa da, bir kullanıcı gün boyu "own" havuzundaki az
 - **Mobile** (`mobile/src/app/(app)/game.tsx`): `attemptMatch` artık yanlış eşleşmede de her iki kelime için `submitAttempt(is_correct: false)` çağırıyor — yanlış denemeler artık kayıt altında.
 
 Değişikliklerin tam içeriği için ilgili dosyaların güncel hallerine bakabilirsin (aynı depoya yazıldı).
+
+
+## 5. Harf Çemberi (15 Aralık 2026)
+
+- **Kaynak türü:** `game_harf_cemberi` (`xp_service` izinli liste; miktar sunucuda hesaplanır, istemci XP gönderemez).
+- **Kural:** her doğru cevap = **2 XP**; tüm harfler doğru bitirilirse (mükemmel çember) **+15 XP**. Yanlış ve pas XP vermez.
+- **Günlük sınır:** günde en çok **5 ödüllü tur**; sonrası oynanır ama XP vermez.
+- **Doğrulama:** cevap sunucuda kontrol edilir; turun süresi (`ends_at`) dolmuşsa kalan cevaplar sayılmaz.
+- **Sınav Listesi (diğer oyunlar):** `pool_source=general` + `exam` kodu; XP kuralları ilgili oyunun kuralıyla aynıdır, ek bonus yok.
+- **Çocuk modu:** Lexo oyunlarındaki Harf Çemberi `lexo_games` XP/yıldız sistemini kullanır (yetişkin XP'sinden ayrı).

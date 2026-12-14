@@ -1211,6 +1211,11 @@ export interface GameAnalytics {
   by_learning_lang: Record<string, number>;
   total_attempts: number;
   accuracy_percent: number;
+  harf?: {
+    runs: number; finished: number; correct: number; wrong: number; total_xp: number;
+    by_source: Record<string, number>; by_exam: Record<string, number>;
+  };
+  exam_list_sessions?: Record<string, number>;
 }
 
 // "Genel Bakış" sayfası — anlık aktif kullanıcı + bölüm bazlı kullanım

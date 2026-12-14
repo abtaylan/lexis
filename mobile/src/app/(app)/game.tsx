@@ -9,7 +9,8 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { useQueryClient } from '@tanstack/react-query';
 import { useLocale, upperT } from '@/i18n';
 import { HARF_STRINGS } from '@/i18n/harfStrings';
-import { EXAM_POOL_STR, EXAM_POOL_CODES, EXAM_POOL_NAMES, EXAM_UNSUPPORTED_MODES } from '@/i18n/examPoolStrings';
+import { EXAM_POOL_STR, EXAM_UNSUPPORTED_MODES } from '@/i18n/examPoolStrings';
+import { examDisplayName } from '@/constants/examLabels';
 import { getFillBlankStrings } from '@/i18n/fillBlankStrings';
 import { useAuth } from '@/store/auth';
 import { gamesApi } from '@/api/games';
@@ -1464,11 +1465,11 @@ export default function GameScreen() {
               <View style={{ gap: spacing.xs }}>
                 <OptionButton
                   title={`🎓 ${(EXAM_POOL_STR[locale] ?? EXAM_POOL_STR.en).label}`}
-                  desc={Math.max(0, ...EXAM_POOL_CODES.map((k) => examCounts[k] ?? 0)) > 0 ? (EXAM_POOL_STR[locale] ?? EXAM_POOL_STR.en).desc : (EXAM_POOL_STR[locale] ?? EXAM_POOL_STR.en).soon}
+                  desc={Object.values(examCounts).some((n) => n >= 20) ? (EXAM_POOL_STR[locale] ?? EXAM_POOL_STR.en).desc : (EXAM_POOL_STR[locale] ?? EXAM_POOL_STR.en).soon}
                   onPress={() => {}}
                 />
-                {EXAM_POOL_CODES.filter((k) => (examCounts[k] ?? 0) >= 20).map((k) => (
-                  <OptionButton key={k} title={EXAM_POOL_NAMES[k]} desc={`${examCounts[k]} ${(EXAM_POOL_STR[locale] ?? EXAM_POOL_STR.en).words}`} onPress={() => start(gameMode, 'general', direction, k)} />
+                {Object.keys(examCounts).filter((k) => (examCounts[k] ?? 0) >= 20).map((k) => (
+                  <OptionButton key={k} title={examDisplayName(k)} desc={`${examCounts[k]} ${(EXAM_POOL_STR[locale] ?? EXAM_POOL_STR.en).words}`} onPress={() => start(gameMode, 'general', direction, k)} />
                 ))}
               </View>
             )}

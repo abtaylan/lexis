@@ -16,6 +16,17 @@ logger = logging.getLogger(__name__)
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "data" / "harf_cards"
 CHUNK = 200
+# Tüm sınav kodları (ExamType ile aynı; placement hariç). Kartlar ve oyun havuzu bu kodlarla etiketlenir.
+ALL_EXAM_CODES = {
+    "yds", "yokdil", "ielts", "toefl", "goethe", "testdaf", "dele", "siele", "delf", "tcf", "cils", "celi",
+    "caple", "celpe_bras", "torfl", "arabic_prof", "jlpt", "topik", "hsk", "nt2",
+}
+# Dile göre ana sınavlar (api/routes/exams.py EXAMS_BY_LANG ile aynı kodlar).
+EXAMS_BY_LANG = {
+    "en": ["yds", "yokdil", "ielts", "toefl"], "de": ["goethe", "testdaf"], "es": ["dele", "siele"],
+    "fr": ["delf", "tcf"], "it": ["cils", "celi"], "pt": ["caple", "celpe_bras"], "ru": ["torfl"],
+    "ar": ["arabic_prof"], "ja": ["jlpt"], "ko": ["topik"], "zh": ["hsk"], "nl": ["nt2"],
+}
 POS_OK = {"noun", "verb", "adjective", "adverb", "other"}
 
 

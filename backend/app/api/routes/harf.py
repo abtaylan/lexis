@@ -47,7 +47,9 @@ _TR = list("ABCÇDEFGHIİJKLMNOÖPRSŞTUÜVYZ")
 ALPHABETS: dict[str, list[str]] = {
     "en": _LATIN, "de": _LATIN, "fr": _LATIN, "es": _LATIN, "it": _LATIN, "pt": _LATIN, "nl": _LATIN, "tr": _TR,
 }
-EXAM_CODES = {"yds", "yokdil", "ielts", "toefl", "goethe", "testdaf", "dele", "siele", "delf", "tcf", "cils", "celi", "dutch_nt2", "celpe"}
+from app.services.exam_cards_seed import ALL_EXAM_CODES
+
+EXAM_CODES = ALL_EXAM_CODES
 
 
 # ------------------------------------------------------------------ yardımcılar

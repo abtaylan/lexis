@@ -90,7 +90,7 @@ export const KIDS_HARF: Record<Locale, { n: string; d: string }> = {
   zh: { n: "字母转盘", d: "找出以转盘上字母开头的单词。" },
 };
 
-// Sınav kelime listeleri bölümü (15 Aralık 2026) — kart sayısı: 3100+ (3164 kart). 13 dil.
+// Sınav kelime listeleri bölümü (15 Aralık 2026) — kart sayısı: 4000+ (4115 kart, 12 dil). 13 dil.
 export const EXAMWORDS: Record<Locale, { t: string; d: string; l: [string, string, string] }> = {
   tr: { t: "Sınav kelime listeleri", d: "YDS, YÖKDİL, IELTS ve TOEFL'da en çok çıkan kelimeler hazır. Oyunlarda \"Sınav Listesi\"ni seç, Harf Çemberi'nde süreye karşı çalış, istersen basılabilir kelime kartı olarak PDF indir.", l: ["sınav kelimesi", "sınav listesi", "oyun ve basılabilir kart"] },
   en: { t: "Exam word lists", d: "The most frequent YDS, YÖKDİL, IELTS and TOEFL words are ready. Pick the Exam List in games, race the clock in Letter Wheel, or download them as printable flashcards.", l: ["exam words", "exam lists", "games and printable cards"] },

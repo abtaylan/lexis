@@ -37,13 +37,15 @@ from app.services.word_card_pdf_service import (
 
 logger = logging.getLogger(__name__)
 
+from app.services.exam_cards_seed import EXAMS_BY_LANG
+
 router = APIRouter()
 
 MAX_CARDS_PER_PDF = 600
 _PAGE = 1000  # PostgREST varsayılan satır üst sınırı
 
 Source = Literal["system", "own", "exam"]
-ExamSel = Literal["all", "yds", "yokdil", "ielts", "toefl"]
+ExamSel = str  # "all" ya da bir sınav kodu (ALL_EXAM_CODES)
 PosSel = Literal["all", "noun", "verb", "adjective", "adverb"]
 LevelSel = Literal["A1", "A2", "B1", "B2", "C1", "all"]
 OwnStatus = Literal["all", "learning", "learned"]
@@ -227,7 +229,7 @@ def _exam_cards(learning: str, native: str, exam: str, pos: str, start: int, cou
 
 def _exam_counts(learning: str) -> dict[str, int]:
     out: dict[str, int] = {}
-    for key in ("all", "yds", "yokdil", "ielts", "toefl"):
+    for key in ("all", *EXAMS_BY_LANG.get(learning, [])):
         q = (
             supabase_admin.table("exam_word_cards").select("id", count="exact")
             .eq("lang", learning).eq("is_active", True).limit(1)

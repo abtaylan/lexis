@@ -2250,7 +2250,7 @@ export const crosswordApi = {
 // Basılabilir kelime kartı PDF'i: Lexis kelime havuzu veya kullanıcının
 // kendi listesi, 3 şablon (bkz. backend app/api/routes/word_cards.py).
 export type WordCardSource = 'system' | 'own' | 'exam';
-export type WordCardExam = 'all' | 'yds' | 'yokdil' | 'ielts' | 'toefl';
+export type WordCardExam = string; // 'all' ya da sınav kodu
 export type WordCardCefr = 'A1' | 'A2' | 'B1' | 'B2' | 'C1';
 export type WordCardLevel = WordCardCefr | 'all';
 export type WordCardOwnStatus = 'all' | 'learning' | 'learned';
@@ -2263,7 +2263,7 @@ export interface WordCardOptions {
   native_lang_name: string;
   system_counts: Record<WordCardLevel, number>;
   own_counts: Record<WordCardOwnStatus, number>;
-  exam_counts?: Record<WordCardExam, number>;
+  exam_counts?: Record<string, number>;
   templates: WordCardTemplate[];
   max_cards: number;
   card_labels: {

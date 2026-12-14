@@ -4,7 +4,7 @@
 import { api } from '@/api/client';
 
 export type WordCardSource = 'system' | 'own' | 'exam';
-export type WordCardExam = 'all' | 'yds' | 'yokdil' | 'ielts' | 'toefl';
+export type WordCardExam = string; // 'all' ya da sınav kodu
 export type WordCardLevel = 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'all';
 export type WordCardOwnStatus = 'all' | 'learning' | 'learned';
 export type WordCardTemplate = 'classic' | 'vivid' | 'minimal';

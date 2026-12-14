@@ -15,6 +15,4 @@ export const EXAM_POOL_STR: Record<string, ExamPoolStr> = {
   ko: { label: '시험 단어장', desc: 'YDS, YÖKDİL, IELTS, TOEFL 단어로 연습하세요', soon: '이 언어는 곧 지원됩니다', words: '단어' },
   zh: { label: '考试词表', desc: '用 YDS、YÖKDİL、IELTS、TOEFL 词汇练习', soon: '该语言即将推出', words: '词' },
 };
-export const EXAM_POOL_CODES = ['yds', 'yokdil', 'ielts', 'toefl'] as const;
-export const EXAM_POOL_NAMES: Record<string, string> = { yds: 'YDS', yokdil: 'YÖKDİL', ielts: 'IELTS', toefl: 'TOEFL' };
 export const EXAM_UNSUPPORTED_MODES = ['sentence_building', 'fill_blank', 'word_chain'];

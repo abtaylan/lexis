@@ -54,6 +54,22 @@ export default function GameAnalyticsPage() {
         </div>
       </div>
 
+      {data.harf && (
+        <div className="bg-white dark:bg-slate-900 rounded-2xl border border-gray-100 dark:border-slate-800 shadow-sm p-6 space-y-3">
+          <h2 className="text-sm font-semibold text-gray-700 dark:text-slate-300">Harf Çemberi</h2>
+          <p className="text-sm text-gray-600 dark:text-slate-300">
+            {data.harf.runs} tur ({data.harf.finished} bitti) · {data.harf.correct} doğru / {data.harf.wrong} yanlış · {data.harf.total_xp} XP
+          </p>
+          <p className="text-xs text-gray-500 dark:text-slate-400">
+            Kaynak: {Object.entries(data.harf.by_source).map(([k, v]) => `${k} ${v}`).join(' · ') || '—'}
+            {' | '}Sınav: {Object.entries(data.harf.by_exam).map(([k, v]) => `${k.toUpperCase()} ${v}`).join(' · ') || '—'}
+          </p>
+          <p className="text-xs text-gray-500 dark:text-slate-400">
+            Oyunlarda Sınav Listesi oturumları: {Object.entries(data.exam_list_sessions ?? {}).map(([k, v]) => `${k.toUpperCase()} ${v}`).join(' · ') || '—'}
+          </p>
+        </div>
+      )}
+
       <div className="bg-white dark:bg-slate-900 rounded-2xl border border-gray-100 dark:border-slate-800 shadow-sm p-6">
         <h2 className="text-sm font-semibold text-gray-700 dark:text-slate-300 mb-1">Moda göre oturum sayısı</h2>
         <p className="text-xs text-gray-400 dark:text-slate-500 mb-4">typing/matching/listening/sprint henüz implemente edilmedi (bkz. Bölüm 5)</p>

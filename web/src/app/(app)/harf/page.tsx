@@ -3,7 +3,8 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useLocale } from '@/lib/i18n';
 import { harfApi, type HarfLetter, type HarfState } from '@/lib/api';
-import { HARF_EXAMS, HARF_LEVELS, HARF_STRINGS, HARF_UI } from '@/lib/harfStrings';
+import { examDisplayName } from '@/lib/examLabels';
+import { HARF_LEVELS, HARF_STRINGS, HARF_UI } from '@/lib/harfStrings';
 import { HarfWheel } from '@/components/harf/HarfWheel';
 
 const COLORS: Record<HarfLetter['status'], string> = {
@@ -286,8 +287,8 @@ export default function HarfPage() {
                 <h2 className="text-sm font-semibold text-gray-700 dark:text-slate-200">{t.exam}</h2>
                 <div className="flex flex-wrap gap-2">
                   <button onClick={() => setExam(null)} className={chip(exam === null)}>{t.examAll}</button>
-                  {HARF_EXAMS.map((e) => (
-                    <button key={e} onClick={() => setExam(e)} className={chip(exam === e)}>{e.toUpperCase()}</button>
+                  {Object.keys(opts?.exams ?? {}).filter((k) => (opts?.exams[k] ?? 0) > 0).map((e) => (
+                    <button key={e} onClick={() => setExam(e)} className={chip(exam === e)}>{examDisplayName(e)}</button>
                   ))}
                 </div>
                 {opts && <p className="text-xs text-gray-400">{t.examCards.replace('{n}', String(exam ? opts.exams[exam] ?? 0 : opts.exam_cards))}</p>}

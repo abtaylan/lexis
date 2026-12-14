@@ -13,7 +13,8 @@ import {
   type WordCardSource,
   type WordCardTemplate,
 } from '@/api/wordCards';
-import { HARF_EXAMS, HARF_STRINGS } from '@/i18n/harfStrings';
+import { HARF_STRINGS } from '@/i18n/harfStrings';
+import { examDisplayName } from '@/constants/examLabels';
 import { useThemeColors } from '@/hooks/useThemeColors';
 import { radius, spacing } from '@/constants/theme';
 import { ScreenContainer } from '@/components/ui/ScreenContainer';
@@ -227,10 +228,10 @@ export default function WordCardsScreen() {
               <>
                 {section(hs.exam)}
                 <View style={{ flexDirection: 'row', flexWrap: 'wrap' }}>
-                  {(['all', ...HARF_EXAMS] as WordCardExam[]).map((e) => (
+                  {(['all', ...Object.keys(o?.exam_counts ?? {}).filter((k) => k !== 'all' && (o?.exam_counts?.[k] ?? 0) > 0)] as WordCardExam[]).map((e) => (
                     <Chip
                       key={e}
-                      label={`${e === 'all' ? hs.examAll : e.toUpperCase()} (${o?.exam_counts?.[e] ?? 0})`}
+                      label={`${e === 'all' ? hs.examAll : examDisplayName(e)} (${o?.exam_counts?.[e] ?? 0})`}
                       active={exam === e}
                       onPress={() => setExam(e)}
                       color={LEVEL_COLORS.C1.fg}

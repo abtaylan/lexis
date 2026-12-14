@@ -26,7 +26,10 @@ import {
 } from '@/lib/api';
 import { useLocale } from '@/lib/i18n';
 import { wordCardsStrings } from '@/lib/wordCardsLocale';
-import { HARF_EXAMS, HARF_STRINGS } from '@/lib/harfStrings';
+import { HARF_STRINGS } from '@/lib/harfStrings';
+import { examDisplayName } from '@/lib/examLabels';
+
+const examKeys = (c?: Record<string, number>) => Object.keys(c ?? {}).filter((k) => k !== 'all' && (c?.[k] ?? 0) > 0);
 import { PRINT_PARTNERS } from '@/lib/printPartners';
 import { Mascot, type MascotPose } from '@/components/Mascot';
 
@@ -379,9 +382,9 @@ export default function WordCardsPage() {
         <h2 className={h2Cls}>{source === 'system' ? s.step2System : source === 'exam' ? hs.exam : s.step2Own}</h2>
         <div className="flex flex-wrap gap-2">
           {source === 'exam'
-            ? (['all', ...HARF_EXAMS] as WordCardExam[]).map((e) => (
+            ? (['all', ...examKeys(options.exam_counts)] as WordCardExam[]).map((e) => (
               <button key={e} onClick={() => setExam(e)} className={chip(exam === e)}>
-                {e === 'all' ? hs.examAll : e.toUpperCase()} <span className="opacity-70">· {options.exam_counts?.[e] ?? 0}</span>
+                {e === 'all' ? hs.examAll : examDisplayName(e)} <span className="opacity-70">· {options.exam_counts?.[e] ?? 0}</span>
               </button>
             ))
             : source === 'system'

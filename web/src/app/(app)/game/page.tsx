@@ -5,7 +5,8 @@ import Link from 'next/link';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { useBackHandler } from '@/lib/navBack';
 import { HARF_STRINGS } from '@/lib/harfStrings';
-import { EXAM_POOL_STR, EXAM_POOL_CODES, EXAM_POOL_NAMES, EXAM_UNSUPPORTED_MODES } from '@/lib/examPoolStrings';
+import { EXAM_POOL_STR, EXAM_UNSUPPORTED_MODES } from '@/lib/examPoolStrings';
+import { examDisplayName } from '@/lib/examLabels';
 import {
   CircleDot,
   CheckCircle2,
@@ -3232,7 +3233,7 @@ export default function GamePage() {
   // ── Havuz seçimi / Yükleniyor ──
   if (stage === 'setup' || stage === 'loading') {
     const examStr = EXAM_POOL_STR[locale] ?? EXAM_POOL_STR.en;
-    const examTotal = examCounts ? Math.max(0, ...EXAM_POOL_CODES.map((c) => examCounts[c] ?? 0)) : 0;
+    const examTotal = examCounts ? Object.values(examCounts).filter((n) => n >= 20).length : 0;
     return (
       <div className="p-6 flex flex-col items-center justify-center min-h-[70vh]">
         <div className="bg-white dark:bg-slate-900 rounded-2xl border border-gray-100 dark:border-slate-800 shadow-sm p-8 w-full max-w-md text-center">
@@ -3265,10 +3266,10 @@ export default function GamePage() {
                     <p className="text-xs text-gray-500 dark:text-slate-400 mt-0.5">{examTotal > 0 ? examStr.desc : examStr.soon}</p>
                     {examTotal > 0 && (
                       <div className="mt-2 grid grid-cols-2 gap-2">
-                        {EXAM_POOL_CODES.filter((c) => (examCounts[c] ?? 0) >= 20).map((c) => (
+                        {Object.keys(examCounts).filter((c) => (examCounts[c] ?? 0) >= 20).map((c) => (
                           <button key={c} onClick={() => start(gameMode, 'general', direction, c)}
                             className="rounded-lg border border-indigo-200 dark:border-indigo-800 bg-white dark:bg-slate-900 px-3 py-2 text-sm font-semibold text-indigo-700 dark:text-indigo-200 hover:border-indigo-500">
-                            {EXAM_POOL_NAMES[c]} <span className="block text-[11px] font-normal text-gray-400">{examCounts[c]} {examStr.words}</span>
+                            {examDisplayName(c)} <span className="block text-[11px] font-normal text-gray-400">{examCounts[c]} {examStr.words}</span>
                           </button>
                         ))}
                       </div>

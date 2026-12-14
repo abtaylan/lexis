@@ -5,7 +5,8 @@ import { ActivityIndicator, KeyboardAvoidingView, Platform, Pressable, ScrollVie
 import Svg, { Circle, G, Path, Rect, Text as SvgText } from 'react-native-svg';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useLocale } from '@/i18n';
-import { HARF_EXAMS, HARF_LEVELS, HARF_STRINGS, HARF_UI } from '@/i18n/harfStrings';
+import { examDisplayName } from '@/constants/examLabels';
+import { HARF_LEVELS, HARF_STRINGS, HARF_UI } from '@/i18n/harfStrings';
 import { harfApi, type HarfLetter, type HarfOptions, type HarfState } from '@/api/focus';
 import { useThemeColors } from '@/hooks/useThemeColors';
 import { radius, spacing } from '@/constants/theme';
@@ -301,8 +302,8 @@ export default function HarfScreen() {
                   <Text style={{ color: c.text, fontWeight: '700' }}>{t.exam}</Text>
                   <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
                     <Pressable onPress={() => setExam(null)} style={chip(exam === null)}><Text style={chipText(exam === null)}>{t.examAll}</Text></Pressable>
-                    {HARF_EXAMS.map((e) => (
-                      <Pressable key={e} onPress={() => setExam(e)} style={chip(exam === e)}><Text style={chipText(exam === e)}>{e.toUpperCase()}</Text></Pressable>
+                    {Object.keys(opts?.exams ?? {}).filter((k) => (opts?.exams[k] ?? 0) > 0).map((e) => (
+                      <Pressable key={e} onPress={() => setExam(e)} style={chip(exam === e)}><Text style={chipText(exam === e)}>{examDisplayName(e)}</Text></Pressable>
                     ))}
                   </View>
                   {!!opts && <Text style={{ color: c.textMuted, fontSize: 12 }}>{t.examCards.replace('{n}', String(exam ? opts.exams[exam] ?? 0 : opts.exam_cards))}</Text>}

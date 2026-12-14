@@ -142,7 +142,9 @@ router = APIRouter()
 
 # --- Sınav Listesi (15 Aralık 2026): sınav kelimeleri general_word_pool'da is_active=false + exam_tags ile durur.
 # Oturumun `exam` değeri varsa havuz sorguları yalnızca o sınavın kelimelerini, yoksa yalnızca aktif genel havuzu görür.
-EXAM_POOL_CODES = {"yds", "yokdil", "ielts", "toefl"}
+from app.services.exam_cards_seed import ALL_EXAM_CODES
+
+EXAM_POOL_CODES = ALL_EXAM_CODES
 EXAM_UNSUPPORTED_MODES = {"sentence_building", "fill_blank"}  # örnek cümle gerektirir; sınav kartlarında örnek yok
 _EXAM: ContextVar[str | None] = ContextVar("games_exam", default=None)
 

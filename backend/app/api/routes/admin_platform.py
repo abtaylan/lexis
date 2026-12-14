@@ -692,9 +692,33 @@ async def list_notifications_log(
 async def game_analytics(admin=Depends(get_current_admin)):
     sessions = (
         supabase_admin.table("game_sessions")
-        .select("mode, pool_source, learning_lang, score, xp_earned, ended_at")
+        .select("mode, pool_source, learning_lang, score, xp_earned, ended_at, exam")
         .execute()
     ).data or []
+
+    # Harf Çemberi (harf_runs) ve oyunlardaki "Sınav Listesi" kullanımı (15 Aralık 2026)
+    harf_rows = (
+        supabase_admin.table("harf_runs")
+        .select("source, exam, status, correct, wrong, passed, xp, learning_lang")
+        .execute()
+    ).data or []
+    harf = {
+        "runs": len(harf_rows),
+        "finished": sum(1 for r in harf_rows if r.get("status") == "finished"),
+        "correct": sum(r.get("correct") or 0 for r in harf_rows),
+        "wrong": sum(r.get("wrong") or 0 for r in harf_rows),
+        "total_xp": sum(r.get("xp") or 0 for r in harf_rows),
+        "by_source": {},
+        "by_exam": {},
+    }
+    for r in harf_rows:
+        harf["by_source"][r["source"]] = harf["by_source"].get(r["source"], 0) + 1
+        if r.get("exam"):
+            harf["by_exam"][r["exam"]] = harf["by_exam"].get(r["exam"], 0) + 1
+    exam_sessions: dict[str, int] = {}
+    for s_ in sessions:
+        if s_.get("exam"):
+            exam_sessions[s_["exam"]] = exam_sessions.get(s_["exam"], 0) + 1
 
     attempts = (
         supabase_admin.table("game_attempts")
@@ -737,6 +761,8 @@ async def game_analytics(admin=Depends(get_current_admin)):
         "by_learning_lang": by_lang,
         "total_attempts": total_attempts,
         "accuracy_percent": accuracy,
+        "harf": harf,
+        "exam_list_sessions": exam_sessions,
     }
 
 
