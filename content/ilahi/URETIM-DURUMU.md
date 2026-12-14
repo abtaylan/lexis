@@ -146,3 +146,28 @@ Notlar:
 - 3:00 altı EN varyantlar: 072, 073, 074, 075, 078, 080, 081 (iki varyant da); 079 bir varyant. Uzatma/ek kıta kararı bekliyor.
 - Bilgin incelemesinde "Peygamberimiz / our Prophet" geçen sözler: 073, 074, 075, 076, 078, 080.
 - Ses kalitesi, Türkçe telaffuz ve saz varlığı dinlenmedi; kullanıcı dinleyecek.
+
+## Parti 8 — 082–091 (15 Aralık 2026)
+
+Suno'da 20 üretim (10 numara × EN+TR, her biri 2 varyant) yapıldı; İlahi EN ve İlahi TR oynatma listeleri 184/184.
+
+| No | Başlık | EN süre | TR süre |
+|----|--------|---------|---------|
+| 082 | Mescid-i Aksa İlk Kıblemiz | 3:52 / 4:00 | 4:15 / 4:25 |
+| 083 | Medine Işık Şehri | 3:08 / 3:01 | 3:57 / 4:21 |
+| 084 | Zemzem Suyu | 3:12 / 3:12 | 4:24 / 4:11 |
+| 085 | Arafat'ta Bir Gün | 3:10 / 3:14 | 4:26 / 4:00 |
+| 086 | Bayram Sabahı | 2:48 / 2:47 | 4:08 / 4:09 |
+| 087 | Cuma Özeldir | 2:54 / 2:59 | 3:38 / 3:34 |
+| 088 | Kurban ve Paylaşım | 4:00 / 3:56 | 4:00 / 3:50 |
+| 089 | Kadir Gecesi | 3:21 / 3:47 | 4:19 / 4:27 |
+| 090 | Yeni Hicri Yıl | 3:09 / 2:56 | 3:53 / 3:52 |
+| 091 | Cami İkinci Evim | 3:21 / 3:06 | 4:20 / 3:52 |
+
+Not: 3:00 altı EN varyantlar: 086 (iki varyant), 087 (iki varyant), 090 (2:56).
+
+Bilgin incelemesinde dikkat:
+- "Peygamberimiz" ifadesi 082, 083, 085, 087, 089'da geçiyor (tasvir yok, kontrol edilsin).
+- 087 4. kıta: hadis anlamlı ifade ("bu günde dua saati var") — hadis kuralıyla çakışabilir.
+- 085 3. kıta ("günlerin en hayırlısı") ve 089 ("uzun yılların gecelerinden değerli") ayet/hadis içeriğine yakın.
+- 088 İbrahim ve İsmail kıssası (tasvir yok); 084 Hacer/İsmail "bir anne ve küçük oğlu" olarak anılıyor.
