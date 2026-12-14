@@ -55,10 +55,9 @@ export default function FocusScene3D({ seats, dark, capacity = 12 }: { seats: Sc
   const mountRef = useRef<HTMLDivElement>(null);
   const seatsRef = useRef(seats);
   const capRef = useRef(capacity);
-  capRef.current = capacity;
   const rebuild = useRef<(() => void) | null>(null);
 
-  useEffect(() => { seatsRef.current = seats; rebuild.current?.(); }, [seats, capacity]);
+  useEffect(() => { seatsRef.current = seats; capRef.current = capacity; rebuild.current?.(); }, [seats, capacity]);
 
   useEffect(() => {
     const mount = mountRef.current;
@@ -150,13 +149,6 @@ export default function FocusScene3D({ seats, dark, capacity = 12 }: { seats: Sc
       const r = makeShelf(rnd); r.position.set(S - 0.3, 0, z); r.rotation.y = -Math.PI / 2; scene.add(r);
     }
     for (const [x, z] of [[-7, -7], [7, -7], [-6.9, 0.2], [6.9, 0.2]]) { const p = makePlant(rnd); p.position.set(x, 0, z); scene.add(p); }
-    const art = (hue: number) => canvasTex(128, 160, (g) => {
-      const gr = g.createLinearGradient(0, 0, 128, 160);
-      gr.addColorStop(0, `hsl(${hue},70%,70%)`); gr.addColorStop(1, `hsl(${hue + 50},65%,45%)`);
-      g.fillStyle = gr; g.fillRect(0, 0, 128, 160);
-      g.fillStyle = 'rgba(255,255,255,0.7)'; g.beginPath(); g.arc(64, 62, 26, 0, Math.PI * 2); g.fill();
-      g.fillStyle = 'rgba(0,0,0,0.25)'; g.beginPath(); g.moveTo(0, 160); g.lineTo(50, 100); g.lineTo(90, 140); g.lineTo(128, 90); g.lineTo(128, 160); g.fill();
-    });
     // ── yazı tahtası + öğretmen masası (arka duvar) ──
     const boardTex = canvasTex(1024, 400, (g) => {
       g.fillStyle = dark ? '#1f3a2e' : '#2f5d46'; g.fillRect(0, 0, 1024, 400);
