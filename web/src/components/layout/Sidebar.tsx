@@ -8,8 +8,9 @@ import {
   LayoutDashboard, BookOpen, Layers, HelpCircle, Gamepad2,
   CalendarDays, ShieldCheck, LogOut, User, BarChart3, Crown,
   Menu, X, Users, GraduationCap, Swords, Trophy, Map, Award, FileBarChart2,
-  Building2, MessagesSquare, Route, NotebookPen, ScanText, ChevronDown, Printer, Clapperboard, BookMarked, Sparkles, Newspaper, Share2,
+  Building2, MessagesSquare, Route, NotebookPen, ScanText, ChevronDown, Printer, Clapperboard, BookMarked, Sparkles, Newspaper, Share2, Timer,
 } from 'lucide-react';
+import { FOCUS_STRINGS } from '@/lib/focusStrings';
 import { useAuth } from '@/store/auth';
 import { organizationsApi } from '@/lib/api';
 import { useLocale, type Locale } from '@/lib/i18n';
@@ -311,7 +312,7 @@ const NAV_GROUP_HREFS: Record<string, string[]> = {
   learn: ['/hub/learn', '/words', '/word-cards', '/flashcards', '/quiz', '/game', '/image-scan', '/roleplay', '/articles'],
   wordlab: ['/word-lab'],
   exam: ['/hub/exam', '/exam-prep', '/roadmap', '/study-notes', '/schedule'],
-  social: ['/hub/social', '/duels', '/league', '/quests', '/friends'],
+  social: ['/hub/social', '/duels', '/league', '/quests', '/friends', '/focus'],
   lexo: ['/hub/lexo', '/lexo-lexa', '/digital-book', '/lexo-games', '/stickers'],
   progress: ['/hub/progress', '/report', '/stats', '/rewards'],
   account: ['/hub/account', '/profile', '/social', '/organizations'],
@@ -387,6 +388,7 @@ export function useNavGroups() {
         { href: '/league', label: LEAGUE_LABEL[locale], icon: Trophy },
         { href: '/quests', label: QUESTS_LABEL[locale], icon: Map },
         { href: '/friends', label: FRIENDS_LABEL[locale], icon: Users },
+        { href: '/focus', label: FOCUS_STRINGS[locale].nav, icon: Timer },
       ],
     },
     {
