@@ -436,7 +436,12 @@ export default function DashboardScreen() {
       mk('examPrep', GradCap, L('Sınav Hazırlık', 'Exam Prep'), '/(app)/exam-prep', 'primarySoft', 'primary'),
     ] },
     { key: 'exams', title: L('Sınavlar', 'Exams'), mascots: [{ who: 'lexa', pose: 'dusunuyor' }], items: [
+      ...(locale === 'tr' || locale === 'en' ? [
+        mk('mockYds', GradCap, L('YDS Deneme', 'YDS Mock'), '/(app)/mock?type=yds', 'primarySoft', 'primary'),
+        mk('mockYokdil', GradCap, L('YÖKDİL Deneme', 'YÖKDİL Mock'), '/(app)/mock?type=yokdil', 'accentSoft', 'accent'),
+      ] : []),
       mk('otherExams', GradCap, otherExamsLabel(locale), '/(app)/exams', 'warningSoft', 'warning'),
+      ...(locale === 'tr' || locale === 'en' ? [mk('examResults', BarChart3, L('Sınav Sonuç Analizi', 'Exam Result Analysis'), '/(app)/exam-results', 'successSoft', 'success')] : []),
     ] },
     { key: 'progress', title: L('İlerleme', 'Progress'), mascots: [{ who: 'lexo', pose: 'mutlu' }], items: [
       mk('stats', BarChart3, t('stats'), '/(app)/stats', 'primarySoft', 'primary'),

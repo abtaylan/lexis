@@ -1,0 +1,219 @@
+// src/app/(app)/mock.tsx — YDS / YÖKDİL deneme sınavı (web: app/(app)/mock/[type]/page.tsx ile aynı akış).
+import React, { useCallback, useEffect, useRef, useState } from 'react';
+import { ActivityIndicator, Alert, Pressable, ScrollView, Text, View } from 'react-native';
+import { router, useLocalSearchParams } from 'expo-router';
+import { useQuery } from '@tanstack/react-query';
+import AsyncStorage from '@react-native-async-storage/async-storage';
+import { useLocale } from '@/i18n';
+import { mockT } from '@/i18n/mockStrings';
+import { mockApi, type MockResult, type MockSessionPayload } from '@/api/mock';
+import { useThemeColors } from '@/hooks/useThemeColors';
+import { spacing } from '@/constants/theme';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { ScreenNavBar } from '@/components/ui/ScreenNavBar';
+import { Card } from '@/components/ui/Card';
+import { Button } from '@/components/ui/Button';
+
+type Stage = 'list' | 'playing' | 'result';
+const LET: Record<string, string> = { a: 'A', b: 'B', c: 'C', d: 'D', e: 'E' };
+const fmt = (s: number) => `${Math.floor(s / 60)}:${String(Math.max(0, s % 60)).padStart(2, '0')}`;
+
+export default function MockScreen() {
+  const { locale } = useLocale();
+  const t = mockT(locale);
+  const c = useThemeColors();
+  const { type: typeParam } = useLocalSearchParams<{ type?: string }>();
+  const type = typeParam === 'yokdil' ? 'yokdil' : 'yds';
+  const { data: catalog, isLoading } = useQuery({ queryKey: ['mock-catalog'], queryFn: () => mockApi.catalog('en') });
+  const [field, setField] = useState('fen');
+  const [stage, setStage] = useState<Stage>('list');
+  const [sess, setSess] = useState<MockSessionPayload | null>(null);
+  const [answers, setAnswers] = useState<Record<string, string | null>>({});
+  const [cur, setCur] = useState(0);
+  const [left, setLeft] = useState(0);
+  const [result, setResult] = useState<MockResult | null>(null);
+  const [busy, setBusy] = useState(false);
+  const [err, setErr] = useState<string | null>(null);
+  const offset = useRef(0);
+  const finishing = useRef(false);
+
+  const group = catalog?.groups.find((g) => g.exam_type === type && (type === 'yds' ? g.field === null : g.field === field));
+
+  const finish = useCallback(async (s: MockSessionPayload, a: Record<string, string | null>) => {
+    if (finishing.current) return;
+    finishing.current = true;
+    setBusy(true);
+    try {
+      const r = await mockApi.finish(s.session_id, a);
+      AsyncStorage.removeItem(`mock_${s.session_id}`).catch(() => {});
+      setResult(r);
+      setStage('result');
+    } catch {
+      setErr(t.error);
+      finishing.current = false;
+    } finally {
+      setBusy(false);
+    }
+  }, [t.error]);
+
+  async function start(mock_no: number, kind: 'short' | 'full') {
+    setBusy(true);
+    setErr(null);
+    try {
+      const s = await mockApi.start({ exam_type: type, lang: 'en', field: type === 'yokdil' ? field : null, mock_no, kind });
+      offset.current = new Date(s.server_now).getTime() - Date.now();
+      let saved: Record<string, string | null> = {};
+      try { saved = JSON.parse((await AsyncStorage.getItem(`mock_${s.session_id}`)) || '{}'); } catch { /* yok say */ }
+      setAnswers(saved);
+      setSess(s);
+      setCur(0);
+      finishing.current = false;
+      setStage('playing');
+    } catch (e: unknown) {
+      const status = (e as { response?: { status?: number } })?.response?.status;
+      setErr(status === 402 ? t.premium : t.error);
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  useEffect(() => {
+    if (stage !== 'playing' || !sess) return;
+    const tick = () => {
+      const rem = Math.round((new Date(sess.ends_at).getTime() - (Date.now() + offset.current)) / 1000);
+      setLeft(rem);
+      if (rem <= 0) void finish(sess, answers);
+    };
+    tick();
+    const id = setInterval(tick, 1000);
+    return () => clearInterval(id);
+  }, [stage, sess, answers, finish]);
+
+  function pick(qid: string, opt: string) {
+    if (!sess) return;
+    const next = { ...answers, [qid]: answers[qid] === opt ? null : opt };
+    setAnswers(next);
+    AsyncStorage.setItem(`mock_${sess.session_id}`, JSON.stringify(next)).catch(() => {});
+  }
+
+  if (isLoading) return <ScreenContainer><ActivityIndicator style={{ marginTop: 60 }} /></ScreenContainer>;
+
+  if (stage === 'playing' && sess) {
+    const q = sess.questions[cur];
+    const answered = Object.values(answers).filter(Boolean).length;
+    return (
+      <ScreenContainer>
+        <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: spacing.md }}>
+          <Text style={{ color: c.textSecondary, fontWeight: '700' }}>{t.q} {cur + 1}/{sess.questions.length} · {answered} ✓</Text>
+          <Text style={{ color: left < 300 ? c.danger : c.warning, fontWeight: '800' }}>{t.left}: {fmt(left)}</Text>
+        </View>
+        <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ marginBottom: spacing.md }}>
+          {sess.questions.map((x, i) => (
+            <Pressable key={x.id} onPress={() => setCur(i)}
+              style={{ width: 34, height: 34, borderRadius: 8, marginRight: 6, alignItems: 'center', justifyContent: 'center',
+                backgroundColor: i === cur ? c.primary : answers[x.id] ? c.successSoft : c.surface, borderWidth: 1, borderColor: c.border }}>
+              <Text style={{ color: i === cur ? '#fff' : c.text, fontWeight: '700', fontSize: 12 }}>{i + 1}</Text>
+            </Pressable>
+          ))}
+        </ScrollView>
+        <Card>
+          <Text style={{ color: c.textMuted, fontSize: 11, fontWeight: '800', marginBottom: 8 }}>{(t.cats[q.category] ?? q.category).toUpperCase()}</Text>
+          {q.passage ? <Text style={{ color: c.text, backgroundColor: c.primarySoft, padding: 12, borderRadius: 10, marginBottom: 12, lineHeight: 20 }}>{q.passage}</Text> : null}
+          <Text style={{ color: c.text, fontSize: 16, fontWeight: '700', marginBottom: 12 }}>{q.question_text}</Text>
+          {q.options.map((o) => (
+            <Pressable key={o.id} onPress={() => pick(q.id, o.id)}
+              style={{ flexDirection: 'row', gap: 10, padding: 12, borderRadius: 12, marginBottom: 8, borderWidth: answers[q.id] === o.id ? 2 : 1,
+                borderColor: answers[q.id] === o.id ? c.primary : c.border, backgroundColor: answers[q.id] === o.id ? c.primarySoft : 'transparent' }}>
+              <Text style={{ color: c.text, fontWeight: '800' }}>{LET[o.id]}</Text>
+              <Text style={{ color: c.text, flex: 1 }}>{o.text}</Text>
+            </Pressable>
+          ))}
+        </Card>
+        <View style={{ flexDirection: 'row', gap: 8, marginTop: spacing.md }}>
+          <View style={{ flex: 1 }}><Button title="‹" variant="secondary" disabled={cur === 0} onPress={() => setCur(cur - 1)} /></View>
+          <View style={{ flex: 1 }}><Button title="›" variant="secondary" disabled={cur >= sess.questions.length - 1} onPress={() => setCur(cur + 1)} /></View>
+        </View>
+        <View style={{ marginTop: spacing.md }}>
+          <Button title={t.finish} loading={busy} onPress={() => Alert.alert(t.finish, t.confirm, [{ text: t.no, style: 'cancel' }, { text: t.yes, onPress: () => void finish(sess, answers) }])} />
+        </View>
+        {err ? <Text style={{ color: c.danger, textAlign: 'center', marginTop: 8 }}>{err}</Text> : null}
+      </ScreenContainer>
+    );
+  }
+
+  if (stage === 'result' && result) {
+    const wrong = (result.review ?? []).filter((r) => !r.is_correct);
+    return (
+      <ScreenContainer>
+        <ScreenNavBar />
+        <Card style={{ alignItems: 'center' }}>
+          <Text style={{ color: c.text, fontSize: 40, fontWeight: '900' }}>{result.score}</Text>
+          <Text style={{ color: c.textMuted }}>{t.score} / 100</Text>
+          <View style={{ flexDirection: 'row', gap: 24, marginTop: 12 }}>
+            <View style={{ alignItems: 'center' }}><Text style={{ color: c.text, fontWeight: '800' }}>{result.correct}/{result.total}</Text><Text style={{ color: c.textMuted, fontSize: 12 }}>{t.correct}</Text></View>
+            <View style={{ alignItems: 'center' }}><Text style={{ color: c.text, fontWeight: '800' }}>{fmt(result.elapsed_sec ?? 0)}</Text><Text style={{ color: c.textMuted, fontSize: 12 }}>{t.time}</Text></View>
+            <View style={{ alignItems: 'center' }}><Text style={{ color: c.text, fontWeight: '800' }}>{result.rank ? `${result.rank}/${result.participants}` : '-'}</Text><Text style={{ color: c.textMuted, fontSize: 12 }}>{t.rank}</Text></View>
+          </View>
+        </Card>
+        {result.by_category ? (
+          <Card style={{ marginTop: spacing.md }}>
+            <Text style={{ color: c.text, fontWeight: '800', marginBottom: 8 }}>{t.byCat}</Text>
+            {Object.entries(result.by_category).map(([k, v]) => {
+              const pct = v.total ? Math.round((100 * v.correct) / v.total) : 0;
+              return (
+                <View key={k} style={{ marginBottom: 8 }}>
+                  <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}><Text style={{ color: c.text, fontSize: 12 }}>{t.cats[k] ?? k}</Text><Text style={{ color: c.text, fontSize: 12, fontWeight: '700' }}>{v.correct}/{v.total}</Text></View>
+                  <View style={{ height: 6, borderRadius: 3, backgroundColor: c.border }}><View style={{ height: 6, borderRadius: 3, width: `${pct}%`, backgroundColor: pct >= 70 ? c.success : pct >= 40 ? c.warning : c.danger }} /></View>
+                </View>
+              );
+            })}
+          </Card>
+        ) : null}
+        <View style={{ marginTop: spacing.md }}><Button title={t.analysis} onPress={() => router.push('/(app)/exam-results')} /></View>
+        <Text style={{ color: c.text, fontWeight: '800', marginTop: spacing.lg, marginBottom: 8 }}>{t.review} ({wrong.length})</Text>
+        {wrong.map((r) => (
+          <Card key={r.id} style={{ marginBottom: 8 }}>
+            {r.passage ? <Text style={{ color: c.textSecondary, fontSize: 12, marginBottom: 6 }}>{r.passage}</Text> : null}
+            <Text style={{ color: c.text, fontWeight: '700' }}>{r.position}. {r.question_text}</Text>
+            <Text style={{ color: c.textSecondary, fontSize: 12, marginTop: 6 }}>{t.yours}: {r.selected ? LET[r.selected] : t.empty} · {t.right}: {LET[r.correct_option]}</Text>
+            {r.explanation ? <Text style={{ color: c.textSecondary, fontSize: 12, marginTop: 4 }}>{r.explanation}</Text> : null}
+          </Card>
+        ))}
+        <View style={{ marginTop: spacing.md }}><Button title={t.back} variant="secondary" onPress={() => { setStage('list'); setResult(null); }} /></View>
+      </ScreenContainer>
+    );
+  }
+
+  return (
+    <ScreenContainer>
+      <ScreenNavBar />
+      <Text style={{ color: c.text, fontSize: 20, fontWeight: '900' }}>{type === 'yds' ? t.yds : t.yokdil}</Text>
+      <Text style={{ color: c.textSecondary, marginTop: 6 }}>{t.sub}</Text>
+      {type === 'yokdil' ? (
+        <View style={{ flexDirection: 'row', gap: 8, marginTop: spacing.md }}>
+          {(['fen', 'saglik', 'sosyal'] as const).map((f) => (
+            <Pressable key={f} onPress={() => setField(f)} style={{ flex: 1, paddingVertical: 10, borderRadius: 12, alignItems: 'center', backgroundColor: field === f ? c.primary : c.surface, borderWidth: 1, borderColor: c.border }}>
+              <Text style={{ color: field === f ? '#fff' : c.text, fontWeight: '700' }}>{t.fields[f]}</Text>
+            </Pressable>
+          ))}
+        </View>
+      ) : null}
+      {err ? <Text style={{ color: c.danger, marginTop: 8 }}>{err}</Text> : null}
+      {group && group.ready_count === 0 ? <Text style={{ color: c.warning, marginTop: 12 }}>{t.noneReady}</Text> : null}
+      <View style={{ marginTop: spacing.md, gap: 8 }}>
+        {group?.mocks.map((m) => (
+          <Card key={m.mock_no} style={{ opacity: m.ready ? 1 : 0.5 }}>
+            <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+              <Text style={{ color: c.text, fontWeight: '800' }}>{t.mock} {m.mock_no}</Text>
+              <Text style={{ color: c.textMuted, fontSize: 12 }}>{!m.ready ? t.preparing : m.best_full != null ? `${t.best}: ${m.best_full}` : ''}</Text>
+            </View>
+            <View style={{ flexDirection: 'row', gap: 8, marginTop: 10 }}>
+              <View style={{ flex: 1 }}><Button title={`${t.short}${m.best_short != null ? ` · ${m.best_short}` : ''}`} variant="secondary" disabled={!m.ready || busy} onPress={() => start(m.mock_no, 'short')} /></View>
+              <View style={{ flex: 1 }}><Button title={`${catalog?.is_premium ? '' : '🔒 '}${t.full}`} variant="secondary" disabled={!m.ready || busy} onPress={() => start(m.mock_no, 'full')} /></View>
+            </View>
+          </Card>
+        ))}
+      </View>
+    </ScreenContainer>
+  );
+}
