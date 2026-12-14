@@ -15,6 +15,18 @@ Söz kaynağı: `SOZLER-INCELEME.md` (yalnız EN satırlar; `[Intro]/[Verse]/[Ch
 
 Bağlantı: `https://suno.com/song/<ID>`
 
+## Türkçe pilotlar (14 Aralık 2026, EN pilotlar beğenilince üretildi)
+EN dinleme sonucu (Behçet): Bismillah 2:44, Five Times a Day 3:32, The Blessed Night of Birth 3:47 — "çok güzel olmuş".
+TR stil eki = EN ile aynı + `Turkish ilahi sung in Turkish`. TR sözler ayrı yazıldı (çeviri değil, söylenebilir TR söz); Bismillah TR'ye 5. kıta eklendi (süre için).
+
+| No | Başlık | Suno şarkı ID (2 varyasyon) |
+|---|---|---|
+| 003 | Bismillah TR | e5f865d8-b416-4676-98a9-3a8525aae7ca · 6e47d1de-f2e6-4b12-895e-e1d12122ec67 |
+| 061 | Günde Beş Vakit | a02b8e5f-bf2a-4028-a6ef-2548fb76be3c · fa9624d4-d3ff-48ca-b693-fb7ffe022e23 |
+| 041 | Mübarek Doğum Gecesi | ac943c89-1b39-4f4b-9bdd-05d9d4fa0db1 · 013cfa1d-9ec8-43a0-95a6-218ca536d2ca |
+
+TR dinleme kontrolü: Türkçe telaffuz (Muhammed, Amine, âlem, salât), ritim, süre ≥ 3:00, melodik enstrüman yok.
+
 ## Dinleme kontrolü (Behçet)
 - [ ] Melodik enstrüman var mı? (GOREV §3: varsa yeniden üret)
 - [ ] Erkek solist + çocuk korosu + daf duyuluyor mu?
