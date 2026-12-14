@@ -1,0 +1,128 @@
+// examCenterStrings.ts — "Sınav Merkezi" (YDS/YÖKDİL deneme, canlı sınav, sonuç analizi, günlük plan) landing metinleri, 13 dil. 15 Aralık 2026.
+import type { Locale } from './i18n';
+
+export interface ExamCenterStrings {
+  badge: string; title: string; sub: string;
+  c1t: string; c1d: string; c2t: string; c2d: string; c3t: string; c3d: string; c4t: string; c4d: string;
+  plansTitle: string; bronze: string; silver: string; gold: string; questions: string; soon: string; cta: string;
+}
+
+export const EXAM_CENTER: Record<Locale, ExamCenterStrings> = {
+  tr: {
+    badge: 'Yeni · Sınav Merkezi', title: 'Gerçek sınav gibi çalış, sıranı gör',
+    sub: 'Deneme sınavları, canlı ortak sınavlar ve detaylı sonuç analizi tek yerde. YDS ve YÖKDİL ile başlıyor; diğer sınavlar ve diller sırayla ekleniyor.',
+    c1t: 'Deneme sınavları', c1d: 'YDS için 25, YÖKDİL’in her alanı (Fen, Sağlık, Sosyal) için 25 deneme. Her biri 80 soru, 180 dakika; 20 soruluk kısa test ücretsiz.',
+    c2t: 'Canlı sınavlar', c2d: 'Yılda 4 kez herkesle aynı anda. Tarihi oylarla belirlenir, geri sayım başlar, ilk 15 dakikada bağlanırsın; sonunda sıralaman açılır.',
+    c3t: 'Sonuç analizi', c3d: 'Zayıf, orta ve iyi olduğun soru türleri, sınav sınav gelişim, sıralama grafikleri ve sana özel odak önerileri.',
+    c4t: 'Günlük plan', c4d: 'Her gün yanlış yaptığın sorulardan kısa bir tekrar, kelime kartları ve kısa deneme: düzenli çalışmanın en kolay yolu.',
+    plansTitle: 'Canlı sınav premium üyelere açık', bronze: 'Bronz', silver: 'Gümüş', gold: 'Altın', questions: 'soru', soon: 'Diğer sınavlar ve diller yakında', cta: 'Ücretsiz Dene',
+  },
+  en: {
+    badge: 'New · Exam Center', title: 'Train like the real exam, see your rank',
+    sub: 'Mock exams, live shared exams and detailed result analysis in one place. It starts with YDS and YÖKDİL; more exams and languages are coming.',
+    c1t: 'Mock exams', c1d: '25 mocks for YDS and 25 for each YÖKDİL field (Science, Health, Social). 80 questions, 180 minutes each; a 20-question short test is free.',
+    c2t: 'Live exams', c2d: '4 times a year, together with everyone. The date is chosen by vote, a countdown starts, you join within the first 15 minutes, then see your rank.',
+    c3t: 'Result analysis', c3d: 'Question types where you are weak, average or strong, progress exam by exam, ranking charts and personal focus tips.',
+    c4t: 'Daily plan', c4d: 'A short daily review of your wrong answers, word cards and a short mock: the easiest way to study regularly.',
+    plansTitle: 'Live exams are for premium members', bronze: 'Bronze', silver: 'Silver', gold: 'Gold', questions: 'questions', soon: 'More exams and languages coming soon', cta: 'Try for free',
+  },
+  de: {
+    badge: 'Neu · Prüfungszentrum', title: 'Üben wie in der echten Prüfung – und deinen Rang sehen',
+    sub: 'Probeprüfungen, gemeinsame Live-Prüfungen und detaillierte Ergebnisanalyse an einem Ort. Start mit YDS und YÖKDİL; weitere Prüfungen und Sprachen folgen.',
+    c1t: 'Probeprüfungen', c1d: '25 Proben für YDS und 25 für jedes YÖKDİL-Fach (Natur, Gesundheit, Sozial). Je 80 Fragen, 180 Minuten; ein Kurztest mit 20 Fragen ist kostenlos.',
+    c2t: 'Live-Prüfungen', c2d: '4-mal im Jahr gemeinsam mit allen. Der Termin wird per Abstimmung gewählt, du steigst in den ersten 15 Minuten ein und siehst danach deinen Rang.',
+    c3t: 'Ergebnisanalyse', c3d: 'Aufgabentypen, in denen du schwach, mittel oder stark bist, Entwicklung von Prüfung zu Prüfung, Ranglisten-Diagramme und persönliche Tipps.',
+    c4t: 'Tagesplan', c4d: 'Täglich eine kurze Wiederholung deiner Fehler, Wortkarten und ein Kurztest: der einfachste Weg zu regelmäßigem Lernen.',
+    plansTitle: 'Live-Prüfungen für Premium-Mitglieder', bronze: 'Bronze', silver: 'Silber', gold: 'Gold', questions: 'Fragen', soon: 'Weitere Prüfungen und Sprachen folgen bald', cta: 'Kostenlos testen',
+  },
+  fr: {
+    badge: 'Nouveau · Centre d’examens', title: 'Entraîne-toi comme au vrai examen et vois ton classement',
+    sub: 'Examens blancs, examens en direct communs et analyse détaillée des résultats au même endroit. Début avec YDS et YÖKDİL ; d’autres examens et langues arrivent.',
+    c1t: 'Examens blancs', c1d: '25 examens pour YDS et 25 pour chaque domaine YÖKDİL (Sciences, Santé, Social). 80 questions, 180 minutes ; un test court de 20 questions est gratuit.',
+    c2t: 'Examens en direct', c2d: '4 fois par an, avec tout le monde. La date est choisie par vote, un compte à rebours démarre, tu te connectes dans les 15 premières minutes et vois ton classement.',
+    c3t: 'Analyse des résultats', c3d: 'Types de questions faibles, moyens ou forts, progression examen par examen, graphiques de classement et conseils personnalisés.',
+    c4t: 'Plan quotidien', c4d: 'Chaque jour, une courte révision de tes erreurs, des cartes de mots et un test court : la façon la plus simple de réviser régulièrement.',
+    plansTitle: 'Examens en direct réservés aux membres premium', bronze: 'Bronze', silver: 'Argent', gold: 'Or', questions: 'questions', soon: 'D’autres examens et langues bientôt', cta: 'Essayer gratuitement',
+  },
+  es: {
+    badge: 'Nuevo · Centro de exámenes', title: 'Practica como en el examen real y mira tu posición',
+    sub: 'Simulacros, exámenes en directo compartidos y análisis detallado de resultados en un solo lugar. Empieza con YDS y YÖKDİL; pronto más exámenes e idiomas.',
+    c1t: 'Simulacros', c1d: '25 simulacros para YDS y 25 por cada área de YÖKDİL (Ciencias, Salud, Social). 80 preguntas, 180 minutos; una prueba corta de 20 preguntas es gratis.',
+    c2t: 'Exámenes en directo', c2d: '4 veces al año, junto a todos. La fecha se elige por votación, empieza la cuenta atrás, entras en los primeros 15 minutos y ves tu posición.',
+    c3t: 'Análisis de resultados', c3d: 'Tipos de pregunta donde estás débil, medio o fuerte, progreso examen a examen, gráficos de ranking y consejos personalizados.',
+    c4t: 'Plan diario', c4d: 'Cada día un repaso corto de tus errores, tarjetas de palabras y un simulacro corto: la forma más fácil de estudiar con constancia.',
+    plansTitle: 'Exámenes en directo para miembros premium', bronze: 'Bronce', silver: 'Plata', gold: 'Oro', questions: 'preguntas', soon: 'Más exámenes e idiomas próximamente', cta: 'Prueba gratis',
+  },
+  it: {
+    badge: 'Novità · Centro esami', title: 'Allenati come all’esame vero e scopri la tua posizione',
+    sub: 'Simulazioni, esami live condivisi e analisi dettagliata dei risultati in un unico posto. Si parte con YDS e YÖKDİL; presto altri esami e lingue.',
+    c1t: 'Simulazioni', c1d: '25 simulazioni per YDS e 25 per ogni area YÖKDİL (Scienze, Salute, Sociale). 80 domande, 180 minuti; un test breve da 20 domande è gratuito.',
+    c2t: 'Esami live', c2d: '4 volte l’anno, insieme a tutti. La data si sceglie con un voto, parte il conto alla rovescia, entri nei primi 15 minuti e vedi la tua posizione.',
+    c3t: 'Analisi dei risultati', c3d: 'Tipi di domanda in cui sei debole, medio o forte, progressi esame per esame, grafici di classifica e consigli personalizzati.',
+    c4t: 'Piano giornaliero', c4d: 'Ogni giorno un breve ripasso dei tuoi errori, schede di parole e una simulazione breve: il modo più semplice per studiare con regolarità.',
+    plansTitle: 'Esami live per i membri premium', bronze: 'Bronzo', silver: 'Argento', gold: 'Oro', questions: 'domande', soon: 'Altri esami e lingue in arrivo', cta: 'Prova gratis',
+  },
+  ru: {
+    badge: 'Новинка · Экзаменационный центр', title: 'Тренируйся как на настоящем экзамене и узнай свой рейтинг',
+    sub: 'Пробные экзамены, общие онлайн-экзамены и подробный анализ результатов в одном месте. Начинаем с YDS и YÖKDİL; другие экзамены и языки добавятся.',
+    c1t: 'Пробные экзамены', c1d: '25 проб для YDS и по 25 для каждой области YÖKDİL (Наука, Здоровье, Общество). По 80 вопросов, 180 минут; короткий тест из 20 вопросов бесплатен.',
+    c2t: 'Живые экзамены', c2d: '4 раза в год вместе со всеми. Дата выбирается голосованием, идёт обратный отсчёт, подключиться нужно в первые 15 минут, затем открывается рейтинг.',
+    c3t: 'Анализ результатов', c3d: 'Типы вопросов, где ты слаб, средний или силён, прогресс от экзамена к экзамену, графики рейтинга и личные советы.',
+    c4t: 'План на день', c4d: 'Каждый день короткое повторение ошибок, карточки слов и мини-тест: самый простой путь к регулярным занятиям.',
+    plansTitle: 'Живые экзамены для премиум-участников', bronze: 'Бронза', silver: 'Серебро', gold: 'Золото', questions: 'вопросов', soon: 'Другие экзамены и языки скоро', cta: 'Попробовать бесплатно',
+  },
+  ar: {
+    badge: 'جديد · مركز الاختبارات', title: 'تدرّب كما في الاختبار الحقيقي واعرف ترتيبك',
+    sub: 'اختبارات تجريبية واختبارات مباشرة مشتركة وتحليل مفصّل للنتائج في مكان واحد. نبدأ بـ YDS وYÖKDİL، ثم تُضاف اختبارات ولغات أخرى.',
+    c1t: 'اختبارات تجريبية', c1d: '25 اختبارًا لـ YDS و25 لكل مجال في YÖKDİL (العلوم، الصحة، الاجتماعيات). 80 سؤالًا و180 دقيقة لكل اختبار؛ واختبار قصير من 20 سؤالًا مجاني.',
+    c2t: 'اختبارات مباشرة', c2d: '4 مرات في السنة مع الجميع في الوقت نفسه. يُحدَّد الموعد بالتصويت، ويبدأ العدّ التنازلي، وتنضم في أول 15 دقيقة ثم ترى ترتيبك.',
+    c3t: 'تحليل النتائج', c3d: 'أنواع الأسئلة التي أنت فيها ضعيف أو متوسط أو قوي، وتطورك اختبارًا باختبار، ورسوم الترتيب، ونصائح مخصّصة.',
+    c4t: 'الخطة اليومية', c4d: 'مراجعة قصيرة يوميًا لأخطائك وبطاقات كلمات واختبار قصير: أسهل طريق للمذاكرة المنتظمة.',
+    plansTitle: 'الاختبارات المباشرة لأعضاء بريميوم', bronze: 'برونزي', silver: 'فضي', gold: 'ذهبي', questions: 'سؤالًا', soon: 'مزيد من الاختبارات واللغات قريبًا', cta: 'جرّب مجانًا',
+  },
+  ja: {
+    badge: '新登場 · 試験センター', title: '本番さながらに練習して、順位を確認',
+    sub: '模擬試験、全員同時のライブ試験、詳しい結果分析をひとつに。まずYDSとYÖKDİLから、今後ほかの試験と言語も追加されます。',
+    c1t: '模擬試験', c1d: 'YDSは25回、YÖKDİLは各分野（理工・保健・社会）25回。各80問・180分で、20問のショートテストは無料です。',
+    c2t: 'ライブ試験', c2d: '年4回、全員が同時に受験。日程は投票で決まり、カウントダウン後、最初の15分以内に参加すると順位が見られます。',
+    c3t: '結果分析', c3d: '苦手・普通・得意な問題タイプ、試験ごとの伸び、順位グラフ、あなた専用の学習アドバイス。',
+    c4t: 'デイリープラン', c4d: '毎日、間違えた問題の短い復習、単語カード、ショート模試。無理なく続けられます。',
+    plansTitle: 'ライブ試験はプレミアム会員向け', bronze: 'ブロンズ', silver: 'シルバー', gold: 'ゴールド', questions: '問', soon: '他の試験と言語は近日対応', cta: '無料で試す',
+  },
+  pt: {
+    badge: 'Novo · Centro de exames', title: 'Treine como no exame real e veja sua posição',
+    sub: 'Simulados, exames ao vivo compartilhados e análise detalhada de resultados num só lugar. Começa com YDS e YÖKDİL; mais exames e idiomas em breve.',
+    c1t: 'Simulados', c1d: '25 simulados para YDS e 25 para cada área do YÖKDİL (Ciências, Saúde, Social). 80 questões, 180 minutos; um teste curto de 20 questões é grátis.',
+    c2t: 'Exames ao vivo', c2d: '4 vezes por ano, junto com todos. A data é escolhida por votação, começa a contagem regressiva, você entra nos primeiros 15 minutos e vê sua posição.',
+    c3t: 'Análise de resultados', c3d: 'Tipos de questão em que você está fraco, médio ou forte, evolução exame a exame, gráficos de ranking e dicas personalizadas.',
+    c4t: 'Plano diário', c4d: 'Todo dia uma revisão curta dos seus erros, cartões de palavras e um simulado curto: o jeito mais fácil de estudar com regularidade.',
+    plansTitle: 'Exames ao vivo para membros premium', bronze: 'Bronze', silver: 'Prata', gold: 'Ouro', questions: 'questões', soon: 'Mais exames e idiomas em breve', cta: 'Experimente grátis',
+  },
+  nl: {
+    badge: 'Nieuw · Examencentrum', title: 'Oefen als bij het echte examen en zie je positie',
+    sub: 'Proefexamens, gezamenlijke live-examens en uitgebreide resultaatanalyse op één plek. Start met YDS en YÖKDİL; meer examens en talen volgen.',
+    c1t: 'Proefexamens', c1d: '25 proefexamens voor YDS en 25 voor elk YÖKDİL-gebied (Exact, Gezondheid, Sociaal). 80 vragen, 180 minuten; een korte test van 20 vragen is gratis.',
+    c2t: 'Live-examens', c2d: '4 keer per jaar, samen met iedereen. De datum wordt gekozen door te stemmen, er start een aftelling, je sluit binnen 15 minuten aan en ziet daarna je positie.',
+    c3t: 'Resultaatanalyse', c3d: 'Vraagtypen waarin je zwak, gemiddeld of sterk bent, voortgang per examen, ranglijstgrafieken en persoonlijke tips.',
+    c4t: 'Dagplan', c4d: 'Elke dag een korte herhaling van je fouten, woordkaarten en een korte test: de makkelijkste manier om regelmatig te studeren.',
+    plansTitle: 'Live-examens voor premiumleden', bronze: 'Brons', silver: 'Zilver', gold: 'Goud', questions: 'vragen', soon: 'Meer examens en talen binnenkort', cta: 'Gratis proberen',
+  },
+  ko: {
+    badge: '신규 · 시험 센터', title: '실제 시험처럼 연습하고 내 순위를 확인하세요',
+    sub: '모의고사, 모두 함께 보는 라이브 시험, 상세한 결과 분석을 한곳에. YDS와 YÖKDİL로 시작하며 다른 시험과 언어가 순차적으로 추가됩니다.',
+    c1t: '모의고사', c1d: 'YDS 25회, YÖKDİL 각 분야(이공·보건·사회) 25회. 회당 80문항·180분이며 20문항 단기 테스트는 무료입니다.',
+    c2t: '라이브 시험', c2d: '연 4회, 모두 같은 시간에 응시. 날짜는 투표로 정해지고, 카운트다운 후 처음 15분 안에 접속하면 순위를 볼 수 있어요.',
+    c3t: '결과 분석', c3d: '약함·보통·강함 문제 유형, 시험별 성장, 순위 그래프, 나만의 학습 팁.',
+    c4t: '데일리 플랜', c4d: '매일 틀린 문제 짧은 복습, 단어 카드, 짧은 모의고사로 꾸준히 공부하세요.',
+    plansTitle: '라이브 시험은 프리미엄 회원 전용', bronze: '브론즈', silver: '실버', gold: '골드', questions: '문항', soon: '다른 시험과 언어도 곧 제공', cta: '무료로 체험',
+  },
+  zh: {
+    badge: '全新 · 考试中心', title: '像真考一样练习，查看你的排名',
+    sub: '模拟考试、全员同步的直播考试和详细的成绩分析，集中在一处。先从 YDS 和 YÖKDİL 开始，更多考试和语言陆续上线。',
+    c1t: '模拟考试', c1d: 'YDS 共 25 套，YÖKDİL 每个领域（理工、健康、社会）各 25 套。每套 80 题、180 分钟；20 题短测免费。',
+    c2t: '直播考试', c2d: '每年 4 次，所有人同时参加。日期由投票决定，倒计时开始后需在前 15 分钟内进入，结束后可查看排名。',
+    c3t: '成绩分析', c3d: '薄弱、一般、擅长的题型，逐场考试的进步，排名图表，以及专属学习建议。',
+    c4t: '每日计划', c4d: '每天简短复习错题、单词卡和一套短测，轻松坚持学习。',
+    plansTitle: '直播考试面向高级会员', bronze: '青铜', silver: '白银', gold: '黄金', questions: '题', soon: '更多考试和语言即将推出', cta: '免费试用',
+  },
+};
