@@ -124,3 +124,25 @@ Suno: İlahi EN 144 / İlahi TR 144 şarkı (liste sayacı). 062–071 her numar
 | 071 | 2:53 / 2:49 ⚠ ikisi de 3:00 altı | 3:42 / 3:47 |
 
 Not: "—" ekranda görülmeyen süre. 3:00 altı EN varyantlar: 063, 068, 071 (ikisi de), 065/066/069 (bir varyant). TR hepsi 3:37 üstü.
+
+## Parti 7 — 072–081 (15 Aralık 2026)
+
+Suno'da 20 üretim (10 numara x EN+TR), her biri 2 varyant. Playlist'ler: İlahi EN 164, İlahi TR 164 (072-081 hepsi x2).
+
+| No | Başlık EN | EN süreler | TR süreler |
+|----|-----------|-----------|-----------|
+| 072 | Bismillah Before We Eat | 2:38 / 2:41 | 3:44 / 4:00 |
+| 073 | Do Not Waste Water | 2:44 / 2:45 | 3:56 / 3:48 |
+| 074 | Plant a Tree | 2:52 / 2:52 | 3:55 / 3:45 |
+| 075 | Respect Our Elders | 2:59 / 2:58 | 3:57 / 3:52 |
+| 076 | Keep Your Promise | 3:00 / 3:01 | 3:38 / 3:40 |
+| 077 | Sleep with Bismillah | 3:46 / 4:12 | 3:48 / 3:44 |
+| 078 | Thank You Teacher | 2:44 / 2:53 | 4:14 / 4:26 |
+| 079 | Be Kind to Your Siblings | 3:54 / 2:47 | 4:22 / 3:45 |
+| 080 | The Honest Trader | 2:46 / 2:54 | 3:50 / 3:59 |
+| 081 | The Road to the Kaaba | 2:38 / 2:59 | 4:02 / 3:59 |
+
+Notlar:
+- 3:00 altı EN varyantlar: 072, 073, 074, 075, 078, 080, 081 (iki varyant da); 079 bir varyant. Uzatma/ek kıta kararı bekliyor.
+- Bilgin incelemesinde "Peygamberimiz / our Prophet" geçen sözler: 073, 074, 075, 076, 078, 080.
+- Ses kalitesi, Türkçe telaffuz ve saz varlığı dinlenmedi; kullanıcı dinleyecek.
