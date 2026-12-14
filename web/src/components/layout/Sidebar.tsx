@@ -323,7 +323,7 @@ const NAV_GROUP_HREFS: Record<string, string[]> = {
   learn: ['/hub/learn', '/words', '/word-cards', '/flashcards', '/quiz', '/game', '/harf', '/image-scan', '/roleplay', '/articles'],
   wordlab: ['/word-lab', '/focus', '/character'],
   exam: ['/hub/exam', '/exam-prep', '/exam-grammar', '/exam-tactics', '/exam-suggest', '/roadmap', '/study-notes', '/schedule'],
-  exams: ['/hub/exams', '/exams', '/mock'],
+  exams: ['/hub/exams', '/exams', '/mock', '/exam-results'],
   social: ['/hub/social', '/duels', '/league', '/quests', '/friends'],
   lexo: ['/hub/lexo', '/lexo-lexa', '/digital-book', '/lexo-games', '/stickers'],
   progress: ['/hub/progress', '/report', '/stats', '/rewards'],
@@ -434,6 +434,7 @@ export function useNavGroups() {
             ]
           : []),
         { href: '/exams', label: OTHER_EXAMS_LABEL[locale], icon: ClipboardList },
+        ...(locale === 'tr' || locale === 'en' ? [{ href: '/exam-results', label: locale === 'tr' ? 'Sınav Sonuç Analizi' : 'Exam Result Analysis', icon: BarChart3 }] : []),
       ],
     },
     {

@@ -253,7 +253,8 @@ export default function MockPage() {
             </div>
           ))}
         </div>
-        <button onClick={() => { setStage('list'); setResult(null); }} className="mt-4 w-full rounded-xl bg-gray-100 py-3 text-sm font-medium dark:bg-slate-800">{t.again}</button>
+        <button onClick={() => router.push('/exam-results')} className="mt-4 w-full rounded-xl bg-[#378ADD] py-3 text-sm font-semibold text-white">{locale === 'tr' ? 'Detaylı analizimi gör' : 'See my full analysis'}</button>
+        <button onClick={() => { setStage('list'); setResult(null); }} className="mt-2 w-full rounded-xl bg-gray-100 py-3 text-sm font-medium dark:bg-slate-800">{t.again}</button>
       </div>
     );
   }

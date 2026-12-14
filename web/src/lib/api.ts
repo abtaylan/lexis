@@ -2469,7 +2469,17 @@ export interface MockResult {
   review?: (MockQuestion & { correct_option: string; selected: string | null; is_correct: boolean; explanation: string | null; topic_tag: string | null })[];
   rank?: number; participants?: number; percentile?: number;
 }
+export interface MockAnalysis {
+  mock_count: number; avg_full_score: number | null; estimated_score: number | null; estimated_level: string | null; best_score: number | null;
+  trend: { at: string; score: number; exam_type: string; kind: string }[];
+  categories: { category: string; correct: number; total: number; pct: number; help: string }[];
+  weakest_categories: { category: string; correct: number; total: number; pct: number; help: string }[];
+  practice_by_type: { exam_type: string; correct: number; total: number; pct: number }[];
+  weak_topics: { topic_tag: string; correct: number; total: number; pct: number }[];
+  recent: { id: string; exam_type: string; field: string | null; kind: string; mock_no: number | null; score: number; correct: number; total: number; at: string }[];
+}
 export const mockApi = {
+  analysis: async (): Promise<MockAnalysis> => (await api.get<MockAnalysis>('/mock/analysis')).data,
   catalog: async (lang = 'en'): Promise<MockCatalog> => (await api.get<MockCatalog>('/mock/catalog', { params: { lang } })).data,
   start: async (body: { exam_type: string; lang?: string; field?: string | null; mock_no: number; kind: 'short' | 'full' }): Promise<MockSessionPayload> =>
     (await api.post<MockSessionPayload>('/mock/start', body)).data,
