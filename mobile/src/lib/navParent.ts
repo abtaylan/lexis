@@ -99,7 +99,7 @@ export function getParentRoute(pathname: string | null | undefined): string {
  */
 export const AUTO_BACK_SCREENS = new Set<string>([
   'crossword', 'crossword-puzzle', 'custom-leagues', 'custom-league-detail', 'daily-word',
-  'duel-room', 'duels', 'exam-grammar', 'exam-grammar-detail', 'exam-tactics', 'exam-prep', 'exams', 'mock', 'exam-results',
+  'duel-room', 'duels', 'exam-grammar', 'exam-grammar-detail', 'exam-tactics', 'exam-prep', 'exams', 'mock', 'exam-results', 'live-exams',
   'exam-suggest', 'exam-topic-practice', 'flashcards', 'friends', 'image-scan', 'league',
   'league-detail', 'messages', 'notifications', 'quests', 'quiz', 'report',
   'rewards', 'roadmap', 'stats', 'study-focus-topics', 'study-notes',

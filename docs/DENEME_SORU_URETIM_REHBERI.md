@@ -26,3 +26,14 @@ paragraph_completion 6, irrelevant_sentence 6, reading 15 (3 metin × 5). Metinl
 - cloze/reading: aynı metindeki 5 soruya aynı `group` değeri ve aynı `passage`; cloze sorusu "Blank (1)" biçiminde.
 - irrelevant_sentence: `passage` içinde (I)–(V) numaralı 5 cümle; şıklar sırayla "I","II","III","IV","V".
 - Gerçek ÖSYM sorusu/telifli metin kopyalama; özgün yaz. Gemini çıktısındaki doğru şıkları MUTLAKA bir kez daha kontrol et.
+
+## Canlı sınav soruları (rezerv havuz)
+
+Canlı sınavın 80 sorusu deneme havuzundan AYRI yazılır (aynı JSON biçimi, aynı kategori dağılımı). Yükleme (admin token ile):
+
+1. `POST /api/v1/live/admin/schedule-year` `{"year": 2027}` → yıl için 16 sınav açar (4 sezon × YDS + YÖKDİL Fen/Sağlık/Sosyal; Şubat/Mayıs/Ağustos/Kasım; her biri için 3 pazar 10:00 anket seçeneği, anket ilk tarihten 5 gün önce kapanır).
+2. `GET /api/v1/live/exams` → sınav `id`'lerini al.
+3. `POST /api/v1/live/admin/exams/{id}/questions` `{"questions": [ ...80 soru... ]}` → sorular yüklenir (dağılım doğrulanır).
+4. İsteğe bağlı: `/admin/exams/{id}/poll` (seçenekleri değiştir), `/admin/exams/{id}/schedule` (tarihi anketsiz sabitle), `/admin/exams/{id}/cancel`.
+
+Kural: soru yüklenmeden sınav "Sorular hazırlanıyor" görünür ve kimse giremez.

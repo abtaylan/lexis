@@ -6,7 +6,7 @@ import { useQuery } from '@tanstack/react-query';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useLocale } from '@/i18n';
 import { mockT } from '@/i18n/mockStrings';
-import { mockApi, type MockResult, type MockSessionPayload } from '@/api/mock';
+import { liveApi, mockApi, type MockResult, type MockSessionPayload } from '@/api/mock';
 import { useThemeColors } from '@/hooks/useThemeColors';
 import { spacing } from '@/constants/theme';
 import { ScreenContainer } from '@/components/ui/ScreenContainer';
@@ -22,7 +22,7 @@ export default function MockScreen() {
   const { locale } = useLocale();
   const t = mockT(locale);
   const c = useThemeColors();
-  const { type: typeParam } = useLocalSearchParams<{ type?: string }>();
+  const { type: typeParam, live: liveId } = useLocalSearchParams<{ type?: string; live?: string }>();
   const type = typeParam === 'yokdil' ? 'yokdil' : 'yds';
   const { data: catalog, isLoading } = useQuery({ queryKey: ['mock-catalog'], queryFn: () => mockApi.catalog('en') });
   const [field, setField] = useState('fen');
@@ -55,6 +55,21 @@ export default function MockScreen() {
       setBusy(false);
     }
   }, [t.error]);
+
+  const joined = useRef(false);
+  useEffect(() => {
+    if (!liveId || joined.current) return;
+    joined.current = true;
+    liveApi.join(liveId).then(async (s) => {
+      offset.current = new Date(s.server_now).getTime() - Date.now();
+      let saved: Record<string, string | null> = {};
+      try { saved = JSON.parse((await AsyncStorage.getItem(`mock_${s.session_id}`)) || '{}'); } catch { /* yok say */ }
+      setAnswers(saved); setSess(s); setCur(0); finishing.current = false; setStage('playing');
+    }).catch((e: unknown) => {
+      const detail = (e as { response?: { data?: { detail?: string } } })?.response?.data?.detail;
+      setErr(detail ?? t.liveErr);
+    });
+  }, [liveId, t.liveErr]);
 
   async function start(mock_no: number, kind: 'short' | 'full') {
     setBusy(true);
@@ -94,6 +109,19 @@ export default function MockScreen() {
     const next = { ...answers, [qid]: answers[qid] === opt ? null : opt };
     setAnswers(next);
     AsyncStorage.setItem(`mock_${sess.session_id}`, JSON.stringify(next)).catch(() => {});
+  }
+
+  if (liveId && stage === 'list') {
+    return (
+      <ScreenContainer>
+        {err ? (
+          <View style={{ marginTop: 60, alignItems: 'center', gap: 12 }}>
+            <Text style={{ color: c.danger, textAlign: 'center', fontWeight: '700' }}>{err}</Text>
+            <Button title={t.liveBack} onPress={() => router.replace('/(app)/live-exams')} />
+          </View>
+        ) : <ActivityIndicator style={{ marginTop: 60 }} />}
+      </ScreenContainer>
+    );
   }
 
   if (isLoading) return <ScreenContainer><ActivityIndicator style={{ marginTop: 60 }} /></ScreenContainer>;
@@ -137,6 +165,19 @@ export default function MockScreen() {
           <Button title={t.finish} loading={busy} onPress={() => Alert.alert(t.finish, t.confirm, [{ text: t.no, style: 'cancel' }, { text: t.yes, onPress: () => void finish(sess, answers) }])} />
         </View>
         {err ? <Text style={{ color: c.danger, textAlign: 'center', marginTop: 8 }}>{err}</Text> : null}
+      </ScreenContainer>
+    );
+  }
+
+  if (stage === 'result' && result?.review_locked) {
+    return (
+      <ScreenContainer>
+        <Card style={{ alignItems: 'center' }}>
+          <Text style={{ color: c.text, fontSize: 40, fontWeight: '900' }}>{result.score}</Text>
+          <Text style={{ color: c.textMuted }}>{t.score} / 100 · {result.correct}/{result.total}</Text>
+          <Text style={{ color: c.textSecondary, textAlign: 'center', marginTop: 12 }}>{t.liveLocked}</Text>
+        </Card>
+        <View style={{ marginTop: spacing.md }}><Button title={t.liveBack} onPress={() => router.replace('/(app)/live-exams')} /></View>
       </ScreenContainer>
     );
   }

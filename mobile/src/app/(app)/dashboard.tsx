@@ -3,7 +3,7 @@ import type { ScrollView } from 'react-native';
 import { Alert, Pressable, StyleSheet, Text, View } from 'react-native';
 import { router, useFocusEffect } from 'expo-router';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
-import { BookOpen, Plus, Clock, Play, Zap, Layers, BarChart3, Users, GraduationCap, ChevronRight, CalendarDays, Swords, Trophy, Map, FileBarChart2, MessagesSquare, NotebookPen, ScanText, Lightbulb, Printer, Newspaper, Share2, Music, Award, BookMarked, Gamepad2, Sticker, Timer, UserRound, GraduationCap as GradCap } from 'lucide-react-native';
+import { BookOpen, Plus, Clock, Play, Zap, Layers, BarChart3, Users, GraduationCap, ChevronRight, CalendarDays, Swords, Trophy, Map, FileBarChart2, MessagesSquare, NotebookPen, ScanText, Lightbulb, Printer, Newspaper, Share2, Music, Award, BookMarked, Gamepad2, Sticker, Timer, UserRound, GraduationCap as GradCap, Radio } from 'lucide-react-native';
 import { socialT } from '@/constants/socialLinks';
 import { DashboardMenu, type MenuGroup } from '@/components/DashboardMenu';
 import { clipT } from '@/i18n/clipStrings';
@@ -437,6 +437,7 @@ export default function DashboardScreen() {
     ] },
     { key: 'exams', title: L('Sınavlar', 'Exams'), mascots: [{ who: 'lexa', pose: 'dusunuyor' }], items: [
       ...(locale === 'tr' || locale === 'en' ? [
+        mk('liveExams', Radio, L('Canlı Sınavlar', 'Live Exams'), '/(app)/live-exams', 'dangerSoft', 'danger'),
         mk('mockYds', GradCap, L('YDS Deneme', 'YDS Mock'), '/(app)/mock?type=yds', 'primarySoft', 'primary'),
         mk('mockYokdil', GradCap, L('YÖKDİL Deneme', 'YÖKDİL Mock'), '/(app)/mock?type=yokdil', 'accentSoft', 'accent'),
       ] : []),
