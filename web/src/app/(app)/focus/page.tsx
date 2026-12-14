@@ -5,12 +5,14 @@
 // Alt Geri / Ana Menü çubuğu (app)/layout.tsx'ten gelir; sayfaya ayrıca geri butonu konmaz.
 // Karakterler şimdilik 2D yer tutucu; 3D yeni karakterler sonraki aşamada gelecek.
 import { useCallback, useEffect, useRef, useState } from 'react';
+import dynamic from 'next/dynamic';
 import { Timer, Coffee, Play, LogOut, Flag, Ban, Users, Loader2 } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
 import { focusApi, type FocusRoomState, type FocusSeat } from '@/lib/api';
 import { supabase } from '@/lib/supabase';
 import { FOCUS_STRINGS, fillN } from '@/lib/focusStrings';
 
+const FocusScene3D = dynamic(() => import('@/components/focus/FocusScene3D'), { ssr: false });
 const MINUTES = [15, 25, 45] as const;
 type Phase = 'lobby' | 'room' | 'done';
 
@@ -52,6 +54,7 @@ export default function FocusPage() {
   const [myState, setMyState] = useState<'focus' | 'break'>('focus');
   const [xp, setXp] = useState<number | null>(null);
   const [menuFor, setMenuFor] = useState<string | null>(null);
+  const [view3d, setView3d] = useState(false);
   const hbSec = useRef(20);
   const completing = useRef(false);
 
@@ -218,6 +221,11 @@ export default function FocusPage() {
           </section>
 
           <section className={card}>
+            <div className="mb-3 flex justify-end">
+              <button type="button" onClick={() => setView3d((v) => !v)} aria-pressed={view3d}
+                className="rounded-full border border-slate-200 px-3 py-1 text-xs font-bold text-slate-600 dark:border-slate-700 dark:text-slate-300">{view3d ? '2D' : '3D (beta)'}</button>
+            </div>
+            {view3d && <div className="mb-3"><FocusScene3D seats={room.seats} dark={typeof document !== 'undefined' && document.documentElement.classList.contains('dark')} /></div>}
             <ul className="grid grid-cols-3 gap-3 sm:grid-cols-4">
               {room.seats.map((s) => (
                 <li key={s.public_id} className="relative flex flex-col items-center rounded-xl bg-slate-50 p-2 dark:bg-slate-800/60">
