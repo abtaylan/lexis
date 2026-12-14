@@ -11,6 +11,7 @@ from app.api.routes import (
     auth,
     books,
     cartoon,
+    character,
     clips,
     cron,
     crossword,
@@ -130,6 +131,7 @@ app.include_router(image_scan.router, prefix="/api/v1/image-scan", tags=["Image 
 # Kelime Kartı Oluştur (Aralık 2026) — basılabilir kelime kartı PDF'i
 # (sistem havuzu veya kullanıcının kendi listesi, 3 şablon). Bkz. word_cards.py
 app.include_router(focus.router, prefix="/api/v1/focus", tags=["Focus Rooms"])
+app.include_router(character.router, prefix="/api/v1/character", tags=["Character"])
 app.include_router(word_cards.router, prefix="/api/v1/word-cards", tags=["Word Cards"])
 # Vercel Cron / GitHub Actions'tan secret-korumalı tetikleme — bkz. app/api/routes/cron.py
 app.include_router(cron.router, prefix="/internal/cron", tags=["Internal Cron"])

@@ -28,6 +28,7 @@ const RULES: Rule[] = [
 
   // Birlikte Çalış (Pekiştir grubu)
   [/^\/focus\/?$/, '/word-lab'],
+  [/^\/character\/?$/, '/focus'],
 
   // Kelime Atölyesi
   [/^\/word-lab\/[^/]+\/?$/, '/word-lab'], // Kelime Atölyesi giriş sayfası

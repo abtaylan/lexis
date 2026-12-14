@@ -17,6 +17,7 @@ from zoneinfo import ZoneInfo
 from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field
 
+from app.api.routes.character import get_character_config
 from app.core.auth import get_current_user
 from app.core.database import supabase_admin
 from app.services.xp_service import award_xp
@@ -186,6 +187,7 @@ async def join_room(body: JoinBody, current_user=Depends(get_current_user)):
         _end_session(old["id"], "abandoned")
 
     nick = _nickname(uid)
+    outfit = get_character_config(uid)
     for _ in range(4):  # es zamanli katilimda koltuk cakismasina karsi yeniden dene
         room, seat = _pick_room(uid)
         sess = (
@@ -195,7 +197,7 @@ async def join_room(body: JoinBody, current_user=Depends(get_current_user)):
         ).data[0]
         try:
             supabase_admin.table("focus_presence").insert(
-                {"room_id": room["id"], "session_id": sess["id"], "seat": seat, "nickname": nick}
+                {"room_id": room["id"], "session_id": sess["id"], "seat": seat, "nickname": nick, "outfit": outfit}
             ).execute()
         except Exception:
             supabase_admin.table("focus_sessions").delete().eq("id", sess["id"]).execute()

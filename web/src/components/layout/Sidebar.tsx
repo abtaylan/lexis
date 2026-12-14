@@ -8,9 +8,10 @@ import {
   LayoutDashboard, BookOpen, Layers, HelpCircle, Gamepad2,
   CalendarDays, ShieldCheck, LogOut, User, BarChart3, Crown,
   Menu, X, Users, GraduationCap, Swords, Trophy, Map, Award, FileBarChart2,
-  Building2, MessagesSquare, Route, NotebookPen, ScanText, ChevronDown, Printer, Clapperboard, BookMarked, Sparkles, Newspaper, Share2, Timer,
+  Building2, MessagesSquare, Route, NotebookPen, ScanText, ChevronDown, Printer, Clapperboard, BookMarked, Sparkles, Newspaper, Share2, Timer, UserRound,
 } from 'lucide-react';
 import { FOCUS_STRINGS } from '@/lib/focusStrings';
+import { CHARACTER_STRINGS } from '@/lib/characterStrings';
 import { useAuth } from '@/store/auth';
 import { organizationsApi } from '@/lib/api';
 import { useLocale, type Locale } from '@/lib/i18n';
@@ -310,7 +311,7 @@ const ACCOUNT_GROUP_LABEL: Record<Locale, string> = {
 // bulmak için kullanılıyor (bkz. aşağıdaki openGroup state'i).
 const NAV_GROUP_HREFS: Record<string, string[]> = {
   learn: ['/hub/learn', '/words', '/word-cards', '/flashcards', '/quiz', '/game', '/image-scan', '/roleplay', '/articles'],
-  wordlab: ['/word-lab', '/focus'],
+  wordlab: ['/word-lab', '/focus', '/character'],
   exam: ['/hub/exam', '/exam-prep', '/roadmap', '/study-notes', '/schedule'],
   social: ['/hub/social', '/duels', '/league', '/quests', '/friends'],
   lexo: ['/hub/lexo', '/lexo-lexa', '/digital-book', '/lexo-games', '/stickers'],
@@ -377,6 +378,7 @@ export function useNavGroups() {
         { href: '/word-lab/radio', label: wordLabT(locale).radioTitle, icon: WLRadioIcon },
         { href: '/word-lab/card', label: wordLabT(locale).cardTitle, icon: WLCardIcon },
         { href: '/focus', label: FOCUS_STRINGS[locale].nav, icon: Timer },
+        { href: '/character', label: CHARACTER_STRINGS[locale].nav, icon: UserRound },
       ],
     },
     {

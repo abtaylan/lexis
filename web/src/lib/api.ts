@@ -2410,3 +2410,10 @@ export const focusApi = {
   report: async (public_id: string) => (await api.post('/focus/report', { public_id })).data,
   block: async (public_id: string) => (await api.post('/focus/block', { public_id })).data,
 };
+
+// Karakterim (14 Aralık 2026)
+export const characterApi = {
+  get: async () =>
+    (await api.get('/character')).data as { config: Record<string, string>; total_xp: number; catalog: Record<string, Record<string, number>> },
+  save: async (config: Record<string, string>) => (await api.put('/character', { config })).data as { config: Record<string, string> },
+};
