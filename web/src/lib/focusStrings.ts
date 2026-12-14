@@ -134,3 +134,21 @@ export const FOCUS_STRINGS: Record<Locale, FocusStrings> = {
 };
 
 export const fillN = (s: string, n: number) => s.replace('{n}', String(n));
+
+// Oda boyutu (4/8/12 kişilik) — 13 dil
+export const ROOM_SIZES = [4, 8, 12] as const;
+export const ROOM_SIZE_STRINGS: Record<Locale, { roomSize: string; seatsOf: string }> = {
+  tr: { roomSize: 'Oda boyutu', seatsOf: '{n} kişilik' },
+  en: { roomSize: 'Room size', seatsOf: '{n} seats' },
+  es: { roomSize: 'Tamaño de la sala', seatsOf: '{n} puestos' },
+  fr: { roomSize: 'Taille de la salle', seatsOf: '{n} places' },
+  de: { roomSize: 'Raumgröße', seatsOf: '{n} Plätze' },
+  it: { roomSize: 'Dimensione della stanza', seatsOf: '{n} posti' },
+  pt: { roomSize: 'Tamanho da sala', seatsOf: '{n} lugares' },
+  nl: { roomSize: 'Kamergrootte', seatsOf: '{n} plaatsen' },
+  ru: { roomSize: 'Размер комнаты', seatsOf: '{n} мест' },
+  ar: { roomSize: 'حجم الغرفة', seatsOf: '{n} مقاعد' },
+  ja: { roomSize: 'ルームの人数', seatsOf: '{n}人席' },
+  ko: { roomSize: '방 크기', seatsOf: '{n}석' },
+  zh: { roomSize: '房间大小', seatsOf: '{n}人间' },
+};

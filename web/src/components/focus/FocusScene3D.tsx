@@ -51,12 +51,14 @@ function disposeTree(o: THREE.Object3D) {
   });
 }
 
-export default function FocusScene3D({ seats, dark }: { seats: Scene3DSeat[]; dark: boolean }) {
+export default function FocusScene3D({ seats, dark, capacity = 12 }: { seats: Scene3DSeat[]; dark: boolean; capacity?: number }) {
   const mountRef = useRef<HTMLDivElement>(null);
   const seatsRef = useRef(seats);
+  const capRef = useRef(capacity);
+  capRef.current = capacity;
   const rebuild = useRef<(() => void) | null>(null);
 
-  useEffect(() => { seatsRef.current = seats; rebuild.current?.(); }, [seats]);
+  useEffect(() => { seatsRef.current = seats; rebuild.current?.(); }, [seats, capacity]);
 
   useEffect(() => {
     const mount = mountRef.current;
@@ -128,7 +130,7 @@ export default function FocusScene3D({ seats, dark }: { seats: Scene3DSeat[]; da
     // ── pencereler + ışık huzmeleri + perdeler ──
     const glass = new THREE.MeshBasicMaterial({ color: dark ? 0x1d2b5a : 0xcfeaff });
     const beamMat = new THREE.MeshBasicMaterial({ color: dark ? 0x6b7fd6 : 0xfff2c4, transparent: true, opacity: dark ? 0.06 : 0.13, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide });
-    for (const x of [-4.8, 0, 4.8]) {
+    for (const x of [-5.4, 5.4]) {
       const frame = std(0xf8fafc, { roughness: 0.5 });
       scene.add(box(2.5, 2.5, 0.12, frame, x, 3.1, -S + 0.07));
       const gl = new THREE.Mesh(new THREE.PlaneGeometry(2.2, 2.2), glass); gl.position.set(x, 3.1, -S + 0.14); scene.add(gl);
@@ -155,10 +157,35 @@ export default function FocusScene3D({ seats, dark }: { seats: Scene3DSeat[]; da
       g.fillStyle = 'rgba(255,255,255,0.7)'; g.beginPath(); g.arc(64, 62, 26, 0, Math.PI * 2); g.fill();
       g.fillStyle = 'rgba(0,0,0,0.25)'; g.beginPath(); g.moveTo(0, 160); g.lineTo(50, 100); g.lineTo(90, 140); g.lineTo(128, 90); g.lineTo(128, 160); g.fill();
     });
-    for (const [x, hue] of [[-2.6, 210], [2.6, 330]] as const) {
-      scene.add(box(1.0, 1.25, 0.06, std(0x4a3426), x, 3.0, -S + 0.12));
-      const p = new THREE.Mesh(new THREE.PlaneGeometry(0.85, 1.1), new THREE.MeshBasicMaterial({ map: art(hue) })); p.position.set(x, 3.0, -S + 0.16); scene.add(p);
-    }
+    // ── yazı tahtası + öğretmen masası (arka duvar) ──
+    const boardTex = canvasTex(1024, 400, (g) => {
+      g.fillStyle = dark ? '#1f3a2e' : '#2f5d46'; g.fillRect(0, 0, 1024, 400);
+      g.fillStyle = 'rgba(255,255,255,0.05)'; for (let i = 0; i < 60; i++) g.fillRect(Math.random() * 1024, Math.random() * 400, 120, 3);
+      g.fillStyle = 'rgba(255,255,255,0.9)'; g.font = 'bold 74px sans-serif'; g.textAlign = 'center';
+      g.fillText('Lexis', 512, 130);
+      g.font = '38px sans-serif'; g.fillStyle = 'rgba(255,255,255,0.75)';
+      g.fillText('a  b  c   ·   1 + 2 = 3   ·   ✓', 512, 215);
+      g.strokeStyle = 'rgba(255,255,255,0.6)'; g.lineWidth = 5; g.beginPath(); g.moveTo(300, 270); g.bezierCurveTo(420, 300, 600, 240, 724, 275); g.stroke();
+    });
+    scene.add(box(5.4, 2.3, 0.1, std(0x6b4a2f, { roughness: 0.6 }), 0, 3.0, -S + 0.07));
+    const bd = new THREE.Mesh(new THREE.PlaneGeometry(5.1, 2.0), new THREE.MeshBasicMaterial({ map: boardTex })); bd.position.set(0, 3.0, -S + 0.14); scene.add(bd);
+    scene.add(box(5.0, 0.07, 0.18, std(0x6b4a2f), 0, 1.92, -S + 0.2), box(0.22, 0.04, 0.07, std(0xf8fafc), -1.3, 1.97, -S + 0.2), box(0.16, 0.04, 0.06, std(0xfde68a), -0.9, 1.97, -S + 0.2));
+    const tDesk = new THREE.Group();
+    const tWood = std(0xa9774b, { roughness: 0.55 }), tDark = std(0x5b4030);
+    tDesk.add(box(2.2, 0.09, 1.0, tWood, 0, 0.85, 0), box(2.2, 0.7, 0.06, tDark, 0, 0.45, -0.44));
+    for (const sx of [-1, 1]) tDesk.add(box(0.08, 0.8, 0.9, tDark, sx * 1.05, 0.4, 0));
+    tDesk.add(box(0.42, 0.06, 0.3, std(0x2563eb), -0.7, 0.92, 0.1), box(0.4, 0.05, 0.28, std(0xf59e0b), -0.7, 0.975, 0.1), box(0.4, 0.05, 0.28, std(0xe11d48), -0.68, 1.02, 0.1));
+    const apple = new THREE.Mesh(new THREE.SphereGeometry(0.07, 14, 12), std(0xdc2626)); apple.position.set(0.7, 0.97, 0.15); apple.castShadow = true; tDesk.add(apple);
+    const globe = new THREE.Group(); globe.position.set(0.15, 0.9, -0.1);
+    globe.add(box(0.2, 0.03, 0.2, tDark, 0, 0.015, 0), new THREE.Mesh(new THREE.SphereGeometry(0.15, 18, 14), std(0x3b82f6, { roughness: 0.4 })));
+    (globe.children[1] as THREE.Mesh).position.y = 0.2; tDesk.add(globe);
+    const tChair = new THREE.Group(); tChair.add(box(0.6, 0.07, 0.55, std(0x475569), 0, 0.5, 0), box(0.6, 0.6, 0.07, std(0x475569), 0, 0.85, -0.28));
+    for (const [x, z] of [[-0.25, -0.22], [0.25, -0.22], [-0.25, 0.22], [0.25, 0.22]]) tChair.add(box(0.05, 0.5, 0.05, tDark, x, 0.25, z));
+    tChair.position.set(0, 0, -0.95); tDesk.add(tChair);
+    tDesk.position.set(0, 0, -S + 1.25);
+    tDesk.traverse((o) => { if ((o as THREE.Mesh).isMesh) { o.castShadow = true; o.receiveShadow = true; } });
+    scene.add(tDesk);
+
     // gerçek saat
     const clockCanvas = document.createElement('canvas'); clockCanvas.width = clockCanvas.height = 256;
     const clockTex = new THREE.CanvasTexture(clockCanvas); clockTex.colorSpace = THREE.SRGBColorSpace;
@@ -176,7 +203,7 @@ export default function FocusScene3D({ seats, dark }: { seats: Scene3DSeat[]; da
     };
     drawClock();
     const clock = new THREE.Mesh(new THREE.CircleGeometry(0.55, 32), new THREE.MeshBasicMaterial({ map: clockTex, transparent: true }));
-    clock.position.set(0, 4.2, -S + 0.12); scene.add(clock);
+    clock.position.set(0, 4.55, -S + 0.12); scene.add(clock);
 
     // ── halı + sarkıt lamba ──
     const rugTex = canvasTex(512, 512, (g) => {
@@ -208,18 +235,25 @@ export default function FocusScene3D({ seats, dark }: { seats: Scene3DSeat[]; da
       [...people.children].forEach((c) => { people.remove(c); disposeTree(c); });
       rigs.length = 0;
       const list = seatsRef.current;
-      const n = Math.max(list.length, 1);
-      list.forEach((s, i) => {
-        const a = (i / n) * Math.PI * 2 + Math.PI / 2;
-        const r = n === 1 ? 2.6 : 3.5;
+      const cap = Math.max(capRef.current, list.length, 1);
+      const bySeat = new Map<number, Scene3DSeat>();
+      list.forEach((s, i) => bySeat.set(s.seat ?? i, s));
+      const r = cap <= 4 ? 2.8 : cap <= 8 ? 3.4 : 4.1;
+      for (let i = 0; i < cap; i++) {
+        const a = (i / cap) * Math.PI * 2 + Math.PI / 2;
         const holder = new THREE.Group();
         holder.position.set(Math.sin(a) * r, 0, Math.cos(a) * r);
         holder.rotation.y = a + Math.PI;
-        const ch = makeCharacter(s, s.is_me ? '★ ' + s.nickname : s.nickname);
-        holder.add(makeDesk(s), ch);
-        rigs.push(ch.userData.rig as Rig);
+        const s = bySeat.get(i);
+        if (s) {
+          const ch = makeCharacter(s, s.is_me ? '★ ' + s.nickname : s.nickname);
+          holder.add(makeDesk(s), ch);
+          rigs.push(ch.userData.rig as Rig);
+        } else {
+          holder.add(makeDesk({ public_id: 'empty' + i, nickname: '', state: 'focus', is_me: false }, true));
+        }
         people.add(holder);
-      });
+      }
     };
     rebuild.current = build;
     build();
@@ -241,7 +275,7 @@ export default function FocusScene3D({ seats, dark }: { seats: Scene3DSeat[]; da
       const t = (performance.now() - t0) / 1000;
       const sway = dragging ? 0 : Math.sin(t * 0.15) * 0.2;
       const ang = Math.max(-1, Math.min(1, yaw + sway));
-      const few = seatsRef.current.length <= 3;
+      const few = capRef.current <= 4;
       camR += ((few ? 9.5 : 11.5) - camR) * 0.05;
       camH += ((few ? 6 : 7.4) - camH) * 0.05;
       camera.position.set(Math.sin(ang) * camR, camH, Math.cos(ang) * camR);

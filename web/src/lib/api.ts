@@ -2396,10 +2396,10 @@ export const premiumProgramApi = {
 
 // ── Odak Odası (Aralık 2026) — backend/app/api/routes/focus.py ──
 export type FocusSeat = { public_id: string; seat: number; nickname: string; state: 'focus' | 'break'; outfit?: any; is_me: boolean };
-export type FocusRoomState = { room: { id: string; name: string }; count: number; seats: FocusSeat[]; heartbeat_interval?: number };
+export type FocusRoomState = { room: { id: string; name: string; capacity: number }; count: number; seats: FocusSeat[]; heartbeat_interval?: number };
 export const focusApi = {
-  join: async (planned_min: number) =>
-    (await api.post('/focus/rooms/join', { planned_min })).data as FocusRoomState & { session_id: string; started_at: string; planned_min: number; heartbeat_interval: number },
+  join: async (planned_min: number, capacity = 12) =>
+    (await api.post('/focus/rooms/join', { planned_min, capacity })).data as FocusRoomState & { session_id: string; started_at: string; planned_min: number; heartbeat_interval: number },
   room: async (roomId: string, sessionId: string) =>
     (await api.get(`/focus/rooms/${roomId}`, { params: { session_id: sessionId } })).data as FocusRoomState,
   heartbeat: async (sid: string) => (await api.post(`/focus/sessions/${sid}/heartbeat`)).data,

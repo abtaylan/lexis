@@ -3,7 +3,7 @@
 import * as THREE from 'three';
 import { HAIR, SKIN, TOP, resolveConfig, type CharacterConfig } from '@/lib/character';
 
-export type Scene3DSeat = { public_id: string; nickname: string; state: 'focus' | 'break'; is_me: boolean; outfit?: unknown };
+export type Scene3DSeat = { public_id: string; nickname: string; state: 'focus' | 'break'; is_me: boolean; outfit?: unknown; seat?: number };
 
 export function hashOf(name: string) {
   let h = 7;
@@ -220,7 +220,7 @@ export function makeCharacter(s: Scene3DSeat, label: string | null) {
   return g;
 }
 
-export function makeDesk(s: Scene3DSeat) {
+export function makeDesk(s: Scene3DSeat, empty = false) {
   const cfg = resolveConfig(s.nickname, s.outfit);
   const g = new THREE.Group();
   const wood = std(0xb88a5e, { roughness: 0.55 });
@@ -242,6 +242,6 @@ export function makeDesk(s: Scene3DSeat) {
   else if (cfg.deskItem === 'mug') { item.add(shadowed(new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.05, 0.1, 14), std(0xef4444))).translateY(0.05)); const hd = new THREE.Mesh(new THREE.TorusGeometry(0.035, 0.01, 6, 12), std(0xef4444)); hd.position.set(0.065, 0.05, 0); item.add(hd); }
   else if (cfg.deskItem === 'cactus') { item.add(shadowed(new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.055, 0.08, 12), pot)).translateY(0.04)); item.add(capsule(0.045, 0.14, std(0x3f9b5c), 0, 0.17, 0), capsule(0.025, 0.06, std(0x3f9b5c), 0.07, 0.19, 0)); }
   else if (cfg.deskItem === 'globe') { item.add(box(0.1, 0.02, 0.1, std(0x6f5139), 0, 0.01, 0), ball(0.1, std(0x3b82f6, { roughness: 0.4 }), 0, 0.16, 0), ball(0.102, std(0x22c55e, { roughness: 0.6 }), 0.02, 0.17, 0.02, 0.6, 0.5, 0.6)); }
-  g.add(item);
+  if (!empty) g.add(item);
   return g;
 }

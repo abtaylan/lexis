@@ -10,7 +10,7 @@ import { Timer, Coffee, Play, LogOut, Flag, Ban, Users, Loader2 } from 'lucide-r
 import { useLocale } from '@/lib/i18n';
 import { focusApi, type FocusSeat } from '@/lib/api';
 import { useFocusSession } from '@/store/focusSession';
-import { FOCUS_STRINGS, fillN } from '@/lib/focusStrings';
+import { FOCUS_STRINGS, ROOM_SIZES, ROOM_SIZE_STRINGS, fillN } from '@/lib/focusStrings';
 
 const FocusScene3D = dynamic(() => import('@/components/focus/FocusScene3D'), { ssr: false });
 const MINUTES = [15, 25, 45] as const;
@@ -43,6 +43,8 @@ export default function FocusPage() {
   const f = useFocusSession();
   const { phase, room, remaining, myState, xp, busy, setWatching, refetch } = f;
   const [minutes, setMinutes] = useState<number>(25);
+  const [size, setSize] = useState<number>(8);
+  const rs = ROOM_SIZE_STRINGS[locale] ?? ROOM_SIZE_STRINGS.en;
   const [msg, setMsg] = useState('');
   const [stats, setStats] = useState<{ focused_today: number; online_now: number } | null>(null);
   const [menuFor, setMenuFor] = useState<string | null>(null);
@@ -58,7 +60,7 @@ export default function FocusPage() {
     return () => { cancelled = true; };
   }, [f.statsVersion]);
 
-  const join = () => f.join(minutes);
+  const join = () => f.join(minutes, size);
   const toggleBreak = () => f.toggleBreak();
   const leave = () => f.leave();
 
@@ -103,6 +105,15 @@ export default function FocusPage() {
               </button>
             ))}
           </div>
+          <p className="mb-2 text-xs font-semibold text-slate-500 dark:text-slate-400">{rs.roomSize}</p>
+          <div className="mb-5 flex gap-2" role="radiogroup" aria-label={rs.roomSize}>
+            {ROOM_SIZES.map((n) => (
+              <button key={n} type="button" role="radio" aria-checked={size === n} onClick={() => setSize(n)}
+                className={`flex-1 rounded-xl border px-3 py-2.5 text-sm font-semibold transition ${size === n ? 'border-indigo-500 bg-indigo-50 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-200' : 'border-slate-200 text-slate-600 dark:border-slate-700 dark:text-slate-300'}`}>
+                {fillN(rs.seatsOf, n)}
+              </button>
+            ))}
+          </div>
           <button type="button" onClick={join} disabled={busy}
             className="flex w-full items-center justify-center gap-2 rounded-xl bg-indigo-600 px-4 py-3 font-semibold text-white hover:bg-indigo-700 disabled:opacity-60">
             {busy ? <><Loader2 className="h-4 w-4 animate-spin" />{t.joining}</> : <><Play className="h-4 w-4" />{t.join}</>}
@@ -133,7 +144,7 @@ export default function FocusPage() {
               <button type="button" onClick={() => setView3d((v) => !v)} aria-pressed={view3d}
                 className="rounded-full border border-slate-200 px-3 py-1 text-xs font-bold text-slate-600 dark:border-slate-700 dark:text-slate-300">{view3d ? '2D' : '3D (beta)'}</button>
             </div>
-            {view3d && <div className="mb-3"><FocusScene3D seats={room.seats} dark={typeof document !== 'undefined' && document.documentElement.classList.contains('dark')} /></div>}
+            {view3d && <div className="mb-3"><FocusScene3D capacity={room.room.capacity} seats={room.seats} dark={typeof document !== 'undefined' && document.documentElement.classList.contains('dark')} /></div>}
             <ul className="grid grid-cols-3 gap-3 sm:grid-cols-4">
               {room.seats.map((s) => (
                 <li key={s.public_id} className="relative flex flex-col items-center rounded-xl bg-slate-50 p-2 dark:bg-slate-800/60">

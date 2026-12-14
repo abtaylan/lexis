@@ -32,7 +32,8 @@ MIN_HEARTBEAT_RATIO = 0.5         # beklenen heartbeat sayisinin en az yarisi (2
 HEARTBEAT_INTERVAL = 20
 DAILY_REWARDED_SESSIONS = 3       # gunde en fazla bu kadar oturum XP verir
 XP_PER_5_MIN = 2                  # 15dk=6, 25dk=10, 45dk=18
-ROOM_CAPACITY = 12
+ALLOWED_CAPACITIES = (4, 8, 12)   # oda boyutu: katılırken seçilir; boş koltuklar masa olarak görünür
+DEFAULT_CAPACITY = 12
 
 
 # ---------------------------------------------------------------- yardimcilar
@@ -125,10 +126,10 @@ def _blocked_user_ids(user_id: str) -> set[str]:
     return out
 
 
-def _pick_room(user_id: str) -> tuple[dict, int]:
-    """Bos koltugu olan, engelli kullanici icermeyen en dolu odayi secer; yoksa yeni oda acar."""
+def _pick_room(user_id: str, capacity: int = DEFAULT_CAPACITY) -> tuple[dict, int]:
+    """Secilen boyutta (capacity), bos koltugu olan, engelli kullanici icermeyen en dolu odayi secer; yoksa yeni oda acar."""
     blocked = _blocked_user_ids(user_id)
-    rooms = supabase_admin.table("focus_rooms").select("*").eq("is_active", True).execute().data or []
+    rooms = supabase_admin.table("focus_rooms").select("*").eq("is_active", True).eq("capacity", capacity).execute().data or []
     best: tuple[dict, int, int] | None = None
     for r in rooms:
         pres = (
@@ -148,10 +149,10 @@ def _pick_room(user_id: str) -> tuple[dict, int]:
             best = (r, seat, len(pres))
     if best:
         return best[0], best[1]
-    count = len(rooms)
+    count = len(rooms)  # ayni boyuttaki oda sayisi
     new = (
         supabase_admin.table("focus_rooms")
-        .insert({"name": f"Oda {count + 1}", "theme": "study", "capacity": ROOM_CAPACITY})
+        .insert({"name": f"Oda {count + 1}", "theme": "study", "capacity": capacity})
         .execute()
     ).data[0]
     return new, 0
@@ -160,6 +161,7 @@ def _pick_room(user_id: str) -> tuple[dict, int]:
 # ---------------------------------------------------------------- semalar
 class JoinBody(BaseModel):
     planned_min: int = Field(25)
+    capacity: int = Field(DEFAULT_CAPACITY)
 
 
 class StateBody(BaseModel):
@@ -180,6 +182,8 @@ class BlockBody(BaseModel):
 async def join_room(body: JoinBody, current_user=Depends(get_current_user)):
     if body.planned_min not in ALLOWED_MINUTES:
         raise HTTPException(status_code=422, detail=f"Süre şunlardan biri olmalı: {list(ALLOWED_MINUTES)}")
+    if body.capacity not in ALLOWED_CAPACITIES:
+        raise HTTPException(status_code=422, detail=f"Oda boyutu şunlardan biri olmalı: {list(ALLOWED_CAPACITIES)}")
     uid = current_user.id
     _sweep_stale()
     # Onceki aktif oturum varsa (ornegin uygulama kapandi) temizle.
@@ -189,7 +193,7 @@ async def join_room(body: JoinBody, current_user=Depends(get_current_user)):
     nick = _nickname(uid)
     outfit = get_character_config(uid)
     for _ in range(4):  # es zamanli katilimda koltuk cakismasina karsi yeniden dene
-        room, seat = _pick_room(uid)
+        room, seat = _pick_room(uid, body.capacity)
         sess = (
             supabase_admin.table("focus_sessions")
             .insert({"user_id": uid, "room_id": room["id"], "planned_min": body.planned_min})

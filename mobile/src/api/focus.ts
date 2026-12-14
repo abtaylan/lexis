@@ -6,7 +6,7 @@ export type FocusRoomState = { room: { id: string; name: string }; count: number
 export type FocusJoin = FocusRoomState & { session_id: string; started_at: string; planned_min: number; heartbeat_interval: number };
 
 export const focusApi = {
-  join: async (planned_min: number): Promise<FocusJoin> => (await api.post('/focus/rooms/join', { planned_min })).data,
+  join: async (planned_min: number, capacity = 12): Promise<FocusJoin> => (await api.post('/focus/rooms/join', { planned_min, capacity })).data,
   room: async (roomId: string, sessionId: string): Promise<FocusRoomState> =>
     (await api.get(`/focus/rooms/${roomId}`, { params: { session_id: sessionId } })).data,
   heartbeat: async (sid: string) => (await api.post(`/focus/sessions/${sid}/heartbeat`)).data,

@@ -19,7 +19,7 @@ type Ctx = {
   xp: number | null;
   busy: boolean;
   error: boolean;
-  join: (minutes: number) => Promise<void>;
+  join: (minutes: number, capacity?: number) => Promise<void>;
   toggleBreak: () => Promise<void>;
   leave: () => Promise<void>;
   reset: () => void;
@@ -104,10 +104,10 @@ export function FocusSessionProvider({ children }: { children: ReactNode }) {
     };
   }, []);
 
-  const join = useCallback(async (minutes: number) => {
+  const join = useCallback(async (minutes: number, capacity = 12) => {
     setBusy(true); setError(false);
     try {
-      const r = await focusApi.join(minutes);
+      const r = await focusApi.join(minutes, capacity);
       hbSec.current = r.heartbeat_interval || 20;
       setSessionId(r.session_id);
       setRoom(r);
