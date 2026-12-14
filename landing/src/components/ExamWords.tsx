@@ -6,7 +6,7 @@ import { useLocale } from '@/lib/i18n';
 import { EXAMWORDS } from '@/lib/landingPlus';
 import { Reveal } from './Reveal';
 
-const STATS = ['4000+', '20', '15'];
+const STATS = ['50.000+', '4.000+', '20'];
 const EXAMS = ['YDS', 'YÖKDİL', 'IELTS', 'TOEFL'];
 
 export function ExamWords() {
