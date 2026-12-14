@@ -102,6 +102,8 @@ XPSourceType = Literal[
     "clip_play",
     # Haftalik Makale (8 Aralik 2026) -- api/routes/articles.py; makale basina ILK tamamlamada, miktar sunucuda hesaplanir.
     "article_read",
+    # Odak Odasi (14 Aralik 2026) -- api/routes/focus.py; yalnizca TAMAMLANAN oturumda, miktar sunucuda hesaplanir.
+    "focus_session",
     # "Roleplay/diyalog botu" (24 Eylul 2026 ilk surum; 25 Kasim 2026'da
     # dallanan diyalog agacina gecis) -- roleplay_service.py'nin
     # choose_option()'inda, oturum senaryonun DOGAL SONUNA ulastiginda
@@ -215,6 +217,7 @@ XP_AMOUNTS: dict[str, int] = {
     "cartoon_daily": 10,
     "clip_play": 10,
     "article_read": 10,
+    "focus_session": 10,
     # Referral: davet eden 30 (yüksek değerli, seyrek bir aksiyon — leaderboard_
     # reward/duel_win'in (20) biraz üstü), davet edilen 15 (game_wordle (15)
     # ile aynı, bir "hoş geldin" bonusu). process_referral_rewards.py bu iki

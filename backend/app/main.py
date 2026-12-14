@@ -4,32 +4,33 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from app.api.routes import (
-    premium_program,
     admin,
     admin_platform,
     ads,
     articles,
     auth,
     books,
+    cartoon,
+    clips,
     cron,
     crossword,
     custom_leagues,
-    cartoon,
-    clips,
-    kid_tour,
     daily_challenge,
     dictionary,
     duels,
     exam_reminders,
     exams,
+    focus,
     games,
     grammar,
     image_scan,
+    kid_tour,
     languages,
     leagues,
     level_goal,
     notifications,
     organizations,
+    premium_program,
     push_tokens,
     quests,
     referrals,
@@ -128,6 +129,7 @@ app.include_router(study_notes.router, prefix="/api/v1/study-notes", tags=["Stud
 app.include_router(image_scan.router, prefix="/api/v1/image-scan", tags=["Image Scan"])
 # Kelime Kartı Oluştur (Aralık 2026) — basılabilir kelime kartı PDF'i
 # (sistem havuzu veya kullanıcının kendi listesi, 3 şablon). Bkz. word_cards.py
+app.include_router(focus.router, prefix="/api/v1/focus", tags=["Focus Rooms"])
 app.include_router(word_cards.router, prefix="/api/v1/word-cards", tags=["Word Cards"])
 # Vercel Cron / GitHub Actions'tan secret-korumalı tetikleme — bkz. app/api/routes/cron.py
 app.include_router(cron.router, prefix="/internal/cron", tags=["Internal Cron"])
