@@ -1,5 +1,5 @@
 import re,sys,unicodedata,os
-src=open('/home/claude/ilahi_parts/SOZLER-INCELEME.md',encoding='utf-8').read()
+src=open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'SOZLER-INCELEME.md'),encoding='utf-8').read()
 parts=re.split(r'\n(?=## \d{3} · )',src)
 songs={}
 def slug(s):
@@ -37,14 +37,15 @@ def build(secs,idx,tags):
 if __name__=='__main__':
     lo,hi=int(sys.argv[1]),int(sys.argv[2])
     skip={'003','041','061'}
-    os.makedirs('en',exist_ok=True);os.makedirs('tr',exist_ok=True)
+    root=os.path.dirname(os.path.abspath(__file__))
+    for l in('en','tr'): os.makedirs(os.path.join(root,l,'sozler'),exist_ok=True)
     for n in sorted(songs):
         if not lo<=int(n)<=hi or n in skip: continue
         en,tr,lvl,secs=songs[n]
         names=[s[0] for s in secs]
         bad=[x for x in names if not(x in('Intro','Nakarat','Köprü','Outro') or x.startswith('Kıta'))]
         e=build(secs,0,0);t=build(secs,1,0)
-        open(f'en/{n}-{slug(en)}.txt','w',encoding='utf-8').write(e+'\n')
-        open(f'tr/{n}-{slug(tr)}.txt','w',encoding='utf-8').write(t+'\n')
+        open(os.path.join(root,'en','sozler',f'{n}-{slug(en)}.txt'),'w',encoding='utf-8').write(e+'\n')
+        open(os.path.join(root,'tr','sozler',f'{n}-{slug(tr)}.txt'),'w',encoding='utf-8').write(t+'\n')
         nl=len([l for l in e.split('\n') if l.strip()])
         print(n,en,'|',tr,'| kıta',sum(1 for x in names if x.startswith('Kıta')),'satır',nl,'extra',bad)
