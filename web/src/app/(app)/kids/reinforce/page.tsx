@@ -4,6 +4,7 @@
 // Yalnızca kelime kartı değil: tekrar (kartlar, mini sınav, Kelime Atölyesi etkinlikleri) ve oyunla pekiştirme
 // (eşleştirme, harf dizme, dinle-bul, boşluk doldur vb.) tek yerde, büyük renkli kartlar halinde.
 // Sosyal/rekabet içeren etkinlikler (Hayalet Düello, düello, lig) bilerek yok.
+import { FOCUS_STRINGS } from '@/lib/focusStrings';
 import Link from 'next/link';
 import { useQuery } from '@tanstack/react-query';
 import { useLocale } from '@/lib/i18n';
@@ -49,6 +50,7 @@ export default function KidsReinforcePage() {
     { href: '/word-lab/map', emoji: '🗺️', from: '#0EA5E9', title: wl.mapTitle },
     { href: '/word-lab/radio', emoji: '📻', from: '#F59E0B', title: wl.radioTitle },
     { href: '/word-lab/card', emoji: '🩹', from: '#EC4899', title: wl.cardTitle },
+    { href: '/focus', emoji: '⏱️', from: '#17996B', title: FOCUS_STRINGS[locale].nav },
   ];
   // Oyunla pekiştir: kelime + hikâye/cümle bölümleri (hız oyunları "Oyunlar" menüsünde).
   const park: Act[] = [

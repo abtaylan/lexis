@@ -75,7 +75,7 @@ export function KidShell({ children }: { children: React.ReactNode; backBar?: Re
     if (href === '/kids') return pathname === '/kids';
     if (href === '/kids/cartoon') return pathname === href || !!pathname?.startsWith('/kids/cartoon/') || !!pathname?.startsWith('/lexo-lexa');
     if (href === '/kids/songs') return pathname === href || !!pathname?.startsWith('/kids/songs/') || !!pathname?.startsWith('/clip');
-    if (href === '/kids/reinforce') return pathname === href || !!pathname?.startsWith('/kids/reinforce/') || !!pathname?.startsWith('/kids/play') || ['/flashcards', '/quiz', '/word-lab', '/lexo-games', '/game', '/word-cards', '/daily-word'].some((q) => !!pathname && (pathname === q || pathname.startsWith(`${q}/`)));
+    if (href === '/kids/reinforce') return pathname === href || !!pathname?.startsWith('/kids/reinforce/') || !!pathname?.startsWith('/kids/play') || ['/flashcards', '/quiz', '/word-lab', '/lexo-games', '/game', '/word-cards', '/daily-word', '/focus'].some((q) => !!pathname && (pathname === q || pathname.startsWith(`${q}/`)));
     if (href === '/kids/me') return !!pathname && (pathname.startsWith('/kids/me') || pathname.startsWith('/kids/wardrobe') || pathname.startsWith('/kids/board'));
     return pathname === href || !!pathname?.startsWith(`${href}/`);
   };

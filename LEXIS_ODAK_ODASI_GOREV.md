@@ -55,3 +55,10 @@ B. Veritabanı + API + heartbeat
 C. Oda ekranı (mobil + web), sayaç, durum noktaları
 D. Müzik, XP, çocuk modu uyarlaması
 E. Mağaza ekran görüntüsü ve landing kartı
+
+## İlerleme (14 Aralık 2026, akşam)
+- Faz B backend: tamam (focus.py, migration 148 uygulandı) — `ec37aab`
+- Web oda ekranı: tamam (`/focus`, Realtime + 5 sn polling, 13 dil, rapor/engel, sidebar) — `03e6a37`
+- Mobil oda ekranı: tamam (`focus.tsx`, 4 sn polling, BackBar, dashboard "Yarış ve arkadaşlar") — `d75b6e3`
+- Çocuk modu: web+mobil "Pekiştir" merkezine giriş; takma ad (username), sohbet yok, rapor/engel var.
+- Sıradaki: 3D kütüphane testi (kullanıcı cihazda test edecek), yeni 3D karakterler, XP kuralları gözden geçirme, landing/mağaza kartı, müzik (Suno, en son).

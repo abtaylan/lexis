@@ -1,6 +1,7 @@
 // src/app/(app)/kids-reinforce.tsx — Çocuk modu "Pekiştir" merkezi (12 Aralık 2026). Web: kids/reinforce/page.tsx.
 // Yalnızca kelime kartı değil: tekrar (kartlar, mini sınav, Kelime Atölyesi etkinlikleri) + oyunla pekiştirme
 // (eşleştirme, harf dizme, dinle-bul, boşluk doldur…). Sosyal/rekabet etkinlikleri bilerek yok.
+import { FOCUS_STRINGS } from '@/i18n/focusStrings';
 import React from 'react';
 import { Pressable, ScrollView, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -53,6 +54,7 @@ export default function KidsReinforceScreen() {
     { route: '/(app)/word-lab-map', emoji: '🗺️', color: '#0EA5E9', title: wl.mapTitle },
     { route: '/(app)/word-lab-radio', emoji: '📻', color: '#F59E0B', title: wl.radioTitle },
     { route: '/(app)/word-lab-card', emoji: '🩹', color: '#EC4899', title: wl.cardTitle },
+    { route: '/(app)/focus', emoji: '⏱️', color: '#17996B', title: (FOCUS_STRINGS[locale] ?? FOCUS_STRINGS.en).nav },
   ];
   const fresh: Act[] = [
     { route: '/(app)/kids-play?mode=picture', emoji: '🖼️', color: '#E0457B', title: pk.picture, sub: pk.pictureSub },
