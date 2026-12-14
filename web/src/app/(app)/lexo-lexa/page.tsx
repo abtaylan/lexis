@@ -10,7 +10,7 @@ import Link from 'next/link';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { Check, Loader2, Play, Plus } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
-import { cartoonApi, cartoonT, cartoonStoryT, storyTitle, storyOfSeason, SEASONS_PER_STORY, youtubeId, type CartoonEpisode, type CartoonQuizResult } from '@/lib/cartoonApi';
+import { cartoonApi, cartoonT, cartoonStoryT, storyTitle, storyOfSeason, SEASONS_PER_STORY, STORY_COUNT, youtubeId, type CartoonEpisode, type CartoonQuizResult } from '@/lib/cartoonApi';
 import { Mascot } from '@/components/Mascot';
 
 const PRIMARY = '#378ADD';
@@ -95,7 +95,7 @@ export default function LexoLexaPage() {
         <>
           <p className="text-xs font-bold tracking-wider text-gray-400">{s.all.toUpperCase()}</p>
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
-            {[0, 1, 2, 3, 4].map((i) => {
+            {Array.from({ length: STORY_COUNT }, (_, i) => i).map((i) => {
               const active = story === i;
               const hasEps = i === 0 ? true : items.some((e) => storyOfSeason(e.season) === i);
               return (

@@ -6,7 +6,7 @@ import { ActivityIndicator, Alert, Linking, Modal, Pressable, ScrollView, Text, 
 import { router, useLocalSearchParams } from 'expo-router';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { useLocale } from '@/i18n';
-import { cartoonApi, cartoonT, cartoonStoryT, storyTitle, storyOfSeason, SEASONS_PER_STORY, type CartoonEpisode, type CartoonQuizResult } from '@/api/cartoon';
+import { cartoonApi, cartoonT, cartoonStoryT, storyTitle, storyOfSeason, SEASONS_PER_STORY, STORY_COUNT, type CartoonEpisode, type CartoonQuizResult } from '@/api/cartoon';
 import { useThemeColors } from '@/hooks/useThemeColors';
 import { radius, spacing } from '@/constants/theme';
 import { ScreenContainer } from '@/components/ui/ScreenContainer';
@@ -67,7 +67,7 @@ export default function LexoLexaScreen() {
       ) : (
         <View style={{ marginTop: spacing.lg }}>
           <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm }}>
-            {[0, 1, 2, 3, 4].map((i) => {
+            {Array.from({ length: STORY_COUNT }, (_, i) => i).map((i) => {
               const active = story === i;
               const hasEps = storyHas(i);
               return (
