@@ -2445,3 +2445,37 @@ export const harfApi = {
   finish: async (id: string) =>
     (await api.post(`/harf/runs/${id}/finish`)).data as { state: HarfState; reveal: { letter: string; word: string; meaning: string; status: string }[] },
 };
+
+
+// ── YDS / YÖKDİL deneme sınavları (15 Aralık 2026) ──
+export interface MockQuestion {
+  id: string; position: number; category: string; passage: string | null; group_key: string | null;
+  question_text: string; options: { id: string; text: string }[];
+}
+export interface MockSessionPayload {
+  session_id: string; exam_type: string; field: string | null; kind: 'short' | 'full' | 'live'; mock_no: number | null;
+  started_at: string; ends_at: string; server_now: string; questions: MockQuestion[];
+}
+export interface MockCatalog {
+  lang: string; total: number; duration_min: number; short_total: number; short_duration_min: number; is_premium: boolean;
+  blueprint: Record<string, { category: string; count: number; help: string }[]>;
+  groups: { exam_type: 'yds' | 'yokdil'; field: string | null; ready_count: number;
+    mocks: { mock_no: number; ready: boolean; best_short: number | null; best_full: number | null }[] }[];
+}
+export interface MockResult {
+  session_id: string; exam_type?: string; field?: string | null; kind: string; mock_no?: number | null;
+  score: number; correct: number; total: number; elapsed_sec?: number; review_locked?: boolean;
+  by_category?: Record<string, { correct: number; total: number }>;
+  review?: (MockQuestion & { correct_option: string; selected: string | null; is_correct: boolean; explanation: string | null; topic_tag: string | null })[];
+  rank?: number; participants?: number; percentile?: number;
+}
+export const mockApi = {
+  catalog: async (lang = 'en'): Promise<MockCatalog> => (await api.get<MockCatalog>('/mock/catalog', { params: { lang } })).data,
+  start: async (body: { exam_type: string; lang?: string; field?: string | null; mock_no: number; kind: 'short' | 'full' }): Promise<MockSessionPayload> =>
+    (await api.post<MockSessionPayload>('/mock/start', body)).data,
+  finish: async (sessionId: string, answers: Record<string, string | null>): Promise<MockResult> =>
+    (await api.post<MockResult>(`/mock/sessions/${sessionId}/finish`, { answers })).data,
+  result: async (sessionId: string): Promise<MockResult> => (await api.get<MockResult>(`/mock/sessions/${sessionId}/result`)).data,
+  history: async (): Promise<Array<{ id: string; exam_type: string; field: string | null; kind: string; mock_no: number | null; score: number; correct: number; total: number; elapsed_sec: number; started_at: string }>> =>
+    (await api.get('/mock/history')).data,
+};

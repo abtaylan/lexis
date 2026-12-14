@@ -65,7 +65,8 @@ const RULES: Rule[] = [
   // (hub). Sol menüdeki NAV grupları ile aynı liste (components/layout/Sidebar.tsx).
   [/^\/(words|word-cards|flashcards|quiz|game|image-scan|roleplay|articles)\/?$/, '/hub/learn'],
   [/^\/(exam-prep|roadmap|study-notes|schedule)\/?$/, '/hub/exam'],
-  [/^\/(exams|live-exams|exam-results|mock)\/?$/, '/hub/exams'],
+  [/^\/(exams|live-exams|exam-results)\/?$/, '/hub/exams'],
+  [/^\/mock\/[^/]+\/?$/, '/hub/exams'],
   [/^\/(duels|league|quests|friends|messages)\/?$/, '/hub/social'],
   [/^\/(lexo-lexa|digital-book|lexo-games|stickers)\/?$/, '/hub/lexo'],
   [/^\/(report|stats|rewards)\/?$/, '/hub/progress'],
