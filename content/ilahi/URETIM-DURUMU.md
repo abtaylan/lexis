@@ -34,3 +34,25 @@ Suno Library: playlist "İlahi EN" (46 şarkı) ve "İlahi TR" (44 şarkı) — 
 ## Sıradaki
 - 021–040 (kıssalar) EN+TR, sonra 041–100.
 - Bilgin onayı → indirme (8 Ocak 2027 veya paket) → YouTube Gizli.
+
+## Parti 3 — 021–030 (kıssalar, ilk yarı) — 14 Aralık 2026
+
+Her şarkı 2 varyant. Süreler m:ss.
+
+| No | Başlık (EN) | EN | TR |
+|---|---|---|---|
+| 021 | The Big Boat | 2:58 / 2:52 ⚠ | 3:58 / 3:52 |
+| 022 | A Friend of Allah | 3:19 / 3:38 | 3:55 / 3:54 |
+| 023 | The Boy in the Well | 3:06 / 3:52 | 3:56 / 4:14 |
+| 024 | The Whale and the Prayer | 3:07 / 3:00 | 4:05 / 4:06 |
+| 025 | Patience of Ayyub | 3:19 / 3:28 | 3:58 / 4:01 |
+| 026 | The Ants and the Wise King | 4:04 / 3:56 | 3:59 / 3:57 |
+| 027 | The Palm Tree of Maryam | 3:19 / 3:16 | 4:02 / 4:04 |
+| 028 | The First Home | 3:08 / 3:39 | 3:56 / 3:52 |
+| 029 | Idris and the Pen | 3:14 / 3:11 | 3:59 / 3:56 |
+| 030 | Share the Water | 3:09 / 3:10 | 3:49 / 3:58 |
+
+Notlar:
+- 021 EN iki varyantı da 3:00 altında (2:58 / 2:52); gerekirse ek kıta veya Suno uzatma.
+- Playlist'ler: İlahi EN 66 şarkı, İlahi TR 64 şarkı.
+- Sıradaki: 031–040 (kıssalar ikinci yarı), sonra 041–100.
