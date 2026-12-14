@@ -1,6 +1,6 @@
 # Lexis — Odak Odası (ortak çalışma odası) görev dosyası
 
-Durum: KEŞİF / TASARIM (14 Aralık 2026). Behçet'in önerileri eklenecek (bkz. "Behçet'in önerileri").
+Durum: KARARLAR ALINDI, uygulamaya hazırlık (14 Aralık 2026).
 Kapsam: Yeni Özellikler listesi, madde 1. Madde 2 (Karakterim) bu özelliğin bağımlılığıdır.
 
 ## 1. Özellik özeti
@@ -31,7 +31,7 @@ API (taslak): `POST /focus/rooms/join` (oda ata), `GET /focus/rooms/{id}` (otura
 XP: yalnızca TAMAMLANAN oturum XP verir; günlük üst sınır; heartbeat kesilirse "abandoned".
 
 ## 4. Kararlar / riskler
-1. Boş oda sorunu: az kullanıcıyla oda boş görünür. Seçenekler: (a) düello'daki gibi bot oturanlar, (b) geçmiş oturumların anonim tekrarı, (c) sadece gerçek kullanıcılar + "bugün N kişi odaklandı" sayacı. Botlar kullanıcıya belli edilmeli mi karar verilecek.
+1. (KARAR: bot yok, yalnızca gerçek kullanıcı) Boş oda sorunu: az kullanıcıyla oda boş görünür. Seçenekler: (a) düello'daki gibi bot oturanlar, (b) geçmiş oturumların anonim tekrarı, (c) sadece gerçek kullanıcılar + "bugün N kişi odaklandı" sayacı. Botlar kullanıcıya belli edilmeli mi karar verilecek.
 2. Çocuk modu / yaş 9: gerçek ad yerine takma ad, sohbet yok, raporlama/engelleme, ebeveyn güvenliği.
 3. Lofi müzik: telif. Royalty-free veya AI ile üretilmiş (bkz. `lexis-muzik-ile-ogrenme`) parçalar.
 4. Bağımlılık: Karakterim (madde 2) tamamlanmadan odada mevcut Lexo/Lexa ve kıyafetleri kullanılır.
@@ -40,7 +40,14 @@ XP: yalnızca TAMAMLANAN oturum XP verir; günlük üst sınır; heartbeat kesil
 7. Web ve mobil birebir aynı olacak; Geri butonu standardı (alttaki mavi Geri + Ana Menü çubuğu) uygulanacak.
 
 ## 5. Behçet'in önerileri
-(Eklenecek.)
+KARARLAR (14 Aralık 2026, Behçet):
+1. 3B: kütüphane kurulacak (three.js tabanlı), Lexis'te 3B formatına geçiş olacak. 2.5D SVG yolu seçilmedi.
+2. Karakterler: Lexo/Lexa dışında, odaya özel YENİ 3B karakterler üretilecek (voxel/blok tarzı, referans görseldeki gibi).
+3. Canlı bağlantı: oda ve düello gibi oyunlar için gerçek zamanlı bağlantı (presence/broadcast) sisteme eklenecek; polling yetmez.
+4. Müzik: telifsiz, benzer alternatif lofi parçalar üretilecek; Behçet dinleyip seçecek.
+5. Boş oda: BOT YOK. Yalnızca gerçek kullanıcılar.
+6. Çocuk modu: takma ad, sohbet yok, raporla/engelle.
+7. Premium: ÜCRETSİZ.
 
 ## 6. Aşamalar (taslak)
 A. Tasarım kararlarının kesinleşmesi (bu dosya)
