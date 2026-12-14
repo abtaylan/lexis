@@ -25,14 +25,14 @@ from app.services.xp_service import award_xp
 router = APIRouter()
 
 _TZ = ZoneInfo("Europe/Istanbul")
-ALLOWED_MINUTES = (15, 25, 45)
+MIN_MINUTES, MAX_MINUTES, MINUTE_STEP = 10, 90, 5   # kişiye özel süre: 10-90 dk, 5'er dk (üst sınır: günlük XP şişmesin)
 HEARTBEAT_STALE_SECONDS = 60      # bu kadar suredir sinyal yoksa odada sayilmaz
 COMPLETE_TOLERANCE_SECONDS = 15   # istemci saati/ag gecikmesi payi
 MIN_HEARTBEAT_RATIO = 0.5         # beklenen heartbeat sayisinin en az yarisi (20 sn aralikla)
 HEARTBEAT_INTERVAL = 20
 DAILY_REWARDED_SESSIONS = 3       # gunde en fazla bu kadar oturum XP verir
-XP_PER_5_MIN = 2                  # 15dk=6, 25dk=10, 45dk=18
-ALLOWED_CAPACITIES = (4, 8, 12)   # oda boyutu: katılırken seçilir; boş koltuklar masa olarak görünür
+XP_PER_5_MIN = 2                  # 15dk=6, 25dk=10, 45dk=18, 90dk=36 (günde en çok 3 oturum)
+MIN_CAPACITY, MAX_CAPACITY = 2, 12   # kişiye özel oda boyutu; sahne 12 masaya göre tasarlı (4 sütun x 3 sıra)
 DEFAULT_CAPACITY = 12
 
 
@@ -180,10 +180,10 @@ class BlockBody(BaseModel):
 # ---------------------------------------------------------------- uclar
 @router.post("/rooms/join")
 async def join_room(body: JoinBody, current_user=Depends(get_current_user)):
-    if body.planned_min not in ALLOWED_MINUTES:
-        raise HTTPException(status_code=422, detail=f"Süre şunlardan biri olmalı: {list(ALLOWED_MINUTES)}")
-    if body.capacity not in ALLOWED_CAPACITIES:
-        raise HTTPException(status_code=422, detail=f"Oda boyutu şunlardan biri olmalı: {list(ALLOWED_CAPACITIES)}")
+    if not (MIN_MINUTES <= body.planned_min <= MAX_MINUTES) or body.planned_min % MINUTE_STEP:
+        raise HTTPException(status_code=422, detail=f"Süre {MIN_MINUTES}-{MAX_MINUTES} dk arasında, {MINUTE_STEP}'er dk olmalı")
+    if not (MIN_CAPACITY <= body.capacity <= MAX_CAPACITY):
+        raise HTTPException(status_code=422, detail=f"Oda boyutu {MIN_CAPACITY}-{MAX_CAPACITY} kişi arasında olmalı")
     uid = current_user.id
     _sweep_stale()
     # Onceki aktif oturum varsa (ornegin uygulama kapandi) temizle.

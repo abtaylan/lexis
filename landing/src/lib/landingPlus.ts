@@ -33,3 +33,24 @@ export const PEKISTIR_DESC: Record<Locale, string> = {
   "ko": "게임, 플래시카드, 단어 연구소를 한 메뉴에. 틀린 단어가 게임이 됩니다.",
   "zh": "游戏、单词卡和单词实验室尽在一个菜单。答错的单词变成游戏。"
 };
+
+// Birlikte Çalış + Karakterim (14 Aralık 2026) — yetişkin landing kartı, 13 dil.
+export const FOCUS_TITLE: Record<Locale, string> = {
+  tr: 'Birlikte Çalış', en: 'Study Together', ar: 'ندرس معًا', ru: 'Учиться вместе', de: 'Gemeinsam lernen', fr: 'Étudier ensemble', es: 'Estudiar juntos',
+  it: 'Studiare insieme', ja: 'いっしょに勉強', pt: 'Estudar juntos', nl: 'Samen studeren', ko: '함께 공부', zh: '一起学习',
+};
+export const FOCUS_DESC: Record<Locale, string> = {
+  tr: 'Sessiz bir 3B sınıfta gerçek insanlarla birlikte odaklan. Süreni ve oda boyutunu sen seç, karakterini tasarla, çalışarak XP kazan.',
+  en: 'Focus alongside real people in a quiet 3D classroom. Pick your time and room size, design your character and earn XP as you study.',
+  ar: 'ركّز مع أشخاص حقيقيين في فصل ثلاثي الأبعاد هادئ. اختر مدّتك وحجم الغرفة، وصمّم شخصيتك، واكسب نقاط XP أثناء الدراسة.',
+  ru: 'Занимайтесь вместе с реальными людьми в тихом 3D-классе. Выбирайте время и размер комнаты, создайте персонажа и получайте XP.',
+  de: 'Lerne gemeinsam mit echten Menschen in einem ruhigen 3D-Klassenzimmer. Wähle Dauer und Raumgröße, gestalte deine Figur und sammle XP.',
+  fr: 'Concentre-toi avec de vraies personnes dans une classe 3D calme. Choisis la durée et la taille de la salle, crée ton personnage et gagne des XP.',
+  es: 'Concéntrate con personas reales en un aula 3D tranquila. Elige tu tiempo y el tamaño de la sala, diseña tu personaje y gana XP.',
+  it: 'Concentrati con persone reali in un’aula 3D tranquilla. Scegli durata e dimensione della stanza, crea il tuo personaggio e guadagna XP.',
+  ja: '静かな3D教室で、実在の仲間といっしょに集中。時間と人数を選び、キャラクターを作って、勉強しながらXPを獲得。',
+  pt: 'Concentre-se com pessoas reais em uma sala 3D tranquila. Escolha o tempo e o tamanho da sala, crie seu personagem e ganhe XP.',
+  nl: 'Focus samen met echte mensen in een rustig 3D-klaslokaal. Kies je tijd en kamergrootte, ontwerp je personage en verdien XP.',
+  ko: '조용한 3D 교실에서 실제 사람들과 함께 집중하세요. 시간과 방 크기를 고르고 캐릭터를 꾸미며 XP를 모으세요.',
+  zh: '在安静的3D教室里与真实的人一起专注。自选时长和房间人数，设计你的角色，学习即可赚取XP。',
+};

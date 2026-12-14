@@ -13,7 +13,7 @@ import { useFocusSession } from '@/store/focusSession';
 import { FOCUS_STRINGS, ROOM_SIZES, ROOM_SIZE_STRINGS, fillN } from '@/lib/focusStrings';
 
 const FocusScene3D = dynamic(() => import('@/components/focus/FocusScene3D'), { ssr: false });
-const MINUTES = [15, 25, 45] as const;
+const MINUTES = [15, 25, 45, 60] as const;
 
 const fmt = (sec: number) => {
   const s = Math.max(0, sec);
@@ -34,6 +34,26 @@ function Avatar({ name, state, me }: { name: string; state: 'focus' | 'break'; m
       {state === 'break' ? <ellipse cx="32" cy="30" rx="3" ry="2.2" fill="#b45309" /> : <path d="M28 30 Q32 33 36 30" stroke="#1f2937" strokeWidth="1.6" fill="none" strokeLinecap="round" />}
       {state === 'break' && <path d="M46 14 q4 -4 8 0 q-4 4 -8 0z" fill="#a78bfa" />}
     </svg>
+  );
+}
+
+function Picker({ value, onChange, min, max, step, presets, fmt }: { value: number; onChange: (n: number) => void; min: number; max: number; step: number; presets: readonly number[]; fmt: (n: number) => string }) {
+  const set = (n: number) => onChange(Math.max(min, Math.min(max, n)));
+  const btn = 'flex h-11 w-11 items-center justify-center rounded-xl border border-slate-200 text-xl font-bold text-slate-600 hover:bg-slate-50 disabled:opacity-40 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800';
+  return (
+    <div className="space-y-2">
+      <div className="flex items-center gap-3">
+        <button type="button" className={btn} onClick={() => set(value - step)} disabled={value <= min} aria-label="−">−</button>
+        <div className="flex-1 rounded-xl border-2 border-indigo-500 bg-indigo-50 py-2.5 text-center text-lg font-bold text-indigo-700 dark:bg-indigo-950 dark:text-indigo-200" aria-live="polite">{fmt(value)}</div>
+        <button type="button" className={btn} onClick={() => set(value + step)} disabled={value >= max} aria-label="+">+</button>
+      </div>
+      <div className="flex flex-wrap gap-2">
+        {presets.map((n) => (
+          <button key={n} type="button" onClick={() => set(n)}
+            className={`rounded-lg border px-3 py-1 text-xs font-semibold transition ${value === n ? 'border-indigo-500 text-indigo-700 dark:text-indigo-200' : 'border-slate-200 text-slate-500 dark:border-slate-700 dark:text-slate-400'}`}>{fmt(n)}</button>
+        ))}
+      </div>
+    </div>
   );
 }
 
@@ -97,23 +117,10 @@ export default function FocusPage() {
               <span>{fillN(t.focusedToday, stats.focused_today)}</span>
             </div>
           )}
-          <div className="mb-5 flex gap-2" role="radiogroup">
-            {MINUTES.map((m) => (
-              <button key={m} type="button" role="radio" aria-checked={minutes === m} onClick={() => setMinutes(m)}
-                className={`flex-1 rounded-xl border px-3 py-3 text-lg font-bold transition ${minutes === m ? 'border-indigo-500 bg-indigo-50 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-200' : 'border-slate-200 text-slate-600 dark:border-slate-700 dark:text-slate-300'}`}>
-                {m} <span className="text-xs font-medium">{t.minutes}</span>
-              </button>
-            ))}
-          </div>
-          <p className="mb-2 text-xs font-semibold text-slate-500 dark:text-slate-400">{rs.roomSize}</p>
-          <div className="mb-5 flex gap-2" role="radiogroup" aria-label={rs.roomSize}>
-            {ROOM_SIZES.map((n) => (
-              <button key={n} type="button" role="radio" aria-checked={size === n} onClick={() => setSize(n)}
-                className={`flex-1 rounded-xl border px-3 py-2.5 text-sm font-semibold transition ${size === n ? 'border-indigo-500 bg-indigo-50 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-200' : 'border-slate-200 text-slate-600 dark:border-slate-700 dark:text-slate-300'}`}>
-                {fillN(rs.seatsOf, n)}
-              </button>
-            ))}
-          </div>
+          <Picker value={minutes} onChange={setMinutes} min={10} max={90} step={5} presets={MINUTES} fmt={(n) => `${n} ${t.minutes}`} />
+          <p className="mb-2 mt-4 text-xs font-semibold text-slate-500 dark:text-slate-400">{rs.roomSize}</p>
+          <Picker value={size} onChange={setSize} min={2} max={12} step={1} presets={ROOM_SIZES} fmt={(n) => fillN(rs.seatsOf, n)} />
+          <div className="mb-5" />
           <button type="button" onClick={join} disabled={busy}
             className="flex w-full items-center justify-center gap-2 rounded-xl bg-indigo-600 px-4 py-3 font-semibold text-white hover:bg-indigo-700 disabled:opacity-60">
             {busy ? <><Loader2 className="h-4 w-4 animate-spin" />{t.joining}</> : <><Play className="h-4 w-4" />{t.join}</>}
@@ -145,6 +152,25 @@ export default function FocusPage() {
                 className="rounded-full border border-slate-200 px-3 py-1 text-xs font-bold text-slate-600 dark:border-slate-700 dark:text-slate-300">{view3d ? '2D' : '3D (beta)'}</button>
             </div>
             {view3d && <div className="mb-3"><FocusScene3D capacity={room.room.capacity} seats={room.seats} dark={typeof document !== 'undefined' && document.documentElement.classList.contains('dark')} /></div>}
+            {view3d ? (
+              <ul className="divide-y divide-slate-100 rounded-xl border border-slate-100 dark:divide-slate-800 dark:border-slate-800">
+                {room.seats.filter((s) => !s.is_me).map((s) => (
+                  <li key={s.public_id} className="relative flex items-center gap-2 px-3 py-2 text-sm">
+                    <span className={`h-2 w-2 shrink-0 rounded-full ${s.state === 'focus' ? 'bg-emerald-500' : 'bg-amber-400'}`} />
+                    <span className="flex-1 truncate font-semibold text-slate-700 dark:text-slate-200">{s.nickname}</span>
+                    <span className="text-xs text-slate-400">{s.state === 'focus' ? t.focusing : t.onBreak}</span>
+                    <button type="button" aria-label={`${t.report} / ${t.block}`} onClick={() => setMenuFor(menuFor === s.public_id ? null : s.public_id)}
+                      className="rounded p-1 text-slate-400 hover:text-slate-600">⋯</button>
+                    {menuFor === s.public_id && (
+                      <div className="absolute right-2 top-9 z-10 w-32 rounded-lg border border-slate-200 bg-white p-1 text-xs shadow dark:border-slate-700 dark:bg-slate-900">
+                        <button type="button" onClick={() => act('report', s)} className="flex w-full items-center gap-1.5 rounded px-2 py-1.5 hover:bg-slate-100 dark:hover:bg-slate-800"><Flag className="h-3.5 w-3.5" />{t.report}</button>
+                        <button type="button" onClick={() => act('block', s)} className="flex w-full items-center gap-1.5 rounded px-2 py-1.5 hover:bg-slate-100 dark:hover:bg-slate-800"><Ban className="h-3.5 w-3.5" />{t.block}</button>
+                      </div>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            ) : (
             <ul className="grid grid-cols-3 gap-3 sm:grid-cols-4">
               {room.seats.map((s) => (
                 <li key={s.public_id} className="relative flex flex-col items-center rounded-xl bg-slate-50 p-2 dark:bg-slate-800/60">
@@ -167,6 +193,7 @@ export default function FocusPage() {
                 </li>
               ))}
             </ul>
+            )}
           </section>
         </>
       )}

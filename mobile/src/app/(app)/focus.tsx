@@ -15,12 +15,36 @@ import { radius, spacing } from '@/constants/theme';
 import { ScreenContainer } from '@/components/ui/ScreenContainer';
 import { BackBar } from '@/components/lexo/BackBar';
 
-const MINUTES = [15, 25, 45];
+const MINUTES = [15, 25, 45, 60];
 
 const fmt = (sec: number) => {
   const s = Math.max(0, sec);
   return `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
 };
+
+function Picker({ value, onChange, min, max, step, presets, fmt }: { value: number; onChange: (n: number) => void; min: number; max: number; step: number; presets: readonly number[]; fmt: (n: number) => string }) {
+  const c = useThemeColors();
+  const set = (n: number) => onChange(Math.max(min, Math.min(max, n)));
+  const sq = { width: 46, height: 46, borderRadius: radius.md, borderWidth: 1, borderColor: c.border, alignItems: 'center' as const, justifyContent: 'center' as const, backgroundColor: c.surface };
+  return (
+    <View style={{ gap: spacing.xs }}>
+      <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.sm }}>
+        <Pressable onPress={() => set(value - step)} disabled={value <= min} style={{ ...sq, opacity: value <= min ? 0.4 : 1 }} accessibilityLabel="−"><Text style={{ color: c.text, fontSize: 24, fontWeight: '700' }}>−</Text></Pressable>
+        <View style={{ flex: 1, alignItems: 'center', paddingVertical: 11, borderRadius: radius.md, borderWidth: 1.5, borderColor: c.primary, backgroundColor: c.primarySoft }}>
+          <Text style={{ color: c.text, fontSize: 18, fontWeight: '800' }}>{fmt(value)}</Text>
+        </View>
+        <Pressable onPress={() => set(value + step)} disabled={value >= max} style={{ ...sq, opacity: value >= max ? 0.4 : 1 }} accessibilityLabel="+"><Text style={{ color: c.text, fontSize: 24, fontWeight: '700' }}>+</Text></Pressable>
+      </View>
+      <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
+        {presets.map((n) => (
+          <Pressable key={n} onPress={() => set(n)} style={{ paddingHorizontal: 12, paddingVertical: 5, borderRadius: radius.sm ?? 8, borderWidth: 1, borderColor: value === n ? c.primary : c.border }}>
+            <Text style={{ color: value === n ? c.primary : c.textMuted, fontSize: 12, fontWeight: '700' }}>{fmt(n)}</Text>
+          </Pressable>
+        ))}
+      </View>
+    </View>
+  );
+}
 
 export default function FocusScreen() {
   const { locale } = useLocale();
@@ -76,23 +100,9 @@ export default function FocusScreen() {
                 <Text style={{ color: c.textMuted, fontSize: 13 }}>{fillN(t.focusedToday, stats.focused_today)}</Text>
               </View>
             ) : null}
-            <View style={{ flexDirection: 'row', gap: spacing.sm }}>
-              {MINUTES.map((m) => (
-                <Pressable key={m} onPress={() => setMinutes(m)}
-                  style={{ flex: 1, alignItems: 'center', paddingVertical: 12, borderRadius: radius.md, borderWidth: 1.5, borderColor: m === minutes ? c.primary : c.border, backgroundColor: m === minutes ? c.primarySoft : c.surface }}>
-                  <Text style={{ color: c.text, fontSize: 18, fontWeight: '800' }}>{m} <Text style={{ fontSize: 11 }}>{t.minutes}</Text></Text>
-                </Pressable>
-              ))}
-            </View>
+            <Picker value={minutes} onChange={setMinutes} min={10} max={90} step={5} presets={MINUTES} fmt={(n) => `${n} ${t.minutes}`} />
             <Text style={{ color: c.textMuted, fontSize: 12, fontWeight: '700' }}>{rs.roomSize}</Text>
-            <View style={{ flexDirection: 'row', gap: spacing.sm }}>
-              {ROOM_SIZES.map((n) => (
-                <Pressable key={n} onPress={() => setSize(n)}
-                  style={{ flex: 1, alignItems: 'center', paddingVertical: 10, borderRadius: radius.md, borderWidth: 1.5, borderColor: n === size ? c.primary : c.border, backgroundColor: n === size ? c.primarySoft : c.surface }}>
-                  <Text style={{ color: c.text, fontSize: 14, fontWeight: '700' }}>{fillN(rs.seatsOf, n)}</Text>
-                </Pressable>
-              ))}
-            </View>
+            <Picker value={size} onChange={setSize} min={2} max={12} step={1} presets={ROOM_SIZES} fmt={(n) => fillN(rs.seatsOf, n)} />
             <Pressable onPress={join} disabled={busy} style={{ ...btn(c.primary), opacity: busy ? 0.6 : 1 }}>
               {busy ? <ActivityIndicator color="#fff" /> : <Text style={{ color: '#fff', fontWeight: '800' }}>{t.join}</Text>}
             </Pressable>

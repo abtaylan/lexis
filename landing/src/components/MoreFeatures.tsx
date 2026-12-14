@@ -1,8 +1,8 @@
 'use client';
 
-import { Swords, Map, Award, BarChart3, Sparkles } from 'lucide-react';
+import { Swords, Map, Award, BarChart3, Sparkles, Users } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
-import { PEKISTIR_TITLE, PEKISTIR_DESC } from '@/lib/landingPlus';
+import { PEKISTIR_TITLE, PEKISTIR_DESC, FOCUS_TITLE, FOCUS_DESC } from '@/lib/landingPlus';
 import { Reveal } from './Reveal';
 
 /**
@@ -20,6 +20,7 @@ export function MoreFeatures() {
     { icon: Award, title: t('m3Title'), desc: t('m3Desc') },
     { icon: BarChart3, title: t('m4Title'), desc: t('m4Desc') },
     { icon: Sparkles, title: PEKISTIR_TITLE[locale] ?? PEKISTIR_TITLE.en, desc: PEKISTIR_DESC[locale] ?? PEKISTIR_DESC.en },
+    { icon: Users, title: FOCUS_TITLE[locale] ?? FOCUS_TITLE.en, desc: FOCUS_DESC[locale] ?? FOCUS_DESC.en },
   ];
 
   return (
@@ -33,7 +34,7 @@ export function MoreFeatures() {
           hale getirdik, ama kullanıcı çizgileri tamamen kaldırmayı tercih
           etti ("kartlar arasındaki çizgiler kalksın"). Artık ayırma işini
           tamamen grid `gap` boşluğu yapıyor, border yok. */}
-      <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-5 lg:items-stretch">
+      <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-3 lg:items-stretch">
         {items.map((item, i) => (
           <Reveal key={item.title} delay={i * 80} variant={i % 2 === 0 ? 'left' : 'right'} className="h-full">
             <div className="spot flex h-full flex-col gap-3 rounded-2xl p-5">
