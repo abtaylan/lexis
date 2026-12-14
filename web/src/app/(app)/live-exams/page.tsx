@@ -3,11 +3,14 @@
 // Canlı YDS / YÖKDİL sınavları (15 Aralık 2026): yılda 4 sınav, tarih anketi, sabit saatte ortak sınav,
 // başlangıçtan sonraki ilk 15 dakika içinde bağlanma zorunluluğu, sınav sonrası sıralama.
 import { useEffect, useState } from 'react';
+import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { CalendarClock, CheckCircle2, Clock, Loader2, Medal, Radio, ShieldCheck, Trophy, Users, Vote } from 'lucide-react';
 import { liveApi, type LiveExam, type LiveLeaderboard } from '@/lib/api';
 import { useLocale } from '@/lib/i18n';
+import { ComingSoon } from '@/components/exams/ComingSoon';
+import { isExamLocale } from '@/lib/examSoon';
 
 const S = {
   tr: {
@@ -92,7 +95,7 @@ function BoardView({ b, tr, t }: { b: Board; tr: boolean; t: { participants: str
   );
 }
 
-export default function LiveExamsPage() {
+function LiveExamsPageInner() {
   const { locale } = useLocale();
   const tr = locale === 'tr';
   const t = tr ? S.tr : S.en;
@@ -124,7 +127,7 @@ export default function LiveExamsPage() {
   const iso = (ms: number) => new Date(ms).toISOString();
   const DAY = 86400000;
   const demo: LiveExam[] = [
-    { id: 'demo-live', exam_type: 'yds', field: null, title: 'YDS', year: 2026, season: 4, status: 'live', starts_at: iso(now - 4 * 60000), duration_min: 180, join_window_min: 15, poll_closes_at: null, join_deadline: iso(now + 11 * 60000), options: [], my_vote: null, total_votes: 0, my_session: null, can_join: true, ready: true, server_now: iso(now) },
+    { id: 'demo-live', exam_type: 'yds', field: null, title: 'YDS', year: 2026, season: 4, status: 'live', starts_at: iso(now - 4 * 60000), duration_min: 180, join_window_min: 15, poll_closes_at: null, join_deadline: iso(now + 11 * 60000), options: [], my_vote: null, total_votes: 0, my_session: null, can_join: true, ready: true, server_now: iso(now), my_tier: null, my_question_count: null },
     { id: 'demo-sched', exam_type: 'yokdil', field: 'saglik', title: 'YÖKDİL', year: 2027, season: 1, status: 'scheduled', starts_at: iso(now + 3 * DAY + 5 * 3600000), duration_min: 180, join_window_min: 15, poll_closes_at: null, join_deadline: null, options: [], my_vote: null, total_votes: 0, my_session: null, can_join: false, ready: true, server_now: iso(now) },
     { id: 'demo-poll', exam_type: 'yds', field: null, title: 'YDS', year: 2027, season: 2, status: 'polling', starts_at: null, duration_min: 180, join_window_min: 15, poll_closes_at: iso(now + 4 * DAY), join_deadline: null,
       options: [{ id: 'o1', starts_at: iso(now + 20 * DAY), votes: 41 }, { id: 'o2', starts_at: iso(now + 27 * DAY), votes: 87 }, { id: 'o3', starts_at: iso(now + 34 * DAY), votes: 22 }], my_vote: demoVote, total_votes: 150 + (demoVote ? 1 : 0), my_session: null, can_join: false, ready: false, server_now: iso(now) },
@@ -169,6 +172,28 @@ export default function LiveExamsPage() {
           </div>
         ))}
       </div>
+
+      {(() => {
+        const mine = exams.find((x) => x.my_tier !== undefined)?.my_tier ?? null;
+        const plans = [['bronze', L('Bronz', 'Bronze'), 40, '#CD7F32', '#FBF1E6'], ['silver', L('Gümüş', 'Silver'), 60, '#8A94A6', '#F1F3F7'], ['gold', L('Altın', 'Gold'), 80, '#D4A017', '#FEF6DC']] as const;
+        return (
+          <div className="mt-4 rounded-2xl border border-gray-100 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+            <h2 className="text-sm font-bold">👑 {L('Canlı sınav premium üyelere açıktır', 'Live exams are for premium members')}</h2>
+            <p className="mb-3 text-xs text-gray-500">{L('Paketine göre sınavın soru sayısı değişir; puanın kendi soru sayın üzerinden yüzde olarak hesaplanır.', 'The number of questions depends on your plan; your score is a percentage of your own question count.')}</p>
+            <div className="grid grid-cols-3 gap-3">
+              {plans.map(([k, name, n, col, bg]) => (
+                <div key={k} className={`rounded-xl p-3 text-center ${mine === k ? 'ring-2' : ''}`} style={{ background: bg, ['--tw-ring-color' as string]: col }}>
+                  <p className="text-xs font-extrabold" style={{ color: col }}>{name}</p>
+                  <p className="text-2xl font-extrabold text-gray-900">{n}</p>
+                  <p className="text-[10px] text-gray-500">{L('soru', 'questions')}</p>
+                  {mine === k && <p className="mt-1 text-[10px] font-bold" style={{ color: col }}>{L('Paketin', 'Your plan')}</p>}
+                </div>
+              ))}
+            </div>
+            {!mine && <Link href="/premium" className="mt-3 block rounded-xl bg-gradient-to-r from-[#4C6FFF] to-[#7B5CFA] py-2.5 text-center text-sm font-bold text-white">{L('Premium\'a geç', 'Go premium')}</Link>}
+          </div>
+        );
+      })()}
 
       <div className="mt-4 flex items-start gap-2 rounded-2xl bg-blue-50 p-3 text-xs text-blue-900 dark:bg-slate-800 dark:text-blue-200"><ShieldCheck className="mt-0.5 h-4 w-4 shrink-0" />{t.rules}</div>
       {err && <p className="mt-3 text-sm font-semibold text-red-600">{err}</p>}
@@ -241,6 +266,8 @@ export default function LiveExamsPage() {
                             <p className="text-sm font-semibold text-emerald-600">{t.done} · {t.score}: {e.my_session.score}</p>
                           ) : e.can_join ? (
                             <button disabled={!e.ready} onClick={() => (isDemo ? setErr(L('Bu bir örnek önizleme; gerçek sınav yüklenince giriş açılır.', 'This is a sample preview; entry opens when a real exam is loaded.')) : router.push(`/mock/${e.exam_type}?live=${e.id}`))} className="rounded-xl bg-gradient-to-r from-red-600 to-red-500 px-6 py-3 text-sm font-extrabold text-white shadow-md disabled:opacity-40">{e.ready ? `🔴 ${t.join}` : t.notReady}</button>
+                          ) : e.status === 'live' && e.my_tier === null ? (
+                            <Link href="/premium" className="inline-block rounded-xl bg-gradient-to-r from-[#4C6FFF] to-[#7B5CFA] px-5 py-2.5 text-sm font-bold text-white">{L('Girmek için premium gerekli', 'Premium required to enter')}</Link>
                           ) : e.status === 'live' ? (
                             <p className="text-sm font-semibold text-gray-500">{t.closed}</p>
                           ) : null}
@@ -267,4 +294,9 @@ export default function LiveExamsPage() {
       ))}
     </div>
   );
+}
+
+export default function LiveExamsPage() {
+  const { locale } = useLocale();
+  return isExamLocale(locale) ? <LiveExamsPageInner /> : <ComingSoon name="Live Exams" />;
 }

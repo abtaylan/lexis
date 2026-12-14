@@ -15,11 +15,15 @@ from pydantic import BaseModel
 from app.api.routes.mock_exams import _public_q
 from app.core.auth import get_current_admin_full, get_current_user
 from app.core.database import supabase_admin
+from app.services.entitlements import get_tier
 from app.services.live_state import _dt, join_window, refresh
 from app.services.mock_blueprints import DURATION_MIN, FIELDS, TOTAL, blueprint_for
 
 router = APIRouter()
 TR = ZoneInfo("Europe/Istanbul")
+# Canlı sınav premium: bronz 40, gümüş 60, altın tüm 80 soru (ücretsiz üyeler giremez). Soru sayısı kullanıcıya göre
+# eşit aralıklı seçilir (blueprint dağılımı korunur); puan kullanıcının kendi soru sayısı üzerinden yüzde olarak hesaplanır.
+LIVE_QUESTIONS = {"bronze": 40, "silver": 60, "gold": 80}
 LANG = "en"  # şimdilik İngilizce; diğer diller için soru bankası hazır oldukça açılır
 
 
@@ -33,7 +37,13 @@ def _ready_count(exam_id: str) -> int:
     return r.count or 0
 
 
-def _view(exam: dict, uid: str, now: datetime) -> dict:
+def _pick(rows: list[dict], n: int) -> list[dict]:
+    if n >= len(rows):
+        return rows
+    return [rows[(i * len(rows)) // n] for i in range(n)]
+
+
+def _view(exam: dict, uid: str, now: datetime, tier: str | None = None) -> dict:
     opts = supabase_admin.table("live_exam_options").select("id,starts_at").eq("live_exam_id", exam["id"]).order("starts_at").execute().data or []
     votes = supabase_admin.table("live_exam_votes").select("option_id,user_id").eq("live_exam_id", exam["id"]).limit(100000).execute().data or []
     cnt: dict[str, int] = {}
@@ -44,7 +54,7 @@ def _view(exam: dict, uid: str, now: datetime) -> dict:
             mine = v["option_id"]
     sess = supabase_admin.table("mock_sessions").select("id,status,score").eq("live_exam_id", exam["id"]).eq("user_id", uid).execute().data or []
     win = join_window(exam)
-    can_join = bool(win and exam["status"] in ("scheduled", "live") and win[0] <= now <= win[1] and not (sess and sess[0]["status"] == "finished"))
+    can_join = bool(tier and win and exam["status"] in ("scheduled", "live") and win[0] <= now <= win[1] and not (sess and sess[0]["status"] == "finished"))
     return {
         "id": exam["id"], "exam_type": exam["exam_type"], "field": exam["field"], "title": exam["title"], "year": exam["year"], "season": exam["season"],
         "status": exam["status"], "starts_at": exam["starts_at"], "duration_min": exam["duration_min"], "join_window_min": exam["join_window_min"],
@@ -55,6 +65,7 @@ def _view(exam: dict, uid: str, now: datetime) -> dict:
         "my_session": ({"id": sess[0]["id"], "status": sess[0]["status"], "score": sess[0]["score"]} if sess else None),
         "can_join": can_join, "ready": _ready_count(exam["id"]) >= TOTAL,
         "server_now": now.isoformat(),
+        "my_tier": tier, "my_question_count": LIVE_QUESTIONS.get(tier or ""),
     }
 
 
@@ -63,12 +74,13 @@ def list_exams(current_user=Depends(get_current_user)):
     """Yaklaşan, devam eden ve son bitmiş canlı sınavlar (gruplama istemcide)."""
     now = datetime.now(UTC)
     rows = supabase_admin.table("live_exams").select("*").neq("status", "cancelled").order("starts_at", desc=False, nullsfirst=False).limit(200).execute().data or []
+    tier = get_tier(current_user.id)
     out = []
     for r in rows:
         r = refresh(r, now)
         if r["status"] == "finished" and _dt(r["starts_at"]) and _dt(r["starts_at"]) < now - timedelta(days=60):
             continue
-        out.append(_view(r, current_user.id, now))
+        out.append(_view(r, current_user.id, now, tier))
     return {"exams": out, "server_now": now.isoformat()}
 
 
@@ -91,13 +103,16 @@ def vote(exam_id: str, body: VoteBody, current_user=Depends(get_current_user)):
     supabase_admin.table("live_exam_votes").upsert(
         {"live_exam_id": exam_id, "user_id": current_user.id, "option_id": body.option_id}, on_conflict="live_exam_id,user_id"
     ).execute()
-    return _view(exam, current_user.id, now)
+    return _view(exam, current_user.id, now, get_tier(current_user.id))
 
 
 @router.post("/exams/{exam_id}/join")
 def join(exam_id: str, current_user=Depends(get_current_user)):
     """Giriş yalnız [başlangıç, başlangıç+15 dk] aralığında. Tüm katılımcıların bitişi aynıdır (starts_at + 180 dk)."""
     now = datetime.now(UTC)
+    tier = get_tier(current_user.id)
+    if not tier:
+        raise HTTPException(402, "Canlı sınavlar premium üyelere açıktır (Bronz 40, Gümüş 60, Altın 80 soru)")
     ex = supabase_admin.table("live_exams").select("*").eq("id", exam_id).execute().data
     if not ex:
         raise HTTPException(404, "Sınav bulunamadı")
@@ -122,6 +137,7 @@ def join(exam_id: str, current_user=Depends(get_current_user)):
     rows = sorted(rows, key=lambda r: r["position"] or 0)
     if len(rows) < TOTAL:
         raise HTTPException(409, "Sınav soruları henüz hazır değil")
+    rows = _pick(rows, LIVE_QUESTIONS[tier])
     s = supabase_admin.table("mock_sessions").insert({
         "user_id": current_user.id, "exam_type": exam["exam_type"], "lang": exam["lang"], "field": exam["field"], "kind": "live",
         "live_exam_id": exam_id, "question_ids": [r["id"] for r in rows], "started_at": now.isoformat(), "ends_at": ends_at.isoformat(),

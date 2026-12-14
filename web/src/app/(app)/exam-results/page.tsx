@@ -9,6 +9,8 @@ import { Delta, Heatmap, Legend, LineChart, PALETTE, Ring, Sparkline, WeeklyBars
 import { mockApi } from '@/lib/api';
 import { examDisplayName } from '@/lib/examLabels';
 import { useLocale } from '@/lib/i18n';
+import { ComingSoon } from '@/components/exams/ComingSoon';
+import { isExamLocale } from '@/lib/examSoon';
 
 const T = {
   tr: {
@@ -102,7 +104,7 @@ function Bar({ pct }: { pct: number }) {
 const fmtTime = (s: number | null) => (s == null ? '-' : `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`);
 type Tab = 'overview' | 'exams' | 'topics';
 
-export default function ExamResultsPage() {
+function ExamResultsPageInner() {
   const { locale } = useLocale();
   const t = locale === 'tr' ? T.tr : T.en;
   const { data, isLoading } = useQuery({ queryKey: ['mock-analysis'], queryFn: mockApi.analysis });
@@ -525,4 +527,9 @@ export default function ExamResultsPage() {
       )}
     </div>
   );
+}
+
+export default function ExamResultsPage() {
+  const { locale } = useLocale();
+  return isExamLocale(locale) ? <ExamResultsPageInner /> : <ComingSoon name="Exam Result Analysis" />;
 }

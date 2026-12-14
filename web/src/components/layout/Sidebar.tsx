@@ -16,6 +16,7 @@ import { CHARACTER_STRINGS } from '@/lib/characterStrings';
 import { useAuth } from '@/store/auth';
 import { organizationsApi } from '@/lib/api';
 import { useLocale, type Locale } from '@/lib/i18n';
+import { examSoon } from '@/lib/examSoon';
 import { WORD_CARDS_NAV_LABEL } from '@/lib/wordCardsLocale';
 import { XPBar } from '@/components/layout/XPBar';
 import { ThemeSwitch } from '@/components/ui';
@@ -346,6 +347,7 @@ function findGroupForPath(path: string): string | null {
 // (bkz. lib/navParent.ts).
 export function useNavGroups() {
   const { t, locale } = useLocale();
+  const soonTag = locale === 'tr' || locale === 'en' ? '' : ` · ${examSoon(locale).soon}`;
   // "Kurumlarım" artık self-serve değil (13 Eylül 2026, B2B satış
   // paketi kapsamı netleşirken kapatıldı) — kurum oluşturma admin-only'e
   // taşındı (bkz. backend routes/organizations.py POST /organizations),
@@ -427,16 +429,12 @@ export function useNavGroups() {
       label: EXAMS_GROUP_LABEL[locale],
       icon: ClipboardCheck,
       items: [
-        // YDS/YÖKDİL ÖSYM (Türkiye) sınavı; metinler tr+en hazır → diğer arayüz dillerinde gizli (kural: tüm dillerde ya da gizle).
-        ...(locale === 'tr' || locale === 'en'
-          ? [
-              { href: '/live-exams', label: locale === 'tr' ? 'Canlı Sınavlar' : 'Live Exams', icon: Radio },
-              { href: '/mock/yds', label: locale === 'tr' ? 'YDS Deneme' : 'YDS Mock', icon: FileText },
-              { href: '/mock/yokdil', label: locale === 'tr' ? 'YÖKDİL Deneme' : 'YÖKDİL Mock', icon: FileText },
-            ]
-          : []),
+        // YDS/YÖKDİL ÖSYM sınavı: metinler tr+en hazır; diğer arayüz dillerinde "yakında" etiketiyle gösterilir (13 dil kuralı).
+        { href: '/live-exams', label: locale === 'tr' ? 'Canlı Sınavlar' : `Live Exams${soonTag}`, icon: Radio },
+        { href: '/mock/yds', label: locale === 'tr' ? 'YDS Deneme' : `YDS Mock${soonTag}`, icon: FileText },
+        { href: '/mock/yokdil', label: locale === 'tr' ? 'YÖKDİL Deneme' : `YÖKDİL Mock${soonTag}`, icon: FileText },
         { href: '/exams', label: OTHER_EXAMS_LABEL[locale], icon: ClipboardList },
-        ...(locale === 'tr' || locale === 'en' ? [{ href: '/exam-results', label: locale === 'tr' ? 'Sınav Sonuç Analizi' : 'Exam Result Analysis', icon: BarChart3 }] : []),
+        { href: '/exam-results', label: locale === 'tr' ? 'Sınav Sonuç Analizi' : `Exam Result Analysis${soonTag}`, icon: BarChart3 },
       ],
     },
     {

@@ -8,6 +8,8 @@ import { useQuery } from '@tanstack/react-query';
 import { CheckCircle2, Clock, FlaskConical, HeartPulse, Landmark, Loader2, Lock, XCircle, Trophy } from 'lucide-react';
 import { liveApi, mockApi, type MockResult, type MockSessionPayload } from '@/lib/api';
 import { useLocale } from '@/lib/i18n';
+import { ComingSoon } from '@/components/exams/ComingSoon';
+import { isExamLocale } from '@/lib/examSoon';
 import { useBackHandler } from '@/lib/navBack';
 
 type Stage = 'list' | 'playing' | 'result';
@@ -390,6 +392,8 @@ function MockInner() {
 }
 
 export default function MockPage() {
+  const { locale } = useLocale();
+  if (!isExamLocale(locale)) return <ComingSoon name="YDS / YÖKDİL" />;
   return (
     <Suspense fallback={<div className="flex min-h-[60vh] items-center justify-center"><Loader2 className="h-6 w-6 animate-spin text-gray-400" /></div>}>
       <MockInner />

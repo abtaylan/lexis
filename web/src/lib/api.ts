@@ -2514,6 +2514,7 @@ export interface LiveExam {
   options: { id: string; starts_at: string; votes: number }[]; my_vote: string | null; total_votes: number;
   my_session: { id: string; status: string; score: number | null } | null;
   can_join: boolean; ready: boolean; server_now: string;
+  my_tier?: 'bronze' | 'silver' | 'gold' | null; my_question_count?: number | null;
 }
 export interface LiveLeaderboard {
   participants: number; my_rank: number | null; avg_score: number | null;
