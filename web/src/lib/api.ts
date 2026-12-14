@@ -866,7 +866,9 @@ export const examReminderApi = {
 
 // ── Sınav Hazırlık Alanı (V2 §1.1, 9 Eylül 2026) ───────────────
 // mobile/src/api/exams.ts ile birebir aynı endpoint/alan eşleşmesi.
+export interface ExamCatalogItem { exam_type: ExamType; lang: string; question_count: number; your_language: boolean; playable: boolean }
 export const examsApi = {
+  catalog: async (): Promise<{ learning_lang: string; exams: ExamCatalogItem[] }> => (await api.get('/exams/exam-catalog')).data,
   listExamTypes: async (): Promise<ExamTypeInfo[]> => {
     const res = await api.get<ExamTypeInfo[]>('/exams/exam-types');
     return res.data;
@@ -2477,6 +2479,13 @@ export interface MockAnalysis {
   practice_by_type: { exam_type: string; correct: number; total: number; pct: number }[];
   weak_topics: { topic_tag: string; correct: number; total: number; pct: number }[];
   recent: { id: string; exam_type: string; field: string | null; kind: string; mock_no: number | null; score: number; correct: number; total: number; at: string }[];
+  overview: {
+    total_questions: number; mock_questions: number; practice_questions: number; study_seconds: number; active_days: number; streak: number;
+    heatmap: { date: string; count: number }[]; weekly: { week: string; questions: number }[]; avg_sec_per_question: number | null;
+    first_score: number | null; latest_score: number | null; improvement: number | null; best_rank: number | null;
+    types: { exam_type: string; field: string | null; count: number; avg: number; best: number; last: number; change: number | null }[];
+    next_level: { level: string; points: number; need: number } | null;
+  };
   exams: { id: string; exam_type: string; field: string | null; kind: string; mock_no: number | null; live: boolean; score: number; correct: number; total: number;
     elapsed_sec: number | null; at: string; by_category: Record<string, { correct: number; total: number }>; rank?: number; participants?: number; percentile?: number }[];
   category_trends: Record<string, { at: string; pct: number }[]>;

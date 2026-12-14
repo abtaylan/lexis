@@ -35,7 +35,6 @@ from datetime import UTC, datetime, timedelta
 
 from fastapi import APIRouter, Depends, HTTPException
 
-from app.services import entitlements
 from app.core.auth import get_current_admin, get_current_admin_full, get_current_user
 from app.core.database import supabase_admin
 from app.schemas.exams import (
@@ -74,6 +73,7 @@ from app.schemas.exams import (
     WeakTopicItem,
     WeakTopicsResult,
 )
+from app.services import entitlements
 from app.services.audit_log import log_admin_action
 from app.services.auth_users import list_all_auth_users
 from app.services.exam_question_generator import (
@@ -309,6 +309,28 @@ async def list_exam_types(current_user=Depends(get_current_user)):
         count = len(result.data or [])
         infos.append(ExamTypeInfo(exam_type=exam_type, question_count=count, available=count > 0))
     return infos
+
+
+@router.get("/exam-catalog")
+async def exam_catalog(current_user=Depends(get_current_user)):
+    """Sistemdeki TÜM sınavların başlıkları (YDS/YÖKDİL hariç; onların kendi deneme sayfaları var).
+    playable: kullanıcının öğrendiği dilin sınavı + soru var; diğerleri o dil öğrenilince açılır."""
+    _, learning_lang = _profile_langs(current_user.id)
+    enabled = _exam_area_enabled(current_user.id)
+    out = []
+    for lang, codes in EXAMS_BY_LANG.items():
+        for code in codes:
+            if code in ("yds", "yokdil"):
+                continue
+            rows = (
+                supabase_admin.table("exam_questions").select("id").eq("exam_type", code).eq("is_active", True)
+                .eq("status", "approved").eq("learning_lang", lang).limit(5000).execute().data or []
+            )
+            out.append({
+                "exam_type": code, "lang": lang, "question_count": len(rows),
+                "your_language": lang == learning_lang, "playable": bool(enabled and lang == learning_lang and rows),
+            })
+    return {"learning_lang": learning_lang, "exams": out}
 
 
 @router.post("/sessions", response_model=ExamSessionResponse, status_code=201)

@@ -47,3 +47,11 @@ export function selectableExamTypes(infos: { exam_type: ExamType }[] | undefined
 export function otherExamTypes(infos: { exam_type: ExamType }[] | undefined | null): ExamType[] {
   return selectableExamTypes(infos).filter((t) => t !== 'yds' && t !== 'yokdil');
 }
+
+// Öğrenilen dil adları (Diğer Sınavlar gruplaması için; tr/en).
+export const EXAM_LANG_NAMES: Record<string, { tr: string; en: string }> = {
+  en: { tr: 'İngilizce', en: 'English' }, de: { tr: 'Almanca', en: 'German' }, es: { tr: 'İspanyolca', en: 'Spanish' },
+  fr: { tr: 'Fransızca', en: 'French' }, it: { tr: 'İtalyanca', en: 'Italian' }, pt: { tr: 'Portekizce', en: 'Portuguese' },
+  ru: { tr: 'Rusça', en: 'Russian' }, ar: { tr: 'Arapça', en: 'Arabic' }, ja: { tr: 'Japonca', en: 'Japanese' },
+  ko: { tr: 'Korece', en: 'Korean' }, zh: { tr: 'Çince', en: 'Chinese' }, nl: { tr: 'Felemenkçe', en: 'Dutch' },
+};

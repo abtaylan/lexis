@@ -26,7 +26,7 @@ import type {
   ExamType,
   NextQuestionResult,
 } from '@/types';
-import { examDisplayName, otherExamTypes } from '@/lib/examLabels';
+import { EXAM_LANG_NAMES, examDisplayName } from '@/lib/examLabels';
 
 type Stage = 'loading' | 'disabled' | 'select-type' | 'select-mode' | 'playing' | 'result' | 'error';
 
@@ -357,6 +357,7 @@ export default function ExamFlow({ variant }: { variant: 'resources' | 'exams' }
   const [addedWords, setAddedWords] = useState<Record<string, boolean>>({});
   const [busy, setBusy] = useState(false);
 
+  const { data: catalog } = useQuery({ queryKey: ['exam-catalog'], queryFn: examsApi.catalog, enabled: variant === 'exams' });
   const { data: examTypes, isLoading: typesLoading } = useQuery({
     queryKey: ['exam-types'],
     queryFn: examsApi.listExamTypes,
@@ -565,37 +566,50 @@ export default function ExamFlow({ variant }: { variant: 'resources' | 'exams' }
           <h1 className="text-lg font-bold text-gray-900 dark:text-slate-100">{variant === 'exams' ? otherExamsLabel(locale) : et.pageTitle}</h1>
         </div>
         {variant === 'exams' && (() => {
-          const list = otherExamTypes(examTypes);
-          const total = list.reduce((a, ty) => a + (examTypes?.find((x) => x.exam_type === ty)?.question_count ?? 0), 0);
+          const items = catalog?.exams ?? [];
           const hues = ['#378ADD', '#7B5CFA', '#10B981', '#F59E0B', '#EF4444', '#06B6D4', '#EC4899', '#84CC16'];
+          const langs = Array.from(new Set(items.map((i) => i.lang))).sort((x, y) => Number(y === catalog?.learning_lang) - Number(x === catalog?.learning_lang));
+          const total = items.reduce((a, i) => a + i.question_count, 0);
+          const L = (code: string) => (EXAM_LANG_NAMES[code]?.[locale === 'tr' ? 'tr' : 'en'] ?? code.toUpperCase());
+          let n = 0;
           return (
             <>
-              <p className="mt-2 text-sm text-gray-500 dark:text-slate-400">{list.length} · {total.toLocaleString()} {locale === 'tr' ? 'soru' : 'questions'}</p>
-              <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-2">
-                {list.map((type, idx) => {
-                  const info = examTypes?.find((t) => t.exam_type === type);
-                  const available = !!info?.available;
-                  const label = examDisplayName(type);
-                  const hue = hues[idx % hues.length];
-                  return (
-                    <button
-                      key={type}
-                      disabled={!available}
-                      onClick={() => { setExamType(type); setStage('select-mode'); }}
-                      className={`group flex items-center gap-3 rounded-2xl border border-gray-100 bg-white p-4 text-left shadow-sm transition-all dark:border-slate-800 dark:bg-slate-900 ${available ? 'cursor-pointer hover:-translate-y-0.5 hover:shadow-md' : 'cursor-not-allowed opacity-50'}`}
-                    >
-                      <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl text-xs font-extrabold text-white" style={{ background: hue }}>{label.replace(/[^A-Za-z0-9ÇĞİÖŞÜçğıöşü]/g, '').slice(0, 3).toUpperCase()}</span>
-                      <span className="min-w-0 flex-1">
-                        <span className="block truncate text-sm font-bold text-gray-900 dark:text-slate-100">{label}</span>
-                        <span className="block text-xs text-gray-400 dark:text-slate-500">
-                          {available ? et.questionCountTpl.replace('{count}', String(info?.question_count ?? 0)) : et.comingSoonLabel}
-                        </span>
-                      </span>
-                      <ChevronRight className="h-4 w-4 shrink-0 text-gray-300 transition-transform group-hover:translate-x-0.5 dark:text-slate-600" />
-                    </button>
-                  );
-                })}
-              </div>
+              <p className="mt-2 text-sm text-gray-500 dark:text-slate-400">{items.length} {locale === 'tr' ? 'sınav' : 'exams'} · {total.toLocaleString()} {locale === 'tr' ? 'soru' : 'questions'}</p>
+              {langs.map((lang) => (
+                <section key={lang} className="mt-6">
+                  <h2 className="mb-2 flex items-center gap-2 text-xs font-bold uppercase tracking-wide text-gray-400">
+                    {L(lang)}
+                    {lang === catalog?.learning_lang && <span className="rounded-full bg-blue-50 px-2 py-0.5 text-[10px] font-bold normal-case text-[#378ADD] dark:bg-blue-500/10">{locale === 'tr' ? 'Öğrendiğin dil' : 'Your language'}</span>}
+                  </h2>
+                  <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                    {items.filter((i) => i.lang === lang).map((info) => {
+                      const type = info.exam_type;
+                      const label = examDisplayName(type);
+                      const hue = hues[n++ % hues.length];
+                      const note = info.playable
+                        ? et.questionCountTpl.replace('{count}', String(info.question_count))
+                        : info.your_language
+                          ? et.comingSoonLabel
+                          : (locale === 'tr' ? `${L(lang)} öğrenirken açılır` : `Opens when you learn ${L(lang)}`);
+                      return (
+                        <button
+                          key={type}
+                          disabled={!info.playable}
+                          onClick={() => { setExamType(type); setStage('select-mode'); }}
+                          className={`group flex items-center gap-3 rounded-2xl border border-gray-100 bg-white p-4 text-left shadow-sm transition-all dark:border-slate-800 dark:bg-slate-900 ${info.playable ? 'cursor-pointer hover:-translate-y-0.5 hover:shadow-md' : 'cursor-not-allowed opacity-60'}`}
+                        >
+                          <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl text-xs font-extrabold text-white" style={{ background: info.playable ? hue : '#9CA3AF' }}>{label.replace(/[^A-Za-z0-9ÇĞİÖŞÜçğıöşü]/g, '').slice(0, 3).toUpperCase()}</span>
+                          <span className="min-w-0 flex-1">
+                            <span className="block truncate text-sm font-bold text-gray-900 dark:text-slate-100">{label}</span>
+                            <span className="block text-xs text-gray-400 dark:text-slate-500">{note}</span>
+                          </span>
+                          {info.playable && <ChevronRight className="h-4 w-4 shrink-0 text-gray-300 transition-transform group-hover:translate-x-0.5 dark:text-slate-600" />}
+                        </button>
+                      );
+                    })}
+                  </div>
+                </section>
+              ))}
             </>
           );
         })()}

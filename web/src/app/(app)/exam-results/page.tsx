@@ -4,8 +4,8 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import { useQuery } from '@tanstack/react-query';
-import { BarChart3, ChevronDown, Loader2, Medal, Target, TrendingUp, Trophy } from 'lucide-react';
-import { Delta, Legend, LineChart, PALETTE, Radar, Sparkline } from '@/components/exams/charts';
+import { BarChart3, ChevronDown, Loader2, Medal, Trophy } from 'lucide-react';
+import { Delta, Heatmap, Legend, LineChart, PALETTE, Radar, Ring, Sparkline, WeeklyBars } from '@/components/exams/charts';
 import { mockApi } from '@/lib/api';
 import { examDisplayName } from '@/lib/examLabels';
 import { useLocale } from '@/lib/i18n';
@@ -20,6 +20,10 @@ const T = {
     live: 'Canlı', mock: 'Deneme', shortTag: 'kısa', fullTag: 'tam', details: 'Tür bazlı sonuç', noExams: 'Henüz çözülmüş sınav yok.',
     practiceTrend: 'Pratik sınav doğruluğu (zaman içinde)', catTrends: 'Soru türü gelişimi', topicTrends: 'Konu bazlı haftalık gelişim', vsPrev: 'önceki haftaya göre',
     noPractice: 'Konu bazlı pratik çözdükçe grafikler burada oluşur.', sessionsN: 'oturum', questionsN: 'soru', practiceNow: 'Pratik yap',
+    heroTitle: 'Tahmini sınav puanın', toNext: 'seviyesine', pointsNeeded: 'puan kaldı', topLevel: 'En üst seviyedesin', sinceFirst: 'ilk sınavından beri', totalQ: 'Çözülen soru', studyTime: 'Sınav süresi', activeDays: 'Aktif gün', streakDays: 'Gün seri',
+    hrs: 'sa', mins: 'dk', activityTitle: 'Çalışma aktivitesi (son 12 hafta)', weeklyTitle: 'Haftalık soru sayısı', byTypeTitle: 'Sınav türüne göre özet', colCount: 'Sınav', colAvg: 'Ortalama', colBest: 'En iyi', colLast: 'Son', colChange: 'Gelişim',
+    insightsTitle: 'Öne çıkanlar', strongest: 'En güçlü türün', weakestT: 'En çok geliştirebileceğin tür', speed: 'Soru başına süre', bestRankT: 'En iyi sıralaman', secShort: 'sn', nextStep: 'Bir sonraki adım', nextStepSub: 'Düzenli deneme çözdükçe tahmini puanın daha doğru hale gelir.',
+    nextStepBtn: 'Yeni deneme çöz', mockTotal: 'Deneme sorusu', practiceTotal: 'Pratik sorusu',
     title: 'Sınav Sonuç Analizi', empty: 'Henüz deneme sınavı çözmedin. İlk denemeni çözünce analiz burada görünür.',
     start: 'YDS denemesine başla', est: 'Tahmini puan', estNote: 'Son 5 sınavın ortalaması', level: 'Seviye', best: 'En iyi', count: 'Sınav sayısı',
     trend: 'Puan eğilimi', weak: 'Öncelikli çalışman gerekenler', weakNote: 'Soru türlerine göre en düşük doğruluğun',
@@ -55,6 +59,10 @@ const T = {
     live: 'Live', mock: 'Mock', shortTag: 'short', fullTag: 'full', details: 'Result by type', noExams: 'No exam taken yet.',
     practiceTrend: 'Practice accuracy over time', catTrends: 'Question-type progress', topicTrends: 'Weekly progress by topic', vsPrev: 'vs previous week',
     noPractice: 'Charts appear here as you do topic-based practice.', sessionsN: 'sessions', questionsN: 'questions', practiceNow: 'Practise',
+    heroTitle: 'Your estimated exam score', toNext: 'level', pointsNeeded: 'points to go', topLevel: 'You are at the top level', sinceFirst: 'since your first exam', totalQ: 'Questions solved', studyTime: 'Exam time', activeDays: 'Active days', streakDays: 'Day streak',
+    hrs: 'h', mins: 'min', activityTitle: 'Study activity (last 12 weeks)', weeklyTitle: 'Questions per week', byTypeTitle: 'Summary by exam type', colCount: 'Exams', colAvg: 'Average', colBest: 'Best', colLast: 'Last', colChange: 'Progress',
+    insightsTitle: 'Highlights', strongest: 'Your strongest type', weakestT: 'Biggest room to grow', speed: 'Time per question', bestRankT: 'Your best rank', secShort: 's', nextStep: 'Next step', nextStepSub: 'Your estimate gets more accurate as you take mocks regularly.',
+    nextStepBtn: 'Take a new mock', mockTotal: 'Mock questions', practiceTotal: 'Practice questions',
     title: 'Exam Result Analysis', empty: 'You have not taken a mock exam yet. Your analysis will appear here after your first one.',
     start: 'Start a YDS mock', est: 'Estimated score', estNote: 'Average of your last 5 exams', level: 'Level', best: 'Best', count: 'Exams taken',
     trend: 'Score trend', weak: 'What to work on first', weakNote: 'Your lowest accuracy by question type',
@@ -160,21 +168,95 @@ export default function ExamResultsPage() {
 
           {tab === 'overview' && (
             <>
-              <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
-                <div className={card}><Target className="mb-1 h-4 w-4 text-[#378ADD]" /><p className="text-2xl font-extrabold">{data.estimated_score ?? '-'}</p><p className="text-xs text-gray-400">{t.est}</p></div>
-                <div className={card}><TrendingUp className="mb-1 h-4 w-4 text-emerald-500" /><p className="text-2xl font-extrabold">{data.estimated_level ?? '-'}</p><p className="text-xs text-gray-400">{t.level}</p></div>
+              {(() => {
+                const ov = data.overview;
+                const hrs = Math.floor(ov.study_seconds / 3600), mins = Math.floor((ov.study_seconds % 3600) / 60);
+                const stat = (v: string | number, l: string) => (<div className="rounded-xl bg-white/10 px-3 py-2 text-center"><p className="text-lg font-extrabold text-white">{v}</p><p className="text-[10px] uppercase tracking-wide text-white/60">{l}</p></div>);
+                return (
+                  <div className="mt-4 overflow-hidden rounded-3xl bg-gradient-to-br from-[#0B1330] via-[#16214d] to-[#2a2370] p-5 text-white shadow-lg sm:p-6">
+                    <div className="flex flex-col items-center gap-5 sm:flex-row sm:items-center">
+                      <Ring value={data.estimated_score ?? 0} label={data.estimated_score !== null ? String(data.estimated_score) : '-'} sub="/ 100" />
+                      <div className="w-full flex-1">
+                        <p className="text-xs font-semibold uppercase tracking-wide text-white/60">{t.heroTitle}</p>
+                        <p className="mt-1 text-2xl font-extrabold">{data.estimated_level ? `${t.level}: ${data.estimated_level}` : t.level + ': -'}</p>
+                        <p className="mt-1 text-sm text-white/80">
+                          {ov.next_level ? `${ov.next_level.level} ${t.toNext}: ${ov.next_level.need} ${t.pointsNeeded}` : data.estimated_level ? t.topLevel : t.estNote}
+                        </p>
+                        {ov.improvement !== null && (
+                          <p className="mt-2 inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-xs font-bold">
+                            <span className={ov.improvement >= 0 ? 'text-emerald-300' : 'text-red-300'}>{ov.improvement >= 0 ? '▲' : '▼'} {Math.abs(ov.improvement)}</span>
+                            <span className="text-white/70">{t.sinceFirst}</span>
+                          </p>
+                        )}
+                        <div className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-4">
+                          {stat(ov.total_questions.toLocaleString(), t.totalQ)}
+                          {stat(hrs ? `${hrs}${t.hrs} ${mins}${t.mins}` : `${mins}${t.mins}`, t.studyTime)}
+                          {stat(ov.active_days, t.activeDays)}
+                          {stat(`🔥 ${ov.streak}`, t.streakDays)}
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                );
+              })()}
+
+              <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-4">
                 <div className={card}><Trophy className="mb-1 h-4 w-4 text-amber-500" /><p className="text-2xl font-extrabold">{data.best_score ?? '-'}</p><p className="text-xs text-gray-400">{t.best}</p></div>
                 <div className={card}><p className="mb-1 text-xs">📝</p><p className="text-2xl font-extrabold">{data.mock_count}</p><p className="text-xs text-gray-400">{t.count}</p></div>
                 <div className={card}><Medal className="mb-1 h-4 w-4 text-violet-500" /><p className="text-2xl font-extrabold">{avgPct !== null ? `%${avgPct}` : '-'}</p><p className="text-xs text-gray-400" title={t.kpiAvgPctNote}>{t.kpiAvgPct}</p></div>
                 <div className={card}><p className="mb-1 text-xs">🎯</p><p className="text-2xl font-extrabold">{practiceAcc !== null ? `%${practiceAcc}` : '-'}</p><p className="text-xs text-gray-400">{t.kpiPractice}</p></div>
               </div>
-              <p className="mt-1 text-xs text-gray-400">{t.estNote}</p>
 
               {chrono.length > 0 && (
                 <div className={`${card} mt-4`}>
                   <h2 className="mb-2 text-sm font-bold">{t.scoreTrend}</h2>
                   <LineChart series={scoreSeries} labels={chrono.map((e) => dateOf(e.at))} />
                   <Legend series={scoreSeries} />
+                </div>
+              )}
+
+              <div className="mt-4 grid gap-4 md:grid-cols-2">
+                <div className={card}>
+                  <h2 className="mb-3 text-sm font-bold">{t.activityTitle}</h2>
+                  <Heatmap days={data.overview.heatmap} locale={locale} />
+                  <p className="mt-2 text-[11px] text-gray-400">{t.mockTotal}: {data.overview.mock_questions.toLocaleString()} · {t.practiceTotal}: {data.overview.practice_questions.toLocaleString()}</p>
+                </div>
+                <div className={card}>
+                  <h2 className="mb-3 text-sm font-bold">{t.weeklyTitle}</h2>
+                  {data.overview.weekly.length > 0 ? <WeeklyBars items={data.overview.weekly} /> : <p className="text-sm text-gray-400">{t.noExams}</p>}
+                </div>
+              </div>
+
+              {data.overview.types.length > 0 && (
+                <div className={`${card} mt-4 overflow-x-auto`}>
+                  <h2 className="mb-3 text-sm font-bold">{t.byTypeTitle}</h2>
+                  <table className="w-full text-left text-sm">
+                    <thead><tr className="text-xs text-gray-400"><th className="pb-2 font-semibold">{t.colExam}</th><th className="pb-2 font-semibold">{t.colCount}</th><th className="pb-2 font-semibold">{t.colAvg}</th><th className="pb-2 font-semibold">{t.colBest}</th><th className="pb-2 font-semibold">{t.colLast}</th><th className="pb-2 font-semibold">{t.colChange}</th></tr></thead>
+                    <tbody>
+                      {data.overview.types.map((r) => (
+                        <tr key={`${r.exam_type}${r.field}`} className="border-t border-gray-100 dark:border-slate-800">
+                          <td className="py-2 font-bold">{r.exam_type === 'yds' ? 'YDS' : `YÖKDİL${r.field ? ` ${r.field === 'fen' ? (locale === 'tr' ? 'Fen' : 'Natural') : r.field === 'saglik' ? (locale === 'tr' ? 'Sağlık' : 'Health') : (locale === 'tr' ? 'Sosyal' : 'Social')}` : ''}`}</td>
+                          <td>{r.count}</td><td>{r.avg}</td><td>{r.best}</td><td>{r.last}</td><td><Delta value={r.change} /></td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              )}
+
+              {data.categories.length >= 2 && (
+                <div className={`${card} mt-4`}>
+                  <h2 className="mb-3 text-sm font-bold">{t.insightsTitle}</h2>
+                  <div className="grid gap-3 sm:grid-cols-2">
+                    <div className="rounded-xl bg-emerald-50 p-3 dark:bg-emerald-500/10"><p className="text-xs text-emerald-700 dark:text-emerald-300">{t.strongest}</p><p className="font-bold">{t.cats[data.categories[data.categories.length - 1].category]} · {data.categories[data.categories.length - 1].pct}%</p></div>
+                    <div className="rounded-xl bg-red-50 p-3 dark:bg-red-500/10"><p className="text-xs text-red-700 dark:text-red-300">{t.weakestT}</p><p className="font-bold">{t.cats[data.categories[0].category]} · {data.categories[0].pct}%</p></div>
+                    {data.overview.avg_sec_per_question !== null && <div className="rounded-xl bg-blue-50 p-3 dark:bg-blue-500/10"><p className="text-xs text-blue-700 dark:text-blue-300">{t.speed}</p><p className="font-bold">{data.overview.avg_sec_per_question} {t.secShort}</p></div>}
+                    {data.overview.best_rank !== null && <div className="rounded-xl bg-violet-50 p-3 dark:bg-violet-500/10"><p className="text-xs text-violet-700 dark:text-violet-300">{t.bestRankT}</p><p className="font-bold">#{data.overview.best_rank}</p></div>}
+                  </div>
+                  <div className="mt-4 flex items-center justify-between gap-3 rounded-xl bg-gradient-to-r from-[#4C6FFF] to-[#7B5CFA] p-4 text-white">
+                    <div><p className="text-sm font-bold">{t.nextStep}</p><p className="text-xs text-white/80">{t.nextStepSub}</p></div>
+                    <Link href="/mock/yds" className="shrink-0 rounded-lg bg-white px-3 py-2 text-xs font-bold text-[#378ADD]">{t.nextStepBtn}</Link>
+                  </div>
                 </div>
               )}
 

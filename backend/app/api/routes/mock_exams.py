@@ -341,6 +341,67 @@ def _chunks(items: list, n: int = 200):
         yield items[i : i + n]
 
 
+LEVEL_STEPS = [("A", 90), ("B", 80), ("C", 70), ("D", 60), ("E", 50)]
+
+
+def _overview(all_sess: list[dict], attempts: list[dict], exams_list: list[dict], est: float | None) -> dict:
+    """Genel bakış özeti: çalışma hacmi, süre, seri, haftalık tutarlılık, ısı haritası, sınav türü özeti, sonraki seviye."""
+    tz = ZoneInfo("Europe/Istanbul")
+
+    def day(iso: str) -> str:
+        return datetime.fromisoformat(iso).astimezone(tz).date().isoformat()
+
+    acts: dict[str, int] = {}
+    for s in all_sess:
+        acts[day(s["started_at"])] = acts.get(day(s["started_at"]), 0) + (s["total"] or 0)
+    for a in attempts:
+        if a.get("created_at"):
+            d = day(a["created_at"])
+            acts[d] = acts.get(d, 0) + 1
+    today = datetime.now(tz).date()
+    heat = [{"date": (today - timedelta(days=i)).isoformat(), "count": acts.get((today - timedelta(days=i)).isoformat(), 0)} for i in range(83, -1, -1)]
+    streak = 0
+    cursor = today if acts.get(today.isoformat()) else today - timedelta(days=1)
+    while acts.get(cursor.isoformat()):
+        streak += 1
+        cursor -= timedelta(days=1)
+    weeks: dict[str, int] = {}
+    for d, n in acts.items():
+        y, w, _ = datetime.fromisoformat(d).isocalendar()
+        weeks[f"{y}-W{w:02d}"] = weeks.get(f"{y}-W{w:02d}", 0) + n
+    weekly = [{"week": k, "questions": v} for k, v in sorted(weeks.items())][-8:]
+    mock_sessions = [s for s in all_sess if s["mock_no"] != 0]
+    mock_q = sum(s["total"] or 0 for s in all_sess)
+    mock_time = sum(s["elapsed_sec"] or 0 for s in all_sess)
+    by_type: dict[str, list[dict]] = {}
+    for e in reversed(exams_list):  # eski → yeni
+        by_type.setdefault(f"{e['exam_type']}|{e['field'] or ''}", []).append(e)
+    types = []
+    for key, lst in by_type.items():
+        et, fld = key.split("|")
+        sc = [x["score"] for x in lst]
+        types.append({
+            "exam_type": et, "field": fld or None, "count": len(lst), "avg": round(sum(sc) / len(sc), 1), "best": max(sc), "last": sc[-1],
+            "change": round(sc[-1] - sc[0], 1) if len(sc) > 1 else None,
+        })
+    nxt = None
+    if est is not None:
+        for lv, pts in reversed(LEVEL_STEPS):  # E→A
+            if est < pts:
+                nxt = {"level": lv, "points": pts, "need": round(pts - est, 1)}
+                break
+    scores = [float(s["score"] or 0) for s in mock_sessions]
+    return {
+        "total_questions": mock_q + len(attempts), "mock_questions": mock_q, "practice_questions": len(attempts),
+        "study_seconds": mock_time, "active_days": len(acts), "streak": streak, "heatmap": heat, "weekly": weekly,
+        "avg_sec_per_question": round(sum(s["elapsed_sec"] or 0 for s in mock_sessions) / max(sum(s["total"] or 0 for s in mock_sessions), 1), 1) if mock_sessions else None,
+        "first_score": scores[0] if scores else None, "latest_score": scores[-1] if scores else None,
+        "improvement": round(scores[-1] - scores[0], 1) if len(scores) > 1 else None,
+        "types": types, "next_level": nxt,
+        "best_rank": min((e["rank"] for e in exams_list if e.get("rank")), default=None),
+    }
+
+
 def _ranks_for(sessions: list[dict], uid: str) -> dict[str, dict]:
     """Oturum başına sıralama (grup başına tek sorgu). Henüz bitmemiş canlı sınavlar için sıralama verilmez."""
     from app.services.live_state import refresh
@@ -383,6 +444,7 @@ def analysis(current_user=Depends(get_current_user)):
         .select("id,exam_type,lang,field,kind,mock_no,live_exam_id,score,correct,total,elapsed_sec,by_category,started_at")
         .eq("user_id", uid).eq("status", "finished").order("started_at").limit(500).execute().data or []
     )
+    all_sess = list(sess)
     by_cat: dict[str, dict] = {}
     trend = []
     for s in sess:
@@ -471,6 +533,7 @@ def analysis(current_user=Depends(get_current_user)):
          "pct": round(100 * (r["score"] or 0) / r["total_questions"]) if r["total_questions"] else 0}
         for r in psess_rows if r["total_questions"]
     ][-60:]
+    overview = _overview(all_sess, attempts, exams_list, est)
     practice = [{"exam_type": k, "correct": v["correct"], "total": v["total"], "pct": round(100 * v["correct"] / v["total"]) if v["total"] else 0} for k, v in by_type.items()]
 
     return {
@@ -479,7 +542,7 @@ def analysis(current_user=Depends(get_current_user)):
         "best_score": max((float(s["score"] or 0) for s in sess), default=None),
         "trend": trend[-30:], "categories": cats, "weakest_categories": cats[:3],
         "practice_by_type": practice, "weak_topics": weak_tags,
-        "exams": exams_list, "category_trends": cat_series, "topic_trends": topic_trends, "practice_series": practice_series,
+        "overview": overview, "exams": exams_list, "category_trends": cat_series, "topic_trends": topic_trends, "practice_series": practice_series,
         "recent": [{"id": s["id"], "exam_type": s["exam_type"], "field": s["field"], "kind": s["kind"], "mock_no": s["mock_no"], "score": s["score"], "correct": s["correct"], "total": s["total"], "at": s["started_at"]} for s in reversed(sess[-10:])],
     }
 

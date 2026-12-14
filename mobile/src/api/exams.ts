@@ -20,6 +20,7 @@ import type {
 } from './types';
 
 export const examsApi = {
+  catalog: async (): Promise<{ learning_lang: string; exams: { exam_type: ExamType; lang: string; question_count: number; your_language: boolean; playable: boolean }[] }> => (await api.get('/exams/exam-catalog')).data,
   listExamTypes: async (): Promise<ExamTypeInfo[]> => {
     const res = await api.get<ExamTypeInfo[]>('/exams/exam-types');
     return res.data;

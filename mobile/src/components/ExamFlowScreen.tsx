@@ -26,7 +26,7 @@ import { ScreenNavBar } from '@/components/ui/ScreenNavBar';
 import { Card } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
 import { ReportQuestionModal } from '@/components/ReportQuestionModal';
-import { examDisplayName, otherExamTypes } from '@/constants/examLabels';
+import { EXAM_LANG_NAMES, examDisplayName } from '@/constants/examLabels';
 
 type Stage = 'loading' | 'disabled' | 'select-type' | 'select-mode' | 'playing' | 'result' | 'error';
 
@@ -71,6 +71,7 @@ export default function ExamFlowScreen({ variant }: { variant: 'resources' | 'ex
   const [addedWords, setAddedWords] = useState<Record<string, boolean>>({});
   const [busy, setBusy] = useState(false);
 
+  const { data: catalog } = useQuery({ queryKey: ['exam-catalog'], queryFn: examsApi.catalog, enabled: variant === 'exams' });
   const { data: examTypes, isLoading: typesLoading } = useQuery({
     queryKey: ['exam-types'],
     queryFn: examsApi.listExamTypes,
@@ -265,42 +266,49 @@ export default function ExamFlowScreen({ variant }: { variant: 'resources' | 'ex
       <ScreenContainer>
       <ScreenNavBar />
         <Text style={[styles.title, { color: c.text }]}>{variant === 'exams' ? (OTHER_EXAMS[locale] ?? OTHER_EXAMS.en) : et.pageTitle}</Text>
-        {variant === 'exams' && (
-          <Text style={[styles.subtitle, { color: c.textSecondary }]}>
-            {otherExamTypes(examTypes).length} · {otherExamTypes(examTypes).reduce((a, ty) => a + (examTypes?.find((x) => x.exam_type === ty)?.question_count ?? 0), 0).toLocaleString()} {locale === 'tr' ? 'soru' : 'questions'}
-          </Text>
-        )}
-        {variant === 'exams' && (
-        <View style={{ marginTop: spacing.lg, gap: spacing.md }}>
-          {otherExamTypes(examTypes).map((type, idx) => {
-            const info = examTypes?.find((t) => t.exam_type === type);
-            const available = !!info?.available;
-            const label = examDisplayName(type);
-            return (
-              <Pressable
-                key={type}
-                disabled={!available}
-                onPress={() => {
-                  setExamType(type);
-                  setStage('select-mode');
-                }}
-              >
-                <Card style={[styles.typeCard, { opacity: available ? 1 : 0.5, flexDirection: 'row', alignItems: 'center', gap: 12 }]}>
-                  <View style={{ width: 44, height: 44, borderRadius: 12, alignItems: 'center', justifyContent: 'center', backgroundColor: ['#378ADD', '#7B5CFA', '#10B981', '#F59E0B', '#EF4444', '#06B6D4', '#EC4899', '#84CC16'][idx % 8] }}>
-                    <Text style={{ color: '#fff', fontWeight: '800', fontSize: 12 }}>{label.replace(/[^A-Za-z0-9ÇĞİÖŞÜçğıöşü]/g, '').slice(0, 3).toUpperCase()}</Text>
+        {variant === 'exams' && (() => {
+          const items = catalog?.exams ?? [];
+          const hues = ['#378ADD', '#7B5CFA', '#10B981', '#F59E0B', '#EF4444', '#06B6D4', '#EC4899', '#84CC16'];
+          const langs = Array.from(new Set(items.map((i) => i.lang))).sort((x, y) => Number(y === catalog?.learning_lang) - Number(x === catalog?.learning_lang));
+          const total = items.reduce((a, i) => a + i.question_count, 0);
+          const L = (code: string) => EXAM_LANG_NAMES[code]?.[locale === 'tr' ? 'tr' : 'en'] ?? code.toUpperCase();
+          let n = 0;
+          return (
+            <>
+              <Text style={[styles.subtitle, { color: c.textSecondary }]}>{items.length} {locale === 'tr' ? 'sınav' : 'exams'} · {total.toLocaleString()} {locale === 'tr' ? 'soru' : 'questions'}</Text>
+              {langs.map((lang) => (
+                <View key={lang} style={{ marginTop: spacing.lg }}>
+                  <Text style={{ color: c.textMuted, fontSize: 12, fontWeight: '800', marginBottom: 8 }}>
+                    {L(lang).toUpperCase()}{lang === catalog?.learning_lang ? (locale === 'tr' ? '  ·  ÖĞRENDİĞİN DİL' : '  ·  YOUR LANGUAGE') : ''}
+                  </Text>
+                  <View style={{ gap: spacing.sm }}>
+                    {items.filter((i) => i.lang === lang).map((info) => {
+                      const type = info.exam_type;
+                      const label = examDisplayName(type);
+                      const hue = hues[n++ % hues.length];
+                      const note = info.playable
+                        ? et.questionCountTpl.replace('{count}', String(info.question_count))
+                        : info.your_language ? et.comingSoonLabel : (locale === 'tr' ? `${L(lang)} öğrenirken açılır` : `Opens when you learn ${L(lang)}`);
+                      return (
+                        <Pressable key={type} disabled={!info.playable} onPress={() => { setExamType(type); setStage('select-mode'); }}>
+                          <Card style={[styles.typeCard, { opacity: info.playable ? 1 : 0.6, flexDirection: 'row', alignItems: 'center', gap: 12 }]}>
+                            <View style={{ width: 44, height: 44, borderRadius: 12, alignItems: 'center', justifyContent: 'center', backgroundColor: info.playable ? hue : '#9CA3AF' }}>
+                              <Text style={{ color: '#fff', fontWeight: '800', fontSize: 12 }}>{label.replace(/[^A-Za-z0-9ÇĞİÖŞÜçğıöşü]/g, '').slice(0, 3).toUpperCase()}</Text>
+                            </View>
+                            <View style={{ flex: 1 }}>
+                              <Text style={[styles.typeLabel, { color: c.text }]}>{label}</Text>
+                              <Text style={{ color: c.textMuted, fontSize: 13, marginTop: 2 }}>{note}</Text>
+                            </View>
+                          </Card>
+                        </Pressable>
+                      );
+                    })}
                   </View>
-                  <View style={{ flex: 1 }}>
-                    <Text style={[styles.typeLabel, { color: c.text }]}>{label}</Text>
-                    <Text style={{ color: c.textMuted, fontSize: 13, marginTop: 2 }}>
-                      {available ? et.questionCountTpl.replace('{count}', String(info?.question_count ?? 0)) : et.comingSoonLabel}
-                    </Text>
-                  </View>
-                </Card>
-              </Pressable>
-            );
-          })}
-        </View>
-        )}
+                </View>
+              ))}
+            </>
+          );
+        })()}
         {variant === 'resources' && (<>
         <Link href="/exam-grammar" asChild>
           <Pressable style={{ marginTop: spacing.lg, alignSelf: 'center' }}>

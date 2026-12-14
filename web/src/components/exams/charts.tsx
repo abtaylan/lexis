@@ -96,3 +96,51 @@ export function Radar({ items, size = 260 }: { items: { label: string; pct: numb
     </svg>
   );
 }
+
+export function Ring({ value, size = 150, label, sub }: { value: number; size?: number; label: string; sub?: string }) {
+  const r = size / 2 - 10, circ = 2 * Math.PI * r, pct = Math.max(0, Math.min(100, value));
+  return (
+    <div className="relative" style={{ width: size, height: size }}>
+      <svg viewBox={`0 0 ${size} ${size}`} className="h-full w-full -rotate-90">
+        <circle cx={size / 2} cy={size / 2} r={r} fill="none" stroke="rgba(255,255,255,.15)" strokeWidth="10" />
+        <circle cx={size / 2} cy={size / 2} r={r} fill="none" stroke="url(#ringg)" strokeWidth="10" strokeLinecap="round" strokeDasharray={`${(pct / 100) * circ} ${circ}`} />
+        <defs><linearGradient id="ringg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stopColor="#4C6FFF" /><stop offset="100%" stopColor="#A78BFA" /></linearGradient></defs>
+      </svg>
+      <div className="absolute inset-0 flex flex-col items-center justify-center">
+        <span className="text-4xl font-extrabold text-white">{label}</span>
+        {sub && <span className="text-[11px] text-white/60">{sub}</span>}
+      </div>
+    </div>
+  );
+}
+
+export function Heatmap({ days, locale }: { days: { date: string; count: number }[]; locale: string }) {
+  const max = Math.max(...days.map((d) => d.count), 1);
+  const shade = (c: number) => (c === 0 ? 'bg-gray-100 dark:bg-slate-800' : c / max > 0.66 ? 'bg-[#378ADD]' : c / max > 0.33 ? 'bg-[#378ADD]/60' : 'bg-[#378ADD]/30');
+  const cols: { date: string; count: number }[][] = [];
+  for (let i = 0; i < days.length; i += 7) cols.push(days.slice(i, i + 7));
+  return (
+    <div className="flex gap-1 overflow-x-auto pb-1">
+      {cols.map((col, i) => (
+        <div key={i} className="flex flex-col gap-1">
+          {col.map((d) => <div key={d.date} title={`${new Date(d.date).toLocaleDateString(locale === 'tr' ? 'tr-TR' : 'en-GB', { day: 'numeric', month: 'short' })}: ${d.count}`} className={`h-3.5 w-3.5 rounded-[3px] ${shade(d.count)}`} />)}
+        </div>
+      ))}
+    </div>
+  );
+}
+
+export function WeeklyBars({ items }: { items: { week: string; questions: number }[] }) {
+  const max = Math.max(...items.map((i) => i.questions), 1);
+  return (
+    <div className="flex h-28 items-end gap-2">
+      {items.map((i) => (
+        <div key={i.week} className="flex flex-1 flex-col items-center gap-1">
+          <span className="text-[10px] font-semibold text-gray-500">{i.questions}</span>
+          <div className="w-full rounded-t-md bg-gradient-to-t from-[#378ADD] to-[#7B5CFA]" style={{ height: `${Math.max(4, (i.questions / max) * 80)}px` }} />
+          <span className="text-[9px] text-gray-400">{i.week.slice(-3)}</span>
+        </div>
+      ))}
+    </div>
+  );
+}
