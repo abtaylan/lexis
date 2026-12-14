@@ -1,0 +1,15 @@
+name: Staging OTA update
+
+jobs:
+  publish_android_update:
+    name: Publish Android update
+    type: update
+    params:
+      branch: staging
+      platform: android
+  publish_ios_update:
+    name: Publish iOS update
+    type: update
+    params:
+      branch: staging
+      platform: ios
