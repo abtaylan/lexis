@@ -9,7 +9,7 @@ content semasi: { "<ogrenilen dil>": { title, levels:{A1:[..],..}, keywords:[{wo
 Ogrenilen dilde icerik yoksa "en" gosterilir; hic yayin yoksa istemci "yakinda" gosterir.
 """
 
-from datetime import date, datetime, UTC
+from datetime import UTC, date, datetime
 from zoneinfo import ZoneInfo
 
 from fastapi import APIRouter, Depends, HTTPException, Query
@@ -284,10 +284,46 @@ class UpsertBody(BaseModel):
     status: str | None = Field(None, pattern="^(draft_tr|approved_tr|published)$")
 
 
+REQUIRED_LANGS = ["en", "ar", "fr", "de", "es", "ru", "zh", "it"]
+
+
+def _check_content(content: dict | None) -> dict:
+    """Yayin icin icerik kontrolu: 8 dilin hepsi, satir sayilari, 5 kelime, 3 quiz. {missing, issues} doner."""
+    content = content or {}
+    missing = [lg for lg in REQUIRED_LANGS if lg not in content]
+    issues: list[str] = []
+    for lg in REQUIRED_LANGS:
+        body = content.get(lg)
+        if not body:
+            continue
+        levels = body.get("levels") or {}
+        for lv, n in LINE_COUNT.items():
+            got = len(levels.get(lv) or [])
+            if got != n:
+                issues.append(f"{lg} {lv}: {got}/{n} satir")
+        if len(body.get("keywords") or []) != 5:
+            issues.append(f"{lg}: 5 kelime degil")
+        if len(body.get("quiz") or []) != 3:
+            issues.append(f"{lg}: 3 quiz degil")
+    return {"missing": missing, "issues": issues, "ready": not missing and not issues}
+
+
 @router.get("/admin/list")
 async def admin_list(admin=Depends(get_current_admin)):
-    res = supabase_admin.table("weekly_articles").select("slug, week_no, publish_date, topic, title_tr, status, published_at").order("publish_date", desc=True).execute()
-    return {"items": res.data or []}
+    res = (
+        supabase_admin.table("weekly_articles")
+        .select("slug, week_no, publish_date, topic, title_tr, status, published_at, content")
+        .order("publish_date", desc=True)
+        .execute()
+    )
+    items = []
+    for r in res.data or []:
+        chk = _check_content(r.pop("content", None))
+        r["langs_ready"] = len(REQUIRED_LANGS) - len(chk["missing"])
+        r["langs_total"] = len(REQUIRED_LANGS)
+        r["ready"] = chk["ready"]
+        items.append(r)
+    return {"items": items}
 
 
 @router.get("/admin/{slug}")
@@ -295,7 +331,7 @@ async def admin_get(slug: str, admin=Depends(get_current_admin)):
     res = supabase_admin.table("weekly_articles").select("*").eq("slug", slug).limit(1).execute()
     if not res.data:
         raise HTTPException(404, "Makale bulunamadi")
-    return res.data[0]
+    return res.data[0] | {"check": _check_content(res.data[0].get("content"))}
 
 
 @router.post("/admin/upsert")
@@ -321,3 +357,55 @@ async def admin_status(slug: str, body: StatusBody, admin=Depends(get_current_ad
     if not res.data:
         raise HTTPException(404, "Makale bulunamadi")
     return res.data[0]
+
+
+class PublishBody(BaseModel):
+    now: bool = False  # True: yayin tarihi gelecekteyse bugune cek (hemen gorunur)
+
+
+@router.post("/admin/{slug}/publish")
+async def admin_publish(slug: str, body: PublishBody, admin=Depends(get_current_admin_full)):
+    """Onayla + yayinla (tek adim). 8 dilin hepsi ve satir sayilari tam degilse reddeder."""
+    res = supabase_admin.table("weekly_articles").select("*").eq("slug", slug).limit(1).execute()
+    if not res.data:
+        raise HTTPException(404, "Makale bulunamadi")
+    art = res.data[0]
+    if art["status"] == "published":
+        raise HTTPException(409, "Makale zaten yayinda")
+    chk = _check_content(art.get("content"))
+    if not chk["ready"]:
+        raise HTTPException(
+            422,
+            {"message": "Icerik eksik, yayinlanamaz", "missing": chk["missing"], "issues": chk["issues"]},
+        )
+    upd: dict = {"status": "published", "published_at": datetime.now(UTC).isoformat()}
+    if body.now and date.fromisoformat(str(art["publish_date"])[:10]) > _today():
+        taken = (
+            supabase_admin.table("weekly_articles").select("slug").eq("publish_date", str(_today())).neq("slug", slug).execute()
+        ).data
+        if taken:
+            raise HTTPException(409, f"Bugunun tarihi baska bir makalede kullaniliyor ({taken[0]['slug']})")
+        upd["publish_date"] = str(_today())
+    out = supabase_admin.table("weekly_articles").update(upd).eq("slug", slug).execute()
+    return out.data[0] if out.data else {"ok": True}
+
+
+@router.post("/admin/{slug}/unpublish")
+async def admin_unpublish(slug: str, admin=Depends(get_current_admin_full)):
+    """Yayindan kaldirir (taslaga doner; kullanicilar gormez)."""
+    res = supabase_admin.table("weekly_articles").update({"status": "draft_tr", "published_at": None}).eq("slug", slug).execute()
+    if not res.data:
+        raise HTTPException(404, "Makale bulunamadi")
+    return res.data[0]
+
+
+@router.delete("/admin/{slug}")
+async def admin_delete(slug: str, admin=Depends(get_current_admin_full)):
+    """Sadece yayinda OLMAYAN taslagi siler."""
+    res = supabase_admin.table("weekly_articles").select("status").eq("slug", slug).limit(1).execute()
+    if not res.data:
+        raise HTTPException(404, "Makale bulunamadi")
+    if res.data[0]["status"] == "published":
+        raise HTTPException(409, "Yayindaki makale silinemez; once yayindan kaldir")
+    supabase_admin.table("weekly_articles").delete().eq("slug", slug).execute()
+    return {"ok": True}

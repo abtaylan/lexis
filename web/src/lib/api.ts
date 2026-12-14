@@ -2316,7 +2316,32 @@ export const articlesApi = {
   addWords: async (slug: string) => (await api.post(`/articles/${slug}/words`)).data as { added: string[]; skipped: string[] },
   publicGet: async (slug: string, level: string, lang = 'en') =>
     (await api.get(`/articles/public/${slug}`, { params: { level, lang } })).data,
+  // Admin paneli — Makale yönetimi (Aralık 2026)
+  adminList: async () => (await api.get('/articles/admin/list')).data as { items: AdminArticleItem[] },
+  adminGet: async (slug: string) => (await api.get(`/articles/admin/${slug}`)).data as AdminArticleDetail,
+  adminPublish: async (slug: string, now: boolean) => (await api.post(`/articles/admin/${slug}/publish`, { now })).data,
+  adminUnpublish: async (slug: string) => (await api.post(`/articles/admin/${slug}/unpublish`)).data,
+  adminDelete: async (slug: string) => (await api.delete(`/articles/admin/${slug}`)).data,
 };
+
+export interface AdminArticleItem {
+  slug: string; week_no: number; publish_date: string; topic: string; title_tr: string;
+  status: 'draft_tr' | 'approved_tr' | 'published'; published_at: string | null;
+  langs_ready: number; langs_total: number; ready: boolean;
+}
+export interface AdminArticleBody {
+  title: string;
+  levels: Record<string, string[]>;
+  keywords: { word: string; meanings: Record<string, string> }[];
+  quiz: { q: string; options: string[]; answer: number; why: Record<string, string> }[];
+  closing?: string;
+}
+export interface AdminArticleDetail extends AdminArticleItem {
+  sources: string | null;
+  draft_tr: { title_en?: string; title_tr?: string; summary_tr?: string; levels_tr?: Record<string, string[]>; notes_tr?: string } | null;
+  content: Record<string, AdminArticleBody>;
+  check: { missing: string[]; issues: string[]; ready: boolean };
+}
 
 
 // ── Premium programı (seviyeler, kurum kodu, sosyal medya doğrulama) ─────────
