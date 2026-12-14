@@ -52,11 +52,13 @@ from app.api.routes import (
 )
 from app.core.config import settings
 from app.services.exam_cards_seed import seed_exam_cards, seed_exam_game_pool
+from app.services.mock_seed import seed_mock_exams
 
 
 def _seed_exam_all() -> None:
     seed_exam_cards()
     seed_exam_game_pool()
+    seed_mock_exams()
 
 
 @asynccontextmanager
