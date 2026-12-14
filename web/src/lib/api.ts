@@ -2417,3 +2417,23 @@ export const characterApi = {
     (await api.get('/character')).data as { config: Record<string, string>; total_xp: number; catalog: Record<string, Record<string, number>> },
   save: async (config: Record<string, string>) => (await api.put('/character', { config })).data as { config: Record<string, string> },
 };
+
+// Harf Çemberi (15 Aralık 2026)
+export type HarfLetter = { letter: string; status: 'pending' | 'pass' | 'correct' | 'wrong'; word?: string };
+export type HarfState = {
+  id: string; status: 'active' | 'finished'; source: 'exam' | 'pool' | 'own'; exam: string | null; learning_lang: string;
+  total_seconds: number; remaining_seconds: number; letters: HarfLetter[];
+  current: { index: number; letter: string; meaning: string; definition: string; pos: string; length: number } | null;
+  correct: number; wrong: number; passed: number; xp: number;
+};
+export const harfApi = {
+  options: async () =>
+    (await api.get('/harf/options')).data as { learning_lang: string; native_lang: string; supported: boolean; letters: number; seconds: number[]; exam_cards: number; exams: Record<string, number> },
+  start: async (source: 'exam' | 'pool' | 'own', exam: string | null, seconds: number) =>
+    (await api.post('/harf/start', { source, exam, seconds })).data as HarfState,
+  answer: async (id: string, guess: string) =>
+    (await api.post(`/harf/runs/${id}/answer`, { guess })).data as { result: 'correct' | 'wrong' | 'timeout' | 'finished'; word?: string; state: HarfState },
+  pass: async (id: string) => (await api.post(`/harf/runs/${id}/pass`)).data as { state: HarfState },
+  finish: async (id: string) =>
+    (await api.post(`/harf/runs/${id}/finish`)).data as { state: HarfState; reveal: { letter: string; word: string; meaning: string; status: string }[] },
+};

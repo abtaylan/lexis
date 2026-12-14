@@ -310,7 +310,7 @@ const ACCOUNT_GROUP_LABEL: Record<Locale, string> = {
 // seviyesinde tutulup pathname değişince hangi grubun otomatik açılacağını
 // bulmak için kullanılıyor (bkz. aşağıdaki openGroup state'i).
 const NAV_GROUP_HREFS: Record<string, string[]> = {
-  learn: ['/hub/learn', '/words', '/word-cards', '/flashcards', '/quiz', '/game', '/image-scan', '/roleplay', '/articles'],
+  learn: ['/hub/learn', '/words', '/word-cards', '/flashcards', '/quiz', '/game', '/harf', '/image-scan', '/roleplay', '/articles'],
   wordlab: ['/word-lab', '/focus', '/character'],
   exam: ['/hub/exam', '/exam-prep', '/roadmap', '/study-notes', '/schedule'],
   social: ['/hub/social', '/duels', '/league', '/quests', '/friends'],

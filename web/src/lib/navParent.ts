@@ -21,6 +21,7 @@ const RULES: Rule[] = [
   [/^\/crossword\/[^/]+\/?$/, '/crossword'],
   [/^\/crossword\/?$/, '/game'],
   [/^\/clip\/?$/, '/game'],
+  [/^\/harf\/?$/, '/game'],
   [/^\/telaffuz\/?$/, '/game'],
 
   // Makaleler

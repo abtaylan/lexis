@@ -4,7 +4,9 @@ import { useState, useCallback, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { useBackHandler } from '@/lib/navBack';
+import { HARF_STRINGS } from '@/lib/harfStrings';
 import {
+  CircleDot,
   CheckCircle2,
   XCircle,
   Loader2,
@@ -3101,6 +3103,18 @@ export default function GamePage() {
               </div>
               <div>
                 <p className="text-sm font-semibold text-gray-800 dark:text-slate-200">{TELAFFUZ_LABEL[locale] ?? TELAFFUZ_LABEL.en}</p>
+              </div>
+            </button>
+            {/* "Harf Çemberi" (15 Aralık 2026) -- A'dan Z'ye çember, kendi sayfasına (/harf) yönlendirir. */}
+            <button
+              onClick={() => router.push('/harf')}
+              className="w-full flex items-center gap-3 text-left border-2 border-gray-200 dark:border-slate-700 hover:border-[#378ADD] hover:bg-[#E6F1FB] rounded-xl px-4 py-3.5 transition-all"
+            >
+              <div className="w-9 h-9 shrink-0 rounded-lg bg-[#E1F5EE] flex items-center justify-center">
+                <CircleDot className="w-4 h-4 text-[#0F9D58]" />
+              </div>
+              <div>
+                <p className="text-sm font-semibold text-gray-800 dark:text-slate-200">{HARF_STRINGS[locale]?.nav ?? HARF_STRINGS.en.nav}</p>
               </div>
             </button>
             {/* "Müzikle Öğren" (Lexis Clip, Aralık 2026) -- kendi sayfasına (/clip) yönlendirir; bkz. content/muzikle-ogrenme/PROJE.md. */}
