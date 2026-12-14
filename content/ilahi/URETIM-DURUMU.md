@@ -171,3 +171,33 @@ Bilgin incelemesinde dikkat:
 - 087 4. kıta: hadis anlamlı ifade ("bu günde dua saati var") — hadis kuralıyla çakışabilir.
 - 085 3. kıta ("günlerin en hayırlısı") ve 089 ("uzun yılların gecelerinden değerli") ayet/hadis içeriğine yakın.
 - 088 İbrahim ve İsmail kıssası (tasvir yok); 084 Hacer/İsmail "bir anne ve küçük oğlu" olarak anılıyor.
+
+## Parti 9 — 092–100 (15 Aralık 2026) — KATALOGUN SON PARTİSİ
+
+Suno'da 18 üretim (9 numara x EN+TR), her üretim 2 varyant = 36 şarkı. Playlist durumu: İlahi EN 202/202, İlahi TR 202/202 (başlıkta ~6 pilot şarkı dahil); 092–100 her iki listede de ikişer varyant olarak doğrulandı.
+Böylece 100 ilahinin tamamı (EN + TR) Suno'da üretilmiş oldu.
+
+| No | EN süreler | TR süreler |
+|----|-----------|-----------|
+| 092 İftar Vakti | 2:40 / (2. varyant görülmedi) | 3:32 / 3:46 |
+| 093 Kâbe'nin Etrafında | 3:25 / 3:04 | 3:58 / 3:50 |
+| 094 Safa ile Merve | 3:37 / 3:06 | 3:55 / 3:45 |
+| 095 Kubbeler ve Minareler | 2:43 / 2:33 | 3:53 / 3:57 |
+| 096 Kuba Mescidi | 3:12 / 3:05 | 4:02 / 3:55 |
+| 097 Berat Gecesi | 3:57 / 3:32 | 3:49 / 3:47 |
+| 098 Aşure | 2:44 / 2:41 | 3:17 / 3:18 |
+| 099 Büyükanneyi Ziyaret | 2:57 / 3:32 | 3:51 / 4:03 |
+| 100 Ramazan Davulcusu | 2:36 / 2:49 | 3:48 / 3:40 |
+
+3:00 altı EN varyantlar: 092, 095 (x2), 098 (x2), 099 (2:57), 100 (x2). Çözüm bekliyor: ek kıta eklenip yeniden üretim veya olduğu gibi bırakma (karar kullanıcıda).
+
+### Bilgin incelemesi için notlar (Parti 9)
+- "Our Prophet / Peygamberimiz" ifadesi: 092 (4. kıta), 096 (1. kıta), 100 (4. kıta).
+- 092 ve 100 4. kıta: oruçluya yedirme / sahur bereketi hadis çağrışımı — "hadis müziklenmez" kuralı açısından kontrol edilmeli.
+- 096 4. kıta: Kuba'da namazın büyük sevabı (hadis içeriği).
+- 097 Berat Gecesi: dinî dayanağı görüş ayrılığı olan bir gece, bilgin görüşü şart.
+- 094: Hacer/İsmail isimleri geçiyor (kıssa; tasvir yok).
+- 098: Muharrem / Aşure teması.
+- 099: el öpme ve bayram harçlığı (kültürel unsur).
+
+Not: Tüm indirmeler ve YouTube yüklemesi bilgin onayından sonra (indirme hakkı 8 Ocak 2027'de yenileniyor).
