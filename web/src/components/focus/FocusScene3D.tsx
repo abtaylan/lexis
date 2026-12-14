@@ -162,10 +162,15 @@ export default function FocusScene3D({ seats, dark }: { seats: Scene3DSeat[]; da
       scene.add(line);
     }
     const wallMat = std(dark ? 0x27304f : 0xf4ead8);
-    const back = box(S * 2, 5, 0.3, wallMat, 0, 2.5, -S);
-    const left = box(0.3, 5, S * 2, wallMat, -S, 2.5, 0);
-    const right = box(0.3, 5, S * 2, wallMat, S, 2.5, 0);
-    scene.add(back, left, right);
+    // Tek yüzlü (içe bakan) duvarlar: kamera dışarı kaysa bile duvar görüşü kapatmaz.
+    const wall = (rotY: number, x: number, z: number, len: number) => {
+      const m = new THREE.Mesh(new THREE.PlaneGeometry(len, 5), wallMat);
+      m.rotation.y = rotY;
+      m.position.set(x, 2.5, z);
+      m.receiveShadow = true;
+      return m;
+    };
+    scene.add(wall(0, 0, -S, S * 2), wall(Math.PI / 2, -S, 0, S * 2), wall(-Math.PI / 2, S, 0, S * 2));
     // pencereler (arka duvar)
     const glass = new THREE.MeshBasicMaterial({ color: dark ? 0x1d2b5a : 0xbfe3ff });
     for (const x of [-4.5, 0, 4.5]) {
@@ -226,13 +231,19 @@ export default function FocusScene3D({ seats, dark }: { seats: Scene3DSeat[]; da
     window.addEventListener('pointermove', move);
     window.addEventListener('pointerup', up);
 
+    let camR = 11;
+    let camH = 7.2;
     let raf = 0;
     const t0 = performance.now();
     const loop = () => {
       const t = (performance.now() - t0) / 1000;
       const sway = dragging ? 0 : Math.sin(t * 0.15) * 0.2;
       const ang = Math.max(-1, Math.min(1, yaw + sway));
-      camera.position.set(Math.sin(ang) * 11, 7.2, Math.cos(ang) * 11);
+      // Az kişi varken kamera yaklaşır, kalabalıkta açılır (yumuşak geçiş)
+      const few = seatsRef.current.length <= 3;
+      camR += ((few ? 9.5 : 11) - camR) * 0.05;
+      camH += ((few ? 6 : 7.2) - camH) * 0.05;
+      camera.position.set(Math.sin(ang) * camR, camH, Math.cos(ang) * camR);
       camera.lookAt(0, 1.0, 0);
       people.children.forEach((hld, i) => {
         const head = hld.getObjectByName('head');
