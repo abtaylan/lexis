@@ -1,3 +1,4 @@
+import asyncio
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI
@@ -24,6 +25,7 @@ from app.api.routes import (
     focus,
     games,
     grammar,
+    harf,
     image_scan,
     kid_tour,
     languages,
@@ -48,11 +50,14 @@ from app.api.routes import (
     words,
 )
 from app.core.config import settings
+from app.services.exam_cards_seed import seed_exam_cards
 
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     print("🚀 Lexis API starting...")
+    # Harf Çemberi sınav kartlarını arka planda yükle (eksikleri ekler; bkz. exam_cards_seed.py)
+    asyncio.get_running_loop().run_in_executor(None, seed_exam_cards)
     yield
     print("👋 Lexis API shutting down...")
 
@@ -131,6 +136,7 @@ app.include_router(image_scan.router, prefix="/api/v1/image-scan", tags=["Image 
 # Kelime Kartı Oluştur (Aralık 2026) — basılabilir kelime kartı PDF'i
 # (sistem havuzu veya kullanıcının kendi listesi, 3 şablon). Bkz. word_cards.py
 app.include_router(focus.router, prefix="/api/v1/focus", tags=["Focus Rooms"])
+app.include_router(harf.router, prefix="/api/v1/harf", tags=["Harf Cemberi"])
 app.include_router(character.router, prefix="/api/v1/character", tags=["Character"])
 app.include_router(word_cards.router, prefix="/api/v1/word-cards", tags=["Word Cards"])
 # Vercel Cron / GitHub Actions'tan secret-korumalı tetikleme — bkz. app/api/routes/cron.py

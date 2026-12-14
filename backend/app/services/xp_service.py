@@ -104,6 +104,8 @@ XPSourceType = Literal[
     "article_read",
     # Odak Odasi (14 Aralik 2026) -- api/routes/focus.py; yalnizca TAMAMLANAN oturumda, miktar sunucuda hesaplanir.
     "focus_session",
+    # Harf Cemberi (15 Aralik 2026) -- api/routes/harf.py; miktar sunucuda hesaplanir.
+    "game_harf_cemberi",
     # "Roleplay/diyalog botu" (24 Eylul 2026 ilk surum; 25 Kasim 2026'da
     # dallanan diyalog agacina gecis) -- roleplay_service.py'nin
     # choose_option()'inda, oturum senaryonun DOGAL SONUNA ulastiginda
