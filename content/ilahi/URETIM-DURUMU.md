@@ -76,3 +76,32 @@ Tüm üretimler hash doğrulamalı; İlahi EN 86 / İlahi TR 84 şarkı. Sürele
 | 040 | 3:17/3:58 | 4:24/3:58 |
 
 Notlar: 035 EN iki varyant da 3:00 altı (ek kıta/uzatma gerekir); 033 EN ve 037 EN'de birer varyant 3:00 altı, diğeri uygun. TR hepsi ≥ 3:48. Sıradaki: 041–060 (041 pilot var, atlanır).
+
+
+## Parti 5 — 042–060 (siyer, EN+TR, 38 üretim)
+
+041 pilot olduğu için atlandı. Tüm üretimler hash doğrulamalı; playlist'ler düzeltildi: İlahi EN 124 / İlahi TR 122 şarkı. Süreler (m:ss, 2 varyant):
+
+| No | EN | TR |
+|---|---|---|
+| 042 | 3:23/3:19 | 3:48/3:47 |
+| 043 | 3:02/3:06 | 4:09/4:06 |
+| 044 | 2:53/3:11 ⚠ | 4:01/4:13 |
+| 045 | 3:06/3:14 | 3:51/4:15 |
+| 046 | 3:04/4:02 | 4:36/4:09 |
+| 047 | 3:11/3:55 | 4:01/4:08 |
+| 048 | 2:47/3:59 ⚠ | 4:13/4:05 |
+| 049 | 2:52/3:06 ⚠ | 4:02/3:50 |
+| 050 | 2:42/3:04 ⚠ | 4:08/4:16 |
+| 051 | 4:04/3:58 | 4:09/3:54 |
+| 052 | 3:49/3:33 | 4:07/4:12 |
+| 053 | 3:26/3:07 | 3:54/3:52 |
+| 054 | 3:17/3:22 | 4:33/4:27 |
+| 055 | 3:24/3:46 | 4:15/4:14 |
+| 056 | 3:47/2:53 ⚠ | 3:57/3:50 |
+| 057 | 3:39/3:28 | 4:01/3:54 |
+| 058 | 2:50/3:16 ⚠ | 3:54/3:46 |
+| 059 | 2:54/2:55 ★ | 4:01/3:52 |
+| 060 | 3:19/3:12 | 3:53/4:12 |
+
+Notlar: 059 EN iki varyant da 3:00 altı (★ yeniden üret/uzat); 044, 048, 049, 050, 056, 058 EN'de birer varyant 3:00 altı, diğeri uygun. TR hepsi ≥ 3:46. Siyer ilahilerinde "Peygamberimiz" ifadesi geçiyor, bilgin incelemesinde özellikle bakılmalı. Sıradaki: Parti 6 — 061–100 (061 pilot, atlanır).
