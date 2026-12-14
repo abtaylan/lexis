@@ -558,7 +558,7 @@ export default function ExamFlow({ variant }: { variant: 'resources' | 'exams' }
   // ── Sınav türü seçimi ──
   if (stage === 'select-type') {
     return (
-      <div className="p-6 max-w-xl mx-auto">
+      <div className={`p-6 mx-auto ${variant === 'exams' ? 'max-w-4xl' : 'max-w-xl'}`}>
         <div className="flex items-center gap-2 mb-1">
           <div className="w-8 h-8 rounded-xl bg-[#FAEEDA] flex items-center justify-center">
             <GraduationCap className="w-4 h-4" style={{ color: '#854F0B' }} />
@@ -567,19 +567,38 @@ export default function ExamFlow({ variant }: { variant: 'resources' | 'exams' }
         </div>
         {variant === 'exams' && (() => {
           const items = catalog?.exams ?? [];
+          const tr = locale === 'tr';
           const hues = ['#378ADD', '#7B5CFA', '#10B981', '#F59E0B', '#EF4444', '#06B6D4', '#EC4899', '#84CC16'];
           const langs = Array.from(new Set(items.map((i) => i.lang))).sort((x, y) => Number(y === catalog?.learning_lang) - Number(x === catalog?.learning_lang));
           const total = items.reduce((a, i) => a + i.question_count, 0);
-          const L = (code: string) => (EXAM_LANG_NAMES[code]?.[locale === 'tr' ? 'tr' : 'en'] ?? code.toUpperCase());
+          const open = items.filter((i) => i.playable).length;
+          const L = (code: string) => (EXAM_LANG_NAMES[code]?.[tr ? 'tr' : 'en'] ?? code.toUpperCase());
+          const DESC: Record<string, [string, string]> = {
+            ielts: ['Akademik / genel İngilizce yeterlilik', 'Academic / general English proficiency'], toefl: ['Üniversite başvuruları için İngilizce', 'English for university admission'],
+            goethe: ['Almanca yeterlilik sertifikası', 'German proficiency certificate'], testdaf: ['Almanya\'da üniversite için Almanca', 'German for university in Germany'],
+            dele: ['İspanyolca resmi diploması', 'Official Spanish diploma'], siele: ['Uluslararası İspanyolca sınavı', 'International Spanish exam'],
+            delf: ['Fransızca resmi diploması', 'Official French diploma'], tcf: ['Fransızca seviye tespit testi', 'French level test'],
+            cils: ['İtalyanca yabancılar sertifikası', 'Italian certificate for foreigners'], celi: ['İtalyanca yeterlilik sertifikası', 'Italian proficiency certificate'],
+            caple: ['Portekizce yeterlilik sertifikası', 'Portuguese proficiency certificate'], celpe_bras: ['Brezilya Portekizcesi sertifikası', 'Brazilian Portuguese certificate'],
+            torfl: ['Rusça yabancılar sertifikası', 'Russian certificate for foreigners'], arabic_prof: ['Arapça yeterlilik sınavı', 'Arabic proficiency exam'],
+            jlpt: ['Japonca yeterlilik sınavı (N5–N1)', 'Japanese proficiency (N5–N1)'], topik: ['Kore dili yeterlilik sınavı', 'Test of Proficiency in Korean'],
+            hsk: ['Çince yeterlilik sınavı', 'Chinese proficiency test'], nt2: ['Hollandaca devlet sınavı', 'Dutch state exam'],
+          };
           let n = 0;
           return (
             <>
-              <p className="mt-2 text-sm text-gray-500 dark:text-slate-400">{items.length} {locale === 'tr' ? 'sınav' : 'exams'} · {total.toLocaleString()} {locale === 'tr' ? 'soru' : 'questions'}</p>
+              <p className="mt-2 text-sm text-gray-500 dark:text-slate-400">{tr ? 'YDS ve YÖKDİL dışında sistemde tanımlı tüm uluslararası sınavlar.' : 'All international exams in the system besides YDS and YÖKDİL.'}</p>
+              <div className="mt-4 grid grid-cols-3 gap-3">
+                {[[items.length, tr ? 'Sınav' : 'Exams', '#378ADD', '#EAF2FD'], [langs.length, tr ? 'Dil' : 'Languages', '#7B5CFA', '#F1ECFE'], [`${open}`, tr ? 'Şu an açık' : 'Open now', '#10B981', '#E7F8F1']].map(([v, l, col, bg]) => (
+                  <div key={String(l)} className="rounded-2xl p-3 text-center" style={{ background: bg as string }}><p className="text-2xl font-extrabold" style={{ color: col as string }}>{v}</p><p className="text-xs font-semibold text-gray-600">{l}</p></div>
+                ))}
+              </div>
+              <p className="mt-2 text-xs text-gray-400">{total.toLocaleString()} {tr ? 'soru havuzda' : 'questions in the pool'}</p>
               {langs.map((lang) => (
                 <section key={lang} className="mt-6">
-                  <h2 className="mb-2 flex items-center gap-2 text-xs font-bold uppercase tracking-wide text-gray-400">
+                  <h2 className="mb-2 flex items-center gap-2 text-xs font-bold uppercase tracking-wide text-gray-500">
                     {L(lang)}
-                    {lang === catalog?.learning_lang && <span className="rounded-full bg-blue-50 px-2 py-0.5 text-[10px] font-bold normal-case text-[#378ADD] dark:bg-blue-500/10">{locale === 'tr' ? 'Öğrendiğin dil' : 'Your language'}</span>}
+                    {lang === catalog?.learning_lang && <span className="rounded-full bg-blue-50 px-2 py-0.5 text-[10px] font-bold normal-case text-[#378ADD] dark:bg-blue-500/10">{tr ? 'Öğrendiğin dil' : 'Your language'}</span>}
                   </h2>
                   <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                     {items.filter((i) => i.lang === lang).map((info) => {
@@ -590,20 +609,27 @@ export default function ExamFlow({ variant }: { variant: 'resources' | 'exams' }
                         ? et.questionCountTpl.replace('{count}', String(info.question_count))
                         : info.your_language
                           ? et.comingSoonLabel
-                          : (locale === 'tr' ? `${L(lang)} öğrenirken açılır` : `Opens when you learn ${L(lang)}`);
+                          : (tr ? `${L(lang)} öğrenirken açılır` : `Opens when you learn ${L(lang)}`);
                       return (
                         <button
                           key={type}
                           disabled={!info.playable}
                           onClick={() => { setExamType(type); setStage('select-mode'); }}
-                          className={`group flex items-center gap-3 rounded-2xl border border-gray-100 bg-white p-4 text-left shadow-sm transition-all dark:border-slate-800 dark:bg-slate-900 ${info.playable ? 'cursor-pointer hover:-translate-y-0.5 hover:shadow-md' : 'cursor-not-allowed opacity-60'}`}
+                          className={`group relative overflow-hidden rounded-2xl border border-gray-100 bg-white p-4 text-left shadow-sm transition-all dark:border-slate-800 dark:bg-slate-900 ${info.playable ? 'cursor-pointer hover:-translate-y-0.5 hover:shadow-md' : 'cursor-not-allowed opacity-60'}`}
                         >
-                          <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl text-xs font-extrabold text-white" style={{ background: info.playable ? hue : '#9CA3AF' }}>{label.replace(/[^A-Za-z0-9ÇĞİÖŞÜçğıöşü]/g, '').slice(0, 3).toUpperCase()}</span>
-                          <span className="min-w-0 flex-1">
-                            <span className="block truncate text-sm font-bold text-gray-900 dark:text-slate-100">{label}</span>
-                            <span className="block text-xs text-gray-400 dark:text-slate-500">{note}</span>
+                          <span className="absolute inset-x-0 top-0 h-1" style={{ background: info.playable ? `linear-gradient(90deg, ${hue}, ${hue}66)` : '#D1D5DB' }} />
+                          <span className="flex items-start gap-3">
+                            <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl text-sm font-extrabold text-white shadow-sm" style={{ background: info.playable ? `linear-gradient(135deg, ${hue}, ${hue}BB)` : '#9CA3AF' }}>{label.replace(/[^A-Za-z0-9ÇĞİÖŞÜçğıöşü]/g, '').slice(0, 3).toUpperCase()}</span>
+                            <span className="min-w-0 flex-1">
+                              <span className="block truncate text-base font-extrabold text-gray-900 dark:text-slate-100">{label}</span>
+                              <span className="block text-xs text-gray-500 dark:text-slate-400">{DESC[type]?.[tr ? 0 : 1] ?? ''}</span>
+                            </span>
+                            {info.playable && <ChevronRight className="mt-1 h-4 w-4 shrink-0 text-gray-300 transition-transform group-hover:translate-x-0.5 dark:text-slate-600" />}
                           </span>
-                          {info.playable && <ChevronRight className="h-4 w-4 shrink-0 text-gray-300 transition-transform group-hover:translate-x-0.5 dark:text-slate-600" />}
+                          <span className="mt-3 flex items-center justify-between">
+                            <span className={`rounded-full px-2.5 py-1 text-[11px] font-bold ${info.playable ? 'bg-emerald-50 text-emerald-700 dark:bg-emerald-500/10' : 'bg-gray-100 text-gray-500 dark:bg-slate-800'}`}>{info.playable ? (tr ? '● Hazır' : '● Ready') : (tr ? '○ Kilitli' : '○ Locked')}</span>
+                            <span className="text-[11px] text-gray-400">{note}</span>
+                          </span>
                         </button>
                       );
                     })}

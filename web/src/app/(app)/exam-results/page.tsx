@@ -5,7 +5,7 @@ import { useState } from 'react';
 import Link from 'next/link';
 import { useQuery } from '@tanstack/react-query';
 import { BarChart3, ChevronDown, Loader2, Medal, Trophy } from 'lucide-react';
-import { Delta, Heatmap, Legend, LineChart, PALETTE, Radar, Ring, Sparkline, WeeklyBars } from '@/components/exams/charts';
+import { Delta, Heatmap, Legend, LineChart, PALETTE, Ring, Sparkline, WeeklyBars } from '@/components/exams/charts';
 import { mockApi } from '@/lib/api';
 import { examDisplayName } from '@/lib/examLabels';
 import { useLocale } from '@/lib/i18n';
@@ -127,13 +127,24 @@ export default function ExamResultsPage() {
   const practiceAcc = data && practiceTotal ? Math.round(data.practice_by_type.reduce((a, p) => a + p.correct, 0) * 100 / practiceTotal) : null;
   const prevOf = (i: number) => { const cur = data!.exams[i]; return data!.exams.slice(i + 1).find((x) => x.exam_type === cur.exam_type && x.field === cur.field); };
 
+  const L = (tr: string, en: string) => (locale === 'tr' ? tr : en);
+  const lvColor = (p: number) => (p >= 70 ? '#10B981' : p >= 40 ? '#F59E0B' : '#EF4444');
   const tabBtn = (id: Tab, label: string) => (
     <button key={id} onClick={() => setTab(id)} className={`flex-1 rounded-lg px-3 py-2 text-sm font-semibold transition-colors ${tab === id ? 'bg-white text-[#378ADD] shadow-sm dark:bg-slate-900' : 'text-gray-500'}`}>{label}</button>
   );
 
   return (
     <div className="mx-auto max-w-4xl p-4 sm:p-6">
-      <h1 className="flex items-center gap-2 text-xl font-extrabold text-gray-900 dark:text-white"><BarChart3 className="h-5 w-5 text-[#378ADD]" />{t.title}</h1>
+      <div className="overflow-hidden rounded-3xl bg-gradient-to-br from-[#0B1330] via-[#16214d] to-[#2a2370] p-6 text-white shadow-lg">
+        <p className="text-xs font-semibold uppercase tracking-widest text-white/50">{L('Performans merkezi', 'Performance center')}</p>
+        <h1 className="mt-1 flex items-center gap-2 text-2xl font-extrabold sm:text-3xl"><BarChart3 className="h-6 w-6 text-[#7BA7FF]" />{t.title}</h1>
+        <p className="mt-2 max-w-2xl text-sm text-white/70">{L('Deneme sınavların, sıralamaların ve konu pratiklerin tek yerde: nerede güçlüsün, nerede puan kaybediyorsun, nasıl ilerliyorsun.', 'Your mocks, rankings and topic practice in one place: where you are strong, where you lose points, how you are progressing.')}</p>
+        <div className="mt-5 grid grid-cols-2 gap-2 sm:grid-cols-4">
+          {[[data ? data.mock_count : 0, L('Deneme', 'Mocks'), '#7BA7FF'], [data?.best_score ?? '-', L('En iyi puan', 'Best score'), '#6EE7B7'], [data?.estimated_level ?? '-', L('Tahmini seviye', 'Est. level'), '#FCD34D'], [data ? data.overview.total_questions.toLocaleString() : 0, L('Çözülen soru', 'Questions'), '#C4B5FD']].map(([v, l, col]) => (
+            <div key={String(l)} className="rounded-xl bg-white/10 px-3 py-2.5 text-center"><p className="text-xl font-extrabold" style={{ color: col as string }}>{v}</p><p className="text-[10px] uppercase tracking-wide text-white/60">{l}</p></div>
+          ))}
+        </div>
+      </div>
 
       {daily && (
         <div className={`${card} mt-4`}>
@@ -260,50 +271,117 @@ export default function ExamResultsPage() {
                 </div>
               )}
 
-              {data.categories.length > 0 && (
-                <div className="mt-4 grid gap-4 md:grid-cols-2">
-                  <div className={card}>
-                    <h2 className="mb-2 text-sm font-bold">{t.radarTitle}</h2>
-                    <Radar items={data.categories.map((c) => ({ label: t.cats[c.category] ?? c.category, pct: c.pct }))} />
-                  </div>
-                  <div className={card}>
-                    <h2 className="text-sm font-bold">{t.levels}</h2>
-                    <p className="mb-3 text-xs text-gray-400">{t.levelsNote}</p>
-                    {([
-                      ['weak', t.lvWeak, 'text-red-600', (p: number) => p < 40],
-                      ['mid', t.lvMid, 'text-amber-600', (p: number) => p >= 40 && p < 70],
-                      ['good', t.lvGood, 'text-emerald-600', (p: number) => p >= 70],
-                    ] as const).map(([k, title, color, test]) => {
-                      const list = data.categories.filter((c) => test(c.pct));
-                      if (!list.length) return null;
-                      return (
-                        <div key={k} className="mb-4 last:mb-0">
-                          <h3 className={`mb-2 text-xs font-bold uppercase ${color}`}>{title} ({list.length})</h3>
-                          <div className="flex flex-col gap-3">
-                            {list.map((c) => (
-                              <div key={c.category}>
-                                <div className="mb-1 flex justify-between text-sm"><span className="font-semibold">{t.cats[c.category] ?? c.category}</span><span>{c.pct}% · {c.correct}/{c.total}</span></div>
-                                <Bar pct={c.pct} />
-                                {k !== 'good' && <p className="mt-1.5 text-xs text-gray-600 dark:text-slate-400"><b>{t.advice}:</b> {t.tips[c.category]}</p>}
-                              </div>
-                            ))}
-                          </div>
+              {data.categories.length > 0 && (() => {
+                const cats = [...data.categories].sort((x, y) => x.pct - y.pct);
+                const tiers = [
+                  { k: 'weak', title: t.lvWeak, color: '#EF4444', bg: 'bg-red-50 dark:bg-red-500/10', list: cats.filter((c) => c.pct < 40) },
+                  { k: 'mid', title: t.lvMid, color: '#F59E0B', bg: 'bg-amber-50 dark:bg-amber-500/10', list: cats.filter((c) => c.pct >= 40 && c.pct < 70) },
+                  { k: 'good', title: t.lvGood, color: '#10B981', bg: 'bg-emerald-50 dark:bg-emerald-500/10', list: cats.filter((c) => c.pct >= 70) },
+                ];
+                const totalQ = cats.reduce((a, c) => a + c.total, 0) || 1;
+                const totalC = cats.reduce((a, c) => a + c.correct, 0);
+                const focus = [...cats].map((c) => ({ ...c, gain: Math.round(((70 - c.pct) / 100) * c.total) })).filter((c) => c.gain > 0).sort((x, y) => y.gain - x.gain).slice(0, 3);
+                const near = cats.filter((c) => c.pct >= 30 && c.pct < 40 || c.pct >= 60 && c.pct < 70);
+                return (
+                  <>
+                    <div className="mt-4 grid grid-cols-3 gap-3">
+                      {tiers.map((x) => (
+                        <div key={x.k} className={`rounded-2xl p-4 text-center ${x.bg}`}>
+                          <p className="text-3xl font-extrabold" style={{ color: x.color }}>{x.list.length}</p>
+                          <p className="text-xs font-bold" style={{ color: x.color }}>{x.title}</p>
                         </div>
-                      );
-                    })}
-                    <div className="mt-4 flex flex-wrap gap-2">
-                      <Link href="/exam-grammar" className="rounded-lg bg-blue-50 px-3 py-1.5 text-xs font-semibold text-[#378ADD] dark:bg-blue-500/10">{t.grammarMap}</Link>
-                      <Link href="/exam-tactics" className="rounded-lg bg-amber-50 px-3 py-1.5 text-xs font-semibold text-amber-800 dark:bg-amber-500/10 dark:text-amber-300">{t.tactics}</Link>
-                      <Link href="/mock/yds" className="rounded-lg bg-gray-100 px-3 py-1.5 text-xs font-semibold dark:bg-slate-800">{t.mockBtn}</Link>
+                      ))}
                     </div>
-                  </div>
-                </div>
-              )}
+
+                    <div className={`${card} mt-4`}>
+                      <h2 className="text-sm font-bold">{t.radarTitle}</h2>
+                      <p className="mb-3 text-xs text-gray-400">{L('Her kutu bir soru türü; renk başarı düzeyini gösterir.', 'Each tile is a question type; colour shows your level.')}</p>
+                      <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4">
+                        {cats.map((c) => (
+                          <div key={c.category} className="rounded-xl p-3 text-white shadow-sm" style={{ background: `linear-gradient(135deg, ${lvColor(c.pct)}, ${lvColor(c.pct)}CC)` }}>
+                            <p className="text-2xl font-extrabold">{c.pct}%</p>
+                            <p className="text-[11px] font-semibold leading-tight text-white/90">{t.cats[c.category] ?? c.category}</p>
+                            <p className="mt-1 text-[10px] text-white/70">{c.correct}/{c.total}</p>
+                          </div>
+                        ))}
+                      </div>
+                      <div className="mt-4">
+                        <div className="flex h-3 overflow-hidden rounded-full">
+                          {tiers.map((x) => x.list.length > 0 && <div key={x.k} style={{ width: `${(100 * x.list.reduce((a, c) => a + c.total, 0)) / totalQ}%`, background: x.color }} />)}
+                        </div>
+                        <p className="mt-1.5 text-[11px] text-gray-400">{L('Soru sayısına göre dağılım', 'Distribution by question count')} · {L('Genel doğruluk', 'Overall accuracy')}: <b className="text-gray-700 dark:text-slate-200">%{Math.round((100 * totalC) / totalQ)}</b></p>
+                      </div>
+                    </div>
+
+                    <div className="mt-4 grid gap-4 md:grid-cols-2">
+                      <div className={card}>
+                        <h2 className="text-sm font-bold">🎯 {L('Öncelikli odak alanların', 'Your priority focus areas')}</h2>
+                        <p className="mb-3 text-xs text-gray-400">{L('%70 hedefine ulaşırsan en çok puan getirecek türler.', 'Types that would earn the most if you reach 70%.')}</p>
+                        {focus.length === 0 ? <p className="text-sm text-emerald-600">{L('Tüm türlerde hedefin üzerindesin, harika!', 'You are above target everywhere, great!')}</p> : focus.map((c, i) => (
+                          <div key={c.category} className="mb-3 flex items-center gap-3 last:mb-0">
+                            <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-sm font-extrabold text-white" style={{ background: lvColor(c.pct) }}>{i + 1}</span>
+                            <div className="flex-1"><p className="text-sm font-bold">{t.cats[c.category] ?? c.category}</p><p className="text-xs text-gray-400">%{c.pct} → %70 · ≈ +{c.gain} {L('doğru', 'correct')}</p></div>
+                          </div>
+                        ))}
+                      </div>
+                      <div className={card}>
+                        <h2 className="text-sm font-bold">⚡ {L('Hızlı kazanımlar', 'Quick wins')}</h2>
+                        <p className="mb-3 text-xs text-gray-400">{L('Bir üst düzeye çok yakın olduğun türler.', 'Types close to the next level.')}</p>
+                        {near.length === 0 ? <p className="text-sm text-gray-500">{L('Şu an eşiğe yakın tür yok.', 'No type near a threshold right now.')}</p> : near.map((c) => (
+                          <div key={c.category} className="mb-2 flex items-center justify-between rounded-xl bg-gray-50 px-3 py-2 text-sm dark:bg-slate-800">
+                            <span className="font-semibold">{t.cats[c.category] ?? c.category}</span>
+                            <span className="font-bold" style={{ color: lvColor(c.pct) }}>%{c.pct}</span>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+
+                    <div className={`${card} mt-4`}>
+                      <h2 className="text-sm font-bold">{t.levels}</h2>
+                      <p className="mb-4 text-xs text-gray-400">{t.levelsNote}</p>
+                      <div className="grid gap-4 md:grid-cols-3">
+                        {tiers.map((x) => (
+                          <div key={x.k} className="rounded-2xl border-t-4 bg-gray-50 p-3 dark:bg-slate-800/50" style={{ borderColor: x.color }}>
+                            <h3 className="mb-3 text-xs font-extrabold uppercase" style={{ color: x.color }}>{x.title} ({x.list.length})</h3>
+                            {x.list.length === 0 && <p className="text-xs text-gray-400">-</p>}
+                            <div className="flex flex-col gap-3">
+                              {x.list.map((c) => (
+                                <div key={c.category}>
+                                  <div className="mb-1 flex justify-between text-sm"><span className="font-semibold">{t.cats[c.category] ?? c.category}</span><span className="text-xs">{c.pct}% · {c.correct}/{c.total}</span></div>
+                                  <Bar pct={c.pct} />
+                                  {x.k !== 'good' && <p className="mt-1.5 text-xs text-gray-600 dark:text-slate-400"><b>{t.advice}:</b> {t.tips[c.category]}</p>}
+                                </div>
+                              ))}
+                            </div>
+                          </div>
+                        ))}
+                      </div>
+                      <div className="mt-4 flex flex-wrap gap-2">
+                        <Link href="/exam-grammar" className="rounded-lg bg-blue-50 px-3 py-1.5 text-xs font-semibold text-[#378ADD] dark:bg-blue-500/10">{t.grammarMap}</Link>
+                        <Link href="/exam-tactics" className="rounded-lg bg-amber-50 px-3 py-1.5 text-xs font-semibold text-amber-800 dark:bg-amber-500/10 dark:text-amber-300">{t.tactics}</Link>
+                        <Link href="/mock/yds" className="rounded-lg bg-gray-100 px-3 py-1.5 text-xs font-semibold dark:bg-slate-800">{t.mockBtn}</Link>
+                      </div>
+                    </div>
+                  </>
+                );
+              })()}
             </>
           )}
 
           {tab === 'exams' && (
             <>
+              {data.exams.length > 0 && (() => {
+                const sc = data.exams.map((e) => e.score);
+                const avg = Math.round(sc.reduce((a, b) => a + b, 0) / sc.length);
+                const tm = data.exams.filter((e) => e.elapsed_sec).map((e) => e.elapsed_sec as number);
+                const avgT = tm.length ? Math.round(tm.reduce((a, b) => a + b, 0) / tm.length / 60) : null;
+                const tiles = [[data.exams.length, L('Toplam sınav', 'Total exams'), '#378ADD', '#EAF2FD'], [avg, L('Ortalama puan', 'Average score'), '#7B5CFA', '#F1ECFE'], [Math.max(...sc), L('En yüksek', 'Highest'), '#10B981', '#E7F8F1'], [avgT !== null ? `${avgT} ${L('dk', 'min')}` : '-', L('Ort. süre', 'Avg time'), '#F59E0B', '#FEF4E0']];
+                return (
+                  <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-4">
+                    {tiles.map(([v, l, col, bg]) => (<div key={String(l)} className="rounded-2xl p-4 text-center" style={{ background: bg as string }}><p className="text-2xl font-extrabold" style={{ color: col as string }}>{v}</p><p className="text-xs font-semibold text-gray-600">{l}</p></div>))}
+                  </div>
+                );
+              })()}
               {withRank.length > 1 && (
                 <div className={`${card} mt-4`}>
                   <h2 className="text-sm font-bold">{t.rankTitle}</h2>
@@ -319,10 +397,10 @@ export default function ExamResultsPage() {
                     const prev = prevOf(i);
                     const isOpen = open === e.id;
                     return (
-                      <div key={e.id} className="py-3">
+                      <div key={e.id} className="py-3 pl-3" style={{ borderLeft: `4px solid ${lvColor(e.score)}` }}>
                         <button onClick={() => setOpen(isOpen ? null : e.id)} className="grid w-full grid-cols-[1fr_auto] items-center gap-3 text-left sm:grid-cols-[1.6fr_.7fr_.7fr_.7fr_1fr_auto]">
                           <span><span className="block text-sm font-bold">{examTitle(e)}</span><span className="text-xs text-gray-400">{dateOf(e.at)}</span></span>
-                          <span className="text-right sm:text-left"><span className="block text-lg font-extrabold">{e.score}</span><Delta value={prev ? e.score - prev.score : null} /></span>
+                          <span className="text-right sm:text-left"><span className="block text-lg font-extrabold" style={{ color: lvColor(e.score) }}>{e.score}</span><Delta value={prev ? e.score - prev.score : null} /></span>
                           <span className="hidden text-sm sm:block">{e.correct}/{e.total}</span>
                           <span className="hidden text-sm sm:block">{fmtTime(e.elapsed_sec)}</span>
                           <span className="hidden sm:block">
@@ -360,6 +438,19 @@ export default function ExamResultsPage() {
 
           {tab === 'topics' && (
             <>
+              {(() => {
+                const tt = data.topic_trends;
+                const lastOf = (x: { series: { pct: number }[] }) => x.series[x.series.length - 1]?.pct ?? 0;
+                const best = tt.length ? [...tt].sort((a, b) => lastOf(b) - lastOf(a))[0] : null;
+                const worst = tt.length ? [...tt].sort((a, b) => lastOf(a) - lastOf(b))[0] : null;
+                const nm = (x: { topic_tag: string } | null) => (x ? x.topic_tag.replace(/-/g, ' ') : '-');
+                const tiles = [[practiceTotal.toLocaleString(), L('Pratik sorusu', 'Practice questions'), '#378ADD', '#EAF2FD'], [practiceAcc !== null ? `%${practiceAcc}` : '-', L('Doğruluk', 'Accuracy'), '#7B5CFA', '#F1ECFE'], [nm(best), L('En iyi konu', 'Best topic'), '#10B981', '#E7F8F1'], [nm(worst), L('Geliştirilecek konu', 'Needs work'), '#EF4444', '#FDECEC']];
+                return (
+                  <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-4">
+                    {tiles.map(([v, l, col, bg]) => (<div key={String(l)} className="rounded-2xl p-4 text-center" style={{ background: bg as string }}><p className="truncate text-lg font-extrabold capitalize" style={{ color: col as string }}>{v}</p><p className="text-xs font-semibold text-gray-600">{l}</p></div>))}
+                  </div>
+                );
+              })()}
               {data.practice_series.length > 1 && (() => {
                 const ts = Array.from(new Set(data.practice_series.map((p) => p.exam_type)));
                 const sr = ts.map((ty, k) => ({ name: examDisplayName(ty), color: PALETTE[k % PALETTE.length], points: data.practice_series.map((p) => (p.exam_type === ty ? p.pct : null)) }));
@@ -381,7 +472,7 @@ export default function ExamResultsPage() {
                       const last = vals[vals.length - 1];
                       const prev = vals.length > 1 ? vals[vals.length - 2] : null;
                       return (
-                        <div key={c} className="rounded-xl border border-gray-100 p-3 dark:border-slate-800">
+                        <div key={c} className="rounded-xl border border-gray-100 p-3 dark:border-slate-800" style={{ borderTop: `4px solid ${lvColor(last)}` }}>
                           <p className="text-xs font-semibold text-gray-600 dark:text-slate-300">{t.cats[c] ?? c}</p>
                           <div className="flex items-end justify-between"><span className="text-xl font-extrabold">{last}%</span><Delta value={prev === null ? null : last - prev} suffix="%" /></div>
                           <Sparkline values={vals} color={last >= 70 ? '#10B981' : last >= 40 ? '#F59E0B' : '#EF4444'} />
@@ -401,7 +492,7 @@ export default function ExamResultsPage() {
                       const last = vals[vals.length - 1];
                       const prev = vals.length > 1 ? vals[vals.length - 2] : null;
                       return (
-                        <div key={tp.topic_tag} className="rounded-xl border border-gray-100 p-3 dark:border-slate-800">
+                        <div key={tp.topic_tag} className="rounded-xl border border-gray-100 p-3 dark:border-slate-800" style={{ borderLeft: `4px solid ${lvColor(last)}` }}>
                           <div className="flex items-start justify-between gap-2">
                             <p className="text-sm font-semibold capitalize">{tp.topic_tag.replace(/-/g, ' ')}</p>
                             <Link href={`/exam-topic-practice?topic_tag=${encodeURIComponent(tp.topic_tag)}`} className="shrink-0 text-xs font-bold text-[#378ADD]">{t.practiceNow} ›</Link>
