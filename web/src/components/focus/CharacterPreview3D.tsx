@@ -77,5 +77,5 @@ export default function CharacterPreview3D({ config, dark }: { config: Character
     };
   }, [dark]);
 
-  return <div ref={host} className="h-72 w-full overflow-hidden rounded-2xl bg-gradient-to-b from-sky-100 to-indigo-100 dark:from-slate-800 dark:to-slate-900 sm:h-96" />;
+  return <div ref={host} className="h-60 w-full overflow-hidden rounded-2xl bg-gradient-to-b from-sky-100 to-indigo-100 dark:from-slate-800 dark:to-slate-900 sm:h-72" />;
 }
