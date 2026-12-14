@@ -3,14 +3,14 @@
 // Features.tsx — 6 özellik, "bento" düzeni (13 Aralık 2026 yeniden tasarım). Eski scrollytelling yerine
 // tek bakışta taranan, imleci izleyen ışıklı (.spot) kartlar; üç kartta küçük canlı görsel var.
 // Metinler eski i18n anahtarlarından (f1..f6) gelir; hareket prefers-reduced-motion'da kapanır (.lx-anim).
-import { BookOpen, Gamepad2, CalendarDays, Trophy, Users, Globe2, type LucideIcon } from 'lucide-react';
+import { BookOpen, Gamepad2, CalendarDays, Trophy, Users, Globe2, ListChecks, Keyboard, Type, Ear, Zap, Shuffle, Puzzle, CircleDot, type LucideIcon } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
 import { Reveal } from './Reveal';
 
 function SpacedViz() {
   // Aralıklı tekrar: aralıklar uzadıkça noktalar büyür.
   return (
-    <div aria-hidden className="mt-6 flex items-end gap-3">
+    <div aria-hidden className="mt-6 flex w-full items-end justify-between gap-3 pr-2 sm:pr-8">
       {[1, 3, 7, 14, 30].map((d, i) => (
         <div key={d} className="flex flex-col items-center gap-1.5">
           <span
@@ -19,6 +19,27 @@ function SpacedViz() {
           />
           <span className="text-[10px] font-semibold text-white/45">{d}g</span>
         </div>
+      ))}
+    </div>
+  );
+}
+
+function GamesViz() {
+  // Oyunlar: renkli mini oyun karoları, sırayla hafifçe zıplar.
+  const tiles: [LucideIcon, string][] = [
+    [ListChecks, '#60A5FA'], [Keyboard, '#FBBF24'], [Type, '#F472B6'], [Ear, '#38BDF8'],
+    [Zap, '#FACC15'], [Shuffle, '#34D399'], [Puzzle, '#4ADE80'], [CircleDot, '#F97316'],
+  ];
+  return (
+    <div aria-hidden className="mt-6 flex w-full flex-wrap gap-2.5">
+      {tiles.map(([Icon, c], i) => (
+        <span
+          key={i}
+          className="lx-anim flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-white/5"
+          style={{ animation: `lxBob 2.8s ease-in-out ${i * 0.2}s infinite` }}
+        >
+          <Icon className="h-5 w-5" style={{ color: c }} />
+        </span>
       ))}
     </div>
   );
@@ -51,7 +72,7 @@ export function Features() {
 
   const items: { icon: LucideIcon; title: string; desc: string; span: string; viz?: React.ReactNode }[] = [
     { icon: BookOpen, title: t('f1Title'), desc: t('f1Desc'), span: 'lg:col-span-3', viz: <SpacedViz /> },
-    { icon: Gamepad2, title: t('f2Title'), desc: t('f2Desc'), span: 'lg:col-span-3' },
+    { icon: Gamepad2, title: t('f2Title'), desc: t('f2Desc'), span: 'lg:col-span-3', viz: <GamesViz /> },
     { icon: CalendarDays, title: t('f3Title'), desc: t('f3Desc'), span: 'lg:col-span-2', viz: <StreakViz /> },
     { icon: Trophy, title: t('f4Title'), desc: t('f4Desc'), span: 'lg:col-span-2', viz: <BadgeViz /> },
     { icon: Users, title: t('f5Title'), desc: t('f5Desc'), span: 'lg:col-span-2' },
