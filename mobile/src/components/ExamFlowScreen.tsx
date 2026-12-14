@@ -275,7 +275,15 @@ export default function ExamFlowScreen({ variant }: { variant: 'resources' | 'ex
           let n = 0;
           return (
             <>
-              <Text style={[styles.subtitle, { color: c.textSecondary }]}>{items.length} {locale === 'tr' ? 'sınav' : 'exams'} · {total.toLocaleString()} {locale === 'tr' ? 'soru' : 'questions'}</Text>
+              <Text style={[styles.subtitle, { color: c.textSecondary }]}>{locale === 'tr' ? 'YDS ve YÖKDİL dışında sistemde tanımlı tüm uluslararası sınavlar.' : 'All international exams in the system besides YDS and YÖKDİL.'}</Text>
+              <View style={{ flexDirection: 'row', gap: 8, marginTop: spacing.md }}>
+                {([[items.length, locale === 'tr' ? 'Sınav' : 'Exams', '#378ADD', '#EAF2FD'], [langs.length, locale === 'tr' ? 'Dil' : 'Languages', '#7B5CFA', '#F1ECFE'], [items.filter((i) => i.playable).length, locale === 'tr' ? 'Şu an açık' : 'Open now', '#10B981', '#E7F8F1']] as [number, string, string, string][]).map(([v, l, col, bg]) => (
+                  <View key={l} style={{ flex: 1, borderRadius: 16, padding: 10, alignItems: 'center', backgroundColor: bg }}>
+                    <Text style={{ color: col, fontSize: 22, fontWeight: '900' }}>{v}</Text><Text style={{ color: '#4B5563', fontSize: 11, fontWeight: '700' }}>{l}</Text>
+                  </View>
+                ))}
+              </View>
+              <Text style={{ color: c.textMuted, fontSize: 11, marginTop: 6 }}>{total.toLocaleString()} {locale === 'tr' ? 'soru havuzda' : 'questions in the pool'}</Text>
               {langs.map((lang) => (
                 <View key={lang} style={{ marginTop: spacing.lg }}>
                   <Text style={{ color: c.textMuted, fontSize: 12, fontWeight: '800', marginBottom: 8 }}>
@@ -291,13 +299,14 @@ export default function ExamFlowScreen({ variant }: { variant: 'resources' | 'ex
                         : info.your_language ? et.comingSoonLabel : (locale === 'tr' ? `${L(lang)} öğrenirken açılır` : `Opens when you learn ${L(lang)}`);
                       return (
                         <Pressable key={type} disabled={!info.playable} onPress={() => { setExamType(type); setStage('select-mode'); }}>
-                          <Card style={[styles.typeCard, { opacity: info.playable ? 1 : 0.6, flexDirection: 'row', alignItems: 'center', gap: 12 }]}>
-                            <View style={{ width: 44, height: 44, borderRadius: 12, alignItems: 'center', justifyContent: 'center', backgroundColor: info.playable ? hue : '#9CA3AF' }}>
+                          <Card style={[styles.typeCard, { opacity: info.playable ? 1 : 0.6, flexDirection: 'row', alignItems: 'center', gap: 12, borderTopWidth: 4, borderTopColor: info.playable ? hue : '#D1D5DB' }]}>
+                            <View style={{ width: 48, height: 48, borderRadius: 14, alignItems: 'center', justifyContent: 'center', backgroundColor: info.playable ? hue : '#9CA3AF' }}>
                               <Text style={{ color: '#fff', fontWeight: '800', fontSize: 12 }}>{label.replace(/[^A-Za-z0-9ÇĞİÖŞÜçğıöşü]/g, '').slice(0, 3).toUpperCase()}</Text>
                             </View>
                             <View style={{ flex: 1 }}>
                               <Text style={[styles.typeLabel, { color: c.text }]}>{label}</Text>
-                              <Text style={{ color: c.textMuted, fontSize: 13, marginTop: 2 }}>{note}</Text>
+                              <Text style={{ color: c.textMuted, fontSize: 12, marginTop: 2 }}>{note}</Text>
+                              <Text style={{ color: info.playable ? '#059669' : c.textMuted, fontSize: 11, fontWeight: '800', marginTop: 4 }}>{info.playable ? (locale === 'tr' ? '● Hazır' : '● Ready') : (locale === 'tr' ? '○ Kilitli' : '○ Locked')}</Text>
                             </View>
                           </Card>
                         </Pressable>

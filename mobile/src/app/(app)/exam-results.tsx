@@ -4,6 +4,8 @@ import { ActivityIndicator, Pressable, Text, View } from 'react-native';
 import { router } from 'expo-router';
 import { useQuery } from '@tanstack/react-query';
 import { useLocale } from '@/i18n';
+import { isExamLocale } from '@/i18n/examSoon';
+import { ComingSoon } from '@/components/exams/ComingSoon';
 import { mockT } from '@/i18n/mockStrings';
 import { mockApi } from '@/api/mock';
 import { examDisplayName } from '@/constants/examLabels';
@@ -13,12 +15,12 @@ import { ScreenContainer } from '@/components/ui/ScreenContainer';
 import { ScreenNavBar } from '@/components/ui/ScreenNavBar';
 import { Card } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
-import { Delta, Heatmap, Legend, LineChart, PALETTE, Radar, Ring, Sparkline, WeeklyBars } from '@/components/exams/charts';
+import { Delta, Heatmap, Legend, LineChart, PALETTE, Ring, Sparkline, WeeklyBars } from '@/components/exams/charts';
 
 type Tab = 'overview' | 'exams' | 'topics';
 const fmtTime = (s: number | null) => (s == null ? '-' : `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`);
 
-export default function ExamResultsScreen() {
+function ExamResultsScreenInner() {
   const { locale } = useLocale();
   const t = mockT(locale);
   const c = useThemeColors();
@@ -50,6 +52,17 @@ export default function ExamResultsScreen() {
   const practiceAcc = data && pTotal ? Math.round((data.practice_by_type.reduce((a, p) => a + p.correct, 0) * 100) / pTotal) : null;
   const prevOf = (i: number) => { const cur = data!.exams[i]; return data!.exams.slice(i + 1).find((x) => x.exam_type === cur.exam_type && x.field === cur.field); };
 
+  const L = (a: string, b: string) => (locale === 'tr' ? a : b);
+  const Tiles = ({ items }: { items: [string | number, string, string, string][] }) => (
+    <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: spacing.md, justifyContent: 'space-between' }}>
+      {items.map(([v, l, col, bg]) => (
+        <View key={l} style={{ width: '48%', borderRadius: 16, padding: 12, alignItems: 'center', backgroundColor: bg }}>
+          <Text numberOfLines={1} style={{ color: col, fontSize: 20, fontWeight: '900' }}>{v}</Text>
+          <Text style={{ color: '#4B5563', fontSize: 11, fontWeight: '700' }}>{l}</Text>
+        </View>
+      ))}
+    </View>
+  );
   const Kpi = ({ label, value }: { label: string; value: string | number }) => (
     <Card style={{ width: '31.5%', alignItems: 'center', padding: 10 }}>
       <Text style={{ color: c.text, fontSize: 20, fontWeight: '900' }}>{value}</Text>
@@ -60,7 +73,19 @@ export default function ExamResultsScreen() {
   return (
     <ScreenContainer>
       <ScreenNavBar />
-      <Text style={{ color: c.text, fontSize: 20, fontWeight: '900' }}>{t.aTitle}</Text>
+      <View style={{ borderRadius: 24, padding: 18, backgroundColor: '#16214d' }}>
+        <Text style={{ color: 'rgba(255,255,255,0.5)', fontSize: 10, fontWeight: '800', letterSpacing: 1 }}>{L('PERFORMANS MERKEZİ', 'PERFORMANCE CENTER')}</Text>
+        <Text style={{ color: '#fff', fontSize: 22, fontWeight: '900', marginTop: 4 }}>{t.aTitle}</Text>
+        <Text style={{ color: 'rgba(255,255,255,0.7)', fontSize: 13, marginTop: 6 }}>{L('Denemelerin, sıralamaların ve konu pratiklerin tek yerde: nerede güçlüsün, nerede puan kaybediyorsun.', 'Your mocks, rankings and topic practice in one place: where you are strong and where you lose points.')}</Text>
+        <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: 14, justifyContent: 'space-between' }}>
+          {([[data ? data.mock_count : 0, L('Deneme', 'Mocks'), '#7BA7FF'], [data?.best_score ?? '-', L('En iyi puan', 'Best score'), '#6EE7B7'], [data?.estimated_level ?? '-', L('Tahmini seviye', 'Est. level'), '#FCD34D'], [data ? data.overview.total_questions.toLocaleString() : 0, L('Çözülen soru', 'Questions'), '#C4B5FD']] as [string | number, string, string][]).map(([v, l, col]) => (
+            <View key={l} style={{ width: '48%', backgroundColor: 'rgba(255,255,255,0.1)', borderRadius: 12, paddingVertical: 8, alignItems: 'center' }}>
+              <Text style={{ color: col, fontSize: 18, fontWeight: '900' }}>{v}</Text>
+              <Text style={{ color: 'rgba(255,255,255,0.6)', fontSize: 10 }}>{l.toUpperCase()}</Text>
+            </View>
+          ))}
+        </View>
+      </View>
 
       {daily ? (
         <Card style={{ marginTop: spacing.md }}>
@@ -178,45 +203,96 @@ export default function ExamResultsScreen() {
                   <View style={{ marginTop: 12 }}><Button title={t.nextStepBtn} onPress={() => router.push({ pathname: '/(app)/mock', params: { type: 'yds' } })} /></View>
                 </Card>
               ) : null}
-              {data.categories.length > 0 ? (
-                <>
-                  <Card style={{ marginTop: spacing.md }}>
-                    <Text style={{ color: c.text, fontWeight: '800', marginBottom: 6 }}>{t.radarTitle}</Text>
-                    <Radar items={data.categories.map((x) => ({ label: t.cats[x.category] ?? x.category, pct: x.pct }))} grid={c.border} text={c.textSecondary} />
-                  </Card>
-                  <Card style={{ marginTop: spacing.md }}>
-                    <Text style={{ color: c.text, fontWeight: '800', marginBottom: 10 }}>{t.lvlTitle}</Text>
-                    {([
-                      ['weak', t.lvWeak, c.danger, (p: number) => p < 40],
-                      ['mid', t.lvMid, c.warning, (p: number) => p >= 40 && p < 70],
-                      ['good', t.lvGood, c.success, (p: number) => p >= 70],
-                    ] as const).map(([k, ttl, color, test]) => {
-                      const list = data.categories.filter((x) => test(x.pct));
-                      if (!list.length) return null;
-                      return (
-                        <View key={k} style={{ marginBottom: 12 }}>
-                          <Text style={{ color, fontWeight: '800', fontSize: 12, marginBottom: 6 }}>{ttl.toUpperCase()} ({list.length})</Text>
-                          {list.map((w) => (
+              {data.categories.length > 0 ? (() => {
+                const cats = [...data.categories].sort((x, y) => x.pct - y.pct);
+                const tiers = [
+                  { k: 'weak', title: t.lvWeak, color: '#EF4444', bg: '#FDECEC', list: cats.filter((x) => x.pct < 40) },
+                  { k: 'mid', title: t.lvMid, color: '#F59E0B', bg: '#FEF4E0', list: cats.filter((x) => x.pct >= 40 && x.pct < 70) },
+                  { k: 'good', title: t.lvGood, color: '#10B981', bg: '#E7F8F1', list: cats.filter((x) => x.pct >= 70) },
+                ];
+                const totalQ = cats.reduce((a, x) => a + x.total, 0) || 1;
+                const totalC = cats.reduce((a, x) => a + x.correct, 0);
+                const focus = cats.map((x) => ({ ...x, gain: Math.round(((70 - x.pct) / 100) * x.total) })).filter((x) => x.gain > 0).sort((x, y) => y.gain - x.gain).slice(0, 3);
+                const near = cats.filter((x) => (x.pct >= 30 && x.pct < 40) || (x.pct >= 60 && x.pct < 70));
+                return (
+                  <>
+                    <View style={{ flexDirection: 'row', gap: 8, marginTop: spacing.md }}>
+                      {tiers.map((x) => (
+                        <View key={x.k} style={{ flex: 1, borderRadius: 16, padding: 12, alignItems: 'center', backgroundColor: x.bg }}>
+                          <Text style={{ color: x.color, fontSize: 28, fontWeight: '900' }}>{x.list.length}</Text>
+                          <Text style={{ color: x.color, fontSize: 11, fontWeight: '800' }}>{x.title}</Text>
+                        </View>
+                      ))}
+                    </View>
+                    <Card style={{ marginTop: spacing.md }}>
+                      <Text style={{ color: c.text, fontWeight: '800' }}>{t.radarTitle}</Text>
+                      <Text style={{ color: c.textMuted, fontSize: 11, marginBottom: 10 }}>{L('Her kutu bir soru türü; renk başarı düzeyini gösterir.', 'Each tile is a question type; colour shows your level.')}</Text>
+                      <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8, justifyContent: 'space-between' }}>
+                        {cats.map((x) => (
+                          <View key={x.category} style={{ width: '48%', borderRadius: 14, padding: 10, backgroundColor: lvColor(x.pct) }}>
+                            <Text style={{ color: '#fff', fontSize: 22, fontWeight: '900' }}>{x.pct}%</Text>
+                            <Text style={{ color: 'rgba(255,255,255,0.92)', fontSize: 11, fontWeight: '700' }}>{t.cats[x.category] ?? x.category}</Text>
+                            <Text style={{ color: 'rgba(255,255,255,0.7)', fontSize: 10, marginTop: 2 }}>{x.correct}/{x.total}</Text>
+                          </View>
+                        ))}
+                      </View>
+                      <View style={{ flexDirection: 'row', height: 10, borderRadius: 5, overflow: 'hidden', marginTop: 14 }}>
+                        {tiers.map((x) => x.list.length > 0 ? <View key={x.k} style={{ width: `${(100 * x.list.reduce((a, y) => a + y.total, 0)) / totalQ}%`, backgroundColor: x.color }} /> : null)}
+                      </View>
+                      <Text style={{ color: c.textMuted, fontSize: 11, marginTop: 6 }}>{L('Genel doğruluk', 'Overall accuracy')}: <Text style={{ color: c.text, fontWeight: '800' }}>%{Math.round((100 * totalC) / totalQ)}</Text></Text>
+                    </Card>
+                    <Card style={{ marginTop: spacing.md }}>
+                      <Text style={{ color: c.text, fontWeight: '800' }}>🎯 {L('Öncelikli odak alanların', 'Your priority focus areas')}</Text>
+                      <Text style={{ color: c.textMuted, fontSize: 11, marginBottom: 8 }}>{L('%70 hedefinde en çok doğru kazandıracak türler.', 'Types that would earn the most at a 70% target.')}</Text>
+                      {focus.length === 0 ? <Text style={{ color: c.success }}>{L('Tüm türlerde hedefin üzerindesin!', 'You are above target everywhere!')}</Text> : focus.map((x, i) => (
+                        <View key={x.category} style={{ flexDirection: 'row', alignItems: 'center', gap: 10, marginBottom: 8 }}>
+                          <View style={{ width: 30, height: 30, borderRadius: 15, alignItems: 'center', justifyContent: 'center', backgroundColor: lvColor(x.pct) }}><Text style={{ color: '#fff', fontWeight: '900' }}>{i + 1}</Text></View>
+                          <View style={{ flex: 1 }}><Text style={{ color: c.text, fontWeight: '800' }}>{t.cats[x.category] ?? x.category}</Text><Text style={{ color: c.textMuted, fontSize: 11 }}>%{x.pct} → %70 · ≈ +{x.gain} {L('doğru', 'correct')}</Text></View>
+                        </View>
+                      ))}
+                    </Card>
+                    <Card style={{ marginTop: spacing.md }}>
+                      <Text style={{ color: c.text, fontWeight: '800' }}>⚡ {L('Hızlı kazanımlar', 'Quick wins')}</Text>
+                      <Text style={{ color: c.textMuted, fontSize: 11, marginBottom: 8 }}>{L('Bir üst düzeye çok yakın olduğun türler.', 'Types close to the next level.')}</Text>
+                      {near.length === 0 ? <Text style={{ color: c.textMuted }}>{L('Şu an eşiğe yakın tür yok.', 'No type near a threshold now.')}</Text> : near.map((x) => (
+                        <View key={x.category} style={{ flexDirection: 'row', justifyContent: 'space-between', paddingVertical: 6 }}>
+                          <Text style={{ color: c.text, fontWeight: '700' }}>{t.cats[x.category] ?? x.category}</Text><Text style={{ color: lvColor(x.pct), fontWeight: '900' }}>%{x.pct}</Text>
+                        </View>
+                      ))}
+                    </Card>
+                    <Card style={{ marginTop: spacing.md }}>
+                      <Text style={{ color: c.text, fontWeight: '800', marginBottom: 10 }}>{t.lvlTitle}</Text>
+                      {tiers.map((x) => x.list.length === 0 ? null : (
+                        <View key={x.k} style={{ marginBottom: 12, borderTopWidth: 4, borderTopColor: x.color, borderRadius: 4, paddingTop: 8 }}>
+                          <Text style={{ color: x.color, fontWeight: '900', fontSize: 12, marginBottom: 6 }}>{x.title.toUpperCase()} ({x.list.length})</Text>
+                          {x.list.map((w) => (
                             <View key={w.category} style={{ marginBottom: 10 }}>
                               <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 4 }}>
                                 <Text style={{ color: c.text, fontWeight: '700' }}>{t.cats[w.category] ?? w.category}</Text>
                                 <Text style={{ color: c.text }}>{w.pct}% · {w.correct}/{w.total}</Text>
                               </View>
                               <Bar pct={w.pct} />
-                              {k !== 'good' ? <Text style={{ color: c.textSecondary, fontSize: 12, marginTop: 4 }}>{t.tip}: {t.tips[w.category]}</Text> : null}
+                              {x.k !== 'good' ? <Text style={{ color: c.textSecondary, fontSize: 12, marginTop: 4 }}>{t.tip}: {t.tips[w.category]}</Text> : null}
                             </View>
                           ))}
                         </View>
-                      );
-                    })}
-                  </Card>
-                </>
-              ) : null}
+                      ))}
+                    </Card>
+                  </>
+                );
+              })() : null}
             </>
           ) : null}
 
           {tab === 'exams' ? (
             <>
+              {data.exams.length > 0 ? (() => {
+                const sc = data.exams.map((e) => e.score);
+                const avg = Math.round(sc.reduce((a, b) => a + b, 0) / sc.length);
+                const tm = data.exams.filter((e) => e.elapsed_sec).map((e) => e.elapsed_sec as number);
+                const avgT = tm.length ? Math.round(tm.reduce((a, b) => a + b, 0) / tm.length / 60) : null;
+                return <Tiles items={[[data.exams.length, L('Toplam sınav', 'Total exams'), '#378ADD', '#EAF2FD'], [avg, L('Ortalama puan', 'Average'), '#7B5CFA', '#F1ECFE'], [Math.max(...sc), L('En yüksek', 'Highest'), '#10B981', '#E7F8F1'], [avgT !== null ? `${avgT} ${L('dk', 'min')}` : '-', L('Ort. süre', 'Avg time'), '#F59E0B', '#FEF4E0']]} />;
+              })() : null}
               {withRank.length > 1 ? (
                 <Card style={{ marginTop: spacing.md }}>
                   <Text style={{ color: c.text, fontWeight: '800', marginBottom: 6 }}>{t.rankTitle}</Text>
@@ -230,7 +306,7 @@ export default function ExamResultsScreen() {
                   const prev = prevOf(i);
                   const isOpen = open === e.id;
                   return (
-                    <View key={e.id} style={{ borderTopWidth: i ? 1 : 0, borderTopColor: c.border, paddingVertical: 10 }}>
+                    <View key={e.id} style={{ borderTopWidth: i ? 1 : 0, borderTopColor: c.border, paddingVertical: 10, paddingLeft: 10, borderLeftWidth: 4, borderLeftColor: lvColor(e.score), marginTop: i ? 4 : 0 }}>
                       <Pressable onPress={() => setOpen(isOpen ? null : e.id)} style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
                         <View style={{ flex: 1 }}>
                           <Text style={{ color: c.text, fontWeight: '800' }}>{title(e)}</Text>
@@ -240,7 +316,7 @@ export default function ExamResultsScreen() {
                           </Text>
                         </View>
                         <View style={{ alignItems: 'flex-end' }}>
-                          <Text style={{ color: c.text, fontSize: 22, fontWeight: '900' }}>{e.score}</Text>
+                          <Text style={{ color: lvColor(e.score), fontSize: 22, fontWeight: '900' }}>{e.score}</Text>
                           <Delta value={prev ? e.score - prev.score : null} muted={c.textMuted} />
                         </View>
                       </Pressable>
@@ -267,6 +343,14 @@ export default function ExamResultsScreen() {
 
           {tab === 'topics' ? (
             <>
+              {(() => {
+                const tt = data.topic_trends;
+                const lastOf = (x: { series: { pct: number }[] }) => x.series[x.series.length - 1]?.pct ?? 0;
+                const best = tt.length ? [...tt].sort((a, b) => lastOf(b) - lastOf(a))[0] : null;
+                const worst = tt.length ? [...tt].sort((a, b) => lastOf(a) - lastOf(b))[0] : null;
+                const nm = (x: { topic_tag: string } | null) => (x ? x.topic_tag.replace(/-/g, ' ') : '-');
+                return <Tiles items={[[pTotal.toLocaleString(), L('Pratik sorusu', 'Practice questions'), '#378ADD', '#EAF2FD'], [practiceAcc !== null ? `%${practiceAcc}` : '-', L('Doğruluk', 'Accuracy'), '#7B5CFA', '#F1ECFE'], [nm(best), L('En iyi konu', 'Best topic'), '#10B981', '#E7F8F1'], [nm(worst), L('Geliştirilecek konu', 'Needs work'), '#EF4444', '#FDECEC']]} />;
+              })()}
               {data.practice_series.length > 1 ? (() => {
                 const ts = Array.from(new Set(data.practice_series.map((p) => p.exam_type)));
                 const sr = ts.map((ty, k) => ({ name: examDisplayName(ty as never), color: PALETTE[k % PALETTE.length], points: data.practice_series.map((p) => (p.exam_type === ty ? p.pct : null)) }));
@@ -287,7 +371,7 @@ export default function ExamResultsScreen() {
                     const last = vals[vals.length - 1];
                     const prev = vals.length > 1 ? vals[vals.length - 2] : null;
                     return (
-                      <View key={k} style={{ paddingVertical: 8, borderTopWidth: 1, borderTopColor: c.border }}>
+                      <View key={k} style={{ paddingVertical: 8, paddingLeft: 10, marginTop: 6, borderLeftWidth: 4, borderLeftColor: lvColor(last) }}>
                         <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
                           <Text style={{ color: c.text, fontWeight: '700', flex: 1 }}>{t.cats[k] ?? k}</Text>
                           <Text style={{ color: c.text, fontWeight: '900' }}>{last}%  </Text>
@@ -308,7 +392,7 @@ export default function ExamResultsScreen() {
                   const last = vals[vals.length - 1];
                   const prev = vals.length > 1 ? vals[vals.length - 2] : null;
                   return (
-                    <View key={tp.topic_tag} style={{ paddingVertical: 8, borderTopWidth: 1, borderTopColor: c.border }}>
+                    <View key={tp.topic_tag} style={{ paddingVertical: 8, paddingLeft: 10, marginTop: 6, borderLeftWidth: 4, borderLeftColor: lvColor(last) }}>
                       <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
                         <Text style={{ color: c.text, fontWeight: '700', flex: 1 }}>{tp.topic_tag.replace(/-/g, ' ')}</Text>
                         <Text style={{ color: c.text, fontWeight: '900' }}>{last}%  </Text>
@@ -338,4 +422,9 @@ export default function ExamResultsScreen() {
       ) : null}
     </ScreenContainer>
   );
+}
+
+export default function ExamResultsScreen() {
+  const { locale } = useLocale();
+  return isExamLocale(locale) ? <ExamResultsScreenInner /> : <ComingSoon name="Exam Result Analysis" />;
 }

@@ -10,6 +10,7 @@ import { clipT } from '@/i18n/clipStrings';
 import { wordLabT } from '@/i18n/wordLabStrings';
 import { WLCardIcon, WLGhostIcon, WLGroupIcon, WLMapIcon, WLRadioIcon, WLTeachIcon } from '@/components/wordlab/WLIcons';
 import { REWARDS_STRINGS } from '@/i18n/rewardsStrings';
+import { examSoon } from '@/i18n/examSoon';
 import { useLocale } from '@/i18n';
 import type { Locale } from '@/i18n/locales';
 import { FRIENDS_STRINGS } from '@/i18n/friendsStrings';
@@ -398,6 +399,7 @@ export default function DashboardScreen() {
   // Gruplu menü (8 Aralık 2026): taç = premium kilitli, ölçer = günlük sınırlı.
   const tr = locale === 'tr';
   const L = (trT: string, enT: string) => (tr ? trT : enT);
+  const soonTag = locale === 'tr' || locale === 'en' ? '' : ` · ${examSoon(locale).soon}`;
   const mk = (key: string, icon: MenuGroup['items'][number]['icon'], label: string, route: string, bg: ColorKey, fg: ColorKey, badge?: 'crown' | 'gauge') =>
     ({ key, icon, label, route, bg: c[bg] as string, fg: c[fg] as string, badge });
   const otherExamsLabel = (l: string) => ({ tr: 'Diğer Sınavlar', en: 'Other Exams', ko: '기타 시험', zh: '其他考试', nl: 'Andere examens', ar: 'امتحانات أخرى', ru: 'Другие экзамены', de: 'Weitere Prüfungen', fr: 'Autres examens', es: 'Otros exámenes', it: 'Altri esami', ja: 'その他の試験', pt: 'Outros exames' } as Record<string, string>)[l] ?? 'Other Exams';
@@ -436,13 +438,11 @@ export default function DashboardScreen() {
       mk('examPrep', GradCap, L('Sınav Hazırlık', 'Exam Prep'), '/(app)/exam-prep', 'primarySoft', 'primary'),
     ] },
     { key: 'exams', title: L('Sınavlar', 'Exams'), mascots: [{ who: 'lexa', pose: 'dusunuyor' }], items: [
-      ...(locale === 'tr' || locale === 'en' ? [
-        mk('liveExams', Radio, L('Canlı Sınavlar', 'Live Exams'), '/(app)/live-exams', 'dangerSoft', 'danger'),
-        mk('mockYds', GradCap, L('YDS Deneme', 'YDS Mock'), '/(app)/mock?type=yds', 'primarySoft', 'primary'),
-        mk('mockYokdil', GradCap, L('YÖKDİL Deneme', 'YÖKDİL Mock'), '/(app)/mock?type=yokdil', 'accentSoft', 'accent'),
-      ] : []),
+      mk('liveExams', Radio, L('Canlı Sınavlar', `Live Exams${soonTag}`), '/(app)/live-exams', 'dangerSoft', 'danger'),
+      mk('mockYds', GradCap, L('YDS Deneme', `YDS Mock${soonTag}`), '/(app)/mock?type=yds', 'primarySoft', 'primary'),
+      mk('mockYokdil', GradCap, L('YÖKDİL Deneme', `YÖKDİL Mock${soonTag}`), '/(app)/mock?type=yokdil', 'accentSoft', 'accent'),
       mk('otherExams', GradCap, otherExamsLabel(locale), '/(app)/exams', 'warningSoft', 'warning'),
-      ...(locale === 'tr' || locale === 'en' ? [mk('examResults', BarChart3, L('Sınav Sonuç Analizi', 'Exam Result Analysis'), '/(app)/exam-results', 'successSoft', 'success')] : []),
+      mk('examResults', BarChart3, L('Sınav Sonuç Analizi', `Exam Result Analysis${soonTag}`), '/(app)/exam-results', 'successSoft', 'success'),
     ] },
     { key: 'progress', title: L('İlerleme', 'Progress'), mascots: [{ who: 'lexo', pose: 'mutlu' }], items: [
       mk('stats', BarChart3, t('stats'), '/(app)/stats', 'primarySoft', 'primary'),

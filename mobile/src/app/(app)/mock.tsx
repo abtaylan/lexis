@@ -5,6 +5,8 @@ import { router, useLocalSearchParams } from 'expo-router';
 import { useQuery } from '@tanstack/react-query';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useLocale } from '@/i18n';
+import { isExamLocale } from '@/i18n/examSoon';
+import { ComingSoon } from '@/components/exams/ComingSoon';
 import { mockT } from '@/i18n/mockStrings';
 import { liveApi, mockApi, type MockResult, type MockSessionPayload } from '@/api/mock';
 import { useThemeColors } from '@/hooks/useThemeColors';
@@ -18,7 +20,7 @@ type Stage = 'list' | 'playing' | 'result';
 const LET: Record<string, string> = { a: 'A', b: 'B', c: 'C', d: 'D', e: 'E' };
 const fmt = (s: number) => `${Math.floor(s / 60)}:${String(Math.max(0, s % 60)).padStart(2, '0')}`;
 
-export default function MockScreen() {
+function MockScreenInner() {
   const { locale } = useLocale();
   const t = mockT(locale);
   const c = useThemeColors();
@@ -315,4 +317,9 @@ export default function MockScreen() {
       ) : null}
     </ScreenContainer>
   );
+}
+
+export default function MockScreen() {
+  const { locale } = useLocale();
+  return isExamLocale(locale) ? <MockScreenInner /> : <ComingSoon name="YDS / YÖKDİL" />;
 }
