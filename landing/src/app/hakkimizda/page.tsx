@@ -1,5 +1,5 @@
 // Hakkımızda — 13 Aralık 2026: ana sayfayla aynı koyu tema; rakamlar uygulamadaki gerçek kapsamdan
-// (13 arayüz dili, 14 oyun modu, 20 sınav türü, 950+ gramer konusu, 12.000+ sınav sorusu).
+// (13 arayüz dili, 15 oyun modu, 20 sınav türü, 950+ gramer konusu, 12.000+ sınav sorusu).
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { BookOpenCheck, Gamepad2, GraduationCap, Mail, MapPin, Phone, Repeat2, Sparkles, Trophy, Baby } from 'lucide-react';
@@ -12,7 +12,7 @@ import { COMPANY_INFO } from '@/lib/config';
 export const metadata: Metadata = {
   title: 'Hakkımızda — Lexis',
   description:
-    'Lexis; 13 dilde arayüz, 14 oyun modu, 20 sınav türü ve çocuklar için Lexo & Lexa dünyasıyla kelime öğrenmeyi alışkanlığa dönüştüren bir dil öğrenme uygulamasıdır.',
+    'Lexis; 13 dilde arayüz, 15 oyun modu, 20 sınav türü ve çocuklar için Lexo & Lexa dünyasıyla kelime öğrenmeyi alışkanlığa dönüştüren bir dil öğrenme uygulamasıdır.',
 };
 
 const STATS = [
@@ -27,7 +27,7 @@ const LANGS = ['Türkçe', 'English', 'العربية', 'Русский', 'Deuts
 const FEATURES = [
   { icon: BookOpenCheck, title: 'Kişisel kelime listesi', desc: 'Kelimelerini kendin ekle, kartlarla çalış; öğrendiklerin listende ilerler.' },
   { icon: Repeat2, title: 'Tekrar programı', desc: 'Günlük çalışma programı, unutmaya yaklaşan kelimeleri doğru zamanda önüne getirir.' },
-  { icon: Gamepad2, title: '14 oyun modu', desc: 'Yazma, eşleştirme, dinleme, sprint ve daha fazlası: aynı kelimeler farklı oyunlarla pekişir.' },
+  { icon: Gamepad2, title: '15 oyun modu', desc: 'Yazma, eşleştirme, dinleme, sprint ve daha fazlası: aynı kelimeler farklı oyunlarla pekişir.' },
   { icon: Sparkles, title: 'Pekiştir', desc: 'Yanlış yaptığın kelimeler ayrı bir çalışma alanına toplanır ve oyunlarla yeniden önüne gelir.' },
   { icon: GraduationCap, title: 'Sınav hazırlık', desc: 'YDS, YÖKDİL, TOEFL, IELTS, DELF, JLPT, HSK ve diğer toplam 20 sınav için 12.000+ soru.' },
   { icon: Trophy, title: 'Rozet, seviye ve liderlik', desc: 'Rozetler, seviye (XP) ve liderlik tablosu çalışmayı alışkanlığa dönüştürür.' },

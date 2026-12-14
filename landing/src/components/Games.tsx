@@ -1,11 +1,11 @@
 'use client';
 
-// Games.tsx — 14 oyun modu (13 Aralık 2026 yeniden tasarım): solda seçilebilir oyun düğmeleri, sağda seçili oyunun
+// Games.tsx — 15 oyun modu (13 Aralık 2026 yeniden tasarım): solda seçilebilir oyun düğmeleri, sağda seçili oyunun
 // büyük paneli. Panel 3,5 sn'de bir kendiliğinden sıradaki oyuna geçer; fare üstündeyken ya da kullanıcı seçince durur.
 // prefers-reduced-motion'da otomatik geçiş yok. Metinler eski anahtarlardan (game1Name..game14Desc).
 import { useEffect, useState } from 'react';
 import {
-  ListChecks, Keyboard, Type, Ear, Zap, Shuffle, Rows3, PencilLine, Scale, Link2, Grid3x3, Puzzle, Mic, Music2,
+  ListChecks, Keyboard, Type, Ear, Zap, Shuffle, Rows3, PencilLine, Scale, Link2, Grid3x3, Puzzle, Mic, Music2, CircleDot,
   type LucideIcon,
 } from 'lucide-react';
 import { useLocale, type TranslationKey } from '@/lib/i18n';
@@ -26,6 +26,7 @@ const GAMES: { icon: LucideIcon; fg: string; nameKey: TranslationKey; descKey: T
   { icon: Puzzle, fg: '#5FD08B', nameKey: 'game12Name', descKey: 'game12Desc' },
   { icon: Mic, fg: '#9D8CFF', nameKey: 'game13Name', descKey: 'game13Desc' },
   { icon: Music2, fg: '#5BA4F0', nameKey: 'game14Name', descKey: 'game14Desc' },
+  { icon: CircleDot, fg: '#F97316', nameKey: 'game15Name', descKey: 'game15Desc' },
 ];
 
 export function Games() {

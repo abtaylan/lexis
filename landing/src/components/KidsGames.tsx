@@ -1,6 +1,6 @@
 'use client';
 
-// KidsGames.tsx — /cocuk "Oyun oyna, kelime öğren" bölümü (13 Aralık 2026): 20 oyun, 5 kategori; her kategori kendi
+// KidsGames.tsx — /cocuk "Oyun oyna, kelime öğren" bölümü (13 Aralık 2026): 21 oyun, 5 kategori; her kategori kendi
 // satırında sola doğru kayan kutucuklar (satırların hızı farklı, üstüne gelince durur). Macera oyunları çocuk moduna özel
 // 6 oyun; diğer 14 oyun modu uygulamadaki oyun listesiyle aynı adları kullanır (game1Name..game14Name, 13 dil).
 // prefers-reduced-motion: satırlar kaymaz, kutucuklar alt satıra sarılır (kopyalar gizlenir).
@@ -8,6 +8,7 @@ import { Ear, Grid3x3, Keyboard, Link2, ListChecks, Mic, Music2, PencilLine, Puz
 import { useLocale, type TranslationKey } from '@/lib/i18n';
 import { KIDS_LANDING } from '@/lib/kidsLandingStrings';
 import { KIDS_GAME_CATS } from '@/lib/kidsGames';
+import { KIDS_HARF } from '@/lib/landingPlus';
 
 interface Card { name: string; desc?: string; emoji?: string; icon?: LucideIcon }
 interface Row { title: string; color: string; ink: string; cards: Card[]; secs: number }
@@ -16,6 +17,7 @@ export function KidsGames() {
   const { locale, t } = useLocale();
   const k = KIDS_LANDING[locale] ?? KIDS_LANDING.en;
   const c = KIDS_GAME_CATS[locale] ?? KIDS_GAME_CATS.en;
+  const hf = KIDS_HARF[locale] ?? KIDS_HARF.en;
   const g = (n: number, icon: LucideIcon): Card => ({
     name: t(`game${n}Name` as TranslationKey),
     desc: t(`game${n}Desc` as TranslationKey),
@@ -30,7 +32,7 @@ export function KidsGames() {
         { name: k.g4, emoji: '⌨️' }, { name: k.g5, emoji: '🎈' }, { name: k.g6, emoji: '🎧' },
       ],
     },
-    { title: c.choose, color: '#3F62F5', ink: '#fff', secs: 44, cards: [g(1, ListChecks), g(5, Zap), g(9, Scale)] },
+    { title: c.choose, color: '#3F62F5', ink: '#fff', secs: 44, cards: [g(1, ListChecks), g(5, Zap), g(9, Scale), { name: hf.n, desc: hf.d, emoji: '🔤' }] },
     { title: c.write, color: '#EC4899', ink: '#fff', secs: 50, cards: [g(2, Keyboard), g(3, Type), g(8, PencilLine)] },
     { title: c.listen, color: '#2FB8A8', ink: '#fff', secs: 42, cards: [g(4, Ear), g(13, Mic), g(14, Music2)] },
     { title: c.match, color: '#7B5CFA', ink: '#fff', secs: 56, cards: [g(6, Shuffle), g(7, Rows3), g(10, Link2), g(11, Grid3x3), g(12, Puzzle)] },

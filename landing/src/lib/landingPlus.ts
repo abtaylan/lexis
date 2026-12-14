@@ -72,3 +72,20 @@ export const KIDS_FOCUS_D: Record<Locale, string> = {
   ko: '조용한 교실에서 친구들과 함께 공부해요. 채팅은 없고 닉네임만 보이며, 공부하면 XP를 얻어요.',
   zh: '在安静的教室里和朋友一起学习。没有聊天，只显示昵称；学习就能获得XP。',
 };
+
+// Çocuk landing — Harf Çemberi (14 Aralık 2026): Lexo oyunlarındaki çocuk sürümü (seçenekli, süresiz). 13 dil.
+export const KIDS_HARF: Record<Locale, { n: string; d: string }> = {
+  tr: { n: "Harf Çemberi", d: "Çemberdeki harfle başlayan kelimeyi bul." },
+  en: { n: "Letter Wheel", d: "Find the word that starts with the letter on the wheel." },
+  ar: { n: "دائرة الحروف", d: "اعثر على الكلمة التي تبدأ بالحرف الظاهر على الدائرة." },
+  ru: { n: "Круг букв", d: "Найди слово, которое начинается на букву с круга." },
+  de: { n: "Buchstabenrad", d: "Finde das Wort, das mit dem Buchstaben auf dem Rad beginnt." },
+  fr: { n: "Roue des lettres", d: "Trouve le mot qui commence par la lettre de la roue." },
+  es: { n: "Rueda de letras", d: "Encuentra la palabra que empieza por la letra de la rueda." },
+  it: { n: "Ruota delle lettere", d: "Trova la parola che inizia con la lettera sulla ruota." },
+  ja: { n: "文字のわ", d: "わの上の文字で始まる言葉を見つけよう。" },
+  pt: { n: "Roda das letras", d: "Encontre a palavra que começa com a letra da roda." },
+  nl: { n: "Letterwiel", d: "Vind het woord dat begint met de letter op het wiel." },
+  ko: { n: "글자 바퀴", d: "바퀴에 있는 글자로 시작하는 단어를 찾아요." },
+  zh: { n: "字母转盘", d: "找出以转盘上字母开头的单词。" },
+};
