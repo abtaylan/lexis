@@ -1,7 +1,8 @@
 'use client';
 // Karakterim — Birlikte Çalış odasındaki 3D karakteri özelleştirme (14 Aralık 2026). Alt Geri/Ana Menü çubuğu layout'tan gelir.
 import dynamic from 'next/dynamic';
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { Check, Save } from 'lucide-react';
+import { useCallback, useEffect, useState } from 'react';
 import { useLocale } from '@/lib/i18n';
 import { characterApi } from '@/lib/api';
 import { CHARACTER_STRINGS } from '@/lib/characterStrings';
@@ -40,10 +41,6 @@ export default function CharacterPage() {
       setStatus('error');
     }
   };
-  const msg = useMemo(
-    () => (status === 'saving' ? t.saving : status === 'saved' ? t.saved : status === 'error' ? t.error : ''),
-    [status, t],
-  );
 
   return (
     <div dir={locale === 'ar' ? 'rtl' : 'ltr'} className="mx-auto max-w-3xl space-y-4 p-4 sm:p-6">
@@ -91,16 +88,26 @@ export default function CharacterPage() {
           </div>
         </section>
       ))}
-      <div className="sticky bottom-20 flex items-center justify-between gap-3 rounded-2xl bg-white/90 p-3 shadow-lg backdrop-blur dark:bg-gray-900/90">
-        <span className="text-sm text-gray-500" aria-live="polite">
-          {msg}
-        </span>
+      <div className="sticky bottom-20 z-10 flex items-center gap-3 rounded-2xl border border-gray-100 bg-white/95 p-2.5 pl-4 shadow-xl shadow-indigo-500/10 backdrop-blur dark:border-gray-800 dark:bg-gray-900/95">
+        <div className="min-w-0 flex-1 text-sm" aria-live="polite">
+          {status === 'saved' ? (
+            <span className="inline-flex items-center gap-1.5 font-medium text-emerald-600">
+              <Check className="h-4 w-4" /> {t.saved.replace(' ✓', '')}
+            </span>
+          ) : status === 'error' ? (
+            <span className="font-medium text-rose-600">{t.error}</span>
+          ) : status === 'saving' ? (
+            <span className="text-gray-500">{t.saving}</span>
+          ) : (
+            <span className="text-gray-400">{t.yourXp.replace('{n}', String(xp))}</span>
+          )}
+        </div>
         <button
           onClick={save}
           disabled={status === 'saving'}
-          className="rounded-xl bg-indigo-600 hover:bg-indigo-700 px-6 py-2.5 font-semibold text-white disabled:opacity-60"
+          className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-indigo-600 to-violet-600 px-7 py-3 font-semibold text-white shadow-md transition hover:brightness-110 active:scale-[0.98] disabled:opacity-60"
         >
-          {t.save}
+          <Save className="h-4 w-4" /> {t.save}
         </button>
       </div>
     </div>
