@@ -89,3 +89,20 @@ export const KIDS_HARF: Record<Locale, { n: string; d: string }> = {
   ko: { n: "글자 바퀴", d: "바퀴에 있는 글자로 시작하는 단어를 찾아요." },
   zh: { n: "字母转盘", d: "找出以转盘上字母开头的单词。" },
 };
+
+// Sınav kelime listeleri bölümü (15 Aralık 2026) — kart sayısı: 3100+ (3164 kart). 13 dil.
+export const EXAMWORDS: Record<Locale, { t: string; d: string; l: [string, string, string] }> = {
+  tr: { t: "Sınav kelime listeleri", d: "YDS, YÖKDİL, IELTS ve TOEFL'da en çok çıkan kelimeler hazır. Oyunlarda \"Sınav Listesi\"ni seç, Harf Çemberi'nde süreye karşı çalış, istersen basılabilir kelime kartı olarak PDF indir.", l: ["sınav kelimesi", "sınav listesi", "oyun ve basılabilir kart"] },
+  en: { t: "Exam word lists", d: "The most frequent YDS, YÖKDİL, IELTS and TOEFL words are ready. Pick the Exam List in games, race the clock in Letter Wheel, or download them as printable flashcards.", l: ["exam words", "exam lists", "games and printable cards"] },
+  ar: { t: "قوائم كلمات الامتحانات", d: "أكثر كلمات YDS وYÖKDİL وIELTS وTOEFL شيوعًا جاهزة. اختر قائمة الامتحان في الألعاب، وتحدَّ الوقت في دائرة الحروف، أو نزّلها كبطاقات قابلة للطباعة.", l: ["كلمة امتحان", "قوائم امتحان", "ألعاب وبطاقات للطباعة"] },
+  ru: { t: "Списки слов для экзаменов", d: "Самые частые слова YDS, YÖKDİL, IELTS и TOEFL уже готовы. Выбери экзаменационный список в играх, играй на время в «Круге букв» или скачай печатные карточки.", l: ["слов для экзаменов", "списка экзаменов", "игры и печатные карточки"] },
+  de: { t: "Prüfungs-Wortlisten", d: "Die häufigsten Wörter für YDS, YÖKDİL, IELTS und TOEFL sind bereit. Wähle in den Spielen die Prüfungsliste, spiele im Buchstabenrad gegen die Uhr oder lade druckbare Karteikarten herunter.", l: ["Prüfungswörter", "Prüfungslisten", "Spiele und druckbare Karten"] },
+  fr: { t: "Listes de mots d'examen", d: "Les mots les plus fréquents du YDS, YÖKDİL, IELTS et TOEFL sont prêts. Choisis la liste d'examen dans les jeux, affronte la montre dans la Roue des lettres ou télécharge des cartes imprimables.", l: ["mots d'examen", "listes d'examen", "jeux et cartes imprimables"] },
+  es: { t: "Listas de palabras de examen", d: "Las palabras más frecuentes de YDS, YÖKDİL, IELTS y TOEFL ya están listas. Elige la lista de examen en los juegos, compite contra el reloj en la Rueda de letras o descarga tarjetas imprimibles.", l: ["palabras de examen", "listas de examen", "juegos y tarjetas imprimibles"] },
+  it: { t: "Liste di parole d'esame", d: "Le parole più frequenti di YDS, YÖKDİL, IELTS e TOEFL sono pronte. Scegli la lista d'esame nei giochi, sfida il tempo nella Ruota delle lettere o scarica le flashcard stampabili.", l: ["parole d'esame", "liste d'esame", "giochi e carte stampabili"] },
+  ja: { t: "試験単語リスト", d: "YDS・YÖKDİL・IELTS・TOEFLの頻出単語を用意しました。ゲームで「試験リスト」を選び、文字のわで時間に挑戦。印刷できる単語カードのダウンロードもできます。", l: ["試験単語", "試験リスト", "ゲームと印刷カード"] },
+  pt: { t: "Listas de palavras de exames", d: "As palavras mais frequentes de YDS, YÖKDİL, IELTS e TOEFL já estão prontas. Escolha a lista de exames nos jogos, corra contra o relógio na Roda das letras ou baixe cartões imprimíveis.", l: ["palavras de exame", "listas de exame", "jogos e cartões imprimíveis"] },
+  nl: { t: "Examenwoordenlijsten", d: "De meest voorkomende woorden voor YDS, YÖKDİL, IELTS en TOEFL staan klaar. Kies de examenlijst in de spellen, race tegen de klok in het Letterwiel of download afdrukbare flashcards.", l: ["examenwoorden", "examenlijsten", "spellen en afdrukbare kaarten"] },
+  ko: { t: "시험 단어 목록", d: "YDS, YÖKDİL, IELTS, TOEFL 빈출 단어가 준비되어 있어요. 게임에서 시험 단어장을 고르고, 글자 바퀴로 시간과 겨루고, 인쇄용 단어 카드도 내려받으세요.", l: ["시험 단어", "시험 목록", "게임과 인쇄용 카드"] },
+  zh: { t: "考试词汇表", d: "YDS、YÖKDİL、IELTS、TOEFL 的高频词已准备好。在游戏中选择考试词表，用字母转盘挑战时间，还可下载可打印的单词卡。", l: ["考试词汇", "考试词表", "游戏与可打印卡片"] },
+};
