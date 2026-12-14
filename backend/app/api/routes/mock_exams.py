@@ -240,8 +240,10 @@ def result(session_id: str, current_user=Depends(get_current_user)):
     if sess["status"] != "finished":
         raise HTTPException(409, "Sınav henüz bitmedi")
     if sess.get("live_exam_id"):
-        le = supabase_admin.table("live_exams").select("status").eq("id", sess["live_exam_id"]).execute().data
-        if le and le[0]["status"] == "live":
+        from app.services.live_state import refresh
+
+        le = supabase_admin.table("live_exams").select("*").eq("id", sess["live_exam_id"]).execute().data
+        if le and refresh(le[0])["status"] in ("scheduled", "live"):
             # canlı sınav bitmeden soru/cevap sızmasın: yalnız toplam puan
             return {"session_id": session_id, "kind": "live", "score": sess["score"], "correct": sess["correct"], "total": sess["total"], "review_locked": True}
     qs = supabase_admin.table("mock_questions").select("*").in_("id", sess["question_ids"]).execute().data or []

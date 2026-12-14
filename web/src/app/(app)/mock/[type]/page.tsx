@@ -2,11 +2,11 @@
 
 // YDS / YÖKDİL deneme sınavı (15 Aralık 2026). Kısa test (20 soru) ücretsiz, tam deneme (80 soru) premium.
 // Resmî ÖSYM yapısı: 5 şık, yanlış doğruyu götürmez, 100 üzerinden puan. Süre sunucuda tutulur.
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { notFound, useParams, useRouter } from 'next/navigation';
+import { Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { notFound, useParams, useRouter, useSearchParams } from 'next/navigation';
 import { useQuery } from '@tanstack/react-query';
 import { CheckCircle2, Clock, Loader2, Lock, XCircle, Trophy } from 'lucide-react';
-import { mockApi, type MockResult, type MockSessionPayload } from '@/lib/api';
+import { liveApi, mockApi, type MockResult, type MockSessionPayload } from '@/lib/api';
 import { useLocale } from '@/lib/i18n';
 import { useBackHandler } from '@/lib/navBack';
 
@@ -24,6 +24,8 @@ const S = {
     score: 'Puan', correct: 'Doğru', time: 'Süre', rank: 'Sıralama', of: 'kişi içinde', percentile: 'Katılımcıların %{p} kadarını geçtin',
     byCat: 'Soru türüne göre', review: 'Soru soru inceleme', onlyWrong: 'Sadece yanlışlar', all: 'Tümü', yourAns: 'Cevabın', rightAns: 'Doğru', empty: 'Boş',
     explanation: 'Açıklama', again: 'Denemelere dön', premiumNeeded: 'Tam deneme premium üyelere açıktır.', goPremium: 'Premium\'a geç',
+    liveLocked: 'Canlı sınav sürüyor: cevap anahtarı ve analiz herkes bitirince açılır.', liveBack: 'Canlı sınavlara dön',
+    liveErr: 'Sınava giriş yapılamadı.',
     error: 'Bir sorun oluştu, tekrar dene.', noneReady: 'Bu alanda henüz hazır deneme yok; hazırlandıkça burada görünecek.',
     cats: {
       vocab: 'Kelime', grammar: 'Dil bilgisi', vocab_grammar: 'Kelime ve dil bilgisi', cloze: 'Cloze test', sentence_completion: 'Cümle tamamlama',
@@ -42,6 +44,8 @@ const S = {
     score: 'Score', correct: 'Correct', time: 'Time', rank: 'Rank', of: 'participants', percentile: 'You beat {p}% of participants',
     byCat: 'By question type', review: 'Question review', onlyWrong: 'Wrong only', all: 'All', yourAns: 'Your answer', rightAns: 'Correct', empty: 'Blank',
     explanation: 'Explanation', again: 'Back to mocks', premiumNeeded: 'The full mock is for premium members.', goPremium: 'Go premium',
+    liveLocked: 'The live exam is in progress: answers and analysis open once everyone has finished.', liveBack: 'Back to live exams',
+    liveErr: 'Could not enter the exam.',
     error: 'Something went wrong, try again.', noneReady: 'No mock is ready in this field yet; they will appear here as they are prepared.',
     cats: {
       vocab: 'Vocabulary', grammar: 'Grammar', vocab_grammar: 'Vocabulary & grammar', cloze: 'Cloze test', sentence_completion: 'Sentence completion',
@@ -55,10 +59,11 @@ const fmt = (sec: number) => `${Math.floor(sec / 60)}:${String(Math.max(0, sec %
 const nowMs = () => Date.now(); // olay işleyicilerde / zamanlayıcıda kullanılır (render sırasında değil)
 const LETTER: Record<string, string> = { a: 'A', b: 'B', c: 'C', d: 'D', e: 'E' };
 
-export default function MockPage() {
+function MockInner() {
   const { type } = useParams<{ type: string }>();
   const { locale } = useLocale();
   const router = useRouter();
+  const liveId = useSearchParams().get('live');
   const t = locale === 'tr' ? S.tr : S.en;
   if (type !== 'yds' && type !== 'yokdil') notFound();
 
@@ -109,6 +114,17 @@ export default function MockPage() {
     setStage('playing');
   };
 
+  const joinedRef = useRef(false);
+  useEffect(() => {
+    if (!liveId || joinedRef.current) return;
+    joinedRef.current = true;
+    liveApi.join(liveId).then(begin).catch((e: unknown) => {
+      const detail = (e as { response?: { data?: { detail?: string } } })?.response?.data?.detail;
+      setErr(detail ?? t.liveErr);
+    });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [liveId]);
+
   async function start(mock_no: number, kind: 'short' | 'full') {
     setBusy(true);
     setErr(null);
@@ -147,9 +163,22 @@ export default function MockPage() {
       if (window.confirm(t.exitConfirm)) setStage('list');
       return true;
     }
-    if (stage === 'result') { setStage('list'); setResult(null); return true; }
+    if (stage === 'result') { if (liveId) { router.push('/live-exams'); return true; } setStage('list'); setResult(null); return true; }
     return false;
   });
+
+  if (liveId && stage === 'list') {
+    return (
+      <div className="flex min-h-[60vh] flex-col items-center justify-center gap-3 p-6 text-center">
+        {err ? (
+          <>
+            <p className="text-sm font-semibold text-red-600">{err}</p>
+            <button onClick={() => router.push('/live-exams')} className="rounded-xl bg-[#378ADD] px-4 py-2 text-sm font-bold text-white">{t.liveBack}</button>
+          </>
+        ) : <Loader2 className="h-6 w-6 animate-spin text-gray-400" />}
+      </div>
+    );
+  }
 
   if (isLoading) {
     return <div className="flex min-h-[60vh] items-center justify-center"><Loader2 className="h-6 w-6 animate-spin text-gray-400" /></div>;
@@ -202,6 +231,17 @@ export default function MockPage() {
   }
 
   // ── Sonuç ──
+  if (stage === 'result' && result?.review_locked) {
+    return (
+      <div className="mx-auto max-w-xl p-6 text-center">
+        <Trophy className="mx-auto mb-2 h-8 w-8 text-amber-500" />
+        <p className="text-4xl font-extrabold text-gray-900 dark:text-white">{result.score}</p>
+        <p className="mb-4 text-sm text-gray-500">{t.score} / 100 · {result.correct}/{result.total}</p>
+        <p className="mb-4 text-sm text-gray-600 dark:text-gray-300">{t.liveLocked}</p>
+        <button onClick={() => router.push('/live-exams')} className="rounded-xl bg-[#378ADD] px-4 py-2 text-sm font-bold text-white">{t.liveBack}</button>
+      </div>
+    );
+  }
   if (stage === 'result' && result) {
     const rev = (result.review ?? []).filter((r) => !wrongOnly || !r.is_correct);
     return (
@@ -302,5 +342,13 @@ export default function MockPage() {
         {bp.map((b) => (<div key={b.category} className="flex justify-between rounded-lg bg-gray-50 px-3 py-2 dark:bg-slate-800"><span>{t.cats[b.category] ?? b.category}</span><b>{b.count}</b></div>))}
       </div>
     </div>
+  );
+}
+
+export default function MockPage() {
+  return (
+    <Suspense fallback={<div className="flex min-h-[60vh] items-center justify-center"><Loader2 className="h-6 w-6 animate-spin text-gray-400" /></div>}>
+      <MockInner />
+    </Suspense>
   );
 }

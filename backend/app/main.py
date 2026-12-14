@@ -31,6 +31,7 @@ from app.api.routes import (
     languages,
     leagues,
     level_goal,
+    live_exams,
     mock_exams,
     notifications,
     organizations,
@@ -115,6 +116,7 @@ app.include_router(push_tokens.router, prefix="/api/v1/me", tags=["Push Tokens"]
 app.include_router(exam_reminders.router, prefix="/api/v1/exam-reminders", tags=["Exam Reminders"])
 app.include_router(exams.router, prefix="/api/v1/exams", tags=["Exams"])
 app.include_router(mock_exams.router, prefix="/api/v1/mock", tags=["MockExams"])
+app.include_router(live_exams.router, prefix="/api/v1/live", tags=["LiveExams"])
 app.include_router(grammar.router, prefix="/api/v1/grammar", tags=["Grammar"])
 # V2 Faz 3b — haftalık kademe ligleri (bkz. leagues.py modül docstring'i;
 # haftalık kapanış/terfi-düşme burada DEĞİL, Claude scheduled task ile).

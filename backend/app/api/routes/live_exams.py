@@ -1,0 +1,255 @@
+"""Canlı YDS / YÖKDİL sınavları: tarih anketi, sabit saatte ortak sınav, 15 dk giriş penceresi, sıralama.
+
+Sorular pool='live' (live_exam_id'ye bağlı) rezerv havuzundadır; deneme/pratik akışlarında asla görünmez.
+Sınav bitene kadar inceleme/cevap anahtarı kilitli (mock_exams.result bunu etkin duruma göre uygular).
+"""
+from __future__ import annotations
+
+import calendar
+from datetime import UTC, date, datetime, timedelta
+from zoneinfo import ZoneInfo
+
+from fastapi import APIRouter, Depends, HTTPException
+from pydantic import BaseModel
+
+from app.api.routes.mock_exams import _public_q
+from app.core.auth import get_current_admin_full, get_current_user
+from app.core.database import supabase_admin
+from app.services.live_state import _dt, join_window, refresh
+from app.services.mock_blueprints import DURATION_MIN, FIELDS, TOTAL, blueprint_for
+
+router = APIRouter()
+TR = ZoneInfo("Europe/Istanbul")
+LANG = "en"  # şimdilik İngilizce; diğer diller için soru bankası hazır oldukça açılır
+
+
+def _title(exam_type: str, field: str | None, year: int, season: int) -> str:
+    base = "YDS" if exam_type == "yds" else f"YÖKDİL {({'fen': 'Fen', 'saglik': 'Sağlık', 'sosyal': 'Sosyal'}).get(field or '', '')}".strip()
+    return f"{base} Canlı Sınav {year}/{season}"
+
+
+def _ready_count(exam_id: str) -> int:
+    r = supabase_admin.table("mock_questions").select("id", count="exact").eq("live_exam_id", exam_id).eq("pool", "live").eq("status", "verified").execute()
+    return r.count or 0
+
+
+def _view(exam: dict, uid: str, now: datetime) -> dict:
+    opts = supabase_admin.table("live_exam_options").select("id,starts_at").eq("live_exam_id", exam["id"]).order("starts_at").execute().data or []
+    votes = supabase_admin.table("live_exam_votes").select("option_id,user_id").eq("live_exam_id", exam["id"]).limit(100000).execute().data or []
+    cnt: dict[str, int] = {}
+    mine = None
+    for v in votes:
+        cnt[v["option_id"]] = cnt.get(v["option_id"], 0) + 1
+        if v["user_id"] == uid:
+            mine = v["option_id"]
+    sess = supabase_admin.table("mock_sessions").select("id,status,score").eq("live_exam_id", exam["id"]).eq("user_id", uid).execute().data or []
+    win = join_window(exam)
+    can_join = bool(win and exam["status"] in ("scheduled", "live") and win[0] <= now <= win[1] and not (sess and sess[0]["status"] == "finished"))
+    return {
+        "id": exam["id"], "exam_type": exam["exam_type"], "field": exam["field"], "title": exam["title"], "year": exam["year"], "season": exam["season"],
+        "status": exam["status"], "starts_at": exam["starts_at"], "duration_min": exam["duration_min"], "join_window_min": exam["join_window_min"],
+        "poll_closes_at": exam["poll_closes_at"],
+        "join_deadline": win[1].isoformat() if win else None,
+        "options": [{"id": o["id"], "starts_at": o["starts_at"], "votes": cnt.get(o["id"], 0)} for o in opts],
+        "my_vote": mine, "total_votes": len(votes),
+        "my_session": ({"id": sess[0]["id"], "status": sess[0]["status"], "score": sess[0]["score"]} if sess else None),
+        "can_join": can_join, "ready": _ready_count(exam["id"]) >= TOTAL,
+        "server_now": now.isoformat(),
+    }
+
+
+@router.get("/exams")
+def list_exams(current_user=Depends(get_current_user)):
+    """Yaklaşan, devam eden ve son bitmiş canlı sınavlar (gruplama istemcide)."""
+    now = datetime.now(UTC)
+    rows = supabase_admin.table("live_exams").select("*").neq("status", "cancelled").order("starts_at", desc=False, nullsfirst=False).limit(200).execute().data or []
+    out = []
+    for r in rows:
+        r = refresh(r, now)
+        if r["status"] == "finished" and _dt(r["starts_at"]) and _dt(r["starts_at"]) < now - timedelta(days=60):
+            continue
+        out.append(_view(r, current_user.id, now))
+    return {"exams": out, "server_now": now.isoformat()}
+
+
+class VoteBody(BaseModel):
+    option_id: str
+
+
+@router.post("/exams/{exam_id}/vote")
+def vote(exam_id: str, body: VoteBody, current_user=Depends(get_current_user)):
+    now = datetime.now(UTC)
+    ex = supabase_admin.table("live_exams").select("*").eq("id", exam_id).execute().data
+    if not ex:
+        raise HTTPException(404, "Sınav bulunamadı")
+    exam = refresh(ex[0], now)
+    if exam["status"] != "polling":
+        raise HTTPException(409, "Tarih anketi kapandı")
+    opt = supabase_admin.table("live_exam_options").select("id").eq("id", body.option_id).eq("live_exam_id", exam_id).execute().data
+    if not opt:
+        raise HTTPException(400, "Geçersiz seçenek")
+    supabase_admin.table("live_exam_votes").upsert(
+        {"live_exam_id": exam_id, "user_id": current_user.id, "option_id": body.option_id}, on_conflict="live_exam_id,user_id"
+    ).execute()
+    return _view(exam, current_user.id, now)
+
+
+@router.post("/exams/{exam_id}/join")
+def join(exam_id: str, current_user=Depends(get_current_user)):
+    """Giriş yalnız [başlangıç, başlangıç+15 dk] aralığında. Tüm katılımcıların bitişi aynıdır (starts_at + 180 dk)."""
+    now = datetime.now(UTC)
+    ex = supabase_admin.table("live_exams").select("*").eq("id", exam_id).execute().data
+    if not ex:
+        raise HTTPException(404, "Sınav bulunamadı")
+    exam = refresh(ex[0], now)
+    if exam["status"] not in ("scheduled", "live"):
+        raise HTTPException(409, "Bu sınav şu an girişe açık değil")
+    win = join_window(exam)
+    if not win or now < win[0]:
+        raise HTTPException(425, "Sınav henüz başlamadı; giriş yalnız başlangıç saatinden sonraki ilk 15 dakikada yapılır")
+    existing = supabase_admin.table("mock_sessions").select("*").eq("live_exam_id", exam_id).eq("user_id", current_user.id).execute().data or []
+    ends_at = win[0] + timedelta(minutes=exam["duration_min"])
+    if existing:
+        s = existing[0]
+        if s["status"] == "finished":
+            raise HTTPException(409, "Bu sınava zaten girdin")
+        return _payload(s, now)  # bağlantı kopması/sayfa yenileme: aynı oturuma dön
+    if now > win[1]:
+        raise HTTPException(403, "Giriş süresi (ilk 15 dakika) geçti; bu sınava giremezsin")
+    rows = (
+        supabase_admin.table("mock_questions").select("*").eq("live_exam_id", exam_id).eq("pool", "live").eq("status", "verified").execute().data or []
+    )
+    rows = sorted(rows, key=lambda r: r["position"] or 0)
+    if len(rows) < TOTAL:
+        raise HTTPException(409, "Sınav soruları henüz hazır değil")
+    s = supabase_admin.table("mock_sessions").insert({
+        "user_id": current_user.id, "exam_type": exam["exam_type"], "lang": exam["lang"], "field": exam["field"], "kind": "live",
+        "live_exam_id": exam_id, "question_ids": [r["id"] for r in rows], "started_at": now.isoformat(), "ends_at": ends_at.isoformat(),
+    }).execute().data[0]
+    return _payload(s, now, rows)
+
+
+def _payload(sess: dict, now: datetime, rows: list[dict] | None = None) -> dict:
+    if rows is None:
+        data = supabase_admin.table("mock_questions").select("*").in_("id", sess["question_ids"]).execute().data or []
+        by_id = {r["id"]: r for r in data}
+        rows = [by_id[i] for i in sess["question_ids"] if i in by_id]
+    return {
+        "session_id": sess["id"], "exam_type": sess["exam_type"], "field": sess["field"], "kind": "live", "mock_no": None,
+        "started_at": sess["started_at"], "ends_at": sess["ends_at"], "server_now": now.isoformat(),
+        "questions": [_public_q(r, i + 1) for i, r in enumerate(rows)],
+    }
+
+
+@router.get("/exams/{exam_id}/leaderboard")
+def leaderboard(exam_id: str, current_user=Depends(get_current_user)):
+    now = datetime.now(UTC)
+    ex = supabase_admin.table("live_exams").select("*").eq("id", exam_id).execute().data
+    if not ex:
+        raise HTTPException(404, "Sınav bulunamadı")
+    exam = refresh(ex[0], now)
+    if exam["status"] != "finished":
+        raise HTTPException(409, "Sıralama sınav bittikten sonra açılır")
+    rows = supabase_admin.table("mock_sessions").select("user_id,score,correct,elapsed_sec").eq("live_exam_id", exam_id).eq("status", "finished").limit(100000).execute().data or []
+    rows.sort(key=lambda r: (-float(r["score"] or 0), r["elapsed_sec"] or 0))
+    me = next((i for i, r in enumerate(rows) if r["user_id"] == current_user.id), None)
+    top = [{"rank": i + 1, "score": float(r["score"] or 0), "correct": r["correct"], "elapsed_sec": r["elapsed_sec"], "me": r["user_id"] == current_user.id} for i, r in enumerate(rows[:20])]
+    return {"participants": len(rows), "top": top, "my_rank": (me + 1) if me is not None else None,
+            "avg_score": round(sum(float(r["score"] or 0) for r in rows) / len(rows), 1) if rows else None}
+
+
+# ───────────── Admin ─────────────
+def _sundays(year: int, month: int) -> list[date]:
+    return [date(year, month, d) for d in range(8, calendar.monthrange(year, month)[1] + 1) if date(year, month, d).weekday() == 6][:3]
+
+
+class YearBody(BaseModel):
+    year: int
+
+
+@router.post("/admin/schedule-year")
+def schedule_year(body: YearBody, admin=Depends(get_current_admin_full)):
+    """Yıl için 4 sezon × (YDS + YÖKDİL Fen/Sağlık/Sosyal) = 16 sınav açar; her biri için 3 pazar günü 10:00 anket seçeneği.
+    Sezonlar: Şubat, Mayıs, Ağustos, Kasım. Anket, ilk seçeneğin 5 gün öncesinde kapanır. Mevcutlar atlanır."""
+    created = 0
+    for season, month in enumerate((2, 5, 8, 11), start=1):
+        opts = [datetime.combine(d, datetime.min.time(), tzinfo=TR).replace(hour=10).astimezone(UTC) for d in _sundays(body.year, month)]
+        for et, fld in (("yds", None), *(("yokdil", f) for f in FIELDS)):
+            ex = supabase_admin.table("live_exams").select("id").eq("exam_type", et).eq("lang", LANG).eq("year", body.year).eq("season", season)
+            ex = ex.eq("field", fld) if fld else ex.is_("field", "null")
+            if ex.execute().data:
+                continue
+            row = supabase_admin.table("live_exams").insert({
+                "exam_type": et, "lang": LANG, "field": fld, "title": _title(et, fld, body.year, season), "year": body.year, "season": season,
+                "duration_min": DURATION_MIN, "poll_closes_at": (opts[0] - timedelta(days=5)).isoformat(),
+            }).execute().data[0]
+            supabase_admin.table("live_exam_options").insert([{"live_exam_id": row["id"], "starts_at": o.isoformat()} for o in opts]).execute()
+            created += 1
+    return {"created": created}
+
+
+class QuestionsBody(BaseModel):
+    questions: list[dict]  # data/mock_exams/*.json ile aynı biçim (position, category, group, passage, question_text, options, correct, explanation)
+
+
+@router.post("/admin/exams/{exam_id}/questions")
+def upload_questions(exam_id: str, body: QuestionsBody, admin=Depends(get_current_admin_full)):
+    ex = supabase_admin.table("live_exams").select("*").eq("id", exam_id).execute().data
+    if not ex:
+        raise HTTPException(404, "Sınav bulunamadı")
+    exam = ex[0]
+    qs = body.questions
+    if len(qs) != TOTAL:
+        raise HTTPException(400, f"{TOTAL} soru gerekli (gelen: {len(qs)})")
+    expected = {c: n for c, n, _ in blueprint_for(exam["exam_type"])}
+    got: dict[str, int] = {}
+    for q in qs:
+        got[q["category"]] = got.get(q["category"], 0) + 1
+        if len(q.get("options", [])) != 5 or q.get("correct") not in "abcde":
+            raise HTTPException(400, f"Soru {q.get('position')}: 5 şık ve a-e doğru cevap gerekli")
+    if got != expected:
+        raise HTTPException(400, f"Kategori dağılımı hatalı: {got}")
+    if _ready_count(exam_id):
+        raise HTTPException(409, "Bu sınavın soruları zaten yüklü")
+    rows = [{
+        "exam_type": exam["exam_type"], "lang": exam["lang"], "field": exam["field"], "category": q["category"], "pool": "live",
+        "live_exam_id": exam_id, "position": q["position"], "group_key": (f"live-{exam_id[:8]}-{q['group']}" if q.get("group") else None),
+        "passage": q.get("passage"), "question_text": q["question_text"], "options": q["options"], "correct_option": q["correct"],
+        "explanation": q.get("explanation"), "status": "verified", "ai_verdict": "author_upload",
+    } for q in qs]
+    supabase_admin.table("mock_questions").insert(rows).execute()
+    return {"ok": True, "count": len(rows)}
+
+
+class PollBody(BaseModel):
+    options: list[str]  # ISO tarih-saat listesi
+    poll_closes_at: str | None = None
+
+
+@router.post("/admin/exams/{exam_id}/poll")
+def set_poll(exam_id: str, body: PollBody, admin=Depends(get_current_admin_full)):
+    ex = supabase_admin.table("live_exams").select("*").eq("id", exam_id).execute().data
+    if not ex or ex[0]["status"] != "polling":
+        raise HTTPException(409, "Yalnız anket aşamasındaki sınav düzenlenir")
+    supabase_admin.table("live_exam_options").delete().eq("live_exam_id", exam_id).execute()
+    supabase_admin.table("live_exam_options").insert([{"live_exam_id": exam_id, "starts_at": o} for o in body.options]).execute()
+    if body.poll_closes_at:
+        supabase_admin.table("live_exams").update({"poll_closes_at": body.poll_closes_at}).eq("id", exam_id).execute()
+    return {"ok": True}
+
+
+class FixBody(BaseModel):
+    starts_at: str
+
+
+@router.post("/admin/exams/{exam_id}/schedule")
+def fix_date(exam_id: str, body: FixBody, admin=Depends(get_current_admin_full)):
+    """Anketi beklemeden tarihi kesinleştir."""
+    supabase_admin.table("live_exams").update({"status": "scheduled", "starts_at": body.starts_at}).eq("id", exam_id).execute()
+    return {"ok": True}
+
+
+@router.post("/admin/exams/{exam_id}/cancel")
+def cancel(exam_id: str, admin=Depends(get_current_admin_full)):
+    supabase_admin.table("live_exams").update({"status": "cancelled"}).eq("id", exam_id).execute()
+    return {"ok": True}

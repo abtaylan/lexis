@@ -7,7 +7,8 @@ import { usePathname, useRouter } from 'next/navigation';
 import {
   LayoutDashboard, BookOpen, Layers, HelpCircle, Gamepad2,
   CalendarDays, ShieldCheck, LogOut, User, BarChart3, Crown,
-  Menu, X, Users, GraduationCap, ClipboardCheck, ClipboardList, FileText, Swords, Trophy, Map, Award, FileBarChart2,
+  Menu, X, Users, GraduationCap, ClipboardCheck, ClipboardList,
+  Radio, FileText, Swords, Trophy, Map, Award, FileBarChart2,
   Building2, MessagesSquare, Route, NotebookPen, ScanText, ChevronDown, Printer, Clapperboard, BookMarked, Sparkles, Newspaper, Share2, Timer, UserRound,
 } from 'lucide-react';
 import { FOCUS_STRINGS } from '@/lib/focusStrings';
@@ -323,7 +324,7 @@ const NAV_GROUP_HREFS: Record<string, string[]> = {
   learn: ['/hub/learn', '/words', '/word-cards', '/flashcards', '/quiz', '/game', '/harf', '/image-scan', '/roleplay', '/articles'],
   wordlab: ['/word-lab', '/focus', '/character'],
   exam: ['/hub/exam', '/exam-prep', '/exam-grammar', '/exam-tactics', '/exam-suggest', '/roadmap', '/study-notes', '/schedule'],
-  exams: ['/hub/exams', '/exams', '/mock', '/exam-results'],
+  exams: ['/hub/exams', '/exams', '/mock', '/exam-results', '/live-exams'],
   social: ['/hub/social', '/duels', '/league', '/quests', '/friends'],
   lexo: ['/hub/lexo', '/lexo-lexa', '/digital-book', '/lexo-games', '/stickers'],
   progress: ['/hub/progress', '/report', '/stats', '/rewards'],
@@ -429,6 +430,7 @@ export function useNavGroups() {
         // YDS/YÖKDİL ÖSYM (Türkiye) sınavı; metinler tr+en hazır → diğer arayüz dillerinde gizli (kural: tüm dillerde ya da gizle).
         ...(locale === 'tr' || locale === 'en'
           ? [
+              { href: '/live-exams', label: locale === 'tr' ? 'Canlı Sınavlar' : 'Live Exams', icon: Radio },
               { href: '/mock/yds', label: locale === 'tr' ? 'YDS Deneme' : 'YDS Mock', icon: FileText },
               { href: '/mock/yokdil', label: locale === 'tr' ? 'YÖKDİL Deneme' : 'YÖKDİL Mock', icon: FileText },
             ]

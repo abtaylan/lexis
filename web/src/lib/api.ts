@@ -2489,3 +2489,23 @@ export const mockApi = {
   history: async (): Promise<Array<{ id: string; exam_type: string; field: string | null; kind: string; mock_no: number | null; score: number; correct: number; total: number; elapsed_sec: number; started_at: string }>> =>
     (await api.get('/mock/history')).data,
 };
+
+// ───────── Canlı YDS / YÖKDİL sınavları ─────────
+export interface LiveExam {
+  id: string; exam_type: 'yds' | 'yokdil'; field: string | null; title: string; year: number; season: number;
+  status: 'polling' | 'scheduled' | 'live' | 'finished' | 'cancelled';
+  starts_at: string | null; duration_min: number; join_window_min: number; poll_closes_at: string | null; join_deadline: string | null;
+  options: { id: string; starts_at: string; votes: number }[]; my_vote: string | null; total_votes: number;
+  my_session: { id: string; status: string; score: number | null } | null;
+  can_join: boolean; ready: boolean; server_now: string;
+}
+export interface LiveLeaderboard {
+  participants: number; my_rank: number | null; avg_score: number | null;
+  top: { rank: number; score: number; correct: number; elapsed_sec: number; me: boolean }[];
+}
+export const liveApi = {
+  list: async (): Promise<{ exams: LiveExam[]; server_now: string }> => (await api.get('/live/exams')).data,
+  vote: async (id: string, optionId: string): Promise<LiveExam> => (await api.post<LiveExam>(`/live/exams/${id}/vote`, { option_id: optionId })).data,
+  join: async (id: string): Promise<MockSessionPayload> => (await api.post<MockSessionPayload>(`/live/exams/${id}/join`)).data,
+  leaderboard: async (id: string): Promise<LiveLeaderboard> => (await api.get<LiveLeaderboard>(`/live/exams/${id}/leaderboard`)).data,
+};
