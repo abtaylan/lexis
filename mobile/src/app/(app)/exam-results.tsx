@@ -1,6 +1,6 @@
 // src/app/(app)/exam-results.tsx — Sınav Sonuç Analizi (web: app/(app)/exam-results/page.tsx ile aynı içerik).
 import React from 'react';
-import { ActivityIndicator, Text, View } from 'react-native';
+import { ActivityIndicator, Pressable, Text, View } from 'react-native';
 import { router } from 'expo-router';
 import { useQuery } from '@tanstack/react-query';
 import { useLocale } from '@/i18n';
@@ -19,6 +19,7 @@ export default function ExamResultsScreen() {
   const t = mockT(locale);
   const c = useThemeColors();
   const { data, isLoading } = useQuery({ queryKey: ['mock-analysis'], queryFn: mockApi.analysis });
+  const { data: daily } = useQuery({ queryKey: ['mock-daily'], queryFn: mockApi.daily });
 
   const Bar = ({ pct }: { pct: number }) => (
     <View style={{ height: 6, borderRadius: 3, backgroundColor: c.border }}>
@@ -34,6 +35,21 @@ export default function ExamResultsScreen() {
     <ScreenContainer>
       <ScreenNavBar />
       <Text style={{ color: c.text, fontSize: 20, fontWeight: '900' }}>{t.aTitle}</Text>
+      {daily ? (
+        <Card style={{ marginTop: spacing.md }}>
+          <Text style={{ color: c.text, fontWeight: '800', marginBottom: 8 }}>{t.dTitle}</Text>
+          {[
+            { title: t.dReview, sub: t.dReviewSub, ok: true, done: false, go: () => router.push('/(app)/flashcards' as never) },
+            { title: t.dWrong, sub: daily.wrong_pool > 0 || daily.done_today ? t.dWrongSub : t.dWrongEmpty, ok: daily.wrong_pool > 0 && !daily.done_today, done: daily.done_today, go: () => router.push({ pathname: '/(app)/mock', params: { type: 'yds', daily: '1' } }) },
+            { title: t.dShort, sub: t.dShortSub, ok: true, done: false, go: () => router.push({ pathname: '/(app)/mock', params: daily.next_short_mock ? { type: 'yds', short: String(daily.next_short_mock) } : { type: 'yds' } }) },
+          ].map((x) => (
+            <Pressable key={x.title} disabled={!x.ok} onPress={x.go} style={{ opacity: x.ok ? 1 : 0.5, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', paddingVertical: 10, borderTopWidth: 1, borderTopColor: c.border }}>
+              <View style={{ flex: 1 }}><Text style={{ color: c.text, fontWeight: '700' }}>{x.title}</Text><Text style={{ color: c.textMuted, fontSize: 12 }}>{x.sub}</Text></View>
+              <Text style={{ color: c.primary, fontWeight: '800' }}>{x.done ? t.dDone : t.dGo}</Text>
+            </Pressable>
+          ))}
+        </Card>
+      ) : null}
       {!hasMock && !hasPractice ? (
         <Card style={{ marginTop: spacing.md, alignItems: 'center' }}>
           <Text style={{ color: c.textSecondary, textAlign: 'center', marginBottom: 12 }}>{t.aEmpty}</Text>

@@ -63,7 +63,10 @@ function MockInner() {
   const { type } = useParams<{ type: string }>();
   const { locale } = useLocale();
   const router = useRouter();
-  const liveId = useSearchParams().get('live');
+  const sp = useSearchParams();
+  const liveId = sp.get('live');
+  const dailyMode = sp.get('daily') === '1';
+  const shortNo = Number(sp.get('short')) || 0;
   const t = locale === 'tr' ? S.tr : S.en;
   if (type !== 'yds' && type !== 'yokdil') notFound();
 
@@ -116,14 +119,14 @@ function MockInner() {
 
   const joinedRef = useRef(false);
   useEffect(() => {
-    if (!liveId || joinedRef.current) return;
+    if ((!liveId && !dailyMode && !shortNo) || joinedRef.current) return;
     joinedRef.current = true;
-    liveApi.join(liveId).then(begin).catch((e: unknown) => {
+    (liveId ? liveApi.join(liveId) : shortNo ? mockApi.start({ exam_type: type, lang: 'en', field: null, mock_no: shortNo, kind: 'short' }) : mockApi.dailyStart()).then(begin).catch((e: unknown) => {
       const detail = (e as { response?: { data?: { detail?: string } } })?.response?.data?.detail;
       setErr(detail ?? t.liveErr);
     });
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [liveId]);
+  }, [liveId, dailyMode, shortNo, type]);
 
   async function start(mock_no: number, kind: 'short' | 'full') {
     setBusy(true);
@@ -163,17 +166,17 @@ function MockInner() {
       if (window.confirm(t.exitConfirm)) setStage('list');
       return true;
     }
-    if (stage === 'result') { if (liveId) { router.push('/live-exams'); return true; } setStage('list'); setResult(null); return true; }
+    if (stage === 'result') { if (liveId || dailyMode || shortNo) { router.push(liveId ? '/live-exams' : '/exam-results'); return true; } setStage('list'); setResult(null); return true; }
     return false;
   });
 
-  if (liveId && stage === 'list') {
+  if ((liveId || dailyMode || shortNo) && stage === 'list') {
     return (
       <div className="flex min-h-[60vh] flex-col items-center justify-center gap-3 p-6 text-center">
         {err ? (
           <>
             <p className="text-sm font-semibold text-red-600">{err}</p>
-            <button onClick={() => router.push('/live-exams')} className="rounded-xl bg-[#378ADD] px-4 py-2 text-sm font-bold text-white">{t.liveBack}</button>
+            <button onClick={() => router.push(liveId ? '/live-exams' : '/exam-results')} className="rounded-xl bg-[#378ADD] px-4 py-2 text-sm font-bold text-white">{t.liveBack}</button>
           </>
         ) : <Loader2 className="h-6 w-6 animate-spin text-gray-400" />}
       </div>
@@ -294,7 +297,7 @@ function MockInner() {
           ))}
         </div>
         <button onClick={() => router.push('/exam-results')} className="mt-4 w-full rounded-xl bg-[#378ADD] py-3 text-sm font-semibold text-white">{locale === 'tr' ? 'Detaylı analizimi gör' : 'See my full analysis'}</button>
-        <button onClick={() => { setStage('list'); setResult(null); }} className="mt-2 w-full rounded-xl bg-gray-100 py-3 text-sm font-medium dark:bg-slate-800">{t.again}</button>
+        <button onClick={() => { if (liveId || dailyMode || shortNo) { router.push(liveId ? '/live-exams' : '/exam-results'); return; } setStage('list'); setResult(null); }} className="mt-2 w-full rounded-xl bg-gray-100 py-3 text-sm font-medium dark:bg-slate-800">{t.again}</button>
       </div>
     );
   }

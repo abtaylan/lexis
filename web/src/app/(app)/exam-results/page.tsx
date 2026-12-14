@@ -10,6 +10,7 @@ import { useLocale } from '@/lib/i18n';
 
 const T = {
   tr: {
+    dTitle: 'Bugünün sınav planı', dReview: 'Kelime tekrarı', dReviewSub: 'Bugün tekrar zamanı gelen kelimeler', dWrong: 'Hata tekrarı (10 soru)', dWrongSub: 'Önceki denemelerde yanlış yaptığın sorular', dWrongEmpty: 'Henüz yanlış soru yok; bir deneme çöz', dShort: 'Kısa deneme', dShortSub: 'Sıradaki deneme için 20 soru', dDone: 'Bugün tamamlandı', dGo: 'Başla',
     title: 'Sınav Sonuç Analizi', empty: 'Henüz deneme sınavı çözmedin. İlk denemeni çözünce analiz burada görünür.',
     start: 'YDS denemesine başla', est: 'Tahmini puan', estNote: 'Son 5 sınavın ortalaması', level: 'Seviye', best: 'En iyi', count: 'Sınav sayısı',
     trend: 'Puan eğilimi', weak: 'Öncelikli çalışman gerekenler', weakNote: 'Soru türlerine göre en düşük doğruluğun',
@@ -36,6 +37,7 @@ const T = {
     } as Record<string, string>,
   },
   en: {
+    dTitle: "Today's exam plan", dReview: 'Word review', dReviewSub: 'Words due for review today', dWrong: 'Mistake review (10 questions)', dWrongSub: 'Questions you got wrong in earlier mocks', dWrongEmpty: 'No mistakes yet; take a mock first', dShort: 'Short mock', dShortSub: '20 questions from your next mock', dDone: 'Done today', dGo: 'Start',
     title: 'Exam Result Analysis', empty: 'You have not taken a mock exam yet. Your analysis will appear here after your first one.',
     start: 'Start a YDS mock', est: 'Estimated score', estNote: 'Average of your last 5 exams', level: 'Level', best: 'Best', count: 'Exams taken',
     trend: 'Score trend', weak: 'What to work on first', weakNote: 'Your lowest accuracy by question type',
@@ -75,6 +77,7 @@ export default function ExamResultsPage() {
   const { locale } = useLocale();
   const t = locale === 'tr' ? T.tr : T.en;
   const { data, isLoading } = useQuery({ queryKey: ['mock-analysis'], queryFn: mockApi.analysis });
+  const { data: daily } = useQuery({ queryKey: ['mock-daily'], queryFn: mockApi.daily });
   const card = 'rounded-2xl border border-gray-100 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900';
 
   if (isLoading) return <div className="flex min-h-[60vh] items-center justify-center"><Loader2 className="h-6 w-6 animate-spin text-gray-400" /></div>;
@@ -88,6 +91,23 @@ export default function ExamResultsPage() {
   return (
     <div className="mx-auto max-w-3xl p-4 sm:p-6">
       <h1 className="text-xl font-extrabold text-gray-900 dark:text-white">{t.title}</h1>
+      {daily && (
+        <div className={`${card} mt-4`}>
+          <h2 className="mb-3 text-sm font-bold">{t.dTitle}</h2>
+          <div className="flex flex-col gap-2">
+            {[
+              { href: '/flashcards', title: t.dReview, sub: t.dReviewSub, ok: true, done: false },
+              { href: '/mock/yds?daily=1', title: t.dWrong, sub: daily.wrong_pool > 0 || daily.done_today ? t.dWrongSub : t.dWrongEmpty, ok: daily.wrong_pool > 0 && !daily.done_today, done: daily.done_today },
+              { href: daily.next_short_mock ? `/mock/yds?short=${daily.next_short_mock}` : '/mock/yds', title: t.dShort, sub: t.dShortSub, ok: true, done: false },
+            ].map((x) => (
+              <Link key={x.title} href={x.ok ? x.href : '#'} className={`flex items-center justify-between rounded-xl border border-gray-100 px-3 py-2.5 text-sm dark:border-slate-800 ${x.ok ? '' : 'pointer-events-none opacity-50'}`}>
+                <span><span className="block font-semibold">{x.title}</span><span className="text-xs text-gray-400">{x.sub}</span></span>
+                <span className="text-xs font-bold text-[#378ADD]">{x.done ? t.dDone : t.dGo}</span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      )}
       {!hasMock && !hasPractice && (
         <div className={`${card} mt-4 text-center`}>
           <p className="text-sm text-gray-500">{t.empty}</p>

@@ -22,7 +22,11 @@ export default function MockScreen() {
   const { locale } = useLocale();
   const t = mockT(locale);
   const c = useThemeColors();
-  const { type: typeParam, live: liveId } = useLocalSearchParams<{ type?: string; live?: string }>();
+  const { type: typeParam, live: liveId, daily: dailyP, short: shortP } = useLocalSearchParams<{ type?: string; live?: string; daily?: string; short?: string }>();
+  const dailyMode = dailyP === '1';
+  const shortNo = Number(shortP) || 0;
+  const autoStart = !!liveId || dailyMode || shortNo > 0;
+  const exitTo = liveId ? '/(app)/live-exams' : '/(app)/exam-results';
   const type = typeParam === 'yokdil' ? 'yokdil' : 'yds';
   const { data: catalog, isLoading } = useQuery({ queryKey: ['mock-catalog'], queryFn: () => mockApi.catalog('en') });
   const [field, setField] = useState('fen');
@@ -58,9 +62,9 @@ export default function MockScreen() {
 
   const joined = useRef(false);
   useEffect(() => {
-    if (!liveId || joined.current) return;
+    if (!autoStart || joined.current) return;
     joined.current = true;
-    liveApi.join(liveId).then(async (s) => {
+    (liveId ? liveApi.join(liveId) : shortNo ? mockApi.start({ exam_type: 'yds', lang: 'en', field: null, mock_no: shortNo, kind: 'short' }) : mockApi.dailyStart()).then(async (s) => {
       offset.current = new Date(s.server_now).getTime() - Date.now();
       let saved: Record<string, string | null> = {};
       try { saved = JSON.parse((await AsyncStorage.getItem(`mock_${s.session_id}`)) || '{}'); } catch { /* yok say */ }
@@ -69,7 +73,7 @@ export default function MockScreen() {
       const detail = (e as { response?: { data?: { detail?: string } } })?.response?.data?.detail;
       setErr(detail ?? t.liveErr);
     });
-  }, [liveId, t.liveErr]);
+  }, [autoStart, liveId, shortNo, t.liveErr]);
 
   async function start(mock_no: number, kind: 'short' | 'full') {
     setBusy(true);
@@ -111,13 +115,13 @@ export default function MockScreen() {
     AsyncStorage.setItem(`mock_${sess.session_id}`, JSON.stringify(next)).catch(() => {});
   }
 
-  if (liveId && stage === 'list') {
+  if (autoStart && stage === 'list') {
     return (
       <ScreenContainer>
         {err ? (
           <View style={{ marginTop: 60, alignItems: 'center', gap: 12 }}>
             <Text style={{ color: c.danger, textAlign: 'center', fontWeight: '700' }}>{err}</Text>
-            <Button title={t.liveBack} onPress={() => router.replace('/(app)/live-exams')} />
+            <Button title={t.liveBack} onPress={() => router.replace(exitTo as never)} />
           </View>
         ) : <ActivityIndicator style={{ marginTop: 60 }} />}
       </ScreenContainer>
@@ -177,7 +181,7 @@ export default function MockScreen() {
           <Text style={{ color: c.textMuted }}>{t.score} / 100 · {result.correct}/{result.total}</Text>
           <Text style={{ color: c.textSecondary, textAlign: 'center', marginTop: 12 }}>{t.liveLocked}</Text>
         </Card>
-        <View style={{ marginTop: spacing.md }}><Button title={t.liveBack} onPress={() => router.replace('/(app)/live-exams')} /></View>
+        <View style={{ marginTop: spacing.md }}><Button title={t.liveBack} onPress={() => router.replace(exitTo as never)} /></View>
       </ScreenContainer>
     );
   }
@@ -220,7 +224,7 @@ export default function MockScreen() {
             {r.explanation ? <Text style={{ color: c.textSecondary, fontSize: 12, marginTop: 4 }}>{r.explanation}</Text> : null}
           </Card>
         ))}
-        <View style={{ marginTop: spacing.md }}><Button title={t.back} variant="secondary" onPress={() => { setStage('list'); setResult(null); }} /></View>
+        <View style={{ marginTop: spacing.md }}><Button title={t.back} variant="secondary" onPress={() => { if (autoStart) { router.replace(exitTo as never); return; } setStage('list'); setResult(null); }} /></View>
       </ScreenContainer>
     );
   }

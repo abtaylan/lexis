@@ -7,7 +7,9 @@ Canlı sınavlar: bkz. live_exams.py.
 """
 from __future__ import annotations
 
+import random
 from datetime import UTC, datetime, timedelta
+from zoneinfo import ZoneInfo
 
 from fastapi import APIRouter, BackgroundTasks, Depends, HTTPException
 from pydantic import BaseModel
@@ -262,7 +264,8 @@ def result(session_id: str, current_user=Depends(get_current_user)):
     return {
         "session_id": session_id, "exam_type": sess["exam_type"], "field": sess["field"], "kind": sess["kind"],
         "mock_no": sess["mock_no"], "score": sess["score"], "correct": sess["correct"], "total": sess["total"],
-        "elapsed_sec": sess["elapsed_sec"], "by_category": sess["by_category"], "review": review, **rank_of(sess),
+        "elapsed_sec": sess["elapsed_sec"], "by_category": sess["by_category"], "review": review,
+        **(rank_of(sess) if sess["mock_no"] != 0 else {}),
     }
 
 
@@ -350,7 +353,8 @@ def analysis(current_user=Depends(get_current_user)):
     by_cat: dict[str, dict] = {}
     trend = []
     for s in sess:
-        trend.append({"at": s["started_at"], "score": float(s["score"] or 0), "exam_type": s["exam_type"], "kind": s["kind"]})
+        if s["mock_no"] != 0:
+                trend.append({"at": s["started_at"], "score": float(s["score"] or 0), "exam_type": s["exam_type"], "kind": s["kind"]})
         for c, v in (s.get("by_category") or {}).items():
             a = by_cat.setdefault(c, {"correct": 0, "total": 0})
             a["correct"] += v.get("correct", 0)
@@ -359,6 +363,7 @@ def analysis(current_user=Depends(get_current_user)):
         ({"category": c, "correct": v["correct"], "total": v["total"], "pct": round(100 * v["correct"] / v["total"]) if v["total"] else 0, "help": CATEGORY_HELP.get(c, c)} for c, v in by_cat.items()),
         key=lambda x: x["pct"],
     )
+    sess = [s for s in sess if s["mock_no"] != 0]
     full = [s for s in sess if s["kind"] in ("full", "live")]
     avg_full = round(sum(float(s["score"] or 0) for s in full) / len(full), 1) if full else None
     last_five = [float(s["score"] or 0) for s in sess[-5:]]
@@ -400,3 +405,84 @@ def analysis(current_user=Depends(get_current_user)):
         "practice_by_type": practice, "weak_topics": weak_tags,
         "recent": [{"id": s["id"], "exam_type": s["exam_type"], "field": s["field"], "kind": s["kind"], "mock_no": s["mock_no"], "score": s["score"], "correct": s["correct"], "total": s["total"], "at": s["started_at"]} for s in reversed(sess[-10:])],
     }
+
+
+# ───────────── Günlük hata tekrarı (mock_no=0 sentinel) ─────────────
+DAILY_COUNT = 10
+DAILY_MINUTES = 15
+
+
+def _today_start() -> str:
+    tz = ZoneInfo("Europe/Istanbul")
+    return datetime.now(tz).replace(hour=0, minute=0, second=0, microsecond=0).astimezone(UTC).isoformat()
+
+
+def _wrong_pool(uid: str) -> list[str]:
+    """Daha önce yanlış yapılıp sonradan doğru yapılmamış deneme soruları (en eski yanlış önce)."""
+    sess = (
+        supabase_admin.table("mock_sessions").select("id,started_at").eq("user_id", uid).eq("status", "finished").is_("live_exam_id", "null")
+        .order("started_at").limit(500).execute().data or []
+    )
+    order = {s["id"]: i for i, s in enumerate(sess)}
+    state: dict[str, tuple[int, bool]] = {}
+    for ch in _chunks(list(order)):
+        for a in supabase_admin.table("mock_answers").select("session_id,question_id,is_correct").in_("session_id", ch).limit(20000).execute().data or []:
+            i = order[a["session_id"]]
+            if a["question_id"] not in state or i >= state[a["question_id"]][0]:
+                state[a["question_id"]] = (i, bool(a["is_correct"]))
+    return [q for q, (_, ok) in sorted(state.items(), key=lambda kv: kv[1][0]) if not ok]
+
+
+@router.get("/daily")
+def daily(current_user=Depends(get_current_user)):
+    uid = current_user.id
+    done = (
+        supabase_admin.table("mock_sessions").select("id,score").eq("user_id", uid).eq("mock_no", 0).eq("status", "finished")
+        .gte("started_at", _today_start()).execute().data or []
+    )
+    pool = _wrong_pool(uid)
+    # sıradaki kısa test: henüz kısa testini bitirmediği ilk hazır YDS denemesi
+    finished_short = {
+        r["mock_no"] for r in (
+            supabase_admin.table("mock_sessions").select("mock_no").eq("user_id", uid).eq("exam_type", "yds").eq("kind", "short").eq("status", "finished").execute().data or []
+        )
+    }
+    ready = supabase_admin.table("mock_questions").select("mock_no").eq("exam_type", "yds").eq("pool", "practice").eq("status", "verified").limit(5000).execute().data or []
+    counts: dict[int, int] = {}
+    for r in ready:
+        counts[r["mock_no"]] = counts.get(r["mock_no"], 0) + 1
+    nxt = next((n for n in sorted(counts) if counts[n] >= TOTAL and n not in finished_short), None)
+    return {"done_today": bool(done), "today_score": done[0]["score"] if done else None, "wrong_pool": len(pool), "next_short_mock": nxt}
+
+
+@router.post("/daily/start")
+def daily_start(current_user=Depends(get_current_user)):
+    uid = current_user.id
+    now = datetime.now(UTC)
+    active = supabase_admin.table("mock_sessions").select("*").eq("user_id", uid).eq("mock_no", 0).eq("status", "active").execute().data or []
+    for a in active:
+        if datetime.fromisoformat(a["ends_at"]) + timedelta(seconds=GRACE_SEC) > now:
+            return _session_payload(a)
+    ids = _wrong_pool(uid)[:DAILY_COUNT]
+    rows: list[dict] = []
+    for ch in _chunks(ids):
+        rows += supabase_admin.table("mock_questions").select("*").in_("id", ch).eq("status", "verified").execute().data or []
+    # Yanlış havuzu yetersizse, en zayıf kategoriden hazır deneme sorularıyla tamamla
+    if len(rows) < DAILY_COUNT:
+        have = {r["id"] for r in rows}
+        extra = (
+            supabase_admin.table("mock_questions").select("*").eq("pool", "practice").eq("status", "verified")
+            .in_("exam_type", ["yds", "yokdil"]).limit(400).execute().data or []
+        )
+        extra = [r for r in extra if r["id"] not in have and not r.get("passage")]
+        random.shuffle(extra)
+        rows += extra[: DAILY_COUNT - len(rows)]
+    if not rows:
+        raise HTTPException(404, "Henüz tekrar edilecek soru yok; önce bir deneme çöz")
+    random.shuffle(rows)
+    first = rows[0]
+    sess = supabase_admin.table("mock_sessions").insert({
+        "user_id": uid, "exam_type": first["exam_type"], "lang": first["lang"], "field": first["field"], "kind": "short", "mock_no": 0,
+        "question_ids": [r["id"] for r in rows], "started_at": now.isoformat(), "ends_at": (now + timedelta(minutes=DAILY_MINUTES)).isoformat(),
+    }).execute().data[0]
+    return _session_payload(sess, rows)

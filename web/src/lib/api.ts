@@ -2486,6 +2486,8 @@ export const mockApi = {
   finish: async (sessionId: string, answers: Record<string, string | null>): Promise<MockResult> =>
     (await api.post<MockResult>(`/mock/sessions/${sessionId}/finish`, { answers })).data,
   result: async (sessionId: string): Promise<MockResult> => (await api.get<MockResult>(`/mock/sessions/${sessionId}/result`)).data,
+  daily: async (): Promise<{ done_today: boolean; today_score: number | null; wrong_pool: number; next_short_mock: number | null }> => (await api.get('/mock/daily')).data,
+  dailyStart: async (): Promise<MockSessionPayload> => (await api.post<MockSessionPayload>('/mock/daily/start')).data,
   history: async (): Promise<Array<{ id: string; exam_type: string; field: string | null; kind: string; mock_no: number | null; score: number; correct: number; total: number; elapsed_sec: number; started_at: string }>> =>
     (await api.get('/mock/history')).data,
 };
