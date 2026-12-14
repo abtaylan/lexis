@@ -28,6 +28,13 @@ export interface MockAnalysis {
   weakest_categories: { category: string; correct: number; total: number; pct: number }[];
   practice_by_type: { exam_type: string; correct: number; total: number; pct: number }[];
   weak_topics: { topic_tag: string; correct: number; total: number; pct: number }[];
+  overview: {
+    total_questions: number; mock_questions: number; practice_questions: number; study_seconds: number; active_days: number; streak: number;
+    heatmap: { date: string; count: number }[]; weekly: { week: string; questions: number }[]; avg_sec_per_question: number | null;
+    first_score: number | null; latest_score: number | null; improvement: number | null; best_rank: number | null;
+    types: { exam_type: string; field: string | null; count: number; avg: number; best: number; last: number; change: number | null }[];
+    next_level: { level: string; points: number; need: number } | null;
+  };
   exams: { id: string; exam_type: string; field: string | null; kind: string; mock_no: number | null; live: boolean; score: number; correct: number; total: number;
     elapsed_sec: number | null; at: string; by_category: Record<string, { correct: number; total: number }>; rank?: number; participants?: number; percentile?: number }[];
   category_trends: Record<string, { at: string; pct: number }[]>;

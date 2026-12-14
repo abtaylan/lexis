@@ -229,36 +229,90 @@ export default function MockScreen() {
     );
   }
 
+  const mocks = group?.mocks ?? [];
+  const readyN = mocks.filter((m) => m.ready).length;
+  const doneN = mocks.filter((m) => m.best_full != null || m.best_short != null).length;
+  const bests = mocks.map((m) => m.best_full).filter((x): x is number => x != null);
+  const bestAll = bests.length ? Math.max(...bests) : null;
+  const hues = ['#378ADD', '#7B5CFA', '#10B981', '#F59E0B', '#EF4444', '#06B6D4', '#EC4899', '#84CC16', '#0EA5E9', '#A855F7', '#14B8A6', '#F97316'];
+  const bp = catalog?.blueprint?.[type] ?? [];
+  const bpTotal = bp.reduce((x, y) => x + y.count, 0) || 1;
+  const Chip = ({ v, l }: { v: string; l: string }) => (
+    <View style={{ width: '48%', backgroundColor: 'rgba(255,255,255,0.1)', borderRadius: 12, paddingVertical: 8, alignItems: 'center' }}>
+      <Text style={{ color: '#fff', fontSize: 18, fontWeight: '900' }}>{v}</Text>
+      <Text style={{ color: 'rgba(255,255,255,0.6)', fontSize: 10 }}>{l.toUpperCase()}</Text>
+    </View>
+  );
   return (
     <ScreenContainer>
       <ScreenNavBar />
-      <Text style={{ color: c.text, fontSize: 20, fontWeight: '900' }}>{type === 'yds' ? t.yds : t.yokdil}</Text>
-      <Text style={{ color: c.textSecondary, marginTop: 6 }}>{t.sub}</Text>
+      <View style={{ borderRadius: 24, padding: 18, backgroundColor: '#16214d' }}>
+        <Text style={{ color: 'rgba(255,255,255,0.5)', fontSize: 10, fontWeight: '800', letterSpacing: 1 }}>ÖSYM · {type === 'yds' ? 'YABANCI DİL SINAVI' : 'YÖKDİL'}</Text>
+        <Text style={{ color: '#fff', fontSize: 22, fontWeight: '900', marginTop: 4 }}>{type === 'yds' ? t.yds : t.yokdil}</Text>
+        <Text style={{ color: 'rgba(255,255,255,0.7)', fontSize: 13, marginTop: 6 }}>{t.sub}</Text>
+        <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: 14, justifyContent: 'space-between' }}>
+          <Chip v={String(catalog?.total ?? 80)} l={t.statQ} />
+          <Chip v={`180 ${t.minU}`} l={t.statTime} />
+          <Chip v="5" l={t.statOpts} />
+          <Chip v="0" l={t.statPenalty} />
+        </View>
+      </View>
       {type === 'yokdil' ? (
-        <View style={{ flexDirection: 'row', gap: 8, marginTop: spacing.md }}>
+        <View style={{ flexDirection: 'row', gap: 6, marginTop: spacing.md, padding: 5, borderRadius: 16, backgroundColor: c.border }}>
           {(['fen', 'saglik', 'sosyal'] as const).map((f) => (
-            <Pressable key={f} onPress={() => setField(f)} style={{ flex: 1, paddingVertical: 10, borderRadius: 12, alignItems: 'center', backgroundColor: field === f ? c.primary : c.surface, borderWidth: 1, borderColor: c.border }}>
-              <Text style={{ color: field === f ? '#fff' : c.text, fontWeight: '700' }}>{t.fields[f]}</Text>
+            <Pressable key={f} onPress={() => setField(f)} style={{ flex: 1, paddingVertical: 10, borderRadius: 12, alignItems: 'center', backgroundColor: field === f ? c.surface : 'transparent' }}>
+              <Text style={{ color: field === f ? c.primary : c.textMuted, fontWeight: '800' }}>{t.fields[f]}</Text>
             </Pressable>
           ))}
         </View>
       ) : null}
+      <View style={{ flexDirection: 'row', gap: 8, marginTop: spacing.md }}>
+        {[[`${readyN}/${mocks.length || 25}`, t.readyLabel], [String(doneN), t.doneLabel], [bestAll != null ? String(bestAll) : '-', t.best]].map(([v, l]) => (
+          <Card key={l} style={{ flex: 1, alignItems: 'center' }}>
+            <Text style={{ color: c.text, fontSize: 18, fontWeight: '900' }}>{v}</Text>
+            <Text style={{ color: c.textMuted, fontSize: 10 }}>{l}</Text>
+          </Card>
+        ))}
+      </View>
       {err ? <Text style={{ color: c.danger, marginTop: 8 }}>{err}</Text> : null}
       {group && group.ready_count === 0 ? <Text style={{ color: c.warning, marginTop: 12 }}>{t.noneReady}</Text> : null}
-      <View style={{ marginTop: spacing.md, gap: 8 }}>
-        {group?.mocks.map((m) => (
-          <Card key={m.mock_no} style={{ opacity: m.ready ? 1 : 0.5 }}>
-            <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
-              <Text style={{ color: c.text, fontWeight: '800' }}>{t.mock} {m.mock_no}</Text>
-              <Text style={{ color: c.textMuted, fontSize: 12 }}>{!m.ready ? t.preparing : m.best_full != null ? `${t.best}: ${m.best_full}` : ''}</Text>
+      <View style={{ marginTop: spacing.md, gap: 10 }}>
+        {mocks.map((m) => (
+          <Card key={m.mock_no} style={{ opacity: m.ready ? 1 : 0.55 }}>
+            <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+              <View style={{ width: 46, height: 46, borderRadius: 14, alignItems: 'center', justifyContent: 'center', backgroundColor: m.ready ? hues[(m.mock_no - 1) % hues.length] : '#9CA3AF' }}>
+                <Text style={{ color: '#fff', fontSize: 18, fontWeight: '900' }}>{m.mock_no}</Text>
+              </View>
+              <View style={{ flex: 1 }}>
+                <Text style={{ color: c.text, fontWeight: '800' }}>{t.mock} {m.mock_no}</Text>
+                <Text style={{ color: c.textMuted, fontSize: 11 }}>{t.mockMeta}</Text>
+              </View>
+              <Text style={{ color: m.ready ? (m.best_full != null ? c.success : c.primary) : c.textMuted, fontSize: 11, fontWeight: '800' }}>
+                {!m.ready ? t.preparing : m.best_full != null ? `${t.best}: ${m.best_full}` : m.best_short != null ? `${t.short}: ${m.best_short}` : t.newLabel}
+              </Text>
             </View>
-            <View style={{ flexDirection: 'row', gap: 8, marginTop: 10 }}>
-              <View style={{ flex: 1 }}><Button title={`${t.short}${m.best_short != null ? ` · ${m.best_short}` : ''}`} variant="secondary" disabled={!m.ready || busy} onPress={() => start(m.mock_no, 'short')} /></View>
-              <View style={{ flex: 1 }}><Button title={`${catalog?.is_premium ? '' : '🔒 '}${t.full}`} variant="secondary" disabled={!m.ready || busy} onPress={() => start(m.mock_no, 'full')} /></View>
+            <View style={{ flexDirection: 'row', gap: 8, marginTop: 12 }}>
+              <View style={{ flex: 1 }}><Button title={t.short} variant="secondary" disabled={!m.ready || busy} onPress={() => start(m.mock_no, 'short')} /></View>
+              <View style={{ flex: 1 }}><Button title={`${catalog?.is_premium ? '' : '🔒 '}${t.full}`} disabled={!m.ready || busy} onPress={() => start(m.mock_no, 'full')} /></View>
             </View>
           </Card>
         ))}
       </View>
+      {bp.length > 0 ? (
+        <Card style={{ marginTop: spacing.lg }}>
+          <Text style={{ color: c.text, fontWeight: '800' }}>{t.distTitle}</Text>
+          <Text style={{ color: c.textMuted, fontSize: 11, marginTop: 2 }}>{t.distNote}</Text>
+          <View style={{ flexDirection: 'row', height: 10, borderRadius: 5, overflow: 'hidden', marginTop: 10 }}>
+            {bp.map((b, i) => <View key={b.category} style={{ width: `${(100 * b.count) / bpTotal}%`, backgroundColor: hues[i % hues.length] }} />)}
+          </View>
+          {bp.map((b, i) => (
+            <View key={b.category} style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginTop: 6 }}>
+              <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}><View style={{ width: 9, height: 9, borderRadius: 5, backgroundColor: hues[i % hues.length] }} /><Text style={{ color: c.text, fontSize: 12 }}>{t.cats[b.category] ?? b.category}</Text></View>
+              <Text style={{ color: c.text, fontWeight: '800', fontSize: 12 }}>{b.count}</Text>
+            </View>
+          ))}
+        </Card>
+      ) : null}
     </ScreenContainer>
   );
 }

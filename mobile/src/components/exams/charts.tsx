@@ -1,7 +1,7 @@
 // src/components/exams/charts.tsx — sınav analizi grafikleri (react-native-svg); web/src/components/exams/charts.tsx ile aynı mantık.
 import React from 'react';
 import { Text, View } from 'react-native';
-import Svg, { Circle, Line, Path, Polygon, Text as SvgText } from 'react-native-svg';
+import Svg, { Circle, Defs, Line, LinearGradient, Path, Polygon, Stop, Text as SvgText } from 'react-native-svg';
 
 export const PALETTE = ['#378ADD', '#7B5CFA', '#10B981', '#F59E0B', '#EF4444', '#06B6D4'];
 
@@ -85,5 +85,51 @@ export function Radar({ items, grid, text, size = 260 }: { items: { label: strin
       <Polygon points={items.map((it, i) => pt(i, it.pct).join(',')).join(' ')} fill="#378ADD33" stroke="#378ADD" strokeWidth={2} />
       {items.map((it, i) => { const [lx, ly] = pt(i, 122); return <SvgText key={it.label} x={lx} y={ly} fontSize={8.5} fill={text} textAnchor="middle">{it.label.length > 14 ? `${it.label.slice(0, 13)}…` : it.label}</SvgText>; })}
     </Svg>
+  );
+}
+
+export function Ring({ value, label, sub, size = 140 }: { value: number; label: string; sub?: string; size?: number }) {
+  const r = size / 2 - 10, circ = 2 * Math.PI * r, pct = Math.max(0, Math.min(100, value));
+  return (
+    <View style={{ width: size, height: size, alignItems: 'center', justifyContent: 'center' }}>
+      <Svg width={size} height={size} viewBox={`0 0 ${size} ${size}`} style={{ position: 'absolute', transform: [{ rotate: '-90deg' }] }}>
+        <Defs><LinearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><Stop offset="0" stopColor="#4C6FFF" /><Stop offset="1" stopColor="#A78BFA" /></LinearGradient></Defs>
+        <Circle cx={size / 2} cy={size / 2} r={r} fill="none" stroke="rgba(255,255,255,0.15)" strokeWidth={10} />
+        <Circle cx={size / 2} cy={size / 2} r={r} fill="none" stroke="url(#rg)" strokeWidth={10} strokeLinecap="round" strokeDasharray={`${(pct / 100) * circ} ${circ}`} />
+      </Svg>
+      <Text style={{ color: '#fff', fontSize: 36, fontWeight: '900' }}>{label}</Text>
+      {sub ? <Text style={{ color: 'rgba(255,255,255,0.6)', fontSize: 11 }}>{sub}</Text> : null}
+    </View>
+  );
+}
+
+export function Heatmap({ days, empty }: { days: { date: string; count: number }[]; empty: string }) {
+  const max = Math.max(...days.map((d) => d.count), 1);
+  const shade = (n: number) => (n === 0 ? empty : n / max > 0.66 ? '#378ADD' : n / max > 0.33 ? '#378ADD99' : '#378ADD4D');
+  const cols: { date: string; count: number }[][] = [];
+  for (let i = 0; i < days.length; i += 7) cols.push(days.slice(i, i + 7));
+  return (
+    <View style={{ flexDirection: 'row', gap: 3 }}>
+      {cols.map((col, i) => (
+        <View key={i} style={{ gap: 3, flex: 1 }}>
+          {col.map((d) => <View key={d.date} style={{ aspectRatio: 1, borderRadius: 3, backgroundColor: shade(d.count) }} />)}
+        </View>
+      ))}
+    </View>
+  );
+}
+
+export function WeeklyBars({ items, text }: { items: { week: string; questions: number }[]; text: string }) {
+  const max = Math.max(...items.map((i) => i.questions), 1);
+  return (
+    <View style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 6, height: 110 }}>
+      {items.map((i) => (
+        <View key={i.week} style={{ flex: 1, alignItems: 'center', justifyContent: 'flex-end' }}>
+          <Text style={{ color: text, fontSize: 10 }}>{i.questions}</Text>
+          <View style={{ width: '100%', height: Math.max(4, (i.questions / max) * 70), borderTopLeftRadius: 5, borderTopRightRadius: 5, backgroundColor: '#5B6FF0' }} />
+          <Text style={{ color: text, fontSize: 9 }}>{i.week.slice(-3)}</Text>
+        </View>
+      ))}
+    </View>
   );
 }

@@ -13,7 +13,7 @@ import { ScreenContainer } from '@/components/ui/ScreenContainer';
 import { ScreenNavBar } from '@/components/ui/ScreenNavBar';
 import { Card } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
-import { Delta, Legend, LineChart, PALETTE, Radar, Sparkline } from '@/components/exams/charts';
+import { Delta, Heatmap, Legend, LineChart, PALETTE, Radar, Ring, Sparkline, WeeklyBars } from '@/components/exams/charts';
 
 type Tab = 'overview' | 'exams' | 'topics';
 const fmtTime = (s: number | null) => (s == null ? '-' : `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`);
@@ -97,19 +97,85 @@ export default function ExamResultsScreen() {
 
           {tab === 'overview' ? (
             <>
+              {(() => {
+                const ov = data.overview;
+                const hrs = Math.floor(ov.study_seconds / 3600), mn = Math.floor((ov.study_seconds % 3600) / 60);
+                const Stat = ({ v, l }: { v: string | number; l: string }) => (
+                  <View style={{ width: '48%', backgroundColor: 'rgba(255,255,255,0.1)', borderRadius: 12, paddingVertical: 8, alignItems: 'center' }}>
+                    <Text style={{ color: '#fff', fontSize: 17, fontWeight: '900' }}>{v}</Text>
+                    <Text style={{ color: 'rgba(255,255,255,0.6)', fontSize: 10 }}>{l.toUpperCase()}</Text>
+                  </View>
+                );
+                return (
+                  <View style={{ marginTop: spacing.md, borderRadius: 24, padding: 18, backgroundColor: '#16214d' }}>
+                    <View style={{ alignItems: 'center' }}>
+                      <Ring value={data.estimated_score ?? 0} label={data.estimated_score !== null ? String(data.estimated_score) : '-'} sub="/ 100" />
+                    </View>
+                    <Text style={{ color: 'rgba(255,255,255,0.6)', fontSize: 11, fontWeight: '700', textAlign: 'center', marginTop: 10 }}>{t.heroTitle.toUpperCase()}</Text>
+                    <Text style={{ color: '#fff', fontSize: 20, fontWeight: '900', textAlign: 'center', marginTop: 2 }}>{t.level}: {data.estimated_level ?? '-'}</Text>
+                    <Text style={{ color: 'rgba(255,255,255,0.8)', fontSize: 13, textAlign: 'center', marginTop: 4 }}>
+                      {ov.next_level ? `${ov.next_level.level} ${t.toNext}: ${ov.next_level.need} ${t.pointsNeeded}` : data.estimated_level ? t.topLevel : ''}
+                    </Text>
+                    {ov.improvement !== null ? (
+                      <Text style={{ color: ov.improvement >= 0 ? '#6EE7B7' : '#FCA5A5', fontWeight: '800', fontSize: 12, textAlign: 'center', marginTop: 6 }}>
+                        {ov.improvement >= 0 ? '▲' : '▼'} {Math.abs(ov.improvement)} <Text style={{ color: 'rgba(255,255,255,0.7)' }}>{t.sinceFirst}</Text>
+                      </Text>
+                    ) : null}
+                    <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: 14, justifyContent: 'space-between' }}>
+                      <Stat v={ov.total_questions.toLocaleString()} l={t.totalQ} />
+                      <Stat v={hrs ? `${hrs}${t.hrs} ${mn}${t.mins}` : `${mn}${t.mins}`} l={t.studyTime} />
+                      <Stat v={ov.active_days} l={t.activeDays} />
+                      <Stat v={`🔥 ${ov.streak}`} l={t.streakDays} />
+                    </View>
+                  </View>
+                );
+              })()}
               <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: spacing.md }}>
-                <Kpi label={t.est} value={data.estimated_score ?? '-'} />
-                <Kpi label={t.level} value={data.estimated_level ?? '-'} />
+                <Kpi label={t.bestL} value={data.best_score ?? '-'} />
                 <Kpi label={t.cnt} value={data.mock_count} />
                 <Kpi label={t.kpiAvgPct} value={avgPct !== null ? `%${avgPct}` : '-'} />
-                <Kpi label={t.kpiPractice} value={practiceAcc !== null ? `%${practiceAcc}` : '-'} />
-                <Kpi label="★" value={data.best_score ?? '-'} />
               </View>
               {chrono.length > 0 ? (
                 <Card style={{ marginTop: spacing.md }}>
                   <Text style={{ color: c.text, fontWeight: '800', marginBottom: 6 }}>{t.scoreTrend}</Text>
                   <LineChart series={scoreSeries} labels={chrono.map((e) => dateOf(e.at))} grid={c.border} text={c.textMuted} />
                   <Legend series={scoreSeries} text={c.textSecondary} />
+                </Card>
+              ) : null}
+              <Card style={{ marginTop: spacing.md }}>
+                <Text style={{ color: c.text, fontWeight: '800', marginBottom: 8 }}>{t.activityTitle}</Text>
+                <Heatmap days={data.overview.heatmap} empty={c.border} />
+              </Card>
+              {data.overview.weekly.length > 0 ? (
+                <Card style={{ marginTop: spacing.md }}>
+                  <Text style={{ color: c.text, fontWeight: '800', marginBottom: 8 }}>{t.weeklyTitle}</Text>
+                  <WeeklyBars items={data.overview.weekly} text={c.textMuted} />
+                </Card>
+              ) : null}
+              {data.overview.types.length > 0 ? (
+                <Card style={{ marginTop: spacing.md }}>
+                  <Text style={{ color: c.text, fontWeight: '800', marginBottom: 8 }}>{t.byTypeTitle}</Text>
+                  {data.overview.types.map((r) => (
+                    <View key={`${r.exam_type}${r.field}`} style={{ paddingVertical: 8, borderTopWidth: 1, borderTopColor: c.border, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
+                      <View style={{ flex: 1 }}>
+                        <Text style={{ color: c.text, fontWeight: '800' }}>{r.exam_type === 'yds' ? 'YDS' : `YÖKDİL${r.field ? ` ${t.fields[r.field] ?? r.field}` : ''}`}</Text>
+                        <Text style={{ color: c.textMuted, fontSize: 12 }}>{r.count} · Ø {r.avg} · ★ {r.best}</Text>
+                      </View>
+                      <View style={{ alignItems: 'flex-end' }}><Text style={{ color: c.text, fontSize: 18, fontWeight: '900' }}>{r.last}</Text><Delta value={r.change} muted={c.textMuted} /></View>
+                    </View>
+                  ))}
+                </Card>
+              ) : null}
+              {data.categories.length >= 2 ? (
+                <Card style={{ marginTop: spacing.md }}>
+                  <Text style={{ color: c.text, fontWeight: '800', marginBottom: 8 }}>{t.insightsTitle}</Text>
+                  <Text style={{ color: c.success, fontSize: 12 }}>{t.strongest}</Text>
+                  <Text style={{ color: c.text, fontWeight: '800', marginBottom: 8 }}>{t.cats[data.categories[data.categories.length - 1].category]} · {data.categories[data.categories.length - 1].pct}%</Text>
+                  <Text style={{ color: c.danger, fontSize: 12 }}>{t.weakestT}</Text>
+                  <Text style={{ color: c.text, fontWeight: '800', marginBottom: 8 }}>{t.cats[data.categories[0].category]} · {data.categories[0].pct}%</Text>
+                  {data.overview.avg_sec_per_question !== null ? <Text style={{ color: c.textSecondary, fontSize: 12 }}>{t.speed}: <Text style={{ color: c.text, fontWeight: '800' }}>{data.overview.avg_sec_per_question} {t.secShort}</Text></Text> : null}
+                  {data.overview.best_rank !== null ? <Text style={{ color: c.textSecondary, fontSize: 12, marginTop: 2 }}>{t.bestRankT}: <Text style={{ color: c.text, fontWeight: '800' }}>#{data.overview.best_rank}</Text></Text> : null}
+                  <View style={{ marginTop: 12 }}><Button title={t.nextStepBtn} onPress={() => router.push({ pathname: '/(app)/mock', params: { type: 'yds' } })} /></View>
                 </Card>
               ) : null}
               {data.categories.length > 0 ? (
