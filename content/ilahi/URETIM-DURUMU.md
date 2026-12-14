@@ -54,5 +54,25 @@ Her şarkı 2 varyant. Süreler m:ss.
 
 Notlar:
 - 021 EN iki varyantı da 3:00 altında (2:58 / 2:52); gerekirse ek kıta veya Suno uzatma.
-- Playlist'ler: İlahi EN 66 şarkı, İlahi TR 64 şarkı.
+- Playlist'ler: İlahi EN 86 şarkı, İlahi TR 84 şarkı.
 - Sıradaki: 031–040 (kıssalar ikinci yarı), sonra 041–100.
+
+
+## Parti 4 — 031–040 (EN+TR, 20 üretim)
+
+Tüm üretimler hash doğrulamalı; İlahi EN 86 / İlahi TR 84 şarkı. Süreler (m:ss, 2 varyant):
+
+| No | EN | TR |
+|---|---|---|
+| 031 | 3:05/3:05 | 3:50/4:09 |
+| 032 | 3:55/3:47 | 3:54/3:58 |
+| 033 | 3:20/2:57 ⚠ | 4:01/3:49 |
+| 034 | 3:02/3:10 | 4:01/4:08 |
+| 035 | 2:50/2:49 ⚠ | 3:52/3:54 |
+| 036 | 3:24/3:30 | 4:05/4:31 |
+| 037 | 2:56/3:03 ⚠ | 4:02/4:14 |
+| 038 | 3:26/3:11 | 3:53/3:48 |
+| 039 | 3:04/3:01 | 4:01/4:04 |
+| 040 | 3:17/3:58 | 4:24/3:58 |
+
+Notlar: 035 EN iki varyant da 3:00 altı (ek kıta/uzatma gerekir); 033 EN ve 037 EN'de birer varyant 3:00 altı, diğeri uygun. TR hepsi ≥ 3:48. Sıradaki: 041–060 (041 pilot var, atlanır).
