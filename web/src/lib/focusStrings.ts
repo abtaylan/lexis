@@ -12,7 +12,7 @@ export type FocusStrings = {
 };
 
 const TR: FocusStrings = {
-  nav: 'Odak Odası', title: 'Odak Odası', subtitle: 'Yalnız çalışma, birlikte odaklan.',
+  nav: 'Birlikte Çalış', title: 'Birlikte Çalış', subtitle: 'Yalnız çalışma, birlikte odaklan.',
   quiet: 'Sessiz oda: sohbet yok, herkes kendi masasında çalışır.', minutes: 'dk', join: 'Odaya katıl',
   joining: 'Katılıyor…', focusedToday: 'Bugün {n} kişi odaklandı', onlineNow: 'Şu an odada {n} kişi var',
   you: 'Sen', focusing: 'Çalışıyor', onBreak: 'Molada', takeBreak: 'Mola ver', resume: 'Devam et', leave: 'Odadan ayrıl',
@@ -21,7 +21,7 @@ const TR: FocusStrings = {
   emptySeat: 'Boş masa', roomLabel: 'Oda', error: 'Bir sorun oluştu, tekrar dene.', notYet: 'Bu özellik bu dilde yakında gelecek.',
 };
 const EN: FocusStrings = {
-  nav: 'Focus Room', title: 'Focus Room', subtitle: "Don't study alone, focus together.",
+  nav: 'Study Together', title: 'Study Together', subtitle: "Don't study alone, focus together.",
   quiet: 'Quiet room: no chat, everyone works at their own desk.', minutes: 'min', join: 'Join the room',
   joining: 'Joining…', focusedToday: '{n} people focused today', onlineNow: '{n} in the room right now',
   you: 'You', focusing: 'Focusing', onBreak: 'On break', takeBreak: 'Take a break', resume: 'Resume', leave: 'Leave room',
@@ -30,7 +30,7 @@ const EN: FocusStrings = {
   emptySeat: 'Empty desk', roomLabel: 'Room', error: 'Something went wrong, try again.', notYet: 'This feature is coming soon in this language.',
 };
 const ES: FocusStrings = {
-  nav: 'Sala de enfoque', title: 'Sala de enfoque', subtitle: 'No estudies solo, concéntrate en compañía.',
+  nav: 'Estudiar juntos', title: 'Estudiar juntos', subtitle: 'No estudies solo, concéntrate en compañía.',
   quiet: 'Sala silenciosa: sin chat, cada uno en su escritorio.', minutes: 'min', join: 'Entrar a la sala',
   joining: 'Entrando…', focusedToday: '{n} personas se concentraron hoy', onlineNow: '{n} en la sala ahora',
   you: 'Tú', focusing: 'Concentrado', onBreak: 'En descanso', takeBreak: 'Descansar', resume: 'Continuar', leave: 'Salir de la sala',
@@ -39,7 +39,7 @@ const ES: FocusStrings = {
   emptySeat: 'Escritorio libre', roomLabel: 'Sala', error: 'Algo salió mal, inténtalo de nuevo.', notYet: 'Esta función llegará pronto en este idioma.',
 };
 const FR: FocusStrings = {
-  nav: 'Salle de concentration', title: 'Salle de concentration', subtitle: 'Ne travaille pas seul, concentrez-vous ensemble.',
+  nav: 'Étudier ensemble', title: 'Étudier ensemble', subtitle: 'Ne travaille pas seul, concentrez-vous ensemble.',
   quiet: 'Salle silencieuse : pas de chat, chacun à son bureau.', minutes: 'min', join: 'Rejoindre la salle',
   joining: 'Connexion…', focusedToday: '{n} personnes se sont concentrées aujourd’hui', onlineNow: '{n} dans la salle en ce moment',
   you: 'Toi', focusing: 'Concentré', onBreak: 'En pause', takeBreak: 'Faire une pause', resume: 'Reprendre', leave: 'Quitter la salle',
@@ -48,7 +48,7 @@ const FR: FocusStrings = {
   emptySeat: 'Bureau libre', roomLabel: 'Salle', error: 'Un problème est survenu, réessaie.', notYet: 'Cette fonction arrive bientôt dans cette langue.',
 };
 const DE: FocusStrings = {
-  nav: 'Fokusraum', title: 'Fokusraum', subtitle: 'Nicht allein lernen, gemeinsam fokussieren.',
+  nav: 'Gemeinsam lernen', title: 'Gemeinsam lernen', subtitle: 'Nicht allein lernen, gemeinsam fokussieren.',
   quiet: 'Ruhiger Raum: kein Chat, jeder arbeitet an seinem Platz.', minutes: 'Min.', join: 'Raum betreten',
   joining: 'Verbinde…', focusedToday: 'Heute haben sich {n} Personen konzentriert', onlineNow: 'Gerade {n} im Raum',
   you: 'Du', focusing: 'Fokussiert', onBreak: 'In der Pause', takeBreak: 'Pause machen', resume: 'Weiter', leave: 'Raum verlassen',
@@ -57,7 +57,7 @@ const DE: FocusStrings = {
   emptySeat: 'Freier Platz', roomLabel: 'Raum', error: 'Etwas ist schiefgelaufen, versuche es erneut.', notYet: 'Diese Funktion kommt bald in dieser Sprache.',
 };
 const IT: FocusStrings = {
-  nav: 'Stanza di concentrazione', title: 'Stanza di concentrazione', subtitle: 'Non studiare da solo, concentrati insieme.',
+  nav: 'Studiare insieme', title: 'Studiare insieme', subtitle: 'Non studiare da solo, concentrati insieme.',
   quiet: 'Stanza silenziosa: niente chat, ognuno alla sua scrivania.', minutes: 'min', join: 'Entra nella stanza',
   joining: 'Accesso…', focusedToday: 'Oggi {n} persone si sono concentrate', onlineNow: '{n} nella stanza adesso',
   you: 'Tu', focusing: 'Concentrato', onBreak: 'In pausa', takeBreak: 'Fai una pausa', resume: 'Riprendi', leave: 'Esci dalla stanza',
@@ -66,7 +66,7 @@ const IT: FocusStrings = {
   emptySeat: 'Scrivania libera', roomLabel: 'Stanza', error: 'Qualcosa è andato storto, riprova.', notYet: 'Questa funzione arriverà presto in questa lingua.',
 };
 const PT: FocusStrings = {
-  nav: 'Sala de foco', title: 'Sala de foco', subtitle: 'Não estude sozinho, foque em conjunto.',
+  nav: 'Estudar juntos', title: 'Estudar juntos', subtitle: 'Não estude sozinho, foque em conjunto.',
   quiet: 'Sala silenciosa: sem chat, cada um na sua mesa.', minutes: 'min', join: 'Entrar na sala',
   joining: 'Entrando…', focusedToday: '{n} pessoas focaram hoje', onlineNow: '{n} na sala agora',
   you: 'Você', focusing: 'Focado', onBreak: 'Em pausa', takeBreak: 'Fazer pausa', resume: 'Continuar', leave: 'Sair da sala',
@@ -75,7 +75,7 @@ const PT: FocusStrings = {
   emptySeat: 'Mesa vazia', roomLabel: 'Sala', error: 'Algo deu errado, tente novamente.', notYet: 'Este recurso chegará em breve neste idioma.',
 };
 const NL: FocusStrings = {
-  nav: 'Focuskamer', title: 'Focuskamer', subtitle: 'Studeer niet alleen, focus samen.',
+  nav: 'Samen studeren', title: 'Samen studeren', subtitle: 'Studeer niet alleen, focus samen.',
   quiet: 'Stille kamer: geen chat, iedereen werkt aan zijn eigen bureau.', minutes: 'min', join: 'Kamer betreden',
   joining: 'Verbinden…', focusedToday: 'Vandaag hebben {n} mensen gefocust', onlineNow: 'Nu {n} in de kamer',
   you: 'Jij', focusing: 'Gefocust', onBreak: 'Pauze', takeBreak: 'Pauze nemen', resume: 'Verder', leave: 'Kamer verlaten',
@@ -84,7 +84,7 @@ const NL: FocusStrings = {
   emptySeat: 'Leeg bureau', roomLabel: 'Kamer', error: 'Er ging iets mis, probeer het opnieuw.', notYet: 'Deze functie komt binnenkort in deze taal.',
 };
 const RU: FocusStrings = {
-  nav: 'Комната фокуса', title: 'Комната фокуса', subtitle: 'Не учись один, сосредоточьтесь вместе.',
+  nav: 'Учиться вместе', title: 'Учиться вместе', subtitle: 'Не учись один, сосредоточьтесь вместе.',
   quiet: 'Тихая комната: без чата, каждый за своим столом.', minutes: 'мин', join: 'Войти в комнату',
   joining: 'Подключение…', focusedToday: 'Сегодня сосредоточились {n} чел.', onlineNow: 'Сейчас в комнате: {n}',
   you: 'Ты', focusing: 'Работает', onBreak: 'Перерыв', takeBreak: 'Сделать перерыв', resume: 'Продолжить', leave: 'Выйти из комнаты',
@@ -93,7 +93,7 @@ const RU: FocusStrings = {
   emptySeat: 'Свободный стол', roomLabel: 'Комната', error: 'Что-то пошло не так, попробуй ещё раз.', notYet: 'Эта функция скоро появится на этом языке.',
 };
 const AR: FocusStrings = {
-  nav: 'غرفة التركيز', title: 'غرفة التركيز', subtitle: 'لا تدرس وحدك، ركّزوا معًا.',
+  nav: 'ندرس معًا', title: 'ندرس معًا', subtitle: 'لا تدرس وحدك، ركّزوا معًا.',
   quiet: 'غرفة هادئة: بلا دردشة، كلٌّ على مكتبه.', minutes: 'د', join: 'ادخل الغرفة',
   joining: 'جارٍ الدخول…', focusedToday: 'ركّز {n} شخصًا اليوم', onlineNow: '{n} في الغرفة الآن',
   you: 'أنت', focusing: 'يركّز', onBreak: 'في استراحة', takeBreak: 'خذ استراحة', resume: 'تابع', leave: 'غادر الغرفة',
@@ -102,7 +102,7 @@ const AR: FocusStrings = {
   emptySeat: 'مكتب فارغ', roomLabel: 'غرفة', error: 'حدث خطأ، حاول مرة أخرى.', notYet: 'ستتوفر هذه الميزة قريبًا بهذه اللغة.',
 };
 const JA: FocusStrings = {
-  nav: '集中ルーム', title: '集中ルーム', subtitle: 'ひとりで勉強せず、みんなで集中しよう。',
+  nav: 'いっしょに勉強', title: 'いっしょに勉強', subtitle: 'ひとりで勉強せず、みんなで集中しよう。',
   quiet: '静かな部屋：チャットなし、それぞれの机で作業します。', minutes: '分', join: 'ルームに参加',
   joining: '参加中…', focusedToday: '今日は{n}人が集中しました', onlineNow: '現在ルームに{n}人',
   you: 'あなた', focusing: '集中中', onBreak: '休憩中', takeBreak: '休憩する', resume: '再開', leave: 'ルームを出る',
@@ -111,7 +111,7 @@ const JA: FocusStrings = {
   emptySeat: '空いている机', roomLabel: 'ルーム', error: '問題が発生しました。もう一度お試しください。', notYet: 'この機能はこの言語でまもなく提供されます。',
 };
 const KO: FocusStrings = {
-  nav: '집중 룸', title: '집중 룸', subtitle: '혼자 공부하지 말고 함께 집중하세요.',
+  nav: '함께 공부', title: '함께 공부', subtitle: '혼자 공부하지 말고 함께 집중하세요.',
   quiet: '조용한 방: 채팅 없이 각자 자기 책상에서 공부해요.', minutes: '분', join: '룸 입장',
   joining: '입장 중…', focusedToday: '오늘 {n}명이 집중했어요', onlineNow: '지금 룸에 {n}명',
   you: '나', focusing: '집중 중', onBreak: '휴식 중', takeBreak: '쉬기', resume: '계속하기', leave: '룸 나가기',
@@ -120,7 +120,7 @@ const KO: FocusStrings = {
   emptySeat: '빈 책상', roomLabel: '룸', error: '문제가 발생했어요. 다시 시도해 주세요.', notYet: '이 기능은 곧 이 언어로 제공돼요.',
 };
 const ZH: FocusStrings = {
-  nav: '专注房间', title: '专注房间', subtitle: '别一个人学习，一起专注。',
+  nav: '一起学习', title: '一起学习', subtitle: '别一个人学习，一起专注。',
   quiet: '安静房间：没有聊天，每个人在自己的座位上学习。', minutes: '分钟', join: '加入房间',
   joining: '加入中…', focusedToday: '今天有 {n} 人专注过', onlineNow: '现在房间里有 {n} 人',
   you: '你', focusing: '专注中', onBreak: '休息中', takeBreak: '休息一下', resume: '继续', leave: '离开房间',

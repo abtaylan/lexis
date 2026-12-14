@@ -310,9 +310,9 @@ const ACCOUNT_GROUP_LABEL: Record<Locale, string> = {
 // bulmak için kullanılıyor (bkz. aşağıdaki openGroup state'i).
 const NAV_GROUP_HREFS: Record<string, string[]> = {
   learn: ['/hub/learn', '/words', '/word-cards', '/flashcards', '/quiz', '/game', '/image-scan', '/roleplay', '/articles'],
-  wordlab: ['/word-lab'],
+  wordlab: ['/word-lab', '/focus'],
   exam: ['/hub/exam', '/exam-prep', '/roadmap', '/study-notes', '/schedule'],
-  social: ['/hub/social', '/duels', '/league', '/quests', '/friends', '/focus'],
+  social: ['/hub/social', '/duels', '/league', '/quests', '/friends'],
   lexo: ['/hub/lexo', '/lexo-lexa', '/digital-book', '/lexo-games', '/stickers'],
   progress: ['/hub/progress', '/report', '/stats', '/rewards'],
   account: ['/hub/account', '/profile', '/social', '/organizations'],
@@ -376,6 +376,7 @@ export function useNavGroups() {
         { href: '/word-lab/ghost', label: wordLabT(locale).ghostTitle, icon: WLGhostIcon },
         { href: '/word-lab/radio', label: wordLabT(locale).radioTitle, icon: WLRadioIcon },
         { href: '/word-lab/card', label: wordLabT(locale).cardTitle, icon: WLCardIcon },
+        { href: '/focus', label: FOCUS_STRINGS[locale].nav, icon: Timer },
       ],
     },
     {
@@ -388,7 +389,6 @@ export function useNavGroups() {
         { href: '/league', label: LEAGUE_LABEL[locale], icon: Trophy },
         { href: '/quests', label: QUESTS_LABEL[locale], icon: Map },
         { href: '/friends', label: FRIENDS_LABEL[locale], icon: Users },
-        { href: '/focus', label: FOCUS_STRINGS[locale].nav, icon: Timer },
       ],
     },
     {

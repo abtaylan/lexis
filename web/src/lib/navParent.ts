@@ -26,6 +26,9 @@ const RULES: Rule[] = [
   // Makaleler
   [/^\/articles\/archive\/?$/, '/articles'],
 
+  // Birlikte Çalış (Pekiştir grubu)
+  [/^\/focus\/?$/, '/word-lab'],
+
   // Kelime Atölyesi
   [/^\/word-lab\/[^/]+\/?$/, '/word-lab'], // Kelime Atölyesi giriş sayfası
 
@@ -60,7 +63,7 @@ const RULES: Rule[] = [
   // (hub). Sol menüdeki NAV grupları ile aynı liste (components/layout/Sidebar.tsx).
   [/^\/(words|word-cards|flashcards|quiz|game|image-scan|roleplay|articles)\/?$/, '/hub/learn'],
   [/^\/(exam-prep|roadmap|study-notes|schedule)\/?$/, '/hub/exam'],
-  [/^\/(duels|league|quests|friends|messages|focus)\/?$/, '/hub/social'],
+  [/^\/(duels|league|quests|friends|messages)\/?$/, '/hub/social'],
   [/^\/(lexo-lexa|digital-book|lexo-games|stickers)\/?$/, '/hub/lexo'],
   [/^\/(report|stats|rewards)\/?$/, '/hub/progress'],
   [/^\/(profile|social|organizations)\/?$/, '/hub/account'],

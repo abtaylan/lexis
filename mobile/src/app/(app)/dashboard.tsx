@@ -420,13 +420,13 @@ export default function DashboardScreen() {
       mk('wlGhost', WLGhostIcon, wordLabT(locale).ghostTitle, '/(app)/word-lab-ghost', 'warningSoft', 'warning'),
       mk('wlRadio', WLRadioIcon, wordLabT(locale).radioTitle, '/(app)/word-lab-radio', 'successSoft', 'success'),
       mk('wlCard', WLCardIcon, wordLabT(locale).cardTitle, '/(app)/word-lab-card', 'primarySoft', 'primary'),
+      mk('focus', Timer, (FOCUS_STRINGS[locale] ?? FOCUS_STRINGS.en).nav, '/(app)/focus', 'successSoft', 'success'),
     ] },
     { key: 'compete', title: L('Yarış ve arkadaşlar', 'Compete & friends'), mascots: [{ who: 'lexa', pose: 'mutlu' }], items: [
       mk('duels', Swords, ds.title, '/(app)/duels', 'primarySoft', 'primary', 'gauge'),
       mk('league', Trophy, lgs.title, '/(app)/league', 'warningSoft', 'warning', 'crown'),
       mk('quests', Map, qs.title, '/(app)/quests', 'accentSoft', 'accent'),
       mk('friends', Users, fs.title, '/(app)/friends', 'accentSoft', 'accent'),
-      mk('focus', Timer, (FOCUS_STRINGS[locale] ?? FOCUS_STRINGS.en).nav, '/(app)/focus', 'successSoft', 'success'),
     ] },
     { key: 'lexolexa', title: 'Lexo & Lexa', mascots: [{ who: 'lexo', pose: 'merhaba' }, { who: 'lexa', pose: 'merhaba' }], items: [
       mk('hub', LexoTileIcon, cartoonT(locale).tile, '/(app)/lexo-lexa-hub', 'primarySoft', 'primary'),
