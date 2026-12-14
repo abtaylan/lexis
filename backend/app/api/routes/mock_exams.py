@@ -321,3 +321,80 @@ def admin_status(admin=Depends(get_current_admin_full)):
         a = agg.setdefault(k, {"verified": 0, "other": 0})
         a["verified" if r["status"] == "verified" else "other"] += 1
     return {"job": _JOB, "mocks": agg}
+
+
+# ── Sınav Sonuç Analizi (deneme + pratik sınavlar) ────────────────────────────────────────────────
+def _level_of(score: float) -> str:
+    for lo, name in ((90, "A"), (80, "B"), (70, "C"), (60, "D"), (50, "E")):
+        if score >= lo:
+            return name
+    return "-"
+
+
+def _chunks(items: list, n: int = 200):
+    for i in range(0, len(items), n):
+        yield items[i : i + n]
+
+
+@router.get("/analysis")
+def analysis(current_user=Depends(get_current_user)):
+    """Kişiye yol gösteren analiz: deneme sonuçları (tür bazlı doğruluk, eğilim, seviye) + pratik sınav konu zayıflıkları."""
+    uid = current_user.id
+    sess = (
+        supabase_admin.table("mock_sessions")
+        .select("id,exam_type,field,kind,mock_no,live_exam_id,score,correct,total,elapsed_sec,by_category,started_at")
+        .eq("user_id", uid).eq("status", "finished").order("started_at").limit(500).execute().data or []
+    )
+    by_cat: dict[str, dict] = {}
+    trend = []
+    for s in sess:
+        trend.append({"at": s["started_at"], "score": float(s["score"] or 0), "exam_type": s["exam_type"], "kind": s["kind"]})
+        for c, v in (s.get("by_category") or {}).items():
+            a = by_cat.setdefault(c, {"correct": 0, "total": 0})
+            a["correct"] += v.get("correct", 0)
+            a["total"] += v.get("total", 0)
+    cats = sorted(
+        ({"category": c, "correct": v["correct"], "total": v["total"], "pct": round(100 * v["correct"] / v["total"]) if v["total"] else 0, "help": CATEGORY_HELP.get(c, c)} for c, v in by_cat.items()),
+        key=lambda x: x["pct"],
+    )
+    full = [s for s in sess if s["kind"] in ("full", "live")]
+    avg_full = round(sum(float(s["score"] or 0) for s in full) / len(full), 1) if full else None
+    last_five = [float(s["score"] or 0) for s in sess[-5:]]
+    est = round(sum(last_five) / len(last_five), 1) if last_five else None
+
+    # Pratik sınavlar (exam_sessions/attempts): sınav türü ve konu etiketi bazlı
+    psess = supabase_admin.table("exam_sessions").select("id,exam_type").eq("user_id", uid).limit(2000).execute().data or []
+    type_of = {p["id"]: p["exam_type"] for p in psess}
+    attempts: list[dict] = []
+    for ch in _chunks(list(type_of)):
+        attempts += supabase_admin.table("exam_attempts").select("session_id,question_id,is_correct").in_("session_id", ch).limit(20000).execute().data or []
+    qids = list({a["question_id"] for a in attempts})
+    tag_of: dict[str, str | None] = {}
+    for ch in _chunks(qids):
+        for r in supabase_admin.table("exam_questions").select("id,topic_tag").in_("id", ch).execute().data or []:
+            tag_of[r["id"]] = r["topic_tag"]
+    by_type: dict[str, dict] = {}
+    by_tag: dict[str, dict] = {}
+    for a in attempts:
+        t = by_type.setdefault(type_of.get(a["session_id"], "?"), {"correct": 0, "total": 0})
+        t["total"] += 1
+        t["correct"] += bool(a["is_correct"])
+        tag = tag_of.get(a["question_id"])
+        if tag:
+            g = by_tag.setdefault(tag, {"correct": 0, "total": 0})
+            g["total"] += 1
+            g["correct"] += bool(a["is_correct"])
+    weak_tags = sorted(
+        ({"topic_tag": k, "correct": v["correct"], "total": v["total"], "pct": round(100 * v["correct"] / v["total"])} for k, v in by_tag.items() if v["total"] >= 3),
+        key=lambda x: x["pct"],
+    )[:8]
+    practice = [{"exam_type": k, "correct": v["correct"], "total": v["total"], "pct": round(100 * v["correct"] / v["total"]) if v["total"] else 0} for k, v in by_type.items()]
+
+    return {
+        "mock_count": len(sess), "avg_full_score": avg_full, "estimated_score": est,
+        "estimated_level": _level_of(est) if est is not None else None,
+        "best_score": max((float(s["score"] or 0) for s in sess), default=None),
+        "trend": trend[-30:], "categories": cats, "weakest_categories": cats[:3],
+        "practice_by_type": practice, "weak_topics": weak_tags,
+        "recent": [{"id": s["id"], "exam_type": s["exam_type"], "field": s["field"], "kind": s["kind"], "mock_no": s["mock_no"], "score": s["score"], "correct": s["correct"], "total": s["total"], "at": s["started_at"]} for s in reversed(sess[-10:])],
+    }
