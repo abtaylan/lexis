@@ -26,7 +26,7 @@ import { ScreenNavBar } from '@/components/ui/ScreenNavBar';
 import { Card } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
 import { ReportQuestionModal } from '@/components/ReportQuestionModal';
-import { examDisplayName, selectableExamTypes } from '@/constants/examLabels';
+import { examDisplayName, otherExamTypes } from '@/constants/examLabels';
 
 type Stage = 'loading' | 'disabled' | 'select-type' | 'select-mode' | 'playing' | 'result' | 'error';
 
@@ -265,10 +265,14 @@ export default function ExamFlowScreen({ variant }: { variant: 'resources' | 'ex
       <ScreenContainer>
       <ScreenNavBar />
         <Text style={[styles.title, { color: c.text }]}>{variant === 'exams' ? (OTHER_EXAMS[locale] ?? OTHER_EXAMS.en) : et.pageTitle}</Text>
-        {variant === 'exams' && <Text style={[styles.subtitle, { color: c.textSecondary }]}>{et.pageSubtitle}</Text>}
+        {variant === 'exams' && (
+          <Text style={[styles.subtitle, { color: c.textSecondary }]}>
+            {otherExamTypes(examTypes).length} · {otherExamTypes(examTypes).reduce((a, ty) => a + (examTypes?.find((x) => x.exam_type === ty)?.question_count ?? 0), 0).toLocaleString()} {locale === 'tr' ? 'soru' : 'questions'}
+          </Text>
+        )}
         {variant === 'exams' && (
         <View style={{ marginTop: spacing.lg, gap: spacing.md }}>
-          {selectableExamTypes(examTypes).map((type) => {
+          {otherExamTypes(examTypes).map((type, idx) => {
             const info = examTypes?.find((t) => t.exam_type === type);
             const available = !!info?.available;
             const label = examDisplayName(type);
@@ -281,7 +285,10 @@ export default function ExamFlowScreen({ variant }: { variant: 'resources' | 'ex
                   setStage('select-mode');
                 }}
               >
-                <Card style={[styles.typeCard, { opacity: available ? 1 : 0.5 }]}>
+                <Card style={[styles.typeCard, { opacity: available ? 1 : 0.5, flexDirection: 'row', alignItems: 'center', gap: 12 }]}>
+                  <View style={{ width: 44, height: 44, borderRadius: 12, alignItems: 'center', justifyContent: 'center', backgroundColor: ['#378ADD', '#7B5CFA', '#10B981', '#F59E0B', '#EF4444', '#06B6D4', '#EC4899', '#84CC16'][idx % 8] }}>
+                    <Text style={{ color: '#fff', fontWeight: '800', fontSize: 12 }}>{label.replace(/[^A-Za-z0-9ÇĞİÖŞÜçğıöşü]/g, '').slice(0, 3).toUpperCase()}</Text>
+                  </View>
                   <View style={{ flex: 1 }}>
                     <Text style={[styles.typeLabel, { color: c.text }]}>{label}</Text>
                     <Text style={{ color: c.textMuted, fontSize: 13, marginTop: 2 }}>

@@ -42,3 +42,8 @@ export const EXAM_TYPE_OPTIONS: { value: ExamType; label: string }[] = (
 export function selectableExamTypes(infos: { exam_type: ExamType }[] | undefined | null): ExamType[] {
   return (infos ?? []).map((i) => i.exam_type).filter((t) => t !== 'placement');
 }
+
+// "Diğer Sınavlar": YDS ve YÖKDİL kendi deneme ekranlarına sahip olduğu için listeden hariç tutulur.
+export function otherExamTypes(infos: { exam_type: ExamType }[] | undefined | null): ExamType[] {
+  return selectableExamTypes(infos).filter((t) => t !== 'yds' && t !== 'yokdil');
+}
