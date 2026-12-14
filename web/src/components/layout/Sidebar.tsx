@@ -7,7 +7,7 @@ import { usePathname, useRouter } from 'next/navigation';
 import {
   LayoutDashboard, BookOpen, Layers, HelpCircle, Gamepad2,
   CalendarDays, ShieldCheck, LogOut, User, BarChart3, Crown,
-  Menu, X, Users, GraduationCap, Swords, Trophy, Map, Award, FileBarChart2,
+  Menu, X, Users, GraduationCap, ClipboardCheck, ClipboardList, Swords, Trophy, Map, Award, FileBarChart2,
   Building2, MessagesSquare, Route, NotebookPen, ScanText, ChevronDown, Printer, Clapperboard, BookMarked, Sparkles, Newspaper, Share2, Timer, UserRound,
 } from 'lucide-react';
 import { FOCUS_STRINGS } from '@/lib/focusStrings';
@@ -237,6 +237,16 @@ const EXAM_GROUP_LABEL: Record<Locale, string> = {
   nl: "Examenvoorbereiding", ar: 'دراسات الامتحان', ru: 'Подготовка к экзамену', de: 'Prüfungsvorbereitung',
   fr: "Préparation à l'examen", es: 'Preparación de examen', it: 'Preparazione esame', ja: '試験対策', pt: 'Preparação para Exame',
 };
+// "Sınavlar" grubu (15 Aralık 2026): Sınav Çalışmaları ile İlerleme arasında; YDS/YÖKDİL denemeleri, diğer sınavlar, canlı sınavlar, sonuç analizi.
+const EXAMS_GROUP_LABEL: Record<Locale, string> = {
+  tr: 'Sınavlar', en: 'Exams', ko: '시험', zh: '考试', nl: 'Examens', ar: 'الامتحانات', ru: 'Экзамены', de: 'Prüfungen',
+  fr: 'Examens', es: 'Exámenes', it: 'Esami', ja: '試験', pt: 'Exames',
+};
+const OTHER_EXAMS_LABEL: Record<Locale, string> = {
+  tr: 'Diğer Sınavlar', en: 'Other Exams', ko: '기타 시험', zh: '其他考试', nl: 'Andere examens', ar: 'امتحانات أخرى',
+  ru: 'Другие экзамены', de: 'Weitere Prüfungen', fr: 'Autres examens', es: 'Otros exámenes', it: 'Altri esami',
+  ja: 'その他の試験', pt: 'Outros exames',
+};
 const SOCIAL_GROUP_LABEL: Record<Locale, string> = {
   tr: 'Sosyal & Yarışma', en: 'Social & Compete',
   ko: '소셜 및 경쟁',
@@ -312,7 +322,8 @@ const ACCOUNT_GROUP_LABEL: Record<Locale, string> = {
 const NAV_GROUP_HREFS: Record<string, string[]> = {
   learn: ['/hub/learn', '/words', '/word-cards', '/flashcards', '/quiz', '/game', '/harf', '/image-scan', '/roleplay', '/articles'],
   wordlab: ['/word-lab', '/focus', '/character'],
-  exam: ['/hub/exam', '/exam-prep', '/roadmap', '/study-notes', '/schedule'],
+  exam: ['/hub/exam', '/exam-prep', '/exam-grammar', '/exam-tactics', '/exam-suggest', '/roadmap', '/study-notes', '/schedule'],
+  exams: ['/hub/exams', '/exams'],
   social: ['/hub/social', '/duels', '/league', '/quests', '/friends'],
   lexo: ['/hub/lexo', '/lexo-lexa', '/digital-book', '/lexo-games', '/stickers'],
   progress: ['/hub/progress', '/report', '/stats', '/rewards'],
@@ -394,18 +405,6 @@ export function useNavGroups() {
       ],
     },
     {
-      id: 'lexo',
-      hub: '/hub/lexo',
-      label: 'Lexo & Lexa',
-      icon: Sparkles,
-      items: [
-        { href: '/lexo-lexa', label: LEXO_CARTOON_LABEL[locale], icon: Clapperboard },
-        { href: '/digital-book', label: LEXO_BOOK_LABEL[locale], icon: BookMarked },
-        { href: '/lexo-games', label: LEXO_GAMES_LABEL[locale], icon: Gamepad2 },
-        { href: '/stickers', label: stickerT(locale).title, icon: Printer },
-      ],
-    },
-    {
       // V2 Yol Haritası §1.1 (9 Eylül 2026) -- Sınav Hazırlık Alanı artık bu
       // grubun ilk maddesi (giriş noktası), Program Haritası/Çalışma
       // Notlarım/Program (Takvim) de aynı YDS/YÖKDİL hazırlık akışının
@@ -422,6 +421,15 @@ export function useNavGroups() {
       ],
     },
     {
+      id: 'exams',
+      hub: '/hub/exams',
+      label: EXAMS_GROUP_LABEL[locale],
+      icon: ClipboardCheck,
+      items: [
+        { href: '/exams', label: OTHER_EXAMS_LABEL[locale], icon: ClipboardList },
+      ],
+    },
+    {
       id: 'progress',
       hub: '/hub/progress',
       label: PROGRESS_GROUP_LABEL[locale],
@@ -430,6 +438,18 @@ export function useNavGroups() {
         { href: '/report', label: REPORT_LABEL[locale], icon: FileBarChart2 },
         { href: '/stats', label: t('stats'), icon: BarChart3 },
         { href: '/rewards', label: REWARDS_LABEL[locale], icon: Award },
+      ],
+    },
+    {
+      id: 'lexo',
+      hub: '/hub/lexo',
+      label: 'Lexo & Lexa',
+      icon: Sparkles,
+      items: [
+        { href: '/lexo-lexa', label: LEXO_CARTOON_LABEL[locale], icon: Clapperboard },
+        { href: '/digital-book', label: LEXO_BOOK_LABEL[locale], icon: BookMarked },
+        { href: '/lexo-games', label: LEXO_GAMES_LABEL[locale], icon: Gamepad2 },
+        { href: '/stickers', label: stickerT(locale).title, icon: Printer },
       ],
     },
     {

@@ -400,6 +400,7 @@ export default function DashboardScreen() {
   const L = (trT: string, enT: string) => (tr ? trT : enT);
   const mk = (key: string, icon: MenuGroup['items'][number]['icon'], label: string, route: string, bg: ColorKey, fg: ColorKey, badge?: 'crown' | 'gauge') =>
     ({ key, icon, label, route, bg: c[bg] as string, fg: c[fg] as string, badge });
+  const otherExamsLabel = (l: string) => ({ tr: 'Diğer Sınavlar', en: 'Other Exams', ko: '기타 시험', zh: '其他考试', nl: 'Andere examens', ar: 'امتحانات أخرى', ru: 'Другие экзамены', de: 'Weitere Prüfungen', fr: 'Autres examens', es: 'Otros exámenes', it: 'Altri esami', ja: 'その他の試験', pt: 'Outros exames' } as Record<string, string>)[l] ?? 'Other Exams';
   const menuGroups: MenuGroup[] = [
     { key: 'start', title: L('Hızlı başlat', 'Quick start'), mascots: [{ who: 'lexo', pose: 'merhaba' }], items: [
       mk('addWord', Plus, t('addWordBtn'), '/(app)/words', 'primarySoft', 'primary'),
@@ -430,20 +431,23 @@ export default function DashboardScreen() {
       mk('quests', Map, qs.title, '/(app)/quests', 'accentSoft', 'accent'),
       mk('friends', Users, fs.title, '/(app)/friends', 'accentSoft', 'accent'),
     ] },
-    { key: 'lexolexa', title: 'Lexo & Lexa', mascots: [{ who: 'lexo', pose: 'merhaba' }, { who: 'lexa', pose: 'merhaba' }], items: [
-      mk('hub', LexoTileIcon, cartoonT(locale).tile, '/(app)/lexo-lexa-hub', 'primarySoft', 'primary'),
-      mk('book', BookMarked, L('Dijital Kitap', 'Digital Book'), '/(app)/digital-book', 'accentSoft', 'accent'),
-      mk('lexoGames', Gamepad2, L('Lexo Oyunları', 'Lexo Games'), '/(app)/lexo-games', 'successSoft', 'success'),
-      mk('stickers', Sticker, L('Çıkartmalar', 'Stickers'), '/(app)/lexo-stickers', 'warningSoft', 'warning'),
-    ] },
     { key: 'exam', title: L('Sınava hazırlan', 'Exam prep'), mascots: [{ who: 'lexo', pose: 'bekliyor' }], items: [
       mk('tactics', Lightbulb, et.examTacticsPageTitle, '/(app)/exam-tactics', 'successSoft', 'success'),
       mk('examPrep', GradCap, L('Sınav Hazırlık', 'Exam Prep'), '/(app)/exam-prep', 'primarySoft', 'primary'),
+    ] },
+    { key: 'exams', title: L('Sınavlar', 'Exams'), mascots: [{ who: 'lexa', pose: 'dusunuyor' }], items: [
+      mk('otherExams', GradCap, otherExamsLabel(locale), '/(app)/exams', 'warningSoft', 'warning'),
     ] },
     { key: 'progress', title: L('İlerleme', 'Progress'), mascots: [{ who: 'lexo', pose: 'mutlu' }], items: [
       mk('stats', BarChart3, t('stats'), '/(app)/stats', 'primarySoft', 'primary'),
       mk('report', FileBarChart2, rs.title, '/(app)/report', 'successSoft', 'success'),
       mk('rewards', Award, (REWARDS_STRINGS[locale] ?? REWARDS_STRINGS.en ?? REWARDS_STRINGS.tr).title, '/(app)/rewards', 'warningSoft', 'warning'),
+    ] },
+    { key: 'lexolexa', title: 'Lexo & Lexa', mascots: [{ who: 'lexo', pose: 'merhaba' }, { who: 'lexa', pose: 'merhaba' }], items: [
+      mk('hub', LexoTileIcon, cartoonT(locale).tile, '/(app)/lexo-lexa-hub', 'primarySoft', 'primary'),
+      mk('book', BookMarked, L('Dijital Kitap', 'Digital Book'), '/(app)/digital-book', 'accentSoft', 'accent'),
+      mk('lexoGames', Gamepad2, L('Lexo Oyunları', 'Lexo Games'), '/(app)/lexo-games', 'successSoft', 'success'),
+      mk('stickers', Sticker, L('Çıkartmalar', 'Stickers'), '/(app)/lexo-stickers', 'warningSoft', 'warning'),
     ] },
   ];
   const menuSocial = {
