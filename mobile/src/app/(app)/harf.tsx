@@ -1,46 +1,69 @@
 // src/app/(app)/harf.tsx — Harf Çemberi (15 Aralık 2026), web app/(app)/harf/page.tsx'in mobil karşılığı.
 // Geri standardı: altta mavi BackBar (bir üst ekran = Oyunlar).
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { ActivityIndicator, KeyboardAvoidingView, Platform, Pressable, ScrollView, Text, TextInput, View } from 'react-native';
-import Svg, { Circle, G, Text as SvgText } from 'react-native-svg';
+import { ActivityIndicator, KeyboardAvoidingView, Platform, Pressable, ScrollView, Text, TextInput, View, useWindowDimensions } from 'react-native';
+import Svg, { Circle, G, Path, Rect, Text as SvgText } from 'react-native-svg';
+import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useLocale } from '@/i18n';
-import { HARF_EXAMS, HARF_SECONDS, HARF_STRINGS } from '@/i18n/harfStrings';
+import { HARF_EXAMS, HARF_LEVELS, HARF_STRINGS, HARF_UI } from '@/i18n/harfStrings';
 import { harfApi, type HarfLetter, type HarfOptions, type HarfState } from '@/api/focus';
 import { useThemeColors } from '@/hooks/useThemeColors';
 import { radius, spacing } from '@/constants/theme';
 import { ScreenContainer } from '@/components/ui/ScreenContainer';
 import { BackBar } from '@/components/lexo/BackBar';
 
-const COLORS: Record<HarfLetter['status'], string> = { pending: '#4C6FFF', pass: '#F97316', correct: '#22C55E', wrong: '#EF4444' };
+const COLORS: Record<HarfLetter['status'], string> = { pending: '#B59B5E', pass: '#F97316', correct: '#22C55E', wrong: '#EF4444' };
 type Source = 'exam' | 'pool' | 'own';
 type Reveal = { letter: string; word: string; meaning: string; status: string }[];
 
 const fmt = (sec: number) => `${Math.floor(sec / 60)}:${String(sec % 60).padStart(2, '0')}`;
 
-function Wheel({ letters, current, size, center }: { letters: HarfLetter[]; current: number | null; size: number; center: React.ReactNode }) {
+const TILE: Record<HarfLetter['status'], { bg: string; fg: string }> = {
+  pending: { bg: '#F5EBD2', fg: '#3B2A14' }, pass: { bg: '#F97316', fg: '#FFFFFF' },
+  correct: { bg: '#22C55E', fg: '#FFFFFF' }, wrong: { bg: '#EF4444', fg: '#FFFFFF' },
+};
+
+// Karanlık çalışma odası + masada karakter + harf karoları (web HarfWheel ile aynı koordinatlar).
+function Wheel({ letters, current, size, onPick, timer }: { letters: HarfLetter[]; current: number | null; size: number; onPick?: (i: number) => void; timer?: React.ReactNode }) {
   const n = Math.max(letters.length, 1);
-  const R = 118;
+  const R = 112;
   return (
-    <View style={{ width: size, height: size, alignSelf: 'center' }}>
-      <Svg width={size} height={size} viewBox="0 0 300 300">
-        <Circle cx={150} cy={150} r={R} fill="none" stroke="#CBD5E1" strokeWidth={1.5} />
+    <View style={{ width: size, height: size * (320 / 300), alignSelf: 'center', borderRadius: 24, overflow: 'hidden', backgroundColor: '#14161c' }}>
+      <Svg width={size} height={size * (320 / 300)} viewBox="0 0 300 320">
+        <Circle cx={150} cy={140} r={150} fill="#2a2618" opacity={0.55} />
+        <Rect x={0} y={206} width={300} height={114} fill="#6b4423" />
+        <Rect x={0} y={206} width={300} height={8} fill="#8a5a2f" />
+        <G transform="translate(150 170)">
+          <Rect x={-26} y={14} width={52} height={40} rx={8} fill="#2a9d8f" />
+          <Rect x={-20} y={-26} width={40} height={40} rx={8} fill="#f1c9a0" />
+          <Rect x={-22} y={-32} width={44} height={14} rx={6} fill="#5b3a1e" />
+          <Circle cx={-8} cy={-6} r={2.6} fill="#2b2118" />
+          <Circle cx={8} cy={-6} r={2.6} fill="#2b2118" />
+          <Rect x={-5} y={4} width={10} height={3} rx={1.5} fill="#b4785a" />
+        </G>
+        <Rect x={76} y={196} width={30} height={8} rx={2} fill="#c7b58a" />
+        <Rect x={80} y={188} width={26} height={8} rx={2} fill="#8c3b3b" />
+        <Rect x={196} y={190} width={12} height={16} rx={3} fill="#e8e1d0" />
+        <Path d="M202 182 q-4 -6 0 -12 q4 6 0 12z" fill="#fbbf24" />
+        <Rect x={216} y={194} width={14} height={12} rx={3} fill="#f3efe6" />
         {letters.map((l, i) => {
           const a = (i / n) * Math.PI * 2 - Math.PI / 2;
           const x = 150 + R * Math.cos(a);
-          const y = 150 + R * Math.sin(a);
+          const y = 140 + R * Math.sin(a);
+          const rot = (a * 180) / Math.PI + 90;
           const cur = current === i;
+          const col = TILE[l.status];
+          const open = l.status === 'pending' || l.status === 'pass';
+          const sz = cur ? 27 : 22;
           return (
-            <G key={l.letter + i}>
-              <Circle cx={x} cy={y} r={cur ? 19 : 15} fill={COLORS[l.status]} stroke={cur ? '#fff' : 'none'} strokeWidth={cur ? 3 : 0} />
-              {cur && <Circle cx={x} cy={y} r={22} fill="none" stroke={COLORS[l.status]} strokeWidth={2} opacity={0.5} />}
-              <SvgText x={x} y={y + 5} textAnchor="middle" fontSize={cur ? 16 : 13} fontWeight="700" fill="#fff">{l.letter}</SvgText>
+            <G key={l.letter + i} transform={`translate(${x} ${y}) rotate(${rot})`} onPress={open && onPick ? () => onPick(i) : undefined}>
+              <Rect x={-sz / 2} y={-sz / 2} width={sz} height={sz} rx={4} fill={col.bg} stroke={cur ? '#4C6FFF' : '#00000033'} strokeWidth={cur ? 3 : 1} />
+              <SvgText x={0} y={cur ? 6 : 5} textAnchor="middle" fontSize={cur ? 16 : 13} fontWeight="800" fill={col.fg}>{l.letter}</SvgText>
             </G>
           );
         })}
       </Svg>
-      <View style={{ position: 'absolute', left: size * 0.22, top: size * 0.22, width: size * 0.56, height: size * 0.56, alignItems: 'center', justifyContent: 'center' }}>
-        {center}
-      </View>
+      {!!timer && <View style={{ position: 'absolute', left: 0, right: 0, bottom: 10, alignItems: 'center' }}>{timer}</View>}
     </View>
   );
 }
@@ -48,7 +71,11 @@ function Wheel({ letters, current, size, center }: { letters: HarfLetter[]; curr
 export default function HarfScreen() {
   const { locale } = useLocale();
   const c = useThemeColors();
+  const { width } = useWindowDimensions();
   const t = HARF_STRINGS[locale] ?? HARF_STRINGS.en;
+  const ui = HARF_UI[locale] ?? HARF_UI.en;
+  const [best, setBest] = useState(0);
+  useEffect(() => { AsyncStorage.getItem('harf_best').then((v) => setBest(Number(v || 0))).catch(() => {}); }, []);
   const [opts, setOpts] = useState<HarfOptions | null>(null);
   const [source, setSource] = useState<Source>('exam');
   const [exam, setExam] = useState<string | null>(null);
@@ -69,7 +96,13 @@ export default function HarfScreen() {
   const finish = useCallback(async (id: string) => {
     if (finishing.current) return;
     finishing.current = true;
-    try { setResult(await harfApi.finish(id)); } catch { setErr(t.error); }
+    try {
+      const r = await harfApi.finish(id);
+      setResult(r);
+      AsyncStorage.getItem('harf_best').then((v) => {
+        if (r.state.correct > Number(v || 0)) { void AsyncStorage.setItem('harf_best', String(r.state.correct)); setBest(r.state.correct); }
+      }).catch(() => {});
+    } catch { setErr(t.error); }
   }, [t.error]);
 
   const apply = useCallback((s: HarfState) => {
@@ -118,6 +151,13 @@ export default function HarfScreen() {
     if (!state?.current || busy || flash) return;
     setBusy(true);
     try { const r = await harfApi.pass(state.id); setGuess(''); apply(r.state); }
+    catch { setErr(t.error); } finally { setBusy(false); }
+  };
+
+  const pick = async (i: number) => {
+    if (!state || busy || flash || state.current?.index === i) return;
+    setBusy(true);
+    try { const r = await harfApi.goto(state.id, i); setGuess(''); apply(r.state); }
     catch { setErr(t.error); } finally { setBusy(false); }
   };
 
@@ -177,16 +217,15 @@ export default function HarfScreen() {
             <Wheel
               letters={state.letters}
               current={cur?.index ?? null}
-              size={280}
-              center={
-                <>
-                  <Text style={{ fontSize: 28, fontWeight: '800', color: remaining <= 20 ? '#DC2626' : c.text }}>{fmt(remaining)}</Text>
-                  <View style={{ flexDirection: 'row', gap: 8, marginTop: 2 }}>
-                    <Text style={{ color: '#16A34A', fontWeight: '700' }}>{state.correct}</Text>
-                    <Text style={{ color: '#DC2626', fontWeight: '700' }}>{state.wrong}</Text>
-                    <Text style={{ color: '#EA580C', fontWeight: '700' }}>{state.letters.filter((l) => l.status === 'pass').length}</Text>
-                  </View>
-                </>
+              size={Math.min(width - 32, 340)}
+              onPick={pick}
+              timer={
+                <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12, backgroundColor: 'rgba(0,0,0,0.55)', borderRadius: 999, paddingHorizontal: 16, paddingVertical: 6 }}>
+                  <Text style={{ fontSize: 22, fontWeight: '800', color: remaining <= 20 ? '#F87171' : '#fff' }}>{fmt(remaining)}</Text>
+                  <Text style={{ color: '#4ADE80', fontWeight: '800' }}>{state.correct}</Text>
+                  <Text style={{ color: '#F87171', fontWeight: '800' }}>{state.wrong}</Text>
+                  <Text style={{ color: '#FB923C', fontWeight: '800' }}>{state.letters.filter((l) => l.status === 'pass').length}</Text>
+                </View>
               }
             />
             {cur && (
@@ -271,11 +310,20 @@ export default function HarfScreen() {
               )}
             </View>
             <View style={[card, { gap: 10 }]}>
-              <Text style={{ color: c.text, fontWeight: '700' }}>{t.time}</Text>
-              <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
-                {HARF_SECONDS.map((s) => (
-                  <Pressable key={s} onPress={() => setSeconds(s)} style={chip(seconds === s)}><Text style={chipText(seconds === s)}>{s / 60} {t.min}</Text></Pressable>
+              <View style={{ alignItems: 'center', gap: 4 }}>
+                <Text style={{ color: c.text, fontSize: 18, fontWeight: '800' }}>{ui.summary.replace('{l}', String(opts?.letters ?? 26)).replace('{s}', String(seconds))}</Text>
+                {best > 0 && <Text style={{ backgroundColor: '#FFEDD5', color: '#EA580C', fontSize: 12, fontWeight: '800', paddingHorizontal: 10, paddingVertical: 2, borderRadius: 999, overflow: 'hidden' }}>{ui.record.replace('{n}', String(best))}</Text>}
+              </View>
+              <View style={{ flexDirection: 'row', gap: 8 }}>
+                {HARF_LEVELS.map((lv) => (
+                  <Pressable key={lv.key} onPress={() => setSeconds(lv.seconds)} style={[chip(seconds === lv.seconds), { flex: 1, alignItems: 'center' }]}><Text style={chipText(seconds === lv.seconds)}>{ui[lv.key]}</Text></Pressable>
                 ))}
+              </View>
+              <Text style={{ color: c.textMuted, fontSize: 12, textAlign: 'center' }}>{ui.hint}</Text>
+              <View style={{ flexDirection: 'row', justifyContent: 'center', gap: 14 }}>
+                <Text style={{ color: '#16A34A', fontWeight: '700', fontSize: 12 }}>● {t.correct}</Text>
+                <Text style={{ color: '#DC2626', fontWeight: '700', fontSize: 12 }}>● {t.wrong}</Text>
+                <Text style={{ color: '#EA580C', fontWeight: '700', fontSize: 12 }}>● {t.pass}</Text>
               </View>
             </View>
             {!!err && <Text style={{ color: '#DC2626' }}>{err}</Text>}

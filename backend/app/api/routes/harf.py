@@ -402,6 +402,24 @@ async def pass_letter(run_id: str, current_user=Depends(get_current_user)):
     return {"state": _public(run)}
 
 
+class GotoBody(BaseModel):
+    index: int
+
+
+@router.post("/runs/{run_id}/goto")
+async def goto_letter(run_id: str, body: GotoBody, current_user=Depends(get_current_user)):
+    """Çemberdeki açık (bekleyen/pas) bir harfe doğrudan geç."""
+    user_id = current_user.id
+    run = await run_in_threadpool(_load, run_id, user_id)
+    if run["status"] != "active":
+        return {"state": _public(run)}
+    items = run["items"]
+    if 0 <= body.index < len(items) and items[body.index]["status"] in ("pending", "pass"):
+        run["cursor"] = body.index
+        _save(run, cursor=body.index)
+    return {"state": _public(run)}
+
+
 @router.post("/runs/{run_id}/finish")
 async def finish(run_id: str, current_user=Depends(get_current_user)):
     run = await run_in_threadpool(_load, run_id, current_user.id)

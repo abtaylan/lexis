@@ -146,3 +146,24 @@ export const HARF_STRINGS: Record<Locale, HarfStrings> = {
 };
 export const HARF_SECONDS = [180, 300, 480];
 export const HARF_EXAMS = ['yds', 'yokdil', 'ielts', 'toefl'];
+
+// Zorluk / rekor / özet satırı metinleri (13 dil). {l} harf sayısı, {s} saniye, {n} sayı.
+export type HarfUi = { easy: string; normal: string; fast: string; record: string; summary: string; hint: string; sound: string };
+export const HARF_UI: Record<Locale, HarfUi> = {
+  tr: { easy: 'Rahat', normal: 'Normal', fast: 'Hızlı', record: 'Rekor: {n}', summary: '{l} harf, {s} saniye', hint: 'Her harf için tanımı oku, kelimeyi yaz. Bilmediğini pas geç, tur sonunda geri gelir. Çemberdeki bir harfe dokunup ona atlayabilirsin.', sound: 'Ses' },
+  en: { easy: 'Relaxed', normal: 'Normal', fast: 'Fast', record: 'Record: {n}', summary: '{l} letters, {s} seconds', hint: 'Read the clue for each letter and type the word. Pass on what you don\'t know; it comes back at the end of the round. Tap a letter on the wheel to jump to it.', sound: 'Sound' },
+  es: { easy: 'Relajado', normal: 'Normal', fast: 'Rápido', record: 'Récord: {n}', summary: '{l} letras, {s} segundos', hint: 'Lee la pista de cada letra y escribe la palabra. Pasa las que no sepas; vuelven al final de la ronda. Toca una letra del rosco para saltar a ella.', sound: 'Sonido' },
+  de: { easy: 'Entspannt', normal: 'Normal', fast: 'Schnell', record: 'Rekord: {n}', summary: '{l} Buchstaben, {s} Sekunden', hint: 'Lies den Hinweis zu jedem Buchstaben und tippe das Wort. Unbekanntes überspringst du; es kommt am Rundenende wieder. Tippe auf einen Buchstaben, um dorthin zu springen.', sound: 'Ton' },
+  fr: { easy: 'Détendu', normal: 'Normal', fast: 'Rapide', record: 'Record : {n}', summary: '{l} lettres, {s} secondes', hint: 'Lis l\'indice de chaque lettre et écris le mot. Passe ce que tu ne sais pas ; il revient en fin de tour. Touche une lettre de la roue pour y aller.', sound: 'Son' },
+  it: { easy: 'Rilassato', normal: 'Normale', fast: 'Veloce', record: 'Record: {n}', summary: '{l} lettere, {s} secondi', hint: 'Leggi l\'indizio di ogni lettera e scrivi la parola. Passa quelle che non sai: tornano a fine giro. Tocca una lettera della ruota per saltarci.', sound: 'Suono' },
+  pt: { easy: 'Tranquilo', normal: 'Normal', fast: 'Rápido', record: 'Recorde: {n}', summary: '{l} letras, {s} segundos', hint: 'Leia a dica de cada letra e escreva a palavra. Passe as que não sabe; voltam no fim da rodada. Toque numa letra da roda para ir até ela.', sound: 'Som' },
+  nl: { easy: 'Rustig', normal: 'Normaal', fast: 'Snel', record: 'Record: {n}', summary: '{l} letters, {s} seconden', hint: 'Lees de aanwijzing bij elke letter en typ het woord. Pas wat je niet weet; het komt aan het einde van de ronde terug. Tik op een letter in het wiel om erheen te gaan.', sound: 'Geluid' },
+  ru: { easy: 'Спокойно', normal: 'Обычно', fast: 'Быстро', record: 'Рекорд: {n}', summary: '{l} букв, {s} секунд', hint: 'Прочитай подсказку для каждой буквы и впиши слово. Незнакомое пропусти — оно вернётся в конце круга. Нажми на букву в круге, чтобы перейти к ней.', sound: 'Звук' },
+  ar: { easy: 'مريح', normal: 'عادي', fast: 'سريع', record: 'الرقم القياسي: {n}', summary: '{l} حرفًا، {s} ثانية', hint: 'اقرأ التلميح لكل حرف واكتب الكلمة. تجاوز ما لا تعرفه وسيعود في نهاية الجولة. المس حرفًا في الدائرة للانتقال إليه.', sound: 'الصوت' },
+  ja: { easy: 'ゆったり', normal: 'ふつう', fast: 'はやい', record: '記録: {n}', summary: '{l}文字、{s}秒', hint: '各文字のヒントを読んで単語を入力。分からないものはパスすると、ラウンドの最後に戻ってきます。輪の文字をタップするとそこへ移動できます。', sound: 'サウンド' },
+  ko: { easy: '여유', normal: '보통', fast: '빠름', record: '기록: {n}', summary: '{l}글자, {s}초', hint: '각 글자의 힌트를 읽고 단어를 입력하세요. 모르면 패스하면 라운드 끝에 다시 나옵니다. 원의 글자를 누르면 그 글자로 이동합니다.', sound: '소리' },
+  zh: { easy: '轻松', normal: '普通', fast: '快速', record: '纪录：{n}', summary: '{l}个字母，{s}秒', hint: '阅读每个字母的提示并输入单词。不会的可以跳过，本轮结束后会再出现。点击轮盘上的字母可直接跳转。', sound: '声音' },
+};
+export const HARF_LEVELS: { key: 'easy' | 'normal' | 'fast'; seconds: number }[] = [
+  { key: 'easy', seconds: 480 }, { key: 'normal', seconds: 300 }, { key: 'fast', seconds: 180 },
+];

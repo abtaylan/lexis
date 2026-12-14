@@ -3,10 +3,11 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useLocale } from '@/lib/i18n';
 import { harfApi, type HarfLetter, type HarfState } from '@/lib/api';
-import { HARF_EXAMS, HARF_SECONDS, HARF_STRINGS } from '@/lib/harfStrings';
+import { HARF_EXAMS, HARF_LEVELS, HARF_STRINGS, HARF_UI } from '@/lib/harfStrings';
+import { HarfWheel } from '@/components/harf/HarfWheel';
 
 const COLORS: Record<HarfLetter['status'], string> = {
-  pending: '#4C6FFF',
+  pending: '#B59B5E',
   pass: '#F97316',
   correct: '#22C55E',
   wrong: '#EF4444',
@@ -20,35 +21,13 @@ function fmt(sec: number) {
   return `${m}:${String(s).padStart(2, '0')}`;
 }
 
-function Wheel({ letters, current, center }: { letters: HarfLetter[]; current: number | null; center: React.ReactNode }) {
-  const n = Math.max(letters.length, 1);
-  const R = 118;
-  return (
-    <div className="relative mx-auto aspect-square w-full max-w-[22rem]">
-      <svg viewBox="0 0 300 300" className="absolute inset-0 h-full w-full">
-        <circle cx="150" cy="150" r={R} fill="none" stroke="currentColor" className="text-gray-200 dark:text-slate-700" strokeWidth="1.5" />
-        {letters.map((l, i) => {
-          const a = (i / n) * Math.PI * 2 - Math.PI / 2;
-          const x = 150 + R * Math.cos(a);
-          const y = 150 + R * Math.sin(a);
-          const isCur = current === i;
-          return (
-            <g key={l.letter + i}>
-              <circle cx={x} cy={y} r={isCur ? 19 : 15} fill={COLORS[l.status]} stroke={isCur ? '#fff' : 'none'} strokeWidth={isCur ? 3 : 0} />
-              {isCur && <circle cx={x} cy={y} r="22" fill="none" stroke={COLORS[l.status]} strokeWidth="2" opacity="0.5" />}
-              <text x={x} y={y + 5} textAnchor="middle" fontSize={isCur ? 16 : 13} fontWeight="700" fill="#fff">{l.letter}</text>
-            </g>
-          );
-        })}
-      </svg>
-      <div className="absolute inset-[22%] flex flex-col items-center justify-center text-center">{center}</div>
-    </div>
-  );
-}
-
 export default function HarfPage() {
   const { locale } = useLocale();
   const t = HARF_STRINGS[locale] ?? HARF_STRINGS.en;
+  const ui = HARF_UI[locale] ?? HARF_UI.en;
+  const [best, setBest] = useState(() => {
+    try { return typeof window === 'undefined' ? 0 : Number(localStorage.getItem('harf_best') || 0); } catch { return 0; }
+  });
   const [opts, setOpts] = useState<Awaited<ReturnType<typeof harfApi.options>> | null>(null);
   const [source, setSource] = useState<Source>('exam');
   const [exam, setExam] = useState<string | null>(null);
@@ -73,7 +52,14 @@ export default function HarfPage() {
     if (finishing.current) return;
     finishing.current = true;
     try {
-      setResult(await harfApi.finish(id));
+      const r = await harfApi.finish(id);
+      setResult(r);
+      try {
+        if (r.state.correct > Number(localStorage.getItem('harf_best') || 0)) {
+          localStorage.setItem('harf_best', String(r.state.correct));
+          setBest(r.state.correct);
+        }
+      } catch { /* yok */ }
     } catch {
       setErr(t.error);
     }
@@ -157,6 +143,20 @@ export default function HarfPage() {
     }
   };
 
+  const pick = async (i: number) => {
+    if (!state || busy || flash || state.current?.index === i) return;
+    setBusy(true);
+    try {
+      const r = await harfApi.goto(state.id, i);
+      setGuess('');
+      apply(r.state);
+    } catch {
+      setErr(t.error);
+    } finally {
+      setBusy(false);
+    }
+  };
+
   const reset = () => {
     setState(null);
     setResult(null);
@@ -206,18 +206,17 @@ export default function HarfPage() {
     const posLabel = cur ? t.pos[cur.pos] ?? cur.pos : '';
     return (
       <div dir={dir} className="mx-auto max-w-xl space-y-4 p-4 sm:p-6">
-        <Wheel
+        <HarfWheel
           letters={state.letters}
           current={cur?.index ?? null}
-          center={
-            <>
-              <div className={`display text-3xl font-bold ${remaining <= 20 ? 'text-red-500' : 'text-gray-900 dark:text-white'}`}>{fmt(remaining)}</div>
-              <div className="mt-1 flex gap-2 text-xs font-semibold">
-                <span className="text-green-600">{state.correct}</span>
-                <span className="text-red-500">{state.wrong}</span>
-                <span className="text-orange-500">{state.letters.filter((l) => l.status === 'pass').length}</span>
-              </div>
-            </>
+          onPick={pick}
+          timer={
+            <div className="flex items-center gap-3 rounded-full bg-black/55 px-4 py-1.5 backdrop-blur">
+              <span className={`display text-2xl font-bold tabular-nums ${remaining <= 20 ? 'text-red-400' : 'text-white'}`}>{fmt(remaining)}</span>
+              <span className="text-xs font-bold text-green-400">{state.correct}</span>
+              <span className="text-xs font-bold text-red-400">{state.wrong}</span>
+              <span className="text-xs font-bold text-orange-400">{state.letters.filter((l) => l.status === 'pass').length}</span>
+            </div>
           }
         />
         {cur && (
@@ -296,11 +295,20 @@ export default function HarfPage() {
             )}
           </div>
           <div className={`${box} space-y-3`}>
-            <h2 className="text-sm font-semibold text-gray-700 dark:text-slate-200">{t.time}</h2>
-            <div className="flex flex-wrap gap-2">
-              {HARF_SECONDS.map((s) => (
-                <button key={s} onClick={() => setSeconds(s)} className={chip(seconds === s)}>{s / 60} {t.min}</button>
+            <div className="text-center">
+              <p className="display text-lg font-bold text-gray-900 dark:text-white">{ui.summary.replace('{l}', String(opts?.letters ?? 26)).replace('{s}', String(seconds))}</p>
+              {best > 0 && <span className="mt-1 inline-block rounded-full bg-orange-100 px-2.5 py-0.5 text-xs font-bold text-orange-600">{ui.record.replace('{n}', String(best))}</span>}
+            </div>
+            <div className="grid grid-cols-3 gap-2">
+              {HARF_LEVELS.map((lv) => (
+                <button key={lv.key} onClick={() => setSeconds(lv.seconds)} className={chip(seconds === lv.seconds)}>{ui[lv.key]}</button>
               ))}
+            </div>
+            <p className="text-center text-xs text-gray-500 dark:text-slate-400">{ui.hint}</p>
+            <div className="flex justify-center gap-3 text-xs font-semibold">
+              <span className="text-green-600">● {t.correct}</span>
+              <span className="text-red-500">● {t.wrong}</span>
+              <span className="text-orange-500">● {t.pass}</span>
             </div>
           </div>
           {err && <p className="text-sm text-red-500">{err}</p>}

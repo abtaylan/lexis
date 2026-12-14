@@ -42,6 +42,7 @@ export const harfApi = {
   answer: async (id: string, guess: string): Promise<{ result: 'correct' | 'wrong' | 'timeout' | 'finished'; word?: string; state: HarfState }> =>
     (await api.post(`/harf/runs/${id}/answer`, { guess })).data,
   pass: async (id: string): Promise<{ state: HarfState }> => (await api.post(`/harf/runs/${id}/pass`)).data,
+  goto: async (id: string, index: number): Promise<{ state: HarfState }> => (await api.post(`/harf/runs/${id}/goto`, { index })).data,
   finish: async (id: string): Promise<{ state: HarfState; reveal: { letter: string; word: string; meaning: string; status: string }[] }> =>
     (await api.post(`/harf/runs/${id}/finish`)).data,
 };
