@@ -1,6 +1,7 @@
 """Kelime Kartı Oluştur — basılabilir kelime kartı PDF uçları (Aralık 2026).
 
-İki kaynak:
+Üç kaynak:
+- exam   : exam_word_cards (YDS/YÖKDİL/IELTS/TOEFL sınav kelimeleri), isteğe bağlı sınav + kelime türü filtresi
 - system : general_word_pool (A1/B1/C1) + new_headword_stage (A2/B2), seviye başına ~600 kelime
 - own    : kullanıcının kendi kelime listesi (words), karışık seviye
 
@@ -41,7 +42,9 @@ router = APIRouter()
 MAX_CARDS_PER_PDF = 600
 _PAGE = 1000  # PostgREST varsayılan satır üst sınırı
 
-Source = Literal["system", "own"]
+Source = Literal["system", "own", "exam"]
+ExamSel = Literal["all", "yds", "yokdil", "ielts", "toefl"]
+PosSel = Literal["all", "noun", "verb", "adjective", "adverb"]
 LevelSel = Literal["A1", "A2", "B1", "B2", "C1", "all"]
 OwnStatus = Literal["all", "learning", "learned"]
 Template = Literal["classic", "vivid", "minimal"]
@@ -187,6 +190,54 @@ def _system_cards(learning: str, native: str, level: str, start: int, count: int
     ]
 
 
+def _exam_query(learning: str, exam: str, pos: str):
+    q = (
+        supabase_admin.table("exam_word_cards")
+        .select("id,word,pos,cefr,definition,meanings,example")
+        .eq("lang", learning)
+        .eq("is_active", True)
+    )
+    if exam != "all":
+        q = q.contains("exams", [exam])
+    if pos != "all":
+        q = q.eq("pos", pos)
+    return q.order("word").order("id")
+
+
+def _exam_cards(learning: str, native: str, exam: str, pos: str, start: int, count: int) -> list[CardData]:
+    rows = _exam_query(learning, exam, pos).range(start - 1, start - 1 + count - 1).execute().data or []
+    cards: list[CardData] = []
+    for i, r in enumerate(rows):
+        m = r.get("meanings") or {}
+        meaning = m.get(native) or m.get("en") or r.get("definition") or ""
+        cefr = r.get("cefr")
+        cards.append(
+            CardData(
+                word=_clean(r.get("word")),
+                meaning=_clean(meaning),
+                # Örnek cümle yoksa İngilizce tanım örnek alanına konur (kartta yer kalmış olur).
+                example=_clean(r.get("example") or (r.get("definition") if m.get(native) else "")),
+                word_type=_clean(r.get("pos")),
+                level=cefr if cefr in LEVELS else "C1",
+                number=start + i,
+            )
+        )
+    return cards
+
+
+def _exam_counts(learning: str) -> dict[str, int]:
+    out: dict[str, int] = {}
+    for key in ("all", "yds", "yokdil", "ielts", "toefl"):
+        q = (
+            supabase_admin.table("exam_word_cards").select("id", count="exact")
+            .eq("lang", learning).eq("is_active", True).limit(1)
+        )
+        if key != "all":
+            q = q.contains("exams", [key])
+        out[key] = _count(q)
+    return out
+
+
 def _own_query(user_id: str, learning: str, status: str):
     q = (
         supabase_admin.table("words")
@@ -300,6 +351,7 @@ class WordCardOptions(BaseModel):
     native_lang_name: str
     system_counts: dict[str, int]
     own_counts: dict[str, int]
+    exam_counts: dict[str, int] = {}
     templates: list[str]
     max_cards: int
     card_labels: dict[str, str]
@@ -313,6 +365,8 @@ class WordCardPdfRequest(BaseModel):
     source: Source = "system"
     level: LevelSel = "A1"
     status: OwnStatus = "all"
+    exam: ExamSel = "all"
+    pos: PosSel = "all"
     start: int = Field(1, ge=1)
     count: int = Field(90, ge=1, le=MAX_CARDS_PER_PDF)
     template: Template = "classic"
@@ -354,6 +408,7 @@ async def get_word_card_options(current_user=Depends(get_current_user)):
         native_lang_name=names.get(native, native.upper()),
         system_counts=system_counts,
         own_counts=own_counts,
+        exam_counts=_exam_counts(learning),
         templates=list(TEMPLATES),
         max_cards=MAX_CARDS_PER_PDF,
         card_labels=card_labels,
@@ -365,10 +420,14 @@ async def get_word_card_sample(
     source: Source = "system",
     level: LevelSel = "A1",
     status: OwnStatus = "all",
+    exam: ExamSel = "all",
+    pos: PosSel = "all",
     current_user=Depends(get_current_user),
 ):
     learning, native = _user_langs(current_user.id)
-    if source == "own":
+    if source == "exam":
+        cards = _exam_cards(learning, native, exam, pos, 1, 3)
+    elif source == "own":
         cards = _own_cards(current_user.id, learning, status, 1, 3)
     else:
         cards = _system_cards(learning, native, "A1" if level == "all" else level, 1, 3)
@@ -384,7 +443,9 @@ async def get_word_card_sample(
 async def create_word_cards_pdf(body: WordCardPdfRequest, current_user=Depends(get_current_user)):
     learning, native = _user_langs(current_user.id)
 
-    if body.source == "own":
+    if body.source == "exam":
+        cards = _exam_cards(learning, native, body.exam, body.pos, body.start, body.count)
+    elif body.source == "own":
         cards = _own_cards(current_user.id, learning, body.status, body.start, body.count)
     else:
         cards = _system_cards(learning, native, body.level, body.start, body.count)
@@ -394,7 +455,7 @@ async def create_word_cards_pdf(body: WordCardPdfRequest, current_user=Depends(g
 
     names = _lang_names()
     pair = f"{names.get(learning, learning.upper())} → {names.get(native, native.upper())}"
-    part = label(native, "own") if body.source == "own" else (
+    part = body.exam.upper() if body.source == "exam" else label(native, "own") if body.source == "own" else (
         f"{LEVELS[0]}–{LEVELS[-1]}" if body.level == "all" else body.level
     )
     first, last = cards[0].number, cards[-1].number
@@ -403,7 +464,7 @@ async def create_word_cards_pdf(body: WordCardPdfRequest, current_user=Depends(g
     pdf = await run_in_threadpool(
         build_word_cards_pdf, cards, body.template, native, deck_title, body.include_guide
     )
-    kind = "listem" if body.source == "own" else body.level
+    kind = f"sinav-{body.exam}" if body.source == "exam" else "listem" if body.source == "own" else body.level
     filename = f"lexis-kelime-kartlari-{learning}-{native}-{kind}-{first}-{last}-{body.template}.pdf"
     return Response(
         content=pdf,

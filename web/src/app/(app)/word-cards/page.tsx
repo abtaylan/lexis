@@ -11,11 +11,12 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import {
-  BookOpen, Check, Download, ExternalLink, Library, Loader2, Printer, Scissors, Store,
+  BookOpen, Check, Download, ExternalLink, GraduationCap, Library, Loader2, Printer, Scissors, Store,
 } from 'lucide-react';
 import {
   wordCardsApi,
   type WordCardCefr,
+  type WordCardExam,
   type WordCardLevel,
   type WordCardOptions,
   type WordCardOwnStatus,
@@ -25,6 +26,7 @@ import {
 } from '@/lib/api';
 import { useLocale } from '@/lib/i18n';
 import { wordCardsStrings } from '@/lib/wordCardsLocale';
+import { HARF_EXAMS, HARF_STRINGS } from '@/lib/harfStrings';
 import { PRINT_PARTNERS } from '@/lib/printPartners';
 import { Mascot, type MascotPose } from '@/components/Mascot';
 
@@ -198,6 +200,7 @@ function PreviewBack({ tpl, card, labels }: { tpl: WordCardTemplate; card: WordC
 export default function WordCardsPage() {
   const { locale } = useLocale();
   const s = wordCardsStrings(locale);
+  const hs = HARF_STRINGS[locale] ?? HARF_STRINGS.en;
 
   const [options, setOptions] = useState<WordCardOptions | null>(null);
   const [loadState, setLoadState] = useState<'loading' | 'error' | 'ready'>('loading');
@@ -205,6 +208,7 @@ export default function WordCardsPage() {
   const [source, setSource] = useState<WordCardSource>('system');
   const [level, setLevel] = useState<WordCardLevel>('A1');
   const [status, setStatus] = useState<WordCardOwnStatus>('all');
+  const [exam, setExam] = useState<WordCardExam>('all');
   const [rangeStart, setRangeStart] = useState<number>(1); // 0 = hepsi
   const [template, setTemplate] = useState<WordCardTemplate>('classic');
   const [includeGuide, setIncludeGuide] = useState(true);
@@ -225,16 +229,17 @@ export default function WordCardsPage() {
   useEffect(() => {
     if (loadState !== 'ready') return;
     let cancelled = false;
-    wordCardsApi.getSample(source, level, status)
+    wordCardsApi.getSample(source, level, status, exam)
       .then((r) => { if (!cancelled) setSample(r.cards[0] ?? null); })
       .catch(() => { if (!cancelled) setSample(null); });
     return () => { cancelled = true; };
-  }, [source, level, status, loadState]);
+  }, [source, level, status, exam, loadState]);
 
   const total = useMemo(() => {
     if (!options) return 0;
+    if (source === 'exam') return options.exam_counts?.[exam] ?? 0;
     return source === 'system' ? options.system_counts[level] ?? 0 : options.own_counts[status] ?? 0;
-  }, [options, source, level, status]);
+  }, [options, source, level, status, exam]);
 
   // Seçim değişince aralığı başa al
   useEffect(() => {
@@ -262,7 +267,7 @@ export default function WordCardsPage() {
     meaning: s.sampleFallbackMeaning,
     example: s.sampleFallbackExample,
     word_type: 'noun',
-    level: source === 'own' ? 'own' : (level === 'all' ? 'A1' : level),
+    level: source === 'own' ? 'own' : source === 'exam' ? 'C1' : (level === 'all' ? 'A1' : level),
   };
 
   const handleDownload = async () => {
@@ -274,6 +279,7 @@ export default function WordCardsPage() {
         source,
         level,
         status,
+        exam,
         start: selectedRange.start === 0 ? 1 : selectedRange.start,
         count: selectedRange.count,
         template,
@@ -337,9 +343,10 @@ export default function WordCardsPage() {
       {/* 1. Kaynak */}
       <section className={sectionCls}>
         <h2 className={h2Cls}>{s.step1}</h2>
-        <div className="grid sm:grid-cols-2 gap-3">
+        <div className="grid sm:grid-cols-3 gap-3">
           {([
             { id: 'system', icon: Library, name: s.sourceSystem, desc: s.sourceSystemDesc, n: options.system_counts.all ?? 0 },
+            { id: 'exam', icon: GraduationCap, name: hs.srcExam, desc: 'YDS · YÖKDİL · IELTS · TOEFL', n: options.exam_counts?.all ?? 0 },
             { id: 'own', icon: BookOpen, name: s.sourceOwn, desc: s.sourceOwnDesc, n: options.own_counts.all ?? 0 },
           ] as const).map((o) => {
             const active = source === o.id;
@@ -369,9 +376,15 @@ export default function WordCardsPage() {
 
       {/* 2. Seviye / durum */}
       <section className={sectionCls}>
-        <h2 className={h2Cls}>{source === 'system' ? s.step2System : s.step2Own}</h2>
+        <h2 className={h2Cls}>{source === 'system' ? s.step2System : source === 'exam' ? hs.exam : s.step2Own}</h2>
         <div className="flex flex-wrap gap-2">
-          {source === 'system'
+          {source === 'exam'
+            ? (['all', ...HARF_EXAMS] as WordCardExam[]).map((e) => (
+              <button key={e} onClick={() => setExam(e)} className={chip(exam === e)}>
+                {e === 'all' ? hs.examAll : e.toUpperCase()} <span className="opacity-70">· {options.exam_counts?.[e] ?? 0}</span>
+              </button>
+            ))
+            : source === 'system'
             ? levelChips.map((c) => (
               <button key={c.id} onClick={() => setLevel(c.id)} className={chip(level === c.id)}>
                 {c.label} <span className="opacity-70">· {options.system_counts[c.id] ?? 0}</span>

@@ -3,7 +3,8 @@
 // expo-file-system / expo-sharing native modüllerdir; require ile güvenli yüklenir.
 import { api } from '@/api/client';
 
-export type WordCardSource = 'system' | 'own';
+export type WordCardSource = 'system' | 'own' | 'exam';
+export type WordCardExam = 'all' | 'yds' | 'yokdil' | 'ielts' | 'toefl';
 export type WordCardLevel = 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'all';
 export type WordCardOwnStatus = 'all' | 'learning' | 'learned';
 export type WordCardTemplate = 'classic' | 'vivid' | 'minimal';
@@ -15,6 +16,7 @@ export interface WordCardOptions {
   native_lang_name: string;
   system_counts: Record<string, number>;
   own_counts: Record<string, number>;
+  exam_counts?: Record<string, number>;
   templates: WordCardTemplate[];
   max_cards: number;
   card_labels: { own: string; meaning: string; example: string; note: string };
@@ -32,6 +34,7 @@ export interface WordCardPdfRequest {
   source: WordCardSource;
   level: WordCardLevel;
   status: WordCardOwnStatus;
+  exam?: WordCardExam;
   start: number;
   count: number;
   template: WordCardTemplate;
@@ -63,9 +66,10 @@ export const wordCardsApi = {
     source: WordCardSource,
     level: WordCardLevel,
     status: WordCardOwnStatus,
+    exam: WordCardExam = 'all',
   ): Promise<{ cards: WordCardSample[] }> => {
     const res = await api.get<{ cards: WordCardSample[] }>('/word-cards/sample', {
-      params: { source, level, status },
+      params: { source, level, status, exam },
     });
     return res.data;
   },
@@ -73,7 +77,7 @@ export const wordCardsApi = {
   downloadPdf: async (body: WordCardPdfRequest): Promise<void> => {
     const res = await api.post('/word-cards/pdf', body, { responseType: 'arraybuffer' });
     const end = body.start + body.count - 1;
-    const kind = body.source === 'own' ? 'listem' : body.level;
+    const kind = body.source === 'own' ? 'listem' : body.source === 'exam' ? `sinav-${body.exam ?? 'all'}` : body.level;
     const name = `lexis-kelime-kartlari-${kind}-${body.start}-${end}-${body.template}.pdf`;
 
     // eslint-disable-next-line @typescript-eslint/no-require-imports

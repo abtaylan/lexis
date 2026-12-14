@@ -2245,7 +2245,8 @@ export const crosswordApi = {
 // ── Kelime Kartı Oluştur (Aralık 2026) ─────────────────────────────
 // Basılabilir kelime kartı PDF'i: Lexis kelime havuzu veya kullanıcının
 // kendi listesi, 3 şablon (bkz. backend app/api/routes/word_cards.py).
-export type WordCardSource = 'system' | 'own';
+export type WordCardSource = 'system' | 'own' | 'exam';
+export type WordCardExam = 'all' | 'yds' | 'yokdil' | 'ielts' | 'toefl';
 export type WordCardCefr = 'A1' | 'A2' | 'B1' | 'B2' | 'C1';
 export type WordCardLevel = WordCardCefr | 'all';
 export type WordCardOwnStatus = 'all' | 'learning' | 'learned';
@@ -2258,6 +2259,7 @@ export interface WordCardOptions {
   native_lang_name: string;
   system_counts: Record<WordCardLevel, number>;
   own_counts: Record<WordCardOwnStatus, number>;
+  exam_counts?: Record<WordCardExam, number>;
   templates: WordCardTemplate[];
   max_cards: number;
   card_labels: {
@@ -2278,6 +2280,7 @@ export interface WordCardPdfRequest {
   source: WordCardSource;
   level: WordCardLevel;
   status: WordCardOwnStatus;
+  exam?: WordCardExam;
   start: number;
   count: number;
   template: WordCardTemplate;
@@ -2290,17 +2293,17 @@ export const wordCardsApi = {
     return res.data;
   },
   getSample: async (
-    source: WordCardSource, level: WordCardLevel, status: WordCardOwnStatus
+    source: WordCardSource, level: WordCardLevel, status: WordCardOwnStatus, exam: WordCardExam = 'all'
   ): Promise<{ cards: WordCardSample[] }> => {
     const res = await api.get<{ cards: WordCardSample[] }>('/word-cards/sample', {
-      params: { source, level, status },
+      params: { source, level, status, exam },
     });
     return res.data;
   },
   downloadPdf: async (body: WordCardPdfRequest): Promise<void> => {
     const res = await api.post('/word-cards/pdf', body, { responseType: 'blob' });
     const end = body.start + body.count - 1;
-    const kind = body.source === 'own' ? 'listem' : body.level;
+    const kind = body.source === 'own' ? 'listem' : body.source === 'exam' ? `sinav-${body.exam ?? 'all'}` : body.level;
     downloadBlobResponse(res.data, `lexis-kelime-kartlari-${kind}-${body.start}-${end}-${body.template}.pdf`);
   },
 };

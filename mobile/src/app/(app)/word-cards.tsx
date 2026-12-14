@@ -7,11 +7,13 @@ import { useQuery } from '@tanstack/react-query';
 import { useLocale } from '@/i18n';
 import {
   wordCardsApi,
+  type WordCardExam,
   type WordCardLevel,
   type WordCardOwnStatus,
   type WordCardSource,
   type WordCardTemplate,
 } from '@/api/wordCards';
+import { HARF_EXAMS, HARF_STRINGS } from '@/i18n/harfStrings';
 import { useThemeColors } from '@/hooks/useThemeColors';
 import { radius, spacing } from '@/constants/theme';
 import { ScreenContainer } from '@/components/ui/ScreenContainer';
@@ -138,10 +140,12 @@ export default function WordCardsScreen() {
   const { locale } = useLocale();
   const s = locale === 'tr' ? STR.tr : STR.en;
   const c = useThemeColors();
+  const hs = HARF_STRINGS[locale] ?? HARF_STRINGS.en;
 
   const [source, setSource] = useState<WordCardSource>('system');
   const [level, setLevel] = useState<WordCardLevel>('A1');
   const [status, setStatus] = useState<WordCardOwnStatus>('all');
+  const [exam, setExam] = useState<WordCardExam>('all');
   const [rangeIdx, setRangeIdx] = useState(0);
   const [template, setTemplate] = useState<WordCardTemplate>('classic');
   const [guide, setGuide] = useState(true);
@@ -149,8 +153,8 @@ export default function WordCardsScreen() {
 
   const options = useQuery({ queryKey: ['word-cards-options'], queryFn: wordCardsApi.getOptions });
   const sample = useQuery({
-    queryKey: ['word-cards-sample', source, level, status],
-    queryFn: () => wordCardsApi.getSample(source, level, status),
+    queryKey: ['word-cards-sample', source, level, status, exam],
+    queryFn: () => wordCardsApi.getSample(source, level, status, exam),
   });
 
   const o = options.data;
@@ -159,11 +163,12 @@ export default function WordCardsScreen() {
 
   const total = useMemo(() => {
     if (!o) return 0;
+    if (source === 'exam') return o.exam_counts?.[exam] ?? 0;
     if (source === 'own') return o.own_counts?.[status] ?? 0;
     return o.system_counts?.[level] ?? 0;
-  }, [o, source, level, status]);
+  }, [o, source, level, status, exam]);
 
-  useEffect(() => { setRangeIdx(0); }, [source, level, status]);
+  useEffect(() => { setRangeIdx(0); }, [source, level, status, exam]);
 
   const ranges = useMemo(() => {
     if (total <= 0) return [] as { start: number; count: number }[];
@@ -182,7 +187,7 @@ export default function WordCardsScreen() {
     setBusy(true);
     try {
       await wordCardsApi.downloadPdf({
-        source, level, status, start: sel.start, count: sel.count, template, include_guide: guide,
+        source, level, status, exam, start: sel.start, count: sel.count, template, include_guide: guide,
       });
     } catch {
       Alert.alert(s.title, s.error);
@@ -195,7 +200,7 @@ export default function WordCardsScreen() {
     <Text style={{ color: c.text, fontWeight: '700', fontSize: 15, marginTop: spacing.lg, marginBottom: spacing.sm }}>{label}</Text>
   );
 
-  const lvKey = source === 'own' ? 'own' : level === 'all' ? 'B1' : level;
+  const lvKey = source === 'own' ? 'own' : source === 'exam' ? 'C1' : level === 'all' ? 'B1' : level;
   const lvColor = LEVEL_COLORS[previewCard?.level && LEVEL_COLORS[previewCard.level] ? previewCard.level : lvKey] ?? LEVEL_COLORS.B1;
   const mascot: 'lexo' | 'lexa' = previewCard
     ? [...previewCard.word].reduce((a, ch) => a + (ch.codePointAt(0) ?? 0), 0) % 2 === 0 ? 'lexo' : 'lexa'
@@ -214,10 +219,26 @@ export default function WordCardsScreen() {
             {section(s.source)}
             <View style={{ flexDirection: 'row', flexWrap: 'wrap' }}>
               <Chip label={s.system} active={source === 'system'} onPress={() => setSource('system')} />
+              <Chip label={hs.srcExam} active={source === 'exam'} onPress={() => setSource('exam')} color={LEVEL_COLORS.C1.fg} />
               <Chip label={s.own} active={source === 'own'} onPress={() => setSource('own')} color={LEVEL_COLORS.own.fg} />
             </View>
 
-            {source === 'system' ? (
+            {source === 'exam' ? (
+              <>
+                {section(hs.exam)}
+                <View style={{ flexDirection: 'row', flexWrap: 'wrap' }}>
+                  {(['all', ...HARF_EXAMS] as WordCardExam[]).map((e) => (
+                    <Chip
+                      key={e}
+                      label={`${e === 'all' ? hs.examAll : e.toUpperCase()} (${o?.exam_counts?.[e] ?? 0})`}
+                      active={exam === e}
+                      onPress={() => setExam(e)}
+                      color={LEVEL_COLORS.C1.fg}
+                    />
+                  ))}
+                </View>
+              </>
+            ) : source === 'system' ? (
               <>
                 {section(s.level)}
                 <View style={{ flexDirection: 'row', flexWrap: 'wrap' }}>
