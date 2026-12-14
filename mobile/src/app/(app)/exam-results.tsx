@@ -66,29 +66,31 @@ export default function ExamResultsScreen() {
               </Card>
             ))}
           </View>
-          {data.weakest_categories.length > 0 ? (
-            <Card style={{ marginTop: spacing.md }}>
-              <Text style={{ color: c.text, fontWeight: '800', marginBottom: 10 }}>{t.weak}</Text>
-              {data.weakest_categories.map((w) => (
-                <View key={w.category} style={{ marginBottom: 12 }}>
-                  <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 4 }}>
-                    <Text style={{ color: c.text, fontWeight: '700' }}>{t.cats[w.category] ?? w.category}</Text>
-                    <Text style={{ color: c.text }}>{w.pct}% · {w.correct}/{w.total}</Text>
-                  </View>
-                  <Bar pct={w.pct} />
-                  <Text style={{ color: c.textSecondary, fontSize: 12, marginTop: 4 }}>{t.tip}: {t.tips[w.category]}</Text>
-                </View>
-              ))}
-            </Card>
-          ) : null}
           <Card style={{ marginTop: spacing.md }}>
-            <Text style={{ color: c.text, fontWeight: '800', marginBottom: 8 }}>{t.all}</Text>
-            {data.categories.map((w) => (
-              <View key={w.category} style={{ marginBottom: 8 }}>
-                <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}><Text style={{ color: c.text, fontSize: 12 }}>{t.cats[w.category] ?? w.category}</Text><Text style={{ color: c.text, fontSize: 12, fontWeight: '700' }}>{w.pct}%</Text></View>
-                <Bar pct={w.pct} />
-              </View>
-            ))}
+            <Text style={{ color: c.text, fontWeight: '800', marginBottom: 10 }}>{t.levels}</Text>
+            {([
+              ['weak', t.lvWeak, c.danger, (p: number) => p < 40],
+              ['mid', t.lvMid, c.warning, (p: number) => p >= 40 && p < 70],
+              ['good', t.lvGood, c.success, (p: number) => p >= 70],
+            ] as const).map(([k, title, color, test]) => {
+              const list = data.categories.filter((x) => test(x.pct));
+              if (!list.length) return null;
+              return (
+                <View key={k} style={{ marginBottom: 12 }}>
+                  <Text style={{ color, fontWeight: '800', fontSize: 12, marginBottom: 6 }}>{title.toUpperCase()} ({list.length})</Text>
+                  {list.map((w) => (
+                    <View key={w.category} style={{ marginBottom: 10 }}>
+                      <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 4 }}>
+                        <Text style={{ color: c.text, fontWeight: '700' }}>{t.cats[w.category] ?? w.category}</Text>
+                        <Text style={{ color: c.text }}>{w.pct}% · {w.correct}/{w.total}</Text>
+                      </View>
+                      <Bar pct={w.pct} />
+                      {k !== 'good' ? <Text style={{ color: c.textSecondary, fontSize: 12, marginTop: 4 }}>{t.tip}: {t.tips[w.category]}</Text> : null}
+                    </View>
+                  ))}
+                </View>
+              );
+            })}
           </Card>
         </>
       ) : null}

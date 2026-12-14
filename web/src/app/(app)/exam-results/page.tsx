@@ -15,6 +15,7 @@ const T = {
     start: 'YDS denemesine başla', est: 'Tahmini puan', estNote: 'Son 5 sınavın ortalaması', level: 'Seviye', best: 'En iyi', count: 'Sınav sayısı',
     trend: 'Puan eğilimi', weak: 'Öncelikli çalışman gerekenler', weakNote: 'Soru türlerine göre en düşük doğruluğun',
     all: 'Soru türüne göre doğruluk', practice: 'Pratik sınavlar (sınav türüne göre)', topics: 'Zayıf konular', recent: 'Son sınavlar',
+    levels: 'Soru türlerindeki durumun', levelsNote: 'Zayıf (%40 altı), orta (%40–69) ve iyi (%70 üstü) olduğun türler', lvWeak: 'Zayıf', lvMid: 'Orta', lvGood: 'İyi',
     advice: 'Öneri', practiceBtn: 'Bu konuda pratik yap', grammarMap: 'Dilbilgisi yol haritası', tactics: 'Sınav taktikleri', mockBtn: 'Denemeye git',
     cats: {
       vocab: 'Kelime', grammar: 'Dil bilgisi', vocab_grammar: 'Kelime ve dil bilgisi', cloze: 'Cloze test', sentence_completion: 'Cümle tamamlama',
@@ -42,6 +43,7 @@ const T = {
     start: 'Start a YDS mock', est: 'Estimated score', estNote: 'Average of your last 5 exams', level: 'Level', best: 'Best', count: 'Exams taken',
     trend: 'Score trend', weak: 'What to work on first', weakNote: 'Your lowest accuracy by question type',
     all: 'Accuracy by question type', practice: 'Practice exams (by exam type)', topics: 'Weak topics', recent: 'Recent exams',
+    levels: 'Your level by question type', levelsNote: 'Types where you are weak (under 40%), average (40–69%) and strong (70%+)', lvWeak: 'Weak', lvMid: 'Average', lvGood: 'Strong',
     advice: 'Tip', practiceBtn: 'Practise this topic', grammarMap: 'Grammar roadmap', tactics: 'Exam tactics', mockBtn: 'Go to mocks',
     cats: {
       vocab: 'Vocabulary', grammar: 'Grammar', vocab_grammar: 'Vocabulary & grammar', cloze: 'Cloze test', sentence_completion: 'Sentence completion',
@@ -131,36 +133,35 @@ export default function ExamResultsPage() {
             </div>
           )}
 
-          {data.weakest_categories.length > 0 && (
-            <div className={`${card} mt-4`}>
-              <h2 className="text-sm font-bold">{t.weak}</h2>
-              <p className="mb-3 text-xs text-gray-400">{t.weakNote}</p>
-              <div className="flex flex-col gap-4">
-                {data.weakest_categories.map((c) => (
-                  <div key={c.category}>
-                    <div className="mb-1 flex justify-between text-sm"><span className="font-semibold">{t.cats[c.category] ?? c.category}</span><span>{c.pct}% · {c.correct}/{c.total}</span></div>
-                    <Bar pct={c.pct} />
-                    <p className="mt-1.5 text-xs text-gray-600 dark:text-slate-400"><b>{t.advice}:</b> {t.tips[c.category]}</p>
-                  </div>
-                ))}
-              </div>
-              <div className="mt-4 flex flex-wrap gap-2">
-                <Link href="/exam-grammar" className="rounded-lg bg-blue-50 px-3 py-1.5 text-xs font-semibold text-[#378ADD] dark:bg-blue-500/10">{t.grammarMap}</Link>
-                <Link href="/exam-tactics" className="rounded-lg bg-amber-50 px-3 py-1.5 text-xs font-semibold text-amber-800 dark:bg-amber-500/10 dark:text-amber-300">{t.tactics}</Link>
-                <Link href="/mock/yds" className="rounded-lg bg-gray-100 px-3 py-1.5 text-xs font-semibold dark:bg-slate-800">{t.mockBtn}</Link>
-              </div>
-            </div>
-          )}
-
           <div className={`${card} mt-4`}>
-            <h2 className="mb-3 text-sm font-bold">{t.all}</h2>
-            <div className="flex flex-col gap-2.5">
-              {data.categories.map((c) => (
-                <div key={c.category}>
-                  <div className="mb-1 flex justify-between text-xs"><span>{t.cats[c.category] ?? c.category}</span><span className="font-semibold">{c.pct}%</span></div>
-                  <Bar pct={c.pct} />
+            <h2 className="text-sm font-bold">{t.levels}</h2>
+            <p className="mb-3 text-xs text-gray-400">{t.levelsNote}</p>
+            {([
+              ['weak', t.lvWeak, 'text-red-600', (p: number) => p < 40],
+              ['mid', t.lvMid, 'text-amber-600', (p: number) => p >= 40 && p < 70],
+              ['good', t.lvGood, 'text-emerald-600', (p: number) => p >= 70],
+            ] as const).map(([k, title, color, test]) => {
+              const list = data.categories.filter((c) => test(c.pct));
+              if (!list.length) return null;
+              return (
+                <div key={k} className="mb-4 last:mb-0">
+                  <h3 className={`mb-2 text-xs font-bold uppercase ${color}`}>{title} ({list.length})</h3>
+                  <div className="flex flex-col gap-3">
+                    {list.map((c) => (
+                      <div key={c.category}>
+                        <div className="mb-1 flex justify-between text-sm"><span className="font-semibold">{t.cats[c.category] ?? c.category}</span><span>{c.pct}% · {c.correct}/{c.total}</span></div>
+                        <Bar pct={c.pct} />
+                        {k !== 'good' && <p className="mt-1.5 text-xs text-gray-600 dark:text-slate-400"><b>{t.advice}:</b> {t.tips[c.category]}</p>}
+                      </div>
+                    ))}
+                  </div>
                 </div>
-              ))}
+              );
+            })}
+            <div className="mt-4 flex flex-wrap gap-2">
+              <Link href="/exam-grammar" className="rounded-lg bg-blue-50 px-3 py-1.5 text-xs font-semibold text-[#378ADD] dark:bg-blue-500/10">{t.grammarMap}</Link>
+              <Link href="/exam-tactics" className="rounded-lg bg-amber-50 px-3 py-1.5 text-xs font-semibold text-amber-800 dark:bg-amber-500/10 dark:text-amber-300">{t.tactics}</Link>
+              <Link href="/mock/yds" className="rounded-lg bg-gray-100 px-3 py-1.5 text-xs font-semibold dark:bg-slate-800">{t.mockBtn}</Link>
             </div>
           </div>
         </>
