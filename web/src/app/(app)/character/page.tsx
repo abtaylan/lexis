@@ -75,7 +75,7 @@ export default function CharacterPage() {
                   aria-label={`${t.slots[slot]} ${o.id}`}
                   aria-pressed={selected}
                   className={`relative flex h-12 w-12 items-center justify-center rounded-xl border-2 text-xl transition ${
-                    selected ? 'border-brand-500 ring-2 ring-brand-300' : 'border-gray-200 dark:border-gray-700'
+                    selected ? 'border-indigo-600 ring-2 ring-indigo-300' : 'border-gray-200 dark:border-gray-700'
                   } ${locked ? 'opacity-45' : 'hover:scale-105'}`}
                   style={isColor ? { background: o.label } : undefined}
                 >
@@ -98,7 +98,7 @@ export default function CharacterPage() {
         <button
           onClick={save}
           disabled={status === 'saving'}
-          className="rounded-xl bg-brand-500 px-6 py-2.5 font-semibold text-white disabled:opacity-60"
+          className="rounded-xl bg-indigo-600 hover:bg-indigo-700 px-6 py-2.5 font-semibold text-white disabled:opacity-60"
         >
           {t.save}
         </button>
