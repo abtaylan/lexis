@@ -41,7 +41,10 @@ function hashOf(name: string) {
 /** Karakter ayarı yapmamış kullanıcılar için takma addan türeyen (yalnızca ÜCRETSİZ parçalı) görünüm. */
 export function configFromName(name: string): CharacterConfig {
   const h = hashOf(name);
-  const free = (slot: Slot, n: number) => OPTIONS[slot].filter((x) => x.minXp === 0)[n % OPTIONS[slot].filter((x) => x.minXp === 0).length].id;
+  const free = (slot: Slot, n: number) => {
+    const pool = OPTIONS[slot].filter((x) => x.minXp === 0);
+    return pool[(n >>> 0) % pool.length].id; // >>> 0: negatif indeks (işaretli >> sonucu) engellenir
+  };
   return {
     skin: free('skin', h >> 3), hairStyle: free('hairStyle', h >> 8), hairColor: free('hairColor', h >> 5), topStyle: free('topStyle', h >> 12),
     topColor: free('topColor', h), hat: free('hat', h >> 11), glasses: free('glasses', h >> 14), ears: 'none', deskItem: free('deskItem', h >> 6),
