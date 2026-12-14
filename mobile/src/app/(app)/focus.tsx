@@ -1,20 +1,19 @@
 // src/app/(app)/focus.tsx — Odak Odası (14 Aralık 2026), web app/(app)/focus/page.tsx'in mobil karşılığı.
 // Sessiz ortak oda: sohbet YOK, rapor/engel var. Mobilde Realtime yok (supabase-js kurulu değil) → 4 sn POLLING.
 // Geri standardı: altta mavi BackBar (bir üst ekran). Karakterler şimdilik 2D yer tutucu (3D sonraki aşama).
-import React, { useCallback, useEffect, useRef, useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { ActivityIndicator, Pressable, ScrollView, Text, View } from 'react-native';
 import Svg, { Circle, Ellipse, Path, Rect } from 'react-native-svg';
 import { useLocale } from '@/i18n';
 import { FOCUS_STRINGS, fillN } from '@/i18n/focusStrings';
-import { focusApi, type FocusRoomState, type FocusSeat } from '@/api/focus';
+import { focusApi, type FocusSeat } from '@/api/focus';
+import { useFocusSession } from '@/store/focusSession';
 import { useThemeColors } from '@/hooks/useThemeColors';
 import { radius, spacing } from '@/constants/theme';
 import { ScreenContainer } from '@/components/ui/ScreenContainer';
 import { BackBar } from '@/components/lexo/BackBar';
 
 const MINUTES = [15, 25, 45];
-type Phase = 'lobby' | 'room' | 'done';
-const POLL_MS = 4000;
 
 const fmt = (sec: number) => {
   const s = Math.max(0, sec);
@@ -41,98 +40,21 @@ export default function FocusScreen() {
   const { locale } = useLocale();
   const c = useThemeColors();
   const t = FOCUS_STRINGS[locale] ?? FOCUS_STRINGS.en;
-  const [phase, setPhase] = useState<Phase>('lobby');
+  const f = useFocusSession();
+  const { phase, room, remaining, myState, xp, busy, setWatching, refetch } = f;
   const [minutes, setMinutes] = useState(25);
-  const [busy, setBusy] = useState(false);
-  const [err, setErr] = useState('');
   const [msg, setMsg] = useState('');
   const [stats, setStats] = useState<{ focused_today: number; online_now: number } | null>(null);
-  const [room, setRoom] = useState<FocusRoomState | null>(null);
-  const [sessionId, setSessionId] = useState<string | null>(null);
-  const [endsAt, setEndsAt] = useState(0);
-  const [now, setNow] = useState(() => Date.now());
-  const [myState, setMyState] = useState<'focus' | 'break'>('focus');
-  const [xp, setXp] = useState<number | null>(null);
   const [menuFor, setMenuFor] = useState<string | null>(null);
-  const hbSec = useRef(20);
-  const completing = useRef(false);
+  const err = f.error ? t.error : '';
 
-  const loadStats = useCallback(() => { focusApi.statsToday().then(setStats).catch(() => {}); }, []);
-  useEffect(() => { loadStats(); }, [loadStats]);
+  // Oturum uygulama genelinde (store/focusSession.tsx) yaşar; bu ekran yalnızca izler.
+  useEffect(() => { setWatching(true); return () => setWatching(false); }, [setWatching]);
+  useEffect(() => { focusApi.statsToday().then(setStats).catch(() => {}); }, [f.statsVersion]);
 
-  const roomId = room?.room.id;
-  const refetch = useCallback(async () => {
-    if (!roomId || !sessionId) return;
-    try { setRoom(await focusApi.room(roomId, sessionId)); } catch { /* sessiz */ }
-  }, [roomId, sessionId]);
-
-  useEffect(() => {
-    if (phase !== 'room') return;
-    const id = setInterval(() => setNow(Date.now()), 1000);
-    return () => clearInterval(id);
-  }, [phase]);
-
-  useEffect(() => {
-    if (phase !== 'room' || !sessionId) return;
-    const id = setInterval(() => { focusApi.heartbeat(sessionId).catch(() => {}); }, hbSec.current * 1000);
-    return () => clearInterval(id);
-  }, [phase, sessionId]);
-
-  useEffect(() => {
-    if (phase !== 'room' || !roomId) return;
-    const id = setInterval(refetch, POLL_MS);
-    return () => clearInterval(id);
-  }, [phase, roomId, refetch]);
-
-  const remaining = Math.round((endsAt - now) / 1000);
-
-  const finish = useCallback(async () => {
-    if (!sessionId || completing.current) return;
-    completing.current = true;
-    try { setXp((await focusApi.complete(sessionId)).xp_awarded ?? 0); } catch { setXp(0); }
-    setPhase('done');
-    loadStats();
-  }, [sessionId, loadStats]);
-
-  useEffect(() => {
-    if (phase === 'room' && remaining <= 0) {
-      const id = setTimeout(() => { finish(); }, 0);
-      return () => clearTimeout(id);
-    }
-  }, [phase, remaining, finish]);
-
-  // Ekrandan çıkarken oturumu kapat
-  useEffect(() => {
-    return () => { if (sessionId && phase === 'room') focusApi.leave(sessionId).catch(() => {}); };
-  }, [sessionId, phase]);
-
-  const join = async () => {
-    setBusy(true); setErr('');
-    try {
-      const r = await focusApi.join(minutes);
-      hbSec.current = r.heartbeat_interval || 20;
-      setSessionId(r.session_id);
-      setRoom(r);
-      setEndsAt(new Date(r.started_at).getTime() + r.planned_min * 60_000);
-      setNow(Date.now());
-      setMyState('focus'); setXp(null); completing.current = false;
-      setPhase('room');
-    } catch { setErr(t.error); }
-    setBusy(false);
-  };
-
-  const toggleBreak = async () => {
-    if (!sessionId) return;
-    const prev = myState;
-    const next = prev === 'focus' ? 'break' : 'focus';
-    setMyState(next);
-    try { await focusApi.setState(sessionId, next); refetch(); } catch { setMyState(prev); }
-  };
-
-  const leave = async () => {
-    if (sessionId) await focusApi.leave(sessionId).catch(() => {});
-    setPhase('lobby'); setRoom(null); setSessionId(null); loadStats();
-  };
+  const join = () => f.join(minutes);
+  const toggleBreak = () => f.toggleBreak();
+  const leave = () => f.leave();
 
   const act = async (kind: 'report' | 'block', s: FocusSeat) => {
     setMenuFor(null);
@@ -227,7 +149,7 @@ export default function FocusScreen() {
             <Text style={{ fontSize: 40 }}>🎯</Text>
             <Text style={{ color: c.text, fontSize: 18, fontWeight: '800' }}>{t.doneTitle}</Text>
             <Text style={{ color: c.textMuted, textAlign: 'center' }}>{xp && xp > 0 ? fillN(t.doneXp, xp) : t.doneNoXp}</Text>
-            <Pressable onPress={() => { setPhase('lobby'); setRoom(null); setSessionId(null); }} style={btn(c.primary)}>
+            <Pressable onPress={f.reset} style={btn(c.primary)}>
               <Text style={{ color: '#fff', fontWeight: '800' }}>{t.again}</Text>
             </Pressable>
           </View>

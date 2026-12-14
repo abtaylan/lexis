@@ -7,6 +7,7 @@ import { usePathname } from 'expo-router';
 import { BackBar } from '@/components/lexo/BackBar';
 import { AUTO_BACK_SCREENS, screenNameOf } from '@/lib/navParent';
 import { useBackVisible } from '@/lib/navBack';
+import { FocusBanner } from '@/components/focus/FocusBanner';
 
 interface ScreenContainerProps {
   children: React.ReactNode;
@@ -35,6 +36,7 @@ export function ScreenContainer({ children, scroll = true, refreshing, onRefresh
 
   return (
     <SafeAreaView style={[styles.flex, { backgroundColor: c.background }]} edges={['top']}>
+      <FocusBanner />
       {scroll ? (
         <ScrollView
           ref={scrollRef}

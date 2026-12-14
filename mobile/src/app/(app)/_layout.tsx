@@ -13,13 +13,23 @@ import { PremiumLimitModal } from '@/components/PremiumLimitModal';
 import { KidTabBar } from '@/components/kids/KidTabBar';
 import { KidPremiumModal } from '@/components/kids/KidPremiumModal';
 import { isKidAllowedScreen, useKidMode } from '@/store/kidMode';
+import { FocusSessionProvider } from '@/store/focusSession';
 
 // Alt sekme çubuğu — telefon ekranlarında 5 sekmenin metin etiketiyle sığmaması
 // (tablet için tasarlanmış "Dashboard" gibi uzun etiketler dar ekranlarda
 // kırpılıyor/taşıyordu) üzerine sadece ikon gösterilecek şekilde değiştirildi.
 // Emoji yerine web'deki Sidebar.tsx ile birebir aynı lucide ikon seti
 // kullanılıyor (lucide-react-native) — iki platform arasında görsel tutarlılık.
+// Birlikte Çalış oturumu ekranlar arasında kopmasın diye sağlayıcı layout seviyesinde (14 Aralık 2026).
 export default function AppTabsLayout() {
+  return (
+    <FocusSessionProvider>
+      <AppTabsLayoutInner />
+    </FocusSessionProvider>
+  );
+}
+
+function AppTabsLayoutInner() {
   const { t, mt, lbLabels } = useLocale();
   const c = useThemeColors();
   const { requestPermissionAndRegister } = useNotificationsSetup();
