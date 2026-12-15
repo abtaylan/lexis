@@ -126,8 +126,18 @@
      "tag": "S1–S9"
     },
     {
+     "kind": "cards",
+     "file": "andalusia-cards",
+     "ext": "pdf"
+    },
+    {
      "kind": "coloring",
      "file": "andalusia-coloring",
+     "ext": "pdf"
+    },
+    {
+     "kind": "stamps",
+     "file": "andalusia-stamps",
      "ext": "pdf"
     }
    ]
@@ -163,8 +173,18 @@
      "tag": "S1–S9"
     },
     {
+     "kind": "cards",
+     "file": "balkans-cards",
+     "ext": "pdf"
+    },
+    {
      "kind": "coloring",
      "file": "balkans-coloring",
+     "ext": "pdf"
+    },
+    {
+     "kind": "stamps",
+     "file": "balkans-stamps",
      "ext": "pdf"
     }
    ]
@@ -200,8 +220,18 @@
      "tag": "S1–S9"
     },
     {
+     "kind": "cards",
+     "file": "uzbekistan-cards",
+     "ext": "pdf"
+    },
+    {
      "kind": "coloring",
      "file": "uzbekistan-coloring",
+     "ext": "pdf"
+    },
+    {
+     "kind": "stamps",
+     "file": "uzbekistan-stamps",
      "ext": "pdf"
     }
    ]
@@ -212,8 +242,46 @@
    "en": "On the Steppe Road",
    "icon": "🐎",
    "isNew": false,
-   "soon": true,
-   "items": []
+   "soon": false,
+   "items": [
+    {
+     "kind": "sticker",
+     "file": "bozkir-sticker",
+     "ext": "pdf"
+    },
+    {
+     "kind": "words",
+     "file": "bozkir-words-all",
+     "ext": "pdf",
+     "tag": "S1–S9"
+    },
+    {
+     "kind": "bookmark",
+     "file": "bozkir-bookmark",
+     "ext": "pdf"
+    },
+    {
+     "kind": "bookmark",
+     "file": "bozkir-bookmarks-all",
+     "ext": "pdf",
+     "tag": "S1–S9"
+    },
+    {
+     "kind": "cards",
+     "file": "bozkir-cards",
+     "ext": "pdf"
+    },
+    {
+     "kind": "coloring",
+     "file": "bozkir-coloring",
+     "ext": "pdf"
+    },
+    {
+     "kind": "stamps",
+     "file": "bozkir-stamps",
+     "ext": "pdf"
+    }
+   ]
   },
   {
    "id": "hint",
@@ -221,8 +289,46 @@
    "en": "On the Road to India",
    "icon": "🐘",
    "isNew": false,
-   "soon": true,
-   "items": []
+   "soon": false,
+   "items": [
+    {
+     "kind": "sticker",
+     "file": "hint-sticker",
+     "ext": "pdf"
+    },
+    {
+     "kind": "words",
+     "file": "hint-words-all",
+     "ext": "pdf",
+     "tag": "S1–S9"
+    },
+    {
+     "kind": "bookmark",
+     "file": "hint-bookmark",
+     "ext": "pdf"
+    },
+    {
+     "kind": "bookmark",
+     "file": "hint-bookmarks-all",
+     "ext": "pdf",
+     "tag": "S1–S9"
+    },
+    {
+     "kind": "cards",
+     "file": "hint-cards",
+     "ext": "pdf"
+    },
+    {
+     "kind": "coloring",
+     "file": "hint-coloring",
+     "ext": "pdf"
+    },
+    {
+     "kind": "stamps",
+     "file": "hint-stamps",
+     "ext": "pdf"
+    }
+   ]
   }
  ],
  "wallpapers": [

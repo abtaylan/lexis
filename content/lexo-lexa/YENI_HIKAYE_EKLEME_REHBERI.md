@@ -246,3 +246,11 @@ Sıra:
 15. `STORY_COUNT` ve landing/`/cocuk` listeleri `git grep` ile kontrol edildi; sabit diziler kalmadı. Bu taramayı her hikâyede tekrarla.
 16. Çakışan karakter adı (Zeynep) ve doğrulanamayan tarihî aralıklar (S59E8 yardım rakamı, S60 Delhi anlatıları) açık maddeler olarak `URETIM_DURUMU.md`'ye yazılmalı, sessizce geçilmemeli.
 17. Mobilde `tsc` ilgisiz hatalar verirse (Sınavlar bölümü) yalnız hikâye dosyalarına bak; başka çalışmaların dosyalarına dokunma.
+
+### 5.5 Sticker ürünlerini üretme (7 ürün kuralı)
+Her hikâyede tam 7 ürün olmalı: sticker, words-all, bookmark, bookmarks-all, coloring, cards, stamps.
+`content/lexo-lexa/sticker_uret/uret.py` hepsini üretir (kelimeler season-NN.json'dan, karakterler
+gorseller/karakterler/*.svg'den, ikonlar icons.py'den). Yeni hikâye: `uret.py` içindeki `STORIES`'e giriş
+ekle (slug, first sezon, şehirler, 2 karakter), `icons.py`'ye 12 ikon ekle, sonra `python3 uret.py <paket>`
+çalıştır (coloring için önce `pdftoppm -r 300 -png -singlefile web/public/stickers/balkans-coloring.pdf /tmp/balkans-coloring-300`).
+Sonra `pack-titles.json`'a hikâyeyi ekle; `node scripts/gen-sticker-packs.mjs` manifesti günceller.
