@@ -1,0 +1,215 @@
+# Lexo & Lexa — Yeni Hikâye Ekleme Rehberi (Görev Listesi)
+
+Hazırlanış: 15 Aralık 2026. Kaynak: Hikâye 6 "Bozkır Yolunda" (S46–S54) uçtan uca eklenirken yapılan işler ve sonradan düzeltilen eksikler. Bu belge, bir sonraki hikâyede aynı eksiklerin tekrar edilmemesi için yazıldı.
+
+> **Yeni sohbette kullanım:** Bu dosyayı ve hikâyenin kendi md dosyalarını (`Hikaye_NN_*.md`, varsa taslak/plan) ver. Claude bu listeyi baştan sona, soru sormadan uygular. Her büyük hikâye için yeni sohbet aç (token tasarrufu).
+
+---
+
+## 0. Çalışma kuralları (Behçet'in kalıcı tercihleri)
+
+- Türkçe yaz. Ortam: Windows/PowerShell, repo `D:\PROJELER\lexis\lexis`.
+- Dosya değişince **PowerShell git komutlarını** her zaman yaz (pull / add / commit / push). Önce `git pull --rebase --autostash`, sonra push. Push reddedilirse `git pull --rebase` + `git push`; çakışma çıkarsa dur, çıktıyı iste.
+- Adım adım onay isteme; kendi başına ilerle. "devam" = bir sonraki adım.
+- **Kredi/ücret harcayan araçları (vidIQ, Windsor, Suno vb.) kullanmadan önce sor.** Müzik için vidIQ kullanılmaz (Suno kullanılır), vidIQ yalnız video içindir.
+- Bir özellik tüm dillerde olmalı; olmayan dilde gizle veya "yakında" yaz.
+- UI işi varsa: alttaki mavi tam genişlik **Geri** çubuğu, üstte ayrı geri linki YOK; Geri = menü hiyerarşisinde bir üst sayfa. Çocuk modu web = mobil son hâli.
+- Bu ortamdan (cihaz kabuğu / bulut) **edge-tts ve çoğu dış site çalışmaz** (ağ izin listesi). Ses üretimi Behçet'in PC'sinde yapılır.
+- Gizli anahtarı (Supabase Secret key) **sohbete yapıştırma**; yapıştırıldıysa iş sonunda yenilemesini hatırlat. Anahtarı ben girmem/kullanmam; Behçet PowerShell'de `$env:` ile verir.
+- Canlı veritabanına yazan her işlem (migration, `UPDATE`) yapılacaksa kısaca ne yapılacağını söyle; Behçet açıkça istediyse uygula.
+
+## 1. Her hikâye için parametreler (en başta belirle ve sabitle)
+
+| Parametre | Örnek (Bozkır) | Not |
+|---|---|---|
+| Hikâye no (1 tabanlı) | 6 | `story_no` |
+| STORIES indeksi (0 tabanlı) | 5 | `cartoon.py::STORIES` `story` alanı |
+| Seri anahtarı (slug) | `bozkir` | klasör, DB `series`, vitrin `slug` |
+| Sezon aralığı | S46–S54 | `first_season = (no-1)*9+1`, 9 sezon, sezon başı 10 bölüm = 90 bölüm |
+| Seviye merdiveni | S46 A2 → S54 C2 | bölüm başı hedef kelime ≈260→≈560, her bölümde 5 hedef kelime, her biri ≥2 kez |
+| Klasör | `content/lexo-lexa/<slug>/` | |
+| Başlık TR / EN | "Bozkır Yolunda: Söz ve Rüzgârın Kitabı" / "On the Steppe Road: The Book of Words and Wind" | 13 dilde çevrilecek |
+| Rozet ikonu | 🐎 | migration'da |
+| Defter/kapak teması | yeşil-altın defter, rüzgâr | kapak SVG |
+
+Sezon numaraları **genel ve süreklidir** (Hikâye 7 → S55–S63). Hikâye N için `first_season = 9*(N-1)+1`.
+
+---
+
+## 2. Aşama A — Plan ve belgeler (`content/lexo-lexa/<slug>/`)
+
+Önceki hikâyenin (en yenisi) klasöründen kopyala ve uyarla:
+
+`PROJE.md`, `SERI_BELGESI.md`, `SEZON_PLANI.md`, `DOGRULAMA_LISTESI.md`, `KARAKTER_TASARIM.md`, `SES_VE_ALTYAZI_PLANI.md`, `URETIM_DURUMU.md`, `KAPSAM_SUREC.md`, `TASLAK_ORIJINAL.md` (verilen hikâye md'sinin korunmuş kopyası).
+
+Yapılacaklar:
+1. Verilen hikâye md'sini oku; sezon/bölüm planını (9 sezon × 10 bölüm), yerel dostları, hedef kelime ve seviye merdivenini `SEZON_PLANI.md`'ye yaz.
+2. Doğrulanması gereken tarihsel/coğrafi iddiaları `DOGRULAMA_LISTESI.md`'ye çıkar; metin yazmadan önce ilgili maddeleri web'den kontrol et, kaynakları not al. Emin olunmayan rivayetleri metinde "bazıları der / bir rehber söylemişti" gibi hedge'le.
+3. Açık kararları (Behçet'e ait) `SERI_BELGESI.md` §9'a yaz; varsayılanla ilerle, sonda sor.
+4. İçerik kuralları (her hikâyede geçerli):
+   - Peygamber ve kutsal şahsiyet çizilmez/konuşturulmaz; evliya/âlimler yalnız ışık, ses, kalem tutan el, kitap olarak anılır (figür/gölge/silüet yok).
+   - Cami kuralı: Lexa turkuaz başörtüsü, Lexo uzun sade giysi, ayakkabı çıkarılır, Zeytin kapıda bekler; ibadet salonu içi çizilmez; türbe/medrese dıştan.
+   - Savaş, siyaset, sınır ve etnik köken tartışması yok; 9+ yaş; ilaç/doz içeriği yok.
+   - Defter (Dede'nin defteri) devam eden ana motiftir; her hikâyenin son bölümü bir sonrakine köprü kurar.
+5. Önceki hikâyenin son bölümü ile bu hikâyenin ilk bölümü arasındaki köprü tutarlılığını **kontrol et** (Bozkır'da bu hiç doğrulanmadı: S46E1 ↔ S45E10).
+
+## 3. Aşama B — Metin üretimi (önce EN + TR metin)
+
+Format (`season-NN.txt` EN, `season-NN.tr.txt` TR):
+
+```
+# SEASON NN | Başlık | Seviye          (TR dosyada: # SEZON NN | ... | SEVİYE)
+(yorum satırı)
+=== SxEy | Bölüm başlığı | Seviye
+@words
+word | type | definition | extra forms         (TR dosyada tür/tanım Türkçe, başlık kelime ve biçimler İngilizce kalır)
+@text
+paragraf (boş satır = yeni paragraf)
+@quiz
+Q | doğru ; yanlış ; yanlış                     (bölüm başına 2 soru)
+```
+
+Kurallar:
+- Önce her sezonu EN yaz, sonra TR: **TR, EN ile cümle cümle 1:1 hizalı** (her paragrafta cümle sayısı aynı).
+- Sezon sırası: S(ilk) → S(son), her sezon bitince build + kontrol; sonra sıradaki.
+- Hedef kelimeler: bölümde tam başlık biçimi veya listelenen ekstra biçimlerle **en az 2 kez** geçmeli (build "az kullanilan" uyarısı verir; uyarı **0** olana kadar cümle ekle/değiştir).
+- Cümle bölücü tuzakları: `.'` / `."` sonrası büyük harf cümleyi böler (TR'de aynen yansıt); tırnak içinde nokta yerine virgül kullanmak cümleyi tek tutar; noktalı virgül TR'de cümleleri birleştirir; TR yapı EN ile birebir olmalı.
+- Yerel dostlar sezon başına 2–3 kişi; hepsi `KARAKTER_TASARIM.md` ve `SEZON_PLANI.md`'de listelenir (karakter kartları bunlardan üretilecek).
+- Kopyala/yapıştır kuralı: kaynaklardan alıntı yok; hepsi orijinal metin (telif).
+
+Komutlar (cihazda `$HOME/mnt/lexis/lexis/content/lexo-lexa/<slug>`; PowerShell'de aynı klasör):
+
+```
+python3 ../kitap/build_book.py season-NN.txt     # EN: kelime sayısı + hedef kelime kullanımı + JSON üretir
+python3 build_tr.py NN                            # TR JSON
+python3 tr_check.py NN                            # tek başına çalıştır; "TAMAM" beklenir
+```
+
+`tr_check.py` uyuşmazlık verirse: ilgili bölüm/paragrafı bul, genelde virgül/noktalı virgül birleşmesi veya `.'` bölünmesidir. Cihaz kabuğu 120–180 sn ile sınırlı; sezonları ayrı çağır.
+
+Toplu yama yöntemi: bulutta Python ile (eski, yeni) çiftleri listesi, her biri `count==1` assert; sonra `device_commit_files` ile cihaza.
+
+## 4. Aşama C — Seslendirme (EN) — Behçet'in PC'sinde
+
+- Betik: `ses_uret_<slug>.py` (edge-tts, `en-US-JennyNeural`, −8%). **TR seslendirme yok** (`--dil en`).
+- ⚠ Betikteki `NUM` sayı listesi (EN ve TR) **sezon numarasına kadar** olmalı; yeni hikâyede listeyi sezon aralığına kadar uzat (Bozkır'da 45'te bitiyordu, S46+ çökerdi). Önce internetsiz deneme: `--only 1 --dry` (çıktı `audio_dry/`).
+- Komutlar (Behçet PowerShell):
+```
+cd D:\PROJELER\lexis\lexis\content\lexo-lexa\<slug>
+pip install edge-tts
+python ses_uret_<slug>.py --sezon <ilk> --only 1 --dil en
+python ses_uret_<slug>.py --sezon <ilk> ... <son> --dil en     # kaldığı yerden devam eder
+```
+- Çıktı: `audio/en/sNNeMM.mp3`, `season-NN.audio.en.json` (cümle zaman damgaları). 90 mp3 ≈ 130 MB.
+- `.gitignore`'a ekle: `content/lexo-lexa/<slug>/audio/` ve `.../audio_dry/` (aksi hâlde `git add` 130 MB'ı alır). Yalnız `.audio.en.json` dosyaları commit edilir.
+
+## 5. Aşama D — Görseller
+
+1. **Karakter kartları:** `gorseller/karakterler_uret.py` = önceki hikâyenin üreticisinin kopyası; `C = [person(...)]` listesi bu hikâyenin dostlarıyla doldurulur (Dede dahil), başlık/defter rengi/kıyafet (kalpak, keçe vb.) uyarlanır. Çalıştır → `karakterler/*.svg` + `karakterler.html`. Birkaç kartı PNG'ye çevirip gözle kontrol et. Dosya adı üretiminde Türkçe harfler sadeleştirilir.
+2. **Kapak:** `web/public/book-covers/<slug>.svg`, `viewBox 0 0 360 520`, gökyüzü gradyanı, hikâyeye özgü siluet (örn. yurt), başlık kutusu (Georgia), "LEXO & LEXA", defter. Önceki kapağı şablon al; render edip bak.
+3. Okuyucu sahneleri (`BookScene`/`BookCast`/`castArt`) genel motorla çalışır; hikâyeye özel sahne gerekmedikçe dokunma (Bozkır'da yapılmadı).
+4. **Sticker & Atölye paketleri** (`stickerPacks.ts` web, mobile, landing; `landing/public/stickers/<ad>-*.pdf/jpg`): Endülüs, Balkanlar, Özbekistan için var; **Bozkır için yapılmadı**. Yeni hikâyede bu bölümün kapsama alınıp alınmayacağını Behçet'e sor veya listeye ekle.
+
+## 6. Aşama E — Veritabanı yükleme (Behçet çalıştırır)
+
+Betik: `yukle_<slug>.py` (`SERIES`, `STORY_NO`, sezon aralığı uyarlı). Önce tek sezon, sonra hepsi:
+
+```
+cd D:\PROJELER\lexis\lexis\content\lexo-lexa\<slug>
+$env:SUPABASE_URL = "https://mrxeuxscyztpiuagsumh.supabase.co"
+$env:SUPABASE_SERVICE_KEY = "<Secret key (sb_secret_...)>"    # Publishable key DEĞİL
+python yukle_<slug>.py --sezon <ilk>
+python yukle_<slug>.py
+```
+
+- Proje: `lexis` (id `mrxeuxscyztpiuagsumh`). Tablolar `cartoon_books` / `cartoon_book_chapters`; ses bucket `book-audio`.
+- Varsayılan **kapalı** (`is_published=false`), tekrar çalıştırılabilir (upsert).
+- ⚠ **Yayınlarken hem kitap hem bölüm satırları açılmalı.** RLS bölüm okuması için `cartoon_book_chapters.is_published = true` **ve** kitabın `is_published = true` ister. Sadece kitabı açınca sezon sayfası boş görünür (Bozkır'da yaşandı). `--yayinla` ikisini açar mı kontrol et; elle:
+```sql
+update cartoon_books set is_published = true where series = '<slug>';
+update cartoon_book_chapters set is_published = true
+ where book_id in (select id from cartoon_books where series = '<slug>');
+```
+- Yükleme doğrulama sorgusu (90/90/0/90/90/90 beklenir: bölüm, EN ses, TR ses=0, TR metin, yayın, quiz=2):
+```sql
+select count(*) chapters, count(audio_path) en_audio, count(audio_path_tr) tr_audio,
+       count(*) filter (where paragraphs_tr is not null) tr_text,
+       count(*) filter (where is_published) pub,
+       count(*) filter (where jsonb_array_length(quiz)=2) quiz2
+from cartoon_book_chapters where book_id in (select id from cartoon_books where series='<slug>');
+```
+
+## 7. Aşama F — Kod/entegrasyon kontrol listesi (HEPSİ gerekli; Bozkır'da bazıları sonradan eklendi)
+
+Aşağıdaki her yerde "son hikâye" listeleri vardır; yeni hikâyeyi hepsine ekle. `git grep -n "<önceki-slug>"` ve `git grep -n "story5\|STORY_COUNT"` ile eksik kalan yer olup olmadığını **mutlaka** tara.
+
+**Backend** `backend/app/api/routes/cartoon.py`
+- [ ] `STORIES` listesine satır: `{"story": <idx>, "key": "<slug>", "first_season": <ilk>, "seasons": 9, "title": {"tr": ..., "en": ...}}` (`MAX_SEASON` otomatik).
+- [ ] `game_story` içindeki kitap sorgusu `.in_("series", [...])` ve yorum satırına yeni slug.
+- [ ] Rozet migration (`supabase/migrations/<sonraki-numara>_lexo_story_badges_<slug>.sql`): `generate_series(ilk, son)`, kalıp `141_lexo_story_badges_balkanlar.sql`; `ON CONFLICT DO NOTHING`. Numarayı `ls supabase/migrations` ile kontrol et (Bozkır için 149 oldu). Önceki hikâyelerin rozetlerinin eksik olup olmadığına da bak (Özbekistan 37–45 eksikti; 149 ikisini birden kapsadı). Uygulama: Supabase MCP `apply_migration` (Behçet onaylarsa) — dosyayı da repoya ekle.
+
+**Web** (`web/`)
+- [ ] `web/src/lib/bookApi.ts`: `SERIES` listesine kayıt (slug, 2 dilli title, tagline şehir/yer listesi, gradient, `mascot:false`, `cover:'/book-covers/<slug>.svg'`).
+- [ ] `web/src/lib/cartoonApi.ts`: `STORY_COUNT` = yeni sayı; `CARTOON_STORY` tipine `storyN: string` ve **13 dilin hepsine** `storyN` değeri; `storyTitle()` dizisi ve tipi. (13 dil: tr en de fr es it pt nl ru ar ja ko zh.)
+- [ ] `web/src/app/(app)/lexo-lexa/page.tsx`: hikâye kartları `Array.from({ length: STORY_COUNT })` ile üretilmeli (eskiden sabit `[0,1,2,3,4]` idi → yeni kart görünmüyordu). `STORY_COUNT` import edilmiş olmalı.
+- [ ] `web/public/book-covers/<slug>.svg`.
+
+**Mobil** (`mobile/`)
+- [ ] `mobile/src/api/books.ts`: `SERIES` kaydı (`colors` 2 renk).
+- [ ] `mobile/src/api/cartoon.ts`: web ile aynı (`STORY_COUNT`, `CARTOON_STORY`, `storyTitle`).
+- [ ] `mobile/src/app/(app)/lexo-lexa.tsx`: hikâye kartları `STORY_COUNT`'tan (sabit dizi yok).
+- [ ] Yeni sürüm gerekir (OTA/store); web ile aynı çocuk-modu davranışı.
+
+**Landing** (`landing/`, ayrı proje)
+- [ ] `landing/src/lib/lexoLexaStrings.ts`: tip + 13 dilde `storyN`.
+- [ ] `landing/src/components/LexoLexa.tsx`: `STORIES` dizisine `{ start: <ilk sezon>, known: [] }`, düğme dizisi `[0..N-1]`, `[t.story1 ... t.storyN]`.
+- [ ] `landing/src/components/KidsStories.tsx` (`/cocuk`): `Key` tipine ve `SERIES`'e kart (renk, lucide ikon); `status: 'live' | 'soon'` (çizgi film yoksa "soon" — Behçet isterse live).
+- [ ] `landing/src/lib/kidsLandingStrings.ts`: tip alanı + 13 dilde kart adı.
+- [ ] `cd landing; npm run build` ile derle (Bozkır'da geçti).
+
+**Yetişkin ve çocuk modu**: Dijital Kitap listesi `SERIES`'ten beslenir; çocuk modu aynı sayfaları kullanır. Yine de canlıda her ikisinde hikâye görünüyor mu gözle kontrol ettir.
+
+**Oyun içeriği** — **yalnız yayın günü**: `python content/lexo-lexa/<slug>/oyun_icerik_<slug>.py` (kuru, rapor) → beklenen: 450 kelime, 90 hikâye; `--yaz` ile `backend/app/data/lexo_game_content.json`'a yazar (oyun havuzu yayın durumuna bakmaz, kelimeler hemen oyuna girer).
+
+## 8. Aşama G — Yayın günü
+
+Karar (Behçet): hikâyeler genelde **birlikte** canlıya alınır; ama Behçet "dijital kitap yayınlansın" derse kitap+bölümler hemen açılır (Bozkır'da öyle yapıldı), landing kartı çizgi film yoksa "Yakında" kalır.
+
+Sıra:
+1. Backend deploy (VPS, Docker Compose) → `STORIES`.
+2. Web deploy (`app.lexiswords.com`).
+3. Landing deploy (`lexiswords.com`, `/cocuk`).
+4. Mobil yeni sürüm.
+5. Kitap + bölüm satırlarını yayına aç (bkz. §6 SQL).
+6. Oyun içeriği `--yaz`.
+7. Canlıda gözle kontrol: yetişkin landing hikâye sekmesi; `/cocuk` kartı; web Çizgi Film sayfasında hikâye kartı; Dijital Kitap'ta kapak + 9 sezon + sezon sayfasında 10 bölüm; bir bölümde İngilizce ses çalıyor mu, cümle vurgusu; çocuk modunda kitap listesi.
+8. Supabase Secret key'i yenile (sohbette paylaşıldıysa).
+
+## 9. Çizgi film bölümleri (ayrı iş, "zamanı gelince")
+
+- Çizgi film üretimi dijital kitaptan bağımsızdır; metin/ses/DB bitince beklemeden yayın yapılabilir.
+- ⚠ **Numaralama tuzağı:** `yayin-kuyrugu/` dosyaları video sırasıyla (`S01E11`, `S01E12` …) numaralanır; DB'ye girerken **kitap numarasına** çevrilmeli (kitapta S1 yalnız 10 bölüm; "The Worst Waiter" kitapta S2E2 ama DB'ye S1E12 girmişti, düzeltildi). Yayın scripti kuyruk adını DB numarası olarak kullanıyorsa elle düzelt. `published_at` boş kalan bölüm listede yanlış sıralanır; tarih ver.
+- Çizgi film için kredi harcayan araç kullanmadan önce sor; videoda altyazı yok; EN ve TR ayrı video.
+
+## 10. Bitirme denetimi (sohbeti kapatmadan)
+
+- [ ] Her sezonda: build uyarısı 0, `tr_check` TAMAM.
+- [ ] 9 `season-NN.audio.en.json` var; 90 mp3 üretildi; DB sorgusu beklenen sayıları veriyor.
+- [ ] Kod listesi (§7) tamam; `git grep` ile eski sabit diziler (`[0, 1, 2, 3, 4]`, `length: 5`) kalmadı.
+- [ ] `STORY_COUNT` web ve mobilde güncel; landing derleniyor.
+- [ ] Git: `git pull --rebase --autostash`, `git add` (yalnız ilgili yollar), `commit`, `push`; `git status` temiz (ilgisiz izlenmeyen dosyalara dokunma).
+- [ ] `URETIM_DURUMU.md` güncel (neyin canlıda, neyin açık olduğu).
+- [ ] Behçet'e açık kalanları tek listede söyle: deploy'lar, mobil sürüm, oyun içeriği günü, çizgi film, anahtar yenileme, doğrulanmayan noktalar.
+
+## 11. Bozkır'da sonradan düzeltilen hatalar (tekrar etme)
+
+1. Ses betiği sayı listesi 45'te bitiyordu → S46+ çökerdi.
+2. Ses klasörü `.gitignore`'da yoktu → 131 MB commit riski.
+3. `STORY_COUNT` ve `story6` başlıkları web/mobilde eksikti → sezonlar önceki hikâyenin altına düşerdi.
+4. Lexo-Lexa sayfasında kartlar sabit `[0..4]` dizisiydi → yeni kart hiç görünmüyordu.
+5. Landing (yetişkin sekmesi + `/cocuk` kartı) ayrı projede olduğu için unutulmuştu.
+6. Kitap yayına açıldı ama bölüm satırları kapalı kaldı → sezon sayfası boş.
+7. Rozet migration'ı yazıldı ama uygulanmadı; Özbekistan rozetleri de hiç eklenmemişti.
+8. Çizgi film kuyruğu numaralaması kitaptan farklıydı (S2E2 eksik göründü).
+9. Secret key sohbete yapıştırıldı → yenileme gerekti.
+10. Sticker & Atölye paketleri ve S(ilk)E1 köprü kontrolü yapılmadı.

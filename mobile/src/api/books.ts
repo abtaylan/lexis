@@ -91,6 +91,13 @@ export const SERIES: SeriesMeta[] = [
     colors: ['#075985', '#D97706'],
     mascot: false,
   },
+  {
+    slug: 'hint',
+    title: { tr: 'Hint Yolunda: Gül ve Kitap', en: 'On the Road to India: The Rose and the Book' },
+    tagline: { tr: 'Pamir · Belh · Herat · Gazne · Kabil · Lahor · Delhi · Agra · Hayderabad · Gucerat', en: 'Pamir · Balkh · Herat · Ghazni · Kabul · Lahore · Delhi · Agra · Hyderabad · Gujarat' },
+    colors: ['#9F1239', '#047857'],
+    mascot: false,
+  },
 ];
 
 export const BOOK_STRINGS = {
