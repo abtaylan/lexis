@@ -22,9 +22,9 @@ Metin yazmadan önce ilgili sezonun maddeleri web'den kontrol edilir; sonuç ve 
 | 16 | S69E6 | Cava limanında Müslüman cemaat | genel bilgi, hedge (net Cava kaynağı bulunamadı; "İnsanlar der ki" diye anlatı olarak verildi, tarih/isim yok); istenirse tarihçi kontrolü | anlatı kipi |
 | 17 | S70E1–2 | Kanton Huaisheng Camii ve ince minare; fener işlevi iddiası | DOĞRULANDI/hedge (minare "Işık Kulesi/Guangta", sade beyaz; yaşı ve fener işlevi tartışmalı: metinde "âlimler hâlâ tartışır", "insanlar der", gözcü Bao "kesin söyleyemem" der; web taraması 15 Ara 2026) | tartışmalı; hedge uygulandı |
 | 18 | S70E4 | Mavi-beyaz porselenin yolculuğu (İran kobaltı) | DOĞRULANDI (kobalt Pers kaynaklı, batı pazarı için; Çincede "Müslüman mavisi"; "insanlar der" hedge; web taraması 15 Ara 2026) | |
-| 19 | S71E2 | Qingjing (Aşab) Camii taş kapısı | bekliyor | |
-| 20 | S71E3 | Zeytun'un dünyanın büyük limanlarından biri olması | bekliyor | "bazı gezginler öyle yazdı" |
-| 21 | S71E4 | Arapça-Çince-Soğdca/Tamilce yazıtlar | bekliyor | ayrıntı kontrolü |
-| 22 | S71E8–9 | Çin'de kâğıt para ve matbaa | bekliyor | |
+| 19 | S71E2 | Qingjing (Aşab) Camii taş kapısı | DOĞRULANDI (1009/1010 Song dönemi kuruluş, Şirazlı tüccarla 1310 onarımı, taş kapı/portal Çin'de tek; yazıt başka camiden taşınmış; metinde "âlimler der/insanlar der" hedge; web taraması 15 Ara 2026) | |
+| 20 | S71E3 | Zeytun'un dünyanın büyük limanlarından biri olması | DOĞRULANDI (Marco Polo ve İbn Battuta büyük liman dedi; metinde "bazı gezginler öyle dedi, kimse her limanı saymadı" hedge) | |
+| 21 | S71E4 | Arapça-Çince-Soğdca/Tamilce yazıtlar | DOĞRULANDI/genel (Zeytun'da yüzlerce çok dilli/çok inançlı mezar taşı; metinde belirli dil adı verilmedi, "üçüncü yazı bir komşu diline ait" hedge) | ayrıntı tarihçi kontrolü önerilir |
+| 22 | S71E8–9 | Çin'de kâğıt para ve matbaa | DOĞRULANDI (Song döneminde jiaozi, batı eyaletlerinde başlayıp devletleştirildi; ahşap baskı geleneği; "insanlar der" hedge; web taraması 15 Ara 2026) | |
 | 23 | S72E2–5 | Hürmüz incisi, Aden, Cidde ve hac haberi | bekliyor | tarih kontrolü |
 | 24 | S72E6–8 | Doğu Afrika kıyısı: Malindi, taş camiler, Swahili kıyısı | bekliyor | |

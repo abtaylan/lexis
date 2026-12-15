@@ -50,3 +50,9 @@
 - Minare/fener ve mavi-beyaz porselen satırları (17, 18) güncellendi; hedge'ler uygulandı.
 - Sıradaki: S71 (Zeytun, C1+, Katip Tahir, Usta Fang).
 
+## S71 (Zeytun: Dünyanın Büyük Limanı, C1+)
+- S71 EN+TR tamam: 4511 kelime (bölüm başı ≈450, hedef ≈545'in altında; istenirse genişletilir), 0 uyarı, tr_check TAMAM.
+- Dostlar: Jun (Mei'nin kuzeni, çömlekçi), Kaptan Lin (pusulalı gemi), katip Tahir (defter), Usta Fang (kâğıt/baskı). Zeytun sahnesi: Qingjing Camii taş kapısı, çok dilli mezar taşı, kâğıt para, baskı.
+- Doğrulama satırları 19-22 güncellendi. 21 (yazıt dilleri) için ayrıntı kontrolü önerilir.
+- Sıradaki: S72 (Büyük filo batıya, C2): Hürmüz, Aden, Cidde, Doğu Afrika, Malindi.
+
