@@ -31,3 +31,9 @@
 ## S67 (Malakka, B1+)
 - EN 4029 kelime, 0 uyarı; TR build_tr + tr_check TAMAM.
 - Tarihî figür yok. Pak Salleh masalı (fare geyiği) halk masalı. Jawi ek harf sayısı verilmedi, yalnızca "birkaç yeni harf, noktalı".
+
+
+## S68 (Cava, B2)
+- EN 4616 kelime, 0 uyarı; TR build_tr + tr_check TAMAM.
+- S68E3 Dokuz Veli: isim ve yüz verilmedi, yalnızca rehberin sözlü anlatımı. Din bilgini kontrolü hâlâ önerilir. Dokuz Veli kararı Behçet'te.
+- S68E5 Karagöz: Türk gölge oyunu referansı (Lexo anlatır).

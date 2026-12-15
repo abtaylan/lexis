@@ -14,8 +14,8 @@ Metin yazmadan önce ilgili sezonun maddeleri web'den kontrol edilir; sonuç ve 
 | 8 | S66E8 | Açe'nin "Mekke'nin eşiği" (Serambi Mekkah) adı ve hacıların ilk durağı olması | genel bilgi (hacıların Açe\'den geçişi, "Serambi Mekkah" adı; temkinli) | |
 | 9 | S67E3 | Malayca'nın Arap harfleriyle yazımı (Jawi) | DOĞRULANDI (Jawi: Arap yazısına Malayca için ek harfler, noktalarla; web taraması 15 Ara 2026) | |
 | 10 | S67E6 | Şahbandar görevi ve adaleti | bekliyor | |
-| 11 | S68E2 | Demak Camii ahşap direkleri | bekliyor | rivayet hedge |
-| 12 | S68E3 | Dokuz Veli: yalnız halk anlatımı, ses ve gölge | bekliyor | din bilgini kontrolü |
+| 11 | S68E2 | Demak Camii ahşap direkleri | DOĞRULANDI (Demak Camii: kubbesiz üç katlı çatı, dört saka guru tik direk, "saka tatal" efsanesi; metinde efsane olarak) | rivayet hedge |
+| 12 | S68E3 | Dokuz Veli: yalnız halk anlatımı, ses ve gölge | DOĞRULANDI (yalnızca halk anlatımı, ses; isim ve yüz yok) | din bilgini kontrolü |
 | 13 | S68E4–5 | Wayang ve Karagöz akrabalığı (ortak gölge oyunu geleneği) | bekliyor | "akraba" yerine "benzer" hedge |
 | 14 | S69E2–3 | Zheng He filosu: gemi büyüklüğü, Müslüman amiral, barışçıl elçilik | bekliyor | rakamlar hedge |
 | 15 | S69E5 | Zürafa armağanı ve yolculuğu | bekliyor | |
