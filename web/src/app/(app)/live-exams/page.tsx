@@ -106,14 +106,12 @@ function LiveExamsPageInner() {
   const now = data ? new Date(data.server_now).getTime() + (nowMs() - dataUpdatedAt) : nowMs();
   const [err, setErr] = useState<string | null>(null);
   const [board, setBoard] = useState<Record<string, Board>>({});
-  const [demoVote, setDemoVote] = useState<string | null>(null);
   const L = (a: string, b: string) => (tr ? a : b);
 
   const fmtDate = (iso: string) => new Date(iso).toLocaleString(tr ? 'tr-TR' : 'en-GB', { weekday: 'short', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' });
 
   async function vote(ex: LiveExam, optionId: string) {
     setErr(null);
-    if (ex.id.startsWith('demo')) { setDemoVote(optionId); return; }
     try { await liveApi.vote(ex.id, optionId); await qc.invalidateQueries({ queryKey: ['live-exams'] }); } catch { setErr(t.err); }
   }
   async function loadBoard(id: string) {
@@ -122,20 +120,8 @@ function LiveExamsPageInner() {
 
   if (isLoading) return <div className="flex min-h-[60vh] items-center justify-center"><Loader2 className="h-6 w-6 animate-spin text-gray-400" /></div>;
 
-  const real = data?.exams ?? [];
-  const isDemo = real.length === 0;
-  const iso = (ms: number) => new Date(ms).toISOString();
-  const DAY = 86400000;
-  const demo: LiveExam[] = [
-    { id: 'demo-live', exam_type: 'yds', field: null, title: 'YDS', year: 2026, season: 4, status: 'live', starts_at: iso(now - 4 * 60000), duration_min: 180, join_window_min: 15, poll_closes_at: null, join_deadline: iso(now + 11 * 60000), options: [], my_vote: null, total_votes: 0, my_session: null, can_join: true, ready: true, server_now: iso(now), my_tier: null, my_question_count: null },
-    { id: 'demo-sched', exam_type: 'yokdil', field: 'saglik', title: 'YÖKDİL', year: 2027, season: 1, status: 'scheduled', starts_at: iso(now + 3 * DAY + 5 * 3600000), duration_min: 180, join_window_min: 15, poll_closes_at: null, join_deadline: null, options: [], my_vote: null, total_votes: 0, my_session: null, can_join: false, ready: true, server_now: iso(now) },
-    { id: 'demo-poll', exam_type: 'yds', field: null, title: 'YDS', year: 2027, season: 2, status: 'polling', starts_at: null, duration_min: 180, join_window_min: 15, poll_closes_at: iso(now + 4 * DAY), join_deadline: null,
-      options: [{ id: 'o1', starts_at: iso(now + 20 * DAY), votes: 41 }, { id: 'o2', starts_at: iso(now + 27 * DAY), votes: 87 }, { id: 'o3', starts_at: iso(now + 34 * DAY), votes: 22 }], my_vote: demoVote, total_votes: 150 + (demoVote ? 1 : 0), my_session: null, can_join: false, ready: false, server_now: iso(now) },
-    { id: 'demo-past', exam_type: 'yokdil', field: 'fen', title: 'YÖKDİL', year: 2026, season: 3, status: 'finished', starts_at: iso(now - 40 * DAY), duration_min: 180, join_window_min: 15, poll_closes_at: null, join_deadline: null, options: [], my_vote: null, total_votes: 0, my_session: { id: 'x', status: 'finished', score: 78 }, can_join: false, ready: true, server_now: iso(now) },
-  ];
-  const demoBoard: Board = { participants: 412, my_rank: 37, avg_score: 58, top: [96, 94, 93, 91, 90, 88, 87, 85, 84, 83].map((sc, i) => ({ rank: i + 1, score: sc, correct: Math.round(sc * 0.8), elapsed_sec: 9000 + i * 150, me: false })) };
-  const exams = isDemo ? demo : real;
-  const boardOf = (id: string) => (isDemo ? demoBoard : board[id]);
+  const exams = data?.exams ?? [];
+  const boardOf = (id: string) => board[id];
 
   const label = (e: LiveExam) => `${e.exam_type === 'yds' ? 'YDS' : `YÖKDİL ${t.fields[e.field ?? ''] ?? ''}`} ${e.year}/${e.season}`;
   const groups: [string, LiveExam[], string][] = [
@@ -174,7 +160,7 @@ function LiveExamsPageInner() {
       </div>
 
       {(() => {
-        const mine = exams.find((x) => x.my_tier !== undefined)?.my_tier ?? null;
+        const mine = data?.my_tier ?? null;
         const plans = [['bronze', L('Bronz', 'Bronze'), 40, '#CD7F32', '#FBF1E6'], ['silver', L('Gümüş', 'Silver'), 60, '#8A94A6', '#F1F3F7'], ['gold', L('Altın', 'Gold'), 80, '#D4A017', '#FEF6DC']] as const;
         return (
           <div className="mt-4 rounded-2xl border border-gray-100 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900">
@@ -197,10 +183,23 @@ function LiveExamsPageInner() {
 
       <div className="mt-4 flex items-start gap-2 rounded-2xl bg-blue-50 p-3 text-xs text-blue-900 dark:bg-slate-800 dark:text-blue-200"><ShieldCheck className="mt-0.5 h-4 w-4 shrink-0" />{t.rules}</div>
       {err && <p className="mt-3 text-sm font-semibold text-red-600">{err}</p>}
-      {isDemo && (
-        <div className="mt-4 rounded-2xl border-2 border-dashed border-amber-300 bg-amber-50 p-3 text-sm text-amber-900 dark:bg-amber-500/10 dark:text-amber-200">
-          <b>{L('Örnek önizleme', 'Sample preview')}</b> · {L('Şu an planlanmış canlı sınav yok. Aşağıdaki kartlar, sınav yüklendiğinde sayfanın nasıl görüneceğini gösteren örnek verilerdir.', 'No live exam is scheduled yet. The cards below are sample data showing how this page will look once an exam is loaded.')}
-        </div>
+      {exams.length === 0 && (
+        <section className="mt-6">
+          <h2 className="mb-1 text-sm font-bold">{L('Yıllık sınav planı: 16 canlı sınav', 'Yearly plan: 16 live exams')}</h2>
+          <p className="mb-3 text-xs text-gray-500">{L('YDS ve her YÖKDİL alanı (Fen, Sağlık, Sosyal) için yılda 4 canlı sınav yapılır. Tarihler belli olunca burada tarih anketi açılır.', 'There are 4 live exams a year for YDS and each YÖKDİL field (Natural, Health, Social). The date poll opens here once dates are set.')}</p>
+          <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+            {([['YDS', '#378ADD'], [`YÖKDİL ${t.fields.fen}`, '#10B981'], [`YÖKDİL ${t.fields.saglik}`, '#EF4444'], [`YÖKDİL ${t.fields.sosyal}`, '#7B5CFA']] as const).map(([name, col]) => (
+              <div key={name} className="rounded-2xl border border-gray-100 bg-white p-3 shadow-sm dark:border-slate-800 dark:bg-slate-900" style={{ borderTop: `4px solid ${col}` }}>
+                <p className="text-sm font-extrabold" style={{ color: col }}>{name}</p>
+                <div className="mt-2 flex flex-col gap-1.5">
+                  {[1, 2, 3, 4].map((n) => (
+                    <div key={n} className="flex items-center justify-between rounded-lg bg-gray-50 px-2 py-1.5 text-xs dark:bg-slate-800"><b>{n}. {L('sınav', 'exam')}</b><span className="text-gray-400">{L('Tarih belli değil', 'Date not set')}</span></div>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
       )}
 
       {groups.map(([name, list, color]) => list.length > 0 && (
@@ -265,8 +264,8 @@ function LiveExamsPageInner() {
                           {e.my_session?.status === 'finished' ? (
                             <p className="text-sm font-semibold text-emerald-600">{t.done} · {t.score}: {e.my_session.score}</p>
                           ) : e.can_join ? (
-                            <button disabled={!e.ready} onClick={() => (isDemo ? setErr(L('Bu bir örnek önizleme; gerçek sınav yüklenince giriş açılır.', 'This is a sample preview; entry opens when a real exam is loaded.')) : router.push(`/mock/${e.exam_type}?live=${e.id}`))} className="rounded-xl bg-gradient-to-r from-red-600 to-red-500 px-6 py-3 text-sm font-extrabold text-white shadow-md disabled:opacity-40">{e.ready ? `🔴 ${t.join}` : t.notReady}</button>
-                          ) : e.status === 'live' && e.my_tier === null ? (
+                            <button disabled={!e.ready} onClick={() => router.push(`/mock/${e.exam_type}?live=${e.id}`)} className="rounded-xl bg-gradient-to-r from-red-600 to-red-500 px-6 py-3 text-sm font-extrabold text-white shadow-md disabled:opacity-40">{e.ready ? `🔴 ${t.join}` : t.notReady}</button>
+                          ) : e.status === 'live' && !data?.my_tier ? (
                             <Link href="/premium" className="inline-block rounded-xl bg-gradient-to-r from-[#4C6FFF] to-[#7B5CFA] px-5 py-2.5 text-sm font-bold text-white">{L('Girmek için premium gerekli', 'Premium required to enter')}</Link>
                           ) : e.status === 'live' ? (
                             <p className="text-sm font-semibold text-gray-500">{t.closed}</p>

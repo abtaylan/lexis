@@ -42,7 +42,6 @@ function LiveExamsInner() {
   const [, setTick] = useState(0);
   const [err, setErr] = useState<string | null>(null);
   const [board, setBoard] = useState<Record<string, LiveLeaderboard>>({});
-  const [demoVote, setDemoVote] = useState<string | null>(null);
   useEffect(() => { const id = setInterval(() => setTick((x) => x + 1), 1000); return () => clearInterval(id); }, []);
 
   const now = data ? new Date(data.server_now).getTime() + (Date.now() - dataUpdatedAt) : Date.now();
@@ -51,7 +50,6 @@ function LiveExamsInner() {
 
   async function vote(e: LiveExam, optionId: string) {
     setErr(null);
-    if (e.id.startsWith('demo')) { setDemoVote(optionId); return; }
     try { await liveApi.vote(e.id, optionId); await qc.invalidateQueries({ queryKey: ['live-exams'] }); } catch { setErr(t.error); }
   }
   async function loadBoard(id: string) {
@@ -59,20 +57,9 @@ function LiveExamsInner() {
   }
 
   if (isLoading) return <ScreenContainer><ActivityIndicator style={{ marginTop: 60 }} /></ScreenContainer>;
-  const real = data?.exams ?? [];
-  const isDemo = real.length === 0;
-  const iso = (ms: number) => new Date(ms).toISOString();
-  const base = { duration_min: 180, join_window_min: 15, server_now: iso(now), my_session: null, my_vote: null, total_votes: 0, options: [] as LiveExam['options'], poll_closes_at: null, join_deadline: null, starts_at: null, can_join: false, ready: true, title: '', field: null as string | null };
-  const demo: LiveExam[] = [
-    { ...base, id: 'demo-live', exam_type: 'yds', year: 2026, season: 4, status: 'live', starts_at: iso(now - 4 * 60000), join_deadline: iso(now + 11 * 60000), can_join: true, my_tier: null },
-    { ...base, id: 'demo-sched', exam_type: 'yokdil', field: 'saglik', year: 2027, season: 1, status: 'scheduled', starts_at: iso(now + 3 * DAY + 5 * 3600000) },
-    { ...base, id: 'demo-poll', exam_type: 'yds', year: 2027, season: 2, status: 'polling', poll_closes_at: iso(now + 4 * DAY), ready: false, my_vote: demoVote, total_votes: 150 + (demoVote ? 1 : 0), options: [{ id: 'o1', starts_at: iso(now + 20 * DAY), votes: 41 }, { id: 'o2', starts_at: iso(now + 27 * DAY), votes: 87 }, { id: 'o3', starts_at: iso(now + 34 * DAY), votes: 22 }] },
-    { ...base, id: 'demo-past', exam_type: 'yokdil', field: 'fen', year: 2026, season: 3, status: 'finished', starts_at: iso(now - 40 * DAY), my_session: { id: 'x', status: 'finished', score: 78 } },
-  ];
-  const demoBoard: LiveLeaderboard = { participants: 412, my_rank: 37, avg_score: 58, top: [96, 94, 93, 91, 90, 88, 87, 85, 84, 83].map((sc, i) => ({ rank: i + 1, score: sc, correct: Math.round(sc * 0.8), elapsed_sec: 9000 + i * 150, me: false })) };
-  const exams = isDemo ? demo : real;
-  const boardOf = (id: string) => (isDemo ? demoBoard : board[id]);
-  const mine = exams.find((x) => x.my_tier !== undefined)?.my_tier ?? null;
+  const exams = data?.exams ?? [];
+  const boardOf = (id: string) => board[id];
+  const mine = data?.my_tier ?? null;
 
   const groups: [string, LiveExam[], string][] = [
     [t.liveNow, exams.filter((e) => e.status === 'live'), '#EF4444'],
@@ -129,9 +116,23 @@ function LiveExamsInner() {
         {!mine ? <View style={{ marginTop: 10 }}><Button title={L('Premium\'a geç', 'Go premium')} onPress={() => router.push('/(app)/premium' as never)} /></View> : null}
       </Card>
 
-      {isDemo ? (
-        <View style={{ marginTop: spacing.md, borderWidth: 2, borderStyle: 'dashed', borderColor: '#FCD34D', borderRadius: 16, padding: 12, backgroundColor: '#FFFBEB' }}>
-          <Text style={{ color: '#92400E', fontSize: 13 }}><Text style={{ fontWeight: '900' }}>{L('Örnek önizleme', 'Sample preview')}</Text> · {L('Şu an planlanmış canlı sınav yok. Aşağıdakiler, sınav yüklenince sayfanın nasıl görüneceğini gösteren örnek verilerdir.', 'No live exam is scheduled. Below is sample data showing how the page will look once an exam is loaded.')}</Text>
+      {exams.length === 0 ? (
+        <View style={{ marginTop: spacing.lg }}>
+          <Text style={{ color: c.text, fontWeight: '900', fontSize: 15 }}>{L('Yıllık sınav planı: 16 canlı sınav', 'Yearly plan: 16 live exams')}</Text>
+          <Text style={{ color: c.textMuted, fontSize: 12, marginTop: 2, marginBottom: 8 }}>{L('YDS ve her YÖKDİL alanı (Fen, Sağlık, Sosyal) için yılda 4 canlı sınav yapılır. Tarihler belli olunca tarih anketi açılır.', '4 live exams a year for YDS and each YÖKDİL field (Natural, Health, Social). The date poll opens once dates are set.')}</Text>
+          <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 10 }}>
+            {([['YDS', '#378ADD'], [`YÖKDİL ${L('Fen', 'Natural')}`, '#10B981'], [`YÖKDİL ${L('Sağlık', 'Health')}`, '#EF4444'], [`YÖKDİL ${L('Sosyal', 'Social')}`, '#7B5CFA']] as const).map(([name, col]) => (
+              <Card key={name} style={{ width: '48%', borderTopWidth: 4, borderTopColor: col }}>
+                <Text style={{ color: col, fontWeight: '900' }}>{name}</Text>
+                {[1, 2, 3, 4].map((n) => (
+                  <View key={n} style={{ flexDirection: 'row', justifyContent: 'space-between', marginTop: 6 }}>
+                    <Text style={{ color: c.text, fontSize: 12, fontWeight: '800' }}>{n}. {L('sınav', 'exam')}</Text>
+                    <Text style={{ color: c.textMuted, fontSize: 11 }}>{L('Tarih belli değil', 'Date not set')}</Text>
+                  </View>
+                ))}
+              </Card>
+            ))}
+          </View>
         </View>
       ) : null}
       {err ? <Text style={{ color: c.danger, marginTop: 8 }}>{err}</Text> : null}
@@ -191,8 +192,8 @@ function LiveExamsInner() {
                       {e.my_session?.status === 'finished' ? (
                         <Text style={{ color: c.success, fontWeight: '800' }}>{t.done} · {t.score}: {e.my_session.score}</Text>
                       ) : e.can_join ? (
-                        <Button title={e.ready ? `🔴 ${t.joinBtn}` : t.notReady} disabled={!e.ready} onPress={() => (isDemo ? setErr(L('Bu bir örnek önizleme; gerçek sınav yüklenince giriş açılır.', 'Sample preview; entry opens once a real exam is loaded.')) : router.push({ pathname: '/(app)/mock', params: { type: e.exam_type, live: e.id } }))} />
-                      ) : e.status === 'live' && e.my_tier === null ? (
+                        <Button title={e.ready ? `🔴 ${t.joinBtn}` : t.notReady} disabled={!e.ready} onPress={() => router.push({ pathname: '/(app)/mock', params: { type: e.exam_type, live: e.id } })} />
+                      ) : e.status === 'live' && !mine ? (
                         <Button title={L('Girmek için premium gerekli', 'Premium required to enter')} onPress={() => router.push('/(app)/premium' as never)} />
                       ) : e.status === 'live' ? <Text style={{ color: c.textMuted, fontWeight: '700' }}>{t.closed}</Text> : null}
                     </View>

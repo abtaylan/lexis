@@ -81,7 +81,7 @@ def list_exams(current_user=Depends(get_current_user)):
         if r["status"] == "finished" and _dt(r["starts_at"]) and _dt(r["starts_at"]) < now - timedelta(days=60):
             continue
         out.append(_view(r, current_user.id, now, tier))
-    return {"exams": out, "server_now": now.isoformat()}
+    return {"exams": out, "server_now": now.isoformat(), "my_tier": tier}
 
 
 class VoteBody(BaseModel):

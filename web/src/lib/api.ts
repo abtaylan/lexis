@@ -2522,7 +2522,7 @@ export interface LiveLeaderboard {
   top: { rank: number; score: number; correct: number; elapsed_sec: number; me: boolean }[];
 }
 export const liveApi = {
-  list: async (): Promise<{ exams: LiveExam[]; server_now: string }> => (await api.get('/live/exams')).data,
+  list: async (): Promise<{ exams: LiveExam[]; server_now: string; my_tier?: 'bronze' | 'silver' | 'gold' | null }> => (await api.get('/live/exams')).data,
   vote: async (id: string, optionId: string): Promise<LiveExam> => (await api.post<LiveExam>(`/live/exams/${id}/vote`, { option_id: optionId })).data,
   join: async (id: string): Promise<MockSessionPayload> => (await api.post<MockSessionPayload>(`/live/exams/${id}/join`)).data,
   leaderboard: async (id: string): Promise<LiveLeaderboard> => (await api.get<LiveLeaderboard>(`/live/exams/${id}/leaderboard`)).data,
