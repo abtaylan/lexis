@@ -16,7 +16,7 @@ const SERIES: { key: Key; icon: LucideIcon; color: string; ink: string; status: 
   { key: 'balkan', icon: Mountain, color: '#3F62F5', ink: '#fff', status: 'soon', type: 'cartoon', brand: true },
   { key: 'uzbek', icon: Castle, color: '#EC4899', ink: '#fff', status: 'soon', type: 'cartoon', brand: true },
   { key: 'bozkir', icon: Tent, color: '#D97706', ink: '#fff', status: 'soon', type: 'cartoon', brand: true },
-  { key: 'hint', icon: Flower2, color: '#E11D48', ink: '#fff', status: 'soon', type: 'cartoon', brand: true },
+  { key: 'hint', icon: Flower2, color: '#E11D48', ink: '#fff', status: 'live', type: 'cartoon', brand: true },
   { key: 'seerah', icon: Moon, color: '#14286E', ink: '#fff', status: 'soon', type: 'cartoon', brand: true },
   { key: 'ilahi', icon: Music2, color: '#FFC83D', ink: '#14286E', status: 'soon', type: 'song', brand: true },
 ];
