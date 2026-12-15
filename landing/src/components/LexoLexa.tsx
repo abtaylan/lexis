@@ -1,7 +1,7 @@
 'use client';
 
-import { useState } from 'react';
-import { Play } from 'lucide-react';
+import { useEffect, useRef, useState } from 'react';
+import { ChevronLeft, ChevronRight, Play } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
 import {
   LEXO_LEXA_LANDING, LEXO_LEXA_STORY, LEXO_LEXA_TRAILER_ID, LEXO_LEXA_YOUTUBE_URL,
@@ -17,23 +17,25 @@ import { WorldBackdrop } from './WorldBackdrop';
  */
 type Known = { title: string; level: string; words: string[]; blurb: 'b1' | 'b2' | 'b3' };
 
-const STORIES: { start: number; known: Known[] }[] = [
+const STORIES: { start: number; color: string; known: Known[] }[] = [
   {
     start: 1,
+    color: '#FF8A3D',
     known: [
       { title: 'High Seas', level: 'B1', words: ['rumor', 'suspicious', 'sneak', 'dig', 'bargain'], blurb: 'b1' },
       { title: 'Lexo Gets a Job', level: 'B1+', words: ['apprentice', 'literally', 'exhibit', 'rescue', 'evidence'], blurb: 'b2' },
       { title: 'The Great Contest', level: 'B2', words: [], blurb: 'b3' },
     ],
   },
-  { start: 10, known: [] },
-  { start: 19, known: [] },
-  { start: 28, known: [] },
-  { start: 37, known: [] },
-  { start: 46, known: [] },
-  { start: 55, known: [] },
+  { start: 10, color: '#14B8A6', known: [] },
+  { start: 19, color: '#2FB8A8', known: [] },
+  { start: 28, color: '#3F62F5', known: [] },
+  { start: 37, color: '#EC4899', known: [] },
+  { start: 46, color: '#D97706', known: [] },
+  { start: 55, color: '#E11D48', known: [] },
 ];
 const SEASONS_PER_STORY = 9;
+// Yeni hikâye eklemek: STORIES'e satır ekle + lexoLexaStrings.ts'e storyN başlığı. Şerit kendiliğinden uzar.
 
 export function LexoLexa() {
   const { locale } = useLocale();
@@ -50,18 +52,55 @@ export function LexoLexa() {
   const isLive = story === 0 && idx === 0;
 
   const pickStory = (i: number) => { setStory(i); setIdx(0); };
+  const rail = useRef<HTMLDivElement>(null);
+  const storyTitle = (i: number) => (t as unknown as Record<string, string>)[`story${i + 1}`] ?? '';
+  const scrollRail = (dir: number) => rail.current?.scrollBy({ left: dir * 260, behavior: 'smooth' });
+  useEffect(() => {
+    const el = rail.current?.querySelector<HTMLElement>('[aria-pressed="true"]');
+    const box = rail.current;
+    if (el && box) box.scrollTo({ left: el.offsetLeft - (box.clientWidth - el.clientWidth) / 2, behavior: 'smooth' });
+  }, [story]);
 
   return (
     <section id="lexo-lexa" className="relative overflow-hidden py-24" style={{ background: 'linear-gradient(160deg, #0B1E46 0%, #081A3D 100%)' }}>
       <WorldBackdrop className="pointer-events-none absolute inset-0" opacity={0.1} />
-      <div className="relative mx-auto max-w-5xl px-5">
+      <div className="relative mx-auto max-w-6xl px-5">
         <Reveal className="mx-auto max-w-2xl text-center">
           <span className="inline-block rounded-full border border-sky-400/40 bg-sky-400/10 px-3 py-1 text-[11px] font-bold tracking-wider text-sky-300">{s.kicker}</span>
           <h2 className="display mt-4 text-3xl font-bold tracking-tight text-white sm:text-4xl">{s.title}</h2>
           <p className="mt-3 text-lg text-slate-300">{s.subtitle}</p>
         </Reveal>
 
-        <div className="mt-12 grid items-center gap-12 md:grid-cols-[auto_1fr]">
+        <Reveal delay={40} className="mt-12">
+      <div className="flex items-center gap-2">
+        <button type="button" onClick={() => scrollRail(-1)} aria-label="←" className="hidden h-9 w-9 shrink-0 items-center justify-center rounded-full border border-white/25 text-white transition hover:bg-white/10 sm:flex">
+          <ChevronLeft size={18} />
+        </button>
+        <div ref={rail} className="flex min-w-0 flex-1 snap-x gap-2.5 overflow-x-auto pb-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+          {STORIES.map((st, i) => (
+            <button
+              key={i}
+              type="button"
+              onClick={() => pickStory(i)}
+              aria-pressed={story === i}
+              className={`w-[148px] shrink-0 snap-center rounded-2xl border p-3 text-start text-white transition sm:w-[164px] ${story === i ? 'border-indigo-400 bg-indigo-500/25' : 'border-white/15 bg-white/5 hover:bg-white/10'}`}
+            >
+              <span className={`flex items-center gap-1.5 text-[11px] font-bold tracking-wider ${story === i ? 'text-indigo-200' : 'text-slate-400'}`}>
+                <span aria-hidden="true" className="h-2 w-2 rounded-full" style={{ background: st.color }} />
+                {t.storyWord} {i + 1}
+              </span>
+              <span className="display mt-1 line-clamp-2 block text-[15px] font-extrabold leading-tight">{storyTitle(i)}</span>
+              <span className="mt-0.5 block text-xs text-slate-300">{t.meta}</span>
+            </button>
+          ))}
+        </div>
+        <button type="button" onClick={() => scrollRail(1)} aria-label="→" className="hidden h-9 w-9 shrink-0 items-center justify-center rounded-full border border-white/25 text-white transition hover:bg-white/10 sm:flex">
+          <ChevronRight size={18} />
+        </button>
+      </div>
+        </Reveal>
+
+        <div className="mt-8 grid items-center gap-12 md:grid-cols-[auto_1fr]">
           {/* Fragman */}
           <Reveal variant="scale" className="flex flex-col items-center">
             <div className="relative">
@@ -100,24 +139,6 @@ export function LexoLexa() {
 
           {/* Hikâye + sezon sekmeleri */}
           <Reveal delay={80} className="flex min-w-0 flex-col gap-4">
-            <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 sm:gap-3">
-              {[0, 1, 2, 3, 4, 5, 6].map((i) => (
-                <button
-                  key={i}
-                  type="button"
-                  onClick={() => pickStory(i)}
-                  aria-pressed={story === i}
-                  className={`rounded-2xl border p-3.5 text-start text-white transition ${story === i ? 'border-indigo-400 bg-indigo-500/25' : 'border-white/15 bg-white/5 hover:bg-white/10'}`}
-                >
-                  <span className={`block text-[11px] font-bold tracking-wider ${story === i ? 'text-indigo-200' : 'text-slate-400'}`}>
-                    {t.storyWord} {i + 1}
-                  </span>
-                  <span className="display mt-1 block text-base font-extrabold leading-tight sm:text-lg">{[t.story1, t.story2, t.story3, t.story4, t.story5, t.story6, t.story7][i]}</span>
-                  <span className="mt-0.5 block text-xs text-slate-300">{t.meta}</span>
-                </button>
-              ))}
-            </div>
-
             <div className="flex flex-wrap gap-2" role="group">
               {Array.from({ length: SEASONS_PER_STORY }, (_, k) => (
                 <button
