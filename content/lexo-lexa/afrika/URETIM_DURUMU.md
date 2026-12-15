@@ -4,7 +4,7 @@
 |---|---|
 | Belgeler (Aşama A) | yazıldı |
 | Betikler (ses, yükleme, oyun) | hazır, S73–S81'e uyarlandı (Deniz'den sed ile; aranmış sabit sezon kalmadı) |
-| Metin EN + TR | **S73, S74, S75 tamam** (S75 EN 3777 kelime, build uyarısı 0, tr_check TAMAM) · S76–S81: sırada |
+| Metin EN + TR | **S73–S76 tamam** (S76 EN 4416 kelime, build uyarısı 0, tr_check TAMAM) · S77–S81: sırada |
 | EN ses / DB / rozet | bekliyor |
 | Kod entegrasyonu (backend `STORIES` story 8, web/mobil `STORY_COUNT=9`, bookApi/books, landing şerit + `/cocuk` kartı `soon`, 13 dilde `story9` ve `afrika`) | yapıldı; tsc landing/web/mobil temiz, `py_compile` temiz; migration 155 dosyası yazıldı, **uygulanmadı** |
 | `.gitignore` (afrika/audio, audio_dry) | eklendi |
@@ -32,3 +32,8 @@
 ## S75 (Zanzibar, Taş Şehir, B1)
 - Dostlar: Rashidi (Juma'nın kuzeni), Bwana Hamza, Mama Zuhura, Bi Neema, Mzee Baraka, Amina. Köle ticareti konusu hiç geçmez. Cami yok.
 - Köprü: S75E10 → Kızıldeniz'e, S76 Sevâkin; Juma S76 sonunda kıyıda kalır.
+
+## S76 (Kızıldeniz ve Harar, B1+)
+- Dostlar: Memur Hilal (yalnız ses), Salim (dalgıç), Abdi ve ailesi, Hassan (kervan başı), Nasra, Hacca Meryem. Rota: Sevâkin → Zeyla → Harar → kıyıya kervan → Sevâkin'de hac kervanı.
+- Juma E10'da Sevâkin'de dhow ile kalır (vedalaştı; ip kangalı hediye). Kuralı: Harar mescitlerinde iç mekân yok, Zeytin gölgede bekler, mescit sayısı verilmez.
+- Köprü: S77 Sahra kervanı, Hacca Meryem'in kervanı batıya ve çöle gider.

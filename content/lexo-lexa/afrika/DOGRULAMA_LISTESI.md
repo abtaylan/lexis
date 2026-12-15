@@ -14,10 +14,10 @@ Metin yazmadan önce ilgili sezonun maddeleri web'den kontrol edilir; sonuç ve 
 | 8 | S75E2–5 | Zanzibar oyma kapılar, karanfil, baharat, sedirler | DOĞRULANDI (kapılar Hint/Umman/Svahili, pirinç çivi, semboller; hedge'li) | |
 | 9 | S75E6 | Taarab müziği | DOĞRULANDI (kıyı müziği, Mısır/Arap/Hint/Svahili karışımı; hedge'li) | |
 | 10 | S75E10 | Köle ticareti anlatılmaz | KURAL | metinde hiç geçmez |
-| 11 | S76E1 | Sevâkin limanı ve Osmanlı sancağı (16. yy) | bekliyor | tarih aralığı hedge, siyaset yok |
-| 12 | S76E4 | Harar'da çok sayıda mescit | bekliyor | rakam verilmez ("many") |
-| 13 | S76E5–6 | Kahvenin Yemen'den İstanbul'a yolculuğu | bekliyor | |
-| 14 | S76E9 | Hac kervanına katılım (Doğu Afrika'dan hacı yolu) | bekliyor | hedge |
+| 11 | S76E1 | Sevâkin limanı ve Osmanlı sancağı (16. yy) | DOĞRULANDI (1517 sonrası Osmanlı kontrolü; metinde "1500'lerde", hedge'li) | tarih aralığı hedge, siyaset yok |
+| 12 | S76E4 | Harar'da çok sayıda mescit | DOĞRULANDI (UNESCO çok sayıda mescit ve türbe; metinde rakam yok) | rakam verilmez ("many") |
+| 13 | S76E5–6 | Kahvenin Yemen'den İstanbul'a yolculuğu | KISMEN (Kaldi efsane, hedge'li; Yemen/Mokha/Kahire/Şam/İstanbul yolu genel bilgi; kahvaltı etimolojisi "efsane" denir) | |
+| 14 | S76E9 | Hac kervanına katılım (Doğu Afrika'dan hacı yolu) | DOĞRULANDI (Sevâkin hacı limanıydı; rota genel anlatılır) | hedge |
 | 15 | S77E1–9 | Sahra tuz kervanı, Tuareg rehber, indigo, Agadez minaresi (kerpiç, ahşap çıkıntılı) | bekliyor | |
 | 16 | S78E2 | Askia Muhammed'in hac yolculuğu (yaklaşık 1496–97) | bekliyor | figür yok, ses/mektup; tarih hedge |
 | 17 | S78E3 | Gao Askia türbesi (kerpiç) | bekliyor | |
