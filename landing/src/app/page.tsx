@@ -4,9 +4,7 @@ import { Features } from '@/components/Features';
 import { Games } from '@/components/Games';
 import { LexoLexa } from '@/components/LexoLexa';
 import { ExamPrep } from '@/components/ExamPrep';
-import { ExamCenter } from '@/components/ExamCenter';
 import { MoreFeatures } from '@/components/MoreFeatures';
-import { ExamWords } from '@/components/ExamWords';
 import { Showcase } from '@/components/Showcase';
 import { HowItWorks } from '@/components/HowItWorks';
 import { AppDownload } from '@/components/AppDownload';
@@ -32,8 +30,6 @@ export default function HomePage() {
         <Games />
         <LexoLexa />
         <ExamPrep />
-        <ExamCenter />
-        <ExamWords />
         <MoreFeatures />
         <Showcase />
         <HowItWorks />

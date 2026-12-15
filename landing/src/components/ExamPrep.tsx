@@ -3,9 +3,11 @@
 // ExamPrep.tsx — Sınav hazırlık (20 sınav) bölümü, 13 Aralık 2026 yeniden tasarım: sınav adları iki yönde kayan şerit,
 // sayılar görününce yukarı sayar, üç destek maddesi ışıklı kart. Metinler eski anahtarlardan; hareket reduced-motion'a uyar.
 import { useEffect, useRef, useState } from 'react';
-import { ClipboardCheck, BookOpenCheck, Target, ArrowRight } from 'lucide-react';
+import { ClipboardList, Radio, BarChart3, CalendarCheck, Crown, Layers, ArrowRight } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
 import { REGISTER_URL } from '@/lib/config';
+import { EXAM_CENTER } from '@/lib/examCenterStrings';
+import { EXAMWORDS } from '@/lib/landingPlus';
 import { Reveal } from './Reveal';
 import { MagneticButton } from './MagneticButton';
 
@@ -107,7 +109,9 @@ function ExamMock() {
 }
 
 export function ExamPrep() {
-  const { t } = useLocale();
+  const { t, locale } = useLocale();
+  const c = EXAM_CENTER[locale] ?? EXAM_CENTER.en;
+  const w = EXAMWORDS[locale] ?? EXAMWORDS.en;
 
   const stats = [
     { value: t('examStat1Value'), label: t('examStat1Label') },
@@ -119,11 +123,18 @@ export function ExamPrep() {
     'YDS', 'YÖKDİL', 'TOEFL', 'IELTS', 'DELF', 'TCF', 'DELE', 'SIELE', 'Goethe', 'TestDaF',
     'CELI', 'CILS', 'CAPLE', 'Celpe-Bras', 'JLPT', 'TOPIK', 'TORFL', 'HSK', 'NT2', t('examArabicName'),
   ];
-  const points = [
-    { icon: ClipboardCheck, title: t('examPoint1Title'), desc: t('examPoint1Desc') },
-    { icon: BookOpenCheck, title: t('examPoint2Title'), desc: t('examPoint2Desc') },
-    { icon: Target, title: t('examPoint3Title'), desc: t('examPoint3Desc') },
+  const cards = [
+    { icon: ClipboardList, t: c.c1t, d: c.c1d, grad: 'from-[#4C6FFF] to-[#7B5CFA]' },
+    { icon: Radio, t: c.c2t, d: c.c2d, grad: 'from-[#EF4444] to-[#F97316]' },
+    { icon: BarChart3, t: c.c3t, d: c.c3d, grad: 'from-[#10B981] to-[#06B6D4]' },
+    { icon: CalendarCheck, t: c.c4t, d: c.c4d, grad: 'from-[#F59E0B] to-[#EC4899]' },
   ];
+  const plans = [
+    { n: c.bronze, q: 40, col: '#CD7F32' },
+    { n: c.silver, q: 60, col: '#B8C0CC' },
+    { n: c.gold, q: 80, col: '#F5C542' },
+  ];
+  const wordStats = ['50.000+', '4.000+', '20'];
   const rowA = exams.slice(0, 10);
   const rowB = exams.slice(10);
   const chip = (name: string, k: string) => (
@@ -158,20 +169,56 @@ export function ExamPrep() {
         <div className="lx-track lx-rev flex w-max gap-3">{[...rowB, ...rowB, ...rowB].map((n, k) => chip(n, `b${k}`))}</div>
       </div>
 
-      <div className="mx-auto mt-12 max-w-6xl px-5">
-        <div className="grid gap-4 sm:grid-cols-3">
-          {points.map((p, i) => (
-            <Reveal key={p.title} delay={i * 80}>
-              <div className="spot h-full rounded-3xl p-6">
-                <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-[#4C6FFF] to-[#7B5CFA] text-white">
-                  <p.icon className="h-5 w-5" />
-                </div>
-                <h3 className="mt-4 text-base font-semibold text-white">{p.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-white/60">{p.desc}</p>
+      <div className="mx-auto mt-14 max-w-6xl px-5">
+        <Reveal>
+          <span className="inline-flex rounded-full border border-white/15 bg-white/[0.06] px-3.5 py-1.5 text-xs font-semibold text-white/80">{c.badge}</span>
+          <h3 className="display mt-4 max-w-3xl text-2xl font-bold tracking-tight text-white sm:text-3xl">{c.title}</h3>
+          <p className="mt-2 max-w-2xl text-base text-white/65">{c.sub}</p>
+        </Reveal>
+        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {cards.map((k, i) => (
+            <Reveal key={k.t} delay={i * 70}>
+              <div className="spot h-full rounded-3xl p-5">
+                <div className={`flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br ${k.grad} text-white`}><k.icon className="h-5 w-5" /></div>
+                <h4 className="mt-4 text-base font-semibold text-white">{k.t}</h4>
+                <p className="mt-2 text-sm leading-relaxed text-white/60">{k.d}</p>
               </div>
             </Reveal>
           ))}
         </div>
+
+        <div className="mt-5 grid gap-4 lg:grid-cols-2">
+          <Reveal>
+            <div className="h-full rounded-3xl border border-white/10 bg-white/[0.04] p-6">
+              <p className="flex items-center gap-2 text-sm font-semibold text-white"><Crown className="h-4 w-4 text-[#F5C542]" />{c.plansTitle}</p>
+              <div className="mt-4 grid grid-cols-3 gap-3">
+                {plans.map((p) => (
+                  <div key={p.n} className="rounded-2xl border border-white/10 bg-white/[0.04] p-3 text-center">
+                    <p className="text-xs font-bold" style={{ color: p.col }}>{p.n}</p>
+                    <p className="display text-3xl font-bold text-white">{p.q}</p>
+                    <p className="text-[11px] text-white/50">{c.questions}</p>
+                  </div>
+                ))}
+              </div>
+              <p className="mt-4 text-xs text-white/45">{c.soon}</p>
+            </div>
+          </Reveal>
+          <Reveal delay={80}>
+            <div className="h-full rounded-3xl border border-white/10 bg-white/[0.04] p-6">
+              <p className="flex items-center gap-2 text-sm font-semibold text-white"><Layers className="h-4 w-4 text-[#9BB0FF]" />{w.t}</p>
+              <div className="mt-4 grid grid-cols-3 gap-3">
+                {wordStats.map((v, i) => (
+                  <div key={v} className="rounded-2xl border border-white/10 bg-white/[0.04] p-3 text-center">
+                    <p className="display text-2xl font-bold tabular-nums text-white">{v}</p>
+                    <p className="mt-0.5 text-[11px] leading-tight text-white/55">{w.l[i]}</p>
+                  </div>
+                ))}
+              </div>
+              <p className="mt-4 text-xs leading-relaxed text-white/50">{w.d}</p>
+            </div>
+          </Reveal>
+        </div>
+
         <MagneticButton href={REGISTER_URL} className="mt-10 items-center gap-2 rounded-full bg-white px-7 py-3.5 font-semibold text-[var(--navy-900)] shadow-lg">
           {t('examCta')}
           <ArrowRight className="h-4 w-4 rtl:rotate-180" />
