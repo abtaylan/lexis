@@ -11,8 +11,8 @@ Metin yazmadan önce ilgili sezonun maddeleri web'den kontrol edilir; sonuç ve 
 | 5 | S74E2 | Kilwa Büyük Camii mercan taşı ve kireç harcı; kökeni 11. yy, 13.–14. yy genişleme; UNESCO 1981 | DOĞRULANDI (UNESCO, Google Arts & Culture/CyArk) | metinde tarih "çok eski", ayrıntı yok |
 | 6 | S74E4 | İbn Battuta 1331'de Kilwa'yı ziyaret etti; Sultan Hasan "Ebu'l-Mevahib" (armağanların babası), cömertliğiyle ünlü | DOĞRULANDI (Fordham Medieval Sourcebook, Wikipedia; web taraması 15 Ara 2026) | sultan figür değil; yalnız ses/armağan. Köle anekdotu anlatılmaz |
 | 7 | S74E3,7 | Kilwa'da altın ticareti, Sofala altını, terazi | bekliyor | genel anlatım, hedge |
-| 8 | S75E2–5 | Zanzibar oyma kapılar, karanfil, baharat, sedirler | bekliyor | |
-| 9 | S75E6 | Taarab müziği | bekliyor | |
+| 8 | S75E2–5 | Zanzibar oyma kapılar, karanfil, baharat, sedirler | DOĞRULANDI (kapılar Hint/Umman/Svahili, pirinç çivi, semboller; hedge'li) | |
+| 9 | S75E6 | Taarab müziği | DOĞRULANDI (kıyı müziği, Mısır/Arap/Hint/Svahili karışımı; hedge'li) | |
 | 10 | S75E10 | Köle ticareti anlatılmaz | KURAL | metinde hiç geçmez |
 | 11 | S76E1 | Sevâkin limanı ve Osmanlı sancağı (16. yy) | bekliyor | tarih aralığı hedge, siyaset yok |
 | 12 | S76E4 | Harar'da çok sayıda mescit | bekliyor | rakam verilmez ("many") |

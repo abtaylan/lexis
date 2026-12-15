@@ -4,7 +4,7 @@
 |---|---|
 | Belgeler (Aşama A) | yazıldı |
 | Betikler (ses, yükleme, oyun) | hazır, S73–S81'e uyarlandı (Deniz'den sed ile; aranmış sabit sezon kalmadı) |
-| Metin EN + TR | **S73, S74 tamam** (S73 EN 2540 kelime; S74 EN 3123 kelime, build uyarısı 0, tr_check TAMAM) · S75–S81: sırada |
+| Metin EN + TR | **S73, S74, S75 tamam** (S75 EN 3777 kelime, build uyarısı 0, tr_check TAMAM) · S76–S81: sırada |
 | EN ses / DB / rozet | bekliyor |
 | Kod entegrasyonu (backend `STORIES` story 8, web/mobil `STORY_COUNT=9`, bookApi/books, landing şerit + `/cocuk` kartı `soon`, 13 dilde `story9` ve `afrika`) | yapıldı; tsc landing/web/mobil temiz, `py_compile` temiz; migration 155 dosyası yazıldı, **uygulanmadı** |
 | `.gitignore` (afrika/audio, audio_dry) | eklendi |
@@ -28,3 +28,7 @@
 - Arkadaşlar: Juma, Bibi Zawadi (altın tartıcı), Mzee Omari (fener bekçisi), hikâye anlatıcı. Sultan figürsüz (yalnızca anlatıcının sesi); cami yalnızca dıştan/avlu, Zeytin gölgede bekler.
 - Kilwa Büyük Camii, İbn Battuta 1331 ziyareti ve Armağanların Babası: doğrulandı (DOGRULAMA #5, #6).
 - Köprü: S74E10 → Zanzibar rüzgârı, S75 Zanzibar'a açılır.
+
+## S75 (Zanzibar, Taş Şehir, B1)
+- Dostlar: Rashidi (Juma'nın kuzeni), Bwana Hamza, Mama Zuhura, Bi Neema, Mzee Baraka, Amina. Köle ticareti konusu hiç geçmez. Cami yok.
+- Köprü: S75E10 → Kızıldeniz'e, S76 Sevâkin; Juma S76 sonunda kıyıda kalır.
