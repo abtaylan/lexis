@@ -4,7 +4,7 @@
 |---|---|
 | Belgeler (Aşama A) | yazıldı |
 | Betikler (ses, yükleme, oyun) | hazır, S73–S81'e uyarlandı (Deniz'den sed ile; aranmış sabit sezon kalmadı) |
-| Metin EN + TR | **S73–S80 tamam** (S80 EN 5945 kelime, build uyarısı 0, build_tr + tr_check TAMAM) · S81: sırada |
+| Metin EN + TR | **S73–S81 tamam, Hikâye 9 metni bitti** (S81 EN 6758 kelime, build uyarısı 0, build_tr + tr_check TAMAM) |
 | EN ses / DB / rozet | bekliyor |
 | Kod entegrasyonu (backend `STORIES` story 8, web/mobil `STORY_COUNT=9`, bookApi/books, landing şerit + `/cocuk` kartı `soon`, 13 dilde `story9` ve `afrika`) | yapıldı; tsc landing/web/mobil temiz, `py_compile` temiz; migration 155 dosyası yazıldı, **uygulanmadı** |
 | `.gitignore` (afrika/audio, audio_dry) | eklendi |
@@ -61,3 +61,9 @@
 - Ahmed Baba yalnız ad/söz/kitap olarak anılır ("people say"; çizilmez). Cami yalnız dıştan, çocuklar avluda, Zeytin gölgede. Kitap gömme "ağızdan ağıza hikâye", tarih/olay/çatışma yok; yalnız kuraklık ve nem. Tıp/doz içeriği yok (risale dilbilgisi).
 - E3: Muhtar Lexa'ya misafir odasındaki defter sandığının anahtarını verir. E10: söylenti (güneyde büyük hac kervanı), Aisha kervana davet edilir; Lexa "Yarın yola çıkıyoruz" yazar.
 - Köprü: S81 Mali — kervan, Aisha, Niani'den Kahire'ye.
+
+## S81 (Mali: Altın Kervan, C2)
+- Dostlar: Seydou (kervan bölüm lideri, Lexa'ya beyaz çizgili gri çöl çakılı verir), Mariam (aşçı), Kamil (Kahire müstensihi, Aisha'nın ikinci hocası). Hacca Meryem, Aisha, Sabr, Zeytin devam eder.
+- Mansa Musa figür değil: yalnız tellal sesi, altın torbaları ve kervan. Rakamlar hedge'li ("people say"); kölelik/savaş/siyaset yok.
+- E6: Kahire'ye varış (piramitler uzaktan). E8: hediye kitaplar, Kamil Aisha'ya şiir cildi adar. E10: Lexa "Altın Yol Kitabı burada bitiyor" yazar; hacı topluluğu kutsal şehirlere yola çıkar.
+- Köprü: Hikâye 10 (kutsal şehirler yolu).

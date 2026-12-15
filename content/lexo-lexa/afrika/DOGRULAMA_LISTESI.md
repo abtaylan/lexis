@@ -25,4 +25,4 @@ Metin yazmadan önce ilgili sezonun maddeleri web'den kontrol edilir; sonuç ve 
 | 19 | S79E5 | Cenne yapısı, ahşap çıkıntılar (toron) | DOĞRULANDI (toron: kalıcı iskele, takviye ve süs; çamur: kil + pirinç kabuğu/saman, karite yağı hedge'li; sıra devekuşu yumurtası simgesi "some say"; Smarthistory, Google Arts & Culture) | oranlar verilmez ("ustaya göre değişir"); iç mekân yok |
 | 20 | S80E2–4 | Sankore ders halkaları, Ahmed Baba'nın kütüphanesi | DOĞRULANDI | Ahmed Baba figürsüz; yalnız kitap/söz, hedge'li ("people say"); Google Arts & Culture ve Gresham College kaynakları |
 | 21 | S80E6 | Kitapları kuma gömüp korumak | DOĞRULANDI | anlatı kipi ("people say", hikâye şekli); tarih/olay/çatışma verilmedi, yalnız kuraklık ve nemden koruma |
-| 22 | S81E1–6 | Mansa Musa'nın hac kervanı (1324), altın dağıtımı ve Kahire'deki etkisi | bekliyor | figür yok; rakamlar hedge ("people say") |
+| 22 | S81E1–6 | Mansa Musa'nın hac kervanı (1324), altın dağıtımı ve Kahire'deki etkisi | DOĞRULANDI | 1324–25 hac, Kahire'ye Temmuz 1324 varış, cömert hediyeler, altın değerinin düşmesi (büyüklüğü tartışmalı, rakam verilmedi); figür yok; rakamlar hedge ("people say") |
