@@ -9,7 +9,7 @@ export interface Item { id: string; slot: Slot; emoji: string; xp: number }
 export const SLOTS: Slot[] = ['hat', 'glasses', 'neck', 'top', 'shoes', 'extra', 'pet', 'bg'];
 const I = (slot: Slot, list: [string, string, number][]): Item[] => list.map(([id, emoji, xp]) => ({ id, slot, emoji, xp }));
 export const ITEMS: Item[] = [
-  ...I('hat', [['cap', '🧢', 0], ['beanie', '🧶', 25], ['pirate', '🏴‍☠️', 40], ['sunhat', '👒', 60], ['flowers', '💐', 70], ['headphones', '🎧', 90], ['cowboy', '🤠', 100], ['catears', '🐱', 110], ['party', '🥳', 120], ['grad', '🎓', 150], ['top', '🎩', 250], ['wizard', '🧙', 300], ['santa', '🎅', 350], ['crown', '👑', 400], ['helmet', '🪖', 500]]),
+  ...I('hat', [['cap', '🧢', 0], ['beanie', '🧶', 25], ['pirate', '🎩', 40], ['sunhat', '👒', 60], ['flowers', '💐', 70], ['headphones', '🎧', 90], ['cowboy', '🤠', 100], ['catears', '🐱', 110], ['party', '🥳', 120], ['grad', '🎓', 150], ['top', '🎩', 250], ['wizard', '🧙', 300], ['santa', '🎅', 350], ['crown', '👑', 400], ['helmet', '🪖', 500]]),
   ...I('glasses', [['shades', '🕶️', 30], ['glasses', '👓', 60], ['heart', '💖', 90], ['star', '🌟', 120], ['monocle', '🧐', 160], ['goggles', '🥽', 200]]),
   ...I('neck', [['bow', '🎀', 20], ['bandana', '🚩', 50], ['scarf', '🧣', 90], ['tie', '👔', 100], ['ribbon', '🎗️', 120], ['beads', '📿', 150], ['lei', '🌺', 180], ['medal', '🏅', 220]]),
   ...I('top', [['tshirt', '👕', 40], ['striped', '🦓', 70], ['hoodie', '🧥', 100], ['jacket', '🥼', 120], ['overalls', '👖', 140], ['dress', '👗', 160], ['sweater', '🧶', 190], ['raincoat', '☔', 220], ['kimono', '🥋', 260], ['tux', '🤵', 300], ['vest', '🦺', 330], ['cape', '🦸', 450]]),
