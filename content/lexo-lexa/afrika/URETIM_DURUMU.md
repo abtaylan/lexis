@@ -4,7 +4,7 @@
 |---|---|
 | Belgeler (Aşama A) | yazıldı |
 | Betikler (ses, yükleme, oyun) | hazır, S73–S81'e uyarlandı (Deniz'den sed ile; aranmış sabit sezon kalmadı) |
-| Metin EN + TR | **S73–S77 tamam** (S77 EN 4665 kelime, build uyarısı 0, tr_check TAMAM) · S78–S81: sırada |
+| Metin EN + TR | **S73–S78 tamam** (S78 EN 5314 kelime, build uyarısı 0, tr_check TAMAM) · S79–S81: sırada |
 | EN ses / DB / rozet | bekliyor |
 | Kod entegrasyonu (backend `STORIES` story 8, web/mobil `STORY_COUNT=9`, bookApi/books, landing şerit + `/cocuk` kartı `soon`, 13 dilde `story9` ve `afrika`) | yapıldı; tsc landing/web/mobil temiz, `py_compile` temiz; migration 155 dosyası yazıldı, **uygulanmadı** |
 | `.gitignore` (afrika/audio, audio_dry) | eklendi |
@@ -43,3 +43,9 @@
 - Rota: tuz madeni → kervan düzeni → yıldız haritası → kum fırtınası → vaha → Agadez → tuz-darı takası → Nijer kıyısı (Amastan ve Takama vedalaşır; Lexa'nın bileğine çivit şerit).
 - Minare camiye girilmez, Zeytin kapı gölgesinde bekler. Tuz-altın hikâyesi hedge'li.
 - Köprü: S78 Gao, Nijer boyunca.
+
+## S78 (Gao: Hac Dönüşü, B2+)
+- Dostlar: Hacı Salif (hacdan dönen ev sahibi), Fati (pazar ölçü bekçisi), Boubacar (kano dümencisi), Hoca Salma (okuma halkası), çoban kız. Hacca Meryem ve Sabr devam eder.
+- Askia yalnız anlatı, mektup ve türbe olarak anılır; yüzü hiç anlatılmaz. Türbe avlusunda ibadet odalarına girilmez, Zeytin gölgede bekler. Tarih "people say" ile hedge'li. Köle ticareti geçmez.
+- E4: Lexo Juma'nın ip kangalını saklar, bileğine Suakin'e mektup düğümü atar. E10: Fati Lexa'ya küçük pirinç ağırlık, Boubacar Lexo'ya kürek, Hoca Salma levha verir.
+- Köprü: S79 Djenné (sel öncesi varış). TR notu: tr_check her `. ` / `."` sonunu sayar; "..." dedi. kalıbı yerine "dedi ki: ..." kullan.
