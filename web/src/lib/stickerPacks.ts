@@ -421,3 +421,44 @@ export function stickerT(locale: string) {
   for (const k of Object.keys(STICKER_STRINGS)) out[k] = STICKER_STRINGS[k][locale] ?? STICKER_STRINGS[k].en;
   return out;
 }
+
+// ── Mağaza (15 Aralık 2026) ──────────────────────────────────────────────────
+// Paket listesi çalışırken <STICKER_BASE_URL>/packs.json'dan okunur (build'de gen-sticker-packs.mjs üretir):
+// yeni hikâyenin dosyaları klasöre girince paket, mobilde uygulama güncellemesi olmadan da otomatik görünür.
+export interface StorePack extends StickerPack { isNew?: boolean }
+export interface StoreData { packs: StorePack[]; wallpapers: StickerItem[] }
+
+export const KIND_ORDER: StickerKind[] = ['sticker', 'words', 'bookmark', 'cards', 'coloring', 'stamps', 'mosques', 'wallpaper'];
+export const KIND_EMOJI: Record<string, string> = { sticker: '⭐', words: '🔤', bookmark: '🔖', cards: '🃏', coloring: '🎨', stamps: '🛂', mosques: '🕌', wallpaper: '📱' };
+export const KIND_GRAD: Record<string, [string, string]> = {
+  sticker: ['#F59E0B', '#EC4899'], words: ['#4C6FFF', '#7B5CFA'], bookmark: ['#10B981', '#06B6D4'], cards: ['#EF4444', '#F97316'],
+  coloring: ['#EC4899', '#8B5CF6'], stamps: ['#0EA5E9', '#6366F1'], mosques: ['#14B8A6', '#22C55E'], wallpaper: ['#6366F1', '#EC4899'],
+};
+
+export async function loadStore(baseUrl: string): Promise<StoreData> {
+  const fallback: StoreData = { packs: PACKS, wallpapers: WALLPAPERS };
+  try {
+    const r = await fetch(`${baseUrl}/packs.json`, { cache: 'no-store' });
+    if (!r.ok) return fallback;
+    const d = (await r.json()) as StoreData;
+    return d.packs?.length ? d : fallback;
+  } catch {
+    return fallback;
+  }
+}
+
+export const STORE_STRINGS: Record<string, Record<string, string>> = {
+  all: { tr: 'Tümü', en: 'All', ko: '전체', zh: '全部', nl: 'Alles', ar: 'الكل', ru: 'Все', de: 'Alle', fr: 'Tout', es: 'Todo', it: 'Tutto', ja: 'すべて', pt: 'Tudo' },
+  isNew: { tr: 'YENİ', en: 'NEW', ko: '신규', zh: '新', nl: 'NIEUW', ar: 'جديد', ru: 'НОВОЕ', de: 'NEU', fr: 'NOUVEAU', es: 'NUEVO', it: 'NUOVO', ja: 'NEW', pt: 'NOVO' },
+  items: { tr: 'ürün', en: 'items', ko: '개', zh: '件', nl: 'items', ar: 'عنصر', ru: 'шт.', de: 'Artikel', fr: 'articles', es: 'artículos', it: 'articoli', ja: '点', pt: 'itens' },
+  stories: { tr: 'hikâye', en: 'stories', ko: '이야기', zh: '故事', nl: 'verhalen', ar: 'قصص', ru: 'историй', de: 'Geschichten', fr: 'histoires', es: 'historias', it: 'storie', ja: 'ストーリー', pt: 'histórias' },
+  seeAll: { tr: 'Tümünü gör', en: 'See all', ko: '모두 보기', zh: '查看全部', nl: 'Alles bekijken', ar: 'عرض الكل', ru: 'Показать все', de: 'Alle ansehen', fr: 'Tout voir', es: 'Ver todo', it: 'Vedi tutto', ja: 'すべて見る', pt: 'Ver tudo' },
+  free: { tr: 'Ücretsiz', en: 'Free', ko: '무료', zh: '免费', nl: 'Gratis', ar: 'مجاني', ru: 'Бесплатно', de: 'Gratis', fr: 'Gratuit', es: 'Gratis', it: 'Gratis', ja: '無料', pt: 'Grátis' },
+  close: { tr: 'Kapat', en: 'Close', ko: '닫기', zh: '关闭', nl: 'Sluiten', ar: 'إغلاق', ru: 'Закрыть', de: 'Schließen', fr: 'Fermer', es: 'Cerrar', it: 'Chiudi', ja: '閉じる', pt: 'Fechar' },
+  storeSub: { tr: 'Yazdır, kes, yapıştır, boya: her hikâyenin ücretsiz sticker mağazası', en: 'Print, cut, stick, color: a free sticker shop for every story', ko: '인쇄하고, 자르고, 붙이고, 색칠하세요', zh: '打印、剪下、粘贴、涂色', nl: 'Print, knip, plak, kleur', ar: 'اطبع وقصّ والصق ولوّن', ru: 'Печатай, вырезай, клей, раскрашивай', de: 'Drucken, schneiden, kleben, ausmalen', fr: 'Imprime, découpe, colle, colorie', es: 'Imprime, recorta, pega, colorea', it: 'Stampa, ritaglia, incolla, colora', ja: '印刷して、切って、貼って、ぬろう', pt: 'Imprima, recorte, cole, pinte' },
+};
+export function storeT(locale: string) {
+  const out: Record<string, string> = {};
+  for (const k of Object.keys(STORE_STRINGS)) out[k] = STORE_STRINGS[k][locale] ?? STORE_STRINGS[k].en;
+  return out;
+}

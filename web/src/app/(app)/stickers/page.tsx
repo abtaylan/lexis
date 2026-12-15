@@ -1,27 +1,31 @@
 'use client';
 
-// app/(app)/stickers/page.tsx — "Sticker & Atölye" (7 Aralık 2026): Lexo & Lexa'nın 4. ana bölümü.
-// Hikâye başına yazdırılabilir sticker sayfaları, kitap ayraçları, kartlar, boyama sayfaları, duvar kâğıtları.
-import { Download } from 'lucide-react';
+// app/(app)/stickers/page.tsx — "Sticker & Atölye" mağazası (15 Aralık 2026): hikâye vitrini + tür filtresi + ürün kartları.
+// Paketler /stickers/packs.json'dan gelir (yeni hikâye dosyaları build'de kendiliğinden eklenir). Mobil: lexo-stickers.tsx.
+import { useEffect, useMemo, useState } from 'react';
+import { Download, X, ChevronRight, Sparkles } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
 import { Mascot } from '@/components/Mascot';
-import { PACKS, WALLPAPERS, stickerT, type StickerItem } from '@/lib/stickerPacks';
+import { PACKS, WALLPAPERS, KIND_EMOJI, KIND_GRAD, KIND_ORDER, loadStore, stickerT, storeT, type StickerItem, type StorePack } from '@/lib/stickerPacks';
 
-function Card({ item, label, dl }: { item: StickerItem; label: string; dl: string }) {
-  const thumb = item.kind === 'wallpaper' ? `/stickers/${item.file}-thumb.jpg` : `/stickers/${item.file}.jpg`;
+const thumbOf = (it: StickerItem) => (it.kind === 'wallpaper' ? `/stickers/${it.file}-thumb.jpg` : `/stickers/${it.file}.jpg`);
+
+function Product({ item, label, dl, onOpen }: { item: StickerItem; label: string; dl: string; onOpen: () => void }) {
+  const [a, b] = KIND_GRAD[item.kind] ?? KIND_GRAD.sticker;
   return (
-    <div className="rounded-2xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-800 overflow-hidden flex flex-col">
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={thumb} alt={label} loading="lazy" className="w-full aspect-[3/4] object-cover bg-gray-50 dark:bg-slate-900" />
-      <div className="p-3 flex-1 flex flex-col gap-2">
-        <p className="text-sm font-bold text-gray-900 dark:text-white">{label}</p>
-        <a
-          href={`/stickers/${item.file}.${item.ext}`}
-          download
-          target="_blank"
-          rel="noopener noreferrer"
-          className="mt-auto inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#378ADD] px-3 py-2 text-xs font-bold text-white hover:opacity-90"
-        >
+    <div className="group flex w-full flex-col overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-lg dark:border-slate-700 dark:bg-slate-800">
+      <button type="button" onClick={onOpen} className="relative block overflow-hidden" style={{ background: `linear-gradient(135deg, ${a}22, ${b}22)` }} aria-label={label}>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={thumbOf(item)} alt={label} loading="lazy" className="aspect-[3/4] w-full object-cover transition duration-300 group-hover:scale-105" />
+        <span className="absolute left-2 top-2 rounded-full px-2 py-0.5 text-[11px] font-bold text-white shadow" style={{ background: `linear-gradient(135deg, ${a}, ${b})` }}>
+          {KIND_EMOJI[item.kind]} {item.tag ?? ''}
+        </span>
+      </button>
+      <div className="flex flex-1 flex-col gap-2 p-3">
+        <p className="text-sm font-bold leading-snug text-gray-900 dark:text-white">{label}</p>
+        <a href={`/stickers/${item.file}.${item.ext}`} download target="_blank" rel="noopener noreferrer"
+          className="mt-auto inline-flex items-center justify-center gap-1.5 rounded-xl px-3 py-2 text-xs font-bold text-white transition hover:opacity-90"
+          style={{ background: `linear-gradient(135deg, ${a}, ${b})` }}>
           <Download size={14} /> {dl}
         </a>
       </div>
@@ -32,35 +36,161 @@ function Card({ item, label, dl }: { item: StickerItem; label: string; dl: strin
 export default function StickersPage() {
   const { locale } = useLocale();
   const t = stickerT(locale);
+  const s = storeT(locale);
+  const [packs, setPacks] = useState<StorePack[]>(PACKS);
+  const [walls, setWalls] = useState<StickerItem[]>(WALLPAPERS);
+  const [sel, setSel] = useState<string>('all'); // 'all' | pack id | 'wallpapers'
+  const [kind, setKind] = useState<string>('all');
+  const [open, setOpen] = useState<{ item: StickerItem; label: string } | null>(null);
+
+  useEffect(() => {
+    let live = true;
+    loadStore('/stickers').then((d) => { if (live) { setPacks(d.packs); setWalls(d.wallpapers); } });
+    return () => { live = false; };
+  }, []);
+
+  const name = (p: StorePack) => (locale === 'tr' ? p.tr : p.en);
+  const label = (it: StickerItem) => (it.kind === 'wallpaper' ? t.wallpaper : it.tag ? `${t[it.kind]} · ${it.tag}` : t[it.kind]);
+  const totalItems = packs.reduce((n, p) => n + p.items.length, 0) + walls.length;
+  const kinds = useMemo(() => {
+    const c: Record<string, number> = {};
+    packs.forEach((p) => p.items.forEach((i) => { c[i.kind] = (c[i.kind] ?? 0) + 1; }));
+    if (walls.length) c.wallpaper = walls.length;
+    return KIND_ORDER.filter((k) => c[k]).map((k) => ({ k, n: c[k] }));
+  }, [packs, walls]);
+  const pass = (it: StickerItem) => kind === 'all' || it.kind === kind;
+  const newest = packs.find((p) => p.isNew)?.id ?? null;
+  const cover = (p: StorePack) => thumbOf(p.items.find((i) => i.kind === 'sticker') ?? p.items[0]);
+
+  const selPack = packs.find((p) => p.id === sel);
+  const grid = (items: StickerItem[]) => (
+    <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
+      {items.map((it) => <Product key={it.file} item={it} label={label(it)} dl={t.download} onOpen={() => setOpen({ item: it, label: label(it) })} />)}
+    </div>
+  );
+
   return (
-    <div className="max-w-3xl mx-auto space-y-6 pb-10">
-      <div className="flex items-center gap-3">
-        <div className="flex -space-x-3">
-          <Mascot who="lexo" pose="mutlu" size={64} />
-          <Mascot who="lexa" pose="merhaba" size={64} />
+    <div className="mx-auto max-w-5xl space-y-5 pb-10">
+      {/* Vitrin */}
+      <div className="relative overflow-hidden rounded-3xl p-5 text-white sm:p-7" style={{ background: 'linear-gradient(135deg,#0B1330 0%,#4C6FFF 60%,#EC4899 120%)' }}>
+        <div className="flex items-center gap-4">
+          <div className="flex -space-x-3 shrink-0">
+            <Mascot who="lexo" pose="mutlu" size={72} />
+            <Mascot who="lexa" pose="merhaba" size={72} />
+          </div>
+          <div className="min-w-0">
+            <h1 className="text-2xl font-extrabold sm:text-3xl">{t.title}</h1>
+            <p className="mt-1 text-sm text-white/80">{s.storeSub}</p>
+          </div>
         </div>
-        <div>
-          <h1 className="text-2xl font-extrabold text-gray-900 dark:text-white">{t.title}</h1>
-          <p className="text-sm text-gray-500 dark:text-slate-400">{t.sub}</p>
+        <div className="mt-4 flex flex-wrap gap-2 text-xs font-bold">
+          <span className="rounded-full bg-white/15 px-3 py-1">{packs.length} {s.stories}</span>
+          <span className="rounded-full bg-white/15 px-3 py-1">{totalItems} {s.items}</span>
+          <span className="rounded-full bg-white/15 px-3 py-1">🎁 {s.free}</span>
+          <span className="rounded-full bg-white/15 px-3 py-1">🖨️ {t.tip}</span>
         </div>
       </div>
-      <p className="text-xs text-gray-500 dark:text-slate-400 rounded-xl bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800 px-3 py-2">🖨️ {t.tip}</p>
 
-      {PACKS.map((p) => (
-        <section key={p.id} className="space-y-3">
-          <h2 className="text-lg font-extrabold text-gray-900 dark:text-white">{locale === 'tr' ? p.tr : p.en}</h2>
-          <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
-            {p.items.map((it) => <Card key={it.file} item={it} label={it.tag ? `${t[it.kind]} · ${it.tag}` : t[it.kind]} dl={t.download} />)}
-          </div>
-        </section>
-      ))}
+      {/* Hikâye vitrini */}
+      <div className="-mx-1 flex snap-x gap-3 overflow-x-auto px-1 pb-2">
+        {[{ id: 'all', title: s.all, img: null as string | null }, ...packs.map((p) => ({ id: p.id, title: name(p), img: cover(p) })), ...(walls.length ? [{ id: 'wallpapers', title: t.wallpapers, img: thumbOf(walls[0]) }] : [])].map((c) => (
+          <button key={c.id} type="button" onClick={() => { setSel(c.id); setKind('all'); }}
+            className={`relative w-28 shrink-0 snap-start overflow-hidden rounded-2xl border-2 text-left transition ${sel === c.id ? 'border-[#4C6FFF] shadow-lg' : 'border-transparent bg-white dark:bg-slate-800 opacity-90 hover:opacity-100'}`}>
+            {c.img ? (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img src={c.img} alt="" loading="lazy" className="aspect-square w-full object-cover" />
+            ) : (
+              <div className="flex aspect-square w-full items-center justify-center bg-gradient-to-br from-[#4C6FFF] to-[#EC4899] text-3xl">✨</div>
+            )}
+            <p className="line-clamp-2 px-2 py-1.5 text-[11px] font-bold leading-tight text-gray-900 dark:text-white">{c.title}</p>
+            {c.id === newest && <span className="absolute right-1.5 top-1.5 rounded-full bg-[#EF4444] px-1.5 py-0.5 text-[9px] font-extrabold text-white">{s.isNew}</span>}
+          </button>
+        ))}
+      </div>
 
-      <section className="space-y-3">
-        <h2 className="text-lg font-extrabold text-gray-900 dark:text-white">{t.wallpapers}</h2>
-        <div className="grid grid-cols-3 gap-3">
-          {WALLPAPERS.map((it) => <Card key={it.file} item={it} label={t.wallpaper} dl={t.download} />)}
+      {/* Tür filtresi */}
+      {sel !== 'wallpapers' && (
+        <div className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-1">
+          {[{ k: 'all', n: 0 }, ...kinds.filter((x) => x.k !== 'wallpaper')].map((x) => (
+            <button key={x.k} type="button" onClick={() => setKind(x.k)}
+              className={`shrink-0 rounded-full px-3.5 py-1.5 text-xs font-bold transition ${kind === x.k ? 'bg-[#4C6FFF] text-white' : 'bg-white text-gray-700 hover:bg-gray-100 dark:bg-slate-800 dark:text-slate-200'} border border-gray-200 dark:border-slate-700`}>
+              {x.k === 'all' ? s.all : `${KIND_EMOJI[x.k]} ${t[x.k]}`}
+            </button>
+          ))}
         </div>
-      </section>
+      )}
+
+      {/* İçerik */}
+      {sel === 'all' && (
+        <div className="space-y-7">
+          {packs.map((p) => {
+            const items = p.items.filter(pass);
+            if (!items.length) return null;
+            return (
+              <section key={p.id} className="space-y-2">
+                <div className="flex items-center justify-between gap-2">
+                  <h2 className="flex items-center gap-2 text-lg font-extrabold text-gray-900 dark:text-white">
+                    {name(p)} {p.id === newest && <span className="inline-flex items-center gap-1 rounded-full bg-[#EF4444] px-2 py-0.5 text-[10px] font-extrabold text-white"><Sparkles size={10} />{s.isNew}</span>}
+                  </h2>
+                  <button type="button" onClick={() => setSel(p.id)} className="inline-flex shrink-0 items-center gap-0.5 text-xs font-bold text-[#4C6FFF]">{s.seeAll} <ChevronRight size={14} /></button>
+                </div>
+                <div className="-mx-1 flex snap-x gap-3 overflow-x-auto px-1 pb-2">
+                  {items.map((it) => (
+                    <div key={it.file} className="w-40 shrink-0 snap-start sm:w-44">
+                      <Product item={it} label={label(it)} dl={t.download} onOpen={() => setOpen({ item: it, label: label(it) })} />
+                    </div>
+                  ))}
+                </div>
+              </section>
+            );
+          })}
+          {(kind === 'all' || kind === 'wallpaper') && walls.length > 0 && (
+            <section className="space-y-2">
+              <h2 className="text-lg font-extrabold text-gray-900 dark:text-white">{t.wallpapers}</h2>
+              <div className="-mx-1 flex snap-x gap-3 overflow-x-auto px-1 pb-2">
+                {walls.map((it) => (
+                  <div key={it.file} className="w-40 shrink-0 snap-start sm:w-44">
+                    <Product item={it} label={label(it)} dl={t.download} onOpen={() => setOpen({ item: it, label: label(it) })} />
+                  </div>
+                ))}
+              </div>
+            </section>
+          )}
+        </div>
+      )}
+      {selPack && (
+        <section className="space-y-3">
+          <div className="flex items-center gap-3 rounded-2xl bg-gradient-to-r from-[#4C6FFF]/10 to-[#EC4899]/10 p-4">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={cover(selPack)} alt="" className="h-16 w-16 rounded-xl object-cover" />
+            <div>
+              <h2 className="text-xl font-extrabold text-gray-900 dark:text-white">{name(selPack)}</h2>
+              <p className="text-xs text-gray-500 dark:text-slate-400">{selPack.items.length} {s.items}</p>
+            </div>
+          </div>
+          {grid(selPack.items.filter(pass))}
+        </section>
+      )}
+      {sel === 'wallpapers' && (
+        <section className="space-y-3">
+          <h2 className="text-xl font-extrabold text-gray-900 dark:text-white">{t.wallpapers}</h2>
+          {grid(walls)}
+        </section>
+      )}
+
+      {/* Önizleme */}
+      {open && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 p-4" onClick={() => setOpen(null)}>
+          <div className="relative max-h-[90vh] max-w-md overflow-auto rounded-2xl bg-white p-3 dark:bg-slate-800" onClick={(e) => e.stopPropagation()}>
+            <button type="button" aria-label={s.close} onClick={() => setOpen(null)} className="absolute right-2 top-2 rounded-full bg-black/60 p-1.5 text-white"><X size={16} /></button>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={thumbOf(open.item)} alt={open.label} className="w-full rounded-xl" />
+            <p className="mt-2 text-sm font-bold text-gray-900 dark:text-white">{open.label}</p>
+            <a href={`/stickers/${open.item.file}.${open.item.ext}`} download target="_blank" rel="noopener noreferrer"
+              className="mt-2 inline-flex w-full items-center justify-center gap-1.5 rounded-xl bg-[#4C6FFF] px-3 py-2.5 text-sm font-bold text-white"><Download size={15} /> {t.download}</a>
+          </div>
+        </div>
+      )}
     </div>
   );
 }
