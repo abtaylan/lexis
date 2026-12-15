@@ -20,8 +20,8 @@ Metin yazmadan önce ilgili sezonun maddeleri web'den kontrol edilir; sonuç ve 
 | 14 | S69E2–3 | Zheng He filosu: gemi büyüklüğü, Müslüman amiral, barışçıl elçilik | DOĞRULANDI (kesin boyut verilmedi, "kimileri söyler" ve âlimlerin tartışması; amiralin Müslüman, hac geleneğinden bir aileden olduğu "insanlar der"; filo armağan taşır, "hiçbir şey ters gitmedi demem" hedge; yüz/portre yok; web taraması 15 Ara 2026) | rakamlar hedge |
 | 15 | S69E5 | Zürafa armağanı ve yolculuğu | DOĞRULANDI (Doğu Afrika/Malindi kökenli, Bengal hükümdarı aracılığıyla Çin sarayına; kılin sayıldı, saray resmi var; hepsi "anlatılır" kipinde; web taraması 15 Ara 2026) | |
 | 16 | S69E6 | Cava limanında Müslüman cemaat | genel bilgi, hedge (net Cava kaynağı bulunamadı; "İnsanlar der ki" diye anlatı olarak verildi, tarih/isim yok); istenirse tarihçi kontrolü | anlatı kipi |
-| 17 | S70E1–2 | Kanton Huaisheng Camii ve ince minare; fener işlevi iddiası | bekliyor | ⚠ tartışmalı; hedge |
-| 18 | S70E4 | Mavi-beyaz porselenin yolculuğu (İran kobaltı) | bekliyor | |
+| 17 | S70E1–2 | Kanton Huaisheng Camii ve ince minare; fener işlevi iddiası | DOĞRULANDI/hedge (minare "Işık Kulesi/Guangta", sade beyaz; yaşı ve fener işlevi tartışmalı: metinde "âlimler hâlâ tartışır", "insanlar der", gözcü Bao "kesin söyleyemem" der; web taraması 15 Ara 2026) | tartışmalı; hedge uygulandı |
+| 18 | S70E4 | Mavi-beyaz porselenin yolculuğu (İran kobaltı) | DOĞRULANDI (kobalt Pers kaynaklı, batı pazarı için; Çincede "Müslüman mavisi"; "insanlar der" hedge; web taraması 15 Ara 2026) | |
 | 19 | S71E2 | Qingjing (Aşab) Camii taş kapısı | bekliyor | |
 | 20 | S71E3 | Zeytun'un dünyanın büyük limanlarından biri olması | bekliyor | "bazı gezginler öyle yazdı" |
 | 21 | S71E4 | Arapça-Çince-Soğdca/Tamilce yazıtlar | bekliyor | ayrıntı kontrolü |

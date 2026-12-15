@@ -43,4 +43,10 @@
 - Dostlar: Usta Liang, Salih (zürafa bakıcısı), Doktor Lin, tüccar İbrahim. Zheng He yalnızca ses/kayıt/isim olarak anıldı: yüz, portre, yürüyüş, sakal yok.
 - Zaman çerçevesi: filo geçmişte kalmış bir olay; arkadaşlar Nanjing tersanesinde anıları, kayıtları ve zürafa resmi hikâyesini dinler.
 - DOGRULAMA_LISTESI satır 14-16 güncellendi (16 hedge'li, genel bilgi).
-- Sıradaki: S70 (Kanton, C1, Mei).
+- Sıradaki: S70 (Kanton, C1, Mei) → aşağıda tamam.
+
+## S70 (Kanton: Işık Minaresi, C1)
+- S70 EN+TR tamam: 4931 kelime, 0 uyarı, tr_check TAMAM. Mei E3'te tanışır (varsayılan), E10'da Zeytun'a kadar gemiye katılır. Dostlar: Bao (gözcü), Bay Wu (çaycı; EN'de "Master Wu", çünkü "Mr." cümle sayımını bozar), Mei'nin amcası ve büyükannesi.
+- Minare/fener ve mavi-beyaz porselen satırları (17, 18) güncellendi; hedge'ler uygulandı.
+- Sıradaki: S71 (Zeytun, C1+, Katip Tahir, Usta Fang).
+
