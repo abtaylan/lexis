@@ -26,3 +26,8 @@
 ## S66 (Açe, B1)
 - EN 4028 kelime, 0 uyarı; TR build_tr + tr_check TAMAM.
 - Tarihî figür çizilmedi. Sultanlar yalnızca mektup/mühür/ses; Açe–Osmanlı ilişkisi "insanlar söyler" kalıbıyla, savaş ve silah anlatılmadı.
+
+
+## S67 (Malakka, B1+)
+- EN 4029 kelime, 0 uyarı; TR build_tr + tr_check TAMAM.
+- Tarihî figür yok. Pak Salleh masalı (fare geyiği) halk masalı. Jawi ek harf sayısı verilmedi, yalnızca "birkaç yeni harf, noktalı".
