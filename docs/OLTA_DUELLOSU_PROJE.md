@@ -43,9 +43,13 @@ Yeni chata şunu yaz: "docs/OLTA_DUELLOSU_PROJE.md dosyasını oku ve Olta Düel
 6. 13 dil metinleri, ses efektleri (su sıçrama/çekme), test.
 7. Kullanıcı kuralı: web ve mobil birlikte teslim; bitince git komutları PowerShell olarak verilecek.
 
-## Açık kararlar (Behçet'e sorulacak)
-- Maç uzunluğu (10 tur?) ve tur süresi (örn. 12 sn?).
-- Sisteme karşı yol haritasında kaç bölüm/maç olsun?
-- Bu oyun premium mu, ücretsiz mi, ücretsiz kısmı var mı?
-- Çocuk modunda da olacak mı?
-- Kelime kaynağı: kullanıcının öğrendiği dil ve seviyesi (mevcut düello ile aynı) mı, yoksa zayıf kelimelerinden mi?
+## Kararlar (Behçet onayladı, 15 Aralık 2026)
+1. **Maç uzunluğu:** 10 balık ya da 3 dakika, hangisi önce biterse. Her kelimeye 10 saniye süre.
+2. **Sisteme karşı yol haritası:** 5 bölüm; ilk üçü bot kolay / orta / zor (4. ve 5. bölüm zorluk ve gölü artırır).
+3. **Ücretsiz/premium:** ücretsiz kullanıcı günde 3 maç, premium sınırsız.
+4. **Çocuk modu:** ilk sürümde KAPALI; sonra mobil ve web birlikte eklenecek.
+5. **Kelime kaynağı:** seçili seviyeyle sınırlı DEĞİL; tüm kelimelerden gelir: kullanıcının kendi havuzu, sistem havuzu ve kelime kartları.
+
+## Hâlâ açık (teknik, yeni chatte karar verilebilir)
+- Gerçek zamanlılık: polling ile başla, sonra Realtime/WebSocket.
+- Balık türü/değer tablosu ve bot hız/doğruluk sayıları.
