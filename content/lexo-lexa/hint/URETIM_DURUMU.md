@@ -6,9 +6,9 @@ Kural (Bozkır kalıbı): önce EN+TR metin; sonra EN ses ve DB yükleme (kapal�
 | Parça | Dosya / yer | Durum |
 |---|---|---|
 | Plan ve kurallar | `PROJE.md`, `SERI_BELGESI.md`, `SEZON_PLANI.md`, `DOGRULAMA_LISTESI.md`, `KARAKTER_TASARIM.md`, `SES_VE_ALTYAZI_PLANI.md`, `KAPSAM_SUREC.md`, `TASLAK_ORIJINAL.md` | tamam |
-| Metin EN + TR | `season-55.txt` / `.tr.txt` | **S55 ve S56 tamam** (her biri 10 bölüm, build uyarısı 0, tr_check TAMAM) |
-| Metin S57–S63 | `season-57.txt` … `season-63.txt` + `.tr.txt` | YOK (sıradaki iş = S57 Herat; her sezonda önce ⚠ maddeleri web'den kontrol) |
-| Kitap JSON | `season-55.json`, `season-55.tr.json` | S55 ve S56 var; diğerleri metinle birlikte |
+| Metin EN + TR | `season-55.txt` / `.tr.txt` | **S55, S56 ve S57 tamam** (her biri 10 bölüm, build uyarısı 0, tr_check TAMAM) |
+| Metin S58–S63 | `season-58.txt` … `season-63.txt` + `.tr.txt` | YOK (sıradaki iş = S58 Gazne ve Kabil; her sezonda önce ⚠ maddeleri web'den kontrol) |
+| Kitap JSON | `season-55.json`, `season-55.tr.json` | S55–S57 var; diğerleri metinle birlikte |
 | Üretim betikleri | `build_tr.py`, `tr_check.py`, `ses_uret_hint.py` (NUM 0–63), `yukle_hint.py`, `oyun_icerik_hint.py` | uyarlandı; S55 ile kuru çalıştırıldı |
 | Karakterler | `gorseller/karakterler_uret.py` → `karakterler/*.svg` (23 kart) | üretildi; 6 kart gözle kontrol edildi |
 | Kapak | `web/public/book-covers/hint.svg` | yapıldı, render kontrol edildi |
@@ -18,7 +18,7 @@ Kural (Bozkır kalıbı): önce EN+TR metin; sonra EN ses ve DB yükleme (kapal�
 | `.gitignore` | `hint/audio/`, `hint/audio_dry/` | eklendi |
 
 ## Zamanı gelince (sırayla)
-1. Metin: S57 → S63 (EN, TR, build_book / build_tr / tr_check).
+1. Metin: S58 → S63 (EN, TR, build_book / build_tr / tr_check).
 2. EN ses (`ses_uret_hint.py`, Behçet'in PC'sinde), sonra DB yükleme kapalı (`yukle_hint.py`).
 3. Rozet migration 153'ü uygula (onayla).
 4. Web ve mobil okuyucu sahneleri / karakter sanatı (`BookCast`, `castArt`): kalpak yerine Hint dönemi giyim, kubbe, bahçe, çini.
