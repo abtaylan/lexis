@@ -49,6 +49,21 @@ DENIZ = [
  ('LANTERN', BOZKIR[8][1]),
  STAR,
 ]
+AFRIKA = [
+ ('CAMEL', BOZKIR[10][1]),
+ ('GOLD INGOT', f'<path d="M10 70 L26 36 L74 36 L90 70Z" fill="#f2c24a" {S}/><path d="M10 70 L90 70 L90 80 L10 80Z" fill="#d9a021" {S}/><path d="M26 36 L34 52 L66 52 L74 36" fill="none" {S}/><path d="M38 44 L48 44" stroke="#fff8dc" stroke-width="4" stroke-linecap="round"/><path d="M78 16 L80 24 L88 26 L80 28 L78 36 L76 28 L68 26 L76 24Z" fill="#fff8dc" {S}/>'),
+ ('DHOW BOAT', HINT[9][1]),
+ ('MUD MINARET', f'<path d="M34 90 L40 34 L60 34 L66 90Z" fill="#c8643a" {S}/><path d="M40 34 Q50 8 60 34Z" fill="#b5532f" {S}/><path d="M50 8 L50 0" {S}/><circle cx="50" cy="4" r="3" fill="#f2c24a" {S}/><path d="M26 52 L40 52 M60 52 L74 52 M28 70 L38 70 M62 70 L72 70" {S}/><path d="M44 90 L44 76 Q50 68 56 76 L56 90Z" fill="#2b2230" {S}/>'),
+ ('SAND DUNE', f'<circle cx="74" cy="28" r="13" fill="#f7c948" {S}/><path d="M2 84 Q26 36 52 60 Q70 44 98 84Z" fill="#e2a24a" {S}/><path d="M2 84 Q30 64 52 76 Q74 62 98 84" fill="none" {S}/><path d="M18 70 Q30 64 40 70" fill="none" stroke="#b8742c" stroke-width="3"/>'),
+ ('CLOVES', f'<path d="M50 14 L50 62" stroke="#6b3a1a" stroke-width="8" stroke-linecap="round"/><circle cx="50" cy="16" r="10" fill="#a8532a" {S}/><path d="M44 62 Q50 92 56 62Z" fill="#6b3a1a" {S}/><path d="M22 28 L30 56 M78 28 L70 56" stroke="#6b3a1a" stroke-width="6" stroke-linecap="round"/><circle cx="21" cy="26" r="7" fill="#a8532a" {S}/><circle cx="79" cy="26" r="7" fill="#a8532a" {S}/>'),
+ ('DATE PALM', f'<path d="M48 92 Q44 62 50 34" fill="none" stroke="#2b2230" stroke-width="11" stroke-linecap="round"/><path d="M48 92 Q44 62 50 34" fill="none" stroke="#a8693d" stroke-width="5.5" stroke-linecap="round"/><path d="M50 34 Q26 18 8 34 Q30 30 50 38Z" fill="#3fae6f" {S}/><path d="M50 34 Q74 18 92 34 Q70 30 50 38Z" fill="#3fae6f" {S}/><path d="M50 34 Q36 8 18 10 Q38 16 50 38Z" fill="#2f8f5b" {S}/><path d="M50 34 Q64 8 82 10 Q62 16 50 38Z" fill="#2f8f5b" {S}/><circle cx="46" cy="44" r="4" fill="#b5483a" {S}/><circle cx="56" cy="46" r="4" fill="#b5483a" {S}/>'),
+ ('INK & PEN', f'<path d="M24 56 Q24 40 50 40 Q76 40 76 56 L76 82 Q76 90 50 90 Q24 90 24 82Z" fill="#2f3a6a" {S}/><rect x="38" y="30" width="24" height="12" rx="3" fill="#f7efdc" {S}/><path d="M58 40 L86 6 L92 12 L68 46Z" fill="#f7efdc" {S}/><path d="M86 6 L92 12 L96 2Z" fill="#2b2230" {S}/><path d="M30 62 Q50 70 70 62" fill="none" stroke="#fff" stroke-width="3" opacity=".6"/>'),
+ ('BOOK', BOZKIR[7][1]),
+ ('LANTERN', BOZKIR[8][1]),
+ ('RIVER CANOE', f'<path d="M4 58 Q50 84 96 58 L88 70 Q50 92 12 70Z" fill="#8a5a2f" {S}/><path d="M30 56 L52 20 L74 56Z" fill="#f7efdc" {S}/><path d="M52 20 L52 56" {S}/><path d="M2 88 Q14 82 26 88 T50 88 T74 88 T98 88" fill="none" stroke="#4a90c2" stroke-width="4" stroke-linecap="round"/>'),
+ STAR,
+]
+AFRIKA = [(n, g(b)) for n, b in AFRIKA]
 DENIZ = [(n, g(b)) for n, b in DENIZ]
 
 BOZKIR = [(n, g(b)) for n, b in BOZKIR]
