@@ -110,7 +110,7 @@ export function LexoLexa() {
                   className={`rounded-2xl border p-3.5 text-start text-white transition ${story === i ? 'border-indigo-400 bg-indigo-500/25' : 'border-white/15 bg-white/5 hover:bg-white/10'}`}
                 >
                   <span className={`block text-[11px] font-bold tracking-wider ${story === i ? 'text-indigo-200' : 'text-slate-400'}`}>
-                    {t.storyWord} {i + 1}{i >= 1 ? ` · ${t.soon}` : ''}
+                    {t.storyWord} {i + 1}
                   </span>
                   <span className="display mt-1 block text-base font-extrabold leading-tight sm:text-lg">{[t.story1, t.story2, t.story3, t.story4, t.story5, t.story6, t.story7][i]}</span>
                   <span className="mt-0.5 block text-xs text-slate-300">{t.meta}</span>
