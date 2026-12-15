@@ -1,10 +1,11 @@
 'use client';
 
-import { useState, useCallback, useEffect, useRef } from 'react';
+import { useState, useCallback, useEffect, useRef, type ComponentType } from 'react';
 import Link from 'next/link';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { useBackHandler } from '@/lib/navBack';
 import { HARF_STRINGS } from '@/lib/harfStrings';
+import { fishStrings } from '@/lib/fishingStrings';
 import { EXAM_POOL_STR, EXAM_UNSUPPORTED_MODES } from '@/lib/examPoolStrings';
 import { examDisplayName } from '@/lib/examLabels';
 import {
@@ -32,6 +33,8 @@ import {
   Grid3x3,
   AudioLines,
   Music2,
+  Fish,
+  ChevronRight,
 } from 'lucide-react';
 import {
   gamesApi,
@@ -1808,6 +1811,23 @@ const CLIP_LABEL: Record<string, string> = {
   tr: "Müzikle Öğren", en: "Learn with Music", es: "Aprende con música", fr: "Apprendre en musique", de: "Mit Musik lernen", it: "Impara con la musica", pt: "Aprenda com música", nl: "Leer met muziek", ru: "Учись с музыкой", ja: "音楽で学ぶ", ko: "음악으로 배우기", zh: "用音乐学习", ar: "تعلّم بالموسيقى",
 };
 
+
+// Mod seçim ekranı kategori başlıkları ve açıklamasız kalan kartların kısa açıklamaları (15 Aralık 2026) --
+// 13 dillik STRINGS'e dokunmadan tek yerde tutulur.
+const MODE_SECTION_TITLE: Record<'core' | 'puzzle' | 'sentence' | 'speed' | 'audio', Record<string, string>> = {
+  core: { tr: 'Temel Oyunlar', en: 'Core games', de: 'Klassiker', fr: 'Les classiques', es: 'Clásicos', it: 'Classici', pt: 'Clássicos', nl: 'Klassiekers', ru: 'Классика', ar: 'الألعاب الأساسية', ja: '定番ゲーム', zh: '经典玩法', ko: '기본 게임' },
+  puzzle: { tr: 'Kelime Bulmacaları', en: 'Word puzzles', de: 'Worträtsel', fr: 'Jeux de mots', es: 'Rompecabezas de palabras', it: 'Enigmi di parole', pt: 'Quebra-cabeças de palavras', nl: 'Woordpuzzels', ru: 'Словесные головоломки', ar: 'ألغاز الكلمات', ja: 'ワードパズル', zh: '单词谜题', ko: '단어 퍼즐' },
+  sentence: { tr: 'Cümle ve Anlam', en: 'Sentences & meaning', de: 'Sätze & Bedeutung', fr: 'Phrases et sens', es: 'Frases y significado', it: 'Frasi e significato', pt: 'Frases e significado', nl: 'Zinnen & betekenis', ru: 'Предложения и смысл', ar: 'الجمل والمعنى', ja: '文と意味', zh: '句子与词义', ko: '문장과 의미' },
+  speed: { tr: 'Hız ve Rekabet', en: 'Speed & competition', de: 'Tempo & Wettkampf', fr: 'Vitesse et compétition', es: 'Velocidad y competición', it: 'Velocità e sfida', pt: 'Velocidade e competição', nl: 'Snelheid & competitie', ru: 'Скорость и соревнование', ar: 'السرعة والمنافسة', ja: 'スピードと対戦', zh: '速度与竞技', ko: '속도와 경쟁' },
+  audio: { tr: 'Ses ve Konuşma', en: 'Listening & speaking', de: 'Hören & Sprechen', fr: 'Écoute et oral', es: 'Escucha y habla', it: 'Ascolto e parlato', pt: 'Ouvir e falar', nl: 'Luisteren & spreken', ru: 'Слушание и речь', ar: 'الاستماع والتحدث', ja: '聞く・話す', zh: '听与说', ko: '듣기와 말하기' },
+};
+
+const MODE_DESC: Record<'telaffuz' | 'harf' | 'clip', Record<string, string>> = {
+  telaffuz: { tr: 'Dinle, tekrar et, telaffuzunu geliştir', en: 'Listen, repeat and sharpen your pronunciation', de: 'Hören, nachsprechen, Aussprache verbessern', fr: 'Écoute, répète, perfectionne ta prononciation', es: 'Escucha, repite y mejora tu pronunciación', it: 'Ascolta, ripeti e migliora la pronuncia', pt: 'Ouve, repete e melhora a pronúncia', nl: 'Luister, herhaal en verbeter je uitspraak', ru: 'Слушай, повторяй, улучшай произношение', ar: 'استمع وكرّر وحسّن نطقك', ja: '聞いて、繰り返して、発音を磨こう', zh: '听、跟读，提升发音', ko: '듣고 따라 말하며 발음을 다듬어요' },
+  harf: { tr: "A'dan Z'ye çemberdeki harflerle kelimeleri bul", en: 'Find words for every letter on the A–Z wheel', de: 'Finde Wörter zu jedem Buchstaben des A–Z-Rads', fr: 'Trouve un mot pour chaque lettre de la roue A–Z', es: 'Encuentra palabras para cada letra de la rueda A–Z', it: 'Trova le parole per ogni lettera della ruota A–Z', pt: 'Encontra palavras para cada letra da roda A–Z', nl: 'Vind woorden voor elke letter van het A–Z-wiel', ru: 'Найди слова на каждую букву круга A–Z', ar: 'اعثر على كلمة لكل حرف في دائرة الحروف', ja: 'A〜Zの輪の文字ごとに単語を探そう', zh: '为A–Z转盘上的每个字母找出单词', ko: 'A–Z 바퀴의 글자마다 단어를 찾아요' },
+  clip: { tr: 'Şarkılarla ve klip sözleriyle kelime öğren', en: 'Learn vocabulary through songs and clips', de: 'Lerne Wörter mit Songs und Clips', fr: 'Apprends du vocabulaire avec des chansons et clips', es: 'Aprende vocabulario con canciones y clips', it: 'Impara il lessico con canzoni e clip', pt: 'Aprende vocabulário com músicas e clips', nl: 'Leer woorden met liedjes en clips', ru: 'Учи слова с помощью песен и клипов', ar: 'تعلّم المفردات عبر الأغاني والمقاطع', ja: '歌とクリップで語彙を学ぼう', zh: '通过歌曲和短片学词汇', ko: '노래와 클립으로 어휘를 익혀요' },
+};
+
 export default function GamePage() {
   const { locale } = useLocale();
   const t = STRINGS[locale];
@@ -2888,260 +2908,118 @@ export default function GamePage() {
   };
 
   if (stage === 'mode') {
+    // Mod seçim ekranı (15 Aralık 2026 yeniden tasarım): tek sütunlu uzun liste yerine
+    // kategorilere ayrılmış kart ızgarası; her kartın ikonu, adı ve kısa açıklaması var.
+    type ModeCard = {
+      key: string;
+      icon: ComponentType<{ className?: string }>;
+      tint: string; // ikon kutusu arka planı
+      fg: string; // ikon rengi
+      label: string;
+      desc: string;
+      onClick: () => void;
+    };
+    const pick = (mode: GameMode, dir: Direction, next: Stage = 'setup', extra?: () => void) => () => {
+      setGameMode(mode);
+      setDirection(dir);
+      extra?.();
+      setStage(next);
+    };
+    const fish = fishStrings(locale);
+    const sections: { key: string; title: string; cards: ModeCard[] }[] = [
+      {
+        key: 'core',
+        title: MODE_SECTION_TITLE.core[locale] ?? MODE_SECTION_TITLE.core.en,
+        cards: [
+          { key: 'multiple_choice', icon: ListChecks, tint: '#E6F1FB', fg: '#378ADD', label: t.modeMultipleLabel, desc: t.modeMultipleDesc, onClick: pick('multiple_choice', direction, 'direction') },
+          { key: 'typing', icon: TypeIcon, tint: '#FDEAF0', fg: '#9F1D53', label: t.modeTypingLabel, desc: t.modeTypingDesc, onClick: pick('typing', 'meaning_to_word') },
+          { key: 'listening', icon: Ear, tint: '#E6F1FB', fg: '#378ADD', label: t.modeListeningLabel, desc: t.modeListeningDesc, onClick: pick('listening', 'meaning_to_word') },
+          { key: 'matching', icon: Shuffle, tint: '#E4F5EA', fg: '#1D7A46', label: t.modeMatchingLabel, desc: t.modeMatchingDesc, onClick: pick('matching', 'meaning_to_word') },
+        ],
+      },
+      {
+        key: 'puzzle',
+        title: MODE_SECTION_TITLE.puzzle[locale] ?? MODE_SECTION_TITLE.puzzle.en,
+        cards: [
+          { key: 'wordle', icon: Keyboard, tint: '#FAEEDA', fg: '#854F0B', label: t.modeWordleLabel, desc: t.modeWordleDesc, onClick: pick('wordle', 'meaning_to_word') },
+          { key: 'lingo', icon: LingoTilesIcon, tint: '#FDEAF0', fg: '#9F1D53', label: t.modeLingoLabel, desc: t.modeLingoDesc, onClick: pick('lingo', 'meaning_to_word') },
+          { key: 'crossword', icon: Grid3x3, tint: '#FFF1D6', fg: '#9A6400', label: t.modeCrosswordLabel, desc: t.modeCrosswordDesc, onClick: () => router.push('/crossword') },
+          { key: 'harf', icon: CircleDot, tint: '#E1F5EE', fg: '#0F9D58', label: HARF_STRINGS[locale]?.nav ?? HARF_STRINGS.en.nav, desc: MODE_DESC.harf[locale] ?? MODE_DESC.harf.en, onClick: () => router.push('/harf') },
+          { key: 'word_chain', icon: Link2, tint: '#EEEDFE', fg: '#534AB7', label: t.modeChainLabel, desc: t.modeChainDesc, onClick: pick('word_chain', 'word_to_meaning') },
+        ],
+      },
+      {
+        key: 'sentence',
+        title: MODE_SECTION_TITLE.sentence[locale] ?? MODE_SECTION_TITLE.sentence.en,
+        cards: [
+          { key: 'sentence_building', icon: Rows3, tint: '#FDEAF0', fg: '#9F1D53', label: t.modeSentenceLabel, desc: t.modeSentenceDesc, onClick: pick('sentence_building', 'meaning_to_word') },
+          { key: 'fill_blank', icon: PencilLine, tint: '#E4F5EA', fg: '#1D7A46', label: t.modeFillBlankLabel, desc: t.modeFillBlankDesc, onClick: pick('fill_blank', 'meaning_to_word', 'fillvariant') },
+          { key: 'true_false', icon: Scale, tint: '#FDECEC', fg: '#C0392B', label: t.modeTrueFalseLabel, desc: t.modeTrueFalseDesc, onClick: pick('true_false', 'word_to_meaning') },
+        ],
+      },
+      {
+        key: 'speed',
+        title: MODE_SECTION_TITLE.speed[locale] ?? MODE_SECTION_TITLE.speed.en,
+        cards: [
+          { key: 'sprint', icon: Zap, tint: '#FFF1D6', fg: '#9A6400', label: t.modeSprintLabel, desc: t.modeSprintDesc, onClick: pick('sprint', 'meaning_to_word', 'setup', () => setSprintSecondsLeft(SPRINT_DURATION_SECS)) },
+          { key: 'fishing', icon: Fish, tint: '#E0F4FB', fg: '#0284C7', label: fish.title, desc: fish.subtitle, onClick: () => router.push('/fishing') },
+        ],
+      },
+      {
+        key: 'audio',
+        title: MODE_SECTION_TITLE.audio[locale] ?? MODE_SECTION_TITLE.audio.en,
+        cards: [
+          { key: 'telaffuz', icon: AudioLines, tint: '#E6F1FB', fg: '#378ADD', label: TELAFFUZ_LABEL[locale] ?? TELAFFUZ_LABEL.en, desc: MODE_DESC.telaffuz[locale] ?? MODE_DESC.telaffuz.en, onClick: () => router.push('/telaffuz') },
+          { key: 'clip', icon: Music2, tint: '#EEEDFE', fg: '#534AB7', label: CLIP_LABEL[locale] ?? CLIP_LABEL.en, desc: MODE_DESC.clip[locale] ?? MODE_DESC.clip.en, onClick: () => router.push('/clip') },
+        ],
+      },
+    ];
+
     return (
-      <div className="p-6 flex flex-col items-center justify-center min-h-[70vh]">
-        <div className="bg-white dark:bg-slate-900 rounded-2xl border border-gray-100 dark:border-slate-800 shadow-sm p-8 w-full max-w-md text-center">
-          <div className="w-14 h-14 rounded-2xl bg-[#EEEDFE] flex items-center justify-center mx-auto mb-4">
-            <Gamepad2 className="w-7 h-7 text-[#534AB7]" />
+      <div className="mx-auto w-full max-w-4xl p-4 md:p-8 space-y-8">
+        <div className="flex items-center gap-4">
+          <div className="w-14 h-14 shrink-0 rounded-2xl bg-gradient-to-br from-[#EEEDFE] to-[#E6F1FB] dark:from-indigo-500/20 dark:to-sky-500/20 flex items-center justify-center">
+            <Gamepad2 className="w-7 h-7 text-[#534AB7] dark:text-indigo-300" />
           </div>
-          <h1 className="text-2xl font-bold text-gray-900 dark:text-slate-100">{t.pageTitle}</h1>
-          <p className="text-sm text-gray-500 dark:text-slate-400 mt-1 mb-6">{t.pageSubtitle}</p>
-          <p className="text-xs font-semibold text-gray-400 dark:text-slate-500 uppercase tracking-wide mb-3 text-left">
-            {t.chooseModeTitle}
-          </p>
-          <div className="flex flex-col gap-3">
-            <button
-              onClick={() => {
-                setGameMode('multiple_choice');
-                setStage('direction');
-              }}
-              className="w-full flex items-center gap-3 text-left border-2 border-gray-200 dark:border-slate-700 hover:border-[#378ADD] hover:bg-[#E6F1FB] rounded-xl px-4 py-3.5 transition-all"
-            >
-              <div className="w-9 h-9 shrink-0 rounded-lg bg-[#E6F1FB] flex items-center justify-center">
-                <ListChecks className="w-4 h-4 text-[#378ADD]" />
-              </div>
-              <div>
-                <p className="text-sm font-semibold text-gray-800 dark:text-slate-200">{t.modeMultipleLabel}</p>
-                <p className="text-xs text-gray-500 dark:text-slate-400 mt-0.5">{t.modeMultipleDesc}</p>
-              </div>
-            </button>
-            <button
-              onClick={() => {
-                setGameMode('wordle');
-                setDirection('meaning_to_word');
-                setStage('setup');
-              }}
-              className="w-full flex items-center gap-3 text-left border-2 border-gray-200 dark:border-slate-700 hover:border-[#378ADD] hover:bg-[#E6F1FB] rounded-xl px-4 py-3.5 transition-all"
-            >
-              <div className="w-9 h-9 shrink-0 rounded-lg bg-[#FAEEDA] flex items-center justify-center">
-                <Keyboard className="w-4 h-4 text-[#854F0B]" />
-              </div>
-              <div>
-                <p className="text-sm font-semibold text-gray-800 dark:text-slate-200">{t.modeWordleLabel}</p>
-                <p className="text-xs text-gray-500 dark:text-slate-400 mt-0.5">{t.modeWordleDesc}</p>
-              </div>
-            </button>
-            {/* Lingo (26 Kasım 2026, Behçet'in kullanıcı isteği) -- TRT1
-                "Lingo Türkiye" uyarlaması. */}
-            <button
-              onClick={() => {
-                setGameMode('lingo');
-                setDirection('meaning_to_word');
-                setStage('setup');
-              }}
-              className="w-full flex items-center gap-3 text-left border-2 border-gray-200 dark:border-slate-700 hover:border-[#378ADD] hover:bg-[#E6F1FB] rounded-xl px-4 py-3.5 transition-all"
-            >
-              <div className="w-9 h-9 shrink-0 rounded-lg bg-[#FDEAF0] flex items-center justify-center">
-                <LingoTilesIcon className="w-4 h-4 text-[#9F1D53]" />
-              </div>
-              <div>
-                <p className="text-sm font-semibold text-gray-800 dark:text-slate-200">{t.modeLingoLabel}</p>
-                <p className="text-xs text-gray-500 dark:text-slate-400 mt-0.5">{t.modeLingoDesc}</p>
-              </div>
-            </button>
-            <button
-              onClick={() => {
-                setGameMode('typing');
-                setDirection('meaning_to_word');
-                setStage('setup');
-              }}
-              className="w-full flex items-center gap-3 text-left border-2 border-gray-200 dark:border-slate-700 hover:border-[#378ADD] hover:bg-[#E6F1FB] rounded-xl px-4 py-3.5 transition-all"
-            >
-              <div className="w-9 h-9 shrink-0 rounded-lg bg-[#FDEAF0] flex items-center justify-center">
-                <TypeIcon className="w-4 h-4 text-[#9F1D53]" />
-              </div>
-              <div>
-                <p className="text-sm font-semibold text-gray-800 dark:text-slate-200">{t.modeTypingLabel}</p>
-                <p className="text-xs text-gray-500 dark:text-slate-400 mt-0.5">{t.modeTypingDesc}</p>
-              </div>
-            </button>
-            <button
-              onClick={() => {
-                setGameMode('listening');
-                setDirection('meaning_to_word');
-                setStage('setup');
-              }}
-              className="w-full flex items-center gap-3 text-left border-2 border-gray-200 dark:border-slate-700 hover:border-[#378ADD] hover:bg-[#E6F1FB] rounded-xl px-4 py-3.5 transition-all"
-            >
-              <div className="w-9 h-9 shrink-0 rounded-lg bg-[#E6F1FB] flex items-center justify-center">
-                <Ear className="w-4 h-4 text-[#378ADD]" />
-              </div>
-              <div>
-                <p className="text-sm font-semibold text-gray-800 dark:text-slate-200">{t.modeListeningLabel}</p>
-                <p className="text-xs text-gray-500 dark:text-slate-400 mt-0.5">{t.modeListeningDesc}</p>
-              </div>
-            </button>
-            <button
-              onClick={() => {
-                setGameMode('sprint');
-                setDirection('meaning_to_word');
-                setSprintSecondsLeft(SPRINT_DURATION_SECS);
-                setStage('setup');
-              }}
-              className="w-full flex items-center gap-3 text-left border-2 border-gray-200 dark:border-slate-700 hover:border-[#378ADD] hover:bg-[#E6F1FB] rounded-xl px-4 py-3.5 transition-all"
-            >
-              <div className="w-9 h-9 shrink-0 rounded-lg bg-[#FFF1D6] flex items-center justify-center">
-                <Zap className="w-4 h-4 text-[#9A6400]" />
-              </div>
-              <div>
-                <p className="text-sm font-semibold text-gray-800 dark:text-slate-200">{t.modeSprintLabel}</p>
-                <p className="text-xs text-gray-500 dark:text-slate-400 mt-0.5">{t.modeSprintDesc}</p>
-              </div>
-            </button>
-            <button
-              onClick={() => {
-                setGameMode('matching');
-                setDirection('meaning_to_word');
-                setStage('setup');
-              }}
-              className="w-full flex items-center gap-3 text-left border-2 border-gray-200 dark:border-slate-700 hover:border-[#378ADD] hover:bg-[#E6F1FB] rounded-xl px-4 py-3.5 transition-all"
-            >
-              <div className="w-9 h-9 shrink-0 rounded-lg bg-[#E4F5EA] flex items-center justify-center">
-                <Shuffle className="w-4 h-4 text-[#1D7A46]" />
-              </div>
-              <div>
-                <p className="text-sm font-semibold text-gray-800 dark:text-slate-200">{t.modeMatchingLabel}</p>
-                <p className="text-xs text-gray-500 dark:text-slate-400 mt-0.5">{t.modeMatchingDesc}</p>
-              </div>
-            </button>
-            <button
-              onClick={() => {
-                setGameMode('sentence_building');
-                setDirection('meaning_to_word');
-                setStage('setup');
-              }}
-              className="w-full flex items-center gap-3 text-left border-2 border-gray-200 dark:border-slate-700 hover:border-[#378ADD] hover:bg-[#E6F1FB] rounded-xl px-4 py-3.5 transition-all"
-            >
-              <div className="w-9 h-9 shrink-0 rounded-lg bg-[#FDEAF0] flex items-center justify-center">
-                <Rows3 className="w-4 h-4 text-[#9F1D53]" />
-              </div>
-              <div>
-                <p className="text-sm font-semibold text-gray-800 dark:text-slate-200">{t.modeSentenceLabel}</p>
-                <p className="text-xs text-gray-500 dark:text-slate-400 mt-0.5">{t.modeSentenceDesc}</p>
-              </div>
-            </button>
-            {/* Boşluk Doldurma / Doğru mu Yanlış mı / Kelime Zinciri —
-                mobile/src/app/(app)/game.tsx'teki aynı 3 yeni mod. */}
-            <button
-              onClick={() => {
-                setGameMode('fill_blank');
-                setDirection('meaning_to_word');
-                setStage('fillvariant');
-              }}
-              className="w-full flex items-center gap-3 text-left border-2 border-gray-200 dark:border-slate-700 hover:border-[#378ADD] hover:bg-[#E6F1FB] rounded-xl px-4 py-3.5 transition-all"
-            >
-              <div className="w-9 h-9 shrink-0 rounded-lg bg-[#E4F5EA] flex items-center justify-center">
-                <PencilLine className="w-4 h-4 text-[#1D7A46]" />
-              </div>
-              <div>
-                <p className="text-sm font-semibold text-gray-800 dark:text-slate-200">{t.modeFillBlankLabel}</p>
-                <p className="text-xs text-gray-500 dark:text-slate-400 mt-0.5">{t.modeFillBlankDesc}</p>
-              </div>
-            </button>
-            <button
-              onClick={() => {
-                setGameMode('true_false');
-                setDirection('word_to_meaning');
-                setStage('setup');
-              }}
-              className="w-full flex items-center gap-3 text-left border-2 border-gray-200 dark:border-slate-700 hover:border-[#378ADD] hover:bg-[#E6F1FB] rounded-xl px-4 py-3.5 transition-all"
-            >
-              <div className="w-9 h-9 shrink-0 rounded-lg bg-red-50 dark:bg-red-500/10 flex items-center justify-center">
-                <Scale className="w-4 h-4 text-red-600 dark:text-red-400" />
-              </div>
-              <div>
-                <p className="text-sm font-semibold text-gray-800 dark:text-slate-200">{t.modeTrueFalseLabel}</p>
-                <p className="text-xs text-gray-500 dark:text-slate-400 mt-0.5">{t.modeTrueFalseDesc}</p>
-              </div>
-            </button>
-            <button
-              onClick={() => {
-                setGameMode('word_chain');
-                setDirection('word_to_meaning');
-                setStage('setup');
-              }}
-              className="w-full flex items-center gap-3 text-left border-2 border-gray-200 dark:border-slate-700 hover:border-[#378ADD] hover:bg-[#E6F1FB] rounded-xl px-4 py-3.5 transition-all"
-            >
-              <div className="w-9 h-9 shrink-0 rounded-lg bg-[#EEEDFE] flex items-center justify-center">
-                <Link2 className="w-4 h-4 text-[#534AB7]" />
-              </div>
-              <div>
-                <p className="text-sm font-semibold text-gray-800 dark:text-slate-200">{t.modeChainLabel}</p>
-                <p className="text-xs text-gray-500 dark:text-slate-400 mt-0.5">{t.modeChainDesc}</p>
-              </div>
-            </button>
-            {/* "Çengel Bulmaca" (18 Kasım 2026 kullanıcı isteği) -- diğer 10
-                moddan FARKLI: generic next-word/direction/havuz akışına
-                girmiyor, kendi 200 seviyeli sayfasına (/crossword) direkt
-                yönlendiriyor -- mobile/src/app/(app)/game.tsx'teki AYNI not. */}
-            <button
-              onClick={() => router.push('/crossword')}
-              className="w-full flex items-center gap-3 text-left border-2 border-gray-200 dark:border-slate-700 hover:border-[#378ADD] hover:bg-[#E6F1FB] rounded-xl px-4 py-3.5 transition-all"
-            >
-              <div className="w-9 h-9 shrink-0 rounded-lg bg-[#FFF1D6] flex items-center justify-center">
-                <Grid3x3 className="w-4 h-4 text-[#9A6400]" />
-              </div>
-              <div>
-                <p className="text-sm font-semibold text-gray-800 dark:text-slate-200">{t.modeCrosswordLabel}</p>
-                <p className="text-xs text-gray-500 dark:text-slate-400 mt-0.5">{t.modeCrosswordDesc}</p>
-              </div>
-            </button>
-            {/* "Telaffuz" (Aralık 2026) -- Çengel Bulmaca gibi kendi sayfasına (/telaffuz) yönlendirir:
-                dinle-seç, dinle-söyle, gör-söyle; bkz. docs/telaffuz-plani.md. */}
-            <button
-              onClick={() => router.push('/telaffuz')}
-              className="w-full flex items-center gap-3 text-left border-2 border-gray-200 dark:border-slate-700 hover:border-[#378ADD] hover:bg-[#E6F1FB] rounded-xl px-4 py-3.5 transition-all"
-            >
-              <div className="w-9 h-9 shrink-0 rounded-lg bg-[#E6F1FB] flex items-center justify-center">
-                <AudioLines className="w-4 h-4 text-[#378ADD]" />
-              </div>
-              <div>
-                <p className="text-sm font-semibold text-gray-800 dark:text-slate-200">{TELAFFUZ_LABEL[locale] ?? TELAFFUZ_LABEL.en}</p>
-              </div>
-            </button>
-            {/* "Harf Çemberi" (15 Aralık 2026) -- A'dan Z'ye çember, kendi sayfasına (/harf) yönlendirir. */}
-            <button
-              onClick={() => router.push('/harf')}
-              className="w-full flex items-center gap-3 text-left border-2 border-gray-200 dark:border-slate-700 hover:border-[#378ADD] hover:bg-[#E6F1FB] rounded-xl px-4 py-3.5 transition-all"
-            >
-              <div className="w-9 h-9 shrink-0 rounded-lg bg-[#E1F5EE] flex items-center justify-center">
-                <CircleDot className="w-4 h-4 text-[#0F9D58]" />
-              </div>
-              <div>
-                <p className="text-sm font-semibold text-gray-800 dark:text-slate-200">{HARF_STRINGS[locale]?.nav ?? HARF_STRINGS.en.nav}</p>
-              </div>
-            </button>
-            {/* "Müzikle Öğren" (Lexis Clip, Aralık 2026) -- kendi sayfasına (/clip) yönlendirir; bkz. content/muzikle-ogrenme/PROJE.md. */}
-            <button
-              onClick={() => router.push('/clip')}
-              className="w-full flex items-center gap-3 text-left border-2 border-gray-200 dark:border-slate-700 hover:border-[#378ADD] hover:bg-[#E6F1FB] rounded-xl px-4 py-3.5 transition-all"
-            >
-              <div className="w-9 h-9 shrink-0 rounded-lg bg-[#E6F1FB] flex items-center justify-center">
-                <Music2 className="w-4 h-4 text-[#378ADD]" />
-              </div>
-              <div>
-                <p className="text-sm font-semibold text-gray-800 dark:text-slate-200">{CLIP_LABEL[locale] ?? CLIP_LABEL.en}</p>
-              </div>
-            </button>
+          <div className="min-w-0">
+            <h1 className="text-2xl font-bold text-gray-900 dark:text-slate-100">{t.pageTitle}</h1>
+            <p className="text-sm text-gray-500 dark:text-slate-400 mt-0.5">{t.pageSubtitle}</p>
           </div>
         </div>
 
+        {sections.map((sec) => (
+          <section key={sec.key} aria-label={sec.title}>
+            <h2 className="text-xs font-semibold uppercase tracking-wider text-gray-400 dark:text-slate-500 mb-3">{sec.title}</h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+              {sec.cards.map((c) => {
+                const CardIcon = c.icon;
+                return (
+                  <button
+                    key={c.key}
+                    type="button"
+                    onClick={c.onClick}
+                    className="group flex items-start gap-3 text-left rounded-2xl border border-gray-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 shadow-sm transition hover:-translate-y-0.5 hover:border-[#378ADD] hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#378ADD]"
+                  >
+                    <span className="w-11 h-11 shrink-0 rounded-xl flex items-center justify-center" style={{ background: c.tint, color: c.fg }}>
+                      <CardIcon className="w-5 h-5" />
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      <span className="flex items-center justify-between gap-2">
+                        <span className="text-sm font-semibold text-gray-900 dark:text-slate-100 truncate">{c.label}</span>
+                        <ChevronRight className="w-4 h-4 shrink-0 text-gray-300 dark:text-slate-600 transition group-hover:translate-x-0.5 group-hover:text-[#378ADD] rtl:rotate-180" />
+                      </span>
+                      <span className="mt-1 block text-xs leading-snug text-gray-500 dark:text-slate-400 line-clamp-2">{c.desc}</span>
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
+          </section>
+        ))}
+
         {/* Zayıf zorluk seviyesi özeti — 25 Kasım 2026 ana sayfa
-            sadeleştirmesinde dashboard'dan buraya taşındı (eski CTA zaten
-            /game'e yönlendiriyordu, artık doğrudan burada). */}
-        <div className="w-full max-w-md mt-4">
-          <WeakDifficultyCard />
-        </div>
+            sadeleştirmesinde dashboard'dan buraya taşındı. */}
+        <WeakDifficultyCard />
       </div>
     );
   }

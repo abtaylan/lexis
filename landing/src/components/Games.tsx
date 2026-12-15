@@ -1,11 +1,11 @@
 'use client';
 
-// Games.tsx — 15 oyun modu (13 Aralık 2026 yeniden tasarım): solda seçilebilir oyun düğmeleri, sağda seçili oyunun
+// Games.tsx — 16 oyun modu (16.: Olta Düellosu, 15 Aralık 2026) (13 Aralık 2026 yeniden tasarım): solda seçilebilir oyun düğmeleri, sağda seçili oyunun
 // büyük paneli. Panel 3,5 sn'de bir kendiliğinden sıradaki oyuna geçer; fare üstündeyken ya da kullanıcı seçince durur.
 // prefers-reduced-motion'da otomatik geçiş yok. Metinler eski anahtarlardan (game1Name..game14Desc).
 import { useEffect, useState } from 'react';
 import {
-  ListChecks, Keyboard, Type, Ear, Zap, Shuffle, Rows3, PencilLine, Scale, Link2, Grid3x3, Puzzle, Mic, Music2, CircleDot,
+  ListChecks, Keyboard, Type, Ear, Zap, Shuffle, Rows3, PencilLine, Scale, Link2, Grid3x3, Puzzle, Mic, Music2, CircleDot, Fish,
   type LucideIcon,
 } from 'lucide-react';
 import { useLocale, type TranslationKey } from '@/lib/i18n';
@@ -27,6 +27,7 @@ const GAMES: { icon: LucideIcon; fg: string; nameKey: TranslationKey; descKey: T
   { icon: Mic, fg: '#9D8CFF', nameKey: 'game13Name', descKey: 'game13Desc' },
   { icon: Music2, fg: '#5BA4F0', nameKey: 'game14Name', descKey: 'game14Desc' },
   { icon: CircleDot, fg: '#F97316', nameKey: 'game15Name', descKey: 'game15Desc' },
+  { icon: Fish, fg: '#22D3EE', nameKey: 'game16Name', descKey: 'game16Desc' },
 ];
 
 export function Games() {
