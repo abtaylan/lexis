@@ -2,11 +2,24 @@
 import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import fen_a, fen_b, fen_c, fen_d, sosyal_patch
+import fen_a, fen_b, fen_c, fen_d, fen_len1, fen_len2, fen_len3, fen_len4, fen_len5, sosyal_patch
 
 FEN = {}
 for m in (fen_a, fen_b, fen_c, fen_d):
     FEN.update(m.D)
+
+for _m in (fen_len1, fen_len2):
+    for (_n, _q), _ds in _m.OV.items():
+        _ok, _old, _ex = FEN[_n][_q]
+        FEN[_n][_q] = (_ok, _ds, _ex)
+
+for (_n, _q), _ok2 in fen_len3.CK.items():
+    _o, _d, _e = FEN[_n][_q]
+    FEN[_n][_q] = (_ok2, _d, _e)
+
+for (_n, _q), _ds in list(fen_len4.OV.items()) + list(fen_len5.OV.items()):
+    _o, _d, _e = FEN[_n][_q]
+    FEN[_n][_q] = (_o, _ds, _e)
 
 
 def patch(track: str, n, raw: list) -> list:

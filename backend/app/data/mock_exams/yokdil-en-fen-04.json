@@ -1440,7 +1440,7 @@
       "options": [
         {
           "id": "a",
-          "text": "By combining many cloud images"
+          "text": "By combining many cloud images taken from different satellites"
         },
         {
           "id": "b",
@@ -1448,15 +1448,15 @@
         },
         {
           "id": "c",
-          "text": "By hovering motionless above the target"
+          "text": "By hovering motionless above the target and collecting data for hours"
         },
         {
           "id": "d",
-          "text": "By operating only at optical wavelengths"
+          "text": "By operating only at optical wavelengths that need a large lens"
         },
         {
           "id": "e",
-          "text": "By using a physically enormous fixed antenna"
+          "text": "By using a physically enormous fixed antenna built on the ground"
         }
       ],
       "correct": "b",
@@ -1475,19 +1475,19 @@
         },
         {
           "id": "b",
-          "text": "It is blocked by smoke and clouds"
+          "text": "It is blocked completely by smoke and clouds between radar and ground"
         },
         {
           "id": "c",
-          "text": "It relies on visible light imaging"
+          "text": "It relies on visible-light imaging, which needs sunlight"
         },
         {
           "id": "d",
-          "text": "It only works in clear daylight"
+          "text": "It works only in clear daylight when the sky is cloud-free"
         },
         {
           "id": "e",
-          "text": "It cannot detect changes on the ground"
+          "text": "It cannot detect any changes on the ground surface at all"
         }
       ],
       "correct": "a",
@@ -1502,23 +1502,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Inability to measure surface roughness"
+          "text": "An inability to measure surface roughness or dielectric properties"
         },
         {
           "id": "b",
-          "text": "Geometric distortions such as layover and shadow, and mixed scattering from vegetation"
+          "text": "Layover and shadow distortions, and mixed scattering from vegetation"
         },
         {
           "id": "c",
-          "text": "Complete signal loss over flat deserts"
+          "text": "Complete signal loss over flat deserts and open ocean surfaces"
         },
         {
           "id": "d",
-          "text": "Excessive clarity of ground returns"
+          "text": "Excessive clarity of ground returns that hides small features"
         },
         {
           "id": "e",
-          "text": "Interference from nighttime darkness"
+          "text": "Interference from nighttime darkness that weakens the radar signal"
         }
       ],
       "correct": "b",
@@ -1533,23 +1533,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Arbuscular fungi colonize cortical cells and form arbuscules, whereas ectomycorrhizal fungi form a sheath around root tips"
+          "text": "Arbuscular fungi colonize cortical cells and form arbuscules, whereas ectomycorrhizal fungi sheathe root tips"
         },
         {
           "id": "b",
-          "text": "Arbuscular fungi never transfer phosphorus"
+          "text": "Arbuscular fungi never transfer phosphorus, whereas ectomycorrhizal fungi transfer only phosphorus"
         },
         {
           "id": "c",
-          "text": "Arbuscular fungi form a Hartig net, whereas ectomycorrhizal fungi form arbuscules"
+          "text": "Arbuscular fungi form a Hartig net, whereas ectomycorrhizal fungi form arbuscules inside root cells"
         },
         {
           "id": "d",
-          "text": "Both types live only in tropical soils"
+          "text": "Both types live only in tropical soils and never in boreal or temperate forests"
         },
         {
           "id": "e",
-          "text": "Ectomycorrhizal fungi enter cortical cells as arbuscules"
+          "text": "Ectomycorrhizal fungi enter cortical cells as arbuscules, whereas arbuscular fungi stay outside"
         }
       ],
       "correct": "a",
@@ -1568,19 +1568,19 @@
         },
         {
           "id": "b",
-          "text": "Reduced nutrient uptake from soil"
+          "text": "Reduced nutrient uptake from soil and weaker root growth"
         },
         {
           "id": "c",
-          "text": "Loss of root tissue"
+          "text": "Loss of root tissue and increased soil erosion near the plant"
         },
         {
           "id": "d",
-          "text": "A permanent decrease in plant growth"
+          "text": "A permanent decrease in plant growth and reproduction"
         },
         {
           "id": "e",
-          "text": "Complete independence from soil fungi"
+          "text": "Complete independence from soil fungi in poor soils"
         }
       ],
       "correct": "a",
@@ -1595,23 +1595,23 @@
       "options": [
         {
           "id": "a",
-          "text": "It is always zero"
+          "text": "It is always zero, whatever the species or conditions"
         },
         {
           "id": "b",
-          "text": "It varies with species identity, light availability and soil nutrient status"
+          "text": "It varies with species, light availability and soil nutrient status"
         },
         {
           "id": "c",
-          "text": "It is always identical across species"
+          "text": "It is always identical across all host plant species and sites"
         },
         {
           "id": "d",
-          "text": "It depends only on the fungus' color"
+          "text": "It depends only on the color and shape of the fungal fruiting body"
         },
         {
           "id": "e",
-          "text": "It disappears in forests"
+          "text": "It disappears entirely whenever plants grow in forests"
         }
       ],
       "correct": "b",
@@ -1626,23 +1626,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Light heats the catalyst until it melts"
+          "text": "Light heats the catalyst until its surface melts and releases carriers"
         },
         {
           "id": "b",
-          "text": "A chemical fuel burns inside the material"
+          "text": "A chemical fuel burns inside the material and drives the reaction"
         },
         {
           "id": "c",
-          "text": "Water flows through it without any force"
+          "text": "Water flows through the material without any force and splits itself"
         },
         {
           "id": "d",
-          "text": "Mechanical stress creates an internal electric potential that separates charge carriers"
+          "text": "Mechanical stress creates an internal electric potential that separates charges"
         },
         {
           "id": "e",
-          "text": "Magnetic fields rotate the crystal"
+          "text": "Magnetic fields rotate the crystal and generate charge carriers"
         }
       ],
       "correct": "d",
@@ -1657,7 +1657,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Imaging brain tissue"
+          "text": "Imaging brain tissue with ultrasound and fluorescent dyes"
         },
         {
           "id": "b",
@@ -1665,15 +1665,15 @@
         },
         {
           "id": "c",
-          "text": "Desalinating seawater with membranes"
+          "text": "Desalinating seawater with membranes and heat exchangers"
         },
         {
           "id": "d",
-          "text": "Manufacturing steel alloys"
+          "text": "Manufacturing steel alloys at lower furnace temperatures"
         },
         {
           "id": "e",
-          "text": "Producing electricity for national grids"
+          "text": "Producing large amounts of electricity for national power grids"
         }
       ],
       "correct": "b",
@@ -1688,11 +1688,11 @@
       "options": [
         {
           "id": "a",
-          "text": "The atmospheric humidity only"
+          "text": "The humidity of the surrounding atmosphere and nothing else"
         },
         {
           "id": "b",
-          "text": "The number of researchers involved"
+          "text": "The number of researchers involved and the length of the experiment"
         },
         {
           "id": "c",
@@ -1700,11 +1700,11 @@
         },
         {
           "id": "d",
-          "text": "The brand of ultrasonic device"
+          "text": "The brand of the ultrasonic device and the cost of its power supply"
         },
         {
           "id": "e",
-          "text": "The color and size of the reactor"
+          "text": "The color and size of the reactor vessel used in the study"
         }
       ],
       "correct": "c",
@@ -1719,7 +1719,7 @@
       "options": [
         {
           "id": "a",
-          "text": "It stores the carbon dioxide in its pores"
+          "text": "It stores the carbon dioxide inside its own pores and dissolves it there"
         },
         {
           "id": "b",
@@ -1727,15 +1727,15 @@
         },
         {
           "id": "c",
-          "text": "It dissolves the carbon dioxide into brine"
+          "text": "It dissolves the carbon dioxide into the brine and turns it to rock"
         },
         {
           "id": "d",
-          "text": "It increases rock permeability"
+          "text": "It increases the rock permeability so that gas can spread faster"
         },
         {
           "id": "e",
-          "text": "It converts carbon dioxide into oil"
+          "text": "It converts the carbon dioxide into oil that can be extracted again"
         }
       ],
       "correct": "b",
@@ -1781,23 +1781,23 @@
       "options": [
         {
           "id": "a",
-          "text": "To monitor freshwater aquifers for fish"
+          "text": "To monitor freshwater aquifers for the fish that live in them"
         },
         {
           "id": "b",
-          "text": "To lower the storage depth gradually"
+          "text": "To lower the storage depth gradually as the plume expands"
         },
         {
           "id": "c",
-          "text": "To extract more oil from the reservoir"
+          "text": "To extract more oil from the reservoir after injection has finished"
         },
         {
           "id": "d",
-          "text": "To track plume migration, reservoir pressure and caprock integrity for safe containment"
+          "text": "To track plume migration, reservoir pressure and caprock integrity"
         },
         {
           "id": "e",
-          "text": "To measure surface temperature changes"
+          "text": "To measure surface temperature changes caused by the injection wells"
         }
       ],
       "correct": "d",
@@ -1874,7 +1874,7 @@
       "options": [
         {
           "id": "a",
-          "text": "They can speed up gene expression"
+          "text": "They can speed up gene expression inside the observed cells"
         },
         {
           "id": "b",
@@ -1882,15 +1882,15 @@
         },
         {
           "id": "c",
-          "text": "They can avoid using microscopes entirely"
+          "text": "They can avoid using microscopes entirely when cells are tracked"
         },
         {
           "id": "d",
-          "text": "They can replace luciferin with GFP only"
+          "text": "They can replace luciferin with GFP and avoid chemical light generation"
         },
         {
           "id": "e",
-          "text": "They can eliminate the need for any imaging"
+          "text": "They can eliminate the need for any imaging equipment in living tissue"
         }
       ],
       "correct": "b",
@@ -1905,23 +1905,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Storm tracks pass straight through the high-pressure system"
+          "text": "Storm tracks pass straight through the high-pressure system without being steered"
         },
         {
           "id": "b",
-          "text": "The jet stream speeds up uniformly everywhere"
+          "text": "The jet stream speeds up uniformly and weather becomes identical everywhere"
         },
         {
           "id": "c",
-          "text": "Precipitation stops worldwide"
+          "text": "Precipitation stops worldwide and the whole atmosphere becomes still"
         },
         {
           "id": "d",
-          "text": "A region can be locked into prolonged heatwaves or drought while neighboring areas get heavy rain"
+          "text": "A region can be locked into long heatwaves or drought while neighbors get heavy rain"
         },
         {
           "id": "e",
-          "text": "Weather becomes identical across all regions"
+          "text": "Weather becomes the same across all regions beneath the blocking ridge"
         }
       ],
       "correct": "d",
@@ -1936,15 +1936,15 @@
       "options": [
         {
           "id": "a",
-          "text": "It matters only for winter sports"
+          "text": "It matters only for winter sports and mountain tourism"
         },
         {
           "id": "b",
-          "text": "It replaces the need for climate models"
+          "text": "It replaces the need for climate models and weather satellites"
         },
         {
           "id": "c",
-          "text": "It has no practical application"
+          "text": "It has no practical application beyond academic curiosity"
         },
         {
           "id": "d",
@@ -1952,7 +1952,7 @@
         },
         {
           "id": "e",
-          "text": "It is only useful for sailing routes"
+          "text": "It is only useful for planning sailing routes across the open ocean"
         }
       ],
       "correct": "d",

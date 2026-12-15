@@ -1440,19 +1440,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Because the target molecule is sequenced directly"
+          "text": "Because the target molecule itself is sequenced directly after elution"
         },
         {
           "id": "b",
-          "text": "Because binding properties are recorded on plastic surfaces"
+          "text": "Because binding properties are recorded on plastic surfaces in the plate"
         },
         {
           "id": "c",
-          "text": "Because phages lose their DNA after binding"
+          "text": "Because phages lose their DNA completely after binding to the target"
         },
         {
           "id": "d",
-          "text": "Because the peptides are stored in separate sealed tubes"
+          "text": "Because the peptides are stored in separate sealed tubes next to each phage"
         },
         {
           "id": "e",
@@ -1475,19 +1475,19 @@
         },
         {
           "id": "b",
-          "text": "Only the weakest binders are kept"
+          "text": "Only the weakest binders are kept and amplified in each round"
         },
         {
           "id": "c",
-          "text": "Phages are destroyed before elution"
+          "text": "Phages are destroyed by heat before any elution takes place"
         },
         {
           "id": "d",
-          "text": "All phages are discarded except those that never bind"
+          "text": "All phages are discarded except those that never bind to the target molecule"
         },
         {
           "id": "e",
-          "text": "The target molecule is replaced in each round"
+          "text": "The target molecule is replaced with a different one in every round"
         }
       ],
       "correct": "a",
@@ -1502,23 +1502,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Perfect linkage of genotype and phenotype"
+          "text": "Perfect linkage of genotype and phenotype inside every single phage particle"
         },
         {
           "id": "b",
-          "text": "Excessively high antibody affinity"
+          "text": "Excessively high antibody affinity shown by every recovered binder"
         },
         {
           "id": "c",
-          "text": "The absence of any washing step"
+          "text": "The complete absence of any washing step between the selection rounds"
         },
         {
           "id": "d",
-          "text": "Having too few phage variants in the library"
+          "text": "Having too few phage variants in the starting library to allow any selection"
         },
         {
           "id": "e",
-          "text": "Expression bias, non-specific binding to plastic, or bacterial growth differences"
+          "text": "Expression bias, non-specific binding to plastic or bacterial growth differences"
         }
       ],
       "correct": "e",
@@ -1533,23 +1533,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Through the melting of the subducting plate within hours"
+          "text": "Through melting of the subducting plate within a few hours of its descent"
         },
         {
           "id": "b",
-          "text": "Through erosion of the seafloor by waves"
+          "text": "Through erosion of the seafloor by waves acting over many centuries"
         },
         {
           "id": "c",
-          "text": "Through the accumulation of elastic strain as one plate slides beneath another over decades or centuries"
+          "text": "Through elastic strain that accumulates as one plate slides under another over decades"
         },
         {
           "id": "d",
-          "text": "Through the cooling of the mantle in a single event"
+          "text": "Through cooling of the mantle in one sudden event beneath the continent"
         },
         {
           "id": "e",
-          "text": "Through continuous slow slip with no stored energy"
+          "text": "Through continuous slow slip that stores no energy anywhere along the fault line"
         }
       ],
       "correct": "c",
@@ -1564,23 +1564,23 @@
       "options": [
         {
           "id": "a",
-          "text": "The seafloor must be displaced vertically so that a large water volume is moved"
+          "text": "The seafloor must be displaced vertically so a large water volume moves"
         },
         {
           "id": "b",
-          "text": "The fault must slip only horizontally and slowly"
+          "text": "The fault must slip only horizontally and very slowly over time"
         },
         {
           "id": "c",
-          "text": "The earthquake must occur far inland"
+          "text": "The earthquake must occur far inland, away from any ocean or coast"
         },
         {
           "id": "d",
-          "text": "The rupture must be under a few kilometers"
+          "text": "The rupture must stay within a few kilometers of fault length"
         },
         {
           "id": "e",
-          "text": "The fault must be unlocked for centuries"
+          "text": "The fault must stay unlocked for centuries before rupturing"
         }
       ],
       "correct": "a",
@@ -1595,23 +1595,23 @@
       "options": [
         {
           "id": "a",
-          "text": "They are limited to a few meters of fault"
+          "text": "They are limited to a few meters of fault and rarely shake the ground"
         },
         {
           "id": "b",
-          "text": "They always occur far from coasts"
+          "text": "They always occur far from coasts and never reach any populated area"
         },
         {
           "id": "c",
-          "text": "They can rupture over hundreds of kilometers, creating severe seismic and tsunami hazards"
+          "text": "They can rupture over hundreds of kilometers, causing severe quake and tsunami hazards"
         },
         {
           "id": "d",
-          "text": "They release only small amounts of energy"
+          "text": "They release only small amounts of seismic energy that cause little damage"
         },
         {
           "id": "e",
-          "text": "They only affect the deep ocean"
+          "text": "They affect only the deep ocean floor and have no effect on land areas"
         }
       ],
       "correct": "c",
@@ -1661,19 +1661,19 @@
         },
         {
           "id": "b",
-          "text": "Permanently recombine without any reaction"
+          "text": "Permanently recombine without producing any reaction at the surface"
         },
         {
           "id": "c",
-          "text": "Absorb the pollutants without reacting"
+          "text": "Absorb the pollutants without reacting and carry them away"
         },
         {
           "id": "d",
-          "text": "Convert the catalyst into a gas"
+          "text": "Convert the whole catalyst into a gas that leaves the reactor"
         },
         {
           "id": "e",
-          "text": "Generate heat that melts the surface"
+          "text": "Generate heat that melts the surface of the semiconductor"
         }
       ],
       "correct": "a",
@@ -1688,23 +1688,23 @@
       "options": [
         {
           "id": "a",
-          "text": "To enlarge the band gap of the catalyst"
+          "text": "To enlarge the band gap so the catalyst can absorb more incoming light"
         },
         {
           "id": "b",
-          "text": "To make the catalyst insoluble in water"
+          "text": "To make the catalyst insoluble in water so it is easy to recover"
         },
         {
           "id": "c",
-          "text": "To reduce rapid electron-hole recombination before charges reach reactive sites"
+          "text": "To reduce fast electron-hole recombination before charges reach reactive sites"
         },
         {
           "id": "d",
-          "text": "To eliminate the need for light"
+          "text": "To remove the need for any light source in the reaction"
         },
         {
           "id": "e",
-          "text": "To prevent photons from being absorbed"
+          "text": "To stop photons from being absorbed by the semiconductor at all"
         }
       ],
       "correct": "c",
@@ -1719,7 +1719,7 @@
       "options": [
         {
           "id": "a",
-          "text": "By germinating seeds in laboratories"
+          "text": "By germinating the seeds in laboratories under constant light"
         },
         {
           "id": "b",
@@ -1727,15 +1727,15 @@
         },
         {
           "id": "c",
-          "text": "By freezing seeds in liquid water"
+          "text": "By freezing the seeds while they are still soaked in water"
         },
         {
           "id": "d",
-          "text": "By keeping seeds in warm, moist soil"
+          "text": "By keeping the seeds in warm, moist soil until they are needed"
         },
         {
           "id": "e",
-          "text": "By irradiating seeds continuously"
+          "text": "By irradiating the seeds continuously with ultraviolet light"
         }
       ],
       "correct": "b",
@@ -1781,23 +1781,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Living field collections, tissue culture or cryopreservation of embryonic axes and shoot tips"
+          "text": "Living field collections, tissue culture or cryopreservation of embryonic axes"
         },
         {
           "id": "b",
-          "text": "Drying seeds at high temperatures"
+          "text": "Drying the seeds at high temperatures before long storage"
         },
         {
           "id": "c",
-          "text": "Conventional dry seed banking only"
+          "text": "Conventional dry seed banking at sub-zero temperatures, only without changes"
         },
         {
           "id": "d",
-          "text": "Storing seeds under sunlight"
+          "text": "Storing the seeds under direct sunlight in open containers"
         },
         {
           "id": "e",
-          "text": "Replacing them with orthodox species"
+          "text": "Replacing the species with orthodox species from other regions"
         }
       ],
       "correct": "a",
@@ -1812,7 +1812,7 @@
       "options": [
         {
           "id": "a",
-          "text": "They are straight, steady ocean currents"
+          "text": "They are straight, steady ocean currents that last for decades"
         },
         {
           "id": "b",
@@ -1820,15 +1820,15 @@
         },
         {
           "id": "c",
-          "text": "They are tides driven by the Moon"
+          "text": "They are tides driven by the Moon that rise twice a day"
         },
         {
           "id": "d",
-          "text": "They are frozen layers of surface water"
+          "text": "They are frozen layers of surface water that drift with the wind"
         },
         {
           "id": "e",
-          "text": "They are waves that last seconds"
+          "text": "They are short-lived waves that last only a few seconds"
         }
       ],
       "correct": "b",
@@ -1843,19 +1843,19 @@
       "options": [
         {
           "id": "a",
-          "text": "They only transport phytoplankton to land"
+          "text": "They only transport phytoplankton onto coastal land areas"
         },
         {
           "id": "b",
-          "text": "They reduce sunlight in the upper ocean"
+          "text": "They reduce sunlight in the upper ocean for the whole season"
         },
         {
           "id": "c",
-          "text": "They have no effect on nutrients"
+          "text": "They have no effect on nutrient supply or on phytoplankton at all"
         },
         {
           "id": "d",
-          "text": "They always eliminate phytoplankton"
+          "text": "They always eliminate the phytoplankton living in the upper ocean"
         },
         {
           "id": "e",
@@ -1874,23 +1874,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Eddies are too stable to be modeled"
+          "text": "Eddies are too stable and long-lived to be represented in a model"
         },
         {
           "id": "b",
-          "text": "Resolving fine-scale ocean dynamics over vast basins needs very high grid resolution"
+          "text": "Resolving fine-scale ocean dynamics over vast basins needs very fine grids"
         },
         {
           "id": "c",
-          "text": "Climate models have no ocean component"
+          "text": "Climate models have no ocean component where eddies could be placed"
         },
         {
           "id": "d",
-          "text": "Computers cannot represent temperature"
+          "text": "Computers cannot represent temperature or salinity anywhere in the ocean"
         },
         {
           "id": "e",
-          "text": "Eddies last for only seconds"
+          "text": "Eddies last only a few seconds and cannot be tracked by any grid"
         }
       ],
       "correct": "b",
@@ -1905,23 +1905,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Because large voltage amplitudes separate them"
+          "text": "Because large voltage amplitudes physically separate them in the cell"
         },
         {
           "id": "b",
-          "text": "Because all processes respond at the same frequency"
+          "text": "Because all processes respond at exactly the same frequency and time scale"
         },
         {
           "id": "c",
-          "text": "Because they operate on distinct time scales and appear in different frequency regions"
+          "text": "Because they act on distinct time scales and appear in different frequency regions"
         },
         {
           "id": "d",
-          "text": "Because they are physically removed from the system"
+          "text": "Because each process is removed from the system before measuring"
         },
         {
           "id": "e",
-          "text": "Because impedance is measured at a single frequency"
+          "text": "Because impedance is measured at one single frequency only"
         }
       ],
       "correct": "c",
@@ -1967,15 +1967,15 @@
       "options": [
         {
           "id": "a",
-          "text": "The measurement must be done once"
+          "text": "The measurement must be done only once and never repeated"
         },
         {
           "id": "b",
-          "text": "The frequency must be fixed at one value"
+          "text": "The frequency must be fixed at a single value throughout the test"
         },
         {
           "id": "c",
-          "text": "The system must be heated continuously"
+          "text": "The system must be heated continuously during the whole experiment"
         },
         {
           "id": "d",
@@ -1983,7 +1983,7 @@
         },
         {
           "id": "e",
-          "text": "The signal amplitude must be very large"
+          "text": "The signal amplitude must be very large compared with the cell voltage"
         }
       ],
       "correct": "d",
