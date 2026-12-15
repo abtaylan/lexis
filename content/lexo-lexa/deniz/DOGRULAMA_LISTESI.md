@@ -17,9 +17,9 @@ Metin yazmadan önce ilgili sezonun maddeleri web'den kontrol edilir; sonuç ve 
 | 11 | S68E2 | Demak Camii ahşap direkleri | DOĞRULANDI (Demak Camii: kubbesiz üç katlı çatı, dört saka guru tik direk, "saka tatal" efsanesi; metinde efsane olarak) | rivayet hedge |
 | 12 | S68E3 | Dokuz Veli: yalnız halk anlatımı, ses ve gölge | DOĞRULANDI (yalnızca halk anlatımı, ses; isim ve yüz yok) | din bilgini kontrolü |
 | 13 | S68E4–5 | Wayang ve Karagöz akrabalığı (ortak gölge oyunu geleneği) | bekliyor | "akraba" yerine "benzer" hedge |
-| 14 | S69E2–3 | Zheng He filosu: gemi büyüklüğü, Müslüman amiral, barışçıl elçilik | bekliyor | rakamlar hedge |
-| 15 | S69E5 | Zürafa armağanı ve yolculuğu | bekliyor | |
-| 16 | S69E6 | Cava limanında Müslüman cemaat | bekliyor | |
+| 14 | S69E2–3 | Zheng He filosu: gemi büyüklüğü, Müslüman amiral, barışçıl elçilik | DOĞRULANDI (kesin boyut verilmedi, "kimileri söyler" ve âlimlerin tartışması; amiralin Müslüman, hac geleneğinden bir aileden olduğu "insanlar der"; filo armağan taşır, "hiçbir şey ters gitmedi demem" hedge; yüz/portre yok; web taraması 15 Ara 2026) | rakamlar hedge |
+| 15 | S69E5 | Zürafa armağanı ve yolculuğu | DOĞRULANDI (Doğu Afrika/Malindi kökenli, Bengal hükümdarı aracılığıyla Çin sarayına; kılin sayıldı, saray resmi var; hepsi "anlatılır" kipinde; web taraması 15 Ara 2026) | |
+| 16 | S69E6 | Cava limanında Müslüman cemaat | genel bilgi, hedge (net Cava kaynağı bulunamadı; "İnsanlar der ki" diye anlatı olarak verildi, tarih/isim yok); istenirse tarihçi kontrolü | anlatı kipi |
 | 17 | S70E1–2 | Kanton Huaisheng Camii ve ince minare; fener işlevi iddiası | bekliyor | ⚠ tartışmalı; hedge |
 | 18 | S70E4 | Mavi-beyaz porselenin yolculuğu (İran kobaltı) | bekliyor | |
 | 19 | S71E2 | Qingjing (Aşab) Camii taş kapısı | bekliyor | |

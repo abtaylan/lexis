@@ -37,3 +37,10 @@
 - EN 4616 kelime, 0 uyarı; TR build_tr + tr_check TAMAM.
 - S68E3 Dokuz Veli: isim ve yüz verilmedi, yalnızca rehberin sözlü anlatımı. Din bilgini kontrolü hâlâ önerilir. Dokuz Veli kararı Behçet'te.
 - S68E5 Karagöz: Türk gölge oyunu referansı (Lexo anlatır).
+
+## S69 (Zheng He Filosu, B2+)
+- S69 EN+TR tamam: 5190 kelime, 0 uyarı, tr_check TAMAM. Bölümler: Nanjing Rıhtımı, Dev Geminin İnşası, Bir Amiralin Yolu, Armağan Taşıyan Bir Filo, Zürafanın Yolculuğu, Cava Limanında Bir Dua, Pusula Yönleri Kitabı, Rüzgâr Tüccarı, Geminin Doktoru, Kanton'a Dönüş.
+- Dostlar: Usta Liang, Salih (zürafa bakıcısı), Doktor Lin, tüccar İbrahim. Zheng He yalnızca ses/kayıt/isim olarak anıldı: yüz, portre, yürüyüş, sakal yok.
+- Zaman çerçevesi: filo geçmişte kalmış bir olay; arkadaşlar Nanjing tersanesinde anıları, kayıtları ve zürafa resmi hikâyesini dinler.
+- DOGRULAMA_LISTESI satır 14-16 güncellendi (16 hedge'li, genel bilgi).
+- Sıradaki: S70 (Kanton, C1, Mei).
