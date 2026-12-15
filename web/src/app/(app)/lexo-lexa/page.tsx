@@ -12,6 +12,7 @@ import { Check, Loader2, Play, Plus } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
 import { cartoonApi, cartoonT, cartoonStoryT, storyTitle, storyOfSeason, SEASONS_PER_STORY, STORY_COUNT, youtubeId, type CartoonEpisode, type CartoonQuizResult } from '@/lib/cartoonApi';
 import { Mascot } from '@/components/Mascot';
+import { ScrollRow } from '@/components/ScrollRow';
 
 const PRIMARY = '#378ADD';
 const ACCENT = '#534AB7';
@@ -94,7 +95,7 @@ export default function LexoLexaPage() {
       {items.length > 0 && (
         <>
           <p className="text-xs font-bold tracking-wider text-gray-400">{s.all.toUpperCase()}</p>
-          <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
+          <ScrollRow gap="gap-2" className="px-0.5">
             {Array.from({ length: STORY_COUNT }, (_, i) => i).map((i) => {
               const active = story === i;
               const hasEps = i === 0 ? true : items.some((e) => storyOfSeason(e.season) === i);
@@ -103,20 +104,19 @@ export default function LexoLexaPage() {
                   key={i}
                   onClick={() => pickStory(i)}
                   aria-pressed={active}
-                  className={`text-left rounded-2xl border p-3.5 transition ${
+                  className={`h-[84px] w-40 shrink-0 snap-start text-left rounded-2xl border p-3 transition ${
                     active ? 'border-transparent text-white shadow-md' : 'bg-white dark:bg-slate-900 border-gray-200 dark:border-slate-700 hover:border-gray-300'
-                  }`}
+                  } ${hasEps ? '' : 'opacity-70'}`}
                   style={active ? { background: `linear-gradient(120deg, ${PRIMARY}, ${ACCENT})` } : undefined}
                 >
-                  <span className={`block text-[11px] font-bold tracking-wider ${active ? 'text-white/80' : 'text-gray-400'}`}>
+                  <span className={`block text-[10px] font-bold tracking-wider ${active ? 'text-white/80' : 'text-gray-400'}`}>
                     {st.storyWord} {i + 1}{hasEps ? '' : ` · ${st.soon}`}
                   </span>
-                  <span className={`block text-base font-extrabold leading-tight mt-1 ${active ? '' : 'text-gray-900 dark:text-white'}`}>{storyTitle(st, i)}</span>
-                  <span className={`block text-xs mt-0.5 ${active ? 'text-white/80' : 'text-gray-500 dark:text-slate-400'}`}>{st.meta}</span>
+                  <span className={`mt-1 line-clamp-2 block text-[13px] font-extrabold leading-tight ${active ? '' : 'text-gray-900 dark:text-white'}`}>{storyTitle(st, i)}</span>
                 </button>
               );
             })}
-          </div>
+          </ScrollRow>
 
           <div className="flex flex-wrap gap-2">
             {storySeasons.map((n) => {

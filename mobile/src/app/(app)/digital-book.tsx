@@ -78,7 +78,7 @@ export default function DigitalBookScreen() {
         <Text style={{ color: c.danger, marginTop: spacing.lg }}>{s.error}</Text>
       ) : !series ? (
         // ── Seri vitrini ──
-        <View style={{ marginTop: spacing.lg, gap: spacing.md }}>
+        <View style={{ marginTop: spacing.lg, gap: spacing.md, flexDirection: 'row', flexWrap: 'wrap' }}>
           {SERIES.map((sr) => {
             const available = all.some((b) => b.series === sr.slug);
             const total = chapterCount(sr.slug);
@@ -89,26 +89,26 @@ export default function DigitalBookScreen() {
                 key={sr.slug}
                 disabled={!available}
                 onPress={() => { setSeries(sr.slug); setSeason(null); }}
-                style={{ borderRadius: radius.lg, overflow: 'hidden', opacity: available ? 1 : 0.8 }}
+                style={{ width: '48%', flexGrow: 1, borderRadius: radius.lg, overflow: 'hidden', opacity: available ? 1 : 0.8 }}
               >
-                <View style={{ backgroundColor: sr.colors[0], padding: spacing.lg, minHeight: 150, justifyContent: 'space-between' }}>
+                <View style={{ backgroundColor: sr.colors[0], padding: spacing.md, minHeight: 170, justifyContent: 'space-between' }}>
                   <View style={{ position: 'absolute', right: -30, top: -30, width: 130, height: 130, borderRadius: 65, backgroundColor: '#FFFFFF22' }} />
                   <View style={{ position: 'absolute', left: -40, bottom: -50, width: 150, height: 150, borderRadius: 75, backgroundColor: sr.colors[1] + '66' }} />
                   {sr.mascot ? (
                     <View style={{ position: 'absolute', right: 6, bottom: 6, flexDirection: 'row' }}>
-                      <Mascot who="lexo" pose="merhaba" size={64} />
-                      <Mascot who="lexa" pose="mutlu" size={64} style={{ marginLeft: -14 }} />
+                      <Mascot who="lexo" pose="merhaba" size={44} />
+                      <Mascot who="lexa" pose="mutlu" size={44} style={{ marginLeft: -14 }} />
                     </View>
                   ) : null}
                   <View>
                     {!available ? (
                       <Text style={{ alignSelf: 'flex-start', color: '#fff', fontSize: 11, fontWeight: '700', backgroundColor: '#FFFFFF40', paddingHorizontal: 10, paddingVertical: 2, borderRadius: 99, marginBottom: 6 }}>{s.soon}</Text>
                     ) : null}
-                    <Text style={{ color: '#fff', fontSize: 22, fontWeight: '800' }}>{sr.title[lg]}</Text>
-                    <Text style={{ color: '#FFFFFFE6', fontSize: 12, marginTop: 4, maxWidth: '65%' }}>{sr.tagline[lg]}</Text>
+                    <Text numberOfLines={3} style={{ color: '#fff', fontSize: 15, fontWeight: '800' }}>{sr.title[lg]}</Text>
+                    <Text numberOfLines={2} style={{ color: '#FFFFFFE6', fontSize: 11, marginTop: 4 }}>{sr.tagline[lg]}</Text>
                   </View>
                   {available ? (
-                    <View style={{ marginTop: spacing.md, maxWidth: '65%' }}>
+                    <View style={{ marginTop: spacing.sm }}>
                       <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 4 }}>
                         <Text style={{ color: '#FFFFFFE6', fontSize: 11, fontWeight: '600' }}>{total} {s.chapters}</Text>
                         <Text style={{ color: '#FFFFFFE6', fontSize: 11, fontWeight: '600' }}>{done}/{total} {s.read}</Text>

@@ -27,7 +27,7 @@ export default function DigitalBookHome() {
   const readCount = (series: string) => [...read].filter((k) => k.startsWith(series + ':')).length;
 
   return (
-    <div className="max-w-3xl mx-auto space-y-6 pb-10">
+    <div className="max-w-5xl mx-auto space-y-6 pb-10">
       <div className="flex items-center gap-3">
         <div className="w-11 h-11 rounded-2xl bg-gradient-to-br from-sky-500 to-violet-500 flex items-center justify-center text-white shadow-md"><BookOpen size={22} /></div>
         <div>
@@ -39,20 +39,20 @@ export default function DigitalBookHome() {
       {books.isLoading && <div className="flex items-center gap-2 text-sm text-gray-400"><Loader2 className="animate-spin" size={16} /> {s.loading}</div>}
       {books.isError && <p className="text-sm text-red-500">{s.error}</p>}
 
-      <div className="grid gap-5 sm:grid-cols-2">
+      <div className="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
         {SERIES.map((sr) => {
           const available = all.some((b) => b.series === sr.slug);
           const total = chapterCount(sr.slug);
           const done = Math.min(readCount(sr.slug), total);
           const pct = total ? Math.round((done / total) * 100) : 0;
           const card = (
-            <div className={`relative overflow-hidden rounded-3xl bg-gradient-to-br ${sr.gradient} p-5 text-white shadow-lg min-h-[220px] flex flex-col justify-between ${available ? 'hover:scale-[1.015] transition-transform' : 'opacity-90'}`}>
+            <div className={`relative overflow-hidden rounded-3xl bg-gradient-to-br ${sr.gradient} p-4 text-white shadow-lg min-h-[190px] h-full flex flex-col justify-between ${available ? 'hover:scale-[1.015] transition-transform' : 'opacity-90'}`}>
               <div className="absolute -right-8 -top-8 w-40 h-40 rounded-full bg-white/10" />
               <div className="absolute -left-10 -bottom-12 w-44 h-44 rounded-full bg-black/10" />
               {sr.mascot && (
                 <div className="absolute right-2 bottom-2 flex -space-x-4 opacity-95">
-                  <Mascot who="lexo" pose="merhaba" size={84} />
-                  <Mascot who="lexa" pose="mutlu" size={84} />
+                  <Mascot who="lexo" pose="merhaba" size={64} />
+                  <Mascot who="lexa" pose="mutlu" size={64} />
                 </div>
               )}
               {!sr.mascot && sr.cover && (
@@ -60,15 +60,15 @@ export default function DigitalBookHome() {
                 <img
                   src={sr.cover}
                   alt={sr.title[lg]}
-                  className="absolute right-4 bottom-4 w-[104px] rounded-lg shadow-xl ring-1 ring-white/30 rotate-3"
+                  className="absolute right-4 bottom-4 w-[84px] rounded-lg shadow-xl ring-1 ring-white/30 rotate-3"
                   style={{ aspectRatio: '360 / 520' }}
                 />
               )}
               {!sr.mascot && !sr.cover && <Sparkles className="absolute right-5 bottom-5 opacity-30" size={72} />}
-              <div className={`relative ${!sr.mascot && sr.cover ? 'pr-32' : ''}`}>
+              <div className={`relative ${!sr.mascot && sr.cover ? 'pr-24' : ''}`}>
                 {!available && <span className="inline-block rounded-full bg-white/25 px-3 py-0.5 text-xs font-bold mb-2">{s.soon}</span>}
-                <h2 className="text-2xl font-extrabold leading-tight">{sr.title[lg]}</h2>
-                <p className="text-sm text-white/90 mt-1 max-w-[16rem]">{sr.tagline[lg]}</p>
+                <h2 className="text-lg font-extrabold leading-tight line-clamp-3">{sr.title[lg]}</h2>
+                <p className="text-xs text-white/90 mt-1 max-w-[16rem] line-clamp-2">{sr.tagline[lg]}</p>
               </div>
               {available && (
                 <div className="relative mt-4 max-w-[14rem]">
@@ -81,7 +81,7 @@ export default function DigitalBookHome() {
             </div>
           );
           return available ? (
-            <Link key={sr.slug} href={`/digital-book/${sr.slug}`} className="block">{card}</Link>
+            <Link key={sr.slug} href={`/digital-book/${sr.slug}`} className="block h-full">{card}</Link>
           ) : (
             <div key={sr.slug}>{card}</div>
           );

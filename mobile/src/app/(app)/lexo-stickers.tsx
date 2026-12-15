@@ -10,7 +10,7 @@ import { radius, spacing } from '@/constants/theme';
 import { ScreenContainer } from '@/components/ui/ScreenContainer';
 import { BackBar } from '@/components/lexo/BackBar';
 import { LexoLexaMascot } from '@/components/LexoLexaMascot';
-import { ScrollRow } from '@/components/stickers/ScrollRow';
+import { ScrollRow } from '@/components/ScrollRow';
 import {
   PACKS, WALLPAPERS, STICKER_BASE_URL, KIND_EMOJI, KIND_GRAD, KIND_ORDER, STORY_GRADS, loadStore, stickerT, storeT,
   type StickerItem, type StorePack,
@@ -89,8 +89,9 @@ export default function LexoStickersScreen() {
   const stories = [
     { id: 'all', title: s.all, sub: `${ready.length} ${s.stories}`, icon: '✨', soon: false },
     ...ready.map((p) => ({ id: p.id, title: name(p), sub: `${p.items.length} ${s.items}`, icon: p.icon ?? '📖', soon: false })),
-    ...(walls.length ? [{ id: 'wallpapers', title: t.wallpapers, sub: `${walls.length} ${s.items}`, icon: '📱', soon: false }] : []),
     ...soonPacks.map((p) => ({ id: p.id, title: name(p), sub: s.soon, icon: p.icon ?? '📖', soon: true })),
+    ...(upcoming > 0 ? [{ id: 'more', title: '', sub: '', icon: '', soon: true }] : []),
+    ...(walls.length ? [{ id: 'wallpapers', title: t.wallpapers, sub: `${walls.length} ${s.items}`, icon: '📱', soon: false }] : []),
   ];
   return (
     <ScreenContainer>
@@ -116,7 +117,15 @@ export default function LexoStickersScreen() {
 
         <ScrollRow gap={spacing.sm}>
           {stories.map((st, i) => {
-            const [g1, g2] = st.id === 'all' ? ['#4C6FFF', '#EC4899'] : STORY_GRADS[i % STORY_GRADS.length];
+            if (st.id === 'more') {
+              return (
+                <View key="more" style={{ width: 132, height: 104, borderRadius: radius.lg, borderWidth: 2, borderStyle: 'dashed', borderColor: c.border, alignItems: 'center', justifyContent: 'center' }}>
+                  <Text style={{ color: c.textMuted, fontSize: 22, fontWeight: '900' }}>+{upcoming}</Text>
+                  <Text style={{ color: c.textMuted, fontSize: 10, fontWeight: '700', textAlign: 'center', paddingHorizontal: 6 }}>{s.moreComing}</Text>
+                </View>
+              );
+            }
+            const [g1, g2] = st.id === 'all' ? ['#4C6FFF', '#EC4899'] : st.id === 'wallpapers' ? ['#6366F1', '#EC4899'] : STORY_GRADS[i % STORY_GRADS.length];
             return (
               <Pressable key={st.id} onPress={() => { setSel(st.id); setKind('all'); }} style={{ width: 132, height: 104, borderRadius: radius.lg, overflow: 'hidden', borderWidth: 3, borderColor: sel === st.id ? '#4C6FFF' : 'transparent', opacity: st.soon ? 0.7 : 1 }}>
                 <LinearGradient colors={[g1, g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={{ flex: 1, padding: 10 }}>
@@ -129,12 +138,6 @@ export default function LexoStickersScreen() {
               </Pressable>
             );
           })}
-          {upcoming > 0 && (
-            <View style={{ width: 132, height: 104, borderRadius: radius.lg, borderWidth: 2, borderStyle: 'dashed', borderColor: c.border, alignItems: 'center', justifyContent: 'center' }}>
-              <Text style={{ color: c.textMuted, fontSize: 22, fontWeight: '900' }}>+{upcoming}</Text>
-              <Text style={{ color: c.textMuted, fontSize: 10, fontWeight: '700', textAlign: 'center', paddingHorizontal: 6 }}>{s.moreComing}</Text>
-            </View>
-          )}
         </ScrollRow>
 
         {sel !== 'wallpapers' && (

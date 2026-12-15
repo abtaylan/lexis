@@ -6,7 +6,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { Download, X, ChevronRight, Sparkles } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
 import { Mascot } from '@/components/Mascot';
-import { ScrollRow } from '@/components/stickers/ScrollRow';
+import { ScrollRow } from '@/components/ScrollRow';
 import { PACKS, WALLPAPERS, KIND_EMOJI, KIND_GRAD, KIND_ORDER, STORY_GRADS, loadStore, stickerT, storeT, type StickerItem, type StorePack } from '@/lib/stickerPacks';
 
 const thumbOf = (it: StickerItem) => (it.kind === 'wallpaper' ? `/stickers/${it.file}-thumb.jpg` : `/stickers/${it.file}.jpg`);
@@ -100,10 +100,19 @@ export default function StickersPage() {
         {[
           { id: 'all', title: s.all, sub: `${ready.length} ${s.stories}`, icon: '✨', soon: false },
           ...ready.map((p) => ({ id: p.id, title: name(p), sub: `${p.items.length} ${s.items}`, icon: p.icon ?? '📖', soon: false })),
-          ...(walls.length ? [{ id: 'wallpapers', title: t.wallpapers, sub: `${walls.length} ${s.items}`, icon: '📱', soon: false }] : []),
           ...soonPacks.map((p) => ({ id: p.id, title: name(p), sub: s.soon, icon: p.icon ?? '📖', soon: true })),
+          ...(upcoming > 0 ? [{ id: 'more', title: '', sub: '', icon: '', soon: true }] : []),
+          ...(walls.length ? [{ id: 'wallpapers', title: t.wallpapers, sub: `${walls.length} ${s.items}`, icon: '📱', soon: false }] : []),
         ].map((c, i) => {
-          const [g1, g2] = c.id === 'all' ? ['#4C6FFF', '#EC4899'] : STORY_GRADS[i % STORY_GRADS.length];
+          if (c.id === 'more') {
+            return (
+              <div key="more" className="flex h-28 w-36 shrink-0 snap-start flex-col items-center justify-center rounded-2xl border-2 border-dashed border-gray-300 text-center dark:border-slate-600">
+                <span className="text-2xl font-extrabold text-gray-400 dark:text-slate-500">+{upcoming}</span>
+                <span className="px-2 text-[10px] font-bold text-gray-400 dark:text-slate-500">{s.moreComing}</span>
+              </div>
+            );
+          }
+          const [g1, g2] = c.id === 'all' ? ['#4C6FFF', '#EC4899'] : c.id === 'wallpapers' ? ['#6366F1', '#EC4899'] : STORY_GRADS[i % STORY_GRADS.length];
           const on = sel === c.id;
           return (
             <button key={c.id} type="button" onClick={() => { setSel(c.id); setKind('all'); }}
@@ -118,12 +127,6 @@ export default function StickersPage() {
             </button>
           );
         })}
-        {upcoming > 0 && (
-          <div className="flex h-28 w-36 shrink-0 snap-start flex-col items-center justify-center rounded-2xl border-2 border-dashed border-gray-300 text-center dark:border-slate-600">
-            <span className="text-2xl font-extrabold text-gray-400 dark:text-slate-500">+{upcoming}</span>
-            <span className="px-2 text-[10px] font-bold text-gray-400 dark:text-slate-500">{s.moreComing}</span>
-          </div>
-        )}
       </ScrollRow>
 
       {/* Tür filtresi */}

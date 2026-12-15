@@ -12,6 +12,7 @@ import { radius, spacing } from '@/constants/theme';
 import { ScreenContainer } from '@/components/ui/ScreenContainer';
 import { BackBar } from '@/components/lexo/BackBar';
 import { Button } from '@/components/ui/Button';
+import { ScrollRow } from '@/components/ScrollRow';
 import { Card } from '@/components/ui/Card';
 import { LexoLexaMascot as Mascot } from '@/components/LexoLexaMascot';
 
@@ -66,7 +67,7 @@ export default function LexoLexaScreen() {
         </View>
       ) : (
         <View style={{ marginTop: spacing.lg }}>
-          <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm }}>
+          <ScrollRow>
             {Array.from({ length: STORY_COUNT }, (_, i) => i).map((i) => {
               const active = story === i;
               const hasEps = storyHas(i);
@@ -75,19 +76,18 @@ export default function LexoLexaScreen() {
                   key={i}
                   onPress={() => pickStory(i)}
                   style={{
-                    flexGrow: 1, flexBasis: '30%', padding: spacing.md, borderRadius: radius.lg, borderWidth: 1,
+                    width: 150, height: 84, padding: spacing.md, borderRadius: radius.lg, borderWidth: 1, opacity: hasEps ? 1 : 0.7,
                     borderColor: active ? c.primary : c.border, backgroundColor: active ? c.primary : c.surface,
                   }}
                 >
                   <Text style={{ fontSize: 10, fontWeight: '700', letterSpacing: 0.6, color: active ? '#FFFFFFCC' : c.textMuted }}>
                     {st.storyWord} {i + 1}{hasEps ? '' : ` · ${st.soon}`}
                   </Text>
-                  <Text style={{ fontSize: 15, fontWeight: '800', marginTop: 2, color: active ? '#FFFFFF' : c.text }}>{storyTitle(st, i)}</Text>
-                  <Text style={{ fontSize: 11, marginTop: 2, color: active ? '#FFFFFFCC' : c.textMuted }}>{st.meta}</Text>
+                  <Text numberOfLines={2} style={{ fontSize: 13, fontWeight: '800', marginTop: 2, color: active ? '#FFFFFF' : c.text }}>{storyTitle(st, i)}</Text>
                 </Pressable>
               );
             })}
-          </View>
+          </ScrollRow>
 
           <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: spacing.sm }} style={{ marginTop: spacing.md }}>
             {storySeasons.map((n) => {

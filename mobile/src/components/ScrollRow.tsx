@@ -1,4 +1,4 @@
-// src/components/stickers/ScrollRow.tsx — yatay kayan satır: çubuk yok, uçlarda ‹ › ok düğmeleri (web ScrollRow ile aynı mantık).
+// src/components/ScrollRow.tsx — yatay kayan satır: çubuk yok, uçlarda ‹ › ok düğmeleri (web ScrollRow ile aynı mantık).
 import React, { useRef, useState } from 'react';
 import { Pressable, ScrollView, Text, View, type LayoutChangeEvent, type NativeScrollEvent, type NativeSyntheticEvent } from 'react-native';
 import { useThemeColors } from '@/hooks/useThemeColors';
