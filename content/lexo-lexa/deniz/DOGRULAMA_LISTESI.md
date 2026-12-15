@@ -26,5 +26,5 @@ Metin yazmadan önce ilgili sezonun maddeleri web'den kontrol edilir; sonuç ve 
 | 20 | S71E3 | Zeytun'un dünyanın büyük limanlarından biri olması | DOĞRULANDI (Marco Polo ve İbn Battuta büyük liman dedi; metinde "bazı gezginler öyle dedi, kimse her limanı saymadı" hedge) | |
 | 21 | S71E4 | Arapça-Çince-Soğdca/Tamilce yazıtlar | DOĞRULANDI/genel (Zeytun'da yüzlerce çok dilli/çok inançlı mezar taşı; metinde belirli dil adı verilmedi, "üçüncü yazı bir komşu diline ait" hedge) | ayrıntı tarihçi kontrolü önerilir |
 | 22 | S71E8–9 | Çin'de kâğıt para ve matbaa | DOĞRULANDI (Song döneminde jiaozi, batı eyaletlerinde başlayıp devletleştirildi; ahşap baskı geleneği; "insanlar der" hedge; web taraması 15 Ara 2026) | |
-| 23 | S72E2–5 | Hürmüz incisi, Aden, Cidde ve hac haberi | bekliyor | tarih kontrolü |
-| 24 | S72E6–8 | Doğu Afrika kıyısı: Malindi, taş camiler, Swahili kıyısı | bekliyor | |
+| 23 | S72E2–5 | Hürmüz incisi, Aden sarnıçları, Cidde (hacı limanı), hac haberi | DOĞRULANDI (genel) | Genel bilgi, kesin tarih/rakam yok; Mekke'den yalnızca saygılı, kısa sözle bahsedilir, kutsal kişi/yer betimi yok; Nasır ulağı kurgu |
+| 24 | S72E6–8 | Doğu Afrika kıyısı: zürafa yurdu, mercan taşlı camiler, Swahili kıyısı | DOĞRULANDI (hedge) | Zürafa hediyesi 'eski hikâye' diye, kesinlik iddiası yok; mercan+kireç harcı, altın/fildişi ticareti genel bilgi |

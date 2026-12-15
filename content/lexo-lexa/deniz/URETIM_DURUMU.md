@@ -56,3 +56,7 @@
 - Doğrulama satırları 19-22 güncellendi. 21 (yazıt dilleri) için ayrıntı kontrolü önerilir.
 - Sıradaki: S72 (Büyük filo batıya, C2): Hürmüz, Aden, Cidde, Doğu Afrika, Malindi.
 
+## S72 (Büyük Filo Batıya, C2)
+- S72 EN+TR tamam: 5111 kelime (bölüm başı ≈510), 0 uyarı, tr_check TAMAM. Metin aşaması S64–S72 bitti.
+- Sıradaki: ses üretimi (kendi PC'nde), yükleme (Secret key'i sen $env: ile), kapak kontrolü, yayın günü.
+
