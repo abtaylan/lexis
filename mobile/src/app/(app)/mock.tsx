@@ -24,8 +24,8 @@ function MockScreenInner() {
   const { locale } = useLocale();
   const t = mockT(locale);
   const c = useThemeColors();
-  const { type: typeParam, live: liveId, daily: dailyP, short: shortP } = useLocalSearchParams<{ type?: string; live?: string; daily?: string; short?: string }>();
-  const dailyMode = dailyP === '1';
+  const { type: typeParam, live: liveId, daily: dailyP, short: shortP, cat: catParam } = useLocalSearchParams<{ type?: string; live?: string; daily?: string; short?: string; cat?: string }>();
+  const dailyMode = dailyP === '1' || !!catParam;
   const shortNo = Number(shortP) || 0;
   const autoStart = !!liveId || dailyMode || shortNo > 0;
   const exitTo = liveId ? '/(app)/live-exams' : '/(app)/exam-results';
@@ -66,7 +66,7 @@ function MockScreenInner() {
   useEffect(() => {
     if (!autoStart || joined.current) return;
     joined.current = true;
-    (liveId ? liveApi.join(liveId) : shortNo ? mockApi.start({ exam_type: 'yds', lang: 'en', field: null, mock_no: shortNo, kind: 'short' }) : mockApi.dailyStart()).then(async (s) => {
+    (liveId ? liveApi.join(liveId) : shortNo ? mockApi.start({ exam_type: 'yds', lang: 'en', field: null, mock_no: shortNo, kind: 'short' }) : catParam ? mockApi.categoryStart(catParam, 'yds') : mockApi.dailyStart()).then(async (s) => {
       offset.current = new Date(s.server_now).getTime() - Date.now();
       let saved: Record<string, string | null> = {};
       try { saved = JSON.parse((await AsyncStorage.getItem(`mock_${s.session_id}`)) || '{}'); } catch { /* yok say */ }

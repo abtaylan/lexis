@@ -1,8 +1,9 @@
 // src/app/(app)/exam-results.tsx — Sınav Sonuç Analizi (web: app/(app)/exam-results/page.tsx ile aynı içerik).
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { ActivityIndicator, Pressable, Text, View } from 'react-native';
 import { router } from 'expo-router';
 import { useQuery } from '@tanstack/react-query';
+import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useLocale } from '@/i18n';
 import { isExamLocale } from '@/i18n/examSoon';
 import { ComingSoon } from '@/components/exams/ComingSoon';
@@ -27,6 +28,9 @@ function ExamResultsScreenInner() {
   const { data, isLoading } = useQuery({ queryKey: ['mock-analysis'], queryFn: mockApi.analysis });
   const { data: daily } = useQuery({ queryKey: ['mock-daily'], queryFn: mockApi.daily });
   const [tab, setTab] = useState<Tab>('overview');
+  const [target, setTarget] = useState(70);
+  useEffect(() => { AsyncStorage.getItem('exam_target_score').then((v) => { if (v) setTarget(Number(v) || 70); }).catch(() => undefined); }, []);
+  const saveTarget = (v: number) => { const x = Math.max(40, Math.min(100, v)); setTarget(x); AsyncStorage.setItem('exam_target_score', String(x)).catch(() => undefined); };
   const [open, setOpen] = useState<string | null>(null);
   const dateOf = (iso: string) => new Date(iso).toLocaleDateString(locale === 'tr' ? 'tr-TR' : 'en-GB', { day: 'numeric', month: 'short' });
   const lvColor = (p: number) => (p >= 70 ? c.success : p >= 40 ? c.warning : c.danger);
@@ -53,6 +57,11 @@ function ExamResultsScreenInner() {
   const prevOf = (i: number) => { const cur = data!.exams[i]; return data!.exams.slice(i + 1).find((x) => x.exam_type === cur.exam_type && x.field === cur.field); };
 
   const L = (a: string, b: string) => (locale === 'tr' ? a : b);
+  const PracticeBtn = ({ cat }: { cat: string }) => (
+    <Pressable onPress={() => router.push({ pathname: '/(app)/mock', params: { type: 'yds', cat } })} style={{ alignSelf: 'flex-start', marginTop: 6, backgroundColor: '#378ADD', borderRadius: 10, paddingHorizontal: 12, paddingVertical: 6 }}>
+      <Text style={{ color: '#fff', fontWeight: '800', fontSize: 12 }}>⚡ {L('Bu türden 10 soru çöz', 'Practice 10 of this type')}</Text>
+    </Pressable>
+  );
   const Tiles = ({ items }: { items: [string | number, string, string, string][] }) => (
     <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: spacing.md, justifyContent: 'space-between' }}>
       {items.map(([v, l, col, bg]) => (
@@ -167,6 +176,60 @@ function ExamResultsScreenInner() {
                   <Legend series={scoreSeries} text={c.textSecondary} />
                 </Card>
               ) : null}
+              {(() => {
+                const cur = data.estimated_score ?? 0;
+                const pct = Math.min(100, Math.round((cur / target) * 100));
+                const hm = data.overview.heatmap;
+                const act = hm.slice(-28).filter((d) => d.count > 0).length;
+                const dayNames = locale === 'tr' ? ['Paz', 'Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt'] : ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+                const byDay = [0, 0, 0, 0, 0, 0, 0];
+                hm.forEach((d) => { byDay[new Date(d.date).getDay()] += d.count; });
+                const maxDay = Math.max(...byDay, 1);
+                const bestDay = byDay.indexOf(Math.max(...byDay));
+                const activeAll = hm.filter((d) => d.count > 0);
+                const perDay = activeAll.length ? Math.round(activeAll.reduce((a, d) => a + d.count, 0) / activeAll.length) : 0;
+                const gap = Math.max(0, target - cur);
+                const ch = Object.entries(data.category_trends).filter(([, pts]) => pts.length > 1).map(([k, pts]) => ({ k, d: pts[pts.length - 1].pct - pts[0].pct }));
+                const up = [...ch].sort((a, b) => b.d - a.d).filter((x) => x.d > 0).slice(0, 3);
+                const down = [...ch].sort((a, b) => a.d - b.d).filter((x) => x.d < 0).slice(0, 3);
+                const sc = data.exams.map((e) => e.score);
+                const mean = sc.length ? sc.reduce((a, b) => a + b, 0) / sc.length : 0;
+                const sd = sc.length > 1 ? Math.sqrt(sc.reduce((a, b) => a + (b - mean) ** 2, 0) / sc.length) : 0;
+                const consistency = sc.length > 1 ? (sd < 5 ? L('Çok istikrarlı', 'Very consistent') : sd < 10 ? L('İstikrarlı', 'Consistent') : L('Dalgalı', 'Volatile')) : '-';
+                return (
+                  <>
+                    <Card style={{ marginTop: spacing.md }}>
+                      <Text style={{ color: c.text, fontWeight: '800' }}>🎯 {L('Hedef puanın', 'Your target score')}: <Text style={{ color: '#378ADD' }}>{target}</Text></Text>
+                      <View style={{ flexDirection: 'row', gap: 8, marginTop: 8 }}>
+                        {[-5, +5].map((dlt) => (
+                          <Pressable key={dlt} onPress={() => saveTarget(target + dlt)} style={{ borderRadius: 10, paddingHorizontal: 16, paddingVertical: 6, backgroundColor: c.border }}><Text style={{ color: c.text, fontWeight: '900' }}>{dlt > 0 ? '+5' : '−5'}</Text></Pressable>
+                        ))}
+                      </View>
+                      <View style={{ height: 10, borderRadius: 5, backgroundColor: c.border, marginTop: 10 }}><View style={{ height: 10, borderRadius: 5, width: `${pct}%`, backgroundColor: '#10B981' }} /></View>
+                      <Text style={{ color: c.textMuted, fontSize: 12, marginTop: 6 }}>{L('Tahmini puanın', 'Estimated score')}: {cur || '-'} · {gap > 0 ? L(`Hedefe ${gap} puan kaldı (%${pct})`, `${gap} points to go (${pct}%)`) : L('Hedefe ulaştın! 🎉', 'Target reached! 🎉')}</Text>
+                    </Card>
+                    <Card style={{ marginTop: spacing.md }}>
+                      <Text style={{ color: c.text, fontWeight: '800' }}>📅 {L('Çalışma alışkanlığın', 'Your study habits')}</Text>
+                      <View style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 6, marginTop: 10, height: 74 }}>
+                        {byDay.map((v, i) => (
+                          <View key={i} style={{ flex: 1, alignItems: 'center', justifyContent: 'flex-end' }}>
+                            <View style={{ width: '100%', height: Math.max(4, (v / maxDay) * 54), borderTopLeftRadius: 5, borderTopRightRadius: 5, backgroundColor: i === bestDay && v > 0 ? '#F59E0B' : '#378ADD' }} />
+                            <Text style={{ color: c.textMuted, fontSize: 10 }}>{dayNames[i]}</Text>
+                          </View>
+                        ))}
+                      </View>
+                      <Text style={{ color: c.textMuted, fontSize: 12, marginTop: 8 }}>{L('Son 28 günde', 'Last 28 days')}: {act} {L('aktif gün', 'active days')} · {L('Aktif günde ort.', 'Avg per active day')}: {perDay} {L('soru', 'questions')}</Text>
+                    </Card>
+                    <Card style={{ marginTop: spacing.md }}>
+                      <Text style={{ color: '#059669', fontWeight: '800' }}>📈 {L('En çok gelişen türler', 'Most improved types')}</Text>
+                      {up.length === 0 ? <Text style={{ color: c.textMuted, fontSize: 12, marginTop: 4 }}>{L('Karşılaştırma için en az 2 sınav gerekir.', 'Needs at least 2 exams.')}</Text> : up.map((x) => <View key={x.k} style={{ flexDirection: 'row', justifyContent: 'space-between', marginTop: 6 }}><Text style={{ color: c.text, fontWeight: '700' }}>{t.cats[x.k] ?? x.k}</Text><Text style={{ color: '#059669', fontWeight: '900' }}>▲ {x.d}%</Text></View>)}
+                      <Text style={{ color: '#DC2626', fontWeight: '800', marginTop: 14 }}>📉 {L('Gerileyen türler', 'Declining types')}</Text>
+                      {down.length === 0 ? <Text style={{ color: c.textMuted, fontSize: 12, marginTop: 4 }}>{L('Gerileyen tür yok 👏', 'No declining types 👏')}</Text> : down.map((x) => <View key={x.k} style={{ flexDirection: 'row', justifyContent: 'space-between', marginTop: 6 }}><Text style={{ color: c.text, fontWeight: '700' }}>{t.cats[x.k] ?? x.k}</Text><Text style={{ color: '#DC2626', fontWeight: '900' }}>▼ {Math.abs(x.d)}%</Text></View>)}
+                      <Text style={{ color: '#7C3AED', fontWeight: '800', marginTop: 14 }}>🎚️ {L('Puan istikrarı', 'Score consistency')}: <Text style={{ color: c.text }}>{consistency}</Text></Text>
+                    </Card>
+                  </>
+                );
+              })()}
               <Card style={{ marginTop: spacing.md }}>
                 <Text style={{ color: c.text, fontWeight: '800', marginBottom: 8 }}>{t.activityTitle}</Text>
                 <Heatmap days={data.overview.heatmap} empty={c.border} />
@@ -247,7 +310,7 @@ function ExamResultsScreenInner() {
                       {focus.length === 0 ? <Text style={{ color: c.success }}>{L('Tüm türlerde hedefin üzerindesin!', 'You are above target everywhere!')}</Text> : focus.map((x, i) => (
                         <View key={x.category} style={{ flexDirection: 'row', alignItems: 'center', gap: 10, marginBottom: 8 }}>
                           <View style={{ width: 30, height: 30, borderRadius: 15, alignItems: 'center', justifyContent: 'center', backgroundColor: lvColor(x.pct) }}><Text style={{ color: '#fff', fontWeight: '900' }}>{i + 1}</Text></View>
-                          <View style={{ flex: 1 }}><Text style={{ color: c.text, fontWeight: '800' }}>{t.cats[x.category] ?? x.category}</Text><Text style={{ color: c.textMuted, fontSize: 11 }}>%{x.pct} → %70 · ≈ +{x.gain} {L('doğru', 'correct')}</Text></View>
+                          <View style={{ flex: 1 }}><Text style={{ color: c.text, fontWeight: '800' }}>{t.cats[x.category] ?? x.category}</Text><Text style={{ color: c.textMuted, fontSize: 11 }}>%{x.pct} → %70 · ≈ +{x.gain} {L('doğru', 'correct')}</Text><PracticeBtn cat={x.category} /></View>
                         </View>
                       ))}
                     </Card>
@@ -272,7 +335,7 @@ function ExamResultsScreenInner() {
                                 <Text style={{ color: c.text }}>{w.pct}% · {w.correct}/{w.total}</Text>
                               </View>
                               <Bar pct={w.pct} />
-                              {x.k !== 'good' ? <Text style={{ color: c.textSecondary, fontSize: 12, marginTop: 4 }}>{t.tip}: {t.tips[w.category]}</Text> : null}
+                              {x.k !== 'good' ? <><Text style={{ color: c.textSecondary, fontSize: 12, marginTop: 4 }}>{t.tip}: {t.tips[w.category]}</Text><PracticeBtn cat={w.category} /></> : null}
                             </View>
                           ))}
                         </View>

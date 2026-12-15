@@ -265,7 +265,7 @@ def result(session_id: str, current_user=Depends(get_current_user)):
         "session_id": session_id, "exam_type": sess["exam_type"], "field": sess["field"], "kind": sess["kind"],
         "mock_no": sess["mock_no"], "score": sess["score"], "correct": sess["correct"], "total": sess["total"],
         "elapsed_sec": sess["elapsed_sec"], "by_category": sess["by_category"], "review": review,
-        **(rank_of(sess) if sess["mock_no"] != 0 else {}),
+        **(rank_of(sess) if sess["mock_no"] not in (0, -1) else {}),
     }
 
 
@@ -370,7 +370,7 @@ def _overview(all_sess: list[dict], attempts: list[dict], exams_list: list[dict]
         y, w, _ = datetime.fromisoformat(d).isocalendar()
         weeks[f"{y}-W{w:02d}"] = weeks.get(f"{y}-W{w:02d}", 0) + n
     weekly = [{"week": k, "questions": v} for k, v in sorted(weeks.items())][-8:]
-    mock_sessions = [s for s in all_sess if s["mock_no"] != 0]
+    mock_sessions = [s for s in all_sess if s["mock_no"] not in (0, -1)]
     mock_q = sum(s["total"] or 0 for s in all_sess)
     mock_time = sum(s["elapsed_sec"] or 0 for s in all_sess)
     by_type: dict[str, list[dict]] = {}
@@ -448,7 +448,7 @@ def analysis(current_user=Depends(get_current_user)):
     by_cat: dict[str, dict] = {}
     trend = []
     for s in sess:
-        if s["mock_no"] != 0:
+        if s["mock_no"] not in (0, -1):
                 trend.append({"at": s["started_at"], "score": float(s["score"] or 0), "exam_type": s["exam_type"], "kind": s["kind"]})
         for c, v in (s.get("by_category") or {}).items():
             a = by_cat.setdefault(c, {"correct": 0, "total": 0})
@@ -458,7 +458,7 @@ def analysis(current_user=Depends(get_current_user)):
         ({"category": c, "correct": v["correct"], "total": v["total"], "pct": round(100 * v["correct"] / v["total"]) if v["total"] else 0, "help": CATEGORY_HELP.get(c, c)} for c, v in by_cat.items()),
         key=lambda x: x["pct"],
     )
-    sess = [s for s in sess if s["mock_no"] != 0]
+    sess = [s for s in sess if s["mock_no"] not in (0, -1)]
     cat_series: dict[str, list] = {}
     for s in sess:
         for c, v in (s.get("by_category") or {}).items():
@@ -623,6 +623,35 @@ def daily_start(current_user=Depends(get_current_user)):
     first = rows[0]
     sess = supabase_admin.table("mock_sessions").insert({
         "user_id": uid, "exam_type": first["exam_type"], "lang": first["lang"], "field": first["field"], "kind": "short", "mock_no": 0,
+        "question_ids": [r["id"] for r in rows], "started_at": now.isoformat(), "ends_at": (now + timedelta(minutes=DAILY_MINUTES)).isoformat(),
+    }).execute().data[0]
+    return _session_payload(sess, rows)
+
+
+class CategoryBody(BaseModel):
+    category: str
+    exam_type: str = "yds"
+
+
+@router.post("/category/start")
+def category_start(body: CategoryBody, current_user=Depends(get_current_user)):
+    """Zayıf soru türünden 10 soruluk hızlı pratik (mock_no=-1 sentinel: trend/sıralama/günlük plana sayılmaz)."""
+    uid = current_user.id
+    now = datetime.now(UTC)
+    wrong = set(_wrong_pool(uid))
+    rows = (
+        supabase_admin.table("mock_questions").select("*").eq("pool", "practice").eq("status", "verified")
+        .eq("exam_type", body.exam_type).eq("category", body.category).limit(600).execute().data or []
+    )
+    random.shuffle(rows)
+    rows.sort(key=lambda r: r["id"] not in wrong)  # önce daha önce yanlış yapılanlar
+    rows = rows[:DAILY_COUNT]
+    if not rows:
+        raise HTTPException(404, "Bu soru türünde henüz hazır soru yok")
+    random.shuffle(rows)
+    first = rows[0]
+    sess = supabase_admin.table("mock_sessions").insert({
+        "user_id": uid, "exam_type": first["exam_type"], "lang": first["lang"], "field": first["field"], "kind": "short", "mock_no": -1,
         "question_ids": [r["id"] for r in rows], "started_at": now.isoformat(), "ends_at": (now + timedelta(minutes=DAILY_MINUTES)).isoformat(),
     }).execute().data[0]
     return _session_payload(sess, rows)

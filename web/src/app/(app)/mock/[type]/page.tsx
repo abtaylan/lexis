@@ -69,7 +69,8 @@ function MockInner() {
   const router = useRouter();
   const sp = useSearchParams();
   const liveId = sp.get('live');
-  const dailyMode = sp.get('daily') === '1';
+  const catParam = sp.get('cat');
+  const dailyMode = sp.get('daily') === '1' || !!catParam;
   const shortNo = Number(sp.get('short')) || 0;
   const t = locale === 'tr' ? S.tr : S.en;
   if (type !== 'yds' && type !== 'yokdil') notFound();
@@ -125,12 +126,12 @@ function MockInner() {
   useEffect(() => {
     if ((!liveId && !dailyMode && !shortNo) || joinedRef.current) return;
     joinedRef.current = true;
-    (liveId ? liveApi.join(liveId) : shortNo ? mockApi.start({ exam_type: type, lang: 'en', field: null, mock_no: shortNo, kind: 'short' }) : mockApi.dailyStart()).then(begin).catch((e: unknown) => {
+    (liveId ? liveApi.join(liveId) : shortNo ? mockApi.start({ exam_type: type, lang: 'en', field: null, mock_no: shortNo, kind: 'short' }) : catParam ? mockApi.categoryStart(catParam, type) : mockApi.dailyStart()).then(begin).catch((e: unknown) => {
       const detail = (e as { response?: { data?: { detail?: string } } })?.response?.data?.detail;
       setErr(detail ?? t.liveErr);
     });
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [liveId, dailyMode, shortNo, type]);
+  }, [liveId, dailyMode, shortNo, type, catParam]);
 
   async function start(mock_no: number, kind: 'short' | 'full') {
     setBusy(true);

@@ -111,6 +111,8 @@ function ExamResultsPageInner() {
   const { data: daily } = useQuery({ queryKey: ['mock-daily'], queryFn: mockApi.daily });
   const [tab, setTab] = useState<Tab>('overview');
   const [open, setOpen] = useState<string | null>(null);
+  const [target, setTarget] = useState<number>(() => { try { return Number(localStorage.getItem('exam_target_score')) || 70; } catch { return 70; } });
+  const saveTarget = (v: number) => { setTarget(v); try { localStorage.setItem('exam_target_score', String(v)); } catch { /* yok say */ } };
   const card = 'rounded-2xl border border-gray-100 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900';
   const dateOf = (iso: string) => new Date(iso).toLocaleDateString(locale === 'tr' ? 'tr-TR' : 'en-GB', { day: 'numeric', month: 'short' });
 
@@ -130,6 +132,7 @@ function ExamResultsPageInner() {
   const prevOf = (i: number) => { const cur = data!.exams[i]; return data!.exams.slice(i + 1).find((x) => x.exam_type === cur.exam_type && x.field === cur.field); };
 
   const L = (tr: string, en: string) => (locale === 'tr' ? tr : en);
+  const practiceBtn = (cat: string) => (<Link href={`/mock/yds?cat=${encodeURIComponent(cat)}`} className="mt-2 inline-block rounded-lg bg-[#378ADD] px-3 py-1.5 text-xs font-bold text-white hover:bg-[#2f78c4]">⚡ {L('Bu türden 10 soru çöz', 'Practice 10 of this type')}</Link>);
   const lvColor = (p: number) => (p >= 70 ? '#10B981' : p >= 40 ? '#F59E0B' : '#EF4444');
   const tabBtn = (id: Tab, label: string) => (
     <button key={id} onClick={() => setTab(id)} className={`flex-1 rounded-lg px-3 py-2 text-sm font-semibold transition-colors ${tab === id ? 'bg-white text-[#378ADD] shadow-sm dark:bg-slate-900' : 'text-gray-500'}`}>{label}</button>
@@ -141,6 +144,8 @@ function ExamResultsPageInner() {
         <p className="text-xs font-semibold uppercase tracking-widest text-white/50">{L('Performans merkezi', 'Performance center')}</p>
         <h1 className="mt-1 flex items-center gap-2 text-2xl font-extrabold sm:text-3xl"><BarChart3 className="h-6 w-6 text-[#7BA7FF]" />{t.title}</h1>
         <p className="mt-2 max-w-2xl text-sm text-white/70">{L('Deneme sınavların, sıralamaların ve konu pratiklerin tek yerde: nerede güçlüsün, nerede puan kaybediyorsun, nasıl ilerliyorsun.', 'Your mocks, rankings and topic practice in one place: where you are strong, where you lose points, how you are progressing.')}</p>
+        <button onClick={() => window.print()} className="mt-4 rounded-lg bg-white/10 px-3 py-1.5 text-xs font-bold text-white hover:bg-white/20 print:hidden">🖨️ {L('Raporu yazdır / PDF kaydet', 'Print / save as PDF')}</button>
+        <style>{'@media print{aside,nav,header{display:none!important}}'}</style>
         <div className="mt-5 grid grid-cols-2 gap-2 sm:grid-cols-4">
           {[[data ? data.mock_count : 0, L('Deneme', 'Mocks'), '#7BA7FF'], [data?.best_score ?? '-', L('En iyi puan', 'Best score'), '#6EE7B7'], [data?.estimated_level ?? '-', L('Tahmini seviye', 'Est. level'), '#FCD34D'], [data ? data.overview.total_questions.toLocaleString() : 0, L('Çözülen soru', 'Questions'), '#C4B5FD']].map(([v, l, col]) => (
             <div key={String(l)} className="rounded-xl bg-white/10 px-3 py-2.5 text-center"><p className="text-xl font-extrabold" style={{ color: col as string }}>{v}</p><p className="text-[10px] uppercase tracking-wide text-white/60">{l}</p></div>
@@ -227,6 +232,47 @@ function ExamResultsPageInner() {
                   <Legend series={scoreSeries} />
                 </div>
               )}
+
+              {(() => {
+                const cur = data.estimated_score ?? 0;
+                const pct = Math.min(100, Math.round((cur / target) * 100));
+                const hm = data.overview.heatmap;
+                const last28 = hm.slice(-28);
+                const act = last28.filter((d) => d.count > 0).length;
+                const dayNames = locale === 'tr' ? ['Paz', 'Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt'] : ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+                const byDay = [0, 0, 0, 0, 0, 0, 0];
+                hm.forEach((d) => { byDay[new Date(d.date).getDay()] += d.count; });
+                const maxDay = Math.max(...byDay, 1);
+                const bestDay = byDay.indexOf(Math.max(...byDay));
+                const activeAll = hm.filter((d) => d.count > 0);
+                const perDay = activeAll.length ? Math.round(activeAll.reduce((a, d) => a + d.count, 0) / activeAll.length) : 0;
+                const gap = Math.max(0, target - cur);
+                return (
+                  <div className="mt-4 grid gap-4 md:grid-cols-2">
+                    <div className={card}>
+                      <h2 className="text-sm font-bold">🎯 {L('Hedef puanın', 'Your target score')}</h2>
+                      <div className="mt-3 flex items-center gap-3">
+                        <input type="range" min={40} max={100} step={5} value={target} onChange={(e) => saveTarget(Number(e.target.value))} className="flex-1 accent-[#378ADD]" />
+                        <span className="text-2xl font-extrabold text-[#378ADD]">{target}</span>
+                      </div>
+                      <div className="mt-3 h-3 overflow-hidden rounded-full bg-gray-100 dark:bg-slate-800"><div className="h-3 rounded-full bg-gradient-to-r from-[#4C6FFF] to-[#10B981]" style={{ width: `${pct}%` }} /></div>
+                      <p className="mt-2 text-xs text-gray-500">{L('Tahmini puanın', 'Estimated score')}: <b>{cur || '-'}</b> · {gap > 0 ? L(`Hedefe ${gap} puan kaldı (%${pct})`, `${gap} points to go (${pct}%)`) : L('Hedefe ulaştın! 🎉', 'Target reached! 🎉')}</p>
+                    </div>
+                    <div className={card}>
+                      <h2 className="text-sm font-bold">📅 {L('Çalışma alışkanlığın', 'Your study habits')}</h2>
+                      <div className="mt-3 flex items-end gap-1.5">
+                        {byDay.map((v, i) => (
+                          <div key={i} className="flex flex-1 flex-col items-center gap-1">
+                            <div className="w-full rounded-t-md" style={{ height: `${Math.max(4, (v / maxDay) * 56)}px`, background: i === bestDay && v > 0 ? '#F59E0B' : '#378ADD' }} />
+                            <span className="text-[10px] text-gray-400">{dayNames[i]}</span>
+                          </div>
+                        ))}
+                      </div>
+                      <p className="mt-2 text-xs text-gray-500">{L('Son 28 günde', 'Last 28 days')}: <b>{act}</b> {L('aktif gün', 'active days')} · {L('Aktif günde ortalama', 'Avg per active day')}: <b>{perDay}</b> {L('soru', 'questions')}{activeAll.length ? ` · ${L('En verimli gün', 'Best day')}: ${dayNames[bestDay]}` : ''}</p>
+                    </div>
+                  </div>
+                );
+              })()}
 
               <div className="mt-4 grid gap-4 md:grid-cols-2">
                 <div className={card}>
@@ -322,7 +368,7 @@ function ExamResultsPageInner() {
                         {focus.length === 0 ? <p className="text-sm text-emerald-600">{L('Tüm türlerde hedefin üzerindesin, harika!', 'You are above target everywhere, great!')}</p> : focus.map((c, i) => (
                           <div key={c.category} className="mb-3 flex items-center gap-3 last:mb-0">
                             <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-sm font-extrabold text-white" style={{ background: lvColor(c.pct) }}>{i + 1}</span>
-                            <div className="flex-1"><p className="text-sm font-bold">{t.cats[c.category] ?? c.category}</p><p className="text-xs text-gray-400">%{c.pct} → %70 · ≈ +{c.gain} {L('doğru', 'correct')}</p></div>
+                            <div className="flex-1"><p className="text-sm font-bold">{t.cats[c.category] ?? c.category}</p><p className="text-xs text-gray-400">%{c.pct} → %70 · ≈ +{c.gain} {L('doğru', 'correct')}</p>{practiceBtn(c.category)}</div>
                           </div>
                         ))}
                       </div>
@@ -338,6 +384,33 @@ function ExamResultsPageInner() {
                       </div>
                     </div>
 
+                    {(() => {
+                      const ch = Object.entries(data.category_trends).filter(([, pts]) => pts.length > 1).map(([k, pts]) => ({ k, d: pts[pts.length - 1].pct - pts[0].pct, now: pts[pts.length - 1].pct }));
+                      const up = [...ch].sort((a, b) => b.d - a.d).filter((x) => x.d > 0).slice(0, 3);
+                      const down = [...ch].sort((a, b) => a.d - b.d).filter((x) => x.d < 0).slice(0, 3);
+                      const sc = data.exams.map((e) => e.score);
+                      const mean = sc.length ? sc.reduce((a, b) => a + b, 0) / sc.length : 0;
+                      const sd = sc.length > 1 ? Math.sqrt(sc.reduce((a, b) => a + (b - mean) ** 2, 0) / sc.length) : 0;
+                      const consistency = sc.length > 1 ? (sd < 5 ? L('Çok istikrarlı', 'Very consistent') : sd < 10 ? L('İstikrarlı', 'Consistent') : L('Dalgalı', 'Volatile')) : '-';
+                      return (
+                        <div className="mt-4 grid gap-4 md:grid-cols-3">
+                          <div className={card}>
+                            <h2 className="text-sm font-bold text-emerald-600">📈 {L('En çok gelişen türler', 'Most improved types')}</h2>
+                            {up.length === 0 ? <p className="mt-2 text-xs text-gray-400">{L('Karşılaştırma için en az 2 sınav gerekir.', 'Needs at least 2 exams to compare.')}</p> : up.map((x) => (<div key={x.k} className="mt-2 flex justify-between text-sm"><span className="font-semibold">{t.cats[x.k] ?? x.k}</span><span className="font-bold text-emerald-600">▲ {x.d}%</span></div>))}
+                          </div>
+                          <div className={card}>
+                            <h2 className="text-sm font-bold text-red-600">📉 {L('Gerileyen türler', 'Declining types')}</h2>
+                            {down.length === 0 ? <p className="mt-2 text-xs text-gray-400">{L('Gerileyen tür yok 👏', 'No declining types 👏')}</p> : down.map((x) => (<div key={x.k} className="mt-2 flex justify-between text-sm"><span className="font-semibold">{t.cats[x.k] ?? x.k}</span><span className="font-bold text-red-600">▼ {Math.abs(x.d)}%</span></div>))}
+                          </div>
+                          <div className={card}>
+                            <h2 className="text-sm font-bold text-violet-600">🎚️ {L('Puan istikrarı', 'Score consistency')}</h2>
+                            <p className="mt-2 text-2xl font-extrabold">{consistency}</p>
+                            <p className="text-xs text-gray-400">{sc.length > 1 ? `${L('Standart sapma', 'Std. deviation')}: ${sd.toFixed(1)}` : L('En az 2 sınav gerekir.', 'Needs at least 2 exams.')}</p>
+                          </div>
+                        </div>
+                      );
+                    })()}
+
                     <div className={`${card} mt-4`}>
                       <h2 className="text-sm font-bold">{t.levels}</h2>
                       <p className="mb-4 text-xs text-gray-400">{t.levelsNote}</p>
@@ -351,7 +424,7 @@ function ExamResultsPageInner() {
                                 <div key={c.category}>
                                   <div className="mb-1 flex justify-between text-sm"><span className="font-semibold">{t.cats[c.category] ?? c.category}</span><span className="text-xs">{c.pct}% · {c.correct}/{c.total}</span></div>
                                   <Bar pct={c.pct} />
-                                  {x.k !== 'good' && <p className="mt-1.5 text-xs text-gray-600 dark:text-slate-400"><b>{t.advice}:</b> {t.tips[c.category]}</p>}
+                                  {x.k !== 'good' && <><p className="mt-1.5 text-xs text-gray-600 dark:text-slate-400"><b>{t.advice}:</b> {t.tips[c.category]}</p>{practiceBtn(c.category)}</>}
                                 </div>
                               ))}
                             </div>
@@ -416,7 +489,7 @@ function ExamResultsPageInner() {
                               <span>{e.correct}/{e.total}</span><span>{fmtTime(e.elapsed_sec)}</span>
                               {e.rank ? <span>#{e.rank}/{e.participants}</span> : null}
                             </div>
-                            <p className="mb-2 text-xs font-bold text-gray-500">{t.details}</p>
+                            <p className="mb-2 text-xs font-bold text-gray-500">{t.details}{e.elapsed_sec && e.total ? ` · ${L('soru başına', 'per question')} ${Math.round(e.elapsed_sec / e.total)} ${L('sn', 's')}` : ''}</p>
                             <div className="grid gap-2 sm:grid-cols-2">
                               {Object.entries(e.by_category).map(([c, v]) => {
                                 const pct = v.total ? Math.round((100 * v.correct) / v.total) : 0;

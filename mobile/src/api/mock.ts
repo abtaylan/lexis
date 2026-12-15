@@ -49,6 +49,7 @@ export const mockApi = {
   finish: async (id: string, answers: Record<string, string | null>): Promise<MockResult> =>
     (await api.post<MockResult>(`/mock/sessions/${id}/finish`, { answers })).data,
   daily: async (): Promise<{ done_today: boolean; today_score: number | null; wrong_pool: number; next_short_mock: number | null }> => (await api.get('/mock/daily')).data,
+  categoryStart: async (category: string, exam_type = 'yds'): Promise<MockSessionPayload> => (await api.post<MockSessionPayload>('/mock/category/start', { category, exam_type })).data,
   dailyStart: async (): Promise<MockSessionPayload> => (await api.post<MockSessionPayload>('/mock/daily/start')).data,
   analysis: async (): Promise<MockAnalysis> => (await api.get<MockAnalysis>('/mock/analysis')).data,
 };
