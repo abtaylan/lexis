@@ -1,6 +1,6 @@
 # Lexo & Lexa — Yeni Hikâye Ekleme Rehberi (Görev Listesi)
 
-Hazırlanış: 15 Aralık 2026. Son güncelleme: 15 Aralık 2026, Hikâye 7 "Hint Yolunda" (S55–S63) tamamlandıktan sonra. Kaynak: Hikâye 6 "Bozkır Yolunda" (S46–S54) ve Hikâye 7 "Hint Yolunda" uçtan uca eklenirken yapılan işler, sonradan düzeltilen eksikler ve işe yarayan yöntemler. Bu belge, bir sonraki hikâyede aynı eksiklerin tekrar edilmemesi için yazıldı.
+Hazırlanış: 15 Aralık 2026. Son güncelleme: 15 Aralık 2026, Hikâye 8 "Denizlerin Ötesinde" (S64–S72) ve sticker paketi tamamlandıktan sonra (Hikâye 7 dersleri dahil). Kaynak: Hikâye 6 "Bozkır Yolunda" (S46–S54) ve Hikâye 7 "Hint Yolunda" uçtan uca eklenirken yapılan işler, sonradan düzeltilen eksikler ve işe yarayan yöntemler. Bu belge, bir sonraki hikâyede aynı eksiklerin tekrar edilmemesi için yazıldı.
 
 **Durum özeti (15 Aralık 2026):** Hikâye 1–7 sistemde yüklü ve yayında (DB'de 7 seri × 9 kitap, hepsi `is_published=true`); çizgi film videoları yalnız ilk hikâyelerde var. Sıradaki hikâye **Hikâye 8**: `first_season = 64` (S64–S72), STORIES indeksi 7. Hint'in son satırı Hikâye 8'e köprüdür: *"The sea is the last road without dust. Follow it to the other side of the water."* ("denizin öte yanı"); Hikâye 8'in ilk bölümü (S64E1) bu köprüden devam etmeli (Hint S63E10: Zeynep Surat'ta kalır, Lexa'ya mermer çiçeği verir, Lexa'nın elinde Balkh gülü fidanı vardı).
 
@@ -126,7 +126,7 @@ foreach ($s in <ilk>..<son>) { python ses_uret_<slug>.py --sezon $s --dil en }
 1. **Karakter kartları:** `gorseller/karakterler_uret.py` = önceki hikâyenin üreticisinin kopyası; `C = [person(...)]` listesi bu hikâyenin dostlarıyla doldurulur (Dede dahil), başlık/defter rengi/kıyafet (kalpak, keçe vb.) uyarlanır. Çalıştır → `karakterler/*.svg` + `karakterler.html`. Birkaç kartı PNG'ye çevirip gözle kontrol et. Dosya adı üretiminde Türkçe harfler sadeleştirilir.
 2. **Kapak:** `web/public/book-covers/<slug>.svg`, `viewBox 0 0 360 520`, gökyüzü gradyanı, hikâyeye özgü siluet (örn. yurt), başlık kutusu (Georgia), "LEXO & LEXA", defter. Önceki kapağı şablon al; render edip bak.
 3. Okuyucu sahneleri (`BookScene`/`BookCast`/`castArt`) genel motorla çalışır; hikâyeye özel sahne gerekmedikçe dokunma (Bozkır'da yapılmadı).
-4. **Sticker & Atölye mağazası (otomatik, 15 Aralık 2026):** paket listesi `packs.json`'dan gelir; elle kod yazılmaz. Yeni hikâyenin dosyalarını `<hikaye-id>-<tür>.jpg/.pdf` adıyla (`sticker`, `words-all`, `bookmark`, `bookmarks-all`, `cards`, `coloring`, `stamps`, `mosques`; her dosyanın önizleme `.jpg`'si şart) HEM `web/public/stickers/` HEM `landing/public/stickers/` içine koy ve deploy et: build öncesi `scripts/gen-sticker-packs.mjs` `packs.json`'u üretir, paket web + mobilde (uygulama güncellemesi gerekmeden) "YENİ" rozetiyle görünür. Hikâye listesi/sırası/başlığı/simgesi `public/stickers/pack-titles.json` içindedir (iki klasörde de): `{ "upcoming": <duyurulmamış yoldaki hikâye sayısı>, "stories": [{ "id", "tr", "en", "icon" }] }`. Yeni hikâye gelince `stories`'e bir satır ekle (dosyaları yoksa mağazada "Yakında" karosu olarak görünür; dosyaları gelince otomatik açılır), `upcoming` sayısını düşür. Üstteki hikâye/ürün sayıları `packs.json`'dan otomatik hesaplanır.
+4. **Sticker & Atölye mağazası — ZORUNLU GÖREV, atlanamaz (Hint'te ve Deniz'in ilk turunda unutuldu): 7 ürün üretilmeden hikâye "bitti" sayılmaz; üretim adımları §5.5'te.** Mağaza (otomatik, 15 Aralık 2026): paket listesi `packs.json`'dan gelir; elle kod yazılmaz. Yeni hikâyenin dosyalarını `<hikaye-id>-<tür>.jpg/.pdf` adıyla (`sticker`, `words-all`, `bookmark`, `bookmarks-all`, `cards`, `coloring`, `stamps`, `mosques`; her dosyanın önizleme `.jpg`'si şart) HEM `web/public/stickers/` HEM `landing/public/stickers/` içine koy ve deploy et: build öncesi `scripts/gen-sticker-packs.mjs` `packs.json`'u üretir, paket web + mobilde (uygulama güncellemesi gerekmeden) "YENİ" rozetiyle görünür. Hikâye listesi/sırası/başlığı/simgesi `public/stickers/pack-titles.json` içindedir (iki klasörde de): `{ "upcoming": <duyurulmamış yoldaki hikâye sayısı>, "stories": [{ "id", "tr", "en", "icon" }] }`. Yeni hikâye gelince `stories`'e bir satır ekle (dosyaları yoksa mağazada "Yakında" karosu olarak görünür; dosyaları gelince otomatik açılır), `upcoming` sayısını düşür. Üstteki hikâye/ürün sayıları `packs.json`'dan otomatik hesaplanır.
 
 ## 6. Aşama E — Veritabanı yükleme (Behçet çalıştırır)
 
@@ -219,6 +219,7 @@ Sıra:
 - [ ] `STORY_COUNT` web ve mobilde güncel; landing derleniyor.
 - [ ] Git: `git pull --rebase --autostash`, `git add` (yalnız ilgili yollar), `commit`, `push`; `git status` temiz (ilgisiz izlenmeyen dosyalara dokunma).
 - [ ] `URETIM_DURUMU.md` güncel (neyin canlıda, neyin açık olduğu).
+- [ ] **Sticker & Atölye:** `<slug>-` önekli 7 ürün (sticker, words-all, bookmark, bookmarks-all, coloring, cards, stamps) × (.jpg + .pdf) = 14 dosya hem `web/public/stickers/` hem `landing/public/stickers/` içinde; `pack-titles.json` (iki klasörde aynı) güncel; `packs.json` iki projede yeniden üretildi; `packs.json`'da yeni paket `items: 7`, `soon: false`. Mobil elle kod gerektirmez (`packs.json`'u lexiswords.com'dan okur).
 - [ ] Tarihî kişi/figür taraması (§3) yapıldı; hiçbir usta/âlim/ressam yüzlü, sakallı veya yürüyen figür olarak yazılmadı.
 - [ ] `tsc --noEmit` landing, web, mobil (yalnız ilgili dosyalarda hata yok), `py_compile` cartoon.py; değişen landing dosyalarında eslint.
 - [ ] Landing'de "Yakında" yazan yer kalmadı (`git grep -n -i "yakında" -- landing/src/components/LexoLexa.tsx KidsStories.tsx`); yalnız içeriği olmayan seriler soon.
@@ -235,7 +236,7 @@ Sıra:
 7. Rozet migration'ı yazıldı ama uygulanmadı; Özbekistan rozetleri de hiç eklenmemişti.
 8. Çizgi film kuyruğu numaralaması kitaptan farklıydı (S2E2 eksik göründü).
 9. Secret key sohbete yapıştırıldı → yenileme gerekti.
-10. Sticker & Atölye paketleri ve S(ilk)E1 köprü kontrolü yapılmadı.
+10. Sticker & Atölye paketleri ve S(ilk)E1 köprü kontrolü yapılmadı. (Hint'te ve Deniz'de de tekrar etti: ancak Behçet hatırlatınca yapıldı; artık §10 denetim listesinde zorunlu madde.)
 
 ## 12. Hint'te (Hikâye 7) eklenen dersler (tekrar etme)
 
@@ -254,3 +255,20 @@ gorseller/karakterler/*.svg'den, ikonlar icons.py'den). Yeni hikâye: `uret.py` 
 ekle (slug, first sezon, şehirler, 2 karakter), `icons.py`'ye 12 ikon ekle, sonra `python3 uret.py <paket>`
 çalıştır (coloring için önce `pdftoppm -r 300 -png -singlefile web/public/stickers/balkans-coloring.pdf /tmp/balkans-coloring-300`).
 Sonra `pack-titles.json`'a hikâyeyi ekle; `node scripts/gen-sticker-packs.mjs` manifesti günceller.
+
+**Adım adım (Deniz'de çalışan akış, 15 Aralık 2026):**
+1. `icons.py`'ye hikâyeye özgü 12 ikonluk liste ekle (`DENIZ`); sıra: ikon 0 = sticker sayfasının ilk ikonu, 2–11 = ayraç ikonları, son = STAR; hazır ikonları (`BOZKIR[7][1]` kitap, `BOZKIR[8][1]` fener) yeniden kullanabilirsin; ikonları `g()` ile sar.
+2. `uret.py`: `from icons import ... DENIZ` + `STORIES['deniz']` (`slug` = içerik klasörü, `first` = ilk sezon, `label`, `region`, 9 şehir = 9 sezonun durağı, `chars` = hikâyenin 2 yerel kahramanı [karakter svg adı, AD, GÜÇ, renk], `obj` = boyama sayfasındaki 2 ikon adı). Tarihî kişi/kutsal figür kart karakteri OLMAZ; yalnız kurgusal dostlar.
+3. Çalıştırma ortamı: bulut çalışma alanı (cihazda `cairosvg` ve Google fontları yok). `pip install --break-system-packages cairosvg`; gerekli dosyaları `device_stage_files` ile getir (mascots `lexo|lexa-{merhaba,mutlu,dusunuyor,saskin}.png`, `season-NN.json` ×9, iki karakter svg'si, `balkans-coloring.pdf`, `uret.py`, `icons.py`) — klasör yapısı `/mnt/user-data/uploads/lexis/...` altında repo ile aynı kalmalı; `pdftoppm -r 300 -png -singlefile balkans-coloring.pdf /tmp/balkans-coloring-300`; `python3 uret.py <paket> all`.
+4. Görsel kontrol: sticker/ayraç/kart/damga/boyama/kelime ve ayraç-sezon sayfalarının JPG'lerini yan yana birleştirip bak (taşan yazı, boş ikon, yanlış şehir var mı).
+5. Çıktıları `/mnt/user-data/outputs/` altına kopyala (`device_commit_files` yalnız oradan okur), cihazda `web/public/stickers/` içine yaz; sonra `cp web/public/stickers/<paket>-* landing/public/stickers/` ve `pack-titles.json`'u iki klasörde aynı tut.
+6. `cd web && node scripts/gen-sticker-packs.mjs` ve `cd landing && node scripts/gen-sticker-packs.mjs`; çıktı "N paket (+0 yakında)" olmalı.
+7. Git: `uret.py`, `icons.py`, `web/public/stickers`, `landing/public/stickers` yollarını ekle; deploy (web + landing) sonrası mağazada ve mobilde "YENİ" rozetiyle görünür.
+
+## 13. Deniz'de (Hikâye 8) eklenen dersler (tekrar etme)
+
+18. **Sticker & Atölye 7 ürün** metin/DB/kod bitince unutuldu; Behçet "yalnız sticker bölümü eksik kaldı" diye hatırlattı. Hikâye metni bittiği anda §5.5 akışını çalıştır; bitirme denetiminde (§10) ilk bakılan madde olsun.
+19. Cihazda (Windows) sticker üretimi çalışmaz; üretim bulutta yapılır, dosyalar `/mnt/user-data/outputs/` üzerinden cihaza yazılır (`uploads` yolu `device_commit_files`'ta reddedilir).
+20. Dijital kitap yayına açılırken kitap (`cartoon_books`) VE bölüm (`cartoon_book_chapters`) satırlarının ikisi de `is_published=true` yapılır; doğrulama sorgusu: yayında bölüm sayısı = 90.
+21. `pack-titles.json`'daki `upcoming` sayısı (henüz duyurulmamış yolda olan hikâye) yeni hikâye eklendiğinde Behçet'e sorularak ayarlanır; kendiliğinden azaltma.
+22. Mobilin sticker ekranı paketleri `https://lexiswords.com/stickers/packs.json`'dan okur: landing deploy edilmeden mobilde görünmez.

@@ -35,5 +35,21 @@ HINT = [
  STAR,
 ]
 
+DENIZ = [
+ ('JUNK SHIP', f'<path d="M6 66 L94 66 Q86 88 68 88 L32 88 Q14 88 6 66Z" fill="#a8693d" {S}/><path d="M50 8 L50 66" stroke="#2b2230" stroke-width="3.2" stroke-linecap="round"/><path d="M52 12 L86 20 L82 62 L52 62Z" fill="#e8594a" {S}/><path d="M52 28 L84 32 M52 44 L83 47" fill="none" {S}/><path d="M48 22 L22 28 L26 62 L48 62Z" fill="#f2b441" {S}/><path d="M48 38 L24 40 M48 50 L25 52" fill="none" {S}/><path d="M2 94 Q14 88 26 94 Q38 100 50 94 Q62 88 74 94 Q86 100 98 94" fill="none" stroke="#2e78a0" stroke-width="3.4" stroke-linecap="round"/>'),
+ ('COMPASS', f'<circle cx="50" cy="50" r="40" fill="#f2c24a" {S}/><circle cx="50" cy="50" r="30" fill="#fff8ea" {S}/><path d="M50 22 L58 50 L50 78 L42 50Z" fill="#d6405a" {S}/><path d="M50 22 L58 50 L42 50Z" fill="#2e78a0" {S}/><circle cx="50" cy="50" r="4" fill="#2b2230"/><path d="M50 10 L50 16 M50 84 L50 90 M10 50 L16 50 M84 50 L90 50" stroke="#2b2230" stroke-width="3.2" stroke-linecap="round"/>'),
+ ('PEARL', f'<path d="M8 56 Q8 90 50 90 Q92 90 92 56Z" fill="#c9a37a" {S}/><path d="M8 56 Q14 22 50 20 Q86 22 92 56Z" fill="#e6c9a2" {S}/><path d="M24 52 Q50 40 76 52 M30 40 Q50 30 70 40" fill="none" {S}/><circle cx="50" cy="52" r="15" fill="#fff8ea" {S}/><circle cx="45" cy="47" r="4.5" fill="#fff" opacity=".9"/>'),
+ ('ANCHOR', f'<circle cx="50" cy="16" r="9" fill="none" stroke="#2b2230" stroke-width="7"/><circle cx="50" cy="16" r="9" fill="none" stroke="#5b6b8c" stroke-width="3.6"/><path d="M50 25 L50 82" stroke="#2b2230" stroke-width="11" stroke-linecap="round"/><path d="M50 25 L50 82" stroke="#5b6b8c" stroke-width="5.4" stroke-linecap="round"/><path d="M30 38 L70 38" stroke="#2b2230" stroke-width="11" stroke-linecap="round"/><path d="M30 38 L70 38" stroke="#5b6b8c" stroke-width="5.4" stroke-linecap="round"/><path d="M12 62 Q16 86 50 88 Q84 86 88 62" fill="none" stroke="#2b2230" stroke-width="11" stroke-linecap="round"/><path d="M12 62 Q16 86 50 88 Q84 86 88 62" fill="none" stroke="#5b6b8c" stroke-width="5.4" stroke-linecap="round"/>'),
+ ('SEASHELL', f'<path d="M50 90 L8 44 Q10 14 50 10 Q90 14 92 44Z" fill="#f4a8b8" {S}/><path d="M50 90 L22 24 M50 90 L36 14 M50 90 L50 10 M50 90 L64 14 M50 90 L78 24" fill="none" {S}/><path d="M38 90 L62 90 L56 96 L44 96Z" fill="#e6c9a2" {S}/>'),
+ ('TEAPOT', f'<path d="M22 44 Q22 24 50 24 Q78 24 78 44 L76 72 Q72 84 50 84 Q28 84 24 72Z" fill="#4a90c2" {S}/><path d="M44 24 Q50 12 56 24" fill="#f7efdc" {S}/><circle cx="50" cy="14" r="5" fill="#f7efdc" {S}/><path d="M78 40 Q96 36 92 52 Q88 62 77 60" fill="none" {S}/><path d="M23 48 L8 36 Q6 32 12 32 L24 38" fill="#4a90c2" {S}/><path d="M32 46 Q50 38 68 46" fill="none" stroke="#fff" stroke-width="3" opacity=".7"/>'),
+ ('PORCELAIN VASE', f'<path d="M38 10 L62 10 L60 24 Q84 38 80 64 Q78 90 50 90 Q22 90 20 64 Q16 38 40 24Z" fill="#f7f4ec" {S}/><path d="M36 34 Q50 42 64 34 M26 56 Q50 66 74 56" fill="none" stroke="#2e6fb0" stroke-width="5" stroke-linecap="round"/><circle cx="50" cy="74" r="7" fill="none" stroke="#2e6fb0" stroke-width="4"/><path d="M36 10 L64 10" stroke="#2e6fb0" stroke-width="5" stroke-linecap="round"/>'),
+ ('BOOK', BOZKIR[7][1]),
+ ('MINARET LIGHT', f'<path d="M36 88 L40 36 L60 36 L64 88Z" fill="#f7efdc" {S}/><rect x="34" y="28" width="32" height="10" rx="3" fill="#b5483a" {S}/><path d="M40 28 Q50 6 60 28Z" fill="#f2b441" {S}/><path d="M30 16 L14 8 M70 16 L86 8 M28 24 L10 24 M72 24 L90 24" stroke="#f2b441" stroke-width="4" stroke-linecap="round"/><path d="M44 54 L56 54 M44 70 L56 70" stroke="#2b2230" stroke-width="3.2" stroke-linecap="round"/>'),
+ ('COCONUT PALM', f'<path d="M48 90 Q44 60 52 30" fill="none" stroke="#2b2230" stroke-width="12" stroke-linecap="round"/><path d="M48 90 Q44 60 52 30" fill="none" stroke="#a8693d" stroke-width="6" stroke-linecap="round"/><path d="M52 30 Q30 10 8 26 Q32 20 52 30Z" fill="#3fae6f" {S}/><path d="M52 30 Q74 8 94 24 Q70 18 52 30Z" fill="#3fae6f" {S}/><path d="M52 30 Q40 6 20 4 Q40 14 52 30Z" fill="#2f8f5b" {S}/><path d="M52 30 Q64 6 82 6 Q62 14 52 30Z" fill="#2f8f5b" {S}/><circle cx="46" cy="36" r="6" fill="#8a5a2f" {S}/><circle cx="58" cy="36" r="6" fill="#8a5a2f" {S}/>'),
+ ('LANTERN', BOZKIR[8][1]),
+ STAR,
+]
+DENIZ = [(n, g(b)) for n, b in DENIZ]
+
 BOZKIR = [(n, g(b)) for n, b in BOZKIR]
 HINT = [(n, g(b)) for n, b in HINT]

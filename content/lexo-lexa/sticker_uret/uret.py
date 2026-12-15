@@ -9,7 +9,7 @@ import cairosvg
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageChops
 
 sys.path.insert(0, os.path.dirname(__file__))
-from icons import BOZKIR, HINT
+from icons import BOZKIR, HINT, DENIZ
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..'))
 CONTENT = os.path.join(ROOT, 'content', 'lexo-lexa')
@@ -109,6 +109,10 @@ STORIES = {
                  cities=['Pamir', 'Balkh', 'Herat', 'Ghazni', 'Lahore', 'Delhi', 'Agra', 'Hyderabad', 'Gujarat'],
                  chars=[('sana', 'SANA', 'GARDEN DREAMER', (40, 150, 100)), ('rustem', 'RUSTEM', 'SPICE FINDER', (214, 130, 34))],
                  obj=('ELEPHANT', 'TAJ DOME')),
+    'deniz': dict(slug='deniz', first=64, label='MONSOON ROAD', icons=DENIZ, region='Monsoon Road',
+                  cities=['Calicut', 'Ceylon', 'Aceh', 'Malacca', 'Java', 'Nanjing', 'Canton', 'Zaytun', 'Malindi'],
+                  chars=[('tarik', 'TARIK', 'WIND READER', (30, 140, 190)), ('mei', 'MEI', 'BLUE-WHITE POTTER', (150, 60, 110))],
+                  obj=('JUNK SHIP', 'COMPASS')),
     'andalusia': dict(slug='endulus', first=19, label='ANDALUSIA', region='Andalusia',
                       cities=['Tangier', 'Córdoba', 'Madinat al-Zahra', 'Seville', 'Toledo', 'Granada', 'Murcia', 'Chefchaouen', 'Fez'],
                       chars=[('amina', 'AMINA', 'SWEET TEA MAGIC', (214, 130, 34)), ('rafael', 'RAFAEL', 'MAP MASTER', (132, 84, 200))]),

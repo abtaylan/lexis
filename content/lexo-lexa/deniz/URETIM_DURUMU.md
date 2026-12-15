@@ -60,3 +60,7 @@
 - S72 EN+TR tamam: 5111 kelime (bölüm başı ≈510), 0 uyarı, tr_check TAMAM. Metin aşaması S64–S72 bitti.
 - Sıradaki: ses üretimi (kendi PC'nde), yükleme (Secret key'i sen $env: ile), kapak kontrolü, yayın günü.
 
+## Sticker & Atölye (15 Aralık 2026)
+- 7 ürün üretildi (sticker, words-all, bookmark, bookmarks-all, coloring, cards, stamps; hepsi jpg+pdf) → `web/public/stickers` + `landing/public/stickers`; `pack-titles.json` ve `packs.json` güncellendi (8 paket, deniz 7 ürün).
+- Kart karakterleri: Tarık ve Mei (kurgusal dostlar; tarihî kişi yok). Şehir damgaları: Calicut, Ceylon, Aceh, Malacca, Java, Nanjing, Canton, Zaytun, Malindi.
+- Canlıya çıkış: git push + web ve landing deploy; mobil kendiliğinden görür.
