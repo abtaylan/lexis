@@ -98,6 +98,13 @@ export const SERIES: SeriesMeta[] = [
     colors: ['#9F1239', '#047857'],
     mascot: false,
   },
+  {
+    slug: 'deniz',
+    title: { tr: 'Denizlerin Ötesinde: Muson Yolu', en: 'Beyond the Seas: The Monsoon Road' },
+    tagline: { tr: 'Kalikut · Seylan · Maldivler · Açe · Malakka · Cava · Kanton · Zeytun · Hürmüz · Malindi', en: 'Calicut · Ceylon · Maldives · Aceh · Malacca · Java · Canton · Zaytun · Hormuz · Malindi' },
+    colors: ['#0E7490', '#F59E0B'],
+    mascot: false,
+  },
 ];
 
 export const BOOK_STRINGS = {

@@ -1,0 +1,30 @@
+# Hikâye 8 — Doğrulama Listesi
+
+Metin yazmadan önce ilgili sezonun maddeleri web'den kontrol edilir; sonuç ve kaynak "Not" sütununa yazılır. Doğrulanamayan nokta metinde hedge'lenir (people say, a guide told them) ve URETIM_DURUMU.md'ye açık madde olarak girer.
+
+| # | Bölüm | İddia | Durum | Not |
+|---|---|---|---|---|
+| 1 | S64E7 | calico kelimesi Kalikut (Calicut) adından gelir | DOĞRULANDI | Merriam-Webster, Dictionary.com, Wiktionary (Calicut'tan; ilk kayıt 1500'ler) |
+| 2 | S64E2 | Muson yön değişimi ve yelkenlilerin buna göre yol alması | genel bilgi | metinde yalnız 'yılın yarısı bir yöne, yarısı ters yöne' denir; ayrıntı yok |
+| 3 | S65E2 | Maldiv kauri kabuğunun para olarak kullanımı | bekliyor | |
+| 4 | S65E7 | İbn Battuta Maldivler ve Seylan'da bulundu; defter/anlatı | bekliyor | |
+| 5 | S65E8 | Adalar kadısı ve adil yargı geleneği | bekliyor | |
+| 6 | S66E2 | Baiturrahman Camii'nin tarihi (bugünkü yapı sonradan yenilenmiş) | bekliyor | |
+| 7 | S66E3–5 | Açe–Osmanlı yazışmaları ve gönderilen usta/donatı (savaş yok, silah anlatılmaz) | bekliyor | tarih aralığı hedge |
+| 8 | S66E8 | Açe'nin "Mekke'nin eşiği" (Serambi Mekkah) adı ve hacıların ilk durağı olması | bekliyor | |
+| 9 | S67E3 | Malayca'nın Arap harfleriyle yazımı (Jawi) | bekliyor | |
+| 10 | S67E6 | Şahbandar görevi ve adaleti | bekliyor | |
+| 11 | S68E2 | Demak Camii ahşap direkleri | bekliyor | rivayet hedge |
+| 12 | S68E3 | Dokuz Veli: yalnız halk anlatımı, ses ve gölge | bekliyor | din bilgini kontrolü |
+| 13 | S68E4–5 | Wayang ve Karagöz akrabalığı (ortak gölge oyunu geleneği) | bekliyor | "akraba" yerine "benzer" hedge |
+| 14 | S69E2–3 | Zheng He filosu: gemi büyüklüğü, Müslüman amiral, barışçıl elçilik | bekliyor | rakamlar hedge |
+| 15 | S69E5 | Zürafa armağanı ve yolculuğu | bekliyor | |
+| 16 | S69E6 | Cava limanında Müslüman cemaat | bekliyor | |
+| 17 | S70E1–2 | Kanton Huaisheng Camii ve ince minare; fener işlevi iddiası | bekliyor | ⚠ tartışmalı; hedge |
+| 18 | S70E4 | Mavi-beyaz porselenin yolculuğu (İran kobaltı) | bekliyor | |
+| 19 | S71E2 | Qingjing (Aşab) Camii taş kapısı | bekliyor | |
+| 20 | S71E3 | Zeytun'un dünyanın büyük limanlarından biri olması | bekliyor | "bazı gezginler öyle yazdı" |
+| 21 | S71E4 | Arapça-Çince-Soğdca/Tamilce yazıtlar | bekliyor | ayrıntı kontrolü |
+| 22 | S71E8–9 | Çin'de kâğıt para ve matbaa | bekliyor | |
+| 23 | S72E2–5 | Hürmüz incisi, Aden, Cidde ve hac haberi | bekliyor | tarih kontrolü |
+| 24 | S72E6–8 | Doğu Afrika kıyısı: Malindi, taş camiler, Swahili kıyısı | bekliyor | |

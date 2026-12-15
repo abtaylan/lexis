@@ -1,0 +1,5 @@
+# Hikâye 8 — Kapsam ve Süreç
+
+Kapsam: önce dijital kitap (EN metin + EN ses, TR metin; TR ses yok), sonra video ("zamanı gelince"). Sıra: doğrulama → EN → build_book → TR → tr_check → sonraki sezon. Yayın günü: backend, web, landing, mobil, kitap+bölüm satırları, oyun içeriği, canlı kontrol, anahtar yenileme.
+
+Süreç (rehber §3): sezon başına (1) ⚠ doğrulama, (2) EN yaz, (3) `build_book` ve "az kullanilan" 0, (4) TR cümle cümle, (5) `build_tr` + `tr_check` TAMAM, (6) figürsüz tarama, (7) URETIM_DURUMU güncelle.

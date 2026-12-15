@@ -1,0 +1,17 @@
+# Deniz (Hikâye 8) — Üretim Durumu (15 Aralık 2026)
+
+| Parça | Durum |
+|---|---|
+| Belgeler (Aşama A) | yazıldı |
+| Betikler (ses, yükleme, oyun) | hazır, S64–S72'ye uyarlandı |
+| Metin EN + TR | **S64 tamam** (EN 2637 kelime, build uyarısı 0, tr_check TAMAM) · S65–S72: sırada |
+| EN ses / DB / rozet | bekliyor |
+| Kod entegrasyonu (backend `STORIES`, web/mobil `STORY_COUNT=8`, bookApi/books, landing şerit + `/cocuk` kartı `soon`) | yapıldı; tsc landing/web/mobil temiz, `py_compile` temiz; migration 154 dosyası yazıldı, **uygulanmadı** |
+| Kapak (`web/public/book-covers/deniz.svg`) ve karakter kartları (25 SVG) | üretildi; kapak gözle kontrol edilmedi |
+
+## Açık maddeler
+1. DOGRULAMA_LISTESI.md içindeki tüm ⚠ maddeleri.
+2. SERI_BELGESI §9 kararları.
+3. Köprü: S64E1 gemide açılır ve Zeynep'in mermer çiçeğine değinir. Hint S63E7'de nahuda İdris'in gemisi hacıları alıyordu; S64'te gemi ticaret yüküyle Malabar'a gidiyor. Hacıların gemiden nasıl ayrıldığı yazılmadı, istenirse S64E1'e bir cümle eklenir.
+3b. S64E3'te anonim yaşlı denizci 'gri sakallı' yazıldı (tarihî kişi değil, taramada sorun yok).
+4. Supabase Secret key sohbete yapıştırılırsa yenile.
