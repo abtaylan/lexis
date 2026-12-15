@@ -3,6 +3,8 @@
 import { api } from './client';
 import type {
   DuelAnswerResponse,
+  DuelFishResponse,
+  FishingRoadmap,
   DuelGuessLetterResponse,
   DuelInviteItem,
   DuelInvitesListResponse,
@@ -13,6 +15,18 @@ import type {
   DuelRoundPublic,
   DuelStatusResponse,
 } from './types';
+
+// Olta Düellosu "sisteme karşı" yol haritası (backend routes/fishing.py) -- web fishingApi ile birebir.
+export const fishingApi = {
+  getRoadmap: async (): Promise<FishingRoadmap> => {
+    const res = await api.get<FishingRoadmap>('/fishing/roadmap');
+    return res.data;
+  },
+  play: async (stage: number, node: number): Promise<DuelResponse> => {
+    const res = await api.post<DuelResponse>('/fishing/roadmap/play', { stage, node });
+    return res.data;
+  },
+};
 
 export const duelsApi = {
   // 18 Eylul 2026 -- mode eklendi ('multiple_choice' | 'wordle', bkz.
@@ -54,6 +68,10 @@ export const duelsApi = {
     const res = await api.post<DuelAnswerResponse>(`/duels/${duelId}/rounds/answer`, {
       selected_option: selectedOption,
     });
+    return res.data;
+  },
+  fish: async (duelId: string, selectedOption: string): Promise<DuelFishResponse> => {
+    const res = await api.post<DuelFishResponse>(`/duels/${duelId}/rounds/fish`, { selected_option: selectedOption });
     return res.data;
   },
   advanceRound: async (duelId: string): Promise<DuelStatusResponse> => {

@@ -13,6 +13,7 @@ import { radius, spacing } from '@/constants/theme';
 import { ScreenContainer } from '@/components/ui/ScreenContainer';
 import { ScreenNavBar } from '@/components/ui/ScreenNavBar';
 import { Card } from '@/components/ui/Card';
+import { FishingArena } from '@/components/fishing/FishingArena';
 
 // ── Düello odası — web'deki app/(app)/duels/[id]/page.tsx'in mobil
 // karşılığı. Bekleme odası (katılımcı listesi + başlat) -> aktif tur (tanım
@@ -108,7 +109,8 @@ export default function DuelRoomScreen() {
       setDuel(status);
       setError(null);
 
-      if (status.status === 'active') {
+      if (status.status === 'active' && status.mode !== 'fishing') {
+        // fishing: tur polling'ini FishingArena kendisi yapar (700 ms)
         const r = await duelsApi.getCurrentRound(duelId);
         if (lastRoundIndex.current !== r.round_index) {
           lastRoundIndex.current = r.round_index;
@@ -301,6 +303,16 @@ export default function DuelRoomScreen() {
   }
 
   if (!duel) return <ScreenContainer>{null}</ScreenContainer>;
+
+  // Olta Düellosu: bekleme odası aşağıdaki ortak arayüzde; tur başlayınca / maç bitince oyun alanı devralır.
+  if (duel.mode === 'fishing' && duel.status !== 'waiting') {
+    return (
+      <ScreenContainer>
+        <ScreenNavBar />
+        <FishingArena duel={duel} userId={user?.id} onRefresh={tick} />
+      </ScreenContainer>
+    );
+  }
 
   const isHost = duel.created_by === user?.id;
   const isWordle = duel.mode === 'wordle';

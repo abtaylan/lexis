@@ -27,6 +27,7 @@ const PARENT: Record<string, string> = {
   'study-notes-detail': 'study-notes',
   // Sosyal & Yarışma
   'duel-room': 'duels',
+  fishing: 'duels',
   'league-detail': 'league',
   'custom-leagues': 'league',
   'custom-league-detail': 'custom-leagues',
@@ -99,7 +100,7 @@ export function getParentRoute(pathname: string | null | undefined): string {
  */
 export const AUTO_BACK_SCREENS = new Set<string>([
   'crossword', 'crossword-puzzle', 'custom-leagues', 'custom-league-detail', 'daily-word',
-  'duel-room', 'duels', 'exam-grammar', 'exam-grammar-detail', 'exam-tactics', 'exam-prep', 'exams', 'mock', 'exam-results', 'live-exams',
+  'duel-room', 'duels', 'fishing', 'exam-grammar', 'exam-grammar-detail', 'exam-tactics', 'exam-prep', 'exams', 'mock', 'exam-results', 'live-exams',
   'exam-suggest', 'exam-topic-practice', 'flashcards', 'friends', 'image-scan', 'league',
   'league-detail', 'messages', 'notifications', 'quests', 'quiz', 'report',
   'rewards', 'roadmap', 'stats', 'study-focus-topics', 'study-notes',

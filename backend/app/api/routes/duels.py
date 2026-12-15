@@ -38,6 +38,7 @@ from app.schemas.duels import (
     DuelAnswerRequest,
     DuelAnswerResponse,
     DuelCreate,
+    DuelFishResponse,
     DuelGuessLetterRequest,
     DuelGuessLetterResponse,
     DuelInviteCreate,
@@ -53,6 +54,7 @@ from app.schemas.duels import (
 )
 from app.schemas.social import UserCard
 from app.services import badge_service
+from app.services import fishing_config as fc
 from app.services.friends_service import friendship_status_map
 from app.services.notify import notify_user
 from app.services.xp_service import award_xp
@@ -224,6 +226,8 @@ def _to_duel_response(duel: dict) -> DuelResponse:
         started_at=duel.get("started_at"),
         ended_at=duel.get("ended_at"),
         participant_count=_participant_count(duel["id"]),
+        roadmap_stage=duel.get("roadmap_stage"),
+        roadmap_node=duel.get("roadmap_node"),
     )
 
 
@@ -630,6 +634,8 @@ def _round_public_response(duel: dict, round_row: dict, user_id: str) -> DuelRou
     duel_answers ilerleme satirini (varsa) okuyup revealed/guessed_letters/
     wrong_guesses'i doldurur; satir yoksa (henuz hic harf tahmin
     edilmemis) bos/varsayilan degerlerle (tum kelime '_' olarak) doner."""
+    if duel["mode"] == "fishing":
+        return _fishing_round_response(duel, round_row, user_id)
     if duel["mode"] == "wordle":
         word_text = _fetch_round_word_text(round_row)
         answer_row = (
@@ -730,6 +736,255 @@ def _round_public_response(duel: dict, round_row: dict, user_id: str) -> DuelRou
         mode=duel["mode"],
         definition=_definition_for_round(round_row),
         options=round_row["options"],
+        started_at=round_row.get("started_at"),
+        ends_at=round_row.get("ends_at"),
+    )
+
+
+# ============================================================
+# Olta Duellosu (mode='fishing') -- 15 Aralik 2026, docs/OLTA_DUELLOSU_PROJE.md
+# Kelimeyi ILK dogru bilen turdaki baligi tutar. Karar SUNUCU zamaniyla ve
+# atomik: UPDATE duel_rounds SET winner_id=.. WHERE id=.. AND winner_id IS NULL.
+# Sabitler/yol haritasi: app/services/fishing_config.py
+# ============================================================
+def _generate_fishing_rounds(
+    duel_id: str,
+    learning_lang: str,
+    weights: list[float] | None = None,
+    golden_chance: float = fc.DEFAULT_GOLDEN_CHANCE,
+) -> int:
+    """Olta duellosu icin FISHING_MAX_ROUNDS (18) turu onceden uretir -- 3 dk
+    / 10 sn; kimsenin tutmadigi turlar da sure yedigi icin mac 10 baliga
+    ulasmadan bitebilir. Kelime kaynagi _generate_rounds ile AYNI havuz
+    (general_word_pool, secili seviyeyle SINIRLI DEGIL -- tum kademeler).
+    Tur zorlugu rastgele (weights: beginner/intermediate/advanced agirligi):
+    kolay = kucuk balik (1), orta (2), zor (3); 'golden' (nadir altin balik,
+    5 puan) her zaman zor kelimeden. Ilk tur altin olmaz. Yeterli kelime
+    yoksa (<4) 0 doner."""
+    weights = weights or fc.DEFAULT_WEIGHTS
+    band_pools = {level: _fetch_band_candidates(learning_lang, level) for level in fc.FISHING_BANDS}
+    combined_unique: dict[str, dict] = {}
+    for pool in band_pools.values():
+        for w in pool:
+            combined_unique.setdefault(w["word"].strip().lower(), w)
+    combined_pool = list(combined_unique.values())
+    if len(combined_pool) < 4:
+        return 0
+
+    total = min(fc.FISHING_MAX_ROUNDS, len(combined_pool))
+    used_words: set[str] = set()
+    rows = []
+    for index in range(total):
+        golden = index > 0 and random.random() < golden_chance
+        band = "advanced" if golden else random.choices(fc.FISHING_BANDS, weights=weights)[0]
+        band_pool = [w for w in band_pools[band] if w["word"] not in used_words]
+        if not band_pool:
+            band_pool = [w for w in combined_pool if w["word"] not in used_words]
+        if not band_pool:
+            break
+        chosen = random.choice(band_pool)
+        used_words.add(chosen["word"])
+
+        distractor_pool = [w for w in band_pools[band] if w["word"] != chosen["word"]]
+        if len(distractor_pool) < 3:
+            extra = [w for w in combined_pool if w["word"] != chosen["word"] and w not in distractor_pool]
+            distractor_pool = distractor_pool + extra
+        picks = random.sample(distractor_pool, min(3, len(distractor_pool)))
+        options = [chosen["word"]] + [d["word"] for d in picks]
+        random.shuffle(options)
+
+        kind = "golden" if golden else fc.FISHING_BAND_KIND[band]
+        rows.append(
+            {
+                "duel_id": duel_id,
+                "round_index": index,
+                "general_word_id": chosen["id"],
+                "options": options,
+                "correct_option": chosen["word"],
+                "fish_kind": kind,
+                "fish_points": fc.FISHING_FISH_POINTS[kind],
+            }
+        )
+
+    supabase_admin.table("duel_rounds").insert(rows).execute()
+    return len(rows)
+
+
+def _claim_fish(duel_id: str, round_row: dict, user_id: str, won_at: datetime) -> bool:
+    """Baligi atomik tutar: sadece winner_id hala NULL ise yazar (ilk gelen
+    kazanir, esitlikte sunucuya once ulasan). True = bu cagri kazandi; skor
+    fish_points kadar artirilir."""
+    claimed = (
+        supabase_admin.table("duel_rounds")
+        .update({"winner_id": user_id, "won_at": won_at.isoformat()})
+        .eq("id", round_row["id"])
+        .is_("winner_id", "null")
+        .execute()
+        .data
+    )
+    if not claimed:
+        return False
+    participant = (
+        supabase_admin.table("duel_participants")
+        .select("score")
+        .eq("duel_id", duel_id)
+        .eq("user_id", user_id)
+        .single()
+        .execute()
+    )
+    new_score = (participant.data or {}).get("score", 0) + (round_row.get("fish_points") or 0)
+    supabase_admin.table("duel_participants").update({"score": new_score}).eq(
+        "duel_id", duel_id
+    ).eq("user_id", user_id).execute()
+    return True
+
+
+def _resolve_fishing_bots(duel: dict, round_row: dict) -> dict:
+    """Turdaki bot katilimcilarin PLANLANAN dogru cevap zamani gelmisse
+    (tur basindan beri gecen sure >= plan) baligi onlar adina tutar; won_at
+    = planlanan zaman (sunucu saatine gore adil yaris). Insan cevabi,
+    polling ve advance tarafindan cagrilir -- insan cevabindan ONCE
+    cagrilmasi sart (bot daha once tutmus olabilir). Guncel round_row doner."""
+    if round_row.get("winner_id") or not round_row.get("started_at"):
+        return round_row
+    started = datetime.fromisoformat(round_row["started_at"])
+    elapsed = (datetime.now(UTC) - started).total_seconds()
+    active_ids = _active_participant_ids(duel["id"])
+    if not active_ids:
+        return round_row
+    bots = (
+        supabase_admin.table("profiles")
+        .select("id, bot_difficulty")
+        .in_("id", active_ids)
+        .eq("is_bot", True)
+        .execute()
+        .data
+    ) or []
+    best: tuple[float, str] | None = None
+    for bot in bots:
+        offset = fc.bot_claim_offset(
+            round_row["id"], bot["id"], bot.get("bot_difficulty") or "orta"
+        )
+        if offset is not None and offset <= elapsed and (best is None or offset < best[0]):
+            best = (offset, bot["id"])
+    if best is None:
+        return round_row
+    _claim_fish(duel["id"], round_row, best[1], started + timedelta(seconds=best[0]))
+    fresh = (
+        supabase_admin.table("duel_rounds").select("*").eq("id", round_row["id"]).single().execute()
+    )
+    return fresh.data or round_row
+
+
+def _fishing_caught_count(duel_id: str) -> int:
+    return (
+        supabase_admin.table("duel_rounds")
+        .select("id", count="exact")
+        .eq("duel_id", duel_id)
+        .not_.is_("winner_id", "null")
+        .execute()
+        .count
+        or 0
+    )
+
+
+def _fishing_match_over(duel: dict) -> bool:
+    """Mac 10 balik tutulunca VEYA 3 dakika dolunca biter."""
+    if _fishing_caught_count(duel["id"]) >= fc.FISHING_TARGET_FISH:
+        return True
+    if duel.get("started_at"):
+        started = datetime.fromisoformat(duel["started_at"])
+        if (datetime.now(UTC) - started).total_seconds() >= fc.FISHING_MATCH_SECONDS:
+            return True
+    return False
+
+
+def _record_roadmap_result(duel: dict, participant_rows: list[dict]) -> None:
+    """Yol haritasindan acilan mac bittiyse: insan oyuncu botu KESIN farkla
+    (>) yendiyse dugumu tamamlandi isaretler (berabere = tekrar). En iyi
+    skor korunur."""
+    stage, node = duel.get("roadmap_stage"), duel.get("roadmap_node")
+    if not stage or not node or len(participant_rows) < 2:
+        return
+    bot_ids = _bot_profile_ids()
+    humans = [p for p in participant_rows if p["user_id"] not in bot_ids]
+    bots = [p for p in participant_rows if p["user_id"] in bot_ids]
+    if len(humans) != 1 or not bots:
+        return
+    human = humans[0]
+    if human["score"] <= max(b["score"] for b in bots):
+        return
+    existing = (
+        supabase_admin.table("fishing_roadmap_progress")
+        .select("best_score")
+        .eq("user_id", human["user_id"])
+        .eq("stage", stage)
+        .eq("node", node)
+        .execute()
+        .data
+    )
+    best = max(human["score"], existing[0]["best_score"]) if existing else human["score"]
+    supabase_admin.table("fishing_roadmap_progress").upsert(
+        {
+            "user_id": human["user_id"],
+            "stage": stage,
+            "node": node,
+            "best_score": best,
+            "completed_at": datetime.now(UTC).isoformat(),
+        },
+        on_conflict="user_id,stage,node",
+    ).execute()
+
+
+def _fishing_round_response(duel: dict, round_row: dict, user_id: str) -> DuelRoundPublic:
+    round_row = _resolve_fishing_bots(duel, round_row)
+    now = datetime.now(UTC)
+    ends_at = round_row.get("ends_at")
+    expired = bool(ends_at) and now > datetime.fromisoformat(ends_at)
+    over = bool(round_row.get("winner_id")) or expired
+
+    lock_until = None
+    answer_row = (
+        supabase_admin.table("duel_answers")
+        .select("fishing_lock_until")
+        .eq("duel_round_id", round_row["id"])
+        .eq("user_id", user_id)
+        .execute()
+        .data
+    )
+    if answer_row and answer_row[0].get("fishing_lock_until"):
+        candidate = datetime.fromisoformat(answer_row[0]["fishing_lock_until"])
+        if candidate > now:
+            lock_until = candidate
+
+    score_rows = (
+        supabase_admin.table("duel_participants")
+        .select("user_id, score")
+        .eq("duel_id", duel["id"])
+        .execute()
+        .data
+    ) or []
+    match_ends_at = None
+    if duel.get("started_at"):
+        match_ends_at = datetime.fromisoformat(duel["started_at"]) + timedelta(
+            seconds=fc.FISHING_MATCH_SECONDS
+        )
+    return DuelRoundPublic(
+        round_index=round_row["round_index"],
+        mode="fishing",
+        definition=_definition_for_round(round_row),
+        options=round_row["options"],
+        fish_kind=round_row.get("fish_kind"),
+        fish_points=round_row.get("fish_points"),
+        winner_id=round_row.get("winner_id"),
+        won_at=round_row.get("won_at"),
+        lock_until=lock_until,
+        server_now=now,
+        correct_option=round_row["correct_option"] if over else None,
+        fish_caught=_fishing_caught_count(duel["id"]),
+        fish_target=fc.FISHING_TARGET_FISH,
+        match_ends_at=match_ends_at,
+        scores={r["user_id"]: r["score"] for r in score_rows},
         started_at=round_row.get("started_at"),
         ends_at=round_row.get("ends_at"),
     )
@@ -1100,10 +1355,17 @@ async def create_duel(
     duel_in: DuelCreate,
     current_user=Depends(get_current_user),
 ):
-    entitlements.consume(current_user.id, "duels")  # ücretsiz: günde 3 düello
+    # ücretsiz: günde 3 düello; Olta Düellosu ayrı kota ("fishing": günde 3 maç,
+    # premium sınırsız)
+    entitlements.consume(current_user.id, "fishing" if duel_in.mode == "fishing" else "duels")
     """Yeni düello odası aç. Oluşturan kullanıcı otomatik olarak ilk
     katılımcı olarak eklenir."""
     learning_lang = duel_in.learning_lang or _get_learning_lang(current_user.id)
+    if duel_in.mode == "fishing":
+        # Olta düellosu 1'e 1 (iki iskele); tur sayısı sabit (3 dk / 10 sn)
+        duel_in = duel_in.model_copy(
+            update={"max_players": 2, "round_count": fc.FISHING_MAX_ROUNDS}
+        )
 
     result = (
         supabase_admin.table("duels")
@@ -1281,6 +1543,14 @@ async def start_duel(
         generated = _generate_wordle_rounds(duel_id, duel["learning_lang"], duel["round_count"])
     elif duel["mode"] == "lingo":
         generated = _generate_lingo_rounds(duel_id, duel["learning_lang"], duel["round_count"])
+    elif duel["mode"] == "fishing":
+        stage_cfg = fc.stage_config(duel.get("roadmap_stage") or 0) or {}
+        generated = _generate_fishing_rounds(
+            duel_id,
+            duel["learning_lang"],
+            stage_cfg.get("weights"),
+            stage_cfg.get("golden", fc.DEFAULT_GOLDEN_CHANCE),
+        )
     else:
         generated = _generate_rounds(duel_id, duel["learning_lang"], duel["round_count"])
     if generated == 0:
@@ -1335,6 +1605,8 @@ async def begin_current_round(
             duration = WORDLE_ROUND_DURATION_SECONDS
         elif duel["mode"] == "lingo":
             duration = LINGO_ROUND_DURATION_SECONDS
+        elif duel["mode"] == "fishing":
+            duration = fc.FISHING_ROUND_SECONDS
         else:
             duration = ROUND_DURATION_SECONDS
         ends_at = now + timedelta(seconds=duration)
@@ -1374,8 +1646,8 @@ async def submit_round_answer(
     # "tamamlanmis" isaretleyebiliyordu (hile/oyun butunlugu acigi).
     # submit_round_guess_letter zaten simetrik kontrolu yapiyordu
     # (mode != "wordle" -> 400), burasi eksikti.
-    if duel["mode"] in ("wordle", "lingo"):
-        raise HTTPException(status_code=400, detail="Bu uç nokta wordle/lingo modu için kullanılamaz.")
+    if duel["mode"] in ("wordle", "lingo", "fishing"):
+        raise HTTPException(status_code=400, detail="Bu uç nokta wordle/lingo/fishing modu için kullanılamaz.")
     round_row = _get_round_or_404(duel_id, duel["current_round_index"])
 
     if not round_row.get("started_at"):
@@ -1796,6 +2068,122 @@ async def lingo_round_timeout(
     )
 
 
+@router.post("/{duel_id}/rounds/fish", response_model=DuelFishResponse)
+async def submit_round_fish(
+    duel_id: str,
+    answer_in: DuelAnswerRequest,
+    current_user=Depends(get_current_user),
+):
+    """Olta Duellosu: şu anki turda bir şık seçer. İLK DOĞRU cevap veren
+    balığı tutar (karar sunucu zamanıyla, atomik -- bkz. _claim_fish); ikinci
+    oyuncunun o turdaki doğru cevabı geçersiz sayılır (round_over). Yanlış
+    cevap oyuncuya FISHING_WRONG_LOCK_SECONDS kilit koyar (oltası dolanır);
+    kilit sürerken gelen cevap işlenmez, aynı turda tekrar denenebilir ve
+    rakip hâlâ doğru cevaplayabilir. Süre dolduysa balık kaçar (400)."""
+    duel = _get_duel_or_404(duel_id)
+    if duel["status"] != "active":
+        raise HTTPException(status_code=400, detail="Düello aktif değil.")
+    if duel["mode"] != "fishing":
+        raise HTTPException(status_code=400, detail="Bu uç nokta sadece olta düellosu içindir.")
+    if current_user.id not in _active_participant_ids(duel_id):
+        raise HTTPException(status_code=403, detail="Bu düelloya katılmıyorsun.")
+    round_row = _get_round_or_404(duel_id, duel["current_round_index"])
+    if not round_row.get("started_at"):
+        raise HTTPException(status_code=400, detail="Tur henüz başlamadı.")
+
+    now = datetime.now(UTC)  # SUNUCU zamanı -- istemci saatine güvenilmez
+    if now > datetime.fromisoformat(round_row["ends_at"]):
+        raise HTTPException(status_code=400, detail="Balık kaçtı, süre doldu.")
+
+    # Botların planlanan (daha erken) doğru cevabı insandan ÖNCE işlenir.
+    round_row = _resolve_fishing_bots(duel, round_row)
+    kind = round_row.get("fish_kind")
+    points = round_row.get("fish_points") or 0
+    is_correct = answer_in.selected_option == round_row["correct_option"]
+
+    def _my_score() -> int:
+        row = (
+            supabase_admin.table("duel_participants")
+            .select("score")
+            .eq("duel_id", duel_id)
+            .eq("user_id", current_user.id)
+            .single()
+            .execute()
+        )
+        return (row.data or {}).get("score", 0)
+
+    if round_row.get("winner_id"):
+        return DuelFishResponse(
+            is_correct=is_correct,
+            caught=False,
+            round_over=True,
+            winner_id=round_row["winner_id"],
+            fish_kind=kind,
+            fish_points=points,
+            correct_option=round_row["correct_option"],
+            score=_my_score(),
+        )
+
+    existing = (
+        supabase_admin.table("duel_answers")
+        .select("id, fishing_wrong_count, fishing_lock_until")
+        .eq("duel_round_id", round_row["id"])
+        .eq("user_id", current_user.id)
+        .execute()
+        .data
+    )
+    answer_row = existing[0] if existing else None
+    if answer_row and answer_row.get("fishing_lock_until"):
+        locked_until = datetime.fromisoformat(answer_row["fishing_lock_until"])
+        if locked_until > now:
+            return DuelFishResponse(
+                is_correct=False, caught=False, locked=True, lock_until=locked_until,
+                fish_kind=kind, fish_points=points, score=_my_score(),
+            )
+
+    fields: dict = {"selected_option": answer_in.selected_option, "is_correct": is_correct}
+    if not is_correct:
+        lock_until = now + timedelta(seconds=fc.FISHING_WRONG_LOCK_SECONDS)
+        fields["fishing_lock_until"] = lock_until.isoformat()
+        fields["fishing_wrong_count"] = ((answer_row or {}).get("fishing_wrong_count") or 0) + 1
+    if answer_row:
+        supabase_admin.table("duel_answers").update(fields).eq("id", answer_row["id"]).execute()
+    else:
+        try:
+            supabase_admin.table("duel_answers").insert(
+                {"duel_round_id": round_row["id"], "user_id": current_user.id, **fields}
+            ).execute()
+        except Exception:
+            # UNIQUE(duel_round_id, user_id): çift tıklama yarışı -- güncelle
+            supabase_admin.table("duel_answers").update(fields).eq(
+                "duel_round_id", round_row["id"]
+            ).eq("user_id", current_user.id).execute()
+
+    if not is_correct:
+        return DuelFishResponse(
+            is_correct=False, caught=False, locked=True, lock_until=lock_until,
+            fish_kind=kind, fish_points=points, score=_my_score(),
+        )
+
+    caught = _claim_fish(duel_id, round_row, current_user.id, now)
+    winner_id = current_user.id
+    if not caught:
+        fresh = (
+            supabase_admin.table("duel_rounds").select("winner_id").eq("id", round_row["id"]).single().execute()
+        )
+        winner_id = (fresh.data or {}).get("winner_id")
+    return DuelFishResponse(
+        is_correct=True,
+        caught=caught,
+        round_over=not caught,
+        winner_id=winner_id,
+        fish_kind=kind,
+        fish_points=points,
+        correct_option=round_row["correct_option"],
+        score=_my_score(),
+    )
+
+
 @router.post("/{duel_id}/rounds/advance", response_model=DuelStatusResponse)
 async def advance_round(
     duel_id: str,
@@ -1834,6 +2222,12 @@ async def advance_round(
             for r in progress_rows
             if r.get("is_correct") or (r.get("wrong_guesses") or 0) >= MAX_WRONG_GUESSES
         )
+    elif duel["mode"] == "fishing":
+        # Tur bitti = balik tutuldu (bot dahil; once planlanan bot cevaplari
+        # cozulur) veya sure doldu. answered_count genel kontrole
+        # "herkes bitirdi" olarak yansitilir.
+        round_row = _resolve_fishing_bots(duel, round_row)
+        answered_count = len(active_ids) if round_row.get("winner_id") else 0
     elif duel["mode"] == "lingo":
         _auto_complete_lingo_bots(duel_id, round_row, active_ids)
         progress_rows = (
@@ -1876,6 +2270,8 @@ async def advance_round(
         .count
         or 0
     ) > 0
+    if duel["mode"] == "fishing" and has_next and _fishing_match_over(duel):
+        has_next = False  # 10 balik tutuldu veya 3 dakika doldu
 
     if has_next:
         result = (
@@ -1890,9 +2286,13 @@ async def advance_round(
             supabase_admin.table("duels")
             .update({"status": "finished", "ended_at": datetime.now(UTC).isoformat()})
             .eq("id", duel_id)
+            .eq("status", "active")
             .execute()
         )
-        duel = result.data[0]
+        # Iki istemci ayni anda advance cagirirsa XP/rozet IKI KEZ dagitilmasin:
+        # sadece 'active' -> 'finished' gecisini yapan cagri odul dagitir.
+        just_finished = bool(result.data)
+        duel = result.data[0] if result.data else _get_duel_or_404(duel_id)
 
         participant_rows = (
             supabase_admin.table("duel_participants")
@@ -1901,7 +2301,7 @@ async def advance_round(
             .execute()
             .data
         ) or []
-        if participant_rows:
+        if participant_rows and just_finished:
             top_score = max(p["score"] for p in participant_rows)
             # Faz 3f (migration 048) -- "kusursuz duello" rozeti icin bu
             # oda GERCEKTEN kac tur urettiyse (havuz yetersizse
@@ -1930,9 +2330,13 @@ async def advance_round(
                 per_round_max_score = WORDLE_COMPLETE_POINTS
             elif duel["mode"] == "lingo":
                 per_round_max_score = LINGO_COMPLETE_POINTS
+            elif duel["mode"] == "fishing":
+                per_round_max_score = 0  # mukemmel duello rozeti balik modunda yok
             else:
                 per_round_max_score = ANSWER_SCORE_POINTS
             max_possible_score = (generated_rounds_result.count or 0) * per_round_max_score
+            if duel["mode"] == "fishing":
+                _record_roadmap_result(duel, participant_rows)
             for p in participant_rows:
                 await award_xp(
                     user_id=p["user_id"],
@@ -2130,8 +2534,10 @@ async def invite_friend_to_duel(
                 "learning_lang": learning_lang,
                 "mode": invite_in.mode,
                 "created_by": current_user.id,
-                "max_players": invite_in.max_players,
-                "round_count": invite_in.round_count,
+                "max_players": 2 if invite_in.mode == "fishing" else invite_in.max_players,
+                "round_count": (
+                    fc.FISHING_MAX_ROUNDS if invite_in.mode == "fishing" else invite_in.round_count
+                ),
                 "is_private": True,
             }
         )

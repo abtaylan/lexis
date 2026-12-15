@@ -20,12 +20,12 @@ const TIER: Record<string, Record<string, string>> = {
 const FEATURE: Record<string, Record<string, string>> = {
   tr: {
     quiz_rounds: 'Quiz ve oyun turu', lexo_rounds: 'Lexo oyunu', telaffuz: 'Telaffuz', exam_questions: 'Sınav sorusu',
-    duels: 'Düello', roleplay: 'Diyalog pratiği (yapay zekâ)', image_scan: 'Görselden kelime', exam_full_mock: 'Tam deneme sınavı',
+    duels: 'Düello', fishing: 'Olta Düellosu', roleplay: 'Diyalog pratiği (yapay zekâ)', image_scan: 'Görselden kelime', exam_full_mock: 'Tam deneme sınavı',
     detailed_report: 'Detaylı rapor', league_create: 'Özel lig oluşturma', article_levels: 'Makale seviyeleri',
   },
   en: {
     quiz_rounds: 'Quiz and game rounds', lexo_rounds: 'Lexo games', telaffuz: 'Pronunciation', exam_questions: 'Exam questions',
-    duels: 'Duels', roleplay: 'Roleplay (AI conversation)', image_scan: 'Image scan', exam_full_mock: 'Full mock exam',
+    duels: 'Duels', fishing: 'Fishing Duel', roleplay: 'Roleplay (AI conversation)', image_scan: 'Image scan', exam_full_mock: 'Full mock exam',
     detailed_report: 'Detailed report', league_create: 'Create custom league', article_levels: 'Article levels',
   },
 };

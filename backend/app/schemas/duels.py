@@ -19,7 +19,7 @@ class DuelCreate(BaseModel):
     deseniyle tutarlı, DB tarafında zaten aynı public.game_mode enum'u)."""
 
     learning_lang: str | None = None
-    mode: str = Field(default="multiple_choice", pattern="^(multiple_choice|wordle|lingo)$")
+    mode: str = Field(default="multiple_choice", pattern="^(multiple_choice|wordle|lingo|fishing)$")
     max_players: int = Field(default=8, ge=2, le=20)
     round_count: int = Field(default=10, ge=1, le=50)
 
@@ -45,6 +45,10 @@ class DuelResponse(BaseModel):
     started_at: datetime | None = None
     ended_at: datetime | None = None
     participant_count: int = 0
+    # Olta Düellosu (15 Aralık 2026) -- "sisteme karşı" yol haritasından
+    # açılan maçta bölüm/düğüm; normal odada None.
+    roadmap_stage: int | None = None
+    roadmap_node: int | None = None
 
 
 class DuelListResponse(BaseModel):
@@ -118,6 +122,21 @@ class DuelRoundPublic(BaseModel):
     # lingo_attempt_ends_at'ten), henuz hic tahmin yoksa round'un
     # started_at + 10 sn olarak hesaplanir (bkz. _round_public_response).
     lingo_attempt_ends_at: datetime | None = None
+    # Olta Düellosu (mode='fishing', 15 Aralık 2026) -- soru alanları
+    # (definition/options) multiple_choice ile AYNI; ek olarak balık bilgisi.
+    # correct_option SADECE tur bittiyse (balık tutuldu veya süre doldu)
+    # doldurulur -- tur sürerken doğru cevap asla gönderilmez.
+    fish_kind: str | None = None
+    fish_points: int | None = None
+    winner_id: str | None = None
+    won_at: datetime | None = None
+    lock_until: datetime | None = None  # bu kullanıcının oltası kilitliyse bitiş
+    server_now: datetime | None = None  # istemci saat farkını düzeltmek için
+    correct_option: str | None = None
+    fish_caught: int | None = None
+    fish_target: int | None = None
+    match_ends_at: datetime | None = None
+    scores: dict[str, int] | None = None
     started_at: datetime | None = None
     ends_at: datetime | None = None
 
@@ -130,6 +149,24 @@ class DuelAnswerResponse(BaseModel):
     is_correct: bool
     correct_option: str
     score: int
+
+
+class DuelFishResponse(BaseModel):
+    """POST /{duel_id}/rounds/fish cevabı (Olta Düellosu). caught=True ise
+    balığı bu kullanıcı tuttu. locked=True: oltası kilitli (yanlış cevap veya
+    kilit sürerken tekrar tıklama) -- lock_until'e kadar cevap geçersiz.
+    round_over=True: tur zaten bitti (rakip tuttu) -- bu cevap geçersiz."""
+
+    is_correct: bool
+    caught: bool
+    locked: bool = False
+    lock_until: datetime | None = None
+    round_over: bool = False
+    winner_id: str | None = None
+    fish_kind: str | None = None
+    fish_points: int = 0
+    correct_option: str | None = None
+    score: int = 0
 # ============================================================
 # Faz 3f (10 Eylul 2026 kullanici istegi -- "arkadasa davet gonderme ekle")
 # -- ozel (is_private) bir duello odasina arkadas daveti. challenges
@@ -146,7 +183,7 @@ class DuelInviteCreate(BaseModel):
     etmek -- accept sirasinda oda dolu degilse eklenir)."""
 
     username: str
-    mode: str = Field(default="multiple_choice", pattern="^(multiple_choice|wordle|lingo)$")
+    mode: str = Field(default="multiple_choice", pattern="^(multiple_choice|wordle|lingo|fishing)$")
     max_players: int = Field(default=2, ge=2, le=8)
     round_count: int = Field(default=10, ge=1, le=50)
 

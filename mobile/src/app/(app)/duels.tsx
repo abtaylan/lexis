@@ -2,13 +2,14 @@ import React, { useState } from 'react';
 import { ActivityIndicator, Pressable, StyleSheet, Text, View } from 'react-native';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { router } from 'expo-router';
-import { Swords, Plus, Users, UserPlus, Check, X, Clock, Trash2 } from 'lucide-react-native';
+import { Fish, Swords, Plus, Users, UserPlus, Check, X, Clock, Trash2 } from 'lucide-react-native';
 import { duelsApi } from '@/api/duels';
 import { socialApi } from '@/api/social';
 import { useAuth } from '@/store/auth';
 import type { DuelResponse, DuelInviteItem, DuelMode, FriendshipItem } from '@/api/types';
 import { DUELS_STRINGS } from '@/i18n/duelsStrings';
 import { useLocale } from '@/i18n';
+import { fishStrings } from '@/i18n/fishingStrings';
 import { useThemeColors } from '@/hooks/useThemeColors';
 import { radius, spacing } from '@/constants/theme';
 import { ScreenContainer } from '@/components/ui/ScreenContainer';
@@ -36,6 +37,7 @@ export default function DuelsLobbyScreen() {
   const qc = useQueryClient();
   const { user } = useAuth();
   const ds = DUELS_STRINGS[locale] ?? DUELS_STRINGS.tr;
+  const fs = fishStrings(locale);
 
   const [selectedFriendUsername, setSelectedFriendUsername] = useState<string | null>(null);
   // 18 Eylul 2026 -- kullanici istegi: "adam asmacada duello olmali" -- backend
@@ -122,11 +124,22 @@ export default function DuelsLobbyScreen() {
         </View>
       </View>
 
+      <Pressable
+        onPress={() => router.push('/(app)/fishing' as never)}
+        style={[styles.fishLink, { backgroundColor: c.primarySoft, borderColor: c.border }]}
+      >
+        <Fish color={c.primary} size={18} />
+        <View style={{ flex: 1 }}>
+          <Text style={{ color: c.text, fontWeight: '700', fontSize: 13 }}>{fs.title}</Text>
+          <Text style={{ color: c.textMuted, fontSize: 11 }}>{fs.roadmapSub}</Text>
+        </View>
+      </Pressable>
+
       <View style={styles.modeToggleRow}>
         {/* Lingo (26 Kasım 2026, kullanıcı isteği -- "sadece sisteme karşı
             değil, sistemdeki kullanıcılarla da oynanacak"): üçüncü mod
             seçeneği olarak eklendi, web/duels/page.tsx'teki AYNI sıralama. */}
-        {(['multiple_choice', 'wordle', 'lingo'] as DuelMode[]).map((m) => {
+        {(['multiple_choice', 'wordle', 'lingo', 'fishing'] as DuelMode[]).map((m) => {
           const active = createMode === m;
           return (
             <Pressable
@@ -138,7 +151,7 @@ export default function DuelsLobbyScreen() {
               ]}
             >
               <Text style={{ color: active ? '#fff' : c.textSecondary, fontSize: 12, fontWeight: '700' }}>
-                {m === 'wordle' ? ds.modeWordleLabel : m === 'lingo' ? ds.modeLingoLabel : ds.modeQuizLabel}
+                {m === 'wordle' ? ds.modeWordleLabel : m === 'lingo' ? ds.modeLingoLabel : m === 'fishing' ? fs.title : ds.modeQuizLabel}
               </Text>
             </Pressable>
           );
@@ -326,11 +339,12 @@ export default function DuelsLobbyScreen() {
 }
 
 const styles = StyleSheet.create({
+  fishLink: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm, borderWidth: 1, borderRadius: radius.md, padding: spacing.md, marginBottom: spacing.sm },
   headerRow: { marginBottom: spacing.md },
   headerLeft: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
   headerIcon: { width: 40, height: 40, borderRadius: radius.md, alignItems: 'center', justifyContent: 'center' },
-  modeToggleRow: { flexDirection: 'row', gap: spacing.sm, marginBottom: spacing.sm },
-  modeChip: { flex: 1, alignItems: 'center', justifyContent: 'center', borderWidth: 1.5, borderRadius: radius.md, paddingVertical: spacing.sm },
+  modeToggleRow: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm, marginBottom: spacing.sm },
+  modeChip: { flexGrow: 1, minWidth: '40%', alignItems: 'center', justifyContent: 'center', borderWidth: 1.5, borderRadius: radius.md, paddingVertical: spacing.sm },
   createBtn: {
     flexDirection: 'row',
     alignItems: 'center',

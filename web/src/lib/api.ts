@@ -49,6 +49,8 @@ import type {
   DuelMode,
   DuelGuessLetterResponse,
   DuelLingoGuessResponse,
+  DuelFishResponse,
+  FishingRoadmap,
   AddWordFromQuestionResult,
   ExamQuestionSuggestionInput,
   ExamQuestionSuggestionResult,
@@ -1789,6 +1791,27 @@ export const duelsApi = {
   // lingo_round_timeout).
   lingoTimeout: async (duelId: string): Promise<DuelLingoGuessResponse> => {
     const res = await api.post<DuelLingoGuessResponse>(`/duels/${duelId}/rounds/lingo-timeout`, {});
+    return res.data;
+  },
+
+  // Olta Düellosu (15 Aralık 2026): şu anki turda bir şık seç -- ilk doğru
+  // cevap balığı tutar (bkz. backend duels.py::submit_round_fish).
+  fish: async (duelId: string, selectedOption: string): Promise<DuelFishResponse> => {
+    const res = await api.post<DuelFishResponse>(`/duels/${duelId}/rounds/fish`, {
+      selected_option: selectedOption,
+    });
+    return res.data;
+  },
+};
+
+// ── Olta Düellosu "sisteme karşı" yol haritası (backend routes/fishing.py) ──
+export const fishingApi = {
+  getRoadmap: async (): Promise<FishingRoadmap> => {
+    const res = await api.get<FishingRoadmap>('/fishing/roadmap');
+    return res.data;
+  },
+  play: async (stage: number, node: number): Promise<DuelResponse> => {
+    const res = await api.post<DuelResponse>('/fishing/roadmap/play', { stage, node });
     return res.data;
   },
 };

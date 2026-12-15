@@ -31,6 +31,7 @@ import { duelsApi } from '@/lib/api';
 import { useAuth } from '@/store/auth';
 import { useLocale, type Locale } from '@/lib/i18n';
 import { supabase } from '@/lib/supabase';
+import FishingArena from '@/components/fishing/FishingArena';
 import type { DuelStatusResponse, DuelRoundPublic, DuelGuessLetterResponse, DuelLingoGuessResponse } from '@/types';
 
 function errorDetail(err: unknown): string | undefined {
@@ -282,7 +283,9 @@ export default function DuelRoomPage() {
       setDuel(status);
       setError(null);
 
-      if (status.status === 'active') {
+      // Olta Düellosu (mode='fishing') turlarını kendi bileşeni (FishingArena) 700 ms'de
+      // bir çeker; bu sayfa sadece oda durumunu/bitişi izler.
+      if (status.status === 'active' && status.mode !== 'fishing') {
         const r = await duelsApi.getCurrentRound(duelId);
         if (lastRoundIndex.current !== r.round_index) {
           lastRoundIndex.current = r.round_index;
@@ -507,6 +510,10 @@ export default function DuelRoomPage() {
   }
 
   if (!duel) return null;
+
+  if (duel.mode === 'fishing' && duel.status !== 'waiting') {
+    return <FishingArena duel={duel} userId={user?.id} onRefresh={tick} />;
+  }
 
   const isHost = duel.created_by === user?.id;
   const isWordle = duel.mode === 'wordle';

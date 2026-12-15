@@ -1380,6 +1380,9 @@ export interface DuelResponse {
   started_at?: string | null;
   ended_at?: string | null;
   participant_count: number;
+  // Olta Düellosu yol haritası maçı (yoksa null/undefined)
+  roadmap_stage?: number | null;
+  roadmap_node?: number | null;
 }
 
 export interface DuelListResponse {
@@ -1399,7 +1402,7 @@ export interface DuelStatusResponse extends DuelResponse {
   participants: DuelParticipantItem[];
 }
 
-export type DuelMode = 'multiple_choice' | 'wordle' | 'lingo';
+export type DuelMode = 'multiple_choice' | 'wordle' | 'lingo' | 'fishing';
 
 export interface DuelRoundPublic {
   round_index: number;
@@ -1438,8 +1441,62 @@ export interface DuelRoundPublic {
   // ortak ends_at'i yerine; bkz. backend duels.py submit_round_guess_word
   // yorumu). Bu kullanıcıya özel.
   lingo_attempt_ends_at?: string | null;
+  // Olta Düellosu (mode='fishing', 15 Aralık 2026) -- definition/options
+  // multiple_choice ile aynı. correct_option SADECE tur bittiyse dolu.
+  fish_kind?: FishKind | null;
+  fish_points?: number | null;
+  winner_id?: string | null;
+  won_at?: string | null;
+  lock_until?: string | null;
+  server_now?: string | null;
+  correct_option?: string | null;
+  fish_caught?: number | null;
+  fish_target?: number | null;
+  match_ends_at?: string | null;
+  scores?: Record<string, number> | null;
   started_at?: string | null;
   ends_at?: string | null;
+}
+
+export type FishKind = 'small' | 'medium' | 'big' | 'golden';
+
+export interface DuelFishResponse {
+  is_correct: boolean;
+  caught: boolean;
+  locked: boolean;
+  lock_until?: string | null;
+  round_over: boolean;
+  winner_id?: string | null;
+  fish_kind?: FishKind | null;
+  fish_points: number;
+  correct_option?: string | null;
+  score: number;
+}
+
+export interface FishingNode {
+  node: number;
+  status: 'done' | 'current' | 'locked';
+  best_score?: number | null;
+}
+
+export interface FishingStage {
+  stage: number;
+  key: 'pond' | 'river' | 'lake' | 'deep' | 'ocean';
+  bot: 'kolay' | 'orta' | 'zor' | 'usta';
+  nodes: FishingNode[];
+  completed: number;
+  total: number;
+  unlocked: boolean;
+}
+
+export interface FishingRoadmap {
+  stages: FishingStage[];
+  current_stage?: number | null;
+  current_node?: number | null;
+  all_done: boolean;
+  next_section_soon: boolean;
+  quota_limit?: number | null; // null = sınırsız
+  quota_used: number;
 }
 
 export interface DuelAnswerResponse {

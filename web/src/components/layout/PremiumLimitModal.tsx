@@ -8,7 +8,7 @@ import { Crown, X } from 'lucide-react';
 const TIER_TR: Record<string, string> = { bronze: 'Bronz', silver: 'Gümüş', gold: 'Altın' };
 const FEATURE_TR: Record<string, string> = {
   quiz_rounds: 'Quiz ve oyun turu', lexo_rounds: 'Lexo oyunu', telaffuz: 'Telaffuz', exam_questions: 'Sınav sorusu',
-  duels: 'Düello', roleplay: 'Roleplay (yapay zekâ konuşma)', image_scan: 'Görselden kelime', exam_full_mock: 'Tam deneme sınavı',
+  duels: 'Düello', fishing: 'Olta Düellosu', roleplay: 'Roleplay (yapay zekâ konuşma)', image_scan: 'Görselden kelime', exam_full_mock: 'Tam deneme sınavı',
   detailed_report: 'Detaylı rapor', league_create: 'Özel lig oluşturma', article_levels: 'Makale alt/üst seviyeleri',
 };
 

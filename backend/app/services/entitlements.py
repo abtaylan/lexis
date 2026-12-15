@@ -27,6 +27,8 @@ FEATURES: dict[str, dict] = {
     "telaffuz":        {"kind": "quota", "limit": 5,  "period": "day"},
     "exam_questions":  {"kind": "quota", "limit": 20, "period": "day"},    # Sınav hazırlık soruları
     "duels":           {"kind": "quota", "limit": 3,  "period": "day"},
+    # Olta Düellosu: ücretsiz günde 3 maç, HERHANGİ bir premium seviyede sınırsız (Behçet, 15 Aralık 2026)
+    "fishing":         {"kind": "quota", "limit": 3,  "period": "day", "premium_unlimited": True},
     "roleplay":        {"kind": "lock",  "min_tier": "gold"},               # Tamamen premium (yapay zekâ)
     "image_scan":      {"kind": "lock",  "min_tier": "silver"},
     "exam_full_mock":  {"kind": "lock",  "min_tier": "silver"},             # Tam deneme sınavları
@@ -71,6 +73,8 @@ def _limit_for(feature: str, tier: str | None) -> int | None:
     f = FEATURES[feature]
     mult = QUOTA_MULT[tier]
     if mult is None:
+        return None
+    if f.get("premium_unlimited") and tier is not None:
         return None
     return f["limit"] * mult
 

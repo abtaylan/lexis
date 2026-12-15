@@ -15,9 +15,11 @@
 import { useEffect, useState, useCallback } from 'react';
 import { useRouter } from 'next/navigation';
 import { AxiosError } from 'axios';
-import { Swords, Plus, Users, Loader2, RefreshCw, UserPlus, Check, X, Clock, Trash2 } from 'lucide-react';
+import Link from 'next/link';
+import { Swords, Plus, Users, Loader2, RefreshCw, UserPlus, Check, X, Clock, Trash2, Fish } from 'lucide-react';
 import { duelsApi, socialApi } from '@/lib/api';
 import { useLocale, type Locale } from '@/lib/i18n';
+import { fishStrings } from '@/lib/fishingStrings';
 import { useAuth } from '@/store/auth';
 import type { DuelResponse, DuelInviteItem, DuelMode, FriendshipItem } from '@/types';
 
@@ -192,6 +194,7 @@ export default function DuelsLobbyPage() {
   const router = useRouter();
   const { locale } = useLocale();
   const t = L[locale];
+  const fish = fishStrings(locale);
   const { user } = useAuth();
 
   const [duels, setDuels] = useState<DuelResponse[]>([]);
@@ -379,8 +382,8 @@ export default function DuelsLobbyPage() {
 
       {/* 18 Eylul 2026 -- oda modu secici (quiz/wordle). Yeni oda olustururken
           VE arkadasa davet gonderirken (createMode paylasilir) kullanilir. */}
-      <div className="flex items-center gap-2">
-        {(['multiple_choice', 'wordle', 'lingo'] as DuelMode[]).map((m) => {
+      <div className="flex flex-wrap items-center gap-2">
+        {(['multiple_choice', 'wordle', 'lingo', 'fishing'] as DuelMode[]).map((m) => {
           const active = createMode === m;
           return (
             <button
@@ -393,11 +396,26 @@ export default function DuelsLobbyPage() {
                   : 'bg-white dark:bg-slate-900 border-gray-200 dark:border-slate-700 text-gray-600 dark:text-slate-300 hover:bg-gray-50 dark:hover:bg-slate-800'
               }`}
             >
-              {m === 'wordle' ? t.modeWordleLabel : m === 'lingo' ? t.modeLingoLabel : t.modeQuizLabel}
+              {m === 'wordle' ? t.modeWordleLabel : m === 'lingo' ? t.modeLingoLabel : m === 'fishing' ? fish.title : t.modeQuizLabel}
             </button>
           );
         })}
       </div>
+
+      {/* Olta Düellosu (15 Aralık 2026): sisteme karşı yol haritası girişi. Kişiye karşı
+          oynamak için yukarıdaki mod seçicide "Olta Düellosu"nu seçip oda aç / davet gönder. */}
+      <Link
+        href="/fishing"
+        className="flex items-center gap-3 rounded-2xl border border-sky-100 dark:border-sky-500/20 bg-gradient-to-r from-sky-50 to-blue-50 dark:from-sky-500/10 dark:to-blue-500/10 p-4 hover:shadow-md transition-shadow"
+      >
+        <div className="w-11 h-11 rounded-xl bg-sky-500 flex items-center justify-center shrink-0">
+          <Fish className="w-5 h-5 text-white" />
+        </div>
+        <div className="min-w-0">
+          <p className="text-sm font-bold text-gray-900 dark:text-slate-100">{fish.title}</p>
+          <p className="text-xs text-gray-500 dark:text-slate-400">{fish.roadmapTitle}</p>
+        </div>
+      </Link>
 
       {/* Arkadaşını Davet Et (Faz 3f) */}
       <div className="bg-white dark:bg-slate-900 rounded-2xl border border-gray-100 dark:border-slate-800 shadow-sm p-4 space-y-3">

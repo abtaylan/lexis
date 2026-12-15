@@ -22,6 +22,7 @@ from app.api.routes import (
     duels,
     exam_reminders,
     exams,
+    fishing,
     focus,
     games,
     grammar,
@@ -105,6 +106,8 @@ app.include_router(
 # V2 madde #6/#7 Faz 3a+3e -- Gercek Zamanli Duello (oda yasam dongusu +
 # round-servis uclari, bkz. duels.py modul docstring'i).
 app.include_router(duels.router, prefix="/api/v1/duels", tags=["Duels"])
+# Olta Düellosu yol haritası (15 Aralık 2026) -- maç mantığı duels.py'de.
+app.include_router(fishing.router, prefix="/api/v1/fishing", tags=["Fishing"])
 app.include_router(custom_leagues.router, prefix="/api/v1/custom-leagues", tags=["Custom Leagues"])
 app.include_router(subscription.router, prefix="/api/v1/subscription", tags=["Subscription"])
 app.include_router(user_languages.router, prefix="/api/v1/me/languages", tags=["User Languages"])
