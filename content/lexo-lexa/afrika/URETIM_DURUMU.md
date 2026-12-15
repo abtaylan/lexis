@@ -68,3 +68,8 @@
 - Mansa Musa figür değil: yalnız tellal sesi, altın torbaları ve kervan. Rakamlar hedge'li ("people say"); kölelik/savaş/siyaset yok.
 - E6: Kahire'ye varış (piramitler uzaktan). E8: hediye kitaplar, Kamil Aisha'ya şiir cildi adar. E10: Lexa "Altın Yol Kitabı burada bitiyor" yazar; hacı topluluğu kutsal şehirlere yola çıkar.
 - Köprü: Hikâye 10 (kutsal şehirler yolu).
+
+## Bitirme denetimi (15 Aralık 2026)
+- 9 sezonda build uyarısı 0, `tr_check` TAMAM (S73–S81). `py_compile cartoon.py` temiz. `STORY_COUNT=9` web ve mobilde; kalan `length: 5` / `[0,1,2,3,4]` kalıpları ilgisiz (yıldız/ilerleme çubuğu).
+- Landing'de Afrika `soon` (doğru: ses + DB + yayın günü gelene kadar). Kapak, 30 karakter kartı, 7 sticker ürünü hazır.
+- Açık: EN ses (`ses_uret_afrika.py`, Behçet'in PC'si, 90 mp3), DB yükleme (`yukle_afrika.py`), migration 155 (uygulanmadı), oyun içeriği (yayın günü), deploy (web + landing), mobil sürüm, anahtar yenileme, `pack-titles.json` `upcoming` sayısı, SERI_BELGESI §8/§9 kararları.

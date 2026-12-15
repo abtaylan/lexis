@@ -2,13 +2,15 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { ActivityIndicator, Pressable, ScrollView, StyleSheet, Text, TextInput, View, useWindowDimensions } from 'react-native';
 import { router, useLocalSearchParams } from 'expo-router';
 import * as Speech from 'expo-speech';
-import { Volume2, CheckSquare, Puzzle, Type, Timer, Shuffle, AlignLeft, PencilLine, Scale, Link2, Gamepad2, Grid3x3, AudioLines, Music2, CircleDot } from 'lucide-react-native';
+import { Volume2, CheckSquare, Puzzle, Type, Timer, Shuffle, AlignLeft, PencilLine, Scale, Link2, Gamepad2, Grid3x3, AudioLines, Music2, CircleDot, Fish } from 'lucide-react-native';
 import { useScreenBack } from '@/lib/navBack';
 import Svg, { Rect } from 'react-native-svg';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useQueryClient } from '@tanstack/react-query';
 import { useLocale, upperT } from '@/i18n';
 import { HARF_STRINGS } from '@/i18n/harfStrings';
+import { fishStrings } from '@/i18n/fishingStrings';
+import { MODE_SECTION_TITLE } from '@/i18n/gameSections';
 import { EXAM_POOL_STR, EXAM_UNSUPPORTED_MODES } from '@/i18n/examPoolStrings';
 import { examDisplayName } from '@/constants/examLabels';
 import { getFillBlankStrings } from '@/i18n/fillBlankStrings';
@@ -1251,6 +1253,7 @@ export default function GameScreen() {
               satir listesi cok fazla kaydirma gerektiriyordu -- aciklama satirlari
               kaldirilip kare kutucuklara cevrildi, 2 sutun x 5 satir izgara. */}
           <View style={gmStyles.modeGrid}>
+          <Text style={[gmStyles.sectionLabel, { color: c.textMuted, width: '100%', marginTop: spacing.sm }]}>{MODE_SECTION_TITLE.core[locale] ?? MODE_SECTION_TITLE.core.en}</Text>
           <ModeCard
             title={gt.modeMultipleLabel}
             icon={CheckSquare}
@@ -1259,31 +1262,6 @@ export default function GameScreen() {
             onPress={() => {
               setGameMode('multiple_choice');
               setStage('direction');
-            }}
-          />
-          <ModeCard
-            title={gt.modeWordleLabel}
-            icon={Puzzle}
-            bg={c.accentSoft}
-            fg={c.accent}
-            onPress={() => {
-              setGameMode('wordle');
-              setDirection('meaning_to_word');
-              setStage('setup');
-            }}
-          />
-          {/* Lingo (26 Kasım 2026, kullanıcı isteği) -- TRT1 "Lingo
-              Türkiye" uyarlaması: Wordle ModeCard'ının hemen ardında,
-              web/game/page.tsx'teki sıralamayla AYNI. */}
-          <ModeCard
-            title={gt.modeLingoLabel}
-            icon={LingoTilesIcon}
-            bg="#FDEAF0"
-            fg="#9F1D53"
-            onPress={() => {
-              setGameMode('lingo');
-              setDirection('meaning_to_word');
-              setStage('setup');
             }}
           />
           <ModeCard
@@ -1309,18 +1287,6 @@ export default function GameScreen() {
             }}
           />
           <ModeCard
-            title={gt.modeSprintLabel}
-            icon={Timer}
-            bg={c.dangerSoft}
-            fg={c.danger}
-            onPress={() => {
-              setGameMode('sprint');
-              setDirection('meaning_to_word');
-              setSprintSecondsLeft(SPRINT_DURATION_SECS);
-              setStage('setup');
-            }}
-          />
-          <ModeCard
             title={gt.modeMatchingLabel}
             icon={Shuffle}
             bg={c.primarySoft}
@@ -1331,6 +1297,55 @@ export default function GameScreen() {
               setStage('setup');
             }}
           />
+          <Text style={[gmStyles.sectionLabel, { color: c.textMuted, width: '100%', marginTop: spacing.sm }]}>{MODE_SECTION_TITLE.puzzle[locale] ?? MODE_SECTION_TITLE.puzzle.en}</Text>
+          <ModeCard
+            title={gt.modeWordleLabel}
+            icon={Puzzle}
+            bg={c.accentSoft}
+            fg={c.accent}
+            onPress={() => {
+              setGameMode('wordle');
+              setDirection('meaning_to_word');
+              setStage('setup');
+            }}
+          />
+          <ModeCard
+            title={gt.modeLingoLabel}
+            icon={LingoTilesIcon}
+            bg="#FDEAF0"
+            fg="#9F1D53"
+            onPress={() => {
+              setGameMode('lingo');
+              setDirection('meaning_to_word');
+              setStage('setup');
+            }}
+          />
+          <ModeCard
+            title={gt.modeCrosswordLabel}
+            icon={Grid3x3}
+            bg={c.accentSoft}
+            fg={c.accent}
+            onPress={() => router.push('/(app)/crossword')}
+          />
+          <ModeCard
+            title={HARF_STRINGS[locale]?.nav ?? HARF_STRINGS.en.nav}
+            icon={CircleDot}
+            bg={c.accentSoft}
+            fg={c.accent}
+            onPress={() => router.push('/(app)/harf' as never)}
+          />
+          <ModeCard
+            title={gt.modeChainLabel}
+            icon={Link2}
+            bg={c.primarySoft}
+            fg={c.primary}
+            onPress={() => {
+              setGameMode('word_chain');
+              setDirection('word_to_meaning');
+              setStage('setup');
+            }}
+          />
+          <Text style={[gmStyles.sectionLabel, { color: c.textMuted, width: '100%', marginTop: spacing.sm }]}>{MODE_SECTION_TITLE.sentence[locale] ?? MODE_SECTION_TITLE.sentence.en}</Text>
           <ModeCard
             title={gt.modeSentenceLabel}
             icon={AlignLeft}
@@ -1342,8 +1357,6 @@ export default function GameScreen() {
               setStage('setup');
             }}
           />
-          {/* Boşluk Doldurma / Doğru mu Yanlış mı / Kelime Zinciri (28 Eylül
-              2026, kullanıcı isteği: "yeni oyun önerisi bekliyorum senden"). */}
           <ModeCard
             title={gt.modeFillBlankLabel}
             icon={PencilLine}
@@ -1366,30 +1379,28 @@ export default function GameScreen() {
               setStage('setup');
             }}
           />
+          <Text style={[gmStyles.sectionLabel, { color: c.textMuted, width: '100%', marginTop: spacing.sm }]}>{MODE_SECTION_TITLE.speed[locale] ?? MODE_SECTION_TITLE.speed.en}</Text>
           <ModeCard
-            title={gt.modeChainLabel}
-            icon={Link2}
-            bg={c.primarySoft}
-            fg={c.primary}
+            title={gt.modeSprintLabel}
+            icon={Timer}
+            bg={c.dangerSoft}
+            fg={c.danger}
             onPress={() => {
-              setGameMode('word_chain');
-              setDirection('word_to_meaning');
+              setGameMode('sprint');
+              setDirection('meaning_to_word');
+              setSprintSecondsLeft(SPRINT_DURATION_SECS);
               setStage('setup');
             }}
           />
-          {/* "Çengel Bulmaca" (18 Kasım 2026 kullanıcı isteği) -- diğer 10
-              moddan FARKLI: generic next-word/direction/havuz akışına
-              girmiyor, kendi 200 seviyeli ekranına (crossword.tsx) direkt
-              yönlendiriyor (bkz. o dosya + crossword-puzzle.tsx). */}
+          {/* "Olta Düellosu" (15 Aralık 2026) -- kendi ekranına (fishing.tsx) yönlendirir: yol haritası + sisteme/kişiye karşı balık tutma. */}
           <ModeCard
-            title={gt.modeCrosswordLabel}
-            icon={Grid3x3}
-            bg={c.accentSoft}
-            fg={c.accent}
-            onPress={() => router.push('/(app)/crossword')}
+            title={fishStrings(locale).title}
+            icon={Fish}
+            bg="#E0F7FA"
+            fg="#0E7490"
+            onPress={() => router.push('/(app)/fishing' as never)}
           />
-          {/* "Telaffuz" (Aralık 2026) -- Çengel Bulmaca gibi kendi ekranına (telaffuz.tsx) yönlendirir:
-              dinle-seç, dinle-söyle, gör-söyle etkinlikleri; bkz. docs/telaffuz-plani.md. */}
+          <Text style={[gmStyles.sectionLabel, { color: c.textMuted, width: '100%', marginTop: spacing.sm }]}>{MODE_SECTION_TITLE.audio[locale] ?? MODE_SECTION_TITLE.audio.en}</Text>
           <ModeCard
             title={TELAFFUZ_LABEL[locale] ?? TELAFFUZ_LABEL.en}
             icon={AudioLines}
@@ -1397,15 +1408,6 @@ export default function GameScreen() {
             fg={c.primary}
             onPress={() => router.push('/(app)/telaffuz')}
           />
-          {/* "Harf Çemberi" (15 Aralık 2026) -- A'dan Z'ye çember, kendi ekranına (harf.tsx) yönlendirir. */}
-          <ModeCard
-            title={HARF_STRINGS[locale]?.nav ?? HARF_STRINGS.en.nav}
-            icon={CircleDot}
-            bg={c.accentSoft}
-            fg={c.accent}
-            onPress={() => router.push('/(app)/harf' as never)}
-          />
-          {/* "Müzikle Öğren" (Lexis Clip) -- kendi ekranına (clip.tsx) yönlendirir; bkz. content/muzikle-ogrenme/PROJE.md. */}
           <ModeCard
             title={CLIP_LABEL[locale] ?? CLIP_LABEL.en}
             icon={Music2}
@@ -1413,7 +1415,8 @@ export default function GameScreen() {
             fg={c.primary}
             onPress={() => router.push('/(app)/clip' as never)}
           />
-        </View>
+        
+</View>
         </View>
       </ScreenContainer>
     );

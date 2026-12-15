@@ -1,0 +1,8 @@
+// Kelime Oyunu mod seçim ekranı kategori başlıkları — 13 dil (web/src/app/(app)/game/page.tsx ile AYNI; biri değişirse diğerini de değiştir).
+export const MODE_SECTION_TITLE: Record<'core' | 'puzzle' | 'sentence' | 'speed' | 'audio', Record<string, string>> = {
+  core: { tr: 'Temel Oyunlar', en: 'Core games', de: 'Klassiker', fr: 'Les classiques', es: 'Clásicos', it: 'Classici', pt: 'Clássicos', nl: 'Klassiekers', ru: 'Классика', ar: 'الألعاب الأساسية', ja: '定番ゲーム', zh: '经典玩法', ko: '기본 게임' },
+  puzzle: { tr: 'Kelime Bulmacaları', en: 'Word puzzles', de: 'Worträtsel', fr: 'Jeux de mots', es: 'Rompecabezas de palabras', it: 'Enigmi di parole', pt: 'Quebra-cabeças de palavras', nl: 'Woordpuzzels', ru: 'Словесные головоломки', ar: 'ألغاز الكلمات', ja: 'ワードパズル', zh: '单词谜题', ko: '단어 퍼즐' },
+  sentence: { tr: 'Cümle ve Anlam', en: 'Sentences & meaning', de: 'Sätze & Bedeutung', fr: 'Phrases et sens', es: 'Frases y significado', it: 'Frasi e significato', pt: 'Frases e significado', nl: 'Zinnen & betekenis', ru: 'Предложения и смысл', ar: 'الجمل والمعنى', ja: '文と意味', zh: '句子与词义', ko: '문장과 의미' },
+  speed: { tr: 'Hız ve Rekabet', en: 'Speed & competition', de: 'Tempo & Wettkampf', fr: 'Vitesse et compétition', es: 'Velocidad y competición', it: 'Velocità e sfida', pt: 'Velocidade e competição', nl: 'Snelheid & competitie', ru: 'Скорость и соревнование', ar: 'السرعة والمنافسة', ja: 'スピードと対戦', zh: '速度与竞技', ko: '속도와 경쟁' },
+  audio: { tr: 'Ses ve Konuşma', en: 'Listening & speaking', de: 'Hören & Sprechen', fr: 'Écoute et oral', es: 'Escucha y habla', it: 'Ascolto e parlato', pt: 'Ouvir e falar', nl: 'Luisteren & spreken', ru: 'Слушание и речь', ar: 'الاستماع والتحدث', ja: '聞く・話す', zh: '听与说', ko: '듣기와 말하기' },
+};
