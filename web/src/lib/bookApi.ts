@@ -121,6 +121,14 @@ export const SERIES: SeriesMeta[] = [
     mascot: false,
     cover: '/book-covers/deniz.svg',
   },
+  {
+    slug: 'afrika',
+    title: { tr: 'Afrika\'nın Altın Yolunda: Kervanlar ve Kitaplar', en: 'On Africa\'s Golden Road: Caravans and Books' },
+    tagline: { tr: 'Malindi · Kilwa · Zanzibar · Harar · Sahra · Agadez · Gao · Cenne · Timbuktu · Mali', en: 'Malindi · Kilwa · Zanzibar · Harar · Sahara · Agadez · Gao · Djenné · Timbuktu · Mali' },
+    gradient: 'from-amber-700 via-yellow-600 to-orange-700',
+    mascot: false,
+    cover: '/book-covers/afrika.svg',
+  },
 ];
 
 export const T = {

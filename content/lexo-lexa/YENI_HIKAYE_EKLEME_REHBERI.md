@@ -272,3 +272,10 @@ Sonra `pack-titles.json`'a hikâyeyi ekle; `node scripts/gen-sticker-packs.mjs` 
 20. Dijital kitap yayına açılırken kitap (`cartoon_books`) VE bölüm (`cartoon_book_chapters`) satırlarının ikisi de `is_published=true` yapılır; doğrulama sorgusu: yayında bölüm sayısı = 90.
 21. `pack-titles.json`'daki `upcoming` sayısı (henüz duyurulmamış yolda olan hikâye) yeni hikâye eklendiğinde Behçet'e sorularak ayarlanır; kendiliğinden azaltma.
 22. Mobilin sticker ekranı paketleri `https://lexiswords.com/stickers/packs.json`'dan okur: landing deploy edilmeden mobilde görünmez.
+
+## 14. Afrika'da (Hikâye 9) notlar (15 Aralık 2026)
+
+23. Hikâye 9: `slug=afrika`, `first_season=73` (S73–S81), STORIES indeksi 8, rozet 🐪, migration `155_lexo_story_badges_afrika.sql`. Kod entegrasyonu tek yamayla (Python, `assert count==1`) yapıldı: backend `STORIES` + `.in_("series", [...])`, web/mobil `bookApi`/`books`/`STORY_COUNT=9`/`story9` (13 dil), landing `STORIES` şeridi, `KidsStories`, `kidsLandingStrings` (`afrika`); tsc landing/web/mobil temiz.
+24. Betikler (`ses_uret`, `yukle`, `oyun_icerik`) önceki hikâyeden `sed` ile üretilir (slug, sezon aralığı, STORY_NO); sonra `grep -n "64\|72"` benzeri taramayla sabit sezon kalmadığı doğrulanır.
+25. `pack-titles.json` satırı kod aşamasında eklendi (mağazada "Yakında" karosu); `upcoming` sayısına dokunulmadı, Behçet'e sorulacak.
+26. Önceki hikâyedeki bir yan karakterin torunu/akrabası yeni hikâyede ana arkadaş olabilir (Juma): çakışma tuzağını çözer; SERI_BELGESI §7'ye yazılır.

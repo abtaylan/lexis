@@ -1,0 +1,24 @@
+# Afrika (Hikâye 9) — Üretim Durumu (15 Aralık 2026)
+
+| Parça | Durum |
+|---|---|
+| Belgeler (Aşama A) | yazıldı |
+| Betikler (ses, yükleme, oyun) | hazır, S73–S81'e uyarlandı (Deniz'den sed ile; aranmış sabit sezon kalmadı) |
+| Metin EN + TR | **S73 tamam** (EN 2540 kelime, build uyarısı 0, tr_check TAMAM) · S74–S81: sırada |
+| EN ses / DB / rozet | bekliyor |
+| Kod entegrasyonu (backend `STORIES` story 8, web/mobil `STORY_COUNT=9`, bookApi/books, landing şerit + `/cocuk` kartı `soon`, 13 dilde `story9` ve `afrika`) | yapıldı; tsc landing/web/mobil temiz, `py_compile` temiz; migration 155 dosyası yazıldı, **uygulanmadı** |
+| `.gitignore` (afrika/audio, audio_dry) | eklendi |
+| Kapak (`web/public/book-covers/afrika.svg`), karakter kartları, Sticker & Atölye 7 ürün, `pack-titles.json` | bekliyor |
+
+## Açık maddeler
+1. DOGRULAMA_LISTESI.md içindeki "bekliyor" maddeleri; S73E3 (safari), S74E2 ve S74E4 doğrulandı.
+2. SERI_BELGESI §9 kararları.
+3. Köprü: S73E1 Hikâye 8'in son sahnesinden devam eder (Malindi rıhtımı, Tarık ve Mei gemiyi onarır). Hikâye 8 S72E10'da Tarık, Mei ve Amani rıhtımdaydı; Mei'nin kâsesine değinildi.
+4. Juma adı: Hikâye 8'deki yaşlı balıkçı Mzee Juma ile aynı aile (torun) olarak yazıldı.
+5. Supabase Secret key sohbete yapıştırılırsa yenile.
+
+## S73 (Swahili Kıyısı, A2)
+- EN 2540 kelime, 0 uyarı; TR build_tr + tr_check TAMAM.
+- Tarihî kişi yok; yalnız kurgusal dostlar (Juma, Mzee Juma, Bibi Mwanaidi, Mwalimu Rajab, Mama Rehema). Taramada yalnız "walked/yürüdü" kurgusal çocuklar için.
+- Safari kelimesi "people say … Arabic safar" kalıbıyla yazıldı (kaynaklar DOGRULAMA #1).
+- S73E4'te "sugar" Arapça kökenli bilgisi "Dede says" ile anlatı kipinde verildi.

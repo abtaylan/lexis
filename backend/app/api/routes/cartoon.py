@@ -173,9 +173,9 @@ async def game_story(current_user=Depends(get_current_user)):
         supabase_admin.table("cartoon_episodes").select("season, episode").eq("is_published", True).execute()
     ).data or []
     published = {(e["season"], e["episode"]) for e in eps}
-    # Kutsal Yolculuk (S10+), Endülüs (S19+), Balkanlar (S28+), Özbekistan (S37+), Bozkır (S46+), Hint (S55+) ve Deniz (S64+) için çizgi film bölümü yok; yayındaki kitap bölümleri sayılır.
+    # Kutsal Yolculuk (S10+), Endülüs (S19+), Balkanlar (S28+), Özbekistan (S37+), Bozkır (S46+), Hint (S55+), Deniz (S64+) ve Afrika (S73+) için çizgi film bölümü yok; yayındaki kitap bölümleri sayılır.
     kbooks = (
-        supabase_admin.table("cartoon_books").select("id, season").in_("series", ["kutsal-yolculuk", "endulus", "balkanlar", "ozbekistan", "bozkir", "hint", "deniz"]).eq("is_published", True).execute()
+        supabase_admin.table("cartoon_books").select("id, season").in_("series", ["kutsal-yolculuk", "endulus", "balkanlar", "ozbekistan", "bozkir", "hint", "deniz", "afrika"]).eq("is_published", True).execute()
     ).data or []
     if kbooks:
         by_id = {b["id"]: b["season"] for b in kbooks}
@@ -232,6 +232,7 @@ STORIES = [
     {"story": 5, "key": "bozkir", "first_season": 46, "seasons": 9, "title": {"tr": "Bozkır Yolunda: Söz ve Rüzgârın Kitabı", "en": "On the Steppe Road: The Book of Words and Wind"}},
     {"story": 6, "key": "hint", "first_season": 55, "seasons": 9, "title": {"tr": "Hint Yolunda: Gül ve Kitap", "en": "On the Road to India: The Rose and the Book"}},
     {"story": 7, "key": "deniz", "first_season": 64, "seasons": 9, "title": {"tr": "Denizlerin Ötesinde: Muson Yolu", "en": "Beyond the Seas: The Monsoon Road"}},
+    {"story": 8, "key": "afrika", "first_season": 73, "seasons": 9, "title": {"tr": "Afrika'nın Altın Yolunda: Kervanlar ve Kitaplar", "en": "On Africa's Golden Road: Caravans and Books"}},
 ]
 MAX_SEASON = max(st["first_season"] + st["seasons"] - 1 for st in STORIES)
 _TZ = ZoneInfo("Europe/Istanbul")
