@@ -10,8 +10,9 @@ import { radius, spacing } from '@/constants/theme';
 import { ScreenContainer } from '@/components/ui/ScreenContainer';
 import { BackBar } from '@/components/lexo/BackBar';
 import { LexoLexaMascot } from '@/components/LexoLexaMascot';
+import { ScrollRow } from '@/components/stickers/ScrollRow';
 import {
-  PACKS, WALLPAPERS, STICKER_BASE_URL, KIND_EMOJI, KIND_GRAD, KIND_ORDER, loadStore, stickerT, storeT,
+  PACKS, WALLPAPERS, STICKER_BASE_URL, KIND_EMOJI, KIND_GRAD, KIND_ORDER, STORY_GRADS, loadStore, stickerT, storeT,
   type StickerItem, type StorePack,
 } from '@/constants/stickerPacks';
 
@@ -49,27 +50,29 @@ export default function LexoStickersScreen() {
   const s = storeT(locale);
   const [packs, setPacks] = useState<StorePack[]>(PACKS);
   const [walls, setWalls] = useState<StickerItem[]>(WALLPAPERS);
+  const [upcoming, setUpcoming] = useState(0);
   const [sel, setSel] = useState<string>('all');
   const [kind, setKind] = useState<string>('all');
   const [open, setOpen] = useState<{ item: StickerItem; label: string } | null>(null);
 
   useEffect(() => {
     let live = true;
-    loadStore(STICKER_BASE_URL).then((d) => { if (live) { setPacks(d.packs); setWalls(d.wallpapers); } });
+    loadStore(STICKER_BASE_URL).then((d) => { if (live) { setPacks(d.packs); setWalls(d.wallpapers); setUpcoming(d.upcoming ?? 0); } });
     return () => { live = false; };
   }, []);
 
   const name = (p: StorePack) => (locale === 'tr' ? p.tr : p.en);
   const label = (it: StickerItem) => (it.kind === 'wallpaper' ? t.wallpaper : it.tag ? `${t[it.kind]} · ${it.tag}` : t[it.kind]);
-  const totalItems = packs.reduce((n, p) => n + p.items.length, 0) + walls.length;
+  const ready = useMemo(() => packs.filter((p) => !p.soon && p.items.length > 0), [packs]);
+  const soonPacks = useMemo(() => packs.filter((p) => p.soon || p.items.length === 0), [packs]);
+  const totalItems = ready.reduce((n, p) => n + p.items.length, 0) + walls.length;
   const kinds = useMemo(() => {
     const cnt: Record<string, number> = {};
-    packs.forEach((p) => p.items.forEach((i) => { cnt[i.kind] = (cnt[i.kind] ?? 0) + 1; }));
+    ready.forEach((p) => p.items.forEach((i) => { cnt[i.kind] = (cnt[i.kind] ?? 0) + 1; }));
     return KIND_ORDER.filter((k) => cnt[k] && k !== 'wallpaper');
-  }, [packs]);
+  }, [ready]);
   const pass = (it: StickerItem) => kind === 'all' || it.kind === kind;
-  const newest = packs.find((p) => p.isNew)?.id ?? null;
-  const cover = (p: StorePack) => thumbOf(p.items.find((i) => i.kind === 'sticker') ?? p.items[0]);
+  const newest = ready.find((p) => p.isNew)?.id ?? null;
   const selPack = packs.find((p) => p.id === sel);
 
   const Grid = ({ items }: { items: StickerItem[] }) => (
@@ -78,17 +81,17 @@ export default function LexoStickersScreen() {
     </View>
   );
   const Row = ({ items }: { items: StickerItem[] }) => (
-    <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: spacing.sm }}>
+    <ScrollRow gap={spacing.sm}>
       {items.map((it) => <Product key={it.file} item={it} label={label(it)} dl={t.download} width={150} onOpen={() => setOpen({ item: it, label: label(it) })} />)}
-    </ScrollView>
+    </ScrollRow>
   );
 
   const stories = [
-    { id: 'all', title: s.all, img: null as string | null },
-    ...packs.map((p) => ({ id: p.id, title: name(p), img: cover(p) })),
-    ...(walls.length ? [{ id: 'wallpapers', title: t.wallpapers, img: thumbOf(walls[0]) }] : []),
+    { id: 'all', title: s.all, sub: `${ready.length} ${s.stories}`, icon: '✨', soon: false },
+    ...ready.map((p) => ({ id: p.id, title: name(p), sub: `${p.items.length} ${s.items}`, icon: p.icon ?? '📖', soon: false })),
+    ...(walls.length ? [{ id: 'wallpapers', title: t.wallpapers, sub: `${walls.length} ${s.items}`, icon: '📱', soon: false }] : []),
+    ...soonPacks.map((p) => ({ id: p.id, title: name(p), sub: s.soon, icon: p.icon ?? '📖', soon: true })),
   ];
-
   return (
     <ScreenContainer>
       <ScrollView contentContainerStyle={{ paddingBottom: spacing.xl, gap: spacing.md }}>
@@ -104,41 +107,49 @@ export default function LexoStickersScreen() {
             </View>
           </View>
           <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 6, marginTop: spacing.sm }}>
-            {[`${packs.length} ${s.stories}`, `${totalItems} ${s.items}`, `🎁 ${s.free}`].map((x) => (
+            {[`${ready.length} ${s.stories}`, ...(soonPacks.length + upcoming > 0 ? [`🚀 +${soonPacks.length + upcoming} ${s.moreComing}`] : []), `${totalItems} ${s.items}`, `🎁 ${s.free}`].map((x) => (
               <Text key={x} style={{ color: '#fff', fontSize: 11, fontWeight: '800', backgroundColor: 'rgba(255,255,255,0.18)', borderRadius: 99, paddingHorizontal: 10, paddingVertical: 4, overflow: 'hidden' }}>{x}</Text>
             ))}
           </View>
           <Text style={{ color: 'rgba(255,255,255,0.8)', fontSize: 11, marginTop: 8 }}>🖨️ {t.tip}</Text>
         </LinearGradient>
 
-        <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: spacing.sm }}>
-          {stories.map((st) => (
-            <Pressable key={st.id} onPress={() => { setSel(st.id); setKind('all'); }}
-              style={{ width: 96, borderRadius: radius.lg, overflow: 'hidden', borderWidth: 2, borderColor: sel === st.id ? '#4C6FFF' : 'transparent', backgroundColor: c.surface }}>
-              {st.img ? (
-                <Image source={{ uri: st.img }} style={{ width: '100%', aspectRatio: 1, backgroundColor: c.border }} />
-              ) : (
-                <LinearGradient colors={['#4C6FFF', '#EC4899']} style={{ width: '100%', aspectRatio: 1, alignItems: 'center', justifyContent: 'center' }}><Text style={{ fontSize: 30 }}>✨</Text></LinearGradient>
-              )}
-              <Text numberOfLines={2} style={{ color: c.text, fontSize: 11, fontWeight: '800', padding: 6 }}>{st.title}</Text>
-              {st.id === newest && <Text style={{ position: 'absolute', right: 4, top: 4, backgroundColor: '#EF4444', color: '#fff', fontSize: 9, fontWeight: '900', borderRadius: 99, paddingHorizontal: 6, paddingVertical: 2, overflow: 'hidden' }}>{s.isNew}</Text>}
-            </Pressable>
-          ))}
-        </ScrollView>
+        <ScrollRow gap={spacing.sm}>
+          {stories.map((st, i) => {
+            const [g1, g2] = st.id === 'all' ? ['#4C6FFF', '#EC4899'] : STORY_GRADS[i % STORY_GRADS.length];
+            return (
+              <Pressable key={st.id} onPress={() => { setSel(st.id); setKind('all'); }} style={{ width: 132, height: 104, borderRadius: radius.lg, overflow: 'hidden', borderWidth: 3, borderColor: sel === st.id ? '#4C6FFF' : 'transparent', opacity: st.soon ? 0.7 : 1 }}>
+                <LinearGradient colors={[g1, g2]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={{ flex: 1, padding: 10 }}>
+                  <Text style={{ position: 'absolute', right: -4, top: -2, fontSize: 56, opacity: 0.3 }}>{st.icon}</Text>
+                  <Text style={{ fontSize: 28 }}>{st.icon}</Text>
+                  <Text numberOfLines={2} style={{ color: '#fff', fontSize: 13, fontWeight: '900', marginTop: 2 }}>{st.title}</Text>
+                  <Text style={{ color: 'rgba(255,255,255,0.85)', fontSize: 10, fontWeight: '800' }}>{st.sub}</Text>
+                  {st.id === newest && <Text style={{ position: 'absolute', right: 6, top: 6, backgroundColor: '#fff', color: '#EF4444', fontSize: 9, fontWeight: '900', borderRadius: 99, paddingHorizontal: 6, paddingVertical: 2, overflow: 'hidden' }}>{s.isNew}</Text>}
+                </LinearGradient>
+              </Pressable>
+            );
+          })}
+          {upcoming > 0 && (
+            <View style={{ width: 132, height: 104, borderRadius: radius.lg, borderWidth: 2, borderStyle: 'dashed', borderColor: c.border, alignItems: 'center', justifyContent: 'center' }}>
+              <Text style={{ color: c.textMuted, fontSize: 22, fontWeight: '900' }}>+{upcoming}</Text>
+              <Text style={{ color: c.textMuted, fontSize: 10, fontWeight: '700', textAlign: 'center', paddingHorizontal: 6 }}>{s.moreComing}</Text>
+            </View>
+          )}
+        </ScrollRow>
 
         {sel !== 'wallpapers' && (
-          <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8 }}>
+          <ScrollRow gap={8}>
             {['all', ...kinds].map((k) => (
               <Pressable key={k} onPress={() => setKind(k)} style={{ paddingHorizontal: 14, paddingVertical: 7, borderRadius: 99, borderWidth: 1, borderColor: c.border, backgroundColor: kind === k ? '#4C6FFF' : c.surface }}>
                 <Text style={{ color: kind === k ? '#fff' : c.text, fontSize: 12, fontWeight: '800' }}>{k === 'all' ? s.all : `${KIND_EMOJI[k]} ${t[k]}`}</Text>
               </Pressable>
             ))}
-          </ScrollView>
+          </ScrollRow>
         )}
 
         {sel === 'all' && (
           <View style={{ gap: spacing.md }}>
-            {packs.map((p) => {
+            {ready.map((p) => {
               const items = p.items.filter(pass);
               if (!items.length) return null;
               return (
@@ -162,13 +173,18 @@ export default function LexoStickersScreen() {
         {selPack && (
           <View style={{ gap: spacing.sm }}>
             <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.sm, backgroundColor: c.surface, borderRadius: radius.lg, padding: spacing.sm }}>
-              <Image source={{ uri: cover(selPack) }} style={{ width: 56, height: 56, borderRadius: radius.md, backgroundColor: c.border }} />
+              <View style={{ width: 56, height: 56, borderRadius: radius.md, backgroundColor: c.border, alignItems: 'center', justifyContent: 'center' }}><Text style={{ fontSize: 32 }}>{selPack.icon ?? '📖'}</Text></View>
               <View style={{ flex: 1 }}>
                 <Text style={{ color: c.text, fontSize: 17, fontWeight: '900' }}>{name(selPack)}</Text>
-                <Text style={{ color: c.textMuted, fontSize: 12 }}>{selPack.items.length} {s.items}</Text>
+                <Text style={{ color: c.textMuted, fontSize: 12 }}>{selPack.items.length ? `${selPack.items.length} ${s.items}` : s.soon}</Text>
               </View>
             </View>
-            <Grid items={selPack.items.filter(pass)} />
+            {selPack.items.length ? <Grid items={selPack.items.filter(pass)} /> : (
+              <View style={{ borderWidth: 2, borderStyle: 'dashed', borderColor: c.border, borderRadius: radius.lg, padding: spacing.lg, alignItems: 'center' }}>
+                <Text style={{ fontSize: 36 }}>{selPack.icon ?? '📖'}</Text>
+                <Text style={{ color: c.textMuted, fontSize: 13, fontWeight: '700', textAlign: 'center', marginTop: 6 }}>{s.soonText}</Text>
+              </View>
+            )}
           </View>
         )}
         {sel === 'wallpapers' && (

@@ -425,8 +425,11 @@ export function stickerT(locale: string) {
 // ── Mağaza (15 Aralık 2026) ──────────────────────────────────────────────────
 // Paket listesi çalışırken <STICKER_BASE_URL>/packs.json'dan okunur (build'de gen-sticker-packs.mjs üretir):
 // yeni hikâyenin dosyaları klasöre girince paket, mobilde uygulama güncellemesi olmadan da otomatik görünür.
-export interface StorePack extends StickerPack { isNew?: boolean }
-export interface StoreData { packs: StorePack[]; wallpapers: StickerItem[] }
+export interface StorePack extends StickerPack { isNew?: boolean; soon?: boolean; icon?: string }
+export interface StoreData { packs: StorePack[]; wallpapers: StickerItem[]; upcoming?: number }
+
+// Hikâye karoları: simge yoksa 📖; renk sırayla döner.
+export const STORY_GRADS: [string, string][] = [['#F59E0B', '#EF4444'], ['#10B981', '#0EA5E9'], ['#EC4899', '#8B5CF6'], ['#14B8A6', '#4C6FFF'], ['#F97316', '#EC4899'], ['#6366F1', '#06B6D4'], ['#84CC16', '#10B981']];
 
 export const KIND_ORDER: StickerKind[] = ['sticker', 'words', 'bookmark', 'cards', 'coloring', 'stamps', 'mosques', 'wallpaper'];
 export const KIND_EMOJI: Record<string, string> = { sticker: '⭐', words: '🔤', bookmark: '🔖', cards: '🃏', coloring: '🎨', stamps: '🛂', mosques: '🕌', wallpaper: '📱' };
@@ -453,6 +456,9 @@ export const STORE_STRINGS: Record<string, Record<string, string>> = {
   items: { tr: 'ürün', en: 'items', ko: '개', zh: '件', nl: 'items', ar: 'عنصر', ru: 'шт.', de: 'Artikel', fr: 'articles', es: 'artículos', it: 'articoli', ja: '点', pt: 'itens' },
   stories: { tr: 'hikâye', en: 'stories', ko: '이야기', zh: '故事', nl: 'verhalen', ar: 'قصص', ru: 'историй', de: 'Geschichten', fr: 'histoires', es: 'historias', it: 'storie', ja: 'ストーリー', pt: 'histórias' },
   seeAll: { tr: 'Tümünü gör', en: 'See all', ko: '모두 보기', zh: '查看全部', nl: 'Alles bekijken', ar: 'عرض الكل', ru: 'Показать все', de: 'Alle ansehen', fr: 'Tout voir', es: 'Ver todo', it: 'Vedi tutto', ja: 'すべて見る', pt: 'Ver tudo' },
+  soon: { tr: 'Yakında', en: 'Soon', ko: '곧 출시', zh: '即将推出', nl: 'Binnenkort', ar: 'قريبًا', ru: 'Скоро', de: 'Bald', fr: 'Bientôt', es: 'Pronto', it: 'Presto', ja: '近日公開', pt: 'Em breve' },
+  moreComing: { tr: 'hikâye daha yolda', en: 'more stories on the way', ko: '개 이야기가 더 옵니다', zh: '更多故事即将到来', nl: 'meer verhalen onderweg', ar: 'قصص أخرى قادمة', ru: 'историй уже в пути', de: 'weitere Geschichten unterwegs', fr: 'autres histoires en route', es: 'historias más en camino', it: 'altre storie in arrivo', ja: '話が近日追加', pt: 'histórias a caminho' },
+  soonText: { tr: 'Bu hikâyenin sticker paketi hazırlanıyor. Çok yakında burada!', en: 'This story’s sticker pack is being prepared. Coming here very soon!', ko: '이 이야기의 스티커 팩을 준비 중입니다.', zh: '这个故事的贴纸包正在准备中，敬请期待！', nl: 'Het stickerpakket van dit verhaal is in de maak.', ar: 'حزمة ملصقات هذه القصة قيد التحضير.', ru: 'Набор стикеров этой истории готовится.', de: 'Das Sticker-Paket dieser Geschichte wird vorbereitet.', fr: 'Le pack de stickers de cette histoire est en préparation.', es: 'El pack de stickers de esta historia está en preparación.', it: 'Il pacchetto di sticker di questa storia è in preparazione.', ja: 'このお話のステッカーパックは準備中です。', pt: 'O pacote de stickers desta história está em preparação.' },
   free: { tr: 'Ücretsiz', en: 'Free', ko: '무료', zh: '免费', nl: 'Gratis', ar: 'مجاني', ru: 'Бесплатно', de: 'Gratis', fr: 'Gratuit', es: 'Gratis', it: 'Gratis', ja: '無料', pt: 'Grátis' },
   close: { tr: 'Kapat', en: 'Close', ko: '닫기', zh: '关闭', nl: 'Sluiten', ar: 'إغلاق', ru: 'Закрыть', de: 'Schließen', fr: 'Fermer', es: 'Cerrar', it: 'Chiudi', ja: '閉じる', pt: 'Fechar' },
   storeSub: { tr: 'Yazdır, kes, yapıştır, boya: her hikâyenin ücretsiz sticker mağazası', en: 'Print, cut, stick, color: a free sticker shop for every story', ko: '인쇄하고, 자르고, 붙이고, 색칠하세요', zh: '打印、剪下、粘贴、涂色', nl: 'Print, knip, plak, kleur', ar: 'اطبع وقصّ والصق ولوّن', ru: 'Печатай, вырезай, клей, раскрашивай', de: 'Drucken, schneiden, kleben, ausmalen', fr: 'Imprime, découpe, colle, colorie', es: 'Imprime, recorta, pega, colorea', it: 'Stampa, ritaglia, incolla, colora', ja: '印刷して、切って、貼って、ぬろう', pt: 'Imprima, recorte, cole, pinte' },

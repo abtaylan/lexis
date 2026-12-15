@@ -6,7 +6,8 @@ import { useEffect, useMemo, useState } from 'react';
 import { Download, X, ChevronRight, Sparkles } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
 import { Mascot } from '@/components/Mascot';
-import { PACKS, WALLPAPERS, KIND_EMOJI, KIND_GRAD, KIND_ORDER, loadStore, stickerT, storeT, type StickerItem, type StorePack } from '@/lib/stickerPacks';
+import { ScrollRow } from '@/components/stickers/ScrollRow';
+import { PACKS, WALLPAPERS, KIND_EMOJI, KIND_GRAD, KIND_ORDER, STORY_GRADS, loadStore, stickerT, storeT, type StickerItem, type StorePack } from '@/lib/stickerPacks';
 
 const thumbOf = (it: StickerItem) => (it.kind === 'wallpaper' ? `/stickers/${it.file}-thumb.jpg` : `/stickers/${it.file}.jpg`);
 
@@ -39,28 +40,30 @@ export default function StickersPage() {
   const s = storeT(locale);
   const [packs, setPacks] = useState<StorePack[]>(PACKS);
   const [walls, setWalls] = useState<StickerItem[]>(WALLPAPERS);
+  const [upcoming, setUpcoming] = useState(0);
   const [sel, setSel] = useState<string>('all'); // 'all' | pack id | 'wallpapers'
   const [kind, setKind] = useState<string>('all');
   const [open, setOpen] = useState<{ item: StickerItem; label: string } | null>(null);
 
   useEffect(() => {
     let live = true;
-    loadStore('/stickers').then((d) => { if (live) { setPacks(d.packs); setWalls(d.wallpapers); } });
+    loadStore('/stickers').then((d) => { if (live) { setPacks(d.packs); setWalls(d.wallpapers); setUpcoming(d.upcoming ?? 0); } });
     return () => { live = false; };
   }, []);
 
   const name = (p: StorePack) => (locale === 'tr' ? p.tr : p.en);
   const label = (it: StickerItem) => (it.kind === 'wallpaper' ? t.wallpaper : it.tag ? `${t[it.kind]} · ${it.tag}` : t[it.kind]);
-  const totalItems = packs.reduce((n, p) => n + p.items.length, 0) + walls.length;
+  const ready = useMemo(() => packs.filter((p) => !p.soon && p.items.length > 0), [packs]);
+  const soonPacks = useMemo(() => packs.filter((p) => p.soon || p.items.length === 0), [packs]);
+  const totalItems = ready.reduce((n, p) => n + p.items.length, 0) + walls.length;
   const kinds = useMemo(() => {
     const c: Record<string, number> = {};
-    packs.forEach((p) => p.items.forEach((i) => { c[i.kind] = (c[i.kind] ?? 0) + 1; }));
+    ready.forEach((p) => p.items.forEach((i) => { c[i.kind] = (c[i.kind] ?? 0) + 1; }));
     if (walls.length) c.wallpaper = walls.length;
     return KIND_ORDER.filter((k) => c[k]).map((k) => ({ k, n: c[k] }));
-  }, [packs, walls]);
+  }, [ready, walls]);
   const pass = (it: StickerItem) => kind === 'all' || it.kind === kind;
-  const newest = packs.find((p) => p.isNew)?.id ?? null;
-  const cover = (p: StorePack) => thumbOf(p.items.find((i) => i.kind === 'sticker') ?? p.items[0]);
+  const newest = ready.find((p) => p.isNew)?.id ?? null;
 
   const selPack = packs.find((p) => p.id === sel);
   const grid = (items: StickerItem[]) => (
@@ -84,7 +87,8 @@ export default function StickersPage() {
           </div>
         </div>
         <div className="mt-4 flex flex-wrap gap-2 text-xs font-bold">
-          <span className="rounded-full bg-white/15 px-3 py-1">{packs.length} {s.stories}</span>
+          <span className="rounded-full bg-white/15 px-3 py-1">{ready.length} {s.stories}</span>
+          {soonPacks.length + upcoming > 0 && <span className="rounded-full bg-white/15 px-3 py-1">🚀 +{soonPacks.length + upcoming} {s.moreComing}</span>}
           <span className="rounded-full bg-white/15 px-3 py-1">{totalItems} {s.items}</span>
           <span className="rounded-full bg-white/15 px-3 py-1">🎁 {s.free}</span>
           <span className="rounded-full bg-white/15 px-3 py-1">🖨️ {t.tip}</span>
@@ -92,38 +96,52 @@ export default function StickersPage() {
       </div>
 
       {/* Hikâye vitrini */}
-      <div className="-mx-1 flex snap-x gap-3 overflow-x-auto px-1 pb-2">
-        {[{ id: 'all', title: s.all, img: null as string | null }, ...packs.map((p) => ({ id: p.id, title: name(p), img: cover(p) })), ...(walls.length ? [{ id: 'wallpapers', title: t.wallpapers, img: thumbOf(walls[0]) }] : [])].map((c) => (
-          <button key={c.id} type="button" onClick={() => { setSel(c.id); setKind('all'); }}
-            className={`relative w-28 shrink-0 snap-start overflow-hidden rounded-2xl border-2 text-left transition ${sel === c.id ? 'border-[#4C6FFF] shadow-lg' : 'border-transparent bg-white dark:bg-slate-800 opacity-90 hover:opacity-100'}`}>
-            {c.img ? (
-              // eslint-disable-next-line @next/next/no-img-element
-              <img src={c.img} alt="" loading="lazy" className="aspect-square w-full object-cover" />
-            ) : (
-              <div className="flex aspect-square w-full items-center justify-center bg-gradient-to-br from-[#4C6FFF] to-[#EC4899] text-3xl">✨</div>
-            )}
-            <p className="line-clamp-2 px-2 py-1.5 text-[11px] font-bold leading-tight text-gray-900 dark:text-white">{c.title}</p>
-            {c.id === newest && <span className="absolute right-1.5 top-1.5 rounded-full bg-[#EF4444] px-1.5 py-0.5 text-[9px] font-extrabold text-white">{s.isNew}</span>}
-          </button>
-        ))}
-      </div>
+      <ScrollRow gap="gap-3" className="px-0.5">
+        {[
+          { id: 'all', title: s.all, sub: `${ready.length} ${s.stories}`, icon: '✨', soon: false },
+          ...ready.map((p) => ({ id: p.id, title: name(p), sub: `${p.items.length} ${s.items}`, icon: p.icon ?? '📖', soon: false })),
+          ...(walls.length ? [{ id: 'wallpapers', title: t.wallpapers, sub: `${walls.length} ${s.items}`, icon: '📱', soon: false }] : []),
+          ...soonPacks.map((p) => ({ id: p.id, title: name(p), sub: s.soon, icon: p.icon ?? '📖', soon: true })),
+        ].map((c, i) => {
+          const [g1, g2] = c.id === 'all' ? ['#4C6FFF', '#EC4899'] : STORY_GRADS[i % STORY_GRADS.length];
+          const on = sel === c.id;
+          return (
+            <button key={c.id} type="button" onClick={() => { setSel(c.id); setKind('all'); }}
+              className={`relative h-28 w-36 shrink-0 snap-start overflow-hidden rounded-2xl p-3 text-left text-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-lg ${on ? 'ring-4 ring-[#4C6FFF]/40' : ''} ${c.soon ? 'opacity-70' : ''}`}
+              style={{ background: `linear-gradient(135deg, ${g1}, ${g2})` }}>
+              <span className="absolute -right-2 -top-1 text-6xl opacity-30">{c.icon}</span>
+              <span className="text-3xl drop-shadow">{c.icon}</span>
+              <p className="mt-1 line-clamp-2 text-[13px] font-extrabold leading-tight">{c.title}</p>
+              <p className="mt-0.5 text-[10px] font-bold text-white/85">{c.sub}</p>
+              {c.id === newest && <span className="absolute right-2 top-2 rounded-full bg-white px-1.5 py-0.5 text-[9px] font-extrabold text-[#EF4444]">{s.isNew}</span>}
+              {c.soon && <span className="absolute right-2 top-2 rounded-full bg-black/40 px-1.5 py-0.5 text-[9px] font-extrabold">⏳</span>}
+            </button>
+          );
+        })}
+        {upcoming > 0 && (
+          <div className="flex h-28 w-36 shrink-0 snap-start flex-col items-center justify-center rounded-2xl border-2 border-dashed border-gray-300 text-center dark:border-slate-600">
+            <span className="text-2xl font-extrabold text-gray-400 dark:text-slate-500">+{upcoming}</span>
+            <span className="px-2 text-[10px] font-bold text-gray-400 dark:text-slate-500">{s.moreComing}</span>
+          </div>
+        )}
+      </ScrollRow>
 
       {/* Tür filtresi */}
       {sel !== 'wallpapers' && (
-        <div className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-1">
+        <ScrollRow gap="gap-2" className="px-0.5">
           {[{ k: 'all', n: 0 }, ...kinds.filter((x) => x.k !== 'wallpaper')].map((x) => (
             <button key={x.k} type="button" onClick={() => setKind(x.k)}
               className={`shrink-0 rounded-full px-3.5 py-1.5 text-xs font-bold transition ${kind === x.k ? 'bg-[#4C6FFF] text-white' : 'bg-white text-gray-700 hover:bg-gray-100 dark:bg-slate-800 dark:text-slate-200'} border border-gray-200 dark:border-slate-700`}>
               {x.k === 'all' ? s.all : `${KIND_EMOJI[x.k]} ${t[x.k]}`}
             </button>
           ))}
-        </div>
+        </ScrollRow>
       )}
 
       {/* İçerik */}
       {sel === 'all' && (
         <div className="space-y-7">
-          {packs.map((p) => {
+          {ready.map((p) => {
             const items = p.items.filter(pass);
             if (!items.length) return null;
             return (
@@ -134,26 +152,26 @@ export default function StickersPage() {
                   </h2>
                   <button type="button" onClick={() => setSel(p.id)} className="inline-flex shrink-0 items-center gap-0.5 text-xs font-bold text-[#4C6FFF]">{s.seeAll} <ChevronRight size={14} /></button>
                 </div>
-                <div className="-mx-1 flex snap-x gap-3 overflow-x-auto px-1 pb-2">
+                <ScrollRow className="px-0.5">
                   {items.map((it) => (
                     <div key={it.file} className="w-40 shrink-0 snap-start sm:w-44">
                       <Product item={it} label={label(it)} dl={t.download} onOpen={() => setOpen({ item: it, label: label(it) })} />
                     </div>
                   ))}
-                </div>
+                </ScrollRow>
               </section>
             );
           })}
           {(kind === 'all' || kind === 'wallpaper') && walls.length > 0 && (
             <section className="space-y-2">
               <h2 className="text-lg font-extrabold text-gray-900 dark:text-white">{t.wallpapers}</h2>
-              <div className="-mx-1 flex snap-x gap-3 overflow-x-auto px-1 pb-2">
+              <ScrollRow className="px-0.5">
                 {walls.map((it) => (
                   <div key={it.file} className="w-40 shrink-0 snap-start sm:w-44">
                     <Product item={it} label={label(it)} dl={t.download} onOpen={() => setOpen({ item: it, label: label(it) })} />
                   </div>
                 ))}
-              </div>
+              </ScrollRow>
             </section>
           )}
         </div>
@@ -161,14 +179,18 @@ export default function StickersPage() {
       {selPack && (
         <section className="space-y-3">
           <div className="flex items-center gap-3 rounded-2xl bg-gradient-to-r from-[#4C6FFF]/10 to-[#EC4899]/10 p-4">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={cover(selPack)} alt="" className="h-16 w-16 rounded-xl object-cover" />
+            <span className="flex h-16 w-16 items-center justify-center rounded-xl bg-white text-4xl dark:bg-slate-800">{selPack.icon ?? '📖'}</span>
             <div>
               <h2 className="text-xl font-extrabold text-gray-900 dark:text-white">{name(selPack)}</h2>
-              <p className="text-xs text-gray-500 dark:text-slate-400">{selPack.items.length} {s.items}</p>
+              <p className="text-xs text-gray-500 dark:text-slate-400">{selPack.items.length ? `${selPack.items.length} ${s.items}` : s.soon}</p>
             </div>
           </div>
-          {grid(selPack.items.filter(pass))}
+          {selPack.items.length ? grid(selPack.items.filter(pass)) : (
+            <div className="rounded-2xl border-2 border-dashed border-gray-300 p-8 text-center dark:border-slate-600">
+              <p className="text-4xl">{selPack.icon ?? '📖'}</p>
+              <p className="mt-2 text-sm font-bold text-gray-600 dark:text-slate-300">{s.soonText}</p>
+            </div>
+          )}
         </section>
       )}
       {sel === 'wallpapers' && (

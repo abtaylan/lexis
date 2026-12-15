@@ -1,10 +1,13 @@
 {
+ "upcoming": 5,
  "packs": [
   {
    "id": "pirate",
    "tr": "Korsan Mürettebatı",
    "en": "Pirate Crew",
+   "icon": "🏴‍☠️",
    "isNew": false,
+   "soon": false,
    "items": [
     {
      "kind": "sticker",
@@ -49,7 +52,9 @@
    "id": "holy",
    "tr": "Kutsal Topraklar'da: Zeytin Dallarının Yolu",
    "en": "Holy Lands: Olive Branch Road",
+   "icon": "🫒",
    "isNew": false,
+   "soon": false,
    "items": [
     {
      "kind": "sticker",
@@ -94,7 +99,9 @@
    "id": "andalusia",
    "tr": "Endülüs'te",
    "en": "Andalusia",
+   "icon": "🏰",
    "isNew": false,
+   "soon": false,
    "items": [
     {
      "kind": "sticker",
@@ -129,7 +136,9 @@
    "id": "balkans",
    "tr": "Balkanlar",
    "en": "Balkans",
+   "icon": "🏔️",
    "isNew": false,
+   "soon": false,
    "items": [
     {
      "kind": "sticker",
@@ -164,7 +173,9 @@
    "id": "uzbekistan",
    "tr": "Özbekistan",
    "en": "Uzbekistan",
+   "icon": "🕌",
    "isNew": false,
+   "soon": false,
    "items": [
     {
      "kind": "sticker",
@@ -194,6 +205,24 @@
      "ext": "pdf"
     }
    ]
+  },
+  {
+   "id": "bozkir",
+   "tr": "Bozkır Yolunda",
+   "en": "On the Steppe Road",
+   "icon": "🐎",
+   "isNew": false,
+   "soon": true,
+   "items": []
+  },
+  {
+   "id": "hint",
+   "tr": "Hint Yolunda",
+   "en": "On the Road to India",
+   "icon": "🐘",
+   "isNew": false,
+   "soon": true,
+   "items": []
   }
  ],
  "wallpapers": [

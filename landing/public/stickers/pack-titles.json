@@ -1,27 +1,47 @@
-[
- {
-  "id": "pirate",
-  "en": "Pirate Crew",
-  "tr": "Korsan Mürettebatı"
- },
- {
-  "id": "holy",
-  "en": "Holy Lands: Olive Branch Road",
-  "tr": "Kutsal Topraklar'da: Zeytin Dallarının Yolu"
- },
- {
-  "id": "andalusia",
-  "en": "Andalusia",
-  "tr": "Endülüs'te"
- },
- {
-  "id": "balkans",
-  "en": "Balkans",
-  "tr": "Balkanlar"
- },
- {
-  "id": "uzbekistan",
-  "en": "Uzbekistan",
-  "tr": "Özbekistan"
- }
-]
+{
+ "upcoming": 5,
+ "stories": [
+  {
+   "id": "pirate",
+   "en": "Pirate Crew",
+   "tr": "Korsan Mürettebatı",
+   "icon": "🏴‍☠️"
+  },
+  {
+   "id": "holy",
+   "en": "Holy Lands: Olive Branch Road",
+   "tr": "Kutsal Topraklar'da: Zeytin Dallarının Yolu",
+   "icon": "🫒"
+  },
+  {
+   "id": "andalusia",
+   "en": "Andalusia",
+   "tr": "Endülüs'te",
+   "icon": "🏰"
+  },
+  {
+   "id": "balkans",
+   "en": "Balkans",
+   "tr": "Balkanlar",
+   "icon": "🏔️"
+  },
+  {
+   "id": "uzbekistan",
+   "en": "Uzbekistan",
+   "tr": "Özbekistan",
+   "icon": "🕌"
+  },
+  {
+   "id": "bozkir",
+   "en": "On the Steppe Road",
+   "tr": "Bozkır Yolunda",
+   "icon": "🐎"
+  },
+  {
+   "id": "hint",
+   "en": "On the Road to India",
+   "tr": "Hint Yolunda",
+   "icon": "🐘"
+  }
+ ]
+}
