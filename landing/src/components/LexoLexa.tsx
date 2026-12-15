@@ -49,7 +49,6 @@ export function LexoLexa() {
   const num = g.start + idx;
   const known = g.known[idx];
   const seasonLabel = (n: number) => t.season.replace('{n}', String(n));
-  const isLive = story === 0 && idx === 0;
 
   const pickStory = (i: number) => { setStory(i); setIdx(0); };
   const rail = useRef<HTMLDivElement>(null);
@@ -171,9 +170,6 @@ export function LexoLexa() {
                     ))}
                   </div>
                 </div>
-              )}
-              {!isLive && (
-                <span className="w-fit rounded-full bg-amber-400/15 px-3 py-1 text-xs font-bold tracking-wide text-amber-300">{t.soon}</span>
               )}
             </div>
 
