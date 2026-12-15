@@ -4,7 +4,7 @@
 |---|---|
 | Belgeler (Aşama A) | yazıldı |
 | Betikler (ses, yükleme, oyun) | hazır, S73–S81'e uyarlandı (Deniz'den sed ile; aranmış sabit sezon kalmadı) |
-| Metin EN + TR | **S73 tamam** (EN 2540 kelime, build uyarısı 0, tr_check TAMAM) · S74–S81: sırada |
+| Metin EN + TR | **S73, S74 tamam** (S73 EN 2540 kelime; S74 EN 3123 kelime, build uyarısı 0, tr_check TAMAM) · S75–S81: sırada |
 | EN ses / DB / rozet | bekliyor |
 | Kod entegrasyonu (backend `STORIES` story 8, web/mobil `STORY_COUNT=9`, bookApi/books, landing şerit + `/cocuk` kartı `soon`, 13 dilde `story9` ve `afrika`) | yapıldı; tsc landing/web/mobil temiz, `py_compile` temiz; migration 155 dosyası yazıldı, **uygulanmadı** |
 | `.gitignore` (afrika/audio, audio_dry) | eklendi |
@@ -22,3 +22,9 @@
 - Tarihî kişi yok; yalnız kurgusal dostlar (Juma, Mzee Juma, Bibi Mwanaidi, Mwalimu Rajab, Mama Rehema). Taramada yalnız "walked/yürüdü" kurgusal çocuklar için.
 - Safari kelimesi "people say … Arabic safar" kalıbıyla yazıldı (kaynaklar DOGRULAMA #1).
 - S73E4'te "sugar" Arapça kökenli bilgisi "Dede says" ile anlatı kipinde verildi.
+
+## S74 (Kilwa, Armağanlar Adası, A2+)
+- 10 bölüm, EN ~310 kelime/bölüm; build uyarısı 0; tr_check TAMAM.
+- Arkadaşlar: Juma, Bibi Zawadi (altın tartıcı), Mzee Omari (fener bekçisi), hikâye anlatıcı. Sultan figürsüz (yalnızca anlatıcının sesi); cami yalnızca dıştan/avlu, Zeytin gölgede bekler.
+- Kilwa Büyük Camii, İbn Battuta 1331 ziyareti ve Armağanların Babası: doğrulandı (DOGRULAMA #5, #6).
+- Köprü: S74E10 → Zanzibar rüzgârı, S75 Zanzibar'a açılır.
