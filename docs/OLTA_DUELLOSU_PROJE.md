@@ -1,6 +1,6 @@
 # Olta Düellosu (Balık Tutma) — Proje Notu
 
-Durum: fikir/tasarım (15 Aralık 2026). Karar: her oyun ayrı chatte üretilir; bu dosya yeni chatin başlangıç belgesidir.
+Durum: TAMAMLANDI — backend, web ve mobil canlıda/kodda hazır (15 Aralık 2026). Tasarım ve kararlar aşağıda; uygulama notları dosyanın sonundaki 'Uygulama Durumu' bölümünde. Karar: her oyun ayrı chatte üretilir; bu dosya yeni chatin başlangıç belgesidir.
 Yeni chata şunu yaz: "docs/OLTA_DUELLOSU_PROJE.md dosyasını oku ve Olta Düellosu'nu uygula."
 
 ## Fikir
@@ -53,3 +53,11 @@ Yeni chata şunu yaz: "docs/OLTA_DUELLOSU_PROJE.md dosyasını oku ve Olta Düel
 ## Hâlâ açık (teknik, yeni chatte karar verilebilir)
 - Gerçek zamanlılık: polling ile başla, sonra Realtime/WebSocket.
 - Balık türü/değer tablosu ve bot hız/doğruluk sayıları.
+
+## Uygulama Durumu (15 Aralık 2026)
+- **Backend:** `fishing.py` (yol haritası + tur 'fish' uç noktası), `fishing_config.py`, migration 156 Supabase'de uygulandı, Railway'de canlı. Testler: `tests/test_fishing_rules.py` (5 geçti).
+- **Web:** `/fishing` yol haritası, Düello'da Olta modu, `FishingArena` + `FishingScene`, sesler, 13 dil.
+- **Mobil:** `fishing.tsx`, `FishingArena`/`FishingScene` (react-native-svg + reanimated), sesler, 13 dil; Kelime Oyunu ekranında Olta kartı.
+- **Landing:** 16. oyun olarak Olta Düellosu, 13 dil.
+- **Bilinçli kararlar:** kelimeler sistem havuzundan (`general_word_pool`, Düello ile aynı kural); rakip hamlesi polling ile; Olta menüde Düellolar'ın alt sayfası (Geri → Düellolar).
+- **Sonraya bırakılanlar:** Realtime'a geçiş, kullanıcı listelerinden kelime, canlı denge ayarı (balık hızı/süre/puan).
