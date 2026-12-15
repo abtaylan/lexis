@@ -21,8 +21,8 @@ Metin yazmadan önce ilgili sezonun maddeleri web'den kontrol edilir; sonuç ve 
 | 15 | S77E1–9 | Sahra tuz kervanı, Tuareg rehber, indigo, Agadez minaresi (kerpiç, ahşap çıkıntılı) | DOĞRULANDI (Agadez minaresi ~27 m, kerpiç, kalıcı ahşap iskele kirişleri; Bilma tuz kervanları; darı-hurma takası; web taraması 15 Ara 2026) | Yükseklik "people measured about 27 m" hedge'li; yapım/onarım yılı verilmedi. Tuz-altın hikâyesi "people say" ile, tam doğru olmayabilir diye |
 | 16 | S78E2 | Askia Muhammed'in hac yolculuğu (yaklaşık 1496–97) | DOĞRULANDI (kaynaklar 1495–1498 arasında değişiyor; Kahire'de sadaka; web taraması 15 Ara 2026) | figür yok; metinde yıl verilmedi, "people say" ile hedge'li; "yaklaşık 500 yıl önce" |
 | 17 | S78E3 | Gao Askia türbesi (kerpiç) | DOĞRULANDI (piramit biçimli kerpiç türbe ~17 m, ~1495, iki düz çatılı ibadet binası, mezarlık, açık toplanma alanı; ahşap kirişler; Mısır piramitlerinden esin rivayeti hedge'li) | iç mekân yok; çocuklar avluda; Zeytin gölgede |
-| 18 | S79E3 | Cenne Camii'nin yıllık ortak sıvası (şenlik) | bekliyor | |
-| 19 | S79E5 | Cenne yapısı, ahşap çıkıntılar (toron) | bekliyor | |
+| 18 | S79E3 | Cenne Camii'nin yıllık ortak sıvası (şenlik) | DOĞRULANDI (her yıl yağmurdan önce, tüm kasaba; mahalle ekipleri; kadınlar su, gençler sepetle çamur taşır; imam duası; ustalar yönlendirir; sonra hurma ve tatlı paylaşılır; web taraması 15 Ara 2026) | büyü/kurban ritüelleri ve güvenlik haberleri ANLATILMAZ; kasaba efsanesi yumuşatıldı ("ilk duvar", ortak emek) |
+| 19 | S79E5 | Cenne yapısı, ahşap çıkıntılar (toron) | DOĞRULANDI (toron: kalıcı iskele, takviye ve süs; çamur: kil + pirinç kabuğu/saman, karite yağı hedge'li; sıra devekuşu yumurtası simgesi "some say"; Smarthistory, Google Arts & Culture) | oranlar verilmez ("ustaya göre değişir"); iç mekân yok |
 | 20 | S80E2–4 | Sankore ders halkaları, Ahmed Baba'nın kütüphanesi | bekliyor | Ahmed Baba figürsüz |
 | 21 | S80E6 | Kitapları kuma gömüp korumak | bekliyor | anlatı kipi, tarih/olay verilmez |
 | 22 | S81E1–6 | Mansa Musa'nın hac kervanı (1324), altın dağıtımı ve Kahire'deki etkisi | bekliyor | figür yok; rakamlar hedge ("people say") |

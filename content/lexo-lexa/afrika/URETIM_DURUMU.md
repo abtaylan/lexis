@@ -4,7 +4,7 @@
 |---|---|
 | Belgeler (Aşama A) | yazıldı |
 | Betikler (ses, yükleme, oyun) | hazır, S73–S81'e uyarlandı (Deniz'den sed ile; aranmış sabit sezon kalmadı) |
-| Metin EN + TR | **S73–S78 tamam** (S78 EN 5314 kelime, build uyarısı 0, tr_check TAMAM) · S79–S81: sırada |
+| Metin EN + TR | **S73–S79 tamam** (S79 EN 5431 kelime, build uyarısı 0, tr_check TAMAM) · S80–S81: sırada |
 | EN ses / DB / rozet | bekliyor |
 | Kod entegrasyonu (backend `STORIES` story 8, web/mobil `STORY_COUNT=9`, bookApi/books, landing şerit + `/cocuk` kartı `soon`, 13 dilde `story9` ve `afrika`) | yapıldı; tsc landing/web/mobil temiz, `py_compile` temiz; migration 155 dosyası yazıldı, **uygulanmadı** |
 | `.gitignore` (afrika/audio, audio_dry) | eklendi |
@@ -49,3 +49,9 @@
 - Askia yalnız anlatı, mektup ve türbe olarak anılır; yüzü hiç anlatılmaz. Türbe avlusunda ibadet odalarına girilmez, Zeytin gölgede bekler. Tarih "people say" ile hedge'li. Köle ticareti geçmez.
 - E4: Lexo Juma'nın ip kangalını saklar, bileğine Suakin'e mektup düğümü atar. E10: Fati Lexa'ya küçük pirinç ağırlık, Boubacar Lexo'ya kürek, Hoca Salma levha verir.
 - Köprü: S79 Djenné (sel öncesi varış). TR notu: tr_check her `. ` / `."` sonunu sayar; "..." dedi. kalıbı yerine "dedi ki: ..." kullan.
+
+## S79 (Djenné: Çamur Camii, C1)
+- Dostlar: Usta Barey (yapı ustası), Oumar (çamur taşıyan oğlan), Nene Kadidia (hikâye anlatıcı), çömlekçi. Hacca Meryem devam eder.
+- Büyük Cami yalnız dıştan; çocuklar dışarıda, Zeytin gölgede. Ezan dışarıdan dinlenir. Büyü/kurban/güvenlik konuları geçmez; efsane "ilk duvar" olarak yumuşatıldı ve hedge'li.
+- E4: çamur şenliği (Lexa kayıp oturur). E7: sel öncesi set onarımı, barınak/dayanışma. E10: Barey herkese şenlik duvarından kuru kil parçası verir; develer yüksek yoldan (Sabr), hacılar tekneyle Timbuktu'ya.
+- Köprü: S80 Timbuktu kapısında develer ve tekne buluşur.
