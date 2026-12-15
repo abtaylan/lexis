@@ -21,3 +21,8 @@
 - EN 3041 kelime, 0 uyarı; TR build_tr + tr_check TAMAM.
 - İbn Battuta bölümü (S65E7): yalnızca defter ve anlatıcı sesi, figür yok; ayrıntılar "insanlar söyler" ile temkinli yazıldı.
 - Doğrulama: Maldivler kauri parası ve kadılık için web taraması yapıldı (DOGRULAMA_LISTESI satır 3-5).
+
+
+## S66 (Açe, B1)
+- EN 4028 kelime, 0 uyarı; TR build_tr + tr_check TAMAM.
+- Tarihî figür çizilmedi. Sultanlar yalnızca mektup/mühür/ses; Açe–Osmanlı ilişkisi "insanlar söyler" kalıbıyla, savaş ve silah anlatılmadı.

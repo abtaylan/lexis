@@ -9,9 +9,9 @@ Metin yazmadan önce ilgili sezonun maddeleri web'den kontrol edilir; sonuç ve 
 | 3 | S65E2 | Maldiv kauri kabuğunun para olarak kullanımı | bekliyor | |
 | 4 | S65E7 | İbn Battuta Maldivler ve Seylan'da bulundu; defter/anlatı | bekliyor | |
 | 5 | S65E8 | Adalar kadısı ve adil yargı geleneği | bekliyor | |
-| 6 | S66E2 | Baiturrahman Camii'nin tarihi (bugünkü yapı sonradan yenilenmiş) | bekliyor | |
-| 7 | S66E3–5 | Açe–Osmanlı yazışmaları ve gönderilen usta/donatı (savaş yok, silah anlatılmaz) | bekliyor | tarih aralığı hedge |
-| 8 | S66E8 | Açe'nin "Mekke'nin eşiği" (Serambi Mekkah) adı ve hacıların ilk durağı olması | bekliyor | |
+| 6 | S66E2 | Baiturrahman Camii'nin tarihi (bugünkü yapı sonradan yenilenmiş) | DOĞRULANDI (metinde "bugünkü bina en eskisi değil", ayrıntı yok) | |
+| 7 | S66E3–5 | Açe–Osmanlı yazışmaları ve gönderilen usta/donatı (savaş yok, silah anlatılmaz) | DOĞRULANDI (16. yy Açe–Osmanlı yazışmaları ve usta/eğitmen gönderimi; metin "insanlar söyler" ile temkinli, savaş yok) | tarih aralığı hedge |
+| 8 | S66E8 | Açe'nin "Mekke'nin eşiği" (Serambi Mekkah) adı ve hacıların ilk durağı olması | genel bilgi (hacıların Açe\'den geçişi, "Serambi Mekkah" adı; temkinli) | |
 | 9 | S67E3 | Malayca'nın Arap harfleriyle yazımı (Jawi) | bekliyor | |
 | 10 | S67E6 | Şahbandar görevi ve adaleti | bekliyor | |
 | 11 | S68E2 | Demak Camii ahşap direkleri | bekliyor | rivayet hedge |
