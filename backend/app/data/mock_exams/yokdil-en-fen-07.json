@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yokdil",
+  "lang": "en",
+  "field": "fen",
+  "mock_no": 7,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Prolonged ---- of industrial sulfur dioxide and nitrogen oxides into the lower atmosphere leads to acid deposition that lowers lake pH and leaches essential calcium from forest soils.",
+      "options": [
+        {
+          "id": "a",
+          "text": "solidification"
+        },
+        {
+          "id": "b",
+          "text": "compliance"
+        },
+        {
+          "id": "c",
+          "text": "abstinence"
+        },
+        {
+          "id": "d",
+          "text": "detour"
+        },
+        {
+          "id": "e",
+          "text": "emission"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Emission' (salım, yayım), endüstriyel kükürt dioksit ve azot oksitlerin alt atmosfere uzun süreli salımını ifade eden en uygun isimdir."
+    },
+    {
+      "position": 2,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "To prevent premature failure in offshore wind turbine gearboxes, lubricants must ---- high contact pressures and resist oxidation in humid marine air.",
+      "options": [
+        {
+          "id": "a",
+          "text": "fabricate"
+        },
+        {
+          "id": "b",
+          "text": "sever"
+        },
+        {
+          "id": "c",
+          "text": "withstand"
+        },
+        {
+          "id": "d",
+          "text": "evaporate"
+        },
+        {
+          "id": "e",
+          "text": "provoke"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Withstand' (dayanmak, karşı koymak), yağlayıcıların yüksek temas basınçlarına dayanmasını anlatan doğru fiildir."
+    },
+    {
+      "position": 3,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Because obsidian cools rapidly from silica-rich lava without forming mineral crystals, it exhibits a ---- conchoidal fracture prized for sharp cutting edges.",
+      "options": [
+        {
+          "id": "a",
+          "text": "opaque"
+        },
+        {
+          "id": "b",
+          "text": "brittle"
+        },
+        {
+          "id": "c",
+          "text": "smooth"
+        },
+        {
+          "id": "d",
+          "text": "arbitrary"
+        },
+        {
+          "id": "e",
+          "text": "dormant"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Smooth' (pürüzsüz, düzgün), kristal oluşturmadan hızla soğuyan obsidyenin karakteristik pürüzsüz konkoidal kırılma yüzeyini niteleyen doğru sıfattır."
+    },
+    {
+      "position": 4,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Atmospheric physicists use millimeter-wave cloud radars to ---- vertical profiles of ice crystal size and liquid water content inside convective storm clouds.",
+      "options": [
+        {
+          "id": "a",
+          "text": "obscure"
+        },
+        {
+          "id": "b",
+          "text": "retrieve"
+        },
+        {
+          "id": "c",
+          "text": "postpone"
+        },
+        {
+          "id": "d",
+          "text": "forfeit"
+        },
+        {
+          "id": "e",
+          "text": "contradict"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Retrieve' (elde etmek, geri kazanmak/çıkarım yapmak), uzaktan algılama radarlarıyla atmosferik profillerin ölçülüp elde edilmesini ifade eden teknik terimdir."
+    },
+    {
+      "position": 5,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Although perovskite-silicon tandem solar cells have achieved record laboratory efficiencies, moisture-induced ion migration remains a ---- obstacle to multi-decade outdoor deployment.",
+      "options": [
+        {
+          "id": "a",
+          "text": "spontaneous"
+        },
+        {
+          "id": "b",
+          "text": "negligible"
+        },
+        {
+          "id": "c",
+          "text": "redundant"
+        },
+        {
+          "id": "d",
+          "text": "major"
+        },
+        {
+          "id": "e",
+          "text": "stationary"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Major' (büyük, başlıca), nem kaynaklı iyon göçünün uzun süreli dış mekan kullanımı önündeki temel engel olduğunu vurgulayan sıfattır."
+    },
+    {
+      "position": 6,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Unregulated bottom trawling across continental shelves can ---- deep-water sponge and cold-water coral habitats that take centuries to recover.",
+      "options": [
+        {
+          "id": "a",
+          "text": "extinguish"
+        },
+        {
+          "id": "b",
+          "text": "devastate"
+        },
+        {
+          "id": "c",
+          "text": "alleviate"
+        },
+        {
+          "id": "d",
+          "text": "consolidate"
+        },
+        {
+          "id": "e",
+          "text": "calibrate"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Devastate' (tahrip etmek, yerle bir etmek), dip trolü avcılığının iyileşmesi yüzyıllar süren derin su sünger ve mercan habitatlarını tahrip etmesini anlatan doğru fiildir."
+    },
+    {
+      "position": 7,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Ever since oceanographers ---- autonomous profiling floats across the global ocean, continuous measurements of upper-ocean heat content ---- dramatically.",
+      "options": [
+        {
+          "id": "a",
+          "text": "had deployed / expanded"
+        },
+        {
+          "id": "b",
+          "text": "deployed / have expanded"
+        },
+        {
+          "id": "c",
+          "text": "have deployed / are expanding"
+        },
+        {
+          "id": "d",
+          "text": "were deploying / had expanded"
+        },
+        {
+          "id": "e",
+          "text": "deploy / were expanding"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Ever since + Simple Past (deployed)' yapısı ana cümlede günümüze kadar süren artışı anlatan Present Perfect ('have expanded') gerektirir."
+    },
+    {
+      "position": 8,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "By the time the next-generation gravitational-wave detector ---- full design sensitivity, it ---- hundreds of binary black hole and neutron star mergers.",
+      "options": [
+        {
+          "id": "a",
+          "text": "reaches / will have recorded"
+        },
+        {
+          "id": "b",
+          "text": "reached / is recording"
+        },
+        {
+          "id": "c",
+          "text": "is reaching / records"
+        },
+        {
+          "id": "d",
+          "text": "has reached / had recorded"
+        },
+        {
+          "id": "e",
+          "text": "will reach / recorded"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'By the time + Simple Present (reaches)' gelecek zaman bağlamında ana cümlede Future Perfect ('will have recorded') alır."
+    },
+    {
+      "position": 9,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- geothermal power plants generate low-carbon baseload electricity independent of weather conditions, high upfront drilling costs can delay project financing.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Unless"
+        },
+        {
+          "id": "b",
+          "text": "Provided that"
+        },
+        {
+          "id": "c",
+          "text": "In order that"
+        },
+        {
+          "id": "d",
+          "text": "Although"
+        },
+        {
+          "id": "e",
+          "text": "As though"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Hava koşullarından bağımsız baz yük elektrik üretme avantajına karşın yüksek başlangıç sondaj maliyetlerinin finansmanı geciktirebilmesini karşılaştıran zıtlık bağlacı 'Although' (-e rağmen) doğrudur."
+    },
+    {
+      "position": 10,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Catalysts ---- onto high-surface-area mesoporous silica supports exhibit enhanced dispersion, enabling reactant molecules ---- active metal sites more efficiently.",
+      "options": [
+        {
+          "id": "a",
+          "text": "anchored / to access"
+        },
+        {
+          "id": "b",
+          "text": "anchoring / accessing"
+        },
+        {
+          "id": "c",
+          "text": "anchor / to be accessed"
+        },
+        {
+          "id": "d",
+          "text": "having anchored / access"
+        },
+        {
+          "id": "e",
+          "text": "to anchor / accessed"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Mezogözenekli silika desteklere 'tutundurulmuş/sabitlenmiş' katalizörler için edilgen ortaç 'anchored' ve 'enable + object + to V1' ('to access') yapısı doğrudur."
+    },
+    {
+      "position": 11,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The photic zone is the sunlit upper layer of a lake or ocean ---- photosynthesis exceeds community respiration.",
+      "options": [
+        {
+          "id": "a",
+          "text": "what"
+        },
+        {
+          "id": "b",
+          "text": "where"
+        },
+        {
+          "id": "c",
+          "text": "which"
+        },
+        {
+          "id": "d",
+          "text": "whom"
+        },
+        {
+          "id": "e",
+          "text": "whose"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Fotosentezin solunumu aştığı üst su katmanı olan 'the sunlit upper layer' ifadesini nitelemek için 'where' uygundur."
+    },
+    {
+      "position": 12,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- their low density and high specific stiffness, carbon-fiber-reinforced polymers are widely specified for primary aircraft wing and fuselage structures.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Owing to"
+        },
+        {
+          "id": "b",
+          "text": "Instead of"
+        },
+        {
+          "id": "c",
+          "text": "Regardless of"
+        },
+        {
+          "id": "d",
+          "text": "In spite of"
+        },
+        {
+          "id": "e",
+          "text": "Contrary to"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Düşük yoğunlukları ve yüksek özgül rijitlikleri 'nedeniyle' uçak kanat ve gövde yapılarında tercih edilmelerini 'Owing to' bağlar."
+    },
+    {
+      "position": 13,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "In coastal geomorphology, barrier islands are highly sensitive ---- changes in sediment supply, storm frequency, and relative sea-level rise.",
+      "options": [
+        {
+          "id": "a",
+          "text": "at"
+        },
+        {
+          "id": "b",
+          "text": "upon"
+        },
+        {
+          "id": "c",
+          "text": "to"
+        },
+        {
+          "id": "d",
+          "text": "from"
+        },
+        {
+          "id": "e",
+          "text": "into"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Sensitive to' (-e duyarlı/hassas) sabit sıfat-edat eşdizimi ile 'to' doğrudur."
+    },
+    {
+      "position": 14,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Had liquid water not remained stable on early Earth's surface, prebiotic chemical evolution ---- the complex self-replicating molecules required for cellular life.",
+      "options": [
+        {
+          "id": "a",
+          "text": "will not produce"
+        },
+        {
+          "id": "b",
+          "text": "is not producing"
+        },
+        {
+          "id": "c",
+          "text": "could not have produced"
+        },
+        {
+          "id": "d",
+          "text": "does not produce"
+        },
+        {
+          "id": "e",
+          "text": "had not produced"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Geçmişteki bir koşulun aksini ifade eden devrik Type 3 koşul cümlesi ('Had liquid water not remained...') ana cümlede 'could not have + V3' ('could not have produced') gerektirir."
+    },
+    {
+      "position": 15,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Microbiologists incubate anaerobic cultures inside sealed chambers flushed with nitrogen and hydrogen ---- trace atmospheric oxygen does not poison oxygen-sensitive enzymes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "whereas"
+        },
+        {
+          "id": "b",
+          "text": "as though"
+        },
+        {
+          "id": "c",
+          "text": "even if"
+        },
+        {
+          "id": "d",
+          "text": "until"
+        },
+        {
+          "id": "e",
+          "text": "so that"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Anaerobik kültürlerin kapalı odalarda tutulma amacını ('eser miktardaki atmosferik oksijenin oksijene duyarlı enzimleri zehirlememesi için') 'so that' verir."
+    },
+    {
+      "position": 16,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Neither optical satellite imagery alone ---- sparse river discharge gauges can accurately map flood inundation beneath dense tropical forest canopies.",
+      "options": [
+        {
+          "id": "a",
+          "text": "yet"
+        },
+        {
+          "id": "b",
+          "text": "or"
+        },
+        {
+          "id": "c",
+          "text": "but"
+        },
+        {
+          "id": "d",
+          "text": "nor"
+        },
+        {
+          "id": "e",
+          "text": "so"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Neither ... nor ...' (ne ... ne de ...) korelatif bağlaç yapısı ile 'nor' doğrudur."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Supercritical fluid extraction uses substances heated and pressurized above their critical point—most commonly carbon dioxide—as tunable solvents to isolate bioactive compounds, essential oils, or caffeine from plant matrices. Above its critical temperature and pressure, carbon dioxide exhibits gas-like diffusivity alongside liquid-like density, allowing it to (17) ---- porous botanical tissues rapidly. Once pressure is released in a separator vessel, carbon dioxide reverts to a gas and escapes completely, leaving (18) ---- solvent-free extracts. Because supercritical carbon dioxide operates near room temperature, it helps (19) ---- heat-sensitive antioxidants and volatile aromas from thermal degradation. (20) ---- these advantages, high-pressure equipment costs and limited solubility for strongly polar molecules remain practical constraints.",
+      "question_text": "Blank (17)",
+      "options": [
+        {
+          "id": "a",
+          "text": "forfeit"
+        },
+        {
+          "id": "b",
+          "text": "conceal"
+        },
+        {
+          "id": "c",
+          "text": "suspend"
+        },
+        {
+          "id": "d",
+          "text": "erode"
+        },
+        {
+          "id": "e",
+          "text": "penetrate"
+        }
+      ],
+      "correct": "e",
+      "explanation": "17. soruda süperkritik karbondioksitin gaz benzeri yayılımıyla gözenekli bitki dokularına hızla 'nüfuz etmesini/girmesini' ifade eden 'penetrate' doğrudur."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Supercritical fluid extraction uses substances heated and pressurized above their critical point—most commonly carbon dioxide—as tunable solvents to isolate bioactive compounds, essential oils, or caffeine from plant matrices. Above its critical temperature and pressure, carbon dioxide exhibits gas-like diffusivity alongside liquid-like density, allowing it to (17) ---- porous botanical tissues rapidly. Once pressure is released in a separator vessel, carbon dioxide reverts to a gas and escapes completely, leaving (18) ---- solvent-free extracts. Because supercritical carbon dioxide operates near room temperature, it helps (19) ---- heat-sensitive antioxidants and volatile aromas from thermal degradation. (20) ---- these advantages, high-pressure equipment costs and limited solubility for strongly polar molecules remain practical constraints.",
+      "question_text": "Blank (18)",
+      "options": [
+        {
+          "id": "a",
+          "text": "behind"
+        },
+        {
+          "id": "b",
+          "text": "against"
+        },
+        {
+          "id": "c",
+          "text": "toward"
+        },
+        {
+          "id": "d",
+          "text": "beneath"
+        },
+        {
+          "id": "e",
+          "text": "amid"
+        }
+      ],
+      "correct": "a",
+      "explanation": "18. soruda CO2 gaz olup uzaklaştıktan sonra geride çözücüsüz özütler 'bırakmasını' ('leaving behind') ifade eden 'behind' doğrudur."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Supercritical fluid extraction uses substances heated and pressurized above their critical point—most commonly carbon dioxide—as tunable solvents to isolate bioactive compounds, essential oils, or caffeine from plant matrices. Above its critical temperature and pressure, carbon dioxide exhibits gas-like diffusivity alongside liquid-like density, allowing it to (17) ---- porous botanical tissues rapidly. Once pressure is released in a separator vessel, carbon dioxide reverts to a gas and escapes completely, leaving (18) ---- solvent-free extracts. Because supercritical carbon dioxide operates near room temperature, it helps (19) ---- heat-sensitive antioxidants and volatile aromas from thermal degradation. (20) ---- these advantages, high-pressure equipment costs and limited solubility for strongly polar molecules remain practical constraints.",
+      "question_text": "Blank (19)",
+      "options": [
+        {
+          "id": "a",
+          "text": "protect"
+        },
+        {
+          "id": "b",
+          "text": "dilute"
+        },
+        {
+          "id": "c",
+          "text": "abolish"
+        },
+        {
+          "id": "d",
+          "text": "obscure"
+        },
+        {
+          "id": "e",
+          "text": "postpone"
+        }
+      ],
+      "correct": "a",
+      "explanation": "19. soruda oda sıcaklığına yakın çalışmanın ısıya duyarlı antioksidanları termal bozunmadan 'korumaya' ('protect ... from ...') yardımcı olmasını anlatan 'protect' doğrudur."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Supercritical fluid extraction uses substances heated and pressurized above their critical point—most commonly carbon dioxide—as tunable solvents to isolate bioactive compounds, essential oils, or caffeine from plant matrices. Above its critical temperature and pressure, carbon dioxide exhibits gas-like diffusivity alongside liquid-like density, allowing it to (17) ---- porous botanical tissues rapidly. Once pressure is released in a separator vessel, carbon dioxide reverts to a gas and escapes completely, leaving (18) ---- solvent-free extracts. Because supercritical carbon dioxide operates near room temperature, it helps (19) ---- heat-sensitive antioxidants and volatile aromas from thermal degradation. (20) ---- these advantages, high-pressure equipment costs and limited solubility for strongly polar molecules remain practical constraints.",
+      "question_text": "Blank (20)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because of"
+        },
+        {
+          "id": "b",
+          "text": "For the sake of"
+        },
+        {
+          "id": "c",
+          "text": "Notwithstanding"
+        },
+        {
+          "id": "d",
+          "text": "In addition to"
+        },
+        {
+          "id": "e",
+          "text": "Prior to"
+        }
+      ],
+      "correct": "c",
+      "explanation": "20. soruda bu avantajlara 'rağmen' yüksek basınç ekipman maliyetleri ve polar moleküller için sınırlı çözünürlüğün pratik kısıtlar olmaya devam ettiğini 'Notwithstanding' (-e rağmen) ifade eder."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Constructed wetlands are engineered ecosystems designed to treat municipal, agricultural, or industrial wastewater using natural processes involving wetland vegetation, soils, and associated microbial communities. As wastewater flows slowly through gravel or sand beds planted with reeds and cattails, physical filtration removes suspended solids (21) ---- microbial biofilms degrade organic pollutants and transform nitrogen compounds. Plant roots supply oxygen to localized microzones in the rhizosphere, helping (22) ---- aerobic nitrification alongside anaerobic denitrification in adjacent anoxic pores. Compared with energy-intensive conventional treatment plants, constructed wetlands operate (23) ---- lower electricity and chemical inputs. However, they require larger land areas and careful hydraulic design to (24) ---- clogging or short-circuiting during peak storm flows.",
+      "question_text": "Blank (21)",
+      "options": [
+        {
+          "id": "a",
+          "text": "even if"
+        },
+        {
+          "id": "b",
+          "text": "unless"
+        },
+        {
+          "id": "c",
+          "text": "lest"
+        },
+        {
+          "id": "d",
+          "text": "as though"
+        },
+        {
+          "id": "e",
+          "text": "while"
+        }
+      ],
+      "correct": "e",
+      "explanation": "21. soruda fiziksel filtrasyon askıdaki katıları giderirken eş zamanlı olarak mikrobiyal biyofilmlerin organik kirleticileri parçalamasını 'while' (-iken) bağlar."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Constructed wetlands are engineered ecosystems designed to treat municipal, agricultural, or industrial wastewater using natural processes involving wetland vegetation, soils, and associated microbial communities. As wastewater flows slowly through gravel or sand beds planted with reeds and cattails, physical filtration removes suspended solids (21) ---- microbial biofilms degrade organic pollutants and transform nitrogen compounds. Plant roots supply oxygen to localized microzones in the rhizosphere, helping (22) ---- aerobic nitrification alongside anaerobic denitrification in adjacent anoxic pores. Compared with energy-intensive conventional treatment plants, constructed wetlands operate (23) ---- lower electricity and chemical inputs. However, they require larger land areas and careful hydraulic design to (24) ---- clogging or short-circuiting during peak storm flows.",
+      "question_text": "Blank (22)",
+      "options": [
+        {
+          "id": "a",
+          "text": "obscure"
+        },
+        {
+          "id": "b",
+          "text": "promote"
+        },
+        {
+          "id": "c",
+          "text": "eradicate"
+        },
+        {
+          "id": "d",
+          "text": "impede"
+        },
+        {
+          "id": "e",
+          "text": "sever"
+        }
+      ],
+      "correct": "b",
+      "explanation": "22. soruda bitki köklerinin oksijen sağlamasının aerobik nitrifikasyonu 'desteklemeye/teşvik etmeye' yardımcı olmasını 'promote' anlatır."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Constructed wetlands are engineered ecosystems designed to treat municipal, agricultural, or industrial wastewater using natural processes involving wetland vegetation, soils, and associated microbial communities. As wastewater flows slowly through gravel or sand beds planted with reeds and cattails, physical filtration removes suspended solids (21) ---- microbial biofilms degrade organic pollutants and transform nitrogen compounds. Plant roots supply oxygen to localized microzones in the rhizosphere, helping (22) ---- aerobic nitrification alongside anaerobic denitrification in adjacent anoxic pores. Compared with energy-intensive conventional treatment plants, constructed wetlands operate (23) ---- lower electricity and chemical inputs. However, they require larger land areas and careful hydraulic design to (24) ---- clogging or short-circuiting during peak storm flows.",
+      "question_text": "Blank (23)",
+      "options": [
+        {
+          "id": "a",
+          "text": "with"
+        },
+        {
+          "id": "b",
+          "text": "amid"
+        },
+        {
+          "id": "c",
+          "text": "into"
+        },
+        {
+          "id": "d",
+          "text": "beneath"
+        },
+        {
+          "id": "e",
+          "text": "against"
+        }
+      ],
+      "correct": "a",
+      "explanation": "23. soruda daha düşük elektrik ve kimyasal girdileri 'ile' çalışmayı ('operate with lower electricity and chemical inputs') ifade eden 'with' doğrudur."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Constructed wetlands are engineered ecosystems designed to treat municipal, agricultural, or industrial wastewater using natural processes involving wetland vegetation, soils, and associated microbial communities. As wastewater flows slowly through gravel or sand beds planted with reeds and cattails, physical filtration removes suspended solids (21) ---- microbial biofilms degrade organic pollutants and transform nitrogen compounds. Plant roots supply oxygen to localized microzones in the rhizosphere, helping (22) ---- aerobic nitrification alongside anaerobic denitrification in adjacent anoxic pores. Compared with energy-intensive conventional treatment plants, constructed wetlands operate (23) ---- lower electricity and chemical inputs. However, they require larger land areas and careful hydraulic design to (24) ---- clogging or short-circuiting during peak storm flows.",
+      "question_text": "Blank (24)",
+      "options": [
+        {
+          "id": "a",
+          "text": "provoke"
+        },
+        {
+          "id": "b",
+          "text": "multiply"
+        },
+        {
+          "id": "c",
+          "text": "accelerate"
+        },
+        {
+          "id": "d",
+          "text": "prevent"
+        },
+        {
+          "id": "e",
+          "text": "amplify"
+        }
+      ],
+      "correct": "d",
+      "explanation": "24. soruda pik fırtına akışları sırasında tıkanmayı veya kısa devre akışını 'önlemek' için dikkatli hidrolik tasarım gerektiğini 'prevent' anlatır."
+    },
+    {
+      "position": 25,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Although acoustic telemetry allows marine biologists to track tagged sharks and sea turtles across coastal arrays for years, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "data recovery depends on animals swimming within detection range of moored hydrophone receivers"
+        },
+        {
+          "id": "b",
+          "text": "tagged fish emit radio signals that penetrate thousands of meters of seawater effortlessly"
+        },
+        {
+          "id": "c",
+          "text": "acoustic transmitters operate indefinitely without batteries or biofouling accumulation"
+        },
+        {
+          "id": "d",
+          "text": "moored receivers automatically record every unmarked organism across the entire ocean basin"
+        },
+        {
+          "id": "e",
+          "text": "underwater sound waves travel infinitely fast without attenuation in turbulent surf zones"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Although' zıtlık bağlacı, yıllarca takip imkanı avantajına karşın veri toplamanın hayvanların sabit hidrofon alıcılarının algılama menziline girmesine bağlı olduğunu söyleyen A şıkkını gerektirir."
+    },
+    {
+      "position": 26,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, desert beetles in the Namib Desert harvest drinking water directly from nocturnal coastal fog droplets.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Whereas desert insects absorb groundwater through deep woody roots extending fifty meters down"
+        },
+        {
+          "id": "b",
+          "text": "Unless fog moisture evaporates instantaneously before touching any hydrophobic surface"
+        },
+        {
+          "id": "c",
+          "text": "Because heavy monsoon rainstorms flood the Namib dunes every afternoon throughout the year"
+        },
+        {
+          "id": "d",
+          "text": "By tilting their textured wing covers into humid onshore breezes so water condenses and rolls toward their mouths"
+        },
+        {
+          "id": "e",
+          "text": "In case coastal breezes carry dry volcanic ash instead of marine air"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Dokulu kanat örtülerini nemli kıyı rüzgarlarına doğru eğerek su damlacıklarının yoğuşup ağızlarına akmasını sağlama mekanizmasını anlatan D şıkkı anlamca doğrudur."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Mass spectrometry ionizes chemical species and separates the resulting gas-phase ions according to their mass-to-charge ratios, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "enabling precise molecular weight determination and structural elucidation of complex mixtures"
+        },
+        {
+          "id": "b",
+          "text": "whereas optical absorption spectroscopy measures nuclear mass directly without light"
+        },
+        {
+          "id": "c",
+          "text": "so that isotopes of the same element become completely indistinguishable"
+        },
+        {
+          "id": "d",
+          "text": "because ions with different masses follow identical trajectories in uniform magnetic fields"
+        },
+        {
+          "id": "e",
+          "text": "which requires solid samples to remain electrically neutral inside magnetic analyzers"
+        }
+      ],
+      "correct": "a",
+      "explanation": "İyonları kütle-yük oranlarına göre ayırmanın karmaşık karışımlarda hassas molekül ağırlığı tayini ve yapı aydınlatması sağladığını söyleyen A şıkkı doğrudur."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Unless industrial flue gases are scrubbed to remove sulfur dioxide and particulate matter prior to stack release, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "regional air quality improves automatically during stagnant winter temperature inversions"
+        },
+        {
+          "id": "b",
+          "text": "atmospheric sulfate aerosols immediately neutralize all greenhouse gas warming permanently"
+        },
+        {
+          "id": "c",
+          "text": "smoke plumes condense into pure distilled water before leaving the chimney"
+        },
+        {
+          "id": "d",
+          "text": "downwind communities and ecosystems face heightened respiratory hazards and acid precipitation"
+        },
+        {
+          "id": "e",
+          "text": "acid rain enriches forest soils with essential alkaline minerals"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Unless' (-medikçe / -mezse) koşuluyla, baca gazları arıtılmazsa rüzgar altı toplulukların ve ekosistemlerin solunum tehlikeleri ve asit yağışlarıyla karşılaşacağını belirten D şıkkı doğrudur."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Because phytoplankton form the base of nearly all pelagic marine food webs and fix substantial atmospheric carbon dioxide, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "surface ocean warming doubles deep-water nutrient upwelling across all subtropical gyres"
+        },
+        {
+          "id": "b",
+          "text": "atmospheric carbon dioxide levels have zero interaction with surface ocean chemistry"
+        },
+        {
+          "id": "c",
+          "text": "marine photosynthesis occurs primarily in total darkness on the abyssal seafloor"
+        },
+        {
+          "id": "d",
+          "text": "shifts in ocean stratification and nutrient supply can cascade through fisheries and global carbon cycles"
+        },
+        {
+          "id": "e",
+          "text": "zooplankton and pelagic fish thrive independently without any primary photosynthetic producers"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Fitoplanktonların pelajik besin ağlarının temelini oluşturması ve atmosferik CO2 sabitlemesi nedeniyle okyanus tabakalaşması ve besin arzındaki değişimlerin balıkçılık ve karbon döngülerini zincirleme etkileyebileceğini belirten D şıkkı doğrudur."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Silicon carbide power semiconductors are increasingly replacing conventional silicon devices in electric vehicle inverters ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "since their wider band gap enables higher switching frequencies, lower conduction losses, and superior thermal tolerance"
+        },
+        {
+          "id": "b",
+          "text": "although silicon carbide melts at room temperature and behaves as a electrical insulator"
+        },
+        {
+          "id": "c",
+          "text": "unless electric vehicles operate exclusively on low-voltage lead-acid batteries"
+        },
+        {
+          "id": "d",
+          "text": "because they require bulky liquid-helium cooling systems inside passenger cars"
+        },
+        {
+          "id": "e",
+          "text": "whereas conventional silicon never experiences switching losses at high voltages"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Silisyum karbür (SiC) güç yarı iletkenlerinin elektrikli araç eviricilerinde yaygınlaşmasının nedenini ('geniş bant aralığının daha yüksek anahtarlama frekansı, düşük iletim kaybı ve üstün termal tolerans sağlaması') A şıkkı Açıklar."
+    },
+    {
+      "position": 31,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "By combining tree-ring width measurements with stable isotope ratios in wood cellulose, paleoclimatologists can ---- past droughts and seasonal hydroclimate variability.",
+      "options": [
+        {
+          "id": "a",
+          "text": "obscure"
+        },
+        {
+          "id": "b",
+          "text": "impede"
+        },
+        {
+          "id": "c",
+          "text": "reconstruct"
+        },
+        {
+          "id": "d",
+          "text": "evaporate"
+        },
+        {
+          "id": "e",
+          "text": "forfeit"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Reconstruct' (yeniden oluşturmak, geçmiş iklim koşullarını ortaya çıkarmak), ağaç halkası ve izotop verileriyle geçmiş kuraklıkları belirleme anlamında doğru fiildir."
+    },
+    {
+      "position": 32,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Because microplastic particles adsorb persistent organic pollutants and are ingested by filter-feeding organisms, their ecological impacts across marine food webs remain a ---- concern.",
+      "options": [
+        {
+          "id": "a",
+          "text": "negligible"
+        },
+        {
+          "id": "b",
+          "text": "fragile"
+        },
+        {
+          "id": "c",
+          "text": "beneficial"
+        },
+        {
+          "id": "d",
+          "text": "pressing"
+        },
+        {
+          "id": "e",
+          "text": "transient"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Pressing' (acil, yakıcı, önemini koruyan), mikroplastiklerin deniz besin ağlarındaki ekolojik etkilerinin ciddi ve güncel bir endişe kaynağı olduğunu vurgulayan doğru sıfattır."
+    },
+    {
+      "position": 33,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Hydrothermal vent fields are deep-sea environments ---- superheated, mineral-laden fluids emerge from the oceanic crust and support chemosynthetic communities.",
+      "options": [
+        {
+          "id": "a",
+          "text": "where"
+        },
+        {
+          "id": "b",
+          "text": "what"
+        },
+        {
+          "id": "c",
+          "text": "which"
+        },
+        {
+          "id": "d",
+          "text": "whose"
+        },
+        {
+          "id": "e",
+          "text": "whom"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Aşırı ısınmış mineral yüklü akışkanların çıktığı derin deniz ortamları olan 'deep-sea environments' ifadesini nitelemek için 'where' uygundur."
+    },
+    {
+      "position": 34,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Having been validated against ground-based flux towers, satellite solar-induced fluorescence observations ---- global terrestrial photosynthesis estimates across diverse biomes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "were refining"
+        },
+        {
+          "id": "b",
+          "text": "had refined"
+        },
+        {
+          "id": "c",
+          "text": "refined earlier"
+        },
+        {
+          "id": "d",
+          "text": "now refine"
+        },
+        {
+          "id": "e",
+          "text": "will have refined"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Yer tabanlı akı kuleleriyle doğrulandıktan sonra günümüzde sağlanan katkıyı ifade etmek için geniş zaman ('now refine') uygundur."
+    },
+    {
+      "position": 35,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- graphene exhibits extraordinary carrier mobility and mechanical strength in a single atomic layer, researchers have explored its use in flexible electronics and transparent electrodes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Even though"
+        },
+        {
+          "id": "b",
+          "text": "Because"
+        },
+        {
+          "id": "c",
+          "text": "Whereas"
+        },
+        {
+          "id": "d",
+          "text": "In case"
+        },
+        {
+          "id": "e",
+          "text": "Unless"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Grafenin tek atomik katmanda olağanüstü taşıyıcı hareketliliği ve mekanik mukavemet göstermesi, esnek elektronikte kullanımının araştırılmasının doğrudan nedenidir ('Because')."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Just as myelin sheaths insulate vertebrate axons to accelerate nerve impulse conduction, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "saltwater oceans prevent acoustic signals from traveling between marine mammals"
+        },
+        {
+          "id": "b",
+          "text": "thermal conductors block all heat transfer between metal engine components"
+        },
+        {
+          "id": "c",
+          "text": "dielectric cladding around optical fibers confines light signals to minimize transmission loss over long distances"
+        },
+        {
+          "id": "d",
+          "text": "uninsulated copper wires conduct infinite electrical current without any resistive heating"
+        },
+        {
+          "id": "e",
+          "text": "neurons transmit action potentials exclusively through gravitational waves across synapses"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Just as ...' benzetmesi, miyelin kılıfların sinir iletimini hızlandırmak için aksonları yalıtmasına paralel olarak optik fiberlerde dielektrik kaplamanın ışık sinyallerini içeride tutarak iletim kaybını en aza indirmesini (C şıkkı) gerektirir."
+    },
+    {
+      "position": 37,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Cryo-electron tomography has advanced structural cell biology ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "although chemical fixation and heavy-metal staining preserve native hydration states better than freezing"
+        },
+        {
+          "id": "b",
+          "text": "whereas light microscopy resolves individual atoms inside living organelles routinely"
+        },
+        {
+          "id": "c",
+          "text": "because electron beams cannot pass through thin vitrified cellular sections"
+        },
+        {
+          "id": "d",
+          "text": "by visualizing macromolecular complexes directly inside intact frozen-hydrated cells in three dimensions"
+        },
+        {
+          "id": "e",
+          "text": "unless cells are dehydrated and baked at high temperatures prior to imaging"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Kriyo-elektron tomografinin yapısal hücre biyolojisini nasıl ilerlettiğini ('makromoleküler kompleksleri bozulmamış dondurulmuş-hidratlı hücrelerin içinde üç boyutlu olarak doğrudan görüntüleyerek') D şıkkı Dçıklar."
+    },
+    {
+      "position": 38,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Long-term ecological monitoring stations help scientists ---- subtle shifts in species phenology driven by gradual regional warming.",
+      "options": [
+        {
+          "id": "a",
+          "text": "amplify"
+        },
+        {
+          "id": "b",
+          "text": "provoke"
+        },
+        {
+          "id": "c",
+          "text": "detect"
+        },
+        {
+          "id": "d",
+          "text": "prolong"
+        },
+        {
+          "id": "e",
+          "text": "fabricate"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Tür fenolojisindeki ince kaymaları 'saptamak/tespit etmek' anlamında 'detect' doğru fiildir."
+    },
+    {
+      "position": 39,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Submarine landslides along steep continental margins can displace massive volumes of seawater rapidly, ---- destructive local tsunamis.",
+      "options": [
+        {
+          "id": "a",
+          "text": "generate"
+        },
+        {
+          "id": "b",
+          "text": "having been generated"
+        },
+        {
+          "id": "c",
+          "text": "generated"
+        },
+        {
+          "id": "d",
+          "text": "generating"
+        },
+        {
+          "id": "e",
+          "text": "to be generated"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Önceki ana cümlenin sonucunu bildiren ortaç yapısında ('...ki bu da yıkıcı yerel tsunamiler üretir/oluşturur') etken '-ing' ortacı 'generating' doğrudur."
+    },
+    {
+      "position": 40,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Rather than treating agricultural drainage water solely as waste, precision water management captures and recycles nutrient-rich runoff ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "whereas algal blooms increase dissolved oxygen levels in stagnant summer ponds"
+        },
+        {
+          "id": "b",
+          "text": "because excess nitrogen and phosphorus improve drinking water safety in municipal reservoirs"
+        },
+        {
+          "id": "c",
+          "text": "although irrigated crops require toxic concentrations of heavy metals to photosynthesize"
+        },
+        {
+          "id": "d",
+          "text": "unless watershed runoff evaporates completely before reaching any drainage channel"
+        },
+        {
+          "id": "e",
+          "text": "to conserve freshwater supplies while preventing downstream eutrophication in rivers and lakes"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Hassas su yönetiminin besin açısından zengin yüzey akışını yakalayıp geri dönüştürme amacını ('nehir ve göllerde akış aşağı ötrofikasyonu önlerken tatlı su kaynaklarını korumak için') E şıkkı doğru verir."
+    },
+    {
+      "position": 41,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Because deep-sea benthic communities depend heavily on organic matter sinking from sunlit surface waters, shifts in upper-ocean productivity can alter abyssal biodiversity.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Derin deniz bentik toplulukları yüzey sularından batan organik maddeye bağımlı olsa da üst okyanus verimliliği abisal biyoçeşitliliği hiçbir şekilde etkilememektedir."
+        },
+        {
+          "id": "b",
+          "text": "Derin deniz bentik toplulukları güneş ışığı alan yüzey sularından batan organik maddeye büyük ölçüde bağımlı olduğundan, üst okyanus verimliliğindeki değişimler abisal biyoçeşitliliği değiştirebilir."
+        },
+        {
+          "id": "c",
+          "text": "Abisal biyoçeşitliliği değiştiren üst okyanus verimliliği, derin deniz bentik topluluklarının organik maddeye bağımlılığını ortadan kaldırmaktadır."
+        },
+        {
+          "id": "d",
+          "text": "Üst okyanus verimliliğindeki değişimler abisal biyoçeşitliliği artırdığından, derin deniz bentik toplulukları güneş ışığı alan yüzey sularına daha az bağımlı hale gelmektedir."
+        },
+        {
+          "id": "e",
+          "text": "Güneş ışığı alan yüzey sularından organik madde battığında, derin deniz bentik toplulukları abisal biyoçeşitliliği sabit tutmak için verimliliği azaltır."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Because' yan cümlesi ve 'shifts in upper-ocean productivity can alter abyssal biodiversity' ana cümlesi B şıkkında doğru ve eksiksiz çevrilmiştir."
+    },
+    {
+      "position": 42,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Although solid-state electrolytes promise enhanced thermal safety over flammable liquid electrolytes, maintaining low interfacial resistance across repeated charge-discharge cycles remains challenging.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Katı hal elektrolitler yanıcı sıvı elektrolitlere kıyasla gelişmiş termal güvenlik vadetse de tekrarlanan şarj-deşarj döngüleri boyunca düşük arayüz direncini korumak zor olmaya devam etmektedir."
+        },
+        {
+          "id": "b",
+          "text": "Düşük arayüz direncini korumak zor olsa da katı hal elektrolitler yanıcı sıvı elektrolitlerden daha düşük termal güvenliğe sahiptir."
+        },
+        {
+          "id": "c",
+          "text": "Gelişmiş termal güvenlik elde etmek amacıyla tasarlanan katı hal elektrolitler, yalnızca tek bir şarj döngüsünde düşük arayüz direnci sunmaktadır."
+        },
+        {
+          "id": "d",
+          "text": "Yanıcı sıvı elektrolitlerden daha yüksek termal güvenlik sağlayan katı hal elektrolitler, şarj-deşarj döngüleri boyunca arayüz direncini tamamen ortadan kaldırmıştır."
+        },
+        {
+          "id": "e",
+          "text": "Katı hal elektrolitler şarj-deşarj döngülerini yavaşlattığından, yanıcı sıvı elektrolitlerde termal güvenlik sağlanamamaktadır."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Although' zıtlığı, 'promise enhanced thermal safety over flammable liquid electrolytes' ve 'maintaining low interfacial resistance across repeated charge-discharge cycles remains challenging' ifadeleri A şıkkında birebir verilmiştir."
+    },
+    {
+      "position": 43,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Riparian buffer zones intercept agricultural runoff, filtering excess nitrates and suspended sediments while providing shaded corridors for aquatic and terrestrial wildlife.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yalnızca gölgeli koridorlar sağlamak amacıyla oluşturulan kıyı tampon bölgeleri, tarımsal yüzey akışının süzülmesini engellemektedir."
+        },
+        {
+          "id": "b",
+          "text": "Kıyı tampon bölgeleri tarımsal yüzey akışını keserek fazla nitratları ve askıdaki tortuları süzerken sucul ve karasal yaban hayatı için gölgeli koridorlar da sağlar."
+        },
+        {
+          "id": "c",
+          "text": "Tarımsal yüzey akışı fazla nitratları taşıdığında, kıyı tampon bölgeleri askıdaki tortuları biriktirerek yaban hayatı koridorlarını daraltır."
+        },
+        {
+          "id": "d",
+          "text": "Sucul ve karasal yaban hayatı için gölgeli koridorlar oluşturan kıyı tampon bölgeleri, fazla nitratları süzmeden tarımsal yüzey akışını hızlandırır."
+        },
+        {
+          "id": "e",
+          "text": "Kıyı tampon bölgeleri askıdaki tortuları süzse de tarımsal yüzey akışındaki nitratları tutamadığı için sucul yaban hayatını korumaz."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Intercept agricultural runoff, filtering excess nitrates and suspended sediments' ve 'while providing shaded corridors for aquatic and terrestrial wildlife' B şıkkında tam ve doğru çevrilmiştir."
+    },
+    {
+      "position": 44,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Tarımsal kuraklık tahminlerini iyileştirmek için uydu toprak nemi gözlemleri bölgesel meteorolojik veriler ve hidrolojik modellerle birleştirilmelidir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Unless agricultural drought forecasts improve, satellite soil moisture observations will replace all regional meteorological data."
+        },
+        {
+          "id": "b",
+          "text": "Although satellite soil moisture observations are integrated with hydrological models, drought forecasts cannot be improved."
+        },
+        {
+          "id": "c",
+          "text": "To improve agricultural drought forecasts, satellite soil moisture observations must be integrated with regional meteorological data and hydrological models."
+        },
+        {
+          "id": "d",
+          "text": "Because satellite soil moisture observations improve drought forecasts, regional meteorological data are no longer needed in hydrological models."
+        },
+        {
+          "id": "e",
+          "text": "Regional meteorological data improve drought forecasts whenever satellite soil moisture observations are excluded from hydrological models."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'...iyileştirmek için' 'To improve agricultural drought forecasts', '...birleştirilmelidir' ise 'must be integrated with regional meteorological data and hydrological models' olarak C şıkkında doğru çevrilmiştir."
+    },
+    {
+      "position": 45,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Yüksek basınç altında mineral karbonatlaşması, karbondioksiti kararlı karbonat minerallerine dönüştürerek uzun vadeli jeolojik depolama güvenliğini artırır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mineral carbonation under high pressure enhances long-term geological storage security by converting carbon dioxide into stable carbonate minerals."
+        },
+        {
+          "id": "b",
+          "text": "Although mineral carbonation occurs under high pressure, carbon dioxide cannot form stable carbonate minerals underground."
+        },
+        {
+          "id": "c",
+          "text": "Long-term geological storage security decreases whenever high pressure converts carbon dioxide into carbonate minerals."
+        },
+        {
+          "id": "d",
+          "text": "Mineral carbonation enhances storage security only when stable carbonate minerals dissolve back into carbon dioxide."
+        },
+        {
+          "id": "e",
+          "text": "Because mineral carbonation converts carbonate minerals into gas, high pressure reduces long-term geological storage security."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Yüksek basınç altında mineral karbonatlaşması' 'Mineral carbonation under high pressure', '...dönüştürerek' 'by converting carbon dioxide into stable carbonate minerals' ve '...artırır' 'enhances long-term geological storage security' ile A şıkkında doğru çevrilmiştir."
+    },
+    {
+      "position": 46,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Genom düzenleme araçları hedef DNA dizilerinde hassas değişiklikler yapılmasını sağlayarak bitkilerde hastalıklara ve abiyotik strese dayanıklılık çalışmalarını hızlandırmıştır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Although genome-editing tools modify target DNA sequences, they have not accelerated disease tolerance studies in crops."
+        },
+        {
+          "id": "b",
+          "text": "Disease and abiotic stress tolerance in crops accelerate whenever genome-editing tools avoid modifying target DNA sequences."
+        },
+        {
+          "id": "c",
+          "text": "By enabling precise modifications in target DNA sequences, genome-editing tools have accelerated research on disease and abiotic stress tolerance in crops."
+        },
+        {
+          "id": "d",
+          "text": "Genome-editing tools prevent precise modifications in target DNA sequences, slowing research on stress tolerance in crops."
+        },
+        {
+          "id": "e",
+          "text": "Genome-editing tools enable DNA modifications only after crops develop natural tolerance to diseases and abiotic stress."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'...yapılmasını sağlayarak' 'By enabling precise modifications in target DNA sequences', '...hızlandırmıştır' ise 'have accelerated research on disease and abiotic stress tolerance in crops' olarak C şıkkında doğru çevrilmiştir."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Magnetotactic bacteria are aquatic prokaryotes that synthesize intracellular membrane-bound crystals of magnetite or greigite called magnetosomes. Arranged in linear chains along the cell's cytoskeleton, these magnetic nanoparticles impart a permanent magnetic dipole moment to the bacterium, causing it to align passively with Earth's geomagnetic field lines like a microscopic compass needle. Coupled with aerotactic sensing mechanisms, magnetotaxis simplifies three-dimensional swimming into one-dimensional navigation along inclined field lines, helping cells locate optimal microaerobic zones at the oxic-anoxic transition interface in stratified water columns or sediments.",
+      "question_text": "How do magnetosomes enable magnetotactic bacteria to align with Earth's magnetic field?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They generate heat that guides the cell toward light"
+        },
+        {
+          "id": "b",
+          "text": "The chains of magnetic nanoparticles give the cell a permanent magnetic dipole that aligns with field lines"
+        },
+        {
+          "id": "c",
+          "text": "They convert magnetic fields into food"
+        },
+        {
+          "id": "d",
+          "text": "They produce oxygen that orients the cell"
+        },
+        {
+          "id": "e",
+          "text": "They anchor the cell to sediment particles"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Magnetozomlar zincir hâlinde dizilerek hücreye kalıcı bir manyetik dipol kazandırır; hücre bir pusula iğnesi gibi alan çizgilerine hizalanır."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Magnetotactic bacteria are aquatic prokaryotes that synthesize intracellular membrane-bound crystals of magnetite or greigite called magnetosomes. Arranged in linear chains along the cell's cytoskeleton, these magnetic nanoparticles impart a permanent magnetic dipole moment to the bacterium, causing it to align passively with Earth's geomagnetic field lines like a microscopic compass needle. Coupled with aerotactic sensing mechanisms, magnetotaxis simplifies three-dimensional swimming into one-dimensional navigation along inclined field lines, helping cells locate optimal microaerobic zones at the oxic-anoxic transition interface in stratified water columns or sediments.",
+      "question_text": "What ecological advantage does magnetotaxis provide when combined with aerotaxis?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It reduces three-dimensional swimming to one-dimensional navigation toward optimal microaerobic zones"
+        },
+        {
+          "id": "b",
+          "text": "It forces cells to remain at the surface"
+        },
+        {
+          "id": "c",
+          "text": "It makes the cells swim randomly in all directions"
+        },
+        {
+          "id": "d",
+          "text": "It lets cells avoid all aquatic habitats"
+        },
+        {
+          "id": "e",
+          "text": "It eliminates the need for oxygen sensing"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Manyeto-taksis, aerotaksisle birleşince üç boyutlu yüzmeyi tek boyutlu yönelime indirger ve en uygun mikroaerobik bölgeleri bulmayı kolaylaştırır."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Magnetotactic bacteria are aquatic prokaryotes that synthesize intracellular membrane-bound crystals of magnetite or greigite called magnetosomes. Arranged in linear chains along the cell's cytoskeleton, these magnetic nanoparticles impart a permanent magnetic dipole moment to the bacterium, causing it to align passively with Earth's geomagnetic field lines like a microscopic compass needle. Coupled with aerotactic sensing mechanisms, magnetotaxis simplifies three-dimensional swimming into one-dimensional navigation along inclined field lines, helping cells locate optimal microaerobic zones at the oxic-anoxic transition interface in stratified water columns or sediments.",
+      "question_text": "Where are the optimal microaerobic zones sought by these bacteria typically located?",
+      "options": [
+        {
+          "id": "a",
+          "text": "At the oxic-anoxic transition interface of stratified water or sediments"
+        },
+        {
+          "id": "b",
+          "text": "Deep inside completely anoxic rock"
+        },
+        {
+          "id": "c",
+          "text": "At the boundary of freshwater and ice"
+        },
+        {
+          "id": "d",
+          "text": "In fully oxygen-rich surface waters only"
+        },
+        {
+          "id": "e",
+          "text": "In the open atmosphere"
+        }
+      ],
+      "correct": "a",
+      "explanation": "En uygun mikroaerobik bölgeler tabakalı su sütunu veya tortulda oksik-anoksik geçiş arayüzünde bulunur."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Permafrost peatlands across boreal and sub-Arctic regions store vast quantities of partially decomposed organic matter accumulated over millennia under cold, waterlogged conditions. When rising air temperatures and altered snow cover deepen the seasonal active layer or trigger abrupt thermokarst collapse, previously frozen carbon becomes accessible to microbial decomposition. Under aerobic conditions in drained soils, microbes primarily release carbon dioxide, whereas waterlogged anaerobic thaw ponds favor methanogenic archaea that emit methane, a potent greenhouse gas. Because high-latitude warming proceeds faster than the global average, permafrost carbon feedbacks remain a key focus of Earth-system modeling.",
+      "question_text": "What determines whether thawing permafrost emits mainly carbon dioxide or methane?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The color of the peat"
+        },
+        {
+          "id": "b",
+          "text": "Whether the soil conditions are aerobic and drained or waterlogged and anaerobic"
+        },
+        {
+          "id": "c",
+          "text": "The number of plant species growing above"
+        },
+        {
+          "id": "d",
+          "text": "The age of the glaciers nearby"
+        },
+        {
+          "id": "e",
+          "text": "The salinity of rainwater"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Drene edilmiş aerobik topraklarda ağırlıklı olarak karbondioksit, su baskını altındaki anaerobik göletlerde metan salınır."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Permafrost peatlands across boreal and sub-Arctic regions store vast quantities of partially decomposed organic matter accumulated over millennia under cold, waterlogged conditions. When rising air temperatures and altered snow cover deepen the seasonal active layer or trigger abrupt thermokarst collapse, previously frozen carbon becomes accessible to microbial decomposition. Under aerobic conditions in drained soils, microbes primarily release carbon dioxide, whereas waterlogged anaerobic thaw ponds favor methanogenic archaea that emit methane, a potent greenhouse gas. Because high-latitude warming proceeds faster than the global average, permafrost carbon feedbacks remain a key focus of Earth-system modeling.",
+      "question_text": "How does warming make ancient organic matter available to microbes in permafrost peatlands?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rising temperatures and altered snow cover deepen the active layer or trigger thermokarst collapse"
+        },
+        {
+          "id": "b",
+          "text": "Cooling temperatures freeze the carbon in place"
+        },
+        {
+          "id": "c",
+          "text": "Increased snow cover seals the soil"
+        },
+        {
+          "id": "d",
+          "text": "Peat is removed by mining"
+        },
+        {
+          "id": "e",
+          "text": "Bacteria are introduced from the ocean"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Isınma ve değişen kar örtüsü aktif tabakayı derinleştirir veya termokarst çökmesine yol açar; böylece donmuş karbon mikroplara açılır."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Permafrost peatlands across boreal and sub-Arctic regions store vast quantities of partially decomposed organic matter accumulated over millennia under cold, waterlogged conditions. When rising air temperatures and altered snow cover deepen the seasonal active layer or trigger abrupt thermokarst collapse, previously frozen carbon becomes accessible to microbial decomposition. Under aerobic conditions in drained soils, microbes primarily release carbon dioxide, whereas waterlogged anaerobic thaw ponds favor methanogenic archaea that emit methane, a potent greenhouse gas. Because high-latitude warming proceeds faster than the global average, permafrost carbon feedbacks remain a key focus of Earth-system modeling.",
+      "question_text": "Why are permafrost carbon feedbacks a major focus in Earth-system modeling?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because thaw has no effect on gases"
+        },
+        {
+          "id": "b",
+          "text": "Because it only affects oceans"
+        },
+        {
+          "id": "c",
+          "text": "Because high-latitude warming is faster than average and thawing carbon can amplify climate change"
+        },
+        {
+          "id": "d",
+          "text": "Because modeling cannot include soils"
+        },
+        {
+          "id": "e",
+          "text": "Because permafrost has no carbon"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Yüksek enlemler küresel ortalamadan hızlı ısınır; çözülen karbon geri besleme yoluyla ısınmayı artırabilir."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Surface-enhanced Raman spectroscopy (SERS) amplifies weak Raman scattering signals by orders of magnitude when target molecules adsorb onto or reside very close to plasmonic metal nanostructures, typically silver or gold. The enhancement arises primarily from localized surface plasmon resonances that concentrate electromagnetic fields at nanoscale 'hot spots', supplemented by chemical charge-transfer interactions between the metal and analyte. SERS enables trace-level chemical and biological detection—such as identifying pesticide residues, explosives, or disease biomarkers—at concentrations down to single molecules. However, achieving reproducible signal intensities across large substrates requires precise nanofabrication control.",
+      "question_text": "What is the primary physical mechanism behind signal amplification in SERS?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chemical reaction that destroys the analyte"
+        },
+        {
+          "id": "b",
+          "text": "Larger sample volume"
+        },
+        {
+          "id": "c",
+          "text": "Increased temperature of the sample"
+        },
+        {
+          "id": "d",
+          "text": "Reduction of the laser intensity"
+        },
+        {
+          "id": "e",
+          "text": "Localized surface plasmon resonances that concentrate electromagnetic fields at nanoscale hot spots"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Güçlendirme esas olarak nano ölçekli sıcak noktalarda elektromanyetik alanı yoğunlaştıran yerelleşmiş yüzey plazmon rezonanslarından gelir."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Surface-enhanced Raman spectroscopy (SERS) amplifies weak Raman scattering signals by orders of magnitude when target molecules adsorb onto or reside very close to plasmonic metal nanostructures, typically silver or gold. The enhancement arises primarily from localized surface plasmon resonances that concentrate electromagnetic fields at nanoscale 'hot spots', supplemented by chemical charge-transfer interactions between the metal and analyte. SERS enables trace-level chemical and biological detection—such as identifying pesticide residues, explosives, or disease biomarkers—at concentrations down to single molecules. However, achieving reproducible signal intensities across large substrates requires precise nanofabrication control.",
+      "question_text": "Which practical application of SERS is mentioned in the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Measuring ocean depth"
+        },
+        {
+          "id": "b",
+          "text": "Detecting pesticide residues, explosives or disease biomarkers"
+        },
+        {
+          "id": "c",
+          "text": "Building solar panels"
+        },
+        {
+          "id": "d",
+          "text": "Producing large-scale metal alloys"
+        },
+        {
+          "id": "e",
+          "text": "Cooling electronic chips"
+        }
+      ],
+      "correct": "b",
+      "explanation": "SERS pestisit kalıntıları, patlayıcılar ve hastalık biyobelirteçlerinin iz düzeyde tespiti için kullanılır."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Surface-enhanced Raman spectroscopy (SERS) amplifies weak Raman scattering signals by orders of magnitude when target molecules adsorb onto or reside very close to plasmonic metal nanostructures, typically silver or gold. The enhancement arises primarily from localized surface plasmon resonances that concentrate electromagnetic fields at nanoscale 'hot spots', supplemented by chemical charge-transfer interactions between the metal and analyte. SERS enables trace-level chemical and biological detection—such as identifying pesticide residues, explosives, or disease biomarkers—at concentrations down to single molecules. However, achieving reproducible signal intensities across large substrates requires precise nanofabrication control.",
+      "question_text": "What technical challenge is noted for quantitative or reproducible SERS measurements?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The Raman signals are too strong to measure"
+        },
+        {
+          "id": "b",
+          "text": "Achieving reproducible signal intensity across large substrates needs precise nanofabrication control"
+        },
+        {
+          "id": "c",
+          "text": "Single molecules cannot be detected at all"
+        },
+        {
+          "id": "d",
+          "text": "The method requires no substrate"
+        },
+        {
+          "id": "e",
+          "text": "Silver and gold cannot be used as substrates"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Büyük yüzeylerde tekrarlanabilir sinyal şiddeti, hassas nanoüretim kontrolü gerektirir."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Seagrass meadows are marine flowering plants that form productive underwater habitats in shallow, sheltered coastal waters worldwide. Their dense canopies baffle wave energy and trap suspended particles, improving water clarity and stabilizing coastal sediments against erosion. Seagrasses also sequester organic carbon in underlying anoxic sediments at high rates per unit area while providing critical foraging and nursery grounds for juvenile fish, sea turtles, and dugongs. Despite these ecosystem services, seagrass meadows have declined globally due to coastal dredging, nutrient-driven algal shading, and marine heatwaves.",
+      "question_text": "How do seagrass canopies help stabilize coastal sediments and improve water clarity?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They amplify wave energy near the shore"
+        },
+        {
+          "id": "b",
+          "text": "The dense canopies baffle wave energy and trap suspended particles"
+        },
+        {
+          "id": "c",
+          "text": "They release sediment into the water"
+        },
+        {
+          "id": "d",
+          "text": "They remove oxygen from sediments"
+        },
+        {
+          "id": "e",
+          "text": "They block sunlight from reaching the seabed"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Yoğun örtü dalga enerjisini kırar ve asılı parçacıkları tutar; bu da suyu berraklaştırır ve tortuyu erozyondan korur."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Seagrass meadows are marine flowering plants that form productive underwater habitats in shallow, sheltered coastal waters worldwide. Their dense canopies baffle wave energy and trap suspended particles, improving water clarity and stabilizing coastal sediments against erosion. Seagrasses also sequester organic carbon in underlying anoxic sediments at high rates per unit area while providing critical foraging and nursery grounds for juvenile fish, sea turtles, and dugongs. Despite these ecosystem services, seagrass meadows have declined globally due to coastal dredging, nutrient-driven algal shading, and marine heatwaves.",
+      "question_text": "Where do seagrass meadows store sequestered organic carbon according to the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "In coral skeletons"
+        },
+        {
+          "id": "b",
+          "text": "In the underlying anoxic sediments"
+        },
+        {
+          "id": "c",
+          "text": "In the atmosphere"
+        },
+        {
+          "id": "d",
+          "text": "In the leaves above the water"
+        },
+        {
+          "id": "e",
+          "text": "In the open ocean surface"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Organik karbon alttaki anoksik tortularda tutulur."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Seagrass meadows are marine flowering plants that form productive underwater habitats in shallow, sheltered coastal waters worldwide. Their dense canopies baffle wave energy and trap suspended particles, improving water clarity and stabilizing coastal sediments against erosion. Seagrasses also sequester organic carbon in underlying anoxic sediments at high rates per unit area while providing critical foraging and nursery grounds for juvenile fish, sea turtles, and dugongs. Despite these ecosystem services, seagrass meadows have declined globally due to coastal dredging, nutrient-driven algal shading, and marine heatwaves.",
+      "question_text": "Which factor is cited as a driver of global seagrass decline?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Excessive wave baffling"
+        },
+        {
+          "id": "b",
+          "text": "The presence of dugongs"
+        },
+        {
+          "id": "c",
+          "text": "Over-protection by coastal communities"
+        },
+        {
+          "id": "d",
+          "text": "Coastal dredging, nutrient-driven algal shading or marine heatwaves"
+        },
+        {
+          "id": "e",
+          "text": "Lack of sediment trapping"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Kıyı taraması, besin kaynaklı yosun gölgelenmesi ve deniz sıcak dalgaları küresel azalmanın nedenleri arasında sayılır."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r5",
+      "passage": "Direct air capture (DAC) technologies extract carbon dioxide directly from ambient air using chemical sorbents or liquid solvents, overcoming the dispersion of atmospheric CO2 at roughly 420 parts per million. In solid-sorbent DAC systems, air is blown across amine-functionalized porous filters that bind CO2 selectively, and low-grade heat plus vacuum is subsequently applied to release a concentrated CO2 stream for geological storage or utilization. Because capturing dilute CO2 requires processing large air volumes and regenerating sorbents, energy consumption and capital cost remain key hurdles. Pairing DAC facilities with abundant zero-carbon heat and electricity is therefore essential to ensure net negative emissions.",
+      "question_text": "How do solid-sorbent DAC systems release captured carbon dioxide after binding it from air?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The sorbent is burned to release carbon dioxide"
+        },
+        {
+          "id": "b",
+          "text": "Carbon dioxide is vented back to the air"
+        },
+        {
+          "id": "c",
+          "text": "The filters are cooled until CO2 dissolves"
+        },
+        {
+          "id": "d",
+          "text": "Low-grade heat and vacuum are applied to release a concentrated CO2 stream"
+        },
+        {
+          "id": "e",
+          "text": "Water is added to dilute the CO2"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Düşük dereceli ısı ve vakum uygulanarak sorbentten yoğunlaştırılmış CO2 akımı serbest bırakılır."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r5",
+      "passage": "Direct air capture (DAC) technologies extract carbon dioxide directly from ambient air using chemical sorbents or liquid solvents, overcoming the dispersion of atmospheric CO2 at roughly 420 parts per million. In solid-sorbent DAC systems, air is blown across amine-functionalized porous filters that bind CO2 selectively, and low-grade heat plus vacuum is subsequently applied to release a concentrated CO2 stream for geological storage or utilization. Because capturing dilute CO2 requires processing large air volumes and regenerating sorbents, energy consumption and capital cost remain key hurdles. Pairing DAC facilities with abundant zero-carbon heat and electricity is therefore essential to ensure net negative emissions.",
+      "question_text": "Why is DAC energy-intensive compared with point-source flue gas capture?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Flue gas is much more dilute than air"
+        },
+        {
+          "id": "b",
+          "text": "Atmospheric CO2 is more concentrated than flue gas"
+        },
+        {
+          "id": "c",
+          "text": "DAC uses no sorbents"
+        },
+        {
+          "id": "d",
+          "text": "Atmospheric CO2 is very dilute, so large air volumes must be processed"
+        },
+        {
+          "id": "e",
+          "text": "DAC does not involve any regeneration"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Atmosferdeki CO2 seyrektir; seyreltik CO2'yi tutmak büyük hava hacimlerini işlemeyi ve sorbent yenilemeyi gerektirir."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r5",
+      "passage": "Direct air capture (DAC) technologies extract carbon dioxide directly from ambient air using chemical sorbents or liquid solvents, overcoming the dispersion of atmospheric CO2 at roughly 420 parts per million. In solid-sorbent DAC systems, air is blown across amine-functionalized porous filters that bind CO2 selectively, and low-grade heat plus vacuum is subsequently applied to release a concentrated CO2 stream for geological storage or utilization. Because capturing dilute CO2 requires processing large air volumes and regenerating sorbents, energy consumption and capital cost remain key hurdles. Pairing DAC facilities with abundant zero-carbon heat and electricity is therefore essential to ensure net negative emissions.",
+      "question_text": "What is required for DAC facilities to achieve genuinely net negative emissions?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They must capture less air"
+        },
+        {
+          "id": "b",
+          "text": "They must operate without any energy"
+        },
+        {
+          "id": "c",
+          "text": "They must be paired with abundant zero-carbon heat and electricity"
+        },
+        {
+          "id": "d",
+          "text": "They must avoid geological storage"
+        },
+        {
+          "id": "e",
+          "text": "They must use fossil-fuel heat to be efficient"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Net negatif emisyon için DAC tesisleri bol sıfır karbonlu ısı ve elektrikle eşleştirilmelidir."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r6",
+      "passage": "InSAR (Interferometric Synthetic Aperture Radar) compares the phase of two or more radar images acquired over the same area at different times to detect millimeter- to centimeter-scale ground surface deformation. Widely applied in geodesy and hazard monitoring, InSAR maps volcanic inflation prior to eruptions, coseismic fault slip, slow landslide creep, and land subsidence caused by groundwater or hydrocarbon extraction. Atmospheric water vapor variations between acquisition dates and loss of signal coherence over dense vegetation or snow can introduce phase noise. Multi-temporal time-series techniques such as persistent scatterer interferometry help overcome these limitations.",
+      "question_text": "How does InSAR detect subtle ground surface deformation?",
+      "options": [
+        {
+          "id": "a",
+          "text": "By sampling soil with robots"
+        },
+        {
+          "id": "b",
+          "text": "By recording sound waves from the ground"
+        },
+        {
+          "id": "c",
+          "text": "By comparing the phase of radar images acquired at different times"
+        },
+        {
+          "id": "d",
+          "text": "By counting the objects in optical photographs"
+        },
+        {
+          "id": "e",
+          "text": "By measuring ground temperature with infrared sensors"
+        }
+      ],
+      "correct": "c",
+      "explanation": "InSAR aynı alanın farklı zamanlarda alınmış radar görüntülerinin fazını karşılaştırarak yüzey deformasyonunu saptar."
+    },
+    {
+      "position": 63,
+      "category": "reading",
+      "group": "r6",
+      "passage": "InSAR (Interferometric Synthetic Aperture Radar) compares the phase of two or more radar images acquired over the same area at different times to detect millimeter- to centimeter-scale ground surface deformation. Widely applied in geodesy and hazard monitoring, InSAR maps volcanic inflation prior to eruptions, coseismic fault slip, slow landslide creep, and land subsidence caused by groundwater or hydrocarbon extraction. Atmospheric water vapor variations between acquisition dates and loss of signal coherence over dense vegetation or snow can introduce phase noise. Multi-temporal time-series techniques such as persistent scatterer interferometry help overcome these limitations.",
+      "question_text": "Which human-induced surface phenomenon can be monitored with InSAR according to the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Slow landslide creep"
+        },
+        {
+          "id": "b",
+          "text": "Land subsidence caused by groundwater or hydrocarbon extraction"
+        },
+        {
+          "id": "c",
+          "text": "Volcanic inflation before eruptions"
+        },
+        {
+          "id": "d",
+          "text": "Coseismic fault slip"
+        },
+        {
+          "id": "e",
+          "text": "Seasonal changes in ocean tides"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Seçenekler arasında insan kaynaklı olan, yeraltı suyu veya hidrokarbon çıkarımına bağlı çökmedir; diğerleri doğal olaylardır."
+    },
+    {
+      "position": 64,
+      "category": "reading",
+      "group": "r6",
+      "passage": "InSAR (Interferometric Synthetic Aperture Radar) compares the phase of two or more radar images acquired over the same area at different times to detect millimeter- to centimeter-scale ground surface deformation. Widely applied in geodesy and hazard monitoring, InSAR maps volcanic inflation prior to eruptions, coseismic fault slip, slow landslide creep, and land subsidence caused by groundwater or hydrocarbon extraction. Atmospheric water vapor variations between acquisition dates and loss of signal coherence over dense vegetation or snow can introduce phase noise. Multi-temporal time-series techniques such as persistent scatterer interferometry help overcome these limitations.",
+      "question_text": "What sources of error or noise can affect InSAR phase measurements?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The absence of any water vapor"
+        },
+        {
+          "id": "b",
+          "text": "Atmospheric water vapor variations and loss of coherence over dense vegetation or snow"
+        },
+        {
+          "id": "c",
+          "text": "Overly short wavelengths of light"
+        },
+        {
+          "id": "d",
+          "text": "The ground deformation itself"
+        },
+        {
+          "id": "e",
+          "text": "Perfect coherence over all land surfaces"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Atmosferik su buharı değişimleri ve yoğun bitki örtüsü veya karda tutarlılık kaybı faz gürültüsü ekler."
+    },
+    {
+      "position": 65,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Biomimetic superhydrophobic surfaces repel water droplets by combining low-surface-energy chemical coatings with micro- and nanoscale surface roughness. When water lands on such textures, air pockets trapped beneath the droplet minimize solid-liquid contact area, causing droplets to bead up at contact angles exceeding 150 degrees and roll off easily. ----. Engineers are therefore developing durable hierarchical microstructures and self-healing coatings to preserve water repellency in outdoor applications.",
+      "options": [
+        {
+          "id": "a",
+          "text": "However, fragile nanoscale textures can wear away under mechanical abrasion or lose air pockets under high pressure"
+        },
+        {
+          "id": "b",
+          "text": "Mechanical abrasion strengthens delicate nanostructures and increases contact angles automatically"
+        },
+        {
+          "id": "c",
+          "text": "Trapped air pockets increase solid-liquid adhesion so droplets stick permanently to vertical walls"
+        },
+        {
+          "id": "d",
+          "text": "Superhydrophobic surfaces require continuous underwater immersion to remain dry"
+        },
+        {
+          "id": "e",
+          "text": "Low-surface-energy coatings cause water droplets to spread into flat continuous films across surfaces"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Süperhidrofobik yüzeylerin su iticilik mekanizmasının ardından kırılgan nano dokuların mekanik aşınmayla yıpranabildiğini veya yüksek basınçta hava ceplerini kaybedebildiğini söyleyen A şıkkı, dayanıklı hiyerarşik mikro yapılar geliştirme cümlesine bağlanır."
+    },
+    {
+      "position": 66,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Coral reef restoration increasingly incorporates 'assisted evolution' strategies alongside traditional coral gardening to enhance thermal tolerance in warming oceans. Approaches include selective breeding of heat-tolerant coral colonies, conditioning corals to mild thermal stress, and inoculating juveniles with thermally resilient algal symbionts. ----. Ultimately, restoration efforts must be paired with global greenhouse gas reductions and local pollution control to ensure long-term reef persistence.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Algal symbionts prevent reef-building corals from absorbing sunlight in shallow tropical waters"
+        },
+        {
+          "id": "b",
+          "text": "Global greenhouse gas reductions are unnecessary once a few coral colonies are conditioned in tanks"
+        },
+        {
+          "id": "c",
+          "text": "Warming oceans never cause bleaching in corals harboring heat-sensitive symbionts"
+        },
+        {
+          "id": "d",
+          "text": "While these interventions can boost survival during moderate heatwaves, trade-offs in growth or calcification may occur"
+        },
+        {
+          "id": "e",
+          "text": "Selective breeding eliminates all genetic diversity and lowers coral heat tolerance permanently"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Yardımlı evrim stratejilerinin ardından bu müdahalelerin orta şiddetteki sıcak hava dalgalarında hayatta kalmayı artırabilmesine karşın büyüme veya kalsifikasyonda ödünleşimler olabileceğini belirten D şıkkı, küresel emisyon azaltımıyla birleştirme gerekliliğine geçer."
+    },
+    {
+      "position": 67,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Synchrotron X-ray absorption spectroscopy (XAS) probes the local electronic structure and coordination geometry around specific target elements in catalysts, batteries, and environmental minerals. By tuning intense monochromatic X-rays across an element's core-electron absorption edge, researchers obtain XANES and EXAFS spectra that reveal oxidation states and interatomic bond distances even in amorphous or liquid samples. ----. Operando XAS cells now allow scientists to observe active sites evolving in real time under working reaction conditions.",
+      "options": [
+        {
+          "id": "a",
+          "text": "X-ray absorption spectroscopy works exclusively on large single crystals cooled near absolute zero"
+        },
+        {
+          "id": "b",
+          "text": "Core-electron absorption edges are identical for every chemical element in the periodic table"
+        },
+        {
+          "id": "c",
+          "text": "Operando cells prevent X-rays from reaching catalysts during chemical reactions"
+        },
+        {
+          "id": "d",
+          "text": "Unlike X-ray diffraction, XAS does not require long-range crystalline order to yield structural insight"
+        },
+        {
+          "id": "e",
+          "text": "Amorphous solids and liquids cannot absorb monochromatic X-rays at any photon energy"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Amorf veya sıvı örneklerde bile yükseltgenme basamağı ve bağ mesafesi verebilmesinin ardından X-ışını kırınımından farklı olarak uzun menzilli kristal düzen gerektirmediğini belirten D şıkkı, operando XAS hücrelerine geçiş yapar."
+    },
+    {
+      "position": 68,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Precision nitrogen management in agriculture seeks to synchronize fertilizer supply with crop uptake demand in both space and time. Using variable-rate applicators, optical canopy sensors, and slow-release or nitrification-inhibited fertilizers reduces surplus reactive nitrogen in the root zone. ----. Consequently, farmers can maintain high grain yields while curbing nitrate leaching into groundwater and nitrous oxide emissions to the atmosphere.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Surplus reactive nitrogen in the root zone prevents crops from absorbing water or potassium"
+        },
+        {
+          "id": "b",
+          "text": "Optical canopy sensors eliminate the need for soil nutrients in cereal production"
+        },
+        {
+          "id": "c",
+          "text": "Minimizing excess soil nitrate directly limits losses via leaching, runoff, and microbial denitrification"
+        },
+        {
+          "id": "d",
+          "text": "Slow-release fertilizers dump all nitrogen instantaneously during heavy pre-planting rainstorms"
+        },
+        {
+          "id": "e",
+          "text": "Nitrate leaching into groundwater increases whenever fertilizer timing matches crop demand"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Kök bölgesindeki fazla reaktif azotu azaltmanın sızma, yüzey akışı ve mikrobiyal denitrifikasyon yoluyla kayıpları doğrudan sınırladığını söyleyen C şıkkı, verim korunurken yeraltı suyu ve atmosfer kayıplarının azalmasını anlatan son cümleye bağlanır."
+    },
+    {
+      "position": 69,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Pumped-storage hydropower remains the dominant form of grid-scale energy storage worldwide, accounting for the vast majority of installed electricity storage capacity. During periods of low electricity demand or surplus solar and wind generation, excess power pumps water from a lower reservoir to an upper reservoir, storing gravitational potential energy. ----. Modern variable-speed pump-turbines further enhance grid stability by providing rapid frequency regulation and synthetic inertia.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Variable-speed turbines prevent water from flowing downward during peak electricity demand"
+        },
+        {
+          "id": "b",
+          "text": "Pumped-storage plants cannot operate in regions with solar or wind power generation"
+        },
+        {
+          "id": "c",
+          "text": "When electricity demand peaks, released water flows back down through turbines to generate dispatchable power"
+        },
+        {
+          "id": "d",
+          "text": "Water pumped to an upper reservoir loses all gravitational potential energy within minutes"
+        },
+        {
+          "id": "e",
+          "text": "Upper reservoirs generate electricity by evaporating water directly into power lines"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Düşük talep döneminde suyun üst rezervuara pompalanmasının ardından talep zirve yaptığında suyun türbinlerden geri akarak sevk edilebilir elektrik ürettiğini söyleyen C şıkkı, değişken hızlı pompa-türbinlerin şebeke kararlılığı katkısına bağlanır."
+    },
+    {
+      "position": 70,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Acoustic Doppler current profilers (ADCPs) measure water velocity profiles across rivers, estuaries, and ocean columns by transmitting high-frequency sound pulses and analyzing the Doppler frequency shift of echoes scattered by suspended particles or plankton. Mounted on vessels, moorings, or autonomous underwater vehicles, ADCPs resolve three-dimensional flow vectors across multiple depth bins simultaneously. ----. In river hydrology, moving-boat ADCP surveys have largely replaced labor-intensive mechanical current meters for rapid discharge measurements.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Doppler frequency shifts occur only when water remains completely motionless at all depths"
+        },
+        {
+          "id": "b",
+          "text": "Sound pulses transmitted into water never reflect off suspended sediment or plankton"
+        },
+        {
+          "id": "c",
+          "text": "This multi-depth capability reveals vertical shear, turbulent mixing, and volume transport in real time"
+        },
+        {
+          "id": "d",
+          "text": "Mechanical current meters measure three-dimensional ocean currents faster than moored ADCPs"
+        },
+        {
+          "id": "e",
+          "text": "Autonomous underwater vehicles cannot carry acoustic instruments below the sea surface"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Birden çok derinlik katmanında üç boyutlu akış vektörlerini eş zamanlı çözümlemenin dikey kaymayı, türbülanslı karışımı ve hacim taşınımını gerçek zamanlı ortaya çıkardığını belirten C şıkkı, nehir hidrolojisindeki debi ölçümlerine geçiş yapar."
+    },
+    {
+      "position": 71,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Alluvial fans are cone-shaped deposits of gravel, sand, and silt formed where steep mountain streams emerge onto flatter valley floors and lose transport capacity.\n(II) Episodic debris flows and braided stream channels shift across the fan surface over time, building layered sedimentary sequences.\n(III) Because coarse fan sediments are often permeable, alluvial fans serve as important groundwater recharge zones in arid and semi-arid basins.\n(IV) However, communities built on active fans face flash-flood and debris-flow hazards during intense cloudbursts.\n(V) Classical Persian miniature painting employed intricate brushwork, vivid mineral pigments, and flattened spatial perspective.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "I–IV. cümleler alüvyal yelpazelerin oluşumunu, sedimanter yapısını, yeraltı suyu beslenimindeki rolünü ve ani sel/moloz akışı tehlikelerini anlatırken V. cümle klasik İran minyatür resmine geçer."
+    },
+    {
+      "position": 72,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Redox flow batteries store electrical energy in liquid electrolytes containing electroactive species—such as vanadium ions—housed in external tanks.\n(II) Separating energy capacity (tank volume) from power rating (cell stack area) allows flexible scaling for long-duration grid storage.\n(III) Aqueous electrolytes eliminate flammability risks and support tens of thousands of charge-discharge cycles with minimal capacity fade.\n(IV) Improving membrane selectivity and electrolyte energy density remain key engineering objectives to lower system footprint.\n(V) Medieval Gregorian chant consisted of unaccompanied monophonic vocal melodies sung in Latin.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "I–IV. cümleler redoks akış bataryalarının çalışma yapısını, güç-kapasite ayrımını, uzun ömür/yanmazlık avantajlarını ve membran/enerji yoğunluğu hedeflerini ele alırken V. cümle Orta Çağ Gregoryen ilahilerinden söz eder."
+    },
+    {
+      "position": 73,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Kelp forests are underwater ecosystems dominated by large brown macroalgae that grow rapidly along cool, nutrient-rich rocky coastlines.\n(II) By dampening wave motion and creating complex vertical structure, kelp canopies shelter diverse communities of fish, invertebrates, and marine mammals.\n(III) Sea otters help maintain kelp forest health by preying on herbivorous sea urchins that would otherwise overgraze kelp holdfasts.\n(IV) Marine heatwaves and urchin barrens have triggered severe kelp canopy losses in several temperate coastal regions.\n(V) Renaissance bronze casting relied on the lost-wax technique to reproduce finely modeled sculptures.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "I–IV. cümleler kelp ormanlarını, ekosistem işlevlerini, deniz samuru–deniz kestanesi trofik dengesini ve sıcak hava dalgalarının etkisini incelerken V. cümle Rönesans bronz döküm tekniğine geçer."
+    },
+    {
+      "position": 74,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Differential scanning calorimetry (DSC) measures heat flow into or out of a sample as it is heated, cooled, or held isothermally relative to an inert reference.\n(II) Endothermic and exothermic peaks reveal phase transitions such as melting, crystallization, glass transition, and curing reactions.\n(III) Polymer engineers and pharmaceutical scientists rely on DSC to assess crystallinity, polymorphism, and thermal stability.\n(IV) Accurate baseline calibration and controlled heating rates are essential for resolving overlapping thermal events.\n(V) Baroque concerto grosso contrasted a small group of soloists against a full string orchestra.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "I–IV. cümleler diferansiyel taramalı kalorimetriyi (DSC), faz geçişlerini, polimer/ilaç uygulamalarını ve kalibrasyonu anlatırken V. cümle barok konçerto grosso formundan bahseder."
+    },
+    {
+      "position": 75,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Biological soil crusts—communities of cyanobacteria, lichens, mosses, and microfungi—bind surface soil particles together in arid and semi-arid drylands.\n(II) By stabilizing loose soils against wind and water erosion, biocrusts reduce dust emissions and retain scarce surface moisture.\n(III) Cyanobacterial components fix atmospheric nitrogen, enriching nutrient-poor desert soils for neighboring vascular plants.\n(IV) Trampling by livestock or off-road vehicles fractures fragile crusts, requiring decades for natural recovery.\n(V) Impressionist printmakers experimented with etching and lithography to capture subtle tonal gradations.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "I–IV. cümleler biyolojik toprak kabuklarını, erozyon önleme ve azot bağlama işlevlerini ve mekanik ezilmeye hassasiyetlerini ele alırken V. cümle empresyonist baskı sanatçılarına geçer."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Organic light-emitting diodes (OLEDs) generate light via electroluminescence in thin organic semiconductor layers sandwiched between electrodes.\n(II) Because each pixel emits its own light without requiring a separate backlight, OLED displays achieve high contrast ratios and flexible form factors.\n(III) Phosphorescent and thermally activated delayed fluorescence emitters have substantially improved internal quantum efficiency.\n(IV) Encapsulation barriers against oxygen and moisture are vital to prevent dark-spot degradation and extend device lifetime.\n(V) Classical tragedy explored moral conflict, fate, and human fallibility on the ancient stage.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "I–IV. cümleler OLED teknolojisini, kendi kendine ışık yayma avantajını, kuantum verimliliği iyileştirmelerini ve nem/oksijen kapsüllemesini anlatırken V. cümle klasik trajedi tiyatrosundan söz eder."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Ophiolites are sections of oceanic crust and upper mantle that have been uplifted and emplaced onto continental margins during tectonic plate collisions.\n(II) Examining ophiolite sequences—from deep-sea sediments and pillow lavas down to sheeted dikes and mantle peridotites—provides direct field access to oceanic lithosphere.\n(III) Exposed mantle peridotites in ophiolites undergo natural carbonation reactions that bind atmospheric CO2 into solid carbonate veins.\n(IV) Geologists study ophiolites to reconstruct ancient ocean basins and subduction initiation processes.\n(V) Byzantine mosaics used tiny glass and stone tesserae set at slight angles to shimmer in candlelight.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "I–IV. cümleler ofiyolitleri, okyanusal litosfer kesitini, doğal karbonatlaşma tepkimelerini ve tektonik rekonstrüksiyonlardaki önemini incelerken V. cümle Bizans mozaik tekniğine geçer."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Phytoremediation uses selected plants and their root-associated microbes to extract, stabilize, or degrade contaminants in polluted soils and shallow groundwater.\n(II) Hyperaccumulator species can take up high concentrations of metals such as nickel, zinc, or cadmium into harvestable shoots.\n(III) Phytostabilization reduces contaminant mobility by binding metals in the root zone and preventing wind or water erosion.\n(IV) Because root depth and growth rates limit treatment speed, phytoremediation is best suited for shallow, moderately contaminated sites.\n(V) Ancient Mesopotamian cuneiform tablets recorded administrative accounts and legal codes on clay.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "I–IV. cümleler fitoremediasyonu, hiperakümülatör bitkileri, fitostabilizasyonu ve kök derinliği/hız sınırlarını anlatırken V. cümle antik Mezopotamya çivi yazısı tabletlerinden bahseder."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Multispectral and hyperspectral imaging sensors measure reflected solar radiation across discrete or contiguous wavelength bands to characterize Earth's surface materials.\n(II) Because minerals, soils, vegetation pigments, and water exhibit diagnostic spectral absorption features, imaging spectroscopy enables remote mapping of crop stress and mineral alteration.\n(III) Atmospheric correction algorithms remove scattering and absorption effects from gases and aerosols to retrieve true surface reflectance.\n(IV) High data volumes in hyperspectral cubes require dimensionality reduction and machine-learning classification workflows.\n(V) Romantic ballet introduced pointe work, ethereal costumes, and supernatural fairy-tale narratives.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "I–IV. cümleler multispektral/hiperspektral görüntülemeyi, tanısal soğurma özelliklerini, atmosferik düzeltmeyi ve veri işleme iş akışlarını ele alırken V. cümle romantik baleye geçer."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Managed aquifer recharge intentionally infiltrates surplus surface water, storm runoff, or treated wastewater into underground aquifers for storage and later recovery.\n(II) Spreading basins, infiltration galleries, and injection wells replenish depleted groundwater tables and help counter land subsidence or seawater intrusion.\n(III) Passage through unsaturated sediments can also improve water quality via natural filtration, adsorption, and biodegradation.\n(IV) Pretreatment to remove suspended solids is crucial to prevent clogging of infiltration surfaces and well screens.\n(V) Neoclassical literature valued reason, order, moral restraint, and imitation of classical antiquity.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "I–IV. cümleler kontrollü akifer beslenmesini (managed aquifer recharge), sızma havuzları/enjeksiyon kuyularını, doğal arıtma etkisini ve tıkanmayı önlemek için ön arıtmayı incelerken V. cümle neoklasik edebiyattan bahsederek anlam bütünlüğünü bozar."
+    }
+  ]
+}

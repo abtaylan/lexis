@@ -30,6 +30,8 @@ TRACKS = {  # anahtar: (klasör, exam_type, field)
     "saglik": ("2-Yökdil/Sağlık Bilimleri/1-İngilizce", "yokdil", "saglik"),
     "sosyal": ("2-Yökdil/Sosyal Bilimler/1-İngilizce", "yokdil", "sosyal"),
 }
+sys.path.insert(0, str(HERE / "mockgen" / "patches"))
+from apply import patch as patch_raw  # noqa: E402  (Gemini'nin eksik/bozuk bıraktığı soruların yamaları)
 TRCH = set("çğıöşüÇĞİÖŞÜ")
 IRR_Q = "Which one of the numbered sentences disrupts the flow of the paragraph?"
 
@@ -252,6 +254,7 @@ def main():
                     if s not in seen:
                         seen.add(s); uniq.append(q)
                 raw = uniq
+            raw = patch_raw(track, n, raw)
             doc, probs = build_exam(track, n, raw, et, field)
             if doc is None:
                 rep[n] = {"durum": "atlandı", "neden": probs[:6], "toplam_sorun": len(probs), "dosyalar": sorted(files[n])}

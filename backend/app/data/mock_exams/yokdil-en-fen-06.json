@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yokdil",
+  "lang": "en",
+  "field": "fen",
+  "mock_no": 6,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Rapid ---- of dissolved nutrients in sunlit surface waters often triggers dense phytoplankton blooms that alter ocean color and upper-ocean carbon cycling.",
+      "options": [
+        {
+          "id": "a",
+          "text": "replenishment"
+        },
+        {
+          "id": "b",
+          "text": "compliance"
+        },
+        {
+          "id": "c",
+          "text": "detour"
+        },
+        {
+          "id": "d",
+          "text": "abstinence"
+        },
+        {
+          "id": "e",
+          "text": "depletion"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Replenishment' (yenilenme, yeniden dolma), güneş ışığı alan yüzey sularında çözünmüş besinlerin hızla yenilenmesinin yoğun fitoplankton patlamalarını tetiklemesini ifade eden doğru isimdir."
+    },
+    {
+      "position": 2,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Because aerospace composites are subjected to wide temperature swings during orbital day-night cycles, engineers select polymers that ---- dimensional stability under thermal stress.",
+      "options": [
+        {
+          "id": "a",
+          "text": "fabricate"
+        },
+        {
+          "id": "b",
+          "text": "provoke"
+        },
+        {
+          "id": "c",
+          "text": "retain"
+        },
+        {
+          "id": "d",
+          "text": "sever"
+        },
+        {
+          "id": "e",
+          "text": "evaporate"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Retain' (korumak, muhafaza etmek), termal stres altında boyutsal kararlılığını koruyan polimerleri tanımlamak için doğru fiildir."
+    },
+    {
+      "position": 3,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "In karst terrain, slightly acidic groundwater gradually enlarges vertical fractures into ---- sinkholes capable of swallowing entire surface streams.",
+      "options": [
+        {
+          "id": "a",
+          "text": "arbitrary"
+        },
+        {
+          "id": "b",
+          "text": "opaque"
+        },
+        {
+          "id": "c",
+          "text": "brittle"
+        },
+        {
+          "id": "d",
+          "text": "extensive"
+        },
+        {
+          "id": "e",
+          "text": "dormant"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Extensive' (geniş, kapsamlı/büyük), yüzey akarsularını yutabilecek kadar büyük obrukları niteleyen doğru sıfattır."
+    },
+    {
+      "position": 4,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Seismologists deploy dense arrays of broadband seismometers to ---- weak microearthquakes that delineate active fault planes beneath volcanic edifices.",
+      "options": [
+        {
+          "id": "a",
+          "text": "postpone"
+        },
+        {
+          "id": "b",
+          "text": "detect"
+        },
+        {
+          "id": "c",
+          "text": "obscure"
+        },
+        {
+          "id": "d",
+          "text": "forfeit"
+        },
+        {
+          "id": "e",
+          "text": "contradict"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Detect' (saptamak, tespit etmek), aktif fay düzlemlerini ortaya çıkaran zayıf mikro depremleri tespit etmek anlamında doğru fiildir."
+    },
+    {
+      "position": 5,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Although hydrogen fuel-cell buses emit only water vapor at the tailpipe, the ---- lack of refueling infrastructure still slows fleet-wide adoption in many municipalities.",
+      "options": [
+        {
+          "id": "a",
+          "text": "negligible"
+        },
+        {
+          "id": "b",
+          "text": "stationary"
+        },
+        {
+          "id": "c",
+          "text": "redundant"
+        },
+        {
+          "id": "d",
+          "text": "persistent"
+        },
+        {
+          "id": "e",
+          "text": "spontaneous"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Persistent' (süregelen, kalıcı), yakıt ikmal altyapısındaki devam eden eksikliğin yaygınlaşmayı yavaşlattığını vurgulayan sıfattır."
+    },
+    {
+      "position": 6,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Excessive sediment runoff from poorly managed logging roads can ---- gravel spawning beds used by migratory salmonids in mountain streams.",
+      "options": [
+        {
+          "id": "a",
+          "text": "consolidate"
+        },
+        {
+          "id": "b",
+          "text": "extinguish"
+        },
+        {
+          "id": "c",
+          "text": "calibrate"
+        },
+        {
+          "id": "d",
+          "text": "alleviate"
+        },
+        {
+          "id": "e",
+          "text": "smother"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Smother' (üstünü örtüp boğmak/tıkamak), aşırı tortu akışının somon balıklarının çakıllı yumurtlama yataklarını kapatıp bozmasını anlatan doğru fiildir."
+    },
+    {
+      "position": 7,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Ever since atmospheric chemists ---- chlorofluorocarbons as the primary cause of stratospheric ozone loss, international treaties ---- their production globally.",
+      "options": [
+        {
+          "id": "a",
+          "text": "identify / were phasing out"
+        },
+        {
+          "id": "b",
+          "text": "identified / have phased out"
+        },
+        {
+          "id": "c",
+          "text": "were identifying / had phased out"
+        },
+        {
+          "id": "d",
+          "text": "have identified / are phasing out"
+        },
+        {
+          "id": "e",
+          "text": "had identified / phased out"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Ever since + Simple Past (identified)' yapısı ana cümlede günümüze kadar süren küresel kademeli kaldırma sürecini anlatan Present Perfect ('have phased out') gerektirir."
+    },
+    {
+      "position": 8,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "By the time a deep-space probe ---- the outer boundary of the heliosphere, its nuclear power source ---- for several decades in interstellar space.",
+      "options": [
+        {
+          "id": "a",
+          "text": "has crossed / had operated"
+        },
+        {
+          "id": "b",
+          "text": "will cross / operated"
+        },
+        {
+          "id": "c",
+          "text": "crossed / is operating"
+        },
+        {
+          "id": "d",
+          "text": "is crossing / operates"
+        },
+        {
+          "id": "e",
+          "text": "crosses / will have operated"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'By the time + Simple Present (crosses)' gelecek zaman bağlamında ana cümlede Future Perfect ('will have operated') alır."
+    },
+    {
+      "position": 9,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- wind turbines convert kinetic energy from moving air into electricity without fuel combustion, careful siting is required to minimize impacts on migratory birds and bats.",
+      "options": [
+        {
+          "id": "a",
+          "text": "In order that"
+        },
+        {
+          "id": "b",
+          "text": "As though"
+        },
+        {
+          "id": "c",
+          "text": "Even though"
+        },
+        {
+          "id": "d",
+          "text": "Provided that"
+        },
+        {
+          "id": "e",
+          "text": "Unless"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Yakıt yanması olmadan elektrik üretme avantajına karşın göçmen kuşlar ve yarasalar üzerindeki etkileri en aza indirmek için dikkatli yer seçimi gerekmesini karşılaştıran zıtlık bağlacı 'Even though' (-e rağmen) doğrudur."
+    },
+    {
+      "position": 10,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Nanoparticles ---- with polyethylene glycol evade rapid immune clearance, allowing encapsulated therapeutic drugs ---- in the bloodstream for longer periods.",
+      "options": [
+        {
+          "id": "a",
+          "text": "coat / to be circulated"
+        },
+        {
+          "id": "b",
+          "text": "coated / to circulate"
+        },
+        {
+          "id": "c",
+          "text": "having coated / circulate"
+        },
+        {
+          "id": "d",
+          "text": "coating / circulating"
+        },
+        {
+          "id": "e",
+          "text": "to coat / circulated"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Polietilen glikol ile 'kaplanmış' nanoparçacıklar için edilgen ortaç 'coated' ve 'allow + object + to V1' ('to circulate') yapısı doğrudur."
+    },
+    {
+      "position": 11,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "An estuary is a semi-enclosed coastal zone ---- freshwater from rivers mixes with saline ocean water under the influence of tides.",
+      "options": [
+        {
+          "id": "a",
+          "text": "whose"
+        },
+        {
+          "id": "b",
+          "text": "where"
+        },
+        {
+          "id": "c",
+          "text": "what"
+        },
+        {
+          "id": "d",
+          "text": "which"
+        },
+        {
+          "id": "e",
+          "text": "whom"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Tatlı suyun tuzlu okyanus suyuyla karıştığı yer olan 'a semi-enclosed coastal zone' ifadesini nitelemek için 'where' uygundur."
+    },
+    {
+      "position": 12,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- their extreme hardness and thermal conductivity, synthetic diamond films are increasingly used as heat spreaders in high-power microelectronics.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Regardless of"
+        },
+        {
+          "id": "b",
+          "text": "Instead of"
+        },
+        {
+          "id": "c",
+          "text": "Contrary to"
+        },
+        {
+          "id": "d",
+          "text": "In spite of"
+        },
+        {
+          "id": "e",
+          "text": "By virtue of"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Olağanüstü sertlikleri ve ısı iletkenlikleri 'sayesinde / nedeniyle' ısı dağıtıcı olarak kullanılmalarını 'By virtue of' bağlar."
+    },
+    {
+      "position": 13,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "In enzyme kinetics, the Michaelis constant provides a measure of an enzyme's affinity ---- its specific substrate under defined assay conditions.",
+      "options": [
+        {
+          "id": "a",
+          "text": "from"
+        },
+        {
+          "id": "b",
+          "text": "upon"
+        },
+        {
+          "id": "c",
+          "text": "into"
+        },
+        {
+          "id": "d",
+          "text": "at"
+        },
+        {
+          "id": "e",
+          "text": "for"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Affinity for' (-e olan ilgi/bağlanma eğilimi) sabit isim-edat eşdizimi ile 'for' doğrudur."
+    },
+    {
+      "position": 14,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Had Earth's liquid outer core cooled and solidified billions of years ago, our planet ---- the protective geomagnetic field that shields the atmosphere from solar wind erosion.",
+      "options": [
+        {
+          "id": "a",
+          "text": "will lose"
+        },
+        {
+          "id": "b",
+          "text": "loses"
+        },
+        {
+          "id": "c",
+          "text": "would have lost"
+        },
+        {
+          "id": "d",
+          "text": "had lost"
+        },
+        {
+          "id": "e",
+          "text": "is losing"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Geçmişteki bir varsayımın aksini anlatan devrik Type 3 koşul cümlesi ('Had Earth's liquid outer core cooled...') ana cümlede 'would have + V3' ('would have lost') gerektirir."
+    },
+    {
+      "position": 15,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Observatories place infrared telescopes aboard high-altitude aircraft or space platforms ---- atmospheric water vapor does not absorb faint cosmic infrared signals.",
+      "options": [
+        {
+          "id": "a",
+          "text": "so that"
+        },
+        {
+          "id": "b",
+          "text": "as though"
+        },
+        {
+          "id": "c",
+          "text": "until"
+        },
+        {
+          "id": "d",
+          "text": "even if"
+        },
+        {
+          "id": "e",
+          "text": "whereas"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Kızılötesi teleskopların yüksek irtifaya veya uzaya yerleştirilme amacını ('atmosferik su buharının zayıf kozmik kızılötesi sinyalleri soğurmaması için') 'so that' verir."
+    },
+    {
+      "position": 16,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Not only does biochar improve cation exchange capacity in sandy soils, ---- it also reduces nitrous oxide emissions from fertilized agricultural fields.",
+      "options": [
+        {
+          "id": "a",
+          "text": "but"
+        },
+        {
+          "id": "b",
+          "text": "nor"
+        },
+        {
+          "id": "c",
+          "text": "or"
+        },
+        {
+          "id": "d",
+          "text": "yet"
+        },
+        {
+          "id": "e",
+          "text": "for"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Not only ... but (also) ...' korelatif bağlaç yapısı ile 'but' doğrudur."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Hydrothermal carbonization (HTC) converts wet biomass—such as sewage sludge, food waste, and algae—into a coal-like solid called hydrochar at moderate temperatures of 180 to 250 degrees Celsius under autogenous pressure. Unlike dry pyrolysis, which requires energy-intensive pre-drying of high-moisture feedstocks, HTC directly (17) ---- water as a reaction medium. During the process, dehydration and decarboxylation reactions increase the carbon content and heating value (18) ---- the solid product. The resulting hydrochar can be (19) ---- as a solid fuel, soil conditioner, or precursor for activated carbon adsorbents. (20) ---- these benefits, treating the nutrient-rich process liquid and optimizing reactor corrosion resistance remain key engineering tasks.",
+      "question_text": "Blank (17)",
+      "options": [
+        {
+          "id": "a",
+          "text": "conceals"
+        },
+        {
+          "id": "b",
+          "text": "forfeits"
+        },
+        {
+          "id": "c",
+          "text": "utilizes"
+        },
+        {
+          "id": "d",
+          "text": "erodes"
+        },
+        {
+          "id": "e",
+          "text": "suspends"
+        }
+      ],
+      "correct": "c",
+      "explanation": "17. soruda HTC sürecinin ön kurutma gerektirmek yerine suyu doğrudan tepkime ortamı olarak 'kullanmasını' ifade eden 'utilizes' doğrudur."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Hydrothermal carbonization (HTC) converts wet biomass—such as sewage sludge, food waste, and algae—into a coal-like solid called hydrochar at moderate temperatures of 180 to 250 degrees Celsius under autogenous pressure. Unlike dry pyrolysis, which requires energy-intensive pre-drying of high-moisture feedstocks, HTC directly (17) ---- water as a reaction medium. During the process, dehydration and decarboxylation reactions increase the carbon content and heating value (18) ---- the solid product. The resulting hydrochar can be (19) ---- as a solid fuel, soil conditioner, or precursor for activated carbon adsorbents. (20) ---- these benefits, treating the nutrient-rich process liquid and optimizing reactor corrosion resistance remain key engineering tasks.",
+      "question_text": "Blank (18)",
+      "options": [
+        {
+          "id": "a",
+          "text": "from"
+        },
+        {
+          "id": "b",
+          "text": "against"
+        },
+        {
+          "id": "c",
+          "text": "of"
+        },
+        {
+          "id": "d",
+          "text": "beneath"
+        },
+        {
+          "id": "e",
+          "text": "amid"
+        }
+      ],
+      "correct": "c",
+      "explanation": "18. soruda katı ürünün ısıl değerini ('heating value of the solid product') bağlayan iyelik edatı 'of' doğrudur."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Hydrothermal carbonization (HTC) converts wet biomass—such as sewage sludge, food waste, and algae—into a coal-like solid called hydrochar at moderate temperatures of 180 to 250 degrees Celsius under autogenous pressure. Unlike dry pyrolysis, which requires energy-intensive pre-drying of high-moisture feedstocks, HTC directly (17) ---- water as a reaction medium. During the process, dehydration and decarboxylation reactions increase the carbon content and heating value (18) ---- the solid product. The resulting hydrochar can be (19) ---- as a solid fuel, soil conditioner, or precursor for activated carbon adsorbents. (20) ---- these benefits, treating the nutrient-rich process liquid and optimizing reactor corrosion resistance remain key engineering tasks.",
+      "question_text": "Blank (19)",
+      "options": [
+        {
+          "id": "a",
+          "text": "postponed"
+        },
+        {
+          "id": "b",
+          "text": "employed"
+        },
+        {
+          "id": "c",
+          "text": "diluted"
+        },
+        {
+          "id": "d",
+          "text": "purified"
+        },
+        {
+          "id": "e",
+          "text": "abolished"
+        }
+      ],
+      "correct": "b",
+      "explanation": "19. soruda elde edilen hidrokömürün katı yakıt veya toprak düzenleyici olarak 'kullanılabilmesini' anlatan 'employed' doğrudur."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Hydrothermal carbonization (HTC) converts wet biomass—such as sewage sludge, food waste, and algae—into a coal-like solid called hydrochar at moderate temperatures of 180 to 250 degrees Celsius under autogenous pressure. Unlike dry pyrolysis, which requires energy-intensive pre-drying of high-moisture feedstocks, HTC directly (17) ---- water as a reaction medium. During the process, dehydration and decarboxylation reactions increase the carbon content and heating value (18) ---- the solid product. The resulting hydrochar can be (19) ---- as a solid fuel, soil conditioner, or precursor for activated carbon adsorbents. (20) ---- these benefits, treating the nutrient-rich process liquid and optimizing reactor corrosion resistance remain key engineering tasks.",
+      "question_text": "Blank (20)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because of"
+        },
+        {
+          "id": "b",
+          "text": "In addition to"
+        },
+        {
+          "id": "c",
+          "text": "Despite"
+        },
+        {
+          "id": "d",
+          "text": "For the sake of"
+        },
+        {
+          "id": "e",
+          "text": "Prior to"
+        }
+      ],
+      "correct": "c",
+      "explanation": "20. soruda bu faydalara 'rağmen' işlem sıvısının arıtılması ve reaktör korozyon direncinin önemli mühendislik görevleri olmaya devam ettiğini 'Despite' ifade eder."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Subglacial lakes—bodies of liquid water trapped beneath thick continental ice sheets—remain isolated from direct solar radiation and atmospheric exchange. Geothermal heat from Earth's interior and frictional heating from ice flow prevent basal water from freezing (21) ---- sub-zero air temperatures at the surface. Drilling into subglacial lakes requires sterile hot-water techniques to avoid (22) ---- ancient microbial ecosystems with modern surface organisms. Analyses of retrieved water and sediment samples reveal chemolithoautotrophic microbes that obtain energy (23) ---- oxidizing iron, sulfur, or ammonium compounds. Studying these extreme habitats also helps astrobiologists (24) ---- potential life-detection strategies for icy ocean worlds such as Europa and Enceladus.",
+      "question_text": "Blank (21)",
+      "options": [
+        {
+          "id": "a",
+          "text": "contrary to"
+        },
+        {
+          "id": "b",
+          "text": "because of"
+        },
+        {
+          "id": "c",
+          "text": "despite"
+        },
+        {
+          "id": "d",
+          "text": "in addition to"
+        },
+        {
+          "id": "e",
+          "text": "by means of"
+        }
+      ],
+      "correct": "c",
+      "explanation": "21. soruda yüzeydeki sıfırın altındaki hava sıcaklıklarına 'rağmen' taban suyunun donmasının önlendiğini 'despite' bağlar."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Subglacial lakes—bodies of liquid water trapped beneath thick continental ice sheets—remain isolated from direct solar radiation and atmospheric exchange. Geothermal heat from Earth's interior and frictional heating from ice flow prevent basal water from freezing (21) ---- sub-zero air temperatures at the surface. Drilling into subglacial lakes requires sterile hot-water techniques to avoid (22) ---- ancient microbial ecosystems with modern surface organisms. Analyses of retrieved water and sediment samples reveal chemolithoautotrophic microbes that obtain energy (23) ---- oxidizing iron, sulfur, or ammonium compounds. Studying these extreme habitats also helps astrobiologists (24) ---- potential life-detection strategies for icy ocean worlds such as Europa and Enceladus.",
+      "question_text": "Blank (22)",
+      "options": [
+        {
+          "id": "a",
+          "text": "accelerating"
+        },
+        {
+          "id": "b",
+          "text": "contaminating"
+        },
+        {
+          "id": "c",
+          "text": "preserving"
+        },
+        {
+          "id": "d",
+          "text": "isolating"
+        },
+        {
+          "id": "e",
+          "text": "provoking"
+        }
+      ],
+      "correct": "b",
+      "explanation": "22. soruda kadim mikrobiyal ekosistemleri modern yüzey organizmalarıyla 'kirletmekten/bulaştırmaktan' kaçınmayı anlatan 'contaminating' doğrudur."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Subglacial lakes—bodies of liquid water trapped beneath thick continental ice sheets—remain isolated from direct solar radiation and atmospheric exchange. Geothermal heat from Earth's interior and frictional heating from ice flow prevent basal water from freezing (21) ---- sub-zero air temperatures at the surface. Drilling into subglacial lakes requires sterile hot-water techniques to avoid (22) ---- ancient microbial ecosystems with modern surface organisms. Analyses of retrieved water and sediment samples reveal chemolithoautotrophic microbes that obtain energy (23) ---- oxidizing iron, sulfur, or ammonium compounds. Studying these extreme habitats also helps astrobiologists (24) ---- potential life-detection strategies for icy ocean worlds such as Europa and Enceladus.",
+      "question_text": "Blank (23)",
+      "options": [
+        {
+          "id": "a",
+          "text": "by"
+        },
+        {
+          "id": "b",
+          "text": "into"
+        },
+        {
+          "id": "c",
+          "text": "for"
+        },
+        {
+          "id": "d",
+          "text": "amid"
+        },
+        {
+          "id": "e",
+          "text": "toward"
+        }
+      ],
+      "correct": "a",
+      "explanation": "23. soruda 'by + V-ing' ('by oxidizing...') yöntemiyle enerji elde etmeyi ifade eden 'by' doğrudur."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Subglacial lakes—bodies of liquid water trapped beneath thick continental ice sheets—remain isolated from direct solar radiation and atmospheric exchange. Geothermal heat from Earth's interior and frictional heating from ice flow prevent basal water from freezing (21) ---- sub-zero air temperatures at the surface. Drilling into subglacial lakes requires sterile hot-water techniques to avoid (22) ---- ancient microbial ecosystems with modern surface organisms. Analyses of retrieved water and sediment samples reveal chemolithoautotrophic microbes that obtain energy (23) ---- oxidizing iron, sulfur, or ammonium compounds. Studying these extreme habitats also helps astrobiologists (24) ---- potential life-detection strategies for icy ocean worlds such as Europa and Enceladus.",
+      "question_text": "Blank (24)",
+      "options": [
+        {
+          "id": "a",
+          "text": "impede"
+        },
+        {
+          "id": "b",
+          "text": "refine"
+        },
+        {
+          "id": "c",
+          "text": "eradicate"
+        },
+        {
+          "id": "d",
+          "text": "obscure"
+        },
+        {
+          "id": "e",
+          "text": "abandon"
+        }
+      ],
+      "correct": "b",
+      "explanation": "24. soruda Europa ve Enceladus gibi buzlu okyanus dünyaları için yaşam tespiti stratejilerini 'geliştirmeye/inceltmeye' yardımcı olmayı 'refine' anlatır."
+    },
+    {
+      "position": 25,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Although additive manufacturing allows engineers to fabricate complex lightweight lattice geometries impossible with traditional machining, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "3D-printed metal parts always exhibit zero surface roughness immediately after printing"
+        },
+        {
+          "id": "b",
+          "text": "residual thermal stresses and anisotropic microstructures often require post-build heat treatment"
+        },
+        {
+          "id": "c",
+          "text": "traditional subtractive machining never produces metallic chips or material waste"
+        },
+        {
+          "id": "d",
+          "text": "lattice structures weigh substantially more than solid forged titanium blocks"
+        },
+        {
+          "id": "e",
+          "text": "laser powder-bed fusion operates without any melting or solidification of metal powder"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Although' zıtlık bağlacı, karmaşık kafes geometrileri üretme avantajına karşın artık termal gerilmelerin ve anizotropik mikro yapıların üretim sonrası ısıl işlem gerektirdiğini söyleyen B şıkkını gerektirir."
+    },
+    {
+      "position": 26,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, migratory bar-tailed godwits complete nonstop transoceanic flights exceeding 11,000 kilometers without feeding or resting.",
+      "options": [
+        {
+          "id": "a",
+          "text": "By accumulating massive pre-migratory fat reserves and shrinking non-essential digestive organs"
+        },
+        {
+          "id": "b",
+          "text": "Unless shorebirds land frequently on deep pelagic waves to forage for marine plankton"
+        },
+        {
+          "id": "c",
+          "text": "Whereas aerodynamic drag increases whenever birds fly in streamlined formations"
+        },
+        {
+          "id": "d",
+          "text": "Because ocean winds always blow continuously in the exact direction of every bird migration"
+        },
+        {
+          "id": "e",
+          "text": "In case avian muscles operate without oxygen during week-long ocean crossings"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Göç öncesi yoğun yağ depoları biriktirerek ve sindirim organlarını küçülterek 11.000 kilometreyi aşan kesintisiz uçuşları gerçekleştirebildiklerini anlatan A şıkkı anlamca doğrudur."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Nuclear magnetic resonance spectroscopy probes the local magnetic environment around atomic nuclei, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "whereas mass spectrometry directly measures magnetic shielding without ionizing samples"
+        },
+        {
+          "id": "b",
+          "text": "because atomic nuclei with non-zero spin never interact with external magnetic fields"
+        },
+        {
+          "id": "c",
+          "text": "so that all hydrogen and carbon atoms resonate at a single identical frequency"
+        },
+        {
+          "id": "d",
+          "text": "enabling chemists to elucidate three-dimensional molecular connectivity and stereochemistry in solution"
+        },
+        {
+          "id": "e",
+          "text": "which destroys organic molecules by bombarding them with high-energy gamma rays"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Atom çekirdeklerinin yerel manyetik çevresini incelemenin kimyagerlere çözeltideki üç boyutlu moleküler bağlanmayı ve stereokimyayı aydınlatma imkanı verdiğini söyleyen D şıkkı doğrudur."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Unless ballast water discharged by international cargo vessels is treated with filtration and ultraviolet irradiation, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "coastal ecosystems become completely immune to biological invasions worldwide"
+        },
+        {
+          "id": "b",
+          "text": "non-native plankton and larvae can establish invasive populations in foreign coastal ports"
+        },
+        {
+          "id": "c",
+          "text": "marine organisms inside ballast tanks immediately evolve into harmless native species"
+        },
+        {
+          "id": "d",
+          "text": "salinity differences between oceans automatically sterilize all stowaway pathogens"
+        },
+        {
+          "id": "e",
+          "text": "shipping routes stop transporting water across biogeographic barriers"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Unless' (-medikçe / -mezse) koşuluyla, balast suyu filtrelenip UV ile arıtılmazsa yabancı plankton ve larvaların dış limanlarda istilacı popülasyonlar kurabileceğini belirten B şıkkı doğrudur."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Because warm air holds exponentially more water vapor than cold air according to the Clausius-Clapeyron relation, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "precipitation intensity decreases sharply whenever sea surface temperatures climb"
+        },
+        {
+          "id": "b",
+          "text": "relative humidity rises above 500 percent across all continental deserts"
+        },
+        {
+          "id": "c",
+          "text": "a warmer atmosphere can fuel heavier extreme precipitation events when moisture converges"
+        },
+        {
+          "id": "d",
+          "text": "global warming eliminates atmospheric water vapor from tropical storm systems"
+        },
+        {
+          "id": "e",
+          "text": "atmospheric moisture transport ceases entirely outside equatorial latitudes"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Clausius-Clapeyron ilişkisine göre sıcak havanın katlanarak daha fazla su buharı tutabilmesi nedeniyle daha sıcak bir atmosferin nem yakınsamasında daha şiddetli aşırı yağışları besleyebileceğini belirten C şıkkı doğrudur."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Titanium alloys are extensively utilized in biomedical orthopedic implants ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "whereas stainless steel implants never undergo crevice corrosion in saline body fluids"
+        },
+        {
+          "id": "b",
+          "text": "unless bone tissue is completely prevented from bonding to metallic surfaces"
+        },
+        {
+          "id": "c",
+          "text": "because they are substantially heavier than pure lead and trigger severe immune rejection"
+        },
+        {
+          "id": "d",
+          "text": "although metallic titanium dissolves rapidly in human blood plasma within days"
+        },
+        {
+          "id": "e",
+          "text": "since they combine high fatigue strength and corrosion resistance with excellent biocompatibility"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Titanyum alaşımlarının ortopedik implantlarda yaygın kullanılmasının nedenini ('yüksek yorulma dayanımı ve korozyon direncini mükemmel biyouyumlulukla birleştirmesi') E şıkkı Eçıklar."
+    },
+    {
+      "position": 31,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Using satellite altimetry and ocean-bottom pressure sensors, oceanographers can ---- subtle variations in global ocean mass and sea-level rise.",
+      "options": [
+        {
+          "id": "a",
+          "text": "resolve"
+        },
+        {
+          "id": "b",
+          "text": "impede"
+        },
+        {
+          "id": "c",
+          "text": "evaporate"
+        },
+        {
+          "id": "d",
+          "text": "forfeit"
+        },
+        {
+          "id": "e",
+          "text": "obscure"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Resolve' (ayırt etmek, hassas biçimde ölçmek/çözümlemek), küresel okyanus kütlesi ve deniz seviyesi değişimlerini yüksek doğrulukla saptama anlamında doğru fiildir."
+    },
+    {
+      "position": 32,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Because deep-groundwater aquifers in arid basins recharge over thousands of years, intensive pumping for irrigated agriculture is largely ---- on human timescales.",
+      "options": [
+        {
+          "id": "a",
+          "text": "transient"
+        },
+        {
+          "id": "b",
+          "text": "irreversible"
+        },
+        {
+          "id": "c",
+          "text": "negligible"
+        },
+        {
+          "id": "d",
+          "text": "beneficial"
+        },
+        {
+          "id": "e",
+          "text": "fragile"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Irreversible' (geri döndürülemez), binlerce yılda dolan derin akiferlerin aşırı çekiminin insan zaman ölçeğinde telafi edilemez olduğunu vurgulayan doğru sıfattır."
+    },
+    {
+      "position": 33,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Continental rift zones are tectonic settings ---- lithospheric extension thins the crust and allows hot asthenospheric mantle to upwell and melt.",
+      "options": [
+        {
+          "id": "a",
+          "text": "where"
+        },
+        {
+          "id": "b",
+          "text": "which"
+        },
+        {
+          "id": "c",
+          "text": "whose"
+        },
+        {
+          "id": "d",
+          "text": "whom"
+        },
+        {
+          "id": "e",
+          "text": "what"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Litosferik gerilmenin kabuğu incelttiği yer/ortam olan 'tectonic settings' ifadesini nitelemek için 'where' uygundur."
+    },
+    {
+      "position": 34,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Having been tested extensively in wind tunnels and flight trials, blended-wing-body aircraft designs ---- substantial reductions in aerodynamic drag and fuel burn.",
+      "options": [
+        {
+          "id": "a",
+          "text": "promise"
+        },
+        {
+          "id": "b",
+          "text": "had promised"
+        },
+        {
+          "id": "c",
+          "text": "were promising"
+        },
+        {
+          "id": "d",
+          "text": "promised earlier"
+        },
+        {
+          "id": "e",
+          "text": "will have promised"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Rüzgar tüneli ve uçuş testlerinden geçtikten sonra günümüzde sunduğu potansiyeli ifade etmek için geniş zaman ('promise') uygundur."
+    },
+    {
+      "position": 35,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- CRISPR-Cas12 and Cas13 enzymes exhibit collateral cleavage activity upon binding target nucleic acids, they have been adapted into rapid point-of-care diagnostic assays.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Unless"
+        },
+        {
+          "id": "b",
+          "text": "Since"
+        },
+        {
+          "id": "c",
+          "text": "Whereas"
+        },
+        {
+          "id": "d",
+          "text": "In case"
+        },
+        {
+          "id": "e",
+          "text": "Even though"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Hedef nükleik asitlere bağlandıklarında ikincil kesim aktivitesi göstermeleri, hızlı tanı testlerine uyarlanmalarının doğrudan nedenidir ('Since' = -dığı için)."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Just as catalytic converters reduce nitrogen oxide and carbon monoxide emissions from gasoline engines, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "electric vehicles require multi-stage exhaust scrubbers to neutralize tailpipe smoke"
+        },
+        {
+          "id": "b",
+          "text": "selective catalytic reduction systems inject urea to convert diesel NOx into harmless nitrogen and water"
+        },
+        {
+          "id": "c",
+          "text": "atmospheric nitrogen reacts with oxygen at room temperature to form solid graphite"
+        },
+        {
+          "id": "d",
+          "text": "particulate filters increase soot emissions during high-temperature regeneration cycles"
+        },
+        {
+          "id": "e",
+          "text": "internal combustion engines operate without any thermodynamic heat loss or exhaust gases"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Just as ...' benzetmesi, benzinli motorlarda katalitik konvertörlerin emisyonları azaltmasına paralel olarak seçici katalitik indirgeme (SCR) sistemlerinin dizel NOx gazlarını zararsız azot ve suya dönüştürmesini (B şıkkı) gerektirir."
+    },
+    {
+      "position": 37,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Single-cell RNA sequencing has transformed developmental biology ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "because individual cells within an embryo always express identical sets of genes"
+        },
+        {
+          "id": "b",
+          "text": "whereas DNA sequencing cannot detect any genetic differences among species"
+        },
+        {
+          "id": "c",
+          "text": "unless messenger RNA is completely degraded prior to reverse transcription"
+        },
+        {
+          "id": "d",
+          "text": "by revealing gene expression trajectories across individual cells rather than averaging bulk tissues"
+        },
+        {
+          "id": "e",
+          "text": "although bulk tissue averaging provides higher cellular resolution than single-cell profiling"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Tek hücreli RNA dizilemenin gelişim biyolojisini nasıl dönüştürdüğünü ('dokuların ortalamasını almak yerine tek tek hücrelerdeki gen ifade yörüngelerini ortaya çıkararak') D şıkkı Dçıklar."
+    },
+    {
+      "position": 38,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Continuous monitoring of dissolved oxygen and turbidity in river estuaries helps environmental agencies ---- early signs of ecological stress.",
+      "options": [
+        {
+          "id": "a",
+          "text": "identify"
+        },
+        {
+          "id": "b",
+          "text": "prolong"
+        },
+        {
+          "id": "c",
+          "text": "fabricate"
+        },
+        {
+          "id": "d",
+          "text": "provoke"
+        },
+        {
+          "id": "e",
+          "text": "amplify"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Ekolojik stresin erken belirtilerini 'belirlemek/tespit etmek' anlamında 'identify' doğru fiildir."
+    },
+    {
+      "position": 39,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Deep-ocean internal waves can reach amplitudes exceeding 100 meters along density interfaces, ---- vertical mixing of heat and nutrients in the ocean interior.",
+      "options": [
+        {
+          "id": "a",
+          "text": "having been driven"
+        },
+        {
+          "id": "b",
+          "text": "drive"
+        },
+        {
+          "id": "c",
+          "text": "driving"
+        },
+        {
+          "id": "d",
+          "text": "driven"
+        },
+        {
+          "id": "e",
+          "text": "to be driven"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Önceki ana cümlenin sonucunu bildiren ortaç yapısında ('...ki bu da dikey karışımı tetikler/sürükler') etken '-ing' ortacı 'driving' doğrudur."
+    },
+    {
+      "position": 40,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Rather than relying exclusively on synthetic chemical fungicides, integrated pest management combines resistant crop varieties with biological control agents ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "to suppress pathogen outbreaks while minimizing environmental toxicity and resistance buildup"
+        },
+        {
+          "id": "b",
+          "text": "because biological control agents always eradicate beneficial soil earthworms immediately"
+        },
+        {
+          "id": "c",
+          "text": "whereas synthetic fungicides never persist in soil or surface runoff water"
+        },
+        {
+          "id": "d",
+          "text": "although resistant crop varieties require ten times more chemical pesticide applications"
+        },
+        {
+          "id": "e",
+          "text": "unless fungal pathogens become completely immune to all ecological predators"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Entegre zararlı yönetiminin dayanıklı çeşitleri biyolojik mücadele etmenleriyle birleştirme amacını ('çevresel toksisiteyi ve direnç gelişimini en aza indirirken patojen salgınlarını baskılamak için') A şıkkı doğru verir."
+    },
+    {
+      "position": 41,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Because marine heatwaves can alter metabolic rates and shift species distributions toward cooler waters, prolonged ocean warming threatens established coastal fisheries.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kıyı balıkçılığını tehdit eden deniz sıcak hava dalgaları, metabolik hızlar sabit kaldığında okyanus ısınmasını engellemektedir."
+        },
+        {
+          "id": "b",
+          "text": "Deniz sıcak hava dalgaları metabolik hızları değiştirebildiğinden ve tür dağılımlarını daha serin sulara kaydırabildiğinden, uzun süreli okyanus ısınması yerleşik kıyı balıkçılığını tehdit etmektedir."
+        },
+        {
+          "id": "c",
+          "text": "Uzun süreli okyanus ısınması yerleşik kıyı balıkçılığını tehdit ettiğinden, deniz sıcak hava dalgaları tür dağılımlarını sıcak sulara sabitlemektedir."
+        },
+        {
+          "id": "d",
+          "text": "Tür dağılımları daha serin sulara kaydığında, okyanus ısınması deniz sıcak hava dalgalarını azaltarak kıyı balıkçılığını güçlendirir."
+        },
+        {
+          "id": "e",
+          "text": "Deniz sıcak hava dalgaları metabolik hızları değiştirse de uzun süreli okyanus ısınması kıyı balıkçılığındaki tür dağılımlarını korumaktadır."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Because' yan cümlesi ve 'prolonged ocean warming threatens established coastal fisheries' ana cümlesi B şıkkında doğru ve eksiksiz çevrilmiştir."
+    },
+    {
+      "position": 42,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Although silicon photonics enables high-speed optical interconnects on standard semiconductor wafers, integrating efficient on-chip light sources remains an active research frontier.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Çip üzeri ışık kaynakları entegre edildiğinde, silisyum fotoniği standart yarı iletken gofretlerdeki optik ara bağlantıları yavaşlatır."
+        },
+        {
+          "id": "b",
+          "text": "Standart yarı iletken gofretler üzerinde yüksek hızlı optik ara bağlantılar sunan silisyum fotoniği, çip üzeri ışık kaynaklarına duyulan ihtiyacı tamamen ortadan kaldırmıştır."
+        },
+        {
+          "id": "c",
+          "text": "Verimli çip üzeri ışık kaynaklarını entegre etmek zor olsa da silisyum fotoniği standart yarı iletken gofretlerde optik ara bağlantıları engellemektedir."
+        },
+        {
+          "id": "d",
+          "text": "Silisyum fotoniği standart yarı iletken gofretler üzerinde yüksek hızlı optik ara bağlantılar sağlasa da verimli çip üzeri ışık kaynaklarını entegre etmek aktif bir araştırma alanı olmaya devam etmektedir."
+        },
+        {
+          "id": "e",
+          "text": "Silisyum fotoniği araştırma alanı olmaya devam ettiğinden, yüksek hızlı optik ara bağlantılar yalnızca yarı iletken gofretler dışında çalışmaktadır."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Although' zıtlığı, 'enables high-speed optical interconnects on standard semiconductor wafers' ve 'integrating efficient on-chip light sources remains an active research frontier' ifadeleri D şıkkında birebir verilmiştir."
+    },
+    {
+      "position": 43,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Mycorrhizal fungi extend plant root absorption surfaces into fine soil pores, enhancing nutrient uptake and drought resilience across diverse terrestrial ecosystems.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Çeşitli karasal ekosistemlerde besin alımını azaltan mikorizal mantarlar, bitki köklerinin ince toprak gözeneklerine ulaşmasını engelleyerek kuraklık yaratır."
+        },
+        {
+          "id": "b",
+          "text": "Mikorizal mantarlar besin alımını artırsa da ince toprak gözeneklerine genişlemeleri karasal ekosistemlerde kuraklık dayanıklılığını zayıflatmaktadır."
+        },
+        {
+          "id": "c",
+          "text": "Mikorizal mantarlar, bitki köklerinin emilim yüzeylerini ince toprak gözeneklerine genişleterek çeşitli karasal ekosistemlerde besin alımını ve kuraklık dayanıklılığını artırır."
+        },
+        {
+          "id": "d",
+          "text": "Bitki köklerinin emilim yüzeyleri ince toprak gözeneklerine genişlediğinde, mikorizal mantarlar yalnızca kurak ekosistemlerde besin alımını sınırlar."
+        },
+        {
+          "id": "e",
+          "text": "Kuraklık dayanıklılığını artırmak amacıyla kullanılan mikorizal mantarlar, bitki köklerinin besin alımı olmadan büyümesini sağlar."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Extend plant root absorption surfaces into fine soil pores' ve 'enhancing nutrient uptake and drought resilience across diverse terrestrial ecosystems' C şıkkında tam ve doğru çevrilmiştir."
+    },
+    {
+      "position": 44,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "İklim modellerinin bölgesel yağış eğilimlerini daha doğru öngörebilmesi için bulut mikrofiziği ve arazi yüzeyi geri bildirimleri yüksek çözünürlükte temsil edilmelidir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Regional precipitation trends are projected at high resolution whenever climate models ignore cloud microphysics and land-surface feedbacks."
+        },
+        {
+          "id": "b",
+          "text": "Because climate models represent cloud microphysics at high resolution, regional precipitation trends no longer depend on land-surface feedbacks."
+        },
+        {
+          "id": "c",
+          "text": "Unless climate models project regional precipitation trends accurately, cloud microphysics and land-surface feedbacks are removed from simulations."
+        },
+        {
+          "id": "d",
+          "text": "Although cloud microphysics and land-surface feedbacks are represented at high resolution, climate models cannot project precipitation trends."
+        },
+        {
+          "id": "e",
+          "text": "For climate models to project regional precipitation trends more accurately, cloud microphysics and land-surface feedbacks must be represented at high resolution."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'...öngörebilmesi için' 'For climate models to project regional precipitation trends more accurately', '...temsil edilmelidir' ise 'must be represented at high resolution' olarak E şıkkında doğru çevrilmiştir."
+    },
+    {
+      "position": 45,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Atık sulardan fosforun geri kazanılması, yüzey sularındaki ötrofikasyonu azaltmaya yardımcı olurken küresel tarım için sınırlı bir kaynağın korunmasına da katkı sağlar.",
+      "options": [
+        {
+          "id": "a",
+          "text": "While recovering phosphorus from wastewater helps reduce eutrophication in surface waters, it also contributes to conserving a finite resource for global agriculture."
+        },
+        {
+          "id": "b",
+          "text": "Phosphorus is recovered from wastewater only when eutrophication in surface waters prevents conserving resources for global agriculture."
+        },
+        {
+          "id": "c",
+          "text": "Although global agriculture conserves finite resources, recovering phosphorus from wastewater cannot reduce eutrophication in surface waters."
+        },
+        {
+          "id": "d",
+          "text": "Because recovering phosphorus from wastewater increases eutrophication in surface waters, it depletes a finite resource needed by global agriculture."
+        },
+        {
+          "id": "e",
+          "text": "Unless phosphorus is recovered from wastewater, eutrophication in surface waters disappears and global agriculture expands automatically."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'...yardımcı olurken ... katkı sağlar' paralel/karşıt bağlamı 'While recovering phosphorus from wastewater helps reduce..., it also contributes to conserving...' olarak A şıkkında doğru çevrilmiştir."
+    },
+    {
+      "position": 46,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Sismik yansıma verileri, yer kabuğundaki fayların ve tortul katmanların geometrisini ortaya çıkararak yeraltı rezervuarlarının karakterize edilmesini sağlar.",
+      "options": [
+        {
+          "id": "a",
+          "text": "By revealing the geometry of faults and sedimentary strata in Earth's crust, seismic reflection data enable the characterization of subsurface reservoirs."
+        },
+        {
+          "id": "b",
+          "text": "Subsurface reservoirs are characterized whenever seismic reflection data eliminate faults and sedimentary strata from Earth's crust."
+        },
+        {
+          "id": "c",
+          "text": "Seismic reflection data enable reservoir characterization only when sedimentary strata form without faults in Earth's crust."
+        },
+        {
+          "id": "d",
+          "text": "Although seismic reflection data reveal the geometry of faults and sedimentary strata, they cannot characterize subsurface reservoirs."
+        },
+        {
+          "id": "e",
+          "text": "Seismic reflection data obscure the geometry of faults and sedimentary strata in Earth's crust to prevent characterizing subsurface reservoirs."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'...ortaya çıkararak' 'By revealing the geometry of faults and sedimentary strata in Earth's crust', '...sağlar' ise 'enable the characterization of subsurface reservoirs' olarak A şıkkında doğru çevrilmiştir."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Bio-inspired self-healing polymers are designed to repair microcracks autonomously or upon mild external stimuli—such as heat, light, or mechanical stress—extending the service life of coatings, structural composites, and soft robotics. Intrinsic self-healing relies on reversible chemical bonds—such as dynamic covalent bonds, hydrogen bonding, or supramolecular interactions—embedded within the polymer network that can reform after cleavage. Extrinsic self-healing, by contrast, incorporates encapsulated healing agents or vascular networks that release reactive monomers when a crack ruptures the capsules or channels. While extrinsic systems can fill larger damage zones, repeated healing at the same site is often limited unless healing reservoirs are replenished.",
+      "question_text": "How does intrinsic self-healing repair damage within a polymer network according to the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Through capsules that release monomers"
+        },
+        {
+          "id": "b",
+          "text": "Through replacement of the whole polymer"
+        },
+        {
+          "id": "c",
+          "text": "Through vascular channels filled with healing agents"
+        },
+        {
+          "id": "d",
+          "text": "Through reversible chemical bonds that can reform after cleavage"
+        },
+        {
+          "id": "e",
+          "text": "Through permanent covalent bonds that cannot break"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Içsel iyileşme, ağ içine yerleştirilmiş ve kırıldıktan sonra yeniden oluşabilen tersinir bağlara dayanır."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Bio-inspired self-healing polymers are designed to repair microcracks autonomously or upon mild external stimuli—such as heat, light, or mechanical stress—extending the service life of coatings, structural composites, and soft robotics. Intrinsic self-healing relies on reversible chemical bonds—such as dynamic covalent bonds, hydrogen bonding, or supramolecular interactions—embedded within the polymer network that can reform after cleavage. Extrinsic self-healing, by contrast, incorporates encapsulated healing agents or vascular networks that release reactive monomers when a crack ruptures the capsules or channels. While extrinsic systems can fill larger damage zones, repeated healing at the same site is often limited unless healing reservoirs are replenished.",
+      "question_text": "What triggers the release of healing agents in extrinsic self-healing polymers?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The replenishment of reservoirs"
+        },
+        {
+          "id": "b",
+          "text": "Absorption of ultraviolet light only"
+        },
+        {
+          "id": "c",
+          "text": "Cooling of the polymer network"
+        },
+        {
+          "id": "d",
+          "text": "The rupture of capsules or vascular channels by a crack"
+        },
+        {
+          "id": "e",
+          "text": "Reformation of dynamic covalent bonds"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Çatlak kapsülleri veya kanalları yırtınca reaktif monomerler salınır."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Bio-inspired self-healing polymers are designed to repair microcracks autonomously or upon mild external stimuli—such as heat, light, or mechanical stress—extending the service life of coatings, structural composites, and soft robotics. Intrinsic self-healing relies on reversible chemical bonds—such as dynamic covalent bonds, hydrogen bonding, or supramolecular interactions—embedded within the polymer network that can reform after cleavage. Extrinsic self-healing, by contrast, incorporates encapsulated healing agents or vascular networks that release reactive monomers when a crack ruptures the capsules or channels. While extrinsic systems can fill larger damage zones, repeated healing at the same site is often limited unless healing reservoirs are replenished.",
+      "question_text": "What limitation of extrinsic self-healing systems is noted in the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They are weaker than intrinsic systems in every way"
+        },
+        {
+          "id": "b",
+          "text": "They can never fill large damage zones"
+        },
+        {
+          "id": "c",
+          "text": "Repeated healing at the same site is often limited unless reservoirs are replenished"
+        },
+        {
+          "id": "d",
+          "text": "They heal only at very high temperatures"
+        },
+        {
+          "id": "e",
+          "text": "They need no healing agents at all"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Dışsal sistemler büyük hasar bölgelerini doldurabilir ancak aynı noktada tekrarlı iyileşme, rezervuarlar yenilenmedikçe sınırlıdır."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Estuarine hypoxia—characterized by dissolved oxygen concentrations falling below thresholds needed by many aerobic aquatic organisms—often develops during warm stratification periods when freshwater runoff delivers excess nutrients. Stratification isolates denser, saltier bottom water from atmospheric oxygen exchange and sunlit surface mixing. When organic matter produced by surface algal blooms sinks and is decomposed by aerobic microbes in bottom waters, oxygen consumption can exceed replenishment. Hypoxic bottom waters can force mobile fish and crustaceans to vacate habitats, alter benthic community structure, and disrupt nutrient cycling across sediments.",
+      "question_text": "What role does water-column stratification play in estuarine hypoxia according to the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It restricts oxygen exchange between bottom water and the atmosphere by isolating dense bottom water"
+        },
+        {
+          "id": "b",
+          "text": "It stops algal blooms from forming"
+        },
+        {
+          "id": "c",
+          "text": "It removes nutrients from the surface"
+        },
+        {
+          "id": "d",
+          "text": "It increases oxygen in bottom waters"
+        },
+        {
+          "id": "e",
+          "text": "It mixes oxygen throughout the whole water column"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Tabakalaşma, yoğun ve tuzlu dip suyunu atmosferik oksijen alışverişinden ve yüzey karışımından yalıtır."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Estuarine hypoxia—characterized by dissolved oxygen concentrations falling below thresholds needed by many aerobic aquatic organisms—often develops during warm stratification periods when freshwater runoff delivers excess nutrients. Stratification isolates denser, saltier bottom water from atmospheric oxygen exchange and sunlit surface mixing. When organic matter produced by surface algal blooms sinks and is decomposed by aerobic microbes in bottom waters, oxygen consumption can exceed replenishment. Hypoxic bottom waters can force mobile fish and crustaceans to vacate habitats, alter benthic community structure, and disrupt nutrient cycling across sediments.",
+      "question_text": "What directly drives oxygen depletion in bottom waters after algal blooms?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Excess oxygen produced by sunlight in deep water"
+        },
+        {
+          "id": "b",
+          "text": "Aerobic microbes decomposing sinking organic matter faster than oxygen is replenished"
+        },
+        {
+          "id": "c",
+          "text": "The cooling of the surface layer"
+        },
+        {
+          "id": "d",
+          "text": "The absence of any organic matter"
+        },
+        {
+          "id": "e",
+          "text": "The stronger mixing of fresh and salt water"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Çöken organik maddenin aerobik mikroplarca ayrışması, yenilenmeden daha hızlı oksijen tüketir."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Estuarine hypoxia—characterized by dissolved oxygen concentrations falling below thresholds needed by many aerobic aquatic organisms—often develops during warm stratification periods when freshwater runoff delivers excess nutrients. Stratification isolates denser, saltier bottom water from atmospheric oxygen exchange and sunlit surface mixing. When organic matter produced by surface algal blooms sinks and is decomposed by aerobic microbes in bottom waters, oxygen consumption can exceed replenishment. Hypoxic bottom waters can force mobile fish and crustaceans to vacate habitats, alter benthic community structure, and disrupt nutrient cycling across sediments.",
+      "question_text": "Which biological or ecological effect of hypoxia is mentioned in the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sediment nutrient cycling improves"
+        },
+        {
+          "id": "b",
+          "text": "Algal blooms disappear"
+        },
+        {
+          "id": "c",
+          "text": "Mobile fish and crustaceans may be forced to leave their habitats"
+        },
+        {
+          "id": "d",
+          "text": "Benthic communities become more diverse"
+        },
+        {
+          "id": "e",
+          "text": "Fish populations always increase"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Hipoksik dip suları hareketli balık ve kabukluları habitatı terk etmeye zorlar."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Atomic layer deposition (ALD) is a thin-film growth technique based on sequential, self-limiting gas-surface chemical reactions. Unlike physical vapor deposition or standard chemical vapor deposition, ALD introduces precursor gases one at a time separated by inert purge steps, depositing at most one atomic or molecular monolayer per cycle. Because each half-reaction saturates available surface sites before proceeding to the next step, ALD achieves exceptional conformality over high-aspect-ratio trenches, pores, and complex three-dimensional nanostructures with angstrom-level thickness control. However, slow deposition rates and precursor cost can constrain throughput for thick coatings.",
+      "question_text": "How does ALD control film thickness down to the angstrom or monolayer level?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Through continuous deposition of thick layers"
+        },
+        {
+          "id": "b",
+          "text": "Through simultaneous injection of all precursors"
+        },
+        {
+          "id": "c",
+          "text": "Through melting the substrate"
+        },
+        {
+          "id": "d",
+          "text": "Through sequential, self-limiting reactions that deposit at most one monolayer per cycle"
+        },
+        {
+          "id": "e",
+          "text": "Through random growth of crystals"
+        }
+      ],
+      "correct": "d",
+      "explanation": "ALD, öncüllerin sırayla ve inert gazla ayrılarak verildiği, her döngüde en fazla bir tek katman biriktiren kendi kendini sınırlayan tepkimelerle çalışır."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Atomic layer deposition (ALD) is a thin-film growth technique based on sequential, self-limiting gas-surface chemical reactions. Unlike physical vapor deposition or standard chemical vapor deposition, ALD introduces precursor gases one at a time separated by inert purge steps, depositing at most one atomic or molecular monolayer per cycle. Because each half-reaction saturates available surface sites before proceeding to the next step, ALD achieves exceptional conformality over high-aspect-ratio trenches, pores, and complex three-dimensional nanostructures with angstrom-level thickness control. However, slow deposition rates and precursor cost can constrain throughput for thick coatings.",
+      "question_text": "Why is ALD particularly effective on complex three-dimensional nanostructures or deep trenches?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It works only on flat surfaces"
+        },
+        {
+          "id": "b",
+          "text": "It uses a single mixed precursor"
+        },
+        {
+          "id": "c",
+          "text": "It deposits thick coatings very quickly"
+        },
+        {
+          "id": "d",
+          "text": "Each reaction saturates surface sites, giving conformal coverage"
+        },
+        {
+          "id": "e",
+          "text": "It relies on line-of-sight spraying"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Her yarı tepkime yüzey bölgelerini doyurduğu için derin hendekler ve karmaşık yapılarda uyumlu kaplama elde edilir."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Atomic layer deposition (ALD) is a thin-film growth technique based on sequential, self-limiting gas-surface chemical reactions. Unlike physical vapor deposition or standard chemical vapor deposition, ALD introduces precursor gases one at a time separated by inert purge steps, depositing at most one atomic or molecular monolayer per cycle. Because each half-reaction saturates available surface sites before proceeding to the next step, ALD achieves exceptional conformality over high-aspect-ratio trenches, pores, and complex three-dimensional nanostructures with angstrom-level thickness control. However, slow deposition rates and precursor cost can constrain throughput for thick coatings.",
+      "question_text": "What limits ALD when thick coatings are required according to the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lack of any purge steps"
+        },
+        {
+          "id": "b",
+          "text": "Inability to coat trenches"
+        },
+        {
+          "id": "c",
+          "text": "Slow deposition rates and precursor cost"
+        },
+        {
+          "id": "d",
+          "text": "Poor thickness control"
+        },
+        {
+          "id": "e",
+          "text": "Excess speed that causes defects"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Yavaş biriktirme hızı ve öncül maliyeti kalın kaplamalarda verimi sınırlar."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Seed dispersal by animals—known as zoochory—shapes plant spatial distribution, gene flow, and forest regeneration across fragmented landscapes. Frugivorous birds, mammals, reptiles, and ants transport seeds internally after ingestion or externally via hooks, barbs, and sticky secretions. Seed dispersal can allow plants to track shifting climate niches or recolonize disturbed habitats, particularly when large-seeded trees rely on large-bodied frugivores that have wide movement ranges. Loss of large frugivores due to hunting or habitat fragmentation can therefore reduce long-distance dispersal of large-seeded plant species.",
+      "question_text": "How can animals disperse plant seeds according to the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only through ocean currents"
+        },
+        {
+          "id": "b",
+          "text": "Only through wind carrying seeds"
+        },
+        {
+          "id": "c",
+          "text": "Only by rain washing seeds away"
+        },
+        {
+          "id": "d",
+          "text": "Internally after ingestion, or externally via hooks, barbs and sticky secretions"
+        },
+        {
+          "id": "e",
+          "text": "Only by burying seeds underground"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Hayvanlar tohumları yutarak içeride veya çengel, diken ve yapışkan salgılarla dışarıda taşır."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Seed dispersal by animals—known as zoochory—shapes plant spatial distribution, gene flow, and forest regeneration across fragmented landscapes. Frugivorous birds, mammals, reptiles, and ants transport seeds internally after ingestion or externally via hooks, barbs, and sticky secretions. Seed dispersal can allow plants to track shifting climate niches or recolonize disturbed habitats, particularly when large-seeded trees rely on large-bodied frugivores that have wide movement ranges. Loss of large frugivores due to hunting or habitat fragmentation can therefore reduce long-distance dispersal of large-seeded plant species.",
+      "question_text": "Why are large-bodied frugivores especially important for large-seeded trees?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They prevent seeds from germinating"
+        },
+        {
+          "id": "b",
+          "text": "They destroy the seeds they eat"
+        },
+        {
+          "id": "c",
+          "text": "They have wide movement ranges that allow long-distance dispersal of large seeds"
+        },
+        {
+          "id": "d",
+          "text": "They only eat small seeds"
+        },
+        {
+          "id": "e",
+          "text": "They stay in one small area"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Büyük gövdeli meyve yiyiciler geniş hareket alanlarıyla büyük tohumları uzun mesafelere taşır."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Seed dispersal by animals—known as zoochory—shapes plant spatial distribution, gene flow, and forest regeneration across fragmented landscapes. Frugivorous birds, mammals, reptiles, and ants transport seeds internally after ingestion or externally via hooks, barbs, and sticky secretions. Seed dispersal can allow plants to track shifting climate niches or recolonize disturbed habitats, particularly when large-seeded trees rely on large-bodied frugivores that have wide movement ranges. Loss of large frugivores due to hunting or habitat fragmentation can therefore reduce long-distance dispersal of large-seeded plant species.",
+      "question_text": "What ecological consequence is noted when large frugivores decline?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gene flow always increases"
+        },
+        {
+          "id": "b",
+          "text": "Large-seeded plants spread more widely"
+        },
+        {
+          "id": "c",
+          "text": "Fragmented landscapes recover faster"
+        },
+        {
+          "id": "d",
+          "text": "Long-distance dispersal of large-seeded plants may decline"
+        },
+        {
+          "id": "e",
+          "text": "Small-seeded plants vanish"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Büyük meyve yiyicilerin kaybı büyük tohumlu türlerin uzun mesafeli yayılımını azaltabilir."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r5",
+      "passage": "Geothermal brine lithium extraction aims to recover lithium directly from deep geothermal fluids pumped to the surface during geothermal energy production or from dedicated subsurface brines. Because geothermal brines contain dissolved lithium alongside competing ions such as magnesium, sodium, and calcium, selective separation is essential to produce battery-grade lithium compounds. Direct lithium extraction technologies—such as selective adsorption, ion exchange, and membrane separation—can shorten processing times and reduce land and evaporation pond requirements compared with traditional evaporative salar ponds. Economic viability depends on lithium concentration, brine chemistry, energy integration, and sustainable reinjection of spent fluids.",
+      "question_text": "Why is selective separation necessary when extracting lithium from geothermal brines?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because lithium is insoluble in brine"
+        },
+        {
+          "id": "b",
+          "text": "Because ponds are not required"
+        },
+        {
+          "id": "c",
+          "text": "Because the brines contain no other ions"
+        },
+        {
+          "id": "d",
+          "text": "Because lithium occurs alongside competing ions like magnesium, sodium and calcium"
+        },
+        {
+          "id": "e",
+          "text": "Because geothermal fluids are cold"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Lityum, magnezyum, sodyum ve kalsiyum gibi rakip iyonlarla birlikte bulunduğundan pil kalitesi için seçici ayırma gerekir."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r5",
+      "passage": "Geothermal brine lithium extraction aims to recover lithium directly from deep geothermal fluids pumped to the surface during geothermal energy production or from dedicated subsurface brines. Because geothermal brines contain dissolved lithium alongside competing ions such as magnesium, sodium, and calcium, selective separation is essential to produce battery-grade lithium compounds. Direct lithium extraction technologies—such as selective adsorption, ion exchange, and membrane separation—can shorten processing times and reduce land and evaporation pond requirements compared with traditional evaporative salar ponds. Economic viability depends on lithium concentration, brine chemistry, energy integration, and sustainable reinjection of spent fluids.",
+      "question_text": "How do direct lithium extraction methods compare with traditional evaporation ponds according to the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They need larger evaporation ponds"
+        },
+        {
+          "id": "b",
+          "text": "They require more land"
+        },
+        {
+          "id": "c",
+          "text": "They can shorten processing times and reduce land and pond requirements"
+        },
+        {
+          "id": "d",
+          "text": "They take much longer than ponds"
+        },
+        {
+          "id": "e",
+          "text": "They cannot separate lithium"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Doğrudan lityum çıkarma yöntemleri işlem süresini ve arazi ile buharlaştırma havuzu gereksinimini azaltabilir."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r5",
+      "passage": "Geothermal brine lithium extraction aims to recover lithium directly from deep geothermal fluids pumped to the surface during geothermal energy production or from dedicated subsurface brines. Because geothermal brines contain dissolved lithium alongside competing ions such as magnesium, sodium, and calcium, selective separation is essential to produce battery-grade lithium compounds. Direct lithium extraction technologies—such as selective adsorption, ion exchange, and membrane separation—can shorten processing times and reduce land and evaporation pond requirements compared with traditional evaporative salar ponds. Economic viability depends on lithium concentration, brine chemistry, energy integration, and sustainable reinjection of spent fluids.",
+      "question_text": "Which factor is mentioned as affecting the economic viability of geothermal lithium recovery?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Daily temperature of the surface"
+        },
+        {
+          "id": "b",
+          "text": "Distance from the nearest airport"
+        },
+        {
+          "id": "c",
+          "text": "Lithium concentration, brine chemistry and energy integration"
+        },
+        {
+          "id": "d",
+          "text": "The number of workers employed"
+        },
+        {
+          "id": "e",
+          "text": "The color of the brine"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Ekonomik uygulanabilirlik lityum derişimine, tuzlu su kimyasına ve enerji entegrasyonuna bağlıdır."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r6",
+      "passage": "Raman lidar uses laser pulses backscattered by atmospheric molecules and aerosols to retrieve vertical profiles of water vapor, temperature, and aerosol optical properties. Unlike elastic backscatter lidar, which receives light at the same laser wavelength, Raman lidar detects weak inelastic frequency-shifted signals characteristic of specific molecular vibrations, such as those of water vapor or nitrogen. Because nitrogen concentration has a well-known vertical profile in the lower atmosphere, comparing water-vapor Raman signals against nitrogen Raman signals allows direct calibration of water-vapor mixing ratios. However, weak Raman cross-sections and background sunlight limit daytime range unless narrowband filters and high-power lasers are employed.",
+      "question_text": "How does Raman lidar differ from elastic backscatter lidar in the signals it detects?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Raman lidar detects weak inelastic, frequency-shifted signals from specific molecules"
+        },
+        {
+          "id": "b",
+          "text": "Raman lidar receives light at the original laser wavelength"
+        },
+        {
+          "id": "c",
+          "text": "Elastic lidar detects molecular vibrations"
+        },
+        {
+          "id": "d",
+          "text": "Raman lidar detects only visible sunlight"
+        },
+        {
+          "id": "e",
+          "text": "Both receive identical signals"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Raman lidar, belirli moleküllerin titreşimlerine özgü zayıf, frekansı kaymış esnek olmayan sinyalleri algılar."
+    },
+    {
+      "position": 63,
+      "category": "reading",
+      "group": "r6",
+      "passage": "Raman lidar uses laser pulses backscattered by atmospheric molecules and aerosols to retrieve vertical profiles of water vapor, temperature, and aerosol optical properties. Unlike elastic backscatter lidar, which receives light at the same laser wavelength, Raman lidar detects weak inelastic frequency-shifted signals characteristic of specific molecular vibrations, such as those of water vapor or nitrogen. Because nitrogen concentration has a well-known vertical profile in the lower atmosphere, comparing water-vapor Raman signals against nitrogen Raman signals allows direct calibration of water-vapor mixing ratios. However, weak Raman cross-sections and background sunlight limit daytime range unless narrowband filters and high-power lasers are employed.",
+      "question_text": "Why do researchers compare water-vapor Raman signals with nitrogen Raman signals?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Water vapor does not vary with height"
+        },
+        {
+          "id": "b",
+          "text": "It removes the need for lasers"
+        },
+        {
+          "id": "c",
+          "text": "Nitrogen signals are stronger than sunlight"
+        },
+        {
+          "id": "d",
+          "text": "Nitrogen has a well-known vertical profile, so it allows calibration of water-vapor mixing ratios"
+        },
+        {
+          "id": "e",
+          "text": "Nitrogen is the only gas that scatters light"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Azotun alt atmosferdeki dikey profili iyi bilindiğinden su buharı sinyali azotla karşılaştırılarak mikser oranı kalibre edilir."
+    },
+    {
+      "position": 64,
+      "category": "reading",
+      "group": "r6",
+      "passage": "Raman lidar uses laser pulses backscattered by atmospheric molecules and aerosols to retrieve vertical profiles of water vapor, temperature, and aerosol optical properties. Unlike elastic backscatter lidar, which receives light at the same laser wavelength, Raman lidar detects weak inelastic frequency-shifted signals characteristic of specific molecular vibrations, such as those of water vapor or nitrogen. Because nitrogen concentration has a well-known vertical profile in the lower atmosphere, comparing water-vapor Raman signals against nitrogen Raman signals allows direct calibration of water-vapor mixing ratios. However, weak Raman cross-sections and background sunlight limit daytime range unless narrowband filters and high-power lasers are employed.",
+      "question_text": "What restricts the daytime observation range of Raman lidar according to the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lack of molecules in the atmosphere"
+        },
+        {
+          "id": "b",
+          "text": "Weak Raman cross-sections and background sunlight"
+        },
+        {
+          "id": "c",
+          "text": "Too narrow a filter bandwidth"
+        },
+        {
+          "id": "d",
+          "text": "Excessively strong laser signals"
+        },
+        {
+          "id": "e",
+          "text": "The absence of nitrogen"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Zayıf Raman kesitleri ve arka plan güneş ışığı gündüz erişimini sınırlar."
+    },
+    {
+      "position": 65,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Bio-based polyurethane foams replace a portion of petroleum-derived polyols with renewable oils—such as soybean, castor, or tall oil—modified to contain reactive hydroxyl groups. Partial substitution lowers reliance on fossil feedstocks while maintaining cellular foam structures suitable for insulation, cushioning, and automotive seating. ----. Formulators therefore tune cross-link density, catalysts, and surfactants to balance mechanical resilience, thermal stability, and cost.",
+      "options": [
+        {
+          "id": "a",
+          "text": "However, variations in bio-oil composition and viscosity can affect foaming kinetics and cell uniformity"
+        },
+        {
+          "id": "b",
+          "text": "Petroleum-derived polyols are grown inside agricultural greenhouses using sunlight and soil"
+        },
+        {
+          "id": "c",
+          "text": "Bio-based polyurethane foams cannot be used for insulation or cushioning under any conditions"
+        },
+        {
+          "id": "d",
+          "text": "Catalysts and surfactants prevent any cellular foam structure from forming during polymerization"
+        },
+        {
+          "id": "e",
+          "text": "Bio-oil viscosity never varies across different plant feedstocks or extraction methods"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Fosil hammaddeye bağımlılığı azaltma avantajının ardından biyo-yağ bileşimi ve viskozitesindeki değişimlerin köpürme kinetiğini ve hücre düzgünlüğünü etkileyebileceğini belirten A şıkkı, formülasyon ayarlamalarını anlatan son cümleye bağlanır."
+    },
+    {
+      "position": 66,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Tidal wetlands along estuaries filter suspended sediments, attenuate storm surges, and store blue carbon in waterlogged organic soils. When historic dikes or culverts restrict tidal exchange, salt marshes can convert into freshwater or brackish habitats that lose characteristic estuarine functions. ----. Reconnecting tidal channels and removing obsolete levees help restore natural salinity gradients, sediment accretion, and habitat connectivity.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Restricting tidal exchange always increases salt marsh blue carbon storage indefinitely"
+        },
+        {
+          "id": "b",
+          "text": "Consequently, tidal restoration projects aim to reintroduce natural water movement and salinity dynamics"
+        },
+        {
+          "id": "c",
+          "text": "Removing obsolete levees eliminates all estuarine habitats and fish nurseries permanently"
+        },
+        {
+          "id": "d",
+          "text": "Historic dikes and culverts never alter water flow or habitat salinity in estuaries"
+        },
+        {
+          "id": "e",
+          "text": "Salt marshes require concrete seawalls to stop all tidal water from entering the basin"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Gelgit alışverişinin kısıtlanmasının işlev kaybına yol açmasından sonra, gelgit restorasyon projelerinin doğal su hareketini ve tuzluluk dinamiklerini yeniden kazandırmayı amaçladığını söyleyen B şıkkı, kanal ve set kaldırma cümlesine geçiş yapar."
+    },
+    {
+      "position": 67,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Neutron diffraction complements X-ray diffraction by scattering neutrons—which carry no electric charge and interact primarily with atomic nuclei—rather than electron clouds. Because neutron scattering lengths vary irregularly across isotopes and remain significant for light elements such as hydrogen, lithium, and oxygen, neutrons locate light atoms accurately even next to heavy metals. ----. High-flux neutron sources such as research reactors or spallation facilities are required, making access more centralized than laboratory X-ray instruments.",
+      "options": [
+        {
+          "id": "a",
+          "text": "X-ray diffraction locates hydrogen atoms next to heavy metals more easily than neutron diffraction"
+        },
+        {
+          "id": "b",
+          "text": "Neutrons carry a strong positive charge that repels atomic nuclei at every distance"
+        },
+        {
+          "id": "c",
+          "text": "Neutron scattering lengths are strictly proportional to atomic number without isotopic variation"
+        },
+        {
+          "id": "d",
+          "text": "This capability makes neutron diffraction valuable for studying hydrogen bonding, magnetic structures, and battery materials"
+        },
+        {
+          "id": "e",
+          "text": "Research reactors and spallation sources are unnecessary for generating neutron beams"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Hafif atomları ağır metallerin yanında bile hassas konumlandırma avantajının ardından hidrojen bağı, manyetik yapılar ve batarya malzemelerini incelemede değerli olduğunu belirten D şıkkı, yüksek akılı nötron kaynaklarına geçer."
+    },
+    {
+      "position": 68,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Cover cropping involves planting non-cash crops—such as legumes, cereal rye, or brassicas—during fallow periods between main cash crops to protect and enrich agricultural soil. Living roots and surface residues shield soil aggregates from raindrop impact, suppress erosion, and enhance water infiltration during heavy downpours. ----. Farmers must manage termination timing and soil moisture carefully so cover crops do not compete excessively with the following cash crop for water or nutrients.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fallow periods never occur between main cash crops in any farming system"
+        },
+        {
+          "id": "b",
+          "text": "Planting cover crops during fallow periods prevents rainwater from infiltrating agricultural soil"
+        },
+        {
+          "id": "c",
+          "text": "Termination timing has no effect on water or nutrient availability for subsequent crops"
+        },
+        {
+          "id": "d",
+          "text": "In addition, decomposing cover-crop biomass supplies organic matter and scavenges residual soil nutrients"
+        },
+        {
+          "id": "e",
+          "text": "Cover crops remove all organic matter and destroy soil aggregates during winter months"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Erozyonu önleme ve infiltrasyon faydalarına ek olarak ('In addition') çürüyen biyokütlenin organik madde sağladığını ve artık besinleri tuttuğunu söyleyen D şıkkı, sonlandırma zamanlaması cümlesine bağlanır."
+    },
+    {
+      "position": 69,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Subsurface thermal energy storage stores heat in underground aquifers or borehole rock arrays during warm periods and extracts it for space heating or industrial processes during colder months. By decoupling seasonal heat supply from immediate demand, these systems can improve the utilization of solar thermal collectors, combined heat-and-power units, or industrial waste heat. ----. Geological permeability, groundwater flow velocity, and thermal dispersion must be evaluated to prevent unwanted heat loss from the storage zone.",
+      "options": [
+        {
+          "id": "a",
+          "text": "However, maintaining high thermal recovery efficiency requires suitable subsurface site conditions"
+        },
+        {
+          "id": "b",
+          "text": "Groundwater flow velocity and thermal dispersion never affect heat retention underground"
+        },
+        {
+          "id": "c",
+          "text": "Seasonal heat supply and demand are always identical every hour of the year"
+        },
+        {
+          "id": "d",
+          "text": "Underground aquifers cannot store thermal energy during summer or warmer months"
+        },
+        {
+          "id": "e",
+          "text": "Industrial waste heat cannot be stored in borehole arrays or geological formations"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Mevsimsel arz-talep eşleştirme avantajının ardından yüksek termal geri kazanım verimliliği için uygun yer altı koşullarının gerektiğini belirten A şıkkı, geçirgenlik ve yeraltı suyu akışı cümlesine geçiş yapar."
+    },
+    {
+      "position": 70,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Laser-induced fluorescence (LIF) excites target atoms or molecules with a tuned laser beam and detects the resulting spontaneous fluorescence emission to measure species concentrations and flow fields. Because laser wavelengths can be matched to specific electronic transitions, LIF provides high chemical selectivity and spatial resolution in combustion diagnostics, plasma physics, and microfluidics. ----. Quenching by surrounding gas molecules and laser beam attenuation in dense media must be accounted for when converting fluorescence intensity into quantitative concentrations.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quantitative concentration measurements require no calibration or quenching corrections"
+        },
+        {
+          "id": "b",
+          "text": "Collisional quenching never alters fluorescence intensity in gas-phase experiments"
+        },
+        {
+          "id": "c",
+          "text": "Electronic transitions never absorb laser light at specific resonant wavelengths"
+        },
+        {
+          "id": "d",
+          "text": "Planar LIF can even map two-dimensional concentration distributions across turbulent flows"
+        },
+        {
+          "id": "e",
+          "text": "Laser-induced fluorescence detects only static solid rocks without any chemical selectivity"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Kimyasal seçicilik ve uzamsal çözünürlük avantajının ardından düzlemsel LIF'in türbülanslı akışlarda iki boyutlu dağılımları dahi haritalayabildiğini söyleyen D şıkkı, sönümleme ve zayıflama düzeltmelerine bağlanır."
+    },
+    {
+      "position": 71,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Karst aquifers store and transmit large volumes of groundwater through dissolution-enlarged fractures, conduits, and caves in carbonate and evaporite rocks.\n(II) Rapid conduit flow allows water and dissolved substances to move much faster than in granular sand or gravel aquifers.\n(III) Consequently, surface pollutants from agricultural fields, septic systems, or roads can reach springs and wells quickly with limited filtration.\n(IV) Protecting karst water quality often involves establishing buffer zones around sinkholes and sinking streams.\n(V) Classical Roman amphitheaters hosted public spectacles using tiered stone seating and vaulted corridors.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "I–IV. cümleler karst akiferlerini, hızlı kanal akışını, kirletici taşınımını ve koruma tampon bölgelerini anlatırken V. cümle antik Roma amfitiyatrolarına geçerek anlam bütünlüğünü bozar."
+    },
+    {
+      "position": 72,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Perovskite solar cells use metal-halide perovskite absorber layers that combine strong optical absorption with long carrier diffusion lengths.\n(II) Tandem architectures stack a wider-band-gap perovskite top cell over a narrower-band-gap silicon or copper-indium-gallium-selenide bottom cell to harvest a broader portion of the solar spectrum.\n(III) Moisture, heat, and ion migration can accelerate degradation if encapsulation layers are inadequate.\n(IV) Accelerated aging tests under controlled light and humidity help evaluate operational durability.\n(V) Gothic cathedrals used flying buttresses to transfer outward thrust from high stone vaults.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "I–IV. cümleler perovskit güneş pillerini, tandem mimarileri, nem/ısı bozunmasını ve yaşlandırma testlerini ele alırken V. cümle Gotik katedrallerde payanda kullanımından söz eder."
+    },
+    {
+      "position": 73,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Marine snow aggregates transport organic carbon and associated trace elements from sunlit surface waters toward deeper ocean layers.\n(II) As aggregates descend, zooplankton grazing, fragmentation, and microbial remineralization reshape their size and sinking velocity.\n(III) Ballasting minerals—such as biogenic silica, calcium carbonate, and windblown dust—can increase aggregate density and accelerate sinking.\n(IV) Quantifying carbon export efficiency helps oceanographers assess how marine ecosystems regulate atmospheric carbon dioxide.\n(V) Renaissance oil painting introduced glazing techniques with translucent pigment layers.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "I–IV. cümleler deniz karı (marine snow) agregatlarını, çökme hızını etkileyen biyolojik/mineral süreçleri ve karbon ihracı verimliliğini anlatırken V. cümle Rönesans yağlı boya sır tekniğine geçer."
+    },
+    {
+      "position": 74,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Ion chromatography separates ionic species—such as fluoride, chloride, nitrate, sulfate, and alkali or alkaline-earth cations—using ion-exchange columns and liquid eluents.\n(II) Conductivity detectors paired with suppressor devices enhance sensitivity by lowering background eluent conductivity.\n(III) Environmental laboratories use ion chromatography to monitor drinking water quality, precipitation chemistry, and industrial effluents.\n(IV) Proper sample filtration and calibration standards ensure accurate quantification across varying ionic strengths.\n(V) Baroque orchestral suites grouped stylized dances in contrasting tempos and meters.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "I–IV. cümleler iyon kromatografisini, iletkenlik/bastırıcı dedektörleri, çevresel izleme uygulamalarını ve kalibrasyonu incelerken V. cümle barok orkestra süitlerinden bahseder."
+    },
+    {
+      "position": 75,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Peatlands accumulate partially decomposed plant remains under waterlogged, anaerobic conditions where low oxygen slows microbial respiration.\n(II) Because peat soils hold vast stocks of carbon per unit area, their disturbance can release substantial greenhouse gases.\n(III) Drainage for agriculture or peat extraction lowers the water table and exposes organic matter to oxygen.\n(IV) Re-establishing high water tables helps slow oxidation and restore wetland biodiversity.\n(V) Impressionist artists painted modern urban leisure scenes alongside rural landscapes.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "I–IV. cümleler turbalıkların karbon stoklarını, kurutmanın oksidasyon etkisini ve su seviyesini yükseltmenin önemini ele alırken V. cümle empresyonist sanatçıların konularına geçer."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Solid-oxide electrolyzers split steam or carbon dioxide into hydrogen or synthesis gas using oxygen-ion-conducting ceramic electrolytes at high temperatures.\n(II) Operating at elevated temperatures lowers electrical energy demand because thermal energy supplies part of the reaction enthalpy.\n(III) Fast electrode reaction kinetics at high temperatures further improve conversion efficiency.\n(IV) Thermal expansion mismatch and degradation of ceramic seals or electrodes remain engineering focus areas.\n(V) Classical drama divided plays into structured acts and scenes with dialogue.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "I–IV. cümleler katı oksitli elektrolizörleri, yüksek sıcaklığın termodinamik/kinetik avantajlarını ve termal genleşme/bozunma zorluklarını anlatırken V. cümle klasik tiyatronun perde/sahne yapısından söz eder."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Glacial moraines are accumulations of unsorted glacial till—ranging from clay and silt to boulders—deposited along the margins or terminus of a glacier.\n(II) Terminal and recessional moraines mark former positions of an ice margin during advances or pauses in retreat.\n(III) Lateral moraines form ridges along the sides of valley glaciers from rockfall and subglacial debris transport.\n(IV) Combining moraine geomorphology with surface-exposure dating helps reconstruct past glacier fluctuations.\n(V) Byzantine architecture featured central domes, arched arcades, and luminous interiors.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "I–IV. cümleler buzul morenlerini (terminal, resesyonel, lateral), buz kenarı konumlarını ve yüzey maruziyet yaşlandırmasını incelerken V. cümle Bizans mimarisine geçer."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Synthetic biology engineers biological parts, gene circuits, and metabolic pathways to perform novel functions in cells or cell-free systems.\n(II) Standardizing genetic parts and modular assembly workflows accelerates design-build-test-learn cycles in bioengineering.\n(III) Applications span microbial production of specialty chemicals, pharmaceuticals, and diagnostic biosensors.\n(IV) Biosafety evaluation and containment design are integrated into development to address potential ecological or health risks.\n(V) Ancient Greek astronomers cataloged stars and modeled planetary motions using geometric spheres.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "I–IV. cümleler sentetik biyolojiyi, modüler tasarım döngülerini, biyokimyasal/biyosensör uygulamalarını ve biyogüvenliği anlatırken V. cümle antik Yunan astronomisinden bahseder."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Airborne lidar bathymetry uses green and near-infrared laser pulses to measure water surface elevation and seafloor depth in clear shallow coastal waters.\n(II) While near-infrared light reflects primarily from the water surface, green laser wavelengths penetrate the water column and reflect off the submerged seabed.\n(III) Subtracting water-surface elevation from seabed elevation yields water depth after accounting for refraction and turbidity.\n(IV) Coastal managers use bathymetric lidar to map coral reefs, submerged channels, and nearshore erosion.\n(V) Romantic music emphasized lyrical melodies, chromatic harmony, and expressive dynamics.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "I–IV. cümleler havadan lidar batimetrisini, yakın kızılötesi ve yeşil lazer dalga boylarının işlevini, derinlik hesabını ve kıyı haritalama kullanımını incelerken V. cümle romantik müziğe geçer."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Soil erosion by wind occurs when shear stress from surface winds exceeds the threshold needed to detach and transport dry, loosely aggregated soil particles.\n(II) Sparse vegetation cover, fine or sandy texture, and dry surface conditions increase susceptibility to wind erosion in arid and semi-arid regions.\n(III) Windblown dust can degrade soil fertility on source fields while affecting air quality, visibility, and radiative balance downwind.\n(IV) Windbreaks, residue cover, and conservation tillage help reduce surface wind speed and protect vulnerable soils.\n(V) Neoclassical sculpture favored calm dignity, clear contours, and classical themes.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "I–IV. cümleler rüzgar erozyonunun oluşum koşullarını, kurak bölgelerdeki hassasiyeti, tozun yerel/bölgesel etkilerini ve rüzgar kıran/malçlama önlemlerini ele alırken V. cümle neoklasik heykel sanatından bahsederek anlam bütünlüğünü bozar."
+    }
+  ]
+}

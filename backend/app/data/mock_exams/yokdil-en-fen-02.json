@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yokdil",
+  "lang": "en",
+  "field": "fen",
+  "mock_no": 2,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The sudden ---- of polar stratospheric clouds during the austral spring creates reactive chlorine surfaces that accelerate ozone depletion over Antarctica.",
+      "options": [
+        {
+          "id": "a",
+          "text": "compliance"
+        },
+        {
+          "id": "b",
+          "text": "proliferation"
+        },
+        {
+          "id": "c",
+          "text": "discrepancy"
+        },
+        {
+          "id": "d",
+          "text": "erosion"
+        },
+        {
+          "id": "e",
+          "text": "abstinence"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Proliferation' (hızlı artış, çoğalma), bahar aylarında kutup stratosfer bulutlarının hızla artarak ozon incelmesini hızlandırmasını ifade eden en uygun isimdir."
+    },
+    {
+      "position": 2,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Because marine microplastics frequently ---- persistent organic pollutants on their hydrophobic surfaces, they can act as vectors transporting toxins into aquatic food webs.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sever"
+        },
+        {
+          "id": "b",
+          "text": "accumulate"
+        },
+        {
+          "id": "c",
+          "text": "dissipate"
+        },
+        {
+          "id": "d",
+          "text": "evaporate"
+        },
+        {
+          "id": "e",
+          "text": "refute"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Accumulate' (biriktirmek, toplamak), mikroplastiklerin hidrofobik yüzeylerinde kalıcı organik kirleticileri biriktirmesini anlatır."
+    },
+    {
+      "position": 3,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "In high-temperature gas turbines, thermal barrier coatings must remain chemically ---- so they do not react adversely with underlying nickel-based superalloys.",
+      "options": [
+        {
+          "id": "a",
+          "text": "permeable"
+        },
+        {
+          "id": "b",
+          "text": "turbulent"
+        },
+        {
+          "id": "c",
+          "text": "brittle"
+        },
+        {
+          "id": "d",
+          "text": "inert"
+        },
+        {
+          "id": "e",
+          "text": "erratic"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Alttaki süperalaşımlarla istenmeyen tepkimelere girmemesi için kaplamanın kimyasal olarak 'inert' (tepkimeye girmeyen, etkisiz) olması gerekir."
+    },
+    {
+      "position": 4,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Researchers used isotopic tracers to ---- between carbon dioxide emitted from fossil fuel combustion and that released naturally by soil respiration.",
+      "options": [
+        {
+          "id": "a",
+          "text": "instigate"
+        },
+        {
+          "id": "b",
+          "text": "distinguish"
+        },
+        {
+          "id": "c",
+          "text": "fluctuate"
+        },
+        {
+          "id": "d",
+          "text": "converge"
+        },
+        {
+          "id": "e",
+          "text": "submerge"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Distinguish between A and B' (A ile B arasında ayrım yapmak) kalıbı iki farklı karbon kaynağını ayırt etmek anlamında doğrudur."
+    },
+    {
+      "position": 5,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Although laboratory synthesis of single-walled carbon nanotubes has become more ----, achieving uniform chirality across industrial batches remains a major obstacle.",
+      "options": [
+        {
+          "id": "a",
+          "text": "feasible"
+        },
+        {
+          "id": "b",
+          "text": "negligent"
+        },
+        {
+          "id": "c",
+          "text": "treacherous"
+        },
+        {
+          "id": "d",
+          "text": "obsolete"
+        },
+        {
+          "id": "e",
+          "text": "arbitrary"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Feasible' (uygulanabilir, mümkün), laboratuvar sentezinin daha yapılabilir hale gelmesini zıtlık bağlamında doğru tamamlar."
+    },
+    {
+      "position": 6,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Long-term satellite gravimetry reveals that excessive groundwater extraction in major agricultural basins can ---- seasonal aquifer depletion and cause measurable land subsidence.",
+      "options": [
+        {
+          "id": "a",
+          "text": "consolidate"
+        },
+        {
+          "id": "b",
+          "text": "calibrate"
+        },
+        {
+          "id": "c",
+          "text": "extinguish"
+        },
+        {
+          "id": "d",
+          "text": "alleviate"
+        },
+        {
+          "id": "e",
+          "text": "exacerbate"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Exacerbate' (kötüleştirmek, şiddetlendirmek), aşırı yeraltı suyu çekiminin mevsimsel akifer tükenmesini daha da ağırlaştırdığını ifade eder."
+    },
+    {
+      "position": 7,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Once a massive star ---- its nuclear fuel in the core, gravitational collapse ---- rapidly, triggering a core-collapse supernova explosion.",
+      "options": [
+        {
+          "id": "a",
+          "text": "was exhausting / ensued"
+        },
+        {
+          "id": "b",
+          "text": "will exhaust / is ensuing"
+        },
+        {
+          "id": "c",
+          "text": "exhausts / ensues"
+        },
+        {
+          "id": "d",
+          "text": "had exhausted / has ensued"
+        },
+        {
+          "id": "e",
+          "text": "has exhausted / was ensuing"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Genel bir astrofiziksel süreci anlatan 'Once' zaman bağlacında her iki tarafta Simple Present ('exhausts / ensues') kullanılır."
+    },
+    {
+      "position": 8,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Over the past two decades, advances in next-generation DNA sequencing ---- the cost of reading a complete human genome from millions of dollars to a few hundred.",
+      "options": [
+        {
+          "id": "a",
+          "text": "have reduced"
+        },
+        {
+          "id": "b",
+          "text": "will have reduced"
+        },
+        {
+          "id": "c",
+          "text": "were reducing"
+        },
+        {
+          "id": "d",
+          "text": "reduce"
+        },
+        {
+          "id": "e",
+          "text": "had reduced"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Over the past two decades' zaman zarfı geçmişten günümüze süren bir etkiyi anlattığı için Present Perfect ('have reduced') gerektirir."
+    },
+    {
+      "position": 9,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- wind and solar power generate electricity without direct carbon emissions during operation, grid operators still require energy storage or dispatchable backup to handle intermittency.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Now that"
+        },
+        {
+          "id": "b",
+          "text": "Unless"
+        },
+        {
+          "id": "c",
+          "text": "While"
+        },
+        {
+          "id": "d",
+          "text": "As if"
+        },
+        {
+          "id": "e",
+          "text": "In case"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Yenilenebilir enerjinin emisyonsuz üretimine karşın kesintili doğası nedeniyle depolama ihtiyacını karşılaştıran zıtlık bağlacı 'While' (-e rağmen / iken) doğrudur."
+    },
+    {
+      "position": 10,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Catalytic converters ---- in modern vehicles rely on platinum-group metals ---- toxic exhaust gases such as carbon monoxide and nitrogen oxides into less harmful compounds.",
+      "options": [
+        {
+          "id": "a",
+          "text": "installed / to convert"
+        },
+        {
+          "id": "b",
+          "text": "to install / convert"
+        },
+        {
+          "id": "c",
+          "text": "installing / converting"
+        },
+        {
+          "id": "d",
+          "text": "install / to be converted"
+        },
+        {
+          "id": "e",
+          "text": "having installed / converted"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Araçlara 'takılan' konvertörler için edilgen ortaç 'installed' ve amaç bildiren 'to convert' (dönüştürmek için) yapısı doğrudur."
+    },
+    {
+      "position": 11,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Thermophilic archaea thrive in boiling hot springs ---- denature the enzymes of almost all mesophilic organisms.",
+      "options": [
+        {
+          "id": "a",
+          "text": "whom"
+        },
+        {
+          "id": "b",
+          "text": "where"
+        },
+        {
+          "id": "c",
+          "text": "what"
+        },
+        {
+          "id": "d",
+          "text": "that"
+        },
+        {
+          "id": "e",
+          "text": "whose"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Boiling hot springs' öznesini niteleyen ve ardından doğrudan fiil ('denature') alan ilgi zamiri 'that' (veya 'which') doğrudur."
+    },
+    {
+      "position": 12,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- the high initial capital cost of offshore wind farms, stronger and steadier marine winds allow turbines to achieve substantially higher capacity factors than onshore installations.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Apart from"
+        },
+        {
+          "id": "b",
+          "text": "In terms of"
+        },
+        {
+          "id": "c",
+          "text": "Owing to"
+        },
+        {
+          "id": "d",
+          "text": "Despite"
+        },
+        {
+          "id": "e",
+          "text": "By virtue of"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Yüksek başlangıç maliyetine 'rağmen' açık deniz türbinlerinin daha yüksek kapasite faktörüne ulaştığını anlatan 'Despite' doğrudur."
+    },
+    {
+      "position": 13,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "In chromatography, different chemical components migrate ---- a stationary phase at distinct rates depending ---- their affinity for the mobile solvent.",
+      "options": [
+        {
+          "id": "a",
+          "text": "into / at"
+        },
+        {
+          "id": "b",
+          "text": "amid / from"
+        },
+        {
+          "id": "c",
+          "text": "through / on"
+        },
+        {
+          "id": "d",
+          "text": "beneath / for"
+        },
+        {
+          "id": "e",
+          "text": "toward / with"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Sabit faz 'boyunca/içinden' geçiş için 'through' ve 'depending on' (-e bağlı olarak) eşdizimi ile C şıkkı doğrudur."
+    },
+    {
+      "position": 14,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Had planetary scientists not discovered subsurface brine plumes erupting from Enceladus, the icy moon ---- far less attention as a potential astrobiological target.",
+      "options": [
+        {
+          "id": "a",
+          "text": "is receiving"
+        },
+        {
+          "id": "b",
+          "text": "had received"
+        },
+        {
+          "id": "c",
+          "text": "will receive"
+        },
+        {
+          "id": "d",
+          "text": "would have received"
+        },
+        {
+          "id": "e",
+          "text": "receives"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Devrik Type 3 koşul cümlesi ('Had planetary scientists not discovered...') ana cümlede 'would have + V3' ('would have received') gerektirir."
+    },
+    {
+      "position": 15,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Precision agriculture combines soil moisture sensors with variable-rate irrigation ---- crops receive exact amounts of water only where and when needed.",
+      "options": [
+        {
+          "id": "a",
+          "text": "as though"
+        },
+        {
+          "id": "b",
+          "text": "so that"
+        },
+        {
+          "id": "c",
+          "text": "until"
+        },
+        {
+          "id": "d",
+          "text": "even if"
+        },
+        {
+          "id": "e",
+          "text": "whereas"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Sensörlerin değişken oranlı sulamayla birleştirilmesinin amacını ('ekinlerin yalnızca gerektiği yerde ve zamanda tam miktarda su alabilmesi için') 'so that' verir."
+    },
+    {
+      "position": 16,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Neither optical microscopes ---- conventional X-ray diffraction alone can resolve individual light atoms like hydrogen inside disordered amorphous solids.",
+      "options": [
+        {
+          "id": "a",
+          "text": "nor"
+        },
+        {
+          "id": "b",
+          "text": "but"
+        },
+        {
+          "id": "c",
+          "text": "and"
+        },
+        {
+          "id": "d",
+          "text": "or"
+        },
+        {
+          "id": "e",
+          "text": "yet"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Neither ... nor ...' (ne ... ne de ...) korelatif bağlaç yapısı ile 'nor' doğrudur."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Biochar is a carbon-rich porous material produced by heating agricultural or forestry biomass in a low-oxygen environment through pyrolysis. When incorporated into degraded soils, biochar can (17) ---- water retention and nutrient-holding capacity because of its high internal surface area and negatively charged functional groups. Moreover, since a large fraction of the carbon in biochar resists microbial decomposition (18) ---- centuries, soil amendment with biochar offers a potential pathway for long-term carbon sequestration. However, its agronomic effectiveness varies considerably (19) ---- feedstock type, pyrolysis temperature, and local soil pH. Consequently, field trials must be carefully (20) ---- before recommending standardized application rates to farmers.",
+      "question_text": "Blank (17)",
+      "options": [
+        {
+          "id": "a",
+          "text": "obscure"
+        },
+        {
+          "id": "b",
+          "text": "repeal"
+        },
+        {
+          "id": "c",
+          "text": "impair"
+        },
+        {
+          "id": "d",
+          "text": "enhance"
+        },
+        {
+          "id": "e",
+          "text": "exhaust"
+        }
+      ],
+      "correct": "d",
+      "explanation": "17. soruda biyokömürün yüksek iç yüzey alanı sayesinde su tutma ve besin kapasitesini 'artırdığını/iyileştirdiğini' ifade eden 'enhance' doğrudur."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Biochar is a carbon-rich porous material produced by heating agricultural or forestry biomass in a low-oxygen environment through pyrolysis. When incorporated into degraded soils, biochar can (17) ---- water retention and nutrient-holding capacity because of its high internal surface area and negatively charged functional groups. Moreover, since a large fraction of the carbon in biochar resists microbial decomposition (18) ---- centuries, soil amendment with biochar offers a potential pathway for long-term carbon sequestration. However, its agronomic effectiveness varies considerably (19) ---- feedstock type, pyrolysis temperature, and local soil pH. Consequently, field trials must be carefully (20) ---- before recommending standardized application rates to farmers.",
+      "question_text": "Blank (18)",
+      "options": [
+        {
+          "id": "a",
+          "text": "since"
+        },
+        {
+          "id": "b",
+          "text": "until"
+        },
+        {
+          "id": "c",
+          "text": "from"
+        },
+        {
+          "id": "d",
+          "text": "for"
+        },
+        {
+          "id": "e",
+          "text": "into"
+        }
+      ],
+      "correct": "d",
+      "explanation": "18. soruda 'centuries' (yüzyıllar boyunca) süre bildirdiği için 'for' edatı kullanılır."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Biochar is a carbon-rich porous material produced by heating agricultural or forestry biomass in a low-oxygen environment through pyrolysis. When incorporated into degraded soils, biochar can (17) ---- water retention and nutrient-holding capacity because of its high internal surface area and negatively charged functional groups. Moreover, since a large fraction of the carbon in biochar resists microbial decomposition (18) ---- centuries, soil amendment with biochar offers a potential pathway for long-term carbon sequestration. However, its agronomic effectiveness varies considerably (19) ---- feedstock type, pyrolysis temperature, and local soil pH. Consequently, field trials must be carefully (20) ---- before recommending standardized application rates to farmers.",
+      "question_text": "Blank (19)",
+      "options": [
+        {
+          "id": "a",
+          "text": "instead of"
+        },
+        {
+          "id": "b",
+          "text": "contrary to"
+        },
+        {
+          "id": "c",
+          "text": "regardless of"
+        },
+        {
+          "id": "d",
+          "text": "in spite of"
+        },
+        {
+          "id": "e",
+          "text": "according to"
+        }
+      ],
+      "correct": "e",
+      "explanation": "19. soruda agronomik etkinliğin hammadde türü, piroliz sıcaklığı ve toprak pH'ına 'göre' değiştiğini 'according to' ifade eder."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Biochar is a carbon-rich porous material produced by heating agricultural or forestry biomass in a low-oxygen environment through pyrolysis. When incorporated into degraded soils, biochar can (17) ---- water retention and nutrient-holding capacity because of its high internal surface area and negatively charged functional groups. Moreover, since a large fraction of the carbon in biochar resists microbial decomposition (18) ---- centuries, soil amendment with biochar offers a potential pathway for long-term carbon sequestration. However, its agronomic effectiveness varies considerably (19) ---- feedstock type, pyrolysis temperature, and local soil pH. Consequently, field trials must be carefully (20) ---- before recommending standardized application rates to farmers.",
+      "question_text": "Blank (20)",
+      "options": [
+        {
+          "id": "a",
+          "text": "fabricated"
+        },
+        {
+          "id": "b",
+          "text": "prohibited"
+        },
+        {
+          "id": "c",
+          "text": "conducted"
+        },
+        {
+          "id": "d",
+          "text": "postponed"
+        },
+        {
+          "id": "e",
+          "text": "abandoned"
+        }
+      ],
+      "correct": "c",
+      "explanation": "20. soruda saha denemelerinin dikkatlice 'yürütülmesi/yapılması' anlamında 'conducted' doğru fiildir."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Adaptive optics has revolutionized ground-based optical astronomy by compensating for image blurring caused by Earth's turbulent atmosphere. As starlight passes through air pockets of varying temperature and density, its wavefront becomes (21) ----, degrading spatial resolution. Adaptive optics systems use a wavefront sensor to measure these rapid atmospheric fluctuations (22) ---- real time and send corrective commands to a deformable mirror hundreds of times per second. By reshaping the mirror surface to cancel out phase errors, astronomers can (23) ---- sharp, diffraction-limited images rivaling those of space telescopes. (24) ---- a bright natural guide star is unavailable near a faint target object, observatories project artificial laser guide stars into the upper atmosphere.",
+      "question_text": "Blank (21)",
+      "options": [
+        {
+          "id": "a",
+          "text": "illuminated"
+        },
+        {
+          "id": "b",
+          "text": "purified"
+        },
+        {
+          "id": "c",
+          "text": "distorted"
+        },
+        {
+          "id": "d",
+          "text": "amplified"
+        },
+        {
+          "id": "e",
+          "text": "solidified"
+        }
+      ],
+      "correct": "c",
+      "explanation": "21. soruda türbülanslı atmosferden geçen yıldız ışığının dalga cephesinin 'bozulmasını/eğrilmesini' ifade eden 'distorted' doğrudur."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Adaptive optics has revolutionized ground-based optical astronomy by compensating for image blurring caused by Earth's turbulent atmosphere. As starlight passes through air pockets of varying temperature and density, its wavefront becomes (21) ----, degrading spatial resolution. Adaptive optics systems use a wavefront sensor to measure these rapid atmospheric fluctuations (22) ---- real time and send corrective commands to a deformable mirror hundreds of times per second. By reshaping the mirror surface to cancel out phase errors, astronomers can (23) ---- sharp, diffraction-limited images rivaling those of space telescopes. (24) ---- a bright natural guide star is unavailable near a faint target object, observatories project artificial laser guide stars into the upper atmosphere.",
+      "question_text": "Blank (22)",
+      "options": [
+        {
+          "id": "a",
+          "text": "at"
+        },
+        {
+          "id": "b",
+          "text": "for"
+        },
+        {
+          "id": "c",
+          "text": "in"
+        },
+        {
+          "id": "d",
+          "text": "by"
+        },
+        {
+          "id": "e",
+          "text": "on"
+        }
+      ],
+      "correct": "c",
+      "explanation": "22. soruda 'in real time' (gerçek zamanlı olarak) sabit edat kalıbı ile 'in' doğrudur."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Adaptive optics has revolutionized ground-based optical astronomy by compensating for image blurring caused by Earth's turbulent atmosphere. As starlight passes through air pockets of varying temperature and density, its wavefront becomes (21) ----, degrading spatial resolution. Adaptive optics systems use a wavefront sensor to measure these rapid atmospheric fluctuations (22) ---- real time and send corrective commands to a deformable mirror hundreds of times per second. By reshaping the mirror surface to cancel out phase errors, astronomers can (23) ---- sharp, diffraction-limited images rivaling those of space telescopes. (24) ---- a bright natural guide star is unavailable near a faint target object, observatories project artificial laser guide stars into the upper atmosphere.",
+      "question_text": "Blank (23)",
+      "options": [
+        {
+          "id": "a",
+          "text": "forfeit"
+        },
+        {
+          "id": "b",
+          "text": "omit"
+        },
+        {
+          "id": "c",
+          "text": "obtain"
+        },
+        {
+          "id": "d",
+          "text": "conceal"
+        },
+        {
+          "id": "e",
+          "text": "suspend"
+        }
+      ],
+      "correct": "c",
+      "explanation": "23. soruda keskin görüntüler 'elde etmek' anlamında 'obtain' en uygun fiildir."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Adaptive optics has revolutionized ground-based optical astronomy by compensating for image blurring caused by Earth's turbulent atmosphere. As starlight passes through air pockets of varying temperature and density, its wavefront becomes (21) ----, degrading spatial resolution. Adaptive optics systems use a wavefront sensor to measure these rapid atmospheric fluctuations (22) ---- real time and send corrective commands to a deformable mirror hundreds of times per second. By reshaping the mirror surface to cancel out phase errors, astronomers can (23) ---- sharp, diffraction-limited images rivaling those of space telescopes. (24) ---- a bright natural guide star is unavailable near a faint target object, observatories project artificial laser guide stars into the upper atmosphere.",
+      "question_text": "Blank (24)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Whereas"
+        },
+        {
+          "id": "b",
+          "text": "Whenever"
+        },
+        {
+          "id": "c",
+          "text": "As though"
+        },
+        {
+          "id": "d",
+          "text": "Unless"
+        },
+        {
+          "id": "e",
+          "text": "Even though"
+        }
+      ],
+      "correct": "b",
+      "explanation": "24. soruda doğal bir kılavuz yıldız bulunmadığı 'her durumda / ne zaman bulunmazsa' anlamında 'Whenever' doğrudur."
+    },
+    {
+      "position": 25,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Whereas conventional nuclear fission reactors split heavy atomic nuclei such as uranium-235, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "uranium-235 is the lightest element found in stellar interiors"
+        },
+        {
+          "id": "b",
+          "text": "fission reactions release energy only when cooled below absolute zero"
+        },
+        {
+          "id": "c",
+          "text": "nuclear fusion generates massive quantities of long-lived actinide waste"
+        },
+        {
+          "id": "d",
+          "text": "nuclear fusion devices aim to merge light hydrogen isotopes at extreme temperatures"
+        },
+        {
+          "id": "e",
+          "text": "radioactive decay ceases completely inside pressurized water reactors"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Whereas' karşılaştırma bağlacı, ağır çekirdekleri bölen fisyon reaktörlerine karşılık hafif hidrojen izotoplarını birleştiren füzyon sistemlerini anlatan D şıkkını gerektirir."
+    },
+    {
+      "position": 26,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, migratory sea turtles use Earth's geomagnetic field as an internal compass to navigate across thousands of kilometers of open ocean.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Unless magnetic inclination remains identical at every latitude on Earth"
+        },
+        {
+          "id": "b",
+          "text": "In case geomagnetic storms eliminate gravity in coastal waters"
+        },
+        {
+          "id": "c",
+          "text": "Whereas sea turtles never return to their natal nesting beaches"
+        },
+        {
+          "id": "d",
+          "text": "Even when visual landmarks and surface currents offer no directional cues"
+        },
+        {
+          "id": "e",
+          "text": "Because ocean water completely blocks all planetary magnetic fields"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Görsel işaretlerin bulunmadığı açık okyanusta dahi deniz kaplumbağalarının jeomanyetik alanı pusula olarak kullandığını anlatan D şıkkı mantıksal olarak doğrudur."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Biomimetic adhesives modeled after gecko foot hairs rely on weak van der Waals forces, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "so that adhesion increases only when microscopic contact area is minimized"
+        },
+        {
+          "id": "b",
+          "text": "which permanently bond glass plates through covalent cross-linking"
+        },
+        {
+          "id": "c",
+          "text": "allowing reversible attachment to dry surfaces without leaving chemical residue"
+        },
+        {
+          "id": "d",
+          "text": "whereas gecko setae secrete toxic polymers when pressed against walls"
+        },
+        {
+          "id": "e",
+          "text": "because van der Waals interactions require wet liquid glue to function"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Zayıf van der Waals kuvvetlerine dayanan biyomimetik yapıştırıcıların kimyasal kalıntı bırakmadan geri dönüşümlü tutunma sağladığını belirten C şıkkı doğrudur."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Unless industrial wastewater containing heavy metals is treated prior to discharge, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "river ecosystems immediately neutralize all metallic elements into harmless gases"
+        },
+        {
+          "id": "b",
+          "text": "water hardness drops to zero throughout the receiving watershed"
+        },
+        {
+          "id": "c",
+          "text": "toxic ions like cadmium and lead can bioaccumulate in aquatic food chains"
+        },
+        {
+          "id": "d",
+          "text": "dissolved oxygen levels increase permanently across downstream estuaries"
+        },
+        {
+          "id": "e",
+          "text": "sediment microorganisms convert heavy metals into essential vitamins"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Unless' (-medikçe / -mezse) koşuluyla, ağır metal içeren atık sular arıtılmazsa kadmiyum ve kurşun gibi toksik iyonların besin zincirinde birikebileceğini belirten C şıkkı doğrudur."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Because ice reflects a much higher fraction of incoming solar radiation than dark open ocean water, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "melting polar ice caps cool high-latitude oceans faster than tropical seas"
+        },
+        {
+          "id": "b",
+          "text": "sea-ice loss amplifies Arctic warming through a positive albedo feedback loop"
+        },
+        {
+          "id": "c",
+          "text": "open seawater absorbs less solar energy during continuous polar daylight"
+        },
+        {
+          "id": "d",
+          "text": "snow-covered surfaces emit no infrared radiation back into space"
+        },
+        {
+          "id": "e",
+          "text": "ocean salinity rises sharply whenever freshwater glaciers melt rapidly"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Buzun koyu okyanus suyuna kıyasla güneş ışınımını çok daha fazla yansıtması (yüksek albedo) nedeniyle deniz buzu kaybının Arktik ısınmayı hızlandırdığını söyleyen B şıkkı doğrudur."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Aerogels rank among the lightest solid materials ever synthesized ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "because they conduct heat far more rapidly than solid copper bars"
+        },
+        {
+          "id": "b",
+          "text": "although their density exceeds that of pure metallic lead and osmium"
+        },
+        {
+          "id": "c",
+          "text": "unless supercritical drying is replaced by high-pressure hydraulic compression"
+        },
+        {
+          "id": "d",
+          "text": "since more than 95 percent of their volume consists of air-filled nanopores"
+        },
+        {
+          "id": "e",
+          "text": "whereas liquid water fills every pore inside commercial silica aerogels"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Aerojellerin şimdiye kadar sentezlenen en hafif katı malzemeler arasında yer almasının nedenini ('hacimlerinin %95'inden fazlasının hava dolu nanogözeneklerden oluşması') D şıkkı Dçıklar."
+    },
+    {
+      "position": 31,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "To prevent premature corrosion of offshore steel pilings, engineers attach sacrificial zinc anodes that preferentially ---- in seawater.",
+      "options": [
+        {
+          "id": "a",
+          "text": "solidify"
+        },
+        {
+          "id": "b",
+          "text": "precipitate"
+        },
+        {
+          "id": "c",
+          "text": "oxidize"
+        },
+        {
+          "id": "d",
+          "text": "condense"
+        },
+        {
+          "id": "e",
+          "text": "oscillate"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Katodik korumada kurban çinko anotların çelik yerine öncelikli olarak 'oksitlenmesi/korozyona uğraması' için 'oxidize' doğru fiildir."
+    },
+    {
+      "position": 32,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Spectroscopic analysis of ancient amber inclusions has yielded ---- insights into the morphology and behavior of Cretaceous insects.",
+      "options": [
+        {
+          "id": "a",
+          "text": "negligible"
+        },
+        {
+          "id": "b",
+          "text": "hazardous"
+        },
+        {
+          "id": "c",
+          "text": "ambivalent"
+        },
+        {
+          "id": "d",
+          "text": "unprecedented"
+        },
+        {
+          "id": "e",
+          "text": "redundant"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Kehribar kalıntılarının spektroskopik analizinin Kretase böceklerine dair 'benzeri görülmemiş' bilgiler sağladığını 'unprecedented' sıfatı anlatır."
+    },
+    {
+      "position": 33,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Hydrothermal circulation along mid-ocean ridges plays a major role in regulating ocean chemistry, ---- seawater reacts with hot basaltic crust.",
+      "options": [
+        {
+          "id": "a",
+          "text": "what"
+        },
+        {
+          "id": "b",
+          "text": "where"
+        },
+        {
+          "id": "c",
+          "text": "which"
+        },
+        {
+          "id": "d",
+          "text": "whose"
+        },
+        {
+          "id": "e",
+          "text": "whom"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Deniz suyunun sıcak bazaltik kabukla tepkimeye girdiği yer/ortam olan okyanus ortası sırtlarını nitelemek için 'where' kullanılır."
+    },
+    {
+      "position": 34,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Microbial fuel cells generate electricity directly from biodegradable organic matter, ---- them attractive for simultaneous wastewater treatment and energy recovery.",
+      "options": [
+        {
+          "id": "a",
+          "text": "having been made"
+        },
+        {
+          "id": "b",
+          "text": "to be made"
+        },
+        {
+          "id": "c",
+          "text": "make"
+        },
+        {
+          "id": "d",
+          "text": "making"
+        },
+        {
+          "id": "e",
+          "text": "made"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Önceki ana cümlenin sonucunu bildiren ortaç yapısında ('...ki bu da onları cazip kılar') etken '-ing' ortacı 'making' doğrudur."
+    },
+    {
+      "position": 35,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- quantum computers can factor large integers exponentially faster than classical machines using Shor's algorithm, current cryptosystems must transition to post-quantum algorithms.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Given that"
+        },
+        {
+          "id": "b",
+          "text": "Even if"
+        },
+        {
+          "id": "c",
+          "text": "In case"
+        },
+        {
+          "id": "d",
+          "text": "Unless"
+        },
+        {
+          "id": "e",
+          "text": "Whereas"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Given that' (-dığı göz önüne alındığında / madem ki), kuantum bilgisayarların üstel hız avantajı nedeniyle kriptosistemlerin geçiş yapması gerektiğini bağlar."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "No matter how precisely numerical weather prediction models represent atmospheric physics, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "detailed daily forecasts remain exact six months in advance without any error"
+        },
+        {
+          "id": "b",
+          "text": "tiny uncertainties in initial observations grow over time due to deterministic chaos"
+        },
+        {
+          "id": "c",
+          "text": "convective thunderstorms can be predicted down to the exact street corner years ahead"
+        },
+        {
+          "id": "d",
+          "text": "satellite and radiosonde measurements are no longer needed for data assimilation"
+        },
+        {
+          "id": "e",
+          "text": "the atmosphere behaves as a strictly linear system free of turbulence"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'No matter how ...' (-e bakılmaksızın / ne kadar ... olursa olsun) yapısı, deterministik kaos nedeniyle başlangıç gözlemlerindeki küçük belirsizliklerin zamanla büyüdüğünü söyleyen B şıkkını gerektirir."
+    },
+    {
+      "position": 37,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Synthetic aperture radar satellites are particularly valuable for flood monitoring ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "although cloud cover completely blinds active radar sensors during heavy rain"
+        },
+        {
+          "id": "b",
+          "text": "unless open water surfaces scatter radar waves away from the satellite receiver"
+        },
+        {
+          "id": "c",
+          "text": "because microwave pulses penetrate dense storm clouds both day and night"
+        },
+        {
+          "id": "d",
+          "text": "whereas optical cameras work best through thick night-time fog"
+        },
+        {
+          "id": "e",
+          "text": "so that river discharge decreases whenever torrential rainfall occurs"
+        }
+      ],
+      "correct": "c",
+      "explanation": "SAR uydularının sel izlemede değerli olmasının nedenini ('mikrodalga darbelerinin gece gündüz yoğun fırtına bulutlarını geçebilmesi') C şıkkı Cçıklar."
+    },
+    {
+      "position": 38,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Recent advances in cryo-preservation techniques have enabled seed banks to maintain the ---- of rare alpine plant species over several decades.",
+      "options": [
+        {
+          "id": "a",
+          "text": "turbulence"
+        },
+        {
+          "id": "b",
+          "text": "opacity"
+        },
+        {
+          "id": "c",
+          "text": "viability"
+        },
+        {
+          "id": "d",
+          "text": "erosion"
+        },
+        {
+          "id": "e",
+          "text": "fragility"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Viability' (canlılık, yaşayabilirlik), tohum bankalarının nadir bitki türlerinin çimlenme/canlılık kabiliyetini korumasını ifade eder."
+    },
+    {
+      "position": 39,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The newly discovered exoplanet orbits its red dwarf host star so closely ---- one full revolution takes less than four Earth days.",
+      "options": [
+        {
+          "id": "a",
+          "text": "that"
+        },
+        {
+          "id": "b",
+          "text": "as"
+        },
+        {
+          "id": "c",
+          "text": "than"
+        },
+        {
+          "id": "d",
+          "text": "which"
+        },
+        {
+          "id": "e",
+          "text": "whereby"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'So + adverb (closely) + that ...' (o kadar yakından döner ki...) sonuç yapısı ile 'that' doğrudur."
+    },
+    {
+      "position": 40,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "In addition to providing structural support for terrestrial plants, lignin ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "forms a hydrophobic barrier that enables efficient water transport through xylem vessels"
+        },
+        {
+          "id": "b",
+          "text": "dissolves immediately whenever roots absorb rainwater from moist soil"
+        },
+        {
+          "id": "c",
+          "text": "is synthesized exclusively by marine phytoplankton in open oceans"
+        },
+        {
+          "id": "d",
+          "text": "replaces chlorophyll as the primary light-harvesting pigment in green leaves"
+        },
+        {
+          "id": "e",
+          "text": "prevents woody stems from standing upright against gravity"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'In addition to ...' (-e ek olarak) yapısı, ligninin yapısal destek sağlamanın yanı sıra ksilem damarlarında su taşınımını sağlayan hidrofobik bir bariyer oluşturduğunu belirten A şıkkıyla tamamlanır."
+    },
+    {
+      "position": 41,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Because marine heatwaves can weaken coral resistance to disease and expel symbiotic algae from coral tissues, prolonged thermal stress often leads to widespread coral bleaching.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mercan ağarması yaygınlaştığında, deniz sıcak hava dalgaları mercanların hastalıklara karşı direncini zayıflatmak için simbiyotik algleri dokulardan uzaklaştırır."
+        },
+        {
+          "id": "b",
+          "text": "Deniz sıcak hava dalgaları simbiyotik algleri mercan dokularından atsa da mercanların hastalıklara karşı direnci uzun süreli termal stresle güçlenmektedir."
+        },
+        {
+          "id": "c",
+          "text": "Uzun süreli termal stres mercan ağarmasına yol açtığı için, deniz sıcak hava dalgaları simbiyotik algleri koruyarak mercanların hastalıklara karşı direncini artırmaktadır."
+        },
+        {
+          "id": "d",
+          "text": "Deniz sıcak hava dalgaları mercanların hastalıklara karşı direncini zayıflatabildiğinden ve simbiyotik algleri mercan dokularından atabildiğinden, uzun süreli termal stres sıklıkla yaygın mercan ağarmasına yol açar."
+        },
+        {
+          "id": "e",
+          "text": "Uzun süreli termal stres olmadan deniz sıcak hava dalgaları mercanların hastalıklara karşı direncini zayıflatamaz veya mercan ağarmasına neden olamaz."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Because' yan cümlesi ve 'prolonged thermal stress often leads to widespread coral bleaching' ana cümlesi D şıkkında doğru ve eksiksiz çevrilmiştir."
+    },
+    {
+      "position": 42,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Although solid-state lidar sensors remove moving mechanical mirrors to improve reliability, achieving long-range detection in bright sunlight remains a demanding engineering task.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parlak güneş ışığında uzun menzilli algılama zorlu bir mühendislik görevi olsa da katı hal lidar sensörleri hareketli aynalarla güvenilirliği artırmaktadır."
+        },
+        {
+          "id": "b",
+          "text": "Hareketli mekanik aynaları ortadan kaldıran katı hal lidar sensörleri, parlak güneş ışığında uzun menzilli algılama sağladığı için güvenilirliği tamamen artırmıştır."
+        },
+        {
+          "id": "c",
+          "text": "Parlak güneş ışığında uzun menzilli algılama sağlanamadığında, katı hal lidar sensörleri hareketli mekanik aynalar olmadan çalışamamaktadır."
+        },
+        {
+          "id": "d",
+          "text": "Katı hal lidar sensörleri güvenilirliği artırmak amacıyla tasarlandığından, hareketli mekanik aynalar parlak güneş ışığında uzun menzilli algılamayı engellemektedir."
+        },
+        {
+          "id": "e",
+          "text": "Katı hal lidar sensörleri, güvenilirliği artırmak için hareketli mekanik aynaları ortadan kaldırsa da parlak güneş ışığında uzun menzilli algılama sağlamak zorlu bir mühendislik görevi olmaya devam etmektedir."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Although' zıtlığı, 'remove moving mechanical mirrors to improve reliability' ve 'remains a demanding engineering task' yapıları E şıkkında birebir karşılanmıştır."
+    },
+    {
+      "position": 43,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Soil microbes play a crucial role in cycling nitrogen through mineralization and nitrification, converting organic waste into forms that plants can readily absorb.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Toprak mikropları azot döngüsünde rol oynasa da mineralizasyon ve nitrifikasyon organik atıkların bitkiler tarafından emilmesini engellemektedir."
+        },
+        {
+          "id": "b",
+          "text": "Toprak mikropları, mineralizasyon ve nitrifikasyon yoluyla azot döngüsünde kritik bir rol oynayarak organik atıkları bitkilerin kolayca emebileceği formlara dönüştürür."
+        },
+        {
+          "id": "c",
+          "text": "Mineralizasyon ve nitrifikasyon azot döngüsünü yavaşlattığı için, toprak mikropları organik atıkları bitkilerin ememeyeceği formlara çevirmektedir."
+        },
+        {
+          "id": "d",
+          "text": "Organik atıkları bitkilerin kolayca emebileceği formlara dönüştüren toprak mikropları, yalnızca mineralizasyon ve nitrifikasyon durduğunda azot döngüsünü başlatır."
+        },
+        {
+          "id": "e",
+          "text": "Bitkilerin kolayca emebileceği formlara dönüşen organik atıklar, mineralizasyon ve nitrifikasyon sayesinde toprak mikroplarının azot döngüsünü düzenler."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Play a crucial role in cycling nitrogen through mineralization and nitrification' ve 'converting organic waste into forms that plants can readily absorb' ifadeleri B şıkkında tam ve doğru çevrilmiştir."
+    },
+    {
+      "position": 44,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Rüzgar türbini kanatlarının geri dönüştürülmesi, termoset kompozit reçinelerin çapraz bağlı yapısı nedeniyle uzun zamandır zorlu bir malzeme bilimi problemi olmuştur.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Thermoset composite resins are recycled in materials science whenever wind turbine blades lose their cross-linked structure over time."
+        },
+        {
+          "id": "b",
+          "text": "Because thermoset composite resins lack a cross-linked structure, recycling wind turbine blades has never been a challenging materials science problem."
+        },
+        {
+          "id": "c",
+          "text": "To solve the challenging materials science problem of thermoset composite resins, wind turbine blades are recycled before cross-linking occurs."
+        },
+        {
+          "id": "d",
+          "text": "Recycling wind turbine blades has long been a challenging materials science problem due to the cross-linked structure of thermoset composite resins."
+        },
+        {
+          "id": "e",
+          "text": "Although recycling wind turbine blades is a challenging materials science problem, thermoset composite resins prevent cross-linked structures from forming."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Uzun zamandır zorlu bir malzeme bilimi problemi olmuştur' ifadesi 'has long been a challenging materials science problem', '...nedeniyle' ise 'due to the cross-linked structure of thermoset composite resins' olarak D şıkkında doğru çevrilmiştir."
+    },
+    {
+      "position": 45,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Kutup bölgelerindeki deniz buzu örtüsü küçüldükçe, dalga hareketinin artması kıyı erozyonunu hızlandırabilir ve deniz ekosistemlerini değiştirebilir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Unless sea-ice cover in polar regions shrinks, increased wave action accelerates coastal erosion without altering marine ecosystems."
+        },
+        {
+          "id": "b",
+          "text": "As sea-ice cover in polar regions shrinks, increased wave action can accelerate coastal erosion and alter marine ecosystems."
+        },
+        {
+          "id": "c",
+          "text": "Although sea-ice cover in polar regions shrinks, wave action decreases and prevents coastal erosion from altering marine ecosystems."
+        },
+        {
+          "id": "d",
+          "text": "Polar regions alter marine ecosystems by shrinking sea-ice cover so that wave action cannot accelerate coastal erosion."
+        },
+        {
+          "id": "e",
+          "text": "Increased wave action in polar regions shrinks sea-ice cover whenever coastal erosion alters marine ecosystems."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'-dıkçe' zaman/değişim anlamı 'As sea-ice cover ... shrinks', 'dalga hareketinin artması kıyı erozyonunu hızlandırabilir ve deniz ekosistemlerini değiştirebilir' ise 'increased wave action can accelerate coastal erosion and alter marine ecosystems' olarak B şıkkında verilmiştir."
+    },
+    {
+      "position": 46,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Biyosensörler, biyolojik tanıma elemanlarını elektronik veya optik sinyallere dönüştürerek çevresel kirleticilerin hızlı ve seçici biçimde tespit edilmesini sağlar.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Biosensors prevent the rapid and selective detection of environmental pollutants by converting electronic or optical signals into biological recognition elements."
+        },
+        {
+          "id": "b",
+          "text": "By converting biological recognition elements into electronic or optical signals, biosensors enable the rapid and selective detection of environmental pollutants."
+        },
+        {
+          "id": "c",
+          "text": "Although biosensors convert biological recognition elements into electronic or optical signals, they cannot selectively detect environmental pollutants."
+        },
+        {
+          "id": "d",
+          "text": "Biosensors enable rapid pollutant detection whenever biological recognition elements fail to produce electronic or optical signals."
+        },
+        {
+          "id": "e",
+          "text": "Environmental pollutants are detected rapidly only when biosensors convert optical signals into biological elements without electronic transducers."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'...dönüştürerek' zarf-fiili 'By converting biological recognition elements into electronic or optical signals', '...tespit edilmesini sağlar' ise 'enable the rapid and selective detection of environmental pollutants' ile B şıkkında doğru çevrilmiştir."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Membrane distillation is a thermally driven separation process in which a warm feed solution contacts one side of a hydrophobic, microporous membrane while a cooler permeate stream or vacuum is maintained on the other side. Because the membrane is hydrophobic, liquid water does not wet the pores under normal operating pressures; instead, volatile components such as water vapor pass through the pores driven by a vapor-pressure gradient across the membrane. This feature allows membrane distillation to operate at lower temperatures and pressures than conventional pressure-driven reverse osmosis, making it promising for treating high-salinity brines or utilizing low-grade waste heat. Nevertheless, membrane wetting, pore fouling, and thermal polarization across the boundary layers can reduce permeate flux and salt rejection over extended runs.",
+      "question_text": "Why does liquid water normally not pass through the pores of the membrane in membrane distillation?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because the permeate side is hotter than the feed"
+        },
+        {
+          "id": "b",
+          "text": "Because the pores are completely sealed by salt crystals"
+        },
+        {
+          "id": "c",
+          "text": "Because water vapor condenses inside the pores"
+        },
+        {
+          "id": "d",
+          "text": "Because the membrane is hydrophobic, so liquid does not wet the pores"
+        },
+        {
+          "id": "e",
+          "text": "Because operating pressures are extremely high"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Membran hidrofobik olduğundan sıvı su normal basınçlarda gözenekleri ıslatmaz."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Membrane distillation is a thermally driven separation process in which a warm feed solution contacts one side of a hydrophobic, microporous membrane while a cooler permeate stream or vacuum is maintained on the other side. Because the membrane is hydrophobic, liquid water does not wet the pores under normal operating pressures; instead, volatile components such as water vapor pass through the pores driven by a vapor-pressure gradient across the membrane. This feature allows membrane distillation to operate at lower temperatures and pressures than conventional pressure-driven reverse osmosis, making it promising for treating high-salinity brines or utilizing low-grade waste heat. Nevertheless, membrane wetting, pore fouling, and thermal polarization across the boundary layers can reduce permeate flux and salt rejection over extended runs.",
+      "question_text": "What drives water vapor through the membrane pores according to the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A strong mechanical pump forcing liquid through"
+        },
+        {
+          "id": "b",
+          "text": "A difference in the membrane's color"
+        },
+        {
+          "id": "c",
+          "text": "A magnetic field applied across the pores"
+        },
+        {
+          "id": "d",
+          "text": "A vapor-pressure gradient across the membrane"
+        },
+        {
+          "id": "e",
+          "text": "The weight of the feed solution"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Su buharı, membran boyunca oluşan buhar basıncı farkıyla gözeneklerden geçer."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Membrane distillation is a thermally driven separation process in which a warm feed solution contacts one side of a hydrophobic, microporous membrane while a cooler permeate stream or vacuum is maintained on the other side. Because the membrane is hydrophobic, liquid water does not wet the pores under normal operating pressures; instead, volatile components such as water vapor pass through the pores driven by a vapor-pressure gradient across the membrane. This feature allows membrane distillation to operate at lower temperatures and pressures than conventional pressure-driven reverse osmosis, making it promising for treating high-salinity brines or utilizing low-grade waste heat. Nevertheless, membrane wetting, pore fouling, and thermal polarization across the boundary layers can reduce permeate flux and salt rejection over extended runs.",
+      "question_text": "Which operational challenge can degrade performance during long runs of membrane distillation?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Complete absence of boundary layers"
+        },
+        {
+          "id": "b",
+          "text": "Too low a feed salinity"
+        },
+        {
+          "id": "c",
+          "text": "Membrane wetting, pore fouling or thermal polarization"
+        },
+        {
+          "id": "d",
+          "text": "Unlimited access to waste heat"
+        },
+        {
+          "id": "e",
+          "text": "Excessive membrane hydrophilicity improving flux"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin, ıslanma, gözenek kirlenmesi ve ısıl kutuplaşmanın akıyı ve tuz tutmayı azaltabileceğini belirtir."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Lichens are composite organisms formed by a stable symbiotic association between a fungus—known as the mycobiont—and one or more photosynthetic partners, such as green algae or cyanobacteria, called photobionts. The photobiont synthesizes carbohydrates through photosynthesis that nourish the fungal partner, while the mycobiont provides a protective thallus structure, retains moisture and minerals, and shields the photobiont from excessive ultraviolet radiation. Because many lichens absorb water and nutrients directly from the atmosphere and precipitation rather than deep roots, they are highly sensitive to air pollutants such as sulfur dioxide and nitrogen compounds. Consequently, ecologists often use lichen diversity and community composition as bioindicators of air quality and forest health.",
+      "question_text": "What role does the mycobiont perform within the lichen symbiosis?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It supplies carbohydrates to the algal partner"
+        },
+        {
+          "id": "b",
+          "text": "It fixes nitrogen from the atmosphere as a photobiont"
+        },
+        {
+          "id": "c",
+          "text": "It provides the protective thallus structure and retains moisture and minerals"
+        },
+        {
+          "id": "d",
+          "text": "It performs photosynthesis for the whole organism"
+        },
+        {
+          "id": "e",
+          "text": "It lives separately from the photobiont"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Mikobiyont koruyucu tallus yapısını sağlar, nem ve mineralleri tutar ve fotobiyontu UV'den korur."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Lichens are composite organisms formed by a stable symbiotic association between a fungus—known as the mycobiont—and one or more photosynthetic partners, such as green algae or cyanobacteria, called photobionts. The photobiont synthesizes carbohydrates through photosynthesis that nourish the fungal partner, while the mycobiont provides a protective thallus structure, retains moisture and minerals, and shields the photobiont from excessive ultraviolet radiation. Because many lichens absorb water and nutrients directly from the atmosphere and precipitation rather than deep roots, they are highly sensitive to air pollutants such as sulfur dioxide and nitrogen compounds. Consequently, ecologists often use lichen diversity and community composition as bioindicators of air quality and forest health.",
+      "question_text": "Why are many lichens sensitive to airborne pollutants like sulfur dioxide?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They absorb water and nutrients directly from the air and precipitation"
+        },
+        {
+          "id": "b",
+          "text": "They live only in sterile laboratory conditions"
+        },
+        {
+          "id": "c",
+          "text": "They are unable to absorb any substances from the air"
+        },
+        {
+          "id": "d",
+          "text": "They produce sulfur dioxide themselves"
+        },
+        {
+          "id": "e",
+          "text": "They have deep roots that reach polluted soil"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Çoğu liken su ve besini derin kökler yerine doğrudan havadan ve yağıştan alır; bu yüzden kirleticilere duyarlıdır."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Lichens are composite organisms formed by a stable symbiotic association between a fungus—known as the mycobiont—and one or more photosynthetic partners, such as green algae or cyanobacteria, called photobionts. The photobiont synthesizes carbohydrates through photosynthesis that nourish the fungal partner, while the mycobiont provides a protective thallus structure, retains moisture and minerals, and shields the photobiont from excessive ultraviolet radiation. Because many lichens absorb water and nutrients directly from the atmosphere and precipitation rather than deep roots, they are highly sensitive to air pollutants such as sulfur dioxide and nitrogen compounds. Consequently, ecologists often use lichen diversity and community composition as bioindicators of air quality and forest health.",
+      "question_text": "How do ecologists make practical use of lichen communities?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They remove lichens to improve forest health"
+        },
+        {
+          "id": "b",
+          "text": "They use lichen diversity as bioindicators of air quality and forest health"
+        },
+        {
+          "id": "c",
+          "text": "They use lichens to measure soil depth"
+        },
+        {
+          "id": "d",
+          "text": "They plant lichens to block ultraviolet radiation globally"
+        },
+        {
+          "id": "e",
+          "text": "They harvest lichens to produce sulfur dioxide"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Ekologlar liken çeşitliliğini ve topluluk bileşimini hava kalitesi ve orman sağlığının biyoindikatörü olarak kullanır."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Solid-state refrigeration based on the magnetocaloric effect offers an alternative to vapor-compression cooling systems that rely on high-global-warming-potential refrigerants. Certain magnetic materials change temperature when exposed to or removed from an external magnetic field under adiabatic or near-adiabatic conditions. By coupling magnetization and demagnetization cycles with a heat-transfer fluid in an active magnetic regenerator, engineers can pump heat from a cold source to a warm sink. Although magnetic cooling promises high energy efficiency and eliminates ozone-depleting or potent greenhouse gases, wide commercial adoption depends on developing cost-effective magnetocaloric alloys free of rare-earth supply bottlenecks and maintaining strong magnetic fields efficiently.",
+      "question_text": "What is the main environmental advantage of magnetocaloric refrigeration mentioned in the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It needs no energy input at all"
+        },
+        {
+          "id": "b",
+          "text": "It relies on stronger greenhouse gases than vapor compression"
+        },
+        {
+          "id": "c",
+          "text": "It eliminates the need for any magnetic field"
+        },
+        {
+          "id": "d",
+          "text": "It uses larger quantities of rare-earth metals"
+        },
+        {
+          "id": "e",
+          "text": "It avoids high-global-warming-potential and ozone-depleting refrigerants"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Manyetik soğutma, yüksek küresel ısınma potansiyelli ve ozon tüketen gazları ortadan kaldırır."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Solid-state refrigeration based on the magnetocaloric effect offers an alternative to vapor-compression cooling systems that rely on high-global-warming-potential refrigerants. Certain magnetic materials change temperature when exposed to or removed from an external magnetic field under adiabatic or near-adiabatic conditions. By coupling magnetization and demagnetization cycles with a heat-transfer fluid in an active magnetic regenerator, engineers can pump heat from a cold source to a warm sink. Although magnetic cooling promises high energy efficiency and eliminates ozone-depleting or potent greenhouse gases, wide commercial adoption depends on developing cost-effective magnetocaloric alloys free of rare-earth supply bottlenecks and maintaining strong magnetic fields efficiently.",
+      "question_text": "How does heat pumping occur in an active magnetic regenerator?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Magnetization and demagnetization cycles are coupled with a heat-transfer fluid"
+        },
+        {
+          "id": "b",
+          "text": "A constant magnetic field is applied without any cycling"
+        },
+        {
+          "id": "c",
+          "text": "A compressor liquefies a refrigerant gas"
+        },
+        {
+          "id": "d",
+          "text": "The fluid is replaced by a solid-state fuel"
+        },
+        {
+          "id": "e",
+          "text": "Rare-earth alloys burn to release heat"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Mıknatıslanma-demıknatıslanma döngüleri ısı transfer akışkanı ile eşleştirilerek ısı soğuk kaynaktan sıcak alıcıya taşınır."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Solid-state refrigeration based on the magnetocaloric effect offers an alternative to vapor-compression cooling systems that rely on high-global-warming-potential refrigerants. Certain magnetic materials change temperature when exposed to or removed from an external magnetic field under adiabatic or near-adiabatic conditions. By coupling magnetization and demagnetization cycles with a heat-transfer fluid in an active magnetic regenerator, engineers can pump heat from a cold source to a warm sink. Although magnetic cooling promises high energy efficiency and eliminates ozone-depleting or potent greenhouse gases, wide commercial adoption depends on developing cost-effective magnetocaloric alloys free of rare-earth supply bottlenecks and maintaining strong magnetic fields efficiently.",
+      "question_text": "What factor is needed for broad commercial adoption of magnetic cooling?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cost-effective magnetocaloric alloys without rare-earth supply bottlenecks"
+        },
+        {
+          "id": "b",
+          "text": "Higher-global-warming-potential refrigerants"
+        },
+        {
+          "id": "c",
+          "text": "Alloys that change temperature only without a magnetic field"
+        },
+        {
+          "id": "d",
+          "text": "Weaker magnetic fields that need no control"
+        },
+        {
+          "id": "e",
+          "text": "A complete ban on vapor-compression systems"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Yaygın benimseme, nadir toprak darboğazı olmayan uygun maliyetli alaşımlara ve manyetik alanın verimli sürdürülmesine bağlıdır."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Karst landscapes develop primarily in soluble carbonate or evaporite rocks—such as limestone, dolomite, and gypsum—through chemical dissolution by slightly acidic rainwater and groundwater. As water enriched with dissolved carbon dioxide percolates through fractures and bedding planes, it slowly enlarges openings into sinkholes, disappearing streams, and extensive subterranean cave networks. Because water in karst aquifers often moves rapidly through conduits rather than filtering slowly through fine sediment, contaminants introduced at the surface can travel long distances with minimal natural attenuation. Consequently, groundwater protection in karst regions requires careful land-use zoning around recharge areas and sinkholes.",
+      "question_text": "How do karst sinkholes and cave networks primarily form according to the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Through chemical dissolution of soluble rock by slightly acidic water"
+        },
+        {
+          "id": "b",
+          "text": "Through wind erosion of dry sediments"
+        },
+        {
+          "id": "c",
+          "text": "Through the deposition of fine sediment in conduits"
+        },
+        {
+          "id": "d",
+          "text": "Through volcanic eruptions beneath limestone"
+        },
+        {
+          "id": "e",
+          "text": "Through the freezing of groundwater in the rock"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Karstik yapılar, hafif asidik yağmur ve yeraltı suyunun çözünür karbonat veya evaporit kayaçları çözmesiyle oluşur."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Karst landscapes develop primarily in soluble carbonate or evaporite rocks—such as limestone, dolomite, and gypsum—through chemical dissolution by slightly acidic rainwater and groundwater. As water enriched with dissolved carbon dioxide percolates through fractures and bedding planes, it slowly enlarges openings into sinkholes, disappearing streams, and extensive subterranean cave networks. Because water in karst aquifers often moves rapidly through conduits rather than filtering slowly through fine sediment, contaminants introduced at the surface can travel long distances with minimal natural attenuation. Consequently, groundwater protection in karst regions requires careful land-use zoning around recharge areas and sinkholes.",
+      "question_text": "Why are karst aquifers particularly vulnerable to surface contaminants?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sinkholes prevent any water from entering the aquifer"
+        },
+        {
+          "id": "b",
+          "text": "Water filters slowly through fine sediment that traps pollutants"
+        },
+        {
+          "id": "c",
+          "text": "Water moves rapidly through conduits, so contaminants travel far with little attenuation"
+        },
+        {
+          "id": "d",
+          "text": "Karst rocks are impermeable to water"
+        },
+        {
+          "id": "e",
+          "text": "Contaminants are quickly broken down by limestone"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Su, ince tortulda yavaş süzülmek yerine kanallardan hızla aktığı için kirleticiler az azalarak uzun mesafeler kat eder."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Karst landscapes develop primarily in soluble carbonate or evaporite rocks—such as limestone, dolomite, and gypsum—through chemical dissolution by slightly acidic rainwater and groundwater. As water enriched with dissolved carbon dioxide percolates through fractures and bedding planes, it slowly enlarges openings into sinkholes, disappearing streams, and extensive subterranean cave networks. Because water in karst aquifers often moves rapidly through conduits rather than filtering slowly through fine sediment, contaminants introduced at the surface can travel long distances with minimal natural attenuation. Consequently, groundwater protection in karst regions requires careful land-use zoning around recharge areas and sinkholes.",
+      "question_text": "What management measure does the passage highlight for protecting karst groundwater?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Removing limestone from the region"
+        },
+        {
+          "id": "b",
+          "text": "Injecting contaminants into conduits"
+        },
+        {
+          "id": "c",
+          "text": "Allowing unrestricted development near caves"
+        },
+        {
+          "id": "d",
+          "text": "Draining all sinkholes to increase recharge"
+        },
+        {
+          "id": "e",
+          "text": "Careful land-use zoning around recharge areas and sinkholes"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin, yeniden besleme alanları ve obruklar çevresinde dikkatli arazi kullanımı planlamasını vurgular."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r5",
+      "passage": "Phytoremediation uses plants and associated rhizosphere microorganisms to extract, stabilize, degrade, or volatilize contaminants in soil, sediment, or water. In phytoextraction, hyperaccumulator species absorb heavy metals or metalloids through their roots and translocate them into harvestable above-ground shoots, which can then be collected and managed safely. By contrast, phytostabilization immobilizes pollutants in the root zone through adsorption or precipitation, reducing leaching and windborne dust dispersal without removing the contaminant from the site. While phytoremediation is often less disruptive and more cost-effective than excavation for widespread low-to-moderate contamination, clean-up times can be lengthy and depend on root depth, climate, and contaminant bioavailability.",
+      "question_text": "How does phytoextraction differ from phytostabilization according to the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Phytoextraction removes metals into harvestable shoots, whereas phytostabilization immobilizes pollutants in the root zone"
+        },
+        {
+          "id": "b",
+          "text": "Phytoextraction leaves metals in the roots, whereas phytostabilization harvests them"
+        },
+        {
+          "id": "c",
+          "text": "Phytoextraction is a form of excavation"
+        },
+        {
+          "id": "d",
+          "text": "Phytostabilization only works on organic pollutants in water"
+        },
+        {
+          "id": "e",
+          "text": "Both remove contaminants from the site entirely"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Fitoekstraksiyonda ağır metaller hasat edilebilir sürgünlere taşınır; fitostabilizasyonda kirleticiler kök bölgesinde tutulur ve alandan uzaklaştırılmaz."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r5",
+      "passage": "Phytoremediation uses plants and associated rhizosphere microorganisms to extract, stabilize, degrade, or volatilize contaminants in soil, sediment, or water. In phytoextraction, hyperaccumulator species absorb heavy metals or metalloids through their roots and translocate them into harvestable above-ground shoots, which can then be collected and managed safely. By contrast, phytostabilization immobilizes pollutants in the root zone through adsorption or precipitation, reducing leaching and windborne dust dispersal without removing the contaminant from the site. While phytoremediation is often less disruptive and more cost-effective than excavation for widespread low-to-moderate contamination, clean-up times can be lengthy and depend on root depth, climate, and contaminant bioavailability.",
+      "question_text": "What is an advantage of phytoremediation compared with excavation for certain contaminated sites?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It always cleans a site faster than excavation"
+        },
+        {
+          "id": "b",
+          "text": "It is often less disruptive and more cost-effective for widespread low-to-moderate contamination"
+        },
+        {
+          "id": "c",
+          "text": "It requires removing all soil from the site"
+        },
+        {
+          "id": "d",
+          "text": "It never depends on climate"
+        },
+        {
+          "id": "e",
+          "text": "It works only for severe contamination"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Yaygın düşük-orta kirlilikte fitoremediasyon çoğunlukla daha az yıkıcı ve daha uygun maliyetlidir."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r5",
+      "passage": "Phytoremediation uses plants and associated rhizosphere microorganisms to extract, stabilize, degrade, or volatilize contaminants in soil, sediment, or water. In phytoextraction, hyperaccumulator species absorb heavy metals or metalloids through their roots and translocate them into harvestable above-ground shoots, which can then be collected and managed safely. By contrast, phytostabilization immobilizes pollutants in the root zone through adsorption or precipitation, reducing leaching and windborne dust dispersal without removing the contaminant from the site. While phytoremediation is often less disruptive and more cost-effective than excavation for widespread low-to-moderate contamination, clean-up times can be lengthy and depend on root depth, climate, and contaminant bioavailability.",
+      "question_text": "Which factor is noted as influencing how long phytoremediation takes?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The brand of soil sensors used"
+        },
+        {
+          "id": "b",
+          "text": "Root depth, climate and contaminant bioavailability"
+        },
+        {
+          "id": "c",
+          "text": "The fixed speed of excavation equipment"
+        },
+        {
+          "id": "d",
+          "text": "The number of nearby cities"
+        },
+        {
+          "id": "e",
+          "text": "The color of the contaminated soil"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Temizleme süresi kök derinliğine, iklime ve kirleticinin biyoyararlanımına bağlıdır."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r6",
+      "passage": "Gravitational lensing occurs when a massive foreground object—such as a galaxy cluster, galaxy, or compact star—bends the path of light coming from a more distant background source due to general relativity. Depending on the mass distribution and alignment between observer, lens, and source, lensing can produce multiple images, stretched arcs, or Einstein rings. Strong gravitational lensing allows astronomers to magnify faint high-redshift galaxies that would otherwise be too dim to observe in detail, while weak lensing maps dark matter distributions statistically by measuring subtle coherent shape distortions across thousands of background galaxies. Together, these effects turn cosmic mass concentrations into natural telescopes and probes of dark matter.",
+      "question_text": "What physical principle underlies gravitational lensing in the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Thermal expansion of lens materials"
+        },
+        {
+          "id": "b",
+          "text": "Magnetic repulsion between galaxies"
+        },
+        {
+          "id": "c",
+          "text": "Absorption of light by interstellar dust"
+        },
+        {
+          "id": "d",
+          "text": "The Doppler shift of moving stars"
+        },
+        {
+          "id": "e",
+          "text": "General relativity: massive objects bend the path of light"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Kütleli bir cisim, genel görelilik uyarınca uzak kaynaktan gelen ışığın yolunu büker."
+    },
+    {
+      "position": 63,
+      "category": "reading",
+      "group": "r6",
+      "passage": "Gravitational lensing occurs when a massive foreground object—such as a galaxy cluster, galaxy, or compact star—bends the path of light coming from a more distant background source due to general relativity. Depending on the mass distribution and alignment between observer, lens, and source, lensing can produce multiple images, stretched arcs, or Einstein rings. Strong gravitational lensing allows astronomers to magnify faint high-redshift galaxies that would otherwise be too dim to observe in detail, while weak lensing maps dark matter distributions statistically by measuring subtle coherent shape distortions across thousands of background galaxies. Together, these effects turn cosmic mass concentrations into natural telescopes and probes of dark matter.",
+      "question_text": "How does weak gravitational lensing help astronomers study dark matter?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It measures the mass of a single lens exactly"
+        },
+        {
+          "id": "b",
+          "text": "It maps dark matter statistically by measuring shape distortions across many background galaxies"
+        },
+        {
+          "id": "c",
+          "text": "It magnifies individual faint galaxies into bright arcs"
+        },
+        {
+          "id": "d",
+          "text": "It creates Einstein rings around single stars only"
+        },
+        {
+          "id": "e",
+          "text": "It removes dark matter from the line of sight"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Zayıf mercekleme, binlerce arka plan galaksisindeki ince şekil bozulmalarını ölçerek karanlık madde dağılımını istatistiksel olarak haritalar."
+    },
+    {
+      "position": 64,
+      "category": "reading",
+      "group": "r6",
+      "passage": "Gravitational lensing occurs when a massive foreground object—such as a galaxy cluster, galaxy, or compact star—bends the path of light coming from a more distant background source due to general relativity. Depending on the mass distribution and alignment between observer, lens, and source, lensing can produce multiple images, stretched arcs, or Einstein rings. Strong gravitational lensing allows astronomers to magnify faint high-redshift galaxies that would otherwise be too dim to observe in detail, while weak lensing maps dark matter distributions statistically by measuring subtle coherent shape distortions across thousands of background galaxies. Together, these effects turn cosmic mass concentrations into natural telescopes and probes of dark matter.",
+      "question_text": "What does the passage state about strong gravitational lensing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It can magnify faint high-redshift galaxies that would otherwise be too dim to study"
+        },
+        {
+          "id": "b",
+          "text": "It cannot form multiple images"
+        },
+        {
+          "id": "c",
+          "text": "It makes distant galaxies appear dimmer"
+        },
+        {
+          "id": "d",
+          "text": "It works only with compact stars"
+        },
+        {
+          "id": "e",
+          "text": "It only produces statistical shape distortions"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Güçlü mercekleme, aksi hâlde çok sönük kalacak yüksek kırmızıya kayma galaksilerini büyütür."
+    },
+    {
+      "position": 65,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Microfluidic lab-on-a-chip devices manipulate tiny volumes of fluid—often microliters or nanoliters—inside channels etched into glass, polymers, or silicon. Because fluid flow at microscale dimensions is typically laminar rather than turbulent, mixing relies primarily on molecular diffusion or specially engineered channel geometries. ----. Consequently, microfluidics has become a powerful tool for rapid diagnostics, single-cell analysis, and high-throughput chemical screening.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Small sample volumes also reduce reagent consumption and shorten reaction times"
+        },
+        {
+          "id": "b",
+          "text": "Turbulent mixing is impossible to avoid at nanoliter fluid scales"
+        },
+        {
+          "id": "c",
+          "text": "Lab-on-a-chip devices cannot process biological cells or chemical reagents"
+        },
+        {
+          "id": "d",
+          "text": "Molecular diffusion never occurs inside channels narrower than one millimeter"
+        },
+        {
+          "id": "e",
+          "text": "Microfluidic channels require hundreds of liters of fluid to maintain laminar flow"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Küçük numune hacimlerinin reaktif tüketimini azaltıp tepkime sürelerini kısalttığını belirten A şıkkı, hızlı tanı ve yüksek verimli tarama uygulamalarını anlatan son cümleye doğal bağlanır."
+    },
+    {
+      "position": 66,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Tidal energy systems extract kinetic or potential energy from predictable ocean tides driven by gravitational interactions among Earth, the Moon, and the Sun. Unlike solar or wind generation, which fluctuate with daily weather patterns, tidal astronomical cycles can be forecasted decades in advance with high precision. ----. Marine engineers therefore design corrosion-resistant turbines and deploy acoustic or optical monitoring to assess interactions with marine fauna.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nevertheless, high upfront installation costs and harsh marine environments remain significant hurdles"
+        },
+        {
+          "id": "b",
+          "text": "Tidal energy systems operate exclusively inside dry desert basins"
+        },
+        {
+          "id": "c",
+          "text": "Seawater never corrodes submerged turbines or mooring structures"
+        },
+        {
+          "id": "d",
+          "text": "Marine wildlife monitoring is unnecessary around tidal barrages and turbines"
+        },
+        {
+          "id": "e",
+          "text": "Astronomical tidal cycles are completely unpredictable even a few hours ahead"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Öngörülebilirlik avantajının ardından zorlu deniz ortamı ve kurulum maliyetleri gibi engelleri vurgulayan A şıkkı, korozyona dayanıklı türbin ve canlı izleme cümlesine geçiş sağlar."
+    },
+    {
+      "position": 67,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Dendrochronology reconstructs past environmental conditions by measuring and cross-dating annual growth rings in trees from temperate and boreal climates. Ring width and wood density often reflect seasonal variations in temperature, soil moisture, or precipitation during the growing season. ----. By overlapping living trees with preserved subfossil wood and historic timber, researchers can extend climate records back thousands of years.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Matching ring-width patterns across multiple trees allows scientists to assign exact calendar years to each ring"
+        },
+        {
+          "id": "b",
+          "text": "Annual tree rings cannot be cross-dated once a tree dies or is felled"
+        },
+        {
+          "id": "c",
+          "text": "Wood density never varies between wet and dry growing seasons"
+        },
+        {
+          "id": "d",
+          "text": "Trees in every climate produce identical ring widths regardless of drought or temperature"
+        },
+        {
+          "id": "e",
+          "text": "Dendrochronology measures only atmospheric ozone concentrations rather than climate"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Farklı ağaçlardaki halka genişlik desenlerinin eşleştirilerek her halkaya kesin takvim yılı atanmasını anlatan A şıkkı, yaşayan ağaçlarla alt-fosil ahşapları birleştirerek binlerce yıllık kayıt oluşturma fikrini destekler."
+    },
+    {
+      "position": 68,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Biomining uses acidophilic microorganisms to solubilize metals such as copper, cobalt, and nickel from low-grade ores or mining tailings. Instead of smelting high-grade ores at extreme temperatures, bioleaching relies on microbial oxidation of sulfide minerals to release soluble metal ions into an acidic leachate solution. ----. In addition, careful containment of acidic solutions is vital to prevent acid mine drainage into surrounding surface waters and aquifers.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Acidophilic microbes cannot survive in acidic environments or oxidize sulfide minerals"
+        },
+        {
+          "id": "b",
+          "text": "This approach can make processing lower-grade deposits economically viable where conventional smelting is costly"
+        },
+        {
+          "id": "c",
+          "text": "Acid mine drainage never poses any risk to surface water or groundwater"
+        },
+        {
+          "id": "d",
+          "text": "Low-grade ores contain no copper, cobalt, or nickel ions at all"
+        },
+        {
+          "id": "e",
+          "text": "Bioleaching requires heating ores above 2,000 degrees Celsius inside blast furnaces"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Düşük tenörlü cevherlerin işlenmesini ekonomik açıdan uygulanabilir kılabileceğini belirten B şıkkı, asidik çözeltilerin sızıntı riskine dikkat çeken sonraki cümleyle uyumludur."
+    },
+    {
+      "position": 69,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Atmospheric aerosols—tiny liquid droplets or solid particles suspended in air—influence Earth's radiation budget both directly and indirectly. Directly, bright sulfate or sea-salt aerosols scatter incoming sunlight back to space, exerting a net cooling effect, whereas dark black carbon absorbs solar radiation and warms the atmosphere. ----. Because aerosol concentrations and optical properties vary sharply in space and time, they remain one of the largest sources of uncertainty in climate projections.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Black carbon reflects all incoming sunlight and cools the lower atmosphere"
+        },
+        {
+          "id": "b",
+          "text": "Aerosols play no role in cloud formation or Earth's energy balance"
+        },
+        {
+          "id": "c",
+          "text": "Indirectly, aerosols act as cloud condensation nuclei that alter cloud brightness, droplet size, and lifetime"
+        },
+        {
+          "id": "d",
+          "text": "Climate models have zero uncertainty regarding aerosol radiative forcing"
+        },
+        {
+          "id": "e",
+          "text": "Atmospheric aerosols remain suspended for millions of years without ever changing in concentration"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Doğrudan saçılma/soğurma etkisinden sonra 'Indirectly' ile bulut yoğunlaşma çekirdeği olarak bulut parlaklığı, damlacık boyutu ve ömrünü değiştirme etkisini anlatan C şıkkı yapıyı kusursuz tamamlar."
+    },
+    {
+      "position": 70,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Autonomous rover navigation in planetary exploration differs markedly from driving on Earth due to communication delays and rugged terrain. Radio signals between Earth and Mars can take several to over twenty minutes each way, making real-time remote joysticking impractical during hazards. ----. By combining stereo cameras, inertial sensors, and hazard-avoidance algorithms, rovers can plan safe paths around boulders, steep slopes, and soft sand.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Real-time human steering from Earth is effortless during Martian dust storms"
+        },
+        {
+          "id": "b",
+          "text": "Planetary surfaces are completely flat and free of rocks or slopes"
+        },
+        {
+          "id": "c",
+          "text": "Radio waves travel instantaneously between Mars and Earth with zero transmission delay"
+        },
+        {
+          "id": "d",
+          "text": "Consequently, modern rovers rely increasingly on onboard autonomy to perceive obstacles and drive safely"
+        },
+        {
+          "id": "e",
+          "text": "Stereo cameras and inertial sensors are forbidden on spacecraft missions"
+        }
+      ],
+      "correct": "d",
+      "explanation": "İletişim gecikmeleri nedeniyle uzaktan anlık kontrolün pratik olmaması, araç içi otonomiye olan ihtiyacı (D şıkkı) ve stereo kamera/tehlike kaçınma algoritmalarını anlatan son cümleyi mantıklı kılar."
+    },
+    {
+      "position": 71,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Geothermal energy harnesses heat stored beneath Earth's surface from primordial planetary heat and radioactive decay.\n(II) Enhanced geothermal systems create or stimulate fracture networks in hot dry rock to circulate fluid where natural permeability and water are limited.\n(III) Unlike weather-dependent renewables, geothermal plants can provide steady baseload power day and night.\n(IV) Induced seismicity during fluid injection requires careful site selection and real-time seismic monitoring.\n(V) Gothic cathedrals featured pointed arches, ribbed vaults, and large stained-glass windows.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "I–IV. cümleler jeotermal enerjiyi, geliştirilmiş jeotermal sistemleri, baz yük üretimini ve tetiklenen sismisiteyi ele alırken V. cümle Gotik katedrallerden bahsederek anlam bütünlüğünü bozar."
+    },
+    {
+      "position": 72,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Bioluminescence is the biochemical emission of visible light by living organisms through a light-producing reaction involving luciferin and luciferase enzymes.\n(II) It is widespread among marine organisms—from comb jellies and copepods to deep-sea anglerfish—as well as certain terrestrial fungi and insects.\n(III) Organisms use bioluminescence for functions such as counterillumination camouflage, prey attraction, predator deterrence, and mate signaling.\n(IV) Studying marine bioluminescence has also provided valuable molecular tools for biological imaging and reporter assays.\n(V) Classical Greek tragedies were performed in open-air theaters with a chorus and masked actors.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "I–IV. cümleler biyolüminesansın biyokimyasını, görüldüğü canlıları, ekolojik işlevlerini ve biyolojik görüntülemedeki kullanımını anlatırken V. cümle antik Yunan trajedilerine geçer."
+    },
+    {
+      "position": 73,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Optical fibers guide light pulses over long distances through total internal reflection inside a high-refractive-index core surrounded by a lower-refractive-index cladding.\n(II) Low attenuation and wide bandwidth make fiber-optic cables the backbone of high-speed global telecommunications networks.\n(III) Signal dispersion and nonlinearity can distort pulses over very long spans, requiring optical amplifiers and dispersion compensation.\n(IV) Fiber-optic sensors are also used to measure strain, temperature, and pressure inside bridges, pipelines, and downhole wells.\n(V) Impressionist music favored fluid harmonies, modal scales, and evocative orchestral timbre over strict sonata form.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "I–IV. cümleler optik fiberlerin çalışma ilkesini, telekomünikasyondaki rolünü, dispersiyon sorununu ve sensör uygulamalarını ele alırken V. cümle empresyonist müzikten söz eder."
+    },
+    {
+      "position": 74,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Mangroves grow in intertidal tropical and subtropical coastlines where saline water and oxygen-poor sediments challenge most terrestrial plants.\n(II) Specialized root structures—such as prop roots and pneumatophores—help anchor trees in shifting mud and facilitate gas exchange.\n(III) Mangrove forests protect coastal communities by attenuating wave energy and stabilizing shoreline sediments.\n(IV) They also serve as vital nursery habitats for commercially important fish and crustaceans.\n(V) Baroque concertos typically contrasted a small group of soloists with the full string ensemble.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "I–IV. cümleler mangrov ormanlarının kıyı ekolojisindeki yerini, kök adaptasyonlarını, dalga sönümleme ve fidanlık işlevlerini anlatırken V. cümle barok konçertolardan bahseder."
+    },
+    {
+      "position": 75,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Mass spectrometry identifies and quantifies chemical compounds by ionizing molecules and separating the resulting ions according to their mass-to-charge ratio.\n(II) Coupling gas or liquid chromatography with mass spectrometry enables researchers to resolve complex mixtures in environmental, forensic, and metabolomic studies.\n(III) High-resolution mass analyzers can determine elemental formulas by measuring ion masses with sub-parts-per-million accuracy.\n(IV) Tandem mass spectrometry fragments selected precursor ions to reveal structural features of unknown analytes.\n(V) Ancient Roman aqueducts transported water over long distances using gravity and carefully calculated channel gradients.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "I–IV. cümleler kütle spektrometrisinin prensibini, kromatografi ile birleştirilmesini, yüksek çözünürlüklü kütle ölçümünü ve tandem analizini anlatırken V. cümle antik Roma su kemerlerine geçer."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Soil organic matter stores a large pool of terrestrial carbon and improves soil aggregation, infiltration, and nutrient retention.\n(II) Conservation tillage, cover cropping, and diverse crop rotations can help maintain or rebuild soil organic carbon in agricultural fields.\n(III) Conversely, intensive tillage and bare fallow can accelerate organic matter decomposition and increase erosion risk.\n(IV) Soil carbon accrual is constrained by climate, mineralogy, and nitrogen availability, making site-specific management essential.\n(V) Woodblock printing in East Asia enabled the wide reproduction of illustrated texts and calendars centuries before movable metal type.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "I–IV. cümleler toprak organik maddesinin işlevini, tarımsal uygulamaların etkisini ve karbon birikiminin sınırlarını ele alırken V. cümle Doğu Asya'da ağaç baskı tekniğinden söz eder."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Supercapacitors store electrical energy primarily through electrostatic charge separation at an electrode-electrolyte interface rather than slow bulk chemical reactions.\n(II) Because charge and discharge involve ion adsorption and desorption rather than phase transformations, supercapacitors deliver high power density and long cycle life.\n(III) However, their energy density is typically lower than that of lithium-ion batteries, limiting standalone use in long-range electric vehicles.\n(IV) Hybrid energy storage systems often pair supercapacitors with batteries to handle rapid power bursts while preserving energy capacity.\n(V) Byzantine mosaic artists arranged small glass and stone tesserae to reflect light across curved church interiors.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "I–IV. cümleler süperkapasitörlerin enerji depolama mekanizmasını, yüksek güç yoğunluğunu, enerji yoğunluğu sınırını ve bataryalarla hibrit kullanımını anlatırken V. cümle Bizans mozaik sanatından bahseder."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Invasive alien species are non-native organisms introduced outside their natural range that establish, spread, and harm native ecosystems, economies, or human health.\n(II) Island ecosystems are particularly susceptible to invasive predators and competitors because native species often lack evolved defenses against them.\n(III) Invasive plants can alter fire regimes, hydrology, and nutrient cycling by outcompeting native flora.\n(IV) Early detection, rapid response, and strict biosecurity pathways are widely recognized as cost-effective defenses against biological invasions.\n(V) Renaissance cartographers incorporated latitude and longitude grids to improve oceanic navigation.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "I–IV. cümleler istilacı yabancı türleri, ada ekosistemlerinin kırılganlığını, bitki istilalarının etkilerini ve biyogüvenlik önlemlerini anlatırken V. cümle Rönesans haritacılığından söz eder."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Cryo-electron tomography reconstructs three-dimensional structures of pleomorphic macromolecular complexes and cellular organelles in their native hydrated state.\n(II) Specimens are flash-frozen in vitreous ice so that water molecules form an amorphous glass rather than crystalline ice that would damage biological structures and scatter electrons strongly.\n(III) A tilt series of two-dimensional projection images is collected at low electron doses and computationally aligned into a three-dimensional tomogram.\n(IV) Subtomogram averaging improves resolution by combining identical repeating structural units within the reconstructed volume.\n(V) Early photographic processes such as daguerreotypes required long exposure times on silver-coated copper plates.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "I–IV. cümleler kriyo-elektron tomografi sürecini, camsı buzda dondurmayı, eğim serisi görüntülemeyi ve alt-tomogram ortalamayı incelerken V. cümle dagerreyotip fotoğraf tekniğine geçer."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Hydrological drought develops when prolonged precipitation deficits reduce streamflow, reservoir storage, and groundwater recharge over months or years.\n(II) Unlike meteorological drought, which is defined primarily by below-average rainfall, hydrological drought reflects cumulative water balance deficits across watersheds.\n(III) Reservoirs and aquifers can buffer short dry spells, but extended droughts draw down stored reserves and constrain irrigation and municipal supply.\n(IV) Integrated drought monitoring combines precipitation indices, soil moisture models, and stream-gauge data to assess severity.\n(V) Impressionist sculpture explored textured surfaces and dynamic movement in bronze and wax.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "I–IV. cümleler hidrolojik kuraklığı, meteorolojik kuraklıktan farkını, rezervuar/akifer etkisini ve izleme yöntemlerini anlatırken V. cümle empresyonist heykel sanatından bahsederek anlam bütünlüğünü bozar."
+    }
+  ]
+}
