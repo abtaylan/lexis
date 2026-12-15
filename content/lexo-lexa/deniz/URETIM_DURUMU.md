@@ -15,3 +15,9 @@
 3. Köprü: S64E1 gemide açılır ve Zeynep'in mermer çiçeğine değinir. Hint S63E7'de nahuda İdris'in gemisi hacıları alıyordu; S64'te gemi ticaret yüküyle Malabar'a gidiyor. Hacıların gemiden nasıl ayrıldığı yazılmadı, istenirse S64E1'e bir cümle eklenir.
 3b. S64E3'te anonim yaşlı denizci 'gri sakallı' yazıldı (tarihî kişi değil, taramada sorun yok).
 4. Supabase Secret key sohbete yapıştırılırsa yenile.
+
+
+## S65 (Seylan ve Maldivler, A2+)
+- EN 3041 kelime, 0 uyarı; TR build_tr + tr_check TAMAM.
+- İbn Battuta bölümü (S65E7): yalnızca defter ve anlatıcı sesi, figür yok; ayrıntılar "insanlar söyler" ile temkinli yazıldı.
+- Doğrulama: Maldivler kauri parası ve kadılık için web taraması yapıldı (DOGRULAMA_LISTESI satır 3-5).
