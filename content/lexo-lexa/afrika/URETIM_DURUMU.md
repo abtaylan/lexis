@@ -8,7 +8,8 @@
 | EN ses / DB / rozet | bekliyor |
 | Kod entegrasyonu (backend `STORIES` story 8, web/mobil `STORY_COUNT=9`, bookApi/books, landing şerit + `/cocuk` kartı `soon`, 13 dilde `story9` ve `afrika`) | yapıldı; tsc landing/web/mobil temiz, `py_compile` temiz; migration 155 dosyası yazıldı, **uygulanmadı** |
 | `.gitignore` (afrika/audio, audio_dry) | eklendi |
-| Kapak (`web/public/book-covers/afrika.svg`), karakter kartları, Sticker & Atölye 7 ürün, `pack-titles.json` | bekliyor |
+| Kapak (`web/public/book-covers/afrika.svg`) + 30 karakter kartı (`gorseller/karakterler/*.svg`, `karakterler.html`) | yazıldı (15 Aralık 2026), gözle kontrol edildi |
+| Sticker & Atölye 7 ürün, `pack-titles.json` | bekliyor |
 
 ## Açık maddeler
 1. DOGRULAMA_LISTESI.md içindeki "bekliyor" maddeleri; S73E3 (safari), S74E2 ve S74E4 doğrulandı.
