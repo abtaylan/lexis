@@ -24,7 +24,7 @@ from app.services.mock_blueprints import (
     SHORT_DURATION_MIN,
     TOTAL,
     blueprint_for,
-    short_quota,
+    quota_from_counts,
 )
 
 router = APIRouter()
@@ -72,7 +72,10 @@ def build_session_questions(exam_type: str, lang: str, field: str | None, mock_n
         raise HTTPException(404, "Bu deneme henüz hazır değil")
     if kind == "full":
         return rows
-    quota = short_quota(exam_type)
+    counts: dict[str, int] = {}
+    for r in rows:
+        counts[r["category"]] = counts.get(r["category"], 0) + 1
+    quota = quota_from_counts(counts)  # denemenin gerçek dağılımına göre (YÖKDİL dosyalarında dağılım değişebilir)
     taken: dict[str, int] = {}
     picked = []
     for r in rows:

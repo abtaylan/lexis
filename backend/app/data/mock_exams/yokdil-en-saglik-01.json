@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yokdil",
+  "lang": "en",
+  "field": "saglik",
+  "mock_no": 1,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Chronic inflammation in the airways can ---- structural remodeling of the bronchial walls over time, making airflow limitation progressively harder to reverse.",
+      "options": [
+        {
+          "id": "a",
+          "text": "conceal"
+        },
+        {
+          "id": "b",
+          "text": "postpone"
+        },
+        {
+          "id": "c",
+          "text": "induce"
+        },
+        {
+          "id": "d",
+          "text": "dilute"
+        },
+        {
+          "id": "e",
+          "text": "alleviate"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Induce' (yol açmak, tetiklemek) kronik inflamasyonun zamanla hava yollarında yapısal yeniden şekillenmeye neden olmasını anlamca ve bağlamsal olarak en doğru karşılar."
+    },
+    {
+      "position": 2,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Early screening programs are vital because many malignancies remain ---- during their initial stages, delaying clinical diagnosis until later progression.",
+      "options": [
+        {
+          "id": "a",
+          "text": "contagious"
+        },
+        {
+          "id": "b",
+          "text": "asymptomatic"
+        },
+        {
+          "id": "c",
+          "text": "benign"
+        },
+        {
+          "id": "d",
+          "text": "hereditary"
+        },
+        {
+          "id": "e",
+          "text": "reversible"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Asymptomatic' (semptomsuz, belirti vermeyen) malignitelerin erken evrelerde belirti göstermeyip tanıyı geciktirmesiyle uyumludur."
+    },
+    {
+      "position": 3,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Broad-spectrum antibiotics should be prescribed ---- to minimize the emergence of multidrug-resistant bacterial strains in hospital settings.",
+      "options": [
+        {
+          "id": "a",
+          "text": "reluctantly"
+        },
+        {
+          "id": "b",
+          "text": "sporadically"
+        },
+        {
+          "id": "c",
+          "text": "ambiguously"
+        },
+        {
+          "id": "d",
+          "text": "judiciously"
+        },
+        {
+          "id": "e",
+          "text": "recklessly"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Judiciously' (akıllıca, ölçülü ve dikkatli bir şekilde) direnç gelişimini azaltmak için antibiyotiklerin yerinde kullanılması gerektiğini ifade eder."
+    },
+    {
+      "position": 4,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Adequate hydration helps ---- the viscosity of respiratory secretions, facilitating mucociliary clearance in patients with acute bronchitis.",
+      "options": [
+        {
+          "id": "a",
+          "text": "stabilize"
+        },
+        {
+          "id": "b",
+          "text": "reduce"
+        },
+        {
+          "id": "c",
+          "text": "complicate"
+        },
+        {
+          "id": "d",
+          "text": "intensify"
+        },
+        {
+          "id": "e",
+          "text": "prolong"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Sıvı alımının solunum salgılarının yoğunluğunu azaltarak ('reduce') atılımını kolaylaştırması tıbbi fizyolojiyle birebir örtüşür."
+    },
+    {
+      "position": 5,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The clinical trial was terminated early after interim data revealed an ---- increase in adverse cardiovascular events among the treatment group.",
+      "options": [
+        {
+          "id": "a",
+          "text": "optional"
+        },
+        {
+          "id": "b",
+          "text": "negligible"
+        },
+        {
+          "id": "c",
+          "text": "unacceptable"
+        },
+        {
+          "id": "d",
+          "text": "indifferent"
+        },
+        {
+          "id": "e",
+          "text": "inconsistent"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Unacceptable' (kabul edilemez) advers kardiyovasküler olaylardaki artış nedeniyle klinik çalışmanın erken sonlandırılma gerekçesini mantıklı kılar."
+    },
+    {
+      "position": 6,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Neurotransmitters cross the synaptic cleft to ---- signals from one neuron to another, coordinating sensory processing and motor responses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "transmit"
+        },
+        {
+          "id": "b",
+          "text": "fragment"
+        },
+        {
+          "id": "c",
+          "text": "deplete"
+        },
+        {
+          "id": "d",
+          "text": "suppress"
+        },
+        {
+          "id": "e",
+          "text": "obstruct"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Transmit' (iletmek, aktarmak) nörotransmitterlerin sinaptik aralık üzerinden sinyalleri nöronlar arasında taşıma işlevini anlatır."
+    },
+    {
+      "position": 7,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "A balanced diet rich in soluble fiber can ---- postprandial spikes in blood glucose by slowing carbohydrate absorption in the small intestine.",
+      "options": [
+        {
+          "id": "a",
+          "text": "aggravate"
+        },
+        {
+          "id": "b",
+          "text": "fabricate"
+        },
+        {
+          "id": "c",
+          "text": "disrupt"
+        },
+        {
+          "id": "d",
+          "text": "trigger"
+        },
+        {
+          "id": "e",
+          "text": "attenuate"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Attenuate' (hafifletmek, zayıflatmak) emilimi yavaşlatarak yemek sonrası kan şekeri sıçramalarını azaltmayı ifade eder."
+    },
+    {
+      "position": 8,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Strict adherence to hand hygiene protocols remains one of the most cost-effective measures for preventing ---- infections in intensive care units.",
+      "options": [
+        {
+          "id": "a",
+          "text": "seasonal"
+        },
+        {
+          "id": "b",
+          "text": "autoimmune"
+        },
+        {
+          "id": "c",
+          "text": "nutritional"
+        },
+        {
+          "id": "d",
+          "text": "nosocomial"
+        },
+        {
+          "id": "e",
+          "text": "congenital"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Nosocomial' (hastane kaynaklı) yoğun bakım ünitelerindeki el hijyeni protokollerinin önlemeyi hedeflediği enfeksiyon türüdür."
+    },
+    {
+      "position": 9,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Pharmacokinetic studies examine how the human body ---- a drug through absorption, distribution, metabolism, and excretion.",
+      "options": [
+        {
+          "id": "a",
+          "text": "inventories"
+        },
+        {
+          "id": "b",
+          "text": "duplicates"
+        },
+        {
+          "id": "c",
+          "text": "substitutes"
+        },
+        {
+          "id": "d",
+          "text": "processes"
+        },
+        {
+          "id": "e",
+          "text": "ignores"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Processes' (işler, metabolize/süreçten geçirir) ADME aşamalarıyla ilacın vücuttaki serüvenini açıklar."
+    },
+    {
+      "position": 10,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Prolonged exposure to loud occupational noise can cause ---- sensorineural hearing loss due to irreversible damage to cochlear hair cells.",
+      "options": [
+        {
+          "id": "a",
+          "text": "occasional"
+        },
+        {
+          "id": "b",
+          "text": "mild"
+        },
+        {
+          "id": "c",
+          "text": "temporary"
+        },
+        {
+          "id": "d",
+          "text": "superficial"
+        },
+        {
+          "id": "e",
+          "text": "permanent"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Koklear tüy hücrelerindeki geri dönüşsüz hasarın 'permanent' (kalıcı) işitme kaybına yol açması cümledeki 'irreversible' ifadesiyle uyumludur."
+    },
+    {
+      "position": 11,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "By the time the patient ---- to the emergency department, the sepsis had already begun to impair renal perfusion.",
+      "options": [
+        {
+          "id": "a",
+          "text": "would be admitted"
+        },
+        {
+          "id": "b",
+          "text": "is admitted"
+        },
+        {
+          "id": "c",
+          "text": "had admitted"
+        },
+        {
+          "id": "d",
+          "text": "was admitted"
+        },
+        {
+          "id": "e",
+          "text": "has been admitted"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'By the time + Simple Past' yapısı ile ana cümledeki 'had already begun' (Past Perfect) zaman uyumu için edilgen 'was admitted' doğru yapıdır."
+    },
+    {
+      "position": 12,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Patients ---- anticoagulant therapy must be monitored regularly to strike a balance between preventing thrombosis and avoiding excessive bleeding.",
+      "options": [
+        {
+          "id": "a",
+          "text": "receiving"
+        },
+        {
+          "id": "b",
+          "text": "receive"
+        },
+        {
+          "id": "c",
+          "text": "received"
+        },
+        {
+          "id": "d",
+          "text": "to be receiving"
+        },
+        {
+          "id": "e",
+          "text": "having receive"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Patients who receive anticoagulant therapy' anlamını veren kısaltılmış aktif sıfat fiil (participle) yapısı 'receiving'dir."
+    },
+    {
+      "position": 13,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- the vaccine demonstrated high efficacy in phase II trials, larger multicenter studies were still required to confirm long-term safety.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Although"
+        },
+        {
+          "id": "b",
+          "text": "Unless"
+        },
+        {
+          "id": "c",
+          "text": "Whereas"
+        },
+        {
+          "id": "d",
+          "text": "Provided that"
+        },
+        {
+          "id": "e",
+          "text": "Because"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Yüksek etkililiğe rağmen ('Although') daha geniş güvenlik araştırmalarına ihtiyaç duyulması zıtlık bağlacı gerektirir."
+    },
+    {
+      "position": 14,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Vaccination campaigns have substantially reduced measles incidence ---- regions where high immunization coverage has been sustained.",
+      "options": [
+        {
+          "id": "a",
+          "text": "onto"
+        },
+        {
+          "id": "b",
+          "text": "beneath"
+        },
+        {
+          "id": "c",
+          "text": "in"
+        },
+        {
+          "id": "d",
+          "text": "amid"
+        },
+        {
+          "id": "e",
+          "text": "toward"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Belirli coğrafi veya idari alanlarda görülme sıklığından bahsederken standart yer edatı 'in' kullanılır."
+    },
+    {
+      "position": 15,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Had the clinician ---- the drug interaction earlier, the patient might not have experienced severe hepatotoxicity.",
+      "options": [
+        {
+          "id": "a",
+          "text": "identifying"
+        },
+        {
+          "id": "b",
+          "text": "identified"
+        },
+        {
+          "id": "c",
+          "text": "been identified"
+        },
+        {
+          "id": "d",
+          "text": "identifies"
+        },
+        {
+          "id": "e",
+          "text": "identify"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Devrik Type 3 koşul cümlesi ('Had + subject + V3') geçmişe yönelik varsayımsal durumu ifade etmek için 'identified' gerektirir."
+    },
+    {
+      "position": 16,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Neither lifestyle modification alone ---- pharmacotherapy alone is consistently sufficient for severe dyslipidemia without comprehensive risk management.",
+      "options": [
+        {
+          "id": "a",
+          "text": "nor"
+        },
+        {
+          "id": "b",
+          "text": "or"
+        },
+        {
+          "id": "c",
+          "text": "so"
+        },
+        {
+          "id": "d",
+          "text": "but"
+        },
+        {
+          "id": "e",
+          "text": "and"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Neither ... nor ...' eşdizimli bağlaç yapısının ikinci kısmında 'nor' kullanılır."
+    },
+    {
+      "position": 17,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Several novel biomarkers ---- over the past decade to improve the early detection of traumatic brain injury.",
+      "options": [
+        {
+          "id": "a",
+          "text": "were investigating"
+        },
+        {
+          "id": "b",
+          "text": "will have investigated"
+        },
+        {
+          "id": "c",
+          "text": "had investigated"
+        },
+        {
+          "id": "d",
+          "text": "are investigated"
+        },
+        {
+          "id": "e",
+          "text": "have been investigated"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Over the past decade' ifadesi Present Perfect gerektirir ve biyobelirteçlerin araştırılması edilgen bir süreç olduğundan 'have been investigated' doğrudur."
+    },
+    {
+      "position": 18,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The diagnostic accuracy of magnetic resonance imaging depends largely ---- the specific imaging sequence and field strength employed.",
+      "options": [
+        {
+          "id": "a",
+          "text": "for"
+        },
+        {
+          "id": "b",
+          "text": "on"
+        },
+        {
+          "id": "c",
+          "text": "at"
+        },
+        {
+          "id": "d",
+          "text": "from"
+        },
+        {
+          "id": "e",
+          "text": "with"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Depend on/upon' ('-e bağlı olmak') fiil-edat eşleşmesi İngilizcede standart ve doğrudur."
+    },
+    {
+      "position": 19,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The researchers developed a predictive model ---- estimates readmission risk within thirty days of hospital discharge.",
+      "options": [
+        {
+          "id": "a",
+          "text": "whose"
+        },
+        {
+          "id": "b",
+          "text": "where"
+        },
+        {
+          "id": "c",
+          "text": "which"
+        },
+        {
+          "id": "d",
+          "text": "whom"
+        },
+        {
+          "id": "e",
+          "text": "when"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Cansız/soyut bir nesne olan 'predictive model'i niteleyen ve takip eden 'estimates' fiilinin öznesi konumundaki ilgi zamiri 'which'tir."
+    },
+    {
+      "position": 20,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- proper sterilization of surgical instruments, postoperative wound infections can rise sharply even in minor procedures.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Regarding"
+        },
+        {
+          "id": "b",
+          "text": "In addition to"
+        },
+        {
+          "id": "c",
+          "text": "Despite"
+        },
+        {
+          "id": "d",
+          "text": "Along with"
+        },
+        {
+          "id": "e",
+          "text": "Without"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Without proper sterilization' ('uygun sterilizasyon olmaksızın') koşul/eksiklik anlamını vererek enfeksiyon riskindeki artışı mantıklı biçimde açıklar."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Sleep plays a fundamental role in metabolic regulation and immune function. Insufficient sleep duration or fragmented sleep architecture can (21) ---- insulin sensitivity and elevate systemic markers of inflammation. Over time, these physiological disturbances may (22) ---- an increased risk of type 2 diabetes and hypertension. Furthermore, sleep deprivation impairs cognitive performance, (23) ---- attention span, working memory, and decision-making speed. Public health guidelines therefore emphasize consistent sleep hygiene (24) ---- a core pillar of preventive medicine, alongside regular physical activity and balanced nutrition. Addressing sleep disorders early can (25) ---- long-term cardiometabolic burdens in at-risk populations.",
+      "question_text": "Blank (21)",
+      "options": [
+        {
+          "id": "a",
+          "text": "impair"
+        },
+        {
+          "id": "b",
+          "text": "restore"
+        },
+        {
+          "id": "c",
+          "text": "multiply"
+        },
+        {
+          "id": "d",
+          "text": "stabilize"
+        },
+        {
+          "id": "e",
+          "text": "enhance"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Yetersiz veya bölünmüş uykunun insülin duyarlılığını bozması ('impair') ve inflamasyonu artırması bağlama uygundur."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Sleep plays a fundamental role in metabolic regulation and immune function. Insufficient sleep duration or fragmented sleep architecture can (21) ---- insulin sensitivity and elevate systemic markers of inflammation. Over time, these physiological disturbances may (22) ---- an increased risk of type 2 diabetes and hypertension. Furthermore, sleep deprivation impairs cognitive performance, (23) ---- attention span, working memory, and decision-making speed. Public health guidelines therefore emphasize consistent sleep hygiene (24) ---- a core pillar of preventive medicine, alongside regular physical activity and balanced nutrition. Addressing sleep disorders early can (25) ---- long-term cardiometabolic burdens in at-risk populations.",
+      "question_text": "Blank (22)",
+      "options": [
+        {
+          "id": "a",
+          "text": "refrain from"
+        },
+        {
+          "id": "b",
+          "text": "contribute to"
+        },
+        {
+          "id": "c",
+          "text": "result from"
+        },
+        {
+          "id": "d",
+          "text": "guard against"
+        },
+        {
+          "id": "e",
+          "text": "compensate for"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Contribute to an increased risk' ('artan riske katkıda bulunmak / yol açmak') fizyolojik bozuklukların hastalıklara zemin hazırlamasını doğru ifade eder."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Sleep plays a fundamental role in metabolic regulation and immune function. Insufficient sleep duration or fragmented sleep architecture can (21) ---- insulin sensitivity and elevate systemic markers of inflammation. Over time, these physiological disturbances may (22) ---- an increased risk of type 2 diabetes and hypertension. Furthermore, sleep deprivation impairs cognitive performance, (23) ---- attention span, working memory, and decision-making speed. Public health guidelines therefore emphasize consistent sleep hygiene (24) ---- a core pillar of preventive medicine, alongside regular physical activity and balanced nutrition. Addressing sleep disorders early can (25) ---- long-term cardiometabolic burdens in at-risk populations.",
+      "question_text": "Blank (23)",
+      "options": [
+        {
+          "id": "a",
+          "text": "affecting"
+        },
+        {
+          "id": "b",
+          "text": "affected"
+        },
+        {
+          "id": "c",
+          "text": "to affect"
+        },
+        {
+          "id": "d",
+          "text": "having affected"
+        },
+        {
+          "id": "e",
+          "text": "affect"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Önceki cümleciğin ('sleep deprivation impairs cognitive performance') sonucunu/etki alanını tanımlayan aktif kısaltma 'affecting'dir."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Sleep plays a fundamental role in metabolic regulation and immune function. Insufficient sleep duration or fragmented sleep architecture can (21) ---- insulin sensitivity and elevate systemic markers of inflammation. Over time, these physiological disturbances may (22) ---- an increased risk of type 2 diabetes and hypertension. Furthermore, sleep deprivation impairs cognitive performance, (23) ---- attention span, working memory, and decision-making speed. Public health guidelines therefore emphasize consistent sleep hygiene (24) ---- a core pillar of preventive medicine, alongside regular physical activity and balanced nutrition. Addressing sleep disorders early can (25) ---- long-term cardiometabolic burdens in at-risk populations.",
+      "question_text": "Blank (24)",
+      "options": [
+        {
+          "id": "a",
+          "text": "upon"
+        },
+        {
+          "id": "b",
+          "text": "like"
+        },
+        {
+          "id": "c",
+          "text": "than"
+        },
+        {
+          "id": "d",
+          "text": "into"
+        },
+        {
+          "id": "e",
+          "text": "as"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Emphasize X as a core pillar' ('X'i temel bir dayanak olarak vurgulamak') kalıbında 'as' kullanılır."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Sleep plays a fundamental role in metabolic regulation and immune function. Insufficient sleep duration or fragmented sleep architecture can (21) ---- insulin sensitivity and elevate systemic markers of inflammation. Over time, these physiological disturbances may (22) ---- an increased risk of type 2 diabetes and hypertension. Furthermore, sleep deprivation impairs cognitive performance, (23) ---- attention span, working memory, and decision-making speed. Public health guidelines therefore emphasize consistent sleep hygiene (24) ---- a core pillar of preventive medicine, alongside regular physical activity and balanced nutrition. Addressing sleep disorders early can (25) ---- long-term cardiometabolic burdens in at-risk populations.",
+      "question_text": "Blank (25)",
+      "options": [
+        {
+          "id": "a",
+          "text": "provoke"
+        },
+        {
+          "id": "b",
+          "text": "mitigate"
+        },
+        {
+          "id": "c",
+          "text": "perpetuate"
+        },
+        {
+          "id": "d",
+          "text": "inflame"
+        },
+        {
+          "id": "e",
+          "text": "exacerbate"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Uyku bozukluklarının erken ele alınmasının uzun vadeli kardiyometabolik yükü hafifletmesi ('mitigate') koruyucu hekimlik mantığıyla uyumludur."
+    },
+    {
+      "position": 26,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Although telemedicine expands access to specialist consultations in remote areas, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "it cannot fully replace physical examinations when palpation or auscultation is required"
+        },
+        {
+          "id": "b",
+          "text": "diagnostic imaging is no longer needed for acute neurological emergencies"
+        },
+        {
+          "id": "c",
+          "text": "telemedicine automatically guarantees lower medication costs for every household"
+        },
+        {
+          "id": "d",
+          "text": "rural clinics have already eliminated all shortages of medical equipment"
+        },
+        {
+          "id": "e",
+          "text": "patients living in metropolitan centers rarely use digital health portals"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Although' zıtlığıyla tele-tıbbın erişimi artırmasına rağmen palpasyon veya oskültasyon gerektiren fizik muayenenin yerini tam tutamayacağı ('A') mantıklı bir karşıtlık kurar."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Antibiotic stewardship programs are implemented in hospitals so that ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "microbiological cultures are skipped before initiating targeted therapy"
+        },
+        {
+          "id": "b",
+          "text": "antimicrobial resistance is slowed and patient outcomes are improved"
+        },
+        {
+          "id": "c",
+          "text": "infection control committees reduce handwashing stations in inpatient wards"
+        },
+        {
+          "id": "d",
+          "text": "broad-spectrum agents are prescribed for every mild viral upper respiratory infection"
+        },
+        {
+          "id": "e",
+          "text": "hospital pharmacies discard unused medications without tracking consumption"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'So that' amaç bağlacı, antibiyotik yönetiminin amacının direnci yavaşlatmak ve hasta sonuçlarını iyileştirmek ('A') olduğunu gösterir."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Because the gut microbiome interacts closely with the enteric nervous system, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "antibiotic exposure leaves gut microbial communities completely unchanged"
+        },
+        {
+          "id": "b",
+          "text": "the enteric nervous system operates entirely in isolation from biochemical signals"
+        },
+        {
+          "id": "c",
+          "text": "dietary changes never modify the diversity of microorganisms in the colon"
+        },
+        {
+          "id": "d",
+          "text": "intestinal bacteria have no metabolic impact on host immunity or digestion"
+        },
+        {
+          "id": "e",
+          "text": "alterations in microbial composition can influence gastrointestinal motility and mood regulation"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Because' neden-sonuç ilişkisiyle bağırsak mikrobiyotasının enterik sinir sistemiyle etkileşiminin motilite ve duygu durum düzenlemesini etkileyebilmesi ('A') tutarlıdır."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "---- unless underlying nutritional deficiencies and malabsorption are corrected.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hemoglobin levels always normalize instantaneously without dietary iron"
+        },
+        {
+          "id": "b",
+          "text": "Bone marrow production stops entirely when serum ferritin is normal"
+        },
+        {
+          "id": "c",
+          "text": "Iron-deficiency anemia may recur even after initial supplementation"
+        },
+        {
+          "id": "d",
+          "text": "Vitamin B12 absorption becomes unnecessary for red blood cell maturation"
+        },
+        {
+          "id": "e",
+          "text": "Routine blood counts become obsolete in managing chronic fatigue"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Unless' ('-medikçe / -mezse') koşuluyla, altta yatan beslenme eksikliği ve malabsorpsiyon düzeltilmezse demir eksikliği anemisinin tekrarlayabilmesi ('A') klinik olarak doğrudur."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "In addition to regulating calcium homeostasis, vitamin D ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "reduces sunlight exposure requirements to zero in northern latitudes"
+        },
+        {
+          "id": "b",
+          "text": "eliminates the need for weight-bearing exercise in osteoporosis prevention"
+        },
+        {
+          "id": "c",
+          "text": "prevents the body from synthesizing parathyroid hormone under all circumstances"
+        },
+        {
+          "id": "d",
+          "text": "modulates immune cell activity and supports musculoskeletal health"
+        },
+        {
+          "id": "e",
+          "text": "acts exclusively as a fat-soluble pigment in the epidermis"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'In addition to' ('-e ek olarak') kalsiyum dengesinin yanı sıra D vitamininin bağışıklık hücre aktivitesini düzenlediği ve kas-iskelet sağlığını desteklediği ('A') bilgisini ekler."
+    },
+    {
+      "position": 31,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Regular physical exercise enhances cardiovascular fitness by improving endothelial function and lowering resting heart rate.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kardiyovasküler zindeliği artırmak için düzenli fiziksel egzersiz, endotel işlevini iyileştirmeden dinlenim kalp hızını düşürmelidir."
+        },
+        {
+          "id": "b",
+          "text": "Düzenli fiziksel egzersiz, kardiyovasküler zindeliği artırmasına rağmen endotel işlevini ve dinlenim kalp hızını etkilemeyebilir."
+        },
+        {
+          "id": "c",
+          "text": "Endotel işlevinin iyileştirilmesi ve dinlenim kalp hızının düşürülmesi, yalnızca düzenli fiziksel egzersizle kardiyovasküler zindeliği sağlar."
+        },
+        {
+          "id": "d",
+          "text": "Düzenli fiziksel egzersiz, yalnızca endotel işlevini iyileştirdiğinde dinlenim kalp hızını düşürerek kardiyovasküler zindeliği korur."
+        },
+        {
+          "id": "e",
+          "text": "Düzenli fiziksel egzersiz, endotel işlevini iyileştirerek ve dinlenim kalp hızını düşürerek kardiyovasküler zindeliği artırır."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Enhances cardiovascular fitness' ('kardiyovasküler zindeliği artırır') ve 'by improving ... and lowering ...' ('iyileştirerek ve düşürerek') yapıları 'A' seçeneğinde tam ve eksiksiz çevrilmiştir."
+    },
+    {
+      "position": 32,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "While immunotherapy has transformed the prognosis of several cancers, not all patients respond equally to checkpoint inhibitors.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Çeşitli kanserlerin prognozunu dönüştüren immünoterapi, kontrol noktası inhibitörleri olmadan da eşit yanıt sağlar."
+        },
+        {
+          "id": "b",
+          "text": "Kontrol noktası inhibitörlerine eşit yanıt vermeyen hastalarda immünoterapi, kanser prognozunu nadiren dönüştürür."
+        },
+        {
+          "id": "c",
+          "text": "İmmünoterapi yalnızca bazı kanserlerin prognozunu dönüştürse de hastaların tamamı kontrol noktası inhibitörlerinden fayda görür."
+        },
+        {
+          "id": "d",
+          "text": "İmmünoterapi çeşitli kanserlerin prognozunu dönüştürmüş olsa da tüm hastalar kontrol noktası inhibitörlerine eşit şekilde yanıt vermez."
+        },
+        {
+          "id": "e",
+          "text": "İmmünoterapi çeşitli kanserlerin prognozunu dönüştürdüğü için tüm hastalar kontrol noktası inhibitörlerine eşit yanıt verir."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'While' zıtlığı ('-mış olsa da') ve 'not all patients respond equally' ('tüm hastalar eşit şekilde yanıt vermez') anlamı en doğru şekilde 'A'da verilmiştir."
+    },
+    {
+      "position": 33,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Erken teşhis ve multidisipliner bakım, kronik böbrek hastalığının son dönem böbrek yetmezliğine ilerlemesini yavaşlatmada kritik rol oynar.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chronic kidney disease progresses to end-stage renal failure unless early diagnosis and multidisciplinary care are provided immediately."
+        },
+        {
+          "id": "b",
+          "text": "Early diagnosis and multidisciplinary care play a critical role in slowing the progression of chronic kidney disease to end-stage renal failure."
+        },
+        {
+          "id": "c",
+          "text": "Slowing the progression of chronic kidney disease requires early diagnosis rather than multidisciplinary care in end-stage renal failure."
+        },
+        {
+          "id": "d",
+          "text": "Multidisciplinary care plays a vital role in diagnosing chronic kidney disease before it slows down renal failure."
+        },
+        {
+          "id": "e",
+          "text": "Early diagnosis and multidisciplinary care prevent chronic kidney disease from progressing to end-stage renal failure in all cases."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Kritik rol oynar' ('play a critical role'), 'ilerlemesini yavaşlatmada' ('in slowing the progression ... to end-stage renal failure') ifadeleri 'A' şıkkıyla birebir örtüşür."
+    },
+    {
+      "position": 34,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Yüksek kan basıncı uzun süre tedavi edilmezse kalp, beyin ve böbreklerde ciddi hasarlara yol açabilir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "If left untreated for a long time, high blood pressure can lead to severe damage in the heart, brain, and kidneys."
+        },
+        {
+          "id": "b",
+          "text": "Because high blood pressure is left untreated for a long time, it always causes irreversible damage to the heart and kidneys."
+        },
+        {
+          "id": "c",
+          "text": "High blood pressure may lead to damage in the heart, brain, and kidneys even when treated over a long period."
+        },
+        {
+          "id": "d",
+          "text": "Long-term treatment of high blood pressure is necessary to avoid severe damage to the heart rather than the kidneys."
+        },
+        {
+          "id": "e",
+          "text": "Unless high blood pressure is treated early, damage to the heart, brain, and kidneys cannot be prevented."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Uzun süre tedavi edilmezse' ('If left untreated for a long time') ve 'yol açabilir' ('can lead to severe damage') anlamları 'A' seçeneğinde tam karşılığını bulur."
+    },
+    {
+      "position": 35,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Antimicrobial resistance (AMR) occurs when microorganisms such as bacteria, fungi, viruses, and parasites evolve mechanisms that allow them to survive exposure to antimicrobial drugs that would normally kill them or inhibit their growth. Driven by factors including overuse and misuse of antimicrobials in human medicine and agriculture, as well as inadequate sanitation and infection prevention, AMR complicates the treatment of common infections and elevates risks associated with surgeries, organ transplantation, and cancer chemotherapy. Addressing AMR requires coordinated global surveillance, rapid diagnostic tools, infection control in healthcare facilities, and investment in new therapeutics.",
+      "question_text": "According to the passage, what is one of the consequences of antimicrobial resistance?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It increases risks linked to medical procedures such as surgery and chemotherapy."
+        },
+        {
+          "id": "b",
+          "text": "It restricts microorganisms from mutating in agricultural settings."
+        },
+        {
+          "id": "c",
+          "text": "It makes organ transplantation completely independent of infection control."
+        },
+        {
+          "id": "d",
+          "text": "It reduces the importance of sanitation in healthcare facilities."
+        },
+        {
+          "id": "e",
+          "text": "It eliminates the need for diagnostic testing in infectious diseases."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Parçada AMR'nin yaygın enfeksiyonların tedavisini zorlaştırdığı ve cerrahi, organ nakli ile kanser kemoterapisiyle ilişkili riskleri artırdığı ('elevates risks associated with surgeries, organ transplantation, and cancer chemotherapy') belirtilmiştir."
+    },
+    {
+      "position": 36,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Antimicrobial resistance (AMR) occurs when microorganisms such as bacteria, fungi, viruses, and parasites evolve mechanisms that allow them to survive exposure to antimicrobial drugs that would normally kill them or inhibit their growth. Driven by factors including overuse and misuse of antimicrobials in human medicine and agriculture, as well as inadequate sanitation and infection prevention, AMR complicates the treatment of common infections and elevates risks associated with surgeries, organ transplantation, and cancer chemotherapy. Addressing AMR requires coordinated global surveillance, rapid diagnostic tools, infection control in healthcare facilities, and investment in new therapeutics.",
+      "question_text": "Which of the following is mentioned as a factor driving antimicrobial resistance?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Strict global surveillance of all viral infections"
+        },
+        {
+          "id": "b",
+          "text": "Over-investment in rapid diagnostic technologies"
+        },
+        {
+          "id": "c",
+          "text": "Inappropriate or excessive use of antimicrobials in healthcare and agriculture"
+        },
+        {
+          "id": "d",
+          "text": "Complete eradication of bacteria from hospital environments"
+        },
+        {
+          "id": "e",
+          "text": "Universal access to new antimicrobial drugs"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metinde AMR'nin insan tıbbında ve tarımda antimikrobiyallerin aşırı ve yanlış kullanımı ('overuse and misuse of antimicrobials in human medicine and agriculture') gibi etkenlerle tetiklendiği açıkça ifade edilmiştir."
+    },
+    {
+      "position": 37,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Type 1 diabetes is characterized by autoimmune destruction of insulin-producing beta cells in the pancreatic islets, resulting in little or no endogenous insulin production. Consequently, affected individuals require lifelong exogenous insulin replacement to maintain blood glucose within target ranges. ----. Continuous glucose monitoring systems and automated insulin delivery pumps have helped many patients reduce glycemic variability and hypoglycemic episodes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Advances in diabetes technology have substantially improved daily disease management"
+        },
+        {
+          "id": "b",
+          "text": "Type 1 diabetes is primarily caused by excessive dietary sugar intake in adulthood"
+        },
+        {
+          "id": "c",
+          "text": "Pancreatic beta cells always regenerate spontaneously without medical intervention"
+        },
+        {
+          "id": "d",
+          "text": "Insulin therapy is only needed during occasional seasonal infections"
+        },
+        {
+          "id": "e",
+          "text": "Blood glucose monitoring has become unnecessary for insulin-treated patients"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Sonraki cümlede sürekli glukoz izleme sistemleri ve otomatik insülin pompalarının glisemik değişkenliği ve hipoglisemiyi azalttığından söz edilmesi, diyabet teknolojisindeki gelişmelerin günlük yönetimi iyileştirdiğini ('A') vurgular."
+    },
+    {
+      "position": 38,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Physician: Your recent lipid panel shows elevated LDL cholesterol, though your liver enzymes and kidney function are within normal limits.\nPatient: ----\nPhysician: We will start with structured dietary adjustments and regular aerobic exercise for three months, and then re-evaluate your levels before deciding if medication is needed.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Does a normal kidney test mean I should stop drinking water completely?"
+        },
+        {
+          "id": "b",
+          "text": "Should I double my dose of antibiotics before my next appointment?"
+        },
+        {
+          "id": "c",
+          "text": "Do I need to start cholesterol-lowering medication right away, or can we try lifestyle changes first?"
+        },
+        {
+          "id": "d",
+          "text": "Can I skip follow-up testing completely since my LDL is high?"
+        },
+        {
+          "id": "e",
+          "text": "Why did my liver enzymes become elevated after a single blood draw?"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Hekimin yanıtında üç ay boyunca diyet ve düzenli aerobik egzersizle başlayıp ardından ilaç gerekip gerekmediğine karar vereceğini belirtmesi, hastanın hemen ilaç mı yoksa önce yaşam tarzı değişikliği mi gerektiği yönündeki sorusuna ('A') karşılık gelir."
+    },
+    {
+      "position": 39,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Osteoporosis weakens bone mineral density and microarchitecture, thereby increasing susceptibility to fractures even from minor falls.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Minor falls are the primary cause of osteoporosis rather than a consequence of fragile bones."
+        },
+        {
+          "id": "b",
+          "text": "Osteoporosis strengthens bone microarchitecture so that fractures occur only after major trauma."
+        },
+        {
+          "id": "c",
+          "text": "Bone mineral density remains unaffected by osteoporosis until a fracture has already healed."
+        },
+        {
+          "id": "d",
+          "text": "Osteoporosis prevents fractures by increasing the thickness of cortical bone."
+        },
+        {
+          "id": "e",
+          "text": "Because osteoporosis degrades bone density and internal structure, bones fracture more easily after low-impact falls."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Osteoporozun kemik mineral yoğunluğunu ve mikro mimarisini zayıflatıp hafif düşmelerde bile kırık yatkınlığını artırması, 'A' şıkkında neden-sonuç ilişkisi korunarak yeniden ifade edilmiştir."
+    },
+    {
+      "position": 40,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Hypertension is a major modifiable risk factor for stroke, coronary artery disease, and heart failure.\n(II) Because it often produces no noticeable symptoms for years, regular blood pressure measurement is essential for early detection.\n(III) Reducing sodium intake, maintaining a healthy body weight, and engaging in regular physical activity help lower blood pressure.\n(IV) History museums around the world use climate-controlled display cases to protect ancient manuscripts from humidity.\n(V) When lifestyle modifications alone are insufficient, antihypertensive medications are prescribed to achieve target blood pressure goals.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Diğer tüm cümleler hipertansiyonun riskleri, belirtisiz seyri, yaşam tarzı önlemleri ve ilaç tedavisiyle ilgilidir; (IV) ise müzelerdeki nem kontrolüyle ilgili olup paragrafın anlam bütünlüğünü bozar."
+    },
+    {
+      "position": 41,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Regular aerobic activity helps ---- insulin resistance in skeletal muscle by increasing glucose transporter expression on cell membranes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "prolong"
+        },
+        {
+          "id": "b",
+          "text": "conceal"
+        },
+        {
+          "id": "c",
+          "text": "overcome"
+        },
+        {
+          "id": "d",
+          "text": "trigger"
+        },
+        {
+          "id": "e",
+          "text": "mimic"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Overcome' (aşmak, gidermek) düzenli aerobik egzersizin hücre zarlarındaki glukoz taşıyıcılarını artırarak insülin direncini yenmesini doğru biçimde ifade eder."
+    },
+    {
+      "position": 42,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Because neonates possess an immature blood-brain barrier, certain lipophilic medications can ---- central nervous system tissues far more readily than in adults.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dehydrate"
+        },
+        {
+          "id": "b",
+          "text": "immobilize"
+        },
+        {
+          "id": "c",
+          "text": "exclude"
+        },
+        {
+          "id": "d",
+          "text": "neutralize"
+        },
+        {
+          "id": "e",
+          "text": "penetrate"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Penetrate' (nüfuz etmek, geçmek) olgunlaşmamış kan-beyin bariyerinden lipofilik ilaçların merkezi sinir sistemi dokularına geçişini anlatır."
+    },
+    {
+      "position": 43,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Early rehabilitation following ischemic stroke aims to capitalize on neuroplasticity so that surviving neural circuits can ---- lost motor functions.",
+      "options": [
+        {
+          "id": "a",
+          "text": "stem from"
+        },
+        {
+          "id": "b",
+          "text": "compensate for"
+        },
+        {
+          "id": "c",
+          "text": "deteriorate into"
+        },
+        {
+          "id": "d",
+          "text": "interfere with"
+        },
+        {
+          "id": "e",
+          "text": "abstain from"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Compensate for' (telafi etmek) nöroplastisite sayesinde sağlam kalan sinir devrelerinin kaybedilen motor işlevleri üstlenmesini ifade eder."
+    },
+    {
+      "position": 44,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "A sharp decline in serum albumin levels may indicate ---- hepatic synthesis or excessive protein loss through the renal glomeruli.",
+      "options": [
+        {
+          "id": "a",
+          "text": "superficial"
+        },
+        {
+          "id": "b",
+          "text": "accelerated"
+        },
+        {
+          "id": "c",
+          "text": "impaired"
+        },
+        {
+          "id": "d",
+          "text": "voluntary"
+        },
+        {
+          "id": "e",
+          "text": "redundant"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Impaired' (bozulmuş, zayıflamış) karaciğerde albümin sentezinin azalmasını tıbbi bağlamda doğru karşılar."
+    },
+    {
+      "position": 45,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "To prevent cross-contamination during molecular testing, laboratory technicians must handle clinical specimens ---- under sterile biosafety cabinets.",
+      "options": [
+        {
+          "id": "a",
+          "text": "hastily"
+        },
+        {
+          "id": "b",
+          "text": "reluctantly"
+        },
+        {
+          "id": "c",
+          "text": "arbitrarily"
+        },
+        {
+          "id": "d",
+          "text": "meticulously"
+        },
+        {
+          "id": "e",
+          "text": "vaguely"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Meticulously' (titizlikle, özenle) çapraz bulaşmayı önlemek için örneklerin biyogüvenlik kabinlerinde dikkatle işlenmesi gerektiğini vurgular."
+    },
+    {
+      "position": 46,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Prolonged immobilization after orthopedic surgery increases venous stasis, thereby creating a ---- environment for deep vein thrombosis.",
+      "options": [
+        {
+          "id": "a",
+          "text": "favorable"
+        },
+        {
+          "id": "b",
+          "text": "hostile"
+        },
+        {
+          "id": "c",
+          "text": "transient"
+        },
+        {
+          "id": "d",
+          "text": "negligible"
+        },
+        {
+          "id": "e",
+          "text": "sterile"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Favorable' (elverişli, uygun) venöz stazın derin ven trombozu oluşumu için zemin hazırlamasını mantıksal olarak tamamlar."
+    },
+    {
+      "position": 47,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Although mild dehydration may cause only fatigue and headache, severe fluid depletion can rapidly ---- into hypovolemic shock.",
+      "options": [
+        {
+          "id": "a",
+          "text": "subside"
+        },
+        {
+          "id": "b",
+          "text": "dissolve"
+        },
+        {
+          "id": "c",
+          "text": "recede"
+        },
+        {
+          "id": "d",
+          "text": "escalate"
+        },
+        {
+          "id": "e",
+          "text": "fluctuate"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Escalate into' (tırmanmak, daha ağır bir tabloya dönüşmek) şiddetli sıvı kaybının hipovolemik şoka ilerlemesini ifade eder."
+    },
+    {
+      "position": 48,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Vaccine hesitancy often stems from misinformation, underscoring the need for clinicians to communicate immunization benefits ---- and transparently.",
+      "options": [
+        {
+          "id": "a",
+          "text": "indifferently"
+        },
+        {
+          "id": "b",
+          "text": "coercively"
+        },
+        {
+          "id": "c",
+          "text": "ambiguously"
+        },
+        {
+          "id": "d",
+          "text": "erratically"
+        },
+        {
+          "id": "e",
+          "text": "empathetically"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Empathetically' (empati kurarak, anlayışla) şeffaflıkla birlikte aşı tereddüdünü gidermede etkili klinik iletişimi tanımlar."
+    },
+    {
+      "position": 49,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- clinical guidelines recommend screening adults at age 45 for colorectal cancer, individuals with a first-degree family history should begin earlier.",
+      "options": [
+        {
+          "id": "a",
+          "text": "In case"
+        },
+        {
+          "id": "b",
+          "text": "Because"
+        },
+        {
+          "id": "c",
+          "text": "Provided"
+        },
+        {
+          "id": "d",
+          "text": "Whereas"
+        },
+        {
+          "id": "e",
+          "text": "Unless"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Genel nüfus için 45 yaş önerisine karşılık ('Whereas') birinci derece aile öyküsü olanların daha erken başlaması zıtlık/karşılaştırma bağlacı gerektirir."
+    },
+    {
+      "position": 50,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The prevalence of metabolic syndrome has risen sharply worldwide, ---- largely by sedentary lifestyles and ultra-processed diets.",
+      "options": [
+        {
+          "id": "a",
+          "text": "having driven"
+        },
+        {
+          "id": "b",
+          "text": "was driven"
+        },
+        {
+          "id": "c",
+          "text": "to drive"
+        },
+        {
+          "id": "d",
+          "text": "driving"
+        },
+        {
+          "id": "e",
+          "text": "driven"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metabolik sendrom prevalansındaki artışın hareketsiz yaşam tarzı ve işlenmiş gıdalar tarafından tetiklenmesi edilgen kısaltma ('driven') gerektirir."
+    },
+    {
+      "position": 51,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Rarely ---- such a rapid neurological recovery in patients presenting with large-vessel occlusion without timely mechanical thrombectomy.",
+      "options": [
+        {
+          "id": "a",
+          "text": "clinicians observe"
+        },
+        {
+          "id": "b",
+          "text": "clinicians are observed"
+        },
+        {
+          "id": "c",
+          "text": "do clinicians observe"
+        },
+        {
+          "id": "d",
+          "text": "clinicians have observed"
+        },
+        {
+          "id": "e",
+          "text": "observed clinicians"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Cümle başında yer alan olumsuz zarf 'Rarely' nedeniyle devrik yapı ('do clinicians observe') kullanılır."
+    },
+    {
+      "position": 52,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "High-dose corticosteroid therapy should be tapered gradually rather than stopped abruptly ---- adrenal insufficiency is not precipitated.",
+      "options": [
+        {
+          "id": "a",
+          "text": "as though"
+        },
+        {
+          "id": "b",
+          "text": "even if"
+        },
+        {
+          "id": "c",
+          "text": "so that"
+        },
+        {
+          "id": "d",
+          "text": "until"
+        },
+        {
+          "id": "e",
+          "text": "whenever"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Adrenal yetmezliğin tetiklenmemesi amacıyla ('so that') kortikosteroid dozunun kademeli azaltılması amaç bağlacı gerektirir."
+    },
+    {
+      "position": 53,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Advances in genomic sequencing have enabled oncologists to tailor therapies ---- the specific molecular profile of each tumor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "to"
+        },
+        {
+          "id": "b",
+          "text": "underneath"
+        },
+        {
+          "id": "c",
+          "text": "beside"
+        },
+        {
+          "id": "d",
+          "text": "off"
+        },
+        {
+          "id": "e",
+          "text": "among"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Tailor X to Y' ('X'i Y'ye göre uyarlamak/özelleştirmek') fiil-edat yapısında 'to' kullanılır."
+    },
+    {
+      "position": 54,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "If serum potassium levels ---- dangerously high during acute kidney injury, immediate cardioprotective measures such as intravenous calcium must be initiated.",
+      "options": [
+        {
+          "id": "a",
+          "text": "had become"
+        },
+        {
+          "id": "b",
+          "text": "became"
+        },
+        {
+          "id": "c",
+          "text": "would become"
+        },
+        {
+          "id": "d",
+          "text": "were becoming"
+        },
+        {
+          "id": "e",
+          "text": "become"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Genel tıbbi kural ve zorunluluk bildiren Type 1 / Type 0 koşul yapısında yan cümlede geniş zaman ('become') kullanılır."
+    },
+    {
+      "position": 55,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Chronic kidney disease (CKD) often progresses silently over many years before noticeable symptoms emerge. Hypertension and diabetes mellitus represent the two leading causes (55) ---- progressive nephron damage worldwide. As glomerular filtration rate declines, waste products and excess fluid gradually (56) ---- in the bloodstream, leading to electrolyte imbalances, anemia, and bone mineral disorders. Routine laboratory screening—including serum creatinine and urinary albumin-to-creatinine ratio—allows clinicians to detect renal dysfunction (57) ---- irreversible damage occurs. Implementing blood pressure control, glycemic management, and renin-angiotensin system blockade can substantially (58) ---- disease progression and reduce cardiovascular mortality (59) ---- affected individuals.",
+      "question_text": "Blank (55)",
+      "options": [
+        {
+          "id": "a",
+          "text": "at"
+        },
+        {
+          "id": "b",
+          "text": "with"
+        },
+        {
+          "id": "c",
+          "text": "into"
+        },
+        {
+          "id": "d",
+          "text": "upon"
+        },
+        {
+          "id": "e",
+          "text": "of"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Causes of progressive nephron damage' ('ilerleyici nefron hasarının nedenleri') tamlamasında 'of' edatı kullanılır."
+    },
+    {
+      "position": 56,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Chronic kidney disease (CKD) often progresses silently over many years before noticeable symptoms emerge. Hypertension and diabetes mellitus represent the two leading causes (55) ---- progressive nephron damage worldwide. As glomerular filtration rate declines, waste products and excess fluid gradually (56) ---- in the bloodstream, leading to electrolyte imbalances, anemia, and bone mineral disorders. Routine laboratory screening—including serum creatinine and urinary albumin-to-creatinine ratio—allows clinicians to detect renal dysfunction (57) ---- irreversible damage occurs. Implementing blood pressure control, glycemic management, and renin-angiotensin system blockade can substantially (58) ---- disease progression and reduce cardiovascular mortality (59) ---- affected individuals.",
+      "question_text": "Blank (56)",
+      "options": [
+        {
+          "id": "a",
+          "text": "evaporate"
+        },
+        {
+          "id": "b",
+          "text": "accumulate"
+        },
+        {
+          "id": "c",
+          "text": "dissolve"
+        },
+        {
+          "id": "d",
+          "text": "circulate"
+        },
+        {
+          "id": "e",
+          "text": "diminish"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Glomerüler filtrasyon hızı düştükçe atık maddelerin ve fazla sıvının kan dolaşımında birikmesi ('accumulate') fizyolojik olarak doğrudur."
+    },
+    {
+      "position": 57,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Chronic kidney disease (CKD) often progresses silently over many years before noticeable symptoms emerge. Hypertension and diabetes mellitus represent the two leading causes (55) ---- progressive nephron damage worldwide. As glomerular filtration rate declines, waste products and excess fluid gradually (56) ---- in the bloodstream, leading to electrolyte imbalances, anemia, and bone mineral disorders. Routine laboratory screening—including serum creatinine and urinary albumin-to-creatinine ratio—allows clinicians to detect renal dysfunction (57) ---- irreversible damage occurs. Implementing blood pressure control, glycemic management, and renin-angiotensin system blockade can substantially (58) ---- disease progression and reduce cardiovascular mortality (59) ---- affected individuals.",
+      "question_text": "Blank (57)",
+      "options": [
+        {
+          "id": "a",
+          "text": "since"
+        },
+        {
+          "id": "b",
+          "text": "whereas"
+        },
+        {
+          "id": "c",
+          "text": "before"
+        },
+        {
+          "id": "d",
+          "text": "unless"
+        },
+        {
+          "id": "e",
+          "text": "although"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Geri dönüşsüz hasar meydana gelmeden önce ('before') böbrek işlev bozukluğunu saptamayı sağlayan tarama vurgulanmaktadır."
+    },
+    {
+      "position": 58,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Chronic kidney disease (CKD) often progresses silently over many years before noticeable symptoms emerge. Hypertension and diabetes mellitus represent the two leading causes (55) ---- progressive nephron damage worldwide. As glomerular filtration rate declines, waste products and excess fluid gradually (56) ---- in the bloodstream, leading to electrolyte imbalances, anemia, and bone mineral disorders. Routine laboratory screening—including serum creatinine and urinary albumin-to-creatinine ratio—allows clinicians to detect renal dysfunction (57) ---- irreversible damage occurs. Implementing blood pressure control, glycemic management, and renin-angiotensin system blockade can substantially (58) ---- disease progression and reduce cardiovascular mortality (59) ---- affected individuals.",
+      "question_text": "Blank (58)",
+      "options": [
+        {
+          "id": "a",
+          "text": "provoke"
+        },
+        {
+          "id": "b",
+          "text": "initiate"
+        },
+        {
+          "id": "c",
+          "text": "duplicate"
+        },
+        {
+          "id": "d",
+          "text": "decelerate"
+        },
+        {
+          "id": "e",
+          "text": "worsen"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Kan basıncı ve glisemi kontrolünün hastalık ilerlemesini yavaşlatması ('decelerate') koruyucu tedavi amacıyla örtüşür."
+    },
+    {
+      "position": 59,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Chronic kidney disease (CKD) often progresses silently over many years before noticeable symptoms emerge. Hypertension and diabetes mellitus represent the two leading causes (55) ---- progressive nephron damage worldwide. As glomerular filtration rate declines, waste products and excess fluid gradually (56) ---- in the bloodstream, leading to electrolyte imbalances, anemia, and bone mineral disorders. Routine laboratory screening—including serum creatinine and urinary albumin-to-creatinine ratio—allows clinicians to detect renal dysfunction (57) ---- irreversible damage occurs. Implementing blood pressure control, glycemic management, and renin-angiotensin system blockade can substantially (58) ---- disease progression and reduce cardiovascular mortality (59) ---- affected individuals.",
+      "question_text": "Blank (59)",
+      "options": [
+        {
+          "id": "a",
+          "text": "toward"
+        },
+        {
+          "id": "b",
+          "text": "without"
+        },
+        {
+          "id": "c",
+          "text": "against"
+        },
+        {
+          "id": "d",
+          "text": "under"
+        },
+        {
+          "id": "e",
+          "text": "among"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Mortality among affected individuals' ('etkilenen bireyler arasında mortalite') topluluk/hasta grubu belirtirken kullanılan standart edattır."
+    },
+    {
+      "position": 60,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Whereas acute pain acts as a protective warning signal following tissue injury, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "nociceptors stop transmitting signals to the spinal cord within seconds of trauma"
+        },
+        {
+          "id": "b",
+          "text": "analgesic medications are never indicated for postoperative recovery"
+        },
+        {
+          "id": "c",
+          "text": "peripheral inflammation always resolves without any neural involvement"
+        },
+        {
+          "id": "d",
+          "text": "acute injuries rarely trigger autonomic responses such as tachycardia"
+        },
+        {
+          "id": "e",
+          "text": "chronic pain often persists long after healing and involves maladaptive central sensitization"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Whereas' zıtlığıyla akut ağrının koruyucu bir uyarı sinyali olmasına karşılık kronik ağrının iyileşmeden sonra da sürmesi ('A') bilimsel olarak tutarlıdır."
+    },
+    {
+      "position": 61,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "---- provided that patients adhere strictly to their prescribed antiretroviral regimen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Drug-resistant HIV strains emerge immediately after the first dose"
+        },
+        {
+          "id": "b",
+          "text": "Opportunistic infections inevitably multiply despite complete viral suppression"
+        },
+        {
+          "id": "c",
+          "text": "Viral load can be suppressed to undetectable levels, preventing disease progression and transmission"
+        },
+        {
+          "id": "d",
+          "text": "Routine viral load monitoring becomes entirely obsolete during lifelong care"
+        },
+        {
+          "id": "e",
+          "text": "CD4 lymphocyte counts continue to decline rapidly in all treated adults"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Provided that' ('-mesi koşuluyla') antiretroviral tedaviye tam uyum sağlandığında viral yükün saptanamayacak düzeye baskılanabilmesi ('A') doğrudur."
+    },
+    {
+      "position": 62,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Despite significant advances in neonatal intensive care over recent decades, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "extremely preterm infants remain vulnerable to bronchopulmonary dysplasia and neurodevelopmental delays"
+        },
+        {
+          "id": "b",
+          "text": "maternal prenatal care has become unnecessary for reducing preterm delivery"
+        },
+        {
+          "id": "c",
+          "text": "infants born before 28 weeks rarely require nutritional or respiratory support"
+        },
+        {
+          "id": "d",
+          "text": "premature birth no longer carries any risk of respiratory distress syndrome"
+        },
+        {
+          "id": "e",
+          "text": "surfactant therapy has eliminated all complications associated with low birth weight"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Despite' zıtlığıyla yenidoğan yoğun bakımındaki gelişmelere rağmen aşırı prematüre bebeklerin bronkopulmoner displazi ve nörogelişimsel gecikmelere açık kalması ('A') uyumludur."
+    },
+    {
+      "position": 63,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Excessive consumption of added sugars contributes not only to dental caries but also to hepatic fat accumulation and metabolic dysfunction.",
+      "options": [
+        {
+          "id": "a",
+          "text": "İlave şekerlerin aşırı tüketimi yalnızca diş çürüklerine değil, aynı zamanda karaciğerde yağ birikimine ve metabolik işlev bozukluğuna da katkıda bulunur."
+        },
+        {
+          "id": "b",
+          "text": "İlave şekerlerin tüketimi azaltılmadıkça diş çürükleri ve karaciğer yağlanması metabolik işlev bozukluğuna dönüşmez."
+        },
+        {
+          "id": "c",
+          "text": "Diş çürüklerine ve karaciğer yağlanmasına katkıda bulunan ilave şekerler, aşırı tüketildiğinde metabolik işlevleri tamamen durdurur."
+        },
+        {
+          "id": "d",
+          "text": "İlave şekerlerin aşırı tüketimi diş çürüklerinden ziyade yalnızca karaciğerde yağ birikimine ve metabolik işlev bozukluğuna yol açar."
+        },
+        {
+          "id": "e",
+          "text": "Karaciğerde yağ birikimi ve metabolik işlev bozukluğu, yalnızca ilave şekerlerin aşırı tüketimi diş çürüklerine yol açtığında ortaya çıkar."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Not only ... but also ...' ('yalnızca ... değil, aynı zamanda ... da') yapısı 'A' seçeneğinde tam karşılığıyla çevrilmiştir."
+    },
+    {
+      "position": 64,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Uyku apnesi tedavi edilmediğinde gündüz aşırı uykululuğa, bilişsel bozulmaya ve kardiyovasküler komplikasyonlara zemin hazırlayabilir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sleep apnea predisposes patients to cognitive impairment only when cardiovascular complications are already present."
+        },
+        {
+          "id": "b",
+          "text": "Because sleep apnea is rarely treated, it always causes daytime sleepiness alongside irreversible cardiovascular failure."
+        },
+        {
+          "id": "c",
+          "text": "Unless daytime sleepiness is treated early, sleep apnea inevitably leads to severe cognitive and cardiac disorders."
+        },
+        {
+          "id": "d",
+          "text": "When left untreated, sleep apnea can predispose individuals to excessive daytime sleepiness, cognitive impairment, and cardiovascular complications."
+        },
+        {
+          "id": "e",
+          "text": "Treating sleep apnea eliminates daytime sleepiness without reducing the risk of cardiovascular complications."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Tedavi edilmediğinde' ('When left untreated') ve 'zemin hazırlayabilir' ('can predispose individuals to') ifadeleri 'A' şıkkında birebir verilmiştir."
+    },
+    {
+      "position": 65,
+      "category": "reading",
+      "group": "r2",
+      "passage": "The human circadian system, coordinated primarily by the suprachiasmatic nucleus (SCN) of the hypothalamus, synchronizes physiological processes with the 24-hour light-dark cycle. Exposure to morning sunlight suppresses melatonin secretion and promotes alertness, whereas evening darkness stimulates melatonin release to prepare the body for sleep. Modern shift work and prolonged nighttime exposure to blue-enriched light from electronic screens disrupt this synchronization, a state termed circadian misalignment. Research indicates that chronic circadian misalignment impairs glucose tolerance, alters appetite-regulating hormones such as leptin and ghrelin, and elevates long-term risks for obesity and mood disorders.",
+      "question_text": "According to the passage, how does evening darkness affect the circadian system?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It stimulates blue-enriched light sensitivity in retinal photoreceptors."
+        },
+        {
+          "id": "b",
+          "text": "It suppresses the activity of the suprachiasmatic nucleus permanently."
+        },
+        {
+          "id": "c",
+          "text": "It blocks the natural transition between wakefulness and rest."
+        },
+        {
+          "id": "d",
+          "text": "It triggers melatonin secretion to help prepare the body for sleep."
+        },
+        {
+          "id": "e",
+          "text": "It increases leptin resistance and immediately induces obesity."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Parçada akşam karanlığının vücudu uykuya hazırlamak için melatonin salınımını uyardığı ('evening darkness stimulates melatonin release to prepare the body for sleep') belirtilmektedir."
+    },
+    {
+      "position": 66,
+      "category": "reading",
+      "group": "r2",
+      "passage": "The human circadian system, coordinated primarily by the suprachiasmatic nucleus (SCN) of the hypothalamus, synchronizes physiological processes with the 24-hour light-dark cycle. Exposure to morning sunlight suppresses melatonin secretion and promotes alertness, whereas evening darkness stimulates melatonin release to prepare the body for sleep. Modern shift work and prolonged nighttime exposure to blue-enriched light from electronic screens disrupt this synchronization, a state termed circadian misalignment. Research indicates that chronic circadian misalignment impairs glucose tolerance, alters appetite-regulating hormones such as leptin and ghrelin, and elevates long-term risks for obesity and mood disorders.",
+      "question_text": "It can be inferred from the passage that chronic circadian misalignment ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "negatively affects both metabolic regulation and mental well-being"
+        },
+        {
+          "id": "b",
+          "text": "improves glucose tolerance by stabilizing leptin and ghrelin levels"
+        },
+        {
+          "id": "c",
+          "text": "occurs exclusively in individuals who never use electronic devices"
+        },
+        {
+          "id": "d",
+          "text": "can be fully prevented by working rotating night shifts"
+        },
+        {
+          "id": "e",
+          "text": "has no measurable effect on hormone secretion or body weight"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metinde kronik sirkadiyen uyumsuzluğun glukoz toleransını bozduğu, iştah hormonlarını değiştirdiği ve obezite ile duygu durum bozuklukları riskini artırdığı ifade edildiğinden hem metabolik düzenlemeyi hem de ruh sağlığını olumsuz etkilediği ('A') çıkarılır."
+    },
+    {
+      "position": 67,
+      "category": "reading",
+      "group": "r2",
+      "passage": "The human circadian system, coordinated primarily by the suprachiasmatic nucleus (SCN) of the hypothalamus, synchronizes physiological processes with the 24-hour light-dark cycle. Exposure to morning sunlight suppresses melatonin secretion and promotes alertness, whereas evening darkness stimulates melatonin release to prepare the body for sleep. Modern shift work and prolonged nighttime exposure to blue-enriched light from electronic screens disrupt this synchronization, a state termed circadian misalignment. Research indicates that chronic circadian misalignment impairs glucose tolerance, alters appetite-regulating hormones such as leptin and ghrelin, and elevates long-term risks for obesity and mood disorders.",
+      "question_text": "What is the primary role of the suprachiasmatic nucleus mentioned in the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Producing ghrelin in response to prolonged daytime fasting"
+        },
+        {
+          "id": "b",
+          "text": "Aligning internal physiological rhythms with the daily cycle of light and darkness"
+        },
+        {
+          "id": "c",
+          "text": "Replacing melatonin during periods of nocturnal shift work"
+        },
+        {
+          "id": "d",
+          "text": "Inhibiting cortisol production exclusively during REM sleep"
+        },
+        {
+          "id": "e",
+          "text": "Filtering blue light before it reaches the optic nerve"
+        }
+      ],
+      "correct": "b",
+      "explanation": "İlk cümlede suprakiazmatik çekirdeğin (SCN) fizyolojik süreçleri 24 saatlik aydınlık-karanlık döngüsüyle senkronize ettiği ('synchronizes physiological processes with the 24-hour light-dark cycle') açıkça belirtilmiştir."
+    },
+    {
+      "position": 68,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Placebo-controlled randomized clinical trials remain the gold standard for evaluating the efficacy and safety of novel pharmaceuticals. Randomization minimizes selection bias by ensuring that known and unknown confounding variables are distributed evenly across treatment and control groups. Meanwhile, double-blinding prevents both participants and investigators from knowing who receives the active intervention, thereby reducing performance and detection bias. Without such rigorous methodological safeguards, apparent clinical improvements might simply reflect natural disease fluctuation or psychological expectation rather than true pharmacological activity.",
+      "question_text": "Why is randomization essential in clinical trials according to the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It balances confounding factors across study groups to limit selection bias."
+        },
+        {
+          "id": "b",
+          "text": "It eliminates natural fluctuations in chronic medical conditions."
+        },
+        {
+          "id": "c",
+          "text": "It removes the need for placebo controls in early-phase drug studies."
+        },
+        {
+          "id": "d",
+          "text": "It guarantees that every participant receives the active drug at some stage."
+        },
+        {
+          "id": "e",
+          "text": "It allows investigators to select healthier patients for the treatment arm."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Parçada randomizasyonun bilinen ve bilinmeyen karıştırıcı değişkenlerin tedavi ve kontrol gruplarına eşit dağılmasını sağlayarak seçim yanlılığını en aza indirdiği ('minimizes selection bias by ensuring that known and unknown confounding variables are distributed evenly') belirtilir."
+    },
+    {
+      "position": 69,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Placebo-controlled randomized clinical trials remain the gold standard for evaluating the efficacy and safety of novel pharmaceuticals. Randomization minimizes selection bias by ensuring that known and unknown confounding variables are distributed evenly across treatment and control groups. Meanwhile, double-blinding prevents both participants and investigators from knowing who receives the active intervention, thereby reducing performance and detection bias. Without such rigorous methodological safeguards, apparent clinical improvements might simply reflect natural disease fluctuation or psychological expectation rather than true pharmacological activity.",
+      "question_text": "According to the passage, what could happen if rigorous methodological safeguards are absent?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Confounding variables would no longer influence clinical outcomes."
+        },
+        {
+          "id": "b",
+          "text": "Researchers might mistake placebo expectations or natural recovery for genuine drug efficacy."
+        },
+        {
+          "id": "c",
+          "text": "Participants would become completely immune to psychological expectations."
+        },
+        {
+          "id": "d",
+          "text": "Pharmaceuticals would automatically demonstrate higher safety profiles in larger populations."
+        },
+        {
+          "id": "e",
+          "text": "Detection bias would disappear without double-blinding procedures."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Son cümlede sıkı metodolojik güvenceler olmadan görülen klinik iyileşmelerin gerçek farmakolojik etkiden ziyade hastalığın doğal dalgalanmasını veya psikolojik beklentiyi yansıtabileceği ('might simply reflect natural disease fluctuation or psychological expectation rather than true pharmacological activity') vurgulanır."
+    },
+    {
+      "position": 70,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Placebo-controlled randomized clinical trials remain the gold standard for evaluating the efficacy and safety of novel pharmaceuticals. Randomization minimizes selection bias by ensuring that known and unknown confounding variables are distributed evenly across treatment and control groups. Meanwhile, double-blinding prevents both participants and investigators from knowing who receives the active intervention, thereby reducing performance and detection bias. Without such rigorous methodological safeguards, apparent clinical improvements might simply reflect natural disease fluctuation or psychological expectation rather than true pharmacological activity.",
+      "question_text": "Which of the following is true about double-blinding as described in the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only the clinical investigators are unaware of group assignments."
+        },
+        {
+          "id": "b",
+          "text": "It is primarily used to distribute genetic variables evenly before enrollment."
+        },
+        {
+          "id": "c",
+          "text": "Neither patients nor researchers know which group receives the active treatment."
+        },
+        {
+          "id": "d",
+          "text": "It ensures that active drugs always outperform placebo controls."
+        },
+        {
+          "id": "e",
+          "text": "It replaces the necessity of random assignment in multicenter trials."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metinde çift körlemenin hem katılımcıların hem de araştırmacıların kimin aktif müdahale aldığını bilmesini önlediği ('prevents both participants and investigators from knowing who receives the active intervention') ifade edilmektedir."
+    },
+    {
+      "position": 71,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Iron deficiency is the most common nutritional disorder globally and a leading cause of anemia, particularly among women of reproductive age and young children. In its early stages, iron stores are depleted before hemoglobin synthesis is noticeably affected. ----. Consequently, measuring serum ferritin alongside a complete blood count helps clinicians identify iron depletion prior to the onset of overt microcytic anemia.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hemoglobin concentrations drop sharply before bone marrow iron reserves show any sign of decline"
+        },
+        {
+          "id": "b",
+          "text": "Microcytic anemia always resolves spontaneously without evaluating gastrointestinal blood loss"
+        },
+        {
+          "id": "c",
+          "text": "During this latent phase, patients may already experience fatigue and reduced exercise tolerance despite normal hemoglobin levels"
+        },
+        {
+          "id": "d",
+          "text": "Excessive dietary iron absorption is the primary driver of acute hemolytic crisis in healthy adults"
+        },
+        {
+          "id": "e",
+          "text": "Serum ferritin testing is unreliable because it never reflects total body iron stores"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Önceki cümlede hemoglobin sentezi etkilenmeden önce demir depolarının tükendiği, sonraki cümlede ise belirgin anemi başlamadan önce serum ferritin ölçümünün tanı koydurduğu belirtildiğinden, bu gizli (latent) evrede normal hemoglobine rağmen halsizlik görülebileceği ('A') akışı tamamlar."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Palliative care is a specialized medical approach focused on providing relief from the symptoms and stress of serious illness. Unlike hospice care, which is reserved for the final months of life, palliative care can be integrated at any stage of a chronic or life-threatening condition. ----. By addressing physical discomfort alongside emotional and psychosocial needs, it improves quality of life for both patients and their families.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Family caregivers are excluded from care planning to reduce emotional burden"
+        },
+        {
+          "id": "b",
+          "text": "It can also be delivered concurrently with curative or life-prolonging treatments such as chemotherapy"
+        },
+        {
+          "id": "c",
+          "text": "Patients must discontinue all disease-directed therapies before consulting a palliative specialist"
+        },
+        {
+          "id": "d",
+          "text": "Palliative teams work independently without communicating with primary oncologists or cardiologists"
+        },
+        {
+          "id": "e",
+          "text": "Its scope is strictly limited to prescribing postoperative analgesics after minor orthopedic procedures"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Palyatif bakımın hospis bakımından farklı olarak hastalığın her evresinde entegre edilebilmesi bilgisinin devamında, küratif veya yaşam uzatıcı tedavilerle eşzamanlı yürütülebilmesi ('A') parçanın anlam bütünlüğünü pekiştirir."
+    },
+    {
+      "position": 73,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Nurse: Before we begin your MRI scan, I need to confirm whether you have any metallic implants, pacemakers, or aneurysm clips.\nPatient: I had a titanium dental implant placed two years ago, and I also wear a removable hearing aid.\nNurse: ----\nPatient: That is a relief. I will take the hearing aid off right now and place it in the locker.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Titanium implants require general anesthesia before any diagnostic imaging can be performed."
+        },
+        {
+          "id": "b",
+          "text": "Modern titanium dental implants are generally MRI-safe, though you will need to remove your hearing aid before entering the scanner room."
+        },
+        {
+          "id": "c",
+          "text": "Any dental work from the past ten years makes it impossible for you to undergo an MRI scan."
+        },
+        {
+          "id": "d",
+          "text": "You should keep your hearing aid on during the scan so the magnetic field can calibrate its battery."
+        },
+        {
+          "id": "e",
+          "text": "Hearing aids are completely unaffected by strong magnetic fields, whereas titanium will melt immediately."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Hastanın rahatlayarak işitme cihazını çıkarıp dolaba koyacağını söylemesi, hemşirenin titanyum diş implantının MR uyumlu olduğunu ancak işitme cihazının çıkarılması gerektiğini ('A') belirttiğini gösterir."
+    },
+    {
+      "position": 74,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Pharmacist: Take this oral iron supplement on an empty stomach with a glass of water or orange juice for optimal absorption.\nPatient: ----\nPharmacist: In that case, you can take it with a small meal, though you should still avoid coffee, tea, and dairy products within two hours of the dose.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Can I crush the extended-release tablets and mix them into a cup of hot milk?"
+        },
+        {
+          "id": "b",
+          "text": "Should I take three tablets at once every morning to finish the bottle faster?"
+        },
+        {
+          "id": "c",
+          "text": "What should I do if taking it on an empty stomach causes nausea or stomach irritation?"
+        },
+        {
+          "id": "d",
+          "text": "Does orange juice completely block iron absorption in the small intestine?"
+        },
+        {
+          "id": "e",
+          "text": "Will drinking black tea immediately after the pill double its bioavailability?"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Eczacının 'Bu durumda küçük bir öğünle alabilirsiniz...' yanıtı, hastanın aç karnına almanın mide bulantısı veya tahrişe yol açması durumunda ne yapması gerektiğini sorduğunu ('A') doğrular."
+    },
+    {
+      "position": 75,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "No single dietary supplement can compensate for the health risks associated with chronic physical inactivity and poor sleep.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dietary supplements worsen the consequences of sleep deprivation more than physical inactivity does."
+        },
+        {
+          "id": "b",
+          "text": "Taking dietary supplements cannot offset the harmful health effects of long-term sedentary behavior and inadequate sleep."
+        },
+        {
+          "id": "c",
+          "text": "Adequate sleep and regular exercise eliminate the body's requirement for essential micronutrients."
+        },
+        {
+          "id": "d",
+          "text": "Chronic physical inactivity poses health risks only for individuals who fail to take daily vitamins."
+        },
+        {
+          "id": "e",
+          "text": "A single well-chosen dietary supplement is sufficient to neutralize the risks of poor sleep and inactivity."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Compensate for the health risks' ('zararlı sağlık etkilerini telafi etmek/dengelemek') ve 'No single dietary supplement can...' ('takviye alımı telafi edemez') ifadeleri 'A' seçeneğinde anlamca birebir korunmuştur."
+    },
+    {
+      "position": 76,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Early detection of diabetic retinopathy through annual dilated eye exams significantly lowers the likelihood of permanent vision loss.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Annual eye examinations prevent diabetes from developing even in patients with severe retinal damage."
+        },
+        {
+          "id": "b",
+          "text": "Undergoing yearly dilated eye examinations enables prompt identification of diabetic retinopathy, markedly reducing the risk of irreversible blindness."
+        },
+        {
+          "id": "c",
+          "text": "Permanent vision loss from diabetic retinopathy occurs primarily in patients who receive yearly eye exams."
+        },
+        {
+          "id": "d",
+          "text": "Diabetic retinopathy rarely leads to vision impairment unless annual eye exams are performed too early."
+        },
+        {
+          "id": "e",
+          "text": "Dilated eye exams are necessary only after a patient has already experienced permanent vision loss."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Yıllık göz muayeneleriyle erken saptamanın kalıcı görme kaybı olasılığını önemli ölçüde azaltması, 'A' seçeneğinde Dş anlamlı akademik yapılarla yeniden ifade edilmiştir."
+    },
+    {
+      "position": 77,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "While corticosteroids rapidly suppress acute airway inflammation during asthma exacerbations, they do not cure the underlying chronic condition.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because corticosteroids act slowly during asthma exacerbations, they are reserved solely for curing chronic symptoms."
+        },
+        {
+          "id": "b",
+          "text": "Acute airway inflammation subsides without corticosteroids once the underlying asthma is cured."
+        },
+        {
+          "id": "c",
+          "text": "Corticosteroids permanently cure chronic asthma by preventing all future acute airway inflammation."
+        },
+        {
+          "id": "d",
+          "text": "Although corticosteroids quickly relieve acute airway inflammation in asthma flare-ups, they fail to eliminate the chronic disease itself."
+        },
+        {
+          "id": "e",
+          "text": "Corticosteroids cure underlying asthma only when acute airway inflammation is completely absent."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'While ... rapidly suppress ..., they do not cure ...' zıtlık yapısı 'Although ... quickly relieve ..., they fail to eliminate ...' şeklinde 'A' şıkkında doğru aktarılmıştır."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Sepsis is a life-threatening medical emergency caused by the body's dysregulated host response to an infection.\n(II) If not recognized and treated promptly, it can rapidly lead to tissue damage, multiple organ failure, and death.\n(III) Early administration of intravenous fluids and broad-spectrum antimicrobials significantly improves survival rates.\n(IV) Deep-sea hydrothermal vents support unique ecosystems that thrive without sunlight through chemosynthesis.\n(V) Clinicians rely on standardized scoring tools and lactate measurements to assess sepsis severity and guide resuscitation.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Paragraf sepsisin tanımı, aciliyeti, erken tedavisi ve klinik değerlendirme araçları üzerinedir; (IV) ise derin deniz hidrotermal bacalarıyla ilgili olup anlam bütünlüğünü bozmaktadır."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Vaccination works by training the adaptive immune system to recognize specific pathogens without causing severe disease.\n(II) Exposure to weakened, inactivated, or recombinant antigens stimulates the production of memory B and T lymphocytes.\n(III) Upon subsequent encounter with the actual pathogen, these memory cells mount a faster and stronger protective response.\n(IV) High herd immunity thresholds also protect vulnerable individuals who cannot be vaccinated for medical reasons.\n(V) Volcanic basalt formations are widely used in modern construction due to their high compressive strength.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "İlk dört cümle aşılamanın immünolojik mekanizmasını ve toplumsal bağışıklık etkisini açıklarken (V) inşaat sektöründe volkanik bazalt kullanımından söz ederek konu dışına çıkmaktadır."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Regular handwashing with soap and water mechanically removes transient pathogens from the skin surface.\n(II) Alcohol-based hand rubs containing at least 60 percent ethanol or isopropanol offer an effective alternative when hands are not visibly soiled.\n(III) Consistent hand hygiene is particularly crucial before aseptic procedures and after contact with patient surroundings.\n(IV) Classical symphony orchestras typically arrange string instruments near the front of the stage for acoustic balance.\n(V) Healthcare institutions regularly audit compliance rates to minimize preventable transmission of infectious agents.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Parçanın tamamı el hijyeni yöntemleri ve enfeksiyon kontrolü hakkındadır; (IV) klasik senfoni orkestralarının sahne düzeniyle ilgili olup paragrafın bütünlüğünü bozar."
+    }
+  ]
+}

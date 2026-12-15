@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yokdil",
+  "lang": "en",
+  "field": "saglik",
+  "mock_no": 10,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Prolonged ---- to high-decibel industrial noise without adequate ear protection gradually destroys delicate hair cells inside the cochlea.",
+      "options": [
+        {
+          "id": "a",
+          "text": "resilience"
+        },
+        {
+          "id": "b",
+          "text": "exposure"
+        },
+        {
+          "id": "c",
+          "text": "compliance"
+        },
+        {
+          "id": "d",
+          "text": "reluctance"
+        },
+        {
+          "id": "e",
+          "text": "abstinence"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Yüksek desibelli endüstriyel gürültüye uzun süreli 'maruziyet' (exposure) kokleadaki tüy hücrelerine zarar verir."
+    },
+    {
+      "position": 2,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Because early-stage pancreatic cancer rarely causes ---- symptoms, the disease is frequently diagnosed only after it has spread to adjacent organs.",
+      "options": [
+        {
+          "id": "a",
+          "text": "redundant"
+        },
+        {
+          "id": "b",
+          "text": "benign"
+        },
+        {
+          "id": "c",
+          "text": "dormant"
+        },
+        {
+          "id": "d",
+          "text": "distinctive"
+        },
+        {
+          "id": "e",
+          "text": "negligible"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Erken evre pankreas kanserinin nadiren 'belirgin/ayırt edici' (distinctive) belirtilere yol açması teşhisin gecikmesine neden olur."
+    },
+    {
+      "position": 3,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Regular intake of dietary fiber helps ---- blood cholesterol concentrations by binding bile acids in the digestive tract and promoting their excretion.",
+      "options": [
+        {
+          "id": "a",
+          "text": "instigate"
+        },
+        {
+          "id": "b",
+          "text": "proliferate"
+        },
+        {
+          "id": "c",
+          "text": "aggravate"
+        },
+        {
+          "id": "d",
+          "text": "attenuate"
+        },
+        {
+          "id": "e",
+          "text": "precipitate"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Diyet lifinin kandaki kolesterol yoğunluğunu 'azaltmaya/düşürmeye' (attenuate) yardımcı olması bağlama uygundur."
+    },
+    {
+      "position": 4,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "When oxygen supply to myocardial tissue is ---- interrupted during a coronary occlusion, irreversible cellular necrosis begins within minutes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "gradually"
+        },
+        {
+          "id": "b",
+          "text": "abruptly"
+        },
+        {
+          "id": "c",
+          "text": "scarcely"
+        },
+        {
+          "id": "d",
+          "text": "beneficially"
+        },
+        {
+          "id": "e",
+          "text": "leniently"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Koroner tıkanıklık sırasında oksijen akışının 'aniden/birdenbire' (abruptly) kesilmesi dakikalar içinde doku ölümünü başlatır."
+    },
+    {
+      "position": 5,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "To ---- accurate diagnostic conclusions from biopsy specimens, pathologists rely on specialized immunohistochemical staining techniques.",
+      "options": [
+        {
+          "id": "a",
+          "text": "obscure"
+        },
+        {
+          "id": "b",
+          "text": "derive"
+        },
+        {
+          "id": "c",
+          "text": "mitigate"
+        },
+        {
+          "id": "d",
+          "text": "impede"
+        },
+        {
+          "id": "e",
+          "text": "forfeit"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Biyopsi örneklerinden doğru tanısal sonuçlar 'çıkarmak/elde etmek' (derive) doğru fiildir."
+    },
+    {
+      "position": 6,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Healthy kidneys efficiently ---- metabolic waste products such as urea and creatinine from the bloodstream while retaining essential proteins.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ward off"
+        },
+        {
+          "id": "b",
+          "text": "fall back on"
+        },
+        {
+          "id": "c",
+          "text": "filter out"
+        },
+        {
+          "id": "d",
+          "text": "bring on"
+        },
+        {
+          "id": "e",
+          "text": "put up with"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Sağlıklı böbreklerin üre ve kreatinin gibi atık ürünleri kan dolaşımından 'süzüp çıkarması' (filter out) doğru deyimsel fiildir."
+    },
+    {
+      "position": 7,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Over the past two decades, advances in minimally invasive laparoscopic surgery ---- postoperative recovery times for patients who ---- gallbladder removal.",
+      "options": [
+        {
+          "id": "a",
+          "text": "shorten / underwent"
+        },
+        {
+          "id": "b",
+          "text": "had shortened / are undergoing"
+        },
+        {
+          "id": "c",
+          "text": "have shortened / undergo"
+        },
+        {
+          "id": "d",
+          "text": "shortened / underwent"
+        },
+        {
+          "id": "e",
+          "text": "were shortening / have undergone"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Over the past two decades' ile günümüze uzanan süreç için Present Perfect (have shortened) ve genel tıbbi durum için Simple Present (undergo) uyumludur."
+    },
+    {
+      "position": 8,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Before insulin ---- from animal pancreases in 1921, children diagnosed with type 1 diabetes rarely ---- beyond a few months.",
+      "options": [
+        {
+          "id": "a",
+          "text": "has been isolated / were surviving"
+        },
+        {
+          "id": "b",
+          "text": "is isolated / have survived"
+        },
+        {
+          "id": "c",
+          "text": "was isolated / survived"
+        },
+        {
+          "id": "d",
+          "text": "was isolating / had survived"
+        },
+        {
+          "id": "e",
+          "text": "had isolated / survive"
+        }
+      ],
+      "correct": "c",
+      "explanation": "1921'de insülinin izole edilmesi (was isolated - edilgen) ve öncesindeki geçmiş durum (survived) Simple Past Tense ile uyumludur."
+    },
+    {
+      "position": 9,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Oncologists note that the patient's localized tumor ---- more successfully if she had sought medical attention when the initial lump first appeared.",
+      "options": [
+        {
+          "id": "a",
+          "text": "should treat"
+        },
+        {
+          "id": "b",
+          "text": "might have been treated"
+        },
+        {
+          "id": "c",
+          "text": "would rather treat"
+        },
+        {
+          "id": "d",
+          "text": "must be treating"
+        },
+        {
+          "id": "e",
+          "text": "can treat"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Type 3 koşul cümlesi (if she had sought) ana cümlede edilgen geçmiş olasılık belirten 'might have been treated' gerektirir."
+    },
+    {
+      "position": 10,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- in the bone marrow from hematopoietic stem cells, platelets play a critical role ---- initiating blood coagulation at sites of vascular injury.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Produced / in"
+        },
+        {
+          "id": "b",
+          "text": "To be produced / on"
+        },
+        {
+          "id": "c",
+          "text": "To produce / with"
+        },
+        {
+          "id": "d",
+          "text": "Producing / for"
+        },
+        {
+          "id": "e",
+          "text": "Having produced / at"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Edilgen ortaç kısaltması 'Produced' (Üretilen) ve 'play a role in' (-de rol oynamak) edatı 'in' doğrudur."
+    },
+    {
+      "position": 11,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Patients suffering ---- chronic kidney disease must carefully monitor their intake of potassium and phosphorus to prevent dangerous electrolyte imbalances ---- developing.",
+      "options": [
+        {
+          "id": "a",
+          "text": "from / from"
+        },
+        {
+          "id": "b",
+          "text": "by / at"
+        },
+        {
+          "id": "c",
+          "text": "of / into"
+        },
+        {
+          "id": "d",
+          "text": "with / in"
+        },
+        {
+          "id": "e",
+          "text": "for / on"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Suffer from' (-den muzdarip olmak) ve 'prevent X from V-ing' (X'in olmasını önlemek) edat kullanımları 'from' alır."
+    },
+    {
+      "position": 12,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- computed tomography scans provide rapid cross-sectional images ideal for emergency trauma assessment, they expose patients to significantly higher doses of ionizing radiation than standard X-rays.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Provided that"
+        },
+        {
+          "id": "b",
+          "text": "Unless"
+        },
+        {
+          "id": "c",
+          "text": "Because"
+        },
+        {
+          "id": "d",
+          "text": "While"
+        },
+        {
+          "id": "e",
+          "text": "In case"
+        }
+      ],
+      "correct": "d",
+      "explanation": "BT taramalarının hızlı kesitsel görüntü sağlamasına 'karşın/rağmen' (While) hastaları daha yüksek radyasyona maruz bırakması karşıtlık oluşturur."
+    },
+    {
+      "position": 13,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The cochlea, ---- fluid-filled chambers convert mechanical sound vibrations into electrical nerve impulses, is located deep within the temporal bone.",
+      "options": [
+        {
+          "id": "a",
+          "text": "where"
+        },
+        {
+          "id": "b",
+          "text": "whose"
+        },
+        {
+          "id": "c",
+          "text": "that"
+        },
+        {
+          "id": "d",
+          "text": "whom"
+        },
+        {
+          "id": "e",
+          "text": "which"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Kokleanın 'sıvı dolu odacıkları' (its fluid-filled chambers) anlamında iyelik bildiren ilgi zamiri 'whose' gereklidir."
+    },
+    {
+      "position": 14,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- widespread public health campaigns warning against tobacco use, lung cancer remains the leading cause of cancer-related mortality worldwide.",
+      "options": [
+        {
+          "id": "a",
+          "text": "According to"
+        },
+        {
+          "id": "b",
+          "text": "In addition to"
+        },
+        {
+          "id": "c",
+          "text": "In spite of"
+        },
+        {
+          "id": "d",
+          "text": "In terms of"
+        },
+        {
+          "id": "e",
+          "text": "Owing to"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Tütün kullanımına karşı yaygın halk sağlığı kampanyalarına 'rağmen' (In spite of) akciğer kanserinin önde gelen ölüm nedeni olması zıtlık bağlacı gerektirir."
+    },
+    {
+      "position": 15,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Chronic systemic inflammation contributes ---- to the progression of atherosclerotic plaques ---- to the development of insulin resistance in peripheral tissues.",
+      "options": [
+        {
+          "id": "a",
+          "text": "neither / nor"
+        },
+        {
+          "id": "b",
+          "text": "whether / or"
+        },
+        {
+          "id": "c",
+          "text": "so / that"
+        },
+        {
+          "id": "d",
+          "text": "hardly / when"
+        },
+        {
+          "id": "e",
+          "text": "not only / but also"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Kronik sistemik inflamasyonun 'sadece' plak ilerlemesine 'değil, aynı zamanda' insülin direncine de katkıda bulunduğunu 'not only ... but also' anlatır."
+    },
+    {
+      "position": 16,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Seldom ---- clinicians encounter a genetic disorder whose clinical severity varies so dramatically among members of the very same family.",
+      "options": [
+        {
+          "id": "a",
+          "text": "were"
+        },
+        {
+          "id": "b",
+          "text": "have"
+        },
+        {
+          "id": "c",
+          "text": "had"
+        },
+        {
+          "id": "d",
+          "text": "do"
+        },
+        {
+          "id": "e",
+          "text": "are"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Cümle başında 'Seldom' sıklık zarfı ve ana fiil 'encounter' (yalın fiil) bulunduğu için genel geçer devrik yardımcı fiil 'do' (Seldom do clinicians encounter) doğrudur."
+    },
+    {
+      "position": 17,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Radiologists administer intravenous contrast agents prior to certain imaging studies ---- enhance the visibility of blood vessels and soft-tissue lesions.",
+      "options": [
+        {
+          "id": "a",
+          "text": "so as to"
+        },
+        {
+          "id": "b",
+          "text": "so that"
+        },
+        {
+          "id": "c",
+          "text": "as if"
+        },
+        {
+          "id": "d",
+          "text": "in case"
+        },
+        {
+          "id": "e",
+          "text": "even though"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Arkasından yalın fiil ('enhance') geldiği için amaç bildiren 'so as to' (-mek amacıyla) yapısı doğrudur."
+    },
+    {
+      "position": 18,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Because cerebrospinal fluid acts as a protective mechanical cushion around the brain and spinal cord, even ---- loss of fluid volume can trigger severe positional headaches.",
+      "options": [
+        {
+          "id": "a",
+          "text": "many"
+        },
+        {
+          "id": "b",
+          "text": "numerous"
+        },
+        {
+          "id": "c",
+          "text": "few"
+        },
+        {
+          "id": "d",
+          "text": "several"
+        },
+        {
+          "id": "e",
+          "text": "a little"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Sayılamayan 'loss' (kayıp) ismiyle 'az miktarda bile' anlamında 'a little' miktar belirleyicisi kullanılır."
+    },
+    {
+      "position": 19,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- the emergency surgical team not controlled the internal hemorrhage within the first hour, the trauma patient would not have survived.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Had"
+        },
+        {
+          "id": "b",
+          "text": "Were"
+        },
+        {
+          "id": "c",
+          "text": "Should"
+        },
+        {
+          "id": "d",
+          "text": "If"
+        },
+        {
+          "id": "e",
+          "text": "Unless"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Type 3 koşul cümlesinin devrik hali olan 'Had + özne + not + V3' yapısı doğru seçenektir."
+    },
+    {
+      "position": 20,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "In cellular respiration, mitochondria convert chemical energy stored in nutrients ---- adenosine triphosphate (ATP) to power vital biological processes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "into"
+        },
+        {
+          "id": "b",
+          "text": "from"
+        },
+        {
+          "id": "c",
+          "text": "against"
+        },
+        {
+          "id": "d",
+          "text": "with"
+        },
+        {
+          "id": "e",
+          "text": "upon"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Convert X into Y' (X'i Y'ye dönüştürmek) sabit fiil-edat eşleşmesidir."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Epigenetics is the study of heritable changes in gene expression that do not involve alterations to the underlying DNA sequence itself. Instead, chemical modifications—such as DNA methylation and histone acetylation—act like molecular switches that turn specific genes on or off. (21) ---- an individual's genetic code remains largely fixed from conception, epigenetic markers are dynamic and respond continuously (22) ---- environmental factors including nutrition, physical activity, toxin exposure, and psychological stress. (23) ----, identical twins who share the exact same DNA sequence can develop markedly different susceptibilities to autoimmune or metabolic diseases as they age. Understanding epigenetic mechanisms has opened promising avenues in oncology, (24) ---- abnormal DNA methylation frequently silences tumor-suppressor genes. Researchers are currently developing epigenetic drugs designed to reverse these silencing marks and (25) ---- normal cellular growth controls.",
+      "question_text": "Blank (21)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Whereas"
+        },
+        {
+          "id": "b",
+          "text": "Once"
+        },
+        {
+          "id": "c",
+          "text": "Unless"
+        },
+        {
+          "id": "d",
+          "text": "Until"
+        },
+        {
+          "id": "e",
+          "text": "Because"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Genetik kodun büyük ölçüde sabit kalmasına 'karşın' (Whereas) epigenetik belirteçlerin dinamik olması karşıtlık kurar."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Epigenetics is the study of heritable changes in gene expression that do not involve alterations to the underlying DNA sequence itself. Instead, chemical modifications—such as DNA methylation and histone acetylation—act like molecular switches that turn specific genes on or off. (21) ---- an individual's genetic code remains largely fixed from conception, epigenetic markers are dynamic and respond continuously (22) ---- environmental factors including nutrition, physical activity, toxin exposure, and psychological stress. (23) ----, identical twins who share the exact same DNA sequence can develop markedly different susceptibilities to autoimmune or metabolic diseases as they age. Understanding epigenetic mechanisms has opened promising avenues in oncology, (24) ---- abnormal DNA methylation frequently silences tumor-suppressor genes. Researchers are currently developing epigenetic drugs designed to reverse these silencing marks and (25) ---- normal cellular growth controls.",
+      "question_text": "Blank (22)",
+      "options": [
+        {
+          "id": "a",
+          "text": "with"
+        },
+        {
+          "id": "b",
+          "text": "by"
+        },
+        {
+          "id": "c",
+          "text": "to"
+        },
+        {
+          "id": "d",
+          "text": "at"
+        },
+        {
+          "id": "e",
+          "text": "from"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Respond to' (-e yanıt/tepki vermek) sabit fiil-edat eşleşmesidir."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Epigenetics is the study of heritable changes in gene expression that do not involve alterations to the underlying DNA sequence itself. Instead, chemical modifications—such as DNA methylation and histone acetylation—act like molecular switches that turn specific genes on or off. (21) ---- an individual's genetic code remains largely fixed from conception, epigenetic markers are dynamic and respond continuously (22) ---- environmental factors including nutrition, physical activity, toxin exposure, and psychological stress. (23) ----, identical twins who share the exact same DNA sequence can develop markedly different susceptibilities to autoimmune or metabolic diseases as they age. Understanding epigenetic mechanisms has opened promising avenues in oncology, (24) ---- abnormal DNA methylation frequently silences tumor-suppressor genes. Researchers are currently developing epigenetic drugs designed to reverse these silencing marks and (25) ---- normal cellular growth controls.",
+      "question_text": "Blank (23)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Meanwhile"
+        },
+        {
+          "id": "b",
+          "text": "Otherwise"
+        },
+        {
+          "id": "c",
+          "text": "Consequently"
+        },
+        {
+          "id": "d",
+          "text": "Nevertheless"
+        },
+        {
+          "id": "e",
+          "text": "Conversely"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Epigenetik belirteçlerin çevresel etkenlere yanıt vermesinin sonucu olarak tek yumurta ikizlerinin farklı hastalık yatkınlıkları geliştirebildiğini belirten 'Consequently' (Sonuç olarak) uygundur."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Epigenetics is the study of heritable changes in gene expression that do not involve alterations to the underlying DNA sequence itself. Instead, chemical modifications—such as DNA methylation and histone acetylation—act like molecular switches that turn specific genes on or off. (21) ---- an individual's genetic code remains largely fixed from conception, epigenetic markers are dynamic and respond continuously (22) ---- environmental factors including nutrition, physical activity, toxin exposure, and psychological stress. (23) ----, identical twins who share the exact same DNA sequence can develop markedly different susceptibilities to autoimmune or metabolic diseases as they age. Understanding epigenetic mechanisms has opened promising avenues in oncology, (24) ---- abnormal DNA methylation frequently silences tumor-suppressor genes. Researchers are currently developing epigenetic drugs designed to reverse these silencing marks and (25) ---- normal cellular growth controls.",
+      "question_text": "Blank (24)",
+      "options": [
+        {
+          "id": "a",
+          "text": "whom"
+        },
+        {
+          "id": "b",
+          "text": "whose"
+        },
+        {
+          "id": "c",
+          "text": "where"
+        },
+        {
+          "id": "d",
+          "text": "what"
+        },
+        {
+          "id": "e",
+          "text": "which"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Oncology' (onkoloji alanında = in which) nitelemesi için ilgi zarfı 'where' uygundur."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Epigenetics is the study of heritable changes in gene expression that do not involve alterations to the underlying DNA sequence itself. Instead, chemical modifications—such as DNA methylation and histone acetylation—act like molecular switches that turn specific genes on or off. (21) ---- an individual's genetic code remains largely fixed from conception, epigenetic markers are dynamic and respond continuously (22) ---- environmental factors including nutrition, physical activity, toxin exposure, and psychological stress. (23) ----, identical twins who share the exact same DNA sequence can develop markedly different susceptibilities to autoimmune or metabolic diseases as they age. Understanding epigenetic mechanisms has opened promising avenues in oncology, (24) ---- abnormal DNA methylation frequently silences tumor-suppressor genes. Researchers are currently developing epigenetic drugs designed to reverse these silencing marks and (25) ---- normal cellular growth controls.",
+      "question_text": "Blank (25)",
+      "options": [
+        {
+          "id": "a",
+          "text": "restored"
+        },
+        {
+          "id": "b",
+          "text": "restore"
+        },
+        {
+          "id": "c",
+          "text": "be restored"
+        },
+        {
+          "id": "d",
+          "text": "restoring"
+        },
+        {
+          "id": "e",
+          "text": "restores"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Designed to reverse ... and restore' yapısında 'to' mastarına paralel yalın fiil 'restore' doğrudur."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "The lymphatic system is an essential component of both the circulatory and immune systems, consisting of a vast network of lymphatic vessels, lymph nodes, and lymphoid organs. Unlike the cardiovascular system, which relies on the heart to pump blood, the lymphatic network lacks a central pump and instead depends (26) ---- skeletal muscle contractions and respiratory pressure changes to propel lymph fluid upward. One of its primary physiological duties is to collect excess interstitial fluid leaking from blood capillaries and return it (27) ---- the venous circulation, thereby preventing tissue swelling known as lymphedema. (28) ---- maintaining fluid balance, lymphatic vessels absorb dietary fats and fat-soluble vitamins from the small intestine. As lymph passes through lymph nodes, resident immune cells filter out bacteria, viruses, and abnormal cells, (29) ---- adaptive immune responses whenever foreign antigens (30) ----.",
+      "question_text": "Blank (26)",
+      "options": [
+        {
+          "id": "a",
+          "text": "on"
+        },
+        {
+          "id": "b",
+          "text": "from"
+        },
+        {
+          "id": "c",
+          "text": "with"
+        },
+        {
+          "id": "d",
+          "text": "at"
+        },
+        {
+          "id": "e",
+          "text": "in"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Depend on' (-e bağlı olmak/dayanmak) sabit fiil-edat eşleşmesidir."
+    },
+    {
+      "position": 27,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "The lymphatic system is an essential component of both the circulatory and immune systems, consisting of a vast network of lymphatic vessels, lymph nodes, and lymphoid organs. Unlike the cardiovascular system, which relies on the heart to pump blood, the lymphatic network lacks a central pump and instead depends (26) ---- skeletal muscle contractions and respiratory pressure changes to propel lymph fluid upward. One of its primary physiological duties is to collect excess interstitial fluid leaking from blood capillaries and return it (27) ---- the venous circulation, thereby preventing tissue swelling known as lymphedema. (28) ---- maintaining fluid balance, lymphatic vessels absorb dietary fats and fat-soluble vitamins from the small intestine. As lymph passes through lymph nodes, resident immune cells filter out bacteria, viruses, and abnormal cells, (29) ---- adaptive immune responses whenever foreign antigens (30) ----.",
+      "question_text": "Blank (27)",
+      "options": [
+        {
+          "id": "a",
+          "text": "to"
+        },
+        {
+          "id": "b",
+          "text": "by"
+        },
+        {
+          "id": "c",
+          "text": "under"
+        },
+        {
+          "id": "d",
+          "text": "from"
+        },
+        {
+          "id": "e",
+          "text": "without"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Return it to the venous circulation' (onu venöz dolaşıma geri döndürmek) yönelme edatı 'to' doğrudur."
+    },
+    {
+      "position": 28,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "The lymphatic system is an essential component of both the circulatory and immune systems, consisting of a vast network of lymphatic vessels, lymph nodes, and lymphoid organs. Unlike the cardiovascular system, which relies on the heart to pump blood, the lymphatic network lacks a central pump and instead depends (26) ---- skeletal muscle contractions and respiratory pressure changes to propel lymph fluid upward. One of its primary physiological duties is to collect excess interstitial fluid leaking from blood capillaries and return it (27) ---- the venous circulation, thereby preventing tissue swelling known as lymphedema. (28) ---- maintaining fluid balance, lymphatic vessels absorb dietary fats and fat-soluble vitamins from the small intestine. As lymph passes through lymph nodes, resident immune cells filter out bacteria, viruses, and abnormal cells, (29) ---- adaptive immune responses whenever foreign antigens (30) ----.",
+      "question_text": "Blank (28)",
+      "options": [
+        {
+          "id": "a",
+          "text": "In addition to"
+        },
+        {
+          "id": "b",
+          "text": "Regardless of"
+        },
+        {
+          "id": "c",
+          "text": "In spite of"
+        },
+        {
+          "id": "d",
+          "text": "Because of"
+        },
+        {
+          "id": "e",
+          "text": "As opposed to"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Sıvı dengesini korumanın 'yanı sıra' (In addition to) ince bağırsaktan yağları emmesini ekleme yapan edat öbeğidir."
+    },
+    {
+      "position": 29,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "The lymphatic system is an essential component of both the circulatory and immune systems, consisting of a vast network of lymphatic vessels, lymph nodes, and lymphoid organs. Unlike the cardiovascular system, which relies on the heart to pump blood, the lymphatic network lacks a central pump and instead depends (26) ---- skeletal muscle contractions and respiratory pressure changes to propel lymph fluid upward. One of its primary physiological duties is to collect excess interstitial fluid leaking from blood capillaries and return it (27) ---- the venous circulation, thereby preventing tissue swelling known as lymphedema. (28) ---- maintaining fluid balance, lymphatic vessels absorb dietary fats and fat-soluble vitamins from the small intestine. As lymph passes through lymph nodes, resident immune cells filter out bacteria, viruses, and abnormal cells, (29) ---- adaptive immune responses whenever foreign antigens (30) ----.",
+      "question_text": "Blank (29)",
+      "options": [
+        {
+          "id": "a",
+          "text": "triggering"
+        },
+        {
+          "id": "b",
+          "text": "to trigger"
+        },
+        {
+          "id": "c",
+          "text": "triggered"
+        },
+        {
+          "id": "d",
+          "text": "be triggered"
+        },
+        {
+          "id": "e",
+          "text": "having triggered"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Virgülden sonra ana cümledeki eylemin sonucunu bildiren etken ortaç kısaltması 'triggering' (tetikleyerek) uygundur."
+    },
+    {
+      "position": 30,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "The lymphatic system is an essential component of both the circulatory and immune systems, consisting of a vast network of lymphatic vessels, lymph nodes, and lymphoid organs. Unlike the cardiovascular system, which relies on the heart to pump blood, the lymphatic network lacks a central pump and instead depends (26) ---- skeletal muscle contractions and respiratory pressure changes to propel lymph fluid upward. One of its primary physiological duties is to collect excess interstitial fluid leaking from blood capillaries and return it (27) ---- the venous circulation, thereby preventing tissue swelling known as lymphedema. (28) ---- maintaining fluid balance, lymphatic vessels absorb dietary fats and fat-soluble vitamins from the small intestine. As lymph passes through lymph nodes, resident immune cells filter out bacteria, viruses, and abnormal cells, (29) ---- adaptive immune responses whenever foreign antigens (30) ----.",
+      "question_text": "Blank (30)",
+      "options": [
+        {
+          "id": "a",
+          "text": "detected"
+        },
+        {
+          "id": "b",
+          "text": "are detected"
+        },
+        {
+          "id": "c",
+          "text": "will detect"
+        },
+        {
+          "id": "d",
+          "text": "were detecting"
+        },
+        {
+          "id": "e",
+          "text": "had detected"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Yabancı antijenler 'tespit edildiğinde' anlamında genel geçer Simple Present Passive (are detected) doğrudur."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Although broad-spectrum antibiotics are indispensable for treating severe bacterial infections of unknown origin, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "regular handwashing significantly lowers the transmission of seasonal respiratory viruses"
+        },
+        {
+          "id": "b",
+          "text": "vitamin C deficiency impairs collagen synthesis and leads to bleeding gums"
+        },
+        {
+          "id": "c",
+          "text": "hematologists perform bone marrow biopsies to diagnose suspected leukemia subtypes"
+        },
+        {
+          "id": "d",
+          "text": "endocrinologists monitor thyroid-stimulating hormone levels in patients with hypothyroidism"
+        },
+        {
+          "id": "e",
+          "text": "their indiscriminate use disrupts beneficial gut microbiota and accelerates antimicrobial resistance"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Geniş spektrumlu antibiyotiklerin vazgeçilmez olmasına 'rağmen' (Although), gelişigüzel kullanımlarının yararlı bağırsak florasını bozup direnci hızlandırması zıtlığı tamamlar."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, automated external defibrillators can analyze cardiac rhythms and deliver a life-saving electric shock within seconds.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Until routine eye examinations detect early changes in intraocular pressure"
+        },
+        {
+          "id": "b",
+          "text": "Unless patients experience mild acid reflux after consuming spicy meals"
+        },
+        {
+          "id": "c",
+          "text": "Because seasonal allergies commonly cause nasal congestion and watery eyes"
+        },
+        {
+          "id": "d",
+          "text": "Whereas dermatologists prescribe topical retinoids for moderate inflammatory acne"
+        },
+        {
+          "id": "e",
+          "text": "Even when operated by bystanders with minimal formal medical training"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Çok az tıbbi eğitimi olan çevredeki kişiler tarafından kullanılsa bile (Even when), otomatik eksternal defibrilatörlerin ritmi analiz edip hayat kurtarıcı şok verebilmesi uyumludur."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Ophthalmologists warn that poorly controlled blood glucose levels in diabetic patients can gradually damage retinal blood vessels, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "even though the optic nerve transmits visual signals directly to the occipital lobe"
+        },
+        {
+          "id": "b",
+          "text": "unless patients wear polarized sunglasses while driving in bright sunlight"
+        },
+        {
+          "id": "c",
+          "text": "whereas corrective eyeglasses easily resolve age-related presbyopia during reading"
+        },
+        {
+          "id": "d",
+          "text": "leading to diabetic retinopathy and progressive vision loss if left untreated"
+        },
+        {
+          "id": "e",
+          "text": "until artificial tears relieve temporary dryness caused by prolonged screen use"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Kontrolsüz kan şekerinin retina damarlarına zarar vermesinin sonucunu diyabetik retinopatiye ve ilerleyici görme kaybına yol açmasıyla (leading to...) açıklar."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Once a patient suffers a severe traumatic brain injury, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "physical therapists design ergonomic workstations to reduce lower back strain in office workers"
+        },
+        {
+          "id": "b",
+          "text": "dietary sodium restriction helps manage fluid retention in mild ankle sprains"
+        },
+        {
+          "id": "c",
+          "text": "routine childhood vaccinations protect against measles, mumps, and rubella"
+        },
+        {
+          "id": "d",
+          "text": "dental sealants prevent bacterial decay on the chewing surfaces of permanent molars"
+        },
+        {
+          "id": "e",
+          "text": "preventing secondary brain damage from cerebral edema and hypoxia becomes the top clinical priority"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Şiddetli travmatik beyin hasarı meydana geldikten sonra (Once), beyin ödemi ve hipoksiden kaynaklanan ikincil beyin hasarını önlemenin birincil öncelik olması acil tıbbi sonuçtur."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, many elderly adults fail to consume adequate fluids throughout the day and are consequently vulnerable to dehydration.",
+      "options": [
+        {
+          "id": "a",
+          "text": "If caregivers had monitored daily fluid intake charts more closely in nursing homes"
+        },
+        {
+          "id": "b",
+          "text": "Because the physiological sensation of thirst naturally diminishes with advancing age"
+        },
+        {
+          "id": "c",
+          "text": "Once nephrologists evaluate glomerular filtration rates using serum creatinine tests"
+        },
+        {
+          "id": "d",
+          "text": "Although intravenous saline rapidly restores intravascular volume in emergency departments"
+        },
+        {
+          "id": "e",
+          "text": "Since excessive caffeine intake temporarily increases urinary output in healthy adults"
+        }
+      ],
+      "correct": "b",
+      "explanation": "İlerleyen yaşla birlikte fizyolojik susuzluk hissinin doğal olarak azalması nedeniyle (Because), birçok yaşlının yeterli sıvı tüketememesi neden-sonuç ilişkisi kurar."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Pulmonologists emphasize that smoking cessation yields measurable cardiovascular and respiratory benefits at any age, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "whereas inhaled bronchodilators relax smooth muscle spasms during acute asthma attacks"
+        },
+        {
+          "id": "b",
+          "text": "until nicotine replacement patches are discontinued after twelve weeks of therapy"
+        },
+        {
+          "id": "c",
+          "text": "even though pulmonary alveoli exchange oxygen and carbon dioxide across thin capillary walls"
+        },
+        {
+          "id": "d",
+          "text": "unless patients undergo annual low-dose chest CT screening for early lung nodules"
+        },
+        {
+          "id": "e",
+          "text": "as bronchial cilia begin regenerating and carbon monoxide levels drop within days of quitting"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Sigarayı bırakmanın her yaşta fayda sağlamasının nedenini bronşiyal sillerin yenilenmeye başlaması ve karbonmonoksit düzeylerinin düşmesiyle (as bronchial cilia...) açıklar."
+    },
+    {
+      "position": 37,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Unlike innate immunity, which provides an immediate, non-specific defense against invading microbes, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "fever elevates core body temperature to inhibit the replication of temperature-sensitive pathogens"
+        },
+        {
+          "id": "b",
+          "text": "adaptive immunity generates highly targeted antibodies and long-term immunological memory"
+        },
+        {
+          "id": "c",
+          "text": "stomach acid destroys most ingested microorganisms before they reach the small intestine"
+        },
+        {
+          "id": "d",
+          "text": "intact skin and mucous membranes serve as the body's first physical barrier against infection"
+        },
+        {
+          "id": "e",
+          "text": "macrophages engulf cellular debris and bacteria through phagocytosis at inflammation sites"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Anında ve özgül olmayan savunma sağlayan doğuştan bağışıklığın aksine (Unlike), edinilmiş bağışıklığın hedefe yönelik antikorlar ve uzun süreli bağışıklık hafızası üretmesi karşılaştırmayı tamamlar."
+    },
+    {
+      "position": 38,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Gastroenterologists investigating celiac disease have established that strict lifelong avoidance of gluten ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "because probiotic supplements replenish beneficial bacteria after gastrointestinal infections"
+        },
+        {
+          "id": "b",
+          "text": "unless endoscopic duodenal biopsies confirm flattening of the intestinal mucosa"
+        },
+        {
+          "id": "c",
+          "text": "allows damaged small intestinal villi to heal and prevents nutrient malabsorption complications"
+        },
+        {
+          "id": "d",
+          "text": "whereas lactose intolerance stems from insufficient levels of the digestive enzyme lactase"
+        },
+        {
+          "id": "e",
+          "text": "although wheat, barley, and rye are staple grains in many traditional diets"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Strict lifelong avoidance of gluten' öznesinin yüklemini tamamlayan tek dilbilgisi ve anlamca doğru seçenek C'dır."
+    },
+    {
+      "position": 39,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, clinicians carefully taper corticosteroid dosages rather than discontinuing the medication abruptly.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Once inflammatory markers such as C-reactive protein return to normal baseline values"
+        },
+        {
+          "id": "b",
+          "text": "Since nonsteroidal anti-inflammatory drugs inhibit prostaglandin synthesis in peripheral tissues"
+        },
+        {
+          "id": "c",
+          "text": "Although topical hydrocortisone creams effectively relieve mild allergic skin itching"
+        },
+        {
+          "id": "d",
+          "text": "Provided that patients take oral corticosteroids with food to minimize gastric irritation"
+        },
+        {
+          "id": "e",
+          "text": "Because sudden withdrawal can trigger life-threatening adrenal insufficiency after prolonged therapy"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Uzun süreli tedavi sonrası ani kesilmenin hayatı tehdit eden adrenal yetmezliği tetikleyebilmesi nedeniyle (Because), klinisyenlerin kortikosteroid dozlarını kademeli olarak azaltması uyumludur."
+    },
+    {
+      "position": 40,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Anesthesiologists thoroughly review a patient's airway anatomy, allergies, and current medications prior to surgery ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "whereas local infiltration anesthesia numbs only a small surgical area while the patient remains awake"
+        },
+        {
+          "id": "b",
+          "text": "even if elective orthopedic procedures are scheduled several weeks in advance"
+        },
+        {
+          "id": "c",
+          "text": "until surgical nurses verify sterile instrument counts before closing the incision"
+        },
+        {
+          "id": "d",
+          "text": "so that they can tailor anesthetic agents and prevent intraoperative respiratory or hemodynamic complications"
+        },
+        {
+          "id": "e",
+          "text": "because postoperative nausea is commonly managed with intravenous antiemetic drugs"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Anestezi uzmanlarının ameliyat öncesi hastayı ayrıntılı inceleme amacını 'so that' (-sın diye) bağlacı açıklar."
+    },
+    {
+      "position": 41,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Whether a patient's vertigo originates from benign paroxysmal positional vertigo or vestibular neuritis, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "targeted vestibular rehabilitation exercises help the central nervous system recalibrate spatial balance"
+        },
+        {
+          "id": "b",
+          "text": "audiologists fit hearing aids to amplify high-frequency sounds in age-related hearing loss"
+        },
+        {
+          "id": "c",
+          "text": "nasal decongestant sprays shrink swollen mucosal blood vessels during acute sinusitis"
+        },
+        {
+          "id": "d",
+          "text": "otolaryngologists routinely perform tonsillectomies to treat recurrent bacterial throat infections"
+        },
+        {
+          "id": "e",
+          "text": "topical antibiotic ear drops resolve acute outer ear infections caused by trapped moisture"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Baş dönmesi (vertigo) ister BPPV'den ister vestibüler nöritten kaynaklansın (Whether ... or), hedefe yönelik vestibüler rehabilitasyon egzersizlerinin merkezi sinir sisteminin uzamsal dengeyi yeniden ayarlamasına yardımcı olması cümleyi tamamlar."
+    },
+    {
+      "position": 42,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Although organ transplantation offers a life-saving treatment for end-stage organ failure, the severe shortage of compatible donors remains a major obstacle worldwide.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uyumlu donörlerin ciddi yetersizliğine rağmen organ nakli son evre organ yetmezliği tedavisindeki tüm engelleri ortadan kaldırmıştır."
+        },
+        {
+          "id": "b",
+          "text": "Dünya genelinde uyumlu donörlerin yetersizliği nedeniyle organ nakli son evre organ yetmezliği hastalarının yalnızca küçük bir kısmına uygulanabilmektedir."
+        },
+        {
+          "id": "c",
+          "text": "Organ naklinin hayat kurtarıcı bir tedavi sunması, dünya genelinde uyumlu donör bulma sürecindeki engelleri büyük ölçüde azaltmıştır."
+        },
+        {
+          "id": "d",
+          "text": "Son evre organ yetmezliği için hayat kurtarıcı bir tedavi olan organ nakli, uyumlu donör sayısı artırıldığı takdirde dünya genelinde yaygınlaşacaktır."
+        },
+        {
+          "id": "e",
+          "text": "Organ nakli son evre organ yetmezliği için hayat kurtarıcı bir tedavi sunsa da uyumlu donörlerin ciddi yetersizliği dünya genelinde büyük bir engel olmaya devam etmektedir."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Although organ transplantation offers ..., the severe shortage of compatible donors remains a major obstacle worldwide' yapısının tam Türkçe karşılığı E seçeneğidir."
+    },
+    {
+      "position": 43,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Neurologists warn that untreated chronic hypertension significantly increases the risk of both ischemic and hemorrhagic strokes by damaging cerebral blood vessels over time.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nörologlar, tedavi edilmeyen kronik hipertansiyonun zamanla beyin kan damarlarına zarar vererek hem iskemik hem de hemorajik inme riskini önemli ölçüde artırdığı konusunda uyarmaktadır."
+        },
+        {
+          "id": "b",
+          "text": "Nörologlar, hem iskemik hem de hemorajik inmelerin zamanla beyin kan damarlarında kronik hipertansiyona yol açabileceği konusunda hastaları uyarmaktadır."
+        },
+        {
+          "id": "c",
+          "text": "Nörologlara göre beyin kan damarlarına zarar veren kronik hipertansiyon tedavi edilmediğinde yalnızca hemorajik inme riskini artırmaktadır."
+        },
+        {
+          "id": "d",
+          "text": "Tedavi edilmeyen kronik hipertansiyonun beyin kan damarlarına zarar verdiğini belirten nörologlar, inme riskini azaltmak için erken teşhisin şart olduğunu vurgular."
+        },
+        {
+          "id": "e",
+          "text": "Zamanla beyin kan damarlarına zarar veren kronik hipertansiyon, nörologlar tarafından inmelerin tek nedeni olarak kabul edilmektedir."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'warn that untreated chronic hypertension significantly increases the risk of both ... and ... by damaging ... over time' yapısı A şıkkında birebirdir."
+    },
+    {
+      "position": 44,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Had antibiotic therapy not been discovered in the twentieth century, routine surgical procedures and minor bacterial infections would still carry high mortality rates today.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Antibiyotik tedavisi yirminci yüzyılda keşfedilmemiş olsaydı, rutin cerrahi işlemler ve küçük bakteriyel enfeksiyonlar bugün hâlâ yüksek ölüm oranları taşırdı."
+        },
+        {
+          "id": "b",
+          "text": "Yirminci yüzyılda antibiyotik tedavisinin keşfedilmesi sayesinde rutin cerrahi işlemler ve bakteriyel enfeksiyonlar bugün hiçbir ölüm riski taşımamaktadır."
+        },
+        {
+          "id": "c",
+          "text": "Rutin cerrahi işlemler ve küçük bakteriyel enfeksiyonların yüksek ölüm oranlarını düşüren antibiyotik tedavisi yirminci yüzyılın en önemli keşfidir."
+        },
+        {
+          "id": "d",
+          "text": "Eğer antibiyotik tedavisi yirminci yüzyılda keşfedilmeseydi, yalnızca karmaşık cerrahi işlemler yüksek ölüm oranlarına sahip olurdu."
+        },
+        {
+          "id": "e",
+          "text": "Antibiyotik tedavisi yirminci yüzyılda keşfedilmiş olsa bile dirençli bakteriyel enfeksiyonlar bugün hâlâ yüksek ölüm oranları taşımaktadır."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Mixed Conditional (If + Past Perfect, ... would + V1 today) devrik hali 'Had ... not been discovered ..., ... would still carry ... today' A seçeneğinde doğru verilmiştir."
+    },
+    {
+      "position": 45,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Kardiyologlar, kalp krizi geçiren hastalarda kalıcı kalp kası hasarını en aza indirmek için tıkanmış koroner arterin mümkün olan en kısa sürede açılması gerektiğini vurgulamaktadır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "According to cardiologists, permanent heart muscle damage occurs whenever a blocked coronary artery is opened too late during surgery."
+        },
+        {
+          "id": "b",
+          "text": "Minimizing permanent heart muscle damage requires cardiologists to monitor blocked coronary arteries before a heart attack occurs."
+        },
+        {
+          "id": "c",
+          "text": "Cardiologists emphasize that in patients experiencing a heart attack, the blocked coronary artery must be opened as soon as possible to minimize permanent heart muscle damage."
+        },
+        {
+          "id": "d",
+          "text": "What cardiologists emphasize is that patients experiencing a heart attack rarely suffer permanent muscle damage if treated promptly."
+        },
+        {
+          "id": "e",
+          "text": "Cardiologists who treat heart attack patients state that opening the blocked coronary artery completely prevents any permanent heart muscle damage."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'vurgulamaktadır / kalp krizi geçiren hastalarda / kalıcı kalp kası hasarını en aza indirmek için / tıkanmış koroner arterin mümkün olan en kısa sürede açılması gerektiğini' ifadeleri C şıkkında tam karşılanmıştır."
+    },
+    {
+      "position": 46,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Düzenli fiziksel aktivitenin kemik mineral yoğunluğunu artırarak ve dengeyi geliştirerek yaşlı yetişkinlerde düşmeye bağlı kırık riskini önemli ölçüde azalttığı kanıtlanmıştır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "It has been shown that fall-related fractures in older adults can be treated effectively with regular physical activity that improves balance."
+        },
+        {
+          "id": "b",
+          "text": "Regular physical activity has been proven to substantially reduce the risk of fall-related fractures in older adults by increasing bone mineral density and improving balance."
+        },
+        {
+          "id": "c",
+          "text": "Studies have proved that older adults who engage in regular physical activity never experience fall-related fractures due to higher bone mineral density."
+        },
+        {
+          "id": "d",
+          "text": "Increasing bone mineral density and improving balance through regular physical activity is the only way to prevent fractures in older adults."
+        },
+        {
+          "id": "e",
+          "text": "In older adults, regular physical activity reduces fall-related fractures primarily by strengthening muscles rather than increasing bone mineral density."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'kanıtlanmıştır / kemik mineral yoğunluğunu artırarak ve dengeyi geliştirerek / düşmeye bağlı kırık riskini önemli ölçüde azalttığı' karşılığı B şıkkındadır."
+    },
+    {
+      "position": 47,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Palyatif bakım, iyileştirici tedavilerin yerini almaktan ziyade ciddi hastalıklarla yaşayan hastaların ağrı ve diğer stresli semptomlarını hafifleterek yaşam kalitesini artırmayı amaçlar.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Palliative care demonstrates that relieving distressing symptoms is more important than curative treatments for patients living with serious illnesses."
+        },
+        {
+          "id": "b",
+          "text": "Aiming to relieve pain and distressing symptoms, palliative care is provided only after curative treatments have been discontinued."
+        },
+        {
+          "id": "c",
+          "text": "Palliative care replaces curative treatments in order to relieve pain and improve the quality of life for patients with serious illnesses."
+        },
+        {
+          "id": "d",
+          "text": "Through palliative care, patients with serious illnesses can improve their quality of life without relying on pain-relieving medications."
+        },
+        {
+          "id": "e",
+          "text": "Palliative care aims to improve the quality of life of patients living with serious illnesses by relieving pain and other distressing symptoms rather than replacing curative treatments."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'iyileştirici tedavilerin yerini almaktan ziyade ... hafifleterek yaşam kalitesini artırmayı amaçlar' (aims to improve ... by relieving ... rather than replacing curative treatments) yapısı E şıkkındadır."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Neuroplasticity refers to the brain's remarkable lifelong ability to reorganize itself by forming new neural connections and modifying existing synaptic pathways in response to learning, experience, or injury. For decades, neuroscientists believed that the structural architecture of the adult human brain was largely fixed after early childhood. However, modern functional neuroimaging and cellular studies have overturned this dogma, demonstrating that both gray matter volume and synaptic strength continue to adapt well into old age. Following an ischemic stroke, for example, undamaged regions adjacent to or even in the opposite hemisphere from the lesion can gradually assume functions previously performed by lost neurons. Targeted physical and occupational rehabilitation harnesses this adaptive capacity: repetitive, task-specific practice strengthens surviving neural circuits and accelerates functional recovery.",
+      "question_text": "How has modern neuroscience changed our understanding of the adult brain?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It has proved that new synaptic connections form exclusively during early childhood development."
+        },
+        {
+          "id": "b",
+          "text": "It has established that gray matter volume permanently stops adapting once a person reaches adulthood."
+        },
+        {
+          "id": "c",
+          "text": "It has shown that the adult brain continues to remodel neural pathways throughout life rather than remaining static."
+        },
+        {
+          "id": "d",
+          "text": "It has demonstrated that neurons killed by an ischemic stroke rapidly regenerate into identical cells."
+        },
+        {
+          "id": "e",
+          "text": "It has confirmed that functional neuroimaging cannot detect structural changes in older adults."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Modern işlevsel nörogörüntüleme ve hücresel çalışmaların yetişkin beyninin sabit olduğu dogmasını yıktığı ve hem gri madde hacminin hem de sinaptik gücün yaşlılığa kadar uyum sağlamaya devam ettiğini gösterdiği belirtilmektedir."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Neuroplasticity refers to the brain's remarkable lifelong ability to reorganize itself by forming new neural connections and modifying existing synaptic pathways in response to learning, experience, or injury. For decades, neuroscientists believed that the structural architecture of the adult human brain was largely fixed after early childhood. However, modern functional neuroimaging and cellular studies have overturned this dogma, demonstrating that both gray matter volume and synaptic strength continue to adapt well into old age. Following an ischemic stroke, for example, undamaged regions adjacent to or even in the opposite hemisphere from the lesion can gradually assume functions previously performed by lost neurons. Targeted physical and occupational rehabilitation harnesses this adaptive capacity: repetitive, task-specific practice strengthens surviving neural circuits and accelerates functional recovery.",
+      "question_text": "According to the passage, how does the brain compensate for lost neurons after an ischemic stroke?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Damaged neurons immediately reverse necrosis and restore original synaptic connections."
+        },
+        {
+          "id": "b",
+          "text": "The brain permanently shuts down motor pathways in the unaffected hemisphere to conserve energy."
+        },
+        {
+          "id": "c",
+          "text": "Gray matter volume shrinks rapidly across all brain regions to prevent further vascular damage."
+        },
+        {
+          "id": "d",
+          "text": "Intact areas near the injury or in the opposite brain hemisphere can take over the lost functions."
+        },
+        {
+          "id": "e",
+          "text": "Occupational rehabilitation replaces damaged brain tissue with synthetic neural implants."
+        }
+      ],
+      "correct": "d",
+      "explanation": "İskemik inme sonrasında lezyona komşu veya karşı yarımküredeki hasar görmemiş bölgelerin, kaybedilen nöronların daha önce yerine getirdiği işlevleri kademeli olarak üstlenebildiği yazmaktadır."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Neuroplasticity refers to the brain's remarkable lifelong ability to reorganize itself by forming new neural connections and modifying existing synaptic pathways in response to learning, experience, or injury. For decades, neuroscientists believed that the structural architecture of the adult human brain was largely fixed after early childhood. However, modern functional neuroimaging and cellular studies have overturned this dogma, demonstrating that both gray matter volume and synaptic strength continue to adapt well into old age. Following an ischemic stroke, for example, undamaged regions adjacent to or even in the opposite hemisphere from the lesion can gradually assume functions previously performed by lost neurons. Targeted physical and occupational rehabilitation harnesses this adaptive capacity: repetitive, task-specific practice strengthens surviving neural circuits and accelerates functional recovery.",
+      "question_text": "Why is repetitive, task-specific rehabilitation effective for stroke patients?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It reinforces remaining neural pathways and promotes functional reorganization."
+        },
+        {
+          "id": "b",
+          "text": "It prevents undamaged brain regions from interacting with injured areas."
+        },
+        {
+          "id": "c",
+          "text": "It suppresses synaptic plasticity so that recovery occurs passively."
+        },
+        {
+          "id": "d",
+          "text": "It eliminates the need for blood pressure control after an ischemic event."
+        },
+        {
+          "id": "e",
+          "text": "It is effective only when started several years after the initial stroke."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Son cümlede tekrarlayan, göreve özgü pratiğin hayatta kalan sinir devrelerini güçlendirdiği ve işlevsel iyileşmeyi hızlandırdığı belirtilmektedir."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Preeclampsia is a serious pregnancy-specific hypertensive disorder that typically develops after the twentieth week of gestation and affects roughly five to eight percent of pregnancies worldwide. Characterized by new-onset high blood pressure alongside signs of maternal organ dysfunction—most commonly proteinuria, impaired liver function, or low platelet counts—preeclampsia originates primarily from abnormal remodeling of the spiral arteries supplying the placenta. Inadequate placental perfusion triggers the release of anti-angiogenic factors into the maternal bloodstream, causing widespread endothelial dysfunction and systemic vasoconstriction. If left unmanaged, preeclampsia can progress to eclampsia, marked by life-threatening maternal seizures, or lead to fetal growth restriction and preterm birth. Regular prenatal blood pressure monitoring and early administration of low-dose aspirin in high-risk women remain key preventive and diagnostic strategies.",
+      "question_text": "What is identified in the passage as the primary underlying cause of preeclampsia?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bacterial infection of the amniotic fluid resulting from premature labor."
+        },
+        {
+          "id": "b",
+          "text": "Overproduction of platelets in the maternal bone marrow during late pregnancy."
+        },
+        {
+          "id": "c",
+          "text": "Excessive consumption of low-dose aspirin during the first trimester of pregnancy."
+        },
+        {
+          "id": "d",
+          "text": "Improper development of the maternal spiral arteries that supply blood to the placenta."
+        },
+        {
+          "id": "e",
+          "text": "Abnormally low maternal blood pressure occurring before the twentieth week of gestation."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Preeklampsinin esas olarak plasentayı besleyen spiral arterlerin anormal yeniden şekillenmesinden (abnormal remodeling) kaynaklandığı belirtilmektedir."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Preeclampsia is a serious pregnancy-specific hypertensive disorder that typically develops after the twentieth week of gestation and affects roughly five to eight percent of pregnancies worldwide. Characterized by new-onset high blood pressure alongside signs of maternal organ dysfunction—most commonly proteinuria, impaired liver function, or low platelet counts—preeclampsia originates primarily from abnormal remodeling of the spiral arteries supplying the placenta. Inadequate placental perfusion triggers the release of anti-angiogenic factors into the maternal bloodstream, causing widespread endothelial dysfunction and systemic vasoconstriction. If left unmanaged, preeclampsia can progress to eclampsia, marked by life-threatening maternal seizures, or lead to fetal growth restriction and preterm birth. Regular prenatal blood pressure monitoring and early administration of low-dose aspirin in high-risk women remain key preventive and diagnostic strategies.",
+      "question_text": "How does poor placental blood flow lead to high blood pressure in preeclampsia?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It increases platelet counts in the bloodstream, which thickens arterial plasma."
+        },
+        {
+          "id": "b",
+          "text": "It prompts the release of factors that damage blood vessel linings and cause widespread vessel narrowing."
+        },
+        {
+          "id": "c",
+          "text": "It immediately triggers maternal seizures before any elevation in blood pressure occurs."
+        },
+        {
+          "id": "d",
+          "text": "It prevents anti-angiogenic factors from entering the maternal circulatory system."
+        },
+        {
+          "id": "e",
+          "text": "It causes maternal blood vessels to dilate excessively, forcing the heart to pump faster."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Yetersiz plasental perfüzyonun anne kan dolaşımına anti-anjiyojenik faktörlerin salınımını tetiklediği ve bunun da yaygın endotel disfonksiyonuna ve sistemik vazokonstriksiyona (damar daralmasına) yol açtığı yazmaktadır."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Preeclampsia is a serious pregnancy-specific hypertensive disorder that typically develops after the twentieth week of gestation and affects roughly five to eight percent of pregnancies worldwide. Characterized by new-onset high blood pressure alongside signs of maternal organ dysfunction—most commonly proteinuria, impaired liver function, or low platelet counts—preeclampsia originates primarily from abnormal remodeling of the spiral arteries supplying the placenta. Inadequate placental perfusion triggers the release of anti-angiogenic factors into the maternal bloodstream, causing widespread endothelial dysfunction and systemic vasoconstriction. If left unmanaged, preeclampsia can progress to eclampsia, marked by life-threatening maternal seizures, or lead to fetal growth restriction and preterm birth. Regular prenatal blood pressure monitoring and early administration of low-dose aspirin in high-risk women remain key preventive and diagnostic strategies.",
+      "question_text": "Which of the following is mentioned as a potential complication of untreated preeclampsia?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Excessive fetal weight gain due to increased placental blood supply."
+        },
+        {
+          "id": "b",
+          "text": "Complete elimination of proteinuria without medical intervention."
+        },
+        {
+          "id": "c",
+          "text": "Spontaneous resolution of high blood pressure prior to the twentieth week."
+        },
+        {
+          "id": "d",
+          "text": "Permanent immunity against hypertension in subsequent pregnancies."
+        },
+        {
+          "id": "e",
+          "text": "Life-threatening seizures in the mother and restricted growth in the fetus."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Tedavi edilmezse preeklampsinin yaşamı tehdit eden anne nöbetleriyle karakterize eklampsiye ilerleyebileceği veya fetal büyüme kısıtlılığına ve erken doğuma yol açabileceği belirtilmektedir."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "The 'hygiene hypothesis,' originally proposed by epidemiologist David Strachan in 1989, suggests that reduced exposure to diverse microorganisms during early childhood may impair the proper maturation of the human immune system. Throughout human evolution, infants regularly encountered harmless bacteria, parasites, and environmental microbes through soil, animals, and larger family sizes, which helped train regulatory T cells to distinguish genuine pathogens from innocuous substances. In modern urbanized societies, however, widespread sanitation, smaller households, frequent antibiotic use, and limited contact with natural environments have drastically altered early microbial exposure. Consequently, an under-stimulated immune system may become hyper-reactive to harmless environmental proteins or self-antigens, contributing to the sharp rise in allergic rhinitis, asthma, and autoimmune disorders observed in industrialized nations over recent decades.",
+      "question_text": "According to the hygiene hypothesis, why is early childhood exposure to diverse microbes beneficial?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It completely prevents children from ever contracting viral or bacterial infections later in life."
+        },
+        {
+          "id": "b",
+          "text": "It stimulates the immune system to produce allergic antibodies against environmental proteins."
+        },
+        {
+          "id": "c",
+          "text": "It teaches regulatory immune cells to tolerate harmless substances rather than overreacting to them."
+        },
+        {
+          "id": "d",
+          "text": "It eliminates the need for clean drinking water and modern sanitation in urbanized societies."
+        },
+        {
+          "id": "e",
+          "text": "It reduces the total number of regulatory T cells circulating in the infant bloodstream."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Zararsız bakteriler ve çevresel mikroplarla karşılaşmanın, düzenleyici T hücrelerini gerçek patojenleri zararsız maddelerden ayırt etmek üzere eğitmeye yardımcı olduğu belirtilmektedir."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "The 'hygiene hypothesis,' originally proposed by epidemiologist David Strachan in 1989, suggests that reduced exposure to diverse microorganisms during early childhood may impair the proper maturation of the human immune system. Throughout human evolution, infants regularly encountered harmless bacteria, parasites, and environmental microbes through soil, animals, and larger family sizes, which helped train regulatory T cells to distinguish genuine pathogens from innocuous substances. In modern urbanized societies, however, widespread sanitation, smaller households, frequent antibiotic use, and limited contact with natural environments have drastically altered early microbial exposure. Consequently, an under-stimulated immune system may become hyper-reactive to harmless environmental proteins or self-antigens, contributing to the sharp rise in allergic rhinitis, asthma, and autoimmune disorders observed in industrialized nations over recent decades.",
+      "question_text": "What trend in industrialized nations does the hygiene hypothesis seek to explain?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The reduced use of antibiotics in modern pediatric medicine."
+        },
+        {
+          "id": "b",
+          "text": "The rapid disappearance of allergic rhinitis in densely populated cities."
+        },
+        {
+          "id": "c",
+          "text": "The higher prevalence of parasitic infections in large rural households."
+        },
+        {
+          "id": "d",
+          "text": "The substantial increase in allergies, asthma, and autoimmune diseases."
+        },
+        {
+          "id": "e",
+          "text": "The declining effectiveness of childhood vaccines against viral illnesses."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Sanayileşmiş ülkelerde son on yıllarda alerjik rinit, astım ve otoimmün bozukluklarda gözlenen keskin artışa katkıda bulunduğu yazmaktadır."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "The 'hygiene hypothesis,' originally proposed by epidemiologist David Strachan in 1989, suggests that reduced exposure to diverse microorganisms during early childhood may impair the proper maturation of the human immune system. Throughout human evolution, infants regularly encountered harmless bacteria, parasites, and environmental microbes through soil, animals, and larger family sizes, which helped train regulatory T cells to distinguish genuine pathogens from innocuous substances. In modern urbanized societies, however, widespread sanitation, smaller households, frequent antibiotic use, and limited contact with natural environments have drastically altered early microbial exposure. Consequently, an under-stimulated immune system may become hyper-reactive to harmless environmental proteins or self-antigens, contributing to the sharp rise in allergic rhinitis, asthma, and autoimmune disorders observed in industrialized nations over recent decades.",
+      "question_text": "Which modern factor is cited in the passage as altering early microbial exposure?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Increased exposure to agricultural soil and livestock in urban apartments."
+        },
+        {
+          "id": "b",
+          "text": "Larger average household sizes compared to previous centuries."
+        },
+        {
+          "id": "c",
+          "text": "Decreased availability of basic sanitation infrastructure in cities."
+        },
+        {
+          "id": "d",
+          "text": "Frequent use of antibiotics and reduced contact with natural environments."
+        },
+        {
+          "id": "e",
+          "text": "Genetic mutations that prevent infants from producing T cells."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Modern kentleşmiş toplumlarda yaygın sanitasyon, daha küçük haneler, sık antibiyotik kullanımı ve doğal çevrelerle sınırlı temasın erken mikrobiyal maruziyeti kökten değiştirdiği belirtilmektedir."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Pharmacovigilance is the pharmacological science dedicated to detecting, assessing, understanding, and preventing adverse drug reactions (ADRs) once medications are approved for public use. Although pre-approval Phase III clinical trials rigorously test new drugs, they typically involve a few thousand carefully selected participants over a limited timeframe. Consequently, rare side effects occurring in fewer than one in ten thousand patients, delayed toxicities, or interactions in pregnant women, elderly individuals, and patients taking multiple medications often remain undetected until widespread post-marketing use. National and international pharmacovigilance databases rely on spontaneous reporting from physicians, pharmacists, and patients, alongside real-world electronic health record surveillance, to identify emerging safety signals and update prescribing guidelines or withdraw hazardous drugs when necessary.",
+      "question_text": "Why do pre-approval Phase III clinical trials sometimes miss rare adverse drug reactions?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They involve a relatively limited number of selected participants followed for a short duration."
+        },
+        {
+          "id": "b",
+          "text": "They are conducted without comparing the experimental drug against a control group."
+        },
+        {
+          "id": "c",
+          "text": "They rely entirely on voluntary reports submitted by patients after buying the drug."
+        },
+        {
+          "id": "d",
+          "text": "They test medications exclusively on elderly patients taking multiple prescriptions."
+        },
+        {
+          "id": "e",
+          "text": "They deliberately exclude any monitoring of side effects until regulatory approval is granted."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Onay öncesi Faz III klinik çalışmaların sınırlı bir zaman diliminde dikkatle seçilmiş birkaç bin katılımcıyı içermesi nedeniyle on binde birden az görülen nadir yan etkilerin tespit edilemeden kalabildiği yazmaktadır."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Pharmacovigilance is the pharmacological science dedicated to detecting, assessing, understanding, and preventing adverse drug reactions (ADRs) once medications are approved for public use. Although pre-approval Phase III clinical trials rigorously test new drugs, they typically involve a few thousand carefully selected participants over a limited timeframe. Consequently, rare side effects occurring in fewer than one in ten thousand patients, delayed toxicities, or interactions in pregnant women, elderly individuals, and patients taking multiple medications often remain undetected until widespread post-marketing use. National and international pharmacovigilance databases rely on spontaneous reporting from physicians, pharmacists, and patients, alongside real-world electronic health record surveillance, to identify emerging safety signals and update prescribing guidelines or withdraw hazardous drugs when necessary.",
+      "question_text": "How do pharmacovigilance systems gather safety data after a drug enters the market?",
+      "options": [
+        {
+          "id": "a",
+          "text": "By banning pregnant and elderly patients from ever using approved medications."
+        },
+        {
+          "id": "b",
+          "text": "By restricting all newly approved medications to inpatient hospital use for ten years."
+        },
+        {
+          "id": "c",
+          "text": "Through mandatory weekly blood tests for every patient prescribed an over-the-counter drug."
+        },
+        {
+          "id": "d",
+          "text": "Through voluntary reports from healthcare professionals and patients as well as electronic health records."
+        },
+        {
+          "id": "e",
+          "text": "By repeating animal toxicity studies every six months after commercial launch."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Ulusal ve uluslararası farmakovijilans veri tabanlarının hekimler, eczacılar ve hastalardan gelen spontan bildirimlerin yanı sıra gerçek dünya elektronik sağlık kaydı gözetimine dayandığı belirtilmektedir."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Pharmacovigilance is the pharmacological science dedicated to detecting, assessing, understanding, and preventing adverse drug reactions (ADRs) once medications are approved for public use. Although pre-approval Phase III clinical trials rigorously test new drugs, they typically involve a few thousand carefully selected participants over a limited timeframe. Consequently, rare side effects occurring in fewer than one in ten thousand patients, delayed toxicities, or interactions in pregnant women, elderly individuals, and patients taking multiple medications often remain undetected until widespread post-marketing use. National and international pharmacovigilance databases rely on spontaneous reporting from physicians, pharmacists, and patients, alongside real-world electronic health record surveillance, to identify emerging safety signals and update prescribing guidelines or withdraw hazardous drugs when necessary.",
+      "question_text": "What action can regulatory authorities take when pharmacovigilance reveals a serious safety signal?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They can prohibit pharmacists from reporting adverse reactions to national databases."
+        },
+        {
+          "id": "b",
+          "text": "They can revise prescribing instructions or remove the dangerous medication from the market."
+        },
+        {
+          "id": "c",
+          "text": "They can increase the recommended dosage to overcome delayed toxicities."
+        },
+        {
+          "id": "d",
+          "text": "They can cancel all ongoing Phase III trials for unrelated therapeutic classes."
+        },
+        {
+          "id": "e",
+          "text": "They can eliminate post-marketing surveillance to reduce administrative costs."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Son cümlede ortaya çıkan güvenlik sinyallerini belirlemek ve gerektiğinde reçeteleme kılavuzlarını güncellemek veya tehlikeli ilaçları piyasadan çekmek için bu verilerin kullanıldığı ifade edilmektedir."
+    },
+    {
+      "position": 60,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Endocrinologist: Your HbA1c test came back at 6.1 percent, which places you in the prediabetes range rather than full-blown type 2 diabetes.\nPatient: That is a relief, though I am worried about developing diabetes in the future. Is there anything I can do now?\nEndocrinologist: ----\nPatient: Knowing that modest weight loss and regular walking can prevent progression gives me real motivation to start right away.",
+      "options": [
+        {
+          "id": "a",
+          "text": "You must begin injecting rapid-acting insulin before every meal starting tonight to normalize your HbA1c."
+        },
+        {
+          "id": "b",
+          "text": "Actually, an HbA1c of 6.1 percent indicates severe hypoglycemia caused by excessive exercise."
+        },
+        {
+          "id": "c",
+          "text": "Absolutely—losing just five to seven percent of your body weight and getting 150 minutes of moderate exercise weekly can cut your risk by more than half."
+        },
+        {
+          "id": "d",
+          "text": "Unfortunately, prediabetes inevitably progresses to insulin-dependent diabetes regardless of diet or physical activity."
+        },
+        {
+          "id": "e",
+          "text": "There is no need to change your habits until your fasting blood sugar exceeds 250 milligrams per deciliter."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Hastanın 'Mütevazı kilo kaybının ve düzenli yürüyüşün ilerlemeyi önleyebileceğini bilmek bana hemen başlamak için gerçek bir motivasyon veriyor' cevabı doktorun %5-7 kilo kaybı ve haftada 150 dakika egzersiz önerisine dayanır."
+    },
+    {
+      "position": 61,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Nursing Student: Why do we elevate the head of the bed by 30 to 45 degrees for mechanically ventilated patients in the intensive care unit?\nICU Nurse: It is a core component of our ventilator-associated pneumonia prevention bundle.\nNursing Student: ----\nICU Nurse: Precisely. Keeping the upper body elevated reduces the likelihood that gastric contents or oral secretions will be aspirated into the lower airways.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Does that angle increase intracranial pressure in patients recovering from neurosurgery?"
+        },
+        {
+          "id": "b",
+          "text": "Does that position help prevent aspiration of stomach or oropharyngeal secretions into the lungs?"
+        },
+        {
+          "id": "c",
+          "text": "Is it done primarily to lower blood pressure in patients experiencing septic shock?"
+        },
+        {
+          "id": "d",
+          "text": "Should mechanically ventilated patients be kept completely flat during enteral tube feeding?"
+        },
+        {
+          "id": "e",
+          "text": "Does elevating the head eliminate the need for sterile endotracheal suctioning?"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Yoğun bakım hemşiresinin 'Kesinlikle. Üst gövdeyi yüksekte tutmak mide içeriğinin veya ağız salgılarının alt solunum yollarına aspire edilme olasılığını azaltır' cevabı öğrencinin aspirasyon sorusunu doğrular."
+    },
+    {
+      "position": 62,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Patient: I have been feeling dizzy whenever I stand up quickly from bed since starting my new blood pressure medication last week.\nPhysician: That sounds like orthostatic hypotension, which occurs when blood pressure drops temporarily upon standing.\nPatient: ----\nPhysician: For now, rise slowly from lying to sitting before standing, stay well hydrated, and let's check your blood pressure both seated and standing today.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Is standing up as rapidly as possible recommended to strengthen my leg veins?"
+        },
+        {
+          "id": "b",
+          "text": "Should I double my evening dose so that the medication works faster overnight?"
+        },
+        {
+          "id": "c",
+          "text": "Does drinking water worsen dizziness when taking antihypertensive drugs?"
+        },
+        {
+          "id": "d",
+          "text": "Does orthostatic hypotension mean my blood pressure has become dangerously high during sleep?"
+        },
+        {
+          "id": "e",
+          "text": "Should I stop taking the pills immediately, or is there a safer way to manage it until we evaluate my dose?"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Doktorun 'Şimdilik ayağa kalkmadan önce yatar pozisyondan oturur pozisyona yavaşça geçin, bol su için ve bugün hem otururken hem ayaktayken tansiyonunuzu ölçelim' yanıtı hastanın ilacı bırakıp bırakmama ve nasıl yöneteceği sorusuna karşılıktır."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Hematologist: Before we proceed with your surgery, we noticed that your international normalized ratio (INR) is still elevated from your blood thinner.\nPatient: I stopped taking warfarin two days ago just as I was told.\nHematologist: ----\nPatient: I see, so the body needs several days to synthesize new clotting factors even after the medication is cleared.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vitamin K deficiency has no relationship to how warfarin affects coagulation pathways."
+        },
+        {
+          "id": "b",
+          "text": "Warfarin works by inhibiting vitamin K-dependent clotting factor synthesis, so its anticoagulant effect takes several days to wear off completely."
+        },
+        {
+          "id": "c",
+          "text": "Actually, warfarin dissolves existing blood clots instantaneously within one hour of ingestion."
+        },
+        {
+          "id": "d",
+          "text": "You should take a double dose of aspirin today to bring your INR back into the normal surgical range."
+        },
+        {
+          "id": "e",
+          "text": "An elevated INR means your blood is clotting too rapidly and puts you at risk of thrombosis during surgery."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Hastanın 'Anlıyorum, yani ilaç vücuttan atıldıktan sonra bile vücudun yeni pıhtılaşma faktörleri sentezlemesi için birkaç güne ihtiyacı var' yanıtı hematoloğun varfarinin K vitaminine bağımlı pıhtılaşma faktörü sentezini baskıladığı açıklamasına dayanır."
+    },
+    {
+      "position": 64,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Seldom do patients with early-stage glaucoma notice gradual peripheral vision loss until substantial optic nerve damage has already occurred.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Optic nerve damage occurs only after patients with glaucoma complain of severe peripheral vision loss."
+        },
+        {
+          "id": "b",
+          "text": "Individuals in the initial stages of glaucoma rarely realize their side vision is deteriorating before significant harm has been done to the optic nerve."
+        },
+        {
+          "id": "c",
+          "text": "Patients with glaucoma usually experience sudden central blindness long before the optic nerve is affected."
+        },
+        {
+          "id": "d",
+          "text": "Peripheral vision loss in early glaucoma is easily noticed and reversed before any optic nerve damage develops."
+        },
+        {
+          "id": "e",
+          "text": "Most individuals with early glaucoma seek eye care immediately upon noticing subtle changes in side vision."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Seldom do patients with early-stage glaucoma notice gradual peripheral vision loss until substantial optic nerve damage has already occurred' anlamı B şıkkında doğru yeniden ifade edilmiştir."
+    },
+    {
+      "position": 65,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "While antiviral medications can shorten the duration of influenza symptoms if started within forty-eight hours of onset, annual vaccination remains the most effective preventive measure.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Annual influenza vaccination is unnecessary if patients take antiviral drugs within forty-eight hours of exposure."
+        },
+        {
+          "id": "b",
+          "text": "Vaccination cures active influenza infections faster than antiviral medications administered after onset."
+        },
+        {
+          "id": "c",
+          "text": "Although taking antivirals within two days of symptom onset reduces how long the flu lasts, getting vaccinated every year is still the best way to prevent infection."
+        },
+        {
+          "id": "d",
+          "text": "Antiviral drugs prevent influenza infection more effectively than annual vaccination when taken early."
+        },
+        {
+          "id": "e",
+          "text": "Influenza symptoms last significantly longer in patients who receive antiviral treatment within two days."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'While antiviral medications can shorten ..., annual vaccination remains the most effective preventive measure' yapısı C seçeneğinde Bş anlamlıdır."
+    },
+    {
+      "position": 66,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "The more rapidly cardiopulmonary resuscitation (CPR) is initiated following sudden cardiac arrest, the higher the patient's probability of surviving with intact neurological function.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Delaying CPR after sudden cardiac arrest rarely affects neurological recovery as long as an ambulance arrives."
+        },
+        {
+          "id": "b",
+          "text": "Patients who receive rapid CPR during cardiac arrest seldom survive with intact neurological function."
+        },
+        {
+          "id": "c",
+          "text": "Starting CPR immediately after sudden cardiac arrest greatly improves the chances of survival without permanent brain injury."
+        },
+        {
+          "id": "d",
+          "text": "Cardiopulmonary resuscitation prevents sudden cardiac arrest in patients with underlying coronary artery disease."
+        },
+        {
+          "id": "e",
+          "text": "The longer it takes to begin CPR, the more likely a cardiac arrest victim is to avoid brain damage."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'The more rapidly CPR is initiated ..., the higher the patient's probability of surviving with intact neurological function' anlamı C seçeneğindedir."
+    },
+    {
+      "position": 67,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Had maternal tetanus immunization programs not been expanded across low-income regions, neonatal tetanus would still claim hundreds of thousands of newborn lives each year.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Maternal tetanus immunization programs were designed primarily to protect adult men in low-income regions."
+        },
+        {
+          "id": "b",
+          "text": "Despite maternal tetanus vaccination programs, hundreds of thousands of newborns still die of tetanus annually."
+        },
+        {
+          "id": "c",
+          "text": "Newborn survival rates in low-income regions were unaffected by the introduction of maternal tetanus vaccines."
+        },
+        {
+          "id": "d",
+          "text": "Neonatal tetanus disappeared from low-income regions before maternal immunization programs were introduced."
+        },
+        {
+          "id": "e",
+          "text": "Expanding tetanus vaccination for pregnant women in low-income areas has prevented hundreds of thousands of annual newborn deaths."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Düşük gelirli bölgelerde maternal tetanos aşılama programları genişletilmeseydi yenidoğan tetanosu her yıl yüz binlerce bebeğin hayatına mal olmaya devam ederdi (demek ki genişletilmesi bu ölümleri önledi) anlamı A'dadır."
+    },
+    {
+      "position": 68,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Microplastics—tiny plastic fragments smaller than five millimeters—have been detected not only in oceans and drinking water, but also within human blood, lung tissue, and arterial plaques. In laboratory studies, exposure to microplastic particles triggers oxidative stress, cellular inflammation, and disruption of endocrine signaling pathways. ---- Long-term epidemiological cohort studies are now underway to determine whether chronic tissue accumulation directly increases the incidence of cardiovascular and metabolic diseases in humans.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Similarly, endocrine signaling pathways are unaffected by synthetic environmental pollutants."
+        },
+        {
+          "id": "b",
+          "text": "As a result, microplastics are now prescribed as inert carriers for oral vitamin supplements."
+        },
+        {
+          "id": "c",
+          "text": "However, the precise clinical consequences of chronic microplastic exposure in living human populations remain under active investigation."
+        },
+        {
+          "id": "d",
+          "text": "Consequently, microplastics have been proven to strengthen vascular endothelial walls against atherosclerosis."
+        },
+        {
+          "id": "e",
+          "text": "Therefore, human lung tissue completely degrades ingested plastic polymers within twenty-four hours."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Laboratuvar çalışmalarındaki bulguları verdikten sonra yaşayan insan popülasyonlarındaki kesin klinik sonuçların hâlâ aktif olarak araştırıldığını belirtip devam eden epidemiyolojik kohort çalışmalarına bağlar."
+    },
+    {
+      "position": 69,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Thermal burns are classified by depth into superficial (first-degree), partial-thickness (second-degree), and full-thickness (third-degree) injuries. While first-degree burns affect only the outer epidermis and heal without scarring, full-thickness burns destroy both the epidermis and dermis, often damaging underlying nerve endings. ---- Because fluid loss across damaged skin barriers can rapidly precipitate hypovolemic shock, extensive severe burns require immediate intravenous fluid resuscitation and specialized wound care.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Studies show that third-degree burns regenerate normal sweat glands within forty-eight hours."
+        },
+        {
+          "id": "b",
+          "text": "However, intact epidermis accelerates fluid evaporation from underlying skeletal muscle."
+        },
+        {
+          "id": "c",
+          "text": "Consequently, superficial sunburns require immediate surgical skin grafting to prevent shock."
+        },
+        {
+          "id": "d",
+          "text": "Paradoxically, third-degree burns may initially feel painless in the center due to sensory nerve destruction."
+        },
+        {
+          "id": "e",
+          "text": "Therefore, intravenous fluids are contraindicated in patients with severe thermal injuries."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Tam kat yanıkların alttaki sinir uçlarına zarar verdiğini söyledikten sonra paradoksal olarak duyusal sinir yıkımı nedeniyle merkezde başlangıçta ağrısız hissedilebileceğini açıklar."
+    },
+    {
+      "position": 70,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Sarcopenia is the progressive, generalized loss of skeletal muscle mass, strength, and physical function associated with aging. Beginning subtly around the fourth decade of life, muscle decline accelerates after age sixty, increasing the risk of falls, frailty, loss of independence, and hospitalization. ---- Combining progressive resistance training with adequate daily high-quality protein intake has been shown to stimulate muscle protein synthesis even in frail older adults.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Consequently, older adults should avoid resistance exercise to prevent further muscle fiber breakdown."
+        },
+        {
+          "id": "b",
+          "text": "Similarly, skeletal muscle mass naturally increases after age seventy without physical activity."
+        },
+        {
+          "id": "c",
+          "text": "However, dietary protein intake inhibits muscle protein synthesis after the age of sixty."
+        },
+        {
+          "id": "d",
+          "text": "Fortunately, sarcopenia is neither inevitable nor irreversible when targeted lifestyle interventions are implemented."
+        },
+        {
+          "id": "e",
+          "text": "Therefore, sarcopenia affects only bedridden hospital patients rather than community-dwelling seniors."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Sarkopeninin yaşlanmayla artan risklerini anlattıktan sonra hedefe yönelik yaşam tarzı müdahaleleri uygulandığında kaçınılmaz veya geri döndürülemez olmadığını belirtip direnç egzersizi ve protein alımına geçer."
+    },
+    {
+      "position": 71,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "---- When an embolus—typically a blood clot originating from deep veins in the legs—travels through the bloodstream and lodges in a pulmonary artery, it obstructs blood flow to lung tissue. Patients commonly present with sudden-onset shortness of breath, sharp pleuritic chest pain, rapid heart rate, and occasionally coughing up blood. Prompt anticoagulation therapy is essential to prevent clot extension and reduce the risk of fatal right ventricular heart failure.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chronic bronchitis is characterized by persistent productive cough lasting at least three months per year."
+        },
+        {
+          "id": "b",
+          "text": "Pneumothorax occurs when air leaks into the pleural space between the lung and chest wall."
+        },
+        {
+          "id": "c",
+          "text": "Pulmonary embolism is a potentially life-threatening cardiovascular emergency caused by sudden blockage of a lung artery."
+        },
+        {
+          "id": "d",
+          "text": "Allergic asthma involves reversible bronchoconstriction triggered by inhaled environmental allergens."
+        },
+        {
+          "id": "e",
+          "text": "Sleep apnea causes repetitive pauses in breathing due to upper airway collapse during sleep."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Paragraf bacak toplardamarlarından gelen bir pıhtının akciğer arterini tıkamasını ve antikoagülan tedavisini anlattığı için giriş cümlesi A'dır."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Medical triage is the systematic process of prioritizing patients based on the clinical urgency of their condition when healthcare resources are limited, such as in emergency departments or mass-casualty incidents. Rather than treating individuals strictly in the order of arrival, triage clinicians rapidly assess airway, breathing, circulation, and neurological status. ---- This structured allocation ensures that critical interventions reach those who would deteriorate rapidly without immediate care, maximizing overall survival.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Triage nurses avoid checking vital signs so that registration paperwork is completed faster."
+        },
+        {
+          "id": "b",
+          "text": "Consequently, patients with minor ankle sprains are always treated before victims of severe hemorrhage."
+        },
+        {
+          "id": "c",
+          "text": "Therefore, mass-casualty incidents require no prioritization protocols when ambulances arrive."
+        },
+        {
+          "id": "d",
+          "text": "However, arrival time remains the sole legal criterion used in hospital emergency departments."
+        },
+        {
+          "id": "e",
+          "text": "Patients with life-threatening yet treatable injuries receive immediate attention ahead of those with minor ailments."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Triyaj klinisyenlerinin solunum, dolaşım ve nörolojik durumu hızla değerlendirdiğini söyledikten sonra yaşamı tehdit eden ancak tedavi edilebilir yaralanmaları olan hastalara hafif rahatsızlıkları olanlardan önce müdahale edildiğini açıklar."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Human breast milk provides optimal nutrition for infants while delivering bioactive compounds that cannot be replicated in standard infant formulas. Beyond balanced proteins, lipids, and carbohydrates, colostrum and mature milk contain secretory immunoglobulin A (IgA), lactoferrin, oligosaccharides, and live beneficial microbes. ---- Consequently, exclusive breastfeeding during the first six months of life is associated with lower rates of gastrointestinal infections, otitis media, and respiratory illnesses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Therefore, standard infant formulas provide higher concentrations of maternal antibodies than colostrum."
+        },
+        {
+          "id": "b",
+          "text": "These immunological factors coat the infant's immature mucosal surfaces and inhibit pathogen attachment."
+        },
+        {
+          "id": "c",
+          "text": "Similarly, human breast milk lacks the essential fatty acids required for early retinal development."
+        },
+        {
+          "id": "d",
+          "text": "Studies indicate that maternal antibodies trigger severe food allergies in exclusively breastfed infants."
+        },
+        {
+          "id": "e",
+          "text": "However, secretory immunoglobulin A destroys beneficial bacteria inside the infant's digestive tract."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Anne sütündeki biyoaktif bileşenleri saydıktan sonra bu immünolojik faktörlerin bebeğin olgunlaşmamış mukozal yüzeylerini kaplayıp patojen tutunmasını engellediğini belirterek enfeksiyon oranlarının düşüklüğüne bağlar."
+    },
+    {
+      "position": 74,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Glaucoma encompasses a group of progressive optic neuropathies characterized by degeneration of retinal ganglion cells and gradual loss of visual field.\n(II) Elevated intraocular pressure caused by impaired drainage of aqueous humor is the primary modifiable risk factor.\n(III) Because central visual acuity often remains intact until advanced stages, regular comprehensive eye exams are vital for early detection.\n(IV) Continental drift theory proposes that Earth's continents have moved relative to each other over geologic time.\n(V) Treatment typically begins with pressure-lowering eye drops or laser trabeculoplasty to preserve remaining vision.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Glokom hastalığını ve tedavisini anlatan parçada IV. cümle kıtaların kayması teorisinden bahsederek anlam bütünlüğünü bozmaktadır."
+    },
+    {
+      "position": 75,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Superconductivity is a quantum mechanical phenomenon in which certain materials conduct electricity with zero electrical resistance below a critical temperature.\n(II) Celiac disease is an immune-mediated enteropathy triggered by the ingestion of gluten in genetically predisposed individuals.\n(III) When gluten peptides reach the small intestine, an abnormal immune response damages the absorptive villi lining the intestinal wall.\n(IV) This mucosal atrophy impairs the absorption of iron, calcium, folate, and fat-soluble vitamins, causing diarrhea, weight loss, and anemia.\n(V) Strict adherence to a lifelong gluten-free diet resolves symptoms and allows the intestinal lining to regenerate.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Parça çölyak hastalığının mekanizmasını ve tedavisini anlatırken I. cümle süperiletkenlikten bahsederek konu dışına çıkmaktadır."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Deep vein thrombosis (DVT) occurs when a blood clot forms within one of the body's deep veins, most commonly in the lower leg or thigh.\n(II) Prolonged immobility during long-haul flights, recent orthopedic surgery, active malignancy, and oral contraceptive use substantially increase thrombotic risk.\n(III) Typical clinical manifestations include unilateral leg swelling, warmth, erythema, and calf tenderness.\n(IV) Thermohaline circulation drives global ocean currents through differences in seawater temperature and salinity.\n(V) Compression ultrasonography is the standard non-invasive diagnostic tool used to confirm venous occlusion.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Derin ven trombozunu (DVT) anlatan parçada IV. cümle okyanus akıntılarından bahsederek akışı bozmaktadır."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Hypothyroidism develops when the thyroid gland fails to produce sufficient thyroid hormones to meet the body's metabolic demands.\n(II) Worldwide, dietary iodine deficiency remains a leading cause, whereas autoimmune Hashimoto's thyroiditis predominates in iodine-sufficient regions.\n(III) Reduced metabolic rate leads to fatigue, cold intolerance, weight gain, constipation, and dry skin.\n(IV) Daily oral replacement with synthetic levothyroxine effectively restores normal hormone levels and relieves symptoms.\n(V) Elliptical galaxies contain older, low-mass stars and lack the prominent spiral arms seen in spiral galaxies.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Hipotiroidizmi anlatan parçada V. cümle eliptik galaksilerden bahsederek konu dışı kalmaktadır."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Antimicrobial stewardship programs are coordinated hospital initiatives designed to optimize the selection, dosing, and duration of antibiotic therapy.\n(II) By discouraging unnecessary broad-spectrum prescriptions and encouraging timely de-escalation based on culture results, these programs improve patient safety.\n(III) They also reduce healthcare costs and lower the incidence of secondary Clostridioides difficile infections.\n(IV) Furthermore, prudent antibiotic use slows the emergence of multidrug-resistant hospital pathogens.\n(V) Metamorphic rocks are transformed from existing rock types when subjected to intense heat and pressure deep underground.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Antimikrobiyal yönetim programlarını anlatan parçada V. cümle metamorfik kayaçlara geçerek bütünlüğü bozmaktadır."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Parkinson's disease is a progressive neurodegenerative disorder primarily affecting motor control due to the loss of dopamine-producing neurons in the substantia nigra.\n(II) Cardinal motor symptoms include resting tremor, bradykinesia (slowness of movement), muscular rigidity, and postural instability.\n(III) Non-motor manifestations such as sleep disturbances, anosmia, and depression often precede motor signs by several years.\n(IV) Refracting telescopes use glass lenses to bend incoming light rays and bring distant celestial objects into focus.\n(V) While no cure currently exists, levodopa therapy and deep brain stimulation significantly alleviate motor symptoms.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Parkinson hastalığını anlatan parçada IV. cümle mercekli teleskoplardan bahsederek akışı bozmaktadır."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Dehydration occurs when total body water loss exceeds fluid intake, disrupting normal cellular and hemodynamic homeostasis.\n(II) Infants and older adults are particularly susceptible due to higher metabolic turnover or blunted thirst perception.\n(III) Mild dehydration causes thirst, dark urine, headache, and fatigue, whereas severe fluid depletion leads to tachycardia, confusion, and acute kidney injury.\n(IV) Oral rehydration solutions containing balanced electrolytes and glucose rapidly restore hydration in mild-to-moderate cases.\n(V) Mitosis ensures that each daughter cell receives an identical diploid set of chromosomes during somatic cell division.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Dehidrasyon ve sıvı replasmanını anlatan parçada V. cümle mitoz bölünmeden bahsederek anlam bütünlüğünü bozmaktadır."
+    }
+  ]
+}

@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yokdil",
+  "lang": "en",
+  "field": "sosyal",
+  "mock_no": 7,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The discovery of ancient coins bearing the emperor's likeness helped historians ---- the exact timeline of the dynasty's rule.",
+      "options": [
+        {
+          "id": "a",
+          "text": "verify"
+        },
+        {
+          "id": "b",
+          "text": "obstruct"
+        },
+        {
+          "id": "c",
+          "text": "fabricate"
+        },
+        {
+          "id": "d",
+          "text": "alienate"
+        },
+        {
+          "id": "e",
+          "text": "neglect"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Tarihçilerin hanedanlığın yönetim kronolojisini 'doğrulamasına' (verify) yardımcı olması bağlama uygundur."
+    },
+    {
+      "position": 2,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Despite overwhelming historical evidence, some fringe writers continue to ---- conspiracy theories about how the ancient monuments were built.",
+      "options": [
+        {
+          "id": "a",
+          "text": "relinquish"
+        },
+        {
+          "id": "b",
+          "text": "alleviate"
+        },
+        {
+          "id": "c",
+          "text": "scrutinize"
+        },
+        {
+          "id": "d",
+          "text": "eradicate"
+        },
+        {
+          "id": "e",
+          "text": "perpetuate"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Komplo teorilerini 'sürdürmek/yaşatmak' (perpetuate) anlamı zıtlık bağlacıyla örtüşür."
+    },
+    {
+      "position": 3,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "In democratic societies, an independent judiciary is essential to prevent the executive branch from exercising ---- power.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tentative"
+        },
+        {
+          "id": "b",
+          "text": "arbitrary"
+        },
+        {
+          "id": "c",
+          "text": "benevolent"
+        },
+        {
+          "id": "d",
+          "text": "frugal"
+        },
+        {
+          "id": "e",
+          "text": "coherent"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Yürütme organının 'keyfi' (arbitrary) güç kullanmasını önlemek bağımsız yargının temel işlevidir."
+    },
+    {
+      "position": 4,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The museum's decision to return the sacred artifacts to their country of origin was ---- praised by cultural heritage advocates.",
+      "options": [
+        {
+          "id": "a",
+          "text": "reluctantly"
+        },
+        {
+          "id": "b",
+          "text": "ambiguously"
+        },
+        {
+          "id": "c",
+          "text": "adversely"
+        },
+        {
+          "id": "d",
+          "text": "unanimously"
+        },
+        {
+          "id": "e",
+          "text": "erratically"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Kültürel miras savunucuları tarafından 'oybirliğiyle/tam bir mutabakatla' (unanimously) övülmesi doğrudur."
+    },
+    {
+      "position": 5,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Economic sanctions often fail to achieve their political objectives when targeted regimes find ways to ---- trade restrictions.",
+      "options": [
+        {
+          "id": "a",
+          "text": "endorse"
+        },
+        {
+          "id": "b",
+          "text": "circumvent"
+        },
+        {
+          "id": "c",
+          "text": "foster"
+        },
+        {
+          "id": "d",
+          "text": "legitimize"
+        },
+        {
+          "id": "e",
+          "text": "consolidate"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Hedef rejimlerin ticaret kısıtlamalarını 'etrafından dolanma/delme' (circumvent) yolları bulması anlamı tamamlar."
+    },
+    {
+      "position": 6,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Many small island nations are ---- rising sea levels, which threaten both their coastal infrastructure and agricultural land.",
+      "options": [
+        {
+          "id": "a",
+          "text": "consistent with"
+        },
+        {
+          "id": "b",
+          "text": "vulnerable to"
+        },
+        {
+          "id": "c",
+          "text": "derived from"
+        },
+        {
+          "id": "d",
+          "text": "indifferent to"
+        },
+        {
+          "id": "e",
+          "text": "immune to"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Küçük ada ülkelerinin yükselen deniz seviyelerine 'karşı savunmasız/açık' (vulnerable to) olması doğrudur."
+    },
+    {
+      "position": 7,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Since the end of the Cold War, international organizations ---- an increasingly prominent role in mediating regional conflicts that otherwise ---- into full-scale wars.",
+      "options": [
+        {
+          "id": "a",
+          "text": "are playing / escalated"
+        },
+        {
+          "id": "b",
+          "text": "have played / might escalate"
+        },
+        {
+          "id": "c",
+          "text": "play / had escalated"
+        },
+        {
+          "id": "d",
+          "text": "played / have escalated"
+        },
+        {
+          "id": "e",
+          "text": "had played / will escalate"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Since the end of the Cold War' ile Present Perfect (have played) ve olasılık belirten 'might escalate' uyumludur."
+    },
+    {
+      "position": 8,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "When the Ottoman Empire ---- Constantinople in 1453, many Byzantine scholars ---- to Italy, carrying valuable classical Greek manuscripts with them.",
+      "options": [
+        {
+          "id": "a",
+          "text": "conquered / fled"
+        },
+        {
+          "id": "b",
+          "text": "has conquered / were fleeing"
+        },
+        {
+          "id": "c",
+          "text": "conquers / had fled"
+        },
+        {
+          "id": "d",
+          "text": "had conquered / flee"
+        },
+        {
+          "id": "e",
+          "text": "was conquering / have fled"
+        }
+      ],
+      "correct": "a",
+      "explanation": "1453'te ardışık gerçekleşen iki tarihsel olay için Simple Past Tense (conquered / fled) kullanılır."
+    },
+    {
+      "position": 9,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Anthropologists argue that early human societies ---- complex cooperative networks in order to survive harsh Ice Age environments.",
+      "options": [
+        {
+          "id": "a",
+          "text": "should develop"
+        },
+        {
+          "id": "b",
+          "text": "can be developing"
+        },
+        {
+          "id": "c",
+          "text": "ought to develop"
+        },
+        {
+          "id": "d",
+          "text": "must have developed"
+        },
+        {
+          "id": "e",
+          "text": "would rather develop"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Geçmişe dair güçlü bir mantıksal çıkarım için 'must have developed' (geliştirmiş olmalı) yapısı gereklidir."
+    },
+    {
+      "position": 10,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- in 1923, the Republic of Turkey embarked ---- a sweeping program of legal, educational, and cultural modernization.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Having founded / for"
+        },
+        {
+          "id": "b",
+          "text": "To be founded / with"
+        },
+        {
+          "id": "c",
+          "text": "Founded / on"
+        },
+        {
+          "id": "d",
+          "text": "To found / at"
+        },
+        {
+          "id": "e",
+          "text": "Founding / in"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Edilgen ortaç kısaltması 'Founded' (Kurulan) ve 'embark on' (-e girişmek) edat eşleşmesi doğrudur."
+    },
+    {
+      "position": 11,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Sociological research indicates that trust ---- public institutions is closely correlated ---- levels of economic equality.",
+      "options": [
+        {
+          "id": "a",
+          "text": "in / with"
+        },
+        {
+          "id": "b",
+          "text": "over / by"
+        },
+        {
+          "id": "c",
+          "text": "for / on"
+        },
+        {
+          "id": "d",
+          "text": "to / into"
+        },
+        {
+          "id": "e",
+          "text": "at / from"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Trust in' (-e güven) ve 'correlated with' (-ile ilişkili) sabit edat kullanımlarıdır."
+    },
+    {
+      "position": 12,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- monetary policy can stimulate short-term economic demand, structural reforms are necessary to achieve sustainable long-term growth.",
+      "options": [
+        {
+          "id": "a",
+          "text": "In case"
+        },
+        {
+          "id": "b",
+          "text": "As long as"
+        },
+        {
+          "id": "c",
+          "text": "Unless"
+        },
+        {
+          "id": "d",
+          "text": "Because"
+        },
+        {
+          "id": "e",
+          "text": "Whereas"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Kısa vadeli teşvik ile uzun vadeli büyüme arasındaki karşıtlığı 'Whereas' (-e karşın) bağlacı kurar."
+    },
+    {
+      "position": 13,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The philosopher John Locke argued that governments derive their legitimacy from the consent of the governed, a principle ---- profoundly influenced modern constitutional democracies.",
+      "options": [
+        {
+          "id": "a",
+          "text": "whose"
+        },
+        {
+          "id": "b",
+          "text": "where"
+        },
+        {
+          "id": "c",
+          "text": "that"
+        },
+        {
+          "id": "d",
+          "text": "whom"
+        },
+        {
+          "id": "e",
+          "text": "when"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'A principle' ismini niteleyen özne konumundaki ilgi zamiri 'that' (veya which) doğrudur."
+    },
+    {
+      "position": 14,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- centuries of cultural exchange along maritime trade routes, Swahili incorporates numerous loanwords from Arabic, Persian, and Portuguese.",
+      "options": [
+        {
+          "id": "a",
+          "text": "On behalf of"
+        },
+        {
+          "id": "b",
+          "text": "In spite of"
+        },
+        {
+          "id": "c",
+          "text": "Regardless of"
+        },
+        {
+          "id": "d",
+          "text": "In contrast to"
+        },
+        {
+          "id": "e",
+          "text": "As a result of"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Yüzyıllar süren kültürel alışverişin 'sonucu olarak' (As a result of) alıntı kelimeler içermesi neden-sonuç ilişkisi kurar."
+    },
+    {
+      "position": 15,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The archaeological expedition was ---- costly ---- logistically complex, requiring coordination among three universities and local authorities.",
+      "options": [
+        {
+          "id": "a",
+          "text": "both / and"
+        },
+        {
+          "id": "b",
+          "text": "hardly / when"
+        },
+        {
+          "id": "c",
+          "text": "neither / nor"
+        },
+        {
+          "id": "d",
+          "text": "either / or"
+        },
+        {
+          "id": "e",
+          "text": "whether / or"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Keşif gezisinin 'hem' maliyetli 'hem de' lojistik açıdan karmaşık olduğunu 'both ... and' yapısı ifade eder."
+    },
+    {
+      "position": 16,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Seldom ---- such a rapid demographic transformation as the one witnessed in East Asian cities during the late 20th century.",
+      "options": [
+        {
+          "id": "a",
+          "text": "has history recorded"
+        },
+        {
+          "id": "b",
+          "text": "history had recorded"
+        },
+        {
+          "id": "c",
+          "text": "history has recorded"
+        },
+        {
+          "id": "d",
+          "text": "was history recording"
+        },
+        {
+          "id": "e",
+          "text": "history recorded"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Cümle başında 'Seldom' sıklık zarfı bulunduğunda cümle devrik (has history recorded) kurulur."
+    },
+    {
+      "position": 17,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Central banks often raise interest rates during periods of rapid inflation ---- cool down overheating economies and stabilize prices.",
+      "options": [
+        {
+          "id": "a",
+          "text": "so that"
+        },
+        {
+          "id": "b",
+          "text": "even though"
+        },
+        {
+          "id": "c",
+          "text": "in order to"
+        },
+        {
+          "id": "d",
+          "text": "for fear that"
+        },
+        {
+          "id": "e",
+          "text": "as if"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Arkasından yalın fiil ('cool down') geldiği için amaç bildiren 'in order to' (-mek amacıyla) uygundur."
+    },
+    {
+      "position": 18,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Cross-cultural psychologists have demonstrated that emotional expressions such as smiling and frowning are recognized universally, even among isolated tribes with ---- prior contact with the outside world.",
+      "options": [
+        {
+          "id": "a",
+          "text": "several"
+        },
+        {
+          "id": "b",
+          "text": "a few"
+        },
+        {
+          "id": "c",
+          "text": "many"
+        },
+        {
+          "id": "d",
+          "text": "little"
+        },
+        {
+          "id": "e",
+          "text": "numerous"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Sayılamayan 'contact' (temas) ismiyle 'neredeyse hiç' anlamında 'little' miktar belirleyicisi kullanılır."
+    },
+    {
+      "position": 19,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- the treaty been ratified by all member states, the regional customs union would have taken effect last January.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Unless"
+        },
+        {
+          "id": "b",
+          "text": "Should"
+        },
+        {
+          "id": "c",
+          "text": "If"
+        },
+        {
+          "id": "d",
+          "text": "Were"
+        },
+        {
+          "id": "e",
+          "text": "Had"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Type 3 koşul cümlesinin 'if'siz devrik hali olan 'Had + özne + V3' (Had the treaty been ratified) doğrudur."
+    },
+    {
+      "position": 20,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "A balanced historical narrative must evaluate primary sources critically rather than accepting official chronicles ---- face value.",
+      "options": [
+        {
+          "id": "a",
+          "text": "on"
+        },
+        {
+          "id": "b",
+          "text": "by"
+        },
+        {
+          "id": "c",
+          "text": "for"
+        },
+        {
+          "id": "d",
+          "text": "in"
+        },
+        {
+          "id": "e",
+          "text": "at"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Accept something at face value' (bir şeyi göründüğü gibi/sorgulamadan kabul etmek) deyimsel kalıptır."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Urban archaeology presents unique challenges compared to excavations in rural or desert environments. Because modern cities are continuously inhabited, ancient ruins often lie buried directly (21) ---- busy streets, historic buildings, and subway tunnels. Archaeologists must frequently work under tight deadlines during construction projects, (22) ---- they are called in to salvage artifacts before bulldozers clear a site. Despite these constraints, urban excavations have yielded extraordinary discoveries, (23) ---- buried Roman harbors in London to Byzantine shipwrecks in Istanbul. Once unearthed, these findings (24) ---- carefully to prevent rapid decay caused by sudden exposure to air and moisture. Ultimately, urban archaeology reminds city dwellers that modern metropolises are built upon layers of human history that (25) ---- beneath their feet for millennia.",
+      "question_text": "Blank (21)",
+      "options": [
+        {
+          "id": "a",
+          "text": "toward"
+        },
+        {
+          "id": "b",
+          "text": "beneath"
+        },
+        {
+          "id": "c",
+          "text": "beyond"
+        },
+        {
+          "id": "d",
+          "text": "beside"
+        },
+        {
+          "id": "e",
+          "text": "amidst"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Antik kalıntıların işlek caddelerin ve binaların doğrudan 'altında' (beneath) gömülü olması yer edatı olarak doğrudur."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Urban archaeology presents unique challenges compared to excavations in rural or desert environments. Because modern cities are continuously inhabited, ancient ruins often lie buried directly (21) ---- busy streets, historic buildings, and subway tunnels. Archaeologists must frequently work under tight deadlines during construction projects, (22) ---- they are called in to salvage artifacts before bulldozers clear a site. Despite these constraints, urban excavations have yielded extraordinary discoveries, (23) ---- buried Roman harbors in London to Byzantine shipwrecks in Istanbul. Once unearthed, these findings (24) ---- carefully to prevent rapid decay caused by sudden exposure to air and moisture. Ultimately, urban archaeology reminds city dwellers that modern metropolises are built upon layers of human history that (25) ---- beneath their feet for millennia.",
+      "question_text": "Blank (22)",
+      "options": [
+        {
+          "id": "a",
+          "text": "what"
+        },
+        {
+          "id": "b",
+          "text": "whom"
+        },
+        {
+          "id": "c",
+          "text": "when"
+        },
+        {
+          "id": "d",
+          "text": "which"
+        },
+        {
+          "id": "e",
+          "text": "whose"
+        }
+      ],
+      "correct": "c",
+      "explanation": "İnşaat projeleri sırasındaki zaman dilimini niteleyen 'when' ilgi zarfı uygundur."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Urban archaeology presents unique challenges compared to excavations in rural or desert environments. Because modern cities are continuously inhabited, ancient ruins often lie buried directly (21) ---- busy streets, historic buildings, and subway tunnels. Archaeologists must frequently work under tight deadlines during construction projects, (22) ---- they are called in to salvage artifacts before bulldozers clear a site. Despite these constraints, urban excavations have yielded extraordinary discoveries, (23) ---- buried Roman harbors in London to Byzantine shipwrecks in Istanbul. Once unearthed, these findings (24) ---- carefully to prevent rapid decay caused by sudden exposure to air and moisture. Ultimately, urban archaeology reminds city dwellers that modern metropolises are built upon layers of human history that (25) ---- beneath their feet for millennia.",
+      "question_text": "Blank (23)",
+      "options": [
+        {
+          "id": "a",
+          "text": "ranging from"
+        },
+        {
+          "id": "b",
+          "text": "depending on"
+        },
+        {
+          "id": "c",
+          "text": "accustomed to"
+        },
+        {
+          "id": "d",
+          "text": "consisted of"
+        },
+        {
+          "id": "e",
+          "text": "resulting in"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Ranging from X to Y' (X'ten Y'ye kadar uzanan) örneklendirme kalıbı doğrudur."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Urban archaeology presents unique challenges compared to excavations in rural or desert environments. Because modern cities are continuously inhabited, ancient ruins often lie buried directly (21) ---- busy streets, historic buildings, and subway tunnels. Archaeologists must frequently work under tight deadlines during construction projects, (22) ---- they are called in to salvage artifacts before bulldozers clear a site. Despite these constraints, urban excavations have yielded extraordinary discoveries, (23) ---- buried Roman harbors in London to Byzantine shipwrecks in Istanbul. Once unearthed, these findings (24) ---- carefully to prevent rapid decay caused by sudden exposure to air and moisture. Ultimately, urban archaeology reminds city dwellers that modern metropolises are built upon layers of human history that (25) ---- beneath their feet for millennia.",
+      "question_text": "Blank (24)",
+      "options": [
+        {
+          "id": "a",
+          "text": "have conserved"
+        },
+        {
+          "id": "b",
+          "text": "conserve"
+        },
+        {
+          "id": "c",
+          "text": "must be conserved"
+        },
+        {
+          "id": "d",
+          "text": "were conserving"
+        },
+        {
+          "id": "e",
+          "text": "had been conserved"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Bulguların çürümeyi önlemek için dikkatlice 'korunması gerekir' (must be conserved) edilgen kip yapısı doğrudur."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Urban archaeology presents unique challenges compared to excavations in rural or desert environments. Because modern cities are continuously inhabited, ancient ruins often lie buried directly (21) ---- busy streets, historic buildings, and subway tunnels. Archaeologists must frequently work under tight deadlines during construction projects, (22) ---- they are called in to salvage artifacts before bulldozers clear a site. Despite these constraints, urban excavations have yielded extraordinary discoveries, (23) ---- buried Roman harbors in London to Byzantine shipwrecks in Istanbul. Once unearthed, these findings (24) ---- carefully to prevent rapid decay caused by sudden exposure to air and moisture. Ultimately, urban archaeology reminds city dwellers that modern metropolises are built upon layers of human history that (25) ---- beneath their feet for millennia.",
+      "question_text": "Blank (25)",
+      "options": [
+        {
+          "id": "a",
+          "text": "are accumulated"
+        },
+        {
+          "id": "b",
+          "text": "had accumulated"
+        },
+        {
+          "id": "c",
+          "text": "have accumulated"
+        },
+        {
+          "id": "d",
+          "text": "will accumulate"
+        },
+        {
+          "id": "e",
+          "text": "were accumulating"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'For millennia' (binlerce yıldır) süreç zarfı Present Perfect Tense (have accumulated) gerektirir."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "The 'placebo effect' demonstrates the remarkable power of human belief and expectation on psychological and physical well-being. In clinical psychology, a placebo is an inactive treatment, such as a sugar pill, that produces measurable improvement simply (26) ---- the patient believes it will work. Studies have shown that even the ritual of consulting a trusted therapist or taking medication can trigger the brain to release natural pain-relieving chemicals. (27) ----, the effectiveness of a placebo depends heavily on cultural context and how the treatment is presented. For instance, capsules often produce stronger responses than tablets, and branding can significantly (28) ---- perceived efficacy. Understanding these mechanisms helps researchers design more rigorous clinical trials (29) ---- the true therapeutic value of a new intervention can be distinguished (30) ---- mere psychological suggestion.",
+      "question_text": "Blank (26)",
+      "options": [
+        {
+          "id": "a",
+          "text": "because"
+        },
+        {
+          "id": "b",
+          "text": "whereas"
+        },
+        {
+          "id": "c",
+          "text": "until"
+        },
+        {
+          "id": "d",
+          "text": "although"
+        },
+        {
+          "id": "e",
+          "text": "unless"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Plasebonun işe yaramasının nedeni hastanın onun işe yarayacağına inanmasıdır; bu nedenle 'because' doğrudur."
+    },
+    {
+      "position": 27,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "The 'placebo effect' demonstrates the remarkable power of human belief and expectation on psychological and physical well-being. In clinical psychology, a placebo is an inactive treatment, such as a sugar pill, that produces measurable improvement simply (26) ---- the patient believes it will work. Studies have shown that even the ritual of consulting a trusted therapist or taking medication can trigger the brain to release natural pain-relieving chemicals. (27) ----, the effectiveness of a placebo depends heavily on cultural context and how the treatment is presented. For instance, capsules often produce stronger responses than tablets, and branding can significantly (28) ---- perceived efficacy. Understanding these mechanisms helps researchers design more rigorous clinical trials (29) ---- the true therapeutic value of a new intervention can be distinguished (30) ---- mere psychological suggestion.",
+      "question_text": "Blank (27)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Otherwise"
+        },
+        {
+          "id": "b",
+          "text": "Conversely"
+        },
+        {
+          "id": "c",
+          "text": "Furthermore"
+        },
+        {
+          "id": "d",
+          "text": "Nevertheless"
+        },
+        {
+          "id": "e",
+          "text": "Instead"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Önceki düşünceye ekleme yaparak plasebonun etkinliğinin kültürel bağlama da bağlı olduğunu belirten 'Furthermore' (Dahası) uygundur."
+    },
+    {
+      "position": 28,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "The 'placebo effect' demonstrates the remarkable power of human belief and expectation on psychological and physical well-being. In clinical psychology, a placebo is an inactive treatment, such as a sugar pill, that produces measurable improvement simply (26) ---- the patient believes it will work. Studies have shown that even the ritual of consulting a trusted therapist or taking medication can trigger the brain to release natural pain-relieving chemicals. (27) ----, the effectiveness of a placebo depends heavily on cultural context and how the treatment is presented. For instance, capsules often produce stronger responses than tablets, and branding can significantly (28) ---- perceived efficacy. Understanding these mechanisms helps researchers design more rigorous clinical trials (29) ---- the true therapeutic value of a new intervention can be distinguished (30) ---- mere psychological suggestion.",
+      "question_text": "Blank (28)",
+      "options": [
+        {
+          "id": "a",
+          "text": "conceal"
+        },
+        {
+          "id": "b",
+          "text": "abolish"
+        },
+        {
+          "id": "c",
+          "text": "postpone"
+        },
+        {
+          "id": "d",
+          "text": "enhance"
+        },
+        {
+          "id": "e",
+          "text": "diminish"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Markalaşmanın algılanan etkinliği önemli ölçüde 'artırabileceği' (enhance) anlamı bağlama uygundur."
+    },
+    {
+      "position": 29,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "The 'placebo effect' demonstrates the remarkable power of human belief and expectation on psychological and physical well-being. In clinical psychology, a placebo is an inactive treatment, such as a sugar pill, that produces measurable improvement simply (26) ---- the patient believes it will work. Studies have shown that even the ritual of consulting a trusted therapist or taking medication can trigger the brain to release natural pain-relieving chemicals. (27) ----, the effectiveness of a placebo depends heavily on cultural context and how the treatment is presented. For instance, capsules often produce stronger responses than tablets, and branding can significantly (28) ---- perceived efficacy. Understanding these mechanisms helps researchers design more rigorous clinical trials (29) ---- the true therapeutic value of a new intervention can be distinguished (30) ---- mere psychological suggestion.",
+      "question_text": "Blank (29)",
+      "options": [
+        {
+          "id": "a",
+          "text": "whose"
+        },
+        {
+          "id": "b",
+          "text": "which"
+        },
+        {
+          "id": "c",
+          "text": "who"
+        },
+        {
+          "id": "d",
+          "text": "whom"
+        },
+        {
+          "id": "e",
+          "text": "in which"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Klinik deneylerin 'içinde' (in which) gerçek tedavi değerinin ayırt edilebilmesi için 'in which' doğrudur."
+    },
+    {
+      "position": 30,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "The 'placebo effect' demonstrates the remarkable power of human belief and expectation on psychological and physical well-being. In clinical psychology, a placebo is an inactive treatment, such as a sugar pill, that produces measurable improvement simply (26) ---- the patient believes it will work. Studies have shown that even the ritual of consulting a trusted therapist or taking medication can trigger the brain to release natural pain-relieving chemicals. (27) ----, the effectiveness of a placebo depends heavily on cultural context and how the treatment is presented. For instance, capsules often produce stronger responses than tablets, and branding can significantly (28) ---- perceived efficacy. Understanding these mechanisms helps researchers design more rigorous clinical trials (29) ---- the true therapeutic value of a new intervention can be distinguished (30) ---- mere psychological suggestion.",
+      "question_text": "Blank (30)",
+      "options": [
+        {
+          "id": "a",
+          "text": "from"
+        },
+        {
+          "id": "b",
+          "text": "with"
+        },
+        {
+          "id": "c",
+          "text": "into"
+        },
+        {
+          "id": "d",
+          "text": "about"
+        },
+        {
+          "id": "e",
+          "text": "upon"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Distinguish X from Y' (X'i Y'den ayırt etmek) edat eşleşmesi doğrudur."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Although the Roman Empire fell in the West in 476 CE, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Latin gradually evolved into modern Romance languages such as French, Spanish, and Italian"
+        },
+        {
+          "id": "b",
+          "text": "its eastern half continued to thrive as the Byzantine Empire for nearly another thousand years"
+        },
+        {
+          "id": "c",
+          "text": "Roman engineers constructed thousands of miles of paved roads across Europe and North Africa"
+        },
+        {
+          "id": "d",
+          "text": "early Christian communities faced periodic persecution under several Roman emperors"
+        },
+        {
+          "id": "e",
+          "text": "gladiatorial games were held in massive amphitheaters like the Colosseum in Rome"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Batı Roma'nın 476'da yıkılmasına 'rağmen' (Although), doğu yarısının Bizans olarak bin yıl daha varlığını sürdürmesi zıtlığı tamamlar."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, consumers often make impulsive purchasing decisions that contradict their stated financial goals.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Whereas financial advisors recommend diversifying retirement portfolios across asset classes"
+        },
+        {
+          "id": "b",
+          "text": "Until central banks tighten credit conditions to curb excessive consumer borrowing"
+        },
+        {
+          "id": "c",
+          "text": "When retail environments are deliberately engineered to exploit emotional triggers"
+        },
+        {
+          "id": "d",
+          "text": "Unless household savings rates increase substantially over the next fiscal quarter"
+        },
+        {
+          "id": "e",
+          "text": "Even though online banking apps allow users to track daily expenses in real time"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Perakende ortamlarının duygusal tetikleyicileri kullanacak şekilde tasarlanması (When), tüketicilerin dürtüsel alışveriş yapmasının nedenidir."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Linguists classify languages into families based on shared grammatical structures and core vocabulary ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "rather than superficial similarities caused by geographical proximity or borrowing"
+        },
+        {
+          "id": "b",
+          "text": "until artificial intelligence achieves human-level fluency in simultaneous interpretation"
+        },
+        {
+          "id": "c",
+          "text": "provided that ancient inscriptions are translated by experienced epigraphers"
+        },
+        {
+          "id": "d",
+          "text": "so that endangered indigenous tongues can be taught in primary schools"
+        },
+        {
+          "id": "e",
+          "text": "although Mandarin Chinese has the largest number of native speakers worldwide"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Dillerin coğrafi yakınlık veya ödünçlemeden kaynaklanan yüzeysel benzerliklerden 'ziyade' (rather than) ortak dilbilgisi ve temel söz varlığına göre sınıflandırılması doğrudur."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Because ancient Egyptian civilization depended almost entirely on the annual flooding of the Nile, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "mummification techniques evolved over centuries to preserve bodies for the afterlife"
+        },
+        {
+          "id": "b",
+          "text": "priests and officials developed sophisticated calendars to predict the river's rise and fall"
+        },
+        {
+          "id": "c",
+          "text": "trade expeditions frequently sailed across the Red Sea to acquire exotic incense"
+        },
+        {
+          "id": "d",
+          "text": "pharaohs commissioned monumental stone temples along the Mediterranean coast"
+        },
+        {
+          "id": "e",
+          "text": "hieroglyphic writing remained undeciphered until the early 19th century"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Nil'in yıllık taşkınlarına bağımlı olmaları (Because), rahiplerin ve görevlilerin nehrin yükselişini tahmin etmek için gelişmiş takvimler geliştirmesine yol açmıştır."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, the peace negotiations collapsed when neither side agreed to withdraw its troops from the disputed border.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because humanitarian aid convoys finally reached the besieged capital"
+        },
+        {
+          "id": "b",
+          "text": "Despite months of intensive mediation by international diplomats"
+        },
+        {
+          "id": "c",
+          "text": "Since economic reconstruction required billions of dollars in foreign grants"
+        },
+        {
+          "id": "d",
+          "text": "If neighboring states had imposed stricter arms embargoes on the combatants"
+        },
+        {
+          "id": "e",
+          "text": "Once the ceasefire agreement was ratified by both national parliaments"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Uluslararası diplomatların aylarca süren yoğun arabuluculuğuna 'rağmen' (Despite), barış müzakerelerinin çökmesi anlam bütünlüğü sağlar."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Developmental psychologists emphasize that early childhood play is far from trivial, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "even though toy manufacturers market educational products to anxious parents"
+        },
+        {
+          "id": "b",
+          "text": "whereas standardized academic testing usually begins in elementary school"
+        },
+        {
+          "id": "c",
+          "text": "unless parents restrict screen time during weekday evenings"
+        },
+        {
+          "id": "d",
+          "text": "as it fosters essential social negotiation skills, emotional regulation, and creative problem-solving"
+        },
+        {
+          "id": "e",
+          "text": "until adolescents begin prioritizing peer approval over parental guidance"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Erken çocukluk oyununun önemsiz olmaktan uzak olmasının gerekçesini 'as it fosters...' cümleciği açıklar."
+    },
+    {
+      "position": 37,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Just as the invention of the telegraph compressed communication times across continents in the 19th century, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "print newspapers remained the primary source of political news until the 1920s"
+        },
+        {
+          "id": "b",
+          "text": "the rise of the internet has enabled instantaneous global collaboration in the modern era"
+        },
+        {
+          "id": "c",
+          "text": "undersea cables required specialized ships to lay wires across the ocean floor"
+        },
+        {
+          "id": "d",
+          "text": "early postal systems relied on relay riders to deliver royal decrees"
+        },
+        {
+          "id": "e",
+          "text": "radio broadcasts transformed political campaigning during the Great Depression"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Just as ...' benzetme bağlacı, 19. yüzyıldaki telgraf ile modern çağdaki internetin iletişimi hızlandırmasını paralel kılar."
+    },
+    {
+      "position": 38,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Sociologists studying social mobility have observed that access to quality higher education ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "because standardized entrance exams measure mathematical and verbal reasoning"
+        },
+        {
+          "id": "b",
+          "text": "although medieval universities initially trained students primarily for the clergy"
+        },
+        {
+          "id": "c",
+          "text": "remains one of the strongest predictors of upward economic advancement across generations"
+        },
+        {
+          "id": "d",
+          "text": "unless tuition fees are subsidized by public scholarship funds"
+        },
+        {
+          "id": "e",
+          "text": "whereas vocational training programs focus on practical technical skills"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Access to quality higher education' öznesinin yüklemini tamamlayan tek gramer ve anlamca doğru seçenek C'dır."
+    },
+    {
+      "position": 39,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, ancient Greek city-states frequently united to defend themselves against external threats such as the Persian Empire.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because Athens possessed the most powerful naval fleet in the Aegean Sea"
+        },
+        {
+          "id": "b",
+          "text": "Provided that the Olympic Games suspended all warfare every four years"
+        },
+        {
+          "id": "c",
+          "text": "Since Spartan society was organized around strict military discipline from childhood"
+        },
+        {
+          "id": "d",
+          "text": "Once Alexander the Great conquered territories stretching all the way to India"
+        },
+        {
+          "id": "e",
+          "text": "Although they fiercely guarded their political independence and often fought one another"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Siyasi bağımsızlıklarını kıskançlıkla korumalarına ve sık sık birbirleriyle savaşmalarına 'rağmen' (Although) dış tehditlere karşı birleşmeleri uyumludur."
+    },
+    {
+      "position": 40,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Many modern constitutions incorporate a system of checks and balances ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "until constitutional amendments are ratified by a supermajority of lawmakers"
+        },
+        {
+          "id": "b",
+          "text": "because ancient legal codes like Hammurabi's prescribed strict punishments"
+        },
+        {
+          "id": "c",
+          "text": "so that no single branch of government can accumulate unchecked authority"
+        },
+        {
+          "id": "d",
+          "text": "whereas absolute monarchies concentrated legislative and judicial power in the ruler"
+        },
+        {
+          "id": "e",
+          "text": "even if voter participation fluctuates between presidential and midterm elections"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Denetim ve denge (checks and balances) sisteminin amacını 'so that' (-sın diye) bağlacı açıklar."
+    },
+    {
+      "position": 41,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Even when archaeological sites yield no written inscriptions, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "historians rely heavily on contemporary chronicles to date battles and coronations"
+        },
+        {
+          "id": "b",
+          "text": "royal archives in Mesopotamia preserved thousands of clay tablets recording trade transactions"
+        },
+        {
+          "id": "c",
+          "text": "ancient scripts like Linear A on Crete have yet to be deciphered by linguists"
+        },
+        {
+          "id": "d",
+          "text": "chemical analysis of pottery residues and human bones can reveal ancient diets and migration routes"
+        },
+        {
+          "id": "e",
+          "text": "museum curators carefully translate ancient texts for public exhibition plaques"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Yazılı yazıtlar bulunmasa 'bile' (Even when), çanak çömlek kalıntıları ve kemiklerin kimyasal analizinin bilgi verebilmesi cümleyi tamamlar."
+    },
+    {
+      "position": 42,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "While globalization has lifted millions out of extreme poverty in developing nations, it has simultaneously contributed to rising income inequality within many advanced economies.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Küreselleşme birçok gelişmiş ekonomide gelir eşitsizliğini artırırken gelişmekte olan ülkelerdeki milyonlarca insanı aşırı yoksulluğa sürüklemiştir."
+        },
+        {
+          "id": "b",
+          "text": "Küreselleşme gelişmekte olan ülkelerde milyonlarca insanı aşırı yoksulluktan kurtarmış olsa da aynı zamanda birçok gelişmiş ekonomide artan gelir eşitsizliğine katkıda bulunmuştur."
+        },
+        {
+          "id": "c",
+          "text": "Gelişmekte olan ülkelerde milyonlarca insanı aşırı yoksulluktan kurtaran küreselleşme, gelişmiş ekonomilerdeki gelir eşitsizliğini de eş zamanlı olarak azaltmıştır."
+        },
+        {
+          "id": "d",
+          "text": "Gelişmekte olan ülkelerde aşırı yoksulluğu azaltmasına rağmen küreselleşme, yalnızca gelişmiş ekonomilerde gelir eşitsizliğine yol açmıştır."
+        },
+        {
+          "id": "e",
+          "text": "Küreselleşme gelişmiş ekonomilerde artan gelir eşitsizliğine katkıda bulunduğu için gelişmekte olan ülkelerde milyonlarca insanı aşırı yoksulluktan kurtarmıştır."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'While ... has lifted ..., it has simultaneously contributed to' yapısının tam Türkçe karşılığı B seçeneğidir."
+    },
+    {
+      "position": 43,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Anthropologists emphasize that culture is not biologically inherited, but rather learned and transmitted across generations through symbols and social interaction.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kültür biyolojik olarak miras alınmadığı için antropologlar onun semboller ve sosyal etkileşim yoluyla nesillere aktarıldığını belirtir."
+        },
+        {
+          "id": "b",
+          "text": "Antropologlara göre kültür biyolojik olarak miras alınmak yerine semboller ve sosyal etkileşim sayesinde nesilden nesile aktarılır."
+        },
+        {
+          "id": "c",
+          "text": "Antropologlar, semboller ve sosyal etkileşim yoluyla öğrenilen kültürün biyolojik olarak nesiller boyu aktarılamayacağını vurgulamaktadır."
+        },
+        {
+          "id": "d",
+          "text": "Antropologlar, kültürün biyolojik olarak miras alınmadığını, aksine semboller ve sosyal etkileşim yoluyla öğrenilip nesiller boyu aktarıldığını vurgulamaktadır."
+        },
+        {
+          "id": "e",
+          "text": "Kültürün biyolojik olarak miras alınmadığını vurgulayan antropologlar, onun yalnızca semboller ve sosyal etkileşimle öğrenildiğini savunur."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'emphasize that ... is not biologically inherited, but rather learned and transmitted' yapısı D şıkkında birebirdir."
+    },
+    {
+      "position": 44,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Had it not been for the development of reliable maritime navigation instruments, European explorers could never have crossed the Atlantic Ocean in the late 15th century.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Güvenilir denizcilik navigasyon aletlerinin geliştirilmesi olmasaydı, Avrupalı kaşifler 15. yüzyılın sonlarında Atlas Okyanusu'nu asla geçemezlerdi."
+        },
+        {
+          "id": "b",
+          "text": "15. yüzyılın sonlarında Atlas Okyanusu'nu geçen Avrupalı kaşifler, güvenilir denizcilik navigasyon aletleri sayesinde bunu başarmışlardır."
+        },
+        {
+          "id": "c",
+          "text": "Güvenilir denizcilik navigasyon aletleri geliştirilmeseydi, Avrupalı kaşiflerin 15. yüzyıl sonunda Atlas Okyanusu'nu geçmesi imkansız olurdu."
+        },
+        {
+          "id": "d",
+          "text": "Eğer güvenilir denizcilik navigasyon aletleri geliştirilmemiş olsaydı, Avrupalı kaşifler 15. yüzyılda Atlas Okyanusu'nu geçmeye cesaret edemezlerdi."
+        },
+        {
+          "id": "e",
+          "text": "Avrupalı kaşifler 15. yüzyılın sonlarında Atlas Okyanusu'nu geçebildilerse bunu güvenilir denizcilik navigasyon aletlerinin geliştirilmesine borçludurlar."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Had it not been for ... could never have crossed' koşul ve geçmiş yetenek/olasılık yapısı A seçeneğinde tamdır."
+    },
+    {
+      "position": 45,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Tarihçiler, bir imparatorluğun çöküşünü tek bir nedene bağlamanın nadiren doğru olduğunu, çünkü siyasi, ekonomik ve çevresel etkenlerin genellikle bir arada işlediğini belirtmektedir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Historians note that attributing the collapse of an empire to a single cause is rarely accurate, as political, economic, and environmental factors usually operate together."
+        },
+        {
+          "id": "b",
+          "text": "According to historians, it is never accurate to attribute an empire's fall to one reason because political, economic, and environmental factors always work together."
+        },
+        {
+          "id": "c",
+          "text": "Attributing the fall of an empire to a single cause is considered inaccurate by historians since political and economic factors interact."
+        },
+        {
+          "id": "d",
+          "text": "Historians state that an empire rarely collapses from a single cause unless political, economic, and environmental factors combine."
+        },
+        {
+          "id": "e",
+          "text": "Historians argue that political, economic, and environmental factors operate together when an empire collapses due to multiple causes."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'tek bir nedene bağlamanın nadiren doğru olduğunu / çünkü ... etkenlerin genellikle bir arada işlediğini' ifadeleri A şıkkında tam karşılanmıştır."
+    },
+    {
+      "position": 46,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Sosyal psikolojideki araştırmalar, insanların belirsiz durumlarla karşılaştıklarında nasıl davranacaklarına karar vermek için sıklıkla başkalarının tepkilerine baktığını göstermektedir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "When people encounter ambiguous situations, research in social psychology suggests that they rely on others' reactions."
+        },
+        {
+          "id": "b",
+          "text": "Social psychology studies reveal that people facing uncertain situations always copy the behavior of others to make decisions."
+        },
+        {
+          "id": "c",
+          "text": "Because people frequently look to others' reactions in ambiguous situations, social psychology studies how they decide to behave."
+        },
+        {
+          "id": "d",
+          "text": "Research in social psychology shows that when people encounter ambiguous situations, they frequently look to the reactions of others to decide how to behave."
+        },
+        {
+          "id": "e",
+          "text": "Research in social psychology has shown that deciding how to act in ambiguous situations requires observing the reactions of others."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Türkçe cümledeki tüm yan cümleciklerin ve zaman/sıklık zarflarının eksiksiz karşılığı D seçeneğidir."
+    },
+    {
+      "position": 47,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Kültürel mirası korumak yalnızca tarihi anıtları restore etmeyi değil, aynı zamanda yerel toplulukların geleneksel bilgi ve becerilerini desteklemeyi de gerektirir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Preserving cultural heritage involves restoring historic monuments as well as protecting the traditional knowledge of local people."
+        },
+        {
+          "id": "b",
+          "text": "Not only does cultural heritage preservation restore historic monuments, it also supports traditional knowledge in local communities."
+        },
+        {
+          "id": "c",
+          "text": "Preserving cultural heritage requires not only restoring historic monuments, but also supporting the traditional knowledge and skills of local communities."
+        },
+        {
+          "id": "d",
+          "text": "Local communities' traditional knowledge and skills must be supported alongside restoring historic monuments to preserve cultural heritage."
+        },
+        {
+          "id": "e",
+          "text": "To preserve cultural heritage, it is necessary both to restore historical monuments and support local communities' traditional skills."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'yalnızca ... değil, aynı zamanda ... de gerektirir' (requires not only ... but also) yapısı C şıkkında tamdır."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r1",
+      "passage": "In economics, the 'tragedy of the commons' describes a situation in which individuals, acting independently according to their own self-interest, deplete a shared, finite resource, even though doing so is contrary to the long-term interests of the entire group. Popularized by ecologist Garrett Hardin in 1968, the concept was illustrated using the example of herders sharing a common pasture. If each herder adds extra cattle to maximize personal profit, the pasture eventually becomes overgrazed and unusable for everyone. For decades, economists argued that only strict government regulation or full privatization could prevent such depletion. However, Nobel laureate Elinor Ostrom challenged this binary view through extensive fieldwork around the world. She demonstrated that local communities—from Swiss alpine farmers to Japanese villagers—have successfully managed shared forests, fisheries, and irrigation systems for centuries by establishing self-governing rules, mutual monitoring, and graduated sanctions without state coercion or private ownership.",
+      "question_text": "According to the passage, what causes the 'tragedy of the commons'?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sudden climate shifts that destroy shared agricultural ecosystems."
+        },
+        {
+          "id": "b",
+          "text": "A lack of scientific knowledge regarding how quickly pastures regenerate."
+        },
+        {
+          "id": "c",
+          "text": "Individuals prioritizing short-term personal gain over the collective preservation of a shared resource."
+        },
+        {
+          "id": "d",
+          "text": "Governments imposing excessive taxes on farmers who use public grazing lands."
+        },
+        {
+          "id": "e",
+          "text": "Private corporations buying up natural resources and restricting public access."
+        }
+      ],
+      "correct": "c",
+      "explanation": "İlk cümlede bireylerin kendi çıkarları doğrultusunda bağımsız hareket ederek ortak ve sınırlı bir kaynağı tüketmelerinin bu trajediye yol açtığı belirtilmektedir."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r1",
+      "passage": "In economics, the 'tragedy of the commons' describes a situation in which individuals, acting independently according to their own self-interest, deplete a shared, finite resource, even though doing so is contrary to the long-term interests of the entire group. Popularized by ecologist Garrett Hardin in 1968, the concept was illustrated using the example of herders sharing a common pasture. If each herder adds extra cattle to maximize personal profit, the pasture eventually becomes overgrazed and unusable for everyone. For decades, economists argued that only strict government regulation or full privatization could prevent such depletion. However, Nobel laureate Elinor Ostrom challenged this binary view through extensive fieldwork around the world. She demonstrated that local communities—from Swiss alpine farmers to Japanese villagers—have successfully managed shared forests, fisheries, and irrigation systems for centuries by establishing self-governing rules, mutual monitoring, and graduated sanctions without state coercion or private ownership.",
+      "question_text": "How did Elinor Ostrom's research challenge conventional economic wisdom?",
+      "options": [
+        {
+          "id": "a",
+          "text": "She argued that Garrett Hardin's pasture example was historically inaccurate in Switzerland."
+        },
+        {
+          "id": "b",
+          "text": "She proved that communities can sustainably self-manage shared resources without privatization or state control."
+        },
+        {
+          "id": "c",
+          "text": "She showed that privatization always leads to the rapid destruction of forests and fisheries."
+        },
+        {
+          "id": "d",
+          "text": "She demonstrated that herders voluntarily stop adding cattle once profits begin to decline."
+        },
+        {
+          "id": "e",
+          "text": "She concluded that only international treaties can protect common environmental resources."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Elinor Ostrom'un yerel toplulukların devlet zorlaması veya özel mülkiyet olmadan kendi koydukları kurallarla ortak kaynakları yüzyıllarca başarıyla yönetebildiğini kanıtladığı yazmaktadır."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r1",
+      "passage": "In economics, the 'tragedy of the commons' describes a situation in which individuals, acting independently according to their own self-interest, deplete a shared, finite resource, even though doing so is contrary to the long-term interests of the entire group. Popularized by ecologist Garrett Hardin in 1968, the concept was illustrated using the example of herders sharing a common pasture. If each herder adds extra cattle to maximize personal profit, the pasture eventually becomes overgrazed and unusable for everyone. For decades, economists argued that only strict government regulation or full privatization could prevent such depletion. However, Nobel laureate Elinor Ostrom challenged this binary view through extensive fieldwork around the world. She demonstrated that local communities—from Swiss alpine farmers to Japanese villagers—have successfully managed shared forests, fisheries, and irrigation systems for centuries by establishing self-governing rules, mutual monitoring, and graduated sanctions without state coercion or private ownership.",
+      "question_text": "Which of the following mechanisms did Ostrom identify as key to successful community resource management?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Heavy financial subsidies provided by central national governments."
+        },
+        {
+          "id": "b",
+          "text": "Dividing common land into small, privately owned fenced plots."
+        },
+        {
+          "id": "c",
+          "text": "Local rule-making, peer monitoring, and proportional penalties for violators."
+        },
+        {
+          "id": "d",
+          "text": "Rotating leadership every month among randomly selected villagers."
+        },
+        {
+          "id": "e",
+          "text": "Banning all commercial use of local forests and irrigation canals."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Son cümlede öz-yönetim kuralları, karşılıklı izleme ve kademeli yaptırımların (graduated sanctions) başarının anahtarı olduğu belirtilmektedir."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "The invention of writing in ancient Mesopotamia around 3200 BCE did not originate as a medium for poetry, philosophy, or historical narrative. Rather, cuneiform script emerged out of purely administrative and accounting needs. As Sumerian cities grew larger and temple complexes accumulated vast quantities of grain, livestock, and textiles, scribes needed a reliable method to record inventories, tax payments, and trade transactions. Early proto-cuneiform tablets consisted primarily of pictographs pressed into wet clay with a reed stylus alongside numerical markings. Over several centuries, these pictographs became increasingly stylized and abstract, eventually evolving into phonetic signs capable of representing spoken language. Only after this phonetic transformation did writing expand beyond bookkeeping to preserve epic literature like the Epic of Gilgamesh, legal codes, and royal correspondence.",
+      "question_text": "According to the passage, what was the original purpose of writing in ancient Mesopotamia?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Publishing religious laws for ordinary citizens to read."
+        },
+        {
+          "id": "b",
+          "text": "Tracking economic transactions, taxes, and temple inventories."
+        },
+        {
+          "id": "c",
+          "text": "Teaching spoken Sumerian to foreign merchants and travelers."
+        },
+        {
+          "id": "d",
+          "text": "Sending diplomatic letters between rival Sumerian kings."
+        },
+        {
+          "id": "e",
+          "text": "Recording epic poems and mythological stories for future generations."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Çivi yazısının şiir veya tarih için değil, tamamen idari ve muhasebe ihtiyaçlarından (envanter, vergi ve ticaret kayıtları) doğduğu belirtilmektedir."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "The invention of writing in ancient Mesopotamia around 3200 BCE did not originate as a medium for poetry, philosophy, or historical narrative. Rather, cuneiform script emerged out of purely administrative and accounting needs. As Sumerian cities grew larger and temple complexes accumulated vast quantities of grain, livestock, and textiles, scribes needed a reliable method to record inventories, tax payments, and trade transactions. Early proto-cuneiform tablets consisted primarily of pictographs pressed into wet clay with a reed stylus alongside numerical markings. Over several centuries, these pictographs became increasingly stylized and abstract, eventually evolving into phonetic signs capable of representing spoken language. Only after this phonetic transformation did writing expand beyond bookkeeping to preserve epic literature like the Epic of Gilgamesh, legal codes, and royal correspondence.",
+      "question_text": "What enabled cuneiform script to eventually express complex literature and legal codes?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The invention of an alphabet containing only twenty-two consonant letters."
+        },
+        {
+          "id": "b",
+          "text": "Increased literacy rates among Sumerian farmers and artisans."
+        },
+        {
+          "id": "c",
+          "text": "The replacement of wet clay tablets with imported Egyptian papyrus scrolls."
+        },
+        {
+          "id": "d",
+          "text": "A royal decree ordering scribes to abandon accounting in favor of poetry."
+        },
+        {
+          "id": "e",
+          "text": "The evolution of concrete pictographs into abstract signs representing spoken sounds."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Piktografların stilize olup konuşma dilini temsil edebilen fonetik işaretlere dönüşmesinin ardından yazının edebiyat ve yasalara yayıldığı ifade edilmektedir."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r2",
+      "passage": "The invention of writing in ancient Mesopotamia around 3200 BCE did not originate as a medium for poetry, philosophy, or historical narrative. Rather, cuneiform script emerged out of purely administrative and accounting needs. As Sumerian cities grew larger and temple complexes accumulated vast quantities of grain, livestock, and textiles, scribes needed a reliable method to record inventories, tax payments, and trade transactions. Early proto-cuneiform tablets consisted primarily of pictographs pressed into wet clay with a reed stylus alongside numerical markings. Over several centuries, these pictographs became increasingly stylized and abstract, eventually evolving into phonetic signs capable of representing spoken language. Only after this phonetic transformation did writing expand beyond bookkeeping to preserve epic literature like the Epic of Gilgamesh, legal codes, and royal correspondence.",
+      "question_text": "Which of the following is true about early proto-cuneiform tablets?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They were primarily used to compose the Epic of Gilgamesh."
+        },
+        {
+          "id": "b",
+          "text": "They were invented by merchants traveling along the Silk Road."
+        },
+        {
+          "id": "c",
+          "text": "They were carved into limestone pillars outside city gates."
+        },
+        {
+          "id": "d",
+          "text": "They could fully transcribe spoken Sumerian conversations from the beginning."
+        },
+        {
+          "id": "e",
+          "text": "They combined pictorial symbols with numerical notations on clay."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Erken proto-çivi yazısı tabletlerinin ıslak kile basılmış piktograflar ve sayısal işaretlerden oluştuğu yazmaktadır."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "In cognitive psychology, 'confirmation bias' refers to the universal human tendency to search for, interpret, favor, and recall information in a way that confirms one's preexisting beliefs or hypotheses. This cognitive shortcut operates largely unconsciously and affects everyone, from ordinary news consumers to trained scientists and judges. When confronted with ambiguous evidence, people routinely interpret it as supporting their initial stance while dismissing contradictory facts as flawed or irrelevant. Psychologists suggest that confirmation bias evolved not to help humans discover objective truth, but rather to win social arguments and maintain group cohesion. Because overcoming this ingrained habit requires deliberate mental effort, structured techniques—such as 'red teaming,' where designated critics actively challenge a group's consensus—are increasingly used in intelligence agencies and corporate boardrooms to prevent catastrophic miscalculations.",
+      "question_text": "According to the passage, how do people typically react when faced with ambiguous information?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They suspend judgment until clear statistical proof is available."
+        },
+        {
+          "id": "b",
+          "text": "They seek advice from impartial experts outside their social circle."
+        },
+        {
+          "id": "c",
+          "text": "They immediately abandon their initial hypotheses in favor of new theories."
+        },
+        {
+          "id": "d",
+          "text": "They remember contradictory facts much more vividly than supportive ones."
+        },
+        {
+          "id": "e",
+          "text": "They construe it as validation of what they already believe."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Belirsiz kanıtlarla karşılaşıldığında insanların bunu rutin olarak başlangıçtaki duruşlarını destekler şekilde yorumladığı belirtilmektedir."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "In cognitive psychology, 'confirmation bias' refers to the universal human tendency to search for, interpret, favor, and recall information in a way that confirms one's preexisting beliefs or hypotheses. This cognitive shortcut operates largely unconsciously and affects everyone, from ordinary news consumers to trained scientists and judges. When confronted with ambiguous evidence, people routinely interpret it as supporting their initial stance while dismissing contradictory facts as flawed or irrelevant. Psychologists suggest that confirmation bias evolved not to help humans discover objective truth, but rather to win social arguments and maintain group cohesion. Because overcoming this ingrained habit requires deliberate mental effort, structured techniques—such as 'red teaming,' where designated critics actively challenge a group's consensus—are increasingly used in intelligence agencies and corporate boardrooms to prevent catastrophic miscalculations.",
+      "question_text": "What evolutionary explanation do psychologists propose for confirmation bias?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It helped individuals persuade others and preserve social unity within groups."
+        },
+        {
+          "id": "b",
+          "text": "It allowed humans to memorize complex migratory routes without maps."
+        },
+        {
+          "id": "c",
+          "text": "It protected the brain from sensory overload during dangerous hunts."
+        },
+        {
+          "id": "d",
+          "text": "It enabled early humans to accurately predict seasonal weather patterns."
+        },
+        {
+          "id": "e",
+          "text": "It ensured that only the most intelligent individuals became tribal leaders."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Doğrulama yanlılığının nesnel gerçeği bulmak için değil, sosyal tartışmaları kazanmak ve grup uyumunu sürdürmek için evrimleştiği öne sürülmektedir."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "In cognitive psychology, 'confirmation bias' refers to the universal human tendency to search for, interpret, favor, and recall information in a way that confirms one's preexisting beliefs or hypotheses. This cognitive shortcut operates largely unconsciously and affects everyone, from ordinary news consumers to trained scientists and judges. When confronted with ambiguous evidence, people routinely interpret it as supporting their initial stance while dismissing contradictory facts as flawed or irrelevant. Psychologists suggest that confirmation bias evolved not to help humans discover objective truth, but rather to win social arguments and maintain group cohesion. Because overcoming this ingrained habit requires deliberate mental effort, structured techniques—such as 'red teaming,' where designated critics actively challenge a group's consensus—are increasingly used in intelligence agencies and corporate boardrooms to prevent catastrophic miscalculations.",
+      "question_text": "What is the purpose of 'red teaming' mentioned in the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "To counter confirmation bias by assigning critics to question prevailing assumptions."
+        },
+        {
+          "id": "b",
+          "text": "To foster unanimous agreement quickly during corporate emergencies."
+        },
+        {
+          "id": "c",
+          "text": "To train employees to ignore irrelevant data from external competitors."
+        },
+        {
+          "id": "d",
+          "text": "To replace human decision-makers with automated statistical algorithms."
+        },
+        {
+          "id": "e",
+          "text": "To reward team members whose initial predictions prove accurate."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Belirlenen eleştirmenlerin grubun ortak görüşüne aktif olarak meydan okuduğu 'red teaming' tekniğinin felaket niteliğindeki yanlış hesaplamaları önlemek için kullanıldığı yazmaktadır."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r4",
+      "passage": "During the 19th century, the rapid expansion of railways fundamentally altered human perceptions of time and space. Prior to railroads, almost every town kept its own local time based on the position of the sun at noon; when it was 12:00 in London, it was 12:11 in Bristol. While such minor discrepancies mattered little in the era of horse-drawn carriages, they created logistical chaos and dangerous collision risks once high-speed trains began running on tight schedules. In response, railway companies in Britain and North America pioneered standardized time zones, synchronizing clocks across vast geographic regions. Governments eventually adopted these railway standards as national law, culminating in the 1884 International Meridian Conference, which established Greenwich Mean Time as the global baseline. Thus, a practical engineering necessity reshaped daily life worldwide, subjugating local solar rhythms to uniform industrial clock time.",
+      "question_text": "Why did local town times become problematic in the 19th century?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cloudy weather frequently prevented astronomers from observing the sun at noon."
+        },
+        {
+          "id": "b",
+          "text": "International telegraph operators refused to transmit messages across regional borders."
+        },
+        {
+          "id": "c",
+          "text": "Mechanical clocks became too expensive for small rural municipalities to maintain."
+        },
+        {
+          "id": "d",
+          "text": "High-speed rail schedules required precise synchronization to prevent accidents and delays."
+        },
+        {
+          "id": "e",
+          "text": "Horse-drawn carriages were banned from operating after sunset in major cities."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Yüksek hızlı trenler sıkı tarifelerle çalışmaya başladığında yerel saat farklılıklarının lojistik kaos ve tehlikeli çarpışma riskleri yarattığı belirtilmektedir."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "During the 19th century, the rapid expansion of railways fundamentally altered human perceptions of time and space. Prior to railroads, almost every town kept its own local time based on the position of the sun at noon; when it was 12:00 in London, it was 12:11 in Bristol. While such minor discrepancies mattered little in the era of horse-drawn carriages, they created logistical chaos and dangerous collision risks once high-speed trains began running on tight schedules. In response, railway companies in Britain and North America pioneered standardized time zones, synchronizing clocks across vast geographic regions. Governments eventually adopted these railway standards as national law, culminating in the 1884 International Meridian Conference, which established Greenwich Mean Time as the global baseline. Thus, a practical engineering necessity reshaped daily life worldwide, subjugating local solar rhythms to uniform industrial clock time.",
+      "question_text": "According to the passage, who first introduced standardized time zones?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Municipal mayors in London and Bristol seeking to boost local trade."
+        },
+        {
+          "id": "b",
+          "text": "Factory owners attempting to extend working hours for industrial laborers."
+        },
+        {
+          "id": "c",
+          "text": "Astronomers attending the 1884 International Meridian Conference."
+        },
+        {
+          "id": "d",
+          "text": "Private railroad operators seeking to coordinate train timetables."
+        },
+        {
+          "id": "e",
+          "text": "Military generals planning troop movements during European wars."
+        }
+      ],
+      "correct": "d",
+      "explanation": "İngiltere ve Kuzey Amerika'daki demiryolu şirketlerinin standart saat dilimlerine öncülük ettiği ve hükümetlerin bunları sonradan yasalaştırdığı ifade edilmektedir."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "During the 19th century, the rapid expansion of railways fundamentally altered human perceptions of time and space. Prior to railroads, almost every town kept its own local time based on the position of the sun at noon; when it was 12:00 in London, it was 12:11 in Bristol. While such minor discrepancies mattered little in the era of horse-drawn carriages, they created logistical chaos and dangerous collision risks once high-speed trains began running on tight schedules. In response, railway companies in Britain and North America pioneered standardized time zones, synchronizing clocks across vast geographic regions. Governments eventually adopted these railway standards as national law, culminating in the 1884 International Meridian Conference, which established Greenwich Mean Time as the global baseline. Thus, a practical engineering necessity reshaped daily life worldwide, subjugating local solar rhythms to uniform industrial clock time.",
+      "question_text": "What broader impact of railway standardization does the author highlight in the final sentence?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Global travel became completely affordable for working-class families."
+        },
+        {
+          "id": "b",
+          "text": "Human society shifted from natural solar time to uniform mechanical timekeeping."
+        },
+        {
+          "id": "c",
+          "text": "National governments lost control over domestic transportation networks."
+        },
+        {
+          "id": "d",
+          "text": "People stopped using sundials and calendars for religious holidays."
+        },
+        {
+          "id": "e",
+          "text": "Rural towns abandoned agriculture in favor of railway construction."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Son cümlede pratik bir mühendislik gereksiniminin yerel güneş ritimlerini tek tip endüstriyel saat zamanına tabi kılarak günlük yaşamı yeniden şekillendirdiği vurgulanır."
+    },
+    {
+      "position": 60,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Professor: Your paper on the fall of the Mayan city-states makes a compelling case for prolonged drought as a primary factor.\nStudent: Thank you. The paleoclimate data from lake sediments certainly points to severe water shortages.\nProfessor: ----\nStudent: I agree. I plan to revise the conclusion to emphasize how political warfare and deforestation compounded the environmental stress.",
+      "options": [
+        {
+          "id": "a",
+          "text": "However, most archaeologists now believe that the Maya migrated to South America in the 10th century."
+        },
+        {
+          "id": "b",
+          "text": "Still, lake sediment cores rarely provide accurate information about ancient rainfall patterns."
+        },
+        {
+          "id": "c",
+          "text": "Nevertheless, the Mayan civilization actually reached its peak population during that exact drought."
+        },
+        {
+          "id": "d",
+          "text": "In fact, you should remove all references to climate change and focus solely on trade routes."
+        },
+        {
+          "id": "e",
+          "text": "Just be careful not to fall into environmental determinism by overlooking internal social and political conflicts."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Öğrencinin 'Siyasi savaşların ve ormansızlaşmanın çevresel stresi nasıl artırdığını vurgulamak için sonucu gözden geçireceğim' cevabı hocanın çevresel determinizm uyarısına yanıt verir."
+    },
+    {
+      "position": 61,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "interviewer: Your new book argues that boredom isn't entirely negative and can actually serve a constructive psychological purpose.\nPsychologist: Yes. When we feel bored, our minds are signaling that our current activity lacks meaning, prompting us to seek new goals.\nInterviewer: ----\nPsychologist: Precisely. By constantly filling every spare second with smartphone scrolling, we deprive our brains of the quiet reflection needed for creativity.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Why do people feel more bored during vacations than during busy workweeks?"
+        },
+        {
+          "id": "b",
+          "text": "Are you claiming that chronic boredom never leads to anxiety or impulsive behavior?"
+        },
+        {
+          "id": "c",
+          "text": "Can medication completely eliminate the sensation of boredom in adults?"
+        },
+        {
+          "id": "d",
+          "text": "So modern digital distractions might actually be preventing us from experiencing that productive restlessness?"
+        },
+        {
+          "id": "e",
+          "text": "Does that mean schools should intentionally make lessons as tedious as possible for students?"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Psikoloğun akıllı telefonlarda gezinerek yaratıcılık için gereken sessiz düşünmeden mahrum kaldığımızı söylemesi, görüşmecinin dijital dikkat dağıtıcılar sorusunu doğrular."
+    },
+    {
+      "position": 62,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Colleague A: I noticed the central bank kept interest rates unchanged today despite rising consumer prices.\nColleague B: That surprised many market analysts, who had priced in at least a quarter-point hike.\nColleague A: ----\nColleague B: That makes sense. Aggressive tightening right now could push an already slowing manufacturing sector into recession.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Maybe they forgot that consumer prices have been rising for six consecutive months."
+        },
+        {
+          "id": "b",
+          "text": "I suppose commercial banks will now lower mortgage rates to zero."
+        },
+        {
+          "id": "c",
+          "text": "They are probably worried that raising borrowing costs further would stifle fragile economic growth."
+        },
+        {
+          "id": "d",
+          "text": "It seems the government has decided to abolish the central bank's independence."
+        },
+        {
+          "id": "e",
+          "text": "Clearly, inflation has already dropped below their two-percent annual target."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Diğer meslektaşın 'Şu anda agresif sıkılaştırma zaten yavaşlayan imalat sektörünü resesyona itebilir' yanıtı, kırılgan ekonomik büyümeyi boğma endişesini onaylar."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Historian 1: It's fascinating how medieval guild regulations strictly controlled both product quality and prices in European towns.\nHistorian 2: True, they protected consumers from shoddy workmanship while guaranteeing artisans a stable livelihood.\nHistorian 1: ----\nHistorian 2: Indeed. Because guilds restricted entry to outsiders and resisted new labor-saving tools, early industrialists eventually moved production to rural areas to bypass them.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Were women allowed to lead major merchant guilds in Venice and Florence?"
+        },
+        {
+          "id": "b",
+          "text": "Did medieval guilds also fund the construction of Gothic cathedrals?"
+        },
+        {
+          "id": "c",
+          "text": "Why did monarchs abolish all craft guilds immediately after the Crusades?"
+        },
+        {
+          "id": "d",
+          "text": "On the downside, didn't those rigid rules also stifle technological innovation and free competition?"
+        },
+        {
+          "id": "e",
+          "text": "How long did an apprentice typically train before becoming a master craftsman?"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Loncaların dışarıdan girişi kısıtladığı ve yeni aletlere direndiği yanıtı, katı kuralların teknolojik yeniliği ve serbest rekabeti boğup boğmadığı sorusuna verilmiştir."
+    },
+    {
+      "position": 64,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Not only did the printing press accelerate the spread of Renaissance humanism, but it also undermined the Church's monopoly on literacy and knowledge.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Until the Church lost its monopoly on knowledge, the printing press could not promote Renaissance humanism."
+        },
+        {
+          "id": "b",
+          "text": "Renaissance humanism spread rapidly only after the Church agreed to regulate the printing press."
+        },
+        {
+          "id": "c",
+          "text": "Besides speeding up the dissemination of Renaissance humanism, the printing press weakened the Church's exclusive control over reading and learning."
+        },
+        {
+          "id": "d",
+          "text": "Although the printing press challenged the Church's authority, it had little effect on the spread of Renaissance humanism."
+        },
+        {
+          "id": "e",
+          "text": "The printing press spread Renaissance humanism primarily because the Church wanted to expand literacy across Europe."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Not only ... but also' yapısı 'Besides ... weakened' ile C seçeneğinde eksiksiz ve eş anlamlı olarak ifade edilmiştir."
+    },
+    {
+      "position": 65,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Scarcely had the empire reached its greatest territorial extent when internal economic crises and succession disputes began to fracture its unity.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Internal economic crises prevented the empire from ever expanding its borders to their planned extent."
+        },
+        {
+          "id": "b",
+          "text": "Had the empire avoided territorial overexpansion, it would not have faced any internal economic problems."
+        },
+        {
+          "id": "c",
+          "text": "Almost immediately after achieving its largest geographical size, the empire started splitting apart due to domestic financial troubles and power struggles."
+        },
+        {
+          "id": "d",
+          "text": "The empire maintained complete internal unity until foreign invaders defeated its armies."
+        },
+        {
+          "id": "e",
+          "text": "Succession disputes only emerged centuries after the empire had lost most of its conquered territories."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Scarcely had ... when' (ulaşır ulaşmaz) yapısı 'Almost immediately after' ile C seçeneğinde doğru aktarılmıştır."
+    },
+    {
+      "position": 66,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Regardless of how persuasive an advertising campaign may be, consumers will rarely remain loyal to a brand if product quality consistently disappoints.",
+      "options": [
+        {
+          "id": "a",
+          "text": "If product quality is consistently high, companies have no need to invest in persuasive advertising."
+        },
+        {
+          "id": "b",
+          "text": "A highly persuasive marketing campaign can easily compensate for disappointing product quality."
+        },
+        {
+          "id": "c",
+          "text": "Consumers remain loyal to well-advertised brands even when the products repeatedly fail to meet expectations."
+        },
+        {
+          "id": "d",
+          "text": "Brand loyalty depends entirely on advertising budgets rather than the actual quality of the goods sold."
+        },
+        {
+          "id": "e",
+          "text": "No matter how convincing advertisements are, persistent poor quality will almost always drive customers away from a brand."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Regardless of how persuasive ... will rarely remain loyal if ... disappoints' anlamı 'No matter how convincing ... will almost always drive customers away' ile A'dadır."
+    },
+    {
+      "position": 67,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Archaeologists might have overlooked the smaller Neolithic settlement had satellite imagery not revealed faint soil marks beneath the farmland.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Thanks to subtle soil patterns detected by satellite images beneath agricultural fields, archaeologists were able to discover the smaller Neolithic site."
+        },
+        {
+          "id": "b",
+          "text": "Satellite imagery failed to detect any soil marks, causing archaeologists to miss the smaller Neolithic settlement."
+        },
+        {
+          "id": "c",
+          "text": "Archaeologists discovered the Neolithic settlement first and then used satellite images to map the surrounding farms."
+        },
+        {
+          "id": "d",
+          "text": "Even with advanced satellite technology, archaeologists could not locate the Neolithic settlement under the farmland."
+        },
+        {
+          "id": "e",
+          "text": "Unless farmland is excavated manually, satellite imagery cannot reveal ancient settlements."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Uydu görüntüleri toprak izlerini ortaya çıkarmasaydı gözden kaçırabilirlerdi (demek ki uydu görüntüleri sayesinde keşfettiler) anlamı A seçeneğindedir."
+    },
+    {
+      "position": 68,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "In political science, 'soft power' refers to a country's ability to influence others through cultural appeal, diplomacy, and shared values rather than military force or economic coercion. Coined by Joseph Nye in the late 1980s, the concept highlights how attractiveness can be just as potent as intimidation in international relations. ---- When foreign populations admire a nation's universities, cinema, or democratic institutions, they become far more receptive to its foreign policy goals.",
+      "options": [
+        {
+          "id": "a",
+          "text": "For example, international student exchange programs and global media exports often generate substantial goodwill abroad."
+        },
+        {
+          "id": "b",
+          "text": "Consequently, nations with large naval fleets rarely invest in cultural diplomacy."
+        },
+        {
+          "id": "c",
+          "text": "Hard power, by contrast, relies exclusively on naval blockades and aerial bombardment."
+        },
+        {
+          "id": "d",
+          "text": "Similarly, trade embargoes are frequently used to force rival regimes into compliance."
+        },
+        {
+          "id": "e",
+          "text": "However, military alliances remain the only reliable guarantee of national sovereignty."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Yumuşak güç kavramını açıkladıktan sonra öğrenci değişim programları ve medya ihracatı örneğini verip sonraki cümledeki üniversite/sinema hayranlığına bağlar."
+    },
+    {
+      "position": 69,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Memory is not a static archive where experiences are stored permanently like books on a shelf. Instead, neuroscientists and psychologists view remembering as an active, reconstructive process. ---- Each time we recall an event, the memory becomes temporarily malleable and can be subtly altered by our current mood, new information, or leading questions before being stored again.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Photographic memory allows most adults to memorize entire telephone directories effortlessly."
+        },
+        {
+          "id": "b",
+          "text": "Consequently, written diaries are far less accurate than unaided human recollection."
+        },
+        {
+          "id": "c",
+          "text": "Brain imaging shows that only the visual cortex is active during autobiographical recall."
+        },
+        {
+          "id": "d",
+          "text": "This explains why two people who witnessed the exact same incident may recall noticeably different details years later."
+        },
+        {
+          "id": "e",
+          "text": "Therefore, childhood memories remain completely immune to distortion throughout adulthood."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Hatırlamanın aktif ve yeniden yapılandırıcı bir süreç olduğunu söyledikten sonra aynı olayı gören iki kişinin farklı ayrıntılar hatırlamasını buna bağlar."
+    },
+    {
+      "position": 70,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "The Phoenicians, an ancient seafaring civilization centered in modern-day Lebanon, established a vast maritime trade network across the Mediterranean between 1500 and 300 BCE. Lacking extensive agricultural land, they relied on seaborne commerce, exporting prized cedar wood, glass, and purple dye. ---- Because merchants needed a quick, practical way to record transactions in foreign ports, they developed a phonetic alphabet of 22 consonants that later became the ancestor of the Greek and Latin scripts.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yet their most enduring legacy was not commercial goods, but a revolutionary writing system."
+        },
+        {
+          "id": "b",
+          "text": "In addition, they built massive stone pyramids modeled on Egyptian royal tombs."
+        },
+        {
+          "id": "c",
+          "text": "However, frequent storms prevented Phoenician ships from sailing west of Sicily."
+        },
+        {
+          "id": "d",
+          "text": "Consequently, Phoenician armies conquered the entire interior of the Anatolian plateau."
+        },
+        {
+          "id": "e",
+          "text": "Their complex system of thousands of hieroglyphs took scribes decades to master."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Ticari mallarından bahsettikten sonra en kalıcı miraslarının devrim niteliğinde bir yazı sistemi olduğunu belirtip sonraki cümledeki 22 sessiz harfli alfabeye geçer."
+    },
+    {
+      "position": 71,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "---- When an economy experiences deflation—a sustained drop in the general price level—consumers often delay major purchases in anticipation of even lower prices in the future. As spending slows down, businesses earn lower revenues, cut production, and lay off workers. This downward spiral can quickly trap a nation in prolonged economic stagnation.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Minimum wage laws are designed to protect low-income workers from exploitation."
+        },
+        {
+          "id": "b",
+          "text": "Although falling prices might sound appealing to shoppers, economists generally fear deflation more than mild inflation."
+        },
+        {
+          "id": "c",
+          "text": "International trade surpluses usually strengthen a country's domestic currency."
+        },
+        {
+          "id": "d",
+          "text": "Stock market crashes rarely affect consumer spending in service-oriented economies."
+        },
+        {
+          "id": "e",
+          "text": "Hyperinflation occurs when governments print excessive amounts of paper currency to pay war debts."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Paragraf deflasyonun tüketicileri harcamayı ertelemeye iterek ekonomik durgunluğa yol açtığını anlattığı için giriş cümlesi olarak ekonomistlerin deflasyondan neden korktuğunu belirten A uygundur."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Ethnography is a qualitative research method widely used in cultural anthropology and sociology. Rather than relying solely on brief surveys or laboratory experiments, ethnographers immerse themselves in a community for months or even years. ---- By participating in daily routines while taking detailed field notes, researchers gain a nuanced understanding of social norms from an insider's perspective.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Consequently, ethnographic studies are usually completed within a single weekend."
+        },
+        {
+          "id": "b",
+          "text": "This approach is known as participant observation and requires building genuine trust with local residents."
+        },
+        {
+          "id": "c",
+          "text": "Statistical software packages are typically used to analyze large national census datasets."
+        },
+        {
+          "id": "d",
+          "text": "However, anthropologists strictly avoid learning the local language to maintain objectivity."
+        },
+        {
+          "id": "e",
+          "text": "Laboratory experiments offer superior control over extraneous variables in human behavior."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Topluluğun içine aylarca/yıllarca dahil olmayı anlatan cümleden sonra bunun 'katılımcı gözlem' (participant observation) olarak adlandırıldığını belirtip günlük rutinlere katılmaya bağlar."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Historically, cartography has never been a purely objective science; maps inevitably reflect the political priorities and cultural worldviews of their makers. During the Age of Discovery, European mapmakers frequently placed Europe at the center of world maps and exaggerated the size of imperial territories. ---- Recognizing these hidden biases allows historians to read old maps not just as geographic tools, but as ideological documents.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Therefore, ancient maps contain no useful information about historical trade routes."
+        },
+        {
+          "id": "b",
+          "text": "Similarly, colonial boundaries drawn arbitrarily on maps often ignored existing ethnic and linguistic communities."
+        },
+        {
+          "id": "c",
+          "text": "Modern GPS satellites determine precise coordinates using atomic clocks in orbit."
+        },
+        {
+          "id": "d",
+          "text": "Topographic maps use contour lines to represent elevation changes accurately."
+        },
+        {
+          "id": "e",
+          "text": "Medieval sailors relied primarily on coastal landmarks and magnetic compasses."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Haritaların siyasi öncelikleri yansıtmasına örnek olarak sömürge sınırlarının mevcut etnik ve dilsel toplulukları göz ardı ederek çizilmesini ekler."
+    },
+    {
+      "position": 74,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) The Code of Hammurabi, inscribed on a tall basalt stele around 1750 BCE, is one of the oldest deciphered writings of significant length in the world.\n(II) Comprising 282 laws, it established strict standards for commercial transactions, property rights, and criminal justice in ancient Babylon.\n(III) The code is famous for its principle of retributive justice, often summarized as 'an eye for an eye.'\n(IV) Crucially, however, punishments varied depending on the social status of both the offender and the victim.\n(V) Modern solar panels convert sunlight directly into electricity using photovoltaic cells made of silicon.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Hammurabi Kanunları'nı anlatan parçada V. cümle güneş panellerine geçerek konu bütünlüğünü bozmaktadır."
+    },
+    {
+      "position": 75,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Behavioral game theory examines how real people make strategic decisions in competitive and cooperative situations.\n(II) Unlike classical game theory, which assumes players are purely rational, behavioral models account for fairness, altruism, and spite.\n(III) In the famous 'Ultimatum Game,' one player proposes how to divide a sum of money, and the second player can either accept or reject the offer.\n(IV) Migratory birds navigate thousands of miles across oceans by sensing the Earth's magnetic field.\n(V) Surprisingly, responders routinely reject unfair offers even though doing so leaves both players with nothing.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Davranışsal oyun teorisi ve Ültimatom Oyunu'nu anlatan parçada IV. cümle göçmen kuşlardan bahsederek akışı bozmaktadır."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) The Silk Road played a transformative role not only in Eurasian commerce, but also in the spread of religions and technologies.\n(II) Alongside silk, spices, and glassware, merchants carried Buddhism from India into Central Asia and China.\n(III) Papermaking and gunpowder technologies likewise traveled westward from China to the Islamic world and Europe.\n(IV) Photosynthesis allows green plants to synthesize glucose from carbon dioxide and water using sunlight.\n(V) Unfortunately, these same overland trade routes also facilitated the westward transmission of devastating diseases like the bubonic plague.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "İpek Yolu üzerinden dinlerin, teknolojilerin ve hastalıkların yayılmasını anlatan parçada IV. cümle fotosentezden bahsederek konu dışına çıkmaktadır."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Social stratification refers to a society's categorization of its people into rankings based on factors like wealth, income, education, and power.\n(II) Sociologists generally distinguish between closed systems, such as castes, which allow little social mobility, and open class systems.\n(III) In open class systems, individuals can theoretically move up or down the social ladder through personal achievement.\n(IV) Nevertheless, family background and inherited wealth still heavily influence a person's life chances even in modern meritocracies.\n(V) Plate tectonics explains how the movement of Earth's lithospheric plates causes earthquakes and mountain formation.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Toplumsal tabakalaşma sistemlerini ele alan parçada V. cümle levha tektoniğine geçerek bütünlüğü bozmaktadır."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) The Bauhaus school, founded by Walter Gropius in Weimar in 1919, revolutionized 20th-century architecture and industrial design.\n(II) Its core philosophy sought to bridge the gap between fine arts and functional mass production.\n(III) Bauhaus designers favored clean geometric forms, minimal ornamentation, and honest use of modern materials like steel and glass.\n(IV) Although the Nazi regime forced the school to close in 1933, its exiled faculty spread modernist principles worldwide.\n(V) Honeybees communicate the direction and distance of nectar sources through an intricate waggle dance.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Bauhaus tasarım okulunu anlatan parçada V. cümle bal arılarının iletişim dansından bahsederek konu dışı kalmaktadır."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Forensic linguistics applies linguistic knowledge and analytical methods to legal investigations and judicial proceedings.\n(II) Experts in this field examine ransom notes, suicide letters, and anonymous threats to identify clues about an author's dialect, age, or educational background.\n(III) They also analyze police interrogation transcripts to determine whether confessions were genuinely voluntary or coerced.\n(IV) Coral reefs support roughly a quarter of all marine species despite covering less than one percent of the ocean floor.\n(V) In several high-profile cases, forensic stylistic analysis has helped exonerate wrongly imprisoned suspects.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Adli dilbilim (forensic linguistics) alanını anlatan parçada IV. cümle mercan resiflerine geçerek akışı bozmaktadır."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Sovereign wealth funds are state-owned investment funds composed of money generated by a country's budgetary or trade surpluses.\n(II) Nations rich in natural resources, such as Norway and several Gulf states, commonly use these funds to save oil revenues for future generations.\n(III) By investing globally in stocks, bonds, and real estate, they diversify their economies away from volatile commodity prices.\n(IV) Critics, however, occasionally raise concerns about transparency and potential political motivations behind state-backed investments.\n(V) Ancient Roman concrete owed its remarkable durability to volcanic ash mixed with seawater.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Ulusal varlık fonlarını anlatan parçada V. cümle antik Roma betonundan bahsederek anlam bütünlüğünü bozmaktadır."
+    }
+  ]
+}

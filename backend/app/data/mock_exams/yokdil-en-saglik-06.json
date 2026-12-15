@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yokdil",
+  "lang": "en",
+  "field": "saglik",
+  "mock_no": 6,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Prolonged ischemia in renal cortical tissue can rapidly ---- acute tubular necrosis if systemic blood pressure is not restored promptly.",
+      "options": [
+        {
+          "id": "a",
+          "text": "conceal"
+        },
+        {
+          "id": "b",
+          "text": "postpone"
+        },
+        {
+          "id": "c",
+          "text": "alleviate"
+        },
+        {
+          "id": "d",
+          "text": "stabilize"
+        },
+        {
+          "id": "e",
+          "text": "precipitate"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Precipitate' (ani olarak başlatmak, tetiklemek) uzamış böbrek korteksi iskemisinin akut tübüler nekroza yol açmasını tıbbi bağlamda en doğru ifade eder."
+    },
+    {
+      "position": 2,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Because early hepatic fibrosis rarely causes overt discomfort, routine screening in high-risk patients is essential before damage becomes ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "transient"
+        },
+        {
+          "id": "b",
+          "text": "irreversible"
+        },
+        {
+          "id": "c",
+          "text": "negligible"
+        },
+        {
+          "id": "d",
+          "text": "voluntary"
+        },
+        {
+          "id": "e",
+          "text": "superficial"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Irreversible' (geri dönüşsüz) erken karaciğer fibrozisinin kalıcı hasara dönüşmeden saptanması gerektiğini vurgular."
+    },
+    {
+      "position": 3,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Potent cytotoxic chemotherapy agents must be prepared ---- inside negative-pressure isolators to protect pharmacy staff from occupational exposure.",
+      "options": [
+        {
+          "id": "a",
+          "text": "erratically"
+        },
+        {
+          "id": "b",
+          "text": "ambiguously"
+        },
+        {
+          "id": "c",
+          "text": "safely"
+        },
+        {
+          "id": "d",
+          "text": "hastily"
+        },
+        {
+          "id": "e",
+          "text": "reluctantly"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Safely' (güvenli bir şekilde) sitotoksik ilaçların mesleki maruziyeti önlemek için negatif basınçlı izolatörlerde hazırlanmasını tanımlar."
+    },
+    {
+      "position": 4,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Chronic exposure to airborne allergens can ---- bronchial smooth muscle hypertrophy and goblet cell hyperplasia in poorly controlled asthma.",
+      "options": [
+        {
+          "id": "a",
+          "text": "subside"
+        },
+        {
+          "id": "b",
+          "text": "neutralize"
+        },
+        {
+          "id": "c",
+          "text": "withdraw"
+        },
+        {
+          "id": "d",
+          "text": "dissolve"
+        },
+        {
+          "id": "e",
+          "text": "promote"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Promote' (teşvik etmek, artışına yol açmak) kronik alerjen maruziyetinin hava yolu yeniden şekillenmesini tetiklemesini karşılar."
+    },
+    {
+      "position": 5,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Although serological antibody tests confirm prior pathogen exposure, they cannot always ---- between acute infection and past immunity.",
+      "options": [
+        {
+          "id": "a",
+          "text": "distinguish"
+        },
+        {
+          "id": "b",
+          "text": "fluctuate"
+        },
+        {
+          "id": "c",
+          "text": "compensate"
+        },
+        {
+          "id": "d",
+          "text": "multiply"
+        },
+        {
+          "id": "e",
+          "text": "interfere"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Distinguish between' (arasında ayrım yapmak) antikor testlerinin akut enfeksiyon ile geçmiş bağışıklığı her zaman ayırt edememesini anlatır."
+    },
+    {
+      "position": 6,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Anticoagulant therapy ---- thrombus propagation in deep vein thrombosis, giving endogenous fibrinolytic mechanisms time to dissolve the clot.",
+      "options": [
+        {
+          "id": "a",
+          "text": "provokes"
+        },
+        {
+          "id": "b",
+          "text": "accelerates"
+        },
+        {
+          "id": "c",
+          "text": "mimics"
+        },
+        {
+          "id": "d",
+          "text": "duplicates"
+        },
+        {
+          "id": "e",
+          "text": "inhibits"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Inhibits' (engellemek, baskılamak) antikoagülan tedavinin pıhtı büyümesini durdurmasını doğru biçimde ifade eder."
+    },
+    {
+      "position": 7,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Severe malnutrition impairs cell-mediated immunity, markedly increasing a patient's ---- to opportunistic fungal and viral infections.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tolerance"
+        },
+        {
+          "id": "b",
+          "text": "vulnerability"
+        },
+        {
+          "id": "c",
+          "text": "adherence"
+        },
+        {
+          "id": "d",
+          "text": "resistance"
+        },
+        {
+          "id": "e",
+          "text": "recovery"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Vulnerability to' (-e karşı savunmasızlık, yatkınlık) ağır malnütrisyonun fırsatçı enfeksiyonlara açık hale getirmesini tamamlar."
+    },
+    {
+      "position": 8,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Before initiating high-risk immunosuppressive biologics, clinicians must screen patients ---- for latent tuberculosis and chronic viral hepatitis.",
+      "options": [
+        {
+          "id": "a",
+          "text": "vaguely"
+        },
+        {
+          "id": "b",
+          "text": "sporadically"
+        },
+        {
+          "id": "c",
+          "text": "comprehensively"
+        },
+        {
+          "id": "d",
+          "text": "coercively"
+        },
+        {
+          "id": "e",
+          "text": "indifferently"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Comprehensively' (kapsamlı bir şekilde) immünosüpresif biyolojik ajanlara başlamadan önce gizli enfeksiyon taramasının eksiksiz yapılmasını anlatır."
+    },
+    {
+      "position": 9,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Regular resistance training helps ---- age-related sarcopenia by stimulating muscle protein synthesis and preserving neuromuscular motor units.",
+      "options": [
+        {
+          "id": "a",
+          "text": "counteract"
+        },
+        {
+          "id": "b",
+          "text": "exacerbate"
+        },
+        {
+          "id": "c",
+          "text": "conceal"
+        },
+        {
+          "id": "d",
+          "text": "trigger"
+        },
+        {
+          "id": "e",
+          "text": "prolong"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Counteract' (karşı koymak, etkisini azaltmak) direnç egzersizlerinin yaşa bağlı kas kaybını (sarkopeni) önlemedeki rolünü ifade eder."
+    },
+    {
+      "position": 10,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Delayed recognition of compartment syndrome following tibial fracture can result in ---- ischemic contracture and permanent nerve palsy.",
+      "options": [
+        {
+          "id": "a",
+          "text": "benign"
+        },
+        {
+          "id": "b",
+          "text": "severe"
+        },
+        {
+          "id": "c",
+          "text": "optional"
+        },
+        {
+          "id": "d",
+          "text": "transient"
+        },
+        {
+          "id": "e",
+          "text": "negligible"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Severe' (şiddetli, ağır) kompartman sendromunun geç fark edilmesinin yol açtığı ağır iskemik kontraktürü nitelendirir."
+    },
+    {
+      "position": 11,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "By the time emergency responders arrived at the scene, bystanders ---- basic chest compressions for nearly six minutes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "are performing"
+        },
+        {
+          "id": "b",
+          "text": "had been performing"
+        },
+        {
+          "id": "c",
+          "text": "will have performed"
+        },
+        {
+          "id": "d",
+          "text": "were performing"
+        },
+        {
+          "id": "e",
+          "text": "have performed"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'By the time + Simple Past' yapısı ve 'for nearly six minutes' süreç vurgusu nedeniyle Past Perfect Continuous ('had been performing') kullanılır."
+    },
+    {
+      "position": 12,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Neonates ---- to maternal opioids in utero often develop neonatal abstinence syndrome shortly after delivery.",
+      "options": [
+        {
+          "id": "a",
+          "text": "to expose"
+        },
+        {
+          "id": "b",
+          "text": "exposing"
+        },
+        {
+          "id": "c",
+          "text": "having exposed"
+        },
+        {
+          "id": "d",
+          "text": "expose"
+        },
+        {
+          "id": "e",
+          "text": "exposed"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Neonates who were exposed to...' anlamını veren edilgen sıfat fiil kısaltması 'exposed' doğru seçenektir."
+    },
+    {
+      "position": 13,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- dietary sodium reduction lowers blood pressure in most hypertensive adults, individual responses vary depending on genetic and renal factors.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Although"
+        },
+        {
+          "id": "b",
+          "text": "Because"
+        },
+        {
+          "id": "c",
+          "text": "As long as"
+        },
+        {
+          "id": "d",
+          "text": "Unless"
+        },
+        {
+          "id": "e",
+          "text": "Provided that"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Sodyum kısıtlamasının çoğu yetişkinde tansiyonu düşürmesine rağmen ('Although') bireysel yanıtların değişkenlik göstermesi zıtlık bağlacı gerektirir."
+    },
+    {
+      "position": 14,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Oxygen diffuses rapidly across the alveolar-capillary membrane ---- a steep partial pressure gradient between alveolar air and venous blood.",
+      "options": [
+        {
+          "id": "a",
+          "text": "down"
+        },
+        {
+          "id": "b",
+          "text": "onto"
+        },
+        {
+          "id": "c",
+          "text": "beneath"
+        },
+        {
+          "id": "d",
+          "text": "against"
+        },
+        {
+          "id": "e",
+          "text": "amid"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Fizyolojide yüksek basınçtan düşük basınca pasif geçişi ifade eden 'down a pressure gradient' kalıbında 'down' edatı kullanılır."
+    },
+    {
+      "position": 15,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Were intracranial pressure ---- unchecked after severe traumatic brain injury, cerebral herniation would rapidly ensue.",
+      "options": [
+        {
+          "id": "a",
+          "text": "had risen"
+        },
+        {
+          "id": "b",
+          "text": "rose"
+        },
+        {
+          "id": "c",
+          "text": "rising"
+        },
+        {
+          "id": "d",
+          "text": "to rise"
+        },
+        {
+          "id": "e",
+          "text": "rises"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Varsayımsal duruma yönelik devrik Type 2 koşul cümlesi ('Were + subject + to V1') yapısında 'to rise' doğru biçimdir."
+    },
+    {
+      "position": 16,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Sympathetic stimulation accelerates sinoatrial node firing and increases cardiac output, ---- parasympathetic vagal tone slows the heart rate at rest.",
+      "options": [
+        {
+          "id": "a",
+          "text": "whereas"
+        },
+        {
+          "id": "b",
+          "text": "consequently"
+        },
+        {
+          "id": "c",
+          "text": "moreover"
+        },
+        {
+          "id": "d",
+          "text": "otherwise"
+        },
+        {
+          "id": "e",
+          "text": "therefore"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Sempatik uyarının kalp hızını artırması ile parasempatik tonusun yavaşlatması arasındaki zıtlığı 'whereas' bağlacı verir."
+    },
+    {
+      "position": 17,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Over the past two decades, targeted tyrosine kinase inhibitors ---- survival outcomes in patients with chronic myeloid leukemia.",
+      "options": [
+        {
+          "id": "a",
+          "text": "were transforming"
+        },
+        {
+          "id": "b",
+          "text": "have transformed"
+        },
+        {
+          "id": "c",
+          "text": "will transform"
+        },
+        {
+          "id": "d",
+          "text": "had transformed"
+        },
+        {
+          "id": "e",
+          "text": "are transformed"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Over the past two decades' zaman ifadesi geçmişten günümüze süren gelişimi gösterdiği için Present Perfect ('have transformed') gerektirir."
+    },
+    {
+      "position": 18,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Effective glycemic control in gestational diabetes protects the fetus ---- macrosomia and neonatal hypoglycemia.",
+      "options": [
+        {
+          "id": "a",
+          "text": "into"
+        },
+        {
+          "id": "b",
+          "text": "off"
+        },
+        {
+          "id": "c",
+          "text": "against"
+        },
+        {
+          "id": "d",
+          "text": "beside"
+        },
+        {
+          "id": "e",
+          "text": "upon"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Protect X against/from Y' ('X'i Y'ye karşı korumak') fiil-edat yapısında 'against' standarttır."
+    },
+    {
+      "position": 19,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Clinicians treating elderly patients ---- renal clearance is reduced must adjust dosages of renally excreted medications.",
+      "options": [
+        {
+          "id": "a",
+          "text": "when"
+        },
+        {
+          "id": "b",
+          "text": "which"
+        },
+        {
+          "id": "c",
+          "text": "whose"
+        },
+        {
+          "id": "d",
+          "text": "whom"
+        },
+        {
+          "id": "e",
+          "text": "where"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Böbrek klirensi azalmış yaşlı hastalar ('patients whose renal clearance is reduced') anlamında iyelik ilgi zamiri 'whose' kullanılır."
+    },
+    {
+      "position": 20,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- prompt surgical debridement and broad-spectrum intravenous antibiotics, necrotizing fasciitis carries an exceedingly high mortality rate.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Regarding"
+        },
+        {
+          "id": "b",
+          "text": "Along with"
+        },
+        {
+          "id": "c",
+          "text": "Without"
+        },
+        {
+          "id": "d",
+          "text": "In addition to"
+        },
+        {
+          "id": "e",
+          "text": "By means of"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Hızlı cerrahi debridman ve damar içi antibiyotikler olmaksızın ('Without') nekrotizan fasiitin yüksek ölüm oranına sahip olması bağlama uygundur."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Thyroid hormones play a central role in regulating basal metabolic rate, thermogenesis, and cardiovascular hemodynamics. The hypothalamic-pituitary-thyroid axis maintains hormone homeostasis (21) ---- a negative feedback loop involving thyrotropin-releasing hormone and thyroid-stimulating hormone. In primary hypothyroidism, intrinsic thyroid gland dysfunction leads to insufficient thyroxine secretion, prompting a compensatory (22) ---- in pituitary thyroid-stimulating hormone levels. Patients commonly present (23) ---- fatigue, cold intolerance, constipation, dry skin, and bradycardia. Initiating levothyroxine replacement therapy gradually (24) ---- euthyroid status, though dosing must be carefully individualized in older adults or individuals (25) ---- underlying ischemic heart disease to avoid precipitating angina.",
+      "question_text": "Blank (21)",
+      "options": [
+        {
+          "id": "a",
+          "text": "against"
+        },
+        {
+          "id": "b",
+          "text": "off"
+        },
+        {
+          "id": "c",
+          "text": "beneath"
+        },
+        {
+          "id": "d",
+          "text": "without"
+        },
+        {
+          "id": "e",
+          "text": "through"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Maintains hormone homeostasis through a negative feedback loop' ('negatif geri bildirim döngüsü aracılığıyla homeostazı korur') yapısında 'through' kullanılır."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Thyroid hormones play a central role in regulating basal metabolic rate, thermogenesis, and cardiovascular hemodynamics. The hypothalamic-pituitary-thyroid axis maintains hormone homeostasis (21) ---- a negative feedback loop involving thyrotropin-releasing hormone and thyroid-stimulating hormone. In primary hypothyroidism, intrinsic thyroid gland dysfunction leads to insufficient thyroxine secretion, prompting a compensatory (22) ---- in pituitary thyroid-stimulating hormone levels. Patients commonly present (23) ---- fatigue, cold intolerance, constipation, dry skin, and bradycardia. Initiating levothyroxine replacement therapy gradually (24) ---- euthyroid status, though dosing must be carefully individualized in older adults or individuals (25) ---- underlying ischemic heart disease to avoid precipitating angina.",
+      "question_text": "Blank (22)",
+      "options": [
+        {
+          "id": "a",
+          "text": "suppression"
+        },
+        {
+          "id": "b",
+          "text": "withdrawal"
+        },
+        {
+          "id": "c",
+          "text": "elevation"
+        },
+        {
+          "id": "d",
+          "text": "depletion"
+        },
+        {
+          "id": "e",
+          "text": "obstruction"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Primer hipotiroidizmde tiroksin yetersizliğine yanıt olarak hipofiz TSH düzeylerinde telafi edici bir artış ('elevation') görülür."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Thyroid hormones play a central role in regulating basal metabolic rate, thermogenesis, and cardiovascular hemodynamics. The hypothalamic-pituitary-thyroid axis maintains hormone homeostasis (21) ---- a negative feedback loop involving thyrotropin-releasing hormone and thyroid-stimulating hormone. In primary hypothyroidism, intrinsic thyroid gland dysfunction leads to insufficient thyroxine secretion, prompting a compensatory (22) ---- in pituitary thyroid-stimulating hormone levels. Patients commonly present (23) ---- fatigue, cold intolerance, constipation, dry skin, and bradycardia. Initiating levothyroxine replacement therapy gradually (24) ---- euthyroid status, though dosing must be carefully individualized in older adults or individuals (25) ---- underlying ischemic heart disease to avoid precipitating angina.",
+      "question_text": "Blank (23)",
+      "options": [
+        {
+          "id": "a",
+          "text": "from"
+        },
+        {
+          "id": "b",
+          "text": "onto"
+        },
+        {
+          "id": "c",
+          "text": "with"
+        },
+        {
+          "id": "d",
+          "text": "into"
+        },
+        {
+          "id": "e",
+          "text": "under"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Tıbbi İngilizcede 'present with [symptoms]' ('belirtilerle başvurmak/ortaya çıkmak') kalıbında 'with' edatı kullanılır."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Thyroid hormones play a central role in regulating basal metabolic rate, thermogenesis, and cardiovascular hemodynamics. The hypothalamic-pituitary-thyroid axis maintains hormone homeostasis (21) ---- a negative feedback loop involving thyrotropin-releasing hormone and thyroid-stimulating hormone. In primary hypothyroidism, intrinsic thyroid gland dysfunction leads to insufficient thyroxine secretion, prompting a compensatory (22) ---- in pituitary thyroid-stimulating hormone levels. Patients commonly present (23) ---- fatigue, cold intolerance, constipation, dry skin, and bradycardia. Initiating levothyroxine replacement therapy gradually (24) ---- euthyroid status, though dosing must be carefully individualized in older adults or individuals (25) ---- underlying ischemic heart disease to avoid precipitating angina.",
+      "question_text": "Blank (24)",
+      "options": [
+        {
+          "id": "a",
+          "text": "impairs"
+        },
+        {
+          "id": "b",
+          "text": "delays"
+        },
+        {
+          "id": "c",
+          "text": "masks"
+        },
+        {
+          "id": "d",
+          "text": "blocks"
+        },
+        {
+          "id": "e",
+          "text": "restores"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Levotiroksin yerine koyma tedavisinin kademeli olarak ötiroid durumu yeniden sağlaması ('restores') klinik tedavi hedefidir."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Thyroid hormones play a central role in regulating basal metabolic rate, thermogenesis, and cardiovascular hemodynamics. The hypothalamic-pituitary-thyroid axis maintains hormone homeostasis (21) ---- a negative feedback loop involving thyrotropin-releasing hormone and thyroid-stimulating hormone. In primary hypothyroidism, intrinsic thyroid gland dysfunction leads to insufficient thyroxine secretion, prompting a compensatory (22) ---- in pituitary thyroid-stimulating hormone levels. Patients commonly present (23) ---- fatigue, cold intolerance, constipation, dry skin, and bradycardia. Initiating levothyroxine replacement therapy gradually (24) ---- euthyroid status, though dosing must be carefully individualized in older adults or individuals (25) ---- underlying ischemic heart disease to avoid precipitating angina.",
+      "question_text": "Blank (25)",
+      "options": [
+        {
+          "id": "a",
+          "text": "with"
+        },
+        {
+          "id": "b",
+          "text": "against"
+        },
+        {
+          "id": "c",
+          "text": "amid"
+        },
+        {
+          "id": "d",
+          "text": "beneath"
+        },
+        {
+          "id": "e",
+          "text": "off"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Individuals with underlying ischemic heart disease' ('altta yatan iskemik kalp hastalığı olan bireyler') ifadesinde sahiplik/durum bildiren 'with' kullanılır."
+    },
+    {
+      "position": 26,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Although nonsteroidal anti-inflammatory drugs provide effective relief for musculoskeletal pain and inflammation, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "patients with chronic renal insufficiency require higher daily doses for kidney protection"
+        },
+        {
+          "id": "b",
+          "text": "allergic reactions never occur in individuals with aspirin-exacerbated respiratory disease"
+        },
+        {
+          "id": "c",
+          "text": "gastric mucosal blood flow rises sharply whenever prostaglandin synthesis is inhibited"
+        },
+        {
+          "id": "d",
+          "text": "they permanently regenerate damaged articular cartilage in advanced osteoarthritis"
+        },
+        {
+          "id": "e",
+          "text": "prolonged use increases the risk of gastrointestinal ulceration and acute kidney injury"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Although' zıtlığıyla NSAİİ'lerin ağrı ve inflamasyonda etkili olmasına karşın uzun süreli kullanımının gastrointestinal ülser ve akut böbrek hasarı riskini artırması ('A') klinik olarak doğrudur."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Newborn hearing screening is performed prior to hospital discharge so that ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "pediatricians can delay speech therapy until permanent developmental delays emerge"
+        },
+        {
+          "id": "b",
+          "text": "middle-ear infections are permanently prevented during the first year of infancy"
+        },
+        {
+          "id": "c",
+          "text": "auditory brainstem pathways remain unexamined until children enter primary school"
+        },
+        {
+          "id": "d",
+          "text": "congenital hearing loss can be identified early and language intervention started within the first months of life"
+        },
+        {
+          "id": "e",
+          "text": "infants with normal hearing can be prescribed cochlear implants before leaving the nursery"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'So that' amaç bağlacı, yenidoğan işitme taramasının doğuştan işitme kaybının erken saptanması ve dil müdahalesinin yaşamın ilk aylarında başlatılması amacıyla ('A') yapıldığını gösterir."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Because hepatic glycogen stores become depleted after roughly twenty-four hours of fasting, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "the body increasingly relies on gluconeogenesis and fatty acid oxidation to maintain blood glucose and energy"
+        },
+        {
+          "id": "b",
+          "text": "brain neurons cease all metabolic activity until carbohydrates are ingested"
+        },
+        {
+          "id": "c",
+          "text": "insulin secretion surges to accelerate glucose storage in adipose tissue"
+        },
+        {
+          "id": "d",
+          "text": "skeletal muscles immediately synthesize new glycogen from atmospheric nitrogen"
+        },
+        {
+          "id": "e",
+          "text": "blood glucose levels rise uncontrollably without hormonal regulation"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Because' neden-sonuç ilişkisiyle yaklaşık 24 saatlik açlıkta karaciğer glikojen depolarının tükenmesi sonucu vücudun glukoneogenez ve yağ asidi oksidasyonuna yönelmesi ('A') fizyolojik olarak doğrudur."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "---- unless prompt fluid and electrolyte replacement is initiated to restore intravascular volume.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oral rehydration salts become harmful when intestinal fluid losses are profuse"
+        },
+        {
+          "id": "b",
+          "text": "Electrolyte imbalances resolve without medical intervention during acute secretory diarrhea"
+        },
+        {
+          "id": "c",
+          "text": "Renal perfusion improves spontaneously as dehydration worsens in untreated patients"
+        },
+        {
+          "id": "d",
+          "text": "Severe cholera-induced watery diarrhea can rapidly lead to hypovolemic shock and renal failure"
+        },
+        {
+          "id": "e",
+          "text": "Intravascular volume remains completely stable during massive gastrointestinal fluid loss"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Unless' koşuluyla intravasküler hacmi geri kazandırmak için hızlı sıvı ve elektrolit tedavisi başlatılmazsa şiddetli kolera ishalinin hızla hipovolemik şok ve böbrek yetmezliğine yol açabilmesi ('A') doğrudur."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "In addition to reducing intraocular pressure in open-angle glaucoma, prostaglandin analog eye drops ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "eliminate the need for visual field testing in patients with advanced glaucoma"
+        },
+        {
+          "id": "b",
+          "text": "offer the convenience of once-daily administration with minimal systemic cardiovascular side effects"
+        },
+        {
+          "id": "c",
+          "text": "replace surgical intervention in acute angle-closure glaucoma emergencies"
+        },
+        {
+          "id": "d",
+          "text": "permanently cure optic nerve atrophy without requiring ongoing follow-up visits"
+        },
+        {
+          "id": "e",
+          "text": "constrict the pupils continuously to block all aqueous humor outflow"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'In addition to' ('-e ek olarak') prostaglandin analoğu göz damlalarının göz içi basıncını düşürmesinin yanı sıra günde tek doz kullanım kolaylığı ve minimal sistemik yan etki sunması ('A') klinik olarak doğrudur."
+    },
+    {
+      "position": 31,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "While vaccine-induced immunity wanes gradually over time for certain pathogens, booster doses restore protective antibody levels and strengthen cellular memory.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Koruyucu antikor düzeylerini yeniden sağlayan pekiştirme dozları, yalnızca aşı kaynaklı bağışıklık tamamen kaybolduğunda hücresel belleği güçlendirir."
+        },
+        {
+          "id": "b",
+          "text": "Aşı kaynaklı bağışıklık zamanla azalmasa bile pekiştirme dozları tüm patojenlere karşı hücresel belleği güçlendirmek için gereklidir."
+        },
+        {
+          "id": "c",
+          "text": "Belirli patojenler için aşı kaynaklı bağışıklık zamanla kademeli olarak azaldığından pekiştirme dozları hücresel belleği güçlendirmede yetersiz kalır."
+        },
+        {
+          "id": "d",
+          "text": "Pekiştirme dozları koruyucu antikor düzeylerini yeniden sağladığı için belirli patojenlere karşı aşı kaynaklı bağışıklık zamanla nadiren azalır."
+        },
+        {
+          "id": "e",
+          "text": "Belirli patojenler için aşı kaynaklı bağışıklık zamanla kademeli olarak azalsa da pekiştirme dozları koruyucu antikor düzeylerini yeniden sağlar ve hücresel belleği güçlendirir."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'While ... wanes gradually over time ..., booster doses restore ... and strengthen ...' zıtlık yapısı 'A' seçeneğinde tam ve eksiksiz çevrilmiştir."
+    },
+    {
+      "position": 32,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Early rehabilitation after total knee arthroplasty not only accelerates functional recovery but also lowers the risk of postoperative thromboembolism.",
+      "options": [
+        {
+          "id": "a",
+          "text": "İşlevsel iyileşmeyi hızlandıran total diz artroplastisi, erken rehabilitasyon olmadan da ameliyat sonrası tromboembolizm riskini düşürür."
+        },
+        {
+          "id": "b",
+          "text": "Total diz artroplastisi sonrası erken rehabilitasyon yalnızca işlevsel iyileşmeyi hızlandırmakla kalmaz, aynı zamanda ameliyat sonrası tromboembolizm riskini de azaltır."
+        },
+        {
+          "id": "c",
+          "text": "Total diz artroplastisi sonrası erken rehabilitasyon, tromboembolizm riskini azaltmaktan ziyade ağrıyı kontrol altına almaya odaklanır."
+        },
+        {
+          "id": "d",
+          "text": "Ameliyat sonrası tromboembolizm riskini azaltan erken rehabilitasyon, total diz artroplastisi sonrasında yalnızca işlevsel iyileşme geciktiğinde uygulanır."
+        },
+        {
+          "id": "e",
+          "text": "Total diz artroplastisi sonrası erken rehabilitasyon işlevsel iyileşmeyi hızlandırsa da ameliyat sonrası tromboembolizm riskini her zaman azaltmaz."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Not only accelerates ... but also lowers ...' yapısı 'A' şıkkında tüm anlam öğeleriyle doğru biçimde Türkçeye aktarılmıştır."
+    },
+    {
+      "position": 33,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Yetersiz D vitamini düzeyleri, çocuklarda raşitizme ve yetişkinlerde osteomalaziye yol açarak kemik mineralizasyonunu ciddi biçimde bozabilir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Insufficient vitamin D levels impair bone mineralization in adults only when rickets was left untreated during childhood."
+        },
+        {
+          "id": "b",
+          "text": "Insufficient vitamin D levels can severely impair bone mineralization, leading to rickets in children and osteomalacia in adults."
+        },
+        {
+          "id": "c",
+          "text": "Severely impaired bone mineralization causes insufficient vitamin D levels in both children and adults."
+        },
+        {
+          "id": "d",
+          "text": "Rickets in children and osteomalacia in adults occur even when vitamin D levels and bone mineralization remain normal."
+        },
+        {
+          "id": "e",
+          "text": "Vitamin D supplementation prevents rickets in children without affecting bone mineralization in adults."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Kemik mineralizasyonunu ciddi biçimde bozabilir' ('can severely impair bone mineralization') ve 'çocuklarda raşitizme ve yetişkinlerde osteomalaziye yol açarak' ('leading to rickets in children and osteomalacia in adults') 'A'da birebir verilmiştir."
+    },
+    {
+      "position": 34,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Klinik çalışmalar, düzenli aerobik ve direnç egzersizlerinin birleştirilmesinin tip 2 diyabetli bireylerde glisemik kontrolü tek başına diyetten daha etkili iyileştirdiğini göstermektedir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Clinical studies show that diet alone improves glycemic control more effectively than combining aerobic and resistance exercises in type 2 diabetes."
+        },
+        {
+          "id": "b",
+          "text": "Combining regular aerobic and resistance exercises eliminates the need for dietary management in individuals with type 2 diabetes."
+        },
+        {
+          "id": "c",
+          "text": "Individuals with type 2 diabetes achieve better glycemic control through resistance exercise only when aerobic exercise is avoided."
+        },
+        {
+          "id": "d",
+          "text": "Clinical studies suggest that glycemic control in type 2 diabetes rarely improves unless aerobic exercise replaces diet."
+        },
+        {
+          "id": "e",
+          "text": "Clinical studies indicate that combining regular aerobic and resistance exercises improves glycemic control in individuals with type 2 diabetes more effectively than diet alone."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Tek başına diyetten daha etkili iyileştirdiğini göstermektedir' ('improves ... more effectively than diet alone') 'A' şıkkında tam karşılığını bulur."
+    },
+    {
+      "position": 35,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Sepsis-associated acute kidney injury (SA-AKI) is a frequent and serious complication among critically ill patients in intensive care units. Previously attributed solely to global renal hypoperfusion, SA-AKI is now understood to involve a complex interplay of microvascular dysfunction, endothelial activation, inflammatory cytokine signaling, and metabolic reprogramming of tubular epithelial cells. Consequently, renal injury can occur even when systemic arterial pressure appears preserved. Early hemodynamic optimization, avoidance of nephrotoxic medications, and prompt source control of infection remain essential pillars for preserving kidney function.",
+      "question_text": "According to the passage, how has the scientific understanding of sepsis-associated acute kidney injury changed?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It is caused primarily by excessive fluid administration rather than infection or inflammation."
+        },
+        {
+          "id": "b",
+          "text": "It is no longer considered a significant complication among patients admitted to intensive care units."
+        },
+        {
+          "id": "c",
+          "text": "It is now recognized as resulting from multiple microvascular, inflammatory, and cellular mechanisms rather than reduced blood flow alone."
+        },
+        {
+          "id": "d",
+          "text": "It is currently believed to occur exclusively when systemic arterial blood pressure drops to undetectable levels."
+        },
+        {
+          "id": "e",
+          "text": "It affects glomerular filtration without involving tubular epithelial cells or the endothelium."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Parçada SA-AKI'nin eskiden yalnızca genel renal hipoperfüzyona bağlandığı, ancak artık mikrovasküler disfonksiyon, endotel aktivasyonu, inflamatuvar sitokin sinyalleşmesi ve tübüler epitel hücrelerinin metabolik yeniden programlanmasının karmaşık etkileşimini içerdiğinin anlaşıldığı ('A') belirtilmektedir."
+    },
+    {
+      "position": 36,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Sepsis-associated acute kidney injury (SA-AKI) is a frequent and serious complication among critically ill patients in intensive care units. Previously attributed solely to global renal hypoperfusion, SA-AKI is now understood to involve a complex interplay of microvascular dysfunction, endothelial activation, inflammatory cytokine signaling, and metabolic reprogramming of tubular epithelial cells. Consequently, renal injury can occur even when systemic arterial pressure appears preserved. Early hemodynamic optimization, avoidance of nephrotoxic medications, and prompt source control of infection remain essential pillars for preserving kidney function.",
+      "question_text": "Which measure is recommended in the passage to protect kidney function in septic patients?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Avoiding nephrotoxic drugs and rapidly controlling the underlying source of infection"
+        },
+        {
+          "id": "b",
+          "text": "Administering high-dose nephrotoxic antibiotics to accelerate bacterial clearance"
+        },
+        {
+          "id": "c",
+          "text": "Delaying hemodynamic support until tubular necrosis is confirmed by biopsy"
+        },
+        {
+          "id": "d",
+          "text": "Maintaining systemic hypotension to reduce metabolic demand in renal tubules"
+        },
+        {
+          "id": "e",
+          "text": "Discontinuing infection surveillance once arterial pressure is stabilized"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Son cümlede erken hemodinamik optimizasyon, nefrotoksik ilaçlardan kaçınma ve enfeksiyon kaynağının hızlı kontrolünün böbrek işlevini korumada temel dayanaklar olduğu ('avoidance of nephrotoxic medications, and prompt source control of infection') açıkça belirtilmiştir."
+    },
+    {
+      "position": 37,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Celiac disease is an immune-mediated enteropathy triggered by dietary gluten in genetically predisposed individuals carrying HLA-DQ2 or HLA-DQ8 haplotypes. Ingestion of gluten peptides provokes an inflammatory cascade in the small intestinal mucosa, leading to villous atrophy, crypt hyperplasia, and malabsorption of essential nutrients. ----. Strict, lifelong adherence to a gluten-free diet allows mucosal healing, resolves gastrointestinal and extraintestinal symptoms, and reduces long-term complications.",
+      "options": [
+        {
+          "id": "a",
+          "text": "As a result, untreated patients frequently develop iron-deficiency anemia, weight loss, and reduced bone mineral density"
+        },
+        {
+          "id": "b",
+          "text": "Genetic predisposition plays no role in determining susceptibility to gluten-induced mucosal injury"
+        },
+        {
+          "id": "c",
+          "text": "Temporary avoidance of gluten for two weeks permanently cures the underlying autoimmune response"
+        },
+        {
+          "id": "d",
+          "text": "Consequently, small intestinal villi elongate and absorb dietary fats more efficiently during gluten exposure"
+        },
+        {
+          "id": "e",
+          "text": "Malabsorption occurs exclusively in the large intestine without affecting duodenal architecture"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Önceki cümlede villus atrofisi ve temel besinlerin emilim bozukluğu (malabsorpsiyon) anlatıldığından, bunun sonucu olarak tedavi edilmeyen hastalarda demir eksikliği anemisi, kilo kaybı ve kemik mineral yoğunluğu azalması gelişmesini ('A') belirten cümle akışı tamamlar."
+    },
+    {
+      "position": 38,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Clinician: Your ambulatory blood pressure monitoring confirms stage 1 hypertension, with average readings around 142/90 mmHg.\nPatient: ----\nClinician: Alongside starting a low-dose antihypertensive medication, adopting the DASH eating pattern, reducing sodium intake, and walking briskly for thirty minutes most days will substantially enhance your blood pressure control.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Why does ambulatory blood pressure monitoring measure lung capacity instead of arterial pressure?"
+        },
+        {
+          "id": "b",
+          "text": "Should I increase my daily salt intake to stabilize my ambulatory monitor readings?"
+        },
+        {
+          "id": "c",
+          "text": "Does stage 1 hypertension mean my blood pressure readings are dangerously low?"
+        },
+        {
+          "id": "d",
+          "text": "Besides taking medication, what lifestyle adjustments will make the biggest difference in lowering my blood pressure?"
+        },
+        {
+          "id": "e",
+          "text": "Can I stop taking blood pressure medication permanently after two normal readings?"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Hekimin düşük doz ilaca ek olarak DASH diyeti, sodyum azaltma ve tempolu yürüyüşün kan basıncı kontrolünü artıracağını söylemesi, hastanın ilacın yanı sıra hangi yaşam tarzı değişikliklerinin en büyük farkı yaratacağını ('A') sorduğunu doğrular."
+    },
+    {
+      "position": 39,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Although broad-spectrum antibiotics are often necessary initially in life-threatening sepsis, narrowing therapy once pathogen susceptibilities are known reduces toxicity and antimicrobial resistance.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Narrow-spectrum antibiotics should be avoided even after pathogen susceptibilities are identified in patients recovering from sepsis."
+        },
+        {
+          "id": "b",
+          "text": "Pathogen susceptibility testing is unnecessary because empirical broad-spectrum therapy cures sepsis without side effects."
+        },
+        {
+          "id": "c",
+          "text": "Even though empirical broad-spectrum antibiotics are frequently required at the onset of severe sepsis, switching to targeted agents after susceptibility results limits side effects and resistance."
+        },
+        {
+          "id": "d",
+          "text": "Switching to targeted antibiotics after susceptibility testing increases antimicrobial resistance in hospitalized patients."
+        },
+        {
+          "id": "e",
+          "text": "Broad-spectrum antibiotics never cause toxicity or antimicrobial resistance when prescribed for life-threatening sepsis."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Hayatı tehdit eden sepsiste başlangıçta geniş spektrumlu antibiyotikler gerekli olsa da duyarlılıklar öğrenildiğinde tedaviyi daraltmanın toksisiteyi ve direnci azalttığı 'A' şıkkında aynı anlamla yeniden ifade edilmiştir."
+    },
+    {
+      "position": 40,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Iron-deficiency anemia remains the most common nutritional deficiency worldwide and a major cause of fatigue and impaired work capacity.\n(II) In adults, chronic occult gastrointestinal blood loss must always be evaluated as a potential underlying cause alongside dietary insufficiency.\n(III) Oral ferrous sulfate is typically prescribed as first-line therapy, often paired with vitamin C to enhance non-heme iron absorption.\n(IV) Gothic cathedrals incorporated flying buttresses to transfer roof weight outward and allow tall stained-glass windows.\n(V) Monitoring reticulocyte response and serum ferritin confirms hematological recovery and replenishment of iron stores.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Diğer dört cümle demir eksikliği anemisinin yaygınlığı, nedenleri, demir tedavisi ve takibi hakkındadır; (IV) Gotik katedrallerin mimari özelliklerinden söz ederek paragrafın anlam bütünlüğünü bozar."
+    },
+    {
+      "position": 41,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Prompt administration of fibrinolytic therapy can ---- the extent of myocardial necrosis following acute ST-elevation myocardial infarction when percutaneous coronary intervention is unavailable.",
+      "options": [
+        {
+          "id": "a",
+          "text": "conceal"
+        },
+        {
+          "id": "b",
+          "text": "prolong"
+        },
+        {
+          "id": "c",
+          "text": "limit"
+        },
+        {
+          "id": "d",
+          "text": "trigger"
+        },
+        {
+          "id": "e",
+          "text": "exacerbate"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Limit' (sınırlamak, azaltmak) akut miyokard enfarktüsünde erken fibrinolitik tedavinin miyokardiyal nekroz alanını daraltmasını ifade eder."
+    },
+    {
+      "position": 42,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Because systemic amyloidosis can infiltrate multiple organs simultaneously, its clinical presentation is often ----, frequently delaying accurate diagnosis.",
+      "options": [
+        {
+          "id": "a",
+          "text": "transient"
+        },
+        {
+          "id": "b",
+          "text": "voluntary"
+        },
+        {
+          "id": "c",
+          "text": "protean"
+        },
+        {
+          "id": "d",
+          "text": "trivial"
+        },
+        {
+          "id": "e",
+          "text": "uniform"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Protean' (çok yönlü, değişken biçimli) sistemik amiloidozun farklı organ tutulumlarıyla çok çeşitli klinik tablolar oluşturmasını tanımlar."
+    },
+    {
+      "position": 43,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "High-alert medications such as concentrated potassium chloride and insulin must be stored ---- in hospital pharmacies to prevent fatal dosing errors.",
+      "options": [
+        {
+          "id": "a",
+          "text": "reluctantly"
+        },
+        {
+          "id": "b",
+          "text": "erratically"
+        },
+        {
+          "id": "c",
+          "text": "hastily"
+        },
+        {
+          "id": "d",
+          "text": "ambiguously"
+        },
+        {
+          "id": "e",
+          "text": "segregated"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Segregated' (ayrılmış, ayrı bölmede) yüksek riskli ilaçların ölümcül dozaj hatalarını önlemek için eczanelerde ayrı saklanmasını anlatır."
+    },
+    {
+      "position": 44,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Chronic hyperglycemia accelerates non-enzymatic glycation of vascular proteins, which progressively ---- arterial elasticity and microvascular perfusion.",
+      "options": [
+        {
+          "id": "a",
+          "text": "replenishes"
+        },
+        {
+          "id": "b",
+          "text": "enhances"
+        },
+        {
+          "id": "c",
+          "text": "duplicates"
+        },
+        {
+          "id": "d",
+          "text": "impairs"
+        },
+        {
+          "id": "e",
+          "text": "safeguards"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Impairs' (bozmak, zayıflatmak) kronik hipergliseminin damar elastikiyetini ve mikrovasküler perfüzyonu bozmasını karşılar."
+    },
+    {
+      "position": 45,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Molecular diagnostic assays enable microbiologists to ---- specific resistance genes directly from positive blood cultures within hours.",
+      "options": [
+        {
+          "id": "a",
+          "text": "obscure"
+        },
+        {
+          "id": "b",
+          "text": "withhold"
+        },
+        {
+          "id": "c",
+          "text": "detect"
+        },
+        {
+          "id": "d",
+          "text": "postpone"
+        },
+        {
+          "id": "e",
+          "text": "deplete"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Detect' (saptamak, tespit etmek) moleküler tanı testlerinin pozitif kan kültürlerinden direnç genlerini hızla belirlemesini ifade eder."
+    },
+    {
+      "position": 46,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Inadequate calcium and vitamin D intake during adolescence prevents the attainment of optimal peak bone mass, increasing ---- to osteoporotic fractures later in life.",
+      "options": [
+        {
+          "id": "a",
+          "text": "resistance"
+        },
+        {
+          "id": "b",
+          "text": "susceptibility"
+        },
+        {
+          "id": "c",
+          "text": "adherence"
+        },
+        {
+          "id": "d",
+          "text": "tolerance"
+        },
+        {
+          "id": "e",
+          "text": "immunity"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Susceptibility to' (-e yatkınlık) ergenlikte yetersiz kemik kütlesi kazanımının ileri yaşta osteoporotik kırıklara yatkınlığı artırmasını tamamlar."
+    },
+    {
+      "position": 47,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Pharmacists should counsel patients ---- about potential sedative effects when initiating central nervous system depressants such as benzodiazepines.",
+      "options": [
+        {
+          "id": "a",
+          "text": "vaguely"
+        },
+        {
+          "id": "b",
+          "text": "explicitly"
+        },
+        {
+          "id": "c",
+          "text": "indifferently"
+        },
+        {
+          "id": "d",
+          "text": "sporadically"
+        },
+        {
+          "id": "e",
+          "text": "coercively"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Explicitly' (açıkça, net bir biçimde) benzodiazepin gibi merkezi sinir sistemi depresanlarına başlarken sedatif etkiler konusunda hastaların açıkça bilgilendirilmesini anlatır."
+    },
+    {
+      "position": 48,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Structured pulmonary rehabilitation programs help ---- exercise tolerance and reduce dyspnea in patients with moderate-to-severe chronic obstructive pulmonary disease.",
+      "options": [
+        {
+          "id": "a",
+          "text": "fragment"
+        },
+        {
+          "id": "b",
+          "text": "erode"
+        },
+        {
+          "id": "c",
+          "text": "impede"
+        },
+        {
+          "id": "d",
+          "text": "bolster"
+        },
+        {
+          "id": "e",
+          "text": "suppress"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Bolster' (desteklemek, artırmak) pulmoner rehabilitasyon programlarının KOAH hastalarında egzersiz toleransını artırmasını ifade eder."
+    },
+    {
+      "position": 49,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- conventional radiographs appear unremarkable in early stress fractures, magnetic resonance imaging can reveal bone marrow edema.",
+      "options": [
+        {
+          "id": "a",
+          "text": "When"
+        },
+        {
+          "id": "b",
+          "text": "As though"
+        },
+        {
+          "id": "c",
+          "text": "Provided that"
+        },
+        {
+          "id": "d",
+          "text": "Unless"
+        },
+        {
+          "id": "e",
+          "text": "In case"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Erken stres kırıklarında konvansiyonel grafilerin normal göründüğü durumlarda ('When') MR görüntülemenin kemik iliği ödemini gösterebilmesi zaman/koşul ilişkisi kurar."
+    },
+    {
+      "position": 50,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Biomarkers ---- elevated troponin and natriuretic peptides assist clinicians in stratifying risk among patients presenting with acute chest pain.",
+      "options": [
+        {
+          "id": "a",
+          "text": "including"
+        },
+        {
+          "id": "b",
+          "text": "to include"
+        },
+        {
+          "id": "c",
+          "text": "included"
+        },
+        {
+          "id": "d",
+          "text": "include"
+        },
+        {
+          "id": "e",
+          "text": "having included"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Biomarkers which include...' anlamını veren aktif sıfat fiil kısaltması 'including' doğru seçenektir."
+    },
+    {
+      "position": 51,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Little ---- that the seemingly localized cutaneous infection had already seeded the bloodstream and triggered early sepsis.",
+      "options": [
+        {
+          "id": "a",
+          "text": "did the clinicians suspect"
+        },
+        {
+          "id": "b",
+          "text": "suspected the clinicians"
+        },
+        {
+          "id": "c",
+          "text": "the clinicians were suspected"
+        },
+        {
+          "id": "d",
+          "text": "the clinicians have suspected"
+        },
+        {
+          "id": "e",
+          "text": "the clinicians suspected"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Cümle başında yer alan olumsuz zarf 'Little' nedeniyle devrik geçmiş zaman yapısı ('did the clinicians suspect') zorunludur."
+    },
+    {
+      "position": 52,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Enteral nutrition is generally preferred over parenteral nutrition in critically ill patients ---- gut mucosal integrity and immune barrier function are preserved.",
+      "options": [
+        {
+          "id": "a",
+          "text": "as if"
+        },
+        {
+          "id": "b",
+          "text": "although"
+        },
+        {
+          "id": "c",
+          "text": "so that"
+        },
+        {
+          "id": "d",
+          "text": "whereas"
+        },
+        {
+          "id": "e",
+          "text": "unless"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Bağırsak mukoza bütünlüğünün ve bağışıklık bariyerinin korunması amacıyla ('so that') enteral beslenmenin tercih edilmesi amaç bağlacı gerektirir."
+    },
+    {
+      "position": 53,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Deficiency of intrinsic factor results ---- impaired intestinal absorption of vitamin B12 and subsequent megaloblastic anemia.",
+      "options": [
+        {
+          "id": "a",
+          "text": "off"
+        },
+        {
+          "id": "b",
+          "text": "beneath"
+        },
+        {
+          "id": "c",
+          "text": "from"
+        },
+        {
+          "id": "d",
+          "text": "in"
+        },
+        {
+          "id": "e",
+          "text": "against"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Result in' ('-e yol açmak, ile sonuçlanmak') fiil-edat eşdizimi neden-sonuç yönünü doğru kurar ('result from' ise '-den kaynaklanmak'tır)."
+    },
+    {
+      "position": 54,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "If an acute ischemic stroke patient ---- within the established thrombolytic window and has no contraindications, intravenous alteplase or tenecteplase should be administered.",
+      "options": [
+        {
+          "id": "a",
+          "text": "had arrived"
+        },
+        {
+          "id": "b",
+          "text": "would arrive"
+        },
+        {
+          "id": "c",
+          "text": "arrives"
+        },
+        {
+          "id": "d",
+          "text": "was arriving"
+        },
+        {
+          "id": "e",
+          "text": "arrived"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Ana cümlede kural/gereklilik bildiren 'should be administered' yer aldığı için koşul cümlesinde geniş zaman ('arrives') kullanılır."
+    },
+    {
+      "position": 55,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Chronic heart failure occurs when structural or functional cardiac abnormalities impair the ventricle's ability to fill with or eject blood efficiently. In response to reduced cardiac output, neurohormonal systems—including the sympathetic nervous system and the renin-angiotensin-aldosterone system—are chronically (55) ----. While initially compensatory, sustained neurohormonal activation promotes vasoconstriction, sodium and water retention, and adverse myocardial remodeling, (56) ---- disease progression. Guideline-directed medical therapy targets these maladaptive pathways (57) ---- beta-blockers, angiotensin receptor-neprilysin inhibitors, mineralocorticoid receptor antagonists, and SGLT2 inhibitors. Combining pharmacotherapy with structured sodium restriction and supervised cardiac rehabilitation significantly (58) ---- hospitalization rates and improves survival (59) ---- patients with heart failure.",
+      "question_text": "Blank (55)",
+      "options": [
+        {
+          "id": "a",
+          "text": "isolated"
+        },
+        {
+          "id": "b",
+          "text": "eradicated"
+        },
+        {
+          "id": "c",
+          "text": "suppressed"
+        },
+        {
+          "id": "d",
+          "text": "activated"
+        },
+        {
+          "id": "e",
+          "text": "diluted"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Azalan kalp debisine yanıt olarak sempatik sinir sistemi ve RAAS'ın kronik olarak aktive edilmesi ('activated') kalp yetmezliği patofizyolojisini yansıtır."
+    },
+    {
+      "position": 56,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Chronic heart failure occurs when structural or functional cardiac abnormalities impair the ventricle's ability to fill with or eject blood efficiently. In response to reduced cardiac output, neurohormonal systems—including the sympathetic nervous system and the renin-angiotensin-aldosterone system—are chronically (55) ----. While initially compensatory, sustained neurohormonal activation promotes vasoconstriction, sodium and water retention, and adverse myocardial remodeling, (56) ---- disease progression. Guideline-directed medical therapy targets these maladaptive pathways (57) ---- beta-blockers, angiotensin receptor-neprilysin inhibitors, mineralocorticoid receptor antagonists, and SGLT2 inhibitors. Combining pharmacotherapy with structured sodium restriction and supervised cardiac rehabilitation significantly (58) ---- hospitalization rates and improves survival (59) ---- patients with heart failure.",
+      "question_text": "Blank (56)",
+      "options": [
+        {
+          "id": "a",
+          "text": "reversing"
+        },
+        {
+          "id": "b",
+          "text": "halting"
+        },
+        {
+          "id": "c",
+          "text": "accelerating"
+        },
+        {
+          "id": "d",
+          "text": "masking"
+        },
+        {
+          "id": "e",
+          "text": "preventing"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Süregelen nörohormonal aktivasyonun vazokonstriksiyon ve olumsuz yeniden şekillenme yoluyla hastalık ilerlemesini hızlandırması ('accelerating') aktif sıfat fiil yapısıyla ifade edilir."
+    },
+    {
+      "position": 57,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Chronic heart failure occurs when structural or functional cardiac abnormalities impair the ventricle's ability to fill with or eject blood efficiently. In response to reduced cardiac output, neurohormonal systems—including the sympathetic nervous system and the renin-angiotensin-aldosterone system—are chronically (55) ----. While initially compensatory, sustained neurohormonal activation promotes vasoconstriction, sodium and water retention, and adverse myocardial remodeling, (56) ---- disease progression. Guideline-directed medical therapy targets these maladaptive pathways (57) ---- beta-blockers, angiotensin receptor-neprilysin inhibitors, mineralocorticoid receptor antagonists, and SGLT2 inhibitors. Combining pharmacotherapy with structured sodium restriction and supervised cardiac rehabilitation significantly (58) ---- hospitalization rates and improves survival (59) ---- patients with heart failure.",
+      "question_text": "Blank (57)",
+      "options": [
+        {
+          "id": "a",
+          "text": "off"
+        },
+        {
+          "id": "b",
+          "text": "without"
+        },
+        {
+          "id": "c",
+          "text": "against"
+        },
+        {
+          "id": "d",
+          "text": "through"
+        },
+        {
+          "id": "e",
+          "text": "beneath"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Targets these maladaptive pathways through beta-blockers...' ('bu uyumsuz yolakları beta blokerler aracılığıyla hedefler') yapısında 'through' kullanılır."
+    },
+    {
+      "position": 58,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Chronic heart failure occurs when structural or functional cardiac abnormalities impair the ventricle's ability to fill with or eject blood efficiently. In response to reduced cardiac output, neurohormonal systems—including the sympathetic nervous system and the renin-angiotensin-aldosterone system—are chronically (55) ----. While initially compensatory, sustained neurohormonal activation promotes vasoconstriction, sodium and water retention, and adverse myocardial remodeling, (56) ---- disease progression. Guideline-directed medical therapy targets these maladaptive pathways (57) ---- beta-blockers, angiotensin receptor-neprilysin inhibitors, mineralocorticoid receptor antagonists, and SGLT2 inhibitors. Combining pharmacotherapy with structured sodium restriction and supervised cardiac rehabilitation significantly (58) ---- hospitalization rates and improves survival (59) ---- patients with heart failure.",
+      "question_text": "Blank (58)",
+      "options": [
+        {
+          "id": "a",
+          "text": "elevates"
+        },
+        {
+          "id": "b",
+          "text": "duplicates"
+        },
+        {
+          "id": "c",
+          "text": "provokes"
+        },
+        {
+          "id": "d",
+          "text": "prolongs"
+        },
+        {
+          "id": "e",
+          "text": "reduces"
+        }
+      ],
+      "correct": "e",
+      "explanation": "İlaç tedavisi ile kardiyak rehabilitasyonun birleştirilmesinin hastaneye yatış oranlarını anlamlı biçimde azaltması ('reduces') klinik sonuçla uyumludur."
+    },
+    {
+      "position": 59,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Chronic heart failure occurs when structural or functional cardiac abnormalities impair the ventricle's ability to fill with or eject blood efficiently. In response to reduced cardiac output, neurohormonal systems—including the sympathetic nervous system and the renin-angiotensin-aldosterone system—are chronically (55) ----. While initially compensatory, sustained neurohormonal activation promotes vasoconstriction, sodium and water retention, and adverse myocardial remodeling, (56) ---- disease progression. Guideline-directed medical therapy targets these maladaptive pathways (57) ---- beta-blockers, angiotensin receptor-neprilysin inhibitors, mineralocorticoid receptor antagonists, and SGLT2 inhibitors. Combining pharmacotherapy with structured sodium restriction and supervised cardiac rehabilitation significantly (58) ---- hospitalization rates and improves survival (59) ---- patients with heart failure.",
+      "question_text": "Blank (59)",
+      "options": [
+        {
+          "id": "a",
+          "text": "into"
+        },
+        {
+          "id": "b",
+          "text": "among"
+        },
+        {
+          "id": "c",
+          "text": "from"
+        },
+        {
+          "id": "d",
+          "text": "toward"
+        },
+        {
+          "id": "e",
+          "text": "under"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Improves survival among patients with heart failure' ('kalp yetmezliği olan hastalar arasında sağkalımı iyileştirir') ifadesinde 'among' edatı kullanılır."
+    },
+    {
+      "position": 60,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Whereas obstructive lung diseases such as asthma and COPD are characterized by difficulty exhaling air due to narrowed airways, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "pulmonary fibrosis increases elastic recoil and expands alveolar air spaces abnormally"
+        },
+        {
+          "id": "b",
+          "text": "restrictive lung diseases impair lung expansion and reduce total lung capacity"
+        },
+        {
+          "id": "c",
+          "text": "bronchodilators permanently cure parenchymal scarring in interstitial lung disease"
+        },
+        {
+          "id": "d",
+          "text": "airway resistance drops to zero in patients with severe emphysema"
+        },
+        {
+          "id": "e",
+          "text": "neuromuscular disorders enhance inspiratory muscle strength during forced inhalation"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Whereas' zıtlığıyla obstrüktif akciğer hastalıklarının hava akımı kısıtlılığına karşılık restriktif akciğer hastalıklarının akciğer genişlemesini ve toplam akciğer kapasitesini azaltması ('A') pulmoner fizyolojiyle birebir örtüşür."
+    },
+    {
+      "position": 61,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "---- provided that donor-recipient blood group and human leukocyte antigen compatibility are carefully assessed prior to transplantation.",
+      "options": [
+        {
+          "id": "a",
+          "text": "The risk of hyperacute and acute allograft rejection is substantially reduced"
+        },
+        {
+          "id": "b",
+          "text": "Immunosuppressive medications become completely unnecessary after kidney transplantation"
+        },
+        {
+          "id": "c",
+          "text": "Transplanted organs never trigger any immune recognition in the recipient"
+        },
+        {
+          "id": "d",
+          "text": "Crossmatch testing is omitted in solid-organ transplantation procedures"
+        },
+        {
+          "id": "e",
+          "text": "Graft survival declines sharply whenever HLA matching is optimized"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Provided that' ('-mesi koşuluyla') nakil öncesinde kan grubu ve HLA uyumu dikkatle değerlendirildiğinde hiperakut ve akut allogreft reddi riskinin önemli ölçüde azalması ('A') doğrudur."
+    },
+    {
+      "position": 62,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Despite substantial improvements in aseptic surgical protocols and laminar-flow operating rooms, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "orthopedic implants have become completely immune to bacterial biofilm formation"
+        },
+        {
+          "id": "b",
+          "text": "perioperative antibiotic prophylaxis is no longer recommended before hip arthroplasty"
+        },
+        {
+          "id": "c",
+          "text": "postoperative wound surveillance has been discontinued in modern hospitals"
+        },
+        {
+          "id": "d",
+          "text": "skin flora never contaminate surgical incisions during prolonged procedures"
+        },
+        {
+          "id": "e",
+          "text": "prosthetic joint infections remain a serious complication requiring prolonged antimicrobial therapy and revision surgery"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Despite' zıtlığıyla aseptik cerrahi protokollerdeki gelişmelere rağmen protez eklem enfeksiyonlarının uzun süreli antimikrobiyal tedavi ve revizyon cerrahisi gerektiren ciddi bir komplikasyon olmayı sürdürmesi ('A') tutarlıdır."
+    },
+    {
+      "position": 63,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Because chronic kidney disease accelerates vascular calcification and endothelial dysfunction, affected patients face a markedly elevated risk of cardiovascular mortality.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kronik böbrek hastalığı damar kireçlenmesini ve endotel işlev bozukluğunu hızlandırdığı için, etkilenen hastalar belirgin biçimde artmış bir kardiyovasküler ölüm riskiyle karşı karşıyadır."
+        },
+        {
+          "id": "b",
+          "text": "Kronik böbrek hastalığı endotel işlev bozukluğunu hızlandırsa bile kardiyovasküler ölüm riski damar kireçlenmesi olmadan yükselmez."
+        },
+        {
+          "id": "c",
+          "text": "Damar kireçlenmesi ve endotel işlev bozukluğu hızlanmadıkça kronik böbrek hastalığı olan bireylerde kardiyovasküler ölüm riski artmaz."
+        },
+        {
+          "id": "d",
+          "text": "Etkilenen hastalar yüksek kardiyovasküler ölüm riskiyle karşı karşıya olsa da kronik böbrek hastalığı damar kireçlenmesini ve endotel işlev bozukluğunu nadiren hızlandırır."
+        },
+        {
+          "id": "e",
+          "text": "Kardiyovasküler ölüm riskini artıran damar kireçlenmesi, yalnızca kronik böbrek hastalığı tedavi edilmediğinde endotel işlev bozukluğuna yol açar."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Because chronic kidney disease accelerates ..., affected patients face a markedly elevated risk of cardiovascular mortality' yapısı 'A' seçeneğinde tam ve eksiksiz çevrilmiştir."
+    },
+    {
+      "position": 64,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Gebelikte demir eksikliğinin erken saptanması ve uygun şekilde tedavi edilmesi, maternal anemi ve erken doğum riskini önemli ölçüde azaltır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Appropriate treatment of maternal anemia is more important than early detection of iron deficiency during pregnancy."
+        },
+        {
+          "id": "b",
+          "text": "Iron deficiency during pregnancy rarely affects preterm birth risk unless maternal anemia becomes severe."
+        },
+        {
+          "id": "c",
+          "text": "Maternal anemia and preterm birth occur during pregnancy only if iron deficiency is treated too early."
+        },
+        {
+          "id": "d",
+          "text": "Early detection and appropriate treatment of iron deficiency during pregnancy significantly reduce the risk of maternal anemia and preterm birth."
+        },
+        {
+          "id": "e",
+          "text": "Early detection of iron deficiency during pregnancy eliminates preterm birth even when maternal anemia is left untreated."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Erken saptanması ve uygun şekilde tedavi edilmesi' ('Early detection and appropriate treatment') ile 'önemli ölçüde azaltır' ('significantly reduce') ifadeleri 'A'da birebir verilmiştir."
+    },
+    {
+      "position": 65,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Precision oncology aims to tailor cancer treatment to the specific molecular and genetic alterations driving an individual patient's tumor. Rather than classifying cancers solely by their anatomical site of origin, clinicians increasingly utilize next-generation sequencing to identify actionable mutations, gene fusions, or microsatellite instability. When a targetable alteration is detected, matched therapies—such as small-molecule kinase inhibitors or immune checkpoint inhibitors—often yield higher response rates and fewer systemic toxicities than conventional cytotoxic chemotherapy. Nevertheless, tumor heterogeneity and acquired resistance mutations continue to challenge durable long-term remission.",
+      "question_text": "According to the passage, how has cancer classification evolved in precision oncology?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Microsatellite instability is no longer considered relevant to treatment selection."
+        },
+        {
+          "id": "b",
+          "text": "Next-generation sequencing is used exclusively after all targeted therapies have failed."
+        },
+        {
+          "id": "c",
+          "text": "Anatomical location has been completely abandoned in favor of empirical cytotoxic chemotherapy."
+        },
+        {
+          "id": "d",
+          "text": "Cancers are grouped solely by patient age without evaluating molecular alterations."
+        },
+        {
+          "id": "e",
+          "text": "Tumors are increasingly characterized by their specific genetic and molecular features rather than only their organ of origin."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Parçada kanserleri yalnızca köken aldıkları anatomik bölgeye göre sınıflandırmak yerine hekimlerin eyleme geçirilebilir mutasyonları, gen füzyonlarını veya mikrosatellit kararsızlığını belirlemek için yeni nesil dizilemeden giderek daha fazla yararlandığı ('A') belirtilmektedir."
+    },
+    {
+      "position": 66,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Precision oncology aims to tailor cancer treatment to the specific molecular and genetic alterations driving an individual patient's tumor. Rather than classifying cancers solely by their anatomical site of origin, clinicians increasingly utilize next-generation sequencing to identify actionable mutations, gene fusions, or microsatellite instability. When a targetable alteration is detected, matched therapies—such as small-molecule kinase inhibitors or immune checkpoint inhibitors—often yield higher response rates and fewer systemic toxicities than conventional cytotoxic chemotherapy. Nevertheless, tumor heterogeneity and acquired resistance mutations continue to challenge durable long-term remission.",
+      "question_text": "What remains a major obstacle to long-lasting remission in precision oncology according to the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Inability of next-generation sequencing to detect gene fusions"
+        },
+        {
+          "id": "b",
+          "text": "Higher systemic toxicity caused by matched kinase inhibitors compared with chemotherapy"
+        },
+        {
+          "id": "c",
+          "text": "Complete absence of targetable alterations in solid tumors"
+        },
+        {
+          "id": "d",
+          "text": "Genetic diversity within tumors and newly developed resistance mutations"
+        },
+        {
+          "id": "e",
+          "text": "Lack of response to immune checkpoint inhibitors in tumors with microsatellite instability"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Son cümlede tümör heterojenliği ve kazanılmış direnç mutasyonlarının kalıcı uzun dönem remisyonu zorlamaya devam ettiği ('tumor heterogeneity and acquired resistance mutations continue to challenge durable long-term remission') açıkça ifade edilmiştir."
+    },
+    {
+      "position": 67,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Precision oncology aims to tailor cancer treatment to the specific molecular and genetic alterations driving an individual patient's tumor. Rather than classifying cancers solely by their anatomical site of origin, clinicians increasingly utilize next-generation sequencing to identify actionable mutations, gene fusions, or microsatellite instability. When a targetable alteration is detected, matched therapies—such as small-molecule kinase inhibitors or immune checkpoint inhibitors—often yield higher response rates and fewer systemic toxicities than conventional cytotoxic chemotherapy. Nevertheless, tumor heterogeneity and acquired resistance mutations continue to challenge durable long-term remission.",
+      "question_text": "How do matched targeted therapies generally compare with conventional cytotoxic chemotherapy in the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They cause more severe systemic toxicity while achieving lower response rates."
+        },
+        {
+          "id": "b",
+          "text": "They frequently produce better response rates with less widespread toxicity."
+        },
+        {
+          "id": "c",
+          "text": "They are universally effective even when no actionable mutation is present."
+        },
+        {
+          "id": "d",
+          "text": "They eliminate the need for molecular testing prior to drug administration."
+        },
+        {
+          "id": "e",
+          "text": "They permanently prevent tumor heterogeneity from developing during treatment."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Üçüncü cümlede eşleştirilmiş tedavilerin geleneksel sitotoksik kemoterapiye kıyasla genellikle daha yüksek yanıt oranları ve daha az sistemik toksisite sağladığı ('often yield higher response rates and fewer systemic toxicities than conventional cytotoxic chemotherapy') belirtilmiştir."
+    },
+    {
+      "position": 68,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Maternal-fetal iron transfer occurs predominantly during the third trimester of pregnancy, building essential hepatic iron reserves that sustain infants during the first four to six months of life. Consequently, infants born preterm or to mothers with severe gestational iron deficiency are at heightened risk of developing iron deficiency in infancy. Because iron is indispensable for myelination, neurotransmitter synthesis, and dendritic arborization in the developing brain, early-life iron deficiency can impair cognitive and motor development even before overt anemia appears. Routine pediatric screening and timely supplementation help safeguard neurodevelopmental outcomes.",
+      "question_text": "According to the passage, why are preterm infants particularly vulnerable to iron deficiency?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Maternal iron transfer occurs exclusively during the first month of gestation."
+        },
+        {
+          "id": "b",
+          "text": "Preterm delivery accelerates myelination and depletes red blood cell volume immediately."
+        },
+        {
+          "id": "c",
+          "text": "Their livers excrete stored iron rapidly during the first weeks after birth."
+        },
+        {
+          "id": "d",
+          "text": "They cannot absorb dietary iron supplements until after one year of age."
+        },
+        {
+          "id": "e",
+          "text": "They miss much of the third-trimester iron transfer from mother to fetus that builds early iron stores."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Parçada anne-fetüs demir transferinin ağırlıklı olarak gebeliğin üçüncü trimesterinde gerçekleştiği ve bu nedenle erken doğan bebeklerin bebeklikte demir eksikliği geliştirme riskinin arttığı ('occurs predominantly during the third trimester... Consequently, infants born preterm... are at heightened risk') belirtilmektedir."
+    },
+    {
+      "position": 69,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Maternal-fetal iron transfer occurs predominantly during the third trimester of pregnancy, building essential hepatic iron reserves that sustain infants during the first four to six months of life. Consequently, infants born preterm or to mothers with severe gestational iron deficiency are at heightened risk of developing iron deficiency in infancy. Because iron is indispensable for myelination, neurotransmitter synthesis, and dendritic arborization in the developing brain, early-life iron deficiency can impair cognitive and motor development even before overt anemia appears. Routine pediatric screening and timely supplementation help safeguard neurodevelopmental outcomes.",
+      "question_text": "What does the passage indicate about the neurological effects of iron deficiency in infancy?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Supplementation cannot protect neurodevelopment once an infant is born preterm."
+        },
+        {
+          "id": "b",
+          "text": "Neurotransmitter synthesis remains unaffected by low hepatic iron stores."
+        },
+        {
+          "id": "c",
+          "text": "Cognitive and motor impairments can begin before clinical anemia becomes evident."
+        },
+        {
+          "id": "d",
+          "text": "Myelination requires vitamin C rather than iron during early infancy."
+        },
+        {
+          "id": "e",
+          "text": "Brain development is affected only after severe anemia has persisted for several years."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Üçüncü cümlede erken yaşam demir eksikliğinin belirgin anemi ortaya çıkmadan önce bile bilişsel ve motor gelişimi bozabileceği ('can impair cognitive and motor development even before overt anemia appears') ifade edilmiştir."
+    },
+    {
+      "position": 70,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Maternal-fetal iron transfer occurs predominantly during the third trimester of pregnancy, building essential hepatic iron reserves that sustain infants during the first four to six months of life. Consequently, infants born preterm or to mothers with severe gestational iron deficiency are at heightened risk of developing iron deficiency in infancy. Because iron is indispensable for myelination, neurotransmitter synthesis, and dendritic arborization in the developing brain, early-life iron deficiency can impair cognitive and motor development even before overt anemia appears. Routine pediatric screening and timely supplementation help safeguard neurodevelopmental outcomes.",
+      "question_text": "How long do hepatic iron reserves built before birth typically sustain a full-term infant?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Until the onset of adolescence"
+        },
+        {
+          "id": "b",
+          "text": "For less than two weeks after delivery"
+        },
+        {
+          "id": "c",
+          "text": "Throughout the entire first two years of childhood"
+        },
+        {
+          "id": "d",
+          "text": "For the first four to six months after birth"
+        },
+        {
+          "id": "e",
+          "text": "Only during the first forty-eight hours of life"
+        }
+      ],
+      "correct": "d",
+      "explanation": "İlk cümlede doğum öncesi oluşan karaciğer demir depolarının bebekleri yaşamın ilk dört ila altı ayı boyunca desteklediği ('sustain infants during the first four to six months of life') açıkça belirtilmiştir."
+    },
+    {
+      "position": 71,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Obstructive sleep apnea is characterized by recurrent episodes of upper airway collapse during sleep, leading to intermittent hypoxia and fragmented sleep architecture. Beyond causing loud snoring and excessive daytime sleepiness, untreated sleep apnea triggers surges in sympathetic nervous system activity and systemic inflammation. ----. Continuous positive airway pressure therapy keeps the upper airway patent during sleep, improving daytime alertness and reducing nocturnal cardiovascular strain.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sympathetic activation decreases markedly whenever upper airway obstruction occurs"
+        },
+        {
+          "id": "b",
+          "text": "Over time, these physiological stressors contribute to resistant hypertension, atrial fibrillation, and stroke"
+        },
+        {
+          "id": "c",
+          "text": "Consequently, sleep fragmentation enhances deep slow-wave sleep and lowers nocturnal blood pressure"
+        },
+        {
+          "id": "d",
+          "text": "Daytime alertness improves spontaneously without treating nocturnal airway collapse"
+        },
+        {
+          "id": "e",
+          "text": "Continuous positive airway pressure therapy worsens hypoxia by narrowing the pharynx"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Önceki cümlede sempatik sinir sistemi aktivitesi ve sistemik inflamasyon artışından söz edildiğinden, zamanla bu fizyolojik stresörlerin dirençli hipertansiyon, atriyal fibrilasyon ve inmeye katkıda bulunduğunu belirten ('A') cümle akışı tamamlar."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Medication reconciliation is a critical patient-safety process performed whenever a patient transitions across healthcare settings, such as hospital admission, transfer, or discharge. Discrepancies between pre-admission regimens and inpatient orders—including unintentional omissions, duplications, or dosing errors—are a major cause of preventable adverse drug events. ----. Engaging clinical pharmacists alongside physicians and nurses significantly reduces medication errors during care transitions.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Systematically comparing the patient's current medication list against newly written orders helps identify and resolve these errors early"
+        },
+        {
+          "id": "b",
+          "text": "Care transitions eliminate the need for communication between inpatient and outpatient providers"
+        },
+        {
+          "id": "c",
+          "text": "Hospital discharge summaries rarely require verification of home medications taken prior to admission"
+        },
+        {
+          "id": "d",
+          "text": "Unintentional dosing errors occur only when patients take fewer than two medications daily"
+        },
+        {
+          "id": "e",
+          "text": "Clinical pharmacists should review prescriptions only after an adverse drug reaction has occurred"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Yatış öncesi ilaçlar ile hastane istemleri arasındaki uyumsuzlukların önlenebilir ilaç olaylarına yol açması bilgisinin devamında, mevcut ilaç listesinin yeni istemlerle sistematik karşılaştırılmasının bu hataları erken çözmeye yardımcı olduğunu ('A') anlatan cümle bütünlüğü sağlar."
+    },
+    {
+      "position": 73,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Physician: Your thyroid ultrasound shows a small, benign-appearing colloid nodule, and your thyroid-stimulating hormone level is completely normal.\nPatient: ----\nPhysician: No surgery or medication is required right now; we simply recommend a follow-up ultrasound in twelve months to confirm that the nodule remains stable in size.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Does a normal thyroid-stimulating hormone level mean my thyroid gland has stopped working?"
+        },
+        {
+          "id": "b",
+          "text": "Will I need surgery or daily thyroid medication to treat this nodule?"
+        },
+        {
+          "id": "c",
+          "text": "Can I skip all future follow-up ultrasounds since the nodule is malignant?"
+        },
+        {
+          "id": "d",
+          "text": "Why did my ultrasound detect a nodule if my hormone levels are within normal limits?"
+        },
+        {
+          "id": "e",
+          "text": "Should I begin radioactive iodine therapy immediately for a benign colloid nodule?"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Hekimin 'Şu an ameliyat veya ilaç gerekmiyor; yalnızca 12 ay sonra kontrol ultrasonu öneriyoruz' yanıtı, hastanın bu nodülü tedavi etmek için ameliyat veya günlük ilaç gerekip gerekmeyeceğini ('A') sorduğunu doğrular."
+    },
+    {
+      "position": 74,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Pharmacist: Because warfarin interacts with many foods and medications, keeping your dietary vitamin K intake consistent is important for maintaining a stable INR.\nPatient: ----\nPharmacist: You do not need to eliminate leafy greens completely; instead, eat roughly the same amount of vitamin K-rich vegetables each week rather than making sudden large changes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Can I stop taking warfarin safely once my INR stays in range for two days?"
+        },
+        {
+          "id": "b",
+          "text": "Does that mean I must completely stop eating spinach, broccoli, and other green vegetables?"
+        },
+        {
+          "id": "c",
+          "text": "Why does warfarin require avoiding all fruits and whole grains permanently?"
+        },
+        {
+          "id": "d",
+          "text": "Does vitamin K increase warfarin's blood-thinning effect and cause severe bleeding?"
+        },
+        {
+          "id": "e",
+          "text": "Should I double my warfarin dose every time I eat a bowl of green salad?"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Eczacının 'Yeşil yapraklı sebzeleri tamamen kesmenize gerek yok; bunun yerine her hafta yaklaşık aynı miktarda tüketin' yanıtı, hastanın ıspanak, brokoli ve diğer yeşil sebzeleri tamamen bırakması gerekip gerekmediğini ('A') sorduğunu gösterir."
+    },
+    {
+      "position": 75,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Although pharmacological therapy lowers blood pressure effectively, combining medication with regular aerobic exercise and sodium restriction produces superior long-term cardiovascular protection.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pharmacological therapy provides better long-term cardiovascular protection when exercise and sodium restriction are avoided."
+        },
+        {
+          "id": "b",
+          "text": "Combining medication with lifestyle changes lowers blood pressure less effectively than drug therapy alone."
+        },
+        {
+          "id": "c",
+          "text": "Regular aerobic exercise and sodium restriction make antihypertensive medications unnecessary for long-term cardiovascular protection."
+        },
+        {
+          "id": "d",
+          "text": "Long-term cardiovascular protection depends solely on sodium restriction rather than medication or aerobic exercise."
+        },
+        {
+          "id": "e",
+          "text": "Even though antihypertensive drugs reduce blood pressure well, pairing them with regular aerobic activity and reduced salt intake offers greater long-term heart protection."
+        }
+      ],
+      "correct": "e",
+      "explanation": "İlaç tedavisinin tansiyonu etkili düşürmesine rağmen düzenli aerobik egzersiz ve sodyum kısıtlamasıyla birleştirilmesinin daha üstün uzun dönem kardiyovasküler koruma sağladığı 'A' şıkkında aynı anlamla yeniden ifade edilmiştir."
+    },
+    {
+      "position": 76,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Patients with severe penicillin allergies can often be safely treated with alternative antibiotics once a thorough allergy history distinguishes true IgE-mediated reactions from mild side effects.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Carefully evaluating allergy history to separate genuine IgE-mediated penicillin reactions from minor adverse effects frequently enables safe use of alternative antimicrobials."
+        },
+        {
+          "id": "b",
+          "text": "All patients reporting a penicillin allergy experience life-threatening IgE-mediated reactions and cannot receive any antibiotics."
+        },
+        {
+          "id": "c",
+          "text": "Mild gastrointestinal side effects from penicillin should always be classified as severe anaphylactic allergies."
+        },
+        {
+          "id": "d",
+          "text": "Alternative antibiotics are unsafe unless patients with penicillin allergies undergo emergency desensitization first."
+        },
+        {
+          "id": "e",
+          "text": "A detailed allergy history is unnecessary because true IgE-mediated reactions cannot be distinguished from side effects."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Ayrıntılı alerji öyküsünün gerçek IgE aracılı reaksiyonları hafif yan etkilerden ayırmasının alternatif antibiyotiklerle güvenli tedaviyi mümkün kıldığı 'A' seçeneğinde doğru aktarılmıştır."
+    },
+    {
+      "position": 77,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Unless gestational hypertension and preeclampsia are closely monitored and managed, both maternal organ function and fetal growth can be seriously compromised.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Close monitoring of gestational hypertension guarantees normal fetal growth without medical intervention."
+        },
+        {
+          "id": "b",
+          "text": "Managing preeclampsia protects maternal organ function while inevitably restricting fetal growth."
+        },
+        {
+          "id": "c",
+          "text": "Gestational hypertension resolves spontaneously without posing risks to maternal organs or the fetus."
+        },
+        {
+          "id": "d",
+          "text": "Preeclampsia compromises fetal growth only when maternal organ function remains completely unaffected."
+        },
+        {
+          "id": "e",
+          "text": "Failure to closely monitor and control gestational hypertension and preeclampsia can severely endanger maternal organs as well as fetal development."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Unless ... are closely monitored and managed...' koşuluyla anne organ işlevlerinin ve fetal büyümenin ciddi biçimde tehlikeye girebilmesi 'A' şıkkında net biçimde ifade edilmiştir."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Acute pancreatitis is an inflammatory condition of the pancreas most commonly triggered by gallstones or heavy alcohol consumption.\n(II) Premature activation of digestive enzymes within pancreatic acinar cells leads to autodigestion, edema, and intense epigastric pain radiating to the back.\n(III) Early management centers on aggressive intravenous fluid resuscitation, pain control, and nutritional support.\n(IV) Baroque harpsichords produced sound by plucking strings with plectra rather than striking them with felt hammers.\n(V) Identifying and treating the underlying etiology, such as performing cholecystectomy for gallstone pancreatitis, prevents recurrent attacks.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Diğer dört cümle akut pankreatitin nedenleri, patofizyolojisi, erken tedavisi ve tekrarının önlenmesi üzerinedir; (IV) Barok klavsenlerin ses üretim mekanizmasından söz ederek paragrafın bütünlüğünü bozar."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Pediatric immunization schedules are carefully timed to protect infants and young children when they are most vulnerable to severe infectious diseases.\n(II) Administering vaccines at recommended intervals ensures optimal immune priming and durable antibody responses.\n(III) Delaying vaccines leaves children unprotected during critical windows of susceptibility without offering any safety advantage.\n(IV) Geothermal power plants harness subterranean steam reservoirs to drive turbines and generate renewable electricity.\n(V) Pediatricians play a key role in addressing parental questions with clear, evidence-based guidance.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "İlk üç ve beşinci cümleler çocukluk çağı aşı takviminin zamanlaması, geciktirmenin riskleri ve hekim bilgilendirmesi hakkındadır; (IV) jeotermal enerji santrallerini anlatarak tamamen konu dışına çıkar."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Chronic venous insufficiency develops when incompetent venous valves in the lower extremities allow blood to pool, raising ambulatory venous pressure.\n(II) Patients frequently report leg heaviness, ankle edema that worsens after prolonged standing, and skin hyperpigmentation around the medial malleolus.\n(III) Graduated compression stockings, leg elevation, and regular calf-muscle exercise improve venous return and alleviate symptoms.\n(IV) Origami artists transform flat sheets of paper into intricate geometric sculptures through precise folding techniques without cuts or glue.\n(V) In refractory cases with venous ulceration, endovenous thermal ablation or sclerotherapy may be indicated.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Paragraf kronik venöz yetmezliğin mekanizması, belirtileri, kompresyon tedavisi ve girişimsel seçenekleri üzerinedir; (IV) origami sanatından söz ederek paragrafın anlam bütünlüğünü bozar."
+    }
+  ]
+}

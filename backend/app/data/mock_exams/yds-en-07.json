@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "en",
+  "field": null,
+  "mock_no": 7,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Neuroplasticity demonstrates that the adult brain is far from ----; instead, neural circuits continually reorganize in response to learning, sensory input, and rehabilitation.",
+      "options": [
+        {
+          "id": "a",
+          "text": "versatile"
+        },
+        {
+          "id": "b",
+          "text": "immutable"
+        },
+        {
+          "id": "c",
+          "text": "vigilant"
+        },
+        {
+          "id": "d",
+          "text": "coherent"
+        },
+        {
+          "id": "e",
+          "text": "malleable"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Nöroplastisitenin yetişkin beyninin sürekli yeniden örgütlendiğini göstermesi, beynin 'değişmez/sabit' ('immutable') olmaktan çok uzak olduğunu kanıtlar."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "To ---- the spread of invasive aquatic species through ship ballast water, international maritime conventions require vessels to install onboard filtration and UV treatment systems.",
+      "options": [
+        {
+          "id": "a",
+          "text": "endorse"
+        },
+        {
+          "id": "b",
+          "text": "curb"
+        },
+        {
+          "id": "c",
+          "text": "foster"
+        },
+        {
+          "id": "d",
+          "text": "trigger"
+        },
+        {
+          "id": "e",
+          "text": "amplify"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Gemi balast suları yoluyla istilacı su türlerinin yayılmasını 'dizginlemek/sınırlamak' anlamında 'curb' doğru fiildir."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Although initial prototypes of perovskite solar cells degraded rapidly under humid conditions, recent encapsulation techniques have yielded ---- gains in operational stability.",
+      "options": [
+        {
+          "id": "a",
+          "text": "erratic"
+        },
+        {
+          "id": "b",
+          "text": "superficial"
+        },
+        {
+          "id": "c",
+          "text": "substantial"
+        },
+        {
+          "id": "d",
+          "text": "transient"
+        },
+        {
+          "id": "e",
+          "text": "negligible"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Although' zıtlığı, erken prototiplerin hızla bozulmasına karşın yeni kapsülleme tekniklerinin çalışma kararlılığında 'önemli/kayda değer' ('substantial') kazanımlar sağlamasıyla kurulur."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "In high-stakes clinical diagnostics, physicians must ---- subtle symptom overlaps so that rare autoimmune disorders are not misclassified as routine infections.",
+      "options": [
+        {
+          "id": "a",
+          "text": "obscure"
+        },
+        {
+          "id": "b",
+          "text": "discern"
+        },
+        {
+          "id": "c",
+          "text": "forfeit"
+        },
+        {
+          "id": "d",
+          "text": "suspend"
+        },
+        {
+          "id": "e",
+          "text": "fabricate"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Nadir otoimmün bozuklukların sıradan enfeksiyonlarla karıştırılmaması için hekimlerin ince semptom örtüşmelerini 'ayırt etmesi/fark etmesi' ('discern') gerekir."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "The sudden ---- of volcanic ash into the upper stratosphere scattered incoming solar radiation and temporarily lowered average surface temperatures across the Northern Hemisphere.",
+      "options": [
+        {
+          "id": "a",
+          "text": "injection"
+        },
+        {
+          "id": "b",
+          "text": "extraction"
+        },
+        {
+          "id": "c",
+          "text": "erosion"
+        },
+        {
+          "id": "d",
+          "text": "omission"
+        },
+        {
+          "id": "e",
+          "text": "depletion"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Volkanik külün üst stratosfere aniden 'püskürtülmesi/salınması' ('injection') güneş ışınımını saçarak yüzey sıcaklıklarını geçici olarak düşürmüştür."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "When evaluating historical census records, demographers cross-check parish registers and tax rolls ---- to detect undercounting in remote rural districts.",
+      "options": [
+        {
+          "id": "a",
+          "text": "rigorously"
+        },
+        {
+          "id": "b",
+          "text": "vaguely"
+        },
+        {
+          "id": "c",
+          "text": "reluctantly"
+        },
+        {
+          "id": "d",
+          "text": "hastily"
+        },
+        {
+          "id": "e",
+          "text": "sporadically"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Kırsal bölgelerdeki eksik sayımları tespit etmek için kayıtların 'titizlikle/sıkı biçimde' ('rigorously') çapraz kontrol edilmesi gerekir."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "By the time the offshore carbon-storage pipeline ---- operational next winter, engineers ---- pressure-testing subsea injection wells for nearly eighteen months.",
+      "options": [
+        {
+          "id": "a",
+          "text": "will become / conduct"
+        },
+        {
+          "id": "b",
+          "text": "became / had conducted"
+        },
+        {
+          "id": "c",
+          "text": "has become / are conducting"
+        },
+        {
+          "id": "d",
+          "text": "becomes / will have been conducting"
+        },
+        {
+          "id": "e",
+          "text": "was becoming / would conduct"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Gelecek zaman bildiren 'By the time' yan cümlesinde Simple Present ('becomes'), 'for nearly eighteen months' süresiyle gelecekteki o ana kadar sürecek eylem için Future Perfect Continuous ('will have been conducting') kullanılır."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Since automated early-warning buoys ---- across the tsunami-prone trench, coastal authorities ---- valuable extra minutes to evacuate low-lying harbors.",
+      "options": [
+        {
+          "id": "a",
+          "text": "had deployed / were gaining"
+        },
+        {
+          "id": "b",
+          "text": "have been deployed / had gained"
+        },
+        {
+          "id": "c",
+          "text": "are deployed / will gain"
+        },
+        {
+          "id": "d",
+          "text": "deployed / gained"
+        },
+        {
+          "id": "e",
+          "text": "were deployed / have gained"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Since + Past Simple Passive' ('were deployed') yapısına ana cümlede günümüze uzanan kazanımı ifade eden Present Perfect ('have gained') eşlik eder."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Were urban transit agencies ---- integrated contactless fare caps across buses, trams, and commuter rail, daily ridership among occasional travelers ---- significantly.",
+      "options": [
+        {
+          "id": "a",
+          "text": "introducing / rose"
+        },
+        {
+          "id": "b",
+          "text": "introduce / had risen"
+        },
+        {
+          "id": "c",
+          "text": "having introduced / would have risen"
+        },
+        {
+          "id": "d",
+          "text": "introduced / will rise"
+        },
+        {
+          "id": "e",
+          "text": "to introduce / would rise"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Devrik Type 2 koşul cümlesi ('Were + subject + to V1') varsayımsal bir düzenlemeyi anlatır ve ana cümlede 'would + V1' ('would rise') ile tamamlanır."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Resilience ---- prolonged heatwaves depends heavily ---- equitable access ---- shaded parks, reliable cooling centers, and insulated housing.",
+      "options": [
+        {
+          "id": "a",
+          "text": "with / over / for"
+        },
+        {
+          "id": "b",
+          "text": "to / on / to"
+        },
+        {
+          "id": "c",
+          "text": "in / against / over"
+        },
+        {
+          "id": "d",
+          "text": "for / in / at"
+        },
+        {
+          "id": "e",
+          "text": "from / by / with"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Resilience to' (bir şeye karşı dayanıklılık), 'depend on' (bağlı olmak) ve 'access to' (bir şeye erişim) edatları B seçeneğinde eksiksiz eşleşmiştir."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- solid-state batteries eliminate flammable liquid electrolytes, scaling defect-free ceramic separators at low cost remains a major manufacturing hurdle.",
+      "options": [
+        {
+          "id": "a",
+          "text": "So that"
+        },
+        {
+          "id": "b",
+          "text": "As though"
+        },
+        {
+          "id": "c",
+          "text": "While"
+        },
+        {
+          "id": "d",
+          "text": "In case"
+        },
+        {
+          "id": "e",
+          "text": "Unless"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Yanıcı sıvı elektrolitleri ortadan kaldırmalarına karşın ('While') düşük maliyetle hatasız seramik ayırıcı üretmenin önemli bir engel kalması zıtlık bağlacı gerektirir."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The anthology compiles field notes from nineteenth-century naturalists, many of ---- documented plant species that have since vanished from industrialized river valleys.",
+      "options": [
+        {
+          "id": "a",
+          "text": "which"
+        },
+        {
+          "id": "b",
+          "text": "what"
+        },
+        {
+          "id": "c",
+          "text": "whose"
+        },
+        {
+          "id": "d",
+          "text": "whom"
+        },
+        {
+          "id": "e",
+          "text": "where"
+        }
+      ],
+      "correct": "d",
+      "explanation": "İnsan öncülü ('nineteenth-century naturalists') niteleyen miktar ifadesinden sonra ('many of whom') edat tümleci konumunda 'whom' kullanılır."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- municipal water utilities replace aging lead service lines proactively, corrosion-control chemistry alone cannot guarantee zero contamination in every household.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Once"
+        },
+        {
+          "id": "b",
+          "text": "Whereas"
+        },
+        {
+          "id": "c",
+          "text": "Unless"
+        },
+        {
+          "id": "d",
+          "text": "Because"
+        },
+        {
+          "id": "e",
+          "text": "As if"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Belediye su idareleri eski kurşun hatları proaktif biçimde değiştirmedikçe ('Unless...') korozyon kontrol kimyasının tek başına sıfır kirliliği garanti edemeyeceği koşulunu kurar."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Rarely ---- archaeological excavations uncovered such well-preserved organic textiles, wooden tools, and botanical remains in a single waterlogged settlement.",
+      "options": [
+        {
+          "id": "a",
+          "text": "was"
+        },
+        {
+          "id": "b",
+          "text": "have"
+        },
+        {
+          "id": "c",
+          "text": "had"
+        },
+        {
+          "id": "d",
+          "text": "did"
+        },
+        {
+          "id": "e",
+          "text": "are"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Cümle başında 'Rarely' olumsuz sıklık zarfı devrik yapı gerektirir; 'uncovered' V3 fiiliyle genel deneyimi veren Present Perfect için 'have' ('Rarely have ... uncovered') uygundur."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Geothermal binary-cycle plants circulate working fluids in closed loops, ---- subsurface brine to transfer heat without releasing greenhouse gases into the atmosphere.",
+      "options": [
+        {
+          "id": "a",
+          "text": "enabled"
+        },
+        {
+          "id": "b",
+          "text": "enabling"
+        },
+        {
+          "id": "c",
+          "text": "enable"
+        },
+        {
+          "id": "d",
+          "text": "to be enabled"
+        },
+        {
+          "id": "e",
+          "text": "having enabled"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Ana cümledeki kapalı devre dolaşımın doğrudan sonucunu ifade eden etken ortaç yapısı ('enabling subsurface brine to transfer heat...') doğru seçenektir."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Archivists store nitrate motion-picture film reels in cold, ventilated vaults ---- prevent spontaneous combustion and chemical deterioration.",
+      "options": [
+        {
+          "id": "a",
+          "text": "in case"
+        },
+        {
+          "id": "b",
+          "text": "for fear that"
+        },
+        {
+          "id": "c",
+          "text": "to"
+        },
+        {
+          "id": "d",
+          "text": "whereas"
+        },
+        {
+          "id": "e",
+          "text": "so that"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Boşluktan sonra yalın fiil ('prevent') geldiği için amaç bildiren 'to' ('in order to') doğru yapıdır."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Soil salinization poses a growing threat to irrigated agriculture in arid and semi-arid basins worldwide. When irrigation water evaporates from crop fields without adequate drainage, dissolved mineral salts gradually ---(17)--- in the upper root zone. Elevated salinity makes it harder for plant roots to absorb moisture through osmosis, stunting growth and reducing yields even when soil appears wet. To ---(18)--- salt buildup, farmers apply extra leaching water, install subsurface drainage tiles, and select salt-tolerant cultivars. Integrating drip irrigation ---(19)--- soil-moisture sensors further helps growers deliver water precisely ---(20)--- crops need it, minimizing excess percolation and protecting long-term soil fertility ---(21)--- degradation.",
+      "question_text": "Blank (17)",
+      "options": [
+        {
+          "id": "a",
+          "text": "submerge"
+        },
+        {
+          "id": "b",
+          "text": "accumulate"
+        },
+        {
+          "id": "c",
+          "text": "evaporate"
+        },
+        {
+          "id": "d",
+          "text": "dissolve"
+        },
+        {
+          "id": "e",
+          "text": "vanish"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Sulama suyu yetersiz drenajla buharlaştığında çözünmüş mineral tuzlarının üst kök bölgesinde kademeli olarak 'birikmesi' ('accumulate') anlamca uygundur."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Soil salinization poses a growing threat to irrigated agriculture in arid and semi-arid basins worldwide. When irrigation water evaporates from crop fields without adequate drainage, dissolved mineral salts gradually ---(17)--- in the upper root zone. Elevated salinity makes it harder for plant roots to absorb moisture through osmosis, stunting growth and reducing yields even when soil appears wet. To ---(18)--- salt buildup, farmers apply extra leaching water, install subsurface drainage tiles, and select salt-tolerant cultivars. Integrating drip irrigation ---(19)--- soil-moisture sensors further helps growers deliver water precisely ---(20)--- crops need it, minimizing excess percolation and protecting long-term soil fertility ---(21)--- degradation.",
+      "question_text": "Blank (18)",
+      "options": [
+        {
+          "id": "a",
+          "text": "counteract"
+        },
+        {
+          "id": "b",
+          "text": "magnify"
+        },
+        {
+          "id": "c",
+          "text": "prolong"
+        },
+        {
+          "id": "d",
+          "text": "accelerate"
+        },
+        {
+          "id": "e",
+          "text": "trigger"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Tuz birikimini 'önlemek/dengelemek/karşı koymak' ('counteract') için çiftçilerin yıkama suyu ve yeraltı drenajı uyguladığı belirtilir."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Soil salinization poses a growing threat to irrigated agriculture in arid and semi-arid basins worldwide. When irrigation water evaporates from crop fields without adequate drainage, dissolved mineral salts gradually ---(17)--- in the upper root zone. Elevated salinity makes it harder for plant roots to absorb moisture through osmosis, stunting growth and reducing yields even when soil appears wet. To ---(18)--- salt buildup, farmers apply extra leaching water, install subsurface drainage tiles, and select salt-tolerant cultivars. Integrating drip irrigation ---(19)--- soil-moisture sensors further helps growers deliver water precisely ---(20)--- crops need it, minimizing excess percolation and protecting long-term soil fertility ---(21)--- degradation.",
+      "question_text": "Blank (19)",
+      "options": [
+        {
+          "id": "a",
+          "text": "with"
+        },
+        {
+          "id": "b",
+          "text": "beneath"
+        },
+        {
+          "id": "c",
+          "text": "off"
+        },
+        {
+          "id": "d",
+          "text": "against"
+        },
+        {
+          "id": "e",
+          "text": "from"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Integrate X with Y' (damla sulamayı toprak nemi sensörleriyle bütünleştirmek) kalıbı nedeniyle 'with' edatı doğrudur."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Soil salinization poses a growing threat to irrigated agriculture in arid and semi-arid basins worldwide. When irrigation water evaporates from crop fields without adequate drainage, dissolved mineral salts gradually ---(17)--- in the upper root zone. Elevated salinity makes it harder for plant roots to absorb moisture through osmosis, stunting growth and reducing yields even when soil appears wet. To ---(18)--- salt buildup, farmers apply extra leaching water, install subsurface drainage tiles, and select salt-tolerant cultivars. Integrating drip irrigation ---(19)--- soil-moisture sensors further helps growers deliver water precisely ---(20)--- crops need it, minimizing excess percolation and protecting long-term soil fertility ---(21)--- degradation.",
+      "question_text": "Blank (20)",
+      "options": [
+        {
+          "id": "a",
+          "text": "whose"
+        },
+        {
+          "id": "b",
+          "text": "whom"
+        },
+        {
+          "id": "c",
+          "text": "what"
+        },
+        {
+          "id": "d",
+          "text": "which"
+        },
+        {
+          "id": "e",
+          "text": "when"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Bitkilerin suya tam olarak ihtiyaç duyduğu zamanda ('precisely when crops need it') su ulaştırmayı ifade eden zaman bağlacı 'when' uygundur."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Soil salinization poses a growing threat to irrigated agriculture in arid and semi-arid basins worldwide. When irrigation water evaporates from crop fields without adequate drainage, dissolved mineral salts gradually ---(17)--- in the upper root zone. Elevated salinity makes it harder for plant roots to absorb moisture through osmosis, stunting growth and reducing yields even when soil appears wet. To ---(18)--- salt buildup, farmers apply extra leaching water, install subsurface drainage tiles, and select salt-tolerant cultivars. Integrating drip irrigation ---(19)--- soil-moisture sensors further helps growers deliver water precisely ---(20)--- crops need it, minimizing excess percolation and protecting long-term soil fertility ---(21)--- degradation.",
+      "question_text": "Blank (21)",
+      "options": [
+        {
+          "id": "a",
+          "text": "against"
+        },
+        {
+          "id": "b",
+          "text": "onto"
+        },
+        {
+          "id": "c",
+          "text": "into"
+        },
+        {
+          "id": "d",
+          "text": "past"
+        },
+        {
+          "id": "e",
+          "text": "between"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Protect X against Y' (uzun vadeli toprak verimliliğini bozulmaya karşı korumak) kalıbı nedeniyle 'against' edatı doğru seçenektir."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Spaced repetition is a learning technique grounded in cognitive psychology that schedules review sessions at expanding intervals just before a memory trace is likely to fade. Unlike massed practice—commonly known as cramming—which produces rapid short-term familiarity but steep forgetting curves, spaced retrieval strengthens long-term memory consolidation. Each successful effortful recall ---(22)--- neural retrieval pathways, making future access faster and more durable. Modern flashcard algorithms adapt review intervals dynamically ---(23)--- learner response accuracy, presenting difficult items more frequently ---(24)--- delaying well-mastered material. When combined ---(25)--- active self-testing and varied examples, spaced repetition substantially improves retention ---(26)--- foreign vocabulary, medical terminology, and technical concepts.",
+      "question_text": "Blank (22)",
+      "options": [
+        {
+          "id": "a",
+          "text": "obstructs"
+        },
+        {
+          "id": "b",
+          "text": "suspends"
+        },
+        {
+          "id": "c",
+          "text": "erases"
+        },
+        {
+          "id": "d",
+          "text": "reinforces"
+        },
+        {
+          "id": "e",
+          "text": "fragments"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Her başarılı çabalı hatırlamanın nöral geri getirme yollarını 'pekiştirmesi/güçlendirmesi' ('reinforces') anlamca uygundur."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Spaced repetition is a learning technique grounded in cognitive psychology that schedules review sessions at expanding intervals just before a memory trace is likely to fade. Unlike massed practice—commonly known as cramming—which produces rapid short-term familiarity but steep forgetting curves, spaced retrieval strengthens long-term memory consolidation. Each successful effortful recall ---(22)--- neural retrieval pathways, making future access faster and more durable. Modern flashcard algorithms adapt review intervals dynamically ---(23)--- learner response accuracy, presenting difficult items more frequently ---(24)--- delaying well-mastered material. When combined ---(25)--- active self-testing and varied examples, spaced repetition substantially improves retention ---(26)--- foreign vocabulary, medical terminology, and technical concepts.",
+      "question_text": "Blank (23)",
+      "options": [
+        {
+          "id": "a",
+          "text": "based on"
+        },
+        {
+          "id": "b",
+          "text": "regardless of"
+        },
+        {
+          "id": "c",
+          "text": "apart from"
+        },
+        {
+          "id": "d",
+          "text": "contrary to"
+        },
+        {
+          "id": "e",
+          "text": "instead of"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Algoritmaların tekrar aralıklarını öğrenenin yanıt doğruluğuna 'dayalı olarak' ('based on') dinamik biçimde uyarladığını belirtir."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Spaced repetition is a learning technique grounded in cognitive psychology that schedules review sessions at expanding intervals just before a memory trace is likely to fade. Unlike massed practice—commonly known as cramming—which produces rapid short-term familiarity but steep forgetting curves, spaced retrieval strengthens long-term memory consolidation. Each successful effortful recall ---(22)--- neural retrieval pathways, making future access faster and more durable. Modern flashcard algorithms adapt review intervals dynamically ---(23)--- learner response accuracy, presenting difficult items more frequently ---(24)--- delaying well-mastered material. When combined ---(25)--- active self-testing and varied examples, spaced repetition substantially improves retention ---(26)--- foreign vocabulary, medical terminology, and technical concepts.",
+      "question_text": "Blank (24)",
+      "options": [
+        {
+          "id": "a",
+          "text": "lest"
+        },
+        {
+          "id": "b",
+          "text": "while"
+        },
+        {
+          "id": "c",
+          "text": "unless"
+        },
+        {
+          "id": "d",
+          "text": "as though"
+        },
+        {
+          "id": "e",
+          "text": "so that"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Zor öğeleri daha sık sunarken ('while delaying well-mastered material') iyi öğrenilmiş materyali erteleme karşılaştırmasını kurar."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Spaced repetition is a learning technique grounded in cognitive psychology that schedules review sessions at expanding intervals just before a memory trace is likely to fade. Unlike massed practice—commonly known as cramming—which produces rapid short-term familiarity but steep forgetting curves, spaced retrieval strengthens long-term memory consolidation. Each successful effortful recall ---(22)--- neural retrieval pathways, making future access faster and more durable. Modern flashcard algorithms adapt review intervals dynamically ---(23)--- learner response accuracy, presenting difficult items more frequently ---(24)--- delaying well-mastered material. When combined ---(25)--- active self-testing and varied examples, spaced repetition substantially improves retention ---(26)--- foreign vocabulary, medical terminology, and technical concepts.",
+      "question_text": "Blank (25)",
+      "options": [
+        {
+          "id": "a",
+          "text": "with"
+        },
+        {
+          "id": "b",
+          "text": "past"
+        },
+        {
+          "id": "c",
+          "text": "from"
+        },
+        {
+          "id": "d",
+          "text": "off"
+        },
+        {
+          "id": "e",
+          "text": "beneath"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Combined with' (aktif kendi kendini sınama ve çeşitli örneklerle birleştirildiğinde) kalıbı nedeniyle 'with' edatı doğrudur."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Spaced repetition is a learning technique grounded in cognitive psychology that schedules review sessions at expanding intervals just before a memory trace is likely to fade. Unlike massed practice—commonly known as cramming—which produces rapid short-term familiarity but steep forgetting curves, spaced retrieval strengthens long-term memory consolidation. Each successful effortful recall ---(22)--- neural retrieval pathways, making future access faster and more durable. Modern flashcard algorithms adapt review intervals dynamically ---(23)--- learner response accuracy, presenting difficult items more frequently ---(24)--- delaying well-mastered material. When combined ---(25)--- active self-testing and varied examples, spaced repetition substantially improves retention ---(26)--- foreign vocabulary, medical terminology, and technical concepts.",
+      "question_text": "Blank (26)",
+      "options": [
+        {
+          "id": "a",
+          "text": "onto"
+        },
+        {
+          "id": "b",
+          "text": "without"
+        },
+        {
+          "id": "c",
+          "text": "against"
+        },
+        {
+          "id": "d",
+          "text": "of"
+        },
+        {
+          "id": "e",
+          "text": "between"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Retention of foreign vocabulary...' (yabancı kelime dağarcığı, tıbbi terminoloji ve teknik kavramların akılda tutulması) tamlamasında 'of' kullanılır."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Although automated weather models can forecast hurricane tracks several days in advance with remarkable precision, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tropical cyclones never gain strength over warm sea-surface waters"
+        },
+        {
+          "id": "b",
+          "text": "coastal evacuation orders have become unnecessary in modern forecasting"
+        },
+        {
+          "id": "c",
+          "text": "predicting sudden rapid intensification driven by localized ocean heat pockets remains challenging"
+        },
+        {
+          "id": "d",
+          "text": "meteorologists no longer launch reconnaissance aircraft or weather balloons"
+        },
+        {
+          "id": "e",
+          "text": "storm wind speeds remain identical from formation until landfall"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Although' zıtlığı, kasırga rotalarının günler öncesinden yüksek doğrulukla tahmin edilmesine karşın yerel okyanus ısı ceplerinin tetiklediği ani şiddetlenmeyi öngörmenin hâlâ zor olmasıyla tamamlanır."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Unless pharmaceutical manufacturers diversify active-ingredient supply chains across multiple regions, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "hospitals will no longer need buffer inventories for critical antibiotics"
+        },
+        {
+          "id": "b",
+          "text": "essential generic medicines will never experience supply bottlenecks during emergencies"
+        },
+        {
+          "id": "c",
+          "text": "localized factory shutdowns or export restrictions can trigger sudden global drug shortages"
+        },
+        {
+          "id": "d",
+          "text": "shipping delays will automatically lower drug production costs"
+        },
+        {
+          "id": "e",
+          "text": "single-source chemical plants can fulfill worldwide demand without interruption"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Unless' (-medikçe) bağlacı, etken madde tedarik zincirleri birden fazla bölgeye çeşitlendirilmedikçe yerel fabrika kapanmalarının küresel ilaç kıtlıklarına yol açabileceği sonucunu verir."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, medieval Islamic and European astronomers refined astrolabes to determine local time, latitude, and celestial altitudes with high accuracy.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Building upon classical spherical geometry and meticulous star catalogs"
+        },
+        {
+          "id": "b",
+          "text": "Since celestial coordinates changed randomly every single night"
+        },
+        {
+          "id": "c",
+          "text": "Because Earth's axial tilt prevented any measurement of stellar altitudes"
+        },
+        {
+          "id": "d",
+          "text": "Unless magnetic compasses replaced all astronomical instruments in observatories"
+        },
+        {
+          "id": "e",
+          "text": "Although astrolabes could never be used for navigation or timekeeping"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Klasik küresel geometri ve titiz yıldız katalogları üzerine inşa ederek ('Building upon...') usturlapların geliştirilmesi tarihsel olarak doğrudur."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Whereas single-use plastic packaging accumulates in landfills and marine gyres for centuries, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "reusable standardized containers circulate repeatedly through deposit-return logistics loops"
+        },
+        {
+          "id": "b",
+          "text": "landfill capacity expands automatically whenever packaging waste rises"
+        },
+        {
+          "id": "c",
+          "text": "marine currents dissolve synthetic polymers into harmless nutrients"
+        },
+        {
+          "id": "d",
+          "text": "deposit-return systems increase plastic litter along coastal beaches"
+        },
+        {
+          "id": "e",
+          "text": "disposable wrappers biodegrade completely within twenty-four hours in cold seawater"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Whereas' karşılaştırması, tek kullanımlık plastik ambalajların yüzyıllarca birikmesine karşın yeniden kullanılabilir standart kapların depozito-iade lojistik döngülerinde tekrar tekrar dolaşmasıyla kurulur."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "High-resolution bathymetric mapping of the seafloor is essential for tsunami modeling because ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tsunami waves travel at constant speed regardless of ocean depth"
+        },
+        {
+          "id": "b",
+          "text": "shallow coastal waters flatten tsunami waves completely before they reach harbors"
+        },
+        {
+          "id": "c",
+          "text": "deep-ocean topography has zero effect on wave refraction or coastal inundation"
+        },
+        {
+          "id": "d",
+          "text": "satellites can measure deep abyssal trenches directly without sonar surveys"
+        },
+        {
+          "id": "e",
+          "text": "underwater ridges, trenches, and continental shelves steer and amplify wave heights as tsunamis approach coasts"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Deniz altı sırtlarının, hendeklerin ve kıta sahanlıklarının tsunamiler kıyılara yaklaşırken dalga yüksekliklerini yönlendirmesi ve büyütmesi, yüksek çözünürlüklü batimetrik haritalamanın neden şart olduğunu açıklar."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Not only do urban wetlands filter heavy metals and excess nutrients from stormwater runoff, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "nor can aquatic plants survive in shallow retention basins along city edges"
+        },
+        {
+          "id": "b",
+          "text": "yet constructed wetlands eliminate all rainfall infiltration into groundwater"
+        },
+        {
+          "id": "c",
+          "text": "so that downstream rivers become more polluted whenever wetlands expand"
+        },
+        {
+          "id": "d",
+          "text": "because migratory birds avoid vegetated ponds near urban parks"
+        },
+        {
+          "id": "e",
+          "text": "but they also moderate neighborhood air temperatures and provide vital habitat for migratory birds"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Not only do ...' yapısının paralel devamı 'but they also ...' ile mahalle hava sıcaklıklarını dengelemesi ve göçmen kuşlar için yaşam alanı sağlamasıdır."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Given that antimicrobial resistance evolves faster when patients discontinue prescribed courses early, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "pharmacists advise patients to save leftover pills for future viral colds"
+        },
+        {
+          "id": "b",
+          "text": "bacterial populations never adapt to sub-therapeutic antibiotic concentrations"
+        },
+        {
+          "id": "c",
+          "text": "stopping antibiotics as soon as mild symptoms fade eliminates resistant bacteria permanently"
+        },
+        {
+          "id": "d",
+          "text": "clinicians emphasize completing full antibiotic regimens and provide clear dosing guidance"
+        },
+        {
+          "id": "e",
+          "text": "shortening antibiotic courses arbitrarily prevents bacterial mutations in hospitals"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Hastalar reçete edilen kürü erken bıraktığında antimikrobiyal direncin daha hızlı gelişmesi nedeniyle klinisyenlerin tam antibiyotik rejimini tamamlamayı vurgulaması mantıklı sonuçtur."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, structural engineers install tuned mass dampers near the tops of slender skyscrapers.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Unless earthquakes and windstorms exert zero lateral force on steel frames"
+        },
+        {
+          "id": "b",
+          "text": "To counteract wind-induced swaying and enhance occupant comfort during severe gusts"
+        },
+        {
+          "id": "c",
+          "text": "Although tuned mass dampers increase building vibration during moderate breezes"
+        },
+        {
+          "id": "d",
+          "text": "Because tall towers never oscillate when exposed to high-altitude crosswinds"
+        },
+        {
+          "id": "e",
+          "text": "Since slender skyscrapers are rigid enough to resist all aerodynamic vortices naturally"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Rüzgâr kaynaklı salınımı dengelemek ve şiddetli rüzgâr hamlelerinde bina sakinlerinin konforunu artırmak amacıyla ('To counteract...') ayarlı kütle sönümleyiciler yerleştirildiği açıklanır."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Museum lighting designers replace high-UV halogen lamps with narrow-spectrum LEDs so that ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "display cases overheat rapidly under low-power lighting fixtures"
+        },
+        {
+          "id": "b",
+          "text": "curators no longer need to monitor light exposure hours for sensitive artworks"
+        },
+        {
+          "id": "c",
+          "text": "ultraviolet radiation accelerates ink degradation on rare parchment scrolls"
+        },
+        {
+          "id": "d",
+          "text": "delicate pigments, watercolors, and historic textiles suffer far less photochemical fading"
+        },
+        {
+          "id": "e",
+          "text": "visitors cannot distinguish colors accurately inside gallery exhibition halls"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'So that' amaç bağlacı, hassas pigmentlerin, suluboyaların ve tarihi tekstillerin çok daha az fotokimyasal solmaya maruz kalması için dar spektrumlu LED'lere geçildiğini belirtir."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Hardly had the archaeological team cleared the collapsed roof tiles when ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ground-penetrating radar will map the surrounding courtyard next decade"
+        },
+        {
+          "id": "b",
+          "text": "conservators have never documented Roman domestic architecture in coastal provinces"
+        },
+        {
+          "id": "c",
+          "text": "the ancient villa had already been excavated three centuries before photography existed"
+        },
+        {
+          "id": "d",
+          "text": "they uncovered an intact mosaic floor depicting Mediterranean maritime trade scenes"
+        },
+        {
+          "id": "e",
+          "text": "heavy winter rains had washed away the entire hillside millennia earlier"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Hardly had + V3 ... when + V2' kalıbına uygun olarak çökmüş çatı kiremitleri temizlenir temizlenmez sağlam bir mozaik zeminin ortaya çıkarıldığını anlatan Simple Past ('uncovered') cümlesi doğrudur."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "By integrating rooftop solar panels with neighborhood battery storage, residential communities can shave peak grid demand while maintaining power during outages.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Konut toplulukları kesintiler sırasında elektriği koruyabildiği için şebekenin zirve talebini azaltmaya gerek duymaz."
+        },
+        {
+          "id": "b",
+          "text": "Çatı güneş panellerini mahalle batarya depolamasıyla bütünleştirerek konut toplulukları, kesintiler sırasında elektriği korurken şebekenin zirve talebini de azaltabilir."
+        },
+        {
+          "id": "c",
+          "text": "Şebekenin zirve talebini azaltmak, yalnızca konut toplulukları güneş panellerini şebekeden tamamen kopardığında mümkündür."
+        },
+        {
+          "id": "d",
+          "text": "Mahalle batarya depolamasını çatı güneş panellerinden ayırmak, şebekenin zirve talebini düşürürken kesintileri artırır."
+        },
+        {
+          "id": "e",
+          "text": "Çatı güneş panelleri mahalle batarya depolamasıyla bütünleştirilse bile konut toplulukları kesintiler sırasında elektriği koruyamaz."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'By integrating rooftop solar panels with neighborhood battery storage', 'shave peak grid demand' ve 'while maintaining power during outages' B seçeneğinde birebir çevrilmiştir."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Although machine learning algorithms can screen thousands of candidate molecules rapidly, laboratory synthesis and clinical trials remain indispensable for verifying safety and efficacy.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aday moleküllerin hızla taranması, yalnızca klinik deneyler laboratuvar sentezinden önce tamamlandığında mümkündür."
+        },
+        {
+          "id": "b",
+          "text": "Laboratuvar sentezi ve klinik deneyler güvenliği doğrulasa da makine öğrenimi algoritmaları aday molekülleri taramada yetersiz kalmaktadır."
+        },
+        {
+          "id": "c",
+          "text": "Güvenlik ve etkinliği doğrulamak amacıyla makine öğrenimi algoritmaları, laboratuvar sentezinin ve klinik deneylerin yerini almıştır."
+        },
+        {
+          "id": "d",
+          "text": "Makine öğrenimi algoritmaları binlerce aday molekülü hızla tarayabildiği için güvenlik ve etkinliği doğrulamada klinik deneylere gerek kalmamıştır."
+        },
+        {
+          "id": "e",
+          "text": "Makine öğrenimi algoritmaları binlerce aday molekülü hızla tarayabilse de güvenlik ve etkinliği doğrulamak için laboratuvar sentezi ve klinik deneyler hâlâ vazgeçilmezdir."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Although' zıtlığı, 'screen thousands of candidate molecules rapidly' ve 'remain indispensable for verifying safety and efficacy' E seçeneğinde eksiksiz yer alır."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Unless coastal cities combine seawall upgrades with wetland restoration and strict zoning rules, rising seas will increasingly overwhelm drainage infrastructure.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Drenaj altyapısının korunması, yalnızca kıyı şehirlerindeki tüm yerleşim alanlarının iç kesimlere taşınmasıyla sağlanabilir."
+        },
+        {
+          "id": "b",
+          "text": "Yükselen denizler drenaj altyapısını zorlamadığı sürece kıyı şehirlerinin katı imar kuralları uygulamasına gerek yoktur."
+        },
+        {
+          "id": "c",
+          "text": "Kıyı şehirleri deniz duvarı iyileştirmelerini sulak alan restorasyonu ve katı imar kurallarıyla birleştirmedikçe, yükselen denizler drenaj altyapısını giderek daha fazla zorlayacaktır."
+        },
+        {
+          "id": "d",
+          "text": "Kıyı şehirleri deniz duvarı iyileştirmelerini sulak alan restorasyonuyla birleştirse bile yükselen denizler drenaj altyapısını etkilemeyecektir."
+        },
+        {
+          "id": "e",
+          "text": "Sulak alan restorasyonu drenaj altyapısını zayıflattığı için kıyı şehirleri yalnızca yüksek deniz duvarlarına güvenmelidir."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Unless coastal cities combine seawall upgrades with wetland restoration and strict zoning rules' ve sonuç cümlesi C seçeneğinde anlam kaybı olmadan aktarılmıştır."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Dilbilimciler, tehlike altındaki dillerin sözlü anlatılarını ve gramer yapılarını belgeleyerek hem kültürel mirası korur hem de insan bilişinin çeşitliliğine ışık tutar.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Shedding light on human cognition requires replacing endangered languages with standardized global grammars."
+        },
+        {
+          "id": "b",
+          "text": "Endangered languages lose their oral narratives whenever linguists document their grammatical structures."
+        },
+        {
+          "id": "c",
+          "text": "Although documenting endangered languages preserves cultural heritage, it reveals very little about the diversity of human cognition."
+        },
+        {
+          "id": "d",
+          "text": "Linguists threaten cultural heritage by documenting the grammatical structures of endangered languages instead of oral narratives."
+        },
+        {
+          "id": "e",
+          "text": "By documenting the oral narratives and grammatical structures of endangered languages, linguists both preserve cultural heritage and shed light on the diversity of human cognition."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'belgeleyerek' ('By documenting'), 'hem kültürel mirası korur hem de insan bilişinin çeşitliliğine ışık tutar' ('both preserve cultural heritage and shed light on the diversity of human cognition') E seçeneğinde birebir eşleşir."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Buzul çekirdeklerinde hapsolmuş hava kabarcıklarının kimyasal analizi, sanayi devriminden çok önceki dönemlerde atmosferdeki sera gazı yoğunluklarının nasıl değiştiğini ortaya koymaktadır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Although air bubbles are trapped in ice cores, chemical analysis shows that greenhouse gas concentrations never changed before the Industrial Revolution."
+        },
+        {
+          "id": "b",
+          "text": "Atmospheric greenhouse gas concentrations remained constant across all ice core layers formed after the Industrial Revolution."
+        },
+        {
+          "id": "c",
+          "text": "Chemical analysis of air bubbles trapped in ice cores reveals how atmospheric greenhouse gas concentrations changed in periods long before the Industrial Revolution."
+        },
+        {
+          "id": "d",
+          "text": "Air bubbles trapped in ice cores prevent researchers from determining how atmospheric greenhouse gas concentrations changed before the Industrial Revolution."
+        },
+        {
+          "id": "e",
+          "text": "Determining how greenhouse gas concentrations changed before the Industrial Revolution requires melting ice cores without analyzing trapped air bubbles."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Buzul çekirdeklerinde hapsolmuş hava kabarcıklarının kimyasal analizi' ('Chemical analysis of air bubbles trapped in ice cores') ve 'sanayi devriminden çok önceki dönemlerde' ('in periods long before the Industrial Revolution') C seçeneğinde birebir eşleşir."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Şehir içi yük teslimatlarında mikro dağıtım merkezleri ve elektrikli kargo bisikletleri yaygınlaştırılmadıkça, dar sokaklardaki trafik sıkışıklığını ve emisyonları azaltmak giderek zorlaşacaktır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Unless micro-distribution hubs and electric cargo bicycles become widespread in urban freight deliveries, reducing traffic congestion and emissions on narrow streets will grow increasingly difficult."
+        },
+        {
+          "id": "b",
+          "text": "Although narrow streets suffer from congestion, electric cargo bicycles cannot be used for urban freight deliveries."
+        },
+        {
+          "id": "c",
+          "text": "Electric cargo bicycles reduce traffic congestion on narrow streets automatically without micro-distribution hubs or urban delivery planning."
+        },
+        {
+          "id": "d",
+          "text": "Micro-distribution hubs in cities are needed only after traffic congestion and emissions stop rising on narrow streets."
+        },
+        {
+          "id": "e",
+          "text": "Even when micro-distribution hubs and electric cargo bicycles become widespread in urban deliveries, narrow streets experience more traffic congestion and emissions."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'yaygınlaştırılmadıkça' ('Unless ... become widespread'), 'mikro dağıtım merkezleri ve elektrikli kargo bisikletleri' ('micro-distribution hubs and electric cargo bicycles') ve sonuç cümlesi A seçeneğinde eksiksiz çevrilmiştir."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "For centuries, pearl oysters and freshwater pearl mussels were harvested from coastal reefs and rivers, yielding rare natural pearls prized in royal regalia and elite trade networks. Because only a small fraction of wild mollusks formed symmetrical, lustrous pearls—often in response to an irritant or parasite—natural pearls remained extraordinarily expensive and scarce. In the early twentieth century, advances in grafting techniques enabled cultured pearl farming, in which technicians insert a shell bead and mantle tissue into a mollusk to stimulate nacre deposition. While cultured pearls democratized jewelry markets and supported coastal aquaculture livelihoods, wild pearl beds in many regions have suffered from overharvesting, pollution, and warming waters.",
+      "question_text": "Why were natural pearls historically rare and costly according to the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Royal decrees banned pearl harvesting along all coastal reefs until the twentieth century."
+        },
+        {
+          "id": "b",
+          "text": "Synthetic plastic beads replaced natural pearls in ancient trade networks."
+        },
+        {
+          "id": "c",
+          "text": "Only a tiny proportion of wild mollusks produced well-formed, lustrous pearls, making supply scarce."
+        },
+        {
+          "id": "d",
+          "text": "Natural pearls could be harvested only during total solar eclipses in deep ocean trenches."
+        },
+        {
+          "id": "e",
+          "text": "Freshwater mussels produced dozens of identical pearls inside every shell every year."
+        }
+      ],
+      "correct": "c",
+      "explanation": "İkinci cümlede vahşi yumuşakçaların yalnızca küçük bir kısmının simetrik, parlak inciler oluşturduğu ve bu nedenle doğal incilerin son derece pahalı ve kıt kaldığı belirtilir."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "For centuries, pearl oysters and freshwater pearl mussels were harvested from coastal reefs and rivers, yielding rare natural pearls prized in royal regalia and elite trade networks. Because only a small fraction of wild mollusks formed symmetrical, lustrous pearls—often in response to an irritant or parasite—natural pearls remained extraordinarily expensive and scarce. In the early twentieth century, advances in grafting techniques enabled cultured pearl farming, in which technicians insert a shell bead and mantle tissue into a mollusk to stimulate nacre deposition. While cultured pearls democratized jewelry markets and supported coastal aquaculture livelihoods, wild pearl beds in many regions have suffered from overharvesting, pollution, and warming waters.",
+      "question_text": "How does cultured pearl farming work as described in the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Farmers paint natural pearls with synthetic lacquer after harvesting empty shells."
+        },
+        {
+          "id": "b",
+          "text": "Chemists dissolve oyster shells in acid to mold artificial beads."
+        },
+        {
+          "id": "c",
+          "text": "Divers transplant entire coral reefs into freshwater mountain lakes."
+        },
+        {
+          "id": "d",
+          "text": "Technicians place a shell nucleus and mantle tissue inside a mollusk to prompt nacre layering."
+        },
+        {
+          "id": "e",
+          "text": "Mollusks produce pearls automatically without any nucleus or tissue insertion."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Üçüncü cümlede teknisyenlerin sedef (nacre) birikimini tetiklemek amacıyla yumuşakçaya bir kabuk boncuğu ve manto dokusu yerleştirdiği anlatılır."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "For centuries, pearl oysters and freshwater pearl mussels were harvested from coastal reefs and rivers, yielding rare natural pearls prized in royal regalia and elite trade networks. Because only a small fraction of wild mollusks formed symmetrical, lustrous pearls—often in response to an irritant or parasite—natural pearls remained extraordinarily expensive and scarce. In the early twentieth century, advances in grafting techniques enabled cultured pearl farming, in which technicians insert a shell bead and mantle tissue into a mollusk to stimulate nacre deposition. While cultured pearls democratized jewelry markets and supported coastal aquaculture livelihoods, wild pearl beds in many regions have suffered from overharvesting, pollution, and warming waters.",
+      "question_text": "What pressures have harmed wild pearl beds in many regions?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Excessive nacre deposition caused by cultured pearl farms"
+        },
+        {
+          "id": "b",
+          "text": "Complete absence of mollusks in coastal reefs and rivers"
+        },
+        {
+          "id": "c",
+          "text": "Excessive harvesting, water pollution, and rising water temperatures"
+        },
+        {
+          "id": "d",
+          "text": "Decreased demand for jewelry in global markets"
+        },
+        {
+          "id": "e",
+          "text": "Sub-zero freezing across tropical coral lagoons"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Son cümlede birçok bölgedeki yabani inci yataklarının aşırı avlanma, kirlilik ve ısınan sulardan zarar gördüğü belirtilir."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "For centuries, pearl oysters and freshwater pearl mussels were harvested from coastal reefs and rivers, yielding rare natural pearls prized in royal regalia and elite trade networks. Because only a small fraction of wild mollusks formed symmetrical, lustrous pearls—often in response to an irritant or parasite—natural pearls remained extraordinarily expensive and scarce. In the early twentieth century, advances in grafting techniques enabled cultured pearl farming, in which technicians insert a shell bead and mantle tissue into a mollusk to stimulate nacre deposition. While cultured pearls democratized jewelry markets and supported coastal aquaculture livelihoods, wild pearl beds in many regions have suffered from overharvesting, pollution, and warming waters.",
+      "question_text": "The word 'lustrous' in the passage is closest in meaning to ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "brittle and chalky"
+        },
+        {
+          "id": "b",
+          "text": "microscopic and hollow"
+        },
+        {
+          "id": "c",
+          "text": "opaque and rough"
+        },
+        {
+          "id": "d",
+          "text": "odorless and gaseous"
+        },
+        {
+          "id": "e",
+          "text": "shining and glossy"
+        }
+      ],
+      "correct": "e",
+      "explanation": "İncilerin parlaklığını anlatan 'lustrous' sözcüğü 'shining and glossy' ile eş anlamlıdır."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r2",
+      "passage": "In hydrology, a watershed—or drainage basin—is a land area where all precipitation and surface runoff drain to a common outlet such as a river mouth, lake, or estuary. Land-use changes within a watershed, including forest clearing, wetland drainage, and paved road expansion, alter how rapidly rain reaches streams and how much water infiltrates into soil. Replacing permeable forest floor and wetlands with impervious surfaces increases peak flood discharge during storms while reducing dry-season baseflow because less water recharges groundwater. Watershed-scale management therefore coordinates upstream land conservation with downstream flood defenses.",
+      "question_text": "What defines a watershed according to the opening sentence?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A mountain peak where no precipitation ever falls or drains"
+        },
+        {
+          "id": "b",
+          "text": "An underground reservoir completely isolated from rivers, lakes, and estuaries"
+        },
+        {
+          "id": "c",
+          "text": "A coastal seawall built to block ocean tides from entering harbors"
+        },
+        {
+          "id": "d",
+          "text": "A municipal water treatment plant serving a single apartment block"
+        },
+        {
+          "id": "e",
+          "text": "A land area from which rainfall and surface runoff channel toward a shared outlet"
+        }
+      ],
+      "correct": "e",
+      "explanation": "İlk cümlede havzanın tüm yağış ve yüzey akışının nehir ağzı, göl veya haliç gibi ortak bir çıkış noktasına boşaldığı kara alanı olduğu tanımlanır."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "In hydrology, a watershed—or drainage basin—is a land area where all precipitation and surface runoff drain to a common outlet such as a river mouth, lake, or estuary. Land-use changes within a watershed, including forest clearing, wetland drainage, and paved road expansion, alter how rapidly rain reaches streams and how much water infiltrates into soil. Replacing permeable forest floor and wetlands with impervious surfaces increases peak flood discharge during storms while reducing dry-season baseflow because less water recharges groundwater. Watershed-scale management therefore coordinates upstream land conservation with downstream flood defenses.",
+      "question_text": "How does converting forests and wetlands into impermeable surfaces affect stream hydrology?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It keeps both storm peak flows and dry-season river levels completely unchanged."
+        },
+        {
+          "id": "b",
+          "text": "It increases soil infiltration while preventing all storm runoff into streams."
+        },
+        {
+          "id": "c",
+          "text": "It eliminates the need for downstream flood defenses during heavy rains."
+        },
+        {
+          "id": "d",
+          "text": "It refills deep aquifers faster than natural forest soils do."
+        },
+        {
+          "id": "e",
+          "text": "It raises peak storm runoff while lowering dry-season baseflow due to reduced groundwater recharge."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Üçüncü cümlede geçirgen orman tabanı ve sulak alanların geçirimsiz yüzeylerle değiştirilmesinin fırtınalarda zirve taşkın debisini artırdığı, yeraltı suyunun daha az beslenmesi nedeniyle kurak mevsim taban akışını ise azalttığı yazmaktadır."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "In hydrology, a watershed—or drainage basin—is a land area where all precipitation and surface runoff drain to a common outlet such as a river mouth, lake, or estuary. Land-use changes within a watershed, including forest clearing, wetland drainage, and paved road expansion, alter how rapidly rain reaches streams and how much water infiltrates into soil. Replacing permeable forest floor and wetlands with impervious surfaces increases peak flood discharge during storms while reducing dry-season baseflow because less water recharges groundwater. Watershed-scale management therefore coordinates upstream land conservation with downstream flood defenses.",
+      "question_text": "Why does effective watershed management connect upstream areas with downstream regions?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because downstream flood walls replace all soil and vegetation upstream"
+        },
+        {
+          "id": "b",
+          "text": "Because upstream soil infiltration has no connection to river discharge downstream"
+        },
+        {
+          "id": "c",
+          "text": "Because precipitation falls only on downstream estuaries"
+        },
+        {
+          "id": "d",
+          "text": "Because downstream rivers flow uphill into mountain forests during dry seasons"
+        },
+        {
+          "id": "e",
+          "text": "Because upstream land use and water retention directly influence downstream runoff and flood conditions"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Parça boyunca yukarı havzadaki arazi kullanımı ve sızmanın akarsu debisini ve taşkın riskini doğrudan etkilediği, bu nedenle yukarı ve aşağı havza yönetimlerinin birlikte ele alındığı belirtilir."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "In hydrology, a watershed—or drainage basin—is a land area where all precipitation and surface runoff drain to a common outlet such as a river mouth, lake, or estuary. Land-use changes within a watershed, including forest clearing, wetland drainage, and paved road expansion, alter how rapidly rain reaches streams and how much water infiltrates into soil. Replacing permeable forest floor and wetlands with impervious surfaces increases peak flood discharge during storms while reducing dry-season baseflow because less water recharges groundwater. Watershed-scale management therefore coordinates upstream land conservation with downstream flood defenses.",
+      "question_text": "The word 'impervious' in the passage is closest in meaning to ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "not allowing water to pass through"
+        },
+        {
+          "id": "b",
+          "text": "covered with dense shrubs"
+        },
+        {
+          "id": "c",
+          "text": "easily eroded by wind"
+        },
+        {
+          "id": "d",
+          "text": "rich in organic humus"
+        },
+        {
+          "id": "e",
+          "text": "seasonally flooded by tides"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Suyu geçirmeyen yüzeyleri niteleyen 'impervious' sözcüğü 'not allowing water to pass through' anlamına gelir."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r3",
+      "passage": "In computational linguistics, n-gram language models estimate the probability of a word sequence by examining contiguous spans of n items—such as unigrams, bigrams, or trigrams—in training corpora. While simple n-gram models capture local collocations and frequent phrasing efficiently, their fixed context window cannot represent long-range dependencies across distant clauses or discourse topics. Modern neural architectures overcome this limitation through contextual representations and attention mechanisms that weigh relationships across longer spans of text. Nevertheless, lightweight n-gram statistics still find practical uses in spell checking, keyboard autocomplete, and baseline text analysis where low latency and modest compute budgets matter.",
+      "question_text": "What limitation of basic n-gram models is highlighted in the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Their limited context window cannot easily model dependencies spanning distant clauses or broader topics."
+        },
+        {
+          "id": "b",
+          "text": "They fail whenever a word appears frequently in a corpus."
+        },
+        {
+          "id": "c",
+          "text": "They require massive supercomputer clusters even for simple spell checking."
+        },
+        {
+          "id": "d",
+          "text": "They cannot count word frequencies or local collocations in training texts."
+        },
+        {
+          "id": "e",
+          "text": "They process only single characters rather than contiguous word spans."
+        }
+      ],
+      "correct": "a",
+      "explanation": "İkinci cümlede basit n-gram modellerinin sabit bağlam penceresinin uzak yan cümleler veya söylem konuları arasındaki uzun menzilli bağımlılıkları temsil edemediği belirtilir."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r3",
+      "passage": "In computational linguistics, n-gram language models estimate the probability of a word sequence by examining contiguous spans of n items—such as unigrams, bigrams, or trigrams—in training corpora. While simple n-gram models capture local collocations and frequent phrasing efficiently, their fixed context window cannot represent long-range dependencies across distant clauses or discourse topics. Modern neural architectures overcome this limitation through contextual representations and attention mechanisms that weigh relationships across longer spans of text. Nevertheless, lightweight n-gram statistics still find practical uses in spell checking, keyboard autocomplete, and baseline text analysis where low latency and modest compute budgets matter.",
+      "question_text": "How do modern neural architectures address the context limitation of n-gram models?",
+      "options": [
+        {
+          "id": "a",
+          "text": "By training exclusively without any text corpora or examples"
+        },
+        {
+          "id": "b",
+          "text": "By removing all attention weights from language processing pipelines"
+        },
+        {
+          "id": "c",
+          "text": "By restricting analysis strictly to two-word bigrams in every sentence"
+        },
+        {
+          "id": "d",
+          "text": "By using contextual representations and attention mechanisms to evaluate relationships across longer text spans"
+        },
+        {
+          "id": "e",
+          "text": "By discarding long-range semantic links in favor of alphabetical sorting"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Üçüncü cümlede modern sinirsel mimarilerin daha uzun metin aralıklarındaki ilişkileri tartan bağlamsal temsiller ve dikkat (attention) mekanizmalarıyla bu sınırı aştığı yazmaktadır."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "In computational linguistics, n-gram language models estimate the probability of a word sequence by examining contiguous spans of n items—such as unigrams, bigrams, or trigrams—in training corpora. While simple n-gram models capture local collocations and frequent phrasing efficiently, their fixed context window cannot represent long-range dependencies across distant clauses or discourse topics. Modern neural architectures overcome this limitation through contextual representations and attention mechanisms that weigh relationships across longer spans of text. Nevertheless, lightweight n-gram statistics still find practical uses in spell checking, keyboard autocomplete, and baseline text analysis where low latency and modest compute budgets matter.",
+      "question_text": "Where do lightweight n-gram methods remain useful according to the final sentence?",
+      "options": [
+        {
+          "id": "a",
+          "text": "In tasks like spell checking, keyboard autocomplete, and baseline analysis that favor low latency and limited compute resources"
+        },
+        {
+          "id": "b",
+          "text": "In translating entire novels while tracking discourse themes across chapters"
+        },
+        {
+          "id": "c",
+          "text": "In replacing all contextual neural models across every high-compute research task"
+        },
+        {
+          "id": "d",
+          "text": "In eliminating the need for training data in statistical linguistics"
+        },
+        {
+          "id": "e",
+          "text": "In recording acoustic speech waveforms inside telephone networks"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Son cümlede düşük gecikme ve mütevazı hesaplama bütçesinin önemli olduğu yazım denetimi, klavye otomatik tamamlama ve temel metin analizinde n-gram istatistiklerinin pratik kullanım bulduğu belirtilir."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "In computational linguistics, n-gram language models estimate the probability of a word sequence by examining contiguous spans of n items—such as unigrams, bigrams, or trigrams—in training corpora. While simple n-gram models capture local collocations and frequent phrasing efficiently, their fixed context window cannot represent long-range dependencies across distant clauses or discourse topics. Modern neural architectures overcome this limitation through contextual representations and attention mechanisms that weigh relationships across longer spans of text. Nevertheless, lightweight n-gram statistics still find practical uses in spell checking, keyboard autocomplete, and baseline text analysis where low latency and modest compute budgets matter.",
+      "question_text": "What is the main purpose of the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "To argue that keyboard autocomplete should be banned on mobile devices"
+        },
+        {
+          "id": "b",
+          "text": "To contrast n-gram language models with modern neural approaches while noting where n-grams remain practical"
+        },
+        {
+          "id": "c",
+          "text": "To trace the history of optical character recognition in museums"
+        },
+        {
+          "id": "d",
+          "text": "To prove that local word collocations never occur in natural language"
+        },
+        {
+          "id": "e",
+          "text": "To explain how ancient printing presses standardized English spelling"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Parça n-gram modellerini ve modern sinirsel yaklaşımları karşılaştırır ve n-gramların düşük gecikme/maliyet gerektiren alanlardaki yerini belirtir."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Glacial erratics are boulders and rocks of varying sizes that differ geologically from the bedrock on which they rest, having been transported—sometimes hundreds of kilometers—by moving ice sheets or glaciers. When a glacier advances over bedrock, it plucks and entrains rock fragments, carries them embedded within or atop the ice mass, and deposits them when the ice melts or retreats. Geologists map the distribution and composition of glacial erratics to reconstruct past ice-sheet flow directions, minimum ice thickness, and deglaciation timelines across formerly glaciated landscapes.",
+      "question_text": "What makes a rock a 'glacial erratic' according to the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It floats on ocean waves across tropical coral lagoons."
+        },
+        {
+          "id": "b",
+          "text": "It remains frozen inside bedrock without ever moving."
+        },
+        {
+          "id": "c",
+          "text": "It formed directly by volcanic lava cooling on the exact spot where it is found."
+        },
+        {
+          "id": "d",
+          "text": "It consists solely of microscopic sand grains blown by desert winds."
+        },
+        {
+          "id": "e",
+          "text": "It has a geological composition different from the underlying bedrock because moving ice carried it there."
+        }
+      ],
+      "correct": "e",
+      "explanation": "İlk cümlede buzul taşlarının (glacial erratics) üzerinde bulundukları ana kayadan jeolojik olarak farklı olduğu ve hareketli buz tabakaları veya buzullarla taşındığı tanımlanır."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Glacial erratics are boulders and rocks of varying sizes that differ geologically from the bedrock on which they rest, having been transported—sometimes hundreds of kilometers—by moving ice sheets or glaciers. When a glacier advances over bedrock, it plucks and entrains rock fragments, carries them embedded within or atop the ice mass, and deposits them when the ice melts or retreats. Geologists map the distribution and composition of glacial erratics to reconstruct past ice-sheet flow directions, minimum ice thickness, and deglaciation timelines across formerly glaciated landscapes.",
+      "question_text": "How are glacial erratics deposited onto a landscape according to the second sentence?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They move uphill under their own weight without glacier transport."
+        },
+        {
+          "id": "b",
+          "text": "After being picked up and transported by a glacier, they are left behind as the ice melts or retreats."
+        },
+        {
+          "id": "c",
+          "text": "They form only after glaciers completely vanish for millions of years."
+        },
+        {
+          "id": "d",
+          "text": "They are glued onto bedrock by warm river currents in summer."
+        },
+        {
+          "id": "e",
+          "text": "They explode upward from deep underground magma chambers during earthquakes."
+        }
+      ],
+      "correct": "b",
+      "explanation": "İkinci cümlede buzulların kaya parçalarını koparıp buz kütlesinin içinde veya üzerinde taşıdığı ve buz eriyip geri çekildiğinde bıraktığı (deposits) ifade edilir."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Glacial erratics are boulders and rocks of varying sizes that differ geologically from the bedrock on which they rest, having been transported—sometimes hundreds of kilometers—by moving ice sheets or glaciers. When a glacier advances over bedrock, it plucks and entrains rock fragments, carries them embedded within or atop the ice mass, and deposits them when the ice melts or retreats. Geologists map the distribution and composition of glacial erratics to reconstruct past ice-sheet flow directions, minimum ice thickness, and deglaciation timelines across formerly glaciated landscapes.",
+      "question_text": "Which scientific reconstruction is supported by studying glacial erratics?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Predicting next week's atmospheric humidity in tropical rainforests"
+        },
+        {
+          "id": "b",
+          "text": "Dating ancient written manuscripts in library archives"
+        },
+        {
+          "id": "c",
+          "text": "Calculating deep-sea salinity in ice-free equatorial oceans"
+        },
+        {
+          "id": "d",
+          "text": "Determining former ice-flow directions, minimum ice thickness, and deglaciation timelines"
+        },
+        {
+          "id": "e",
+          "text": "Measuring current urban traffic congestion in coastal capitals"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Son cümlede jeologların buzul taşlarının dağılım ve bileşimini haritalayarak geçmiş buz tabakası akış yönlerini, minimum buz kalınlığını ve buzullaşma sonu zaman çizelgelerini yeniden yapılandırdığı belirtilir."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Glacial erratics are boulders and rocks of varying sizes that differ geologically from the bedrock on which they rest, having been transported—sometimes hundreds of kilometers—by moving ice sheets or glaciers. When a glacier advances over bedrock, it plucks and entrains rock fragments, carries them embedded within or atop the ice mass, and deposits them when the ice melts or retreats. Geologists map the distribution and composition of glacial erratics to reconstruct past ice-sheet flow directions, minimum ice thickness, and deglaciation timelines across formerly glaciated landscapes.",
+      "question_text": "The word 'entrains' in the second sentence is closest in meaning to ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dissolves in rainwater"
+        },
+        {
+          "id": "b",
+          "text": "picks up and carries along"
+        },
+        {
+          "id": "c",
+          "text": "polishes to a mirror finish"
+        },
+        {
+          "id": "d",
+          "text": "melts into liquid"
+        },
+        {
+          "id": "e",
+          "text": "buries beneath lava"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Buzulun kaya parçalarını koparıp beraberinde sürüklemesini/taşımasını anlatan 'entrains' fiili 'picks up and carries along' ile örtüşür."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r5",
+      "passage": "Public libraries have evolved far beyond quiet repositories of printed books to serve as civic hubs offering digital lending, vocational workshops, early-literacy programs, and community meeting spaces. By providing free access to high-speed internet, computers, and reliable information resources, libraries help narrow digital and educational divides in both urban and rural municipalities. Yet many library systems face competing pressures from tight municipal budgets, rising digital licensing fees for e-books, and shifting expectations around physical versus virtual services. Sustaining equitable access requires long-term funding models that balance print collections, digital resources, and community programming.",
+      "question_text": "How have public libraries expanded their role beyond storing printed books?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They have eliminated all physical books and closed every neighborhood branch."
+        },
+        {
+          "id": "b",
+          "text": "They focus solely on archival storage for rare medieval manuscripts."
+        },
+        {
+          "id": "c",
+          "text": "They offer digital lending, job-skill workshops, early-literacy activities, community spaces, and free internet and computer access."
+        },
+        {
+          "id": "d",
+          "text": "They operate exclusively as private software companies without public spaces."
+        },
+        {
+          "id": "e",
+          "text": "They charge high commercial fees to restrict low-income residents from entering."
+        }
+      ],
+      "correct": "c",
+      "explanation": "İlk iki cümlede kütüphanelerin dijital ödünç verme, mesleki atölyeler, erken okuryazarlık programları, topluluk alanları ve ücretsiz internet/bilgisayar erişimi sunduğu belirtilir."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r5",
+      "passage": "Public libraries have evolved far beyond quiet repositories of printed books to serve as civic hubs offering digital lending, vocational workshops, early-literacy programs, and community meeting spaces. By providing free access to high-speed internet, computers, and reliable information resources, libraries help narrow digital and educational divides in both urban and rural municipalities. Yet many library systems face competing pressures from tight municipal budgets, rising digital licensing fees for e-books, and shifting expectations around physical versus virtual services. Sustaining equitable access requires long-term funding models that balance print collections, digital resources, and community programming.",
+      "question_text": "Which challenge is explicitly noted as pressuring many library systems?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zero demand for community meeting spaces or literacy programs"
+        },
+        {
+          "id": "b",
+          "text": "Excessive surplus funding that cannot be allocated to books or workshops"
+        },
+        {
+          "id": "c",
+          "text": "Legal bans on lending digital or print materials to students"
+        },
+        {
+          "id": "d",
+          "text": "Complete lack of interest in internet access among rural and urban residents"
+        },
+        {
+          "id": "e",
+          "text": "Constrained municipal budgets and increasing e-book digital licensing costs"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Üçüncü cümlede birçok kütüphane sisteminin kısıtlı belediye bütçeleri, e-kitaplar için artan dijital lisans ücretleri ve fiziksel-sanal hizmet beklentilerindeki değişimden kaynaklanan baskılarla karşılaştığı yazmaktadır."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r5",
+      "passage": "Public libraries have evolved far beyond quiet repositories of printed books to serve as civic hubs offering digital lending, vocational workshops, early-literacy programs, and community meeting spaces. By providing free access to high-speed internet, computers, and reliable information resources, libraries help narrow digital and educational divides in both urban and rural municipalities. Yet many library systems face competing pressures from tight municipal budgets, rising digital licensing fees for e-books, and shifting expectations around physical versus virtual services. Sustaining equitable access requires long-term funding models that balance print collections, digital resources, and community programming.",
+      "question_text": "What does the author identify as necessary for maintaining fair and broad access?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Relying solely on short-term donations without municipal planning"
+        },
+        {
+          "id": "b",
+          "text": "Replacing all librarians with automated vending kiosks"
+        },
+        {
+          "id": "c",
+          "text": "Abandoning all community workshops to fund a single luxury building"
+        },
+        {
+          "id": "d",
+          "text": "Restricting internet access to commercial enterprises"
+        },
+        {
+          "id": "e",
+          "text": "Durable funding models that balance physical books, digital offerings, and community programs"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Son cümlede eşit erişimi sürdürmenin basılı koleksiyonları, dijital kaynakları ve topluluk programlarını dengeleyen uzun vadeli finansman modelleri gerektirdiği ifade edilir."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r5",
+      "passage": "Public libraries have evolved far beyond quiet repositories of printed books to serve as civic hubs offering digital lending, vocational workshops, early-literacy programs, and community meeting spaces. By providing free access to high-speed internet, computers, and reliable information resources, libraries help narrow digital and educational divides in both urban and rural municipalities. Yet many library systems face competing pressures from tight municipal budgets, rising digital licensing fees for e-books, and shifting expectations around physical versus virtual services. Sustaining equitable access requires long-term funding models that balance print collections, digital resources, and community programming.",
+      "question_text": "The word 'divides' in the second sentence is closest in meaning to ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "alliances and treaties"
+        },
+        {
+          "id": "b",
+          "text": "alliances or harmonies"
+        },
+        {
+          "id": "c",
+          "text": "miracles and coincidences"
+        },
+        {
+          "id": "d",
+          "text": "gaps and disparities"
+        },
+        {
+          "id": "e",
+          "text": "monopolies and patents"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Dijital ve eğitimsel uçurumları/farklılıkları daraltmayı anlatan 'divides' sözcüğü 'gaps and disparities' ile eş anlamlıdır."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Emre: Why did our API gateway return HTTP 429 errors during this morning's partner integration test?\nCansu: ----\nEmre: That makes sense—bursting thousands of requests in two seconds hit our per-client rate limit before the token bucket refilled.",
+      "options": [
+        {
+          "id": "a",
+          "text": "API gateways never inspect request rates from external partners."
+        },
+        {
+          "id": "b",
+          "text": "Rate limits never trigger when thousands of requests arrive simultaneously."
+        },
+        {
+          "id": "c",
+          "text": "Token bucket algorithms refill infinitely faster than CPU clock cycles."
+        },
+        {
+          "id": "d",
+          "text": "The partner script likely sent requests faster than the configured rate limit allowed within a short burst window."
+        },
+        {
+          "id": "e",
+          "text": "HTTP 429 status codes are returned only when servers catch fire physically."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Emre'nin iki saniyede binlerce istek göndermenin belirlenen istemci başına hız sınırına (rate limit) takıldığını söylemesi, Cansu'nun ortak betiğinin kısa patlama penceresinde hız sınırının üzerinde istek gönderdiği açıklamasına doğrudan yanıttır."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Prof. Demirtaş: Your literature review lists dozens of studies, yet it reads like a chronological catalog rather than a synthesis.\nÖğrenci: How can I turn it into a true synthesis?\nProf. Demirtaş: ----\nÖğrenci: Good advice—grouping studies by methodology and conflicting findings will highlight where evidence agrees or remains contested.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Organize studies around themes, methods, or debates, comparing where findings converge or diverge instead of summarizing one paper after another."
+        },
+        {
+          "id": "b",
+          "text": "Remove all citations from the literature review so the text looks shorter."
+        },
+        {
+          "id": "c",
+          "text": "List papers alphabetically by title and copy their abstracts verbatim without comment."
+        },
+        {
+          "id": "d",
+          "text": "Discuss only a single paper from twenty years ago and ignore recent research."
+        },
+        {
+          "id": "e",
+          "text": "Group studies by page count rather than research question or evidence."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Öğrencinin çalışmaları yönteme ve çelişen bulgulara göre gruplama yanıtı, Prof. Demirtaş'ın çalışmaları tema, yöntem veya tartışmalara göre düzenleyip örtüşen ve ayrışan bulguları karşılaştırma önerisiyle tam örtüşür."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Banu: Why do urban ecologists pay attention to light pollution near migration flyways?\nKenan: ----\nBanu: Right—disoriented nocturnal migrants can waste vital energy circling illuminated towers or collide with glass facades.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Shielded downward lighting increases collisions with tall buildings."
+        },
+        {
+          "id": "b",
+          "text": "Bright nighttime spotlights help nocturnal birds sleep deeper inside city trees."
+        },
+        {
+          "id": "c",
+          "text": "Migratory birds never fly at night or respond to artificial lighting."
+        },
+        {
+          "id": "d",
+          "text": "Artificial skyglow and unshielded bright lights can disrupt celestial navigation and circadian cues in migrating birds and insects."
+        },
+        {
+          "id": "e",
+          "text": "Light pollution occurs only inside windowless underground subways."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Banu'nun yönü şaşıran gece göçmenlerinin aydınlatılmış kuleler çevresinde dönerek enerji harcayabileceği veya cam cephelere çarpabileceği yorumu, Kenan'ın yapay gökyüzü parıltısının ve korumasız ışıkların yön bulma ve sirkadiyen ipuçlarını bozduğu açıklamasına dayanır."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Volkan: Our regional library digitized its rare maps at high resolution, yet researchers still ask for color-calibration targets in the scans.\nAslı: ----\nVolkan: Makes sense—including a standard color reference chart in each scan lets future analysts measure true paper and ink tones accurately.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Historical maps were printed exclusively in black and white with no aged paper tones."
+        },
+        {
+          "id": "b",
+          "text": "High-resolution scanning makes color accuracy impossible even with reference charts."
+        },
+        {
+          "id": "c",
+          "text": "Color-calibration targets erase ink lines from historical maps during scanning."
+        },
+        {
+          "id": "d",
+          "text": "Without a reference target in the frame, monitor and scanner differences can distort subtle pigment and aging tones across images."
+        },
+        {
+          "id": "e",
+          "text": "Every computer monitor displays identical colors without any calibration."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Volkan'ın her taramaya standart renk referans kartı eklemenin gelecekteki analizcilerin gerçek kâğıt ve mürekkep tonlarını doğru ölçmesini sağlayacağı yanıtı, Aslı'nın referans hedef olmadığında monitör ve tarayıcı farklarının tonları bozabileceği açıklamasından çıkar."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "İrem: Why did the agricultural cooperative set up shared cold-storage rooms near the village collection hub?\nDr. Arslan: ----\nİrem: So smallholders can cool harvested berries and vegetables right away instead of selling in a panic at depressed farm-gate prices.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rapid post-harvest cooling slows spoilage and gives small farmers bargaining flexibility rather than forcing immediate distress sales."
+        },
+        {
+          "id": "b",
+          "text": "Cold-storage rooms speed up fruit ripening so berries rot before reaching markets."
+        },
+        {
+          "id": "c",
+          "text": "Farm-gate prices stay identical regardless of spoilage or storage capacity."
+        },
+        {
+          "id": "d",
+          "text": "Shared cold storage forces growers to discard harvests immediately after picking."
+        },
+        {
+          "id": "e",
+          "text": "Smallholder farmers never harvest perishable produce during warm weather."
+        }
+      ],
+      "correct": "a",
+      "explanation": "İrem'in küçük üreticilerin hasat edilen meyve ve sebzeleri hemen soğutup düşük fiyattan panik satış yapmaktan kurtulma çıkarımı, Dr. Arslan'ın hasat sonrası hızlı soğutmanın bozulmayı yavaşlattığı ve pazarlık esnekliği sağladığı açıklamasıyla uyumludur."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Only after engineers upgraded the stormwater pumping stations did low-lying underpasses remain open during intense cloudbursts.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Low-lying underpasses never flooded during heavy downpours even before engineers upgraded the pumping stations."
+        },
+        {
+          "id": "b",
+          "text": "Engineers upgraded the pumping stations long after low-lying underpasses stopped flooding permanently."
+        },
+        {
+          "id": "c",
+          "text": "Intense cloudbursts ceased completely once stormwater pumping stations were modernized."
+        },
+        {
+          "id": "d",
+          "text": "Low-lying underpasses stayed passable during heavy downpours only once engineers modernized the stormwater pumping stations."
+        },
+        {
+          "id": "e",
+          "text": "Upgrading the stormwater pumping stations caused low-lying underpasses to close during light rain."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Only after X did Y' devrik zaman yapısı D seçeneğinde 'Y only once X' ile anlam ve zaman açısından birebir eşleşir."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Although double-glazed windows reduce conductive heat loss substantially, poor frame sealing and ventilation gaps can still cause drafts and moisture condensation.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Conductive heat loss increases whenever double-glazed windows are installed in insulated walls."
+        },
+        {
+          "id": "b",
+          "text": "While double glazing cuts heat conduction markedly, inadequate frame seals and air leaks can still lead to drafts and condensation."
+        },
+        {
+          "id": "c",
+          "text": "Double-glazed windows eliminate all drafts and moisture condensation even when frame seals are missing."
+        },
+        {
+          "id": "d",
+          "text": "Poor frame sealing reduces conductive heat loss more effectively than double-glazed window panes."
+        },
+        {
+          "id": "e",
+          "text": "Moisture condensation occurs only when double-glazed windows are replaced with single panes."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Although' zıtlığı ('While'), 'reduce conductive heat loss substantially' ve 'poor frame sealing and ventilation gaps can still cause drafts and moisture condensation' B seçeneğinde tam karşılığını bulur."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Had health authorities not maintained routine childhood vaccination coverage, measles outbreaks would have rebounded much more sharply in recent years.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Health authorities dropped childhood vaccination coverage, so measles outbreaks disappeared completely in recent years."
+        },
+        {
+          "id": "b",
+          "text": "Maintaining routine childhood immunization prevented measles resurgences from becoming far more severe in recent years because health authorities sustained coverage."
+        },
+        {
+          "id": "c",
+          "text": "Recent measles outbreaks occurred only in regions with one hundred percent vaccination coverage."
+        },
+        {
+          "id": "d",
+          "text": "Measles outbreaks rebounded sharply solely because childhood vaccinations were overused."
+        },
+        {
+          "id": "e",
+          "text": "Routine childhood vaccination coverage has no impact on how sharply measles outbreaks spread."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Rutin çocukluk çağı aşılama kapsamı sürdürülmeseydi kızamık salgınlarının çok daha sert geri döneceğini anlatan Type 3 koşul cümlesi, B seçeneğinde kapsama sürdürülmesinin bu şiddetli artışı önlediği gerçeğiyle eş anlamlı kurulmuştur."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "So affordable have high-efficiency heat pumps and solar panels become in several markets that households increasingly pair both to cut heating and electricity bills.",
+      "options": [
+        {
+          "id": "a",
+          "text": "High-efficiency heat pumps and solar panels remain too expensive in every market for households to reduce heating bills."
+        },
+        {
+          "id": "b",
+          "text": "Households avoid pairing solar panels with heat pumps because doing so raises electricity bills."
+        },
+        {
+          "id": "c",
+          "text": "Solar panels and heat pumps have become affordable only in markets with zero sunlight."
+        },
+        {
+          "id": "d",
+          "text": "Heating and electricity bills rise whenever households combine solar panels with heat pumps."
+        },
+        {
+          "id": "e",
+          "text": "High-efficiency heat pumps and solar panels have dropped in price enough in several markets that households are combining them more often to lower heating and power costs."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'So affordable have X become that Y' devrik neden-sonuç yapısı E seçeneğinde 'X have dropped in price enough that Y' biçiminde birebir karşılığını bulur."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Urban greenways convert former rail corridors, canal towpaths, or utility easements into continuous landscaped paths for walkers and cyclists. Linking neighborhoods with parks, schools, and transit hubs encourages active daily commuting while keeping travelers separated from high-speed motor traffic. ----. Careful lighting, clear wayfinding, and active community stewardship help ensure these corridors remain welcoming across all hours of the day.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Therefore, wayfinding signs and lighting are unnecessary along urban greenway corridors"
+        },
+        {
+          "id": "b",
+          "text": "Moreover, greenways never connect neighborhoods to parks, schools, or transit stops"
+        },
+        {
+          "id": "c",
+          "text": "In contrast, separating cyclists from motor traffic increases collision risks along greenways"
+        },
+        {
+          "id": "d",
+          "text": "Consequently, unlit paths always feel safer at midnight than well-lit streets"
+        },
+        {
+          "id": "e",
+          "text": "However, poorly lit or isolated stretches can feel unsafe after dusk if maintenance is neglected"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Sonraki cümlede dikkatli aydınlatma, net yönlendirme ve aktif topluluk sahiplenmesinden söz edildiği için, ihmal edildiğinde zayıf aydınlatılmış veya izole kesimlerin akşam karanlığında güvensiz hissettirebileceğini belirten E seçeneği tam köprü kurar."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Metamorphic rocks form when preexisting igneous, sedimentary, or older metamorphic rocks are subjected to elevated temperature, pressure, or chemically active fluids deep within Earth's crust. Rather than melting completely into magma, mineral grains recrystallize and align in response to directed stress, producing textures such as foliation in slate, schist, and gneiss. ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "In contrast, directed crustal stress has no effect on mineral alignment or rock texture."
+        },
+        {
+          "id": "b",
+          "text": "Moreover, metamorphic rocks never originate from sedimentary or older metamorphic rocks."
+        },
+        {
+          "id": "c",
+          "text": "Consequently, metamorphic rocks form exclusively on ocean beaches without heat or pressure."
+        },
+        {
+          "id": "d",
+          "text": "Examining these mineral assemblages and textures helps geologists infer the pressure and temperature paths rocks experienced."
+        },
+        {
+          "id": "e",
+          "text": "Therefore, slate, schist, and gneiss melt completely into magma at room temperature."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Basınç ve sıcaklıkla yeniden kristalleşme ve yapraklanma (foliation) dokularının anlatılmasından sonra bu mineral topluluklarını ve dokuları incelemenin kayaların geçirdiği basınç-sıcaklık yollarını çıkarmaya yardımcı olduğunu belirten D seçeneği paragrafı tamamlar."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Spaced practice distributes study sessions over days or weeks rather than compressing preparation into a single marathon session right before an exam. Although learners often feel more fluent during intensive cramming because familiar material sits fresh in short-term memory, retention drops sharply soon afterward. ----. Building brief spaced reviews into weekly study routines yields stronger long-term recall with less last-minute stress.",
+      "options": [
+        {
+          "id": "a",
+          "text": "By contrast, revisiting concepts at spaced intervals requires effortful retrieval that anchors knowledge durably"
+        },
+        {
+          "id": "b",
+          "text": "Therefore, weekly study routines should eliminate all review sessions until exam morning"
+        },
+        {
+          "id": "c",
+          "text": "Moreover, effortful retrieval weakens memory traces compared with passive re-reading"
+        },
+        {
+          "id": "d",
+          "text": "In contrast, forgetting never occurs after intensive single-night cramming sessions"
+        },
+        {
+          "id": "e",
+          "text": "Consequently, last-minute cramming produces stronger long-term memory than spaced reviews"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Yoğun son dakika çalışmasının (cramming) ardından kalıcılığın hızla düştüğü söylendikten sonra, aralıklı tekrarlamanın çabalı hatırlama gerektirdiği ve bilgiyi kalıcı biçimde yerleştirdiğini belirten A seçeneği, son cümledeki haftalık aralıklı tekrar önerisine doğrudan bağlanır."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Peatlands—wetland ecosystems where waterlogged, low-oxygen conditions slow plant decay—store more carbon per unit area than almost any other terrestrial biome. Over millennia, partially decomposed moss and plant remains accumulate into thick layers of peat, locking carbon away from the atmosphere. ----. Rewetting drained peatlands and blocking drainage ditches helps halt carbon release and restore native wetland hydrology.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Consequently, draining peatlands locks even more carbon underground while stopping decomposition completely"
+        },
+        {
+          "id": "b",
+          "text": "When drained for agriculture or forestry, however, oxygen enters the peat and accelerates decomposition, turning carbon sinks into sources"
+        },
+        {
+          "id": "c",
+          "text": "Therefore, blocking drainage ditches increases carbon emissions from rewetted peatlands"
+        },
+        {
+          "id": "d",
+          "text": "Moreover, peatlands contain less carbon than barren gravel parking lots of equal area"
+        },
+        {
+          "id": "e",
+          "text": "In contrast, low-oxygen waterlogged soils speed up microbial decay faster than dry deserts"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Turbalıkların karbonu toprağa hapsettiği anlatıldıktan sonra tarım veya ormancılık için kurutulduklarında oksijenin girip ayrışmayı hızlandırdığını ve karbon yutaklarını kaynağa dönüştürdüğünü söyleyen B seçeneği, son cümledeki yeniden sulandırma (rewetting) çözümüne geçiş kurar."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Microbial fuel cells use electroactive bacteria to oxidize organic matter in wastewater or sediment while transferring electrons to an anode to generate low-level electrical current.\n(I) Because the bacteria feed on organic waste, these systems can couple wastewater treatment with modest bioelectricity recovery.\n(II) Research prototypes have powered small environmental sensors, remote telemetry nodes, and charging circuits in off-grid locations.\n(III) Venetian glassmakers on the island of Murano developed refined techniques for clear cristallo glass during the Renaissance.\n(IV) Scaling output power and lowering electrode and membrane costs remain key challenges for commercial deployment.\n(V) Engineers also optimize biofilm attachment and pH balance so microbial communities sustain steady electron transfer over long periods.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin mikrobiyal yakıt hücrelerinin (microbial fuel cells) çalışma prensibi, uygulamaları ve mühendislik zorlukları üzerinedir; (III) numaralı cümle Rönesans dönemi Murano camcılığından söz ederek bütünlüğü bozar."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Coastal kelp forests grow along cold, nutrient-rich rocky shores, forming dense underwater canopies that support diverse marine food webs.\n(I) Giant kelp and other large brown algae provide three-dimensional habitat, shelter, and food for sea urchins, fish, invertebrates, and marine mammals.\n(II) Dense kelp beds also attenuate wave energy near shore, helping reduce coastal erosion during winter swells.\n(III) Ottoman miniature painting arranged figures and architectural scenes without linear perspective to convey narrative clarity.\n(IV) Marine heatwaves and overgrazing by sea urchins—when urchin predators decline—can trigger rapid kelp-forest loss.\n(V) Protecting kelp ecosystems therefore involves both curbing ocean warming and maintaining balanced trophic interactions.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Parça kıyı yosun ormanlarının (kelp forests) ekolojik işlevleri, dalga sönümleme etkisi ve tehditleri hakkındadır; (III) numaralı cümle Osmanlı minyatür sanatından bahsederek konu dışı kalır."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "In phonetics, aspiration refers to a puff of air that accompanies the release of certain stop consonants—such as voiceless stops in initial stressed syllables in English.\n(I) Speakers can observe aspiration easily by holding a strip of paper or their hand in front of their mouth while pronouncing 'pin' versus 'spin.'\n(II) In 'pin,' the initial voiceless stop is aspirated with a noticeable burst of air, whereas after 's' in 'spin' it is unaspirated.\n(III) Tectonic subduction zones form where one lithospheric plate dives beneath another into the mantle.\n(IV) Languages differ in whether aspiration is contrastive—distinguishing one word from another—or predictable from phonetic position.\n(V) Documenting such contrasts helps phoneticians design accurate speech-recognition systems and pronunciation guides.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin fonetikte aspirasyon (nefesli boğumlanma) olgusunu ve diller arası kullanımını ele alır; (III) numaralı cümle tektonik dalma-batma zonlarından söz ederek akışı bozar."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Green ammonia production aims to synthesize ammonia—a key ingredient in fertilizers and chemical manufacturing—using renewable electricity and green hydrogen rather than fossil natural gas.\n(I) Conventional Haber-Bosch ammonia synthesis relies heavily on steam methane reforming, making it a major source of industrial carbon emissions.\n(II) Producing green hydrogen via water electrolysis powered by wind or solar energy can cut those process emissions substantially.\n(III) Classical Roman mosaics used small cut stone and glass cubes to depict mythological scenes on villa floors.\n(IV) Intermittent renewable power still poses operational challenges for continuous chemical reactors, encouraging battery buffering or flexible synthesis designs.\n(V) Cost-competitive electrolyzers and reliable renewable electricity supply remain essential for large-scale adoption.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Parça yeşil amonyak üretimi, elektroliz ile yeşil hidrojen ve kesintili yenilenebilir enerjinin reaktörlere entegrasyonu hakkındadır; (III) numaralı cümle klasik Roma mozaiklerinden bahsederek konudan kopar."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Bioacoustics monitors ecosystems by recording and analyzing sounds produced by animals, wind, rain, and human vessels across terrestrial and marine habitats.\n(I) Because many elusive or nocturnal species vocalize regularly even when hidden from visual cameras, acoustic recorders offer non-invasive long-term monitoring.\n(II) Automated soundscape indices track biodiversity patterns and acoustic masking caused by traffic or shipping noise.\n(III) Baroque counterpoint interwoven multiple independent melodic lines according to strict harmonic rules.\n(IV) Storing, labeling, and validating large acoustic archives requires standardized metadata and careful quality checks.\n(V) Combining acoustic data with visual observations or environmental sensors strengthens ecological assessments.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin biyoakustik izleme yönteminin avantajları, ses manzarası analizleri ve veri yönetimi üzerinedir; (III) numaralı cümle Barok kontrpuan tekniğinden söz ederek bütünlüğü bozar."
+    }
+  ]
+}

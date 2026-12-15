@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "en",
+  "field": null,
+  "mock_no": 10,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Because deep-sea hydrothermal vents are isolated across vast ocean basins, many species living around them exhibit ---- adaptations found nowhere else on Earth.",
+      "options": [
+        {
+          "id": "a",
+          "text": "stagnant"
+        },
+        {
+          "id": "b",
+          "text": "singular"
+        },
+        {
+          "id": "c",
+          "text": "redundant"
+        },
+        {
+          "id": "d",
+          "text": "ambiguous"
+        },
+        {
+          "id": "e",
+          "text": "negligent"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Dünyada başka hiçbir yerde bulunmayan adaptasyonları nitelemek için 'eşsiz/benzersiz' anlamındaki 'singular' sıfatı doğrudur."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "To ---- the loss of fertile topsoil on wind-exposed plains, farmers plant multi-row shelterbelts of drought-hardy trees and shrubs along field borders.",
+      "options": [
+        {
+          "id": "a",
+          "text": "exacerbate"
+        },
+        {
+          "id": "b",
+          "text": "prolong"
+        },
+        {
+          "id": "c",
+          "text": "fabricate"
+        },
+        {
+          "id": "d",
+          "text": "stem"
+        },
+        {
+          "id": "e",
+          "text": "provoke"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Rüzgâra açık ovalarda verimli üst toprak kaybını 'durdurmak/önünü kesmek' anlamında 'stem' doğru fiildir."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Although early hydrogen fuel-cell buses suffered from ---- maintenance intervals and costly catalyst degradation, newer membrane designs have doubled service durability.",
+      "options": [
+        {
+          "id": "a",
+          "text": "effortless"
+        },
+        {
+          "id": "b",
+          "text": "onerous"
+        },
+        {
+          "id": "c",
+          "text": "negligible"
+        },
+        {
+          "id": "d",
+          "text": "coherent"
+        },
+        {
+          "id": "e",
+          "text": "benign"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Although' zıtlığı, erken hidrojen yakıt hücreli otobüslerin 'külfetli/ağır' ('onerous') bakım aralıklarından muzdarip olmasına karşın yeni membranların dayanıklılığı iki katına çıkarmasıyla kurulur."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "In pharmacovigilance, analysts review post-market safety reports to detect ---- adverse drug reactions that were too rare to appear in pre-approval clinical trials.",
+      "options": [
+        {
+          "id": "a",
+          "text": "obsolete"
+        },
+        {
+          "id": "b",
+          "text": "superficial"
+        },
+        {
+          "id": "c",
+          "text": "rampant"
+        },
+        {
+          "id": "d",
+          "text": "benign"
+        },
+        {
+          "id": "e",
+          "text": "elusive"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Onay öncesi klinik deneylerde görülemeyecek kadar nadir olan 'yakalanması/tespiti güç' ('elusive') yan etkileri saptamayı ifade eder."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "The steady ---- of glacier mass across high mountain ranges threatens late-summer meltwater supplies for millions of downstream irrigators.",
+      "options": [
+        {
+          "id": "a",
+          "text": "endorsement"
+        },
+        {
+          "id": "b",
+          "text": "restoration"
+        },
+        {
+          "id": "c",
+          "text": "proliferation"
+        },
+        {
+          "id": "d",
+          "text": "attrition"
+        },
+        {
+          "id": "e",
+          "text": "consolidation"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Yüksek sıradağlardaki buzul kütlesinin istikrarlı biçimde 'aşınması/azalması' ('attrition') geç yaz erime suyu kaynaklarını tehdit eder."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "In high-precision optical lithography, vibration-isolation tables damp floor tremors ---- so nanometer-scale circuit patterns remain sharp during exposure.",
+      "options": [
+        {
+          "id": "a",
+          "text": "vaguely"
+        },
+        {
+          "id": "b",
+          "text": "imperceptibly"
+        },
+        {
+          "id": "c",
+          "text": "abruptly"
+        },
+        {
+          "id": "d",
+          "text": "reluctantly"
+        },
+        {
+          "id": "e",
+          "text": "erratically"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Nanometre ölçekli devre desenlerinin net kalması için titreşim yalıtım masalarının zemin sarsıntılarını 'fark edilmeyecek düzeyde/neredeyse sıfıra indirerek' ('imperceptibly') sönümlemesi uygundur."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "By the time the deep-ocean observatory ---- its next maintenance cruise next autumn, autonomous seabed sensors ---- bottom-current velocities continuously for three full years.",
+      "options": [
+        {
+          "id": "a",
+          "text": "was completing / would log"
+        },
+        {
+          "id": "b",
+          "text": "completed / had logged"
+        },
+        {
+          "id": "c",
+          "text": "has completed / are logging"
+        },
+        {
+          "id": "d",
+          "text": "will complete / log"
+        },
+        {
+          "id": "e",
+          "text": "completes / will have been logging"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Gelecek zaman bildiren 'By the time' yan cümlesinde Simple Present ('completes'), 'for three full years' süresiyle gelecekteki o ana kadar sürecek eylem için Future Perfect Continuous ('will have been logging') kullanılır."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Ever since automated acoustic cameras ---- near major river bridges, hydrologists ---- real-time surface velocity profiles during flash-flood events.",
+      "options": [
+        {
+          "id": "a",
+          "text": "had installed / were capturing"
+        },
+        {
+          "id": "b",
+          "text": "installed / captured"
+        },
+        {
+          "id": "c",
+          "text": "have been installed / had captured"
+        },
+        {
+          "id": "d",
+          "text": "were installed / have captured"
+        },
+        {
+          "id": "e",
+          "text": "are installed / will capture"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Ever since + Past Simple Passive' ('were installed') zaman cümlesine ana cümlede günümüze uzanan kazanımı bildiren Present Perfect ('have captured') eşlik eder."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Had regional water boards ---- metering and tiered pricing across agricultural districts earlier, groundwater levels in the central basin ---- far higher today.",
+      "options": [
+        {
+          "id": "a",
+          "text": "institute / were"
+        },
+        {
+          "id": "b",
+          "text": "been instituting / will be"
+        },
+        {
+          "id": "c",
+          "text": "instituted / would be"
+        },
+        {
+          "id": "d",
+          "text": "instituting / would have been"
+        },
+        {
+          "id": "e",
+          "text": "to institute / had been"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Geçmişteki bir koşulun bugünkü ('today') sonucunu anlatan Mixed Conditional yapıda 'Had + subject + V3 ... would + V1' ('would be') kullanılır."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Vulnerability ---- coastal erosion depends not only ---- wave exposure and sediment supply, but also ---- the integrity ---- natural dune systems.",
+      "options": [
+        {
+          "id": "a",
+          "text": "from / beneath / to / from"
+        },
+        {
+          "id": "b",
+          "text": "in / against / by / over"
+        },
+        {
+          "id": "c",
+          "text": "to / on / on / of"
+        },
+        {
+          "id": "d",
+          "text": "with / over / at / for"
+        },
+        {
+          "id": "e",
+          "text": "for / in / with / at"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Vulnerability to', 'depend on ... on ...' ve 'integrity of' edatları C seçeneğinde eksiksiz eşleşmiştir."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- offshore floating wind turbines can tap stronger, steadier winds in deep waters, mooring installation and subsea dynamic cabling still raise capital costs.",
+      "options": [
+        {
+          "id": "a",
+          "text": "So that"
+        },
+        {
+          "id": "b",
+          "text": "In case"
+        },
+        {
+          "id": "c",
+          "text": "As though"
+        },
+        {
+          "id": "d",
+          "text": "Unless"
+        },
+        {
+          "id": "e",
+          "text": "While"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Derin sularda daha güçlü ve istikrarlı rüzgârlardan yararlanabilmelerine karşın ('While') bağlama kurulumu ve dinamik denizaltı kablolamasının sermaye maliyetlerini artırması zıtlık bağlacı gerektirir."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The survey interviewed artisanal fishers along the archipelago, many of ---- noted that spawning seasons have shifted earlier over the past two decades.",
+      "options": [
+        {
+          "id": "a",
+          "text": "whom"
+        },
+        {
+          "id": "b",
+          "text": "what"
+        },
+        {
+          "id": "c",
+          "text": "where"
+        },
+        {
+          "id": "d",
+          "text": "which"
+        },
+        {
+          "id": "e",
+          "text": "whose"
+        }
+      ],
+      "correct": "a",
+      "explanation": "İnsan öncülü ('artisanal fishers') niteleyen miktar ifadesinden sonra ('many of whom') edat tümleci konumunda 'whom' kullanılır."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- building codes mandate seismic base isolation or ductile detailing in fault-prone cities, moderate earthquakes can still inflict severe structural losses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Whereas"
+        },
+        {
+          "id": "b",
+          "text": "Because"
+        },
+        {
+          "id": "c",
+          "text": "Unless"
+        },
+        {
+          "id": "d",
+          "text": "Once"
+        },
+        {
+          "id": "e",
+          "text": "As if"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Yapı yönetmelikleri sismik taban yalıtımı veya sünek detaylandırmayı zorunlu kılmadıkça ('Unless...') orta şiddette depremlerin bile ağır yapısal kayıplara yol açabileceği koşulunu kurar."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Not only ---- early optical telegraphs transmit coded messages across mountain chains faster than mounted couriers, but they also laid operational groundwork for electrical networks.",
+      "options": [
+        {
+          "id": "a",
+          "text": "have"
+        },
+        {
+          "id": "b",
+          "text": "does"
+        },
+        {
+          "id": "c",
+          "text": "were"
+        },
+        {
+          "id": "d",
+          "text": "are"
+        },
+        {
+          "id": "e",
+          "text": "did"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Geçmişteki tarihsel dönemi anlatan cümlede 'Not only' başa geldiğinde yardımcı fiil devrik konuma geçer ve Past Simple için 'did' ('did early optical telegraphs transmit') kullanılır."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Automated grid-forming inverters stabilize voltage and frequency without spinning turbines, ---- power systems to operate reliably with high shares of solar and battery capacity.",
+      "options": [
+        {
+          "id": "a",
+          "text": "allowing"
+        },
+        {
+          "id": "b",
+          "text": "having allowed"
+        },
+        {
+          "id": "c",
+          "text": "to be allowed"
+        },
+        {
+          "id": "d",
+          "text": "allowed"
+        },
+        {
+          "id": "e",
+          "text": "allow"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Ana cümledeki dengelemenin doğrudan sonucunu ifade eden etken ortaç yapısı ('allowing power systems to operate...') doğru seçenektir."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Archivists house fragile glass-plate photographic negatives in buffered, acid-free enclosures ---- prevent emulsion flaking and chemical tarnishing.",
+      "options": [
+        {
+          "id": "a",
+          "text": "for fear that"
+        },
+        {
+          "id": "b",
+          "text": "in order to"
+        },
+        {
+          "id": "c",
+          "text": "in case"
+        },
+        {
+          "id": "d",
+          "text": "whereas"
+        },
+        {
+          "id": "e",
+          "text": "so that"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Boşluktan sonra yalın fiil ('prevent') geldiği için amaç bildiren 'in order to' doğru yapıdır."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Constructed treatment wetlands mimic natural marshes to purify municipal wastewater, agricultural drainage, or mine runoff through physical, chemical, and biological processes. As water moves slowly through gravel beds planted with reeds and cattails, suspended solids settle out and root-zone microbes ---(17)--- excess nitrates and organic compounds. Unlike energy-intensive mechanical treatment plants, constructed wetlands operate ---(18)--- minimal electricity and double as wildlife habitat. However, cold winter temperatures can slow microbial reaction rates, ---(19)--- designers often size basins generously and select hardy native plants ---(20)--- treatment performance stays consistent ---(21)--- seasonal shifts.",
+      "question_text": "Blank (17)",
+      "options": [
+        {
+          "id": "a",
+          "text": "amplify"
+        },
+        {
+          "id": "b",
+          "text": "conceal"
+        },
+        {
+          "id": "c",
+          "text": "prolong"
+        },
+        {
+          "id": "d",
+          "text": "ignite"
+        },
+        {
+          "id": "e",
+          "text": "transform"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Kök bölgesi mikroplarının fazla nitratları ve organik bileşikleri 'dönüştürmesi/parçalaması' ('transform') anlamca uygundur."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Constructed treatment wetlands mimic natural marshes to purify municipal wastewater, agricultural drainage, or mine runoff through physical, chemical, and biological processes. As water moves slowly through gravel beds planted with reeds and cattails, suspended solids settle out and root-zone microbes ---(17)--- excess nitrates and organic compounds. Unlike energy-intensive mechanical treatment plants, constructed wetlands operate ---(18)--- minimal electricity and double as wildlife habitat. However, cold winter temperatures can slow microbial reaction rates, ---(19)--- designers often size basins generously and select hardy native plants ---(20)--- treatment performance stays consistent ---(21)--- seasonal shifts.",
+      "question_text": "Blank (18)",
+      "options": [
+        {
+          "id": "a",
+          "text": "off"
+        },
+        {
+          "id": "b",
+          "text": "with"
+        },
+        {
+          "id": "c",
+          "text": "beneath"
+        },
+        {
+          "id": "d",
+          "text": "from"
+        },
+        {
+          "id": "e",
+          "text": "against"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Minimum elektrikle ('operate with minimal electricity') çalışmayı ifade eden araç/koşul edatı 'with' doğrudur."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Constructed treatment wetlands mimic natural marshes to purify municipal wastewater, agricultural drainage, or mine runoff through physical, chemical, and biological processes. As water moves slowly through gravel beds planted with reeds and cattails, suspended solids settle out and root-zone microbes ---(17)--- excess nitrates and organic compounds. Unlike energy-intensive mechanical treatment plants, constructed wetlands operate ---(18)--- minimal electricity and double as wildlife habitat. However, cold winter temperatures can slow microbial reaction rates, ---(19)--- designers often size basins generously and select hardy native plants ---(20)--- treatment performance stays consistent ---(21)--- seasonal shifts.",
+      "question_text": "Blank (19)",
+      "options": [
+        {
+          "id": "a",
+          "text": "whereas"
+        },
+        {
+          "id": "b",
+          "text": "unless"
+        },
+        {
+          "id": "c",
+          "text": "so"
+        },
+        {
+          "id": "d",
+          "text": "lest"
+        },
+        {
+          "id": "e",
+          "text": "as though"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Soğuk kış sıcaklıklarının tepkime hızını yavaşlatabilmesinin sonucu olarak ('so designers often size basins generously...') tasarımcıların havuzları geniş tuttuğunu ifade eder."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Constructed treatment wetlands mimic natural marshes to purify municipal wastewater, agricultural drainage, or mine runoff through physical, chemical, and biological processes. As water moves slowly through gravel beds planted with reeds and cattails, suspended solids settle out and root-zone microbes ---(17)--- excess nitrates and organic compounds. Unlike energy-intensive mechanical treatment plants, constructed wetlands operate ---(18)--- minimal electricity and double as wildlife habitat. However, cold winter temperatures can slow microbial reaction rates, ---(19)--- designers often size basins generously and select hardy native plants ---(20)--- treatment performance stays consistent ---(21)--- seasonal shifts.",
+      "question_text": "Blank (20)",
+      "options": [
+        {
+          "id": "a",
+          "text": "whereas"
+        },
+        {
+          "id": "b",
+          "text": "in case"
+        },
+        {
+          "id": "c",
+          "text": "lest"
+        },
+        {
+          "id": "d",
+          "text": "so that"
+        },
+        {
+          "id": "e",
+          "text": "unless"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Arıtma performansının tutarlı kalması için ('so that treatment performance stays consistent...') amaç/sonuç bağlacı 'so that' uygundur."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Constructed treatment wetlands mimic natural marshes to purify municipal wastewater, agricultural drainage, or mine runoff through physical, chemical, and biological processes. As water moves slowly through gravel beds planted with reeds and cattails, suspended solids settle out and root-zone microbes ---(17)--- excess nitrates and organic compounds. Unlike energy-intensive mechanical treatment plants, constructed wetlands operate ---(18)--- minimal electricity and double as wildlife habitat. However, cold winter temperatures can slow microbial reaction rates, ---(19)--- designers often size basins generously and select hardy native plants ---(20)--- treatment performance stays consistent ---(21)--- seasonal shifts.",
+      "question_text": "Blank (21)",
+      "options": [
+        {
+          "id": "a",
+          "text": "past"
+        },
+        {
+          "id": "b",
+          "text": "across"
+        },
+        {
+          "id": "c",
+          "text": "into"
+        },
+        {
+          "id": "d",
+          "text": "onto"
+        },
+        {
+          "id": "e",
+          "text": "beneath"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Mevsimsel değişimler boyunca/genelinde ('across seasonal shifts') tutarlı kalmayı ifade eder."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Interleaving is a learning strategy in which students mix related topics, problem types, or grammatical structures during practice rather than studying one category in an isolated block. Although blocked practice feels smoother and yields higher immediate accuracy during drills, learners often confuse similar concepts when faced with mixed exam questions later. Interleaving forces students to ---(22)--- which rule or method applies to each item before solving it, sharpening discrimination skills. Classroom experiments show that mixing problem types improves transfer ---(23)--- novel exam tasks, ---(24)--- students initially perceive interleaved study as more effortful. Pairing interleaving ---(25)--- brief self-explanations helps learners articulate why a particular strategy fits ---(26)--- given problem.",
+      "question_text": "Blank (22)",
+      "options": [
+        {
+          "id": "a",
+          "text": "forfeit"
+        },
+        {
+          "id": "b",
+          "text": "fabricate"
+        },
+        {
+          "id": "c",
+          "text": "identify"
+        },
+        {
+          "id": "d",
+          "text": "suppress"
+        },
+        {
+          "id": "e",
+          "text": "obstruct"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Öğrencileri çözmeden önce her öğeye hangi kuralın veya yöntemin uygulandığını 'belirlemeye/tanımlamaya' ('identify') zorladığını ifade eder."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Interleaving is a learning strategy in which students mix related topics, problem types, or grammatical structures during practice rather than studying one category in an isolated block. Although blocked practice feels smoother and yields higher immediate accuracy during drills, learners often confuse similar concepts when faced with mixed exam questions later. Interleaving forces students to ---(22)--- which rule or method applies to each item before solving it, sharpening discrimination skills. Classroom experiments show that mixing problem types improves transfer ---(23)--- novel exam tasks, ---(24)--- students initially perceive interleaved study as more effortful. Pairing interleaving ---(25)--- brief self-explanations helps learners articulate why a particular strategy fits ---(26)--- given problem.",
+      "question_text": "Blank (23)",
+      "options": [
+        {
+          "id": "a",
+          "text": "off"
+        },
+        {
+          "id": "b",
+          "text": "to"
+        },
+        {
+          "id": "c",
+          "text": "without"
+        },
+        {
+          "id": "d",
+          "text": "past"
+        },
+        {
+          "id": "e",
+          "text": "beneath"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Transfer to novel exam tasks' (öğrenilen bilginin yeni sınav görevlerine aktarımı) kalıbında 'to' edatı doğrudur."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Interleaving is a learning strategy in which students mix related topics, problem types, or grammatical structures during practice rather than studying one category in an isolated block. Although blocked practice feels smoother and yields higher immediate accuracy during drills, learners often confuse similar concepts when faced with mixed exam questions later. Interleaving forces students to ---(22)--- which rule or method applies to each item before solving it, sharpening discrimination skills. Classroom experiments show that mixing problem types improves transfer ---(23)--- novel exam tasks, ---(24)--- students initially perceive interleaved study as more effortful. Pairing interleaving ---(25)--- brief self-explanations helps learners articulate why a particular strategy fits ---(26)--- given problem.",
+      "question_text": "Blank (24)",
+      "options": [
+        {
+          "id": "a",
+          "text": "in case"
+        },
+        {
+          "id": "b",
+          "text": "lest"
+        },
+        {
+          "id": "c",
+          "text": "so that"
+        },
+        {
+          "id": "d",
+          "text": "even though"
+        },
+        {
+          "id": "e",
+          "text": "unless"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Öğrenciler başlangıçta karma çalışmayı daha zahmetli algılasalar bile ('even though students initially perceive...') transferi geliştirdiğini ifade eder."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Interleaving is a learning strategy in which students mix related topics, problem types, or grammatical structures during practice rather than studying one category in an isolated block. Although blocked practice feels smoother and yields higher immediate accuracy during drills, learners often confuse similar concepts when faced with mixed exam questions later. Interleaving forces students to ---(22)--- which rule or method applies to each item before solving it, sharpening discrimination skills. Classroom experiments show that mixing problem types improves transfer ---(23)--- novel exam tasks, ---(24)--- students initially perceive interleaved study as more effortful. Pairing interleaving ---(25)--- brief self-explanations helps learners articulate why a particular strategy fits ---(26)--- given problem.",
+      "question_text": "Blank (25)",
+      "options": [
+        {
+          "id": "a",
+          "text": "with"
+        },
+        {
+          "id": "b",
+          "text": "from"
+        },
+        {
+          "id": "c",
+          "text": "past"
+        },
+        {
+          "id": "d",
+          "text": "beneath"
+        },
+        {
+          "id": "e",
+          "text": "off"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Pair X with Y' (karma çalışmayı kısa kendi kendine açıklamalarla eşleştirmek) kalıbı nedeniyle 'with' edatı doğrudur."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Interleaving is a learning strategy in which students mix related topics, problem types, or grammatical structures during practice rather than studying one category in an isolated block. Although blocked practice feels smoother and yields higher immediate accuracy during drills, learners often confuse similar concepts when faced with mixed exam questions later. Interleaving forces students to ---(22)--- which rule or method applies to each item before solving it, sharpening discrimination skills. Classroom experiments show that mixing problem types improves transfer ---(23)--- novel exam tasks, ---(24)--- students initially perceive interleaved study as more effortful. Pairing interleaving ---(25)--- brief self-explanations helps learners articulate why a particular strategy fits ---(26)--- given problem.",
+      "question_text": "Blank (26)",
+      "options": [
+        {
+          "id": "a",
+          "text": "these"
+        },
+        {
+          "id": "b",
+          "text": "a"
+        },
+        {
+          "id": "c",
+          "text": "both"
+        },
+        {
+          "id": "d",
+          "text": "few"
+        },
+        {
+          "id": "e",
+          "text": "those"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Tekil sayılabilir isim öbeği ('given problem') önünde belgisiz tanımlık 'a' ('a given problem' — belirli bir probleme) doğru seçenektir."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Although automated optical inspection catches surface solder defects rapidly on electronics assembly lines, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "circuit boards never contain hidden solder connections beneath surface-mounted chips"
+        },
+        {
+          "id": "b",
+          "text": "X-ray imaging is still needed to verify hidden joints beneath ball-grid-array packages"
+        },
+        {
+          "id": "c",
+          "text": "quality engineers no longer test finished circuit boards before shipping"
+        },
+        {
+          "id": "d",
+          "text": "surface-mounted components automatically weld themselves without solder paste"
+        },
+        {
+          "id": "e",
+          "text": "optical cameras see effortlessly through solid copper heat sinks"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Although' zıtlığı, optik denetimin yüzey lehim kusurlarını hızla yakalamasına karşın yonga paketlerinin altındaki gizli bağlantıları doğrulamak için X-ışını görüntülemesinin hâlâ gerekmesiyle tamamlanır."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Unless agricultural extension services help smallholders adopt drought-tolerant varieties and soil-moisture conservation, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "erratic rainfall has zero impact on rain-fed smallholder crop yields"
+        },
+        {
+          "id": "b",
+          "text": "semi-arid farms will produce record grain surpluses during prolonged multi-year droughts"
+        },
+        {
+          "id": "c",
+          "text": "erratic rainfall patterns will increasingly threaten rural harvests and household food security"
+        },
+        {
+          "id": "d",
+          "text": "topsoil moisture evaporates slower when fields are left bare and unmulched"
+        },
+        {
+          "id": "e",
+          "text": "crop varieties adapt instantaneously to severe heatwaves without breeding or selection"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Unless' (-medikçe) bağlacı, küçük çiftçilerin kuraklığa dayanıklı çeşitleri ve toprak nemi korumasını benimsemesine destek olunmadıkça düzensiz yağışların kırsal hasadı tehdit edeceği sonucunu verir."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, Renaissance metallurgists refined cupellation and assaying methods to separate silver from lead ores and verify coinage purity.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Unless royal mints accepted unrefined ore without testing metal purity"
+        },
+        {
+          "id": "b",
+          "text": "Drawing on centuries of empirical workshop practice and systematic furnace trials"
+        },
+        {
+          "id": "c",
+          "text": "Since furnaces could not reach temperatures high enough to melt lead"
+        },
+        {
+          "id": "d",
+          "text": "Because silver and lead melt at identical temperatures without chemical separation"
+        },
+        {
+          "id": "e",
+          "text": "Although Renaissance coinage never relied on standardized silver or gold content"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Yüzyıllara dayanan deneysel atölye pratiği ve sistematik fırın denemelerinden yararlanarak ('Drawing on...') gümüşü kurşun cevherinden ayırma yöntemlerinin geliştirilmesi tarihsel olarak doğrudur."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Whereas incandescent bulbs convert most electrical input into waste heat rather than visible light, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "solid-state LED luminaires achieve far higher luminous efficacy and much longer operating lifespans"
+        },
+        {
+          "id": "b",
+          "text": "luminous efficacy drops whenever waste heat is reduced in lighting fixtures"
+        },
+        {
+          "id": "c",
+          "text": "LED luminaires waste ninety-five percent of electrical power as radiant heat"
+        },
+        {
+          "id": "d",
+          "text": "incandescent filaments outlast solid-state LEDs by tens of thousands of hours"
+        },
+        {
+          "id": "e",
+          "text": "conventional filament bulbs operate coolly without heating surrounding lamp shades"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Whereas' karşılaştırması, akkor ampullerin enerjinin çoğunu atık ısıya dönüştürmesine karşın katı hal LED armatürlerinin çok daha yüksek ışık etkinliği ve uzun ömür sunmasıyla kurulur."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Long-term ecological monitoring plots are indispensable for conservation biology because ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "forest ecosystems reach complete equilibrium within a few weeks of disturbance"
+        },
+        {
+          "id": "b",
+          "text": "slow demographic shifts and gradual climate responses cannot be detected in brief one-year studies"
+        },
+        {
+          "id": "c",
+          "text": "species interactions remain identical across every decade and weather regime"
+        },
+        {
+          "id": "d",
+          "text": "field ecologists never revisit marked plots once initial baselines are recorded"
+        },
+        {
+          "id": "e",
+          "text": "short-term snapshots capture multi-decade population cycles without any blind spots"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Yavaş demografik değişimlerin ve kademeli iklim tepkilerinin kısa bir yıllık çalışmalarda saptanamaması, uzun vadeli ekolojik izleme alanlarının neden vazgeçilmez olduğunu açıklar."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Not only do urban bus rapid transit (BRT) corridors move large passenger volumes along dedicated lanes, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "but they can also be built more quickly and at lower capital cost than underground rail lines"
+        },
+        {
+          "id": "b",
+          "text": "so that commuter travel times lengthen whenever buses bypass congested mixed traffic"
+        },
+        {
+          "id": "c",
+          "text": "because underground subways cost nothing to excavate beneath dense historic districts"
+        },
+        {
+          "id": "d",
+          "text": "nor can level-boarding stations speed up passenger entry and exit at busy stops"
+        },
+        {
+          "id": "e",
+          "text": "yet dedicated transit lanes eliminate all pedestrian crosswalks along city avenues"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Not only do ...' yapısının paralel devamı 'but they can also ...' ile yeraltı raylı sistemlere göre daha hızlı ve düşük sermaye maliyetiyle inşa edilebilmesidir."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Given that plastic microfibers shed during synthetic textile laundering enter wastewater streams in large quantities, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tighter-weave fabrics increase microfiber shedding during every laundry cycle"
+        },
+        {
+          "id": "b",
+          "text": "washing synthetic fleece more frequently prevents microfibers from reaching rivers"
+        },
+        {
+          "id": "c",
+          "text": "appliance makers and textile engineers are testing finer drum filters and tighter-weave fabrics"
+        },
+        {
+          "id": "d",
+          "text": "synthetic garments release zero microfibers regardless of wash temperature or spin speed"
+        },
+        {
+          "id": "e",
+          "text": "wastewater plants capture every microscopic fiber automatically without filtration upgrades"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Sentetik tekstil yıkaması sırasında dökülen plastik mikrofiberlerin atık su akışlarına büyük miktarlarda girmesi nedeniyle cihaz üreticileri ve tekstil mühendislerinin daha ince filtreler ve sık dokuma kumaşlar test etmesi mantıklı sonuçtur."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, clinical pharmacists review medication lists during hospital discharge to reconcile dosages and flag potential drug interactions.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because polypharmacy never causes dosing confusion among older adults leaving hospitals"
+        },
+        {
+          "id": "b",
+          "text": "Since patients stop taking all prescribed medications immediately upon leaving wards"
+        },
+        {
+          "id": "c",
+          "text": "Although hospital discharge summaries always list identical dosages without errors"
+        },
+        {
+          "id": "d",
+          "text": "To prevent adverse drug events and avoidable readmissions after patients return home"
+        },
+        {
+          "id": "e",
+          "text": "Unless medication reconciliation increases adverse interactions between prescriptions"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Hastalar eve döndükten sonra olumsuz ilaç olaylarını ve önlenebilir yeniden yatışları önlemek amacıyla ('To prevent...') klinik eczacıların taburculuk sırasında ilaç listelerini gözden geçirdiği açıklanır."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Acoustic engineers line recording studios and lecture halls with porous absorptive panels so that ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "studios require louder microphones to overcome uncontrolled wall reflections"
+        },
+        {
+          "id": "b",
+          "text": "porous panels amplify harsh echoes across every frequency band"
+        },
+        {
+          "id": "c",
+          "text": "sound waves bounce endlessly between bare concrete walls during lectures"
+        },
+        {
+          "id": "d",
+          "text": "excessive reverberation and flutter echoes do not blur speech intelligibility"
+        },
+        {
+          "id": "e",
+          "text": "listeners in back rows cannot distinguish consonants from background noise"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'So that' amaç bağlacı, aşırı yankılanma ve çırpınma ekolarının konuşma anlaşılırlığını bulanıklaştırmaması için gözenekli ses emici paneller kullanıldığını belirtir."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Scarcely had the marine reserve banned bottom trawling within its coastal boundary when ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "bottom trawlers had already abandoned the ocean centuries before motorized vessels existed"
+        },
+        {
+          "id": "b",
+          "text": "marine biologists will establish the reserve boundaries next century"
+        },
+        {
+          "id": "c",
+          "text": "juvenile fish populations vanished completely once trawling nets were removed"
+        },
+        {
+          "id": "d",
+          "text": "seabed sponges, soft corals, and juvenile fish populations began showing signs of recovery"
+        },
+        {
+          "id": "e",
+          "text": "seabed habitats have never experienced disturbance from heavy fishing gear"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Scarcely had + V3 ... when + V2' kalıbına uygun olarak kıyı sınırı içinde dip trolü yasaklanır yasaklanmaz deniz tabanı süngerleri, yumuşak mercanlar ve yavru balık popülasyonlarının toparlanma belirtileri göstermeye başladığını anlatan Simple Past ('began') cümlesi doğrudur."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "By coupling satellite altimetry with coastal tide gauges, oceanographers can track regional sea-level rise more accurately than with either instrument alone.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uydu altimetrisini kıyı gelgit ölçerleriyle birleştirerek oşinograflar, bölgesel deniz seviyesi yükselişini her iki cihazın tek başına yapabileceğinden daha doğru izleyebilir."
+        },
+        {
+          "id": "b",
+          "text": "Oşinograflar bölgesel deniz seviyesi yükselişini tek bir cihazla kusursuz ölçebildiği için uydu altimetrisine gerek duymaz."
+        },
+        {
+          "id": "c",
+          "text": "Kıyı gelgit ölçerlerini uydu altimetrisinden ayırmak, bölgesel deniz seviyesi yükselişinin daha doğru izlenmesini sağlar."
+        },
+        {
+          "id": "d",
+          "text": "Bölgesel deniz seviyesi yükselişinin izlenmesi, yalnızca kıyı gelgit ölçerleri devre dışı bırakıldığında mümkündür."
+        },
+        {
+          "id": "e",
+          "text": "Uydu altimetrisi kıyı gelgit ölçerleriyle birleştirilse bile oşinograflar bölgesel deniz seviyesi yükselişini izleyemez."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'By coupling satellite altimetry with coastal tide gauges' ve 'track regional sea-level rise more accurately than with either instrument alone' A seçeneğinde birebir çevrilmiştir."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Although automated language translation tools assist travelers with everyday phrases, nuanced legal and medical documents still require qualified human translators.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Otomatik dil çeviri araçları gezginlere günlük ifadelerde yardımcı olsa da incelikli hukuki ve tıbbi belgeler hâlâ nitelikli insan çevirmenler gerektirir."
+        },
+        {
+          "id": "b",
+          "text": "Günlük ifadelerin çevrilmesi, yalnızca hukuki ve tıbbi belgeler önceden tercüme edildiğinde mümkündür."
+        },
+        {
+          "id": "c",
+          "text": "Otomatik dil çeviri araçları gezginlere günlük ifadelerde yardımcı olduğu için hukuki ve tıbbi belgelerde insan çevirmenlere gerek kalmamıştır."
+        },
+        {
+          "id": "d",
+          "text": "Nitelikli insan çevirmenler hukuki ve tıbbi belgeleri çevirebilse de otomatik dil çeviri araçları günlük ifadelerde yetersiz kalmaktadır."
+        },
+        {
+          "id": "e",
+          "text": "İncelikli hukuki ve tıbbi belgeleri çevirmek amacıyla otomatik dil çeviri araçları, insan çevirmenlerin yerini almıştır."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Although' zıtlığı, 'assist travelers with everyday phrases' ve 'nuanced legal and medical documents still require qualified human translators' A seçeneğinde eksiksiz yer alır."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Unless municipalities enforce stricter stormwater runoff standards on new developments, urban streams will face worsening erosion and flash-flood surges.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Belediyeler yeni yapılaşmalarda daha sıkı yağmur suyu akış standartları uygulamadıkça, kent içi akarsular giderek kötüleşen erozyon ve ani taşkın dalgalarıyla karşılaşacaktır."
+        },
+        {
+          "id": "b",
+          "text": "Ani taşkın dalgalarının önlenmesi, yalnızca tüm kent içi akarsuların beton kanallara kapatılmasıyla sağlanabilir."
+        },
+        {
+          "id": "c",
+          "text": "Belediyeler yeni yapılaşmalarda yağmur suyu akış standartları uygulasa bile kent içi akarsular erozyon ve taşkınlardan hiç etkilenmeyecektir."
+        },
+        {
+          "id": "d",
+          "text": "Yağmur suyu akış standartları kent içi akarsularda erozyonu artırdığı için belediyeler kısıtlamaları kaldırmalıdır."
+        },
+        {
+          "id": "e",
+          "text": "Kent içi akarsular ani taşkın dalgalarıyla karşılaşmadığı sürece belediyelerin yağmur suyu standartları getirmesine gerek yoktur."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Unless municipalities enforce stricter stormwater runoff standards on new developments' ve sonuç cümlesi A seçeneğinde anlam kaybı olmadan aktarılmıştır."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Araştırmacılar, kentsel ısı adalarını termal kızılötesi görüntülerle haritalayarak gölgelik ağaçlandırma ve serin çatı yatırımlarını en savunmasız mahallelere yönlendirebilir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Researchers worsen urban heat islands by mapping neighborhoods with thermal infrared imagery instead of planting shade trees."
+        },
+        {
+          "id": "b",
+          "text": "Directing shade-tree planting to vulnerable neighborhoods requires avoiding thermal infrared imagery during summer heatwaves."
+        },
+        {
+          "id": "c",
+          "text": "Although mapping urban heat islands with thermal infrared imagery identifies hot streets, it cannot guide cool-roof investments."
+        },
+        {
+          "id": "d",
+          "text": "Urban heat islands disappear automatically whenever researchers map neighborhoods with thermal infrared cameras."
+        },
+        {
+          "id": "e",
+          "text": "By mapping urban heat islands with thermal infrared imagery, researchers can direct shade-tree planting and cool-roof investments to the most vulnerable neighborhoods."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'haritalayarak' ('By mapping'), 'gölgelik ağaçlandırma ve serin çatı yatırımlarını en savunmasız mahallelere yönlendirebilir' ('can direct shade-tree planting and cool-roof investments to the most vulnerable neighborhoods') E seçeneğinde birebir eşleşir."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Arkeobotanik kanıtların radyokarbon tarihlemesiyle bütünleştirilmesi, eski tarım topluluklarının evcilleştirilmiş tahılları ne zaman benimsediğini daha kesin biçimde ortaya koymaktadır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Integrating archaeobotanical evidence with radiocarbon dating reveals more precisely when ancient farming communities adopted domesticated cereals."
+        },
+        {
+          "id": "b",
+          "text": "Although radiocarbon dating is combined with archaeobotanical evidence, the adoption of domesticated cereals remains completely unknowable."
+        },
+        {
+          "id": "c",
+          "text": "Revealing when ancient communities adopted domesticated cereals requires discarding archaeobotanical seeds before laboratory dating."
+        },
+        {
+          "id": "d",
+          "text": "Domesticated cereals appeared in ancient settlements only after radiocarbon dating stopped working on charred grains."
+        },
+        {
+          "id": "e",
+          "text": "Archaeobotanical evidence prevents radiocarbon dating from determining when ancient farming communities cultivated wild plants."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Arkeobotanik kanıtların radyokarbon tarihlemesiyle bütünleştirilmesi' ('Integrating archaeobotanical evidence with radiocarbon dating') ve 'eski tarım topluluklarının evcilleştirilmiş tahılları ne zaman benimsediğini daha kesin biçimde ortaya koymaktadır' A seçeneğinde birebir eşleşir."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Elektrik dağıtım şebekelerinde akıllı sayaçlar ve talep yanıtı programları yaygınlaştırılmadıkça, yenilenebilir enerji üretimindeki ani dalgalanmaları dengelemek giderek maliyetli hale gelecektir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Unless smart meters and demand-response programs are expanded across power distribution grids, balancing sudden fluctuations in renewable energy generation will become increasingly costly."
+        },
+        {
+          "id": "b",
+          "text": "Demand-response programs increase balancing costs on power grids whenever smart meters operate reliably."
+        },
+        {
+          "id": "c",
+          "text": "Even when smart meters and demand-response programs are expanded across power distribution grids, renewable energy generation never fluctuates."
+        },
+        {
+          "id": "d",
+          "text": "Although renewable energy generation fluctuates, demand-response programs cannot be deployed on distribution grids."
+        },
+        {
+          "id": "e",
+          "text": "Smart meters on power distribution grids are needed only after renewable energy generation ceases completely."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'yaygınlaştırılmadıkça' ('Unless ... are expanded'), 'akıllı sayaçlar ve talep yanıtı programları' ('smart meters and demand-response programs') ve sonuç cümlesi A seçeneğinde eksiksiz çevrilmiştir."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Biochar—a porous, carbon-rich charcoal produced by heating agricultural or forestry residues in a low-oxygen environment through pyrolysis—has drawn growing interest as a soil amendment. When incorporated into degraded or sandy soils, biochar's intricate pore network improves water-holding capacity, retains plant nutrients against leaching, and provides microhabitats for beneficial soil microbes. Because much of its carbon is locked in stable aromatic structures that resist microbial breakdown for centuries, biochar can also sequester carbon over long timescales. However, its agricultural performance varies widely depending on feedstock type, pyrolysis temperature, soil pH, and application rate.",
+      "question_text": "How is biochar produced according to the opening sentence?",
+      "options": [
+        {
+          "id": "a",
+          "text": "By freezing agricultural residues at subzero temperatures"
+        },
+        {
+          "id": "b",
+          "text": "By compressing wet clay under deep ocean sediment for millennia"
+        },
+        {
+          "id": "c",
+          "text": "By dissolving limestone blocks in acidic river water"
+        },
+        {
+          "id": "d",
+          "text": "By burning green leaves in open air until only white ash remains"
+        },
+        {
+          "id": "e",
+          "text": "By heating crop or forestry waste in a low-oxygen setting via pyrolysis"
+        }
+      ],
+      "correct": "e",
+      "explanation": "İlk cümlede biyokömürün (biochar) tarımsal veya ormancılık kalıntılarının piroliz yoluyla düşük oksijenli bir ortamda ısıtılmasıyla üretildiği belirtilir."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Biochar—a porous, carbon-rich charcoal produced by heating agricultural or forestry residues in a low-oxygen environment through pyrolysis—has drawn growing interest as a soil amendment. When incorporated into degraded or sandy soils, biochar's intricate pore network improves water-holding capacity, retains plant nutrients against leaching, and provides microhabitats for beneficial soil microbes. Because much of its carbon is locked in stable aromatic structures that resist microbial breakdown for centuries, biochar can also sequester carbon over long timescales. However, its agricultural performance varies widely depending on feedstock type, pyrolysis temperature, soil pH, and application rate.",
+      "question_text": "How does biochar improve degraded or sandy soils?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Its porous structure boosts water retention, prevents nutrient leaching, and shelters beneficial soil microbes."
+        },
+        {
+          "id": "b",
+          "text": "It eliminates all beneficial microbes while stripping nutrients from roots."
+        },
+        {
+          "id": "c",
+          "text": "It seals soil pores completely so rainwater runs off without soaking in."
+        },
+        {
+          "id": "d",
+          "text": "It accelerates nutrient leaching during every light rain shower."
+        },
+        {
+          "id": "e",
+          "text": "It turns sandy fields into solid rock slabs within a single growing season."
+        }
+      ],
+      "correct": "a",
+      "explanation": "İkinci cümlede biyokömürün karmaşık gözenek ağının su tutma kapasitesini artırdığı, bitki besinlerini yıkanmaya karşı tuttuğu ve yararlı toprak mikroplarına mikrohabitat sağladığı yazmaktadır."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Biochar—a porous, carbon-rich charcoal produced by heating agricultural or forestry residues in a low-oxygen environment through pyrolysis—has drawn growing interest as a soil amendment. When incorporated into degraded or sandy soils, biochar's intricate pore network improves water-holding capacity, retains plant nutrients against leaching, and provides microhabitats for beneficial soil microbes. Because much of its carbon is locked in stable aromatic structures that resist microbial breakdown for centuries, biochar can also sequester carbon over long timescales. However, its agricultural performance varies widely depending on feedstock type, pyrolysis temperature, soil pH, and application rate.",
+      "question_text": "Why can biochar store carbon over long timescales?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because biochar can only be stored inside sealed steel tanks underground"
+        },
+        {
+          "id": "b",
+          "text": "Because much of its carbon is bound in stable aromatic structures that resist microbial decomposition for centuries"
+        },
+        {
+          "id": "c",
+          "text": "Because sandy soils destroy aromatic carbon structures every winter"
+        },
+        {
+          "id": "d",
+          "text": "Because pyrolysis converts all carbon into gas that escapes immediately into the air"
+        },
+        {
+          "id": "e",
+          "text": "Because soil microbes digest biochar completely within a few days of application"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Üçüncü cümlede karbonunun büyük kısmının yüzyıllar boyunca mikrobiyal parçalanmaya direnen kararlı aromatik yapılarda kilitli olması sayesinde uzun zaman ölçeklerinde karbon tutabildiği ifade edilir."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Biochar—a porous, carbon-rich charcoal produced by heating agricultural or forestry residues in a low-oxygen environment through pyrolysis—has drawn growing interest as a soil amendment. When incorporated into degraded or sandy soils, biochar's intricate pore network improves water-holding capacity, retains plant nutrients against leaching, and provides microhabitats for beneficial soil microbes. Because much of its carbon is locked in stable aromatic structures that resist microbial breakdown for centuries, biochar can also sequester carbon over long timescales. However, its agricultural performance varies widely depending on feedstock type, pyrolysis temperature, soil pH, and application rate.",
+      "question_text": "Which factors influence how well biochar performs in agriculture according to the final sentence?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Feedstock type, pyrolysis temperature, soil pH, and application rate"
+        },
+        {
+          "id": "b",
+          "text": "Cloud altitude and ocean tide schedules alone"
+        },
+        {
+          "id": "c",
+          "text": "The distance between farms and coastal ports"
+        },
+        {
+          "id": "d",
+          "text": "Only the color of farm machinery used to spread it"
+        },
+        {
+          "id": "e",
+          "text": "Identical results across all soils regardless of production conditions"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Son cümlede tarımsal performansının hammadde türüne, piroliz sıcaklığına, toprak pH'ına ve uygulama oranına bağlı olarak büyük ölçüde değiştiği belirtilir."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r2",
+      "passage": "In cognitive ergonomics, 'alert fatigue' occurs when operators in hospitals, control rooms, or cybersecurity centers are bombarded with frequent low-priority or false alarms. Over time, constant auditory and visual notifications desensitize staff, leading to slower response times or inadvertently ignoring critical warnings buried among routine alerts. Engineers combat alert fatigue by raising signal-to-noise ratios—tuning sensor thresholds, suppressing duplicate notifications, grouping correlated events, and reserving urgent tones strictly for actionable emergencies.",
+      "question_text": "What causes 'alert fatigue' in workplaces such as hospitals or control rooms?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Training operators to ignore sensor thresholds permanently"
+        },
+        {
+          "id": "b",
+          "text": "Receiving only one actionable emergency warning per year"
+        },
+        {
+          "id": "c",
+          "text": "Repeated exposure to frequent false alarms or low-priority notifications"
+        },
+        {
+          "id": "d",
+          "text": "Complete silence in monitoring rooms for weeks at a time"
+        },
+        {
+          "id": "e",
+          "text": "Turning off all visual displays during routine shifts"
+        }
+      ],
+      "correct": "c",
+      "explanation": "İlk cümlede hastaneler, kontrol odaları veya siber güvenlik merkezlerindeki operatörlerin sık sık düşük öncelikli veya yanlış alarmlara maruz kalmasıyla alarm yorgunluğunun ortaya çıktığı belirtilir."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "In cognitive ergonomics, 'alert fatigue' occurs when operators in hospitals, control rooms, or cybersecurity centers are bombarded with frequent low-priority or false alarms. Over time, constant auditory and visual notifications desensitize staff, leading to slower response times or inadvertently ignoring critical warnings buried among routine alerts. Engineers combat alert fatigue by raising signal-to-noise ratios—tuning sensor thresholds, suppressing duplicate notifications, grouping correlated events, and reserving urgent tones strictly for actionable emergencies.",
+      "question_text": "What operational risk arises as staff become desensitized by constant alerts?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Slower responses or accidentally overlooking vital warnings mixed in with routine alerts"
+        },
+        {
+          "id": "b",
+          "text": "Automatic resolution of cybersecurity incidents without human review"
+        },
+        {
+          "id": "c",
+          "text": "Elimination of all false alarms across hospital monitors"
+        },
+        {
+          "id": "d",
+          "text": "Faster detection of every critical anomaly without any fatigue"
+        },
+        {
+          "id": "e",
+          "text": "Improved concentration during long night shifts"
+        }
+      ],
+      "correct": "a",
+      "explanation": "İkinci cümlede sürekli işitsel ve görsel bildirimlerin personeli duyarsızlaştırdığı, bunun da daha yavaş tepki sürelerine veya rutin uyarılar arasına gömülü kritik uyarıların istemeden göz ardı edilmesine yol açtığı yazmaktadır."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "In cognitive ergonomics, 'alert fatigue' occurs when operators in hospitals, control rooms, or cybersecurity centers are bombarded with frequent low-priority or false alarms. Over time, constant auditory and visual notifications desensitize staff, leading to slower response times or inadvertently ignoring critical warnings buried among routine alerts. Engineers combat alert fatigue by raising signal-to-noise ratios—tuning sensor thresholds, suppressing duplicate notifications, grouping correlated events, and reserving urgent tones strictly for actionable emergencies.",
+      "question_text": "How do engineers reduce alert fatigue according to the final sentence?",
+      "options": [
+        {
+          "id": "a",
+          "text": "By lowering signal-to-noise ratios across all monitoring tools"
+        },
+        {
+          "id": "b",
+          "text": "By sending duplicate notifications to every screen every second"
+        },
+        {
+          "id": "c",
+          "text": "By disabling all emergency tones during critical failures"
+        },
+        {
+          "id": "d",
+          "text": "By adjusting thresholds, suppressing duplicates, grouping related events, and reserving urgent alarms for actionable emergencies"
+        },
+        {
+          "id": "e",
+          "text": "By adding louder sirens to every routine low-priority status update"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Son cümlede mühendislerin sensör eşiklerini ayarlayarak, yinelenen bildirimleri bastırarak, ilişkili olayları gruplayarak ve acil ses tonlarını yalnızca eylem gerektiren acil durumlara ayırarak sinyal-gürültü oranını yükselttiği ifade edilir."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "In cognitive ergonomics, 'alert fatigue' occurs when operators in hospitals, control rooms, or cybersecurity centers are bombarded with frequent low-priority or false alarms. Over time, constant auditory and visual notifications desensitize staff, leading to slower response times or inadvertently ignoring critical warnings buried among routine alerts. Engineers combat alert fatigue by raising signal-to-noise ratios—tuning sensor thresholds, suppressing duplicate notifications, grouping correlated events, and reserving urgent tones strictly for actionable emergencies.",
+      "question_text": "The word 'desensitize' in the second sentence is closest in meaning to ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "promote to senior management"
+        },
+        {
+          "id": "b",
+          "text": "make hyper-alert and energetic"
+        },
+        {
+          "id": "c",
+          "text": "permanently blind or deafen"
+        },
+        {
+          "id": "d",
+          "text": "make less responsive or attentive"
+        },
+        {
+          "id": "e",
+          "text": "train in advanced surgery"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Sürekli uyarılar nedeniyle çalışanların tepkiselliğinin azalmasını ifade eden 'desensitize' sözcüğü 'make less responsive or attentive' ile eş anlamlıdır."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Subtidal seagrass meadows—flowering marine plants growing in shallow coastal waters—rank among the most productive ecosystems on Earth. Their dense leaf canopies slow water currents, allowing suspended sediment to settle and keeping coastal waters clear, while their extensive root and rhizome mats stabilize seabed sediments against wave erosion. Seagrasses also serve as vital nursery habitats for commercially valuable fish and shellfish and sequester 'blue carbon' in underlying sediments. Yet coastal dredging, nutrient pollution from agricultural runoff, and boat anchor scarring threaten seagrass beds worldwide.",
+      "question_text": "How do seagrass meadows help keep shallow coastal waters clear and stable?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They grow exclusively in deep abyssal trenches where waves never reach."
+        },
+        {
+          "id": "b",
+          "text": "They dissolve coastal rocks into fine silt during winter storms."
+        },
+        {
+          "id": "c",
+          "text": "Their roots pump muddy sediment upward into surface currents continuously."
+        },
+        {
+          "id": "d",
+          "text": "They block all fish and shellfish from entering shallow bays."
+        },
+        {
+          "id": "e",
+          "text": "Their leaf canopies slow currents so sediment settles, while roots and rhizomes anchor the seabed against wave erosion."
+        }
+      ],
+      "correct": "e",
+      "explanation": "İkinci cümlede yoğun yaprak örtülerinin akıntıları yavaşlatarak askıdaki tortunun çökmesini sağladığı ve kıyı sularını berrak tuttuğu, kök ve rizom ağlarının ise deniz tabanını dalga erozyonuna karşı sabitlediği belirtilir."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Subtidal seagrass meadows—flowering marine plants growing in shallow coastal waters—rank among the most productive ecosystems on Earth. Their dense leaf canopies slow water currents, allowing suspended sediment to settle and keeping coastal waters clear, while their extensive root and rhizome mats stabilize seabed sediments against wave erosion. Seagrasses also serve as vital nursery habitats for commercially valuable fish and shellfish and sequester 'blue carbon' in underlying sediments. Yet coastal dredging, nutrient pollution from agricultural runoff, and boat anchor scarring threaten seagrass beds worldwide.",
+      "question_text": "Which ecological and climate roles are highlighted in the third sentence?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Preventing all marine organisms from reproducing near shorelines"
+        },
+        {
+          "id": "b",
+          "text": "Releasing large quantities of methane into coastal atmospheres"
+        },
+        {
+          "id": "c",
+          "text": "Producing fossil fuels directly inside shallow coastal lagoons"
+        },
+        {
+          "id": "d",
+          "text": "Providing nursery habitats for fish and shellfish and storing 'blue carbon' in seabed sediments"
+        },
+        {
+          "id": "e",
+          "text": "Replacing coral reefs across deep open oceans"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Üçüncü cümlede deniz çayırlarının ticari değeri olan balık ve kabuklular için hayati üreme/büyüme alanları sunduğu ve alttaki tortularda 'mavi karbon' depoladığı yazmaktadır."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Subtidal seagrass meadows—flowering marine plants growing in shallow coastal waters—rank among the most productive ecosystems on Earth. Their dense leaf canopies slow water currents, allowing suspended sediment to settle and keeping coastal waters clear, while their extensive root and rhizome mats stabilize seabed sediments against wave erosion. Seagrasses also serve as vital nursery habitats for commercially valuable fish and shellfish and sequester 'blue carbon' in underlying sediments. Yet coastal dredging, nutrient pollution from agricultural runoff, and boat anchor scarring threaten seagrass beds worldwide.",
+      "question_text": "Which human pressures threaten seagrass beds globally according to the final sentence?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Excessive protection inside marine no-anchor zones"
+        },
+        {
+          "id": "b",
+          "text": "Coastal dredging, agricultural nutrient pollution, and damage from boat anchors"
+        },
+        {
+          "id": "c",
+          "text": "High-altitude mountain logging and desert dust storms"
+        },
+        {
+          "id": "d",
+          "text": "Overgrowth of deep-sea hydrothermal vent worms"
+        },
+        {
+          "id": "e",
+          "text": "Complete absence of sunlight in shallow tropical bays"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Son cümlede kıyı taraması (dredging), tarımsal akıştan kaynaklanan besin kirliliği ve tekne çapası izlerinin dünya genelinde deniz çayırı yataklarını tehdit ettiği belirtilir."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Subtidal seagrass meadows—flowering marine plants growing in shallow coastal waters—rank among the most productive ecosystems on Earth. Their dense leaf canopies slow water currents, allowing suspended sediment to settle and keeping coastal waters clear, while their extensive root and rhizome mats stabilize seabed sediments against wave erosion. Seagrasses also serve as vital nursery habitats for commercially valuable fish and shellfish and sequester 'blue carbon' in underlying sediments. Yet coastal dredging, nutrient pollution from agricultural runoff, and boat anchor scarring threaten seagrass beds worldwide.",
+      "question_text": "What is the main focus of the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "How to dredge coastal harbors for deep-draft container ships"
+        },
+        {
+          "id": "b",
+          "text": "Why flowering plants cannot survive in saltwater environments"
+        },
+        {
+          "id": "c",
+          "text": "How agricultural runoff improves water clarity in bays"
+        },
+        {
+          "id": "d",
+          "text": "The history of commercial anchor manufacturing"
+        },
+        {
+          "id": "e",
+          "text": "The ecological functions, carbon-storage value, and human threats facing coastal seagrass meadows"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Parça kıyı deniz çayırlarının su berraklığı, erozyon önleme, üreme alanı ve mavi karbon işlevleri ile karşılaştıkları insan kaynaklı tehditleri özetler."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r4",
+      "passage": "In typography and editorial design, 'legibility' refers to how easily individual characters can be distinguished from one another—affected by letterform clarity, x-height, stroke contrast, and counter openness—whereas 'readability' describes how comfortably blocks of text can be read over time. Even a highly legible typeface can become tiring to read if line lengths are excessively wide, line spacing is cramped, or contrast between text and background is poor. Conversely, generous margins, balanced line leading, and clear typographic hierarchy guide the reader's eye smoothly across paragraphs and headings.",
+      "question_text": "How does the passage distinguish 'legibility' from 'readability'?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Legibility concerns distinguishing individual characters, while readability concerns how comfortably continuous text blocks can be read."
+        },
+        {
+          "id": "b",
+          "text": "Legibility and readability are identical terms with no distinction in design."
+        },
+        {
+          "id": "c",
+          "text": "Legibility depends on wide margins, while readability depends solely on single letters."
+        },
+        {
+          "id": "d",
+          "text": "Legibility applies exclusively to spoken audio, while readability applies to street signs."
+        },
+        {
+          "id": "e",
+          "text": "Legibility refers to paper weight, while readability refers only to ink price."
+        }
+      ],
+      "correct": "a",
+      "explanation": "İlk cümlede 'legibility'nin tek tek harflerin birbirinden ne kadar kolay ayırt edilebildiğini, 'readability'nin ise metin bloklarının zaman içinde ne kadar rahat okunabildiğini ifade ettiği açıklanır."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r4",
+      "passage": "In typography and editorial design, 'legibility' refers to how easily individual characters can be distinguished from one another—affected by letterform clarity, x-height, stroke contrast, and counter openness—whereas 'readability' describes how comfortably blocks of text can be read over time. Even a highly legible typeface can become tiring to read if line lengths are excessively wide, line spacing is cramped, or contrast between text and background is poor. Conversely, generous margins, balanced line leading, and clear typographic hierarchy guide the reader's eye smoothly across paragraphs and headings.",
+      "question_text": "What can make a very legible typeface tiring to read according to the second sentence?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Open letter counters and clear character shapes"
+        },
+        {
+          "id": "b",
+          "text": "Balanced line spacing and high contrast on clean paper"
+        },
+        {
+          "id": "c",
+          "text": "Generous page margins and clear heading hierarchy"
+        },
+        {
+          "id": "d",
+          "text": "Short paragraphs separated by clear subheadings"
+        },
+        {
+          "id": "e",
+          "text": "Overly long lines, tight line spacing, or weak contrast between text and background"
+        }
+      ],
+      "correct": "e",
+      "explanation": "İkinci cümlede satır uzunluklarının aşırı geniş olması, satır aralığının sıkışık olması veya metin ile arka plan arasındaki kontrastın zayıf olması durumunda çok okunaklı bir yazı tipinin bile yorucu hale gelebileceği yazmaktadır."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r4",
+      "passage": "In typography and editorial design, 'legibility' refers to how easily individual characters can be distinguished from one another—affected by letterform clarity, x-height, stroke contrast, and counter openness—whereas 'readability' describes how comfortably blocks of text can be read over time. Even a highly legible typeface can become tiring to read if line lengths are excessively wide, line spacing is cramped, or contrast between text and background is poor. Conversely, generous margins, balanced line leading, and clear typographic hierarchy guide the reader's eye smoothly across paragraphs and headings.",
+      "question_text": "Which layout choices help guide the reader's eye smoothly across text?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Low-contrast gray text printed over busy dark patterns"
+        },
+        {
+          "id": "b",
+          "text": "Cramped lines with identical font sizes for all titles and body text"
+        },
+        {
+          "id": "c",
+          "text": "Eliminating all headings and spacing from long documents"
+        },
+        {
+          "id": "d",
+          "text": "Wall-to-wall lines of text with zero margins or paragraph breaks"
+        },
+        {
+          "id": "e",
+          "text": "Generous margins, well-balanced line spacing (leading), and clear typographic hierarchy"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Son cümlede cömert kenar boşluklarının, dengeli satır aralığının (line leading) ve net tipografik hiyerarşinin okuyucunun gözünü paragraflar ve başlıklar boyunca akıcı biçimde yönlendirdiği belirtilir."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "In typography and editorial design, 'legibility' refers to how easily individual characters can be distinguished from one another—affected by letterform clarity, x-height, stroke contrast, and counter openness—whereas 'readability' describes how comfortably blocks of text can be read over time. Even a highly legible typeface can become tiring to read if line lengths are excessively wide, line spacing is cramped, or contrast between text and background is poor. Conversely, generous margins, balanced line leading, and clear typographic hierarchy guide the reader's eye smoothly across paragraphs and headings.",
+      "question_text": "The word 'cramped' in the second sentence is closest in meaning to ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "narrow and tightly crowded"
+        },
+        {
+          "id": "b",
+          "text": "brightly illuminated"
+        },
+        {
+          "id": "c",
+          "text": "carefully proofread"
+        },
+        {
+          "id": "d",
+          "text": "randomly italicized"
+        },
+        {
+          "id": "e",
+          "text": "generously wide and airy"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Sıkışık satır aralığını niteleyen 'cramped' sözcüğü 'narrow and tightly crowded' ile eş anlamlıdır."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r5",
+      "passage": "In spaceflight engineering, 'aerobraking' uses controlled passes through a planet's upper atmosphere to gradually reduce a spacecraft's orbital velocity and lower its apoapsis without burning large amounts of propellant. By skimming thin atmospheric layers where aerodynamic drag gently slows the craft, mission planners can save substantial fuel mass for scientific instruments or longer orbital operations. However, aerobraking demands precise navigation and thermal modeling because atmospheric density fluctuates with solar activity and planetary seasons; dipping too deeply can overheat solar arrays or structural panels.",
+      "question_text": "What is the main advantage of aerobraking for planetary spacecraft missions?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It accelerates spacecraft out of planetary orbit without using any guidance sensors."
+        },
+        {
+          "id": "b",
+          "text": "It doubles propellant consumption during every upper-atmosphere pass."
+        },
+        {
+          "id": "c",
+          "text": "It lowers orbital speed and altitude using atmospheric drag, conserving large amounts of propellant."
+        },
+        {
+          "id": "d",
+          "text": "It allows spacecraft to operate without solar arrays or thermal protection."
+        },
+        {
+          "id": "e",
+          "text": "It eliminates all aerodynamic heating even during deep dives into thick lower atmospheres."
+        }
+      ],
+      "correct": "c",
+      "explanation": "İlk iki cümlede aerobraking tekniğinin büyük miktarda yakıt harcamadan gezegenin üst atmosferinden kontrollü geçişlerle yörünge hızını düşürdüğü ve bilimsel cihazlar veya daha uzun görevler için yakıt kütlesinden tasarruf sağladığı belirtilir."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r5",
+      "passage": "In spaceflight engineering, 'aerobraking' uses controlled passes through a planet's upper atmosphere to gradually reduce a spacecraft's orbital velocity and lower its apoapsis without burning large amounts of propellant. By skimming thin atmospheric layers where aerodynamic drag gently slows the craft, mission planners can save substantial fuel mass for scientific instruments or longer orbital operations. However, aerobraking demands precise navigation and thermal modeling because atmospheric density fluctuates with solar activity and planetary seasons; dipping too deeply can overheat solar arrays or structural panels.",
+      "question_text": "Why does aerobraking require accurate navigation and thermal modeling?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because spacecraft must land on the surface during every aerobraking pass."
+        },
+        {
+          "id": "b",
+          "text": "Because solar arrays generate more power when overheated in dense air."
+        },
+        {
+          "id": "c",
+          "text": "Because planetary atmospheres remain completely uniform regardless of solar storms or seasons."
+        },
+        {
+          "id": "d",
+          "text": "Because upper-atmosphere density varies with solar activity and seasons, and dipping too low can overheat panels."
+        },
+        {
+          "id": "e",
+          "text": "Because aerodynamic drag increases fuel reserves inside propellant tanks."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Son cümlede atmosfer yoğunluğunun güneş aktivitesi ve gezegen mevsimleriyle dalgalanması ve çok derine dalmanın güneş panellerini veya yapısal panelleri aşırı ısıtabilmesi nedeniyle hassas navigasyon ve ısıl modelleme gerektiği yazmaktadır."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r5",
+      "passage": "In spaceflight engineering, 'aerobraking' uses controlled passes through a planet's upper atmosphere to gradually reduce a spacecraft's orbital velocity and lower its apoapsis without burning large amounts of propellant. By skimming thin atmospheric layers where aerodynamic drag gently slows the craft, mission planners can save substantial fuel mass for scientific instruments or longer orbital operations. However, aerobraking demands precise navigation and thermal modeling because atmospheric density fluctuates with solar activity and planetary seasons; dipping too deeply can overheat solar arrays or structural panels.",
+      "question_text": "What can happen if a spacecraft dips too deeply into the atmosphere during an aerobraking pass?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Its orbital velocity increases to escape speed immediately."
+        },
+        {
+          "id": "b",
+          "text": "Solar activity stops affecting atmospheric density."
+        },
+        {
+          "id": "c",
+          "text": "Its solar arrays or structural panels can overheat."
+        },
+        {
+          "id": "d",
+          "text": "Aerodynamic drag drops to zero in denser air layers."
+        },
+        {
+          "id": "e",
+          "text": "Its fuel tanks refill automatically from atmospheric gases."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Son cümlenin sonunda çok derine dalmanın güneş panellerini veya yapısal panelleri aşırı ısıtabileceği ('dipping too deeply can overheat solar arrays or structural panels') açıkça belirtilir."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r5",
+      "passage": "In spaceflight engineering, 'aerobraking' uses controlled passes through a planet's upper atmosphere to gradually reduce a spacecraft's orbital velocity and lower its apoapsis without burning large amounts of propellant. By skimming thin atmospheric layers where aerodynamic drag gently slows the craft, mission planners can save substantial fuel mass for scientific instruments or longer orbital operations. However, aerobraking demands precise navigation and thermal modeling because atmospheric density fluctuates with solar activity and planetary seasons; dipping too deeply can overheat solar arrays or structural panels.",
+      "question_text": "The word 'skimming' in the second sentence is closest in meaning to ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "drilling beneath the rocky crust of"
+        },
+        {
+          "id": "b",
+          "text": "crashing vertically into the core of"
+        },
+        {
+          "id": "c",
+          "text": "halting motionless above"
+        },
+        {
+          "id": "d",
+          "text": "passing lightly along the outer edge of"
+        },
+        {
+          "id": "e",
+          "text": "igniting rockets inside"
+        }
+      ],
+      "correct": "d",
+      "explanation": "İnce atmosfer katmanlarını teğet geçerek/hafifçe sıyırarak ilerlemeyi anlatan 'skimming' sözcüğü 'passing lightly along the outer edge of' ile eş anlamlıdır."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Arda: Why did our database query slow down dramatically after we added a new filter on the order timestamp column?\nMelis: ----\nArda: Good catch—creating a composite index covering both customer ID and order timestamp will restore fast lookups.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Composite indexes prevent databases from ever filtering by customer ID."
+        },
+        {
+          "id": "b",
+          "text": "Database indexes slow down queries by reading every table row twice."
+        },
+        {
+          "id": "c",
+          "text": "Filtering by timestamp always runs instantaneously even on unindexed billion-row tables."
+        },
+        {
+          "id": "d",
+          "text": "Sequential full-table scans require zero disk or memory bandwidth."
+        },
+        {
+          "id": "e",
+          "text": "There may be no index supporting that new filter condition, forcing the database engine to scan millions of rows sequentially."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Arda'nın hem müşteri kimliğini hem sipariş zaman damgasını kapsayan bileşik bir dizin (composite index) oluşturma yanıtı, Melis'in yeni filtre koşulunu destekleyen bir dizin olmaması nedeniyle veritabanının milyonlarca satırı sıralı taramak zorunda kalmış olabileceği tespitine doğrudan yanıttır."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Prof. Kılıç: Your literature review summarizes thirty articles one by one, but the reader cannot tell how those studies relate to each other or where the research gap lies.\nÖğrenci: How can I reorganize the section?\nProf. Kılıç: ----\nÖğrenci: Got it—grouping studies thematically by methods and findings will highlight agreements, debates, and the exact gap my study addresses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Delete all citations so readers cannot trace any earlier research."
+        },
+        {
+          "id": "b",
+          "text": "Synthesize the literature thematically around key debates, methodologies, and unresolved gaps rather than listing summaries chronologically."
+        },
+        {
+          "id": "c",
+          "text": "Add thirty more disconnected summaries in random alphabetical order."
+        },
+        {
+          "id": "d",
+          "text": "Repeat the abstract of each paper verbatim without commentary."
+        },
+        {
+          "id": "e",
+          "text": "Claim that no research gaps exist anywhere in your field."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Öğrencinin çalışmaları yöntem ve bulgulara göre tematik gruplandırarak uzlaşıları, tartışmaları ve çalışmasının ele aldığı boşluğu vurgulama yanıtı, Prof. Kılıç'ın literatürü ana tartışmalar, yöntemler ve çözülmemiş boşluklar etrafında tematik sentezleme önerisiyle birebir örtüşür."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Ceren: Why do civil engineers place geotextile filter fabrics beneath crushed-stone road bases on soft clay subgrades?\nLevent: ----\nCeren: Right—keeping the soft clay from pumping up into the gravel preserves drainage and load-bearing strength.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Soft clay never migrates upward into gravel layers under traffic loads."
+        },
+        {
+          "id": "b",
+          "text": "Impermeable plastic sheets trap water inside road bases to soften clay subgrades."
+        },
+        {
+          "id": "c",
+          "text": "The permeable fabric separates soft clay from coarse aggregate while allowing water to drain without soil migration."
+        },
+        {
+          "id": "d",
+          "text": "Crushed stone floats naturally above soft clay without any separation layer."
+        },
+        {
+          "id": "e",
+          "text": "Geotextile fabrics dissolve soft clay into liquid mud beneath heavy trucks."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Ceren'in yumuşak kilin çakılın içine yükselmesini önlemenin drenajı ve yük taşıma dayanımını koruduğu yorumu, Levent'in geçirgen kumaşın yumuşak kili kaba agregadan ayırırken toprak göçü olmadan suyun süzülmesine izin verdiği açıklamasına dayanır."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Ozan: Our community workshop set up a tool-lending library alongside repair clinics for small household appliances last year.\nDerya: Did residents actually repair items instead of throwing them away?\nOzan: ----\nDerya: That makes sense—many people want to fix broken items but lack specialized screwdrivers, multimeters, or guidance.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Multimeters and screwdrivers prevented anyone from opening broken appliance cases."
+        },
+        {
+          "id": "b",
+          "text": "Volunteer mentors discouraged residents from ever repairing household items."
+        },
+        {
+          "id": "c",
+          "text": "No—residents threw away every working appliance in town as soon as the clinic opened."
+        },
+        {
+          "id": "d",
+          "text": "Tool-lending libraries charged more than buying brand-new appliances every week."
+        },
+        {
+          "id": "e",
+          "text": "Yes—hundreds of lamps, toasters, and bicycles were fixed once residents had access to diagnostic tools and volunteer mentors."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Derya'nın birçok insanın bozuk eşyaları onarmak istediği ancak özel tornavida, multimetre veya rehberlikten yoksun olduğu yanıtı, Ozan'ın sakinler teşhis araçlarına ve gönüllü rehberlere erişince yüzlerce lamba, ekmek kızartma makinesi ve bisikletin onarıldığı açıklamasından çıkar."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "İrem: Why did the hospital pharmacy switch to barcode scanning at the patient bedside before administering medications?\nDr. Şahin: ----\nİrem: So nurses can verify the right patient, drug, dose, route, and time automatically right before administration.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Electronic medication records automatically administer pills without nursing staff."
+        },
+        {
+          "id": "b",
+          "text": "Barcode scanners slow down care by hiding patient allergy alerts from nurses."
+        },
+        {
+          "id": "c",
+          "text": "Bedside scanning replaces the need to check patient wristbands before giving drugs."
+        },
+        {
+          "id": "d",
+          "text": "Look-alike medication packages never cause dosing errors in busy hospital wards."
+        },
+        {
+          "id": "e",
+          "text": "Scanning both the patient wristband and medication package catches look-alike drug or dosing mismatches in real time."
+        }
+      ],
+      "correct": "e",
+      "explanation": "İrem'in hemşirelerin uygulamadan hemen önce doğru hasta, ilaç, doz, yol ve zamanı otomatik doğrulayabilmesi çıkarımı, Dr. Şahin'in hem hasta bilekliğini hem ilaç paketini taramanın benzer görünümlü ilaç veya doz uyumsuzluklarını gerçek zamanlı yakaladığı açıklamasıyla uyumludur."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Only after engineers isolated the ground-loop interference did baseline noise on the seismic sensors drop low enough to detect microearthquakes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Seismic sensors remained unable to detect microearthquakes even after engineers isolated the ground-loop interference."
+        },
+        {
+          "id": "b",
+          "text": "Isolating the ground-loop interference caused baseline noise on the seismic sensors to spike above microearthquake levels."
+        },
+        {
+          "id": "c",
+          "text": "Engineers isolated the ground-loop interference without ever checking whether seismic sensors detected microearthquakes."
+        },
+        {
+          "id": "d",
+          "text": "Baseline noise on the seismic sensors had already dropped low enough to detect microearthquakes long before engineers isolated the ground-loop interference."
+        },
+        {
+          "id": "e",
+          "text": "Baseline noise on the seismic sensors fell sufficiently to detect microearthquakes only once engineers isolated the ground-loop interference."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Only after X did Y' devrik zaman yapısı E seçeneğinde 'Y only once X' ile anlam ve zaman açısından birebir eşleşir."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Although desalinating seawater provides drought-resilient freshwater for coastal cities, managing concentrated brine discharge and energy use remains critical.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Concentrated brine discharge improves marine habitats automatically without careful diffuser design."
+        },
+        {
+          "id": "b",
+          "text": "Drought-resilient freshwater can only be obtained by shutting down coastal desalination plants."
+        },
+        {
+          "id": "c",
+          "text": "Seawater desalination operates without electricity and produces zero concentrated brine along coastal shorelines."
+        },
+        {
+          "id": "d",
+          "text": "While seawater desalination supplies coastal cities with drought-proof freshwater, handling concentrated brine disposal and power consumption remains essential."
+        },
+        {
+          "id": "e",
+          "text": "Energy use and brine discharge are irrelevant because coastal cities never experience droughts."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Although' zıtlığı ('While'), 'provides drought-resilient freshwater for coastal cities' ve 'managing concentrated brine discharge and energy use remains critical' D seçeneğinde tam karşılığını bulur."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Had agricultural cooperatives not invested in shared cold-storage warehouses, post-harvest spoilage of perishable fruit crops would have remained above thirty percent.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cold-storage warehouses have no effect on post-harvest spoilage rates for perishable fruit crops."
+        },
+        {
+          "id": "b",
+          "text": "Perishable fruit crops never spoil after harvest even without refrigeration."
+        },
+        {
+          "id": "c",
+          "text": "Post-harvest spoilage exceeded thirty percent solely because cooperatives invested in cold-storage facilities."
+        },
+        {
+          "id": "d",
+          "text": "Investing in shared cold-storage warehouses kept post-harvest spoilage of perishable fruit below thirty percent because cooperatives built those facilities."
+        },
+        {
+          "id": "e",
+          "text": "Agricultural cooperatives closed all shared cold-storage warehouses, which reduced post-harvest fruit spoilage to zero."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Tarım kooperatifleri ortak soğuk hava depolarına yatırım yapmamış olsaydı çabuk bozulan meyve ürünlerinde hasat sonrası bozulmanın yüzde otuzun üzerinde kalacağını anlatan Type 3 koşul cümlesi, D seçeneğinde bu yatırımların bozulmayı yüzde otuzun altında tuttuğu gerçeğiyle eş anlamlı kurulmuştur."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "So sensitive have modern mass spectrometers become that analytical chemists can now detect trace pesticide residues at parts-per-trillion levels.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Modern mass spectrometers remain too insensitive for chemists to detect pesticide residues at trace concentrations."
+        },
+        {
+          "id": "b",
+          "text": "Analytical chemists avoid mass spectrometers because high sensitivity obscures pesticide residues in food samples."
+        },
+        {
+          "id": "c",
+          "text": "Mass spectrometers became sensitive only in laboratories that prohibit pesticide residue testing."
+        },
+        {
+          "id": "d",
+          "text": "Trace pesticide residues increase automatically whenever samples are analyzed by mass spectrometry."
+        },
+        {
+          "id": "e",
+          "text": "Modern mass spectrometers have achieved enough sensitivity that analytical chemists can now identify trace pesticide residues down to parts-per-trillion concentrations."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'So sensitive have X become that Y' devrik neden-sonuç yapısı E seçeneğinde 'X have achieved enough sensitivity that Y' biçiminde birebir karşılığını bulur."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Urban daylighting projects uncover streams that were previously buried inside underground culverts and restore open, vegetated channels through parks and neighborhoods. Reopening buried streams improves aquatic habitat connectivity, creates cooler green corridors, and expands flood storage capacity during heavy rainstorms. ----. Careful stormwater quality controls and community engagement ensure restored channels remain clean, safe, and valued public amenities.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Consequently, burying streams inside concrete pipes always creates cooler parks and richer fish habitats"
+        },
+        {
+          "id": "b",
+          "text": "Moreover, daylighting streams eliminates all need for stormwater quality management"
+        },
+        {
+          "id": "c",
+          "text": "Therefore, utility relocation is never needed when excavating beneath crowded city streets"
+        },
+        {
+          "id": "d",
+          "text": "However, retrofitting culverts beneath dense streets requires substantial excavation and utility relocation"
+        },
+        {
+          "id": "e",
+          "text": "In contrast, open vegetated channels hold less stormwater during cloudbursts than narrow culverts"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Gün yüzüne çıkarılan akarsuların faydaları anlatıldıktan sonra yoğun sokaklar altındaki menfezleri dönüştürmenin önemli kazı ve altyapı deplasesi gerektirdiğini belirten D seçeneği, son cümledeki dikkatli planlama ve toplum katılımına akıcı geçiş sağlar."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Oxbow lakes form when a wide meander loop of a mature river is cut off from the main channel during high water or gradual bank erosion. Once sediment deposition seals off the ends of the abandoned bend, a crescent-shaped standing water body remains beside the active river. ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Consequently, river meanders straighten into fast mountain waterfalls within a single afternoon."
+        },
+        {
+          "id": "b",
+          "text": "Over time, these quiet backwaters develop rich wetland vegetation and serve as important breeding habitats for amphibians and waterfowl."
+        },
+        {
+          "id": "c",
+          "text": "Moreover, oxbow lakes form exclusively inside steep volcanic craters."
+        },
+        {
+          "id": "d",
+          "text": "Therefore, crescent-shaped lakes never form along meandering lowland floodplains."
+        },
+        {
+          "id": "e",
+          "text": "In contrast, sediment deposition keeps abandoned river bends permanently connected to swift main currents."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Kopmuş menderes kıvrımının hilal biçimli durgun bir su kütlesine (oxbow lake) dönüşmesinin ardından zamanla bu sakin durgun suların zengin sulak alan bitki örtüsü geliştirdiğini ve amfibiler ile su kuşları için önemli üreme alanları sunduğunu belirten B seçeneği paragrafı doğal biçimde tamamlar."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Structured peer code reviews help engineering teams catch logic defects, security oversights, and maintainability issues before changes reach production. Beyond improving software quality, reviewing pull requests spreads architectural knowledge across junior and senior developers alike. ----. Keeping pull requests small and focusing feedback on code behavior rather than personal style keeps review turnaround fast and constructive.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yet overly large pull requests or vague, nitpicky comments can stall delivery and frustrate contributors"
+        },
+        {
+          "id": "b",
+          "text": "Therefore, teams should merge unreviewed code directly into production during peak traffic"
+        },
+        {
+          "id": "c",
+          "text": "In contrast, peer code reviews prevent junior developers from learning system architecture"
+        },
+        {
+          "id": "d",
+          "text": "Consequently, giant thousand-line pull requests are reviewed faster and with fewer errors than small changes"
+        },
+        {
+          "id": "e",
+          "text": "Moreover, focusing reviews on personal style preferences eliminates all security vulnerabilities"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Sonraki cümlede çekme isteklerini (pull requests) küçük tutmanın ve geri bildirimi kişisel üslup yerine kod davranışına odaklamanın inceleme süresini hızlı ve yapıcı kıldığı söylendiği için, aşırı büyük pull request'lerin veya belirsiz/kılı kırk yaran yorumların teslimatı yavaşlatıp katkıda bulunanları yıldırılabileceğini belirten A seçeneği tam köprü kurar."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Peatlands cover only about three percent of Earth's land surface yet store more carbon in waterlogged organic soils than all the world's forests combined. Because high water tables deprive microbes of oxygen, partially decayed plant matter accumulates layer upon layer over millennia. ----. Rewetting drained peatlands by blocking artificial ditches helps halt ongoing carbon emissions and restore native bog hydrology.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Therefore, blocking drainage ditches increases carbon dioxide emissions from intact bogs"
+        },
+        {
+          "id": "b",
+          "text": "When peatlands are drained for agriculture or forestry, oxygen enters the soil and triggers rapid carbon release"
+        },
+        {
+          "id": "c",
+          "text": "Consequently, draining waterlogged peatlands locks carbon permanently inside dry soil layers"
+        },
+        {
+          "id": "d",
+          "text": "In contrast, high water tables accelerate microbial oxygen consumption and prevent peat accumulation"
+        },
+        {
+          "id": "e",
+          "text": "Moreover, peatlands store less carbon per hectare than bare desert sand dunes"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Turbalıkların yüksek su seviyesi sayesinde binlerce yıl karbon biriktirmesinin ardından tarım veya ormancılık için kurutulduklarında toprağa oksijen girip hızlı karbon salımını tetiklediğini belirten B seçeneği, son cümledeki yeniden ıslatma (rewetting) çözümüne doğrudan bağlanır."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Lidar (Light Detection and Ranging) sensors emit rapid laser pulses and measure return times to generate detailed three-dimensional point clouds of terrain, buildings, and forest canopies.\n(I) Airborne lidar can penetrate gaps in dense tree foliage to reveal underlying ground topography, ancient earthworks, or subtle fault scarps hidden beneath forests.\n(II) Terrestrial and mobile lidar scanners similarly map bridges, tunnels, and streetscapes with millimeter-to-centimeter precision for engineering surveys.\n(III) Traditional Venetian blown-glass mirrors achieved high reflectivity using tin-mercury amalgam backings.\n(IV) Point-cloud classification algorithms separate ground points from vegetation, power lines, and structures for downstream modeling.\n(V) High sensor cost and massive data volumes still require careful flight planning and efficient processing pipelines.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin Lidar teknolojisinin 3B nokta bulutu üretimi, orman altı topografya ve mühendislik haritalaması ile veri işleme gereksinimleri üzerinedir; (III) numaralı cümle geleneksel Venedik üfleme cam aynalarından söz ederek bütünlüğü bozar."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "District heating networks distribute hot water or steam through insulated underground pipes from central heat sources to residential and commercial buildings across a neighborhood.\n(I) By tapping industrial waste heat, geothermal wells, large heat pumps, or combined heat-and-power plants, district systems can decarbonize heating more efficiently than isolated boilers.\n(II) Lowering supply temperatures in modern fourth-generation networks reduces pipe heat losses and eases integration of low-grade renewable heat.\n(III) Medieval illuminated manuscripts used lapis lazuli pigment imported from Badakhshan to produce brilliant ultramarine blues.\n(IV) Pre-insulated piping and leak-detection wires help utilities minimize thermal losses and spot moisture intrusion early.\n(V) Connecting dense urban districts spreads capital infrastructure costs across thousands of heat customers.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Parça bölgesel ısıtma ağlarının (district heating) merkezi ısı kaynakları, dördüncü nesil düşük sıcaklıklı şebekeler, yalıtım ve altyapı ekonomisi hakkındadır; (III) numaralı cümle Orta Çağ tezhipli el yazmalarındaki lapis lazuli pigmentinden bahsederek konu dışı kalır."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "In morphology, derivational affixes attach to root words to create new lexical items that often shift grammatical category or core meaning.\n(I) For example, adding the suffix '-ness' to the adjective 'kind' forms the abstract noun 'kindness,' whereas adding the prefix 'un-' reverses the adjective's polarity to 'unkind.'\n(II) Unlike inflectional endings that mark tense, number, or case without changing a word's basic part of speech, derivational morphology expands a language's dictionary.\n(III) Coral atolls form ring-shaped islands encircling lagoons as volcanic islands subside beneath tropical seas.\n(IV) Speakers routinely coin novel words using productive derivational patterns, such as forming verbs with '-ize' or nouns with '-er.'\n(V) Analyzing derivational structure helps learners decode unfamiliar academic vocabulary from familiar roots and affixes.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin biçimbilimde yapım eklerinin (derivational affixes) yeni sözcük türetme işlevi, çekim eklerinden farkı ve kelime öğrenimine katkısını ele alır; (III) numaralı cümle mercan atollerinin oluşumundan söz ederek akışı bozar."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Passive solar building design optimizes window orientation, thermal mass, shading, and insulation so buildings capture winter sun while blocking excessive summer heat.\n(I) In the northern hemisphere, south-facing glazing admits low-angle winter sunlight onto interior masonry or concrete floors that store heat during the day and release it at night.\n(II) Properly sized roof overhangs or exterior louvers shade those same windows from high-angle summer sun without blocking winter rays.\n(III) Classical Japanese joinery constructs wooden timber frames using interlocking mortise-and-tenon joints without metal nails.\n(IV) High-performance triple glazing and airtight envelopes prevent captured winter warmth from escaping rapidly after sunset.\n(V) Combining passive solar geometry with mechanical ventilation ensures steady indoor comfort across changing seasons.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Parça pasif güneş enerjili bina tasarımının pencere yönelimi, ısıl kütle, gölgeleme ve yalıtım ilkeleri hakkındadır; (III) numaralı cümle geleneksel Japon ahşap geçme tekniğinden bahsederek konudan kopar."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Dendrochronology dates wooden artifacts, historic buildings, and past climate anomalies by matching annual growth-ring width patterns against master regional chronologies.\n(I) Because trees form wider rings in favorable growing years and narrower rings during droughts or cold spells, overlapping ring sequences create a continuous calendar stretching back thousands of years.\n(II) Archaeologists use dendrochronology to pinpoint the exact felling year of roof timbers in ancient structures when bark or outer sapwood rings survive.\n(III) Deep-sea anglerfish attract prey in pitch-black waters using a bioluminescent lure suspended above their jaws.\n(IV) Climate scientists also extract temperature and drought histories from ring density and stable isotope ratios within dated wood layers.\n(V) Cross-dating multiple samples from the same site prevents errors caused by locally missing or false rings.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin dendrokronolojinin ağaç halkası genişlik desenleriyle tarihleme, arkeolojik ahşap analizi ve iklim rekonstrüksiyonu yöntemleri üzerinedir; (III) numaralı cümle derin deniz fener balığından söz ederek bütünlüğü bozar."
+    }
+  ]
+}

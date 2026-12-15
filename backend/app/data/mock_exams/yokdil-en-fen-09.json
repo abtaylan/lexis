@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yokdil",
+  "lang": "en",
+  "field": "fen",
+  "mock_no": 9,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Rapid ---- of permafrost across Arctic tundra regions threatens to release vast quantities of trapped methane into the atmosphere.",
+      "options": [
+        {
+          "id": "a",
+          "text": "cohesion"
+        },
+        {
+          "id": "b",
+          "text": "reluctance"
+        },
+        {
+          "id": "c",
+          "text": "dormancy"
+        },
+        {
+          "id": "d",
+          "text": "abstinence"
+        },
+        {
+          "id": "e",
+          "text": "thawing"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Arktik tundra bölgelerindeki sürekli donmuş toprağın (permafrost) hızlı 'çözülmesi/erimesi' (thawing) metan salınımı tehdidi oluşturur."
+    },
+    {
+      "position": 2,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Because noble gases possess completely filled outer electron shells, they are chemically ---- and rarely form covalent bonds under standard conditions.",
+      "options": [
+        {
+          "id": "a",
+          "text": "inert"
+        },
+        {
+          "id": "b",
+          "text": "permeable"
+        },
+        {
+          "id": "c",
+          "text": "volatile"
+        },
+        {
+          "id": "d",
+          "text": "soluble"
+        },
+        {
+          "id": "e",
+          "text": "fragile"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Soygazların dış elektron kabukları tamamen dolu olduğu için kimyasal olarak 'tepkimesiz/asal' (inert) olmaları bağlama uygundur."
+    },
+    {
+      "position": 3,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Catalytic converters in modern automobiles ---- harmful exhaust pollutants such as carbon monoxide and nitrogen oxides into less toxic gases.",
+      "options": [
+        {
+          "id": "a",
+          "text": "obstruct"
+        },
+        {
+          "id": "b",
+          "text": "aggravate"
+        },
+        {
+          "id": "c",
+          "text": "convert"
+        },
+        {
+          "id": "d",
+          "text": "deplete"
+        },
+        {
+          "id": "e",
+          "text": "impede"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Katalitik konvertörlerin zararlı egzoz kirleticilerini daha az toksik gazlara 'dönüştürmesi' (convert ... into) doğru fiildir."
+    },
+    {
+      "position": 4,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Electromagnetic radiation from distant quasars travels across billions of light-years before reaching terrestrial radio telescopes, where faint signals are ---- amplified.",
+      "options": [
+        {
+          "id": "a",
+          "text": "precisely"
+        },
+        {
+          "id": "b",
+          "text": "scarcely"
+        },
+        {
+          "id": "c",
+          "text": "reluctantly"
+        },
+        {
+          "id": "d",
+          "text": "negligibly"
+        },
+        {
+          "id": "e",
+          "text": "adversely"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Zayıf sinyallerin radyo teleskoplarda 'hassas bir şekilde' (precisely) güçlendirilmesi bağlama en uygun zarftır."
+    },
+    {
+      "position": 5,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "To ---- structural failure during high-magnitude earthquakes, civil engineers incorporate flexible base isolators beneath modern skyscrapers.",
+      "options": [
+        {
+          "id": "a",
+          "text": "disseminate"
+        },
+        {
+          "id": "b",
+          "text": "avert"
+        },
+        {
+          "id": "c",
+          "text": "mimic"
+        },
+        {
+          "id": "d",
+          "text": "instigate"
+        },
+        {
+          "id": "e",
+          "text": "exacerbate"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Şiddetli depremler sırasında yapısal çökmeyi 'önlemek/savuşturmak' (avert) için esnek taban izolatörleri kullanılır."
+    },
+    {
+      "position": 6,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "When lithium-ion batteries are exposed to extreme mechanical puncture, internal short circuits can ---- rapid thermal runaway and fire.",
+      "options": [
+        {
+          "id": "a",
+          "text": "put off"
+        },
+        {
+          "id": "b",
+          "text": "filter out"
+        },
+        {
+          "id": "c",
+          "text": "fall back on"
+        },
+        {
+          "id": "d",
+          "text": "bring about"
+        },
+        {
+          "id": "e",
+          "text": "ward off"
+        }
+      ],
+      "correct": "d",
+      "explanation": "İç kısa devrelerin hızlı termal kaçağa ve yangına 'yol açması/neden olması' (bring about) doğru deyimsel fiildir."
+    },
+    {
+      "position": 7,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Since the launch of orbital weather satellites in the 1960s, meteorologists ---- the accuracy of five-day hurricane track forecasts, which now ---- communities days to prepare.",
+      "options": [
+        {
+          "id": "a",
+          "text": "improve / gave"
+        },
+        {
+          "id": "b",
+          "text": "were improving / have given"
+        },
+        {
+          "id": "c",
+          "text": "improved / gave"
+        },
+        {
+          "id": "d",
+          "text": "had improved / are giving"
+        },
+        {
+          "id": "e",
+          "text": "have improved / give"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Since the launch...' ile günümüze uzanan gelişim için Present Perfect (have improved) ve 'now' ile şimdiki zaman (give) uyumludur."
+    },
+    {
+      "position": 8,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Before Dmitri Mendeleev ---- his periodic table in 1869, chemists ---- dozens of elements without a unified framework to predict the properties of undiscovered ones.",
+      "options": [
+        {
+          "id": "a",
+          "text": "published / had identified"
+        },
+        {
+          "id": "b",
+          "text": "publishes / were identifying"
+        },
+        {
+          "id": "c",
+          "text": "has published / would identify"
+        },
+        {
+          "id": "d",
+          "text": "had published / identify"
+        },
+        {
+          "id": "e",
+          "text": "was publishing / have identified"
+        }
+      ],
+      "correct": "a",
+      "explanation": "1869'da periyodik tabloyu yayımlamasından (published) daha önce kimyagerlerin düzinelerce elementi tanımlamış olması Past Perfect (had identified) gerektirir."
+    },
+    {
+      "position": 9,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Aerospace engineers calculate that the planetary lander ---- on the rocky Martian ridge if its autonomous hazard-avoidance radar had not redirected it during descent.",
+      "options": [
+        {
+          "id": "a",
+          "text": "can crash"
+        },
+        {
+          "id": "b",
+          "text": "might have crashed"
+        },
+        {
+          "id": "c",
+          "text": "should crash"
+        },
+        {
+          "id": "d",
+          "text": "must be crashing"
+        },
+        {
+          "id": "e",
+          "text": "would rather crash"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Type 3 koşul cümlesi (if its radar had not redirected) ana cümlede geçmiş olasılık bildiren 'might have crashed' gerektirir."
+    },
+    {
+      "position": 10,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- primarily of hydrogen and helium, main-sequence stars generate immense thermal energy ---- nuclear fusion reactions deep within their cores.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Having composed / at"
+        },
+        {
+          "id": "b",
+          "text": "To be composed / on"
+        },
+        {
+          "id": "c",
+          "text": "Composing / for"
+        },
+        {
+          "id": "d",
+          "text": "To compose / with"
+        },
+        {
+          "id": "e",
+          "text": "Composed / through"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Edilgen ortaç kısaltması 'Composed' (Oluşan/Meydana gelen) ve araç/süreç bildiren 'through' (-aracılığıyla/yoluyla) edatı doğrudur."
+    },
+    {
+      "position": 11,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Coastal aquifers are increasingly vulnerable ---- saltwater intrusion as rising sea levels and excessive groundwater pumping push saline water ---- freshwater reservoirs.",
+      "options": [
+        {
+          "id": "a",
+          "text": "from / on"
+        },
+        {
+          "id": "b",
+          "text": "with / at"
+        },
+        {
+          "id": "c",
+          "text": "for / in"
+        },
+        {
+          "id": "d",
+          "text": "to / into"
+        },
+        {
+          "id": "e",
+          "text": "against / by"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Vulnerable to' (-e karşı savunmasız/duyarlı) ve 'push X into Y' (X'i Y'nin içine itmek) edat kullanımları doğrudur."
+    },
+    {
+      "position": 12,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- titanium alloys exhibit an exceptional strength-to-weight ratio and corrosion resistance, their high extraction and machining costs limit their use primarily to aerospace and biomedical applications.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Unless"
+        },
+        {
+          "id": "b",
+          "text": "In case"
+        },
+        {
+          "id": "c",
+          "text": "Because"
+        },
+        {
+          "id": "d",
+          "text": "Although"
+        },
+        {
+          "id": "e",
+          "text": "Provided that"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Titanyum alaşımlarının üstün özellikler sergilemesine 'rağmen' (Although) yüksek maliyetlerinin kullanımlarını sınırlandırması zıtlık kurar."
+    },
+    {
+      "position": 13,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The troposphere, ---- nearly all terrestrial weather phenomena and cloud formations occur, extends roughly eight to fifteen kilometers above Earth's surface.",
+      "options": [
+        {
+          "id": "a",
+          "text": "whose"
+        },
+        {
+          "id": "b",
+          "text": "where"
+        },
+        {
+          "id": "c",
+          "text": "whom"
+        },
+        {
+          "id": "d",
+          "text": "that"
+        },
+        {
+          "id": "e",
+          "text": "which"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Troposfer katmanının 'içinde' (= in which) hava olaylarının gerçekleştiğini ifade etmek için yer ilgi zarfı 'where' kullanılır."
+    },
+    {
+      "position": 14,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- intense pressure and temperatures exceeding 5,000°C, Earth's inner core remains solid because the immense overlying weight prevents iron atoms from melting.",
+      "options": [
+        {
+          "id": "a",
+          "text": "In terms of"
+        },
+        {
+          "id": "b",
+          "text": "According to"
+        },
+        {
+          "id": "c",
+          "text": "Despite"
+        },
+        {
+          "id": "d",
+          "text": "Because of"
+        },
+        {
+          "id": "e",
+          "text": "In addition to"
+        }
+      ],
+      "correct": "c",
+      "explanation": "5.000°C'yi aşan yüksek sıcaklıklara 'rağmen' (Despite) Dünya'nın iç çekirdeğinin katı kalması zıtlık bağlacı gerektirir."
+    },
+    {
+      "position": 15,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Deforestation in tropical rainforests accelerates ---- the loss of endemic biodiversity ---- the release of stored terrestrial carbon into the atmosphere.",
+      "options": [
+        {
+          "id": "a",
+          "text": "hardly / when"
+        },
+        {
+          "id": "b",
+          "text": "neither / nor"
+        },
+        {
+          "id": "c",
+          "text": "both / and"
+        },
+        {
+          "id": "d",
+          "text": "whether / or"
+        },
+        {
+          "id": "e",
+          "text": "so / that"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Tropikal yağmur ormanlarındaki ormansızlaşmanın 'hem' endemik biyoçeşitlilik kaybını 'hem de' karbon salınımını hızlandırdığını 'both ... and' anlatır."
+    },
+    {
+      "position": 16,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Not until astronomers deployed space-based X-ray observatories ---- the superheated gas swirling around black hole event horizons.",
+      "options": [
+        {
+          "id": "a",
+          "text": "had they detected"
+        },
+        {
+          "id": "b",
+          "text": "were they detecting"
+        },
+        {
+          "id": "c",
+          "text": "they had detected"
+        },
+        {
+          "id": "d",
+          "text": "they could detect"
+        },
+        {
+          "id": "e",
+          "text": "could they detect"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Cümle başında 'Not until' olumsuz zaman ifadesi yer aldığında ana cümle devrik (could they detect) olur."
+    },
+    {
+      "position": 17,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Materials engineers dope pure silicon crystals with trace amounts of boron or phosphorus ---- alter their electrical conductivity for semiconductor manufacturing.",
+      "options": [
+        {
+          "id": "a",
+          "text": "for fear that"
+        },
+        {
+          "id": "b",
+          "text": "so that"
+        },
+        {
+          "id": "c",
+          "text": "in order to"
+        },
+        {
+          "id": "d",
+          "text": "as if"
+        },
+        {
+          "id": "e",
+          "text": "even though"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Arkasından yalın fiil ('alter') geldiği için amaç bildiren 'in order to' (-mek amacıyla) doğrudur."
+    },
+    {
+      "position": 18,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Although hundreds of synthetic polymers have been developed over the past century, ---- of them biodegrade rapidly once discarded in marine environments.",
+      "options": [
+        {
+          "id": "a",
+          "text": "little"
+        },
+        {
+          "id": "b",
+          "text": "much"
+        },
+        {
+          "id": "c",
+          "text": "few"
+        },
+        {
+          "id": "d",
+          "text": "another"
+        },
+        {
+          "id": "e",
+          "text": "every"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Sayılabilen çoğul 'synthetic polymers' ismine gönderme yapan 'few of them' (çok azı) dilbilgisi ve anlamca doğrudur."
+    },
+    {
+      "position": 19,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- the spacecraft's heat shield not dissipated the extreme kinetic energy of atmospheric reentry, the capsule would have vaporized miles above the ocean.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Were"
+        },
+        {
+          "id": "b",
+          "text": "If"
+        },
+        {
+          "id": "c",
+          "text": "Had"
+        },
+        {
+          "id": "d",
+          "text": "Should"
+        },
+        {
+          "id": "e",
+          "text": "Unless"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Type 3 koşul cümlesinin devrik hali olan 'Had + özne + not + V3' yapısı doğru seçenektir."
+    },
+    {
+      "position": 20,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "During photosynthesis, chlorophyll molecules in plant leaves absorb photons from sunlight and convert solar energy ---- chemical energy stored in glucose.",
+      "options": [
+        {
+          "id": "a",
+          "text": "with"
+        },
+        {
+          "id": "b",
+          "text": "into"
+        },
+        {
+          "id": "c",
+          "text": "from"
+        },
+        {
+          "id": "d",
+          "text": "against"
+        },
+        {
+          "id": "e",
+          "text": "upon"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Convert solar energy into chemical energy' (güneş enerjisini kimyasal enerjiye dönüştürmek) edatı 'into' doğrudur."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Green hydrogen—produced by splitting water molecules into hydrogen and oxygen using electricity from renewable sources—is widely regarded as a key fuel for decarbonizing heavy industry. Unlike conventional 'gray' hydrogen, which is derived (21) ---- natural gas and releases substantial carbon dioxide, green hydrogen generates zero greenhouse gas emissions at the point of production. (22) ----, electrolyzers powered by excess wind or solar electricity can store surplus renewable energy in chemical form for months. (23) ---- these environmental advantages, green hydrogen currently accounts for less than one percent of global hydrogen output due to high electrolyzer costs and energy conversion losses. To make green hydrogen economically competitive, engineers are developing more durable catalysts (24) ---- require fewer scarce precious metals like platinum and iridium. If production costs continue to fall, green hydrogen (25) ---- steelmaking, maritime shipping, and long-haul aviation over the coming decades.",
+      "question_text": "Blank (21)",
+      "options": [
+        {
+          "id": "a",
+          "text": "upon"
+        },
+        {
+          "id": "b",
+          "text": "at"
+        },
+        {
+          "id": "c",
+          "text": "from"
+        },
+        {
+          "id": "d",
+          "text": "against"
+        },
+        {
+          "id": "e",
+          "text": "into"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Be derived from' (-den elde edilmek/türetilmek) sabit fiil-edat eşleşmesidir."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Green hydrogen—produced by splitting water molecules into hydrogen and oxygen using electricity from renewable sources—is widely regarded as a key fuel for decarbonizing heavy industry. Unlike conventional 'gray' hydrogen, which is derived (21) ---- natural gas and releases substantial carbon dioxide, green hydrogen generates zero greenhouse gas emissions at the point of production. (22) ----, electrolyzers powered by excess wind or solar electricity can store surplus renewable energy in chemical form for months. (23) ---- these environmental advantages, green hydrogen currently accounts for less than one percent of global hydrogen output due to high electrolyzer costs and energy conversion losses. To make green hydrogen economically competitive, engineers are developing more durable catalysts (24) ---- require fewer scarce precious metals like platinum and iridium. If production costs continue to fall, green hydrogen (25) ---- steelmaking, maritime shipping, and long-haul aviation over the coming decades.",
+      "question_text": "Blank (22)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Otherwise"
+        },
+        {
+          "id": "b",
+          "text": "Moreover"
+        },
+        {
+          "id": "c",
+          "text": "Nevertheless"
+        },
+        {
+          "id": "d",
+          "text": "Conversely"
+        },
+        {
+          "id": "e",
+          "text": "Instead"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Üretim noktasında sıfır emisyon üretmesinin yanı sıra fazla yenilenebilir enerjiyi aylarca depolayabilmesi ek bir avantaj olduğundan 'Moreover' (Dahası/Ayrıca) uygundur."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Green hydrogen—produced by splitting water molecules into hydrogen and oxygen using electricity from renewable sources—is widely regarded as a key fuel for decarbonizing heavy industry. Unlike conventional 'gray' hydrogen, which is derived (21) ---- natural gas and releases substantial carbon dioxide, green hydrogen generates zero greenhouse gas emissions at the point of production. (22) ----, electrolyzers powered by excess wind or solar electricity can store surplus renewable energy in chemical form for months. (23) ---- these environmental advantages, green hydrogen currently accounts for less than one percent of global hydrogen output due to high electrolyzer costs and energy conversion losses. To make green hydrogen economically competitive, engineers are developing more durable catalysts (24) ---- require fewer scarce precious metals like platinum and iridium. If production costs continue to fall, green hydrogen (25) ---- steelmaking, maritime shipping, and long-haul aviation over the coming decades.",
+      "question_text": "Blank (23)",
+      "options": [
+        {
+          "id": "a",
+          "text": "According to"
+        },
+        {
+          "id": "b",
+          "text": "Because of"
+        },
+        {
+          "id": "c",
+          "text": "In terms of"
+        },
+        {
+          "id": "d",
+          "text": "In addition to"
+        },
+        {
+          "id": "e",
+          "text": "Despite"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Bu çevresel avantajlara 'rağmen' (Despite) küresel üretimin yüzde birinden azını oluşturması zıtlık edat öbeği gerektirir."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Green hydrogen—produced by splitting water molecules into hydrogen and oxygen using electricity from renewable sources—is widely regarded as a key fuel for decarbonizing heavy industry. Unlike conventional 'gray' hydrogen, which is derived (21) ---- natural gas and releases substantial carbon dioxide, green hydrogen generates zero greenhouse gas emissions at the point of production. (22) ----, electrolyzers powered by excess wind or solar electricity can store surplus renewable energy in chemical form for months. (23) ---- these environmental advantages, green hydrogen currently accounts for less than one percent of global hydrogen output due to high electrolyzer costs and energy conversion losses. To make green hydrogen economically competitive, engineers are developing more durable catalysts (24) ---- require fewer scarce precious metals like platinum and iridium. If production costs continue to fall, green hydrogen (25) ---- steelmaking, maritime shipping, and long-haul aviation over the coming decades.",
+      "question_text": "Blank (24)",
+      "options": [
+        {
+          "id": "a",
+          "text": "what"
+        },
+        {
+          "id": "b",
+          "text": "whose"
+        },
+        {
+          "id": "c",
+          "text": "where"
+        },
+        {
+          "id": "d",
+          "text": "whom"
+        },
+        {
+          "id": "e",
+          "text": "that"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Catalysts' ismini niteleyen özne konumundaki ilgi zamiri 'that' (veya which) uygundur."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Green hydrogen—produced by splitting water molecules into hydrogen and oxygen using electricity from renewable sources—is widely regarded as a key fuel for decarbonizing heavy industry. Unlike conventional 'gray' hydrogen, which is derived (21) ---- natural gas and releases substantial carbon dioxide, green hydrogen generates zero greenhouse gas emissions at the point of production. (22) ----, electrolyzers powered by excess wind or solar electricity can store surplus renewable energy in chemical form for months. (23) ---- these environmental advantages, green hydrogen currently accounts for less than one percent of global hydrogen output due to high electrolyzer costs and energy conversion losses. To make green hydrogen economically competitive, engineers are developing more durable catalysts (24) ---- require fewer scarce precious metals like platinum and iridium. If production costs continue to fall, green hydrogen (25) ---- steelmaking, maritime shipping, and long-haul aviation over the coming decades.",
+      "question_text": "Blank (25)",
+      "options": [
+        {
+          "id": "a",
+          "text": "was transforming"
+        },
+        {
+          "id": "b",
+          "text": "has transformed"
+        },
+        {
+          "id": "c",
+          "text": "transformed"
+        },
+        {
+          "id": "d",
+          "text": "had transformed"
+        },
+        {
+          "id": "e",
+          "text": "could transform"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Type 1 koşul cümlesi ('If production costs continue to fall') ve gelecek zaman vurgusuyla ('over the coming decades') 'could transform' (dönüştürebilir) doğrudur."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Earth's magnetosphere is a vast, comet-shaped magnetic bubble generated by convective currents of molten iron and nickel swirling within the planet's liquid outer core. Extending tens of thousands of kilometers into space, this magnetic shield deflects the majority (26) ---- charged solar wind particles streaming continuously from the Sun. (27) ---- this protective barrier, high-energy solar radiation would gradually strip away Earth's atmosphere and surface water, much as happened on Mars billions of years ago. During intense geomagnetic storms, however, energetic particles can funnel along magnetic field lines (28) ---- the polar regions, colliding with atmospheric oxygen and nitrogen atoms to produce vivid auroras. Scientists continuously monitor space weather using orbital magnetometers (29) ---- satellite operators and power grid utilities can take protective measures before geomagnetic disturbances (30) ---- sensitive electronics.",
+      "question_text": "Blank (26)",
+      "options": [
+        {
+          "id": "a",
+          "text": "to"
+        },
+        {
+          "id": "b",
+          "text": "with"
+        },
+        {
+          "id": "c",
+          "text": "of"
+        },
+        {
+          "id": "d",
+          "text": "by"
+        },
+        {
+          "id": "e",
+          "text": "into"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'The majority of + çoğul isim' (-ların çoğunluğu) kalıbı 'of' edatı alır."
+    },
+    {
+      "position": 27,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Earth's magnetosphere is a vast, comet-shaped magnetic bubble generated by convective currents of molten iron and nickel swirling within the planet's liquid outer core. Extending tens of thousands of kilometers into space, this magnetic shield deflects the majority (26) ---- charged solar wind particles streaming continuously from the Sun. (27) ---- this protective barrier, high-energy solar radiation would gradually strip away Earth's atmosphere and surface water, much as happened on Mars billions of years ago. During intense geomagnetic storms, however, energetic particles can funnel along magnetic field lines (28) ---- the polar regions, colliding with atmospheric oxygen and nitrogen atoms to produce vivid auroras. Scientists continuously monitor space weather using orbital magnetometers (29) ---- satellite operators and power grid utilities can take protective measures before geomagnetic disturbances (30) ---- sensitive electronics.",
+      "question_text": "Blank (27)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Besides"
+        },
+        {
+          "id": "b",
+          "text": "Without"
+        },
+        {
+          "id": "c",
+          "text": "Through"
+        },
+        {
+          "id": "d",
+          "text": "Despite"
+        },
+        {
+          "id": "e",
+          "text": "Among"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Ana cümledeki 'would gradually strip away' (sıyırıp götürürdü) unreal koşul yapısını 'Without this protective barrier' (Bu koruyucu bariyer olmasaydı) tamamlar."
+    },
+    {
+      "position": 28,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Earth's magnetosphere is a vast, comet-shaped magnetic bubble generated by convective currents of molten iron and nickel swirling within the planet's liquid outer core. Extending tens of thousands of kilometers into space, this magnetic shield deflects the majority (26) ---- charged solar wind particles streaming continuously from the Sun. (27) ---- this protective barrier, high-energy solar radiation would gradually strip away Earth's atmosphere and surface water, much as happened on Mars billions of years ago. During intense geomagnetic storms, however, energetic particles can funnel along magnetic field lines (28) ---- the polar regions, colliding with atmospheric oxygen and nitrogen atoms to produce vivid auroras. Scientists continuously monitor space weather using orbital magnetometers (29) ---- satellite operators and power grid utilities can take protective measures before geomagnetic disturbances (30) ---- sensitive electronics.",
+      "question_text": "Blank (28)",
+      "options": [
+        {
+          "id": "a",
+          "text": "without"
+        },
+        {
+          "id": "b",
+          "text": "against"
+        },
+        {
+          "id": "c",
+          "text": "under"
+        },
+        {
+          "id": "d",
+          "text": "toward"
+        },
+        {
+          "id": "e",
+          "text": "between"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Parçacıkların manyetik alan çizgileri boyunca kutup bölgelerine 'doğru' (toward) yönelmesini ifade eden yönelme edatıdır."
+    },
+    {
+      "position": 29,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Earth's magnetosphere is a vast, comet-shaped magnetic bubble generated by convective currents of molten iron and nickel swirling within the planet's liquid outer core. Extending tens of thousands of kilometers into space, this magnetic shield deflects the majority (26) ---- charged solar wind particles streaming continuously from the Sun. (27) ---- this protective barrier, high-energy solar radiation would gradually strip away Earth's atmosphere and surface water, much as happened on Mars billions of years ago. During intense geomagnetic storms, however, energetic particles can funnel along magnetic field lines (28) ---- the polar regions, colliding with atmospheric oxygen and nitrogen atoms to produce vivid auroras. Scientists continuously monitor space weather using orbital magnetometers (29) ---- satellite operators and power grid utilities can take protective measures before geomagnetic disturbances (30) ---- sensitive electronics.",
+      "question_text": "Blank (29)",
+      "options": [
+        {
+          "id": "a",
+          "text": "unless"
+        },
+        {
+          "id": "b",
+          "text": "whereas"
+        },
+        {
+          "id": "c",
+          "text": "so that"
+        },
+        {
+          "id": "d",
+          "text": "even though"
+        },
+        {
+          "id": "e",
+          "text": "as if"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Bilim insanlarının uzay havasını sürekli izleme amacını (uydu operatörleri önlem alabilsin diye) 'so that' (-sın diye) bağlacı verir."
+    },
+    {
+      "position": 30,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Earth's magnetosphere is a vast, comet-shaped magnetic bubble generated by convective currents of molten iron and nickel swirling within the planet's liquid outer core. Extending tens of thousands of kilometers into space, this magnetic shield deflects the majority (26) ---- charged solar wind particles streaming continuously from the Sun. (27) ---- this protective barrier, high-energy solar radiation would gradually strip away Earth's atmosphere and surface water, much as happened on Mars billions of years ago. During intense geomagnetic storms, however, energetic particles can funnel along magnetic field lines (28) ---- the polar regions, colliding with atmospheric oxygen and nitrogen atoms to produce vivid auroras. Scientists continuously monitor space weather using orbital magnetometers (29) ---- satellite operators and power grid utilities can take protective measures before geomagnetic disturbances (30) ---- sensitive electronics.",
+      "question_text": "Blank (30)",
+      "options": [
+        {
+          "id": "a",
+          "text": "were damaging"
+        },
+        {
+          "id": "b",
+          "text": "will be damaged"
+        },
+        {
+          "id": "c",
+          "text": "damaged"
+        },
+        {
+          "id": "d",
+          "text": "damage"
+        },
+        {
+          "id": "e",
+          "text": "had damaged"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Before' zaman bağlacından sonra gelecek/genel zaman uyumu için çoğul özneyle Simple Present (damage) kullanılır."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Although quantum encryption promises virtually unbreakable communication security, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "botanists classify flowering plants according to vascular tissue structure and seed morphology"
+        },
+        {
+          "id": "b",
+          "text": "signal attenuation over long fiber-optic cables still limits its practical transmission distance"
+        },
+        {
+          "id": "c",
+          "text": "sedimentary limestone dissolves gradually when exposed to slightly acidic rainwater"
+        },
+        {
+          "id": "d",
+          "text": "tidal turbines harness predictable kinetic energy from coastal ocean currents"
+        },
+        {
+          "id": "e",
+          "text": "geostationary weather satellites orbit Earth at an altitude of roughly 36,000 kilometers"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Kuantum şifrelemenin neredeyse kırılamaz iletişim güvenliği vaat etmesine 'rağmen' (Although), uzun fiber optik kablolardaki sinyal zayıflamasının pratik iletim mesafesini sınırlaması zıtlığı tamamlar."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, tardigrades can survive extreme desiccation, freezing temperatures near absolute zero, and intense cosmic radiation by entering a reversible state of suspended animation.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Despite measuring less than a millimeter in length"
+        },
+        {
+          "id": "b",
+          "text": "Unless tropical coral reefs experience prolonged marine heatwaves"
+        },
+        {
+          "id": "c",
+          "text": "Because atmospheric nitrogen is inert at standard room temperature"
+        },
+        {
+          "id": "d",
+          "text": "Whereas igneous rocks crystallize slowly beneath continental crust"
+        },
+        {
+          "id": "e",
+          "text": "Until ultrasonic sensors detect microscopic cracks in steel bridges"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Bir milimetreden daha kısa olmalarına 'rağmen' (Despite measuring), tardigradların aşırı kuruluğa ve kozmik radyasyona dayanabilmesi uyumludur."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Climate scientists emphasize that melting Arctic sea ice accelerates regional warming through a positive feedback loop, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "as dark open ocean water absorbs far more solar radiation than bright reflective ice"
+        },
+        {
+          "id": "b",
+          "text": "until superconducting magnets confine superheated plasma inside fusion reactors"
+        },
+        {
+          "id": "c",
+          "text": "whereas deep ocean trenches form where dense oceanic plates subduct beneath continents"
+        },
+        {
+          "id": "d",
+          "text": "unless volcanic aerosols reflect incoming sunlight back into the upper stratosphere"
+        },
+        {
+          "id": "e",
+          "text": "even though seismic P-waves travel faster than S-waves through solid rock"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Eriyen Arktik deniz buzunun bölgesel ısınmayı hızlandırmasının nedenini koyu renkli açık okyanus suyunun parlak buza göre çok daha fazla güneş ışınımı soğurmasıyla (as dark open ocean...) açıklar."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Once a massive star exhausts the nuclear fuel in its core, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "gravitational collapse triggers a violent supernova explosion that leaves behind a neutron star or black hole"
+        },
+        {
+          "id": "b",
+          "text": "chemical catalysts accelerate ammonia synthesis under high industrial pressures"
+        },
+        {
+          "id": "c",
+          "text": "meteorological radar systems track developing thunderstorms across coastal plains"
+        },
+        {
+          "id": "d",
+          "text": "civil engineers reinforce concrete bridge piers against river erosion and thermal expansion"
+        },
+        {
+          "id": "e",
+          "text": "photosynthetic algae convert dissolved carbon dioxide into oxygen in shallow lakes"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Büyük kütleli bir yıldız çekirdeğindeki nükleer yakıtı tükettikten sonra (Once), kütleçekimsel çöküşün süpernova patlamasını tetiklemesi bilimsel sonuçtur."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, early astronomers erroneously concluded that Earth sat motionless at the center of the universe.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because the Sun, Moon, and stars appeared to revolve around Earth each day from the perspective of a ground observer"
+        },
+        {
+          "id": "b",
+          "text": "Since gravitational waves travel at the speed of light across interstellar space"
+        },
+        {
+          "id": "c",
+          "text": "Once Johannes Kepler formulated his three mathematical laws of planetary motion"
+        },
+        {
+          "id": "d",
+          "text": "Although Edwin Hubble demonstrated in 1929 that distant galaxies are receding from one another"
+        },
+        {
+          "id": "e",
+          "text": "If Galileo Galilei had possessed modern adaptive-optics telescopes in the seventeenth century"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Güneş, Ay ve yıldızların yerdeki bir gözlemcinin bakış açısından her gün Dünya'nın etrafında dönüyor gibi görünmesi nedeniyle (Because), erken dönem gökbilimcilerin yanlış sonuca varması neden-sonuç ilişkisi kurar."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Agronomists advocate planting nitrogen-fixing legumes such as clover or soybeans in crop rotations, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "whereas optical fibers transmit digital data pulses using total internal reflection"
+        },
+        {
+          "id": "b",
+          "text": "until desalination plants remove dissolved sodium chloride from brackish groundwater"
+        },
+        {
+          "id": "c",
+          "text": "since symbiotic bacteria in their root nodules enrich the soil naturally and reduce synthetic fertilizer needs"
+        },
+        {
+          "id": "d",
+          "text": "even though noble gases rarely participate in exothermic chemical reactions"
+        },
+        {
+          "id": "e",
+          "text": "unless tectonic faults accumulate elastic strain along transform plate boundaries"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Tarım bilimcilerin ürün rotasyonunda baklagil ekimini savunmasının nedenini kök yumrularındaki simbiyotik bakterilerin toprağı doğal olarak zenginleştirmesiyle (since symbiotic bacteria...) açıklar."
+    },
+    {
+      "position": 37,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Unlike mechanical hard disk drives, which store data on rapidly spinning magnetic platters, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "lithium-sulfur batteries offer higher theoretical energy density than conventional cells"
+        },
+        {
+          "id": "b",
+          "text": "centrifugal pumps increase fluid pressure using rotating impeller blades"
+        },
+        {
+          "id": "c",
+          "text": "radio telescopes collect faint microwave emissions from distant molecular clouds"
+        },
+        {
+          "id": "d",
+          "text": "liquid-crystal displays modulate polarized light through thin-film transistor arrays"
+        },
+        {
+          "id": "e",
+          "text": "solid-state drives retain digital information in flash memory chips with no moving parts"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Verileri hızla dönen manyetik plakalar üzerinde depolayan mekanik sabit disklerin aksine (Unlike), katı hal sürücülerinin (SSD) hareketli parça olmadan flash bellek yongalarında veri tutması karşılaştırmayı tamamlar."
+    },
+    {
+      "position": 38,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Oceanographers studying thermohaline circulation have warned that rapid freshwater influx from melting Greenland glaciers ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "because tidal forces generated by the Moon raise and lower coastal sea levels twice daily"
+        },
+        {
+          "id": "b",
+          "text": "whereas hydrothermal vents release mineral-rich superheated fluids along mid-ocean ridges"
+        },
+        {
+          "id": "c",
+          "text": "could weaken the Atlantic Meridional Overturning Circulation by reducing surface water density"
+        },
+        {
+          "id": "d",
+          "text": "unless geostationary satellites monitor tropical cyclone formation over warm seas"
+        },
+        {
+          "id": "e",
+          "text": "although coral polyps secrete calcium carbonate skeletons in sunlit tropical waters"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Rapid freshwater influx from melting Greenland glaciers' öznesinin yüklemini tamamlayan tek dilbilgisi ve anlamca doğru seçenek C'dır."
+    },
+    {
+      "position": 39,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, chemical engineers carefully regulate reactor temperature and pressure to prevent runaway exothermic reactions.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Once distillation columns separate crude oil fractions according to their boiling points"
+        },
+        {
+          "id": "b",
+          "text": "Because excessive heat generation can rapidly accelerate reaction rates beyond safe containment limits"
+        },
+        {
+          "id": "c",
+          "text": "Provided that catalytic converters oxidize carbon monoxide in automotive exhaust systems"
+        },
+        {
+          "id": "d",
+          "text": "Although stainless steel alloys resist corrosion in mildly acidic industrial environments"
+        },
+        {
+          "id": "e",
+          "text": "Since inert nitrogen gas is frequently used to purge oxygen from chemical storage tanks"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Aşırı ısı üretiminin reaksiyon hızlarını güvenli sınırların ötesine hızla çıkarabilmesi nedeniyle (Because), kimya mühendislerinin reaktör sıcaklığını ve basıncını dikkatle düzenlemesi uyumludur."
+    },
+    {
+      "position": 40,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Observatories build large optical telescopes atop high, arid mountain peaks ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "because solar flares periodically eject magnetized plasma clouds into interplanetary space"
+        },
+        {
+          "id": "b",
+          "text": "even if planetary rovers analyze Martian soil samples using onboard laser spectrometers"
+        },
+        {
+          "id": "c",
+          "text": "so that atmospheric turbulence and water vapor absorption distort incoming starlight as little as possible"
+        },
+        {
+          "id": "d",
+          "text": "until adaptive optics mirrors compensate for rapid fluctuations in air density"
+        },
+        {
+          "id": "e",
+          "text": "whereas radio interferometers combine signals from widely separated parabolic antennas"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Gözlemevlerinin büyük optik teleskopları yüksek ve kurak dağ zirvelerine inşa etme amacını 'so that' (-sın diye) bağlacı açıklar."
+    },
+    {
+      "position": 41,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Whether a planetary mission uses solar photovoltaic arrays or a radioisotope thermoelectric generator for electrical power, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "spacecraft engineers must carefully balance mass constraints against expected mission duration and distance from the Sun"
+        },
+        {
+          "id": "b",
+          "text": "seismologists calculate earthquake epicenters by comparing P-wave and S-wave arrival times"
+        },
+        {
+          "id": "c",
+          "text": "polymer chemists synthesize biodegradable plastics from fermented agricultural corn starch"
+        },
+        {
+          "id": "d",
+          "text": "botanists investigate how stomatal guard cells regulate transpiration rates during drought stress"
+        },
+        {
+          "id": "e",
+          "text": "marine geologists map mid-ocean ridge basalt formations using shipborne multibeam sonar systems"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Bir gezegen görevi ister güneş panelleri ister radyoizotop termoelektrik jeneratör kullansın (Whether ... or), uzay aracı mühendislerinin kütle kısıtlamalarını beklenen görev süresi ve Güneş'e olan uzaklıkla dengelemesi cümleyi tamamlar."
+    },
+    {
+      "position": 42,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Although carbon capture and storage technologies can significantly reduce industrial emissions, high energy penalties and long-term underground monitoring costs currently limit their widespread adoption.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Karbon yakalama ve depolama teknolojilerinin yaygın olarak benimsenmesi, endüstriyel tesislerdeki enerji kayıplarını azaltarak depolama maliyetlerini düşürmüştür."
+        },
+        {
+          "id": "b",
+          "text": "Karbon yakalama ve depolama teknolojileri endüstriyel emisyonları önemli ölçüde azaltabilse de yüksek enerji kayıpları ve uzun vadeli yer altı izleme maliyetleri şu anda yaygın benimsenmelerini sınırlandırmaktadır."
+        },
+        {
+          "id": "c",
+          "text": "Uzun vadeli yer altı izleme maliyetleri nedeniyle karbon yakalama ve depolama teknolojileri endüstriyel emisyonları azaltmada hiçbir etki göstermemektedir."
+        },
+        {
+          "id": "d",
+          "text": "Endüstriyel emisyonları önemli ölçüde azaltan karbon yakalama ve depolama teknolojileri, yer altı izleme maliyetleri düşürüldüğü takdirde tüm fabrikalarda zorunlu hale gelecektir."
+        },
+        {
+          "id": "e",
+          "text": "Yüksek enerji kayıplarına ve uzun vadeli yer altı izleme maliyetlerine rağmen karbon yakalama ve depolama teknolojileri endüstriyel emisyonları tamamen ortadan kaldırmıştır."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Although carbon capture and storage technologies can significantly reduce ..., high energy penalties and long-term underground monitoring costs currently limit their widespread adoption' yapısının tam Türkçe karşılığı B seçeneğidir."
+    },
+    {
+      "position": 43,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Geophysicists emphasize that earthquake early-warning systems cannot predict seismic events in advance, but rather detect initial P-waves to provide seconds of notice before destructive S-waves arrive.",
+      "options": [
+        {
+          "id": "a",
+          "text": "İlk P dalgalarını tespit ederek yıkıcı S dalgalarının hızını yavaşlatan deprem erken uyarı sistemleri, jeofizikçiler tarafından en güvenilir yöntem olarak görülür."
+        },
+        {
+          "id": "b",
+          "text": "Jeofizikçiler, yıkıcı S dalgaları ulaşmadan saniyeler önce bildirim sağlayan erken uyarı sistemlerinin yalnızca büyük depremleri önceden tahmin edebildiğini ifade etmektedir."
+        },
+        {
+          "id": "c",
+          "text": "Jeofizikçilere göre sismik olayları önceden tahmin edemeyen deprem erken uyarı sistemleri, yıkıcı S dalgalarının oluşumunu engellemek için P dalgalarını analiz eder."
+        },
+        {
+          "id": "d",
+          "text": "Deprem erken uyarı sistemlerinin sismik olayları önceden tahmin ettiğini vurgulayan jeofizikçiler, P ve S dalgalarının aynı hızda ilerlediğini belirtir."
+        },
+        {
+          "id": "e",
+          "text": "Jeofizikçiler, deprem erken uyarı sistemlerinin sismik olayları önceden tahmin edemediğini, aksine yıkıcı S dalgaları ulaşmadan saniyeler önce bildirim sağlamak için ilk P dalgalarını tespit ettiğini vurgulamaktadır."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'emphasize that earthquake early-warning systems cannot predict ..., but rather detect initial P-waves to provide seconds of notice before destructive S-waves arrive' yapısı E şıkkında birebirdir."
+    },
+    {
+      "position": 44,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Had Fritz Haber and Carl Bosch not developed catalytic high-pressure ammonia synthesis in the early twentieth century, global agricultural food production could not have supported today's population.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fritz Haber ve Carl Bosch yirminci yüzyılın başlarında katalitik yüksek basınçlı amonyak sentezini geliştirmemiş olsalardı, küresel tarımsal gıda üretimi bugünkü nüfusu besleyemezdi."
+        },
+        {
+          "id": "b",
+          "text": "Yirminci yüzyılın başlarında katalitik yüksek basınçlı amonyak sentezini geliştiren Fritz Haber ve Carl Bosch sayesinde küresel gıda üretimi tüm açlık sorunlarını çözmüştür."
+        },
+        {
+          "id": "c",
+          "text": "Eğer Fritz Haber ve Carl Bosch amonyak sentezini geliştirmeselerdi, küresel tarımsal gıda üretimi yalnızca gelişmekte olan ülkelerde yetersiz kalırdı."
+        },
+        {
+          "id": "d",
+          "text": "Bugünkü nüfusu besleyen küresel tarımsal gıda üretimi, yirminci yüzyılın başlarında geliştirilen doğal gübre yöntemlerine dayanmaktadır."
+        },
+        {
+          "id": "e",
+          "text": "Fritz Haber ve Carl Bosch katalitik amonyak sentezini geliştirmiş olsalar bile küresel tarımsal gıda üretimi bugünkü nüfusu desteklemekte yetersiz kalmıştır."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Mixed Conditional (If + Past Perfect, ... could not have + V3) devrik hali 'Had ... not developed ..., ... could not have supported today's population' A seçeneğinde doğru verilmiştir."
+    },
+    {
+      "position": 45,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Biyologlar, derin deniz balıklarının genomlarını dizileyerek bu canlıların aşırı hidrostatik basınç altında hücre zarlarının çökmesini önleyen benzersiz protein adaptasyonları geliştirdiğini keşfetmiştir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Through genome sequencing, biologists can transfer deep-sea protein adaptations into shallow-water fish to withstand hydrostatic pressure."
+        },
+        {
+          "id": "b",
+          "text": "Discovering unique protein adaptations in deep-sea fish requires biologists to recreate extreme hydrostatic pressure inside laboratory aquariums."
+        },
+        {
+          "id": "c",
+          "text": "Biologists who sequence the genomes of deep-sea fish have proved that extreme hydrostatic pressure destroys the cell membranes of all marine vertebrates."
+        },
+        {
+          "id": "d",
+          "text": "By sequencing the genomes of deep-sea fish, biologists have discovered that these organisms evolved unique protein adaptations that prevent their cell membranes from collapsing under extreme hydrostatic pressure."
+        },
+        {
+          "id": "e",
+          "text": "Unique protein adaptations allow deep-sea fish to survive without cell membranes under extreme hydrostatic pressure."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'genomlarını dizileyerek / keşfetmiştir / aşırı hidrostatik basınç altında hücre zarlarının çökmesini önleyen benzersiz protein adaptasyonları geliştirdiğini' ifadeleri D şıkkında tam karşılanmıştır."
+    },
+    {
+      "position": 46,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Katı hal pilleri, yanıcı sıvı elektrolitleri seramik veya polimer katılarla değiştirerek elektrikli araçlarda hem enerji yoğunluğunu artırmayı hem de yangın riskini ortadan kaldırmayı vadetmektedir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "In electric vehicles, solid-state batteries eliminate fire risks primarily by lowering energy density rather than replacing liquid electrolytes."
+        },
+        {
+          "id": "b",
+          "text": "Solid-state batteries have already replaced flammable liquid electrolytes with ceramic solids in all commercial electric vehicles to prevent fires."
+        },
+        {
+          "id": "c",
+          "text": "Increasing energy density and eliminating fire risks in electric vehicles require solid-state batteries to combine liquid electrolytes with polymer coatings."
+        },
+        {
+          "id": "d",
+          "text": "By replacing flammable liquid electrolytes with ceramic or polymer solids, solid-state batteries promise to both increase energy density and eliminate fire risks in electric vehicles."
+        },
+        {
+          "id": "e",
+          "text": "What solid-state batteries promise is that flammable liquid electrolytes can be safely used alongside ceramic separators in electric vehicles."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'yanıcı sıvı elektrolitleri seramik veya polimer katılarla değiştirerek / hem enerji yoğunluğunu artırmayı hem de yangın riskini ortadan kaldırmayı vadetmektedir' karşılığı D şıkkındadır."
+    },
+    {
+      "position": 47,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Uydu altimetrisi, okyanus yüzeyi yüksekliğindeki milimetre düzeyindeki değişimleri ölçerek iklim bilimcilerin küresel deniz seviyesi yükselmesini ve büyük okyanus akıntılarını izlemesine olanak tanır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Satellite altimetry helps explain why climate scientists rely on deep-sea buoys rather than satellites to track ocean surface height."
+        },
+        {
+          "id": "b",
+          "text": "Satellite altimetry enables climate scientists to monitor global sea-level rise and major ocean currents by measuring millimeter-scale variations in ocean surface height."
+        },
+        {
+          "id": "c",
+          "text": "Through satellite altimetry, climate scientists can prevent global sea-level rise by altering major ocean currents."
+        },
+        {
+          "id": "d",
+          "text": "Measuring millimeter-scale variations in ocean surface height allows major ocean currents to regulate global sea-level rise."
+        },
+        {
+          "id": "e",
+          "text": "Satellite altimetry proves that millimeter-scale variations in ocean surface height are caused exclusively by major ocean currents rather than sea-level rise."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'milimetre düzeyindeki değişimleri ölçerek ... izlemesine olanak tanır' (enables ... to monitor ... by measuring millimeter-scale variations) yapısı B şıkkındadır."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Gravitational waves are invisible ripples in the fabric of spacetime caused by some of the most violent and energetic processes in the universe, such as the collision of two black holes or the merger of dense neutron stars. First predicted mathematically by Albert Einstein in 1916 as a consequence of his general theory of relativity, these ripples travel outward at the speed of light, stretching and compressing space itself by an infinitesimal fraction of an atomic nucleus's width by the time they reach Earth. For a century, many physicists doubted whether such minuscule distortions could ever be measured. However, in September 2015, the Laser Interferometer Gravitational-Wave Observatory (LIGO) made history by directly detecting gravitational waves from two colliding black holes 1.3 billion light-years away, opening an entirely new observational window onto cosmic events that emit no electromagnetic light.",
+      "question_text": "Why did physicists long doubt that gravitational waves could be detected on Earth?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Albert Einstein argued in 1916 that gravitational waves travel too slowly to ever reach our galaxy."
+        },
+        {
+          "id": "b",
+          "text": "General relativity predicted that gravitational waves dissipate before leaving their source."
+        },
+        {
+          "id": "c",
+          "text": "Black hole collisions occur too infrequently within the observable universe to generate ripples."
+        },
+        {
+          "id": "d",
+          "text": "Electromagnetic radiation from neutron stars completely masks all gravitational wave signals."
+        },
+        {
+          "id": "e",
+          "text": "The distortions they create in spacetime by the time they reach Earth are unimaginably tiny."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Kütleçekim dalgalarının Dünya'ya ulaştıklarında uzayı bir atom çekirdeği genişliğinin çok küçük bir kesri kadar esnetip sıkıştırdığı ve bir yüzyıl boyunca fizikçilerin bu denli minik bozulmaların ölçülüp ölçülemeyeceğinden şüphe duyduğu belirtilmektedir."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Gravitational waves are invisible ripples in the fabric of spacetime caused by some of the most violent and energetic processes in the universe, such as the collision of two black holes or the merger of dense neutron stars. First predicted mathematically by Albert Einstein in 1916 as a consequence of his general theory of relativity, these ripples travel outward at the speed of light, stretching and compressing space itself by an infinitesimal fraction of an atomic nucleus's width by the time they reach Earth. For a century, many physicists doubted whether such minuscule distortions could ever be measured. However, in September 2015, the Laser Interferometer Gravitational-Wave Observatory (LIGO) made history by directly detecting gravitational waves from two colliding black holes 1.3 billion light-years away, opening an entirely new observational window onto cosmic events that emit no electromagnetic light.",
+      "question_text": "What makes LIGO's detection of gravitational waves particularly valuable for astronomy?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It enables scientists to observe cosmic collisions that do not emit traditional light or radio waves."
+        },
+        {
+          "id": "b",
+          "text": "It demonstrates that Einstein's general theory of relativity applies only to neutron stars."
+        },
+        {
+          "id": "c",
+          "text": "It replaces all space-based optical and infrared telescopes with underground laser detectors."
+        },
+        {
+          "id": "d",
+          "text": "It allows astronomers to prevent black holes from merging inside distant galaxies."
+        },
+        {
+          "id": "e",
+          "text": "It proves that gravitational waves travel significantly faster than the speed of electromagnetic light."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Son cümlede LIGO'nun tespitinin elektromanyetik ışık yaymayan kozmik olaylara tamamen yeni bir gözlem penceresi açtığı vurgulanmaktadır."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Gravitational waves are invisible ripples in the fabric of spacetime caused by some of the most violent and energetic processes in the universe, such as the collision of two black holes or the merger of dense neutron stars. First predicted mathematically by Albert Einstein in 1916 as a consequence of his general theory of relativity, these ripples travel outward at the speed of light, stretching and compressing space itself by an infinitesimal fraction of an atomic nucleus's width by the time they reach Earth. For a century, many physicists doubted whether such minuscule distortions could ever be measured. However, in September 2015, the Laser Interferometer Gravitational-Wave Observatory (LIGO) made history by directly detecting gravitational waves from two colliding black holes 1.3 billion light-years away, opening an entirely new observational window onto cosmic events that emit no electromagnetic light.",
+      "question_text": "According to the passage, what generated the gravitational waves detected by LIGO in September 2015?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The formation of a new star cluster inside a nearby molecular cloud."
+        },
+        {
+          "id": "b",
+          "text": "The rapid rotation of Earth's liquid outer core during a geomagnetic storm."
+        },
+        {
+          "id": "c",
+          "text": "The collision of two black holes located more than a billion light-years from Earth."
+        },
+        {
+          "id": "d",
+          "text": "A supernova explosion occurring near the edge of our Solar System."
+        },
+        {
+          "id": "e",
+          "text": "A beam of high-energy laser light fired between two orbital satellites."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Eylül 2015'te LIGO'nun 1,3 milyar ışık yılı uzaklıktaki iki çarpışan kara delikten gelen kütleçekim dalgalarını doğrudan tespit ettiği açıkça belirtilmektedir."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Biochar is a stable, carbon-rich form of charcoal produced by heating organic biomass—such as agricultural crop residues, forestry waste, or manure—in a low-oxygen environment through a thermochemical process called pyrolysis. Unlike raw organic matter, which decomposes rapidly and releases carbon dioxide and methane back into the atmosphere, biochar resists microbial breakdown for centuries or even millennia. When incorporated into agricultural soils, biochar's highly porous structure acts like a microscopic sponge, improving water retention in drought-prone fields and binding essential nutrients so they do not leach away during heavy rainfall. Additionally, biochar provides an ideal habitat for beneficial soil microbes and helps neutralize overly acidic soils, simultaneously boosting crop yields and locking carbon safely underground.",
+      "question_text": "How is biochar manufactured from organic biomass?",
+      "options": [
+        {
+          "id": "a",
+          "text": "By burning crop residues in oxygen-rich furnaces to generate ash fertilizer."
+        },
+        {
+          "id": "b",
+          "text": "By allowing agricultural residues to decompose naturally in open-air compost piles."
+        },
+        {
+          "id": "c",
+          "text": "By freezing manure at cryogenic temperatures until it solidifies into porous rock."
+        },
+        {
+          "id": "d",
+          "text": "By heating plant or animal waste in an oxygen-limited chamber through pyrolysis."
+        },
+        {
+          "id": "e",
+          "text": "By dissolving forestry waste in strong acids to extract pure liquid carbon."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Biyokömürün (biochar) tarımsal ürün artıkları veya ormancılık atıkları gibi organik biyokütlenin piroliz adı verilen termokimyasal bir işlemle düşük oksijenli bir ortamda ısıtılmasıyla üretildiği yazmaktadır."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Biochar is a stable, carbon-rich form of charcoal produced by heating organic biomass—such as agricultural crop residues, forestry waste, or manure—in a low-oxygen environment through a thermochemical process called pyrolysis. Unlike raw organic matter, which decomposes rapidly and releases carbon dioxide and methane back into the atmosphere, biochar resists microbial breakdown for centuries or even millennia. When incorporated into agricultural soils, biochar's highly porous structure acts like a microscopic sponge, improving water retention in drought-prone fields and binding essential nutrients so they do not leach away during heavy rainfall. Additionally, biochar provides an ideal habitat for beneficial soil microbes and helps neutralize overly acidic soils, simultaneously boosting crop yields and locking carbon safely underground.",
+      "question_text": "Why is biochar considered an effective tool for long-term carbon sequestration?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It converts atmospheric methane directly into liquid water when spread on acidic farmland."
+        },
+        {
+          "id": "b",
+          "text": "It prevents plants from absorbing carbon dioxide during daytime photosynthesis."
+        },
+        {
+          "id": "c",
+          "text": "It evaporates rapidly from agricultural soils without leaving any solid residue."
+        },
+        {
+          "id": "d",
+          "text": "It withstands microbial decomposition for hundreds or thousands of years instead of releasing greenhouse gases."
+        },
+        {
+          "id": "e",
+          "text": "It eliminates the need for oxygen during the growth of agricultural crops."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Hızla ayrışıp atmosfere CO2 ve metan salan ham organik maddenin aksine, biyokömürün yüzyıllar hatta binyıllar boyunca mikrobiyal parçalanmaya direndiği belirtilmektedir."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Biochar is a stable, carbon-rich form of charcoal produced by heating organic biomass—such as agricultural crop residues, forestry waste, or manure—in a low-oxygen environment through a thermochemical process called pyrolysis. Unlike raw organic matter, which decomposes rapidly and releases carbon dioxide and methane back into the atmosphere, biochar resists microbial breakdown for centuries or even millennia. When incorporated into agricultural soils, biochar's highly porous structure acts like a microscopic sponge, improving water retention in drought-prone fields and binding essential nutrients so they do not leach away during heavy rainfall. Additionally, biochar provides an ideal habitat for beneficial soil microbes and helps neutralize overly acidic soils, simultaneously boosting crop yields and locking carbon safely underground.",
+      "question_text": "According to the passage, how does adding biochar benefit agricultural soils?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It enhances moisture retention, prevents nutrient leaching, and supports beneficial microorganisms."
+        },
+        {
+          "id": "b",
+          "text": "It seals soil pores to stop rainwater from penetrating below the surface."
+        },
+        {
+          "id": "c",
+          "text": "It increases soil acidity so that crops require more synthetic chemical fertilizers."
+        },
+        {
+          "id": "d",
+          "text": "It replaces the need for sunlight in drought-prone agricultural regions."
+        },
+        {
+          "id": "e",
+          "text": "It destroys soil microbes that compete with plant roots for water."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Biyokömürün gözenekli yapısının su tutulumunu iyileştirdiği, temel besin maddelerini bağlayarak yıkanıp gitmelerini önlediği ve yararlı toprak mikroplarına ideal yaşam alanı sağladığı yazmaktadır."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Metamaterials are artificially engineered composite structures whose electromagnetic, acoustic, or mechanical properties arise not from their chemical composition, but from their precisely designed sub-wavelength repeating geometry. By arranging microscopic metallic or dielectric resonators into patterns smaller than the wavelength of incoming light or sound, physicists can manipulate waves in ways impossible with natural materials. For example, certain optical and microwave metamaterials exhibit a 'negative refractive index,' bending electromagnetic waves in the opposite direction to conventional glass or water. This capability has enabled the creation of experimental 'superlenses' that overcome the traditional diffraction limit of optical microscopes, as well as acoustic cloaking devices that steer sound waves smoothly around an object without producing echoes.",
+      "question_text": "What determines the unusual properties of metamaterials?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Their artificially engineered microscopic geometry rather than the chemical elements they contain."
+        },
+        {
+          "id": "b",
+          "text": "Heating natural glass and water above their boiling points under extreme pressure."
+        },
+        {
+          "id": "c",
+          "text": "Strong magnetic fields applied continuously to conventional metallic alloys."
+        },
+        {
+          "id": "d",
+          "text": "Random variations in crystal size that scatter incoming light in all directions."
+        },
+        {
+          "id": "e",
+          "text": "The discovery of rare radioactive isotopes mined from deep volcanic deposits."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metamateryallerin özelliklerinin kimyasal bileşimlerinden değil, hassas bir şekilde tasarlanmış dalga boyu altı tekrarlayan geometrilerinden kaynaklandığı belirtilmektedir."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Metamaterials are artificially engineered composite structures whose electromagnetic, acoustic, or mechanical properties arise not from their chemical composition, but from their precisely designed sub-wavelength repeating geometry. By arranging microscopic metallic or dielectric resonators into patterns smaller than the wavelength of incoming light or sound, physicists can manipulate waves in ways impossible with natural materials. For example, certain optical and microwave metamaterials exhibit a 'negative refractive index,' bending electromagnetic waves in the opposite direction to conventional glass or water. This capability has enabled the creation of experimental 'superlenses' that overcome the traditional diffraction limit of optical microscopes, as well as acoustic cloaking devices that steer sound waves smoothly around an object without producing echoes.",
+      "question_text": "How does a material with a negative refractive index behave when light enters it?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It slows light down until photons come to a complete standstill inside the crystal."
+        },
+        {
+          "id": "b",
+          "text": "It splits white light exclusively into ultraviolet and gamma radiation."
+        },
+        {
+          "id": "c",
+          "text": "It bends the light waves in the reverse direction compared to ordinary transparent substances."
+        },
+        {
+          "id": "d",
+          "text": "It reflects all electromagnetic waves directly back toward their original source."
+        },
+        {
+          "id": "e",
+          "text": "It absorbs one hundred percent of incoming photons and converts them into sound."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Negatif kırılma indisi sergileyen metamateryallerin elektromanyetik dalgaları geleneksel cam veya suyun tersi yönde büktüğü ifade edilmektedir."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Metamaterials are artificially engineered composite structures whose electromagnetic, acoustic, or mechanical properties arise not from their chemical composition, but from their precisely designed sub-wavelength repeating geometry. By arranging microscopic metallic or dielectric resonators into patterns smaller than the wavelength of incoming light or sound, physicists can manipulate waves in ways impossible with natural materials. For example, certain optical and microwave metamaterials exhibit a 'negative refractive index,' bending electromagnetic waves in the opposite direction to conventional glass or water. This capability has enabled the creation of experimental 'superlenses' that overcome the traditional diffraction limit of optical microscopes, as well as acoustic cloaking devices that steer sound waves smoothly around an object without producing echoes.",
+      "question_text": "Which application of metamaterials is mentioned in the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "High-temperature turbine blades used in commercial jet engines."
+        },
+        {
+          "id": "b",
+          "text": "Superlenses that surpass standard optical resolution limits and devices that redirect sound waves."
+        },
+        {
+          "id": "c",
+          "text": "Biodegradable packaging films designed to replace single-use plastics in oceans."
+        },
+        {
+          "id": "d",
+          "text": "Solar panels that generate electricity at night using Earth's gravitational field."
+        },
+        {
+          "id": "e",
+          "text": "Chemical catalysts that convert atmospheric nitrogen into liquid ammonia."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Son cümlede optik mikroskopların geleneksel kırınım sınırını aşan deneysel 'süper lenslerin' ve ses dalgalarını yankı oluşturmadan bir nesnenin etrafından yönlendiren akustik gizleme cihazlarının üretimine olanak tanıdığı yazmaktadır."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Keystone species are organisms that exert a disproportionately large influence on the structure, biodiversity, and stability of their ecosystems relative to their abundance. Unlike dominant species—such as giant kelp or ponderosa pine—that shape habitats simply through their sheer biomass, a keystone species maintains ecological balance through critical functional roles like predation, pollination, or habitat engineering. A classic example is the sea otter in North Pacific kelp forests: by preying on sea urchins, sea otters prevent urchin populations from exploding and devouring entire kelp beds. When sea otters were hunted nearly to extinction in the 18th and 19th centuries, unchecked sea urchins transformed lush underwater forests into barren 'urchin barrens,' triggering a dramatic collapse in fish and invertebrate diversity.",
+      "question_text": "How does a keystone species differ from a dominant species?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Its removal rarely alters the biodiversity or physical structure of its habitat."
+        },
+        {
+          "id": "b",
+          "text": "It consists exclusively of large terrestrial trees rather than marine predators."
+        },
+        {
+          "id": "c",
+          "text": "It always outnumbers every other plant and animal species living within the same ecosystem."
+        },
+        {
+          "id": "d",
+          "text": "Its ecological impact is far greater than its relatively small population size or biomass would suggest."
+        },
+        {
+          "id": "e",
+          "text": "It has no measurable effect on food webs unless its population exceeds millions of individuals."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Kilit taşı türlerin, bolluklarına (sayılarına/biyokütlelerine) kıyasla ekosistemlerinin yapısı ve istikrarı üzerinde orantısız derecede büyük bir etki uygulayan organizmalar olduğu belirtilmektedir."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Keystone species are organisms that exert a disproportionately large influence on the structure, biodiversity, and stability of their ecosystems relative to their abundance. Unlike dominant species—such as giant kelp or ponderosa pine—that shape habitats simply through their sheer biomass, a keystone species maintains ecological balance through critical functional roles like predation, pollination, or habitat engineering. A classic example is the sea otter in North Pacific kelp forests: by preying on sea urchins, sea otters prevent urchin populations from exploding and devouring entire kelp beds. When sea otters were hunted nearly to extinction in the 18th and 19th centuries, unchecked sea urchins transformed lush underwater forests into barren 'urchin barrens,' triggering a dramatic collapse in fish and invertebrate diversity.",
+      "question_text": "What happened to North Pacific kelp forests when sea otter populations plummeted?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Giant kelp grew uncontrollably and blocked sunlight from reaching fish populations."
+        },
+        {
+          "id": "b",
+          "text": "Invertebrate diversity increased rapidly once sea otters stopped hunting them."
+        },
+        {
+          "id": "c",
+          "text": "Sea urchins migrated onto land because they lacked predators in the ocean."
+        },
+        {
+          "id": "d",
+          "text": "Ponderosa pine forests expanded along the coastline to replace the kelp beds."
+        },
+        {
+          "id": "e",
+          "text": "Uncontrolled sea urchins consumed the kelp, causing widespread loss of marine biodiversity."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Deniz samurları avlanıp neredeyse yok edildiğinde kontrolsüz kalan deniz kestanelerinin su altı yosun ormanlarını çorak alanlara dönüştürdüğü ve balık ile omurgasız çeşitliliğinde dramatik bir çöküşü tetiklediği yazmaktadır."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Keystone species are organisms that exert a disproportionately large influence on the structure, biodiversity, and stability of their ecosystems relative to their abundance. Unlike dominant species—such as giant kelp or ponderosa pine—that shape habitats simply through their sheer biomass, a keystone species maintains ecological balance through critical functional roles like predation, pollination, or habitat engineering. A classic example is the sea otter in North Pacific kelp forests: by preying on sea urchins, sea otters prevent urchin populations from exploding and devouring entire kelp beds. When sea otters were hunted nearly to extinction in the 18th and 19th centuries, unchecked sea urchins transformed lush underwater forests into barren 'urchin barrens,' triggering a dramatic collapse in fish and invertebrate diversity.",
+      "question_text": "Which of the following is mentioned as a functional role through which keystone species stabilize ecosystems?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eliminating all herbivorous species from coastal wetlands."
+        },
+        {
+          "id": "b",
+          "text": "Producing synthetic nutrients to replace soil minerals."
+        },
+        {
+          "id": "c",
+          "text": "Preventing seasonal rainfall from reaching forest floors."
+        },
+        {
+          "id": "d",
+          "text": "Predation, pollination, or physically modifying habitats."
+        },
+        {
+          "id": "e",
+          "text": "Generating volcanic heat along deep-ocean tectonic ridges."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Kilit taşı türlerin avlanma (predation), tozlaşma (pollination) veya habitat mühendisliği (habitat engineering) gibi kritik işlevsel roller aracılığıyla ekolojik dengeyi koruduğu ifade edilmektedir."
+    },
+    {
+      "position": 60,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Materials Scientist: We tested our new biodegradable polymer film under standard soil burial conditions, and it lost ninety percent of its mass within twelve weeks.\nEnvironmental Engineer: That is impressive, but how does it perform in cold marine water where microbial activity is much lower?\nMaterials Scientist: ----\nEnvironmental Engineer: That makes sense—designing packaging that breaks down safely in both soil and ocean environments remains one of our biggest challenges.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Degradation slows down considerably in seawater, so we are modifying its chemical ester linkages to accelerate marine hydrolysis."
+        },
+        {
+          "id": "b",
+          "text": "We do not need to test it in water because plastic waste never reaches coastal oceans."
+        },
+        {
+          "id": "c",
+          "text": "Actually, cold marine water dissolves the polymer instantaneously within less than ten seconds."
+        },
+        {
+          "id": "d",
+          "text": "Higher microbial activity in freezing ocean water causes the film to turn into solid steel."
+        },
+        {
+          "id": "e",
+          "text": "In fact, lowering water temperature always speeds up chemical breakdown in synthetic polymers."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Çevre mühendisinin 'Bu mantıklı—hem toprakta hem de okyanus ortamlarında güvenle parçalanan ambalajlar tasarlamak en büyük zorluklarımızdan biri olmaya devam ediyor' yanıtı deniz suyunda bozunmanın yavaşladığı ve bunu hızlandırmak için çalıştıkları açıklamasına dayanır."
+    },
+    {
+      "position": 61,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Hydrologist: Why are we installing permeable asphalt pavements instead of conventional concrete across this new urban parking lot?\nUrban Planner: Traditional impervious concrete prevents rainwater from infiltrating the soil, causing rapid stormwater runoff and localized flooding.\nHydrologist: ----\nUrban Planner: Exactly. The porous structure lets rainwater percolate down into the underlying gravel bed, recharging groundwater while filtering out motor oil and heavy metals.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Does that mean permeable asphalt completely stops rain from falling during summer storms?"
+        },
+        {
+          "id": "b",
+          "text": "So permeable pavement reduces peak flood volumes while helping replenish local aquifers?"
+        },
+        {
+          "id": "c",
+          "text": "Can permeable asphalt generate hydroelectric power whenever cars drive over it?"
+        },
+        {
+          "id": "d",
+          "text": "Why do permeable pavements increase motor oil runoff into nearby freshwater rivers?"
+        },
+        {
+          "id": "e",
+          "text": "Are conventional concrete roads designed to absorb groundwater upward into the atmosphere?"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Şehir plancısının 'Kesinlikle. Gözenekli yapı yağmur suyunun alttaki çakıl yatağına sızmasına izin vererek motor yağını ve ağır metalleri süzerken yer altı suyunu besler' cevabı hidroloğun taşkın hacmini azaltma ve akiferleri besleme sorusunu doğrular."
+    },
+    {
+      "position": 62,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Astrophysicist: When we analyze the light spectrum of a distant exoplanet as it transits in front of its host star, we sometimes detect strong absorption lines for water vapor and methane.\nAstronomy Student: How can we tell which absorption lines come from the exoplanet's atmosphere rather than the star itself?\nAstrophysicist: ----\nAstronomy Student: Clever—by subtracting the star's baseline spectrum recorded just before the transit begins, whatever remains must belong to the planet.",
+      "options": [
+        {
+          "id": "a",
+          "text": "We ignore the host star completely because exoplanets shine brighter than their parent stars."
+        },
+        {
+          "id": "b",
+          "text": "We compare the combined spectrum observed during the transit against the star's spectrum measured when the planet is behind or beside it."
+        },
+        {
+          "id": "c",
+          "text": "Water vapor and methane can exist only inside the fiery core of main-sequence stars."
+        },
+        {
+          "id": "d",
+          "text": "We send robotic probes directly into the exoplanet's atmosphere to collect physical gas samples."
+        },
+        {
+          "id": "e",
+          "text": "Actually, host stars never emit any light in the visible or infrared wavelengths during a transit."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Öğrencinin 'Akıllıca—geçiş başlamadan hemen önce kaydedilen yıldızın temel spektrumunu çıkararak geriye kalan her şey gezegene ait olmalıdır' yanıtı geçiş sırasındaki birleşik spektrumun yıldızın tek başına ölçülen spektrumuyla karşılaştırıldığı açıklamasına dayanır."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Entomologist: Honeybee colonies exposed to sub-lethal doses of neonicotinoid pesticides rarely die immediately in the hive, yet colony populations still collapse over time.\nAgricultural Researcher: If the pesticide does not kill the bees outright, what drives the gradual population decline?\nEntomologist: ----\nAgricultural Researcher: That explains why so many worker bees fail to return to the hive after foraging trips, starving the developing larvae.",
+      "options": [
+        {
+          "id": "a",
+          "text": "The chemical impairs their spatial navigation and memory, leaving foragers unable to find their way back home."
+        },
+        {
+          "id": "b",
+          "text": "The pesticide causes honeybees to hibernate continuously throughout the warm summer months."
+        },
+        {
+          "id": "c",
+          "text": "The compound increases honey production so rapidly that hives overflow and collapse."
+        },
+        {
+          "id": "d",
+          "text": "Sub-lethal doses turn worker bees into predatory wasps that attack neighboring hives."
+        },
+        {
+          "id": "e",
+          "text": "Actually, neonicotinoids double the lifespan of queen bees while stopping flower pollination."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Araştırmacının 'Bu durum bu kadar çok işçi arının yiyecek toplama uçuşlarından sonra neden kovana dönemediğini ve gelişmekte olan larvaları aç bıraktığını açıklıyor' yanıtı kimyasalın arıların uzamsal yön bulma ve hafızasını bozduğu açıklamasına dayanır."
+    },
+    {
+      "position": 64,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Rarely do deep-ocean currents mix rapidly with warm surface waters because strong vertical temperature and salinity gradients create stable density layers.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deep-ocean currents mix continuously with surface waters regardless of salinity or temperature differences."
+        },
+        {
+          "id": "b",
+          "text": "Stable density layers occur only in shallow coastal seas where salinity remains uniform."
+        },
+        {
+          "id": "c",
+          "text": "Warm surface waters sink rapidly to the ocean floor whenever vertical temperature gradients become steep."
+        },
+        {
+          "id": "d",
+          "text": "Sharp differences in temperature and salt content stratify ocean water by density, preventing fast vertical mixing between deep and surface layers."
+        },
+        {
+          "id": "e",
+          "text": "Never has vertical mixing been observed between cold deep currents and sunlit surface waters."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Rarely do deep-ocean currents mix rapidly with warm surface waters because strong vertical temperature and salinity gradients create stable density layers' anlamı D şıkkında doğru yeniden ifade edilmiştir."
+    },
+    {
+      "position": 65,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "While hydrogen fuel cells emit only water vapor during operation, producing green hydrogen at scale remains constrained by the high cost of renewable electricity and electrolyzers.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Green hydrogen has already become cheaper than fossil fuels because electrolyzers require minimal electricity."
+        },
+        {
+          "id": "b",
+          "text": "Although fuel cells running on hydrogen produce nothing more than water vapor, large-scale green hydrogen production is still limited by expensive electrolyzers and clean power."
+        },
+        {
+          "id": "c",
+          "text": "Hydrogen fuel cells release substantial carbon emissions unless powered by coal-fired electricity."
+        },
+        {
+          "id": "d",
+          "text": "High electrolyzer efficiency has removed all economic barriers to mass-producing green hydrogen."
+        },
+        {
+          "id": "e",
+          "text": "Water vapor emitted by hydrogen fuel cells is the primary obstacle to scaling up renewable electricity."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'While hydrogen fuel cells emit only water vapor ..., producing green hydrogen at scale remains constrained by ...' yapısı B seçeneğinde Eş anlamlıdır."
+    },
+    {
+      "position": 66,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "The higher the altitude at which an aircraft flies, the lower the aerodynamic drag it experiences due to decreasing air density.",
+      "options": [
+        {
+          "id": "a",
+          "text": "The lower an aircraft flies, the thinner the surrounding air becomes and the less fuel it burns."
+        },
+        {
+          "id": "b",
+          "text": "Aircraft experience identical aerodynamic drag regardless of altitude or atmospheric density."
+        },
+        {
+          "id": "c",
+          "text": "Air density increases steadily with altitude, creating greater aerodynamic resistance for high-flying jets."
+        },
+        {
+          "id": "d",
+          "text": "As an airplane climbs to greater altitudes where the air is thinner, air resistance against the aircraft decreases."
+        },
+        {
+          "id": "e",
+          "text": "Flying at lower altitudes reduces aerodynamic drag because dense air supports the wings more efficiently."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'The higher the altitude ..., the lower the aerodynamic drag it experiences due to decreasing air density' anlamı D seçeneğindedir."
+    },
+    {
+      "position": 67,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Had Isaac Newton not formulated the law of universal gravitation, astronomers could not have accurately calculated the trajectories of comets and artificial satellites.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Even after Newton formulated universal gravitation, comet trajectories remained impossible to predict."
+        },
+        {
+          "id": "b",
+          "text": "Comets and artificial satellites follow unpredictable paths unaffected by gravitational attraction."
+        },
+        {
+          "id": "c",
+          "text": "Newton's formulation of universal gravitation made it possible for astronomers to compute precise paths for comets and man-made satellites."
+        },
+        {
+          "id": "d",
+          "text": "Astronomers calculated artificial satellite orbits accurately long before Newton proposed universal gravitation."
+        },
+        {
+          "id": "e",
+          "text": "Newton's law of universal gravitation applies solely to terrestrial objects rather than orbiting satellites."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Isaac Newton evrensel kütleçekim yasasını formüle etmeseydi gökbilimciler kuyruklu yıldızların ve yapay uyduların yörüngelerini doğru hesaplayamazdı (demek ki Newton'un yasası bunu mümkün kıldı) anlamı A'dadır."
+    },
+    {
+      "position": 68,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Aerogels are synthetic ultralight porous materials derived from gels in which the liquid component has been replaced with gas without collapsing the solid network. Composed of up to 99.8 percent air, silica aerogels are among the lowest-density solids known and exhibit extraordinary thermal insulation properties. ---- Consequently, NASA has used aerogel tiles to insulate Mars rovers against extreme subzero Martian nights and to capture high-velocity cosmic dust particles intact in space.",
+      "options": [
+        {
+          "id": "a",
+          "text": "However, silica aerogels conduct heat faster than solid copper or aluminum blocks."
+        },
+        {
+          "id": "b",
+          "text": "Their nanoscale pores trap air molecules so effectively that heat transfer by conduction and convection is nearly eliminated."
+        },
+        {
+          "id": "c",
+          "text": "Studies show that aerogels melt at room temperature when exposed to ordinary sunlight."
+        },
+        {
+          "id": "d",
+          "text": "Therefore, aerogels sink rapidly when placed in pure water due to their extreme weight."
+        },
+        {
+          "id": "e",
+          "text": "Similarly, replacing gas with liquid causes the solid network to expand into a dense metal."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Silika aerojellerin olağanüstü ısı yalıtım özellikleri sergilediğini söyledikten sonra nano ölçekli gözeneklerinin hava moleküllerini hapsederek iletim ve taşınım yoluyla ısı transferini neredeyse ortadan kaldırdığını açıklar."
+    },
+    {
+      "position": 69,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Coral bleaching occurs when environmental stressors—most notably abnormally warm ocean temperatures—disrupt the symbiotic relationship between reef-building corals and the photosynthetic algae (zooxanthellae) living inside their tissues. Under thermal stress, the algae begin producing reactive oxygen species that damage coral cells, prompting the coral to expel them. ---- If water temperatures cool quickly enough, corals can reabsorb algae and recover; however, prolonged heatwaves lead to widespread coral starvation and mortality.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Similarly, expelled algae immediately transform into stony skeletons on the ocean floor."
+        },
+        {
+          "id": "b",
+          "text": "Consequently, bleached corals grow twice as fast because they no longer share nutrients with algae."
+        },
+        {
+          "id": "c",
+          "text": "However, zooxanthellae thrive best when ocean temperatures rise five degrees above normal."
+        },
+        {
+          "id": "d",
+          "text": "Therefore, coral bleaching strengthens reef ecosystems against tropical storms and acidification."
+        },
+        {
+          "id": "e",
+          "text": "Without their colorful algal partners, the coral's white calcium carbonate skeleton becomes visible through its transparent tissue."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Mercanın algleri dışarı attığını söyledikten sonra renkli alg ortakları olmadan mercanın beyaz kalsiyum karbonat iskeletinin şeffaf dokusundan görünür hale geldiğini (ağarma nedenini) açıklar."
+    },
+    {
+      "position": 70,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Carbon nanotubes are cylindrical nanostructures rolled from single-atom-thick sheets of graphene, possessing extraordinary tensile strength and electrical conductivity. Depending on the angle at which the graphene sheet is rolled—a property known as chirality—a carbon nanotube can behave either as a metallic conductor or as a semiconductor. ---- Engineers are actively integrating carbon nanotubes into lightweight aerospace composites, flexible touchscreens, and next-generation battery electrodes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Therefore, carbon nanotubes can only be manufactured from heavy metallic elements like lead."
+        },
+        {
+          "id": "b",
+          "text": "Consequently, chirality prevents electrons from moving along the length of a nanotube."
+        },
+        {
+          "id": "c",
+          "text": "Similarly, rolling graphene sheets destroys their thermal stability at room temperature."
+        },
+        {
+          "id": "d",
+          "text": "However, carbon nanotubes snap easily under minimal tension compared to ordinary glass fibers."
+        },
+        {
+          "id": "e",
+          "text": "This tunable electronic behavior makes them highly attractive for nanoscale transistors and advanced sensors."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Karbon nanotüplerin metalik iletken veya yarı iletken olarak davranabildiğini söyledikten sonra bu ayarlanabilir elektronik davranışın onları nano ölçekli transistörler ve gelişmiş sensörler için çok cazip kıldığını belirtir."
+    },
+    {
+      "position": 71,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "---- Unlike chemical rockets that burn propellants in brief, high-thrust bursts, ion thrusters use solar electricity to ionize an inert gas—typically xenon—and accelerate the positively charged ions through an electric field at speeds exceeding 30 kilometers per second. Although the resulting thrust is extraordinarily gentle, roughly equivalent to the weight of a sheet of paper, an ion engine can operate continuously for years in the vacuum of space. Over long interplanetary voyages, this sustained acceleration enables spacecraft to reach far higher final velocities while consuming a fraction of the propellant.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Solid rocket boosters provide massive liftoff thrust to overcome Earth's gravity during the first two minutes of launch."
+        },
+        {
+          "id": "b",
+          "text": "Aerobraking uses friction from a planet's upper atmosphere to slow down an approaching orbiter."
+        },
+        {
+          "id": "c",
+          "text": "Ion propulsion offers a highly fuel-efficient alternative to conventional chemical rockets for deep-space missions."
+        },
+        {
+          "id": "d",
+          "text": "Geostationary satellites maintain a fixed position above Earth's equator for telecommunications."
+        },
+        {
+          "id": "e",
+          "text": "Radio telescopes detect faint hydrogen emissions originating from distant spiral galaxies."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Paragraf kimyasal roketlerin aksine iyon iticilerin derin uzay görevlerindeki yakıt verimliliğini anlattığı için giriş cümlesi A'dır."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Dendrochronology—the scientific method of dating tree rings—relies on the fact that trees in temperate climates produce one distinct growth ring each year. During warm, wet springs and summers, trees grow rapidly and form wide rings, whereas cold or drought-stricken years produce narrow, dense rings. ---- By cross-dating overlapping ring patterns from living trees, historic wooden beams, and preserved subfossil logs, paleoclimatologists have reconstructed continuous annual climate records stretching back more than ten thousand years.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because all trees in a given region experience the same weather fluctuations, they share a matching barcode-like sequence of ring widths."
+        },
+        {
+          "id": "b",
+          "text": "However, tropical trees growing near the equator always produce wider rings during winter snowfall."
+        },
+        {
+          "id": "c",
+          "text": "Consequently, tree ring widths remain completely identical regardless of rainfall or temperature."
+        },
+        {
+          "id": "d",
+          "text": "Therefore, dendrochronology cannot be applied to wooden artifacts older than fifty years."
+        },
+        {
+          "id": "e",
+          "text": "Similarly, drought conditions cause trees to produce two wide rings within a single calendar year."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Yağışlı yıllarda geniş, kurak yıllarda dar halkalar oluştuğunu söyledikten sonra belirli bir bölgedeki tüm ağaçların aynı hava dalgalanmalarını yaşadığı için barkod benzeri eşleşen bir halka genişliği dizisi paylaştığını belirtip çapraz tarihlemeye bağlar."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Pumped-storage hydropower currently accounts for more than ninety percent of global utility-scale electricity storage capacity. The system operates using two water reservoirs situated at different elevations: when surplus electricity is available from solar, wind, or nuclear plants, pumps move water from the lower reservoir to the upper one. ---- Although geographical constraints require hilly terrain and ample water supplies, pumped-storage facilities offer lifespans exceeding fifty years and round-trip efficiencies around eighty percent.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Similarly, releasing water downhill consumes more electricity than pumping it uphill."
+        },
+        {
+          "id": "b",
+          "text": "Later, when electricity demand peaks, the stored water is released back downhill through turbines to generate power on demand."
+        },
+        {
+          "id": "c",
+          "text": "Therefore, solar panels cannot be connected to hydroelectric reservoirs on the same grid."
+        },
+        {
+          "id": "d",
+          "text": "However, pumping water uphill generates electricity immediately without requiring a lower reservoir."
+        },
+        {
+          "id": "e",
+          "text": "Consequently, pumped-storage plants can operate only in completely flat desert basins."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Fazla elektrik varken suyun alt rezervuardan üst rezervuara pompalandığını söyledikten sonra elektrik talebi zirve yaptığında depolanan suyun türbinlerden aşağı bırakılarak talep üzerine güç ürettiğini açıklar."
+    },
+    {
+      "position": 74,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Tidal locking occurs when gravitational interactions between two orbiting astronomical bodies cause one body's rotational period to match its orbital period around the other.\n(II) As a result, the tidally locked object always keeps the exact same hemisphere facing its companion, just as Earth's Moon always shows the same face to us.\n(III) Most major moons in our Solar System, as well as many close-in exoplanets orbiting red dwarf stars, are tidally locked.\n(IV) Photosynthesis in C4 plants minimizes photorespiration by concentrating carbon dioxide around the RuBisCO enzyme.\n(V) On a tidally locked exoplanet, one side experiences perpetual daylight while the opposite side remains locked in permanent darkness.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Kütleçekim kilidi (tidal locking) olgusunu anlatan parçada IV. cümle C4 bitkilerindeki fotosentezden bahsederek anlam bütünlüğünü bozmaktadır."
+    },
+    {
+      "position": 75,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Hemoglobin is an iron-containing metalloprotein in vertebrate red blood cells that transports oxygen from the lungs to peripheral tissues.\n(II) Geothermal energy harnesses thermal energy stored beneath Earth's surface, originating from both planetary accretion and ongoing radioactive decay of minerals.\n(III) In tectonically active regions such as Iceland and New Zealand, superheated underground steam drives turbines directly to generate baseload electricity.\n(IV) Even in non-volcanic areas, ground-source heat pumps utilize stable shallow subsurface temperatures to heat and cool buildings efficiently.\n(V) Unlike solar and wind power, geothermal plants operate continuously regardless of weather conditions or time of day.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Parça jeotermal enerjiyi ve kullanım alanlarını anlatırken I. cümle hemoglobinden bahsederek konu dışına çıkmaktadır."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Myrmecochory is a mutually beneficial seed-dispersal mechanism in which ants transport plant seeds to their underground nests.\n(II) Plants adapted for ant dispersal equip their seeds with lipid-rich appendages called elaiosomes that serve as nutritious food for ant larvae.\n(III) After carrying the seeds underground and consuming the elaiosomes, worker ants discard the intact seeds into nutrient-rich waste chambers safe from seed-eating rodents and wildfires.\n(IV) Glaucoma damages the optic nerve due to abnormally elevated fluid pressure inside the anterior chamber of the eye.\n(V) Over eleven thousand flowering plant species worldwide rely on ants for this specialized dispersal strategy.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Karıncalar aracılığıyla tohum yayılmasını (mirmekokori) anlatan parçada IV. cümle göz hastalığı glokomdan bahsederek akışı bozmaktadır."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Piezoelectric ink-jet printheads eject microscopic droplets of liquid ink with extraordinary spatial precision without using thermal heating elements.\n(II) When a voltage pulse is applied to a tiny piezoelectric crystal behind each nozzle, the crystal flexes inward, forcing a calibrated droplet out onto the substrate.\n(III) Because no heat is required, this cold-ejection method works with heat-sensitive fluids, including organic polymers, metallic nanoparticles, and living cells.\n(IV) Consequently, piezoelectric printing has become foundational in printed electronics and 3D bioprinting.\n(V) Plate subduction along ocean trenches generates the deepest and most powerful earthquakes on Earth.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Piezoelektrik mürekkep püskürtmeli baskı teknolojisini anlatan parçada V. cümle levha dalma-batma zonlarındaki depremlere geçerek konu dışı kalmaktadır."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Peatlands are terrestrial wetland ecosystems in which waterlogged, oxygen-poor conditions prevent dead plant material from decomposing fully.\n(II) Over thousands of years, this partially decayed organic matter accumulates as thick layers of peat.\n(III) Although peatlands cover only about three percent of Earth's land surface, they store roughly twice as much carbon as all the world's forests combined.\n(IV) Draining peatlands for agriculture exposes the peat to oxygen, triggering rapid microbial oxidation and massive carbon dioxide emissions.\n(V) Refraction occurs when a light wave changes speed and direction as it passes obliquely from one transparent medium into another.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Turbalık (peatland) ekosistemlerini ve karbon depolama kapasitelerini anlatan parçada V. cümle ışığın kırılmasına geçerek bütünlüğü bozmaktadır."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Ferrofluids are colloidal liquids composed of nanoscale ferromagnetic particles—typically magnetite—suspended in a carrier fluid such as organic solvent or water.\n(II) Each nanoparticle is coated with a surfactant to prevent clumping caused by magnetic attraction or van der Waals forces.\n(III) In the absence of a magnetic field, a ferrofluid behaves like an ordinary liquid, but when exposed to a magnet, it forms striking geometric spikes along magnetic field lines.\n(IV) Appendicitis is an acute inflammation of the vermiform appendix that typically requires prompt surgical removal.\n(V) Engineers use ferrofluids to create frictionless rotary seals in hard drives and to dampen vibrations in loudspeakers.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Ferroakışkanların yapısını ve mühendislik kullanımlarını anlatan parçada IV. cümle apandisitten bahsederek akışı bozmaktadır."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Lichens are composite organisms arising from a symbiotic partnership between a fungus and a photosynthetic partner, usually green algae or cyanobacteria.\n(II) The fungal partner provides structural shelter and absorbs water and minerals, while the photosynthetic partner produces sugars via photosynthesis.\n(III) Because lichens lack roots and absorb nutrients directly from rain and air, they are extraordinarily sensitive to airborne pollutants like sulfur dioxide.\n(IV) Environmental scientists therefore use lichen diversity as a reliable biological indicator of air quality.\n(V) Mitral valve prolapse occurs when the valve flaps between the heart's left atrium and left ventricle do not close evenly.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Likenlerin simbiyotik yapısını ve hava kalitesi biyoindikatörü olarak kullanımlarını anlatan parçada V. cümle kalp kapakçığı rahatsızlığından bahsederek anlam bütünlüğünü bozmaktadır."
+    }
+  ]
+}

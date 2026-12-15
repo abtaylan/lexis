@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yokdil",
+  "lang": "en",
+  "field": "sosyal",
+  "mock_no": 9,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Archaeologists caution that monumental temples often give a -------- impression of ancient cities, overshadowing the modest mud-brick dwellings where most citizens lived.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dormant"
+        },
+        {
+          "id": "b",
+          "text": "concise"
+        },
+        {
+          "id": "c",
+          "text": "tangible"
+        },
+        {
+          "id": "d",
+          "text": "skewed"
+        },
+        {
+          "id": "e",
+          "text": "lenient"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Skewed' yanlı/çarpıtılmış demektir; anıtsal tapınakların sıradan kerpiç evleri gölgede bırakarak antik kentler hakkında tek yönlü bir izlenim yaratmasını tanımlar."
+    },
+    {
+      "position": 2,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The diplomatic correspondence reveals how small coastal principalities managed to -------- their autonomy by playing rival maritime empires against one another.",
+      "options": [
+        {
+          "id": "a",
+          "text": "relinquish"
+        },
+        {
+          "id": "b",
+          "text": "fabricate"
+        },
+        {
+          "id": "c",
+          "text": "obstruct"
+        },
+        {
+          "id": "d",
+          "text": "dissipate"
+        },
+        {
+          "id": "e",
+          "text": "preserve"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Preserve autonomy' özerkliği korumak anlamında standart akademik eşdizimdir."
+    },
+    {
+      "position": 3,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "In qualitative sociology, researchers strive to -------- personal preconceptions so that participants' own categories of meaning remain central to the analysis.",
+      "options": [
+        {
+          "id": "a",
+          "text": "consolidate"
+        },
+        {
+          "id": "b",
+          "text": "exacerbate"
+        },
+        {
+          "id": "c",
+          "text": "endorse"
+        },
+        {
+          "id": "d",
+          "text": "provoke"
+        },
+        {
+          "id": "e",
+          "text": "suspend"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Suspend preconceptions' ön yargıları askıya almak (fenomenolojik paranteze alma) anlamında nitel araştırmalarda sıkça kullanılır."
+    },
+    {
+      "position": 4,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Persistent inflation in staple food prices tends to hit low-income urban households with particular --------, as a larger share of their earnings goes toward basic sustenance.",
+      "options": [
+        {
+          "id": "a",
+          "text": "brevity"
+        },
+        {
+          "id": "b",
+          "text": "complacency"
+        },
+        {
+          "id": "c",
+          "text": "severity"
+        },
+        {
+          "id": "d",
+          "text": "versatility"
+        },
+        {
+          "id": "e",
+          "text": "ambiguity"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'With particular severity' özellikle şiddetli/ağır biçimde anlamında kullanılır; gelirlerinin büyük kısmını gıdaya ayıran hanelerin daha ağır etkilenmesiyle uyumludur."
+    },
+    {
+      "position": 5,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Although the peace accord formally ended hostilities, deep-seated mistrust among local factions continued to -------- reconciliation efforts for decades.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ratify"
+        },
+        {
+          "id": "b",
+          "text": "facilitate"
+        },
+        {
+          "id": "c",
+          "text": "impede"
+        },
+        {
+          "id": "d",
+          "text": "replenish"
+        },
+        {
+          "id": "e",
+          "text": "illuminate"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Impede' engellemek/sekteye uğratmak demektir; köklü güvensizliğin uzlaşma çabalarını engellemesini ifade eder."
+    },
+    {
+      "position": 6,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The linguist's fieldwork provides -------- evidence that bilingual children switch effortlessly between syntactic structures without confusing grammatical rules.",
+      "options": [
+        {
+          "id": "a",
+          "text": "obsolete"
+        },
+        {
+          "id": "b",
+          "text": "compelling"
+        },
+        {
+          "id": "c",
+          "text": "superfluous"
+        },
+        {
+          "id": "d",
+          "text": "erratic"
+        },
+        {
+          "id": "e",
+          "text": "hesitant"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Compelling evidence' ikna edici/güçlü kanıt anlamında yaygın akademik kalıptır."
+    },
+    {
+      "position": 7,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "By the end of the nineteenth century, several European museum collections -------- thousands of artifacts that -------- during colonial expeditions.",
+      "options": [
+        {
+          "id": "a",
+          "text": "had accumulated / had been acquired"
+        },
+        {
+          "id": "b",
+          "text": "have accumulated / have been acquired"
+        },
+        {
+          "id": "c",
+          "text": "accumulated / were being acquired"
+        },
+        {
+          "id": "d",
+          "text": "would accumulate / had acquired"
+        },
+        {
+          "id": "e",
+          "text": "were accumulating / are acquired"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'By the end of the nineteenth century' geçmişteki bir bitiş noktasını gösterir ('had accumulated'), eserlerin daha önce edinilmiş olması ise edilgen Past Perfect ('had been acquired') gerektirir."
+    },
+    {
+      "position": 8,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Were the municipal government -------- stricter zoning protections along the historic waterfront, speculative high-rise developments -------- the skyline.",
+      "options": [
+        {
+          "id": "a",
+          "text": "to enact / would not dominate"
+        },
+        {
+          "id": "b",
+          "text": "enacting / will not dominate"
+        },
+        {
+          "id": "c",
+          "text": "enact / would not have dominated"
+        },
+        {
+          "id": "d",
+          "text": "having enacted / do not dominate"
+        },
+        {
+          "id": "e",
+          "text": "enacted / had not dominated"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Devrik Second Conditional yapısı 'Were + özne + to V1' ('Were the municipal government to enact') ana cümlede 'would + V1' ('would not dominate') ile tamamlanır."
+    },
+    {
+      "position": 9,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Recent demographic models indicate that once a country's fertility rate -------- below replacement level for two generations, population aging accelerates sharply.",
+      "options": [
+        {
+          "id": "a",
+          "text": "was remaining"
+        },
+        {
+          "id": "b",
+          "text": "had remained"
+        },
+        {
+          "id": "c",
+          "text": "remains"
+        },
+        {
+          "id": "d",
+          "text": "remained"
+        },
+        {
+          "id": "e",
+          "text": "would remain"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Genel demografik kural bildiren cümlede 'once' zaman bağlacından sonra ana cümledeki 'accelerates' ile uyumlu olarak 'remains' (Simple Present) kullanılır."
+    },
+    {
+      "position": 10,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The monograph investigates the mechanisms -------- informal credit networks sustain small merchants during periods of banking instability.",
+      "options": [
+        {
+          "id": "a",
+          "text": "in where"
+        },
+        {
+          "id": "b",
+          "text": "whose"
+        },
+        {
+          "id": "c",
+          "text": "from what"
+        },
+        {
+          "id": "d",
+          "text": "through which"
+        },
+        {
+          "id": "e",
+          "text": "to whom"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Mechanisms through which' (aracılığıyla/yoluyla işleyen mekanizmalar) cansız isimle doğru edat + ilgi zamiri bileşimidir."
+    },
+    {
+      "position": 11,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "-------- archival letters from nineteenth-century migrants often highlight economic hardship, they also convey optimism about upward social mobility.",
+      "options": [
+        {
+          "id": "a",
+          "text": "In case"
+        },
+        {
+          "id": "b",
+          "text": "Because"
+        },
+        {
+          "id": "c",
+          "text": "Provided that"
+        },
+        {
+          "id": "d",
+          "text": "Unless"
+        },
+        {
+          "id": "e",
+          "text": "While"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Mektupların ekonomik zorlukları vurgulaması ile yukarı yönlü toplumsal hareketlilik iyimserliğini taşıması arasındaki zıtlığı 'While' (-e rağmen/iken) kurar."
+    },
+    {
+      "position": 12,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Anthropologists distinguish gift exchange -------- market transactions by examining the long-term social obligations created between giver and recipient.",
+      "options": [
+        {
+          "id": "a",
+          "text": "toward"
+        },
+        {
+          "id": "b",
+          "text": "amid"
+        },
+        {
+          "id": "c",
+          "text": "beneath"
+        },
+        {
+          "id": "d",
+          "text": "from"
+        },
+        {
+          "id": "e",
+          "text": "upon"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Distinguish X from Y' bir şeyi başka bir şeyden ayırt etmek anlamında standart edat kullanımıdır."
+    },
+    {
+      "position": 13,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Little -------- that the newly deciphered clay tablets would overturn decades of scholarly consensus regarding Bronze Age diplomacy.",
+      "options": [
+        {
+          "id": "a",
+          "text": "had historians being suspected"
+        },
+        {
+          "id": "b",
+          "text": "did historians suspect"
+        },
+        {
+          "id": "c",
+          "text": "were historians suspecting"
+        },
+        {
+          "id": "d",
+          "text": "historians have suspected"
+        },
+        {
+          "id": "e",
+          "text": "historians suspected"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Cümle başında yer alan olumsuz zarf 'Little' devrik yapı ('did historians suspect') gerektirir."
+    },
+    {
+      "position": 14,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "-------- in silk and spice routes across Central Asia, oasis towns developed cosmopolitan marketplaces where multiple languages were spoken daily.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Embedded"
+        },
+        {
+          "id": "b",
+          "text": "Embed"
+        },
+        {
+          "id": "c",
+          "text": "To embed"
+        },
+        {
+          "id": "d",
+          "text": "Having embedded"
+        },
+        {
+          "id": "e",
+          "text": "Embedding"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Vaha kentlerinin ticaret yollarının içine yerleşmiş/eklemlenmiş olması edilgen anlam taşır; 'Embedded' kısaltılmış sıfat öbeğidir."
+    },
+    {
+      "position": 15,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The study surveys coastal communities -------- livelihoods depend directly on seasonal shellfish harvesting.",
+      "options": [
+        {
+          "id": "a",
+          "text": "where"
+        },
+        {
+          "id": "b",
+          "text": "which"
+        },
+        {
+          "id": "c",
+          "text": "who"
+        },
+        {
+          "id": "d",
+          "text": "whom"
+        },
+        {
+          "id": "e",
+          "text": "whose"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Toplulukların geçim kaynakları ('communities' livelihoods') iyelik ilişkisini kurmak için 'whose' kullanılır."
+    },
+    {
+      "position": 16,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Critics argued that the documentary oversimplified the conflict, -------- to interview local historians who had studied the region for decades.",
+      "options": [
+        {
+          "id": "a",
+          "text": "failing"
+        },
+        {
+          "id": "b",
+          "text": "having been failed"
+        },
+        {
+          "id": "c",
+          "text": "to be failed"
+        },
+        {
+          "id": "d",
+          "text": "failed"
+        },
+        {
+          "id": "e",
+          "text": "fail"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Ana cümledeki öznenin ('the documentary') eşzamanlı eksikliğini anlatan etken participle kısaltması 'failing'dir."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "In ancient Mesopotamia, clay tablets served as the primary medium for recording legal contracts, tax assessments, and literary epics. Scribes pressed a reed stylus into damp clay to create wedge-shaped signs known as cuneiform. Unlike papyrus or parchment, which deteriorate rapidly in humid climates, baked or sun-dried clay tablets proved remarkably (17) -------- over millennia. Whenever archives burned during wars or palace fires, the intense heat inadvertently fired the tablets, (18) -------- their inscriptions rather than destroying them. Thanks to this durability, modern Assyriologists can reconstruct everyday commercial disputes and temple inventories (19) -------- extraordinary precision. Nevertheless, decoding these texts requires specialized training, (20) -------- a single cuneiform sign could represent multiple syllables or entire words depending on context.",
+      "question_text": "Blank (17)",
+      "options": [
+        {
+          "id": "a",
+          "text": "arbitrary"
+        },
+        {
+          "id": "b",
+          "text": "transient"
+        },
+        {
+          "id": "c",
+          "text": "fragile"
+        },
+        {
+          "id": "d",
+          "text": "obscure"
+        },
+        {
+          "id": "e",
+          "text": "resilient"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Nemli iklimlerde hızla bozulan papirüs ve parşömenin aksine kil tabletlerin binlerce yıl boyunca dayanıklı/sağlam kalmasını 'resilient' ifade eder."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "In ancient Mesopotamia, clay tablets served as the primary medium for recording legal contracts, tax assessments, and literary epics. Scribes pressed a reed stylus into damp clay to create wedge-shaped signs known as cuneiform. Unlike papyrus or parchment, which deteriorate rapidly in humid climates, baked or sun-dried clay tablets proved remarkably (17) -------- over millennia. Whenever archives burned during wars or palace fires, the intense heat inadvertently fired the tablets, (18) -------- their inscriptions rather than destroying them. Thanks to this durability, modern Assyriologists can reconstruct everyday commercial disputes and temple inventories (19) -------- extraordinary precision. Nevertheless, decoding these texts requires specialized training, (20) -------- a single cuneiform sign could represent multiple syllables or entire words depending on context.",
+      "question_text": "Blank (18)",
+      "options": [
+        {
+          "id": "a",
+          "text": "preserved"
+        },
+        {
+          "id": "b",
+          "text": "to be preserved"
+        },
+        {
+          "id": "c",
+          "text": "having been preserved"
+        },
+        {
+          "id": "d",
+          "text": "preserve"
+        },
+        {
+          "id": "e",
+          "text": "preserving"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Yoğun ısının tabletleri pişirmesinin sonucunu bildiren etken zarf-fiil kısaltması 'preserving' uygundur."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "In ancient Mesopotamia, clay tablets served as the primary medium for recording legal contracts, tax assessments, and literary epics. Scribes pressed a reed stylus into damp clay to create wedge-shaped signs known as cuneiform. Unlike papyrus or parchment, which deteriorate rapidly in humid climates, baked or sun-dried clay tablets proved remarkably (17) -------- over millennia. Whenever archives burned during wars or palace fires, the intense heat inadvertently fired the tablets, (18) -------- their inscriptions rather than destroying them. Thanks to this durability, modern Assyriologists can reconstruct everyday commercial disputes and temple inventories (19) -------- extraordinary precision. Nevertheless, decoding these texts requires specialized training, (20) -------- a single cuneiform sign could represent multiple syllables or entire words depending on context.",
+      "question_text": "Blank (19)",
+      "options": [
+        {
+          "id": "a",
+          "text": "upon"
+        },
+        {
+          "id": "b",
+          "text": "against"
+        },
+        {
+          "id": "c",
+          "text": "minus"
+        },
+        {
+          "id": "d",
+          "text": "with"
+        },
+        {
+          "id": "e",
+          "text": "beside"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'With extraordinary precision' (olağanüstü bir kesinlikle) tarz/biçim bildiren edat öbeğidir."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "In ancient Mesopotamia, clay tablets served as the primary medium for recording legal contracts, tax assessments, and literary epics. Scribes pressed a reed stylus into damp clay to create wedge-shaped signs known as cuneiform. Unlike papyrus or parchment, which deteriorate rapidly in humid climates, baked or sun-dried clay tablets proved remarkably (17) -------- over millennia. Whenever archives burned during wars or palace fires, the intense heat inadvertently fired the tablets, (18) -------- their inscriptions rather than destroying them. Thanks to this durability, modern Assyriologists can reconstruct everyday commercial disputes and temple inventories (19) -------- extraordinary precision. Nevertheless, decoding these texts requires specialized training, (20) -------- a single cuneiform sign could represent multiple syllables or entire words depending on context.",
+      "question_text": "Blank (20)",
+      "options": [
+        {
+          "id": "a",
+          "text": "as"
+        },
+        {
+          "id": "b",
+          "text": "unless"
+        },
+        {
+          "id": "c",
+          "text": "until"
+        },
+        {
+          "id": "d",
+          "text": "whereas"
+        },
+        {
+          "id": "e",
+          "text": "even if"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metinleri çözmenin uzmanlık eğitimi gerektirmesinin nedenini ('çünkü tek bir çivi yazısı işareti bağlama göre birden fazla heceyi veya sözcüğü temsil edebiliyordu') 'as' bağlacı verir."
+    },
+    {
+      "position": 21,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Although opinion polls offer valuable snapshots of voter sentiment before elections, --------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "citizens always report their voting intentions with complete accuracy"
+        },
+        {
+          "id": "b",
+          "text": "late shifts among undecided voters can still produce unexpected outcomes"
+        },
+        {
+          "id": "c",
+          "text": "sample sizes never influence the statistical margin of error"
+        },
+        {
+          "id": "d",
+          "text": "electoral systems convert popular votes into seats identically worldwide"
+        },
+        {
+          "id": "e",
+          "text": "campaign debates have no measurable impact on public perception"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Although' zıtlık bağlacı, kamuoyu yoklamalarının değerli anlık görüntüler sunmasına karşın kararsız seçmenlerdeki son dakika kaymalarının beklenmedik sonuçlar doğurabilmesiyle tamamlanır."
+    },
+    {
+      "position": 22,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Because archaeological sites in densely populated cities lie beneath modern buildings and utilities, --------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "researchers can easily uncover entire ancient neighborhoods at once"
+        },
+        {
+          "id": "b",
+          "text": "excavations are often restricted to narrow rescue trenches prior to construction"
+        },
+        {
+          "id": "c",
+          "text": "subsurface stratigraphy remains undisturbed by centuries of rebuilding"
+        },
+        {
+          "id": "d",
+          "text": "artifact preservation requires no coordination with civil engineers"
+        },
+        {
+          "id": "e",
+          "text": "municipal authorities prohibit all urban infrastructure repairs permanently"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Yoğun nüfuslu kentlerdeki arkeolojik alanların modern yapıların altında kalması nedeniyle kazıların genellikle inşaat öncesi dar kurtarma açmalarıyla sınırlı kalması 'Because' ile mantıksal bütünlük oluşturur."
+    },
+    {
+      "position": 23,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Whereas classical economists emphasized self-regulating markets driven by price signals, --------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "institutional economists highlight how laws, norms, and power asymmetries shape exchange"
+        },
+        {
+          "id": "b",
+          "text": "consumer preferences never responded to changes in relative scarcity"
+        },
+        {
+          "id": "c",
+          "text": "barter economies operated exclusively through central bank interest rates"
+        },
+        {
+          "id": "d",
+          "text": "supply and demand curves were unknown before the twenty-first century"
+        },
+        {
+          "id": "e",
+          "text": "mercantilist states abolished all customs duties on imported goods"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Whereas' karşıtlık bağlacı, klasik iktisatçıların fiyat sinyalleriyle kendi kendini düzenleyen piyasa vurgusunu kurumsal iktisatçıların yasa, norm ve güç asimetrileri vurgusuyla karşılaştırır."
+    },
+    {
+      "position": 24,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Unless cultural heritage policies incorporate local artisans into conservation planning, --------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "stone masonry skills transfer effortlessly through digital brochures alone"
+        },
+        {
+          "id": "b",
+          "text": "tourism revenues are distributed equally among all rural households"
+        },
+        {
+          "id": "c",
+          "text": "vernacular craftsmanship automatically thrives without apprenticeship programs"
+        },
+        {
+          "id": "d",
+          "text": "historic districts require no ongoing maintenance after initial renovation"
+        },
+        {
+          "id": "e",
+          "text": "traditional building techniques risk disappearing even as historic facades are restored"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Unless' koşulu sağlanmadığında tarihi cepheler restore edilse bile geleneksel yapı tekniklerinin yok olma tehlikesiyle karşılaşması anlamlı sonuçtur."
+    },
+    {
+      "position": 25,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Comparative historians emphasize that maritime trade networks connected port cities across the Indian Ocean long before European vessels entered the region.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Avrupa gemileri bölgeye girmeden önce deniz ticaret ağlarının liman kentlerini birleştirdiğini savunanlar yalnızca karşılaştırmalı tarihçilerdir."
+        },
+        {
+          "id": "b",
+          "text": "Hint Okyanusu'ndaki liman kentlerini birbirine bağlayan deniz ticaret ağları, Avrupa gemileri bölgeye girmeden hemen önce karşılaştırmalı tarihçilerce incelenmiştir."
+        },
+        {
+          "id": "c",
+          "text": "Karşılaştırmalı tarihçiler, Avrupa gemileri bölgeye girmeden çok önce deniz ticaret ağlarının Hint Okyanusu boyunca liman kentlerini birbirine bağladığını vurgulamaktadır."
+        },
+        {
+          "id": "d",
+          "text": "Karşılaştırmalı tarihçiler, Avrupa gemilerinin Hint Okyanusu'na girmesinin liman kentleri arasındaki mevcut deniz ticaret ağlarını zayıflattığını ileri sürmektedir."
+        },
+        {
+          "id": "e",
+          "text": "Karşılaştırmalı tarihçilere göre Hint Okyanusu'ndaki liman kentleri, ancak Avrupa gemileri bölgeye girdikten sonra deniz ticaret ağlarıyla birbirine bağlanmıştır."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Comparative historians emphasize that', 'maritime trade networks connected port cities across the Indian Ocean' ve 'long before European vessels entered the region' öğeleri C şıkkında tam olarak aktarılmıştır."
+    },
+    {
+      "position": 26,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Although automated translation tools handle routine administrative texts efficiently, literary works still require human translators sensitive to cultural nuance.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Edebi eserler kültürel nüanslara duyarlı insan çevirmenler gerektirdiğinden, otomatik çeviri araçları yalnızca rutin idari metinlerde kullanılmaktadır."
+        },
+        {
+          "id": "b",
+          "text": "Kültürel nüanslara duyarlı insan çevirmenler edebi eserlere odaklandığı için otomatik çeviri araçları rutin idari metinleri daha verimli hale getirmiştir."
+        },
+        {
+          "id": "c",
+          "text": "Rutin idari metinler otomatik çeviri araçlarıyla verimli biçimde çevrilse bile insan çevirmenler edebi eserlerdeki kültürel nüansları göz ardı edebilmektedir."
+        },
+        {
+          "id": "d",
+          "text": "Otomatik çeviri araçları rutin idari metinleri verimli biçimde işleyebilmesine rağmen edebi eserlerdeki kültürel nüansları tamamen ortadan kaldırmaktadır."
+        },
+        {
+          "id": "e",
+          "text": "Otomatik çeviri araçları rutin idari metinleri verimli biçimde işlese de edebi eserler hâlâ kültürel nüanslara duyarlı insan çevirmenler gerektirmektedir."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Although' zıtlık yapısı, 'handle routine administrative texts efficiently' ve 'still require human translators sensitive to cultural nuance' ifadeleri E seçeneğinde birebirdir."
+    },
+    {
+      "position": 27,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Kentsel dönüşüm projeleri yerel sakinlerin katılımı olmadan tasarlandığında, mevcut topluluk ağlarının zayıflaması ve yerinden edilme riski artar.",
+      "options": [
+        {
+          "id": "a",
+          "text": "The risk of displacement decreases whenever urban renewal projects are designed without consulting local residents."
+        },
+        {
+          "id": "b",
+          "text": "Because local residents rarely participate in urban renewal projects, existing community networks have weakened despite lower displacement risks."
+        },
+        {
+          "id": "c",
+          "text": "Urban renewal projects weaken existing community networks and cause displacement only when local residents refuse to participate in their design."
+        },
+        {
+          "id": "d",
+          "text": "When urban renewal projects are designed without the participation of local residents, the risk of weakening existing community networks and displacement increases."
+        },
+        {
+          "id": "e",
+          "text": "Designing urban renewal projects with local residents prevents all displacement while eliminating existing community networks."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Tasarlandığında' ('When ... are designed'), 'yerel sakinlerin katılımı olmadan' ('without the participation of local residents') ve 'riski artar' ('the risk ... increases') yapıları D şıkkında tamdır."
+    },
+    {
+      "position": 28,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Dilbilimciler, yazı sistemlerinin icadının yalnızca ticari kayıtları kolaylaştırmakla kalmayıp aynı zamanda karmaşık hukuk ve yönetim kurumlarının gelişimini de desteklediğini belirtmektedir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Linguists emphasize that complex legal and administrative institutions invented writing systems to replace oral commercial records."
+        },
+        {
+          "id": "b",
+          "text": "Linguists note that the invention of writing systems not only facilitated commercial record-keeping but also supported the development of complex legal and administrative institutions."
+        },
+        {
+          "id": "c",
+          "text": "Linguists argue that writing systems were invented primarily to build complex legal and administrative institutions rather than to keep commercial records."
+        },
+        {
+          "id": "d",
+          "text": "According to linguists, commercial record-keeping facilitated the invention of writing systems without affecting legal or administrative institutions."
+        },
+        {
+          "id": "e",
+          "text": "The invention of writing systems is noted by linguists for supporting legal institutions instead of facilitating commercial record-keeping."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Not only facilitated ... but also supported ...' yapısı, 'commercial record-keeping' ve 'complex legal and administrative institutions' öğeleriyle B seçeneğinde eksiksiz verilmiştir."
+    },
+    {
+      "position": 29,
+      "category": "reading",
+      "group": "r1",
+      "passage": "During the seventeenth and eighteenth centuries, European coffeehouses functioned as vibrant hubs of news, commerce, and political debate. Unlike taverns, which were often associated with rowdy leisure, coffeehouses promoted alert conversation over a relatively inexpensive beverage. Merchants gathered to compare shipping schedules and insurance rates, while writers, natural philosophers, and pamphlets' authors exchanged ideas across social ranks. Some rulers viewed these establishments with suspicion, periodically attempting to close them on the grounds that they fostered seditious rumor. Yet coffeehouses proved difficult to suppress because they were deeply woven into urban commercial life, ultimately helping lay the social foundations for modern journalism and public opinion.",
+      "question_text": "According to the passage, why were coffeehouses significant for urban commercial life?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They prohibited writers and scholars from entering during business hours."
+        },
+        {
+          "id": "b",
+          "text": "They operated exclusively as private clubs for aristocratic landowners."
+        },
+        {
+          "id": "c",
+          "text": "Rulers funded them directly to collect taxes on imported books."
+        },
+        {
+          "id": "d",
+          "text": "Merchants used them as gathering places to share shipping information and insurance rates."
+        },
+        {
+          "id": "e",
+          "text": "They replaced all maritime ports and customs houses across Europe."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Parçada tüccarların sevkiyat programlarını ve sigorta oranlarını karşılaştırmak için kahvehanelerde bir araya geldiği açıkça belirtilir."
+    },
+    {
+      "position": 30,
+      "category": "reading",
+      "group": "r1",
+      "passage": "During the seventeenth and eighteenth centuries, European coffeehouses functioned as vibrant hubs of news, commerce, and political debate. Unlike taverns, which were often associated with rowdy leisure, coffeehouses promoted alert conversation over a relatively inexpensive beverage. Merchants gathered to compare shipping schedules and insurance rates, while writers, natural philosophers, and pamphlets' authors exchanged ideas across social ranks. Some rulers viewed these establishments with suspicion, periodically attempting to close them on the grounds that they fostered seditious rumor. Yet coffeehouses proved difficult to suppress because they were deeply woven into urban commercial life, ultimately helping lay the social foundations for modern journalism and public opinion.",
+      "question_text": "Why did certain rulers attempt to shut down coffeehouses?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They wanted to promote tavern owners over coffee importers."
+        },
+        {
+          "id": "b",
+          "text": "Coffee prices had become too expensive for ordinary citizens."
+        },
+        {
+          "id": "c",
+          "text": "They feared these venues encouraged rebellious rumors and political dissent."
+        },
+        {
+          "id": "d",
+          "text": "Coffeehouses refused to allow merchants to discuss shipping routes."
+        },
+        {
+          "id": "e",
+          "text": "Natural philosophers complained about noise during public lectures."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'On the grounds that they fostered seditious rumor' ifadesi, yöneticilerin kahvehaneleri yıkıcı/isyankar söylentileri beslediği gerekçesiyle kapatmaya çalıştığını gösterir."
+    },
+    {
+      "position": 31,
+      "category": "reading",
+      "group": "r1",
+      "passage": "During the seventeenth and eighteenth centuries, European coffeehouses functioned as vibrant hubs of news, commerce, and political debate. Unlike taverns, which were often associated with rowdy leisure, coffeehouses promoted alert conversation over a relatively inexpensive beverage. Merchants gathered to compare shipping schedules and insurance rates, while writers, natural philosophers, and pamphlets' authors exchanged ideas across social ranks. Some rulers viewed these establishments with suspicion, periodically attempting to close them on the grounds that they fostered seditious rumor. Yet coffeehouses proved difficult to suppress because they were deeply woven into urban commercial life, ultimately helping lay the social foundations for modern journalism and public opinion.",
+      "question_text": "What long-term cultural impact of coffeehouses is mentioned in the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They caused taverns to disappear from port cities."
+        },
+        {
+          "id": "b",
+          "text": "They contributed to the emergence of modern journalism and public opinion."
+        },
+        {
+          "id": "c",
+          "text": "They ended social distinctions in all European legal systems."
+        },
+        {
+          "id": "d",
+          "text": "They replaced printed pamphlets with oral decrees."
+        },
+        {
+          "id": "e",
+          "text": "They permanently eliminated political censorship across Europe."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Son cümlede kahvehanelerin modern gazetecilik ve kamuoyunun toplumsal temellerinin atılmasına yardımcı olduğu ifade edilir."
+    },
+    {
+      "position": 32,
+      "category": "reading",
+      "group": "r1",
+      "passage": "During the seventeenth and eighteenth centuries, European coffeehouses functioned as vibrant hubs of news, commerce, and political debate. Unlike taverns, which were often associated with rowdy leisure, coffeehouses promoted alert conversation over a relatively inexpensive beverage. Merchants gathered to compare shipping schedules and insurance rates, while writers, natural philosophers, and pamphlets' authors exchanged ideas across social ranks. Some rulers viewed these establishments with suspicion, periodically attempting to close them on the grounds that they fostered seditious rumor. Yet coffeehouses proved difficult to suppress because they were deeply woven into urban commercial life, ultimately helping lay the social foundations for modern journalism and public opinion.",
+      "question_text": "How does the passage contrast coffeehouses with taverns?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Coffeehouses encouraged sober, attentive discussion rather than rowdy amusement."
+        },
+        {
+          "id": "b",
+          "text": "Taverns were frequently closed by rulers for publishing newspapers."
+        },
+        {
+          "id": "c",
+          "text": "Taverns served primarily as centers for natural philosophy debates."
+        },
+        {
+          "id": "d",
+          "text": "Coffeehouses were far more expensive and restricted to wealthy nobles."
+        },
+        {
+          "id": "e",
+          "text": "Coffeehouses discouraged interaction among people from different backgrounds."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Gürültülü eğlenceyle ('rowdy leisure') ilişkilendirilen meyhanelerin aksine kahvehanelerin zinde/dikkatli sohbeti ('alert conversation') teşvik ettiği belirtilir."
+    },
+    {
+      "position": 33,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Behavioral researchers have observed that people often judge the likelihood of an event based on how easily examples come to mind. Known as the availability heuristic, this mental shortcut saves cognitive effort in daily life. -------- Extensive media coverage of rare plane crashes or dramatic crimes, for example, can lead citizens to overestimate their actual statistical frequency.",
+      "options": [
+        {
+          "id": "a",
+          "text": "However, it can also distort risk perception when vivid events receive disproportionate attention."
+        },
+        {
+          "id": "b",
+          "text": "Thus, everyday decisions require formal mathematical proofs before action."
+        },
+        {
+          "id": "c",
+          "text": "In contrast, archival historians rely exclusively on laboratory memory tests."
+        },
+        {
+          "id": "d",
+          "text": "Consequently, individuals never remember dramatic news stories for more than an hour."
+        },
+        {
+          "id": "e",
+          "text": "Therefore, statistical probability tables are unnecessary in public policy design."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Erişilebilirlik kısayolunun günlük yaşamda bilişsel çaba tasarrufu sağladığını belirten cümle ile nadir uçak kazalarının medya görünürlüğü nedeniyle abartılmasını örnekleyen cümle arasında risk algısı çarpıtmasını açıklayan A şıkkı geçiş sağlar."
+    },
+    {
+      "position": 34,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "In historical linguistics, loanwords offer valuable clues about past cultural and economic contact between societies. When a language adopts terms for specific crops, maritime tools, or administrative titles from a neighbor, it usually reflects sustained exchange in those domains. -------- By tracing phonetic adaptations in borrowed vocabulary, scholars can even estimate the relative timing of such interactions.",
+      "options": [
+        {
+          "id": "a",
+          "text": "For instance, agricultural terms borrowed into an inland language often point to trade links with neighboring farming communities."
+        },
+        {
+          "id": "b",
+          "text": "Therefore, phonology plays no role in reconstructing language history."
+        },
+        {
+          "id": "c",
+          "text": "However, written dictionaries existed long before spoken dialects emerged."
+        },
+        {
+          "id": "d",
+          "text": "By contrast, isolated languages never develop new words for emerging technologies."
+        },
+        {
+          "id": "e",
+          "text": "Consequently, grammar rules change overnight whenever two merchants meet."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Ödünç kelimelerin komşu toplumlarla sürdürülen alışverişi yansıttığını söyleyen cümleyi somut bir örnekle destekleyen A seçeneği paragraf bütünlüğünü tamamlar."
+    },
+    {
+      "position": 35,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Deniz: 'We noticed that voter turnout in local municipal elections rose sharply after the city introduced mail-in ballots, yet turnout among renters still lagged behind homeowners.'\nBora: '--------'\nDeniz: 'Good point—frequent residential moves mean renters often miss registration deadlines unless address updates are automatic.'",
+      "options": [
+        {
+          "id": "a",
+          "text": "Why did ancient city-states mint silver coins with owl emblems?"
+        },
+        {
+          "id": "b",
+          "text": "Did you examine whether voter registration rules created extra hurdles for people who move frequently?"
+        },
+        {
+          "id": "c",
+          "text": "Have municipal engineers repaved the main coastal highway this year?"
+        },
+        {
+          "id": "d",
+          "text": "Could central bank reserve ratios explain seasonal tourism patterns?"
+        },
+        {
+          "id": "e",
+          "text": "Are university libraries extending weekend hours during exam week?"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Deniz'in kiracıların sık taşınma nedeniyle kayıt son tarihlerini kaçırdığını söylemesi, Bora'nın sık taşınan kişiler için seçmen kaydı kurallarının ek engel oluşturup oluşturmadığını sormasına doğrudan yanıttır."
+    },
+    {
+      "position": 36,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Pelin: 'In reading eighteenth-century travelogues, I'm struck by how confidently authors described foreign legal customs after spending only a few days in a port city.'\nMert: '--------'\nPelin: 'Yes, they frequently relied on local interpreters or fellow merchants whose own biases shaped what got reported.'",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fiscal deficits tend to widen during prolonged economic recessions."
+        },
+        {
+          "id": "b",
+          "text": "Modern container ships can unload cargo far faster than wooden schooners."
+        },
+        {
+          "id": "c",
+          "text": "That makes you wonder who their informants were and how much access they actually had to local courts."
+        },
+        {
+          "id": "d",
+          "text": "Demographic transitions usually begin with declining infant mortality rates."
+        },
+        {
+          "id": "e",
+          "text": "Photogrammetry has greatly improved three-dimensional mapping of ruins."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Pelin'in yerel tercümanlara ve tüccarlara dayandıklarını onaylaması, Mert'in bilgi kaynaklarının kim olduğunu ve yerel mahkemelere ne kadar erişimleri bulunduğunu sorgulamasıyla uyumludur."
+    },
+    {
+      "position": 37,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Rarely do sweeping legal reforms succeed unless administrative agencies possess both the funding and the trained staff to enforce them.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Legal reforms rarely require administrative enforcement if citizens agree with their principles."
+        },
+        {
+          "id": "b",
+          "text": "Trained staff can enforce major legal reforms effectively even when budgets are cut to zero."
+        },
+        {
+          "id": "c",
+          "text": "Ambitious legal reforms seldom achieve their goals without sufficient financial resources and qualified personnel for enforcement."
+        },
+        {
+          "id": "d",
+          "text": "Administrative agencies prefer underfunded reforms because they require less oversight."
+        },
+        {
+          "id": "e",
+          "text": "Sweeping legal reforms always succeed once parliament passes the final text into law."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Rarely do sweeping legal reforms succeed unless...' yapısı, yeterli finansman ve nitelikli personel olmadan kapsamlı yasal reformların nadiren başarılı olduğunu (C) ifade eder."
+    },
+    {
+      "position": 38,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Far from rendering physical libraries obsolete, digital repositories have expanded how researchers discover archival collections.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Although digital repositories are useful, they have narrowed the range of archives scholars consult."
+        },
+        {
+          "id": "b",
+          "text": "Researchers rely less on archival collections now that physical libraries have become obsolete."
+        },
+        {
+          "id": "c",
+          "text": "Physical libraries restrict access to digital repositories in order to preserve print circulation."
+        },
+        {
+          "id": "d",
+          "text": "Instead of making brick-and-mortar libraries irrelevant, digital archives have broadened researchers' ability to locate archival holdings."
+        },
+        {
+          "id": "e",
+          "text": "Digital repositories have gradually replaced physical libraries across almost all academic disciplines."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Far from rendering ... obsolete' (... modası geçmiş hale getirmek bir yana) anlamı 'Instead of making ... irrelevant' ile D seçeneğinde en doğru biçimde yeniden kurulmuştur."
+    },
+    {
+      "position": 39,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Participatory mapping enables local communities to record spatial knowledge about customary land boundaries, sacred sites, and seasonal grazing routes.\n(II) Unlike top-down state surveys that often overlook informal land tenure, community-led maps reflect lived relationships with the landscape.\n(III) Indigenous and rural groups have increasingly used these maps as legal evidence in negotiations over resource extraction and conservation zones.\n(IV) Deep-sea hydrothermal vents support unique chemosynthetic ecosystems along mid-ocean ridges.\n(V) When combined with geographic information systems, participatory maps bridge local expertise and formal policy planning.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Parça katılımcı haritalamanın yerel toplulukların mekansal bilgisini ve arazi haklarını görünür kılmasını anlatır; IV. cümle derin deniz hidrotermal bacalarındaki ekosistemlerden söz ederek konu bütünlüğünü bozar."
+    },
+    {
+      "position": 40,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Diplomatic historians study treaty negotiations not only through official signed texts, but also through draft proposals, marginal notes, and envoys' private diaries.\n(II) Comparing successive drafts reveals which clauses provoked the sharpest compromises and which issues were deliberately left ambiguous.\n(III) Informal dinners and private correspondence often unlocked deadlocks that formal plenary sessions could not resolve.\n(IV) Seismologists deploy broadband sensors to measure ground motion following tectonic earthquakes.\n(V) Examining these behind-the-scenes records thus provides a far richer account of statecraft than final proclamations alone.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin diplomasi tarihçilerinin antlaşma müzakerelerini taslaklar ve özel yazışmalar üzerinden incelemesini ele alır; IV. cümle sismologların deprem sensörlerinden bahsederek akışı bozar."
+    },
+    {
+      "position": 41,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Ethnomusicologists warn that recording traditional folk melodies in sterile studio settings can -------- them of the spontaneous audience interaction that gives them social meaning.",
+      "options": [
+        {
+          "id": "a",
+          "text": "fortify"
+        },
+        {
+          "id": "b",
+          "text": "reconcile"
+        },
+        {
+          "id": "c",
+          "text": "endow"
+        },
+        {
+          "id": "d",
+          "text": "compensate"
+        },
+        {
+          "id": "e",
+          "text": "strip"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Strip X of Y' bir şeyi sahip olduğu nitelikten yoksun bırakmak/soymak anlamında kullanılır; stüdyo kaydının ezgileri canlı dinleyici etkileşiminden koparmasını ifade eder."
+    },
+    {
+      "position": 42,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Despite repeated calls for fiscal austerity, the parliament approved emergency subsidies to -------- the impact of soaring energy costs on small workshops.",
+      "options": [
+        {
+          "id": "a",
+          "text": "cushion"
+        },
+        {
+          "id": "b",
+          "text": "instigate"
+        },
+        {
+          "id": "c",
+          "text": "aggravate"
+        },
+        {
+          "id": "d",
+          "text": "fabricate"
+        },
+        {
+          "id": "e",
+          "text": "nullify"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Cushion the impact of' bir şokun veya maliyet artışının etkisini yumuşatmak/hafifletmek anlamında ekonomi ve sosyal politika metinlerinde yaygındır."
+    },
+    {
+      "position": 43,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The biographer's access to previously sealed family diaries helped -------- several long-standing rumors about the novelist's sudden departure from public life.",
+      "options": [
+        {
+          "id": "a",
+          "text": "perpetuate"
+        },
+        {
+          "id": "b",
+          "text": "evade"
+        },
+        {
+          "id": "c",
+          "text": "dispel"
+        },
+        {
+          "id": "d",
+          "text": "impose"
+        },
+        {
+          "id": "e",
+          "text": "harbor"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Dispel rumors' söylentileri/şüpheleri gidermek veya ortadan kaldırmak anlamında standart akademik eşdizimdir."
+    },
+    {
+      "position": 44,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "While early colonial censuses categorized populations into rigid racial hierarchies, later demographic surveys revealed far more -------- patterns of intermarriage and bilingualism.",
+      "options": [
+        {
+          "id": "a",
+          "text": "austere"
+        },
+        {
+          "id": "b",
+          "text": "coercive"
+        },
+        {
+          "id": "c",
+          "text": "stagnant"
+        },
+        {
+          "id": "d",
+          "text": "fluid"
+        },
+        {
+          "id": "e",
+          "text": "punitive"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Rigid hierarchies' (katı hiyerarşiler) ifadesinin karşıtı olarak geçirgen ve değişken toplumsal örüntüleri 'fluid' (akışkan/esnek) sıfatı karşılar."
+    },
+    {
+      "position": 45,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Only after the Rosetta Stone -------- in 1799 did European philologists gain a reliable bilingual key for deciphering Egyptian hieroglyphs.",
+      "options": [
+        {
+          "id": "a",
+          "text": "was unearthed"
+        },
+        {
+          "id": "b",
+          "text": "is unearthing"
+        },
+        {
+          "id": "c",
+          "text": "had unearthed"
+        },
+        {
+          "id": "d",
+          "text": "would unearth"
+        },
+        {
+          "id": "e",
+          "text": "has been unearthed"
+        }
+      ],
+      "correct": "a",
+      "explanation": "1799 yılına ait belirli geçmiş zaman zarfı ('in 1799') ve Rosetta Taşı'nın çıkarılması edilgen anlam gerektirdiği için Simple Past Passive ('was unearthed') doğrudur."
+    },
+    {
+      "position": 46,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The symposium brought together urban planners from twelve port cities, several -------- had recently converted abandoned shipyards into public cultural districts.",
+      "options": [
+        {
+          "id": "a",
+          "text": "of which"
+        },
+        {
+          "id": "b",
+          "text": "that"
+        },
+        {
+          "id": "c",
+          "text": "of whom"
+        },
+        {
+          "id": "d",
+          "text": "in where"
+        },
+        {
+          "id": "e",
+          "text": "whose"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Cansız çoğul isim ('twelve port cities') için nicelik bildiren ilgi zamiri yapısı 'several of which' kullanılır."
+    },
+    {
+      "position": 47,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Many coastal municipalities remain overly reliant -------- seasonal tourism revenue, leaving local budgets vulnerable when travel demand drops.",
+      "options": [
+        {
+          "id": "a",
+          "text": "beside"
+        },
+        {
+          "id": "b",
+          "text": "on"
+        },
+        {
+          "id": "c",
+          "text": "from"
+        },
+        {
+          "id": "d",
+          "text": "with"
+        },
+        {
+          "id": "e",
+          "text": "into"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Reliant on' bir şeye bağımlı/dayalı olmak anlamında standart sıfat-edat birlikteliğidir."
+    },
+    {
+      "position": 48,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "-------- oral poetry is transmitted across generations without written scores, performers frequently rely on rhythmic formulas to aid memory.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Unless"
+        },
+        {
+          "id": "b",
+          "text": "Since"
+        },
+        {
+          "id": "c",
+          "text": "Whereas"
+        },
+        {
+          "id": "d",
+          "text": "Even though"
+        },
+        {
+          "id": "e",
+          "text": "Lest"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Sözlü şiirin yazılı metin olmadan aktarılması ile icracıların belleğe yardımcı ritmik kalıplara başvurması arasındaki neden-sonuç ilişkisini 'Since' (çünkü/dığı için) kurar."
+    },
+    {
+      "position": 49,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "In the early twentieth century, sociologists at the University of Chicago pioneered urban ethnography by treating the rapidly growing metropolis as a living social laboratory. Rather than relying solely on abstract census tables, researchers walked neighborhoods, interviewed residents, and mapped how immigrant enclaves, industrial zones, and transit corridors interacted. Their fieldwork demonstrated that patterns of crime or civic cohesion were not simply traits of specific individuals, (49) -------- products of neighborhood organization and institutional stability. Although critics later questioned some of their ecological metaphors for understating political power and housing discrimination, the Chicago School established methods (50) -------- transformed qualitative sociology. By combining participant observation (51) -------- spatial mapping, these scholars showed how everyday urban routines reflect broader economic shifts. Consequently, their studies continue to inform contemporary debates (52) -------- residential segregation and community resilience.",
+      "question_text": "Blank (49)",
+      "options": [
+        {
+          "id": "a",
+          "text": "as if"
+        },
+        {
+          "id": "b",
+          "text": "but rather"
+        },
+        {
+          "id": "c",
+          "text": "or else"
+        },
+        {
+          "id": "d",
+          "text": "neither"
+        },
+        {
+          "id": "e",
+          "text": "nor"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Cümledeki 'were not simply traits..., (49) -------- products...' yapısında 'not simply X, but rather Y' karşıtlık ve düzeltme kalıbı kullanılır."
+    },
+    {
+      "position": 50,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "In the early twentieth century, sociologists at the University of Chicago pioneered urban ethnography by treating the rapidly growing metropolis as a living social laboratory. Rather than relying solely on abstract census tables, researchers walked neighborhoods, interviewed residents, and mapped how immigrant enclaves, industrial zones, and transit corridors interacted. Their fieldwork demonstrated that patterns of crime or civic cohesion were not simply traits of specific individuals, (49) -------- products of neighborhood organization and institutional stability. Although critics later questioned some of their ecological metaphors for understating political power and housing discrimination, the Chicago School established methods (50) -------- transformed qualitative sociology. By combining participant observation (51) -------- spatial mapping, these scholars showed how everyday urban routines reflect broader economic shifts. Consequently, their studies continue to inform contemporary debates (52) -------- residential segregation and community resilience.",
+      "question_text": "Blank (50)",
+      "options": [
+        {
+          "id": "a",
+          "text": "whom"
+        },
+        {
+          "id": "b",
+          "text": "what"
+        },
+        {
+          "id": "c",
+          "text": "that"
+        },
+        {
+          "id": "d",
+          "text": "whose"
+        },
+        {
+          "id": "e",
+          "text": "where"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Methods' ismini niteleyen ve ardından gelen 'transformed' fiilinin öznesi olan ilgi zamiri 'that' (veya 'which') gereklidir."
+    },
+    {
+      "position": 51,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "In the early twentieth century, sociologists at the University of Chicago pioneered urban ethnography by treating the rapidly growing metropolis as a living social laboratory. Rather than relying solely on abstract census tables, researchers walked neighborhoods, interviewed residents, and mapped how immigrant enclaves, industrial zones, and transit corridors interacted. Their fieldwork demonstrated that patterns of crime or civic cohesion were not simply traits of specific individuals, (49) -------- products of neighborhood organization and institutional stability. Although critics later questioned some of their ecological metaphors for understating political power and housing discrimination, the Chicago School established methods (50) -------- transformed qualitative sociology. By combining participant observation (51) -------- spatial mapping, these scholars showed how everyday urban routines reflect broader economic shifts. Consequently, their studies continue to inform contemporary debates (52) -------- residential segregation and community resilience.",
+      "question_text": "Blank (51)",
+      "options": [
+        {
+          "id": "a",
+          "text": "until"
+        },
+        {
+          "id": "b",
+          "text": "from"
+        },
+        {
+          "id": "c",
+          "text": "with"
+        },
+        {
+          "id": "d",
+          "text": "beneath"
+        },
+        {
+          "id": "e",
+          "text": "against"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Combine X with Y' iki yöntemi birleştirmek anlamında standart fiil-edat yapısıdır."
+    },
+    {
+      "position": 52,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "In the early twentieth century, sociologists at the University of Chicago pioneered urban ethnography by treating the rapidly growing metropolis as a living social laboratory. Rather than relying solely on abstract census tables, researchers walked neighborhoods, interviewed residents, and mapped how immigrant enclaves, industrial zones, and transit corridors interacted. Their fieldwork demonstrated that patterns of crime or civic cohesion were not simply traits of specific individuals, (49) -------- products of neighborhood organization and institutional stability. Although critics later questioned some of their ecological metaphors for understating political power and housing discrimination, the Chicago School established methods (50) -------- transformed qualitative sociology. By combining participant observation (51) -------- spatial mapping, these scholars showed how everyday urban routines reflect broader economic shifts. Consequently, their studies continue to inform contemporary debates (52) -------- residential segregation and community resilience.",
+      "question_text": "Blank (52)",
+      "options": [
+        {
+          "id": "a",
+          "text": "amid"
+        },
+        {
+          "id": "b",
+          "text": "minus"
+        },
+        {
+          "id": "c",
+          "text": "via"
+        },
+        {
+          "id": "d",
+          "text": "over"
+        },
+        {
+          "id": "e",
+          "text": "toward"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Debates over' (veya 'debates on/about') belirli bir konu üzerindeki tartışmalar anlamında kullanılır."
+    },
+    {
+      "position": 53,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Even though Renaissance humanists admired classical Roman rhetoric and civic ideals, --------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "medieval legal traditions had no influence on Renaissance city-states"
+        },
+        {
+          "id": "b",
+          "text": "they refused to read Latin manuscripts preserved in monastic libraries"
+        },
+        {
+          "id": "c",
+          "text": "they adapted ancient models to address contemporary Italian politics and Christian ethics"
+        },
+        {
+          "id": "d",
+          "text": "vernacular Italian literature disappeared completely during the fifteenth century"
+        },
+        {
+          "id": "e",
+          "text": "printing presses prevented classical texts from circulating beyond Florence"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Even though' zıtlık bağlacı, Rönesans hümanistlerinin klasik Roma ideallerine hayranlık duymalarına karşın antik modelleri çağdaş İtalyan siyaseti ve Hristiyan etiğine uyarlamalarıyla anlamca tamamlanır."
+    },
+    {
+      "position": 54,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Provided that bilateral trade agreements include enforceable labor and environmental provisions, --------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "domestic wages fall automatically across every manufacturing sector"
+        },
+        {
+          "id": "b",
+          "text": "international courts lose jurisdiction over commercial disputes"
+        },
+        {
+          "id": "c",
+          "text": "civil society groups are less likely to oppose tariff reductions on social grounds"
+        },
+        {
+          "id": "d",
+          "text": "exporting firms stop investing in supply-chain compliance audits"
+        },
+        {
+          "id": "e",
+          "text": "customs authorities immediately suspend all border inspections of imported goods"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Provided that' koşulu sağlandığında sivil toplum kuruluşlarının gümrük tarifesi indirimlerine sosyal gerekçelerle karşı çıkma olasılığının azalması tutarlı bir sonuçtur."
+    },
+    {
+      "position": 55,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Just as dietary taboos reinforce group identity in anthropological studies of kinship, --------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "shared dress codes and ceremonial greetings signal belonging within professional institutions"
+        },
+        {
+          "id": "b",
+          "text": "food preservation methods depend solely on local rainfall levels"
+        },
+        {
+          "id": "c",
+          "text": "economic sanctions always replace cultural norms in modern states"
+        },
+        {
+          "id": "d",
+          "text": "nutritional guidelines never vary across agricultural and pastoral societies"
+        },
+        {
+          "id": "e",
+          "text": "kinship terms remain identical in every language family worldwide"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Just as' benzetme bağlacı, akrabalık çalışmalarında beslenme tabularının grup kimliğini pekiştirmesi ile mesleki kurumlarda ortak giyim kodları ve selamlaşmaların aidiyet göstermesi arasında analoji kurar."
+    },
+    {
+      "position": 56,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Economic historians note that standardized weights and measures lowered transaction costs by allowing merchants from distant regions to verify quantities without prolonged dispute.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ekonomi tarihçileri, standartlaştırılmış ağırlık ve ölçü birimlerinin uzak bölgelerden gelen tüccarların uzun süren anlaşmazlıklar yaşamadan miktarları doğrulamasına olanak tanıyarak işlem maliyetlerini düşürdüğünü belirtmektedir."
+        },
+        {
+          "id": "b",
+          "text": "Uzak bölgelerden gelen tüccarlar miktarları doğrulayamadığından, ekonomi tarihçileri standartlaştırılmış ağırlık ve ölçü birimlerinin anlaşmazlıkları uzattığını ileri sürmektedir."
+        },
+        {
+          "id": "c",
+          "text": "Standartlaştırılmış ağırlık ve ölçü birimleri işlem maliyetlerini düşürdüğü için ekonomi tarihçileri tüccarlar arasındaki anlaşmazlıkların tamamen sona erdiğini savunmaktadır."
+        },
+        {
+          "id": "d",
+          "text": "Ekonomi tarihçileri, uzak bölgelerdeki tüccarların işlem maliyetlerini düşürmek amacıyla ağırlık ve ölçü birimlerini kendi aralarında standartlaştırdığını vurgulamaktadır."
+        },
+        {
+          "id": "e",
+          "text": "Ekonomi tarihçilerine göre uzak bölgelerden gelen tüccarlar miktarları doğrulamak istediğinde standartlaştırılmış ağırlık ve ölçü birimleri işlem maliyetlerini artırmıştır."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Lowered transaction costs by allowing merchants ... to verify quantities without prolonged dispute' yapısı en doğru ve eksiksiz biçimde A seçeneğinde çevrilmiştir."
+    },
+    {
+      "position": 57,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Toplumsal cinsiyet sosyolojisi üzerine yapılan son çalışmalar, esnek çalışma düzenlemelerinin bakım sorumlulukları eşit paylaşılmadığında ev içi iş yükü dengesizliklerini ortadan kaldırmadığını ortaya koymaktadır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because caregiving responsibilities are shared equally, recent studies in the sociology of gender show that flexible work arrangements reduce domestic workloads."
+        },
+        {
+          "id": "b",
+          "text": "Recent studies in the sociology of gender suggest that flexible work arrangements eliminate domestic workload imbalances even when caregiving is unequal."
+        },
+        {
+          "id": "c",
+          "text": "Flexible work arrangements have eliminated domestic workload imbalances according to recent studies on caregiving responsibilities."
+        },
+        {
+          "id": "d",
+          "text": "Recent studies in the sociology of gender argue that domestic workload imbalances prevent workers from requesting flexible work arrangements."
+        },
+        {
+          "id": "e",
+          "text": "Recent studies in the sociology of gender reveal that flexible work arrangements do not eliminate domestic workload imbalances when caregiving responsibilities are not shared equally."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Reveal that flexible work arrangements do not eliminate domestic workload imbalances when caregiving responsibilities are not shared equally' ifadesi Türkçe cümlenin birebir karşılığıdır."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Before the widespread adoption of mechanical clocks in European towns during the fourteenth century, daily life was structured primarily by natural rhythms and liturgical bells. Sunrise, dusk, seasonal daylight, and church canonical hours governed when markets opened, artisans worked, and city gates closed. The installation of public tower clocks gradually introduced abstract, equal hours measured independently of seasonal changes in daylight. Merchants and municipal administrators quickly embraced uniform clock time because it facilitated coordinated labor shifts, debt deadlines, and civic assemblies. However, social historians emphasize that the transition was neither immediate nor uncontested: wage laborers sometimes suspected employers of manipulating bells or clocks to extend working hours without additional pay.",
+      "question_text": "According to the passage, how did public tower clocks change timekeeping in fourteenth-century European towns?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They replaced all municipal assemblies with religious ceremonies."
+        },
+        {
+          "id": "b",
+          "text": "They forced city gates to remain open throughout the night."
+        },
+        {
+          "id": "c",
+          "text": "They eliminated the need for merchants to track debt deadlines."
+        },
+        {
+          "id": "d",
+          "text": "They introduced uniform hours that did not vary with seasonal daylight."
+        },
+        {
+          "id": "e",
+          "text": "They made church canonical hours identical across every village."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Parçada kamusal kule saatlerinin gün ışığındaki mevsimsel değişimlerden bağımsız olarak ölçülen soyut, eşit saatleri ('abstract, equal hours measured independently of seasonal changes in daylight') getirdiği belirtilir."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Before the widespread adoption of mechanical clocks in European towns during the fourteenth century, daily life was structured primarily by natural rhythms and liturgical bells. Sunrise, dusk, seasonal daylight, and church canonical hours governed when markets opened, artisans worked, and city gates closed. The installation of public tower clocks gradually introduced abstract, equal hours measured independently of seasonal changes in daylight. Merchants and municipal administrators quickly embraced uniform clock time because it facilitated coordinated labor shifts, debt deadlines, and civic assemblies. However, social historians emphasize that the transition was neither immediate nor uncontested: wage laborers sometimes suspected employers of manipulating bells or clocks to extend working hours without additional pay.",
+      "question_text": "Why did wage laborers sometimes distrust the new mechanical clocks?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They thought liturgical bells were louder than mechanical chimes."
+        },
+        {
+          "id": "b",
+          "text": "They wanted municipal administrators to abolish all hourly wages."
+        },
+        {
+          "id": "c",
+          "text": "They preferred working after dusk rather than during daylight hours."
+        },
+        {
+          "id": "d",
+          "text": "They believed tower clocks prevented markets from opening on holidays."
+        },
+        {
+          "id": "e",
+          "text": "They suspected employers might alter time signals to lengthen workdays without extra wages."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Son cümlede ücretli işçilerin işverenlerin ek ücret ödemeden çalışma saatlerini uzatmak için çanları veya saatleri manipüle ettiğinden şüphelendikleri vurgulanır."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Before the widespread adoption of mechanical clocks in European towns during the fourteenth century, daily life was structured primarily by natural rhythms and liturgical bells. Sunrise, dusk, seasonal daylight, and church canonical hours governed when markets opened, artisans worked, and city gates closed. The installation of public tower clocks gradually introduced abstract, equal hours measured independently of seasonal changes in daylight. Merchants and municipal administrators quickly embraced uniform clock time because it facilitated coordinated labor shifts, debt deadlines, and civic assemblies. However, social historians emphasize that the transition was neither immediate nor uncontested: wage laborers sometimes suspected employers of manipulating bells or clocks to extend working hours without additional pay.",
+      "question_text": "Which groups welcomed uniform clock time most readily according to the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wage laborers and apprentice weavers"
+        },
+        {
+          "id": "b",
+          "text": "Monastic scribes and traveling minstrels"
+        },
+        {
+          "id": "c",
+          "text": "Rural shepherds and seasonal harvesters"
+        },
+        {
+          "id": "d",
+          "text": "Merchants and town officials"
+        },
+        {
+          "id": "e",
+          "text": "Foreign diplomats and maritime cartographers"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Merchants and municipal administrators quickly embraced uniform clock time' ifadesi tüccarların ve belediye yöneticilerinin standart saat zamanını hızla benimsediğini gösterir."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Before the widespread adoption of mechanical clocks in European towns during the fourteenth century, daily life was structured primarily by natural rhythms and liturgical bells. Sunrise, dusk, seasonal daylight, and church canonical hours governed when markets opened, artisans worked, and city gates closed. The installation of public tower clocks gradually introduced abstract, equal hours measured independently of seasonal changes in daylight. Merchants and municipal administrators quickly embraced uniform clock time because it facilitated coordinated labor shifts, debt deadlines, and civic assemblies. However, social historians emphasize that the transition was neither immediate nor uncontested: wage laborers sometimes suspected employers of manipulating bells or clocks to extend working hours without additional pay.",
+      "question_text": "What can be inferred about timekeeping before mechanical tower clocks became common?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Town councils prohibited churches from ringing bells at sunrise."
+        },
+        {
+          "id": "b",
+          "text": "Debt contracts never specified repayment dates."
+        },
+        {
+          "id": "c",
+          "text": "Civic assemblies met exclusively at midnight."
+        },
+        {
+          "id": "d",
+          "text": "Artisans worked identical twelve-hour shifts in winter and summer."
+        },
+        {
+          "id": "e",
+          "text": "The perceived length of daytime activity shifted with the seasons."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Gün doğumu, alacakaranlık ve mevsimsel gün ışığına göre düzenlenen zaman ölçümünden mevsimlerden bağımsız eşit saatlere geçilmesi, öncesinde gündüz faaliyet süresinin mevsimlere göre değiştiğini gösterir."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r3",
+      "passage": "In international relations theory, constructivism emerged in the late twentieth century as a challenge to purely materialist explanations of state behavior. While realists emphasized military capabilities and economic power as the primary drivers of foreign policy, constructivists argued that shared ideas, norms, and collective identities shape how states define their interests in the first place. For example, whether a neighboring country's military buildup is perceived as an existential threat or a benign deterrent depends heavily on historical memory and mutual trust. Constructivists do not deny that material resources matter; instead, they maintain that material power acquires political meaning only through the social understandings actors attach to it.",
+      "question_text": "How do constructivists differ from realists in explaining foreign policy?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Realists believe historical memory is more decisive than economic or military power."
+        },
+        {
+          "id": "b",
+          "text": "Constructivists assert that all states perceive neighboring armies as benign deterrents."
+        },
+        {
+          "id": "c",
+          "text": "Constructivists argue that norms, ideas, and identities determine how states interpret their interests."
+        },
+        {
+          "id": "d",
+          "text": "Realists deny that sovereign states pursue national security."
+        },
+        {
+          "id": "e",
+          "text": "Constructivists claim that military capabilities have no relevance in international politics."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Parçaya göre realistler askeri ve ekonomik gücü öne çıkarırken inşacılar (constructivists) paylaşılan fikirlerin, normların ve kolektif kimliklerin devletlerin çıkarlarını nasıl tanımladığını şekillendirdiğini savunur."
+    },
+    {
+      "position": 63,
+      "category": "reading",
+      "group": "r3",
+      "passage": "In international relations theory, constructivism emerged in the late twentieth century as a challenge to purely materialist explanations of state behavior. While realists emphasized military capabilities and economic power as the primary drivers of foreign policy, constructivists argued that shared ideas, norms, and collective identities shape how states define their interests in the first place. For example, whether a neighboring country's military buildup is perceived as an existential threat or a benign deterrent depends heavily on historical memory and mutual trust. Constructivists do not deny that material resources matter; instead, they maintain that material power acquires political meaning only through the social understandings actors attach to it.",
+      "question_text": "Why does the author mention a neighboring country's military buildup?",
+      "options": [
+        {
+          "id": "a",
+          "text": "To illustrate that the same material capability can be interpreted differently depending on trust and history"
+        },
+        {
+          "id": "b",
+          "text": "To show that economic trade eliminates security dilemmas automatically"
+        },
+        {
+          "id": "c",
+          "text": "To argue that historical memory is irrelevant to diplomatic alliances"
+        },
+        {
+          "id": "d",
+          "text": "To prove that disarmament treaties always prevent regional conflicts"
+        },
+        {
+          "id": "e",
+          "text": "To demonstrate that smaller states never expand their armed forces"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Komşu ülkenin askeri yığınağı örneği, aynı maddi gücün tarihsel bellek ve karşılıklı güvene bağlı olarak varoluşsal tehdit ya da zararsız caydırıcılık olarak algılanabileceğini göstermek için verilir."
+    },
+    {
+      "position": 64,
+      "category": "reading",
+      "group": "r3",
+      "passage": "In international relations theory, constructivism emerged in the late twentieth century as a challenge to purely materialist explanations of state behavior. While realists emphasized military capabilities and economic power as the primary drivers of foreign policy, constructivists argued that shared ideas, norms, and collective identities shape how states define their interests in the first place. For example, whether a neighboring country's military buildup is perceived as an existential threat or a benign deterrent depends heavily on historical memory and mutual trust. Constructivists do not deny that material resources matter; instead, they maintain that material power acquires political meaning only through the social understandings actors attach to it.",
+      "question_text": "According to the last sentence of the passage, what role do material resources play in constructivist theory?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They automatically dictate alliance patterns without diplomatic interpretation."
+        },
+        {
+          "id": "b",
+          "text": "They remain significant, but their political impact depends on shared social meanings."
+        },
+        {
+          "id": "c",
+          "text": "They matter only during periods of global economic depression."
+        },
+        {
+          "id": "d",
+          "text": "They replace international norms whenever treaties expire."
+        },
+        {
+          "id": "e",
+          "text": "They are completely ignored in favor of literary analysis."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Son cümle inşacıların maddi kaynakların önemini inkar etmediğini, ancak maddi gücün siyasi anlamını aktörlerin ona yüklediği toplumsal anlayışlar yoluyla kazandığını belirtir."
+    },
+    {
+      "position": 65,
+      "category": "reading",
+      "group": "r3",
+      "passage": "In international relations theory, constructivism emerged in the late twentieth century as a challenge to purely materialist explanations of state behavior. While realists emphasized military capabilities and economic power as the primary drivers of foreign policy, constructivists argued that shared ideas, norms, and collective identities shape how states define their interests in the first place. For example, whether a neighboring country's military buildup is perceived as an existential threat or a benign deterrent depends heavily on historical memory and mutual trust. Constructivists do not deny that material resources matter; instead, they maintain that material power acquires political meaning only through the social understandings actors attach to it.",
+      "question_text": "The word 'benign' in the passage is closest in meaning to --------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "fragile"
+        },
+        {
+          "id": "b",
+          "text": "secretive"
+        },
+        {
+          "id": "c",
+          "text": "reckless"
+        },
+        {
+          "id": "d",
+          "text": "hostile"
+        },
+        {
+          "id": "e",
+          "text": "harmless"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Existential threat' (varoluşsal tehdit) ile karşıtlık içinde kullanılan 'benign deterrent' zararsız/iyi niyetli caydırıcı anlamındadır; en yakın anlam 'harmless'tır."
+    },
+    {
+      "position": 66,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Lexicographers compiling historical dictionaries face a methodological challenge that differs sharply from writing prescriptive grammar guides. Rather than dictating how speakers ought to use words, historical dictionaries trace how meanings evolve, branch, or fall out of use across centuries. Editors collect thousands of dated quotations from legal statutes, personal letters, newspapers, and scientific treatises to document the earliest recorded appearance of each sense. Yet reliance on written sources introduces an inherent bias: colloquial expressions often circulate in everyday speech for decades before appearing in print. Consequently, the first written attestation of a word usually marks its entry into formal documentation rather than its true moment of linguistic birth.",
+      "question_text": "What distinguishes historical dictionaries from prescriptive grammar guides according to the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Historical dictionaries aim to prevent new slang words from entering a language."
+        },
+        {
+          "id": "b",
+          "text": "Prescriptive grammar guides rely exclusively on medieval legal statutes."
+        },
+        {
+          "id": "c",
+          "text": "Historical dictionaries exclude quotations from newspapers and personal correspondence."
+        },
+        {
+          "id": "d",
+          "text": "Prescriptive grammar guides trace the earliest spoken origins of every idiom."
+        },
+        {
+          "id": "e",
+          "text": "Historical dictionaries document actual semantic change over time rather than enforcing rules of correctness."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Parçaya göre tarihsel sözlükler sözcüklerin nasıl kullanılması gerektiğini dikte etmek yerine anlamların yüzyıllar içinde nasıl evrildiğini ve dallandığını belgeler."
+    },
+    {
+      "position": 67,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Lexicographers compiling historical dictionaries face a methodological challenge that differs sharply from writing prescriptive grammar guides. Rather than dictating how speakers ought to use words, historical dictionaries trace how meanings evolve, branch, or fall out of use across centuries. Editors collect thousands of dated quotations from legal statutes, personal letters, newspapers, and scientific treatises to document the earliest recorded appearance of each sense. Yet reliance on written sources introduces an inherent bias: colloquial expressions often circulate in everyday speech for decades before appearing in print. Consequently, the first written attestation of a word usually marks its entry into formal documentation rather than its true moment of linguistic birth.",
+      "question_text": "Why does the author describe written sources as having an 'inherent bias'?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Personal letters are written exclusively in classical languages."
+        },
+        {
+          "id": "b",
+          "text": "Spoken words frequently exist in daily conversation long before anyone writes them down."
+        },
+        {
+          "id": "c",
+          "text": "Newspapers avoid printing any words used in everyday speech."
+        },
+        {
+          "id": "d",
+          "text": "Editors deliberately ignore scientific treatises when compiling dictionaries."
+        },
+        {
+          "id": "e",
+          "text": "Legal statutes never contain accurate publication dates."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Konuşma dili ifadelerinin basılı kaynaklarda görünmeden onlarca yıl önce gündelik konuşmada dolaşımda olması yazılı kaynakların doğasında bulunan yanlılığı açıklar."
+    },
+    {
+      "position": 68,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Lexicographers compiling historical dictionaries face a methodological challenge that differs sharply from writing prescriptive grammar guides. Rather than dictating how speakers ought to use words, historical dictionaries trace how meanings evolve, branch, or fall out of use across centuries. Editors collect thousands of dated quotations from legal statutes, personal letters, newspapers, and scientific treatises to document the earliest recorded appearance of each sense. Yet reliance on written sources introduces an inherent bias: colloquial expressions often circulate in everyday speech for decades before appearing in print. Consequently, the first written attestation of a word usually marks its entry into formal documentation rather than its true moment of linguistic birth.",
+      "question_text": "What does the 'first written attestation' of a word typically indicate?",
+      "options": [
+        {
+          "id": "a",
+          "text": "When the word was first recorded in surviving texts, not when speakers first coined it"
+        },
+        {
+          "id": "b",
+          "text": "The moment a word was translated into a foreign dictionary"
+        },
+        {
+          "id": "c",
+          "text": "When prescriptive grammarians officially banned the word"
+        },
+        {
+          "id": "d",
+          "text": "The exact year the word disappeared from spoken dialects"
+        },
+        {
+          "id": "e",
+          "text": "When all speakers agreed on a single fixed definition"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Son cümleye göre bir sözcüğün ilk yazılı tanıklığı gerçek dilsel doğum anından ziyade resmi belgelemeye girişini işaret eder."
+    },
+    {
+      "position": 69,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Lexicographers compiling historical dictionaries face a methodological challenge that differs sharply from writing prescriptive grammar guides. Rather than dictating how speakers ought to use words, historical dictionaries trace how meanings evolve, branch, or fall out of use across centuries. Editors collect thousands of dated quotations from legal statutes, personal letters, newspapers, and scientific treatises to document the earliest recorded appearance of each sense. Yet reliance on written sources introduces an inherent bias: colloquial expressions often circulate in everyday speech for decades before appearing in print. Consequently, the first written attestation of a word usually marks its entry into formal documentation rather than its true moment of linguistic birth.",
+      "question_text": "Which of the following is the best title for the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Enforcing Grammatical Purity in Modern Journalism"
+        },
+        {
+          "id": "b",
+          "text": "Tracing Word Histories Through Written Archives"
+        },
+        {
+          "id": "c",
+          "text": "The Decline of Print Newspapers in the Digital Age"
+        },
+        {
+          "id": "d",
+          "text": "How Scientific Treatises Invent New Alphabets"
+        },
+        {
+          "id": "e",
+          "text": "Why Spoken Dialects Replace Legal Terminology"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin tarihsel sözlükbilimcilerin yazılı arşivlerden alıntılar toplayarak sözcük tarihlerini izleme yöntemini ve bunun sınırlarını ele alır."
+    },
+    {
+      "position": 70,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Economic anthropologists have long studied rotating savings and credit associations, informal financial groups found across Asia, Africa, and Latin America. In these arrangements, members contribute a fixed sum at regular intervals, and the pooled fund is allocated to one participant at each meeting until everyone has received a payout. -------- Because participants rely on personal reputation and social trust rather than formal collateral, default rates are remarkably low.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Therefore, rural artisans avoid investing in tools or workshop materials."
+        },
+        {
+          "id": "b",
+          "text": "Consequently, central banks prohibit community members from saving money collectively."
+        },
+        {
+          "id": "c",
+          "text": "This mechanism enables households without bank access to finance major purchases or small business investments."
+        },
+        {
+          "id": "d",
+          "text": "However, inflation eliminates the need for any form of household saving."
+        },
+        {
+          "id": "e",
+          "text": "In contrast, commercial mortgages require no proof of income or collateral."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Döner tasarruf ve kredi birliklerinin işleyişini anlatan cümle ile güvene dayalı düşük temerrüt oranını açıklayan cümle arasında bu mekanizmanın bankaya erişimi olmayan hanelere sağladığı faydayı açıklayan C şıkkı köprü kurar."
+    },
+    {
+      "position": 71,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "In classical rhetoric, speakers were trained to adapt their arguments not only to the logical merits of a case, but also to the disposition of the audience. Aristotle argued that persuasion rests on three interdependent appeals: ethos, pathos, and logos. -------- Even the most logically rigorous argument can fail if listeners distrust the speaker's character or feel alienated by an insensitive tone.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Therefore, classical orators avoided addressing public assemblies whenever possible."
+        },
+        {
+          "id": "b",
+          "text": "However, written legal codes forbade lawyers from speaking in court."
+        },
+        {
+          "id": "c",
+          "text": "Credibility and emotional resonance therefore reinforce rational evidence rather than replacing it."
+        },
+        {
+          "id": "d",
+          "text": "Consequently, factual evidence was considered unnecessary in ancient Athenian courts."
+        },
+        {
+          "id": "e",
+          "text": "By contrast, modern political speeches rely exclusively on statistical charts."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Ethos, pathos ve logos'un birbirine bağlı olduğunu belirten cümleyi mantıksal kanıtın güvenilirlik ve duygusal yankıyla desteklendiğini vurgulayarak açan C seçeneği akışı tamamlar."
+    },
+    {
+      "position": 72,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Burak: 'I'm analyzing medieval guild ordinances, and many towns strictly regulated the hours when weavers could work by candlelight.'\nZeynep: '--------'\nBurak: 'That makes total sense—poor lighting lowered cloth quality and increased fire hazards in timber-built neighborhoods.'",
+      "options": [
+        {
+          "id": "a",
+          "text": "Did medieval weavers import synthetic dyes from industrial chemical plants?"
+        },
+        {
+          "id": "b",
+          "text": "Are coastal archaeologists excavating submerged Bronze Age harbors?"
+        },
+        {
+          "id": "c",
+          "text": "Why did nineteenth-century railway companies standardize time zones?"
+        },
+        {
+          "id": "d",
+          "text": "Have central banks adjusted reserve requirements for agricultural cooperatives?"
+        },
+        {
+          "id": "e",
+          "text": "Was that mainly to prevent defective textiles and reduce the risk of nighttime workshop fires?"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Burak'ın zayıf ışığın kumaş kalitesini düşürdüğünü ve ahşap mahallelerde yangın riskini artırdığını onaylaması, Zeynep'in bunun kusurlu tekstili önlemek ve gece atölye yangını riskini azaltmak için olup olmadığını sormasına doğrudan yanıttır."
+    },
+    {
+      "position": 73,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Asli: 'Why do comparative political scientists pay so much attention to electoral thresholds in proportional representation systems?'\nKaan: '--------'\nAsli: 'I see—so raising the threshold can simplify coalition formation while leaving smaller minority viewpoints unrepresented.'",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because electoral thresholds determine the exact population size of rural provinces."
+        },
+        {
+          "id": "b",
+          "text": "Because the minimum vote share required to win seats shapes both party fragmentation and legislative representation."
+        },
+        {
+          "id": "c",
+          "text": "Because voters cast separate ballots for municipal water engineers."
+        },
+        {
+          "id": "d",
+          "text": "Because constitutional courts forbid coalitions from passing annual budgets."
+        },
+        {
+          "id": "e",
+          "text": "Because proportional representation systems abolish political parties during national elections."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Aslı'nın barajı yükseltmenin koalisyon kurmayı kolaylaştırırken küçük azınlık görüşlerini temsilsiz bırakabileceği çıkarımı, Kaan'ın sandalye kazanmak için gereken minimum oy oranının parti parçalanmasını ve temsili şekillendirdiğini açıklamasıyla örtüşür."
+    },
+    {
+      "position": 74,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Not only did the 1873 financial panic depress railway construction across Europe and North America, but it also triggered prolonged debates over tariff protectionism.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Debates over tariff protectionism ended in 1873 despite severe disruptions to European railway networks."
+        },
+        {
+          "id": "b",
+          "text": "The 1873 financial crisis slowed railway expansion on both sides of the Atlantic while sparking lasting arguments about protective tariffs."
+        },
+        {
+          "id": "c",
+          "text": "Neither railway construction nor tariff policy was significantly affected by the financial downturn of 1873."
+        },
+        {
+          "id": "d",
+          "text": "Protective tariffs caused the 1873 financial panic by halting railway construction in Europe and North America."
+        },
+        {
+          "id": "e",
+          "text": "Railway construction recovered immediately after the 1873 panic once governments abolished all import tariffs."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Not only did ... depress railway construction ..., but it also triggered prolonged debates over tariff protectionism' anlamı B seçeneğinde eksiksiz ve doğal biçimde yeniden kurulmuştur."
+    },
+    {
+      "position": 75,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Unless archaeological artifacts are recorded within their exact stratigraphic layer, much of their chronological and behavioral meaning is lost.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Archaeological artifacts retain their full chronological meaning even when removed without noting their stratigraphic context."
+        },
+        {
+          "id": "b",
+          "text": "Stratigraphic layers are useful only when artifacts contain inscribed royal dates."
+        },
+        {
+          "id": "c",
+          "text": "Failing to document the precise soil layer where artifacts are found deprives researchers of vital clues about their date and use."
+        },
+        {
+          "id": "d",
+          "text": "Researchers can reconstruct past human behavior accurately without recording where objects were excavated."
+        },
+        {
+          "id": "e",
+          "text": "Documenting soil layers prevents archaeologists from determining the relative age of artifacts."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Unless ... are recorded within their exact stratigraphic layer, much of their ... meaning is lost' koşulu C şıkkında 'Failing to document the precise soil layer ... deprives researchers of vital clues...' ile birebir karşılanır."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Historical demography relies on vital records—such as birth, marriage, and burial registers—to reconstruct long-term population trends before modern national censuses existed.\n(II) By linking individual names across generations, scholars can estimate age at first marriage, household size, and infant survival rates.\n(III) Sharp spikes in burial entries often pinpoint localized epidemics or subsistence crises that left few narrative chronicles.\n(IV) Plate tectonics explains how oceanic lithosphere subducts beneath continental margins along deep ocean trenches.\n(V) Combined with tax assessments, these family reconstitution methods reveal how demographic shocks reshaped rural labor markets.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Parça tarihsel demografinin doğum, evlilik ve defin kayıtları aracılığıyla geçmiş nüfus eğilimlerini incelemesini ele alır; IV. cümle levha tektoniği ve okyanus hendeklerinden söz ederek akışı bozar."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Translation memory software assists professional translators by storing previously translated segments and suggesting matches when similar phrases recur.\n(II) This technology proves especially valuable in technical manuals, legal contracts, and institutional reports where terminological consistency is critical.\n(III) However, uncritical reliance on stored segments can produce awkward phrasing if translators overlook subtle shifts in pragmatic context.\n(IV) Marine biologists tag migratory sea turtles with satellite transmitters to monitor foraging routes.\n(V) Skilled practitioners therefore treat translation memory as a productivity aid rather than a substitute for editorial judgment.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin çeviri belleği yazılımlarının kullanım alanlarını, risklerini ve çevirmen yargısının önemini anlatır; IV. cümle deniz kaplumbağalarının uydu vericileriyle izlenmesine geçerek bütünlüğü bozar."
+    },
+    {
+      "position": 78,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Several historians have questioned the -------- of the memoir, pointing out anachronisms in dates and terminology that could not have existed when the events allegedly occurred.",
+      "options": [
+        {
+          "id": "a",
+          "text": "obscurity"
+        },
+        {
+          "id": "b",
+          "text": "leniency"
+        },
+        {
+          "id": "c",
+          "text": "prosperity"
+        },
+        {
+          "id": "d",
+          "text": "authenticity"
+        },
+        {
+          "id": "e",
+          "text": "solidarity"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Tarih ve terminolojideki anakronizmlere işaret edilerek bir hatıratın 'gerçekliği/özgünlüğü' ('authenticity') sorgulanmaktadır."
+    },
+    {
+      "position": 79,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The archival board insisted that fragile medieval manuscripts -------- in climate-controlled vaults rather than displayed under bright gallery lights.",
+      "options": [
+        {
+          "id": "a",
+          "text": "will be stored"
+        },
+        {
+          "id": "b",
+          "text": "were stored"
+        },
+        {
+          "id": "c",
+          "text": "have been stored"
+        },
+        {
+          "id": "d",
+          "text": "are stored"
+        },
+        {
+          "id": "e",
+          "text": "be stored"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Insist that + özne + (should) be + V3' (mandative subjunctive passive) yapısı el yazmalarının saklanması için 'be stored' gerektirir."
+    },
+    {
+      "position": 80,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Whereas nineteenth-century museum catalogs often grouped artifacts purely by material such as bronze, stone, or clay, --------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "visitors preferred unlabelled display cases without historical maps"
+        },
+        {
+          "id": "b",
+          "text": "modern exhibitions increasingly organize objects by archaeological context and social function"
+        },
+        {
+          "id": "c",
+          "text": "ancient potters never traded ceramic vessels across Mediterranean islands"
+        },
+        {
+          "id": "d",
+          "text": "bronze tools corroded instantly whenever stored in dry climates"
+        },
+        {
+          "id": "e",
+          "text": "conservation labs avoid analyzing chemical residues inside storage jars"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Whereas' karşıtlık bağlacı, 19. yüzyıl müze kataloglarının eserleri yalnızca malzemeye göre sınıflandırmasını günümüz sergilerinin arkeolojik bağlam ve toplumsal işleve göre düzenlemesiyle karşılaştırır."
+    }
+  ]
+}

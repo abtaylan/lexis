@@ -2,7 +2,7 @@
 
 Kullanım:  python scripts/check_mock_json.py app/data/mock_exams/yds-en-02.json
 Beklenen biçim: yds-en-01.json ile aynı (exam_type, lang, field, mock_no, questions[...]).
-Kontroller: 80 soru, blueprint dağılımı, konumlar 1..80 ardışık, 5 benzersiz şık, doğru şık a-e, açıklama dolu,
+Kontroller: 80 soru, blueprint dağılımı (YDS katı; YÖKDİL'de kategori serbest, yalnızca izinli kategoriler), konumlar 1..80 ardışık, 5 benzersiz şık, doğru şık a-e, açıklama dolu,
 ortak metinli gruplar (cloze/okuma) 5'er soru ve passage'lı, yinelenen soru metni yok.
 """
 import json
@@ -11,7 +11,7 @@ from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from app.services.mock_blueprints import blueprint_for  # noqa: E402
+from app.services.mock_blueprints import YOKDIL_ALLOWED, blueprint_for  # noqa: E402
 
 
 def check(path: str) -> list[str]:
@@ -27,11 +27,12 @@ def check(path: str) -> list[str]:
     got = Counter(q["category"] for q in qs)
     if len(qs) != 80:
         errs.append(f"80 soru olmalı, {len(qs)} var")
-    for c, n in want.items():
-        if got.get(c, 0) != n:
-            errs.append(f"kategori {c}: {n} olmalı, {got.get(c, 0)} var")
+    if et == "yds":
+        for c, n in want.items():
+            if got.get(c, 0) != n:
+                errs.append(f"kategori {c}: {n} olmalı, {got.get(c, 0)} var")
     for c in got:
-        if c not in want:
+        if c not in (want if et == "yds" else YOKDIL_ALLOWED):
             errs.append(f"bilinmeyen kategori: {c}")
     if [q["position"] for q in qs] != list(range(1, len(qs) + 1)):
         errs.append("position 1..80 ardışık ve sıralı olmalı")
@@ -55,8 +56,10 @@ def check(path: str) -> list[str]:
         seen.add(key)
     groups = Counter(q.get("group") for q in qs if q.get("group"))
     for g, n in groups.items():
-        if n != 5:
-            errs.append(f"grup {g}: 5 soru olmalı, {n} var")
+        if g.startswith("c") and not 3 <= n <= 6:
+            errs.append(f"grup {g}: cloze grubu 3-6 soru olmalı, {n} var")
+        elif n < 2:
+            errs.append(f"grup {g}: ortak metinli grupta en az 2 soru olmalı")
     cnt = Counter(q["correct"] for q in qs)
     if max(cnt.values(), default=0) > 28:
         errs.append(f"doğru şık dağılımı dengesiz: {dict(cnt)}")

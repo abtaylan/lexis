@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yokdil",
+  "lang": "en",
+  "field": "fen",
+  "mock_no": 8,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Accelerated ---- of coastal glaciers in response to warmer ocean waters contributes directly to global mean sea-level rise.",
+      "options": [
+        {
+          "id": "a",
+          "text": "abstinence"
+        },
+        {
+          "id": "b",
+          "text": "retreat"
+        },
+        {
+          "id": "c",
+          "text": "detour"
+        },
+        {
+          "id": "d",
+          "text": "compliance"
+        },
+        {
+          "id": "e",
+          "text": "solidification"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Retreat' (geri çekilme), daha sıcak okyanus sularına yanıt olarak kıyı buzullarının hızlanan geri çekilmesini ifade eden doğru isimdir."
+    },
+    {
+      "position": 2,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "To operate reliably inside high-radiation environments such as nuclear reactors or space probes, electronic sensors must ---- ionizing doses without rapid degradation.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tolerate"
+        },
+        {
+          "id": "b",
+          "text": "provoke"
+        },
+        {
+          "id": "c",
+          "text": "evaporate"
+        },
+        {
+          "id": "d",
+          "text": "fabricate"
+        },
+        {
+          "id": "e",
+          "text": "sever"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Tolerate' (dayanmak, tolere etmek), elektronik sensörlerin yüksek radyasyon dozlarına bozunmadan dayanmasını anlatan doğru fiildir."
+    },
+    {
+      "position": 3,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Because basaltic magma has relatively low silica content and low viscosity, it flows across gentle volcanic slopes to form ---- lava fields.",
+      "options": [
+        {
+          "id": "a",
+          "text": "opaque"
+        },
+        {
+          "id": "b",
+          "text": "arbitrary"
+        },
+        {
+          "id": "c",
+          "text": "dormant"
+        },
+        {
+          "id": "d",
+          "text": "brittle"
+        },
+        {
+          "id": "e",
+          "text": "broad"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Broad' (geniş, yayvan), düşük viskoziteli bazaltik lavların oluşturduğu geniş lav alanlarını niteleyen doğru sıfattır."
+    },
+    {
+      "position": 4,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Hydrologists install automated pressure transducers in observation wells to ---- water-table fluctuations across seasonal wet and dry cycles.",
+      "options": [
+        {
+          "id": "a",
+          "text": "contradict"
+        },
+        {
+          "id": "b",
+          "text": "forfeit"
+        },
+        {
+          "id": "c",
+          "text": "record"
+        },
+        {
+          "id": "d",
+          "text": "obscure"
+        },
+        {
+          "id": "e",
+          "text": "postpone"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Record' (kaydetmek), gözlem kuyularındaki yeraltı suyu seviyesi dalgalanmalarını kaydetmek anlamında doğru fiildir."
+    },
+    {
+      "position": 5,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Although solid-state lithium-sulfur batteries promise high theoretical specific energy, polysulfide shuttling and volume changes remain ---- challenges.",
+      "options": [
+        {
+          "id": "a",
+          "text": "substantial"
+        },
+        {
+          "id": "b",
+          "text": "redundant"
+        },
+        {
+          "id": "c",
+          "text": "stationary"
+        },
+        {
+          "id": "d",
+          "text": "spontaneous"
+        },
+        {
+          "id": "e",
+          "text": "negligible"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Substantial' (önemli, kayda değer), polisülfür mekik etkisi ve hacim değişimlerinin ciddi zorluklar olduğunu vurgulayan sıfattır."
+    },
+    {
+      "position": 6,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Untreated industrial effluents rich in heavy metals can ---- riverine sediments and pose long-term bioaccumulation risks to benthic organisms.",
+      "options": [
+        {
+          "id": "a",
+          "text": "contaminate"
+        },
+        {
+          "id": "b",
+          "text": "consolidate"
+        },
+        {
+          "id": "c",
+          "text": "extinguish"
+        },
+        {
+          "id": "d",
+          "text": "calibrate"
+        },
+        {
+          "id": "e",
+          "text": "alleviate"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Contaminate' (kirletmek, bulaştırmak), ağır metal içeren arıtılmamış atık suların akarsu tortularını kirletmesini ifade eden doğru fiildir."
+    },
+    {
+      "position": 7,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Ever since space telescopes ---- high-resolution transmission spectra of exoplanet atmospheres, planetary scientists ---- atmospheric water and methane on distant worlds.",
+      "options": [
+        {
+          "id": "a",
+          "text": "obtained / have detected"
+        },
+        {
+          "id": "b",
+          "text": "have obtained / are detecting"
+        },
+        {
+          "id": "c",
+          "text": "had obtained / detected"
+        },
+        {
+          "id": "d",
+          "text": "obtain / were detecting"
+        },
+        {
+          "id": "e",
+          "text": "were obtaining / had detected"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Ever since + Simple Past (obtained)' yapısı ana cümlede günümüze kadar süren tespitleri anlatan Present Perfect ('have detected') gerektirir."
+    },
+    {
+      "position": 8,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "By the time the offshore wind farm ---- full commercial operation next year, it ---- clean electricity to tens of thousands of households.",
+      "options": [
+        {
+          "id": "a",
+          "text": "reaches / will have supplied"
+        },
+        {
+          "id": "b",
+          "text": "reached / is supplying"
+        },
+        {
+          "id": "c",
+          "text": "is reaching / supplies"
+        },
+        {
+          "id": "d",
+          "text": "will reach / supplied"
+        },
+        {
+          "id": "e",
+          "text": "has reached / had supplied"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'By the time + Simple Present (reaches)' gelecek zaman bağlamında ana cümlede Future Perfect ('will have supplied') alır."
+    },
+    {
+      "position": 9,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- deep-sea hydrothermal vents host dense biological communities without sunlight, their food webs rely on chemosynthesis rather than photosynthesis.",
+      "options": [
+        {
+          "id": "a",
+          "text": "As though"
+        },
+        {
+          "id": "b",
+          "text": "Even though"
+        },
+        {
+          "id": "c",
+          "text": "Unless"
+        },
+        {
+          "id": "d",
+          "text": "Provided that"
+        },
+        {
+          "id": "e",
+          "text": "In order that"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Güneş ışığı olmadan yoğun canlı toplulukları barındırmalarına karşın besin ağlarının kemosenteze dayanmasını karşılaştıran zıtlık bağlacı 'Even though' (-e rağmen) doğrudur."
+    },
+    {
+      "position": 10,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Hydrogels ---- with conductive polymers offer tunable mechanical softness, allowing bioelectronic sensors ---- conformally onto curved biological tissues.",
+      "options": [
+        {
+          "id": "a",
+          "text": "blend / to be adhered"
+        },
+        {
+          "id": "b",
+          "text": "to blend / adhered"
+        },
+        {
+          "id": "c",
+          "text": "blending / adhering"
+        },
+        {
+          "id": "d",
+          "text": "blended / to adhere"
+        },
+        {
+          "id": "e",
+          "text": "having blended / adhere"
+        }
+      ],
+      "correct": "d",
+      "explanation": "İletken polimerlerle 'harmanlanmış/karıştırılmış' hidrojeller için edilgen ortaç 'blended' ve 'allow + object + to V1' ('to adhere') yapısı doğrudur."
+    },
+    {
+      "position": 11,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "A subduction zone is a convergent plate boundary ---- denser oceanic lithosphere sinks beneath an overriding tectonic plate into the mantle.",
+      "options": [
+        {
+          "id": "a",
+          "text": "whom"
+        },
+        {
+          "id": "b",
+          "text": "which"
+        },
+        {
+          "id": "c",
+          "text": "whose"
+        },
+        {
+          "id": "d",
+          "text": "where"
+        },
+        {
+          "id": "e",
+          "text": "what"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Yoğun okyanusal litosferin mantoya battığı tektonik sınır olan 'a convergent plate boundary' ifadesini nitelemek için 'where' uygundur."
+    },
+    {
+      "position": 12,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- their high sensitivity to slight changes in refractive index, fiber-optic Bragg gratings are widely used for structural strain and temperature monitoring.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Instead of"
+        },
+        {
+          "id": "b",
+          "text": "By virtue of"
+        },
+        {
+          "id": "c",
+          "text": "Contrary to"
+        },
+        {
+          "id": "d",
+          "text": "In spite of"
+        },
+        {
+          "id": "e",
+          "text": "Regardless of"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Kırılma indisindeki küçük değişimlere yüksek duyarlılıkları 'sayesinde / nedeniyle' yapısal gerinim ve sıcaklık izlemede kullanılmalarını 'By virtue of' bağlar."
+    },
+    {
+      "position": 13,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "In atmospheric chemistry, ozone formation in the lower troposphere is closely linked ---- emissions of nitrogen oxides and volatile organic compounds.",
+      "options": [
+        {
+          "id": "a",
+          "text": "at"
+        },
+        {
+          "id": "b",
+          "text": "upon"
+        },
+        {
+          "id": "c",
+          "text": "into"
+        },
+        {
+          "id": "d",
+          "text": "from"
+        },
+        {
+          "id": "e",
+          "text": "to"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Linked to' (-ile bağlantılı/ilişkili) sabit sıfat-edat eşdizimi ile 'to' doğrudur."
+    },
+    {
+      "position": 14,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Had ocean circulation slowed down abruptly during past climate shifts, heat transport toward high latitudes ---- markedly reduced.",
+      "options": [
+        {
+          "id": "a",
+          "text": "would have been"
+        },
+        {
+          "id": "b",
+          "text": "had been"
+        },
+        {
+          "id": "c",
+          "text": "is"
+        },
+        {
+          "id": "d",
+          "text": "will be"
+        },
+        {
+          "id": "e",
+          "text": "is being"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Geçmişteki iklim değişimleri sırasındaki varsayımsal bir koşulu anlatan devrik Type 3 koşul cümlesi ('Had ocean circulation slowed down...') ana cümlede 'would have been' gerektirir."
+    },
+    {
+      "position": 15,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Engineers encapsulate perovskite solar modules in moisture-barrier films ---- ambient humidity does not degrade the photoactive crystal lattice.",
+      "options": [
+        {
+          "id": "a",
+          "text": "even if"
+        },
+        {
+          "id": "b",
+          "text": "as though"
+        },
+        {
+          "id": "c",
+          "text": "until"
+        },
+        {
+          "id": "d",
+          "text": "whereas"
+        },
+        {
+          "id": "e",
+          "text": "so that"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Perovskit modüllerinin nem bariyerli filmlerle kapsüllenme amacını ('ortam neminin fotoaktif kristal kafesi bozmaması için') 'so that' verir."
+    },
+    {
+      "position": 16,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Not only does afforestation on degraded slopes reduce surface runoff velocity, ---- it also promotes soil organic carbon accumulation over time.",
+      "options": [
+        {
+          "id": "a",
+          "text": "or"
+        },
+        {
+          "id": "b",
+          "text": "nor"
+        },
+        {
+          "id": "c",
+          "text": "yet"
+        },
+        {
+          "id": "d",
+          "text": "but"
+        },
+        {
+          "id": "e",
+          "text": "for"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Not only ... but (also) ...' korelatif bağlaç yapısı ile 'but' doğrudur."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Electrochemical water splitting produces green hydrogen by using electrical energy to dissociate water molecules into hydrogen and oxygen gases. In proton-exchange membrane electrolyzers, a solid polymer electrolyte conducts protons while separating product gases, enabling rapid dynamic response to variable renewable power. However, sluggish oxygen evolution kinetics at the anode often (17) ---- higher overpotentials and requires precious-metal catalysts such as iridium oxide. Researchers are therefore developing low-iridium or non-precious transition-metal catalysts to (18) ---- system costs for industrial scaling. Alongside catalyst engineering, porous transport layers must be (19) ---- to remove gas bubbles efficiently and prevent mass-transport losses at high current densities. (20) ---- technical progress in stack durability, green hydrogen competitiveness still depends heavily on low-cost renewable electricity.",
+      "question_text": "Blank (17)",
+      "options": [
+        {
+          "id": "a",
+          "text": "conceals"
+        },
+        {
+          "id": "b",
+          "text": "demands"
+        },
+        {
+          "id": "c",
+          "text": "forfeits"
+        },
+        {
+          "id": "d",
+          "text": "erodes"
+        },
+        {
+          "id": "e",
+          "text": "suspends"
+        }
+      ],
+      "correct": "b",
+      "explanation": "17. soruda anottaki yavaş oksijen çıkış kinetiğinin genellikle daha yüksek aşırı potansiyeller 'gerektirdiğini/istediğini' anlatan 'demands' doğrudur."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Electrochemical water splitting produces green hydrogen by using electrical energy to dissociate water molecules into hydrogen and oxygen gases. In proton-exchange membrane electrolyzers, a solid polymer electrolyte conducts protons while separating product gases, enabling rapid dynamic response to variable renewable power. However, sluggish oxygen evolution kinetics at the anode often (17) ---- higher overpotentials and requires precious-metal catalysts such as iridium oxide. Researchers are therefore developing low-iridium or non-precious transition-metal catalysts to (18) ---- system costs for industrial scaling. Alongside catalyst engineering, porous transport layers must be (19) ---- to remove gas bubbles efficiently and prevent mass-transport losses at high current densities. (20) ---- technical progress in stack durability, green hydrogen competitiveness still depends heavily on low-cost renewable electricity.",
+      "question_text": "Blank (18)",
+      "options": [
+        {
+          "id": "a",
+          "text": "dilute"
+        },
+        {
+          "id": "b",
+          "text": "reduce"
+        },
+        {
+          "id": "c",
+          "text": "obscure"
+        },
+        {
+          "id": "d",
+          "text": "abolish"
+        },
+        {
+          "id": "e",
+          "text": "postpone"
+        }
+      ],
+      "correct": "b",
+      "explanation": "18. soruda endüstriyel ölçekleme için sistem maliyetlerini 'azaltmak' anlamında 'reduce' en uygun fiildir."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Electrochemical water splitting produces green hydrogen by using electrical energy to dissociate water molecules into hydrogen and oxygen gases. In proton-exchange membrane electrolyzers, a solid polymer electrolyte conducts protons while separating product gases, enabling rapid dynamic response to variable renewable power. However, sluggish oxygen evolution kinetics at the anode often (17) ---- higher overpotentials and requires precious-metal catalysts such as iridium oxide. Researchers are therefore developing low-iridium or non-precious transition-metal catalysts to (18) ---- system costs for industrial scaling. Alongside catalyst engineering, porous transport layers must be (19) ---- to remove gas bubbles efficiently and prevent mass-transport losses at high current densities. (20) ---- technical progress in stack durability, green hydrogen competitiveness still depends heavily on low-cost renewable electricity.",
+      "question_text": "Blank (19)",
+      "options": [
+        {
+          "id": "a",
+          "text": "eroded"
+        },
+        {
+          "id": "b",
+          "text": "suspended"
+        },
+        {
+          "id": "c",
+          "text": "tailored"
+        },
+        {
+          "id": "d",
+          "text": "concealed"
+        },
+        {
+          "id": "e",
+          "text": "forfeited"
+        }
+      ],
+      "correct": "c",
+      "explanation": "19. soruda gözenekli taşıma katmanlarının gaz kabarcıklarını verimli uzaklaştıracak biçimde 'uyarlanması/özelleştirilmesi' ('tailored') gerektiğini anlatan 'tailored' doğrudur."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Electrochemical water splitting produces green hydrogen by using electrical energy to dissociate water molecules into hydrogen and oxygen gases. In proton-exchange membrane electrolyzers, a solid polymer electrolyte conducts protons while separating product gases, enabling rapid dynamic response to variable renewable power. However, sluggish oxygen evolution kinetics at the anode often (17) ---- higher overpotentials and requires precious-metal catalysts such as iridium oxide. Researchers are therefore developing low-iridium or non-precious transition-metal catalysts to (18) ---- system costs for industrial scaling. Alongside catalyst engineering, porous transport layers must be (19) ---- to remove gas bubbles efficiently and prevent mass-transport losses at high current densities. (20) ---- technical progress in stack durability, green hydrogen competitiveness still depends heavily on low-cost renewable electricity.",
+      "question_text": "Blank (20)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prior to"
+        },
+        {
+          "id": "b",
+          "text": "Despite"
+        },
+        {
+          "id": "c",
+          "text": "In addition to"
+        },
+        {
+          "id": "d",
+          "text": "Because of"
+        },
+        {
+          "id": "e",
+          "text": "For the sake of"
+        }
+      ],
+      "correct": "b",
+      "explanation": "20. soruda yığın dayanıklılığındaki teknik ilerlemeye 'rağmen' yeşil hidrojenin rekabet gücünün hala düşük maliyetli yenilenebilir elektriğe bağlı olduğunu 'Despite' ifade eder."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Floodplains are low-lying areas adjacent to rivers that are periodically inundated when discharge exceeds channel capacity. During high-water events, spreading floodwaters across vegetated floodplains dissipates flow energy (21) ---- traps suspended sediment and particulate nutrients. This natural buffering helps (22) ---- downstream flood peaks and enriches alluvial soils with fine organic material. However, constructing levees directly along riverbanks can disconnect floodplains from active channels, (23) ---- water levels downstream and reducing wetland habitat. Restoring floodplain connectivity is increasingly recognized as a nature-based strategy to (24) ---- flood risk and biodiversity.",
+      "question_text": "Blank (21)",
+      "options": [
+        {
+          "id": "a",
+          "text": "while"
+        },
+        {
+          "id": "b",
+          "text": "lest"
+        },
+        {
+          "id": "c",
+          "text": "even if"
+        },
+        {
+          "id": "d",
+          "text": "unless"
+        },
+        {
+          "id": "e",
+          "text": "as though"
+        }
+      ],
+      "correct": "a",
+      "explanation": "21. soruda taşkın sularının akış enerjisini dağıtırken eş zamanlı olarak askıdaki tortuyu ve besinleri tutmasını 'while' (-iken) bağlar."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Floodplains are low-lying areas adjacent to rivers that are periodically inundated when discharge exceeds channel capacity. During high-water events, spreading floodwaters across vegetated floodplains dissipates flow energy (21) ---- traps suspended sediment and particulate nutrients. This natural buffering helps (22) ---- downstream flood peaks and enriches alluvial soils with fine organic material. However, constructing levees directly along riverbanks can disconnect floodplains from active channels, (23) ---- water levels downstream and reducing wetland habitat. Restoring floodplain connectivity is increasingly recognized as a nature-based strategy to (24) ---- flood risk and biodiversity.",
+      "question_text": "Blank (22)",
+      "options": [
+        {
+          "id": "a",
+          "text": "attenuate"
+        },
+        {
+          "id": "b",
+          "text": "sever"
+        },
+        {
+          "id": "c",
+          "text": "impede"
+        },
+        {
+          "id": "d",
+          "text": "obscure"
+        },
+        {
+          "id": "e",
+          "text": "eradicate"
+        }
+      ],
+      "correct": "a",
+      "explanation": "22. soruda bu doğal tamponlamanın akış aşağı taşkın zirvelerini 'sönümlemeye/azaltmaya' yardımcı olduğunu 'attenuate' anlatır."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Floodplains are low-lying areas adjacent to rivers that are periodically inundated when discharge exceeds channel capacity. During high-water events, spreading floodwaters across vegetated floodplains dissipates flow energy (21) ---- traps suspended sediment and particulate nutrients. This natural buffering helps (22) ---- downstream flood peaks and enriches alluvial soils with fine organic material. However, constructing levees directly along riverbanks can disconnect floodplains from active channels, (23) ---- water levels downstream and reducing wetland habitat. Restoring floodplain connectivity is increasingly recognized as a nature-based strategy to (24) ---- flood risk and biodiversity.",
+      "question_text": "Blank (23)",
+      "options": [
+        {
+          "id": "a",
+          "text": "purifying"
+        },
+        {
+          "id": "b",
+          "text": "ignoring"
+        },
+        {
+          "id": "c",
+          "text": "raising"
+        },
+        {
+          "id": "d",
+          "text": "cooling"
+        },
+        {
+          "id": "e",
+          "text": "stabilizing"
+        }
+      ],
+      "correct": "c",
+      "explanation": "23. soruda taşkın yatağının bağlantısının kesilmesinin akış aşağı su seviyelerini 'yükseltebileceğini' ('raising') ifade eden 'raising' doğrudur."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Floodplains are low-lying areas adjacent to rivers that are periodically inundated when discharge exceeds channel capacity. During high-water events, spreading floodwaters across vegetated floodplains dissipates flow energy (21) ---- traps suspended sediment and particulate nutrients. This natural buffering helps (22) ---- downstream flood peaks and enriches alluvial soils with fine organic material. However, constructing levees directly along riverbanks can disconnect floodplains from active channels, (23) ---- water levels downstream and reducing wetland habitat. Restoring floodplain connectivity is increasingly recognized as a nature-based strategy to (24) ---- flood risk and biodiversity.",
+      "question_text": "Blank (24)",
+      "options": [
+        {
+          "id": "a",
+          "text": "provoke"
+        },
+        {
+          "id": "b",
+          "text": "multiply"
+        },
+        {
+          "id": "c",
+          "text": "mitigate"
+        },
+        {
+          "id": "d",
+          "text": "amplify"
+        },
+        {
+          "id": "e",
+          "text": "accelerate"
+        }
+      ],
+      "correct": "c",
+      "explanation": "24. soruda taşkın riskini 'hafifletmek/azaltmak' ve biyoçeşitliliği desteklemek için doğa temelli bir stratejiyi 'mitigate' ifade eder."
+    },
+    {
+      "position": 25,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Although eddy-covariance flux towers provide direct continuous measurements of carbon dioxide and water vapor exchange over ecosystems, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "anemometers and gas analyzers operate without calibration across decades of climate shifts"
+        },
+        {
+          "id": "b",
+          "text": "a single flux tower measures carbon exchange uniformly across every continent simultaneously"
+        },
+        {
+          "id": "c",
+          "text": "vegetation stops exchanging water vapor during daytime sunlight"
+        },
+        {
+          "id": "d",
+          "text": "turbulent atmospheric eddies never transport gases vertically above forest canopies"
+        },
+        {
+          "id": "e",
+          "text": "complex terrain, nighttime calm conditions, and spatial footprint heterogeneity can complicate data interpretation"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Although' zıtlık bağlacı, doğrudan ve sürekli ölçüm avantajına karşın karmaşık arazi, gece sakin koşulları ve ayak izi heterojenliğinin yorumlamayı zorlaştırabildiğini söyleyen E şıkkını gerektirir."
+    },
+    {
+      "position": 26,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, mangrove trees thrive in saline intertidal mudflats where terrestrial plants cannot survive.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Whereas tropical mangroves require dry desert sand dunes without tidal inundation"
+        },
+        {
+          "id": "b",
+          "text": "In case anaerobic sediments supply abundant atmospheric oxygen directly to deep taproots"
+        },
+        {
+          "id": "c",
+          "text": "Unless mangrove seedlings drown permanently beneath deep abyssal ocean trenches"
+        },
+        {
+          "id": "d",
+          "text": "By possessing salt-excreting glands, ultrafiltering roots, and aerial prop or pneumatophore root systems"
+        },
+        {
+          "id": "e",
+          "text": "Because intertidal mudflats contain fresh glacial meltwater with zero dissolved salts"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Tuz salgılayan bezler, ultrafiltrasyon yapan kökler ve hava kök sistemleri sayesinde tuzlu gelgit çamurluklarında yaşayabildiklerini anlatan D şıkkı anlamca doğrudur."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Electron paramagnetic resonance spectroscopy detects unpaired electrons in radicals, transition-metal ions, and defect centers, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "so that free radicals become chemically inert during catalytic reactions"
+        },
+        {
+          "id": "b",
+          "text": "whereas optical microscopy measures electron spin directly at atomic resolution"
+        },
+        {
+          "id": "c",
+          "text": "offering insight into reaction intermediates, charge trapping, and local magnetic symmetry"
+        },
+        {
+          "id": "d",
+          "text": "because microwave absorption never occurs when an external magnetic field is applied"
+        },
+        {
+          "id": "e",
+          "text": "which requires samples to contain exclusively paired electrons with zero net spin"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Eşleşmemiş elektronları saptamanın tepkime ara ürünleri, yük tutulumu ve yerel manyetik simetri hakkında bilgi sunduğunu söyleyen C şıkkı doğrudur."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Unless coastal wetlands are protected from land reclamation and excessive sediment starvation, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "land reclamation automatically creates new tidal marshes without any sediment or hydrology"
+        },
+        {
+          "id": "b",
+          "text": "blue carbon buried in peat soils turns into pure atmospheric oxygen overnight"
+        },
+        {
+          "id": "c",
+          "text": "coastal erosion ceases completely across all sandy and muddy shores"
+        },
+        {
+          "id": "d",
+          "text": "their capacity to buffer storm surges, filter runoff, and store blue carbon will diminish"
+        },
+        {
+          "id": "e",
+          "text": "storm surge heights drop to zero along unprotected low-lying coastlines"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Unless' (-medikçe / -mezse) koşuluyla, kıyı sulak alanları arazi kazanımı ve tortu açığından korunmazsa fırtına dalgalarını tamponlama, süzme ve mavi karbon depolama kapasitelerinin azalacağını belirten D şıkkı doğrudur."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Because ocean acidification lowers carbonate ion saturation states in seawater, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "seawater pH rises steadily toward alkaline values above 11 across all ocean basins"
+        },
+        {
+          "id": "b",
+          "text": "atmospheric carbon dioxide absorption by the ocean eliminates all dissolved inorganic carbon"
+        },
+        {
+          "id": "c",
+          "text": "shell formation becomes effortless even when waters become undersaturated with aragonite"
+        },
+        {
+          "id": "d",
+          "text": "calcium carbonate skeletons dissolve spontaneously only in fresh mountain lakes"
+        },
+        {
+          "id": "e",
+          "text": "calcifying marine organisms such as corals, pteropods, and bivalves can face higher energetic costs to build shells"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Okyanus asitleşmesinin karbonat iyonu doygunluk durumlarını düşürmesi nedeniyle mercanlar, pteropodlar ve çift kabuklular gibi kireçleşen organizmaların kabuk oluştururken daha yüksek enerji maliyetleriyle karşılaşabileceğini belirten E şıkkı doğrudur."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Phase-change materials are integrated into building envelopes and thermal storage units ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "although latent heat of fusion equals zero for every solid-liquid transition"
+        },
+        {
+          "id": "b",
+          "text": "because they prevent indoor temperatures from ever approaching comfortable ranges"
+        },
+        {
+          "id": "c",
+          "text": "unless buildings are operated inside liquid-nitrogen cryostats year-round"
+        },
+        {
+          "id": "d",
+          "text": "whereas sensible heat storage relies exclusively on chemical nuclear fission"
+        },
+        {
+          "id": "e",
+          "text": "since they absorb or release large amounts of latent heat near a nearly constant phase-transition temperature"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Faz değiştiren malzemelerin (PCM) yapı kabuklarında ve termal depolamada kullanılmasının nedenini ('faz geçiş sıcaklığına yakın değerlerde büyük miktarda gizli ısı soğurmaları veya salmaları') E şıkkı Eçıklar."
+    },
+    {
+      "position": 31,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Using borehole temperature logs and surface heat-flow measurements, geophysicists can ---- conductive and convective heat transport in the upper crust.",
+      "options": [
+        {
+          "id": "a",
+          "text": "forfeit"
+        },
+        {
+          "id": "b",
+          "text": "evaporate"
+        },
+        {
+          "id": "c",
+          "text": "quantify"
+        },
+        {
+          "id": "d",
+          "text": "obscure"
+        },
+        {
+          "id": "e",
+          "text": "impede"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Quantify' (nicel olarak belirlemek/ölçmek), üst kabuktaki iletim ve taşınım ısı aktarımını sayısal olarak ölçme anlamında doğru fiildir."
+    },
+    {
+      "position": 32,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Because antibiotic resistance genes can transfer horizontally among bacterial species in wastewater networks, monitoring antimicrobial residues remains a ---- priority.",
+      "options": [
+        {
+          "id": "a",
+          "text": "negligible"
+        },
+        {
+          "id": "b",
+          "text": "transient"
+        },
+        {
+          "id": "c",
+          "text": "critical"
+        },
+        {
+          "id": "d",
+          "text": "fragile"
+        },
+        {
+          "id": "e",
+          "text": "beneficial"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Critical' (kritik, hayati öneme sahip), antimikrobiyal kalıntıların izlenmesinin son derece önemli bir öncelik olduğunu vurgulayan doğru sıfattır."
+    },
+    {
+      "position": 33,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Permafrost thaw slumps are dynamic hillslope features ---- ground-ice melt destabilizes frozen soil and triggers mass wasting down slopes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "which"
+        },
+        {
+          "id": "b",
+          "text": "whose"
+        },
+        {
+          "id": "c",
+          "text": "what"
+        },
+        {
+          "id": "d",
+          "text": "whom"
+        },
+        {
+          "id": "e",
+          "text": "where"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Yer buzunun erimesinin donmuş toprağı kararsızlaştırdığı yamaç oluşumları olan 'hillslope features' ifadesini nitelemek için 'where' uygundur."
+    },
+    {
+      "position": 34,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Having been trained on multi-decadal radar and gauge datasets, hydrological machine-learning models ---- streamflow predictions in data-sparse river basins.",
+      "options": [
+        {
+          "id": "a",
+          "text": "had improved"
+        },
+        {
+          "id": "b",
+          "text": "will have improved"
+        },
+        {
+          "id": "c",
+          "text": "now improve"
+        },
+        {
+          "id": "d",
+          "text": "were improving"
+        },
+        {
+          "id": "e",
+          "text": "improved earlier"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Çok on yıllık veri setleriyle eğitildikten sonra günümüzde sağlanan iyileştirmeyi ifade etmek için geniş zaman ('now improve') uygundur."
+    },
+    {
+      "position": 35,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- metal-organic frameworks possess tunable pores and high internal surface areas, they are studied for selective gas adsorption and catalytic conversion.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Unless"
+        },
+        {
+          "id": "b",
+          "text": "Because"
+        },
+        {
+          "id": "c",
+          "text": "In case"
+        },
+        {
+          "id": "d",
+          "text": "Whereas"
+        },
+        {
+          "id": "e",
+          "text": "Even though"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metal-organik çerçevelerin ayarlanabilir gözeneklere ve yüksek iç yüzey alanına sahip olması, seçici gaz soğurma ve katalizde incelenmelerinin doğrudan nedenidir ('Because')."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Just as wetlands attenuate flood peaks by temporarily storing storm runoff, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sewer overflows occur only when rainfall intensity equals zero"
+        },
+        {
+          "id": "b",
+          "text": "impervious asphalt surfaces absorb more rainwater than deep forest soils"
+        },
+        {
+          "id": "c",
+          "text": "urban green roofs retain rainwater to reduce combined sewer overflows during intense rainfall"
+        },
+        {
+          "id": "d",
+          "text": "storm runoff volume decreases whenever concrete pavements replace permeable parks"
+        },
+        {
+          "id": "e",
+          "text": "channelizing every river into concrete troughs increases natural groundwater recharge"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Just as ...' benzetmesi, sulak alanların taşkın akışını geçici depolayarak azaltmasına paralel olarak kentsel yeşil çatıların yağmur suyunu tutarak yoğun yağışta birleşik kanalizasyon taşmalarını azaltmasını (C şıkkı) gerektirir."
+    },
+    {
+      "position": 37,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Metabolic flux analysis advances systems biology ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "although intracellular metabolites never participate in enzymatic reaction pathways"
+        },
+        {
+          "id": "b",
+          "text": "by quantifying intracellular reaction rates across biochemical networks using isotope labeling and stoichiometric models"
+        },
+        {
+          "id": "c",
+          "text": "because isotope tracers cannot be distinguished from unlabeled atoms in mass spectra"
+        },
+        {
+          "id": "d",
+          "text": "whereas stoichiometric constraints forbid mass conservation in biochemical reactions"
+        },
+        {
+          "id": "e",
+          "text": "unless cellular metabolism ceases completely across all living organisms"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metabolik akı analizinin sistem biyolojisini nasıl ilerlettiğini ('izotop etiketleme ve stokiyometrik modellerle hücre içi tepkime hızlarını nicel olarak belirleyerek') B şıkkı Bçıklar."
+    },
+    {
+      "position": 38,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "High-resolution bathymetric surveys help marine geologists ---- submarine canyons and fault scarps along continental margins.",
+      "options": [
+        {
+          "id": "a",
+          "text": "fabricate"
+        },
+        {
+          "id": "b",
+          "text": "provoke"
+        },
+        {
+          "id": "c",
+          "text": "prolong"
+        },
+        {
+          "id": "d",
+          "text": "amplify"
+        },
+        {
+          "id": "e",
+          "text": "map"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Denizaltı kanyonlarını ve fay dikliklerini 'haritalamak' anlamında 'map' doğru fiildir."
+    },
+    {
+      "position": 39,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Glacial meltwater plumes entering fjords can entrain nutrient-rich deep water upward, ---- localized phytoplankton productivity near tidewater glacier fronts.",
+      "options": [
+        {
+          "id": "a",
+          "text": "enhance"
+        },
+        {
+          "id": "b",
+          "text": "having been enhanced"
+        },
+        {
+          "id": "c",
+          "text": "enhanced"
+        },
+        {
+          "id": "d",
+          "text": "enhancing"
+        },
+        {
+          "id": "e",
+          "text": "to be enhanced"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Önceki ana cümlenin sonucunu bildiren ortaç yapısında ('...ki bu da yerel fitoplankton üretkenliğini artırır') etken '-ing' ortacı 'enhancing' doğrudur."
+    },
+    {
+      "position": 40,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Rather than disposing of organic agricultural residues by open burning, composting and anaerobic digestion convert waste biomass ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "whereas agricultural residues never contain carbon or plant nutrients"
+        },
+        {
+          "id": "b",
+          "text": "although anaerobic microbes convert all organic matter into pure elemental gold"
+        },
+        {
+          "id": "c",
+          "text": "unless composting is conducted inside pressurized furnaces at two thousand degrees"
+        },
+        {
+          "id": "d",
+          "text": "into valuable soil amendments or renewable biogas while reducing smoke and greenhouse emissions"
+        },
+        {
+          "id": "e",
+          "text": "because open burning enriches topsoil with beneficial nitrogen without air pollutants"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Kompostlama ve anaerobik çürütmenin atık biyokütleyi neye dönüştürdüğünü ('duman ve sera gazı emisyonlarını azaltırken değerli toprak düzenleyicilere veya yenilenebilir biyogaza') D şıkkı doğru verir."
+    },
+    {
+      "position": 41,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Whether a volcanic eruption produces effusive basaltic lava flows or explosive pyroclastic clouds, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "semiconductor engineers etch microscopic circuits onto ultrapure silicon wafers"
+        },
+        {
+          "id": "b",
+          "text": "meteorologists deploy weather balloons to measure stratospheric ozone concentrations"
+        },
+        {
+          "id": "c",
+          "text": "photosynthetic phytoplankton absorb dissolved carbon dioxide in sunlit surface waters"
+        },
+        {
+          "id": "d",
+          "text": "glacial moraines accumulate unsorted rock debris along the margins of retreating ice sheets"
+        },
+        {
+          "id": "e",
+          "text": "magma viscosity and dissolved volatile gas content govern the style and intensity of the event"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Volkanik püskürme ister akışkan bazaltik lav ister patlayıcı piroklastik bulutlar üretsin (Whether ... or), magma viskozitesi ve çözünmüş gaz içeriğinin olayın türünü ve şiddetini belirlemesi cümleyi tamamlar."
+    },
+    {
+      "position": 42,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Although renewable energy technologies such as solar photovoltaics and wind turbines have become substantially cheaper over the past decade, large-scale grid storage remains essential to address intermittent power generation.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Son on yılda önemli ölçüde ucuzlayan güneş fotovoltaikleri ve rüzgâr türbinleri, büyük ölçekli şebeke depolama sistemlerine olan ihtiyacı tamamen ortadan kaldırmıştır."
+        },
+        {
+          "id": "b",
+          "text": "Güneş fotovoltaikleri ve rüzgâr türbinleri son on yılda ucuzlamış olsa bile büyük ölçekli şebeke depolaması olmadan kesintisiz enerji üretmek mümkün değildir."
+        },
+        {
+          "id": "c",
+          "text": "Büyük ölçekli şebeke depolaması sayesinde güneş fotovoltaikleri ve rüzgâr türbinleri gibi yenilenebilir enerji kaynakları son on yılda hızla ucuzlamıştır."
+        },
+        {
+          "id": "d",
+          "text": "Güneş fotovoltaikleri ve rüzgâr türbinleri gibi yenilenebilir enerji teknolojileri son on yılda önemli ölçüde ucuzlamış olsa da kesintili güç üretimini çözmek için büyük ölçekli şebeke depolaması hâlâ elzemdir."
+        },
+        {
+          "id": "e",
+          "text": "Kesintili güç üretimini çözmek amacıyla büyük ölçekli şebeke depolamasına odaklanan yenilenebilir enerji teknolojileri son on yılda daha maliyetli hale gelmiştir."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Although renewable energy technologies ... have become substantially cheaper ..., large-scale grid storage remains essential to address intermittent power generation' yapısının tam Türkçe karşılığı D seçeneğidir."
+    },
+    {
+      "position": 43,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Astrophysicists note that exoplanets orbiting within a star's habitable zone are not automatically capable of supporting liquid water unless they also possess a sufficiently dense atmosphere.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Astrofizikçiler, bir yıldızın yaşanabilir bölgesinde yörüngede dönen ötegezegenlerin yeterince yoğun bir atmosfere de sahip olmadıkları sürece otomatik olarak sıvı suyu barındırabilecek durumda olmadıklarını belirtmektedir."
+        },
+        {
+          "id": "b",
+          "text": "Bir yıldızın yaşanabilir bölgesinde yörüngede dönen ötegezegenlerin sıvı su barındırdığını belirten astrofizikçiler, bu gezegenlerin yoğun atmosferlere sahip olduğunu vurgular."
+        },
+        {
+          "id": "c",
+          "text": "Astrofizikçilere göre yeterince yoğun bir atmosfere sahip olan tüm ötegezegenler, yıldızlarının yaşanabilir bölgesinde yer almasalar bile sıvı su barındırabilirler."
+        },
+        {
+          "id": "d",
+          "text": "Astrofizikçiler, sıvı suyu barındırabilen ötegezegenlerin yalnızca yıldızlarının yaşanabilir bölgesindeki yoğun atmosferli sistemlerde oluştuğunu ifade etmektedir."
+        },
+        {
+          "id": "e",
+          "text": "Yeterince yoğun bir atmosfere sahip olmayan ötegezegenlerin yıldızlarının yaşanabilir bölgesinde yörüngede kalamayacağı astrofizikçiler tarafından belirtilmektedir."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'note that exoplanets orbiting within ... are not automatically capable of supporting ... unless they also possess' yapısı A şıkkında birebirdir."
+    },
+    {
+      "position": 44,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Had the Montreal Protocol not phased out chlorofluorocarbons in the late twentieth century, stratospheric ozone depletion would have exposed Earth's biosphere to catastrophic ultraviolet radiation.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eğer Montreal Protokolü kloroflorokarbonları kullanımdan kaldırmasaydı, Dünya'nın biyosferi yalnızca kutup bölgelerinde ultraviyole radyasyona maruz kalırdı."
+        },
+        {
+          "id": "b",
+          "text": "Montreal Protokolü kloroflorokarbonları aşamalı olarak kullanımdan kaldırmış olsa bile stratosferik ozon incelmesi biyosferi tehdit etmeye devam etmiştir."
+        },
+        {
+          "id": "c",
+          "text": "Yirminci yüzyılın sonlarında kloroflorokarbonların aşamalı olarak kullanımdan kaldırılmasını sağlayan Montreal Protokolü, stratosferik ozon incelmesini tamamen durdurmuştur."
+        },
+        {
+          "id": "d",
+          "text": "Montreal Protokolü yirminci yüzyılın sonlarında kloroflorokarbonları aşamalı olarak kullanımdan kaldırmasaydı, stratosferik ozon incelmesi Dünya'nın biyosferini felaket boyutunda ultraviyole radyasyona maruz bırakırdı."
+        },
+        {
+          "id": "e",
+          "text": "Dünya'nın biyosferini felaket boyutunda ultraviyole radyasyondan koruyan Montreal Protokolü, yirminci yüzyılın en kapsamlı çevre anlaşmasıdır."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Type 3 devrik koşul cümlesi 'Had ... not phased out ..., ... would have exposed' D seçeneğinde doğru verilmiştir."
+    },
+    {
+      "position": 45,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Malzeme bilimciler, karbon atomlarını tek katmanlı altıgen bir kafes yapısında düzenleyerek çelikten yüzlerce kat daha güçlü ancak son derece hafif olan grafeni elde edebilmektedir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Through the arrangement of carbon atoms, materials scientists can make steel hundreds of times stronger and lighter than graphene."
+        },
+        {
+          "id": "b",
+          "text": "Materials scientists who arrange carbon atoms in a hexagonal lattice have proved that graphene is the lightest material ever produced in laboratories."
+        },
+        {
+          "id": "c",
+          "text": "By arranging carbon atoms in a single-layer hexagonal lattice structure, materials scientists are able to obtain graphene, which is hundreds of times stronger than steel yet remarkably lightweight."
+        },
+        {
+          "id": "d",
+          "text": "Obtaining graphene that is hundreds of times stronger than steel requires materials scientists to combine carbon atoms with lightweight metallic alloys."
+        },
+        {
+          "id": "e",
+          "text": "Single-layer hexagonal lattice structures allow carbon atoms to replace steel in all heavy industrial construction applications."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'düzenleyerek / elde edebilmektedir / çelikten yüzlerce kat daha güçlü ancak son derece hafif olan' ifadeleri C şıkkında tam karşılanmıştır."
+    },
+    {
+      "position": 46,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Sismik dalgaların Dünya'nın iç katmanlarından geçerken kırılma ve yansıma biçimlerini analiz etmek, jeofizikçilerin gezegenin sıvı dış çekirdeğinin sınırlarını haritalamasına olanak tanımıştır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "What enabled geophysicists to map Earth's interior layers was the discovery that seismic waves travel faster through liquids than solids."
+        },
+        {
+          "id": "b",
+          "text": "Analyzing how seismic waves refract and reflect as they pass through Earth's interior layers has enabled geophysicists to map the boundaries of the planet's liquid outer core."
+        },
+        {
+          "id": "c",
+          "text": "As seismic waves pass through Earth's interior layers, geophysicists observe that refraction occurs only inside the liquid outer core."
+        },
+        {
+          "id": "d",
+          "text": "Geophysicists have proved that seismic waves cannot pass through Earth's interior layers without losing their energy in the liquid outer core."
+        },
+        {
+          "id": "e",
+          "text": "Mapping the boundaries of Earth's liquid outer core requires seismic waves to reflect exclusively off solid mantle rocks."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'kırılma ve yansıma biçimlerini analiz etmek / olanak tanımıştır / sınırlarını haritalamasına' karşılığı B şıkkındadır."
+    },
+    {
+      "position": 47,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Kuantum bilgisayarlar, bilgiyi yalnızca sıfır veya bir olarak depolayan klasik bitlerden ziyade aynı anda birden fazla durumda bulunabilen kübitlerden yararlanır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quantum computers demonstrate that storing information as zero or one is less reliable than using multiple classical bits."
+        },
+        {
+          "id": "b",
+          "text": "Quantum computers replace classical bits with qubits in order to store information exclusively as zero or one at higher speeds."
+        },
+        {
+          "id": "c",
+          "text": "Quantum computers utilize qubits that can exist in multiple states simultaneously rather than classical bits that store information solely as zero or one."
+        },
+        {
+          "id": "d",
+          "text": "Utilizing qubits that exist in multiple states simultaneously allows classical computers to process complex algorithms faster."
+        },
+        {
+          "id": "e",
+          "text": "Through quantum computing, classical bits can exist in multiple states simultaneously without requiring specialized qubits."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'yalnızca sıfır veya bir olarak depolayan klasik bitlerden ziyade aynı anda birden fazla durumda bulunabilen kübitlerden yararlanır' yapısı C şıkkındadır."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Perovskite solar cells have emerged over the past fifteen years as one of the most promising alternatives to conventional silicon photovoltaics. Named after the calcium titanium oxide mineral whose crystal structure they share, synthetic halide perovskites possess exceptional light-absorption coefficients, allowing ultra-thin films less than a micrometer thick to harvest sunlight efficiently. Moreover, unlike silicon wafers that require energy-intensive purification at temperatures exceeding 1,000°C, perovskite layers can be fabricated from liquid solutions using low-temperature printing or coating techniques, substantially reducing manufacturing costs. Despite achieving laboratory power-conversion efficiencies rivaling commercial silicon panels, perovskite cells still face two primary hurdles before widespread commercial deployment: rapid degradation upon exposure to moisture, oxygen, and ultraviolet light, and environmental concerns regarding trace amounts of water-soluble lead in the most efficient formulations.",
+      "question_text": "What manufacturing advantage do perovskite solar cells offer over traditional silicon panels?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They generate electricity exclusively from indoor artificial lighting rather than sunlight."
+        },
+        {
+          "id": "b",
+          "text": "They are constructed from thick, rigid wafers that resist moisture without protective coatings."
+        },
+        {
+          "id": "c",
+          "text": "They can be produced as ultra-thin films from liquid solutions at much lower temperatures."
+        },
+        {
+          "id": "d",
+          "text": "They require heating raw calcium titanium oxide minerals above 1,000°C to achieve purity."
+        },
+        {
+          "id": "e",
+          "text": "They eliminate the need for any light-absorbing crystal structures during fabrication."
+        }
+      ],
+      "correct": "c",
+      "explanation": "1.000°C'yi aşan sıcaklıklarda enerji yoğun saflaştırma gerektiren silikon plakaların aksine, perovskit katmanlarının düşük sıcaklıklı baskı veya kaplama teknikleri kullanılarak sıvı çözeltilerden üretilebildiği belirtilmektedir."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Perovskite solar cells have emerged over the past fifteen years as one of the most promising alternatives to conventional silicon photovoltaics. Named after the calcium titanium oxide mineral whose crystal structure they share, synthetic halide perovskites possess exceptional light-absorption coefficients, allowing ultra-thin films less than a micrometer thick to harvest sunlight efficiently. Moreover, unlike silicon wafers that require energy-intensive purification at temperatures exceeding 1,000°C, perovskite layers can be fabricated from liquid solutions using low-temperature printing or coating techniques, substantially reducing manufacturing costs. Despite achieving laboratory power-conversion efficiencies rivaling commercial silicon panels, perovskite cells still face two primary hurdles before widespread commercial deployment: rapid degradation upon exposure to moisture, oxygen, and ultraviolet light, and environmental concerns regarding trace amounts of water-soluble lead in the most efficient formulations.",
+      "question_text": "According to the passage, what currently limits the large-scale commercial adoption of perovskite cells?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The extreme scarcity of calcium titanium oxide ores in Earth's continental crust."
+        },
+        {
+          "id": "b",
+          "text": "Their sensitivity to environmental degradation and the presence of toxic water-soluble lead."
+        },
+        {
+          "id": "c",
+          "text": "The high energy consumption required to melt halide perovskites during manufacturing."
+        },
+        {
+          "id": "d",
+          "text": "Their excessive thickness, which makes them too heavy for standard rooftop installation."
+        },
+        {
+          "id": "e",
+          "text": "Their inability to match the power-conversion efficiency of silicon cells in laboratory tests."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Nem, oksijen ve ultraviyole ışığa maruz kaldıklarında hızlı bozulmaları ve en verimli formülasyonlarda suda çözünür kurşun bulunmasına ilişkin çevresel endişelerin yaygın ticarileşmenin önündeki iki ana engel olduğu yazmaktadır."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Perovskite solar cells have emerged over the past fifteen years as one of the most promising alternatives to conventional silicon photovoltaics. Named after the calcium titanium oxide mineral whose crystal structure they share, synthetic halide perovskites possess exceptional light-absorption coefficients, allowing ultra-thin films less than a micrometer thick to harvest sunlight efficiently. Moreover, unlike silicon wafers that require energy-intensive purification at temperatures exceeding 1,000°C, perovskite layers can be fabricated from liquid solutions using low-temperature printing or coating techniques, substantially reducing manufacturing costs. Despite achieving laboratory power-conversion efficiencies rivaling commercial silicon panels, perovskite cells still face two primary hurdles before widespread commercial deployment: rapid degradation upon exposure to moisture, oxygen, and ultraviolet light, and environmental concerns regarding trace amounts of water-soluble lead in the most efficient formulations.",
+      "question_text": "Why can perovskite films be made less than a micrometer thick while still capturing sunlight effectively?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because trace lead atoms reflect unabsorbed photons back into the atmosphere."
+        },
+        {
+          "id": "b",
+          "text": "Because low-temperature printing doubles the intensity of incoming solar radiation."
+        },
+        {
+          "id": "c",
+          "text": "Because they are mounted directly on top of 1,000°C silicon purification furnaces."
+        },
+        {
+          "id": "d",
+          "text": "Because oxygen exposure enhances their electrical conductivity over time."
+        },
+        {
+          "id": "e",
+          "text": "Because their crystal structure gives them remarkably high light-absorption coefficients."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Sentetik halojenür perovskitlerin olağanüstü ışık soğurma katsayılarına sahip olmasının, bir mikrometreden daha ince filmlerin güneş ışığını verimli bir şekilde toplamasını sağladığı belirtilmektedir."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Deep-sea hydrothermal vents, first discovered along the Galápagos Rift in 1977, are fissures on the ocean floor where seawater percolates downward through volcanic crust, gets superheated by underlying magma, and discharges back into the frigid ocean rich in dissolved minerals such as hydrogen sulfide, methane, and iron. In complete darkness far below the reach of sunlight, these vents sustain thriving ecosystems powered not by photosynthesis, but by chemosynthesis. Specialized chemoautotrophic bacteria oxidize hydrogen sulfide emerging from the vents to fix inorganic carbon into organic matter, forming the base of a complex food web that includes giant tube worms, blind vent crabs, and specialized clams. Because hydrothermal vents provide energy and chemical building blocks independently of solar radiation, astrobiologists regard them as compelling analogs for how primitive life may have originated on early Earth—or might exist today beneath the icy crusts of moons like Europa and Enceladus.",
+      "question_text": "How do organisms living around hydrothermal vents obtain energy in the absence of sunlight?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chemosynthetic bacteria convert chemical energy from hydrogen sulfide into organic compounds."
+        },
+        {
+          "id": "b",
+          "text": "Vent crabs migrate vertically to the sunlit surface waters each day to feed on algae."
+        },
+        {
+          "id": "c",
+          "text": "Deep-sea clams perform photosynthesis using faint bioluminescent light from fish."
+        },
+        {
+          "id": "d",
+          "text": "Dissolved methane spontaneously transforms into glucose when mixed with cold seawater."
+        },
+        {
+          "id": "e",
+          "text": "Giant tube worms absorb infrared radiation emitted directly by cooling basaltic lava."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Özelleşmiş kemoototrofik bakterilerin bacalardan çıkan hidrojen sülfürü oksitleyerek inorganik karbonu organik maddeye bağladığı ve besin ağının temelini oluşturduğu yazmaktadır."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Deep-sea hydrothermal vents, first discovered along the Galápagos Rift in 1977, are fissures on the ocean floor where seawater percolates downward through volcanic crust, gets superheated by underlying magma, and discharges back into the frigid ocean rich in dissolved minerals such as hydrogen sulfide, methane, and iron. In complete darkness far below the reach of sunlight, these vents sustain thriving ecosystems powered not by photosynthesis, but by chemosynthesis. Specialized chemoautotrophic bacteria oxidize hydrogen sulfide emerging from the vents to fix inorganic carbon into organic matter, forming the base of a complex food web that includes giant tube worms, blind vent crabs, and specialized clams. Because hydrothermal vents provide energy and chemical building blocks independently of solar radiation, astrobiologists regard them as compelling analogs for how primitive life may have originated on early Earth—or might exist today beneath the icy crusts of moons like Europa and Enceladus.",
+      "question_text": "Why are hydrothermal vents of particular interest to astrobiologists?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They indicate that volcanic activity prevents any complex organisms from evolving."
+        },
+        {
+          "id": "b",
+          "text": "They contain fossilized meteorites originating from outside the Solar System."
+        },
+        {
+          "id": "c",
+          "text": "They prove that photosynthetic plants once grew on the ocean floor of Europa and Enceladus."
+        },
+        {
+          "id": "d",
+          "text": "They demonstrate that liquid water cannot exist without direct heating from solar radiation."
+        },
+        {
+          "id": "e",
+          "text": "They show that life can thrive without sunlight, suggesting similar ecosystems could exist on icy moons."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Hidrotermal bacaların güneş ışınımından bağımsız olarak enerji ve kimyasal yapı taşları sağlaması nedeniyle astrobiyologların bunları erken Dünya'da yaşamın kökeni veya Europa ve Enceladus gibi uyduların buz kabukları altındaki olası yaşam için güçlü benzerler olarak gördüğü belirtilmektedir."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Deep-sea hydrothermal vents, first discovered along the Galápagos Rift in 1977, are fissures on the ocean floor where seawater percolates downward through volcanic crust, gets superheated by underlying magma, and discharges back into the frigid ocean rich in dissolved minerals such as hydrogen sulfide, methane, and iron. In complete darkness far below the reach of sunlight, these vents sustain thriving ecosystems powered not by photosynthesis, but by chemosynthesis. Specialized chemoautotrophic bacteria oxidize hydrogen sulfide emerging from the vents to fix inorganic carbon into organic matter, forming the base of a complex food web that includes giant tube worms, blind vent crabs, and specialized clams. Because hydrothermal vents provide energy and chemical building blocks independently of solar radiation, astrobiologists regard them as compelling analogs for how primitive life may have originated on early Earth—or might exist today beneath the icy crusts of moons like Europa and Enceladus.",
+      "question_text": "According to the passage, how does vent fluid become enriched with minerals?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chemosynthetic bacteria break down basaltic rocks into liquid methane."
+        },
+        {
+          "id": "b",
+          "text": "Freezing ocean temperatures crystallize dissolved salts into volcanic chimneys."
+        },
+        {
+          "id": "c",
+          "text": "Seawater seeps into cracks in the volcanic crust, is heated by magma, and dissolves surrounding minerals."
+        },
+        {
+          "id": "d",
+          "text": "Giant tube worms excrete concentrated iron and sulfur directly into ocean floor fissures."
+        },
+        {
+          "id": "e",
+          "text": "Cold surface currents carry continental dust down to the Galápagos Rift."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Deniz suyunun volkanik kabuktan aşağı sızdığı, alttaki magma tarafından aşırı ısıtıldığı ve hidrojen sülfür, metan ve demir gibi çözünmüş minerallerce zengin olarak soğuk okyanusa geri püskürdüğü anlatılmaktadır."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "CRISPR-Cas9 is a revolutionary genome-editing technology adapted from a natural antiviral defense mechanism found in bacteria and archaea. In nature, bacteria capture snippets of DNA from invading bacteriophages and store them in their own genome as 'CRISPR arrays,' enabling them to recognize and cleave the viral DNA if the same pathogen attacks again. Scientists harnessed this system by pairing the DNA-cutting enzyme Cas9 with a synthetic 'guide RNA' engineered to match any target twenty-letter DNA sequence. Once introduced into a cell, the guide RNA directs Cas9 to the exact genomic location, where the enzyme creates a precise double-strand break, allowing researchers to disable faulty genes or insert corrected sequences. Beyond accelerating basic biological research and crop improvement, CRISPR-based therapies have already achieved regulatory approval for treating genetic blood disorders such as sickle cell disease.",
+      "question_text": "What is the biological origin of the CRISPR-Cas9 gene-editing tool?",
+      "options": [
+        {
+          "id": "a",
+          "text": "An adaptive immune mechanism that bacteria use to recognize and cut invading viral DNA."
+        },
+        {
+          "id": "b",
+          "text": "A plant enzyme responsible for accelerating photosynthesis in agricultural crops."
+        },
+        {
+          "id": "c",
+          "text": "A synthetic protein engineered entirely from scratch to repair human red blood cells."
+        },
+        {
+          "id": "d",
+          "text": "A chemical dye used to visualize double-strand DNA breaks under electron microscopes."
+        },
+        {
+          "id": "e",
+          "text": "A viral mutation that naturally inserts corrected genes into human chromosomes."
+        }
+      ],
+      "correct": "a",
+      "explanation": "CRISPR-Cas9'un bakteri ve arkelerde bulunan doğal bir antiviral savunma mekanizmasından uyarlandığı ve bakterilerin istilacı virüslerin DNA'sını tanıyıp kesmesini sağladığı belirtilmektedir."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "CRISPR-Cas9 is a revolutionary genome-editing technology adapted from a natural antiviral defense mechanism found in bacteria and archaea. In nature, bacteria capture snippets of DNA from invading bacteriophages and store them in their own genome as 'CRISPR arrays,' enabling them to recognize and cleave the viral DNA if the same pathogen attacks again. Scientists harnessed this system by pairing the DNA-cutting enzyme Cas9 with a synthetic 'guide RNA' engineered to match any target twenty-letter DNA sequence. Once introduced into a cell, the guide RNA directs Cas9 to the exact genomic location, where the enzyme creates a precise double-strand break, allowing researchers to disable faulty genes or insert corrected sequences. Beyond accelerating basic biological research and crop improvement, CRISPR-based therapies have already achieved regulatory approval for treating genetic blood disorders such as sickle cell disease.",
+      "question_text": "What role does the synthetic guide RNA perform in CRISPR-Cas9 editing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It prevents bacteria from storing DNA snippets from bacteriophages."
+        },
+        {
+          "id": "b",
+          "text": "It navigates the Cas9 enzyme to a specific matching sequence within the target genome."
+        },
+        {
+          "id": "c",
+          "text": "It permanently disables the Cas9 enzyme so that DNA strands remain uncut."
+        },
+        {
+          "id": "d",
+          "text": "It supplies energy in the form of ATP to repair damaged cellular membranes."
+        },
+        {
+          "id": "e",
+          "text": "It converts double-stranded human DNA into single-stranded viral RNA."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Sentetik rehber RNA'nın (guide RNA), Cas9 enzimini tam olarak hedeflenen genomik konuma yönlendirdiği ve enzimin burada çift sarmallı bir kesik oluşturduğu ifade edilmektedir."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "CRISPR-Cas9 is a revolutionary genome-editing technology adapted from a natural antiviral defense mechanism found in bacteria and archaea. In nature, bacteria capture snippets of DNA from invading bacteriophages and store them in their own genome as 'CRISPR arrays,' enabling them to recognize and cleave the viral DNA if the same pathogen attacks again. Scientists harnessed this system by pairing the DNA-cutting enzyme Cas9 with a synthetic 'guide RNA' engineered to match any target twenty-letter DNA sequence. Once introduced into a cell, the guide RNA directs Cas9 to the exact genomic location, where the enzyme creates a precise double-strand break, allowing researchers to disable faulty genes or insert corrected sequences. Beyond accelerating basic biological research and crop improvement, CRISPR-based therapies have already achieved regulatory approval for treating genetic blood disorders such as sickle cell disease.",
+      "question_text": "Which practical application of CRISPR-Cas9 is explicitly mentioned in the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Replacement of traditional vaccines against airborne respiratory viruses."
+        },
+        {
+          "id": "b",
+          "text": "Approved clinical therapies for inherited blood disorders like sickle cell disease."
+        },
+        {
+          "id": "c",
+          "text": "Complete eradication of all bacteriophages from agricultural soil."
+        },
+        {
+          "id": "d",
+          "text": "Elimination of genetic mutations in deep-sea archaea populations."
+        },
+        {
+          "id": "e",
+          "text": "Manufacturing of synthetic guide RNA molecules for industrial fuel production."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Son cümlede CRISPR tabanlı tedavilerin orak hücre hastalığı gibi genetik kan bozukluklarının tedavisinde düzenleyici onay aldığı açıkça belirtilmektedir."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Ocean acidification—often termed 'the other carbon dioxide problem'—occurs as Earth's oceans absorb roughly a quarter of the anthropogenic carbon dioxide emitted into the atmosphere each year. When CO2 dissolves in seawater, it reacts with water molecules to form carbonic acid, which subsequently dissociates into hydrogen ions and bicarbonate ions. The resulting rise in hydrogen ion concentration lowers seawater pH and simultaneously reduces the availability of free carbonate ions. This chemical shift poses a severe threat to calcifying marine organisms—such as reef-building corals, oysters, pteropods, and coccolithophores—that rely on carbonate ions to construct their calcium carbonate shells and skeletons. If seawater becomes sufficiently undersaturated with carbonate, existing shells can even begin to dissolve, destabilizing entire marine food webs and coastal ecosystems.",
+      "question_text": "How does atmospheric carbon dioxide absorption alter ocean chemistry?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It converts dissolved bicarbonate ions directly into solid calcium carbonate reefs."
+        },
+        {
+          "id": "b",
+          "text": "It increases the concentration of free carbonate ions available to marine shellfish."
+        },
+        {
+          "id": "c",
+          "text": "It prevents carbonic acid from forming when carbon dioxide mixes with surface water."
+        },
+        {
+          "id": "d",
+          "text": "It increases hydrogen ion levels, lowering seawater pH and depleting free carbonate ions."
+        },
+        {
+          "id": "e",
+          "text": "It raises seawater pH, making oceans significantly more alkaline than pre-industrial levels."
+        }
+      ],
+      "correct": "d",
+      "explanation": "CO2 deniz suyunda çözündüğünde karbonik asit oluşturduğu, hidrojen iyonu artışının deniz suyu pH'ını düşürdüğü ve serbest karbonat iyonlarının mevcudiyetini azalttığı yazmaktadır."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Ocean acidification—often termed 'the other carbon dioxide problem'—occurs as Earth's oceans absorb roughly a quarter of the anthropogenic carbon dioxide emitted into the atmosphere each year. When CO2 dissolves in seawater, it reacts with water molecules to form carbonic acid, which subsequently dissociates into hydrogen ions and bicarbonate ions. The resulting rise in hydrogen ion concentration lowers seawater pH and simultaneously reduces the availability of free carbonate ions. This chemical shift poses a severe threat to calcifying marine organisms—such as reef-building corals, oysters, pteropods, and coccolithophores—that rely on carbonate ions to construct their calcium carbonate shells and skeletons. If seawater becomes sufficiently undersaturated with carbonate, existing shells can even begin to dissolve, destabilizing entire marine food webs and coastal ecosystems.",
+      "question_text": "Why are corals and oysters particularly vulnerable to ocean acidification?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They absorb atmospheric carbon dioxide directly through their outer skeletons."
+        },
+        {
+          "id": "b",
+          "text": "They require abundant carbonate ions to build and maintain their calcium carbonate structures."
+        },
+        {
+          "id": "c",
+          "text": "They lose the ability to swim when seawater bicarbonate concentrations decline."
+        },
+        {
+          "id": "d",
+          "text": "They thrive only in acidic waters with extremely high hydrogen ion concentrations."
+        },
+        {
+          "id": "e",
+          "text": "They feed exclusively on carbonic acid produced near deep-sea volcanic vents."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Resif oluşturan mercanlar ve istiridyeler gibi kalsifiye deniz organizmalarının kalsiyum karbonat kabuklarını ve iskeletlerini inşa etmek için karbonat iyonlarına güvendikleri belirtilmektedir."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Ocean acidification—often termed 'the other carbon dioxide problem'—occurs as Earth's oceans absorb roughly a quarter of the anthropogenic carbon dioxide emitted into the atmosphere each year. When CO2 dissolves in seawater, it reacts with water molecules to form carbonic acid, which subsequently dissociates into hydrogen ions and bicarbonate ions. The resulting rise in hydrogen ion concentration lowers seawater pH and simultaneously reduces the availability of free carbonate ions. This chemical shift poses a severe threat to calcifying marine organisms—such as reef-building corals, oysters, pteropods, and coccolithophores—that rely on carbonate ions to construct their calcium carbonate shells and skeletons. If seawater becomes sufficiently undersaturated with carbonate, existing shells can even begin to dissolve, destabilizing entire marine food webs and coastal ecosystems.",
+      "question_text": "What can happen if seawater becomes severely undersaturated with carbonate ions?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Coccolithophores and pteropods rapidly multiply to replace declining coral reefs."
+        },
+        {
+          "id": "b",
+          "text": "Oceans stop absorbing anthropogenic carbon dioxide from the atmosphere entirely."
+        },
+        {
+          "id": "c",
+          "text": "The existing shells of marine organisms can start dissolving, disrupting broader marine ecosystems."
+        },
+        {
+          "id": "d",
+          "text": "Coastal ecosystems become more resilient to rising sea surface temperatures."
+        },
+        {
+          "id": "e",
+          "text": "Hydrogen ions combine with shells to make calcium carbonate skeletons thicker."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Son cümlede deniz suyunun karbonat açısından yeterince doymamış hale gelmesi durumunda mevcut kabukların bile çözünmeye başlayabileceği ve tüm deniz besin ağlarını istikrarsızlaştırabileceği belirtilmektedir."
+    },
+    {
+      "position": 60,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Geologist: Looking at these core samples from the sedimentary basin, we see alternating layers of coarse sandstone and fine-grained marine shale.\nGraduate Student: What does that repeating vertical sequence tell us about the ancient environment here?\nGeologist: ----\nGraduate Student: So the coastline repeatedly migrated landward and seaward as global sea levels fluctuated over millions of years.",
+      "options": [
+        {
+          "id": "a",
+          "text": "It demonstrates that tectonic uplift prevented ocean water from ever reaching this region."
+        },
+        {
+          "id": "b",
+          "text": "It proves that an explosive volcanic eruption deposited thick layers of basalt across a desert plateau."
+        },
+        {
+          "id": "c",
+          "text": "It shows that continental glaciers covered the entire basin continuously without ever melting."
+        },
+        {
+          "id": "d",
+          "text": "It indicates cyclic changes in water depth, where shallow nearshore sands were periodically submerged by deeper offshore muds."
+        },
+        {
+          "id": "e",
+          "text": "It confirms that sandstone and shale can only form inside high-temperature magma chambers."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Yüksek lisans öğrencisinin 'Demek ki küresel deniz seviyeleri milyonlarca yıl boyunca dalgalandıkça kıyı şeridi tekrar tekrar karaya ve denize doğru göç etmiş' yanıtı jeoloğun sığ kıyı kumlarının periyodik olarak derin deniz çamurlarıyla örtüldüğü açıklamasına dayanır."
+    },
+    {
+      "position": 61,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Chemical Engineer: Why are we replacing the conventional homogeneous catalyst in this industrial reactor with a solid heterogeneous catalyst?\nProcess Manager: Separating a dissolved homogeneous catalyst from the liquid product stream requires costly distillation steps.\nChemical Engineer: ----\nProcess Manager: Exactly. Because the solid catalyst remains in a separate phase, we can filter it out easily and reuse it across multiple reaction cycles.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Does that mean solid catalysts completely eliminate the need to control reactor temperature?"
+        },
+        {
+          "id": "b",
+          "text": "So using a solid catalyst simplifies product purification and allows straightforward catalyst recovery?"
+        },
+        {
+          "id": "c",
+          "text": "Why do solid heterogeneous catalysts dissolve instantly when mixed with liquid reactants?"
+        },
+        {
+          "id": "d",
+          "text": "Are homogeneous catalysts incapable of lowering activation energy in chemical reactions?"
+        },
+        {
+          "id": "e",
+          "text": "Can a heterogeneous catalyst convert waste heat directly into electrical current?"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Süreç yöneticisinin 'Kesinlikle. Katı katalizör ayrı bir fazda kaldığı için onu kolayca süzebilir ve birden fazla reaksiyon döngüsünde yeniden kullanabiliriz' cevabı mühendisin ürün saflaştırma ve katalizör geri kazanımı sorusunu doğrular."
+    },
+    {
+      "position": 62,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Ecologist: Our acoustic telemetry data show that apex predatory sharks have largely abandoned this coral reef over the past five years.\nMarine Biologist: Have overfishing or rising water temperatures driven them away?\nEcologist: ----\nMarine Biologist: That makes sense—without top predators keeping mid-sized fish in check, herbivorous fish populations decline and algae start smothering the corals.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Neither; sharks naturally migrate into freshwater rivers every five years to reproduce."
+        },
+        {
+          "id": "b",
+          "text": "Actually, removing apex sharks always increases coral cover by protecting smaller reef fish."
+        },
+        {
+          "id": "c",
+          "text": "Primarily targeted overfishing, and we are already observing a trophic cascade rippling down through the reef community."
+        },
+        {
+          "id": "d",
+          "text": "Rising temperatures caused the sharks to evolve into strictly herbivorous bottom-dwellers."
+        },
+        {
+          "id": "e",
+          "text": "No, acoustic telemetry tags stop transmitting whenever water salinity exceeds normal levels."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Deniz biyoloğunun 'Bu mantıklı—orta boy balıkları kontrol altında tutan üst yırtıcılar olmadığında otçul balık popülasyonları azalır ve algler mercanları boğmaya başlar' yanıtı aşırı avlanma ve trofik kaskad açıklamasına dayanır."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Physicist: Even though the James Webb Space Telescope has a much larger primary mirror than Hubble, it operates predominantly in the infrared spectrum rather than visible light.\nScience Reporter: Why was designing it specifically for infrared wavelengths so important for studying the early universe?\nPhysicist: ----\nScience Reporter: I see, so the expansion of space stretches ancient ultraviolet and visible starlight into longer infrared wavelengths by the time it reaches us.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because visible light travels much more slowly through interstellar space than infrared radiation."
+        },
+        {
+          "id": "b",
+          "text": "Actually, early galaxies emitted only radio waves and contained no stars capable of producing light."
+        },
+        {
+          "id": "c",
+          "text": "Because Earth's thick atmosphere blocks all infrared signals from reaching space-based telescopes."
+        },
+        {
+          "id": "d",
+          "text": "Because primary mirrors made of gold-coated beryllium cannot reflect visible wavelengths at all."
+        },
+        {
+          "id": "e",
+          "text": "Because light emitted by the very first galaxies has been redshifted into the infrared over billions of years of cosmic expansion."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Muhabirin 'Anlıyorum, yani uzayın genişlemesi eski ultraviyole ve görünür yıldız ışığını bize ulaşana kadar daha uzun kızılötesi dalga boylarına uzatıyor' cevabı fizikçinin kozmik genişleme kaynaklı kırmızıya kayma (redshift) açıklamasına dayanır."
+    },
+    {
+      "position": 64,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Seldom do superconducting materials retain zero electrical resistance without being cooled to cryogenic temperatures near absolute zero.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Superconductors lose zero electrical resistance only when heated above cryogenic temperatures."
+        },
+        {
+          "id": "b",
+          "text": "Cooling materials near absolute zero increases their electrical resistance and prevents superconductivity."
+        },
+        {
+          "id": "c",
+          "text": "Most superconducting materials operate effortlessly at room temperature without requiring any cooling systems."
+        },
+        {
+          "id": "d",
+          "text": "Never has a superconducting material been observed to conduct electricity without energy loss."
+        },
+        {
+          "id": "e",
+          "text": "Materials exhibiting superconductivity rarely maintain zero resistance unless they are chilled to extremely low cryogenic temperatures."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Seldom do superconducting materials retain zero electrical resistance without being cooled to cryogenic temperatures' anlamı E şıkkında doğru yeniden ifade edilmiştir."
+    },
+    {
+      "position": 65,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "While lithium-ion batteries offer high energy density for portable electronics and electric vehicles, their reliance on scarce cobalt and flammable liquid electrolytes poses sustainability and safety challenges.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cobalt is an abundant, inexpensive metal that eliminates fire risks in portable electronic batteries."
+        },
+        {
+          "id": "b",
+          "text": "Lithium-ion batteries suffer from low energy density despite being completely safe and environmentally sustainable."
+        },
+        {
+          "id": "c",
+          "text": "Although lithium-ion batteries store substantial energy for devices and electric cars, using limited cobalt supplies and combustible electrolytes creates environmental and safety drawbacks."
+        },
+        {
+          "id": "d",
+          "text": "Solid-state electrolytes have completely replaced flammable liquids in all commercial lithium-ion batteries."
+        },
+        {
+          "id": "e",
+          "text": "Electric vehicles rarely use lithium-ion batteries because their energy density is insufficient for long-range travel."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'While lithium-ion batteries offer high energy density ..., their reliance on scarce cobalt and flammable liquid electrolytes poses ... challenges' yapısı C seçeneğinde Eş anlamlıdır."
+    },
+    {
+      "position": 66,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "The finer the sediment particles carried by a river, the slower the water velocity required to keep them suspended in transport.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Smaller sediment grains remain suspended in river water at much lower flow speeds than coarse gravel or sand."
+        },
+        {
+          "id": "b",
+          "text": "Rivers must flow at maximum velocity to transport fine silt and clay particles downstream."
+        },
+        {
+          "id": "c",
+          "text": "Coarse boulders stay suspended in slow-moving streams longer than fine sediment particles."
+        },
+        {
+          "id": "d",
+          "text": "Water velocity has no influence on the size of sediment particles a river can carry."
+        },
+        {
+          "id": "e",
+          "text": "As river flow slows down, the finest clay particles are always the very first to settle on the riverbed."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'The finer the sediment particles ..., the slower the water velocity required to keep them suspended' anlamı A seçeneğindedir."
+    },
+    {
+      "position": 67,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Had continental drift and plate tectonics not continuously recycled Earth's crust over billions of years, atmospheric carbon dioxide levels would not have remained stable enough to sustain complex life.",
+      "options": [
+        {
+          "id": "a",
+          "text": "The ongoing recycling of Earth's crust through plate tectonics has been vital in regulating atmospheric carbon dioxide for complex life."
+        },
+        {
+          "id": "b",
+          "text": "Atmospheric carbon dioxide remained stable long before plate tectonics began recycling Earth's crust."
+        },
+        {
+          "id": "c",
+          "text": "Complex life evolved independently of atmospheric carbon dioxide concentrations and geological activity."
+        },
+        {
+          "id": "d",
+          "text": "Earth's crust has remained completely static for billions of years without affecting atmospheric gases."
+        },
+        {
+          "id": "e",
+          "text": "Plate tectonics destabilized atmospheric carbon dioxide levels and delayed the evolution of complex life."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Levha tektoniği milyarlarca yıl boyunca yer kabuğunu sürekli geri dönüştürmeseydi atmosferik CO2 karmaşık yaşamı sürdürecek kadar istikrarlı kalamazdı (demek ki bu döngü CO2'yi düzenlemede hayatiydi) anlamı A'dadır."
+    },
+    {
+      "position": 68,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Biomimicry is an engineering discipline that draws inspiration from biological structures and evolutionary adaptations to solve complex human design problems. Over billions of years of natural selection, organisms have evolved remarkably efficient solutions using minimal energy and non-toxic materials. ---- Similarly, studying the microscopic, water-repellent bumps on lotus leaves enabled materials scientists to develop self-cleaning exterior paints and stain-resistant fabrics.",
+      "options": [
+        {
+          "id": "a",
+          "text": "In contrast, lotus leaves absorb water rapidly due to their completely smooth, flat surface texture."
+        },
+        {
+          "id": "b",
+          "text": "Therefore, natural selection favors high energy consumption and toxic chemical byproducts in plants."
+        },
+        {
+          "id": "c",
+          "text": "Consequently, engineers avoid examining natural ecosystems when designing sustainable building materials."
+        },
+        {
+          "id": "d",
+          "text": "For instance, aerodynamic bullet trains were redesigned to mimic the streamlined beak of the kingfisher bird, reducing tunnel sonic booms."
+        },
+        {
+          "id": "e",
+          "text": "However, biological organisms rarely exhibit structural efficiency compared to traditional industrial machinery."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Biyomimikriyi tanımladıktan sonra 'Similarly' (Benzer şekilde) ile lotus yaprağı örneğine geçmeden önce yalıçapkını kuşunun gagasından esinlenen hızlı tren örneğini vermesi akışı tamamlar."
+    },
+    {
+      "position": 69,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Dark matter is an invisible form of matter that neither emits, absorbs, nor reflects electromagnetic radiation, making it undetectable by conventional telescopes. Nevertheless, astronomers infer its existence from its gravitational effects on visible galaxies and galaxy clusters. ---- Without the extra gravitational pull provided by vast halos of dark matter, rapidly rotating spiral galaxies would tear themselves apart.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Consequently, visible stars account for more than ninety-nine percent of the total mass in the universe."
+        },
+        {
+          "id": "b",
+          "text": "Observations show that stars at the outer edges of spiral galaxies orbit far faster than visible mass alone can explain."
+        },
+        {
+          "id": "c",
+          "text": "Therefore, gravitational lensing occurs only in regions completely devoid of dark matter."
+        },
+        {
+          "id": "d",
+          "text": "Studies confirm that dark matter emits bright X-rays detectable by space-based observatories."
+        },
+        {
+          "id": "e",
+          "text": "However, dark matter exerts repulsive forces that push neighboring galaxy clusters apart."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Karanlık maddenin varlığının görünür galaksiler üzerindeki kütleçekimsel etkilerinden çıkarıldığını söyledikten sonra sarmal galaksilerin dış kenarlarındaki yıldızların görünür kütlenin açıklayabileceğinden çok daha hızlı döndüğünü belirtir."
+    },
+    {
+      "position": 70,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Wetlands—including marshes, swamps, and peatlands—are among the most productive and ecologically valuable ecosystems on Earth. Acting like giant natural sponges, they absorb excess rainfall and storm surges, dramatically reducing downstream flood damage. ---- Furthermore, waterlogged wetland soils store immense quantities of organic carbon, making their preservation critical for mitigating global climate change.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Similarly, wetlands support very low biodiversity compared to arid desert environments."
+        },
+        {
+          "id": "b",
+          "text": "They also filter out agricultural runoff, heavy metals, and excess nutrients before water enters rivers and aquifers."
+        },
+        {
+          "id": "c",
+          "text": "Consequently, draining wetlands accelerates groundwater recharge and improves downstream water clarity."
+        },
+        {
+          "id": "d",
+          "text": "Therefore, coastal marshes increase storm surge heights during tropical cyclones."
+        },
+        {
+          "id": "e",
+          "text": "However, peatlands release all stored carbon into the atmosphere every winter regardless of human activity."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Sulak alanların taşkın hasarını azaltmasını anlattıktan sonra 'Furthermore' ile karbon depolamasına geçmeden önce tarımsal atıkları ve ağır metalleri süzme işlevini ekler."
+    },
+    {
+      "position": 71,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "---- Unlike nuclear fission, which splits heavy atomic nuclei like uranium and generates long-lived radioactive waste, fusion combines light isotopes of hydrogen—such as deuterium and tritium—at extreme temperatures exceeding 100 million degrees Celsius. Because sustaining a superheated plasma inside magnetic confinement reactors like tokamaks requires immense precision, achieving net energy gain has taken decades of research. If commercialized, fusion could provide virtually limitless, carbon-free baseload electricity.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nuclear fusion seeks to replicate the energy-producing reaction that powers the Sun and stars."
+        },
+        {
+          "id": "b",
+          "text": "Geothermal power plants extract thermal energy from naturally heated underground rock formations."
+        },
+        {
+          "id": "c",
+          "text": "Hydroelectric dams generate electricity by harnessing the gravitational potential energy of falling water."
+        },
+        {
+          "id": "d",
+          "text": "Fossil fuel combustion remains the primary source of anthropogenic greenhouse gas emissions globally."
+        },
+        {
+          "id": "e",
+          "text": "Radioactive decay occurs spontaneously when unstable atomic nuclei emit ionizing particles."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Paragraf nükleer fisyonun aksine hafif hidrojen izotoplarını birleştiren nükleer füzyon enerjisini anlattığı için giriş cümlesi A'dır."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Mycorrhizal fungi form symbiotic partnerships with the roots of more than eighty percent of terrestrial plant species. Through vast underground networks of thread-like filaments called hyphae, the fungi dramatically expand the effective surface area of plant roots, enhancing the uptake of water and poorly mobile nutrients like phosphorus. ---- This mutualistic exchange boosts plant resilience against drought and soil pathogens while sustaining healthy forest ecosystems.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Therefore, fungal hyphae prevent water from entering root hairs during dry summer months."
+        },
+        {
+          "id": "b",
+          "text": "However, mycorrhizal fungi act as parasites that destroy root cells and halt photosynthesis."
+        },
+        {
+          "id": "c",
+          "text": "Similarly, terrestrial plants synthesize inorganic phosphorus directly from atmospheric nitrogen."
+        },
+        {
+          "id": "d",
+          "text": "In return, the host plants supply the fungi with energy-rich carbohydrates produced via photosynthesis."
+        },
+        {
+          "id": "e",
+          "text": "Consequently, plants colonized by mycorrhizal fungi require twice as much chemical phosphorus fertilizer."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Mantarların bitki köklerinin su ve fosfor alımını artırdığını söyledikten sonra karşılığında konak bitkilerin fotosentezle ürettikleri karbonhidratları mantarlara sağladığını belirterek karşılıklı alışverişi (mutualistic exchange) tamamlar."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "The Coriolis effect is an apparent deflection of moving objects—such as air masses and ocean currents—caused by Earth's rotation on its axis. Because points near the equator travel eastward much faster than points near the poles, winds moving north or south are deflected relative to the surface beneath them. ---- This phenomenon explains why large-scale cyclones rotate counterclockwise in the Northern Hemisphere and clockwise in the Southern Hemisphere.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Specifically, moving air is deflected to the right in the Northern Hemisphere and to the left in the Southern Hemisphere."
+        },
+        {
+          "id": "b",
+          "text": "However, Earth's rotation has no measurable influence on global atmospheric circulation patterns."
+        },
+        {
+          "id": "c",
+          "text": "Therefore, cyclones rotate in the exact same direction on both sides of the equator."
+        },
+        {
+          "id": "d",
+          "text": "Consequently, ocean currents flow in perfectly straight lines from the poles to the equator."
+        },
+        {
+          "id": "e",
+          "text": "Similarly, the Coriolis effect is strongest directly along the equator and vanishes at the poles."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Kuzey veya güneye hareket eden rüzgârların saptığını söyledikten sonra Kuzey Yarımküre'de sağa, Güney Yarımküre'de sola saptığını belirterek siklonların dönüş yönüne bağlar."
+    },
+    {
+      "position": 74,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Bioluminescence is the biochemical emission of light by living organisms, most commonly observed among marine species in the deep ocean.\n(II) The reaction typically involves a light-emitting molecule called luciferin and an enzyme known as luciferase, which catalyzes oxidation to release photons.\n(III) Deep-sea creatures use bioluminescence for diverse survival strategies, including attracting prey, deterring predators, and communicating with mates.\n(IV) Lymphocytes are white blood cells responsible for adaptive immune responses in vertebrate organisms.\n(V) Unlike incandescent bulbs, bioluminescent reactions generate almost no heat, earning the phenomenon the name 'cold light.'",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Biyolüminesans mekanizmasını ve kullanım alanlarını anlatan parçada IV. cümle lenfositlerden bahsederek anlam bütünlüğünü bozmaktadır."
+    },
+    {
+      "position": 75,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Myelin sheaths are lipid-rich membranes that insulate nerve axons to accelerate action potential propagation in vertebrates.\n(II) Piezoelectricity is the ability of certain crystalline materials, such as quartz, to generate an electric charge in response to applied mechanical stress.\n(III) Conversely, applying an electric field to a piezoelectric crystal causes it to undergo precise mechanical deformation.\n(IV) This reversible property makes piezoelectric materials indispensable in ultrasonic transducers, precision actuators, and quartz wristwatch oscillators.\n(V) Engineers are also exploring piezoelectric floor tiles that harvest electrical energy from pedestrian footsteps.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Parça piezoelektrik özelliğini ve mühendislik uygulamalarını anlatırken I. cümle miyelin kılıflardan bahsederek konu dışına çıkmaktadır."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Eutrophication occurs when excessive nutrients—primarily nitrates and phosphates from agricultural fertilizers and sewage—enter lakes or coastal waters.\n(II) This nutrient overload triggers explosive algal blooms that block sunlight from reaching submerged aquatic plants.\n(III) When the massive algal population dies and sinks, aerobic bacteria consume dissolved oxygen while decomposing the organic matter.\n(IV) Astigmatism is a common refractive eye error caused by an irregular curvature of the cornea or lens.\n(V) The resulting hypoxic 'dead zones' suffocate fish and bottom-dwelling invertebrates.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Ötrofikasyon ve sucul ekosistemlerdeki ölü bölgeleri anlatan parçada IV. cümle göz kusuru olan astigmatizmadan bahsederek akışı bozmaktadır."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Asteroid impacts have periodically reshaped Earth's geological history and biological evolution.\n(II) The most famous event occurred 66 million years ago, when a ten-kilometer asteroid struck the Yucatán Peninsula, forming the Chicxulub crater.\n(III) Global dust clouds and sulfate aerosols ejected by the impact blocked sunlight for years, collapsing photosynthesis and driving the mass extinction of non-avian dinosaurs.\n(IV) Today, space agencies operate planetary defense surveys to track near-Earth asteroids and test kinetic deflection techniques.\n(V) Nephritis refers to inflammation of the kidneys' filtering units caused by infection or autoimmune reactions.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Asteroit çarpmaları ve gezegen savunma taramalarını anlatan parçada V. cümle böbrek iltihabı olan nefrite geçerek konu dışı kalmaktadır."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Hydroponics is a method of growing plants without soil by delivering mineral nutrient solutions directly to plant roots in water.\n(II) Because nutrients and oxygen are supplied in precisely controlled ratios, hydroponic crops often grow faster and yield more per square meter than field-grown plants.\n(III) Closed-loop hydroponic systems also recirculate water, reducing agricultural water consumption by up to ninety percent.\n(IV) These advantages make controlled-environment hydroponics attractive for urban vertical farms and future space habitats.\n(V) Hemophilia is an inherited bleeding disorder caused by a deficiency in specific blood clotting proteins.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Topraksız tarım yöntemi olan hidroponiği anlatan parçada V. cümle kalıtsal kanama bozukluğu olan hemofiliden bahsederek bütünlüğü bozmaktadır."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Supernovae are titanic stellar explosions marking the violent death of massive stars or the runaway nuclear fusion of white dwarfs.\n(II) During core-collapse supernovae, heavy elements forged inside the star—such as iron, gold, and uranium—are blasted into interstellar space.\n(III) These enriched gas clouds subsequently condense to form new generations of stars, rocky planets, and the chemical elements essential for life.\n(IV) Osteoarthritis involves the gradual breakdown of protective articular cartilage inside synovial joints.\n(V) Astronomers also use Type Ia supernovae as 'standard candles' to measure vast cosmic distances across the universe.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Süpernova patlamalarını ve evrendeki rollerini anlatan parçada IV. cümle eklem kireçlenmesi olan osteoartritten bahsederek akışı bozmaktadır."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Desalination removes dissolved salts and minerals from seawater or brackish water to produce fresh drinking water in arid regions.\n(II) Modern plants rely primarily on reverse osmosis, forcing pressurized seawater through semipermeable membranes that block salt ions while allowing water molecules to pass.\n(III) Although desalination provides a climate-independent water supply, it requires substantial electrical energy and generates concentrated brine waste.\n(IV) Engineers are coupling desalination facilities with solar power and developing brine-mining methods to recover valuable minerals.\n(V) Cataract surgery replaces a clouded natural eye lens with a clear synthetic intraocular implant.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Deniz suyundan tuz arıtma (desalinasyon) teknolojisini anlatan parçada V. cümle katarakt ameliyatından bahsederek anlam bütünlüğünü bozmaktadır."
+    }
+  ]
+}

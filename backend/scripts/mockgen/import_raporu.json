@@ -1,0 +1,738 @@
+{
+  "yds": {
+    "1": {
+      "durum": "atlandı",
+      "neden": [
+        "YDS dağılımı şablona uymuyor (bulunan/olması gereken): {'close_meaning': '6/4', 'reading': '9/20', 'sentence_completion': '8/10', 'vocab': '8/6', 'paragraph_completion': '7/4', 'irrelevant_sentence': '8/5', 'dialogue': '8/5'}"
+      ],
+      "dosyalar": [
+        "1.deneme.txt"
+      ]
+    },
+    "2": {
+      "durum": "aktarıldı",
+      "dosya": "yds-en-02.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "2.deneme.txt"
+      ]
+    },
+    "3": {
+      "durum": "aktarıldı",
+      "dosya": "yds-en-03.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "3.deneme.txt"
+      ]
+    },
+    "4": {
+      "durum": "aktarıldı",
+      "dosya": "yds-en-04.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "11.deneme.txt",
+        "12.deneme.txt",
+        "13.deneme.txt",
+        "14.deneme.txt",
+        "15.deneme.txt",
+        "16.deneme.txt",
+        "17.deneme.txt",
+        "18.deneme.txt",
+        "19.deneme.txt",
+        "20.deneme.txt",
+        "21.deneme.txt",
+        "22.deneme.txt",
+        "23.deneme.txt",
+        "24.deneme.txt",
+        "25.deneme.txt",
+        "4.deneme.txt"
+      ]
+    },
+    "5": {
+      "durum": "aktarıldı",
+      "dosya": "yds-en-05.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "5.deneme.txt"
+      ]
+    },
+    "6": {
+      "durum": "aktarıldı",
+      "dosya": "yds-en-06.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "6.deneme.txt"
+      ]
+    },
+    "7": {
+      "durum": "aktarıldı",
+      "dosya": "yds-en-07.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "7.deneme.txt"
+      ]
+    },
+    "8": {
+      "durum": "aktarıldı",
+      "dosya": "yds-en-08.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "8.deneme.txt"
+      ]
+    },
+    "9": {
+      "durum": "aktarıldı",
+      "dosya": "yds-en-09.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "9.deneme.txt"
+      ]
+    },
+    "10": {
+      "durum": "aktarıldı",
+      "dosya": "yds-en-10.json",
+      "kategoriler": {
+        "vocab": 6,
+        "grammar": 10,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "dialogue": 5,
+        "close_meaning": 4,
+        "paragraph_completion": 4,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "10.deneme.txt"
+      ]
+    }
+  },
+  "fen": {
+    "1": {
+      "durum": "atlandı",
+      "neden": [
+        "#47: şıklar eksik/bozuk",
+        "#48: şıklar eksik/bozuk",
+        "#49: şıklar eksik/bozuk",
+        "#50: şıklar eksik/bozuk",
+        "#51: şıklar eksik/bozuk",
+        "#52: şıklar eksik/bozuk"
+      ],
+      "toplam_sorun": 18,
+      "dosyalar": [
+        "1.deneme.txt"
+      ]
+    },
+    "2": {
+      "durum": "atlandı",
+      "neden": [
+        "#47: şıklar eksik/bozuk",
+        "#48: şıklar eksik/bozuk",
+        "#49: şıklar eksik/bozuk",
+        "#50: şıklar eksik/bozuk",
+        "#51: şıklar eksik/bozuk",
+        "#52: şıklar eksik/bozuk"
+      ],
+      "toplam_sorun": 18,
+      "dosyalar": [
+        "2-3.deneme.txt"
+      ]
+    },
+    "3": {
+      "durum": "atlandı",
+      "neden": [
+        "#47: şıklar eksik/bozuk",
+        "#48: şıklar eksik/bozuk",
+        "#49: şıklar eksik/bozuk",
+        "#50: şıklar eksik/bozuk",
+        "#51: şıklar eksik/bozuk",
+        "#52: şıklar eksik/bozuk"
+      ],
+      "toplam_sorun": 18,
+      "dosyalar": [
+        "2-3.deneme.txt"
+      ]
+    },
+    "4": {
+      "durum": "atlandı",
+      "neden": [
+        "#47: şıklar eksik/bozuk",
+        "#48: şıklar eksik/bozuk",
+        "#49: şıklar eksik/bozuk",
+        "#50: şıklar eksik/bozuk",
+        "#51: şıklar eksik/bozuk",
+        "#52: şıklar eksik/bozuk"
+      ],
+      "toplam_sorun": 18,
+      "dosyalar": [
+        "4-5.deneme.txt"
+      ]
+    },
+    "5": {
+      "durum": "atlandı",
+      "neden": [
+        "#16: şıklar eksik/bozuk",
+        "#47: şıklar eksik/bozuk",
+        "#48: şıklar eksik/bozuk",
+        "#49: şıklar eksik/bozuk",
+        "#50: şıklar eksik/bozuk",
+        "#51: şıklar eksik/bozuk"
+      ],
+      "toplam_sorun": 19,
+      "dosyalar": [
+        "4-5.deneme.txt"
+      ]
+    },
+    "6": {
+      "durum": "atlandı",
+      "neden": [
+        "#47: şıklar eksik/bozuk",
+        "#48: şıklar eksik/bozuk",
+        "#49: şıklar eksik/bozuk",
+        "#50: şıklar eksik/bozuk",
+        "#51: şıklar eksik/bozuk",
+        "#52: şıklar eksik/bozuk"
+      ],
+      "toplam_sorun": 18,
+      "dosyalar": [
+        "6-7.deneme.txt"
+      ]
+    },
+    "7": {
+      "durum": "atlandı",
+      "neden": [
+        "#47: şıklar eksik/bozuk",
+        "#48: şıklar eksik/bozuk",
+        "#49: şıklar eksik/bozuk",
+        "#50: şıklar eksik/bozuk",
+        "#51: şıklar eksik/bozuk",
+        "#52: şıklar eksik/bozuk"
+      ],
+      "toplam_sorun": 18,
+      "dosyalar": [
+        "6-7.deneme.txt"
+      ]
+    },
+    "8": {
+      "durum": "aktarıldı",
+      "dosya": "yokdil-en-fen-08.json",
+      "kategoriler": {
+        "vocab_grammar": 23,
+        "cloze": 8,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 12,
+        "dialogue": 4,
+        "close_meaning": 4,
+        "paragraph_completion": 6,
+        "irrelevant_sentence": 7
+      },
+      "dosyalar": [
+        "8-9.deneme.txt"
+      ]
+    },
+    "9": {
+      "durum": "aktarıldı",
+      "dosya": "yokdil-en-fen-09.json",
+      "kategoriler": {
+        "vocab_grammar": 20,
+        "cloze": 10,
+        "sentence_completion": 11,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 12,
+        "dialogue": 4,
+        "close_meaning": 4,
+        "paragraph_completion": 6,
+        "irrelevant_sentence": 7
+      },
+      "dosyalar": [
+        "8-9.deneme.txt"
+      ]
+    },
+    "10": {
+      "durum": "aktarıldı",
+      "dosya": "yokdil-en-fen-10.json",
+      "kategoriler": {
+        "vocab_grammar": 20,
+        "cloze": 10,
+        "sentence_completion": 11,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 12,
+        "dialogue": 4,
+        "close_meaning": 4,
+        "paragraph_completion": 6,
+        "irrelevant_sentence": 7
+      },
+      "dosyalar": [
+        "10.deneme.txt"
+      ]
+    }
+  },
+  "saglik": {
+    "1": {
+      "durum": "aktarıldı",
+      "dosya": "yokdil-en-saglik-01.json",
+      "kategoriler": {
+        "vocab_grammar": 34,
+        "cloze": 10,
+        "sentence_completion": 8,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 8,
+        "paragraph_completion": 3,
+        "dialogue": 3,
+        "close_meaning": 4,
+        "irrelevant_sentence": 4
+      },
+      "dosyalar": [
+        "1.deneme.txt"
+      ]
+    },
+    "2": {
+      "durum": "aktarıldı",
+      "dosya": "yokdil-en-saglik-02.json",
+      "kategoriler": {
+        "vocab_grammar": 34,
+        "cloze": 10,
+        "sentence_completion": 8,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 8,
+        "paragraph_completion": 3,
+        "dialogue": 3,
+        "close_meaning": 4,
+        "irrelevant_sentence": 4
+      },
+      "dosyalar": [
+        "2-3.deneme.txt"
+      ]
+    },
+    "3": {
+      "durum": "aktarıldı",
+      "dosya": "yokdil-en-saglik-03.json",
+      "kategoriler": {
+        "vocab_grammar": 34,
+        "cloze": 10,
+        "sentence_completion": 8,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 8,
+        "paragraph_completion": 3,
+        "dialogue": 3,
+        "close_meaning": 4,
+        "irrelevant_sentence": 4
+      },
+      "dosyalar": [
+        "2-3.deneme.txt"
+      ]
+    },
+    "4": {
+      "durum": "aktarıldı",
+      "dosya": "yokdil-en-saglik-04.json",
+      "kategoriler": {
+        "vocab_grammar": 26,
+        "cloze": 8,
+        "sentence_completion": 8,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 16,
+        "paragraph_completion": 4,
+        "dialogue": 4,
+        "close_meaning": 4,
+        "irrelevant_sentence": 4
+      },
+      "dosyalar": [
+        "4-5.deneme.txt"
+      ]
+    },
+    "5": {
+      "durum": "aktarıldı",
+      "dosya": "yokdil-en-saglik-05.json",
+      "kategoriler": {
+        "vocab_grammar": 26,
+        "cloze": 8,
+        "sentence_completion": 8,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 16,
+        "paragraph_completion": 4,
+        "dialogue": 4,
+        "close_meaning": 4,
+        "irrelevant_sentence": 4
+      },
+      "dosyalar": [
+        "4-5.deneme.txt"
+      ]
+    },
+    "6": {
+      "durum": "aktarıldı",
+      "dosya": "yokdil-en-saglik-06.json",
+      "kategoriler": {
+        "vocab_grammar": 34,
+        "cloze": 10,
+        "sentence_completion": 8,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 8,
+        "paragraph_completion": 3,
+        "dialogue": 3,
+        "close_meaning": 4,
+        "irrelevant_sentence": 4
+      },
+      "dosyalar": [
+        "6-7.deneme.txt"
+      ]
+    },
+    "7": {
+      "durum": "aktarıldı",
+      "dosya": "yokdil-en-saglik-07.json",
+      "kategoriler": {
+        "vocab_grammar": 34,
+        "cloze": 10,
+        "sentence_completion": 8,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 8,
+        "paragraph_completion": 3,
+        "dialogue": 3,
+        "close_meaning": 4,
+        "irrelevant_sentence": 4
+      },
+      "dosyalar": [
+        "6-7.deneme.txt"
+      ]
+    },
+    "8": {
+      "durum": "aktarıldı",
+      "dosya": "yokdil-en-saglik-08.json",
+      "kategoriler": {
+        "vocab_grammar": 34,
+        "cloze": 10,
+        "sentence_completion": 8,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 8,
+        "paragraph_completion": 3,
+        "dialogue": 3,
+        "close_meaning": 4,
+        "irrelevant_sentence": 4
+      },
+      "dosyalar": [
+        "8-9.deneme.txt"
+      ]
+    },
+    "9": {
+      "durum": "aktarıldı",
+      "dosya": "yokdil-en-saglik-09.json",
+      "kategoriler": {
+        "vocab_grammar": 20,
+        "cloze": 10,
+        "sentence_completion": 11,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 12,
+        "dialogue": 4,
+        "close_meaning": 4,
+        "paragraph_completion": 6,
+        "irrelevant_sentence": 7
+      },
+      "dosyalar": [
+        "8-9.deneme.txt"
+      ]
+    },
+    "10": {
+      "durum": "aktarıldı",
+      "dosya": "yokdil-en-saglik-10.json",
+      "kategoriler": {
+        "vocab_grammar": 20,
+        "cloze": 10,
+        "sentence_completion": 11,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 12,
+        "dialogue": 4,
+        "close_meaning": 4,
+        "paragraph_completion": 6,
+        "irrelevant_sentence": 7
+      },
+      "dosyalar": [
+        "10.deneme.txt"
+      ]
+    }
+  },
+  "sosyal": {
+    "1": {
+      "durum": "aktarıldı",
+      "dosya": "yokdil-en-sosyal-01.json",
+      "kategoriler": {
+        "vocab_grammar": 16,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 18,
+        "paragraph_completion": 5,
+        "dialogue": 5,
+        "close_meaning": 5,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "1.deneme.txt"
+      ]
+    },
+    "2": {
+      "durum": "aktarıldı",
+      "dosya": "yokdil-en-sosyal-02.json",
+      "kategoriler": {
+        "vocab_grammar": 16,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 18,
+        "paragraph_completion": 5,
+        "dialogue": 5,
+        "close_meaning": 5,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "2-3.deneme.txt"
+      ]
+    },
+    "3": {
+      "durum": "atlandı",
+      "neden": [
+        "soru numaraları 1..80 değil (77 soru)"
+      ],
+      "toplam_sorun": 1,
+      "dosyalar": [
+        "2-3.deneme.txt"
+      ]
+    },
+    "4": {
+      "durum": "atlandı",
+      "neden": [
+        "#6: şıklar benzersiz değil"
+      ],
+      "toplam_sorun": 1,
+      "dosyalar": [
+        "4-5.deneme.txt"
+      ]
+    },
+    "5": {
+      "durum": "aktarıldı",
+      "dosya": "yokdil-en-sosyal-05.json",
+      "kategoriler": {
+        "vocab_grammar": 16,
+        "cloze": 10,
+        "sentence_completion": 10,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 18,
+        "paragraph_completion": 5,
+        "dialogue": 5,
+        "close_meaning": 5,
+        "irrelevant_sentence": 5
+      },
+      "dosyalar": [
+        "4-5.deneme.txt"
+      ]
+    },
+    "6": {
+      "durum": "aktarıldı",
+      "dosya": "yokdil-en-sosyal-06.json",
+      "kategoriler": {
+        "vocab_grammar": 20,
+        "cloze": 10,
+        "sentence_completion": 11,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 12,
+        "dialogue": 4,
+        "close_meaning": 4,
+        "paragraph_completion": 6,
+        "irrelevant_sentence": 7
+      },
+      "dosyalar": [
+        "6-7.deneme.txt"
+      ]
+    },
+    "7": {
+      "durum": "aktarıldı",
+      "dosya": "yokdil-en-sosyal-07.json",
+      "kategoriler": {
+        "vocab_grammar": 20,
+        "cloze": 10,
+        "sentence_completion": 11,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 12,
+        "dialogue": 4,
+        "close_meaning": 4,
+        "paragraph_completion": 6,
+        "irrelevant_sentence": 7
+      },
+      "dosyalar": [
+        "6-7.deneme.txt"
+      ]
+    },
+    "8": {
+      "durum": "aktarıldı",
+      "dosya": "yokdil-en-sosyal-08.json",
+      "kategoriler": {
+        "vocab_grammar": 26,
+        "cloze": 8,
+        "sentence_completion": 8,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 16,
+        "paragraph_completion": 4,
+        "dialogue": 4,
+        "close_meaning": 4,
+        "irrelevant_sentence": 4
+      },
+      "dosyalar": [
+        "8-9.deneme.txt"
+      ]
+    },
+    "9": {
+      "durum": "aktarıldı",
+      "dosya": "yokdil-en-sosyal-09.json",
+      "kategoriler": {
+        "vocab_grammar": 26,
+        "cloze": 8,
+        "sentence_completion": 8,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 16,
+        "paragraph_completion": 4,
+        "dialogue": 4,
+        "close_meaning": 4,
+        "irrelevant_sentence": 4
+      },
+      "dosyalar": [
+        "8-9.deneme.txt"
+      ]
+    },
+    "10": {
+      "durum": "aktarıldı",
+      "dosya": "yokdil-en-sosyal-10.json",
+      "kategoriler": {
+        "vocab_grammar": 24,
+        "cloze": 8,
+        "sentence_completion": 7,
+        "translation_en_tr": 3,
+        "translation_tr_en": 3,
+        "reading": 20,
+        "paragraph_completion": 3,
+        "dialogue": 4,
+        "close_meaning": 4,
+        "irrelevant_sentence": 4
+      },
+      "dosyalar": [
+        "10.deneme.txt"
+      ]
+    }
+  }
+}

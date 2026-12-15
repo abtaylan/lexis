@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "en",
+  "field": null,
+  "mock_no": 8,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Early cartographers often left coastal interiors blank or filled them with ---- creatures when empirical survey data was unavailable.",
+      "options": [
+        {
+          "id": "a",
+          "text": "indispensable"
+        },
+        {
+          "id": "b",
+          "text": "fanciful"
+        },
+        {
+          "id": "c",
+          "text": "coherent"
+        },
+        {
+          "id": "d",
+          "text": "empirical"
+        },
+        {
+          "id": "e",
+          "text": "stringent"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Deneysel harita verisi olmadığında kıyı iç kesimlerinin 'hayali/uydurma' ('fanciful') yaratıklarla doldurulması cümle mantığına uygundur."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Urban forestry initiatives aim to ---- the heat-island effect in dense neighborhoods by expanding shade canopies and permeable green corridors.",
+      "options": [
+        {
+          "id": "a",
+          "text": "exacerbate"
+        },
+        {
+          "id": "b",
+          "text": "provoke"
+        },
+        {
+          "id": "c",
+          "text": "mitigate"
+        },
+        {
+          "id": "d",
+          "text": "fabricate"
+        },
+        {
+          "id": "e",
+          "text": "prolong"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Yoğun mahallelerdeki ısı adası etkisini 'hafifletmek/azaltmak' anlamında 'mitigate' doğru fiildir."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Although early solid-state sodium batteries showed ---- cycle life at high temperatures, recent electrolyte additives have improved their durability.",
+      "options": [
+        {
+          "id": "a",
+          "text": "gradual"
+        },
+        {
+          "id": "b",
+          "text": "benign"
+        },
+        {
+          "id": "c",
+          "text": "abysmal"
+        },
+        {
+          "id": "d",
+          "text": "resilient"
+        },
+        {
+          "id": "e",
+          "text": "negligible"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Although' zıtlığı, yüksek sıcaklıklarda döngü ömrünün 'çok kötü/berbat' ('abysmal') olmasına karşın yeni katkı maddelerinin dayanıklılığı artırmasıyla kurulur."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "In forensic accounting, auditors trace fund transfers across shell accounts to uncover ---- financial transactions that evade routine compliance checks.",
+      "options": [
+        {
+          "id": "a",
+          "text": "equitable"
+        },
+        {
+          "id": "b",
+          "text": "clandestine"
+        },
+        {
+          "id": "c",
+          "text": "transparent"
+        },
+        {
+          "id": "d",
+          "text": "benign"
+        },
+        {
+          "id": "e",
+          "text": "redundant"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Rutin uyum kontrollerinden kaçan 'gizli/örtülü' ('clandestine') mali işlemleri ortaya çıkarmayı ifade eder."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Rapid ---- of shallow coastal lagoons through shrimp farming and land reclamation can strip away natural storm buffers and nursery habitats.",
+      "options": [
+        {
+          "id": "a",
+          "text": "consolidation"
+        },
+        {
+          "id": "b",
+          "text": "degradation"
+        },
+        {
+          "id": "c",
+          "text": "proliferation"
+        },
+        {
+          "id": "d",
+          "text": "restoration"
+        },
+        {
+          "id": "e",
+          "text": "endorsement"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Sığ kıyı lagünlerinin doğal fırtına tamponlarını ve üreme habitatlarını yok edecek biçimde 'bozulması/tahrip olması' ('degradation') anlamca uygundur."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "In distributed cloud architectures, telemetry agents stream health metrics ---- so operators can spot node degradation before service levels breach thresholds.",
+      "options": [
+        {
+          "id": "a",
+          "text": "vaguely"
+        },
+        {
+          "id": "b",
+          "text": "sporadically"
+        },
+        {
+          "id": "c",
+          "text": "abruptly"
+        },
+        {
+          "id": "d",
+          "text": "reluctantly"
+        },
+        {
+          "id": "e",
+          "text": "continuously"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Hizmet seviyeleri eşikleri Eşmadan düğüm bozulmasını fark etmek için telemetri verilerinin 'sürekli olarak' ('continuously') aktarılması gerekir."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "By the time the regional high-speed rail extension ---- full service next autumn, civil engineers ---- ground-settlement sensors along the embankment for over two years.",
+      "options": [
+        {
+          "id": "a",
+          "text": "entered / had operated"
+        },
+        {
+          "id": "b",
+          "text": "enters / will have been operating"
+        },
+        {
+          "id": "c",
+          "text": "will enter / operate"
+        },
+        {
+          "id": "d",
+          "text": "was entering / would operate"
+        },
+        {
+          "id": "e",
+          "text": "has entered / are operating"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Gelecek zaman bildiren 'By the time' yan cümlesinde Simple Present ('enters'), 'for over two years' süresiyle gelecekteki o ana kadar sürecek eylem için Future Perfect Continuous ('will have been operating') kullanılır."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Ever since high-resolution bathymetric sensors ---- aboard polar research vessels, oceanographers ---- previously unmapped subglacial canyons.",
+      "options": [
+        {
+          "id": "a",
+          "text": "are mounted / will chart"
+        },
+        {
+          "id": "b",
+          "text": "have been mounted / had charted"
+        },
+        {
+          "id": "c",
+          "text": "had mounted / were charting"
+        },
+        {
+          "id": "d",
+          "text": "were mounted / have charted"
+        },
+        {
+          "id": "e",
+          "text": "mounted / charted"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Ever since + Past Simple Passive' ('were mounted') zaman cümlesine ana cümlede günümüze uzanan keşfi bildiren Present Perfect ('have charted') eşlik eder."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Had municipal planners ---- protected greenbelts around expanding suburbs earlier, fragmented wildlife habitats ---- far more connected today.",
+      "options": [
+        {
+          "id": "a",
+          "text": "establish / were"
+        },
+        {
+          "id": "b",
+          "text": "establishing / would have been"
+        },
+        {
+          "id": "c",
+          "text": "established / would be"
+        },
+        {
+          "id": "d",
+          "text": "to establish / had been"
+        },
+        {
+          "id": "e",
+          "text": "been establishing / will be"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Geçmişteki bir koşulun bugünkü sonucunu anlatan Mixed Conditional yapıda 'Had + subject + V3 ... would + V1' ('would be') kullanılır."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Exposure ---- airborne particulate matter varies markedly ---- neighborhoods depending ---- proximity ---- busy arterial highways and industrial zones.",
+      "options": [
+        {
+          "id": "a",
+          "text": "from / beneath / to / from"
+        },
+        {
+          "id": "b",
+          "text": "for / in / with / at"
+        },
+        {
+          "id": "c",
+          "text": "in / against / by / over"
+        },
+        {
+          "id": "d",
+          "text": "to / across / on / to"
+        },
+        {
+          "id": "e",
+          "text": "with / over / at / for"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Exposure to', 'vary across neighborhoods', 'depending on' ve 'proximity to' edatları D seçeneğinde eksiksiz eşleşmiştir."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- direct air-capture plants remove carbon dioxide from ambient air, high energy requirements and land footprints still constrain large-scale deployment.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Unless"
+        },
+        {
+          "id": "b",
+          "text": "In case"
+        },
+        {
+          "id": "c",
+          "text": "So that"
+        },
+        {
+          "id": "d",
+          "text": "While"
+        },
+        {
+          "id": "e",
+          "text": "As though"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Ortam havasından karbondioksit uzaklaştırmalarına karşın ('While') yüksek enerji gereksinimi ve arazi ayak izinin yaygınlaşmayı sınırlaması zıtlık bağlacı gerektirir."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The study examined longitudinal health records of shift workers, many of ---- reported irregular sleep schedules over more than a decade.",
+      "options": [
+        {
+          "id": "a",
+          "text": "which"
+        },
+        {
+          "id": "b",
+          "text": "whose"
+        },
+        {
+          "id": "c",
+          "text": "what"
+        },
+        {
+          "id": "d",
+          "text": "where"
+        },
+        {
+          "id": "e",
+          "text": "whom"
+        }
+      ],
+      "correct": "e",
+      "explanation": "İnsan öncülü ('shift workers') niteleyen miktar ifadesinden sonra ('many of whom') edat tümleci konumunda 'whom' kullanılır."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- clinical trial protocols preregister primary endpoints transparently, selective reporting can exaggerate modest treatment effects.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Once"
+        },
+        {
+          "id": "b",
+          "text": "Unless"
+        },
+        {
+          "id": "c",
+          "text": "As if"
+        },
+        {
+          "id": "d",
+          "text": "Because"
+        },
+        {
+          "id": "e",
+          "text": "Whereas"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Klinik deney protokolleri birincil sonlanım noktalarını şeffaf biçimde ön kayıt altına almadıkça ('Unless...') seçici raporlamanın etkileri abartabileceği koşulunu kurar."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Not only ---- medieval monastic scriptoria preserve classical texts through hand copying, but they also refined bookbinding and parchment preparation.",
+      "options": [
+        {
+          "id": "a",
+          "text": "does"
+        },
+        {
+          "id": "b",
+          "text": "were"
+        },
+        {
+          "id": "c",
+          "text": "are"
+        },
+        {
+          "id": "d",
+          "text": "did"
+        },
+        {
+          "id": "e",
+          "text": "have"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Geçmişteki tarihsel dönemi anlatan cümlede 'Not only' başa geldiğinde yardımcı fiil devrik konuma geçer ve Past Simple için 'did' ('did medieval monastic scriptoria preserve') kullanılır."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Modern smart inverters regulate voltage and reactive power automatically, ---- distribution grids to absorb higher shares of distributed solar generation.",
+      "options": [
+        {
+          "id": "a",
+          "text": "to be enabled"
+        },
+        {
+          "id": "b",
+          "text": "having enabled"
+        },
+        {
+          "id": "c",
+          "text": "enable"
+        },
+        {
+          "id": "d",
+          "text": "enabling"
+        },
+        {
+          "id": "e",
+          "text": "enabled"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Ana cümledeki düzenlemenin doğrudan sonucunu ifade eden etken ortaç yapısı ('enabling distribution grids to absorb...') doğru seçenektir."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Conservators mount fragile papyrus fragments between inert glass plates ---- protect them from mechanical flexing and dust accumulation.",
+      "options": [
+        {
+          "id": "a",
+          "text": "for fear that"
+        },
+        {
+          "id": "b",
+          "text": "whereas"
+        },
+        {
+          "id": "c",
+          "text": "so that"
+        },
+        {
+          "id": "d",
+          "text": "in case"
+        },
+        {
+          "id": "e",
+          "text": "in order to"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Boşluktan sonra yalın fiil ('protect') geldiği için amaç bildiren 'in order to' doğru yapıdır."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Urban stormwater detention basins temporarily store excess runoff during heavy rainstorms and release it gradually into downstream waterways. By flattening hydrograph peaks, these engineered basins help ---(17)--- flash flooding and streambank erosion in low-lying districts. In addition, sediment settles out in retention pools, trapping coarse grit and attached pollutants ---(18)--- water flows onward. Designing basins ---(19)--- native wetland plants and gently sloped banks further enhances ecological habitat ---(20)--- improving visual appeal ---(21)--- nearby residents.",
+      "question_text": "Blank (17)",
+      "options": [
+        {
+          "id": "a",
+          "text": "prolong"
+        },
+        {
+          "id": "b",
+          "text": "magnify"
+        },
+        {
+          "id": "c",
+          "text": "provoke"
+        },
+        {
+          "id": "d",
+          "text": "curtail"
+        },
+        {
+          "id": "e",
+          "text": "ignite"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Hidrograf zirvelerini düzleştirerek ani taşkınları ve dere kenarı erozyonunu 'azaltmaya/sınırlamaya' ('curtail') yardımcı olması anlamca uygundur."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Urban stormwater detention basins temporarily store excess runoff during heavy rainstorms and release it gradually into downstream waterways. By flattening hydrograph peaks, these engineered basins help ---(17)--- flash flooding and streambank erosion in low-lying districts. In addition, sediment settles out in retention pools, trapping coarse grit and attached pollutants ---(18)--- water flows onward. Designing basins ---(19)--- native wetland plants and gently sloped banks further enhances ecological habitat ---(20)--- improving visual appeal ---(21)--- nearby residents.",
+      "question_text": "Blank (18)",
+      "options": [
+        {
+          "id": "a",
+          "text": "before"
+        },
+        {
+          "id": "b",
+          "text": "whereas"
+        },
+        {
+          "id": "c",
+          "text": "as though"
+        },
+        {
+          "id": "d",
+          "text": "lest"
+        },
+        {
+          "id": "e",
+          "text": "unless"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Su ileriye doğru akmadan önce ('before water flows onward') kaba tortu ve kirleticilerin tutulduğunu ifade eder."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Urban stormwater detention basins temporarily store excess runoff during heavy rainstorms and release it gradually into downstream waterways. By flattening hydrograph peaks, these engineered basins help ---(17)--- flash flooding and streambank erosion in low-lying districts. In addition, sediment settles out in retention pools, trapping coarse grit and attached pollutants ---(18)--- water flows onward. Designing basins ---(19)--- native wetland plants and gently sloped banks further enhances ecological habitat ---(20)--- improving visual appeal ---(21)--- nearby residents.",
+      "question_text": "Blank (19)",
+      "options": [
+        {
+          "id": "a",
+          "text": "with"
+        },
+        {
+          "id": "b",
+          "text": "from"
+        },
+        {
+          "id": "c",
+          "text": "off"
+        },
+        {
+          "id": "d",
+          "text": "without"
+        },
+        {
+          "id": "e",
+          "text": "beneath"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Yerli sulak alan bitkileri ve hafif eğimli kıyılarla ('with native wetland plants and gently sloped banks') tasarlamayı ifade eder."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Urban stormwater detention basins temporarily store excess runoff during heavy rainstorms and release it gradually into downstream waterways. By flattening hydrograph peaks, these engineered basins help ---(17)--- flash flooding and streambank erosion in low-lying districts. In addition, sediment settles out in retention pools, trapping coarse grit and attached pollutants ---(18)--- water flows onward. Designing basins ---(19)--- native wetland plants and gently sloped banks further enhances ecological habitat ---(20)--- improving visual appeal ---(21)--- nearby residents.",
+      "question_text": "Blank (20)",
+      "options": [
+        {
+          "id": "a",
+          "text": "lest"
+        },
+        {
+          "id": "b",
+          "text": "in case"
+        },
+        {
+          "id": "c",
+          "text": "unless"
+        },
+        {
+          "id": "d",
+          "text": "so that"
+        },
+        {
+          "id": "e",
+          "text": "while"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Ekolojik habitatı geliştirirken ('while improving visual appeal') görsel çekiciliği de artırmayı bağlayan 'while' uygundur."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Urban stormwater detention basins temporarily store excess runoff during heavy rainstorms and release it gradually into downstream waterways. By flattening hydrograph peaks, these engineered basins help ---(17)--- flash flooding and streambank erosion in low-lying districts. In addition, sediment settles out in retention pools, trapping coarse grit and attached pollutants ---(18)--- water flows onward. Designing basins ---(19)--- native wetland plants and gently sloped banks further enhances ecological habitat ---(20)--- improving visual appeal ---(21)--- nearby residents.",
+      "question_text": "Blank (21)",
+      "options": [
+        {
+          "id": "a",
+          "text": "beneath"
+        },
+        {
+          "id": "b",
+          "text": "for"
+        },
+        {
+          "id": "c",
+          "text": "past"
+        },
+        {
+          "id": "d",
+          "text": "against"
+        },
+        {
+          "id": "e",
+          "text": "into"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Yakındaki mahalle sakinleri için ('for nearby residents') görsel çekiciliği artırdığını belirtir."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Metacognition refers to learners' awareness and regulation of their own cognitive processes, such as monitoring comprehension, judging readiness for exams, and choosing study strategies. Students with strong metacognitive calibration recognize when they have merely skimmed a text versus when they can ---(22)--- core arguments without looking at notes. Rather than relying solely on passive rereading, metacognitively active learners test themselves early and adjust their schedule ---(23)--- weak spots. Research in educational psychology indicates that brief reflection prompts can ---(24)--- metacognitive accuracy across diverse subjects, ---(25)--- gains are largest when learners receive concrete feedback ---(26)--- their performance.",
+      "question_text": "Blank (22)",
+      "options": [
+        {
+          "id": "a",
+          "text": "suppress"
+        },
+        {
+          "id": "b",
+          "text": "obstruct"
+        },
+        {
+          "id": "c",
+          "text": "fabricate"
+        },
+        {
+          "id": "d",
+          "text": "reconstruct"
+        },
+        {
+          "id": "e",
+          "text": "forfeit"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Notlara bakmadan temel argümanları 'yeniden kurgulayabildiklerini/hatırlayabildiklerini' ('reconstruct') ifade eder."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Metacognition refers to learners' awareness and regulation of their own cognitive processes, such as monitoring comprehension, judging readiness for exams, and choosing study strategies. Students with strong metacognitive calibration recognize when they have merely skimmed a text versus when they can ---(22)--- core arguments without looking at notes. Rather than relying solely on passive rereading, metacognitively active learners test themselves early and adjust their schedule ---(23)--- weak spots. Research in educational psychology indicates that brief reflection prompts can ---(24)--- metacognitive accuracy across diverse subjects, ---(25)--- gains are largest when learners receive concrete feedback ---(26)--- their performance.",
+      "question_text": "Blank (23)",
+      "options": [
+        {
+          "id": "a",
+          "text": "toward"
+        },
+        {
+          "id": "b",
+          "text": "off"
+        },
+        {
+          "id": "c",
+          "text": "beneath"
+        },
+        {
+          "id": "d",
+          "text": "past"
+        },
+        {
+          "id": "e",
+          "text": "without"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Çalışma programını zayıf noktalara yönelik ('toward weak spots') ayarlamayı ifade eder."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Metacognition refers to learners' awareness and regulation of their own cognitive processes, such as monitoring comprehension, judging readiness for exams, and choosing study strategies. Students with strong metacognitive calibration recognize when they have merely skimmed a text versus when they can ---(22)--- core arguments without looking at notes. Rather than relying solely on passive rereading, metacognitively active learners test themselves early and adjust their schedule ---(23)--- weak spots. Research in educational psychology indicates that brief reflection prompts can ---(24)--- metacognitive accuracy across diverse subjects, ---(25)--- gains are largest when learners receive concrete feedback ---(26)--- their performance.",
+      "question_text": "Blank (24)",
+      "options": [
+        {
+          "id": "a",
+          "text": "enhance"
+        },
+        {
+          "id": "b",
+          "text": "erode"
+        },
+        {
+          "id": "c",
+          "text": "conceal"
+        },
+        {
+          "id": "d",
+          "text": "postpone"
+        },
+        {
+          "id": "e",
+          "text": "halve"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Kısa yansıtıcı yönlendirmelerin metabilişsel doğruluğu 'artırabileceğini/geliştirebileceğini' ('enhance') belirtir."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Metacognition refers to learners' awareness and regulation of their own cognitive processes, such as monitoring comprehension, judging readiness for exams, and choosing study strategies. Students with strong metacognitive calibration recognize when they have merely skimmed a text versus when they can ---(22)--- core arguments without looking at notes. Rather than relying solely on passive rereading, metacognitively active learners test themselves early and adjust their schedule ---(23)--- weak spots. Research in educational psychology indicates that brief reflection prompts can ---(24)--- metacognitive accuracy across diverse subjects, ---(25)--- gains are largest when learners receive concrete feedback ---(26)--- their performance.",
+      "question_text": "Blank (25)",
+      "options": [
+        {
+          "id": "a",
+          "text": "though"
+        },
+        {
+          "id": "b",
+          "text": "unless"
+        },
+        {
+          "id": "c",
+          "text": "in case"
+        },
+        {
+          "id": "d",
+          "text": "so that"
+        },
+        {
+          "id": "e",
+          "text": "lest"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Farklı derslerde doğruluk artsa da ('though gains are largest when...') kazanımların somut geri bildirimle en yüksek düzeye çıktığını ifade eder."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Metacognition refers to learners' awareness and regulation of their own cognitive processes, such as monitoring comprehension, judging readiness for exams, and choosing study strategies. Students with strong metacognitive calibration recognize when they have merely skimmed a text versus when they can ---(22)--- core arguments without looking at notes. Rather than relying solely on passive rereading, metacognitively active learners test themselves early and adjust their schedule ---(23)--- weak spots. Research in educational psychology indicates that brief reflection prompts can ---(24)--- metacognitive accuracy across diverse subjects, ---(25)--- gains are largest when learners receive concrete feedback ---(26)--- their performance.",
+      "question_text": "Blank (26)",
+      "options": [
+        {
+          "id": "a",
+          "text": "from"
+        },
+        {
+          "id": "b",
+          "text": "off"
+        },
+        {
+          "id": "c",
+          "text": "beneath"
+        },
+        {
+          "id": "d",
+          "text": "into"
+        },
+        {
+          "id": "e",
+          "text": "on"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Performansları hakkında ('feedback on their performance') somut geri bildirim almak anlamıyla 'on' edatı kullanılır."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Although automated satellite flood maps identify inundated roads rapidly after heavy storms, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dense tree canopies remove all floodwater from urban streets within seconds"
+        },
+        {
+          "id": "b",
+          "text": "cloud cover and dense urban tree canopies can still obscure standing water beneath street level"
+        },
+        {
+          "id": "c",
+          "text": "emergency responders no longer need local elevation or drainage data"
+        },
+        {
+          "id": "d",
+          "text": "satellites never pass over regions that experience severe seasonal rainstorms"
+        },
+        {
+          "id": "e",
+          "text": "standing water never accumulates beneath bridges or dense street trees"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Although' zıtlığı, uydu sel haritalarının taşan yolları hızlı tespit etmesine karşın bulut örtüsünün ve yoğun ağaç örtüsünün sokak seviyesindeki durgun suyu gizleyebilmesiyle tamamlanır."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Unless port terminals electrify cargo-handling cranes and shore-power connections for moored vessels, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "moored ships will generate clean electricity while shutting down all auxiliary engines"
+        },
+        {
+          "id": "b",
+          "text": "cargo cranes will operate faster only when diesel generators run continuously"
+        },
+        {
+          "id": "c",
+          "text": "diesel exhaust from idling ships disappears automatically without shore power"
+        },
+        {
+          "id": "d",
+          "text": "diesel exhaust and port-side noise will continue to affect neighboring coastal communities"
+        },
+        {
+          "id": "e",
+          "text": "coastal communities will experience zero air pollution near busy container terminals"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Unless' (-medikçe) bağlacı, liman terminalleri vinçleri ve kıyı elektriğini elektrikleştirmezse dizel egzozunun ve gürültünün kıyı mahallelerini etkilemeye devam edeceği sonucunu verir."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, early botanical illustrators pressed dried specimens and sketched plant anatomy directly from field collections to build reliable identification guides.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Although early voyages of discovery never brought back unfamiliar flora"
+        },
+        {
+          "id": "b",
+          "text": "Because plant leaves never change shape when dried or pressed between sheets"
+        },
+        {
+          "id": "c",
+          "text": "Unless botanical illustrations avoided showing flowers, roots, or seed pods"
+        },
+        {
+          "id": "d",
+          "text": "Since identification guides were printed before anyone observed living plants"
+        },
+        {
+          "id": "e",
+          "text": "Working closely with naturalists and apothecaries during voyages of discovery"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Keşif yolculukları sırasında doğa bilimciler ve eczacılarla yakın çalışarak ('Working closely with...') bitki anatomisini doğrudan saha koleksiyonlarından çizmek tarihsel olarak doğrudur."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Whereas conventional concrete cures primarily through hydration reactions that release carbon dioxide during cement production, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "alternative low-clinker or geopolymer binders aim to cut embodied emissions in structural applications"
+        },
+        {
+          "id": "b",
+          "text": "cement manufacturing absorbs vast quantities of carbon dioxide automatically during mixing"
+        },
+        {
+          "id": "c",
+          "text": "geopolymer binders increase embodied carbon emissions whenever clinker content drops"
+        },
+        {
+          "id": "d",
+          "text": "conventional concrete requires no limestone calcination or thermal kiln energy"
+        },
+        {
+          "id": "e",
+          "text": "structural concrete never hardens when mixed with water and mineral aggregates"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Whereas' karşılaştırması, geleneksel çimento üretimindeki karbon emisyonuna karşın düşük klinkerli veya geopolimer bağlayıcıların yapısal uygulamalarda gömülü emisyonları azaltmayı hedeflemesiyle kurulur."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Soil moisture sensors placed at multiple depths are valuable in precision irrigation because ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "measuring soil moisture prevents farmers from ever adjusting watering schedules"
+        },
+        {
+          "id": "b",
+          "text": "they show whether water is actually reaching active root zones or draining past them unused"
+        },
+        {
+          "id": "c",
+          "text": "deep drainage below root zones increases crop water uptake during droughts"
+        },
+        {
+          "id": "d",
+          "text": "irrigation water always distributes evenly to every depth without soil variation"
+        },
+        {
+          "id": "e",
+          "text": "surface air temperature alone determines deep root-zone water availability in all soils"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Farklı derinliklere yerleştirilen nem sensörlerinin suyun aktif kök bölgesine ulaşıp ulaşmadığını veya kullanılmadan aşağı sızıp sızmadığını göstermesi değerini açıklar."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Not only do urban pocket parks provide quiet refuge from street noise, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "nor can small parks reduce surface heat inside densely built city blocks"
+        },
+        {
+          "id": "b",
+          "text": "yet permeable soil prevents rainwater from ever entering urban drainage networks"
+        },
+        {
+          "id": "c",
+          "text": "because city residents avoid small neighborhood green spaces during afternoons"
+        },
+        {
+          "id": "d",
+          "text": "so that street noise amplifies whenever benches and trees are installed"
+        },
+        {
+          "id": "e",
+          "text": "but they also create social gathering spots and permeable ground that absorbs light rainfall"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Not only do ...' yapısının paralel devamı 'but they also ...' ile sosyal buluşma alanları oluşturması ve hafif yağışı emen geçirgen zemin sunmasıdır."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Given that coastal mangrove belts attenuate wave energy before surges reach inland embankments, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "clearing coastal mangroves strengthens inland dikes against tropical storm surges"
+        },
+        {
+          "id": "b",
+          "text": "restoring degraded mangrove fringes offers a cost-effective complement to engineered sea defenses"
+        },
+        {
+          "id": "c",
+          "text": "engineered sea walls become completely unnecessary in every tidal lagoon"
+        },
+        {
+          "id": "d",
+          "text": "storm surges never strike coastlines where mangroves have been removed"
+        },
+        {
+          "id": "e",
+          "text": "mangrove roots have no effect on wave height or coastal sediment trapping"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Mangrov kuşaklarının dalga enerjisini sönümlemesi nedeniyle tahrip olmuş mangrov kıyılarını restore etmenin mühendislik savunmalarına maliyet etkin bir tamamlayıcı sunması mantıklı sonuçtur."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, hospital infection-control teams combine hand-hygiene audits with air-filtration monitoring and targeted surface disinfection.",
+      "options": [
+        {
+          "id": "a",
+          "text": "To curb healthcare-associated transmission across wards and intensive-care units"
+        },
+        {
+          "id": "b",
+          "text": "Because airborne particles never settle on hospital surfaces or medical equipment"
+        },
+        {
+          "id": "c",
+          "text": "Since healthcare-associated infections occur only outside hospitals"
+        },
+        {
+          "id": "d",
+          "text": "Although air filtration has no impact on indoor pathogen concentrations"
+        },
+        {
+          "id": "e",
+          "text": "Unless hand-hygiene audits increase pathogen spread inside intensive-care units"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Servisler ve yoğun bakım ünitelerinde sağlık hizmeti ilişkili bulaşmayı dizginlemek amacıyla ('To curb...') çok katmanlı önlemler alındığı açıklanır."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Software engineers write automated regression test suites so that ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "code changes can be merged without any automated verification"
+        },
+        {
+          "id": "b",
+          "text": "test suites slow down deployment pipelines without catching logic errors"
+        },
+        {
+          "id": "c",
+          "text": "developers never verify whether existing functionality still passes after refactoring"
+        },
+        {
+          "id": "d",
+          "text": "bugs remain hidden until customers report outages in production"
+        },
+        {
+          "id": "e",
+          "text": "new code changes do not silently break previously working features during releases"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'So that' amaç bağlacı, yeni kod değişikliklerinin sürümler sırasında önceden çalışan özellikleri sessizce bozmaması için otomatik regresyon testleri yazıldığını belirtir."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "No sooner had the seismic array recorded the offshore tremor than ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tsunami warning systems will deploy sensors across the basin next century"
+        },
+        {
+          "id": "b",
+          "text": "automated alerts dispatched sea-level warning messages to coastal emergency centers"
+        },
+        {
+          "id": "c",
+          "text": "the coastal emergency centers had already closed decades before seismographs existed"
+        },
+        {
+          "id": "d",
+          "text": "seismologists have never analyzed offshore fault movement in real time"
+        },
+        {
+          "id": "e",
+          "text": "ocean tides had prevented any sensor from detecting ground motion"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'No sooner had + V3 ... than + V2' kalıbına uygun olarak açık deniz sarsıntısı kaydedilir kaydedilmez otomatik uyarıların kıyı acil durum merkezlerine deniz seviyesi uyarı mesajları gönderdiğini anlatan Simple Past ('dispatched') cümlesi doğrudur."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "By pairing localized weather radar with urban drainage models, city authorities can anticipate street flooding before water accumulates in key intersections.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yerel hava radarını kentsel drenaj modelleriyle eşleştirerek belediye yetkilileri, kilit kavşaklarda su birikmeden önce sokak taşkınlarını öngörebilir."
+        },
+        {
+          "id": "b",
+          "text": "Belediye yetkilileri kilit kavşaklardaki su birikimini hızla giderebildiği için yerel hava radarına ve drenaj modellerine gerek duymaz."
+        },
+        {
+          "id": "c",
+          "text": "Kentsel drenaj modellerini yerel hava radarından ayırmak, sokak taşkınlarının kilit kavşaklarda birikmeden öngörülmesini sağlar."
+        },
+        {
+          "id": "d",
+          "text": "Sokak taşkınlarının öngörülmesi, yalnızca yağış kentsel drenaj sistemini tamamen tıkadığında mümkündür."
+        },
+        {
+          "id": "e",
+          "text": "Yerel hava radarı kentsel drenaj modelleriyle eşleştirilse bile belediye yetkilileri kilit kavşaklardaki su birikimini önleyemez."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'By pairing localized weather radar with urban drainage models' ve 'anticipate street flooding before water accumulates in key intersections' A seçeneğinde birebir çevrilmiştir."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Although digital twin simulations help engineers test facility layouts virtually, physical commissioning remains essential to verify real-world equipment performance.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tesis yerleşimlerinin sanal olarak test edilmesi, yalnızca ekipman performansı fiziksel olarak doğrulandıktan sonra mümkündür."
+        },
+        {
+          "id": "b",
+          "text": "Dijital ikiz simülasyonları mühendislerin tesis yerleşimlerini sanal olarak test etmesini sağladığı için fiziksel devreye almaya gerek kalmamıştır."
+        },
+        {
+          "id": "c",
+          "text": "Dijital ikiz simülasyonları mühendislerin tesis yerleşimlerini sanal olarak test etmesine yardımcı olsa da gerçek dünyadaki ekipman performansını doğrulamak için fiziksel devreye alma hâlâ şarttır."
+        },
+        {
+          "id": "d",
+          "text": "Fiziksel devreye alma gerçek dünyadaki ekipman performansını doğrulasa da dijital ikiz simülasyonları tesis yerleşimlerini test etmede yetersiz kalmaktadır."
+        },
+        {
+          "id": "e",
+          "text": "Gerçek dünyadaki ekipman performansını doğrulamak amacıyla dijital ikiz simülasyonları, fiziksel devreye almanın yerini almıştır."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Although' zıtlığı, 'test facility layouts virtually' ve 'physical commissioning remains essential to verify real-world equipment performance' C seçeneğinde eksiksiz yer alır."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Unless river basin authorities coordinate water allocations across upstream and downstream users, seasonal droughts will spark intensifying water disputes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nehir havzası yetkilileri yukarı ve aşağı havza kullanıcıları arasındaki su tahsislerini koordine etmedikçe, mevsimsel kuraklıklar giderek şiddetlenen su anlaşmazlıklarını tetikleyecektir."
+        },
+        {
+          "id": "b",
+          "text": "Yukarı ve aşağı havza kullanıcıları arasındaki su tahsisleri su anlaşmazlıklarını artırdığı için havza yetkilileri koordinasyonu durdurmalıdır."
+        },
+        {
+          "id": "c",
+          "text": "Nehir havzası yetkilileri yukarı ve aşağı havza kullanıcıları arasındaki su tahsislerini koordine etse bile mevsimsel kuraklıklar su anlaşmazlıklarını artıracaktır."
+        },
+        {
+          "id": "d",
+          "text": "Su anlaşmazlıklarının önlenmesi, yalnızca aşağı havza kullanıcılarının mevsimsel kuraklıklarda sudan tamamen vazgeçmesiyle mümkündür."
+        },
+        {
+          "id": "e",
+          "text": "Mevsimsel kuraklıklar su anlaşmazlıklarını tetiklemediği sürece nehir havzası yetkililerinin su tahsislerini koordine etmesine gerek yoktur."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Unless river basin authorities coordinate water allocations across upstream and downstream users' ve sonuç cümlesi A seçeneğinde anlam kaybı olmadan aktarılmıştır."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Çevresel DNA (eDNA) örneklemesi, türleri fiziksel olarak yakalamaya gerek kalmadan sudan veya topraktan genetik izler toplayarak biyoçeşitliliği daha az müdahaleyle izlemeyi sağlar.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Monitoring biodiversity without physical capture requires removing genetic traces from water and soil before eDNA sampling begins."
+        },
+        {
+          "id": "b",
+          "text": "Although environmental DNA (eDNA) sampling collects genetic traces from water and soil, it makes biodiversity monitoring far more intrusive."
+        },
+        {
+          "id": "c",
+          "text": "Genetic traces in water and soil disappear whenever environmental DNA (eDNA) sampling is used to monitor species."
+        },
+        {
+          "id": "d",
+          "text": "Environmental DNA (eDNA) sampling enables biodiversity to be monitored less intrusively by collecting genetic traces from water or soil without needing to capture species physically."
+        },
+        {
+          "id": "e",
+          "text": "Environmental DNA (eDNA) sampling prevents biodiversity monitoring by requiring researchers to capture every species physically from water and soil."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'genetik izler toplayarak' ('by collecting genetic traces from water or soil'), 'türleri fiziksel olarak yakalamaya gerek kalmadan' ('without needing to capture species physically') ve 'daha az müdahaleyle izlemeyi sağlar' ('enables biodiversity to be monitored less intrusively') D seçeneğinde birebir eşleşir."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Tarihsel ticaret kayıtlarının ve gümrük defterlerinin titizlikle incelenmesi, erken modern dönemde deniz aşırı limanlar arasındaki mal akışının mevsimsel dalgalanmalarını aydınlatmaktadır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Historical trade records and customs ledgers prevent historians from identifying seasonal fluctuations in goods between overseas ports during the early modern period."
+        },
+        {
+          "id": "b",
+          "text": "Seasonal fluctuations between overseas ports occurred only after customs ledgers stopped recording goods in the early modern period."
+        },
+        {
+          "id": "c",
+          "text": "Careful examination of historical trade records and customs ledgers illuminates seasonal fluctuations in the flow of goods between overseas ports in the early modern period."
+        },
+        {
+          "id": "d",
+          "text": "Illuminating seasonal fluctuations in early modern trade requires destroying customs ledgers and examining only modern shipping invoices."
+        },
+        {
+          "id": "e",
+          "text": "Although customs ledgers were kept in the early modern period, goods flowed at a constant rate between overseas ports without seasonal fluctuations."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Tarihsel ticaret kayıtlarının ve gümrük defterlerinin titizlikle incelenmesi' ('Careful examination of historical trade records and customs ledgers') ve 'erken modern dönemde deniz aşırı limanlar arasındaki mal akışının mevsimsel dalgalanmalarını aydınlatmaktadır' C seçeneğinde birebir eşleşir."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Kıyı sulak alanlarında tampon bölgeler ve geçirgen yüzeyler oluşturulmadıkça, yoğun yağışlar sırasında yüzey akışının ve kentsel taşkınların şiddeti giderek artacaktır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Permeable surfaces in coastal wetlands increase urban flooding during heavy rainfall whenever buffer zones are left untouched."
+        },
+        {
+          "id": "b",
+          "text": "Even when buffer zones and permeable surfaces are created in coastal wetlands, heavy rainfall eliminates all surface runoff and urban flooding immediately."
+        },
+        {
+          "id": "c",
+          "text": "Unless buffer zones and permeable surfaces are created in coastal wetlands, the severity of surface runoff and urban flooding will grow increasingly during heavy rainfall."
+        },
+        {
+          "id": "d",
+          "text": "Although heavy rainfall increases surface runoff, buffer zones and permeable surfaces cannot be built along coastal wetlands."
+        },
+        {
+          "id": "e",
+          "text": "Buffer zones in coastal wetlands are needed only after urban flooding and surface runoff stop rising during heavy storms."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'oluşturulmadıkça' ('Unless ... are created'), 'tampon bölgeler ve geçirgen yüzeyler' ('buffer zones and permeable surfaces') ve sonuç cümlesi C seçeneğinde eksiksiz çevrilmiştir."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "For generations, traditional dry-stone terrace walls carved along steep mountain slopes—such as those in the Andes and the Mediterranean—have enabled farmers to cultivate crops on terrain that would otherwise be too angled or unstable for plowing. By breaking slopes into a series of level steps, terrace walls slow downhill water runoff, trap fertile soil particles, and reduce shallow landslides during intense rainstorms. However, dry-stone structures rely on skilled masonry and periodic stone resetting rather than mortar; when rural depopulation leads to neglected maintenance, bulging or collapsed sections can channel concentrated water flows and trigger slope failure.",
+      "question_text": "How do dry-stone terrace walls benefit farming on steep mountain slopes?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They eliminate the need for any stone maintenance over centuries of abandonment."
+        },
+        {
+          "id": "b",
+          "text": "They accelerate downhill runoff so water clears fields before soaking in."
+        },
+        {
+          "id": "c",
+          "text": "They flatten entire mountain ranges into sea-level plains."
+        },
+        {
+          "id": "d",
+          "text": "They seal mountain slopes in concrete so rain never enters the soil."
+        },
+        {
+          "id": "e",
+          "text": "They create flatter farming steps, slow downhill runoff, retain fertile soil, and curb shallow landslides."
+        }
+      ],
+      "correct": "e",
+      "explanation": "İlk iki cümlede teras duvarlarının dik yamaçları kademeli basamaklara böldüğü, aşağı yönlü su akışını yavaşlattığı, verimli toprağı tuttuğu ve yoğun yağışlarda yüzeysel heyelanları azalttığı belirtilir."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "For generations, traditional dry-stone terrace walls carved along steep mountain slopes—such as those in the Andes and the Mediterranean—have enabled farmers to cultivate crops on terrain that would otherwise be too angled or unstable for plowing. By breaking slopes into a series of level steps, terrace walls slow downhill water runoff, trap fertile soil particles, and reduce shallow landslides during intense rainstorms. However, dry-stone structures rely on skilled masonry and periodic stone resetting rather than mortar; when rural depopulation leads to neglected maintenance, bulging or collapsed sections can channel concentrated water flows and trigger slope failure.",
+      "question_text": "What happens when dry-stone terraces are left unmaintained due to rural depopulation?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bulging or collapsed walls can focus water flows and provoke slope instability or failure."
+        },
+        {
+          "id": "b",
+          "text": "Soil fertility increases faster than when terraces are actively tended."
+        },
+        {
+          "id": "c",
+          "text": "Mortar bonds automatically harden and keep walls intact for millennia without care."
+        },
+        {
+          "id": "d",
+          "text": "Mountain slopes become completely immune to heavy rainfall and erosion."
+        },
+        {
+          "id": "e",
+          "text": "Steep slopes turn into level valleys without any landslides."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Son cümlede kırsal nüfus azalmasıyla bakım ihmal edildiğinde şişen veya çöken bölümlerin yoğunlaşmış su akışlarını yönlendirip yamaç kaymasını/bozulmasını tetikleyebileceği ifade edilir."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "For generations, traditional dry-stone terrace walls carved along steep mountain slopes—such as those in the Andes and the Mediterranean—have enabled farmers to cultivate crops on terrain that would otherwise be too angled or unstable for plowing. By breaking slopes into a series of level steps, terrace walls slow downhill water runoff, trap fertile soil particles, and reduce shallow landslides during intense rainstorms. However, dry-stone structures rely on skilled masonry and periodic stone resetting rather than mortar; when rural depopulation leads to neglected maintenance, bulging or collapsed sections can channel concentrated water flows and trigger slope failure.",
+      "question_text": "What structural feature distinguishes dry-stone walls according to the final sentence?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They require no skill to stack on steep gradients."
+        },
+        {
+          "id": "b",
+          "text": "They are constructed solely from imported marble blocks."
+        },
+        {
+          "id": "c",
+          "text": "They use reinforced steel beams and poured concrete foundations."
+        },
+        {
+          "id": "d",
+          "text": "They remain permanently fixed once laid without ever needing stone resetting."
+        },
+        {
+          "id": "e",
+          "text": "They are built without mortar, depending on skilled stone placement and periodic resetting."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Son cümlede kuru taş duvarların harç yerine usta taş işçiliğine ve taşların periyodik olarak yeniden yerleştirilmesine dayandığı belirtilir."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "For generations, traditional dry-stone terrace walls carved along steep mountain slopes—such as those in the Andes and the Mediterranean—have enabled farmers to cultivate crops on terrain that would otherwise be too angled or unstable for plowing. By breaking slopes into a series of level steps, terrace walls slow downhill water runoff, trap fertile soil particles, and reduce shallow landslides during intense rainstorms. However, dry-stone structures rely on skilled masonry and periodic stone resetting rather than mortar; when rural depopulation leads to neglected maintenance, bulging or collapsed sections can channel concentrated water flows and trigger slope failure.",
+      "question_text": "The word 'depopulation' in the passage refers to ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "the expansion of irrigated farmland"
+        },
+        {
+          "id": "b",
+          "text": "the planting of new forest orchards"
+        },
+        {
+          "id": "c",
+          "text": "an increase in mountain rainfall"
+        },
+        {
+          "id": "d",
+          "text": "a decline in the number of people living in an area"
+        },
+        {
+          "id": "e",
+          "text": "a sudden surge in urban tourism"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Kırsal kesimdeki nüfus azalmasını ifade eden 'depopulation' sözcüğü 'a decline in the number of people living in an area' anlamına gelir."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r2",
+      "passage": "In supply-chain management, safety stock refers to extra inventory held above expected demand to buffer against uncertainties such as supplier delays, transport disruptions, or sudden spikes in customer orders. Holding excessive safety stock ties up working capital and increases warehousing costs, whereas holding too little exposes operations to stockouts, line stoppages, and lost sales. Modern inventory systems calibrate safety stock dynamically using demand volatility, lead-time variability, and target service-level goals rather than relying on static rules of thumb. Yet geopolitical disruptions and extreme weather can still test buffer assumptions when multiple suppliers are affected simultaneously.",
+      "question_text": "What is the primary purpose of holding safety stock in a supply chain?",
+      "options": [
+        {
+          "id": "a",
+          "text": "To eliminate all warehousing costs and free up unlimited working capital"
+        },
+        {
+          "id": "b",
+          "text": "To guarantee that customer demand never fluctuates across seasons"
+        },
+        {
+          "id": "c",
+          "text": "To replace lead-time tracking with permanent factory shutdowns"
+        },
+        {
+          "id": "d",
+          "text": "To ensure warehouses remain completely empty at all times"
+        },
+        {
+          "id": "e",
+          "text": "To protect operations against uncertainties like supplier delays, transport issues, or demand surges"
+        }
+      ],
+      "correct": "e",
+      "explanation": "İlk cümlede emniyet stoğunun tedarikçi gecikmeleri, taşıma aksaklıkları veya müşteri siparişlerindeki ani artışlar gibi belirsizliklere karşı tampon sağlamak için tutulduğu belirtilir."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "In supply-chain management, safety stock refers to extra inventory held above expected demand to buffer against uncertainties such as supplier delays, transport disruptions, or sudden spikes in customer orders. Holding excessive safety stock ties up working capital and increases warehousing costs, whereas holding too little exposes operations to stockouts, line stoppages, and lost sales. Modern inventory systems calibrate safety stock dynamically using demand volatility, lead-time variability, and target service-level goals rather than relying on static rules of thumb. Yet geopolitical disruptions and extreme weather can still test buffer assumptions when multiple suppliers are affected simultaneously.",
+      "question_text": "What trade-off is described in the second sentence?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Warehousing costs fall whenever working capital is frozen in excess inventory."
+        },
+        {
+          "id": "b",
+          "text": "Too much safety stock locks up capital and raises storage costs, while too little risks stockouts, stoppages, and lost sales."
+        },
+        {
+          "id": "c",
+          "text": "Too much safety stock causes lost sales, while too little lowers warehousing costs to zero."
+        },
+        {
+          "id": "d",
+          "text": "Line stoppages occur only when inventory exceeds maximum warehouse capacity."
+        },
+        {
+          "id": "e",
+          "text": "Holding zero safety stock guarantees uninterrupted production during delays."
+        }
+      ],
+      "correct": "b",
+      "explanation": "İkinci cümlede aşırı emniyet stoğunun işletme sermayesini bağlayıp depo maliyetini artırdığı, çok az stoğun ise stok tükenmesi, hat duruşu ve satış kaybı riski doğurduğu karşılaştırılır."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "In supply-chain management, safety stock refers to extra inventory held above expected demand to buffer against uncertainties such as supplier delays, transport disruptions, or sudden spikes in customer orders. Holding excessive safety stock ties up working capital and increases warehousing costs, whereas holding too little exposes operations to stockouts, line stoppages, and lost sales. Modern inventory systems calibrate safety stock dynamically using demand volatility, lead-time variability, and target service-level goals rather than relying on static rules of thumb. Yet geopolitical disruptions and extreme weather can still test buffer assumptions when multiple suppliers are affected simultaneously.",
+      "question_text": "Which variables do modern inventory systems use to adjust safety stock dynamically?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Supplier count alone without measuring delivery delays"
+        },
+        {
+          "id": "b",
+          "text": "Fixed monthly guesses without statistical variation"
+        },
+        {
+          "id": "c",
+          "text": "Historical weather forecasts and political election calendars alone"
+        },
+        {
+          "id": "d",
+          "text": "Warehouse paint color and employee shift lengths"
+        },
+        {
+          "id": "e",
+          "text": "Demand volatility, lead-time variability, and target service-level objectives"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Üçüncü cümlede modern envanter sistemlerinin talep oynaklığı, tedarik süresi değişkenliği ve hedef hizmet seviyesi hedeflerini kullanarak emniyet stoğunu dinamik olarak kalibre ettiği yazmaktadır."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "In supply-chain management, safety stock refers to extra inventory held above expected demand to buffer against uncertainties such as supplier delays, transport disruptions, or sudden spikes in customer orders. Holding excessive safety stock ties up working capital and increases warehousing costs, whereas holding too little exposes operations to stockouts, line stoppages, and lost sales. Modern inventory systems calibrate safety stock dynamically using demand volatility, lead-time variability, and target service-level goals rather than relying on static rules of thumb. Yet geopolitical disruptions and extreme weather can still test buffer assumptions when multiple suppliers are affected simultaneously.",
+      "question_text": "What is the main focus of the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The role, trade-offs, dynamic calibration, and real-world limits of safety stock in supply chains"
+        },
+        {
+          "id": "b",
+          "text": "How to build automated warehouses without software or inventory data"
+        },
+        {
+          "id": "c",
+          "text": "The legal history of international shipping contracts"
+        },
+        {
+          "id": "d",
+          "text": "Why customer orders always arrive at identical intervals every year"
+        },
+        {
+          "id": "e",
+          "text": "How to eliminate all suppliers from manufacturing operations"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Parça emniyet stoğunun işlevini, maliyet-risk dengesini, dinamik hesaplamasını ve çoklu tedarikçi şoklarındaki sınırlarını ele alır."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Boreal forests—or taiga—form a vast circumpolar belt of coniferous trees across subarctic North America and Eurasia, storing huge reserves of carbon in living biomass, forest floor litter, and cold soils. Because low temperatures slow microbial decomposition, organic matter accumulates over long periods, making boreal soils major terrestrial carbon reservoirs. However, warming temperatures are lengthening growing seasons in some northern areas while increasing wildfire frequency, insect outbreaks, and permafrost thaw in others. Whether boreal regions act as net carbon sinks or net sources in coming decades depends on the balance between enhanced tree growth and disturbances such as fire and permafrost loss.",
+      "question_text": "Why do boreal soils accumulate large amounts of organic carbon according to the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Microbes decompose organic matter ten times faster in subarctic soils than in deserts."
+        },
+        {
+          "id": "b",
+          "text": "Frequent summer wildfires rapidly convert all soil carbon into fertile ash without losses."
+        },
+        {
+          "id": "c",
+          "text": "Boreal forests consist entirely of deciduous trees that shed leaves every week."
+        },
+        {
+          "id": "d",
+          "text": "Tropical rainfall washes vast amounts of humus into subarctic soils every month."
+        },
+        {
+          "id": "e",
+          "text": "Cold temperatures slow down microbial decomposition, allowing organic matter to build up over time."
+        }
+      ],
+      "correct": "e",
+      "explanation": "İkinci cümlede düşük sıcaklıkların mikrobiyal ayrışmayı yavaşlatması nedeniyle organik maddenin uzun sürede biriktiği ve boreal toprakların başlıca karasal karbon rezervuarları haline geldiği belirtilir."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Boreal forests—or taiga—form a vast circumpolar belt of coniferous trees across subarctic North America and Eurasia, storing huge reserves of carbon in living biomass, forest floor litter, and cold soils. Because low temperatures slow microbial decomposition, organic matter accumulates over long periods, making boreal soils major terrestrial carbon reservoirs. However, warming temperatures are lengthening growing seasons in some northern areas while increasing wildfire frequency, insect outbreaks, and permafrost thaw in others. Whether boreal regions act as net carbon sinks or net sources in coming decades depends on the balance between enhanced tree growth and disturbances such as fire and permafrost loss.",
+      "question_text": "Which climate-related changes are affecting boreal regions according to the third sentence?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rapid cooling of subarctic soils that halts all plant growth year-round"
+        },
+        {
+          "id": "b",
+          "text": "Longer growing seasons in some northern areas alongside more frequent wildfires, insect outbreaks, and permafrost thaw in others"
+        },
+        {
+          "id": "c",
+          "text": "Permanent disappearance of all winter snow across the entire Arctic Circle"
+        },
+        {
+          "id": "d",
+          "text": "Complete cessation of insect activity and forest fires across Eurasia"
+        },
+        {
+          "id": "e",
+          "text": "Replacement of all coniferous trees with desert cacti"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Üçüncü cümlede ısınan sıcaklıkların bazı kuzey bölgelerinde büyüme mevsimini uzattığı, diğerlerinde ise orman yangını sıklığını, böcek salgınlarını ve permafrost erimesini artırdığı belirtilir."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Boreal forests—or taiga—form a vast circumpolar belt of coniferous trees across subarctic North America and Eurasia, storing huge reserves of carbon in living biomass, forest floor litter, and cold soils. Because low temperatures slow microbial decomposition, organic matter accumulates over long periods, making boreal soils major terrestrial carbon reservoirs. However, warming temperatures are lengthening growing seasons in some northern areas while increasing wildfire frequency, insect outbreaks, and permafrost thaw in others. Whether boreal regions act as net carbon sinks or net sources in coming decades depends on the balance between enhanced tree growth and disturbances such as fire and permafrost loss.",
+      "question_text": "What determines whether boreal regions will serve as net carbon sinks or net sources in coming decades?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The speed at which microbes freeze inside dry desert sands"
+        },
+        {
+          "id": "b",
+          "text": "Whether coniferous trees stop photosynthesizing during summer daylight"
+        },
+        {
+          "id": "c",
+          "text": "The thickness of ocean ice in the southern hemisphere"
+        },
+        {
+          "id": "d",
+          "text": "The balance between increased tree growth and disturbances like wildfires and permafrost thaw"
+        },
+        {
+          "id": "e",
+          "text": "The number of commercial airports built along subarctic coastlines"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Son cümlede boreal bölgelerin önümüzdeki on yıllarda net karbon yutağı mı yoksa net kaynak mı olacağının artan ağaç büyümesi ile yangın ve permafrost kaybı gibi bozulmalar arasındaki dengeye bağlı olduğu belirtilir."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Boreal forests—or taiga—form a vast circumpolar belt of coniferous trees across subarctic North America and Eurasia, storing huge reserves of carbon in living biomass, forest floor litter, and cold soils. Because low temperatures slow microbial decomposition, organic matter accumulates over long periods, making boreal soils major terrestrial carbon reservoirs. However, warming temperatures are lengthening growing seasons in some northern areas while increasing wildfire frequency, insect outbreaks, and permafrost thaw in others. Whether boreal regions act as net carbon sinks or net sources in coming decades depends on the balance between enhanced tree growth and disturbances such as fire and permafrost loss.",
+      "question_text": "The word 'circumpolar' in the opening sentence is closest in meaning to ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "encircling a polar region"
+        },
+        {
+          "id": "b",
+          "text": "located along the equator"
+        },
+        {
+          "id": "c",
+          "text": "submerged beneath deep oceans"
+        },
+        {
+          "id": "d",
+          "text": "restricted to a single island"
+        },
+        {
+          "id": "e",
+          "text": "artificially planted in greenhouses"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Kutup bölgesini çevreleyen geniş kuşağı niteleyen 'circumpolar' sözcüğü 'encircling a polar region' anlamına gelir."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r4",
+      "passage": "In museum conservation, preventive care seeks to slow artifact deterioration by managing environmental conditions—such as relative humidity, temperature swings, light exposure, and pest risks—across storage and exhibition spaces. Sudden relative humidity shifts can cause wood, ivory, and painted panels to swell and shrink repeatedly, leading to warping, flaking paint, or joint failure. Rather than relying solely on costly emergency restoration after damage occurs, preventive conservation monitors microclimates continuously, uses UV-filtering glazing, and enforces integrated pest management. Balancing ideal preservation conditions with visitor comfort and energy efficiency remains an ongoing operational priority.",
+      "question_text": "What is the goal of preventive care in museum conservation according to the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "To eliminate all climate monitoring inside museum storage rooms"
+        },
+        {
+          "id": "b",
+          "text": "To replace preventive measures with frequent emergency chemical treatments"
+        },
+        {
+          "id": "c",
+          "text": "To reduce artifact decay by controlling environmental factors like humidity, temperature shifts, light, and pests"
+        },
+        {
+          "id": "d",
+          "text": "To repair artifacts only after severe structural collapse has already occurred"
+        },
+        {
+          "id": "e",
+          "text": "To expose paintings to bright ultraviolet light to accelerate drying"
+        }
+      ],
+      "correct": "c",
+      "explanation": "İlk cümlede koruyucu bakımın (preventive care) depolama ve sergi alanlarında bağıl nem, sıcaklık dalgalanmaları, ışık maruziyeti ve haşere riskleri gibi çevresel koşulları yöneterek eser bozulmasını yavaşlatmayı amaçladığı belirtilir."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r4",
+      "passage": "In museum conservation, preventive care seeks to slow artifact deterioration by managing environmental conditions—such as relative humidity, temperature swings, light exposure, and pest risks—across storage and exhibition spaces. Sudden relative humidity shifts can cause wood, ivory, and painted panels to swell and shrink repeatedly, leading to warping, flaking paint, or joint failure. Rather than relying solely on costly emergency restoration after damage occurs, preventive conservation monitors microclimates continuously, uses UV-filtering glazing, and enforces integrated pest management. Balancing ideal preservation conditions with visitor comfort and energy efficiency remains an ongoing operational priority.",
+      "question_text": "How can rapid fluctuations in relative humidity damage museum objects?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They keep painted surfaces completely rigid under all moisture conditions."
+        },
+        {
+          "id": "b",
+          "text": "They prevent wooden joints from ever expanding or contracting in damp air."
+        },
+        {
+          "id": "c",
+          "text": "They can make wood, ivory, and painted panels swell and shrink repeatedly, causing warping, paint flaking, or joint failure."
+        },
+        {
+          "id": "d",
+          "text": "They remove dust and pests from exhibition cases automatically."
+        },
+        {
+          "id": "e",
+          "text": "They strengthen fragile ivory fibers without altering object dimensions."
+        }
+      ],
+      "correct": "c",
+      "explanation": "İkinci cümlede ani bağıl nem değişimlerinin ahşap, fildişi ve boyalı panellerin tekrar tekrar şişip büzülmesine yol açarak çarpılmaya, boya dökülmesine veya bağlantı bozulmalarına neden olduğu yazmaktadır."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r4",
+      "passage": "In museum conservation, preventive care seeks to slow artifact deterioration by managing environmental conditions—such as relative humidity, temperature swings, light exposure, and pest risks—across storage and exhibition spaces. Sudden relative humidity shifts can cause wood, ivory, and painted panels to swell and shrink repeatedly, leading to warping, flaking paint, or joint failure. Rather than relying solely on costly emergency restoration after damage occurs, preventive conservation monitors microclimates continuously, uses UV-filtering glazing, and enforces integrated pest management. Balancing ideal preservation conditions with visitor comfort and energy efficiency remains an ongoing operational priority.",
+      "question_text": "Which practices are listed as part of preventive conservation in the third sentence?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Maintaining extreme humidity swings to test material elasticity"
+        },
+        {
+          "id": "b",
+          "text": "Ignoring pest risks until insect colonies destroy collection storage"
+        },
+        {
+          "id": "c",
+          "text": "Substituting emergency restoration for all routine environmental checks"
+        },
+        {
+          "id": "d",
+          "text": "Continuous microclimate monitoring, UV-filtering glazing, and integrated pest management"
+        },
+        {
+          "id": "e",
+          "text": "Removing all climate sensors and opening windows to unfiltered sunlight"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Üçüncü cümlede koruyucu bakımın mikroiklimleri sürekli izleme, UV filtreli camlama kullanma ve entegre haşere yönetimi uygulama yöntemlerini içerdiği ifade edilir."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "In museum conservation, preventive care seeks to slow artifact deterioration by managing environmental conditions—such as relative humidity, temperature swings, light exposure, and pest risks—across storage and exhibition spaces. Sudden relative humidity shifts can cause wood, ivory, and painted panels to swell and shrink repeatedly, leading to warping, flaking paint, or joint failure. Rather than relying solely on costly emergency restoration after damage occurs, preventive conservation monitors microclimates continuously, uses UV-filtering glazing, and enforces integrated pest management. Balancing ideal preservation conditions with visitor comfort and energy efficiency remains an ongoing operational priority.",
+      "question_text": "What operational balance does the final sentence highlight?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sacrificing artifact safety whenever visitor comfort rises slightly"
+        },
+        {
+          "id": "b",
+          "text": "Aligning ideal artifact preservation conditions with visitor comfort and energy efficiency"
+        },
+        {
+          "id": "c",
+          "text": "Ignoring energy efficiency because museums consume no electricity"
+        },
+        {
+          "id": "d",
+          "text": "Closing museums permanently to avoid paying for lighting or climate control"
+        },
+        {
+          "id": "e",
+          "text": "Prioritizing energy waste over both visitor comfort and artifact safety"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Son cümlede ideal koruma koşulları ile ziyaretçi konforu ve enerji verimliliği arasında denge kurmanın süregelen bir operasyonel öncelik olduğu belirtilir."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r5",
+      "passage": "In urban design, 'walkability' describes how friendly an environment is to walking—shaped by sidewalk continuity and width, safe street crossings, shade, seating, and proximity to everyday destinations such as groceries, schools, and transit stops. Neighborhoods with high walkability often support lower short-trip car reliance, more incidental social interaction, and higher levels of daily physical activity among residents of varying ages. However, walkability is not uniform within a single city; wide multi-lane arterials, missing curb ramps, or harsh weather exposure can create barriers even a few blocks from walkable town centers.",
+      "question_text": "Which environmental features contribute to high walkability according to the opening sentence?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Banning walking outside enclosed shopping malls"
+        },
+        {
+          "id": "b",
+          "text": "Missing curb ramps and isolated suburban cul-de-sacs far from services"
+        },
+        {
+          "id": "c",
+          "text": "Continuous wide sidewalks, safe crossings, shade, seating, and nearby everyday destinations like shops, schools, and transit"
+        },
+        {
+          "id": "d",
+          "text": "Wide multi-lane highways with no pedestrian crossings or shade trees"
+        },
+        {
+          "id": "e",
+          "text": "Complete absence of benches, crosswalks, or neighborhood shops"
+        }
+      ],
+      "correct": "c",
+      "explanation": "İlk cümlede yürünebilirliğin kaldırım sürekliliği ve genişliği, güvenli yaya geçitleri, gölge, oturma alanları ve market, okul, durak gibi günlük hedeflere yakınlıkla şekillendiği belirtilir."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r5",
+      "passage": "In urban design, 'walkability' describes how friendly an environment is to walking—shaped by sidewalk continuity and width, safe street crossings, shade, seating, and proximity to everyday destinations such as groceries, schools, and transit stops. Neighborhoods with high walkability often support lower short-trip car reliance, more incidental social interaction, and higher levels of daily physical activity among residents of varying ages. However, walkability is not uniform within a single city; wide multi-lane arterials, missing curb ramps, or harsh weather exposure can create barriers even a few blocks from walkable town centers.",
+      "question_text": "Which outcomes are associated with walkable neighborhoods in the second sentence?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lower physical activity across all age groups compared with car-only suburbs"
+        },
+        {
+          "id": "b",
+          "text": "Higher car dependency for every short errand and complete social isolation"
+        },
+        {
+          "id": "c",
+          "text": "Reduced reliance on cars for short trips, more casual social contact, and greater daily physical activity"
+        },
+        {
+          "id": "d",
+          "text": "Uniformly flat weather conditions throughout every season"
+        },
+        {
+          "id": "e",
+          "text": "Elimination of all public transit stops within walking distance"
+        }
+      ],
+      "correct": "c",
+      "explanation": "İkinci cümlede yüksek yürünebilirliğe sahip mahallelerin kısa yolculuklarda araç bağımlılığını azalttığı, tesadüfi sosyal etkileşimi ve günlük fiziksel aktiviteyi artırdığı yazmaktadır."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r5",
+      "passage": "In urban design, 'walkability' describes how friendly an environment is to walking—shaped by sidewalk continuity and width, safe street crossings, shade, seating, and proximity to everyday destinations such as groceries, schools, and transit stops. Neighborhoods with high walkability often support lower short-trip car reliance, more incidental social interaction, and higher levels of daily physical activity among residents of varying ages. However, walkability is not uniform within a single city; wide multi-lane arterials, missing curb ramps, or harsh weather exposure can create barriers even a few blocks from walkable town centers.",
+      "question_text": "Why does the author note that walkability varies within a single city?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because curb ramps prevent pedestrians from crossing streets safely"
+        },
+        {
+          "id": "b",
+          "text": "Because features like wide multi-lane roads, missing curb ramps, or harsh weather can block walking even near walkable areas"
+        },
+        {
+          "id": "c",
+          "text": "Because weather affects only cars rather than people on foot"
+        },
+        {
+          "id": "d",
+          "text": "Because town centers never contain shops or transit stops"
+        },
+        {
+          "id": "e",
+          "text": "Because every street in a city has identical crossings, ramps, and shade"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Son cümlede yürünebilir ilçe merkezlerinden birkaç blok ötede bile geniş çok şeritli ana yolların, eksik kaldırım rampalarının veya sert hava koşullarının engel yaratabildiği belirtilir."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r5",
+      "passage": "In urban design, 'walkability' describes how friendly an environment is to walking—shaped by sidewalk continuity and width, safe street crossings, shade, seating, and proximity to everyday destinations such as groceries, schools, and transit stops. Neighborhoods with high walkability often support lower short-trip car reliance, more incidental social interaction, and higher levels of daily physical activity among residents of varying ages. However, walkability is not uniform within a single city; wide multi-lane arterials, missing curb ramps, or harsh weather exposure can create barriers even a few blocks from walkable town centers.",
+      "question_text": "The word 'incidental' in the second sentence is closest in meaning to ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "financial and commercial"
+        },
+        {
+          "id": "b",
+          "text": "rare and impossible"
+        },
+        {
+          "id": "c",
+          "text": "mandatory and formal"
+        },
+        {
+          "id": "d",
+          "text": "casual and unplanned"
+        },
+        {
+          "id": "e",
+          "text": "harmful and violent"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Yolda karşılaşma ve sohbet gibi plansız/kendiliğinden gelişen etkileşimleri niteleyen 'incidental' sözcüğü 'casual and unplanned' ile eş anlamlıdır."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Barış: Why did our web application show stale session data to a few users right after we rolled out Redis caching?\nDeniz: ----\nBarış: Good catch—including user-specific and versioned keys in our cache naming scheme will prevent cross-session collisions.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Stale session data occurs only when caching is completely turned off."
+        },
+        {
+          "id": "b",
+          "text": "Redis caches never store session data or serve responses faster than disk databases."
+        },
+        {
+          "id": "c",
+          "text": "Generic cache keys automatically separate every user's data with zero overlap."
+        },
+        {
+          "id": "d",
+          "text": "Cache versioning slows down reads by deleting all memory permanently."
+        },
+        {
+          "id": "e",
+          "text": "Cache keys might have been too generic, causing one user's cached response or an older schema version to be served to another."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Barış'ın önbellek adlandırma şemasına kullanıcıya özel ve sürümlü anahtarlar ekleme yanıtı, Deniz'in önbellek anahtarlarının fazla genel olmasının başka bir kullanıcıya veya eski şemaya ait yanıt sunulmasına yol açabileceği tespitine doğrudan yanıttır."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Prof. Aydın: Your methodology section explains how you collected the data, but it does not explain why you chose that sample size.\nÖğrenci: How should I justify the sample size?\nProf. Aydın: ----\nÖğrenci: Got it—linking the sample size to expected effect size, statistical power, and practical fieldwork constraints will make the rationale clear.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Explain your sample size in terms of statistical power calculations, expected effect size, and realistic sampling constraints rather than leaving it arbitrary."
+        },
+        {
+          "id": "b",
+          "text": "Replace statistical reasoning with personal opinions about the topic."
+        },
+        {
+          "id": "c",
+          "text": "Delete the sample size entirely so reviewers cannot question it."
+        },
+        {
+          "id": "d",
+          "text": "Claim that every sample size has identical statistical power regardless of variance."
+        },
+        {
+          "id": "e",
+          "text": "Pick a random number without mentioning power, variability, or study feasibility."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Öğrencinin örneklem büyüklüğünü beklenen etki büyüklüğü, istatistiksel güç ve saha kısıtlarıyla ilişkilendirme yanıtı, Prof. Aydın'ın istatistiksel güç hesapları, etki büyüklüğü ve kısıtlarla gerekçelendirme önerisiyle birebir örtüşür."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Esra: Why do botanists warn against planting non-native ornamental shrubs near protected nature reserves?\nTarık: ----\nEsra: Right—birds and wind can carry seeds across reserve boundaries, allowing invasive plants to crowd out native flora.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ornamental shrubs grow only inside sterile indoor laboratories."
+        },
+        {
+          "id": "b",
+          "text": "Non-native shrubs always shrink in size and vanish completely outside garden borders."
+        },
+        {
+          "id": "c",
+          "text": "Birds and wind never disperse plant seeds across reserve boundaries."
+        },
+        {
+          "id": "d",
+          "text": "Some ornamentals spread easily beyond garden fences and outcompete native species for light, water, and soil nutrients."
+        },
+        {
+          "id": "e",
+          "text": "Native flora always crowds out invasive plants without any ecological impact."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Esra'nın kuşların ve rüzgârın tohumları koruma sınırlarının ötesine taşıyıp istilacı bitkilerin yerel florayı bastırmasına yol açabileceği yorumu, Tarık'ın bazı süs bitkilerinin bahçe sınırlarının ötesine yayılıp yerel türlerle ışık, su ve besin için rekabet etmesi açıklamasına dayanır."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Kaan: Our municipal water utility added acoustic leak correlators along older cast-iron mains last winter.\nNihal: Did they locate hidden leaks before water surfaced?\nKaan: ----\nNihal: That makes sense—catching underground leaks early saves treated water and prevents road undermining.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yes—by measuring sound travel times along pipes between sensors, crews pinpointed subterranean leaks before pavements sank."
+        },
+        {
+          "id": "b",
+          "text": "Underground water leaks never weaken road foundations beneath asphalt."
+        },
+        {
+          "id": "c",
+          "text": "Cast-iron water mains never develop underground leaks over decades of service."
+        },
+        {
+          "id": "d",
+          "text": "No—acoustic sensors only detect leaks after water floods entire city squares for weeks."
+        },
+        {
+          "id": "e",
+          "text": "Sound travels infinitely slowly through metal pipes so leaks cannot be located."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Nihal'in yeraltı sızıntılarını erken yakalamanın arıtılmış suyu koruduğu ve yolun altının oyulmasını önlediği yanıtı, Kaan'ın sensörler arası ses varış sürelerini ölçerek kaldırımlar çökmeden sızıntıları noktasal tespit ettikleri açıklamasından çıkar."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Berna: Why did the archival team create low-resolution thumbnail previews alongside uncompressed master scans for researchers?\nDr. Öztürk: ----\nBerna: So scholars can browse and filter collections quickly over standard connections before downloading massive master files.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Low-resolution thumbnails contain more microscopic detail than uncompressed master scans."
+        },
+        {
+          "id": "b",
+          "text": "Researchers prefer waiting hours to download huge files for every single page they reject."
+        },
+        {
+          "id": "c",
+          "text": "Uncompressed master scans cannot be stored safely in archival repositories."
+        },
+        {
+          "id": "d",
+          "text": "Filtering collections is impossible once thumbnails are generated."
+        },
+        {
+          "id": "e",
+          "text": "Massive uncompressed master files can be slow to preview online, whereas lightweight thumbnails speed up initial discovery and selection."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Berna'nın araştırmacıların büyük ana dosyaları indirmeden önce koleksiyonlara hızla göz atıp filtreleme yapabilmesi çıkarımı, Dr. Öztürk'ün büyük sıkıştırılmamış dosyaların çevrimiçi önizlemesinin yavaş olabildiği, hafif küçük resimlerinse ilk keşfi hızlandırdığı açıklamasıyla uyumludur."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Only after technicians replaced the faulty pressure transducers did boiler steam output stabilize across all shifts.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Technicians replaced the pressure transducers without ever checking whether boiler steam output stabilized."
+        },
+        {
+          "id": "b",
+          "text": "Boiler steam output remained unstable across all shifts even after technicians replaced the faulty transducers."
+        },
+        {
+          "id": "c",
+          "text": "Boiler steam output had already stabilized across all shifts long before technicians replaced the faulty pressure transducers."
+        },
+        {
+          "id": "d",
+          "text": "Replacing the faulty pressure transducers caused boiler steam output to fluctuate wildly during every shift."
+        },
+        {
+          "id": "e",
+          "text": "Boiler steam output became steady across every shift only once technicians installed new pressure transducers to replace the defective ones."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Only after X did Y' devrik zaman yapısı E seçeneğinde 'Y only once X' ile anlam ve zaman açısından birebir eşleşir."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Although rooftop solar installations generate clean electricity during sunny hours, balancing evening demand peaks still requires storage, demand flexibility, or dispatchable power.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Energy storage and demand flexibility are unnecessary because electricity demand never peaks in the evening."
+        },
+        {
+          "id": "b",
+          "text": "While solar panels on roofs produce clean power when sunlight is available, meeting evening demand peaks still calls for energy storage, flexible demand, or dispatchable generation."
+        },
+        {
+          "id": "c",
+          "text": "Sunny hours produce no clean electricity from rooftop solar installations in residential areas."
+        },
+        {
+          "id": "d",
+          "text": "Rooftop solar panels supply sufficient electricity during evening demand peaks without any storage or dispatchable backup."
+        },
+        {
+          "id": "e",
+          "text": "Evening demand peaks disappear whenever rooftop solar panels are disconnected from the grid."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Although' zıtlığı ('While'), 'generate clean electricity during sunny hours' ve 'balancing evening demand peaks still requires...' B seçeneğinde tam karşılığını bulur."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Had urban planners not preserved riparian buffer strips along the river corridor, streambank erosion and nutrient runoff into the bay would have been far worse.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Streambank erosion occurred only where riparian buffer strips were widest along the river."
+        },
+        {
+          "id": "b",
+          "text": "Nutrient runoff into the bay increased solely because riparian buffer strips were kept intact."
+        },
+        {
+          "id": "c",
+          "text": "Riparian buffer strips have no effect on streambank erosion or nutrient runoff entering coastal bays."
+        },
+        {
+          "id": "d",
+          "text": "Preserving vegetated river-corridor buffer strips limited streambank erosion and bay nutrient runoff because planners protected those strips."
+        },
+        {
+          "id": "e",
+          "text": "Urban planners cleared riparian buffer strips along the river, which eliminated all erosion and nutrient runoff into the bay."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Nehir koridoru boyunca kıyı tampon şeritleri korunmamış olsaydı kıyı erozyonunun ve koya besin akışının çok daha kötü olacağını anlatan Type 3 koşul cümlesi, D seçeneğinde bu şeritlerin korunmasının bu kötüleşmeyi sınırladığı gerçeğiyle eş anlamlı kurulmuştur."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "So inexpensive have microcontrollers and wireless sensors become that small farms can now automate greenhouse humidity and irrigation monitoring at low cost.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wireless sensors became affordable only in greenhouses that prohibit irrigation monitoring."
+        },
+        {
+          "id": "b",
+          "text": "Greenhouse irrigation costs rise whenever small farms deploy inexpensive microcontrollers."
+        },
+        {
+          "id": "c",
+          "text": "Small farms avoid wireless sensors because automation increases greenhouse humidity and irrigation costs."
+        },
+        {
+          "id": "d",
+          "text": "Microcontrollers and wireless sensors have fallen enough in price that modest farms can now monitor greenhouse humidity and irrigation automatically without high expense."
+        },
+        {
+          "id": "e",
+          "text": "Microcontrollers and wireless sensors remain too costly for small farms to automate greenhouse irrigation or humidity checks."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'So inexpensive have X become that Y' devrik neden-sonuç yapısı D seçeneğinde 'X have fallen enough in price that Y' biçiminde birebir karşılığını bulur."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Urban cool pavements use reflective coatings, light-colored aggregates, or permeable designs to lower road and sidewalk temperatures during hot weather. By reducing heat stored in asphalt and concrete, cool pavements can ease outdoor thermal stress and lower cooling energy demand in nearby buildings. ----. Reflective surfaces can sometimes bounce extra sunlight toward pedestrians or adjacent facades, so designers evaluate glare and local microclimate trade-offs before wide rollout.",
+      "options": [
+        {
+          "id": "a",
+          "text": "However, their net urban benefit depends on local context and careful site design"
+        },
+        {
+          "id": "b",
+          "text": "Therefore, designers never evaluate glare or microclimate effects before paving streets"
+        },
+        {
+          "id": "c",
+          "text": "Consequently, cool pavements never reflect sunlight toward nearby pedestrians or building walls"
+        },
+        {
+          "id": "d",
+          "text": "Moreover, cool pavements increase indoor air-conditioning loads inside adjacent buildings"
+        },
+        {
+          "id": "e",
+          "text": "In contrast, dark asphalt always lowers outdoor heat stress more than reflective coatings"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Sonraki cümlede yansıtıcı yüzeylerin yayalara veya cephelere fazladan güneş ışığı yansıtabileceği ve tasarımcıların parlama ile mikroiklim dengelerini değerlendirdiği söylendiği için, net faydanın yerel bağlama ve dikkatli saha tasarımına bağlı olduğunu belirten A seçeneği tam köprü kurar."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Alluvial fans form where a steep mountain stream emerges onto a flatter valley floor or plain, causing flow velocity to drop abruptly. Because slower water can no longer carry heavy coarse sediment, boulders, gravel, and sand fan outward in a cone-shaped deposit. ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Over time, shifting stream channels across these deposits build layered sediments that often hold valuable groundwater aquifers."
+        },
+        {
+          "id": "b",
+          "text": "Consequently, mountain streams accelerate to supersonic speeds as soon as they reach flat valleys."
+        },
+        {
+          "id": "c",
+          "text": "Therefore, coarse boulders and gravel are carried upward onto steep mountain peaks by slowing water."
+        },
+        {
+          "id": "d",
+          "text": "In contrast, alluvial fans form exclusively on flat plains without any nearby mountain slopes."
+        },
+        {
+          "id": "e",
+          "text": "Moreover, sediment deposition never occurs when river velocity drops on valley floors."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Konik tortul birikintisinin (alluvial fan) oluşumunun anlatılmasından sonra zamanla değişen akarsu kanallarının katmanlı tortullar oluşturduğu ve bunların genellikle değerli yeraltı suyu akiferleri barındırdığını belirten A seçeneği paragrafı doğal biçimde tamamlar."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Effective incident postmortems help engineering teams learn from outages and near-misses without turning investigations into blame-shifting exercises. When teams focus on systemic factors—such as unclear runbooks, missing alerts, or brittle fallback paths—they uncover root causes that individual fault-finding misses. ----. Sharing concise lessons across teams strengthens reliability practices across the entire organization.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Moreover, organizations weaken reliability whenever teams share outage lessons with one another"
+        },
+        {
+          "id": "b",
+          "text": "Therefore, teams should hide outage causes so engineers never learn from past incidents"
+        },
+        {
+          "id": "c",
+          "text": "Documenting concrete action items with clear owners ensures follow-up fixes actually get completed"
+        },
+        {
+          "id": "d",
+          "text": "In contrast, postmortem investigations never reveal any systemic or architectural weaknesses"
+        },
+        {
+          "id": "e",
+          "text": "Consequently, blaming individuals solves systemic monitoring and runbook gaps faster"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Sistemik kök nedenlerin ortaya çıkarılmasından sonra, net sorumlularla somut aksiyon maddeleri belgelemenin takip düzeltmelerinin gerçekten tamamlanmasını sağladığını belirten C seçeneği, son cümledeki kurum geneli ders paylaşımına akıcı bir geçiş kurar."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Mangrove ecosystems thrive in tropical and subtropical intertidal zones, where salt-tolerant trees anchor sediments with prop roots and pneumatophores. Beyond protecting shorelines from erosion and storm waves, mangroves support rich fisheries and store substantial carbon in waterlogged soils. ----. Restoring degraded tidal hydrology and replanting native mangrove species can recover many of these ecological and protective services.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Moreover, mangrove soils release no carbon even when tidal marshes are bulldozed"
+        },
+        {
+          "id": "b",
+          "text": "Yet aquaculture conversion, coastal development, and timber harvesting have degraded vast mangrove areas worldwide"
+        },
+        {
+          "id": "c",
+          "text": "Consequently, coastal development and clear-cutting have expanded mangrove area across every tropical shore"
+        },
+        {
+          "id": "d",
+          "text": "In contrast, salt-tolerant mangrove trees cannot survive in intertidal mud or brackish water"
+        },
+        {
+          "id": "e",
+          "text": "Therefore, replanting native mangroves harms coastal fisheries and increases shoreline erosion"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Mangrovların ekolojik ve koruyucu değerleri anlatıldıktan sonra su ürünleri yetiştiriciliği dönüşümü, kıyı yapılaşması ve kereste kesiminin dünya genelinde geniş mangrov alanlarını bozduğunu söyleyen B seçeneği, son cümledeki restorasyon çözümüne geçiş kurar."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Synthetic aperture radar (SAR) satellites transmit microwave pulses toward Earth and record backscattered signals to form radar images regardless of darkness or cloud cover.\n(I) Because microwave wavelengths penetrate clouds, smoke, and rain that block optical cameras, SAR is invaluable for monitoring floods, oil slicks, and storm damage.\n(II) Interferometric SAR compares phase differences between radar passes to measure subtle ground deformation of millimeters or centimeters over time.\n(III) Traditional Japanese indigo dyeing, known as aizome, uses fermented sukumo dye vats to color cotton and linen textiles.\n(IV) Combining SAR imagery with optical satellite data helps analysts distinguish surface changes from atmospheric interference.\n(V) Interpreting radar backscatter still requires accounting for terrain slope, surface roughness, and soil or vegetation moisture.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin sentetik açıklıklı radar (SAR) uydularının bulut/karanlıkta görüntüleme, yer deformasyonu ölçümü ve yorumlama ilkeleri üzerinedir; (III) numaralı cümle Japon aizome çivit boyamacılığından söz ederek bütünlüğü bozar."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Thermal energy storage systems store heat or cold during off-peak or high-generation periods so it can be dispatched later when demand or prices rise.\n(I) Sensible heat systems raise or lower the temperature of materials such as water, rocks, or molten salt, whereas latent heat systems absorb and release heat during phase changes like melting or freezing.\n(II) Pairing solar thermal collectors or industrial waste heat with insulated thermal storage helps supply steady process heat across shifts.\n(III) Gothic flying buttresses transferred outward thrust from high stone vaults down to exterior piers.\n(IV) Thermal losses through insulation and charge-discharge efficiency determine how long stored heat remains economical to use.\n(V) In cooling applications, making ice or chilled water at night can reduce daytime air-conditioning peaks in commercial buildings.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Parça termal enerji depolama sistemlerinin türleri, endüstriyel/soğutma uygulamaları ve verimlilik etkenleri hakkındadır; (III) numaralı cümle Gotik uçan payandalardan bahsederek konu dışı kalır."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "In sociolinguistics, code-switching refers to alternating between two or more languages or dialects within a conversation or even within a single sentence.\n(I) Far from signaling linguistic deficiency, fluent code-switching often follows systematic grammatical constraints and serves social functions such as signaling solidarity, shifting topic, or quoting speech.\n(II) Speakers may switch languages to match the interlocutor's proficiency, emphasize a point, or express concepts tied closely to a specific cultural context.\n(III) Submarine hydrothermal vents release mineral-rich hot fluids along mid-ocean ridges where specialized chemosynthetic ecosystems thrive.\n(IV) Attitudes toward code-switching vary across communities, ranging from everyday acceptance in multilingual settings to stigma in formal institutions.\n(V) Documenting real-world switching patterns helps researchers understand bilingual competence and language contact dynamics.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin sosyolinguistikte kod değiştirme (code-switching) olgusunu, işlevlerini ve toplumsal tutumları ele alır; (III) numaralı cümle denizaltı hidrotermal bacalarından söz ederek akışı bozar."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Green hydrogen is produced by splitting water into hydrogen and oxygen through electrolysis powered by renewable electricity from wind, solar, or hydropower plants.\n(I) Unlike gray hydrogen made from fossil natural gas without carbon capture, green hydrogen generates zero direct carbon emissions at the point of production.\n(II) It can serve as a clean chemical feedstock for ammonia and steelmaking or as an energy carrier in hard-to-electrify sectors.\n(III) Classical Greek Doric temples featured fluted columns resting directly on the stylobate without separate bases.\n(IV) Energy losses during electrolysis, compression, and transport currently keep green hydrogen costlier than fossil alternatives in many markets.\n(V) Expanding electrolyzer manufacturing and dedicated renewable power capacity is central to lowering production costs.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Parça elektrolizle yeşil hidrojen üretimi, kullanım alanları ve maliyet/verimlilik zorlukları hakkındadır; (III) numaralı cümle antik Yunan Dor tapınaklarından bahsederek konudan kopar."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Palynology examines microscopic pollen grains and spores preserved in peat bogs, lake mud, and archaeological sediments to reconstruct past vegetation and climate shifts.\n(I) Because pollen walls are made of sporopollenin—one of the most chemically resistant organic substances in nature—grains can survive for thousands or millions of years.\n(II) Different plant genera produce distinct pollen shapes and surface patterns, allowing specialists to identify past plant communities from sediment cores.\n(III) Renaissance fresco painters applied pigments onto wet lime plaster so color became chemically bound within the wall surface.\n(IV) Shifts in tree versus grass pollen ratios over time help paleobotanists infer whether a region became wetter, drier, cooler, or warmer.\n(V) Careful sample preparation and reference collections are essential to avoid contamination and misidentification.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin polen ve spor analizine dayanan palinoloji biliminin dayanıklılık, bitki topluluğu belirleme ve iklim rekonstrüksiyonu yönlerini ele alır; (III) numaralı cümle Rönesans fresk tekniğinden söz ederek bütünlüğü bozar."
+    }
+  ]
+}

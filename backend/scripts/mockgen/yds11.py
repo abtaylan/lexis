@@ -3,7 +3,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from mockbuild import Exam
 
-e = Exam("yds", None, 2)
+e = Exam("yds", None, 11)
 V, G, S = "vocab", "grammar", "sentence_completion"
 
 # ---- vocab (6)
@@ -125,4 +125,4 @@ e.irrelevant(["Public speaking is a skill that can be learned with practice.", "
 e.irrelevant(["Bread has been a staple food for thousands of years.", "The earliest breads were flat, made from crushed grains and water.", "The discovery of yeast allowed dough to rise.", "Jupiter is the largest planet in the solar system.", "Today, hundreds of varieties of bread are baked around the world."], 3, "Konuyla ilgisiz cümle (IV): Jüpiter ekmek tarihiyle ilgisiz.")
 e.irrelevant(["Electric cars produce no exhaust emissions while driving.", "Their batteries, however, require minerals that are costly to mine.", "Many people enjoy playing chess at weekends.", "Recycling programmes aim to recover these materials.", "Charging infrastructure is expanding rapidly in many cities."], 2, "Konuyla ilgisiz cümle (III): satranç elektrikli araç akışına uymaz.")
 
-e.save("yds-en-02")
+e.save("yds-en-11")

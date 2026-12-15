@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "en",
+  "field": null,
+  "mock_no": 6,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Public health agencies rely on wastewater surveillance to detect ---- outbreaks of infectious diseases days before hospital admissions rise.",
+      "options": [
+        {
+          "id": "a",
+          "text": "stagnant"
+        },
+        {
+          "id": "b",
+          "text": "negligent"
+        },
+        {
+          "id": "c",
+          "text": "incipient"
+        },
+        {
+          "id": "d",
+          "text": "redundant"
+        },
+        {
+          "id": "e",
+          "text": "obsolete"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Hastane yatışları artmadan günler önce tespit edilen salgınların 'başlangıç aşamasındaki/yeni ortaya çıkan' ('incipient') olması cümle anlamına tam uyar."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "To ---- the risk of cascading blackouts during summer heatwaves, utility operators upgrade aging transformers and deploy automated load-shedding relays.",
+      "options": [
+        {
+          "id": "a",
+          "text": "prolong"
+        },
+        {
+          "id": "b",
+          "text": "avert"
+        },
+        {
+          "id": "c",
+          "text": "provoke"
+        },
+        {
+          "id": "d",
+          "text": "fabricate"
+        },
+        {
+          "id": "e",
+          "text": "amplify"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Kademeli elektrik kesintileri riskini 'önlemek/bertaraf etmek' anlamında 'avert' doğru fiildir."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Although early lithium-sulfur prototypes suffered from ---- capacity loss after only a few dozen cycles, novel cathode coatings have significantly improved longevity.",
+      "options": [
+        {
+          "id": "a",
+          "text": "coherent"
+        },
+        {
+          "id": "b",
+          "text": "gradual"
+        },
+        {
+          "id": "c",
+          "text": "benign"
+        },
+        {
+          "id": "d",
+          "text": "precipitous"
+        },
+        {
+          "id": "e",
+          "text": "negligible"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Sadece birkaç düzine döngüden sonra gerçekleşen kapasite kaybının 'ani ve dik/keskin' ('precipitous') olması zıtlık bağlacı 'Although' ile anlam bütünlüğü kurar."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Historians examining maritime insurance ledgers found that storms were not the sole ---- to seventeenth-century merchant shipping; piracy and port quarantines also caused severe losses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "incentive"
+        },
+        {
+          "id": "b",
+          "text": "impediment"
+        },
+        {
+          "id": "c",
+          "text": "endorsement"
+        },
+        {
+          "id": "d",
+          "text": "catalyst"
+        },
+        {
+          "id": "e",
+          "text": "surplus"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Fırtınaların, korsanlığın ve karantinaların ticari denizciliğin önündeki birer 'engel/sekte' ('impediment') olduğunu ifade eder."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Researchers must ---- confounding variables such as age, baseline health, and socioeconomic status when evaluating observational nutrition data.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dispense with"
+        },
+        {
+          "id": "b",
+          "text": "embark on"
+        },
+        {
+          "id": "c",
+          "text": "recoil from"
+        },
+        {
+          "id": "d",
+          "text": "infringe upon"
+        },
+        {
+          "id": "e",
+          "text": "account for"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Gözlemsel beslenme verilerini değerlendirirken karıştırıcı değişkenleri 'hesaba katmak' anlamında 'account for' öbek fiili kullanılır."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Because marine sediments accumulate ---- over millennia, deep ocean cores preserve uninterrupted records of Earth's magnetic reversals and ice-age cycles.",
+      "options": [
+        {
+          "id": "a",
+          "text": "erratically"
+        },
+        {
+          "id": "b",
+          "text": "vaguely"
+        },
+        {
+          "id": "c",
+          "text": "reluctantly"
+        },
+        {
+          "id": "d",
+          "text": "steadily"
+        },
+        {
+          "id": "e",
+          "text": "abruptly"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Binlerce yıl boyunca kesintisiz kayıtların korunması için deniz tortullarının 'düzenli/istikrarlı biçimde' ('steadily') birikmesi gerekir."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "By the time the orbital telescope ---- its five-year primary survey next spring, astronomers ---- spectra for over two million distant galaxies.",
+      "options": [
+        {
+          "id": "a",
+          "text": "completes / will have cataloged"
+        },
+        {
+          "id": "b",
+          "text": "will complete / catalog"
+        },
+        {
+          "id": "c",
+          "text": "was completing / would catalog"
+        },
+        {
+          "id": "d",
+          "text": "has completed / are cataloging"
+        },
+        {
+          "id": "e",
+          "text": "completed / had cataloged"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Gelecek zaman bağlamında 'By the time' yan cümlesi Simple Present ('completes'), ana cümle ise o noktada tamamlanmış olacak işi gösteren Future Perfect ('will have cataloged') alır."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Ever since automated parcel-sorting hubs ---- near major freight airports, next-day cross-border delivery volumes ---- dramatically.",
+      "options": [
+        {
+          "id": "a",
+          "text": "established / surged"
+        },
+        {
+          "id": "b",
+          "text": "were established / have surged"
+        },
+        {
+          "id": "c",
+          "text": "have been established / had surged"
+        },
+        {
+          "id": "d",
+          "text": "had established / were surging"
+        },
+        {
+          "id": "e",
+          "text": "are established / will surge"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Ever since + Past Simple Passive' ('were established') zaman cümlesine ana cümlede günümüze uzanan artışı bildiren Present Perfect ('have surged') eşlik eder."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Had coastal engineers ---- permeable dune restoration alongside concrete seawalls, storm surge erosion along the peninsula ---- far less severe.",
+      "options": [
+        {
+          "id": "a",
+          "text": "implemented / would have been"
+        },
+        {
+          "id": "b",
+          "text": "implement / was"
+        },
+        {
+          "id": "c",
+          "text": "been implementing / will be"
+        },
+        {
+          "id": "d",
+          "text": "implementing / would be"
+        },
+        {
+          "id": "e",
+          "text": "to implement / had been"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Devrik Type 3 koşul cümlesi ('Had + subject + V3') geçmişteki bir varsayımı ifade eder; ana cümlede 'would have + V3' ('would have been') kullanılır."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Susceptibility ---- noise-induced hearing loss depends not only ---- sound intensity, but also ---- the cumulative duration of exposure.",
+      "options": [
+        {
+          "id": "a",
+          "text": "for / in / at"
+        },
+        {
+          "id": "b",
+          "text": "with / over / to"
+        },
+        {
+          "id": "c",
+          "text": "in / against / for"
+        },
+        {
+          "id": "d",
+          "text": "from / by / with"
+        },
+        {
+          "id": "e",
+          "text": "to / on / on"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Susceptibility to' (bir şeye duyarlılık/yatkınlık) ve 'depend on' (bir şeye bağlı olmak) kalıpları paralel yapıda 'to / on / on' ile tamamlanır."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- solid-state transformers offer finer voltage regulation than conventional iron-core units, high semiconductor costs still limit their adoption in distribution grids.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Although"
+        },
+        {
+          "id": "b",
+          "text": "Because"
+        },
+        {
+          "id": "c",
+          "text": "In case"
+        },
+        {
+          "id": "d",
+          "text": "Provided that"
+        },
+        {
+          "id": "e",
+          "text": "So that"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Daha hassas voltaj düzenlemesi sunmalarına rağmen ('Although') yüksek yarı iletken maliyetlerinin yaygınlaşmayı sınırlaması zıtlık bağlacı gerektirir."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The monograph investigates port cities across the eastern Mediterranean, through ---- silk, spices, and scientific manuscripts moved between continents.",
+      "options": [
+        {
+          "id": "a",
+          "text": "which"
+        },
+        {
+          "id": "b",
+          "text": "what"
+        },
+        {
+          "id": "c",
+          "text": "whose"
+        },
+        {
+          "id": "d",
+          "text": "where"
+        },
+        {
+          "id": "e",
+          "text": "whom"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Edat + ilgi zamiri ('through which') cansız yer öncülü olan 'port cities' ifadesini nitelemek için doğru yapıdır."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- cryptographic keys are rotated on a strict schedule, a single compromised credential could expose months of archived communications.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Unless"
+        },
+        {
+          "id": "b",
+          "text": "Once"
+        },
+        {
+          "id": "c",
+          "text": "Since"
+        },
+        {
+          "id": "d",
+          "text": "As though"
+        },
+        {
+          "id": "e",
+          "text": "Whereas"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Şifreleme anahtarları düzenli yenilenmedikçe ('Unless...') ele geçirilen tek bir kimlik bilgisinin aylarca süren iletişimi açığa çıkarabileceği koşulunu kurar."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Not until researchers combined tree-ring chronologies with volcanic sulfate layers in ice cores ---- they pinpoint the exact year of the medieval eruption.",
+      "options": [
+        {
+          "id": "a",
+          "text": "have"
+        },
+        {
+          "id": "b",
+          "text": "were"
+        },
+        {
+          "id": "c",
+          "text": "could"
+        },
+        {
+          "id": "d",
+          "text": "had"
+        },
+        {
+          "id": "e",
+          "text": "are"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Cümle başında 'Not until...' zaman ifadesi devrik yapı gerektirir; 'pinpoint' yalın fiiliyle geçmişteki yapabilirliği veren 'could' ('could they pinpoint') uygundur."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Automated air-quality stations continuously sample urban aerosols, ---- municipal authorities with hourly data to issue smog advisories.",
+      "options": [
+        {
+          "id": "a",
+          "text": "provide"
+        },
+        {
+          "id": "b",
+          "text": "to be provided"
+        },
+        {
+          "id": "c",
+          "text": "provided"
+        },
+        {
+          "id": "d",
+          "text": "having provided"
+        },
+        {
+          "id": "e",
+          "text": "providing"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Ana cümlenin doğrudan işlevini/sonucunu aktaran etken ortaç yapısı ('providing municipal authorities with...') doğru seçenektir."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Agronomists coat legume seeds with beneficial rhizobia bacteria ---- enhance biological nitrogen fixation in nutrient-depleted soils.",
+      "options": [
+        {
+          "id": "a",
+          "text": "so as to"
+        },
+        {
+          "id": "b",
+          "text": "for fear that"
+        },
+        {
+          "id": "c",
+          "text": "whereas"
+        },
+        {
+          "id": "d",
+          "text": "so that"
+        },
+        {
+          "id": "e",
+          "text": "in case"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Boşluktan sonra yalın fiil ('enhance') geldiği için amaç bildiren 'so as to' doğru yapıdır."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Acoustic telemetry allows marine biologists to monitor the movement patterns of migratory fish, sharks, and sea turtles across vast coastal networks. Researchers implant miniature transmitters that emit coded ultrasonic pings, which are logged whenever a tagged animal swims ---(17)--- range of an underwater receiver. By linking receiver arrays across estuaries and continental shelves, scientists can ---(18)--- seasonal migration corridors and identify critical spawning habitats. However, battery lifespan limits how long individual tags transmit, ---(19)--- background ocean noise from vessels and breaking waves can reduce detection radius. Pairing acoustic tags ---(20)--- satellite pop-up sensors helps overcome these gaps, yielding comprehensive data ---(21)--- fisheries conservation.",
+      "question_text": "Blank (17)",
+      "options": [
+        {
+          "id": "a",
+          "text": "beyond"
+        },
+        {
+          "id": "b",
+          "text": "within"
+        },
+        {
+          "id": "c",
+          "text": "against"
+        },
+        {
+          "id": "d",
+          "text": "without"
+        },
+        {
+          "id": "e",
+          "text": "beneath"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Su altı alıcısının menzili içine ('within range of') girdiğinde sinyallerin kaydedildiğini ifade eder."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Acoustic telemetry allows marine biologists to monitor the movement patterns of migratory fish, sharks, and sea turtles across vast coastal networks. Researchers implant miniature transmitters that emit coded ultrasonic pings, which are logged whenever a tagged animal swims ---(17)--- range of an underwater receiver. By linking receiver arrays across estuaries and continental shelves, scientists can ---(18)--- seasonal migration corridors and identify critical spawning habitats. However, battery lifespan limits how long individual tags transmit, ---(19)--- background ocean noise from vessels and breaking waves can reduce detection radius. Pairing acoustic tags ---(20)--- satellite pop-up sensors helps overcome these gaps, yielding comprehensive data ---(21)--- fisheries conservation.",
+      "question_text": "Blank (18)",
+      "options": [
+        {
+          "id": "a",
+          "text": "conceal"
+        },
+        {
+          "id": "b",
+          "text": "abolish"
+        },
+        {
+          "id": "c",
+          "text": "postpone"
+        },
+        {
+          "id": "d",
+          "text": "obstruct"
+        },
+        {
+          "id": "e",
+          "text": "delineate"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Mevsimsel göç koridorlarının sınırlarını çizmek/belirlemek ('delineate') anlamca en uygun fiildir."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Acoustic telemetry allows marine biologists to monitor the movement patterns of migratory fish, sharks, and sea turtles across vast coastal networks. Researchers implant miniature transmitters that emit coded ultrasonic pings, which are logged whenever a tagged animal swims ---(17)--- range of an underwater receiver. By linking receiver arrays across estuaries and continental shelves, scientists can ---(18)--- seasonal migration corridors and identify critical spawning habitats. However, battery lifespan limits how long individual tags transmit, ---(19)--- background ocean noise from vessels and breaking waves can reduce detection radius. Pairing acoustic tags ---(20)--- satellite pop-up sensors helps overcome these gaps, yielding comprehensive data ---(21)--- fisheries conservation.",
+      "question_text": "Blank (19)",
+      "options": [
+        {
+          "id": "a",
+          "text": "as though"
+        },
+        {
+          "id": "b",
+          "text": "unless"
+        },
+        {
+          "id": "c",
+          "text": "and"
+        },
+        {
+          "id": "d",
+          "text": "until"
+        },
+        {
+          "id": "e",
+          "text": "lest"
+        }
+      ],
+      "correct": "c",
+      "explanation": "İki teknik kısıtı (batarya ömrü ve arka plan okyanus gürültüsü) birbirine ekleyen paralel bağlaç 'and' (veya 'while') uygundur."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Acoustic telemetry allows marine biologists to monitor the movement patterns of migratory fish, sharks, and sea turtles across vast coastal networks. Researchers implant miniature transmitters that emit coded ultrasonic pings, which are logged whenever a tagged animal swims ---(17)--- range of an underwater receiver. By linking receiver arrays across estuaries and continental shelves, scientists can ---(18)--- seasonal migration corridors and identify critical spawning habitats. However, battery lifespan limits how long individual tags transmit, ---(19)--- background ocean noise from vessels and breaking waves can reduce detection radius. Pairing acoustic tags ---(20)--- satellite pop-up sensors helps overcome these gaps, yielding comprehensive data ---(21)--- fisheries conservation.",
+      "question_text": "Blank (20)",
+      "options": [
+        {
+          "id": "a",
+          "text": "with"
+        },
+        {
+          "id": "b",
+          "text": "off"
+        },
+        {
+          "id": "c",
+          "text": "past"
+        },
+        {
+          "id": "d",
+          "text": "from"
+        },
+        {
+          "id": "e",
+          "text": "into"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Pair X with Y' (akustik etiketleri uydu sensörleriyle eşleştirmek) kalıbı nedeniyle 'with' edatı doğrudur."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Acoustic telemetry allows marine biologists to monitor the movement patterns of migratory fish, sharks, and sea turtles across vast coastal networks. Researchers implant miniature transmitters that emit coded ultrasonic pings, which are logged whenever a tagged animal swims ---(17)--- range of an underwater receiver. By linking receiver arrays across estuaries and continental shelves, scientists can ---(18)--- seasonal migration corridors and identify critical spawning habitats. However, battery lifespan limits how long individual tags transmit, ---(19)--- background ocean noise from vessels and breaking waves can reduce detection radius. Pairing acoustic tags ---(20)--- satellite pop-up sensors helps overcome these gaps, yielding comprehensive data ---(21)--- fisheries conservation.",
+      "question_text": "Blank (21)",
+      "options": [
+        {
+          "id": "a",
+          "text": "beneath"
+        },
+        {
+          "id": "b",
+          "text": "against"
+        },
+        {
+          "id": "c",
+          "text": "for"
+        },
+        {
+          "id": "d",
+          "text": "without"
+        },
+        {
+          "id": "e",
+          "text": "between"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Balıkçılık koruma çalışmaları için ('for fisheries conservation') kapsamlı veri sağladığını belirtir."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Cognitive load theory examines how the human mind processes new information within the tight boundaries of working memory. When instructional materials present cluttered diagrams alongside dense blocks of text, learners must split their attention, which can ---(22)--- schema acquisition and comprehension. By integrating explanatory labels directly ---(23)--- relevant visual elements and sequencing complex topics from simple to advanced, educators reduce extraneous mental effort. ---(24)---, working memory capacity can be devoted to deep conceptual understanding rather than decoding poorly organized layouts. These evidence-based design principles have become central ---(25)--- digital learning platforms ---(26)--- interactive simulations.",
+      "question_text": "Blank (22)",
+      "options": [
+        {
+          "id": "a",
+          "text": "impede"
+        },
+        {
+          "id": "b",
+          "text": "facilitate"
+        },
+        {
+          "id": "c",
+          "text": "guarantee"
+        },
+        {
+          "id": "d",
+          "text": "accelerate"
+        },
+        {
+          "id": "e",
+          "text": "amplify"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Karmaşık diyagramlar ve yoğun metinlerin dikkati bölmesinin şema edinimini ve anlamayı 'engellemesi/yavaşlatması' ('impede') anlamca uygundur."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Cognitive load theory examines how the human mind processes new information within the tight boundaries of working memory. When instructional materials present cluttered diagrams alongside dense blocks of text, learners must split their attention, which can ---(22)--- schema acquisition and comprehension. By integrating explanatory labels directly ---(23)--- relevant visual elements and sequencing complex topics from simple to advanced, educators reduce extraneous mental effort. ---(24)---, working memory capacity can be devoted to deep conceptual understanding rather than decoding poorly organized layouts. These evidence-based design principles have become central ---(25)--- digital learning platforms ---(26)--- interactive simulations.",
+      "question_text": "Blank (23)",
+      "options": [
+        {
+          "id": "a",
+          "text": "without"
+        },
+        {
+          "id": "b",
+          "text": "against"
+        },
+        {
+          "id": "c",
+          "text": "from"
+        },
+        {
+          "id": "d",
+          "text": "off"
+        },
+        {
+          "id": "e",
+          "text": "into"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Integrate X into Y' (açıklayıcı etiketleri doğrudan ilgili görsel öğelerin içine entegre etmek) yapısında 'into' kullanılır."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Cognitive load theory examines how the human mind processes new information within the tight boundaries of working memory. When instructional materials present cluttered diagrams alongside dense blocks of text, learners must split their attention, which can ---(22)--- schema acquisition and comprehension. By integrating explanatory labels directly ---(23)--- relevant visual elements and sequencing complex topics from simple to advanced, educators reduce extraneous mental effort. ---(24)---, working memory capacity can be devoted to deep conceptual understanding rather than decoding poorly organized layouts. These evidence-based design principles have become central ---(25)--- digital learning platforms ---(26)--- interactive simulations.",
+      "question_text": "Blank (24)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Conversely"
+        },
+        {
+          "id": "b",
+          "text": "Consequently"
+        },
+        {
+          "id": "c",
+          "text": "Nevertheless"
+        },
+        {
+          "id": "d",
+          "text": "Meanwhile"
+        },
+        {
+          "id": "e",
+          "text": "Otherwise"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Gereksiz zihinsel çabanın azaltılmasının doğal sonucu olarak ('Consequently') çalışma belleği kapasitesinin derin kavramsal anlamaya ayrılabileceği belirtilir."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Cognitive load theory examines how the human mind processes new information within the tight boundaries of working memory. When instructional materials present cluttered diagrams alongside dense blocks of text, learners must split their attention, which can ---(22)--- schema acquisition and comprehension. By integrating explanatory labels directly ---(23)--- relevant visual elements and sequencing complex topics from simple to advanced, educators reduce extraneous mental effort. ---(24)---, working memory capacity can be devoted to deep conceptual understanding rather than decoding poorly organized layouts. These evidence-based design principles have become central ---(25)--- digital learning platforms ---(26)--- interactive simulations.",
+      "question_text": "Blank (25)",
+      "options": [
+        {
+          "id": "a",
+          "text": "to"
+        },
+        {
+          "id": "b",
+          "text": "from"
+        },
+        {
+          "id": "c",
+          "text": "beneath"
+        },
+        {
+          "id": "d",
+          "text": "off"
+        },
+        {
+          "id": "e",
+          "text": "against"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Central to something' (bir şey için merkezi/temel önemde) sıfat-edat kalıbı nedeniyle 'to' doğrudur."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Cognitive load theory examines how the human mind processes new information within the tight boundaries of working memory. When instructional materials present cluttered diagrams alongside dense blocks of text, learners must split their attention, which can ---(22)--- schema acquisition and comprehension. By integrating explanatory labels directly ---(23)--- relevant visual elements and sequencing complex topics from simple to advanced, educators reduce extraneous mental effort. ---(24)---, working memory capacity can be devoted to deep conceptual understanding rather than decoding poorly organized layouts. These evidence-based design principles have become central ---(25)--- digital learning platforms ---(26)--- interactive simulations.",
+      "question_text": "Blank (26)",
+      "options": [
+        {
+          "id": "a",
+          "text": "and"
+        },
+        {
+          "id": "b",
+          "text": "unless"
+        },
+        {
+          "id": "c",
+          "text": "lest"
+        },
+        {
+          "id": "d",
+          "text": "nor"
+        },
+        {
+          "id": "e",
+          "text": "whereas"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Dijital öğrenme platformları ve etkileşimli simülasyonlar ('digital learning platforms and interactive simulations') paralel iki alanı bağlar."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Although automated optical character recognition has accelerated the digitization of historical newspapers, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "nineteenth-century print shops always used uniform digital fonts free of smudges"
+        },
+        {
+          "id": "b",
+          "text": "archival newspapers never suffer from yellowing or torn margins over centuries"
+        },
+        {
+          "id": "c",
+          "text": "optical scanners automatically reconstruct missing paragraphs from torn pages"
+        },
+        {
+          "id": "d",
+          "text": "faded ink, archaic typefaces, and damaged pages still require human proofreading for high accuracy"
+        },
+        {
+          "id": "e",
+          "text": "human editors no longer verify historical transcriptions before scholarly publication"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Although' zıtlığı, optik karakter tanımanın dijitalleştirmeyi hızlandırmasına karşın soluk mürekkep, eski yazı karakterleri ve yıpranmış sayfaların hâlâ insan düzeltmesi gerektirmesiyle tamamlanır."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Unless coastal municipalities enforce stricter setbacks for new construction, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "insurance premiums for coastal properties will fall to record lows"
+        },
+        {
+          "id": "b",
+          "text": "beachfront buildings will automatically elevate themselves above tidal surges"
+        },
+        {
+          "id": "c",
+          "text": "rising sea levels and storm surges will expose more residential neighborhoods to chronic flooding"
+        },
+        {
+          "id": "d",
+          "text": "storm surges never reach low-lying coastal roads during severe cyclones"
+        },
+        {
+          "id": "e",
+          "text": "shoreline erosion will halt naturally without any coastal management policies"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Unless' (-medikçe) bağlacı, kıyı belediyeleri yeni inşaatlar için daha sıkı kıyı yaklaşma mesafeleri uygulamadıkça yükselen deniz seviyelerinin daha fazla mahalleyi kronik sele maruz bırakacağı sonucunu verir."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, ancient Roman engineers built inverted siphons to carry pressurized water across deep valleys where tall arches were impractical.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Since deep valleys prevented water from ever reaching cities on opposite ridges"
+        },
+        {
+          "id": "b",
+          "text": "Relying on sealed lead or stone pipes capable of withstanding hydrostatic pressure"
+        },
+        {
+          "id": "c",
+          "text": "Although Roman cities never constructed public baths or urban fountains"
+        },
+        {
+          "id": "d",
+          "text": "Because water naturally flows uphill without enclosed conduits or elevation head"
+        },
+        {
+          "id": "e",
+          "text": "Unless gravity-fed aqueducts required pumps powered by modern electricity"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Hidrostatik basınca dayanabilen kapalı kurşun veya taş borulara dayanarak ('Relying on...') derin vadilerden basınçlı su geçirilmesi tarihsel ve mühendislik açısından doğrudur."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Whereas surface drip irrigation delivers water directly to crop roots with minimal evaporation loss, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "evaporation rates remain zero whenever fields are flooded under hot summer sun"
+        },
+        {
+          "id": "b",
+          "text": "surface runoff increases dramatically when water is applied drop by drop at root zones"
+        },
+        {
+          "id": "c",
+          "text": "drip emitters saturate entire fields uniformly without requiring tubing networks"
+        },
+        {
+          "id": "d",
+          "text": "flood irrigation uses ninety percent less water than pressurized drip emitters"
+        },
+        {
+          "id": "e",
+          "text": "traditional flood irrigation loses substantial water to runoff and evaporation across open furrows"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Whereas' karşılaştırması, damla sulamanın buharlaşma kaybını en aza indirmesine karşın geleneksel salma sulamanın açık karıklarda yüzey akışı ve buharlaşmayla çok su kaybetmesiyle kurulur."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Randomized controlled trials remain the benchmark for evaluating new therapies because ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "placebo responses never occur when patients know they are receiving an active drug"
+        },
+        {
+          "id": "b",
+          "text": "participants select whichever medication they believe will cure them fastest"
+        },
+        {
+          "id": "c",
+          "text": "observational bias increases whenever patients are assigned to control groups randomly"
+        },
+        {
+          "id": "d",
+          "text": "random assignment balances both known and unknown confounding factors across treatment and control groups"
+        },
+        {
+          "id": "e",
+          "text": "clinicians can alter group assignments midway through the trial to improve results"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Rastgele atamanın bilinen ve bilinmeyen karıştırıcı etkenleri tedavi ve kontrol grupları arasında dengelemesi, randomize kontrollü deneylerin neden ölçüt kabul edildiğini açıklar."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Not only do urban wildlife corridors allow mammals and amphibians to move safely between fragmented parks, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "yet wildlife bridges eliminate all plant species along suburban greenways"
+        },
+        {
+          "id": "b",
+          "text": "because isolated animal populations never suffer from reduced genetic variation"
+        },
+        {
+          "id": "c",
+          "text": "but they also maintain genetic diversity by preventing isolated populations from inbreeding"
+        },
+        {
+          "id": "d",
+          "text": "nor can animals cross green overpasses built above busy metropolitan highways"
+        },
+        {
+          "id": "e",
+          "text": "so that habitat fragmentation accelerates whenever parks are linked by vegetated strips"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Not only do ...' yapısının paralel devamı 'but they also ...' ile izole popülasyonların yakın akraba eşleşmesini önleyerek genetik çeşitliliği korumasıdır."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Given that lithium extraction from hard-rock mines and brine ponds carries significant water and land impacts, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "brine evaporation ponds require no water resources or land area in arid basins"
+        },
+        {
+          "id": "b",
+          "text": "mining companies have abandoned environmental monitoring across all extraction sites"
+        },
+        {
+          "id": "c",
+          "text": "recycled battery metals cannot be reused in new electric vehicle cells"
+        },
+        {
+          "id": "d",
+          "text": "global battery demand is expected to drop to zero over the coming decade"
+        },
+        {
+          "id": "e",
+          "text": "researchers are scaling direct lithium extraction methods and closed-loop battery recycling"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Kaya madenlerinden ve tuzlu su havuzlarından lityum çıkarmanın ciddi su ve arazi etkileri olması nedeniyle araştırmacıların doğrudan lityum çıkarımı ve kapalı döngü batarya geri dönüşümünü ölçeklendirmesi mantıklı sonuçtur."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, behavioral economists often recommend automatic enrollment with an opt-out option for retirement savings plans.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Unless workers are prohibited from opting out of employer-sponsored pension schemes"
+        },
+        {
+          "id": "b",
+          "text": "Recognizing that inertia and status-quo bias often delay workers from signing up voluntarily"
+        },
+        {
+          "id": "c",
+          "text": "Assuming that every employee immediately optimizes long-term investment portfolios upon hiring"
+        },
+        {
+          "id": "d",
+          "text": "Although automatic enrollment prevents workers from ever withdrawing their savings"
+        },
+        {
+          "id": "e",
+          "text": "Because status-quo bias encourages employees to change retirement plans every week"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Atalet ve statüko yanlılığının çalışanların gönüllü katılımını geciktirdiğini fark ederek ('Recognizing that...') otomatik katılım önerilmesi davranışsal iktisatla birebir örtüşür."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Aviation engineers subject composite aircraft wings to full-scale fatigue testing so that ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "microscopic delamination or structural cracks are detected long before commercial service limits"
+        },
+        {
+          "id": "b",
+          "text": "wing structures fail prematurely without yielding useful engineering data"
+        },
+        {
+          "id": "c",
+          "text": "airlines can skip routine maintenance inspections during decades of passenger flights"
+        },
+        {
+          "id": "d",
+          "text": "composite materials never experience cyclic aerodynamic loads during takeoff and landing"
+        },
+        {
+          "id": "e",
+          "text": "certification authorities approve new airframes without stress verification"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'So that' amaç bağlacı, mikroskobik katman ayrılmalarının veya yapısal çatlakların ticari hizmet sınırlarından çok önce tespit edilmesi için tam ölçekli yorulma testleri yapıldığını belirtir."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Scarcely had the public health department launched the mobile vaccination clinic when ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "local roads had been washed away months prior to the program's approval"
+        },
+        {
+          "id": "b",
+          "text": "healthcare workers have never visited remote villages during seasonal campaigns"
+        },
+        {
+          "id": "c",
+          "text": "rural clinics had already closed permanently decades before mobile units existed"
+        },
+        {
+          "id": "d",
+          "text": "residents in underserved rural districts began lining up for routine immunizations"
+        },
+        {
+          "id": "e",
+          "text": "immunization rates will decline steadily across neighboring provinces next year"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Scarcely had + V3 ... when + V2' kalıbına uygun olarak gezici aşılama kliniği başlatılır başlatılmaz kırsal mahalle sakinlerinin sıraya girmeye başladığını anlatan Simple Past ('began') cümlesi doğrudur."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "By replacing coal-fired boilers with industrial heat pumps, food processing plants can cut both fuel expenses and direct carbon emissions.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gıda işleme tesisleri doğrudan karbon emisyonlarını azaltabildiği için kömür yakıtlı kazanları endüstriyel ısı pompalarıyla değiştirmeye gerek duymaz."
+        },
+        {
+          "id": "b",
+          "text": "Kömür yakıtlı kazanlar endüstriyel ısı pompalarıyla değiştirilse bile gıda işleme tesisleri yakıt giderlerini ve karbon emisyonlarını düşüremez."
+        },
+        {
+          "id": "c",
+          "text": "Endüstriyel ısı pompalarını kömür yakıtlı kazanlarla değiştirmek, gıda işleme tesislerinin yakıt giderlerini artırırken emisyonları sabit tutar."
+        },
+        {
+          "id": "d",
+          "text": "Kömür yakıtlı kazanları endüstriyel ısı pompalarıyla değiştirerek gıda işleme tesisleri hem yakıt giderlerini hem de doğrudan karbon emisyonlarını azaltabilir."
+        },
+        {
+          "id": "e",
+          "text": "Yakıt giderlerini ve karbon emisyonlarını azaltmak, yalnızca gıda işleme tesisleri üretimi durdurduğunda mümkündür."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'By replacing coal-fired boilers with industrial heat pumps' ve 'cut both fuel expenses and direct carbon emissions' D seçeneğinde birebir çevrilmiştir."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Although digital archives make historical newspapers searchable within seconds, researchers must still verify original page scans to catch optical recognition errors.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dijital arşivler tarihi gazeteleri saniyeler içinde aranabilir hale getirdiği için araştırmacıların orijinal sayfa taramalarını kontrol etmesine gerek kalmamıştır."
+        },
+        {
+          "id": "b",
+          "text": "Orijinal sayfa taramaları optik tanıma hatalarını ortadan kaldırsa da dijital arşivler tarihi gazeteleri aramada yetersiz kalmaktadır."
+        },
+        {
+          "id": "c",
+          "text": "Dijital arşivler tarihi gazeteleri saniyeler içinde aranabilir hale getirse de araştırmacıların optik tanıma hatalarını yakalamak için yine de orijinal sayfa taramalarını doğrulaması gerekir."
+        },
+        {
+          "id": "d",
+          "text": "Araştırmacılar optik tanıma hatalarını yakalayabildiği sürece tarihi gazetelerin dijital arşivlerde aranabilir olmasına gerek yoktur."
+        },
+        {
+          "id": "e",
+          "text": "Tarihi gazetelerin saniyeler içinde aranabilmesi, yalnızca orijinal sayfa taramaları arşivden çıkarıldığında mümkündür."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Although' zıtlığı, 'searchable within seconds' ve 'verify original page scans to catch optical recognition errors' C seçeneğinde eksiksiz yer alır."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Unless international fisheries commissions enforce science-based catch quotas, overfished migratory stocks will struggle to recover.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bilime dayalı av kotaları göçmen balık stoklarının toparlanmasını engellediğinden uluslararası komisyonlar kısıtlamaları kaldırmalıdır."
+        },
+        {
+          "id": "b",
+          "text": "Uluslararası balıkçılık komisyonları bilime dayalı av kotaları uygulasa bile aşırı avlanan göçmen stoklar hızla tükenmeye devam edecektir."
+        },
+        {
+          "id": "c",
+          "text": "Göçmen balık stoklarının toparlanması, yalnızca ticari balıkçılığın tüm okyanuslarda tamamen yasaklanmasıyla sağlanabilir."
+        },
+        {
+          "id": "d",
+          "text": "Uluslararası balıkçılık komisyonları bilime dayalı av kotaları uygulamadıkça, aşırı avlanan göçmen balık stokları toparlanmakta zorlanacaktır."
+        },
+        {
+          "id": "e",
+          "text": "Aşırı avlanan göçmen balık stokları toparlanabildiği için uluslararası balıkçılık komisyonlarının av kotaları koymasına gerek yoktur."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Unless international fisheries commissions enforce science-based catch quotas' ve sonuç cümlesi D seçeneğinde anlam kaybı olmadan aktarılmıştır."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Gelişmiş batarya yönetim sistemleri, her bir hücrenin sıcaklığını ve voltajını sürekli izleyerek aşırı şarjı önler ve batarya ömrünü uzatır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Although advanced battery management systems monitor cell voltage, they cannot prevent overcharging or extend battery lifespan."
+        },
+        {
+          "id": "b",
+          "text": "Advanced battery management systems shorten battery lifespan by allowing each cell's temperature and voltage to fluctuate without monitoring."
+        },
+        {
+          "id": "c",
+          "text": "Advanced battery management systems prevent overcharging and extend battery lifespan by continuously monitoring the temperature and voltage of each cell."
+        },
+        {
+          "id": "d",
+          "text": "Extending battery lifespan requires disabling temperature and voltage monitoring in advanced battery management systems."
+        },
+        {
+          "id": "e",
+          "text": "Overcharging occurs whenever advanced battery management systems continuously monitor the voltage of individual cells."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'sürekli izleyerek' ('by continuously monitoring'), 'aşırı şarjı önler ve batarya ömrünü uzatır' ('prevent overcharging and extend battery lifespan') C seçeneğinde birebir eşleşir."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Yüksek çözünürlüklü uydu görüntülerinin düzenli olarak karşılaştırılması, kıyı sulak alanlarındaki erozyonun ve tortu birikiminin yıllar içindeki seyrini izlemeyi mümkün kılar.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sediment deposition in coastal wetlands occurs only when high-resolution satellite imagery fails to detect erosion over the years."
+        },
+        {
+          "id": "b",
+          "text": "High-resolution satellite imagery prevents erosion and sediment deposition in coastal wetlands even when compared irregularly over the years."
+        },
+        {
+          "id": "c",
+          "text": "Tracking erosion and sediment deposition in coastal wetlands requires removing high-resolution satellite imagery from annual monitoring programs."
+        },
+        {
+          "id": "d",
+          "text": "Although comparing high-resolution satellite imagery is impossible, coastal wetlands show clear erosion and sediment deposition over the years."
+        },
+        {
+          "id": "e",
+          "text": "Regularly comparing high-resolution satellite imagery makes it possible to track the trajectory of erosion and sediment deposition in coastal wetlands over the years."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Yüksek çözünürlüklü uydu görüntülerinin düzenli olarak karşılaştırılması' ('Regularly comparing high-resolution satellite imagery') ve 'kıyı sulak alanlarındaki erozyonun ve tortu birikiminin yıllar içindeki seyrini izlemeyi mümkün kılar' E seçeneğinde birebir eşleşir."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Hastanelerdeki antimikrobiyal yönetim programları yaygınlaştırılmadıkça, geniş spektrumlu antibiyotiklerin gereksiz kullanımı dirençli enfeksiyonların ortaya çıkmasını hızlandırmaya devam edecektir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Although broad-spectrum antibiotics rarely cause resistant infections, hospitals must close antimicrobial stewardship programs."
+        },
+        {
+          "id": "b",
+          "text": "Unnecessary use of broad-spectrum antibiotics slows down resistant infections whenever hospitals avoid antimicrobial stewardship programs."
+        },
+        {
+          "id": "c",
+          "text": "Even when antimicrobial stewardship programs are expanded in hospitals, unnecessary use of broad-spectrum antibiotics eliminates resistant infections completely."
+        },
+        {
+          "id": "d",
+          "text": "Unless antimicrobial stewardship programs are expanded in hospitals, unnecessary use of broad-spectrum antibiotics will continue to accelerate the emergence of resistant infections."
+        },
+        {
+          "id": "e",
+          "text": "Antimicrobial stewardship programs in hospitals are needed only after resistant infections stop emerging from broad-spectrum antibiotics."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'yaygınlaştırılmadıkça' ('Unless ... are expanded'), 'geniş spektrumlu antibiyotiklerin gereksiz kullanımı' ('unnecessary use of broad-spectrum antibiotics') ve sonuç cümlesi D seçeneğinde eksiksiz çevrilmiştir."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "For centuries, salt mines carved deep into underground deposits—such as those at Wieliczka in Poland and Hallstatt in Austria—provided essential seasoning, food preservation, and industrial raw materials while supporting specialized mining communities. Long before modern refrigeration, salt cured meats and fish for winter storage and overland trade, making salt deposits strategic economic assets. Today, many historic salt mines have transitioned from active extraction toward cultural tourism, underground medical wellness facilities, and scientific research. Yet preserving subterranean chambers from groundwater seepage, humidity fluctuations, and structural stress demands continuous geotechnical monitoring and delicate humidity control.",
+      "question_text": "Why were underground salt deposits historically of major economic importance?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Salt deposits generated electricity for early overland trade routes."
+        },
+        {
+          "id": "b",
+          "text": "Groundwater seepage continuously created new salt veins without mining effort."
+        },
+        {
+          "id": "c",
+          "text": "Salt was vital for preserving food before refrigeration, seasoning meals, and supplying trade and industry."
+        },
+        {
+          "id": "d",
+          "text": "Underground salt mines served primarily as modern tourist resorts during medieval winters."
+        },
+        {
+          "id": "e",
+          "text": "Mining communities abandoned salt extraction because food no longer needed preservation."
+        }
+      ],
+      "correct": "c",
+      "explanation": "İlk iki cümlede tuzun temel çeşni, gıda saklama ve endüstriyel hammadde sağladığı; özellikle soğutma teknolojisinden önce et ve balığı kışlık saklama ve kara ticareti için tuzlamada kritik rol oynadığı belirtilir."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "For centuries, salt mines carved deep into underground deposits—such as those at Wieliczka in Poland and Hallstatt in Austria—provided essential seasoning, food preservation, and industrial raw materials while supporting specialized mining communities. Long before modern refrigeration, salt cured meats and fish for winter storage and overland trade, making salt deposits strategic economic assets. Today, many historic salt mines have transitioned from active extraction toward cultural tourism, underground medical wellness facilities, and scientific research. Yet preserving subterranean chambers from groundwater seepage, humidity fluctuations, and structural stress demands continuous geotechnical monitoring and delicate humidity control.",
+      "question_text": "How has the role of many historic salt mines changed in modern times?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They have shifted toward cultural tourism, health-related facilities, and scientific inquiry alongside or instead of active mining."
+        },
+        {
+          "id": "b",
+          "text": "They are used exclusively to store frozen agricultural produce above ground."
+        },
+        {
+          "id": "c",
+          "text": "They no longer require any monitoring once extraction stops."
+        },
+        {
+          "id": "d",
+          "text": "They have been converted into open-pit coal quarries."
+        },
+        {
+          "id": "e",
+          "text": "They have been flooded intentionally to create deep-sea fish hatcheries."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Üçüncü cümlede birçok tarihi tuz madeninin aktif çıkarımdan kültürel turizme, yeraltı tıbbi sağlık/wellness tesislerine ve bilimsel araştırmalara yöneldiği ifade edilir."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "For centuries, salt mines carved deep into underground deposits—such as those at Wieliczka in Poland and Hallstatt in Austria—provided essential seasoning, food preservation, and industrial raw materials while supporting specialized mining communities. Long before modern refrigeration, salt cured meats and fish for winter storage and overland trade, making salt deposits strategic economic assets. Today, many historic salt mines have transitioned from active extraction toward cultural tourism, underground medical wellness facilities, and scientific research. Yet preserving subterranean chambers from groundwater seepage, humidity fluctuations, and structural stress demands continuous geotechnical monitoring and delicate humidity control.",
+      "question_text": "What challenge must operators manage to protect underground salt chambers today?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Preventing summer heatwaves from melting surface ice above the mines"
+        },
+        {
+          "id": "b",
+          "text": "Controlling groundwater infiltration, humidity shifts, and structural stress through ongoing monitoring"
+        },
+        {
+          "id": "c",
+          "text": "Shipping fresh meat by wagon without salt preservation"
+        },
+        {
+          "id": "d",
+          "text": "Replacing stone pillars with wooden scaffolding every week"
+        },
+        {
+          "id": "e",
+          "text": "Eliminating all underground air circulation permanently"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Son cümlede yeraltı odalarını yeraltı suyu sızıntısından, nem dalgalanmalarından ve yapısal gerilimden korumanın sürekli jeoteknik izleme ve hassas nem kontrolü gerektirdiği belirtilir."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "For centuries, salt mines carved deep into underground deposits—such as those at Wieliczka in Poland and Hallstatt in Austria—provided essential seasoning, food preservation, and industrial raw materials while supporting specialized mining communities. Long before modern refrigeration, salt cured meats and fish for winter storage and overland trade, making salt deposits strategic economic assets. Today, many historic salt mines have transitioned from active extraction toward cultural tourism, underground medical wellness facilities, and scientific research. Yet preserving subterranean chambers from groundwater seepage, humidity fluctuations, and structural stress demands continuous geotechnical monitoring and delicate humidity control.",
+      "question_text": "The word 'subterranean' in the passage is closest in meaning to ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "desert"
+        },
+        {
+          "id": "b",
+          "text": "floating"
+        },
+        {
+          "id": "c",
+          "text": "coastal"
+        },
+        {
+          "id": "d",
+          "text": "underground"
+        },
+        {
+          "id": "e",
+          "text": "tropical"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Yeraltındaki maden odalarını niteleyen 'subterranean' sözcüğü 'underground' ile eş anlamlıdır."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Circadian misalignment occurs when a person's internal biological clock is out of phase with external environmental cycles or social schedules, as happens during transmeridian jet lag or irregular night shifts. Over time, persistent circadian disruption is associated with impaired glucose metabolism, elevated blood pressure, reduced daytime alertness, and mood disturbances. Light therapy timed carefully in the morning or evening, together with consistent sleep-wake anchors, can help shift circadian phase back toward desired schedules. However, individual responsiveness varies depending on chronotype—whether a person naturally leans toward earlier or later sleep timing—and shift rotation patterns.",
+      "question_text": "According to the passage, what can result from prolonged circadian misalignment?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lowered blood pressure and improved alertness during night shifts"
+        },
+        {
+          "id": "b",
+          "text": "Disrupted glucose metabolism, higher blood pressure, daytime sleepiness, and mood problems"
+        },
+        {
+          "id": "c",
+          "text": "Permanent elimination of natural chronotype differences among individuals"
+        },
+        {
+          "id": "d",
+          "text": "Complete synchronization between biological clocks and irregular schedules"
+        },
+        {
+          "id": "e",
+          "text": "Immediate immunity to jet lag across all time zones without adjustment"
+        }
+      ],
+      "correct": "b",
+      "explanation": "İkinci cümlede kalıcı sirkadiyen bozulmanın bozulmuş glikoz metabolizması, yüksek tansiyon, gün içi uyanıklığın azalması ve duygu durum bozukluklarıyla ilişkili olduğu yazmaktadır."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Circadian misalignment occurs when a person's internal biological clock is out of phase with external environmental cycles or social schedules, as happens during transmeridian jet lag or irregular night shifts. Over time, persistent circadian disruption is associated with impaired glucose metabolism, elevated blood pressure, reduced daytime alertness, and mood disturbances. Light therapy timed carefully in the morning or evening, together with consistent sleep-wake anchors, can help shift circadian phase back toward desired schedules. However, individual responsiveness varies depending on chronotype—whether a person naturally leans toward earlier or later sleep timing—and shift rotation patterns.",
+      "question_text": "Which interventions are mentioned as helping realign circadian phase?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Relying exclusively on medication without any light or schedule cues"
+        },
+        {
+          "id": "b",
+          "text": "Carefully timed morning or evening light therapy combined with steady sleep-wake routines"
+        },
+        {
+          "id": "c",
+          "text": "Changing bedtime by several hours every single night"
+        },
+        {
+          "id": "d",
+          "text": "Eliminating all natural daylight exposure during daytime hours"
+        },
+        {
+          "id": "e",
+          "text": "Ignoring chronotype differences when planning shift rotations"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Üçüncü cümlede sabah veya akşam doğru zamanlanmış ışık terapisinin tutarlı uyku-uyanıklık sabitleyicileriyle birlikte sirkadiyen fazı kaydırmaya yardımcı olduğu belirtilir."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Circadian misalignment occurs when a person's internal biological clock is out of phase with external environmental cycles or social schedules, as happens during transmeridian jet lag or irregular night shifts. Over time, persistent circadian disruption is associated with impaired glucose metabolism, elevated blood pressure, reduced daytime alertness, and mood disturbances. Light therapy timed carefully in the morning or evening, together with consistent sleep-wake anchors, can help shift circadian phase back toward desired schedules. However, individual responsiveness varies depending on chronotype—whether a person naturally leans toward earlier or later sleep timing—and shift rotation patterns.",
+      "question_text": "What does the passage identify as a factor influencing how individuals respond to phase-shifting efforts?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The color of bedroom wallpaper alone"
+        },
+        {
+          "id": "b",
+          "text": "The number of alarm clocks owned by the household"
+        },
+        {
+          "id": "c",
+          "text": "Whether the person lives in a coastal or mountain city"
+        },
+        {
+          "id": "d",
+          "text": "Absence of any social schedule in daily life"
+        },
+        {
+          "id": "e",
+          "text": "A person's natural chronotype and vardiya/shift rotation patterns"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Son cümlede bireysel yanıtın kronotipe (erken veya geç uyku eğilimine) ve vardiya dönüş düzenlerine bağlı olarak değiştiği belirtilir."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Circadian misalignment occurs when a person's internal biological clock is out of phase with external environmental cycles or social schedules, as happens during transmeridian jet lag or irregular night shifts. Over time, persistent circadian disruption is associated with impaired glucose metabolism, elevated blood pressure, reduced daytime alertness, and mood disturbances. Light therapy timed carefully in the morning or evening, together with consistent sleep-wake anchors, can help shift circadian phase back toward desired schedules. However, individual responsiveness varies depending on chronotype—whether a person naturally leans toward earlier or later sleep timing—and shift rotation patterns.",
+      "question_text": "What is the main focus of the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "How to diagnose high blood pressure without measuring sleep habits"
+        },
+        {
+          "id": "b",
+          "text": "Causes, health effects, and adjustment strategies related to circadian rhythm misalignment"
+        },
+        {
+          "id": "c",
+          "text": "Why night shifts improve metabolic health in all workers"
+        },
+        {
+          "id": "d",
+          "text": "Why transmeridian flights should be banned for all passengers"
+        },
+        {
+          "id": "e",
+          "text": "The history of electric lighting in industrial factories"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Parça sirkadiyen uyumsuzluğun nedenlerini, sağlık üzerindeki etkilerini ve faz kaydırma yaklaşımlarını ele alır."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Urban tree canopy mapping combines aerial lidar—which measures three-dimensional laser return heights—with multispectral satellite imagery to distinguish tall trees from low shrubs, turf, and building rooftops. City foresters use these detailed canopy maps to identify heat-vulnerable neighborhoods with low shade coverage and prioritize planting along high-exposure streets. Canopy inventories also help estimate carbon storage, stormwater interception, and leaf-area density across municipal districts. Yet mapping alone does not guarantee healthy urban forests; newly planted saplings still require watering during dry spells, protection from soil compaction, and pruning matched to species biology.",
+      "question_text": "How does combining aerial lidar with multispectral satellite imagery help urban foresters?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It replaces municipal parks with indoor botanical greenhouses."
+        },
+        {
+          "id": "b",
+          "text": "It waters newly planted saplings automatically during summer droughts."
+        },
+        {
+          "id": "c",
+          "text": "It prevents storms from ever dropping branches onto city streets."
+        },
+        {
+          "id": "d",
+          "text": "It eliminates the need to prune trees or protect roots from soil compaction."
+        },
+        {
+          "id": "e",
+          "text": "It separates tall trees from lower vegetation and structures in detailed canopy maps used to target heat-exposed areas."
+        }
+      ],
+      "correct": "e",
+      "explanation": "İlk iki cümlede lidar ve çok spektrumlu uydu görüntülerinin yüksek ağaçları alçak bitkilerden ve çatılardan ayırdığı, bu haritaların da ısıya hassas bölgelerde ağaçlandırma önceliği belirlemede kullanıldığı anlatılır."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Urban tree canopy mapping combines aerial lidar—which measures three-dimensional laser return heights—with multispectral satellite imagery to distinguish tall trees from low shrubs, turf, and building rooftops. City foresters use these detailed canopy maps to identify heat-vulnerable neighborhoods with low shade coverage and prioritize planting along high-exposure streets. Canopy inventories also help estimate carbon storage, stormwater interception, and leaf-area density across municipal districts. Yet mapping alone does not guarantee healthy urban forests; newly planted saplings still require watering during dry spells, protection from soil compaction, and pruning matched to species biology.",
+      "question_text": "Which additional assessment is supported by canopy inventories according to the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Calculating exact ticket revenues from municipal transit lines"
+        },
+        {
+          "id": "b",
+          "text": "Predicting earthquake magnitudes along regional fault lines"
+        },
+        {
+          "id": "c",
+          "text": "Estimating carbon storage, stormwater interception, and leaf-area density across districts"
+        },
+        {
+          "id": "d",
+          "text": "Eliminating all seasonal leaf fall in autumn"
+        },
+        {
+          "id": "e",
+          "text": "Measuring indoor air pressure inside residential basements"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Üçüncü cümlede kanopi envanterlerinin belediye bölgelerinde karbon depolama, yağmur suyu tutma ve yaprak alanı yoğunluğunu tahmin etmeye yardımcı olduğu belirtilir."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Urban tree canopy mapping combines aerial lidar—which measures three-dimensional laser return heights—with multispectral satellite imagery to distinguish tall trees from low shrubs, turf, and building rooftops. City foresters use these detailed canopy maps to identify heat-vulnerable neighborhoods with low shade coverage and prioritize planting along high-exposure streets. Canopy inventories also help estimate carbon storage, stormwater interception, and leaf-area density across municipal districts. Yet mapping alone does not guarantee healthy urban forests; newly planted saplings still require watering during dry spells, protection from soil compaction, and pruning matched to species biology.",
+      "question_text": "What caveat does the author emphasize in the final sentence?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Soil compaction improves root growth in newly planted street trees."
+        },
+        {
+          "id": "b",
+          "text": "Canopy mapping is useless for estimating shade or carbon storage."
+        },
+        {
+          "id": "c",
+          "text": "Pruning should follow identical rules regardless of tree species biology."
+        },
+        {
+          "id": "d",
+          "text": "Mapping must be followed by ongoing care—such as watering in dry periods, soil protection, and proper pruning—to sustain healthy trees."
+        },
+        {
+          "id": "e",
+          "text": "Newly planted saplings survive indefinitely without water or soil protection."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Son cümlede haritalamanın tek başına sağlıklı kent ormanları sağlamadığı; kurak dönemlerde sulama, toprak sıkışmasından koruma ve türe uygun budama gerektiği vurgulanır."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Urban tree canopy mapping combines aerial lidar—which measures three-dimensional laser return heights—with multispectral satellite imagery to distinguish tall trees from low shrubs, turf, and building rooftops. City foresters use these detailed canopy maps to identify heat-vulnerable neighborhoods with low shade coverage and prioritize planting along high-exposure streets. Canopy inventories also help estimate carbon storage, stormwater interception, and leaf-area density across municipal districts. Yet mapping alone does not guarantee healthy urban forests; newly planted saplings still require watering during dry spells, protection from soil compaction, and pruning matched to species biology.",
+      "question_text": "The word 'caveat' in this context refers to the author's ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "denial that lidar measures three-dimensional heights"
+        },
+        {
+          "id": "b",
+          "text": "proposal to halt all urban forestry programs"
+        },
+        {
+          "id": "c",
+          "text": "recommendation to remove all turf and shrubs from cities"
+        },
+        {
+          "id": "d",
+          "text": "enthusiastic claim that saplings never need watering"
+        },
+        {
+          "id": "e",
+          "text": "cautionary qualification that mapping alone is insufficient without tree care"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Son cümledeki uyarı/koşul niteliğindeki çekince, haritalamanın bakım olmadan tek başına yeterli olmayacağı yönündedir."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Microfluidic 'lab-on-a-chip' devices manipulate tiny volumes of fluid—often microliters or nanoliters—through microscopic channels etched into glass, polymer, or silicon substrates. Because fluid flow at microscale is predominantly laminar rather than turbulent, engineers can control reagent mixing, cell sorting, and chemical reactions with high spatial and temporal precision. Portable diagnostic cartridges based on microfluidics can run rapid blood or pathogen assays using minimal sample volumes, making point-of-care testing feasible outside large central laboratories. Scaling manufacturing consistently and avoiding channel clogging from biological particles remain key engineering priorities.",
+      "question_text": "What characteristic of fluid flow at the microscale benefits microfluidic device design?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Microchannels require large hospital rooms and heavy industrial pumps."
+        },
+        {
+          "id": "b",
+          "text": "Flow is typically laminar rather than turbulent, allowing precise control over mixing, sorting, and reactions."
+        },
+        {
+          "id": "c",
+          "text": "Flow is violently turbulent, which prevents any controlled chemical reactions."
+        },
+        {
+          "id": "d",
+          "text": "Reagents mix randomly without predictable spatial or temporal control."
+        },
+        {
+          "id": "e",
+          "text": "Fluid volumes must exceed several liters per second to move through channels."
+        }
+      ],
+      "correct": "b",
+      "explanation": "İkinci cümlede mikro ölçekte akışın türbülanslı olmaktan ziyade çoğunlukla laminer olmasının reaktif karıştırma, hücre ayırma ve kimyasal reaksiyonları yüksek uzamsal ve zamansal hassasiyetle kontrol etmeye olanak verdiği belirtilir."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Microfluidic 'lab-on-a-chip' devices manipulate tiny volumes of fluid—often microliters or nanoliters—through microscopic channels etched into glass, polymer, or silicon substrates. Because fluid flow at microscale is predominantly laminar rather than turbulent, engineers can control reagent mixing, cell sorting, and chemical reactions with high spatial and temporal precision. Portable diagnostic cartridges based on microfluidics can run rapid blood or pathogen assays using minimal sample volumes, making point-of-care testing feasible outside large central laboratories. Scaling manufacturing consistently and avoiding channel clogging from biological particles remain key engineering priorities.",
+      "question_text": "How do microfluidic diagnostic cartridges expand testing capabilities?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They work only when biological particles clog microchannels."
+        },
+        {
+          "id": "b",
+          "text": "They eliminate the need for any sample preparation or testing."
+        },
+        {
+          "id": "c",
+          "text": "They replace all chemical assays with mechanical X-ray scans."
+        },
+        {
+          "id": "d",
+          "text": "They enable fast blood or pathogen tests with very small samples outside large central laboratories."
+        },
+        {
+          "id": "e",
+          "text": "They require drawing large blood volumes inside specialized hospital basements."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Üçüncü cümlede mikroakışkan tabanlı taşınabilir tanı kartuşlarının minimum numune hacmiyle hızlı kan veya patojen testleri yapabildiği ve büyük merkez laboratuvarların dışında bakım noktası (point-of-care) testini mümkün kıldığı ifade edilir."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Microfluidic 'lab-on-a-chip' devices manipulate tiny volumes of fluid—often microliters or nanoliters—through microscopic channels etched into glass, polymer, or silicon substrates. Because fluid flow at microscale is predominantly laminar rather than turbulent, engineers can control reagent mixing, cell sorting, and chemical reactions with high spatial and temporal precision. Portable diagnostic cartridges based on microfluidics can run rapid blood or pathogen assays using minimal sample volumes, making point-of-care testing feasible outside large central laboratories. Scaling manufacturing consistently and avoiding channel clogging from biological particles remain key engineering priorities.",
+      "question_text": "Which engineering challenges are highlighted in the final sentence?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Increasing fluid volumes from nanoliters to thousands of gallons"
+        },
+        {
+          "id": "b",
+          "text": "Slowing down diagnostic assays so they take several weeks"
+        },
+        {
+          "id": "c",
+          "text": "Preventing point-of-care testing from ever reaching clinics"
+        },
+        {
+          "id": "d",
+          "text": "Eliminating glass, polymer, and silicon materials from all laboratories"
+        },
+        {
+          "id": "e",
+          "text": "Achieving consistent large-scale production and preventing microchannels from clogging with biological particles"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Son cümlede üretimi tutarlı biçimde ölçeklendirmenin ve biyolojik partiküllerin kanalları tıkamasını önlemenin temel mühendislik öncelikleri olduğu belirtilir."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Microfluidic 'lab-on-a-chip' devices manipulate tiny volumes of fluid—often microliters or nanoliters—through microscopic channels etched into glass, polymer, or silicon substrates. Because fluid flow at microscale is predominantly laminar rather than turbulent, engineers can control reagent mixing, cell sorting, and chemical reactions with high spatial and temporal precision. Portable diagnostic cartridges based on microfluidics can run rapid blood or pathogen assays using minimal sample volumes, making point-of-care testing feasible outside large central laboratories. Scaling manufacturing consistently and avoiding channel clogging from biological particles remain key engineering priorities.",
+      "question_text": "Which of the following best describes the passage as a whole?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A historical critique of silicon mining in ancient civilizations"
+        },
+        {
+          "id": "b",
+          "text": "A comparison of turbulent river hydraulics and ocean tidal currents"
+        },
+        {
+          "id": "c",
+          "text": "An overview of microfluidic chip principles, rapid point-of-care diagnostic applications, and remaining engineering hurdles"
+        },
+        {
+          "id": "d",
+          "text": "An argument against using polymer substrates in medical devices"
+        },
+        {
+          "id": "e",
+          "text": "A clinical guide to treating infectious diseases without laboratory tests"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Parça mikroakışkan çiplerin çalışma prensibini, hızlı tanı uygulamalarını ve üretim/tıkanma gibi mühendislik zorluklarını dengeli biçimde özetler."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r5",
+      "passage": "For decades, library and archival historians debated how oral ballads, folk tales, and epic poems were composed and transmitted before widespread literacy. Field studies of living oral traditions—such as South Slavic epic singers documented in the twentieth century—showed that performers rarely memorized word-for-word scripts from a fixed text. Instead, they relied on rhythmic meter, recurring narrative motifs, and formulaic phrases to reconstruct songs dynamically during each performance while keeping core plot arcs recognizable. When such oral compositions were eventually written down, scribes often fixed a fluid performance version onto parchment or paper, reshaping how later readers encountered the tradition.",
+      "question_text": "What did field studies of living oral traditions reveal about how epic performers worked?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They invented completely new plot arcs with no shared motifs or meter."
+        },
+        {
+          "id": "b",
+          "text": "They could perform only after attending formal university literature courses."
+        },
+        {
+          "id": "c",
+          "text": "They read verbatim from printed scripts throughout every live performance."
+        },
+        {
+          "id": "d",
+          "text": "They changed every single word only when copying manuscripts onto parchment."
+        },
+        {
+          "id": "e",
+          "text": "They typically reassembled songs flexibly using meter, recurring motifs, and formulaic expressions rather than reciting a memorized fixed text word for word."
+        }
+      ],
+      "correct": "e",
+      "explanation": "İkinci ve üçüncü cümlelerde icracıların sabit bir metni kelime kelime ezberlemek yerine ritmik ölçü, tekrarlayan anlatı motifleri ve kalıp ifadelerle şarkıları her icrada dinamik olarak yeniden kurguladıkları belirtilir."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r5",
+      "passage": "For decades, library and archival historians debated how oral ballads, folk tales, and epic poems were composed and transmitted before widespread literacy. Field studies of living oral traditions—such as South Slavic epic singers documented in the twentieth century—showed that performers rarely memorized word-for-word scripts from a fixed text. Instead, they relied on rhythmic meter, recurring narrative motifs, and formulaic phrases to reconstruct songs dynamically during each performance while keeping core plot arcs recognizable. When such oral compositions were eventually written down, scribes often fixed a fluid performance version onto parchment or paper, reshaping how later readers encountered the tradition.",
+      "question_text": "What happened when oral compositions were committed to writing according to the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Scribes typically recorded a particular performance version in fixed written form, altering how later readers experienced the tradition."
+        },
+        {
+          "id": "b",
+          "text": "Oral traditions lost all recognizable plot lines once written down."
+        },
+        {
+          "id": "c",
+          "text": "Scribes removed all rhythmic meter and narrative motifs before copying."
+        },
+        {
+          "id": "d",
+          "text": "Written texts captured every possible future variation of every song automatically."
+        },
+        {
+          "id": "e",
+          "text": "Oral performers stopped singing altogether once paper became available."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Son cümlede sözlü eserler yazıya geçirildiğinde kâtiplerin akışkan bir icra sürümünü parşömen veya kâğıda sabitlediği ve bunun sonraki okurların geleneği algılama biçimini dönüştürdüğü yazmaktadır."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r5",
+      "passage": "For decades, library and archival historians debated how oral ballads, folk tales, and epic poems were composed and transmitted before widespread literacy. Field studies of living oral traditions—such as South Slavic epic singers documented in the twentieth century—showed that performers rarely memorized word-for-word scripts from a fixed text. Instead, they relied on rhythmic meter, recurring narrative motifs, and formulaic phrases to reconstruct songs dynamically during each performance while keeping core plot arcs recognizable. When such oral compositions were eventually written down, scribes often fixed a fluid performance version onto parchment or paper, reshaping how later readers encountered the tradition.",
+      "question_text": "Why were twentieth-century field studies of South Slavic epic singers significant to the debate?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They proved that literacy existed universally in prehistoric societies."
+        },
+        {
+          "id": "b",
+          "text": "They provided empirical evidence of how living oral composition operates in practice."
+        },
+        {
+          "id": "c",
+          "text": "They demonstrated that formulaic phrases never appear in oral storytelling."
+        },
+        {
+          "id": "d",
+          "text": "They settled debates about modern printing-press typography."
+        },
+        {
+          "id": "e",
+          "text": "They showed that epic poems were composed exclusively in silent prose."
+        }
+      ],
+      "correct": "b",
+      "explanation": "İkinci cümlede yaşayan sözlü geleneklerin saha çalışmalarının icracıların nasıl çalıştığını somut biçimde gösterdiği belirtilir."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r5",
+      "passage": "For decades, library and archival historians debated how oral ballads, folk tales, and epic poems were composed and transmitted before widespread literacy. Field studies of living oral traditions—such as South Slavic epic singers documented in the twentieth century—showed that performers rarely memorized word-for-word scripts from a fixed text. Instead, they relied on rhythmic meter, recurring narrative motifs, and formulaic phrases to reconstruct songs dynamically during each performance while keeping core plot arcs recognizable. When such oral compositions were eventually written down, scribes often fixed a fluid performance version onto parchment or paper, reshaping how later readers encountered the tradition.",
+      "question_text": "The word 'fluid' in the final sentence is closest in meaning to ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "adaptable and variable"
+        },
+        {
+          "id": "b",
+          "text": "rigid and unchanging"
+        },
+        {
+          "id": "c",
+          "text": "identical across centuries"
+        },
+        {
+          "id": "d",
+          "text": "fictional and impossible"
+        },
+        {
+          "id": "e",
+          "text": "silent and invisible"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Yazıya geçirilene kadar her icrada değişebilen/esnek olan sözlü sürümü niteleyen 'fluid' sözcüğü 'adaptable and variable' ile eş anlamlıdır."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Derya: Why did our database query response times spike only when the analytics export job ran during business hours?\nOnur: ----\nDerya: Good catch—moving bulk exports to a read replica or scheduling them off-peak will protect live transactional queries.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Database response times never change when heavy batch scans run concurrently."
+        },
+        {
+          "id": "b",
+          "text": "Read replicas always slow down transactional queries more than primary databases do."
+        },
+        {
+          "id": "c",
+          "text": "Off-peak scheduling increases lock contention during peak business hours."
+        },
+        {
+          "id": "d",
+          "text": "The heavy analytical scan was likely contending for disk I/O and buffer cache with live customer transactions on the primary node."
+        },
+        {
+          "id": "e",
+          "text": "Bulk export jobs never consume disk I/O or memory on database servers."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Derya'nın toplu dışa aktarımları bir okuma kopyasına (read replica) taşıma veya yoğun saat dışı planlama kararı, Onur'un ağır analitik taramanın birincil düğümde disk I/O ve arabellek için canlı işlemlerle yarıştığı açıklamasına doğrudan yanıttır."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Prof. Karahan: Your poster summarizes the findings clearly, but the axis labels on the scatter plot are too small to read from a few steps away.\nÖğrenci: How should I revise the figure?\nProf. Karahan: ----\nÖğrenci: Makes sense—increasing font sizes and putting units directly in the axis titles will make the chart legible at a glance.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Enlarge the axis labels and legends, include measurement units clearly, and remove chart clutter so viewers grasp the trend immediately."
+        },
+        {
+          "id": "b",
+          "text": "Remove both axes completely while keeping scattered dots without explanation."
+        },
+        {
+          "id": "c",
+          "text": "Shrink the font size even further so the labels fit inside the data points."
+        },
+        {
+          "id": "d",
+          "text": "Use ten different neon colors for every single data point regardless of category."
+        },
+        {
+          "id": "e",
+          "text": "Replace the scatter plot with an unreadable paragraph of raw numbers."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Öğrencinin yazı boyutlarını büyütüp birimleri doğrudan eksen başlıklarına yazma yanıtı, Prof. Karahan'ın eksen etiketlerini ve açıklamaları büyütüp birimleri net verme önerisiyle tam örtüşür."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Hakan: Why do linguists distinguish between a word's denotation and its connotation when analyzing persuasive media headlines?\nZeynep: ----\nHakan: Right—two headlines can describe the same event factually yet evoke very different emotional reactions.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Connotation applies only to mathematical symbols and never to news headlines."
+        },
+        {
+          "id": "b",
+          "text": "Dictionary definitions change every time a word appears in a sentence."
+        },
+        {
+          "id": "c",
+          "text": "Persuasive headlines never rely on emotional associations to influence readers."
+        },
+        {
+          "id": "d",
+          "text": "Denotation and connotation mean the exact same thing with zero difference in tone."
+        },
+        {
+          "id": "e",
+          "text": "Denotation is the literal dictionary meaning, whereas connotation captures the emotional or cultural associations a word carries in context."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Hakan'ın iki başlığın aynı olayı olgusal olarak anlatıp çok farklı duygusal tepkiler uyandırabileceği yorumu, Zeynep'in düz anlam (denotation) ve yan anlam (connotation) ayrımını açıklamasına dayanır."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Gökhan: Our coastal city planted thousands of trees along the promenade, yet several young trees struggled through their first summer.\nPınar: ----\nGökhan: That explains it—adding organic mulch rings and watering deeply during dry weeks will help new roots establish.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Newly planted young trees never need water during hot summer months."
+        },
+        {
+          "id": "b",
+          "text": "Organic mulch rings block rainwater from ever reaching tree roots."
+        },
+        {
+          "id": "c",
+          "text": "Promenade trees die only when watered deeply during dry spells."
+        },
+        {
+          "id": "d",
+          "text": "Shallow frequent sprinkling and compacted, unmulched soil can keep roots near the hot surface and dry out rapidly."
+        },
+        {
+          "id": "e",
+          "text": "Compacted soil helps young tree roots expand faster in summer heat."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Gökhan'ın organik malç halkaları ekleyip kurak haftalarda derin sulama yapma kararı, Pınar'ın yüzeysel sık sulama ve sıkışmış malçsız toprağın kökleri sıcak yüzeyde tutup hızlı kuruttuğu tespitinden çıkar."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Seda: Why did the research team run both laboratory bench tests and a small pilot field trial before scaling up the water filter?\nDr. Kaya: ----\nSeda: So we can catch real-world water chemistry and maintenance issues early before committing to full production.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Real-world water chemistry never affects how water filters perform over time."
+        },
+        {
+          "id": "b",
+          "text": "Laboratory bench tests always replicate every real-world environmental variable without exception."
+        },
+        {
+          "id": "c",
+          "text": "Pilot field trials are run only after full-scale factory production is complete."
+        },
+        {
+          "id": "d",
+          "text": "Scaling up water filters works best when field conditions are ignored."
+        },
+        {
+          "id": "e",
+          "text": "Clean lab water rarely reflects variable turbidity, minerals, or maintenance realities encountered in actual field deployment."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Seda'nın tam üretime geçmeden önce gerçek dünya su kimyası ve bakım sorunlarını erken yakalama çıkarımı, Dr. Kaya'nın temiz laboratuvar suyunun saha koşullarındaki bulanıklık, mineraller ve bakım gerçeklerini yansıtmadığı açıklamasıyla uyumludur."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Only when urban planners integrated bus priority lanes with coordinated traffic signals did average bus speeds along the avenue rise substantially.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Synchronized traffic signals alone reduced bus speeds despite dedicated bus priority lanes."
+        },
+        {
+          "id": "b",
+          "text": "Average bus speeds along the avenue increased markedly only after urban planners combined dedicated bus lanes with synchronized traffic signals."
+        },
+        {
+          "id": "c",
+          "text": "Urban planners coordinated traffic signals without ever creating bus priority lanes along the avenue."
+        },
+        {
+          "id": "d",
+          "text": "Average bus speeds along the avenue rose substantially long before bus priority lanes or traffic signal coordination were introduced."
+        },
+        {
+          "id": "e",
+          "text": "Integrating bus priority lanes with coordinated traffic signals caused average bus speeds along the avenue to drop sharply."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Only when X did Y' devrik zaman yapısı B seçeneğinde 'Y only after X' ile anlam ve zaman açısından birebir eşleşir."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Although indoor air purifiers with HEPA filters capture fine airborne particles effectively, they cannot remove gaseous pollutants such as nitrogen dioxide or ozone without specialized media.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fine airborne particles cannot be captured by HEPA filters without chemical gas absorbers."
+        },
+        {
+          "id": "b",
+          "text": "Specialized filtration media are unnecessary because HEPA filters eliminate every gas and particle indoors."
+        },
+        {
+          "id": "c",
+          "text": "HEPA indoor air purifiers remove nitrogen dioxide and ozone more effectively than they trap fine airborne particles."
+        },
+        {
+          "id": "d",
+          "text": "While HEPA air cleaners trap fine particles well, eliminating gases like nitrogen dioxide or ozone requires additional specialized filtration media."
+        },
+        {
+          "id": "e",
+          "text": "Nitrogen dioxide and ozone never appear indoors when HEPA filters are turned on."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Although' zıtlığı ('While'), 'capture fine airborne particles effectively' ve 'cannot remove gaseous pollutants ... without specialized media' D seçeneğinde tam karşılığını bulur."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Had conservationists not restored upstream beaver dams in the degraded valley, seasonal water retention and wetland habitat diversity would have remained far lower.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Beaver dams reduce seasonal water retention and lower wetland habitat diversity in degraded valleys."
+        },
+        {
+          "id": "b",
+          "text": "Upstream beaver dams had no effect on water retention or wetland species in the valley."
+        },
+        {
+          "id": "c",
+          "text": "Wetland habitat diversity recovered fully before conservationists restored any upstream beaver dams."
+        },
+        {
+          "id": "d",
+          "text": "Restoring upstream beaver dams in the degraded valley boosted seasonal water retention and wetland biodiversity because conservationists intervened."
+        },
+        {
+          "id": "e",
+          "text": "Conservationists avoided restoring upstream beaver dams, so wetland biodiversity increased dramatically in the valley."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Yukarı havzadaki kunduz barajlarının restore edilmemesi durumunda su tutma ve sulak alan biyoçeşitliliğinin çok daha düşük kalacağını anlatan Type 3 koşul cümlesi, D seçeneğinde restorasyonun bu artışı sağladığı gerçeğiyle eş anlamlı kurulmuştur."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "So widespread has sensor miniaturization become that environmental researchers can now deploy low-cost weather and air-quality nodes across entire city neighborhoods.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Low-cost environmental sensors have become too expensive for neighborhood research as miniaturization progressed."
+        },
+        {
+          "id": "b",
+          "text": "Environmental researchers still cannot deploy weather or air-quality sensors across neighborhoods because sensors remain too large and costly."
+        },
+        {
+          "id": "c",
+          "text": "Sensor miniaturization has made environmental monitoring possible only inside isolated single rooms."
+        },
+        {
+          "id": "d",
+          "text": "Sensor miniaturization has advanced so broadly that environmental researchers can now place affordable weather and air-quality monitors across whole urban neighborhoods."
+        },
+        {
+          "id": "e",
+          "text": "Environmental researchers deploy weather nodes only where sensor miniaturization has not occurred."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'So widespread has X become that Y' devrik neden-sonuç yapısı D seçeneğinde 'X has advanced so broadly that Y' biçiminde birebir karşılığını bulur."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Permeable pavements allow rainwater to drain through porous surfaces or narrow joints into an underlying stone reservoir rather than running off into street gutters. This infiltration reduces surface puddling, replenishes shallow soil moisture, and lowers peak discharge into storm drains. ----. Regular vacuum sweeping and periodic sediment removal are therefore needed to keep pores open over years of traffic.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Consequently, permeable pavements never accumulate dust or sediment even under heavy street traffic"
+        },
+        {
+          "id": "b",
+          "text": "Over time, however, fine silt, dust, and organic debris can clog surface pores if pavements are neglected"
+        },
+        {
+          "id": "c",
+          "text": "Moreover, porous surfaces increase surface puddling during light rain showers"
+        },
+        {
+          "id": "d",
+          "text": "Therefore, vacuum sweeping damages permeable pavements and should never be performed"
+        },
+        {
+          "id": "e",
+          "text": "In contrast, impermeable asphalt drains rainwater through underlying stone reservoirs without surface runoff"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Sonraki cümlede gözenekleri açık tutmak için düzenli vakumlu süpürme ve tortu temizliğinden söz edildiği için, ihmal edildiğinde ince silt, toz ve organik kalıntıların yüzey gözeneklerini tıkayabildiğini belirten B seçeneği tam köprü kurar."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Bilingual dictionaries record how words behave across languages, but skilled translators also consult parallel corpora—collections of real texts aligned across languages—to see authentic phrasing in context. By examining how idiomatic expressions, technical terms, or discourse markers are rendered in published translations, learners and translators spot subtle register differences. ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Such contextual evidence helps avoid unnatural word-for-word renderings that sound literal or awkward in the target language."
+        },
+        {
+          "id": "b",
+          "text": "In contrast, word-for-word renderings always capture register and idiom accurately without context."
+        },
+        {
+          "id": "c",
+          "text": "Consequently, parallel corpora contain only single isolated words without surrounding sentences."
+        },
+        {
+          "id": "d",
+          "text": "Moreover, discourse markers never vary in tone or usage across different text genres."
+        },
+        {
+          "id": "e",
+          "text": "Therefore, bilingual dictionaries are completely useless when translating technical or idiomatic texts."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Paralel derlemlerin (parallel corpora) kalıp ifadelerin, teknik terimlerin ve söylem belirteçlerinin bağlam içindeki kullanımını göstermesinin, hedef dilde kulağa yapay gelen kelime kelime çevirilerden kaçınmaya yardımcı olduğunu söyleyen A seçeneği paragrafı doğal biçimde tamamlar."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Automated backup systems protect organizations against hardware failures, accidental file deletion, and ransomware by keeping recoverable copies of critical data. Yet backups alone do not guarantee rapid recovery if teams never test restoration procedures under realistic conditions. ----. Running scheduled recovery drills verifies backup integrity, measures recovery times, and exposes missing configuration steps before a real crisis hits.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Moreover, accidental deletion and hardware failures never occur when backup software is installed"
+        },
+        {
+          "id": "b",
+          "text": "Corrupted archives, unverified permissions, or overly slow restore speeds can stall operations during an emergency"
+        },
+        {
+          "id": "c",
+          "text": "In contrast, scheduled recovery drills corrupt healthy backup archives and prevent restoration"
+        },
+        {
+          "id": "d",
+          "text": "Consequently, untested backups always restore terabytes of data instantaneously during emergencies"
+        },
+        {
+          "id": "e",
+          "text": "Therefore, organizations should delete backup copies rather than testing restore procedures"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Geri yükleme prosedürlerinin test edilmemesinin riski anlatıldıktan sonra bozuk arşivler, doğrulanmamış izinler veya yavaş geri yükleme hızlarının acil durumda operasyonları aksatabileceğini belirten B seçeneği, sonraki cümledeki planlı kurtarma tatbikatları önerisine doğrudan bağlanır."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Seagrass meadows form underwater flowering-plant habitats in shallow coastal waters, stabilizing soft sediments with extensive root and rhizome networks. These meadows provide nursery habitat for juvenile fish and invertebrates while attenuating wave energy along sheltered shores. ----. Protecting water clarity by curbing nutrient runoff and anchoring boat moorings helps threatened seagrass beds recover.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Consequently, seagrass meadows thrive best when excess nutrients block all sunlight from reaching shallow bays"
+        },
+        {
+          "id": "b",
+          "text": "In contrast, boat anchors never disturb seagrass roots or rhizomes in shallow coastal waters"
+        },
+        {
+          "id": "c",
+          "text": "Moreover, seagrass plants lack roots or rhizomes and float freely across deep ocean trenches"
+        },
+        {
+          "id": "d",
+          "text": "Therefore, curbing nutrient runoff harms coastal fish nurseries and increases wave erosion"
+        },
+        {
+          "id": "e",
+          "text": "However, murky water from excess nutrients, boat anchor scarring, and marine heatwaves can cause widespread die-offs"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Deniz çayırlarının faydaları anlatıldıktan sonra besin fazlalığından kaynaklanan bulanık su, tekne çapalarının hasarı ve deniz sıcak hava dalgalarının toplu ölümlere yol açabileceğini söyleyen E seçeneği, son cümledeki koruma önlemlerine geçiş kurar."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Acoustic bat detectors allow ecologists to identify bat species by recording and analyzing their high-frequency echolocation calls, which are mostly above the range of human hearing.\n(I) Different species produce calls with distinct frequency sweeps, durations, and pulse intervals tailored to foraging in open airspace or cluttered forest edges.\n(II) Automated spectrogram classification helps researchers process thousands of nightly recordings from remote field stations.\n(III) Traditional Japanese lacquerware, known as urushi, relies on sap harvested from toxic lacquer trees and cured in humid cabinets.\n(IV) Combining acoustic surveys with roost counts gives a fuller picture of local bat activity and seasonal habitat use.\n(V) Care is still needed when interpreting calls, because environmental clutter and overlapping species can create ambiguity.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin ekolojik araştırmalarda yarasa ekolokasyon çağrılarının akustik dedektörlerle kaydedilip analiz edilmesi üzerinedir; (III) numaralı cümle Japon urushi lake işçiliğinden söz ederek bütünlüğü bozar."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Pumped-storage hydropower acts like a large-scale grid battery by pumping water from a lower reservoir to an upper reservoir when surplus electricity is available and releasing it through turbines during peak demand.\n(I) Because it can store massive amounts of energy for hours or days, pumped storage helps balance seasonal and daily fluctuations in wind and solar generation.\n(II) Existing mines and quarries are increasingly being evaluated as sites for closed-loop pumped-storage projects with minimal river disruption.\n(III) Byzantine mosaic artists arranged small glass and gold-leaf tesserae at slight angles to catch candlelight across church interiors.\n(IV) Round-trip efficiency typically ranges from seventy to over eighty percent depending on hydraulic head and turbine design.\n(V) High upfront civil-engineering costs and permitting timelines remain major hurdles for new installations.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Parça pompaj depolamalı hidroelektrik santrallerin şebeke enerji depolamadaki rolü, verimliliği ve zorlukları hakkındadır; (III) numaralı cümle Bizans mozaik sanatından bahsederek konu dışı kalır."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "In pragmatics, implicature refers to meaning that a speaker suggests or implies in an utterance beyond the strict literal sense of the words spoken.\n(I) A classic example is answering 'Do you want some coffee?' with 'Coffee keeps me awake at night,' which implies a refusal without stating 'no' directly.\n(II) Listeners infer implicatures by combining literal meaning with conversational context and shared assumptions about cooperative communication.\n(III) Plate tectonics explains how rigid lithospheric plates drift over the asthenosphere, generating earthquakes and mountain belts.\n(IV) Misunderstandings often arise in cross-cultural or text-based communication when context cues are missing or interpreted differently.\n(V) Studying implicature helps linguists and communication researchers model how indirectness operates in everyday dialogue.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin edimbilimdeki (pragmatics) örtük anlam/ima (implicature) kavramını ve bağlamsal çıkarımı ele alır; (III) numaralı cümle levha tektoniğinden söz ederek akışı bozar."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Biochar is a stable, carbon-rich solid produced by heating biomass—such as crop residues, forestry trimmings, or manure—in a low-oxygen environment known as pyrolysis.\n(I) Unlike raw organic matter that decomposes relatively quickly in soil, biochar resists microbial breakdown for long periods, locking carbon away from the atmosphere.\n(II) When blended into agricultural soils, biochar can improve nutrient retention and water-holding capacity, particularly in sandy or degraded soils.\n(III) Classical Greek tragedies were performed in open-air semicircular theaters accompanied by a chorus.\n(IV) Feedstock choice and pyrolysis temperature strongly influence a biochar's surface area, pH, and agronomic effects.\n(V) Evaluating life-cycle emissions from biomass transport and pyrolysis remains essential before claiming net climate benefits.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Parça biyokömürün (biochar) pirolizle üretimi, topraktaki etkileri ve yaşam döngüsü emisyonları hakkındadır; (III) numaralı cümle antik Yunan tiyatrosundan bahsederek konudan kopar."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Dendrochronology uses the width and density of annual growth rings in trees to date past events and reconstruct historical climate variations.\n(I) Because trees in a given region experience similar seasonal rainfall and temperature patterns, overlapping ring-width sequences from living trees and old timber can be cross-dated into long chronologies.\n(II) Historians and archaeologists use dendrochronology to determine when timber beams in historic buildings or wooden ships were felled.\n(III) Renaissance linear perspective used converging orthogonals and a vanishing point to create depth on flat painted surfaces.\n(IV) Narrow rings in drought-sensitive species often signal dry growing seasons, whereas wide rings can indicate favorable moisture conditions.\n(V) Accuracy depends on selecting long-lived species in climate-sensitive sites and verifying ring anomalies such as false or missing rings.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin ağaç halkası tarihlemesi (dendrochronology) yönteminin tarihleme, iklim rekonstrüksiyonu ve doğrulama adımları üzerinedir; (III) numaralı cümle Rönesans çizgisel perspektifinden söz ederek bütünlüğü bozar."
+    }
+  ]
+}

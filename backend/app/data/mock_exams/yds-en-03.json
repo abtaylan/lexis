@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "en",
+  "field": null,
+  "mock_no": 3,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Long-term exposure to fine particulate matter can ---- respiratory inflammation, particularly among children and older adults.",
+      "options": [
+        {
+          "id": "a",
+          "text": "suspend"
+        },
+        {
+          "id": "b",
+          "text": "exempt"
+        },
+        {
+          "id": "c",
+          "text": "exacerbate"
+        },
+        {
+          "id": "d",
+          "text": "alleviate"
+        },
+        {
+          "id": "e",
+          "text": "reconcile"
+        }
+      ],
+      "correct": "c",
+      "explanation": "İnce partikül maddeye uzun süreli maruz kalmanın solunum yolu iltihabını 'şiddetlendirmesi/kötüleştirmesi' anlamıyla 'exacerbate' uygundur."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Because archival witness testimonies were recorded decades after the event, historians treat their chronological details with ---- caution.",
+      "options": [
+        {
+          "id": "a",
+          "text": "prudent"
+        },
+        {
+          "id": "b",
+          "text": "obsolete"
+        },
+        {
+          "id": "c",
+          "text": "hostile"
+        },
+        {
+          "id": "d",
+          "text": "redundant"
+        },
+        {
+          "id": "e",
+          "text": "reckless"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Olaydan onlarca yıl sonra kaydedilen tanıklıkların kronolojik ayrıntılarına 'ihtiyatlı/tedbirli' ('prudent') yaklaşılması gerekir."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "The rapid ---- of low-Earth-orbit communication satellites has raised concerns among astronomers about light streaks disrupting deep-sky observations.",
+      "options": [
+        {
+          "id": "a",
+          "text": "deployment"
+        },
+        {
+          "id": "b",
+          "text": "omission"
+        },
+        {
+          "id": "c",
+          "text": "stagnation"
+        },
+        {
+          "id": "d",
+          "text": "deterioration"
+        },
+        {
+          "id": "e",
+          "text": "withdrawal"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Alçak Dünya yörüngesi iletişim uydularının hızla 'konuşlandırılması/hizmete sokulması' ('deployment') derin uzay gözlemlerini etkileyen temel nedendir."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Although the proposed treaty outlines ambitious emission targets, critics argue that its enforcement mechanisms remain too ---- to ensure compliance.",
+      "options": [
+        {
+          "id": "a",
+          "text": "lenient"
+        },
+        {
+          "id": "b",
+          "text": "lucrative"
+        },
+        {
+          "id": "c",
+          "text": "coherent"
+        },
+        {
+          "id": "d",
+          "text": "stringent"
+        },
+        {
+          "id": "e",
+          "text": "tangible"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Although' zıtlığı gereği iddialı hedeflere karşın yaptırım mekanizmalarının uyumu sağlamakta fazla 'gevşek/müsamahakâr' ('lenient') kaldığı eleştirisi yapılır."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Migratory shorebirds rely ---- on coastal mudflats to replenish fat reserves before undertaking nonstop transoceanic flights.",
+      "options": [
+        {
+          "id": "a",
+          "text": "covertly"
+        },
+        {
+          "id": "b",
+          "text": "barely"
+        },
+        {
+          "id": "c",
+          "text": "heavily"
+        },
+        {
+          "id": "d",
+          "text": "vaguely"
+        },
+        {
+          "id": "e",
+          "text": "reluctantly"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Göçmen kıyı kuşlarının kıyı çamur düzlüklerine 'büyük ölçüde/yoğun biçimde' ('rely heavily on') bağımlı olmasını ifade eder."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Independent replication is essential to ---- whether an unexpected laboratory finding reflects a genuine physical effect or an instrument artifact.",
+      "options": [
+        {
+          "id": "a",
+          "text": "conceal"
+        },
+        {
+          "id": "b",
+          "text": "provoke"
+        },
+        {
+          "id": "c",
+          "text": "ascertain"
+        },
+        {
+          "id": "d",
+          "text": "undermine"
+        },
+        {
+          "id": "e",
+          "text": "postpone"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Beklenmedik bir bulgunun gerçek bir etki mi yoksa cihaz hatası mı olduğunu 'kesinleştirmek/tespit etmek' için 'ascertain' kullanılır."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "By the time emergency crews ---- the mountain pass, heavy snowfall ---- three key supply routes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "had reached / blocked"
+        },
+        {
+          "id": "b",
+          "text": "were reaching / has blocked"
+        },
+        {
+          "id": "c",
+          "text": "have reached / was blocking"
+        },
+        {
+          "id": "d",
+          "text": "reach / blocks"
+        },
+        {
+          "id": "e",
+          "text": "reached / had blocked"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Geçmişte bir noktaya ('By the time ... reached') gelindiğinde daha önce gerçekleşmiş eylem için Past Perfect ('had blocked') kullanılır."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Over the past two decades, advances in genome sequencing ---- the cost of analyzing human DNA from millions of dollars to a few hundred.",
+      "options": [
+        {
+          "id": "a",
+          "text": "had driven"
+        },
+        {
+          "id": "b",
+          "text": "will have driven"
+        },
+        {
+          "id": "c",
+          "text": "have driven"
+        },
+        {
+          "id": "d",
+          "text": "were driving"
+        },
+        {
+          "id": "e",
+          "text": "drove"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Over the past two decades' zaman zarfı geçmişten günümüze süren gelişmeyi gösterdiği için Present Perfect ('have driven') gerektirir."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Were the central bank ---- interest rates too abruptly, small enterprises heavily reliant on short-term credit ---- severe liquidity strains.",
+      "options": [
+        {
+          "id": "a",
+          "text": "to raise / would face"
+        },
+        {
+          "id": "b",
+          "text": "raise / had faced"
+        },
+        {
+          "id": "c",
+          "text": "raising / faced"
+        },
+        {
+          "id": "d",
+          "text": "having raised / would have faced"
+        },
+        {
+          "id": "e",
+          "text": "raised / will face"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Devrik Type 2 koşul cümlesi ('Were + subject + to V1') gelecek/şimdiki zaman varsayımı kurar ve ana cümlede 'would + V1' ('would face') ile tamamlanır."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Sediment cores extracted ---- the seabed provide a continuous record ---- past monsoon intensity across South Asia.",
+      "options": [
+        {
+          "id": "a",
+          "text": "upon / with"
+        },
+        {
+          "id": "b",
+          "text": "into / for"
+        },
+        {
+          "id": "c",
+          "text": "beneath / by"
+        },
+        {
+          "id": "d",
+          "text": "from / of"
+        },
+        {
+          "id": "e",
+          "text": "across / to"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Extracted from' (deniz tabanından çıkarılan) ve 'a record of' (geçmiş muson şiddetinin kaydı) edat eşleşmeleri doğrudur."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- wind turbines generate zero direct emissions during operation, manufacturing their steel towers and composite blades still carries an industrial carbon footprint.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Even though"
+        },
+        {
+          "id": "b",
+          "text": "Provided that"
+        },
+        {
+          "id": "c",
+          "text": "Inasmuch as"
+        },
+        {
+          "id": "d",
+          "text": "In case"
+        },
+        {
+          "id": "e",
+          "text": "So that"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Çalışma sırasında sıfır emisyon üretmelerine rağmen ('Even though') üretim aşamasında karbon ayak izi bulunması zıtlık bağlacı gerektirir."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The monograph examines medieval trade guilds, many of ---- established standardized apprenticeship rules and mutual insurance funds.",
+      "options": [
+        {
+          "id": "a",
+          "text": "what"
+        },
+        {
+          "id": "b",
+          "text": "which"
+        },
+        {
+          "id": "c",
+          "text": "whom"
+        },
+        {
+          "id": "d",
+          "text": "whose"
+        },
+        {
+          "id": "e",
+          "text": "where"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Cansız/kurumsal öncül ('medieval trade guilds') sonrasında miktar ifadesiyle ('many of which') ilgi zamiri 'which' kullanılır."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Catalytic converters are fitted to vehicle exhaust systems ---- toxic nitrogen oxides and carbon monoxide into less harmful gases.",
+      "options": [
+        {
+          "id": "a",
+          "text": "having converted"
+        },
+        {
+          "id": "b",
+          "text": "to convert"
+        },
+        {
+          "id": "c",
+          "text": "to be converted"
+        },
+        {
+          "id": "d",
+          "text": "convert"
+        },
+        {
+          "id": "e",
+          "text": "converted"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Egzoz sistemlerine takılma amacını ('in order to convert / to convert') ifade eden etken mastar yapısı doğrudur."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Rarely ---- public health interventions succeeded without clear communication and trust between local clinics and community leaders.",
+      "options": [
+        {
+          "id": "a",
+          "text": "had"
+        },
+        {
+          "id": "b",
+          "text": "were"
+        },
+        {
+          "id": "c",
+          "text": "have"
+        },
+        {
+          "id": "d",
+          "text": "did"
+        },
+        {
+          "id": "e",
+          "text": "are"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Cümle başında 'Rarely' olumsuz sıklık zarfı devrik yapı oluşturur; genel geçer deneyimi veren Present Perfect ('Rarely have ... succeeded') uygundur."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- high-frequency trading algorithms react within microseconds, circuit breakers are programmed to pause market activity during extreme volatility.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Unless"
+        },
+        {
+          "id": "b",
+          "text": "As though"
+        },
+        {
+          "id": "c",
+          "text": "Whereas"
+        },
+        {
+          "id": "d",
+          "text": "Because"
+        },
+        {
+          "id": "e",
+          "text": "Before"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Algoritmalar mikrosaniyeler içinde tepki verdiği için ('Because') devre kesicilerin aşırı oynaklıkta piyasayı duraklatmak üzere programlanması neden-sonuç ilişkisi kurar."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Physicists had to shield the underground detector with thick lead plates ---- cosmic rays from masking faint neutrino signals.",
+      "options": [
+        {
+          "id": "a",
+          "text": "to be kept"
+        },
+        {
+          "id": "b",
+          "text": "kept"
+        },
+        {
+          "id": "c",
+          "text": "having kept"
+        },
+        {
+          "id": "d",
+          "text": "to keep"
+        },
+        {
+          "id": "e",
+          "text": "keeping"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Keep X from doing Y' (X'in Y yapmasını engellemek) kalıbıyla amaç bildiren mastar 'to keep' doğru seçenektir."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Urban wetlands—such as coastal marshes, floodplains, and constructed retention ponds—act as natural sponges during intense rainfall. Rather than allowing stormwater to rush unimpeded across paved streets, wetland vegetation slows surface runoff and ---(17)--- suspended pollutants before water enters rivers or aquifers. Despite these ecological benefits, rapid real estate expansion has led ---(18)--- the draining of millions of hectares of urban wetlands worldwide. Cities that have lost their natural buffers often face far higher flood-recovery expenses ---(19)--- severe storms strike. Recognizing this vulnerability, several municipalities now integrate wetland restoration ---(20)--- long-term climate adaptation plans, treating living ecosystems ---(21)--- essential civic infrastructure.",
+      "question_text": "Blank (17)",
+      "options": [
+        {
+          "id": "a",
+          "text": "releases"
+        },
+        {
+          "id": "b",
+          "text": "amplifies"
+        },
+        {
+          "id": "c",
+          "text": "abandons"
+        },
+        {
+          "id": "d",
+          "text": "ignites"
+        },
+        {
+          "id": "e",
+          "text": "traps"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Sulak alan bitki örtüsünün askıdaki kirleticileri nehir veya akiferlere ulaşmadan önce 'tutması/yakalaması' ('traps') anlamca uygundur."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Urban wetlands—such as coastal marshes, floodplains, and constructed retention ponds—act as natural sponges during intense rainfall. Rather than allowing stormwater to rush unimpeded across paved streets, wetland vegetation slows surface runoff and ---(17)--- suspended pollutants before water enters rivers or aquifers. Despite these ecological benefits, rapid real estate expansion has led ---(18)--- the draining of millions of hectares of urban wetlands worldwide. Cities that have lost their natural buffers often face far higher flood-recovery expenses ---(19)--- severe storms strike. Recognizing this vulnerability, several municipalities now integrate wetland restoration ---(20)--- long-term climate adaptation plans, treating living ecosystems ---(21)--- essential civic infrastructure.",
+      "question_text": "Blank (18)",
+      "options": [
+        {
+          "id": "a",
+          "text": "from"
+        },
+        {
+          "id": "b",
+          "text": "with"
+        },
+        {
+          "id": "c",
+          "text": "against"
+        },
+        {
+          "id": "d",
+          "text": "off"
+        },
+        {
+          "id": "e",
+          "text": "to"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Lead to something' (bir şeye yol açmak) fiil-edat kalıbı nedeniyle 'to' doğru edattır."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Urban wetlands—such as coastal marshes, floodplains, and constructed retention ponds—act as natural sponges during intense rainfall. Rather than allowing stormwater to rush unimpeded across paved streets, wetland vegetation slows surface runoff and ---(17)--- suspended pollutants before water enters rivers or aquifers. Despite these ecological benefits, rapid real estate expansion has led ---(18)--- the draining of millions of hectares of urban wetlands worldwide. Cities that have lost their natural buffers often face far higher flood-recovery expenses ---(19)--- severe storms strike. Recognizing this vulnerability, several municipalities now integrate wetland restoration ---(20)--- long-term climate adaptation plans, treating living ecosystems ---(21)--- essential civic infrastructure.",
+      "question_text": "Blank (19)",
+      "options": [
+        {
+          "id": "a",
+          "text": "whenever"
+        },
+        {
+          "id": "b",
+          "text": "whereas"
+        },
+        {
+          "id": "c",
+          "text": "lest"
+        },
+        {
+          "id": "d",
+          "text": "unless"
+        },
+        {
+          "id": "e",
+          "text": "as though"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Şiddetli fırtınalar vurduğu her seferinde / vurduğunda ('whenever') çok daha yüksek sel onarım maliyetleriyle karşılaşılmasını belirtir."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Urban wetlands—such as coastal marshes, floodplains, and constructed retention ponds—act as natural sponges during intense rainfall. Rather than allowing stormwater to rush unimpeded across paved streets, wetland vegetation slows surface runoff and ---(17)--- suspended pollutants before water enters rivers or aquifers. Despite these ecological benefits, rapid real estate expansion has led ---(18)--- the draining of millions of hectares of urban wetlands worldwide. Cities that have lost their natural buffers often face far higher flood-recovery expenses ---(19)--- severe storms strike. Recognizing this vulnerability, several municipalities now integrate wetland restoration ---(20)--- long-term climate adaptation plans, treating living ecosystems ---(21)--- essential civic infrastructure.",
+      "question_text": "Blank (20)",
+      "options": [
+        {
+          "id": "a",
+          "text": "off"
+        },
+        {
+          "id": "b",
+          "text": "beneath"
+        },
+        {
+          "id": "c",
+          "text": "past"
+        },
+        {
+          "id": "d",
+          "text": "without"
+        },
+        {
+          "id": "e",
+          "text": "into"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Integrate X into Y' (X'i Y'ye entegre etmek) yapısında 'into' edatı kullanılır."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Urban wetlands—such as coastal marshes, floodplains, and constructed retention ponds—act as natural sponges during intense rainfall. Rather than allowing stormwater to rush unimpeded across paved streets, wetland vegetation slows surface runoff and ---(17)--- suspended pollutants before water enters rivers or aquifers. Despite these ecological benefits, rapid real estate expansion has led ---(18)--- the draining of millions of hectares of urban wetlands worldwide. Cities that have lost their natural buffers often face far higher flood-recovery expenses ---(19)--- severe storms strike. Recognizing this vulnerability, several municipalities now integrate wetland restoration ---(20)--- long-term climate adaptation plans, treating living ecosystems ---(21)--- essential civic infrastructure.",
+      "question_text": "Blank (21)",
+      "options": [
+        {
+          "id": "a",
+          "text": "onto"
+        },
+        {
+          "id": "b",
+          "text": "during"
+        },
+        {
+          "id": "c",
+          "text": "between"
+        },
+        {
+          "id": "d",
+          "text": "as"
+        },
+        {
+          "id": "e",
+          "text": "from"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Treat X as Y' (X'i Y olarak ele almak/görmek) kalıbı nedeniyle 'as' doğru seçenektir."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Digital twin technology creates a dynamic virtual replica of a physical asset, such as a wind turbine, hospital ward, or metropolitan transit network. Fed by continuous streams of sensor data, the digital model mirrors real-world operating conditions and allows engineers to ---(22)--- how the system will respond to stress before making costly physical changes. For instance, aerospace teams use digital twins to predict component fatigue ---(23)--- thousands of flight hours. Building an accurate twin, however, demands clean telemetry and rigorous validation; ---(24)--- underlying physics models are poorly calibrated, simulated forecasts can mislead operators. As computing costs decline, digital twins are expanding ---(25)--- heavy manufacturing ---(26)--- urban energy management and personalized medicine.",
+      "question_text": "Blank (22)",
+      "options": [
+        {
+          "id": "a",
+          "text": "prohibit"
+        },
+        {
+          "id": "b",
+          "text": "simulate"
+        },
+        {
+          "id": "c",
+          "text": "dismantle"
+        },
+        {
+          "id": "d",
+          "text": "postpone"
+        },
+        {
+          "id": "e",
+          "text": "conceal"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Maliyetli fiziksel değişiklikler yapmadan önce sistemin strese nasıl tepki vereceğini 'simüle etmek/benzetimini yapmak' için 'simulate' kullanılır."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Digital twin technology creates a dynamic virtual replica of a physical asset, such as a wind turbine, hospital ward, or metropolitan transit network. Fed by continuous streams of sensor data, the digital model mirrors real-world operating conditions and allows engineers to ---(22)--- how the system will respond to stress before making costly physical changes. For instance, aerospace teams use digital twins to predict component fatigue ---(23)--- thousands of flight hours. Building an accurate twin, however, demands clean telemetry and rigorous validation; ---(24)--- underlying physics models are poorly calibrated, simulated forecasts can mislead operators. As computing costs decline, digital twins are expanding ---(25)--- heavy manufacturing ---(26)--- urban energy management and personalized medicine.",
+      "question_text": "Blank (23)",
+      "options": [
+        {
+          "id": "a",
+          "text": "across"
+        },
+        {
+          "id": "b",
+          "text": "without"
+        },
+        {
+          "id": "c",
+          "text": "onto"
+        },
+        {
+          "id": "d",
+          "text": "beneath"
+        },
+        {
+          "id": "e",
+          "text": "against"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Binlerce uçuş saati boyunca/süresince ('across thousands of flight hours') parça yorgunluğunu öngörmeyi ifade eder."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Digital twin technology creates a dynamic virtual replica of a physical asset, such as a wind turbine, hospital ward, or metropolitan transit network. Fed by continuous streams of sensor data, the digital model mirrors real-world operating conditions and allows engineers to ---(22)--- how the system will respond to stress before making costly physical changes. For instance, aerospace teams use digital twins to predict component fatigue ---(23)--- thousands of flight hours. Building an accurate twin, however, demands clean telemetry and rigorous validation; ---(24)--- underlying physics models are poorly calibrated, simulated forecasts can mislead operators. As computing costs decline, digital twins are expanding ---(25)--- heavy manufacturing ---(26)--- urban energy management and personalized medicine.",
+      "question_text": "Blank (24)",
+      "options": [
+        {
+          "id": "a",
+          "text": "unless"
+        },
+        {
+          "id": "b",
+          "text": "although"
+        },
+        {
+          "id": "c",
+          "text": "whereas"
+        },
+        {
+          "id": "d",
+          "text": "until"
+        },
+        {
+          "id": "e",
+          "text": "if"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Temel fizik modelleri kötü kalibre edilmişse ('if ... are poorly calibrated') simülasyon tahminlerinin operatörleri yanıltabileceği koşulunu kurar."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Digital twin technology creates a dynamic virtual replica of a physical asset, such as a wind turbine, hospital ward, or metropolitan transit network. Fed by continuous streams of sensor data, the digital model mirrors real-world operating conditions and allows engineers to ---(22)--- how the system will respond to stress before making costly physical changes. For instance, aerospace teams use digital twins to predict component fatigue ---(23)--- thousands of flight hours. Building an accurate twin, however, demands clean telemetry and rigorous validation; ---(24)--- underlying physics models are poorly calibrated, simulated forecasts can mislead operators. As computing costs decline, digital twins are expanding ---(25)--- heavy manufacturing ---(26)--- urban energy management and personalized medicine.",
+      "question_text": "Blank (25)",
+      "options": [
+        {
+          "id": "a",
+          "text": "beyond"
+        },
+        {
+          "id": "b",
+          "text": "beneath"
+        },
+        {
+          "id": "c",
+          "text": "toward"
+        },
+        {
+          "id": "d",
+          "text": "past"
+        },
+        {
+          "id": "e",
+          "text": "within"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Ağır imalatın ötesine ('expanding beyond heavy manufacturing') geçerek kentsel enerji yönetimi ve kişiselleştirilmiş tıbba yayıldığını ifade eder."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Digital twin technology creates a dynamic virtual replica of a physical asset, such as a wind turbine, hospital ward, or metropolitan transit network. Fed by continuous streams of sensor data, the digital model mirrors real-world operating conditions and allows engineers to ---(22)--- how the system will respond to stress before making costly physical changes. For instance, aerospace teams use digital twins to predict component fatigue ---(23)--- thousands of flight hours. Building an accurate twin, however, demands clean telemetry and rigorous validation; ---(24)--- underlying physics models are poorly calibrated, simulated forecasts can mislead operators. As computing costs decline, digital twins are expanding ---(25)--- heavy manufacturing ---(26)--- urban energy management and personalized medicine.",
+      "question_text": "Blank (26)",
+      "options": [
+        {
+          "id": "a",
+          "text": "from"
+        },
+        {
+          "id": "b",
+          "text": "off"
+        },
+        {
+          "id": "c",
+          "text": "into"
+        },
+        {
+          "id": "d",
+          "text": "against"
+        },
+        {
+          "id": "e",
+          "text": "between"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Yeni alanların içine/alanlarına doğru genişlemeyi ('expanding beyond X into Y') tamamlayan edat 'into' dur."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Although vertical-axis wind turbines capture turbulent urban gusts from any direction, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "urban rooftops provide stronger steady winds than open offshore waters"
+        },
+        {
+          "id": "b",
+          "text": "turbulent airflow always increases mechanical lifespan without maintenance"
+        },
+        {
+          "id": "c",
+          "text": "their lower aerodynamic efficiency still leaves horizontal-axis designs dominant in utility-scale wind farms"
+        },
+        {
+          "id": "d",
+          "text": "wind speed never fluctuates around high-rise buildings or coastal ridges"
+        },
+        {
+          "id": "e",
+          "text": "horizontal-axis turbines require no rotor blades to generate electrical current"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Although' zıtlığı, dikey eksenli türbinlerin her yönden rüzgâr yakalamasına karşın daha düşük aerodinamik verimlilikleri yüzünden büyük ölçekte yatay eksenli tasarımların baskın kalmasıyla tamamlanır."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Provided that blood samples are centrifuged within two hours of collection, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "plasma biomarkers remain stable enough for accurate diagnostic assays"
+        },
+        {
+          "id": "b",
+          "text": "laboratory refrigerators were unplugged throughout the clinical trial"
+        },
+        {
+          "id": "c",
+          "text": "red blood cells had already ruptured before the needle was inserted"
+        },
+        {
+          "id": "d",
+          "text": "diagnostic laboratories no longer need standardized handling protocols"
+        },
+        {
+          "id": "e",
+          "text": "sample degradation occurs instantaneously regardless of temperature"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Provided that' koşulu zamanında santrifüj yapıldığında plazma biyobelirteçlerinin doğru tanı testleri için yeterince kararlı kalacağı sonucunu verir."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, archaeological surveys increasingly combine airborne LiDAR scanning with ground-penetrating radar.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because dense tropical vegetation has always made subsurface structures clearly visible from airplanes"
+        },
+        {
+          "id": "b",
+          "text": "Since aerial photography can penetrate thick tree cover and solid bedrock effortlessly"
+        },
+        {
+          "id": "c",
+          "text": "To map buried settlement layouts beneath dense forest canopies without disturbing fragile ruins"
+        },
+        {
+          "id": "d",
+          "text": "Unless ground-penetrating radar destroys stone foundations during non-invasive surveys"
+        },
+        {
+          "id": "e",
+          "text": "Although excavation trenches never damage delicate stratigraphic layers"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Yoğun orman örtüsü altındaki gömülü yerleşimleri kırılgan kalıntılara zarar vermeden haritalamak amacıyla ('To map...') LiDAR ve yer radarı birleştirilir."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Whereas acute stress triggers a brief surge of adrenaline that sharpens immediate focus, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "adrenaline levels remain identical during deep sleep and sudden danger"
+        },
+        {
+          "id": "b",
+          "text": "chronic stress keeps cortisol elevated and impairs memory, sleep, and immune regulation"
+        },
+        {
+          "id": "c",
+          "text": "chronic stress improves cardiovascular recovery faster than regular rest"
+        },
+        {
+          "id": "d",
+          "text": "prolonged psychological strain strengthens hippocampal neurons over decades"
+        },
+        {
+          "id": "e",
+          "text": "short-term emergencies permanently eliminate all hormone secretion in the body"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Whereas' karşılaştırması, akut stresin kısa süreli odaklanma sağlamasına karşın kronik stresin kortizolü yüksek tutup bellek, uyku ve bağışıklığı bozmasıyla kurulur."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Public transit ridership rarely rebounds after fare hikes unless ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "bus schedules become less predictable during morning rush hours"
+        },
+        {
+          "id": "b",
+          "text": "commuters experience tangible improvements in service frequency, reliability, and route coverage"
+        },
+        {
+          "id": "c",
+          "text": "municipalities reduce train capacity while raising ticket prices further"
+        },
+        {
+          "id": "d",
+          "text": "feeder lines connecting residential suburbs to rail stations are canceled"
+        },
+        {
+          "id": "e",
+          "text": "parking fees in central business districts are abolished completely"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Unless' (-medikçe) bağlacı, yolcular sefer sıklığı, güvenilirlik ve güzergâh kapsamında somut iyileşmeler görmedikçe yolcu sayısının nadiren toparlanacağını tamamlar."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Not only do pollinator-friendly wildflower strips along field margins boost bee populations, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "nor did farmers ever use integrated pest management before synthetic sprays"
+        },
+        {
+          "id": "b",
+          "text": "so that agricultural yields decline whenever native pollinators visit blossoms"
+        },
+        {
+          "id": "c",
+          "text": "because honeybees avoid flowering plants adjacent to cultivated crops"
+        },
+        {
+          "id": "d",
+          "text": "but they also attract predatory insects that naturally suppress crop pests"
+        },
+        {
+          "id": "e",
+          "text": "yet wildflower habitats eliminate the need for soil moisture during droughts"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Not only do ...' yapısının doğal devamı 'but they also ...' ile tarım zararlılarını doğal olarak baskılayan avcı böcekleri de çekmesidir."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Given that lithium and cobalt reserves are concentrated in a handful of countries, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "global mineral supply chains face zero geopolitical or price-volatility risks"
+        },
+        {
+          "id": "b",
+          "text": "battery recycling has been abandoned because primary ore is inexhaustible"
+        },
+        {
+          "id": "c",
+          "text": "battery manufacturers are investing heavily in sodium-ion chemistries and closed-loop recycling"
+        },
+        {
+          "id": "d",
+          "text": "electric vehicle production no longer requires any metallic raw materials"
+        },
+        {
+          "id": "e",
+          "text": "mining operations can extract infinite quantities of cobalt from seawater cheaply"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Lityum ve kobalt rezervlerinin birkaç ülkede yoğunlaşmış olması nedeniyle batarya üreticilerinin sodyum-iyon kimyasına ve geri dönüşüme yatırım yapması mantıklı sonuçtur."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, the medieval translation movement in Toledo transmitted classical Greek science and Arabic scholarship into Latin Europe.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Unless classical manuscripts were destroyed before reaching Iberian libraries"
+        },
+        {
+          "id": "b",
+          "text": "Although translation activity ceased completely after the eleventh century"
+        },
+        {
+          "id": "c",
+          "text": "Bringing together Christian, Jewish, and Muslim scholars working across multiple languages"
+        },
+        {
+          "id": "d",
+          "text": "Refusing to consult any mathematical or medical treatises written outside northern Europe"
+        },
+        {
+          "id": "e",
+          "text": "Because medieval European universities prohibited the study of astronomy and optics"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Çok dilli çalışan Hristiyan, Yahudi ve Müslüman bilginleri bir araya getirerek ('Bringing together...') Toledo çeviri hareketinin antik Yunan ve Arap bilimini Latin Avrupa'ya aktardığı belirtilir."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Software teams adopt automated regression testing so that ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "deployment pipelines run slower without checking critical user paths"
+        },
+        {
+          "id": "b",
+          "text": "new code commits do not inadvertently break existing functionality before release"
+        },
+        {
+          "id": "c",
+          "text": "manual exploratory testing becomes illegal in agile engineering workflows"
+        },
+        {
+          "id": "d",
+          "text": "developers never need to write modular code or review pull requests"
+        },
+        {
+          "id": "e",
+          "text": "software bugs remain undetected until customers report outages in production"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'So that' amaç bağlacı, yeni kod değişikliklerinin sürüm öncesinde mevcut işlevleri farkında olmadan bozmaması ('do not inadvertently break') için regresyon testi uygulandığını açıklar."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Hardly had the archeological team uncovered the outer mosaic floor when ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "modern road construction will destroy the surrounding hillside next year"
+        },
+        {
+          "id": "b",
+          "text": "local authorities had banned all tourism several decades earlier"
+        },
+        {
+          "id": "c",
+          "text": "heavy winter rains forced them to erect protective shelters and pause excavation until spring"
+        },
+        {
+          "id": "d",
+          "text": "conservators have never documented geometric patterns in Roman baths"
+        },
+        {
+          "id": "e",
+          "text": "the ancient villa had already been dated centuries before the site was discovered"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Hardly had + V3 ... when + V2' zaman kalıbı gereği dış mozaik tabanı ortaya çıkarır çıkarmaz şiddetli kış yağmurlarının kazıyı durdurmaya zorladığı Simple Past ('forced') cümlesi doğrudur."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "By analyzing isotopic ratios preserved in ancient tooth enamel, bioarchaeologists can reconstruct where individuals grew up and how their diets shifted over time.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Antik diş minesinin korunması, yalnızca bireylerin beslenme biçimleri zamanla değişmediğinde izotop analizine olanak tanır."
+        },
+        {
+          "id": "b",
+          "text": "Biyoarkeologlar bireylerin nerede büyüdüğünü belirleyebilse de antik diş minesindeki izotop oranları beslenme değişimleri hakkında bilgi vermez."
+        },
+        {
+          "id": "c",
+          "text": "Zamanla değişen beslenme biçimleri antik diş minesindeki izotop oranlarını bozduğu için biyoarkeologlar kesin sonuçlara ulaşamaz."
+        },
+        {
+          "id": "d",
+          "text": "Bireylerin nerede büyüdüğünü araştıran biyoarkeologlar, beslenme alışkanlıklarını incelemek için izotop oranları yerine yazılı kayıtlara başvurur."
+        },
+        {
+          "id": "e",
+          "text": "Antik diş minesinde korunan izotop oranlarını analiz ederek biyoarkeologlar, bireylerin nerede büyüdüğünü ve beslenme biçimlerinin zamanla nasıl değiştiğini yeniden ortaya koyabilir."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'By analyzing isotopic ratios preserved in ancient tooth enamel' ve 'where individuals grew up and how their diets shifted over time' ögeleri E seçeneğinde birebir çevrilmiştir."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Even though artificial intelligence tools can draft routine code rapidly, software engineers remain indispensable for system architecture, security auditing, and edge-case reasoning.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yazılım mühendisleri uç durum akıl yürütmesinde vazgeçilmez olsa da yapay zekâ araçları sistem mimarisini hatasız biçimde tasarlayabilmektedir."
+        },
+        {
+          "id": "b",
+          "text": "Yapay zekâ araçları rutin kodları hızla yazdığı için yazılım mühendislerinin sistem mimarisi ve güvenlik denetimindeki rolü giderek azalmaktadır."
+        },
+        {
+          "id": "c",
+          "text": "Rutin kodların yapay zekâ araçları tarafından hızla oluşturulması, güvenlik denetimi ihtiyacını büyük ölçüde ortadan kaldırmıştır."
+        },
+        {
+          "id": "d",
+          "text": "Sistem mimarisi ve güvenlik denetimi yapay zekâ araçlarına devredilse bile yazılım mühendisleri yalnızca rutin kod yazımında vazgeçilmezdir."
+        },
+        {
+          "id": "e",
+          "text": "Yapay zekâ araçları rutin kodları hızla taslak haline getirebilse de yazılım mühendisleri sistem mimarisi, güvenlik denetimi ve uç durum akıl yürütmesi için vazgeçilmez olmayı sürdürmektedir."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Even though' zıtlığı, 'draft routine code rapidly' ve 'remain indispensable for system architecture, security auditing, and edge-case reasoning' ifadeleri E seçeneğinde tam yer alır."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Unless coastal aquifers are replenished naturally or through managed recharge projects, excessive groundwater pumping allows seawater to intrude into freshwater wells.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kontrollü besleme projeleri kıyı akiferlerini yenilediğinde deniz suyu tatlı su kuyularına daha hızlı sızar."
+        },
+        {
+          "id": "b",
+          "text": "Tatlı su kuyularına deniz suyu sızmasını önlemek için kıyı akiferlerinden yeraltı suyu çekimi tamamen yasaklanmalıdır."
+        },
+        {
+          "id": "c",
+          "text": "Kıyı akiferleri doğal yollarla yenilense bile kontrollü besleme projeleri deniz suyunun tatlı su kuyularına sızmasını engelleyemez."
+        },
+        {
+          "id": "d",
+          "text": "Aşırı yeraltı suyu çekimi durdurulmadığı sürece kıyı akiferleri yalnızca deniz suyuyla beslenebilir."
+        },
+        {
+          "id": "e",
+          "text": "Kıyı akiferleri doğal yollarla veya kontrollü besleme projeleriyle yenilenmedikçe, aşırı yeraltı suyu çekimi deniz suyunun tatlı su kuyularına sızmasına yol açar."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Unless ... are replenished naturally or through managed recharge projects' ve sonuç cümlesi E seçeneğinde anlam kaybı olmadan aktarılmıştır."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Küresel tedarik zincirlerindeki aksamalar, birçok üreticiyi tek bir tedarikçiye bağımlı kalmak yerine bölgesel üretim merkezlerine yatırım yapmaya yöneltmiştir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Disruptions in global supply chains occurred because manufacturers invested in regional production hubs instead of a single supplier."
+        },
+        {
+          "id": "b",
+          "text": "Many manufacturers have invested in a single supplier to prevent disruptions in global supply chains from affecting regional production hubs."
+        },
+        {
+          "id": "c",
+          "text": "Disruptions in global supply chains have prompted many manufacturers to invest in regional production hubs rather than remaining dependent on a single supplier."
+        },
+        {
+          "id": "d",
+          "text": "Remaining dependent on a single supplier has helped many manufacturers avoid disruptions across global supply chains."
+        },
+        {
+          "id": "e",
+          "text": "Although regional production hubs reduce disruptions, global supply chains still force manufacturers to rely on a single supplier."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'yöneltmiştir' ('have prompted'), 'tek bir tedarikçiye bağımlı kalmak yerine' ('rather than remaining dependent on a single supplier') ve tüm ögeler C seçeneğinde eksiksizdir."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Arkeolojik kazılarda elde edilen bitki kalıntılarının incelenmesi, antik toplumların tarım tekniklerini ve iklim dalgalanmalarına nasıl uyum sağladıklarını ortaya koymaktadır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Examining plant remains recovered from archaeological excavations reveals the agricultural techniques of ancient societies and how they adapted to climate fluctuations."
+        },
+        {
+          "id": "b",
+          "text": "Climate fluctuations destroyed most plant remains before archaeological excavations could examine ancient farming."
+        },
+        {
+          "id": "c",
+          "text": "Plant remains recovered from archaeological excavations prevent historians from understanding how ancient societies adapted to climate fluctuations."
+        },
+        {
+          "id": "d",
+          "text": "Ancient societies adapted to climate fluctuations by abandoning agricultural techniques documented in archaeological excavations."
+        },
+        {
+          "id": "e",
+          "text": "Although archaeological excavations uncover plant remains, they rarely shed light on ancient agricultural techniques."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Arkeolojik kazılarda elde edilen bitki kalıntılarının incelenmesi' ('Examining plant remains recovered from archaeological excavations') ve tüm ögeler A seçeneğinde birebir eşleşir."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Klinik araştırmalarda örneklem büyüklüğü yeterince geniş tutulmadığında, istatistiksel olarak anlamlı görünen bulgular bile gerçek tedavi etkisini yansıtmayabilir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Clinical trials with small sample sizes always produce statistically significant findings that confirm a true treatment effect."
+        },
+        {
+          "id": "b",
+          "text": "A true treatment effect can be measured in clinical trials only when statistically significant findings are excluded."
+        },
+        {
+          "id": "c",
+          "text": "When the sample size in clinical trials is not kept sufficiently large, even findings that appear statistically significant may not reflect a true treatment effect."
+        },
+        {
+          "id": "d",
+          "text": "Even if the sample size in clinical trials is sufficiently large, statistically significant findings never reflect a true treatment effect."
+        },
+        {
+          "id": "e",
+          "text": "Unless findings appear statistically significant, clinical trials do not need a sufficiently large sample size."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'yeterince geniş tutulmadığında' ('When ... is not kept sufficiently large') ve 'istatistiksel olarak anlamlı görünen bulgular bile' ('even findings that appear statistically significant') C seçeneğinde tam karşılanmıştır."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "For much of the twentieth century, neuroscientists believed that the adult human brain was structurally fixed and incapable of generating new neurons after early development. Over the past three decades, however, advanced cellular labeling and imaging studies have demonstrated that neurogenesis—the birth of new nerve cells—continues throughout adulthood in specific regions, most notably the hippocampus, which plays a central role in learning and spatial memory. Animal and human studies further indicate that regular aerobic exercise, cognitive enrichment, and adequate sleep stimulate neural stem cell proliferation, whereas chronic stress and prolonged sleep deprivation suppress it.",
+      "question_text": "What was the prevailing view among neuroscientists during much of the twentieth century?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cellular imaging techniques had already proven lifelong neuron regeneration."
+        },
+        {
+          "id": "b",
+          "text": "Neurogenesis occurred rapidly across every region of the aging human brain."
+        },
+        {
+          "id": "c",
+          "text": "Aerobic exercise prevented neural stem cells from dividing in adult mammals."
+        },
+        {
+          "id": "d",
+          "text": "The adult human brain could not produce new neurons once early development ended."
+        },
+        {
+          "id": "e",
+          "text": "The hippocampus was the only brain region that stopped functioning in adulthood."
+        }
+      ],
+      "correct": "d",
+      "explanation": "İlk cümlede 20. yüzyılın büyük bölümünde sinirbilimcilerin yetişkin insan beyninin yapısal olarak sabit olduğuna ve erken gelişimden sonra yeni nöron üretemediğine inandıkları belirtilir."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "For much of the twentieth century, neuroscientists believed that the adult human brain was structurally fixed and incapable of generating new neurons after early development. Over the past three decades, however, advanced cellular labeling and imaging studies have demonstrated that neurogenesis—the birth of new nerve cells—continues throughout adulthood in specific regions, most notably the hippocampus, which plays a central role in learning and spatial memory. Animal and human studies further indicate that regular aerobic exercise, cognitive enrichment, and adequate sleep stimulate neural stem cell proliferation, whereas chronic stress and prolonged sleep deprivation suppress it.",
+      "question_text": "According to the passage, why is the hippocampus particularly noteworthy in adult neurogenesis research?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It loses all neural stem cells before an individual reaches adolescence."
+        },
+        {
+          "id": "b",
+          "text": "It regulates motor reflexes without participating in memory formation."
+        },
+        {
+          "id": "c",
+          "text": "It is completely unaffected by chronic stress or prolonged sleep loss."
+        },
+        {
+          "id": "d",
+          "text": "It is a primary site where new nerve cells continue to form in adulthood and is vital for learning and spatial memory."
+        },
+        {
+          "id": "e",
+          "text": "It generates new neurons only when physical activity is restricted."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Parçada nörogenezin yetişkinlik boyunca özellikle öğrenme ve mekânsal bellekte merkezi rol oynayan hipokampüste sürdüğü ifade edilir."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "For much of the twentieth century, neuroscientists believed that the adult human brain was structurally fixed and incapable of generating new neurons after early development. Over the past three decades, however, advanced cellular labeling and imaging studies have demonstrated that neurogenesis—the birth of new nerve cells—continues throughout adulthood in specific regions, most notably the hippocampus, which plays a central role in learning and spatial memory. Animal and human studies further indicate that regular aerobic exercise, cognitive enrichment, and adequate sleep stimulate neural stem cell proliferation, whereas chronic stress and prolonged sleep deprivation suppress it.",
+      "question_text": "Which factor is explicitly mentioned as inhibiting neural stem cell proliferation?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Regular aerobic physical activity"
+        },
+        {
+          "id": "b",
+          "text": "Advanced cellular labeling procedures"
+        },
+        {
+          "id": "c",
+          "text": "Chronic stress and extended lack of sleep"
+        },
+        {
+          "id": "d",
+          "text": "Consistent restorative sleep routines"
+        },
+        {
+          "id": "e",
+          "text": "Mentally stimulating cognitive enrichment"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Son cümlede kronik stresin ve uzun süreli uyku yoksunluğunun nöral kök hücre çoğalmasını baskıladığı ('suppress it') belirtilmektedir."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "For much of the twentieth century, neuroscientists believed that the adult human brain was structurally fixed and incapable of generating new neurons after early development. Over the past three decades, however, advanced cellular labeling and imaging studies have demonstrated that neurogenesis—the birth of new nerve cells—continues throughout adulthood in specific regions, most notably the hippocampus, which plays a central role in learning and spatial memory. Animal and human studies further indicate that regular aerobic exercise, cognitive enrichment, and adequate sleep stimulate neural stem cell proliferation, whereas chronic stress and prolonged sleep deprivation suppress it.",
+      "question_text": "What is the main idea of the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sleep deprivation stimulates nerve cell growth in the human hippocampus."
+        },
+        {
+          "id": "b",
+          "text": "Learning and spatial memory depend entirely on early childhood brain size."
+        },
+        {
+          "id": "c",
+          "text": "Neurogenesis occurs only in laboratory animals and never in human adults."
+        },
+        {
+          "id": "d",
+          "text": "Modern imaging studies have confirmed that adult brain structure never changes."
+        },
+        {
+          "id": "e",
+          "text": "Contrary to older assumptions, the adult brain retains the capacity to generate new neurons in key regions under supportive lifestyle conditions."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin yetişkin beyninin sabit olduğu görüşünün çürütüldüğünü ve egzersiz, zihinsel uyarım ve uyku gibi koşullarla desteklenen yetişkin nörogenezini özetler."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r2",
+      "passage": "During the Little Ice Age—a period of regional cooling spanning roughly from the fourteenth to the nineteenth centuries—European societies faced shorter growing seasons, frequent crop failures, and harsher winters. Economic historians examining grain price series and parish records have found that communities reliant on single-crop agriculture suffered far higher mortality spikes during cold anomalies than regions practicing diversified farming and maintaining public granaries. Furthermore, maritime trade networks allowed coastal cities to import Baltic grain during local harvest shortfalls, demonstrating how institutional flexibility and trade integration buffered societies against climatic shocks.",
+      "question_text": "According to the passage, what happened to European agricultural communities that depended on a single crop during the Little Ice Age?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They avoided harvest failures because single crops adapted rapidly to freezing winters."
+        },
+        {
+          "id": "b",
+          "text": "They recorded lower grain prices than communities with varied farming."
+        },
+        {
+          "id": "c",
+          "text": "They had no need for public granaries or regional trade networks."
+        },
+        {
+          "id": "d",
+          "text": "They exported surplus grain to coastal cities throughout the fourteenth century."
+        },
+        {
+          "id": "e",
+          "text": "They experienced sharper increases in mortality during cold spells than regions with diversified crops."
+        }
+      ],
+      "correct": "e",
+      "explanation": "İkinci cümlede tek ürünlü tarıma dayanan toplulukların soğuk anomaliler sırasında çok daha yüksek ölüm oranı artışları yaşadığı belirtilir."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "During the Little Ice Age—a period of regional cooling spanning roughly from the fourteenth to the nineteenth centuries—European societies faced shorter growing seasons, frequent crop failures, and harsher winters. Economic historians examining grain price series and parish records have found that communities reliant on single-crop agriculture suffered far higher mortality spikes during cold anomalies than regions practicing diversified farming and maintaining public granaries. Furthermore, maritime trade networks allowed coastal cities to import Baltic grain during local harvest shortfalls, demonstrating how institutional flexibility and trade integration buffered societies against climatic shocks.",
+      "question_text": "How did coastal cities cope with local harvest shortages according to the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "By banning grain storage in municipal warehouses"
+        },
+        {
+          "id": "b",
+          "text": "By importing grain from the Baltic region via sea trade routes"
+        },
+        {
+          "id": "c",
+          "text": "By relocating inland away from major ports"
+        },
+        {
+          "id": "d",
+          "text": "By shortening growing seasons through artificial irrigation"
+        },
+        {
+          "id": "e",
+          "text": "By abandoning maritime commerce in favor of isolated subsistence farming"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Parçada deniz ticaret ağlarının kıyı kentlerine yerel hasat kıtlıklarında Baltık tahılı ithal etme imkânı verdiği yazmaktadır."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "During the Little Ice Age—a period of regional cooling spanning roughly from the fourteenth to the nineteenth centuries—European societies faced shorter growing seasons, frequent crop failures, and harsher winters. Economic historians examining grain price series and parish records have found that communities reliant on single-crop agriculture suffered far higher mortality spikes during cold anomalies than regions practicing diversified farming and maintaining public granaries. Furthermore, maritime trade networks allowed coastal cities to import Baltic grain during local harvest shortfalls, demonstrating how institutional flexibility and trade integration buffered societies against climatic shocks.",
+      "question_text": "Which historical sources did economic historians analyze in the study mentioned?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Industrial factory ledgers from the twentieth century"
+        },
+        {
+          "id": "b",
+          "text": "Satellite temperature maps and ocean buoy logs"
+        },
+        {
+          "id": "c",
+          "text": "Royal naval blueprints and shipbuilding contracts"
+        },
+        {
+          "id": "d",
+          "text": "Modern census surveys and household tax returns"
+        },
+        {
+          "id": "e",
+          "text": "Grain price records and local parish registers"
+        }
+      ],
+      "correct": "e",
+      "explanation": "İkinci cümlede iktisat tarihçilerinin tahıl fiyat serilerini ve kilise kayıtlarını ('grain price series and parish records') inceledikleri ifade edilir."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "During the Little Ice Age—a period of regional cooling spanning roughly from the fourteenth to the nineteenth centuries—European societies faced shorter growing seasons, frequent crop failures, and harsher winters. Economic historians examining grain price series and parish records have found that communities reliant on single-crop agriculture suffered far higher mortality spikes during cold anomalies than regions practicing diversified farming and maintaining public granaries. Furthermore, maritime trade networks allowed coastal cities to import Baltic grain during local harvest shortfalls, demonstrating how institutional flexibility and trade integration buffered societies against climatic shocks.",
+      "question_text": "What broader lesson does the passage draw from the Little Ice Age experience?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Climatic cooling affects all regions equally regardless of economic organization."
+        },
+        {
+          "id": "b",
+          "text": "Institutional adaptability and trade connectivity help societies withstand climate disruptions."
+        },
+        {
+          "id": "c",
+          "text": "Single-crop agriculture is the safest strategy during prolonged cold periods."
+        },
+        {
+          "id": "d",
+          "text": "Maritime trade weakens food security when local harvests decline."
+        },
+        {
+          "id": "e",
+          "text": "Public granaries are ineffective without modern refrigeration."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Son cümlede kurumsal esnekliğin ve ticaret entegrasyonunun toplumları iklim şoklarına karşı nasıl koruduğu vurgulanmaktadır."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Perovskite solar cells have attracted intense research interest over the past decade because their power-conversion efficiency has climbed almost as high as that of conventional silicon panels at a fraction of the manufacturing temperature. Unlike silicon wafers, which require energy-intensive purification above 1,400 degrees Celsius, perovskite films can be solution-processed onto flexible substrates at low temperatures. Nevertheless, commercial deployment has been slowed by moisture sensitivity and lead toxicity concerns. Encapsulating cells with impermeable barrier layers and substituting tin or bismuth for lead are active strategies aimed at bringing durable, eco-friendly perovskite modules to market.",
+      "question_text": "What manufacturing advantage do perovskite solar cells hold over traditional silicon panels?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They have already replaced silicon panels in all utility-scale solar farms."
+        },
+        {
+          "id": "b",
+          "text": "They can be processed from liquid solutions at much lower temperatures onto flexible surfaces."
+        },
+        {
+          "id": "c",
+          "text": "They contain zero metallic elements in their crystal structure."
+        },
+        {
+          "id": "d",
+          "text": "They are completely impervious to humidity without any protective coating."
+        },
+        {
+          "id": "e",
+          "text": "They require purification at temperatures well above 1,400 degrees Celsius."
+        }
+      ],
+      "correct": "b",
+      "explanation": "İkinci cümlede perovskit filmlerin düşük sıcaklıklarda esnek yüzeylere çözelti yöntemiyle uygulanabildiği belirtilir."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Perovskite solar cells have attracted intense research interest over the past decade because their power-conversion efficiency has climbed almost as high as that of conventional silicon panels at a fraction of the manufacturing temperature. Unlike silicon wafers, which require energy-intensive purification above 1,400 degrees Celsius, perovskite films can be solution-processed onto flexible substrates at low temperatures. Nevertheless, commercial deployment has been slowed by moisture sensitivity and lead toxicity concerns. Encapsulating cells with impermeable barrier layers and substituting tin or bismuth for lead are active strategies aimed at bringing durable, eco-friendly perovskite modules to market.",
+      "question_text": "According to the passage, what two factors have delayed the widespread commercialization of perovskite solar cells?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Excessive heat generated during normal daytime operation"
+        },
+        {
+          "id": "b",
+          "text": "Extremely low power-conversion efficiency and rigid glass weight"
+        },
+        {
+          "id": "c",
+          "text": "Inability to adhere to any flexible or curved substrate"
+        },
+        {
+          "id": "d",
+          "text": "Scarcity of tin and bismuth in global mineral markets"
+        },
+        {
+          "id": "e",
+          "text": "Vulnerability to moisture and environmental worries over lead content"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Üçüncü cümlede ticarileşmenin neme duyarlılık ve kurşun toksisitesi endişeleri ('moisture sensitivity and lead toxicity concerns') nedeniyle yavaşladığı yazmaktadır."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Perovskite solar cells have attracted intense research interest over the past decade because their power-conversion efficiency has climbed almost as high as that of conventional silicon panels at a fraction of the manufacturing temperature. Unlike silicon wafers, which require energy-intensive purification above 1,400 degrees Celsius, perovskite films can be solution-processed onto flexible substrates at low temperatures. Nevertheless, commercial deployment has been slowed by moisture sensitivity and lead toxicity concerns. Encapsulating cells with impermeable barrier layers and substituting tin or bismuth for lead are active strategies aimed at bringing durable, eco-friendly perovskite modules to market.",
+      "question_text": "How are researchers attempting to make perovskite solar modules safer and longer-lasting?",
+      "options": [
+        {
+          "id": "a",
+          "text": "By sealing them inside moisture-blocking barriers and replacing lead with tin or bismuth"
+        },
+        {
+          "id": "b",
+          "text": "By removing all protective layers so trapped water can evaporate freely"
+        },
+        {
+          "id": "c",
+          "text": "By limiting their use strictly to indoor low-light devices"
+        },
+        {
+          "id": "d",
+          "text": "By mixing silicon wafers with liquid lead compounds"
+        },
+        {
+          "id": "e",
+          "text": "By heating perovskite films above 1,400 degrees Celsius during assembly"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Son cümlede hücreleri geçirimsiz bariyer katmanlarıyla kaplamanın ve kurşun yerine kalay veya bizmut kullanmanın aktif stratejiler olduğu ifade edilir."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Perovskite solar cells have attracted intense research interest over the past decade because their power-conversion efficiency has climbed almost as high as that of conventional silicon panels at a fraction of the manufacturing temperature. Unlike silicon wafers, which require energy-intensive purification above 1,400 degrees Celsius, perovskite films can be solution-processed onto flexible substrates at low temperatures. Nevertheless, commercial deployment has been slowed by moisture sensitivity and lead toxicity concerns. Encapsulating cells with impermeable barrier layers and substituting tin or bismuth for lead are active strategies aimed at bringing durable, eco-friendly perovskite modules to market.",
+      "question_text": "The word 'encapsulating' in the passage is closest in meaning to ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "enclosing"
+        },
+        {
+          "id": "b",
+          "text": "puncturing"
+        },
+        {
+          "id": "c",
+          "text": "accelerating"
+        },
+        {
+          "id": "d",
+          "text": "dissolving"
+        },
+        {
+          "id": "e",
+          "text": "detaching"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Hücreleri geçirimsiz bariyer katmanlarıyla sarmalamayı/kaplamayı ifade eden 'encapsulating' sözcüğü 'enclosing' ile eş anlamlıdır."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r4",
+      "passage": "In sociolinguistics, code-switching refers to the practice of alternating between two or more languages or dialects within a single conversation or even a single sentence. Far from indicating linguistic confusion or incomplete mastery, empirical studies show that fluent bilinguals switch codes systematically in accordance with grammatical constraints in both languages. Speakers often use code-switching to signal shared cultural identity, quote someone accurately, or express concepts that carry stronger emotional resonance in one language than in another.",
+      "question_text": "What have empirical sociolinguistic studies revealed about code-switching among fluent bilinguals?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It violates syntactic constraints randomly in every spoken sentence."
+        },
+        {
+          "id": "b",
+          "text": "It occurs only when speakers forget basic vocabulary in their native tongue."
+        },
+        {
+          "id": "c",
+          "text": "It is practiced exclusively by young children learning to speak."
+        },
+        {
+          "id": "d",
+          "text": "It prevents bilingual speakers from expressing emotional nuance."
+        },
+        {
+          "id": "e",
+          "text": "It follows structured grammatical rules in both languages rather than reflecting confusion."
+        }
+      ],
+      "correct": "e",
+      "explanation": "İkinci cümlede ampirik çalışmaların akıcı iki dillilerin her iki dildeki dilbilgisel kısıtlamalara uygun olarak sistematik biçimde kod değiştirdiğini gösterdiği belirtilir."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r4",
+      "passage": "In sociolinguistics, code-switching refers to the practice of alternating between two or more languages or dialects within a single conversation or even a single sentence. Far from indicating linguistic confusion or incomplete mastery, empirical studies show that fluent bilinguals switch codes systematically in accordance with grammatical constraints in both languages. Speakers often use code-switching to signal shared cultural identity, quote someone accurately, or express concepts that carry stronger emotional resonance in one language than in another.",
+      "question_text": "Which of the following is mentioned as a social or communicative reason for code-switching?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Replacing dialect differences with a single standardized accent"
+        },
+        {
+          "id": "b",
+          "text": "Conveying ideas that hold deeper emotional weight in a particular language"
+        },
+        {
+          "id": "c",
+          "text": "Avoiding direct quotations during informal conversations"
+        },
+        {
+          "id": "d",
+          "text": "Hiding one's cultural background from fellow community members"
+        },
+        {
+          "id": "e",
+          "text": "Eliminating grammatical rules when speaking to monolinguals"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Son cümlede konuşmacıların ortak kültürel kimliği göstermek, doğru alıntı yapmak veya bir dilde daha güçlü duygusal yankı taşıyan kavramları ifade etmek için kod değiştirdiği yazmaktadır."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r4",
+      "passage": "In sociolinguistics, code-switching refers to the practice of alternating between two or more languages or dialects within a single conversation or even a single sentence. Far from indicating linguistic confusion or incomplete mastery, empirical studies show that fluent bilinguals switch codes systematically in accordance with grammatical constraints in both languages. Speakers often use code-switching to signal shared cultural identity, quote someone accurately, or express concepts that carry stronger emotional resonance in one language than in another.",
+      "question_text": "The author rejects the misconception that code-switching is a sign of ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "expressive flexibility across languages"
+        },
+        {
+          "id": "b",
+          "text": "linguistic confusion or inadequate proficiency"
+        },
+        {
+          "id": "c",
+          "text": "shared cultural solidarity among bilinguals"
+        },
+        {
+          "id": "d",
+          "text": "systematic adherence to syntactic rules"
+        },
+        {
+          "id": "e",
+          "text": "natural bilingual conversational skill"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Far from indicating linguistic confusion or incomplete mastery...' ifadesiyle yazar bu yanlış kanıyı reddetmektedir."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "In sociolinguistics, code-switching refers to the practice of alternating between two or more languages or dialects within a single conversation or even a single sentence. Far from indicating linguistic confusion or incomplete mastery, empirical studies show that fluent bilinguals switch codes systematically in accordance with grammatical constraints in both languages. Speakers often use code-switching to signal shared cultural identity, quote someone accurately, or express concepts that carry stronger emotional resonance in one language than in another.",
+      "question_text": "Which title best fits the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A History of Standardized Dictionaries in Modern Linguistics"
+        },
+        {
+          "id": "b",
+          "text": "Why Bilingual Speakers Lose Fluency in Their Native Languages"
+        },
+        {
+          "id": "c",
+          "text": "Grammatical Errors Caused by Learning Two Languages Simultaneously"
+        },
+        {
+          "id": "d",
+          "text": "The Rule-Governed Nature and Social Functions of Code-Switching"
+        },
+        {
+          "id": "e",
+          "text": "How Dialects Disappear in Multilingual Urban Centers"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Parça kod değiştirmenin kurala dayalı dilbilgisel yapısını ve toplumsal/iletişimsel işlevlerini ele alır."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r5",
+      "passage": "Glacial lake outburst floods occur when natural dams made of loose rock debris (moraines) or ice suddenly fail, unleashing millions of cubic meters of water down mountain valleys. As global temperatures rise and mountain glaciers retreat rapidly, meltwater accumulates behind unstable moraine barriers at an accelerating rate. Downstream communities, hydroelectric dams, and bridges face growing risk because these floods can travel tens of kilometers with little warning. Early warning systems combining satellite radar monitoring, automated lake-level sensors, and valley sirens are increasingly being deployed in high mountain ranges to give residents critical evacuation time.",
+      "question_text": "What triggers a glacial lake outburst flood according to the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A sudden drop in global temperatures that thickens mountain glaciers"
+        },
+        {
+          "id": "b",
+          "text": "The gradual freezing of mountain rivers during winter months"
+        },
+        {
+          "id": "c",
+          "text": "Underground volcanic eruptions beneath coastal estuaries"
+        },
+        {
+          "id": "d",
+          "text": "The abrupt collapse of unstable ice or loose rock dams holding back glacial meltwater"
+        },
+        {
+          "id": "e",
+          "text": "The construction of concrete hydroelectric dams in lowland valleys"
+        }
+      ],
+      "correct": "d",
+      "explanation": "İlk cümlede gevşek kaya döküntüsü (moren) veya buzdan oluşan doğal setlerin aniden çökmesiyle bu taşkınların meydana geldiği belirtilir."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r5",
+      "passage": "Glacial lake outburst floods occur when natural dams made of loose rock debris (moraines) or ice suddenly fail, unleashing millions of cubic meters of water down mountain valleys. As global temperatures rise and mountain glaciers retreat rapidly, meltwater accumulates behind unstable moraine barriers at an accelerating rate. Downstream communities, hydroelectric dams, and bridges face growing risk because these floods can travel tens of kilometers with little warning. Early warning systems combining satellite radar monitoring, automated lake-level sensors, and valley sirens are increasingly being deployed in high mountain ranges to give residents critical evacuation time.",
+      "question_text": "Why is the threat of glacial lake outburst floods increasing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mountain valleys are becoming less populated as residents move to coastal cities."
+        },
+        {
+          "id": "b",
+          "text": "Moraine barriers grow stronger and thicker whenever glaciers melt."
+        },
+        {
+          "id": "c",
+          "text": "Satellite radar monitoring has been discontinued in high mountain regions."
+        },
+        {
+          "id": "d",
+          "text": "Glacial meltwater evaporates before reaching downstream bridges."
+        },
+        {
+          "id": "e",
+          "text": "Warming temperatures speed up glacier retreat, causing more meltwater to pool behind fragile moraines."
+        }
+      ],
+      "correct": "e",
+      "explanation": "İkinci cümlede küresel sıcaklıklar arttıkça ve dağ buzulları hızla geri çekildikçe dengesiz moren setlerinin arkasında eriyik suyun artan bir hızla biriktiği açıklanır."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r5",
+      "passage": "Glacial lake outburst floods occur when natural dams made of loose rock debris (moraines) or ice suddenly fail, unleashing millions of cubic meters of water down mountain valleys. As global temperatures rise and mountain glaciers retreat rapidly, meltwater accumulates behind unstable moraine barriers at an accelerating rate. Downstream communities, hydroelectric dams, and bridges face growing risk because these floods can travel tens of kilometers with little warning. Early warning systems combining satellite radar monitoring, automated lake-level sensors, and valley sirens are increasingly being deployed in high mountain ranges to give residents critical evacuation time.",
+      "question_text": "How do early warning systems help protect downstream populations?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They pump glacial meltwater back up onto mountain peaks before it freezes."
+        },
+        {
+          "id": "b",
+          "text": "They divert floodwaters away from valleys without alerting residents."
+        },
+        {
+          "id": "c",
+          "text": "They reinforce loose rock moraines with steel cables from orbit."
+        },
+        {
+          "id": "d",
+          "text": "They integrate satellite radar, lake-level sensors, and sirens to provide vital time for evacuation."
+        },
+        {
+          "id": "e",
+          "text": "They halt glacier retreat across high mountain ranges."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Son cümlede uydu radarı, otomatik göl seviyesi sensörleri ve vadi sirenlerini birleştiren erken uyarı sistemlerinin sakinlere kritik tahliye süresi kazandırdığı belirtilir."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r5",
+      "passage": "Glacial lake outburst floods occur when natural dams made of loose rock debris (moraines) or ice suddenly fail, unleashing millions of cubic meters of water down mountain valleys. As global temperatures rise and mountain glaciers retreat rapidly, meltwater accumulates behind unstable moraine barriers at an accelerating rate. Downstream communities, hydroelectric dams, and bridges face growing risk because these floods can travel tens of kilometers with little warning. Early warning systems combining satellite radar monitoring, automated lake-level sensors, and valley sirens are increasingly being deployed in high mountain ranges to give residents critical evacuation time.",
+      "question_text": "The word 'unleashing' in the passage is closest in meaning to ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "releasing"
+        },
+        {
+          "id": "b",
+          "text": "measuring"
+        },
+        {
+          "id": "c",
+          "text": "filtering"
+        },
+        {
+          "id": "d",
+          "text": "absorbing"
+        },
+        {
+          "id": "e",
+          "text": "freezing"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Milyonlarca metreküp suyu dağ vadilerinden aşağı aniden salıveren 'unleashing' sözcüğü 'releasing' ile eş anlamlıdır."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Barış: Our automated price-scraping script started getting blocked by several supplier portals this week.\nCeren: ----\nBarış: Good idea—adding randomized delays and switching to their official XML feeds where available should make it much cleaner.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Supplier portals never update product prices or stock levels online."
+        },
+        {
+          "id": "b",
+          "text": "You might be sending requests too rapidly from a single IP; throttling the crawl rate or using official APIs would help."
+        },
+        {
+          "id": "c",
+          "text": "You should increase the request rate to a thousand queries per second."
+        },
+        {
+          "id": "d",
+          "text": "Blocking happens only when scripts run too slowly."
+        },
+        {
+          "id": "e",
+          "text": "XML feeds cannot be parsed by automated Python scripts."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Barış'ın rastgele gecikmeler ekleme ve resmi XML akışlarına geçme yanıtı, Ceren'in tek IP'den çok hızlı istek atıldığı ve hız sınırlaması veya resmi API kullanılması gerektiği önerisine doğrudan karşılık gelir."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Dr. Yavuz: Why did you choose a double-blind design for the dietary supplement trial?\nAslı: ----\nDr. Yavuz: Exactly—that prevents both participant expectations and researcher observation bias from skewing the outcome.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because double-blind studies do not require a control group or statistical analysis."
+        },
+        {
+          "id": "b",
+          "text": "So that neither the volunteers nor the clinicians assessing symptoms know who is receiving the active capsule or the placebo."
+        },
+        {
+          "id": "c",
+          "text": "So participants can choose whether they prefer the supplement or the placebo."
+        },
+        {
+          "id": "d",
+          "text": "To ensure that placebo effects occur only in the treatment group."
+        },
+        {
+          "id": "e",
+          "text": "Because clinicians need to know every assignment in advance to adjust symptom scores."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Dr. Yavuz'un 'Kesinlikle—bu hem katılımcı beklentilerinin hem de araştırmacı gözlem yanlılığının sonucu saptırmasını önler' onayı, çift kör (double-blind) tasarım tanımını veren B seçeneğiyle örtüşür."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Kaan: I've noticed that learners who only memorize isolated word lists struggle when reading academic passages.\nElif: ----\nKaan: Right, seeing collocations and grammatical patterns in authentic sentences makes a huge difference.",
+      "options": [
+        {
+          "id": "a",
+          "text": "That's because vocabulary depth—knowing how a word behaves in context—matters just as much as raw word count."
+        },
+        {
+          "id": "b",
+          "text": "Academic passages rarely use words found in standard vocabulary lists."
+        },
+        {
+          "id": "c",
+          "text": "Learners should avoid reading full sentences until they know ten thousand words."
+        },
+        {
+          "id": "d",
+          "text": "Memorizing isolated translations is the fastest way to master reading comprehension."
+        },
+        {
+          "id": "e",
+          "text": "Grammatical patterns have no impact on how words are interpreted in texts."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Kaan'ın eşdizimlilikleri (collocations) ve dilbilgisi kalıplarını özgün cümlelerde görmenin büyük fark yarattığını söylemesi, Elif'in bağlam içi kelime derinliği vurgusuyla uyumludur."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Onur: The bridge sensors detected slight vertical deflection during yesterday's freight convoy.\nSinem: Should we restrict heavy truck traffic immediately?\nOnur: ----\nSinem: That's reassuring—let's still log the readings so we can track long-term fatigue trends.",
+      "options": [
+        {
+          "id": "a",
+          "text": "We should delete yesterday's readings so they don't alarm the maintenance team."
+        },
+        {
+          "id": "b",
+          "text": "Yes, elastic design tolerances mean the bridge is about to collapse immediately."
+        },
+        {
+          "id": "c",
+          "text": "Sensors cannot measure structural movement under moving vehicles."
+        },
+        {
+          "id": "d",
+          "text": "Heavy freight trucks weigh less than standard passenger cars."
+        },
+        {
+          "id": "e",
+          "text": "Not at all; the movement was well within elastic design tolerances and returned to baseline right after the convoy passed."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Sinem'in 'Bu rahatlatıcı—yine de uzun vadeli yorgunluk eğilimlerini izlemek için okumaları kaydedelim' demesi, Onur'un hareketin elastik tasarım toleransları içinde kaldığını söylemesine dayanır."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Derya: Why are we installing heat-recovery ventilators in the new office building instead of simply opening windows?\nMert: ----\nDerya: So we get continuous fresh air without losing the warmth or cooling we already paid to generate.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Heat-recovery ventilators seal the building so no outside air ever enters."
+        },
+        {
+          "id": "b",
+          "text": "Opening windows filters out urban particulate pollution better than mechanical units."
+        },
+        {
+          "id": "c",
+          "text": "Mechanical ventilation increases energy bills by blowing conditioned air straight outside."
+        },
+        {
+          "id": "d",
+          "text": "Modern office buildings no longer require fresh air circulation."
+        },
+        {
+          "id": "e",
+          "text": "They transfer thermal energy between outgoing stale air and incoming fresh air, cutting heating and cooling losses dramatically."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Derya'nın 'Demek ki ürettiğimiz ısıyı veya soğutmayı kaybetmeden sürekli taze hava alıyoruz' çıkarımı, Mert'in ısı geri kazanımlı havalandırmanın termal enerji transferi açıklamasından doğar."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Little did meteorologists anticipate that the tropical depression would intensify into a Category 4 hurricane within twenty-four hours.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Meteorologists scarcely expected the tropical depression to strengthen into a Category 4 hurricane in just one day."
+        },
+        {
+          "id": "b",
+          "text": "Meteorologists accurately predicted twenty-four hours in advance that a Category 4 hurricane would form."
+        },
+        {
+          "id": "c",
+          "text": "Meteorologists routinely expect all tropical depressions to become Category 4 hurricanes overnight."
+        },
+        {
+          "id": "d",
+          "text": "The tropical depression weakened rapidly over twenty-four hours, surprising meteorologists."
+        },
+        {
+          "id": "e",
+          "text": "Within twenty-four hours, meteorologists prevented the storm from reaching hurricane strength."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Little did ... anticipate' (neredeyse hiç beklemiyorlardı) devrik yapısı A seçeneğinde 'scarcely expected' ile anlam kaybı olmadan verilmiştir."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Provided that archival documents are stored in climate-controlled vaults, paper degradation slows down by several orders of magnitude.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Slowing down paper degradation is impossible even in modern climate-controlled vaults."
+        },
+        {
+          "id": "b",
+          "text": "Keeping archival records in temperature- and humidity-regulated vaults dramatically reduces the rate at which paper deteriorates."
+        },
+        {
+          "id": "c",
+          "text": "Paper degradation occurs at the same speed regardless of vault temperature or humidity."
+        },
+        {
+          "id": "d",
+          "text": "Archival documents require no climate control once they are placed inside metal boxes."
+        },
+        {
+          "id": "e",
+          "text": "Climate-controlled vaults accelerate paper degradation unless documents are exposed to sunlight."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Provided that' koşulu ve 'slows down by several orders of magnitude' ifadesi B seçeneğinde 'dramatically reduces the rate at which paper deteriorates' biçiminde eş anlamlı kurulmuştur."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Rather than replacing human clinicians, diagnostic AI tools perform best when used as decision-support systems that flag subtle anomalies for expert review.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Human clinicians no longer need to review subtle anomalies once diagnostic AI tools are installed."
+        },
+        {
+          "id": "b",
+          "text": "Decision-support systems perform poorly whenever experts examine the anomalies flagged by AI."
+        },
+        {
+          "id": "c",
+          "text": "Diagnostic AI tools are designed to replace expert review rather than support clinical decisions."
+        },
+        {
+          "id": "d",
+          "text": "Diagnostic AI achieves its strongest results not by substituting for doctors, but by assisting them in spotting subtle abnormalities to evaluate."
+        },
+        {
+          "id": "e",
+          "text": "Diagnostic AI works best when it replaces human clinicians entirely in reviewing medical anomalies."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Rather than replacing X, Y performs best when used as...' yapısı D seçeneğinde 'not by substituting for X, but by assisting...' olarak tam karşılanmıştır."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "So pervasive has light pollution become near major metropolitan areas that nearly a third of humanity can no longer see the Milky Way with the naked eye.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only people living inside major cities are unable to observe the Milky Way without telescopes."
+        },
+        {
+          "id": "b",
+          "text": "Nearly a third of humanity lives in dark-sky reserves where the Milky Way is clearly visible every night."
+        },
+        {
+          "id": "c",
+          "text": "The Milky Way has become brighter near metropolitan areas due to widespread artificial lighting."
+        },
+        {
+          "id": "d",
+          "text": "Artificial lighting around big cities has grown so widespread that almost one-third of the world's population cannot view the Milky Way unaided."
+        },
+        {
+          "id": "e",
+          "text": "Light pollution near metropolitan areas has decreased enough for most people to see the Milky Way easily."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'So pervasive has X become that Y' devrik neden-sonuç cümlesi D seçeneğinde 'X has grown so widespread that Y' biçiminde eksiksiz yeniden ifade edilmiştir."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Modular nuclear reactors—often referred to as small modular reactors (SMRs)—are designed to be fabricated in factories and shipped to sites for assembly rather than built entirely from scratch on location. Proponents argue that standardized factory production could shorten construction timelines and reduce the cost overruns that have plagued large conventional nuclear projects. ----. Regulatory licensing frameworks tailored to novel reactor designs and supply-chain readiness remain key hurdles before widespread deployment can occur.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Moreover, factory fabrication eliminates all nuclear waste management requirements"
+        },
+        {
+          "id": "b",
+          "text": "However, achieving those economies of scale depends on securing sufficient orders to justify dedicated manufacturing lines"
+        },
+        {
+          "id": "c",
+          "text": "In contrast, conventional nuclear plants are assembled entirely inside shipping containers"
+        },
+        {
+          "id": "d",
+          "text": "Consequently, small modular reactors require no regulatory safety review prior to operation"
+        },
+        {
+          "id": "e",
+          "text": "Therefore, large-scale deployment has already replaced fossil fuels worldwide"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Fabrika üretiminin maliyet avantajı iddiasının ardından ölçek ekonomisine ulaşma koşuluna ve düzenleyici engellere geçiş yapan cümle B seçeneğidir."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Historical linguistics reconstructs ancestral proto-languages by comparing systematic sound correspondences across related daughter languages. For example, regular consonant shifts documented between Sanskrit, Greek, Latin, and Germanic languages enabled nineteenth-century scholars to establish the Indo-European language family. ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "These comparative methods allow researchers to trace vocabulary evolution and ancient population contacts even without written records of the parent tongue."
+        },
+        {
+          "id": "b",
+          "text": "As a result, linguists concluded that Sanskrit and Latin share no historical relationship whatsoever."
+        },
+        {
+          "id": "c",
+          "text": "Sound shifts occur completely at random, making systematic comparison impossible across languages."
+        },
+        {
+          "id": "d",
+          "text": "Written records of every ancestral proto-language have been preserved intact in libraries."
+        },
+        {
+          "id": "e",
+          "text": "Modern linguistics relies exclusively on modern slang rather than historical phonology."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Karşılaştırmalı ses denklikleri örneği verildikten sonra bu yöntemlerin ana dile ait yazılı kayıt olmasa bile sözcük evrimini ve halk temaslarını izlemeyi sağladığını belirten A seçeneği paragrafı tamamlar."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Vertical-axis ocean profiling floats, known collectively as the Argo array, drift with deep currents and periodically rise to the surface to transmit temperature and salinity measurements via satellite. With nearly four thousand autonomous floats operating across all major ocean basins, scientists can monitor heat uptake down to two thousand meters in near real time. ----. Expanding the fleet with biogeochemical sensors now enables researchers to track ocean acidification, dissolved oxygen, and plankton dynamics simultaneously.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Therefore, scientists stopped measuring ocean salinity after the Argo array was launched"
+        },
+        {
+          "id": "b",
+          "text": "This continuous subsurface coverage has closed critical observational gaps that ship-based surveys alone could never fill"
+        },
+        {
+          "id": "c",
+          "text": "Consequently, satellite altimetry and research vessels are no longer used in oceanography"
+        },
+        {
+          "id": "d",
+          "text": "In contrast, deep ocean temperatures remain completely uniform across all latitudes and seasons"
+        },
+        {
+          "id": "e",
+          "text": "However, autonomous floats can operate only in shallow coastal harbors less than ten meters deep"
+        }
+      ],
+      "correct": "b",
+      "explanation": "4.000 otonom şamandıranın gerçek zamanlı izleme sağlamasının ardından bu kesintisiz kapsamanın gemi araştırmalarının dolduramadığı gözlem boşluklarını kapattığını söyleyen B seçeneği sonraki cümleyle akıcı biçimde birleşir."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Zero-knowledge proofs are cryptographic protocols that allow one party to prove to another that a statement is true without revealing any underlying data beyond the validity of the statement itself. For instance, a user can verify that they meet a minimum age threshold without disclosing their exact birth date or government identification number. ----. As verification algorithms become faster, zero-knowledge systems are gaining traction in privacy-preserving identity verification and auditable financial compliance.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Consequently, online identity verification no longer uses mathematical encryption"
+        },
+        {
+          "id": "b",
+          "text": "In contrast, cryptographic protocols require sharing passwords in plain text with third parties"
+        },
+        {
+          "id": "c",
+          "text": "Therefore, users must publish their full personal records publicly before any verification can occur"
+        },
+        {
+          "id": "d",
+          "text": "By minimizing unnecessary data exposure, such protocols substantially reduce the risk of identity theft during routine online checks"
+        },
+        {
+          "id": "e",
+          "text": "Moreover, proving a statement's truth always reveals every confidential detail behind it"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Doğum tarihi veya kimlik numarası açıklanmadan yaş doğrulaması örneği verildikten sonra gereksiz veri paylaşımını azaltarak kimlik hırsızlığı riskini düşürdüğünü ifade eden D seçeneği paragrafı bağlar."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Mycorrhizal networks—often described as underground fungal highways—connect the roots of neighboring trees and plants in forest ecosystems.\n(I) Through these microscopic hyphal threads, trees can exchange carbon, water, and mineral nutrients as well as biochemical defense signals when attacked by insect pests.\n(II) Mature 'hub' trees frequently subsidize shaded seedlings growing beneath the forest canopy, improving survival rates.\n(III) Symphonic poems became a popular orchestral genre during the nineteenth century through composers like Franz Liszt.\n(IV) Clear-cutting old-growth forests severs these subterranean fungal links, slowing natural woodland regeneration.\n(V) Forest ecologists increasingly advocate selective harvesting practices that preserve soil fungal integrity.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Parça orman ekosistemlerindeki yeraltı mikorizal mantar ağlarını ele alır; (III) numaralı cümle 19. yüzyıl senfonik şiir türünden bahsederek bütünlüğü bozar."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Cryo-electron microscopy has revolutionized structural biology by enabling scientists to visualize biomolecules in their near-native hydrated states without needing to crystallize them first.\n(I) By flash-freezing protein complexes in vitreous ice and bombarding them with low-dose electron beams, researchers capture thousands of two-dimensional projections.\n(II) Advanced image-processing algorithms then reconstruct high-resolution three-dimensional atomic models from those noisy snapshots.\n(III) This capability has accelerated drug discovery by revealing how viral spike proteins and membrane receptors interact with candidate antibodies.\n(IV) Ceramic glazes achieve their glossy finish when silica and flux minerals melt together inside high-temperature kilns.\n(V) Ongoing detector improvements continue to push spatial resolution down to individual atoms.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin kriyo-elektron mikroskobisinin yapısal biyoloji ve ilaç keşfindeki rolünü anlatmaktadır; (IV) numaralı cümle seramik sırlarının fırınlanmasından söz ederek konu dışı kalır."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Urban daylighting—the practice of uncovering buried streams and restoring them to open channels—offers both ecological and flood-management benefits for cities.\n(I) During nineteenth- and twentieth-century industrialization, many urban waterways were paved over into underground culverts to expand road networks and control sewage odors.\n(II) However, rigid concrete pipes accelerate stormwater surges during intense cloudbursts and eliminate riparian wildlife habitats.\n(III) Reopening these waterways creates vegetated floodplains that absorb peak runoff while cooling surrounding neighborhoods.\n(IV) Calligraphy brushes in East Asia are traditionally crafted from bamboo shafts and animal hair bristles.\n(V) Daylit stream corridors also serve as linear parks that improve public access to green space.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Parça üzeri kapatılmış şehir derelerinin yeniden gün yüzüne çıkarılmasının (urban daylighting) faydalarını inceler; (IV) numaralı cümle kaligrafi fırçalarından bahsederek konudan kopar."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Spaced-repetition learning systems optimize memory retention by scheduling review intervals according to the forgetting curve first described by Hermann Ebbinghaus.\n(I) Rather than reviewing familiar facts repeatedly in a single session, learners revisit items just before they are predicted to fade from recall.\n(II) Each successful retrieval resets the forgetting curve with a gentler slope, extending the interval before the next review is needed.\n(III) Stained-glass artisans join colored glass pieces using grooved lead strips known as cames.\n(IV) Adaptive algorithms tailor these intervals individually based on response accuracy and recall difficulty.\n(V) As a result, learners can master thousands of foreign-language words or medical terms with far less total study time.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin aralıklı tekrar (spaced repetition) öğrenme sistemlerinin çalışma ilkesini anlatır; (III) numaralı cümle vitray sanatında kurşun şerit kullanımından söz ederek bütünlüğü bozar."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Tidal barrages and underwater tidal stream turbines generate predictable renewable electricity from the gravitational pull of the Moon and Sun on Earth's oceans.\n(I) Unlike wind or solar power, which fluctuate with local weather patterns, tidal cycles can be forecast accurately decades in advance.\n(II) Submerged tidal turbines resemble underwater wind turbines, capturing kinetic energy from fast-moving coastal currents without requiring massive dams.\n(III) High installation and marine maintenance costs, however, remain significant barriers to commercial scaling.\n(IV) Baroque oil painters frequently used dramatic contrasts of light and shadow, a technique termed chiaroscuro.\n(V) Careful environmental assessments are also essential to ensure rotor blades do not disrupt marine mammal migration routes.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Parça gelgit enerjisi türbinlerinin öngörülebilirliğini, maliyet zorluklarını ve çevresel etkilerini ele alır; (IV) numaralı cümle Barok dönem resim tekniği chiaroscuro'dan bahsederek konu dışı kalır."
+    }
+  ]
+}

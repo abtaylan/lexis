@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "en",
+  "field": null,
+  "mock_no": 9,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Early coastal observatories recorded tide heights with ---- precision, helping mariners anticipate strong harbor currents even during overcast nights.",
+      "options": [
+        {
+          "id": "a",
+          "text": "fragile"
+        },
+        {
+          "id": "b",
+          "text": "reluctant"
+        },
+        {
+          "id": "c",
+          "text": "ambiguous"
+        },
+        {
+          "id": "d",
+          "text": "remarkable"
+        },
+        {
+          "id": "e",
+          "text": "negligible"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Denizcilere zor koşullarda bile akıntıları öngörmede yardımcı olan kayıtların 'olağanüstü/dikkat çekici' ('remarkable') bir hassasiyete sahip olduğu ifade edilir."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Wetland restoration projects help ---- seasonal flood peaks by allowing river water to spread naturally across vegetated floodplains.",
+      "options": [
+        {
+          "id": "a",
+          "text": "fabricate"
+        },
+        {
+          "id": "b",
+          "text": "exacerbate"
+        },
+        {
+          "id": "c",
+          "text": "attenuate"
+        },
+        {
+          "id": "d",
+          "text": "prolong"
+        },
+        {
+          "id": "e",
+          "text": "provoke"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Nehir suyunun taşkın ovalarına yayılmasıyla mevsimsel taşkın zirvelerini 'azaltmak/hafifletmek' anlamında 'attenuate' doğru fiildir."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Although early commercial grid batteries had ---- storage capacities, advances in cell chemistry and pack engineering have enabled multi-megawatt installations.",
+      "options": [
+        {
+          "id": "a",
+          "text": "coherent"
+        },
+        {
+          "id": "b",
+          "text": "unequivocal"
+        },
+        {
+          "id": "c",
+          "text": "boundless"
+        },
+        {
+          "id": "d",
+          "text": "modest"
+        },
+        {
+          "id": "e",
+          "text": "resilient"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Although' zıtlığı, erken şebeke bataryalarının 'mütevazı/sınırlı' ('modest') depolama kapasitelerine sahip olmasına karşın gelişmelerin çok megavatlık tesisleri mümkün kılmasıyla kurulur."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "In epidemiological investigations, researchers must distinguish between a genuine causal link and a ---- correlation that arises by chance or confounding.",
+      "options": [
+        {
+          "id": "a",
+          "text": "explicit"
+        },
+        {
+          "id": "b",
+          "text": "indispensable"
+        },
+        {
+          "id": "c",
+          "text": "stringent"
+        },
+        {
+          "id": "d",
+          "text": "spurious"
+        },
+        {
+          "id": "e",
+          "text": "coherent"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Şans eseri veya karıştırıcı etkenlerden kaynaklanan 'yanıltıcı/sahte' ('spurious') korelasyonu gerçek nedensel bağdan ayırmak gerektiğini belirtir."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "The gradual ---- of deep mountain aquifers through unmonitored pumping can reduce dry-season spring flow in downstream valleys.",
+      "options": [
+        {
+          "id": "a",
+          "text": "restoration"
+        },
+        {
+          "id": "b",
+          "text": "consolidation"
+        },
+        {
+          "id": "c",
+          "text": "endorsement"
+        },
+        {
+          "id": "d",
+          "text": "proliferation"
+        },
+        {
+          "id": "e",
+          "text": "depletion"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Kontrolsüz çekim nedeniyle derin dağ akiferlerinin kademeli olarak 'tükenmesi' ('depletion') aşağı vadilerdeki kaynak akışını azaltır."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "In automated transit signaling, trackside sensors report train occupancy ---- so control centers can maintain safe headways between trains.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sporadically"
+        },
+        {
+          "id": "b",
+          "text": "instantaneously"
+        },
+        {
+          "id": "c",
+          "text": "vaguely"
+        },
+        {
+          "id": "d",
+          "text": "abruptly"
+        },
+        {
+          "id": "e",
+          "text": "reluctantly"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Trenler arası güvenli mesafeyi korumak için hat doluluk bilgisinin kontrol merkezlerine 'anında' ('instantaneously') iletilmesi gerekir."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "By the time the coastal wind farm ---- commercial operation next summer, offshore crews ---- subsea array cables for over fourteen months.",
+      "options": [
+        {
+          "id": "a",
+          "text": "has begun / are laying"
+        },
+        {
+          "id": "b",
+          "text": "begins / will have been laying"
+        },
+        {
+          "id": "c",
+          "text": "was beginning / would lay"
+        },
+        {
+          "id": "d",
+          "text": "began / had laid"
+        },
+        {
+          "id": "e",
+          "text": "will begin / lay"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Gelecek zaman bildiren 'By the time' yan cümlesinde Simple Present ('begins'), 'for over fourteen months' süresiyle gelecekteki o ana kadar sürecek eylem için Future Perfect Continuous ('will have been laying') kullanılır."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Since high-frequency hydrophones ---- along the deep trench, marine biologists ---- whale vocalizations that were previously missed by visual surveys.",
+      "options": [
+        {
+          "id": "a",
+          "text": "have been moored / had recorded"
+        },
+        {
+          "id": "b",
+          "text": "are moored / will record"
+        },
+        {
+          "id": "c",
+          "text": "moored / recorded"
+        },
+        {
+          "id": "d",
+          "text": "had moored / were recording"
+        },
+        {
+          "id": "e",
+          "text": "were moored / have recorded"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Since + Past Simple Passive' ('were moored') zaman cümlesine ana cümlede günümüze uzanan bulguyu bildiren Present Perfect ('have recorded') eşlik eder."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Had urban planners ---- wider floodable parkways along the river earlier, neighborhood flood damage during last month's storm ---- far lower.",
+      "options": [
+        {
+          "id": "a",
+          "text": "creating / would be"
+        },
+        {
+          "id": "b",
+          "text": "to create / had been"
+        },
+        {
+          "id": "c",
+          "text": "create / was"
+        },
+        {
+          "id": "d",
+          "text": "been creating / will be"
+        },
+        {
+          "id": "e",
+          "text": "created / would have been"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Geçmişteki bir koşulun geçmişteki sonucunu anlatan devrik Type 3 yapıda 'Had + subject + V3 ... would have + V3' ('would have been') kullanılır."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Access ---- reliable cold-chain storage remains critical ---- vaccine potency ---- remote clinics with erratic power grids.",
+      "options": [
+        {
+          "id": "a",
+          "text": "in / against / from"
+        },
+        {
+          "id": "b",
+          "text": "to / for / in"
+        },
+        {
+          "id": "c",
+          "text": "from / by / with"
+        },
+        {
+          "id": "d",
+          "text": "for / on / at"
+        },
+        {
+          "id": "e",
+          "text": "with / to / over"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Access to' (bir şeye erişim), 'critical for' (bir şey için kritik) ve 'in remote clinics' edatları B seçeneğinde eksiksiz eşleşmiştir."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- vertical farming reduces water consumption compared with conventional open-field crops, high electricity costs for lighting and climate control still limit profitability.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Unless"
+        },
+        {
+          "id": "b",
+          "text": "So that"
+        },
+        {
+          "id": "c",
+          "text": "As though"
+        },
+        {
+          "id": "d",
+          "text": "Although"
+        },
+        {
+          "id": "e",
+          "text": "In case"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Su tüketimini azaltmasına rağmen ('Although') aydınlatma ve iklimlendirme için yüksek elektrik maliyetlerinin kârlılığı sınırlaması zıtlık bağlacı gerektirir."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The study followed coastal communities, several of ---- relocated inland after repeated storm surges eroded low-lying barrier islands.",
+      "options": [
+        {
+          "id": "a",
+          "text": "whose"
+        },
+        {
+          "id": "b",
+          "text": "whom"
+        },
+        {
+          "id": "c",
+          "text": "what"
+        },
+        {
+          "id": "d",
+          "text": "where"
+        },
+        {
+          "id": "e",
+          "text": "which"
+        }
+      ],
+      "correct": "b",
+      "explanation": "İnsan topluluklarını ('coastal communities') niteleyen miktar ifadesinden sonra ('several of whom') özne/edat tümleci konumunda 'whom' kullanılır."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- industrial wastewater undergoes pretreatment before entering municipal sewers, corrosive chemicals can damage treatment infrastructure.",
+      "options": [
+        {
+          "id": "a",
+          "text": "As if"
+        },
+        {
+          "id": "b",
+          "text": "Whereas"
+        },
+        {
+          "id": "c",
+          "text": "Once"
+        },
+        {
+          "id": "d",
+          "text": "Unless"
+        },
+        {
+          "id": "e",
+          "text": "Because"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Atık su belediye kanalizasyonuna girmeden önce ön arıtmadan geçirilmedikçe ('Unless...') aşındırıcı kimyasalların altyapıya zarar verebileceği koşulunu kurar."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Not only ---- early maritime astrolabes help navigators estimate latitude from celestial bodies, but they also served as portable timekeeping instruments.",
+      "options": [
+        {
+          "id": "a",
+          "text": "have"
+        },
+        {
+          "id": "b",
+          "text": "does"
+        },
+        {
+          "id": "c",
+          "text": "were"
+        },
+        {
+          "id": "d",
+          "text": "did"
+        },
+        {
+          "id": "e",
+          "text": "are"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Geçmişteki tarihsel dönemi anlatan cümlede 'Not only' başa geldiğinde yardımcı fiil devrik konuma geçer ve Past Simple için 'did' ('did early maritime astrolabes help') kullanılır."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Automated irrigation controllers adjust watering schedules based on soil sensors and weather forecasts, ---- agricultural water waste during cool or rainy periods.",
+      "options": [
+        {
+          "id": "a",
+          "text": "having curbed"
+        },
+        {
+          "id": "b",
+          "text": "to be curbed"
+        },
+        {
+          "id": "c",
+          "text": "curbed"
+        },
+        {
+          "id": "d",
+          "text": "curbing"
+        },
+        {
+          "id": "e",
+          "text": "curb"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Ana cümledeki düzenlemenin doğrudan sonucunu ifade eden etken ortaç yapısı ('curbing agricultural water waste...') doğru seçenektir."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Museum conservators place silica gel packs inside sealed artifact cases ---- buffer relative humidity against external seasonal swings.",
+      "options": [
+        {
+          "id": "a",
+          "text": "in case"
+        },
+        {
+          "id": "b",
+          "text": "so as to"
+        },
+        {
+          "id": "c",
+          "text": "for fear that"
+        },
+        {
+          "id": "d",
+          "text": "so that"
+        },
+        {
+          "id": "e",
+          "text": "whereas"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Boşluktan sonra yalın fiil ('buffer') geldiği için amaç bildiren 'so as to' doğru yapıdır."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Urban bioswales are shallow, vegetated channels designed to capture, filter, and infiltrate stormwater runoff from streets and parking lots. As rain flows through dense grasses, sedges, and engineered soil layers, suspended solids settle out and microbes help ---(17)--- organic pollutants. Compared with conventional concrete gutters that rush water straight into storm drains, bioswales slow runoff velocity ---(18)--- replenish shallow groundwater. Their effectiveness depends ---(19)--- proper soil permeability, periodic weeding, and careful placement ---(20)--- underground utility lines are not undermined ---(21)--- prolonged water ponding.",
+      "question_text": "Blank (17)",
+      "options": [
+        {
+          "id": "a",
+          "text": "ignite"
+        },
+        {
+          "id": "b",
+          "text": "amplify"
+        },
+        {
+          "id": "c",
+          "text": "disperse"
+        },
+        {
+          "id": "d",
+          "text": "prolong"
+        },
+        {
+          "id": "e",
+          "text": "degrade"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Mikropların organik kirleticileri 'parçalamasına/ayrıştırmasına' ('degrade') yardımcı olması anlamca uygundur."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Urban bioswales are shallow, vegetated channels designed to capture, filter, and infiltrate stormwater runoff from streets and parking lots. As rain flows through dense grasses, sedges, and engineered soil layers, suspended solids settle out and microbes help ---(17)--- organic pollutants. Compared with conventional concrete gutters that rush water straight into storm drains, bioswales slow runoff velocity ---(18)--- replenish shallow groundwater. Their effectiveness depends ---(19)--- proper soil permeability, periodic weeding, and careful placement ---(20)--- underground utility lines are not undermined ---(21)--- prolonged water ponding.",
+      "question_text": "Blank (18)",
+      "options": [
+        {
+          "id": "a",
+          "text": "as though"
+        },
+        {
+          "id": "b",
+          "text": "whereas"
+        },
+        {
+          "id": "c",
+          "text": "unless"
+        },
+        {
+          "id": "d",
+          "text": "and"
+        },
+        {
+          "id": "e",
+          "text": "lest"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Akış hızını yavaşlatma ve sığ yeraltı suyunu besleme ('slow runoff velocity and replenish shallow groundwater') paralel fiillerini bağlayan 'and' uygundur."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Urban bioswales are shallow, vegetated channels designed to capture, filter, and infiltrate stormwater runoff from streets and parking lots. As rain flows through dense grasses, sedges, and engineered soil layers, suspended solids settle out and microbes help ---(17)--- organic pollutants. Compared with conventional concrete gutters that rush water straight into storm drains, bioswales slow runoff velocity ---(18)--- replenish shallow groundwater. Their effectiveness depends ---(19)--- proper soil permeability, periodic weeding, and careful placement ---(20)--- underground utility lines are not undermined ---(21)--- prolonged water ponding.",
+      "question_text": "Blank (19)",
+      "options": [
+        {
+          "id": "a",
+          "text": "from"
+        },
+        {
+          "id": "b",
+          "text": "beneath"
+        },
+        {
+          "id": "c",
+          "text": "without"
+        },
+        {
+          "id": "d",
+          "text": "on"
+        },
+        {
+          "id": "e",
+          "text": "off"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Depend on something' (bir şeye bağlı olmak) kalıbı nedeniyle 'on' edatı doğrudur."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Urban bioswales are shallow, vegetated channels designed to capture, filter, and infiltrate stormwater runoff from streets and parking lots. As rain flows through dense grasses, sedges, and engineered soil layers, suspended solids settle out and microbes help ---(17)--- organic pollutants. Compared with conventional concrete gutters that rush water straight into storm drains, bioswales slow runoff velocity ---(18)--- replenish shallow groundwater. Their effectiveness depends ---(19)--- proper soil permeability, periodic weeding, and careful placement ---(20)--- underground utility lines are not undermined ---(21)--- prolonged water ponding.",
+      "question_text": "Blank (20)",
+      "options": [
+        {
+          "id": "a",
+          "text": "unless"
+        },
+        {
+          "id": "b",
+          "text": "so that"
+        },
+        {
+          "id": "c",
+          "text": "in case"
+        },
+        {
+          "id": "d",
+          "text": "lest"
+        },
+        {
+          "id": "e",
+          "text": "whereas"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Yeraltı hatlarının zarar görmemesi için ('so that underground utility lines are not undermined...') amaç/sonuç bağlacı 'so that' uygundur."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Urban bioswales are shallow, vegetated channels designed to capture, filter, and infiltrate stormwater runoff from streets and parking lots. As rain flows through dense grasses, sedges, and engineered soil layers, suspended solids settle out and microbes help ---(17)--- organic pollutants. Compared with conventional concrete gutters that rush water straight into storm drains, bioswales slow runoff velocity ---(18)--- replenish shallow groundwater. Their effectiveness depends ---(19)--- proper soil permeability, periodic weeding, and careful placement ---(20)--- underground utility lines are not undermined ---(21)--- prolonged water ponding.",
+      "question_text": "Blank (21)",
+      "options": [
+        {
+          "id": "a",
+          "text": "by"
+        },
+        {
+          "id": "b",
+          "text": "onto"
+        },
+        {
+          "id": "c",
+          "text": "between"
+        },
+        {
+          "id": "d",
+          "text": "into"
+        },
+        {
+          "id": "e",
+          "text": "past"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Uzun süreli su birikmesi yoluyla/nedeniyle ('by prolonged water ponding') ifadesinde 'by' edatı kullanılır."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Dual coding theory proposes that combining verbal explanations with relevant visual diagrams, maps, or animations can enrich memory encoding when designed thoughtfully. Because learners can build both verbal and visual mental representations, they often have more retrieval cues when recalling complex processes later. However, adding decorative graphics that do not clarify the explanation can ---(22)--- attention and burden working memory. Effective multimedia design keeps visuals tightly aligned ---(23)--- spoken or written text and introduces complex steps progressively ---(24)--- overwhelming novices. Empirical studies show that well-crafted visual-verbal pairings benefit learners ---(25)--- unfamiliar technical topics, particularly ---(26)--- spatial relationships or multi-step mechanisms are involved.",
+      "question_text": "Blank (22)",
+      "options": [
+        {
+          "id": "a",
+          "text": "divert"
+        },
+        {
+          "id": "b",
+          "text": "stabilize"
+        },
+        {
+          "id": "c",
+          "text": "clarify"
+        },
+        {
+          "id": "d",
+          "text": "accelerate"
+        },
+        {
+          "id": "e",
+          "text": "consolidate"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Açıklamayı netleştirmeyen süslemeli grafiklerin dikkati 'saptırabileceğini/başka yöne çekebileceğini' ('divert') ve çalışma belleğini yorabileceğini ifade eder."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Dual coding theory proposes that combining verbal explanations with relevant visual diagrams, maps, or animations can enrich memory encoding when designed thoughtfully. Because learners can build both verbal and visual mental representations, they often have more retrieval cues when recalling complex processes later. However, adding decorative graphics that do not clarify the explanation can ---(22)--- attention and burden working memory. Effective multimedia design keeps visuals tightly aligned ---(23)--- spoken or written text and introduces complex steps progressively ---(24)--- overwhelming novices. Empirical studies show that well-crafted visual-verbal pairings benefit learners ---(25)--- unfamiliar technical topics, particularly ---(26)--- spatial relationships or multi-step mechanisms are involved.",
+      "question_text": "Blank (23)",
+      "options": [
+        {
+          "id": "a",
+          "text": "beneath"
+        },
+        {
+          "id": "b",
+          "text": "without"
+        },
+        {
+          "id": "c",
+          "text": "off"
+        },
+        {
+          "id": "d",
+          "text": "from"
+        },
+        {
+          "id": "e",
+          "text": "with"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Aligned with something' (sözlü veya yazılı metinle uyumlu/hizalı) kalıbı nedeniyle 'with' edatı doğrudur."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Dual coding theory proposes that combining verbal explanations with relevant visual diagrams, maps, or animations can enrich memory encoding when designed thoughtfully. Because learners can build both verbal and visual mental representations, they often have more retrieval cues when recalling complex processes later. However, adding decorative graphics that do not clarify the explanation can ---(22)--- attention and burden working memory. Effective multimedia design keeps visuals tightly aligned ---(23)--- spoken or written text and introduces complex steps progressively ---(24)--- overwhelming novices. Empirical studies show that well-crafted visual-verbal pairings benefit learners ---(25)--- unfamiliar technical topics, particularly ---(26)--- spatial relationships or multi-step mechanisms are involved.",
+      "question_text": "Blank (24)",
+      "options": [
+        {
+          "id": "a",
+          "text": "so that"
+        },
+        {
+          "id": "b",
+          "text": "as though"
+        },
+        {
+          "id": "c",
+          "text": "unless"
+        },
+        {
+          "id": "d",
+          "text": "lest"
+        },
+        {
+          "id": "e",
+          "text": "without"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Yeni başlayanları bunaltmadan ('without overwhelming novices') karmaşık adımları kademeli sunmayı ifade eder."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Dual coding theory proposes that combining verbal explanations with relevant visual diagrams, maps, or animations can enrich memory encoding when designed thoughtfully. Because learners can build both verbal and visual mental representations, they often have more retrieval cues when recalling complex processes later. However, adding decorative graphics that do not clarify the explanation can ---(22)--- attention and burden working memory. Effective multimedia design keeps visuals tightly aligned ---(23)--- spoken or written text and introduces complex steps progressively ---(24)--- overwhelming novices. Empirical studies show that well-crafted visual-verbal pairings benefit learners ---(25)--- unfamiliar technical topics, particularly ---(26)--- spatial relationships or multi-step mechanisms are involved.",
+      "question_text": "Blank (25)",
+      "options": [
+        {
+          "id": "a",
+          "text": "studied"
+        },
+        {
+          "id": "b",
+          "text": "studying"
+        },
+        {
+          "id": "c",
+          "text": "to have studied"
+        },
+        {
+          "id": "d",
+          "text": "having studied"
+        },
+        {
+          "id": "e",
+          "text": "study"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Learners' ismini niteleyen etken kısaltma ('learners studying unfamiliar technical topics') için 'studying' uygundur."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Dual coding theory proposes that combining verbal explanations with relevant visual diagrams, maps, or animations can enrich memory encoding when designed thoughtfully. Because learners can build both verbal and visual mental representations, they often have more retrieval cues when recalling complex processes later. However, adding decorative graphics that do not clarify the explanation can ---(22)--- attention and burden working memory. Effective multimedia design keeps visuals tightly aligned ---(23)--- spoken or written text and introduces complex steps progressively ---(24)--- overwhelming novices. Empirical studies show that well-crafted visual-verbal pairings benefit learners ---(25)--- unfamiliar technical topics, particularly ---(26)--- spatial relationships or multi-step mechanisms are involved.",
+      "question_text": "Blank (26)",
+      "options": [
+        {
+          "id": "a",
+          "text": "what"
+        },
+        {
+          "id": "b",
+          "text": "when"
+        },
+        {
+          "id": "c",
+          "text": "whom"
+        },
+        {
+          "id": "d",
+          "text": "which"
+        },
+        {
+          "id": "e",
+          "text": "whose"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Özellikle mekânsal ilişkilerin veya çok adımlı mekanizmaların söz konusu olduğu durumlarda/zamanlarda ('particularly when spatial relationships...') anlamıyla 'when' bağlacı doğrudur."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Although acoustic monitoring buoys detect whale calls across wide ocean areas, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sound waves cannot travel through seawater at any depth or temperature"
+        },
+        {
+          "id": "b",
+          "text": "baleen and toothed whales never produce underwater vocalizations during migration"
+        },
+        {
+          "id": "c",
+          "text": "marine biologists have ceased studying whale migration routes in polar seas"
+        },
+        {
+          "id": "d",
+          "text": "visual or tagging observations are still needed to confirm body condition and exact group size"
+        },
+        {
+          "id": "e",
+          "text": "buoys automatically photograph every whale's dorsal fin from hundreds of meters below"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Although' zıtlığı, akustik şamandıraların balina çağrılarını geniş alanlarda saptamasına karşın vücut durumunu ve kesin grup büyüklüğünü doğrulamak için görsel veya etiketleme gözlemlerinin hâlâ gerekmesiyle tamamlanır."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Unless industrial water recyclers treat process effluent effectively before reuse, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "freshwater intake becomes unnecessary even when contaminated water damages boilers"
+        },
+        {
+          "id": "b",
+          "text": "reusing untreated effluent eliminates all maintenance needs in chemical plants"
+        },
+        {
+          "id": "c",
+          "text": "accumulated salts, organic residues, or scaling minerals can degrade product quality and corrode equipment"
+        },
+        {
+          "id": "d",
+          "text": "recycled wastewater removes all dissolved minerals automatically without filtration or treatment"
+        },
+        {
+          "id": "e",
+          "text": "industrial cooling towers operate at peak efficiency when clogged with scale deposits"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Unless' (-medikçe) bağlacı, proses atık suyu yeniden kullanımdan önce etkili arıtılmazsa biriken tuzların, organik kalıntıların veya kireç minerallerinin ürün kalitesini bozup ekipmanı aşındıracağı sonucunu verir."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, medieval urban guilds regulated apprenticeship training, workshop quality standards, and fair pricing across craft trades.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Operating under municipal charters and collective professional rules"
+        },
+        {
+          "id": "b",
+          "text": "Since apprentices completed master-level training in a single afternoon"
+        },
+        {
+          "id": "c",
+          "text": "Because craft guilds prohibited apprentices from learning any practical skills"
+        },
+        {
+          "id": "d",
+          "text": "Unless medieval towns had no artisans, workshops, or market regulations"
+        },
+        {
+          "id": "e",
+          "text": "Although guild rules never addressed product standards or training duration"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Belediye tüzükleri ve ortak mesleki kurallar altında faaliyet göstererek ('Operating under...') Orta Çağ loncalarının çıraklık eğitimi ve kalite standartlarını düzenlemesi tarihsel olarak doğrudur."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Whereas conventional air conditioning cools indoor air by cycling refrigerant through vapor-compression coils, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "vapor-compression systems operate without transferring heat between indoor and outdoor coils"
+        },
+        {
+          "id": "b",
+          "text": "conventional air conditioners cool rooms by freezing outdoor air inside window frames"
+        },
+        {
+          "id": "c",
+          "text": "evaporative coolers require high humidity to evaporate water rapidly into saturated air"
+        },
+        {
+          "id": "d",
+          "text": "evaporative coolers lower air temperature by evaporating water into warm, dry outdoor air"
+        },
+        {
+          "id": "e",
+          "text": "evaporative cooling increases indoor air temperature whenever water evaporates in dry climates"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Whereas' karşılaştırması, buhar sıkıştırmalı klimaya karşın evaporatif soğutucuların suyu sıcak ve kuru dış havaya buharlaştırarak hava sıcaklığını düşürmesiyle kurulur."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Preserving seed diversity in community and national gene banks is crucial because ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "gene banks replace the need for healthy soil and pollination in agriculture"
+        },
+        {
+          "id": "b",
+          "text": "wild relatives and traditional landraces harbor genetic traits for drought tolerance and pest resistance"
+        },
+        {
+          "id": "c",
+          "text": "genetic uniformity guarantees higher yields across every soil type and weather regime"
+        },
+        {
+          "id": "d",
+          "text": "monoculture crops never face new plant diseases or shifting climate extremes"
+        },
+        {
+          "id": "e",
+          "text": "traditional crop varieties lose all useful traits once grown outside ancestral farms"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Yabani akrabaların ve yerel çeşitlerin kuraklığa dayanıklılık ve zararlı direnci için genetik özellikler barındırması, tohum çeşitliliğinin korunmasının neden kritik olduğunu açıklar."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Not only do urban green roofs insulate top-floor ceilings against summer heat, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "but they also retain a portion of rainfall and slow runoff entering city storm sewers"
+        },
+        {
+          "id": "b",
+          "text": "yet green roofs increase peak stormwater surges during heavy cloudbursts"
+        },
+        {
+          "id": "c",
+          "text": "so that top-floor apartments become hotter whenever soil and plants are added"
+        },
+        {
+          "id": "d",
+          "text": "because roof membranes deteriorate faster when shaded from direct sunlight"
+        },
+        {
+          "id": "e",
+          "text": "nor can rooftop vegetation survive in shallow growing media during sunny months"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Not only do ...' yapısının paralel devamı 'but they also ...' ile yağışın bir kısmını tutup kent yağmur suyu kanalizasyonuna giren akışı yavaşlatmasıdır."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Given that heavy-duty freight trucks account for a disproportionate share of diesel soot and nitrogen oxides on highway corridors, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "electrifying short-haul drayage and expanding corridor charging or hydrogen refueling are key priorities"
+        },
+        {
+          "id": "b",
+          "text": "short-haul freight routes cannot be electrified regardless of vehicle range or charging speed"
+        },
+        {
+          "id": "c",
+          "text": "highway air quality improves automatically when heavy trucks idle continuously near schools"
+        },
+        {
+          "id": "d",
+          "text": "freight trucks emit zero nitrogen oxides or particulate matter even under full loads"
+        },
+        {
+          "id": "e",
+          "text": "diesel engines eliminate all emissions when highway speed limits are lowered"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Ağır yük kamyonlarının dizel kurum ve azot oksit emisyonlarında orantısız paya sahip olması nedeniyle kısa mesafe taşımacılığının elektrifikasyonu ve koridor şarj/hidrojen altyapısının öncelik olması mantıklı sonuçtur."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, library catalogers assign standardized metadata schemas and persistent identifiers to digital collections.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Since digital archives never require descriptive records or long-term organization"
+        },
+        {
+          "id": "b",
+          "text": "Because random file names make archival datasets easier to cite decades later"
+        },
+        {
+          "id": "c",
+          "text": "Unless metadata standards prevent researchers from locating digital manuscripts online"
+        },
+        {
+          "id": "d",
+          "text": "Although persistent identifiers disappear whenever repository servers are upgraded"
+        },
+        {
+          "id": "e",
+          "text": "To ensure items remain discoverable, citable, and interoperable across repositories over time"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Koleksiyonların zaman içinde bulunabilir, atıf yapılabilir ve depolar arası uyumlu kalmasını sağlamak amacıyla ('To ensure...') standart meta veri şemaları ve kalıcı tanımlayıcılar kullanıldığı açıklanır."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Civil engineers install expansion joints in long bridges and concrete roadways so that ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "thermal expansion and contraction do not crack slabs or buckle structural decks"
+        },
+        {
+          "id": "b",
+          "text": "bridges become rigid enough to resist all temperature changes without movement"
+        },
+        {
+          "id": "c",
+          "text": "roadway surfaces fracture intentionally whenever temperatures stay constant"
+        },
+        {
+          "id": "d",
+          "text": "expansion joints carry heavy freight loads across river spans on their own"
+        },
+        {
+          "id": "e",
+          "text": "concrete expands without limits during freezing winter nights"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'So that' amaç bağlacı, ısıl genleşme ve büzülmenin levhaları çatlatmaması veya yapısal tabliyeleri burkmaması için genleşme derzleri yerleştirildiğini belirtir."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Hardly had the conservation team lowered humidity inside the manuscript vault when ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "high humidity had preserved the manuscripts without any fungal risk"
+        },
+        {
+          "id": "b",
+          "text": "conservators will install climate monitors in the vault next millennium"
+        },
+        {
+          "id": "c",
+          "text": "mold growth on the damp parchment bindings slowed and eventually stopped"
+        },
+        {
+          "id": "d",
+          "text": "parchment bindings have never absorbed moisture in damp underground rooms"
+        },
+        {
+          "id": "e",
+          "text": "the medieval library had already burned down four centuries before humidity sensors existed"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Hardly had + V3 ... when + V2' kalıbına uygun olarak kasa içi nem düşürülür düşürülmez nemli parşömen ciltlerdeki küf gelişiminin yavaşladığını ve durduğunu anlatan Simple Past ('slowed') cümlesi doğrudur."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "By combining acoustic sensors with machine learning models, water utilities can locate underground pipeline leaks faster while reducing unnecessary street excavations.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Su idareleri yeraltı boru hattı sızıntılarını sokak kazısıyla kolayca bulabildiği için akustik sensörlere ve makine öğrenimi modellerine gerek duymaz."
+        },
+        {
+          "id": "b",
+          "text": "Yeraltı boru hattı sızıntılarının tespit edilmesi, yalnızca tüm sokaklar önceden kazıldığında mümkündür."
+        },
+        {
+          "id": "c",
+          "text": "Makine öğrenimi modellerini akustik sensörlerden ayırmak, gereksiz sokak kazılarını azaltırken boru hattı sızıntılarını gizler."
+        },
+        {
+          "id": "d",
+          "text": "Akustik sensörler makine öğrenimi modelleriyle birleştirilse bile su idareleri yeraltı boru hattı sızıntılarını sokak kazısı yapmadan tespit edemez."
+        },
+        {
+          "id": "e",
+          "text": "Akustik sensörleri makine öğrenimi modelleriyle birleştirerek su idareleri, gereksiz sokak kazılarını azaltırken yeraltı boru hattı sızıntılarını daha hızlı tespit edebilir."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'By combining acoustic sensors with machine learning models', 'locate underground pipeline leaks faster' ve 'while reducing unnecessary street excavations' E seçeneğinde birebir çevrilmiştir."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Although automated traffic signals adjust green-light timing in real time, dedicated bus lanes and safe pedestrian crossings remain vital for reliable urban mobility.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Otomatik trafik ışıkları yeşil ışık süresini gerçek zamanlı olarak ayarlayabilse de güvenilir kent içi hareketlilik için ayrılmış otobüs şeritleri ve güvenli yaya geçitleri hâlâ hayati önem taşır."
+        },
+        {
+          "id": "b",
+          "text": "Yeşil ışık süresinin gerçek zamanlı ayarlanması, yalnızca otobüs şeritleri ve yaya geçitleri kaldırıldığında mümkündür."
+        },
+        {
+          "id": "c",
+          "text": "Otomatik trafik ışıkları yeşil ışık süresini gerçek zamanlı olarak ayarladığı için güvenilir kent içi hareketlilikte otobüs şeritlerine gerek kalmamıştır."
+        },
+        {
+          "id": "d",
+          "text": "Güvenilir kent içi hareketlilik sağlamak amacıyla otomatik trafik ışıkları, otobüs şeritlerinin ve yaya geçitlerinin yerini almıştır."
+        },
+        {
+          "id": "e",
+          "text": "Ayrılmış otobüs şeritleri ve güvenli yaya geçitleri hareketliliği desteklese de otomatik trafik ışıkları yeşil ışık süresini ayarlamada yetersiz kalmaktadır."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Although' zıtlığı, 'adjust green-light timing in real time' ve 'dedicated bus lanes and safe pedestrian crossings remain vital for reliable urban mobility' A seçeneğinde eksiksiz yer alır."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Unless coastal regions protect natural marshes and mangroves alongside engineered defenses, storm surges will pose growing risks to ports and settlements.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Doğal bataklıklar ve mangrovlar fırtına dalgalarını güçlendirdiği için kıyı bölgeleri yalnızca beton savunmalara güvenmelidir."
+        },
+        {
+          "id": "b",
+          "text": "Fırtına dalgaları limanlar ve yerleşim yerleri için risk oluşturmadığı sürece kıyı bölgelerinin doğal bataklıkları korumasına gerek yoktur."
+        },
+        {
+          "id": "c",
+          "text": "Kıyı bölgeleri mühendislik savunmalarının yanı sıra doğal bataklıkları ve mangrovları korumadıkça, fırtına dalgaları limanlar ve yerleşim yerleri için artan riskler oluşturacaktır."
+        },
+        {
+          "id": "d",
+          "text": "Kıyı bölgeleri doğal bataklıkları ve mangrovları korusa bile fırtına dalgaları limanlar ve yerleşim yerleri için hiçbir risk oluşturmayacaktır."
+        },
+        {
+          "id": "e",
+          "text": "Fırtına dalgalarının önlenmesi, yalnızca tüm kıyı limanlarının kapatılmasıyla sağlanabilir."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Unless coastal regions protect natural marshes and mangroves alongside engineered defenses' ve sonuç cümlesi C seçeneğinde anlam kaybı olmadan aktarılmıştır."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Arkeologlar, antik seramik kaplardaki organik kalıntıları kimyasal olarak analiz ederek hem eski tarım ürünlerini hem de ticaret ağlarını aydınlatabilir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "By chemically analyzing organic residues in ancient ceramic vessels, archaeologists can illuminate both ancient agricultural crops and trade networks."
+        },
+        {
+          "id": "b",
+          "text": "Archaeologists obscure ancient agricultural crops and trade networks by chemically analyzing organic residues in ancient ceramic vessels."
+        },
+        {
+          "id": "c",
+          "text": "Although chemically analyzing organic residues in ancient ceramic vessels identifies crops, it reveals nothing about trade networks."
+        },
+        {
+          "id": "d",
+          "text": "Organic residues in ancient ceramic vessels disappear whenever archaeologists analyze them chemically."
+        },
+        {
+          "id": "e",
+          "text": "Illuminating ancient trade networks requires discarding organic residues from ceramic vessels before chemical analysis."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'analiz ederek' ('By chemically analyzing'), 'hem eski tarım ürünlerini hem de ticaret ağlarını aydınlatabilir' ('can illuminate both ancient agricultural crops and trade networks') A seçeneğinde birebir eşleşir."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "İklim modellerinin yerel gözlem istasyonlarıyla birleştirilmesi, kuraklık başlangıcının ve toprak nemi kaybının tarımsal havzalardaki etkisini daha erken öngörmeyi sağlar.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Soil-moisture loss in agricultural basins occurs only when local observation stations stop recording rainfall during droughts."
+        },
+        {
+          "id": "b",
+          "text": "Anticipating drought onset in agricultural basins requires closing local observation stations and relying solely on unverified guesses."
+        },
+        {
+          "id": "c",
+          "text": "Although climate models are combined with local observation stations, soil-moisture loss in agricultural basins cannot be predicted at any time."
+        },
+        {
+          "id": "d",
+          "text": "Combining climate models with local observation stations makes it possible to anticipate the impact of drought onset and soil-moisture loss in agricultural basins earlier."
+        },
+        {
+          "id": "e",
+          "text": "Climate models prevent agricultural basins from experiencing drought onset and soil-moisture loss even when separated from local observation stations."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'İklim modellerinin yerel gözlem istasyonlarıyla birleştirilmesi' ('Combining climate models with local observation stations') ve 'kuraklık başlangıcının ve toprak nemi kaybının tarımsal havzalardaki etkisini daha erken öngörmeyi sağlar' D seçeneğinde birebir eşleşir."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Hastanelerde el hijyeni denetimleri ve izolasyon protokolleri tavizsiz uygulanmadıkça, sağlık hizmeti ilişkili enfeksiyonların yayılmasını kontrol altında tutmak güçleşecektir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Even when hand-hygiene audits and isolation protocols are enforced rigorously in hospitals, healthcare-associated infections spread without any barrier."
+        },
+        {
+          "id": "b",
+          "text": "Unless hand-hygiene audits and isolation protocols are enforced rigorously in hospitals, keeping the spread of healthcare-associated infections under control will grow difficult."
+        },
+        {
+          "id": "c",
+          "text": "Hand-hygiene audits in hospitals are needed only after healthcare-associated infections stop spreading completely."
+        },
+        {
+          "id": "d",
+          "text": "Although healthcare-associated infections pose risks, isolation protocols cannot be applied in hospital wards."
+        },
+        {
+          "id": "e",
+          "text": "Isolation protocols in hospitals increase healthcare-associated infections whenever hand-hygiene audits are performed regularly."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'tavizsiz uygulanmadıkça' ('Unless ... are enforced rigorously'), 'el hijyeni denetimleri ve izolasyon protokolleri' ('hand-hygiene audits and isolation protocols') ve sonuç cümlesi B seçeneğinde eksiksiz çevrilmiştir."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "For centuries, qanat systems—gentle-sloping underground aqueducts originating in foothill water tables—enabled arid settlements across Iran and neighboring regions to tap groundwater without heavy surface evaporation losses. By channeling water through subterranean tunnels linked to vertical access shafts, qanats delivered reliable irrigation and domestic water to desert oases and towns across tens of kilometers. Because flow relied purely on gravity rather than fuel pumps, well-maintained qanats operated sustainably for generations. However, falling water tables from deep modern boreholes, collapsed shafts, and costly tunnel maintenance have left many historic qanats dry or abandoned.",
+      "question_text": "How did qanats help arid settlements avoid a major water loss common to open canals?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They operated only during brief winter flash floods."
+        },
+        {
+          "id": "b",
+          "text": "They converted desert sand into impermeable glass linings."
+        },
+        {
+          "id": "c",
+          "text": "They carried water through underground tunnels, reducing heavy surface evaporation losses."
+        },
+        {
+          "id": "d",
+          "text": "They pumped deep ocean water uphill using electric turbines."
+        },
+        {
+          "id": "e",
+          "text": "They stored rainwater in uncovered desert pools during summer heatwaves."
+        }
+      ],
+      "correct": "c",
+      "explanation": "İlk cümlede etek taban suyundan beslenen hafif eğimli yeraltı su kanalları olan kanatların (qanats) yoğun yüzey buharlaşma kayıpları olmadan yeraltı suyundan yararlanmayı sağladığı belirtilir."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "For centuries, qanat systems—gentle-sloping underground aqueducts originating in foothill water tables—enabled arid settlements across Iran and neighboring regions to tap groundwater without heavy surface evaporation losses. By channeling water through subterranean tunnels linked to vertical access shafts, qanats delivered reliable irrigation and domestic water to desert oases and towns across tens of kilometers. Because flow relied purely on gravity rather than fuel pumps, well-maintained qanats operated sustainably for generations. However, falling water tables from deep modern boreholes, collapsed shafts, and costly tunnel maintenance have left many historic qanats dry or abandoned.",
+      "question_text": "Why were well-maintained qanats able to operate sustainably over long periods?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Water moved naturally by gravity instead of requiring fuel-powered pumps."
+        },
+        {
+          "id": "b",
+          "text": "Deep modern boreholes continuously refilled foothill aquifers at high pressure."
+        },
+        {
+          "id": "c",
+          "text": "Subterranean tunnels required zero slope from source to town."
+        },
+        {
+          "id": "d",
+          "text": "Vertical shafts sealed tunnels off from any maintenance needs forever."
+        },
+        {
+          "id": "e",
+          "text": "Desert oases stopped using water for irrigation and domestic needs."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Üçüncü cümlede akışın yakıt pompaları yerine yalnızca yerçekimine dayanması nedeniyle iyi bakımı yapılan kanatların nesiller boyunca sürdürülebilir çalıştığı yazmaktadır."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "For centuries, qanat systems—gentle-sloping underground aqueducts originating in foothill water tables—enabled arid settlements across Iran and neighboring regions to tap groundwater without heavy surface evaporation losses. By channeling water through subterranean tunnels linked to vertical access shafts, qanats delivered reliable irrigation and domestic water to desert oases and towns across tens of kilometers. Because flow relied purely on gravity rather than fuel pumps, well-maintained qanats operated sustainably for generations. However, falling water tables from deep modern boreholes, collapsed shafts, and costly tunnel maintenance have left many historic qanats dry or abandoned.",
+      "question_text": "Which factors have caused many historic qanats to dry up or fall out of use?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lack of vertical access shafts along shallow mountain streams"
+        },
+        {
+          "id": "b",
+          "text": "Complete replacement of all agricultural crops with desert cacti"
+        },
+        {
+          "id": "c",
+          "text": "Declining water tables linked to deep modern boreholes, shaft collapses, and expensive tunnel upkeep"
+        },
+        {
+          "id": "d",
+          "text": "Excessive gravity pressure that burst stone tunnels every spring"
+        },
+        {
+          "id": "e",
+          "text": "Rising foothill water tables that flooded desert towns permanently"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Son cümlede derin modern sondajlardan kaynaklanan düşen su seviyeleri, çöken şaftlar ve maliyetli tünel bakımının birçok tarihi kanatı kuru veya terk edilmiş bıraktığı belirtilir."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "For centuries, qanat systems—gentle-sloping underground aqueducts originating in foothill water tables—enabled arid settlements across Iran and neighboring regions to tap groundwater without heavy surface evaporation losses. By channeling water through subterranean tunnels linked to vertical access shafts, qanats delivered reliable irrigation and domestic water to desert oases and towns across tens of kilometers. Because flow relied purely on gravity rather than fuel pumps, well-maintained qanats operated sustainably for generations. However, falling water tables from deep modern boreholes, collapsed shafts, and costly tunnel maintenance have left many historic qanats dry or abandoned.",
+      "question_text": "What is the main focus of the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "How traditional qanat aqueducts worked, why they proved durable, and what threatens them today"
+        },
+        {
+          "id": "b",
+          "text": "How to build dams across deep ocean trenches"
+        },
+        {
+          "id": "c",
+          "text": "The history of modern municipal sewer pipes in Europe"
+        },
+        {
+          "id": "d",
+          "text": "Why surface evaporation never occurs in arid regions"
+        },
+        {
+          "id": "e",
+          "text": "How to drill deep electric boreholes inside desert oases"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Parça kanat sistemlerinin çalışma mekanizmasını, yerçekimine dayalı sürdürülebilirliğini ve günümüzdeki tehditleri ele alır."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r2",
+      "passage": "In conservation genetics, 'genetic rescue' introduces individuals—or gametes—from a larger, genetically diverse population into a small, isolated population suffering from inbreeding depression and reduced adaptive potential. By increasing genetic variation and masking harmful recessive alleles, gene flow can boost survival, reproductive success, and population growth in imperiled species. However, conservation biologists weigh potential risks such as outbreeding depression—if donor individuals are poorly adapted to local conditions or belong to a distinct evolutionary lineage—and disease transmission. Careful screening, habitat restoration, and post-release monitoring help maximize benefits while reducing unintended consequences.",
+      "question_text": "What is 'genetic rescue' intended to achieve in a small, isolated population?",
+      "options": [
+        {
+          "id": "a",
+          "text": "To introduce infectious diseases intentionally into endangered herds"
+        },
+        {
+          "id": "b",
+          "text": "To isolate a small population completely from all neighboring groups forever"
+        },
+        {
+          "id": "c",
+          "text": "To replace habitat restoration with unlimited hunting in reserves"
+        },
+        {
+          "id": "d",
+          "text": "To eliminate all genetic variation so every individual is identical"
+        },
+        {
+          "id": "e",
+          "text": "To introduce genetic diversity from a healthier population to counter inbreeding depression and support survival and reproduction"
+        }
+      ],
+      "correct": "e",
+      "explanation": "İlk iki cümlede genetik kurtarmanın akraba içi üreme çöküşü (inbreeding depression) ve düşük uyum potansiyeli yaşayan küçük, izole popülasyonlara daha büyük ve genetikçe çeşitli bir popülasyondan birey/gamet aktararak hayatta kalma ve üremeyi artırmayı amaçladığı belirtilir."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "In conservation genetics, 'genetic rescue' introduces individuals—or gametes—from a larger, genetically diverse population into a small, isolated population suffering from inbreeding depression and reduced adaptive potential. By increasing genetic variation and masking harmful recessive alleles, gene flow can boost survival, reproductive success, and population growth in imperiled species. However, conservation biologists weigh potential risks such as outbreeding depression—if donor individuals are poorly adapted to local conditions or belong to a distinct evolutionary lineage—and disease transmission. Careful screening, habitat restoration, and post-release monitoring help maximize benefits while reducing unintended consequences.",
+      "question_text": "When can 'outbreeding depression' become a concern during genetic rescue?",
+      "options": [
+        {
+          "id": "a",
+          "text": "When harmful recessive alleles are masked in small populations"
+        },
+        {
+          "id": "b",
+          "text": "When inbreeding depression is completely absent from the recipient herd"
+        },
+        {
+          "id": "c",
+          "text": "When habitat restoration expands available breeding territories"
+        },
+        {
+          "id": "d",
+          "text": "When introduced donor individuals are ill-suited to local conditions or come from a different evolutionary lineage"
+        },
+        {
+          "id": "e",
+          "text": "When post-release monitoring tracks animal survival rates"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Üçüncü cümlede verici bireylerin yerel koşullara zayıf uyum sağlaması veya farklı bir evrimsel soya ait olması durumunda dış melezleme çöküşü (outbreeding depression) riskinin doğduğu ifade edilir."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "In conservation genetics, 'genetic rescue' introduces individuals—or gametes—from a larger, genetically diverse population into a small, isolated population suffering from inbreeding depression and reduced adaptive potential. By increasing genetic variation and masking harmful recessive alleles, gene flow can boost survival, reproductive success, and population growth in imperiled species. However, conservation biologists weigh potential risks such as outbreeding depression—if donor individuals are poorly adapted to local conditions or belong to a distinct evolutionary lineage—and disease transmission. Careful screening, habitat restoration, and post-release monitoring help maximize benefits while reducing unintended consequences.",
+      "question_text": "Which safeguards are recommended in the final sentence?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Releasing unscreened animals into degraded habitats without follow-up"
+        },
+        {
+          "id": "b",
+          "text": "Thorough screening, habitat restoration, and monitoring after release"
+        },
+        {
+          "id": "c",
+          "text": "Relocating entire endangered species into indoor cages permanently"
+        },
+        {
+          "id": "d",
+          "text": "Ignoring disease screening to speed up translocations"
+        },
+        {
+          "id": "e",
+          "text": "Stopping all population tracking once animals cross reserve borders"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Son cümlede dikkatli tarama/eleme (careful screening), habitat restorasyonu ve salım sonrası izlemenin istenmeyen sonuçları azaltıp faydaları artırdığı belirtilir."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "In conservation genetics, 'genetic rescue' introduces individuals—or gametes—from a larger, genetically diverse population into a small, isolated population suffering from inbreeding depression and reduced adaptive potential. By increasing genetic variation and masking harmful recessive alleles, gene flow can boost survival, reproductive success, and population growth in imperiled species. However, conservation biologists weigh potential risks such as outbreeding depression—if donor individuals are poorly adapted to local conditions or belong to a distinct evolutionary lineage—and disease transmission. Careful screening, habitat restoration, and post-release monitoring help maximize benefits while reducing unintended consequences.",
+      "question_text": "The word 'imperiled' in the second sentence is closest in meaning to ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "immune to all pathogens"
+        },
+        {
+          "id": "b",
+          "text": "domesticated for centuries"
+        },
+        {
+          "id": "c",
+          "text": "restricted to urban parks"
+        },
+        {
+          "id": "d",
+          "text": "abundantly overpopulated"
+        },
+        {
+          "id": "e",
+          "text": "at serious risk of extinction"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Tehlike altındaki türleri niteleyen 'imperiled' sözcüğü 'at serious risk of extinction' ile örtüşür."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r3",
+      "passage": "In software engineering, continuous integration (CI) practices merge developers' code changes into a shared repository frequently—often multiple times a day—and run automated builds and tests on each commit. Catching integration conflicts and regressions within minutes rather than weeks makes root causes easier to diagnose while code context is still fresh. However, slow or flaky test suites can undermine developer trust in CI if builds fail randomly or take hours to finish. High-performing teams keep core feedback loops fast, quarantine unstable tests promptly, and pair CI with clear code-review standards.",
+      "question_text": "How does frequent code integration with automated testing benefit software teams?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It delays bug discovery until several months after code is written."
+        },
+        {
+          "id": "b",
+          "text": "It makes every test suite run automatically without network or CPU resources."
+        },
+        {
+          "id": "c",
+          "text": "It prevents developers from ever merging code into shared repositories."
+        },
+        {
+          "id": "d",
+          "text": "It eliminates the need to write or run any automated tests."
+        },
+        {
+          "id": "e",
+          "text": "It spots integration issues and regressions quickly while changes and context remain fresh."
+        }
+      ],
+      "correct": "e",
+      "explanation": "İkinci cümlede entegrasyon çakışmalarını ve gerilemeleri (regressions) haftalar yerine dakikalar içinde yakalamanın kod bağlamı tazeyken kök nedenlerin teşhisini kolaylaştırdığı belirtilir."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r3",
+      "passage": "In software engineering, continuous integration (CI) practices merge developers' code changes into a shared repository frequently—often multiple times a day—and run automated builds and tests on each commit. Catching integration conflicts and regressions within minutes rather than weeks makes root causes easier to diagnose while code context is still fresh. However, slow or flaky test suites can undermine developer trust in CI if builds fail randomly or take hours to finish. High-performing teams keep core feedback loops fast, quarantine unstable tests promptly, and pair CI with clear code-review standards.",
+      "question_text": "What can weaken developers' confidence in a continuous integration workflow?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Merging small incremental changes frequently"
+        },
+        {
+          "id": "b",
+          "text": "Fast automated builds that complete within a few minutes"
+        },
+        {
+          "id": "c",
+          "text": "Quarantining unstable tests that produce false failures"
+        },
+        {
+          "id": "d",
+          "text": "Slow test suites or flaky tests that take hours or fail unpredictably"
+        },
+        {
+          "id": "e",
+          "text": "Clear code-review guidelines shared across the team"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Üçüncü cümlede yavaş veya kararsız/sahte hata veren (flaky) test paketlerinin derlemeler rastgele başarısız olduğunda veya saatler sürdüğünde CI'a duyulan güveni zedeleyebileceği yazmaktadır."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "In software engineering, continuous integration (CI) practices merge developers' code changes into a shared repository frequently—often multiple times a day—and run automated builds and tests on each commit. Catching integration conflicts and regressions within minutes rather than weeks makes root causes easier to diagnose while code context is still fresh. However, slow or flaky test suites can undermine developer trust in CI if builds fail randomly or take hours to finish. High-performing teams keep core feedback loops fast, quarantine unstable tests promptly, and pair CI with clear code-review standards.",
+      "question_text": "Which practices characterize high-performing CI teams according to the final sentence?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ignoring failing tests and disabling all code reviews"
+        },
+        {
+          "id": "b",
+          "text": "Deleting test suites whenever a single bug appears"
+        },
+        {
+          "id": "c",
+          "text": "Avoiding shared repositories until the end of the year"
+        },
+        {
+          "id": "d",
+          "text": "Running every build for twelve hours before checking results"
+        },
+        {
+          "id": "e",
+          "text": "Keeping core feedback fast, isolating flaky tests quickly, and maintaining clear code-review standards"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Son cümlede yüksek performanslı ekiplerin temel geri bildirim döngülerini hızlı tuttuğu, kararsız testleri hızla karantinaya aldığı ve CI'ı net kod inceleme standartlarıyla eşleştirdiği ifade edilir."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "In software engineering, continuous integration (CI) practices merge developers' code changes into a shared repository frequently—often multiple times a day—and run automated builds and tests on each commit. Catching integration conflicts and regressions within minutes rather than weeks makes root causes easier to diagnose while code context is still fresh. However, slow or flaky test suites can undermine developer trust in CI if builds fail randomly or take hours to finish. High-performing teams keep core feedback loops fast, quarantine unstable tests promptly, and pair CI with clear code-review standards.",
+      "question_text": "The word 'flaky' in the third sentence is closest in meaning to ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "manually written on paper"
+        },
+        {
+          "id": "b",
+          "text": "unreliable and inconsistently failing"
+        },
+        {
+          "id": "c",
+          "text": "permanently disabled"
+        },
+        {
+          "id": "d",
+          "text": "completely instantaneous"
+        },
+        {
+          "id": "e",
+          "text": "mathematically proven"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Rastgele başarısız olan kararsız testleri niteleyen 'flaky' sözcüğü 'unreliable and inconsistently failing' ile eş anlamlıdır."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Pervious concrete contains a controlled proportion of coarse aggregate with little or no fine sand, creating interconnected voids that allow stormwater to pass straight through the slab into underlying base layers. Used widely in parking lots, plazas, and low-traffic access roads, pervious concrete helps reduce surface runoff volumes, filter coarse debris, and recharge shallow soil moisture. However, it typically has lower compressive strength than conventional structural concrete and requires careful subgrade preparation and periodic clogging maintenance. Engineers therefore restrict it to appropriate load classes rather than heavy interstate freight lanes.",
+      "question_text": "How does pervious concrete allow water to move through a pavement slab?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Through interconnected voids formed by coarse aggregate with minimal or no fine sand"
+        },
+        {
+          "id": "b",
+          "text": "By pumping water upward through solid steel plates"
+        },
+        {
+          "id": "c",
+          "text": "By using high-density fine sand to seal every pore shut"
+        },
+        {
+          "id": "d",
+          "text": "By melting ice with heated copper coils inside the slab"
+        },
+        {
+          "id": "e",
+          "text": "By evaporating rainwater before it touches the surface"
+        }
+      ],
+      "correct": "a",
+      "explanation": "İlk cümlede kaba agreganın ince kumun az olması veya hiç olmamasıyla birleşerek yağmur suyunun tabakadan geçip alt tabakalara ulaşmasını sağlayan birbirine bağlı boşluklar oluşturduğu belirtilir."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Pervious concrete contains a controlled proportion of coarse aggregate with little or no fine sand, creating interconnected voids that allow stormwater to pass straight through the slab into underlying base layers. Used widely in parking lots, plazas, and low-traffic access roads, pervious concrete helps reduce surface runoff volumes, filter coarse debris, and recharge shallow soil moisture. However, it typically has lower compressive strength than conventional structural concrete and requires careful subgrade preparation and periodic clogging maintenance. Engineers therefore restrict it to appropriate load classes rather than heavy interstate freight lanes.",
+      "question_text": "Which limitation of pervious concrete is mentioned in the third sentence?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lower compressive strength than standard structural concrete, alongside subgrade and clogging-maintenance requirements"
+        },
+        {
+          "id": "b",
+          "text": "Rapid chemical dissolution in light rain"
+        },
+        {
+          "id": "c",
+          "text": "Higher compressive strength than reinforced steel bridges"
+        },
+        {
+          "id": "d",
+          "text": "Zero need for subgrade preparation or maintenance"
+        },
+        {
+          "id": "e",
+          "text": "Complete inability to drain rainwater in parking lots or plazas"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Üçüncü cümlede geçirgen betonun genellikle geleneksel yapısal betondan daha düşük basınç dayanımına sahip olduğu ve dikkatli alt temel hazırlığı ile periyodik tıkanma bakımı gerektirdiği yazmaktadır."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Pervious concrete contains a controlled proportion of coarse aggregate with little or no fine sand, creating interconnected voids that allow stormwater to pass straight through the slab into underlying base layers. Used widely in parking lots, plazas, and low-traffic access roads, pervious concrete helps reduce surface runoff volumes, filter coarse debris, and recharge shallow soil moisture. However, it typically has lower compressive strength than conventional structural concrete and requires careful subgrade preparation and periodic clogging maintenance. Engineers therefore restrict it to appropriate load classes rather than heavy interstate freight lanes.",
+      "question_text": "Why do engineers limit pervious concrete to suitable load categories?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because low-traffic roads carry heavier loads than interstate freight lanes"
+        },
+        {
+          "id": "b",
+          "text": "Because engineers never evaluate structural load limits on pavements"
+        },
+        {
+          "id": "c",
+          "text": "Because heavy trucks increase void permeability in porous slabs"
+        },
+        {
+          "id": "d",
+          "text": "Because its lower compressive strength makes it unsuitable for heavy highway freight traffic"
+        },
+        {
+          "id": "e",
+          "text": "Because pervious concrete cannot support pedestrian plazas or parking areas"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Üçüncü ve dördüncü cümleler birlikte ele alındığında, daha düşük basınç dayanımı nedeniyle mühendislerin onu ağır otoyol yük şeritleri yerine uygun yük sınıflarıyla sınırlandırdığı görülür."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Pervious concrete contains a controlled proportion of coarse aggregate with little or no fine sand, creating interconnected voids that allow stormwater to pass straight through the slab into underlying base layers. Used widely in parking lots, plazas, and low-traffic access roads, pervious concrete helps reduce surface runoff volumes, filter coarse debris, and recharge shallow soil moisture. However, it typically has lower compressive strength than conventional structural concrete and requires careful subgrade preparation and periodic clogging maintenance. Engineers therefore restrict it to appropriate load classes rather than heavy interstate freight lanes.",
+      "question_text": "What is the main focus of the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The structure, drainage benefits, strength limitations, and appropriate applications of pervious concrete"
+        },
+        {
+          "id": "b",
+          "text": "Why parking lots should be banned in urban commercial districts"
+        },
+        {
+          "id": "c",
+          "text": "How to eliminate all coarse aggregate from concrete mixes"
+        },
+        {
+          "id": "d",
+          "text": "How to manufacture high-strength structural concrete for skyscrapers"
+        },
+        {
+          "id": "e",
+          "text": "The history of interstate highway tolls in North America"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Parça geçirgen betonun boşluklu yapısını, drenaj ve akış azaltma faydalarını, dayanım sınırlarını ve uygun kullanım alanlarını özetler."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r5",
+      "passage": "In maritime archaeology, shipwrecks preserved in cold, low-oxygen, or deep-sea waters often retain organic materials—such as ropes, wooden hulls, baskets, and leather shoes—that decay rapidly in warm, oxygen-rich shallow seas. Wood-boring organisms like shipworms thrive in warmer, oxygenated waters and can consume exposed timber within a few years, whereas deep cold basins or anoxic sediments slow biological degradation dramatically. Archaeologists use non-invasive sonar, remotely operated vehicles, and photogrammetry to map fragile sites before deciding whether selective recovery or in-situ preservation is wiser. Raising waterlogged wood requires careful desalination and stabilization so timber does not shrink, crack, or warp as it dries.",
+      "question_text": "Why do organic remains survive better in cold, low-oxygen, or deep waters than in warm, oxygen-rich shallow seas?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cold temperatures, low oxygen, and deep basins slow biological decay and limit wood-boring organisms such as shipworms."
+        },
+        {
+          "id": "b",
+          "text": "Oxygen speeds up wood preservation while preventing bacterial activity."
+        },
+        {
+          "id": "c",
+          "text": "Organic materials turn into stone within days in shallow tropical lagoons."
+        },
+        {
+          "id": "d",
+          "text": "Shipworms consume wooden hulls only in freezing deep-sea trenches."
+        },
+        {
+          "id": "e",
+          "text": "Warm shallow waters freeze organic ropes and leather shoes solid year-round."
+        }
+      ],
+      "correct": "a",
+      "explanation": "İlk iki cümlede soğuk, düşük oksijenli veya derin suların biyolojik bozulmayı yavaşlattığı, gemi kurtları gibi ahşap delen organizmaların ise sıcak ve oksijenli sularda geliştiği belirtilir."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r5",
+      "passage": "In maritime archaeology, shipwrecks preserved in cold, low-oxygen, or deep-sea waters often retain organic materials—such as ropes, wooden hulls, baskets, and leather shoes—that decay rapidly in warm, oxygen-rich shallow seas. Wood-boring organisms like shipworms thrive in warmer, oxygenated waters and can consume exposed timber within a few years, whereas deep cold basins or anoxic sediments slow biological degradation dramatically. Archaeologists use non-invasive sonar, remotely operated vehicles, and photogrammetry to map fragile sites before deciding whether selective recovery or in-situ preservation is wiser. Raising waterlogged wood requires careful desalination and stabilization so timber does not shrink, crack, or warp as it dries.",
+      "question_text": "Which technologies do archaeologists use to document fragile shipwreck sites prior to management decisions?",
+      "options": [
+        {
+          "id": "a",
+          "text": "X-ray telescopes mounted on weather balloons"
+        },
+        {
+          "id": "b",
+          "text": "Dynamite blasting and heavy industrial dredgers"
+        },
+        {
+          "id": "c",
+          "text": "Draining entire ocean basins before surveying"
+        },
+        {
+          "id": "d",
+          "text": "Rapid sun-drying on open beaches without stabilization"
+        },
+        {
+          "id": "e",
+          "text": "Non-invasive sonar, remotely operated vehicles, and photogrammetry"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Üçüncü cümlede arkeologların kırılgan batık alanlarını haritalamak için müdahalesiz sonar, uzaktan kumandalı su altı araçları (ROVs) ve fotogrametri kullandığı yazmaktadır."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r5",
+      "passage": "In maritime archaeology, shipwrecks preserved in cold, low-oxygen, or deep-sea waters often retain organic materials—such as ropes, wooden hulls, baskets, and leather shoes—that decay rapidly in warm, oxygen-rich shallow seas. Wood-boring organisms like shipworms thrive in warmer, oxygenated waters and can consume exposed timber within a few years, whereas deep cold basins or anoxic sediments slow biological degradation dramatically. Archaeologists use non-invasive sonar, remotely operated vehicles, and photogrammetry to map fragile sites before deciding whether selective recovery or in-situ preservation is wiser. Raising waterlogged wood requires careful desalination and stabilization so timber does not shrink, crack, or warp as it dries.",
+      "question_text": "Why must waterlogged timber undergo careful desalination and stabilization when raised?",
+      "options": [
+        {
+          "id": "a",
+          "text": "To increase salt crystals inside every wood cell"
+        },
+        {
+          "id": "b",
+          "text": "To make wet wood dissolve faster in freshwater tanks"
+        },
+        {
+          "id": "c",
+          "text": "To skip documentation before raising fragile artifacts"
+        },
+        {
+          "id": "d",
+          "text": "To prevent the wood from shrinking, cracking, or warping as it dries"
+        },
+        {
+          "id": "e",
+          "text": "To attract shipworms back onto excavated beams"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Son cümlede suya doymuş ahşabın çıkarıldığında kurumaya bağlı olarak büzülmemesi, çatlamaması veya çarpılmaması için dikkatli tuzdan arındırma ve sağlamlaştırma gerektirdiği ifade edilir."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r5",
+      "passage": "In maritime archaeology, shipwrecks preserved in cold, low-oxygen, or deep-sea waters often retain organic materials—such as ropes, wooden hulls, baskets, and leather shoes—that decay rapidly in warm, oxygen-rich shallow seas. Wood-boring organisms like shipworms thrive in warmer, oxygenated waters and can consume exposed timber within a few years, whereas deep cold basins or anoxic sediments slow biological degradation dramatically. Archaeologists use non-invasive sonar, remotely operated vehicles, and photogrammetry to map fragile sites before deciding whether selective recovery or in-situ preservation is wiser. Raising waterlogged wood requires careful desalination and stabilization so timber does not shrink, crack, or warp as it dries.",
+      "question_text": "The phrase 'in-situ preservation' in the third sentence refers to ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "destroying shipwreck sites after sonar mapping"
+        },
+        {
+          "id": "b",
+          "text": "protecting and leaving archaeological remains in their original underwater location"
+        },
+        {
+          "id": "c",
+          "text": "moving every artifact into a heated desert warehouse"
+        },
+        {
+          "id": "d",
+          "text": "exposing sunken ships to direct sunlight year-round"
+        },
+        {
+          "id": "e",
+          "text": "cutting wooden hulls into firewood on board"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Kalıntıları sudan çıkarmak yerine yerinde korumayı ifade eden 'in-situ preservation' kavramı 'protecting and leaving archaeological remains in their original underwater location' anlamına gelir."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Kerem: Why did our mobile app show blank charts on older Android phones after yesterday's UI update?\nSelin: ----\nKerem: Good catch—adding a polyfill and testing on older OS builds before release will prevent that regression.",
+      "options": [
+        {
+          "id": "a",
+          "text": "UI updates always fix compatibility bugs on legacy devices automatically."
+        },
+        {
+          "id": "b",
+          "text": "The new charting code may use a modern JavaScript or graphics API not supported on older OS versions."
+        },
+        {
+          "id": "c",
+          "text": "Blank charts appear only when users uninstall the mobile application."
+        },
+        {
+          "id": "d",
+          "text": "JavaScript APIs work identically even when a method does not exist in an older runtime."
+        },
+        {
+          "id": "e",
+          "text": "Older Android phones never render charts on any operating system version."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Kerem'in bir polyfill ekleyip sürümden önce eski işletim sistemi derlemelerinde test etme yanıtı, Selin'in yeni grafik kodunun eski OS sürümlerinde desteklenmeyen modern bir API kullanıyor olabileceği tespitine doğrudan yanıttır."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Prof. Erdem: Your discussion section repeats the results numbers in prose without explaining what they mean for the hypothesis.\nÖğrenci: How should I revise the discussion?\nProf. Erdem: ----\nÖğrenci: Got it—interpreting the findings alongside prior studies and acknowledging methodological limits will make the discussion substantive.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Write a fictional story unrelated to your collected dataset."
+        },
+        {
+          "id": "b",
+          "text": "Remove every reference to your initial hypothesis or research question."
+        },
+        {
+          "id": "c",
+          "text": "Interpret what the results mean theoretically and practically, compare them with earlier research, and state study limitations candidly."
+        },
+        {
+          "id": "d",
+          "text": "Copy the entire results table again word for word without any interpretation."
+        },
+        {
+          "id": "e",
+          "text": "Pretend that limitations and conflicting studies do not exist anywhere in the literature."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Öğrencinin bulguları önceki çalışmalarla birlikte yorumlama ve yöntemsel sınırları kabul etme yanıtı, Prof. Erdem'in bulguları kuramsal/pratik açıdan yorumlama, önceki araştırmalarla karşılaştırma ve sınırlılıkları belirtme önerisiyle tam örtüşür."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Mert: Why do coastal engineers place riprap—layers of heavy rock—along bridge piers and eroding embankments?\nElif: ----\nMert: Right—the heavy interlocking stones dissipate wave and current energy before it scours fine soil from the base.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Heavy rocks float on water currents and carry bridge piers downstream."
+        },
+        {
+          "id": "b",
+          "text": "Rivers never erode bridge piers or embankments during seasonal floods."
+        },
+        {
+          "id": "c",
+          "text": "Heavy stone armor breaks up wave and flow velocity, protecting underlying soil from erosion and scour."
+        },
+        {
+          "id": "d",
+          "text": "Riprap accelerates water flow to carve deeper channels beneath bridge foundations."
+        },
+        {
+          "id": "e",
+          "text": "Fine soil scours more rapidly when covered by heavy interlocking stone."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Mert'in ağır taşların tabandaki ince toprağı oymadan önce dalga ve akıntı enerjisini sönümlediği yorumu, Elif'in ağır taş zırhın dalga ve akış hızını kırarak alttaki toprağı erozyon ve oymadan koruduğu açıklamasına dayanır."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Umut: Our school library added quiet study pods alongside collaborative group tables last semester.\nSibel: Did students use both spaces?\nUmut: ----\nSibel: That makes sense—students need focused quiet zones for reading and exams as well as group spaces for team projects.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quiet pods were noisy concert halls where group projects were forbidden."
+        },
+        {
+          "id": "b",
+          "text": "Study pods disappeared as soon as the library opened its doors."
+        },
+        {
+          "id": "c",
+          "text": "Group tables prevented students from ever working together on assignments."
+        },
+        {
+          "id": "d",
+          "text": "No—students ignored every seat in the library throughout the entire semester."
+        },
+        {
+          "id": "e",
+          "text": "Yes—students used the pods for focused solo reading and exam prep while using group tables for project teamwork."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Sibel'in öğrencilerin okuma ve sınavlar için odaklanmış sessiz alanlara ve ekip projeleri için grup alanlarına ihtiyaç duyduğu yanıtı, Umut'un kabinleri bireysel okuma/sınav hazırlığı, grup masalarınıysa proje ekip çalışması için kullandıkları açıklamasından çıkar."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Defne: Why did the regional seed bank store duplicate backup samples of each accession in a separate facility?\nDr. Yılmaz: ----\nDefne: So a local power failure, fire, or equipment fault at one site cannot wipe out irreplaceable genetic lines.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Geographic redundancy protects irreplaceable collections against localized disasters or facility failures."
+        },
+        {
+          "id": "b",
+          "text": "Duplicate samples degrade faster whenever they are stored in a second safe facility."
+        },
+        {
+          "id": "c",
+          "text": "Seed banks never face equipment faults, fires, or power interruptions."
+        },
+        {
+          "id": "d",
+          "text": "Irreplaceable genetic lines are easily recreated from scratch after total loss."
+        },
+        {
+          "id": "e",
+          "text": "Storing backups in another site destroys genetic diversity in every seed sample."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Defne'nin bir tesisteki elektrik kesintisi, yangın veya ekipman arızasının yeri doldurulamaz genetik hatları yok edememesi çıkarımı, Dr. Yılmaz'ın coğrafi yedekliliğin koleksiyonları yerel afetlere veya tesis arızalarına karşı koruduğu açıklamasıyla uyumludur."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Only after technicians recalibrated the optical sensors did automated sorting accuracy on the recycling line exceed ninety-eight percent.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Recalibrating the optical sensors caused automated sorting accuracy on the recycling line to fall below ninety-eight percent."
+        },
+        {
+          "id": "b",
+          "text": "Automated sorting accuracy on the recycling line had already exceeded ninety-eight percent long before technicians recalibrated the optical sensors."
+        },
+        {
+          "id": "c",
+          "text": "Automated sorting accuracy on the recycling line rose above ninety-eight percent only once technicians recalibrated the optical sensors."
+        },
+        {
+          "id": "d",
+          "text": "Technicians recalibrated the optical sensors without ever measuring sorting accuracy on the recycling line."
+        },
+        {
+          "id": "e",
+          "text": "Automated sorting accuracy stayed below ninety-eight percent even after technicians recalibrated the optical sensors."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Only after X did Y' devrik zaman yapısı C seçeneğinde 'Y only once X' ile anlam ve zaman açısından birebir eşleşir."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Although electric heat pumps transfer heat rather than burning fuel directly on site, their net climate benefit still depends on the carbon intensity of the electricity powering them.",
+      "options": [
+        {
+          "id": "a",
+          "text": "While heat pumps move heat instead of burning fuel locally, how much they lower emissions in practice still hinges on the emissions profile of their power supply."
+        },
+        {
+          "id": "b",
+          "text": "Transferring heat requires burning coal inside every residential heat pump unit."
+        },
+        {
+          "id": "c",
+          "text": "Electricity carbon intensity has no effect on the climate impact of operating electric heat pumps."
+        },
+        {
+          "id": "d",
+          "text": "Heat pumps produce more emissions than fuel boilers even when powered by zero-carbon electricity."
+        },
+        {
+          "id": "e",
+          "text": "Electric heat pumps burn fossil fuel directly inside homes while generating zero climate impact regardless of electricity source."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Although' zıtlığı ('While'), 'transfer heat rather than burning fuel directly on site' ve 'depends on the carbon intensity of the electricity powering them' A seçeneğinde tam karşılığını bulur."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Had city planners not retained floodplain meadows along the river bend, downstream neighborhoods would have experienced deeper inundation during last spring's snowmelt.",
+      "options": [
+        {
+          "id": "a",
+          "text": "City planners paved over all floodplain meadows along the river bend, which prevented any downstream flooding during last spring's snowmelt."
+        },
+        {
+          "id": "b",
+          "text": "Retaining floodplain meadows along the river bend kept downstream flooding shallower during last spring's snowmelt because planners preserved those meadows."
+        },
+        {
+          "id": "c",
+          "text": "Downstream neighborhoods flooded more deeply solely because floodplain meadows were kept intact."
+        },
+        {
+          "id": "d",
+          "text": "Floodplain meadows along the river bend have no effect on flood depth during spring snowmelt."
+        },
+        {
+          "id": "e",
+          "text": "Spring snowmelt never occurred along the river bend last year."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Nehir kıvrımı boyunca taşkın ovası çayırları korunmamış olsaydı geçen bahar kar erimesinde aşağı mahallelerin daha derin su altında kalacağını anlatan Type 3 koşul cümlesi, B seçeneğinde çayırların korunmasının taşkın derinliğini sınırladığı gerçeğiyle eş anlamlı kurulmuştur."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "So compact have high-efficiency heat exchangers become that engineers can now fit heat-recovery ventilation units inside tight apartment ceilings.",
+      "options": [
+        {
+          "id": "a",
+          "text": "High-efficiency heat exchangers remain too bulky for engineers to install heat-recovery ventilation units inside any apartment ceiling."
+        },
+        {
+          "id": "b",
+          "text": "Apartment ceiling spaces expand automatically whenever heat-recovery ventilation is installed."
+        },
+        {
+          "id": "c",
+          "text": "High-efficiency heat exchangers have shrunk enough in size that engineers can now install heat-recovery ventilation units within compact apartment ceiling spaces."
+        },
+        {
+          "id": "d",
+          "text": "Engineers avoid heat-recovery ventilation because compact heat exchangers prevent air circulation in apartments."
+        },
+        {
+          "id": "e",
+          "text": "Heat exchangers became compact only in buildings that prohibit ceiling ventilation units."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'So compact have X become that Y' devrik neden-sonuç yapısı C seçeneğinde 'X have shrunk enough in size that Y' biçiminde birebir karşılığını bulur."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Urban riparian buffers—strips of native trees, shrubs, and grasses bordering streams and rivers—stabilize banks with roots and shade water from excessive summer warming. Filtering sediment and agricultural or street runoff before water enters channels also supports healthier aquatic habitats downstream. ----. Protecting continuous buffer widths and limiting mowing or clearing along banks helps sustain these ecological functions.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Consequently, clearing native bank vegetation always strengthens stream banks and cools river water"
+        },
+        {
+          "id": "b",
+          "text": "In contrast, shaded stream water warms faster in summer than unshaded shallow channels"
+        },
+        {
+          "id": "c",
+          "text": "However, narrow or fragmented buffers can lose filtering capacity and bank stability where development encroaches"
+        },
+        {
+          "id": "d",
+          "text": "Therefore, buffer width has no connection to sediment filtering or aquatic habitat health"
+        },
+        {
+          "id": "e",
+          "text": "Moreover, riparian buffers prevent rainwater from ever reaching rivers or streams"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Sonraki cümlede sürekli tampon genişliklerini korumanın ve biçme/temizliği sınırlamanın ekolojik işlevleri sürdürdüğü söylendiği için, yapılaşmanın sızdığı yerlerde dar veya parçalı tamponların filtreleme kapasitesini ve kıyı kararlılığını yitirebileceğini belirten C seçeneği tam köprü kurar."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Karst landscapes form primarily in soluble rocks such as limestone, dolomite, and gypsum where slightly acidic rainwater and groundwater gradually dissolve rock along fractures and bedding planes. Over thousands of years, this chemical dissolution widens fissures into sinkholes, subterranean drainage channels, and extensive cave systems. ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Consequently, limestone and gypsum never dissolve in acidic water or form caves over millennia."
+        },
+        {
+          "id": "b",
+          "text": "In contrast, karst aquifers remain completely isolated from surface runoff and rainfall."
+        },
+        {
+          "id": "c",
+          "text": "Moreover, karst landscapes form exclusively in insoluble volcanic basalt flows."
+        },
+        {
+          "id": "d",
+          "text": "Therefore, sinkholes and underground drainage channels never appear in soluble rock terrain."
+        },
+        {
+          "id": "e",
+          "text": "Because surface water can disappear rapidly into underground conduits, karst regions often feature sinking streams and sensitive aquifers."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Düdenlerin (sinkholes), yeraltı drenaj kanallarının ve mağara sistemlerinin oluşumunun anlatılmasından sonra yüzey suyunun yeraltı kanallarına hızla kaybolabilmesi nedeniyle karst bölgelerinin batan akarsular ve hassas akiferler barındırdığını söyleyen E seçeneği paragrafı doğal biçimde tamamlar."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Clear experimental preregistration specifies primary outcomes, sample-size rules, and analysis plans before researchers inspect collected data. This practice curbs selective reporting of favorable findings and distinguishes confirmatory hypothesis tests from exploratory observations made after seeing results. ----. Treating exploratory analyses transparently as hypothesis-generating rather than definitive proof strengthens scientific credibility.",
+      "options": [
+        {
+          "id": "a",
+          "text": "In contrast, specifying analysis plans beforehand makes selective reporting impossible even if results are hidden"
+        },
+        {
+          "id": "b",
+          "text": "Even with preregistration, unexpected patterns in data can still spark valuable exploratory hypotheses if labeled clearly"
+        },
+        {
+          "id": "c",
+          "text": "Therefore, researchers should never examine unexpected patterns that appear in datasets"
+        },
+        {
+          "id": "d",
+          "text": "Consequently, exploratory observations discovered after data inspection must be disguised as preregistered hypotheses"
+        },
+        {
+          "id": "e",
+          "text": "Moreover, scientific credibility declines whenever researchers distinguish exploratory findings from confirmatory tests"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Doğrulayıcı testlerle sonuçlar görüldükten sonraki keşifsel gözlemlerin ayrılmasının anlatılmasından sonra, ön kayıt olsa bile verideki beklenmedik örüntülerin açıkça etiketlenmek kaydıyla değerli keşifsel hipotezler doğurabileceğini belirten B seçeneği, son cümledeki şeffaflık vurgusuna doğrudan bağlanır."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Oyster reefs create complex three-dimensional structures in estuaries and coastal bays, providing habitat for fish, crabs, and shrimp while filtering suspended particles as oysters feed. Dense oyster beds also reduce wave height approaching shorelines, helping buffer marshes and beaches from erosion. ----. Combining reef restoration, harvest management, and water-quality improvements helps rebuild degraded oyster habitats.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Moreover, oyster reefs have no effect on wave height or shoreline erosion in coastal bays"
+        },
+        {
+          "id": "b",
+          "text": "Therefore, rebuilding degraded oyster reefs harms coastal shrimp and fish populations"
+        },
+        {
+          "id": "c",
+          "text": "Consequently, dredging and poor water quality have expanded healthy oyster reefs across every bay"
+        },
+        {
+          "id": "d",
+          "text": "In contrast, filter-feeding oysters increase water turbidity by releasing mud as they feed"
+        },
+        {
+          "id": "e",
+          "text": "Yet disease, overharvesting, poor water quality, and dredging have severely depleted reefs in many estuaries"
+        }
+      ],
+      "correct": "e",
+      "explanation": "İstiridye resiflerinin ekolojik ve kıyı koruma faydaları anlatıldıktan sonra hastalık, aşırı avlanma, kötü su kalitesi ve taramanın birçok haliçte resifleri ciddi biçimde azalttığını söyleyen E seçeneği, son cümledeki restorasyon ve yönetim çözümüne geçiş kurar."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Ground-penetrating radar (GPR) sends high-frequency electromagnetic pulses into soil, rock, or building materials and records reflections from boundaries where dielectric properties change.\n(I) Engineers and archaeologists use GPR to locate buried utilities, ancient foundations, voids beneath pavements, or rebar inside concrete slabs.\n(II) Because electromagnetic waves attenuate quickly in wet, clay-rich soils or conductive salt water, penetration depth varies widely with site conditions.\n(III) Traditional Korean celadon ceramics achieved their pale jade-green glaze through iron-bearing glazes fired in a reduction kiln atmosphere.\n(IV) Selecting appropriate antenna frequencies balances spatial resolution against depth penetration for each survey task.\n(V) Combining GPR profiles with targeted core sampling or excavation helps verify subsurface interpretations accurately.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin yeraltı radarı (GPR) teknolojisinin çalışma ilkesi, kullanım alanları, toprak/nem sınırlamaları ve doğrulama yöntemleri üzerinedir; (III) numaralı cümle Kore seladon seramiklerinden söz ederek bütünlüğü bozar."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Microgrids are localized energy networks capable of operating connected to the main utility grid or disconnecting autonomously during grid disturbances to power critical facilities.\n(I) By coordinating distributed solar or wind generation, battery storage, and smart controllers, microgrids can keep hospitals, water plants, and emergency shelters running during outages.\n(II) Smooth transitions between grid-connected and 'islanded' modes require careful voltage and frequency synchronization.\n(III) Renaissance woodblock printmakers carved relief designs along the grain of pear or cherry blocks for book illustration.\n(IV) High initial engineering and interconnection costs can challenge smaller municipalities without shared financing models.\n(V) Testing islanding controls routinely helps verify that backup loads transfer reliably when main feeders trip.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Parça mikroşebekelerin (microgrids) şebekeye bağlı veya ada modunda çalışması, kritik tesisleri beslemesi ve maliyet/test yönleri hakkındadır; (III) numaralı cümle Rönesans ahşap baskı tekniğinden bahsederek konu dışı kalır."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "In semantics and lexicography, polysemy occurs when a single word has multiple related meanings that share a plausible conceptual or historical connection.\n(I) For instance, 'head' can refer to the top part of a body, the leader of an organization, or the front end of a procession, all linked by a sense of top or front position.\n(II) Dictionaries typically group polysemous senses under a single headword entry, whereas unrelated words sharing a spelling or sound—homonyms—often receive separate entries.\n(III) Abyssal plains form vast, flat expanses of the deep ocean floor buried beneath thick layers of pelagic sediment.\n(IV) Context disambiguates which polysemous sense is intended in a given sentence, such as 'head of the department' versus 'head of the bed.'\n(V) Modeling polysemy carefully improves both dictionary design and natural-language understanding systems.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin anlambilim ve sözlükbilimde çok anlamlılık (polysemy) kavramını, örneklerini ve bağlamla anlam ayrımını ele alır; (III) numaralı cümle okyanus tabanındaki abisal düzlüklardan söz ederek akışı bozar."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Green roofs and living walls integrate vegetation into building envelopes to moderate rooftop temperatures, absorb rainfall, and add urban greenery where ground space is scarce.\n(I) Extensive green roofs use lightweight substrates and hardy drought-tolerant plants like sedums, imposing lower structural loads than intensive rooftop gardens with trees and shrubs.\n(II) Waterproof membranes, root barriers, and drainage layers are essential beneath growing media to prevent roof leaks and waterlogging.\n(III) Classical Roman aqueducts carried water along gentle gradients using stone arches, tunnels, and covered channels.\n(IV) In hot climates, plant evapotranspiration and shading help reduce heat flux through roof assemblies during sunny afternoons.\n(V) Ongoing irrigation and plant care remain important during dry spells so vegetation does not die back and lose cooling value.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Parça yeşil çatılar ve canlı duvarların türleri, su yalıtım/drenaj katmanları, ısıl etkileri ve bakım gereksinimleri hakkındadır; (III) numaralı cümle antik Roma su kemerlerinden bahsederek konudan kopar."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Paleoclimatology reconstructs past climate conditions—such as temperature, precipitation, and atmospheric circulation—using natural archives like ice cores, lake sediments, tree rings, and cave speleothems.\n(I) Because direct instrumental weather records cover only a brief fraction of Earth's history, proxy archives extend climate baselines back tens of thousands or millions of years.\n(II) Each proxy archive has distinct temporal resolution, seasonal sensitivity, and dating uncertainties that researchers calibrate against modern observations.\n(III) Baroque fugues develop a main theme—called the subject—through systematic imitative entrances across multiple voices.\n(IV) Comparing multiple independent proxies from the same region helps verify whether a reconstructed signal reflects regional climate rather than local site noise.\n(V) These long-term records provide vital context for distinguishing natural climate variability from recent human-driven trends.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin paleoklimatolojinin doğal iklim vekil kayıtlarını (proxy archives) kullanarak geçmiş iklimleri yeniden yapılandırma ve doğrulama yöntemleri üzerinedir; (III) numaralı cümle Barok füg formundan söz ederek bütünlüğü bozar."
+    }
+  ]
+}

@@ -3,580 +3,332 @@
   "lang": "en",
   "field": null,
   "mock_no": 2,
-  "source": "claude-authored",
+  "source": "gemini-user",
   "questions": [
     {
       "position": 1,
       "category": "vocab",
       "group": null,
       "passage": null,
-      "question_text": "Scientists have been trying to ---- the mysterious signals received from deep space.",
+      "question_text": "Advances in high-resolution imaging have enabled astronomers to observe exoplanet atmospheres with ---- detail, revealing chemical signatures previously out of reach.",
       "options": [
         {
           "id": "a",
-          "text": "narrate"
+          "text": "unprecedented"
         },
         {
           "id": "b",
-          "text": "decipher"
+          "text": "reluctant"
         },
         {
           "id": "c",
-          "text": "hesitate"
+          "text": "superficial"
         },
         {
           "id": "d",
-          "text": "recycle"
+          "text": "negligible"
         },
         {
           "id": "e",
-          "text": "borrow"
+          "text": "ambiguous"
         }
       ],
-      "correct": "b",
-      "explanation": "Gizemli sinyalleri çözmeye çalışmak: decipher."
+      "correct": "a",
+      "explanation": "Daha önce ulaşılamayan kimyasal izleri ortaya çıkaracak düzeyde 'emsalsiz/görülmemiş' bir ayrıntıdan söz edildiği için 'unprecedented' uygundur."
     },
     {
       "position": 2,
       "category": "vocab",
       "group": null,
       "passage": null,
-      "question_text": "The new law is expected to ---- the spread of misinformation online.",
+      "question_text": "The newly enacted data privacy statute aims to ---- unauthorized third-party profiling while preserving legitimate analytics for public health research.",
       "options": [
         {
           "id": "a",
-          "text": "resemble"
+          "text": "foster"
         },
         {
           "id": "b",
-          "text": "reward"
+          "text": "initiate"
         },
         {
           "id": "c",
-          "text": "curb"
+          "text": "amplify"
         },
         {
           "id": "d",
-          "text": "inherit"
+          "text": "provoke"
         },
         {
           "id": "e",
-          "text": "adopt"
+          "text": "curb"
         }
       ],
-      "correct": "c",
-      "explanation": "Yanlış bilginin yayılmasını sınırlamak/dizginlemek: curb."
+      "correct": "e",
+      "explanation": "İzinsiz üçüncü taraf profillemesini 'dizginlemek/sınırlandırmak' anlamıyla 'curb' doğru fiildir."
     },
     {
       "position": 3,
       "category": "vocab",
       "group": null,
       "passage": null,
-      "question_text": "Her ---- attitude towards work made her the most reliable member of the team.",
+      "question_text": "Supply chain managers must account for ---- shipping delays during winter storms when scheduling perishable agricultural exports.",
       "options": [
         {
           "id": "a",
-          "text": "ambiguous"
+          "text": "explicit"
         },
         {
           "id": "b",
-          "text": "fragile"
+          "text": "erratic"
         },
         {
           "id": "c",
-          "text": "diligent"
+          "text": "benign"
         },
         {
           "id": "d",
-          "text": "reluctant"
+          "text": "redundant"
         },
         {
           "id": "e",
-          "text": "arbitrary"
+          "text": "lucrative"
         }
       ],
-      "correct": "c",
-      "explanation": "Güvenilir olmasını sağlayan tutum: çalışkan (diligent)."
+      "correct": "b",
+      "explanation": "Kış fırtınaları sırasında ortaya çıkan 'öngörülemez/düzensiz' gecikmeleri ifade etmek için 'erratic' uygundur."
     },
     {
       "position": 4,
       "category": "vocab",
       "group": null,
       "passage": null,
-      "question_text": "The company's profits ---- last quarter, causing serious concern among investors.",
+      "question_text": "A balanced fiscal policy requires ---- between public investment in infrastructure and long-term debt sustainability.",
       "options": [
         {
           "id": "a",
-          "text": "rehearsed"
+          "text": "hostility"
         },
         {
           "id": "b",
-          "text": "ignited"
+          "text": "omission"
         },
         {
           "id": "c",
-          "text": "accumulated"
+          "text": "equilibrium"
         },
         {
           "id": "d",
-          "text": "plummeted"
+          "text": "scarcity"
         },
         {
           "id": "e",
-          "text": "inhabited"
+          "text": "friction"
         }
       ],
-      "correct": "d",
-      "explanation": "Yatırımcıları endişelendiren durum kârın sert düşmesidir: plummeted."
+      "correct": "c",
+      "explanation": "Altyapı yatırımı ile borç sürdürülebilirliği arasında gözetilmesi gereken 'denge' anlamına 'equilibrium' gelir."
     },
     {
       "position": 5,
       "category": "vocab",
       "group": null,
       "passage": null,
-      "question_text": "The museum has an ---- collection of ancient coins, some dating back to 500 BC.",
+      "question_text": "Clinical researchers must report adverse trial outcomes ---- so that subsequent studies can evaluate risks transparently.",
       "options": [
         {
           "id": "a",
-          "text": "blunt"
+          "text": "covertly"
         },
         {
           "id": "b",
-          "text": "hostile"
+          "text": "candidly"
         },
         {
           "id": "c",
-          "text": "humble"
+          "text": "vaguely"
         },
         {
           "id": "d",
-          "text": "vacant"
+          "text": "reluctantly"
         },
         {
           "id": "e",
-          "text": "extensive"
+          "text": "sporadically"
         }
       ],
-      "correct": "e",
-      "explanation": "Geniş kapsamlı koleksiyon: extensive."
+      "correct": "b",
+      "explanation": "Risklerin şeffaf değerlendirilmesi için yan etkilerin 'açık yüreklilikle/dürüstçe' ('candidly') raporlanması gerekir."
     },
     {
       "position": 6,
       "category": "vocab",
       "group": null,
       "passage": null,
-      "question_text": "It is highly ---- that the project will be completed on time, given the current delays.",
+      "question_text": "Historic stone masonry often begins to ---- when freeze-thaw cycles repeatedly force moisture into micro-fissures.",
       "options": [
         {
           "id": "a",
-          "text": "generous"
+          "text": "deteriorate"
         },
         {
           "id": "b",
-          "text": "harmless"
+          "text": "culminate"
         },
         {
           "id": "c",
-          "text": "essential"
+          "text": "proliferate"
         },
         {
           "id": "d",
-          "text": "unlikely"
+          "text": "reconcile"
         },
         {
           "id": "e",
-          "text": "obvious"
+          "text": "compensate"
         }
       ],
-      "correct": "d",
-      "explanation": "Gecikmeler nedeniyle zamanında bitmesi olası değildir: unlikely."
+      "correct": "a",
+      "explanation": "Donma-çözülme döngülerinin kılcal çatlaklara nem sokmasıyla tarihi taş işçiliğinin 'bozulması/yıpranması' anlamında 'deteriorate' kullanılır."
     },
     {
       "position": 7,
       "category": "grammar",
       "group": null,
       "passage": null,
-      "question_text": "If I ---- more time yesterday, I would have visited the museum.",
+      "question_text": "Since the regional grid interconnection ---- last year, surplus wind power ---- across neighboring provinces during off-peak hours.",
       "options": [
         {
           "id": "a",
-          "text": "will have"
+          "text": "had commissioned / had been shared"
         },
         {
           "id": "b",
-          "text": "had had"
+          "text": "commissioned / was shared"
         },
         {
           "id": "c",
-          "text": "would have"
+          "text": "has been commissioned / is shared"
         },
         {
           "id": "d",
-          "text": "having"
+          "text": "is commissioned / will be shared"
         },
         {
           "id": "e",
-          "text": "have"
+          "text": "was commissioned / has been shared"
         }
       ],
-      "correct": "b",
-      "explanation": "Üçüncü tip şart: if + past perfect (had had)."
+      "correct": "e",
+      "explanation": "'Since + geçmiş zaman' ('was commissioned last year') yapısına ana cümlede o noktadan bugüne süren etkiyi gösteren Present Perfect Passive ('has been shared') eşlik eder."
     },
     {
       "position": 8,
       "category": "grammar",
       "group": null,
       "passage": null,
-      "question_text": "The documents ---- by the manager before the meeting begins.",
+      "question_text": "By the end of the decade, solid-state memory modules ---- a much larger share of enterprise storage arrays than they ---- today.",
       "options": [
         {
           "id": "a",
-          "text": "have signing"
+          "text": "will have captured / do"
         },
         {
           "id": "b",
-          "text": "must sign"
+          "text": "captured / did"
         },
         {
           "id": "c",
-          "text": "are signing"
+          "text": "capture / had done"
         },
         {
           "id": "d",
-          "text": "signing"
+          "text": "are capturing / have done"
         },
         {
           "id": "e",
-          "text": "must be signed"
+          "text": "had captured / were doing"
         }
       ],
-      "correct": "e",
-      "explanation": "Edilgen modal yapı: must be + V3."
+      "correct": "a",
+      "explanation": "'By the end of the decade' gelecekte tamamlanacak durumu Future Perfect ('will have captured') ile verir; karşılaştırma cümlesindeki 'than they do today' şimdiki zamandaki payı ('capture') temsil eder."
     },
     {
       "position": 9,
       "category": "grammar",
       "group": null,
       "passage": null,
-      "question_text": "Neither the teachers nor the principal ---- aware of the problem.",
+      "question_text": "Had the municipal council ---- flood retention basins upstream, heavy autumn rainfall ---- severe damage to the lower district.",
       "options": [
         {
           "id": "a",
-          "text": "be"
+          "text": "constructed / would not have caused"
         },
         {
           "id": "b",
-          "text": "being"
+          "text": "constructing / would not cause"
         },
         {
           "id": "c",
-          "text": "were"
+          "text": "been constructing / will not cause"
         },
         {
           "id": "d",
-          "text": "have been"
+          "text": "construct / did not cause"
         },
         {
           "id": "e",
-          "text": "was"
+          "text": "to construct / had not caused"
         }
       ],
-      "correct": "e",
-      "explanation": "Neither...nor'da fiil yakın özneye uyar: principal → was."
+      "correct": "a",
+      "explanation": "Geçmişe dönük varsayımsal koşulda devrik yapı 'Had + subject + V3' ve sonuç cümlesinde 'would not have + V3' kullanılır."
     },
     {
       "position": 10,
       "category": "grammar",
       "group": null,
       "passage": null,
-      "question_text": "She asked me where ----.",
+      "question_text": "The report highlights a strong correlation ---- early childhood nutrition and long-term academic attainment ---- disadvantaged neighborhoods.",
       "options": [
         {
           "id": "a",
-          "text": "am I going"
+          "text": "for / at"
         },
         {
           "id": "b",
-          "text": "I was going"
+          "text": "between / in"
         },
         {
           "id": "c",
-          "text": "was I going"
+          "text": "from / into"
         },
         {
           "id": "d",
-          "text": "I will go"
+          "text": "with / over"
         },
         {
           "id": "e",
-          "text": "did I go"
+          "text": "among / on"
         }
       ],
       "correct": "b",
-      "explanation": "Dolaylı soruda düz cümle sırası ve zaman uyumu: I was going."
+      "explanation": "'Correlation between X and Y' kalıbı ve mahalleler içinde ('in disadvantaged neighborhoods') edatı birlikte doğru kullanımı sağlar."
     },
     {
       "position": 11,
       "category": "grammar",
       "group": null,
       "passage": null,
-      "question_text": "The more you practise, ---- you become.",
+      "question_text": "---- the clinical data were reviewed independently, the regulatory agency granted conditional approval for the therapy.",
       "options": [
         {
           "id": "a",
-          "text": "more better"
+          "text": "Once"
         },
         {
           "id": "b",
-          "text": "the better"
-        },
-        {
-          "id": "c",
-          "text": "the more good"
-        },
-        {
-          "id": "d",
-          "text": "the best"
-        },
-        {
-          "id": "e",
-          "text": "better"
-        }
-      ],
-      "correct": "b",
-      "explanation": "The more..., the better... karşılaştırma yapısı."
-    },
-    {
-      "position": 12,
-      "category": "grammar",
-      "group": null,
-      "passage": null,
-      "question_text": "He suggested that she ---- a doctor immediately.",
-      "options": [
-        {
-          "id": "a",
-          "text": "saw"
-        },
-        {
-          "id": "b",
-          "text": "see"
-        },
-        {
-          "id": "c",
-          "text": "sees"
-        },
-        {
-          "id": "d",
-          "text": "has seen"
-        },
-        {
-          "id": "e",
-          "text": "is seeing"
-        }
-      ],
-      "correct": "b",
-      "explanation": "suggest that + özne + fiilin yalın hali (subjunctive)."
-    },
-    {
-      "position": 13,
-      "category": "grammar",
-      "group": null,
-      "passage": null,
-      "question_text": "I am looking forward to ---- you at the conference next week.",
-      "options": [
-        {
-          "id": "a",
-          "text": "have met"
-        },
-        {
-          "id": "b",
-          "text": "met"
-        },
-        {
-          "id": "c",
-          "text": "meeting"
-        },
-        {
-          "id": "d",
-          "text": "meet"
-        },
-        {
-          "id": "e",
-          "text": "be meeting"
-        }
-      ],
-      "correct": "c",
-      "explanation": "look forward to + V-ing."
-    },
-    {
-      "position": 14,
-      "category": "grammar",
-      "group": null,
-      "passage": null,
-      "question_text": "Not only ---- the exam, but she also got the highest score.",
-      "options": [
-        {
-          "id": "a",
-          "text": "she did pass"
-        },
-        {
-          "id": "b",
-          "text": "did she pass"
-        },
-        {
-          "id": "c",
-          "text": "she passed"
-        },
-        {
-          "id": "d",
-          "text": "has she pass"
-        },
-        {
-          "id": "e",
-          "text": "passed she"
-        }
-      ],
-      "correct": "b",
-      "explanation": "Not only başta ise devrik yapı: did she pass."
-    },
-    {
-      "position": 15,
-      "category": "grammar",
-      "group": null,
-      "passage": null,
-      "question_text": "The building ---- roof was damaged in the storm will be repaired soon.",
-      "options": [
-        {
-          "id": "a",
-          "text": "that"
-        },
-        {
-          "id": "b",
-          "text": "who"
-        },
-        {
-          "id": "c",
-          "text": "which"
-        },
-        {
-          "id": "d",
-          "text": "whose"
-        },
-        {
-          "id": "e",
-          "text": "whom"
-        }
-      ],
-      "correct": "d",
-      "explanation": "Aitlik bildiren ilgi zamiri: whose."
-    },
-    {
-      "position": 16,
-      "category": "grammar",
-      "group": null,
-      "passage": null,
-      "question_text": "By next year, they ---- the bridge for ten years.",
-      "options": [
-        {
-          "id": "a",
-          "text": "are building"
-        },
-        {
-          "id": "b",
-          "text": "have built"
-        },
-        {
-          "id": "c",
-          "text": "will have been building"
-        },
-        {
-          "id": "d",
-          "text": "were building"
-        },
-        {
-          "id": "e",
-          "text": "will build"
-        }
-      ],
-      "correct": "c",
-      "explanation": "By next year + süre: future perfect continuous."
-    },
-    {
-      "position": 17,
-      "category": "cloze",
-      "group": "c1",
-      "passage": "Urban gardening has become increasingly popular in large cities over the past decade. Residents (1) ---- empty lots and rooftops into small farms where they grow vegetables and herbs. These projects provide fresh food, and (2) ---- they strengthen the sense of community among neighbours. (3) ---- space is limited in cities, gardeners often use vertical structures to make the most of every square metre. Studies suggest that plants can also help (4) ---- air pollution and lower summer temperatures. Some municipalities have therefore begun (5) ---- financial support to such initiatives.",
-      "question_text": "Blank (1)",
-      "options": [
-        {
-          "id": "a",
-          "text": "transform"
-        },
-        {
-          "id": "b",
-          "text": "borrow"
-        },
-        {
-          "id": "c",
-          "text": "inhabit"
-        },
-        {
-          "id": "d",
-          "text": "dismiss"
-        },
-        {
-          "id": "e",
-          "text": "postpone"
-        }
-      ],
-      "correct": "a",
-      "explanation": "Boş arazileri küçük çiftliklere dönüştürmek: transform."
-    },
-    {
-      "position": 18,
-      "category": "cloze",
-      "group": "c1",
-      "passage": "Urban gardening has become increasingly popular in large cities over the past decade. Residents (1) ---- empty lots and rooftops into small farms where they grow vegetables and herbs. These projects provide fresh food, and (2) ---- they strengthen the sense of community among neighbours. (3) ---- space is limited in cities, gardeners often use vertical structures to make the most of every square metre. Studies suggest that plants can also help (4) ---- air pollution and lower summer temperatures. Some municipalities have therefore begun (5) ---- financial support to such initiatives.",
-      "question_text": "Blank (2)",
-      "options": [
-        {
-          "id": "a",
-          "text": "otherwise"
-        },
-        {
-          "id": "b",
-          "text": "unless"
-        },
-        {
-          "id": "c",
-          "text": "instead"
-        },
-        {
-          "id": "d",
-          "text": "whereas"
-        },
-        {
-          "id": "e",
-          "text": "also"
-        }
-      ],
-      "correct": "e",
-      "explanation": "'Ayrıca' anlamı: also."
-    },
-    {
-      "position": 19,
-      "category": "cloze",
-      "group": "c1",
-      "passage": "Urban gardening has become increasingly popular in large cities over the past decade. Residents (1) ---- empty lots and rooftops into small farms where they grow vegetables and herbs. These projects provide fresh food, and (2) ---- they strengthen the sense of community among neighbours. (3) ---- space is limited in cities, gardeners often use vertical structures to make the most of every square metre. Studies suggest that plants can also help (4) ---- air pollution and lower summer temperatures. Some municipalities have therefore begun (5) ---- financial support to such initiatives.",
-      "question_text": "Blank (3)",
-      "options": [
-        {
-          "id": "a",
-          "text": "Because"
-        },
-        {
-          "id": "b",
-          "text": "Until"
+          "text": "Lest"
         },
         {
           "id": "c",
@@ -584,119 +336,274 @@
         },
         {
           "id": "d",
-          "text": "Provided"
+          "text": "Even if"
         },
         {
           "id": "e",
-          "text": "Unless"
+          "text": "In case"
         }
       ],
       "correct": "a",
-      "explanation": "Alan sınırlı olduğu için dikey yapılar kullanılır: Because."
+      "explanation": "Klinik veriler bağımsız olarak incelendikten sonra / incelenir incelenmez ('Once') koşullu onay verilmesi zaman/koşul ilişkisi kurar."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Urban planners are evaluating transit corridors ---- light rail lines can connect suburban hubs without disrupting historic streets.",
+      "options": [
+        {
+          "id": "a",
+          "text": "whose"
+        },
+        {
+          "id": "b",
+          "text": "whether"
+        },
+        {
+          "id": "c",
+          "text": "along which"
+        },
+        {
+          "id": "d",
+          "text": "whom"
+        },
+        {
+          "id": "e",
+          "text": "what"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Hafif raylı hatların güzergâh boyunca ('along which') uzanabileceğini ifade eden prepositional relative clause 'along which' ile kurulur."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- automated quality inspection speeds up production, human technicians are still required to diagnose complex mechanical anomalies.",
+      "options": [
+        {
+          "id": "a",
+          "text": "So that"
+        },
+        {
+          "id": "b",
+          "text": "Unless"
+        },
+        {
+          "id": "c",
+          "text": "Because"
+        },
+        {
+          "id": "d",
+          "text": "As if"
+        },
+        {
+          "id": "e",
+          "text": "While"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Otomatik kalite kontrolünün üretimi hızlandırmasına karşın ('While') teknisyenlere ihtiyaç duyulması zıtlık bağlacı gerektirir."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The archaeological museum acquired several cuneiform tablets ---- to the Old Babylonian period after provenance checks were completed.",
+      "options": [
+        {
+          "id": "a",
+          "text": "having dated"
+        },
+        {
+          "id": "b",
+          "text": "dating"
+        },
+        {
+          "id": "c",
+          "text": "dated"
+        },
+        {
+          "id": "d",
+          "text": "being dated"
+        },
+        {
+          "id": "e",
+          "text": "to date"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Date back to / date to' fiili bu anlamda etken kullanılır; 'tablets which date to...' kısaltması 'dating to' şeklindedir."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Under no circumstances ---- sensitive patient telemetry be transmitted over unencrypted public wireless networks.",
+      "options": [
+        {
+          "id": "a",
+          "text": "had"
+        },
+        {
+          "id": "b",
+          "text": "were"
+        },
+        {
+          "id": "c",
+          "text": "having"
+        },
+        {
+          "id": "d",
+          "text": "should"
+        },
+        {
+          "id": "e",
+          "text": "did"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Under no circumstances' cümle başında devrik yapı oluşturur ve zorunluluk/tavsiye bildiren 'should + bare infinitive' ('should ... be transmitted') ile uyumludur."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- the complexity of marine food webs, removing a single apex predator can trigger cascading ecological shifts.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Even though"
+        },
+        {
+          "id": "b",
+          "text": "Whereas"
+        },
+        {
+          "id": "c",
+          "text": "Unless"
+        },
+        {
+          "id": "d",
+          "text": "Although"
+        },
+        {
+          "id": "e",
+          "text": "Given"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Deniz besin ağlarının karmaşıklığı göz önüne alındığında ('Given') tek bir tepe yırtıcının kaybının kademeli değişimlere yol açabileceğini ifade eder."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Precision agriculture uses soil sensors, satellite imagery, and variable-rate machinery to tailor water and fertilizer applications to small field zones. Rather than treating an entire farm as uniform, growers map variations in moisture, organic matter, and crop vigor. This targeted approach can ---(17)--- excess fertilizer runoff that pollutes nearby waterways while lowering input costs. However, deploying sensor networks ---(18)--- large agricultural estates requires reliable rural connectivity and periodic maintenance. Data collected from multiple seasons must also be calibrated carefully ---(19)--- weather anomalies do not distort long-term yield models. When integrated with agronomic expertise, site-specific management helps farmers sustain productivity ---(20)--- conserving finite groundwater reserves ---(21)--- arid regions.",
+      "question_text": "Blank (17)",
+      "options": [
+        {
+          "id": "a",
+          "text": "inflate"
+        },
+        {
+          "id": "b",
+          "text": "impede"
+        },
+        {
+          "id": "c",
+          "text": "prolong"
+        },
+        {
+          "id": "d",
+          "text": "provoke"
+        },
+        {
+          "id": "e",
+          "text": "curtail"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Su yollarını kirleten fazla gübre akışını 'azaltmak/kısıtlamak' anlamında 'curtail' uygundur."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Precision agriculture uses soil sensors, satellite imagery, and variable-rate machinery to tailor water and fertilizer applications to small field zones. Rather than treating an entire farm as uniform, growers map variations in moisture, organic matter, and crop vigor. This targeted approach can ---(17)--- excess fertilizer runoff that pollutes nearby waterways while lowering input costs. However, deploying sensor networks ---(18)--- large agricultural estates requires reliable rural connectivity and periodic maintenance. Data collected from multiple seasons must also be calibrated carefully ---(19)--- weather anomalies do not distort long-term yield models. When integrated with agronomic expertise, site-specific management helps farmers sustain productivity ---(20)--- conserving finite groundwater reserves ---(21)--- arid regions.",
+      "question_text": "Blank (18)",
+      "options": [
+        {
+          "id": "a",
+          "text": "beneath"
+        },
+        {
+          "id": "b",
+          "text": "against"
+        },
+        {
+          "id": "c",
+          "text": "toward"
+        },
+        {
+          "id": "d",
+          "text": "past"
+        },
+        {
+          "id": "e",
+          "text": "across"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Geniş tarım arazileri boyunca/genelinde ('across large agricultural estates') sensör ağları kurmayı ifade eder."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Precision agriculture uses soil sensors, satellite imagery, and variable-rate machinery to tailor water and fertilizer applications to small field zones. Rather than treating an entire farm as uniform, growers map variations in moisture, organic matter, and crop vigor. This targeted approach can ---(17)--- excess fertilizer runoff that pollutes nearby waterways while lowering input costs. However, deploying sensor networks ---(18)--- large agricultural estates requires reliable rural connectivity and periodic maintenance. Data collected from multiple seasons must also be calibrated carefully ---(19)--- weather anomalies do not distort long-term yield models. When integrated with agronomic expertise, site-specific management helps farmers sustain productivity ---(20)--- conserving finite groundwater reserves ---(21)--- arid regions.",
+      "question_text": "Blank (19)",
+      "options": [
+        {
+          "id": "a",
+          "text": "whereas"
+        },
+        {
+          "id": "b",
+          "text": "so that"
+        },
+        {
+          "id": "c",
+          "text": "even if"
+        },
+        {
+          "id": "d",
+          "text": "as though"
+        },
+        {
+          "id": "e",
+          "text": "until"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Hava anomalilerinin verim modellerini bozmaması için ('so that ... do not distort') amaç/sonuç bağlacı uygundur."
     },
     {
       "position": 20,
       "category": "cloze",
       "group": "c1",
-      "passage": "Urban gardening has become increasingly popular in large cities over the past decade. Residents (1) ---- empty lots and rooftops into small farms where they grow vegetables and herbs. These projects provide fresh food, and (2) ---- they strengthen the sense of community among neighbours. (3) ---- space is limited in cities, gardeners often use vertical structures to make the most of every square metre. Studies suggest that plants can also help (4) ---- air pollution and lower summer temperatures. Some municipalities have therefore begun (5) ---- financial support to such initiatives.",
-      "question_text": "Blank (4)",
+      "passage": "Precision agriculture uses soil sensors, satellite imagery, and variable-rate machinery to tailor water and fertilizer applications to small field zones. Rather than treating an entire farm as uniform, growers map variations in moisture, organic matter, and crop vigor. This targeted approach can ---(17)--- excess fertilizer runoff that pollutes nearby waterways while lowering input costs. However, deploying sensor networks ---(18)--- large agricultural estates requires reliable rural connectivity and periodic maintenance. Data collected from multiple seasons must also be calibrated carefully ---(19)--- weather anomalies do not distort long-term yield models. When integrated with agronomic expertise, site-specific management helps farmers sustain productivity ---(20)--- conserving finite groundwater reserves ---(21)--- arid regions.",
+      "question_text": "Blank (20)",
       "options": [
         {
           "id": "a",
-          "text": "reduces"
-        },
-        {
-          "id": "b",
-          "text": "reduced"
-        },
-        {
-          "id": "c",
-          "text": "reduction"
-        },
-        {
-          "id": "d",
-          "text": "reduce"
-        },
-        {
-          "id": "e",
-          "text": "to reduce"
-        }
-      ],
-      "correct": "d",
-      "explanation": "help + yalın fiil: help reduce."
-    },
-    {
-      "position": 21,
-      "category": "cloze",
-      "group": "c1",
-      "passage": "Urban gardening has become increasingly popular in large cities over the past decade. Residents (1) ---- empty lots and rooftops into small farms where they grow vegetables and herbs. These projects provide fresh food, and (2) ---- they strengthen the sense of community among neighbours. (3) ---- space is limited in cities, gardeners often use vertical structures to make the most of every square metre. Studies suggest that plants can also help (4) ---- air pollution and lower summer temperatures. Some municipalities have therefore begun (5) ---- financial support to such initiatives.",
-      "question_text": "Blank (5)",
-      "options": [
-        {
-          "id": "a",
-          "text": "offering"
-        },
-        {
-          "id": "b",
-          "text": "offers"
-        },
-        {
-          "id": "c",
-          "text": "been offer"
-        },
-        {
-          "id": "d",
-          "text": "offered"
-        },
-        {
-          "id": "e",
-          "text": "offer"
-        }
-      ],
-      "correct": "a",
-      "explanation": "begin + V-ing: begun offering."
-    },
-    {
-      "position": 22,
-      "category": "cloze",
-      "group": "c2",
-      "passage": "The invention of the printing press in the fifteenth century (1) ---- the way knowledge was shared in Europe. Before then, books were copied by hand, so they were extremely expensive and (2) ---- available only to the wealthy and the clergy. Printing made it possible to produce hundreds of copies (3) ---- a short time. (4) ----, literacy rates rose steadily, and new ideas spread across borders more quickly than ever before. Historians generally agree that this development (5) ---- a key role in the Renaissance and the Reformation.",
-      "question_text": "Blank (1)",
-      "options": [
-        {
-          "id": "a",
-          "text": "revolutionised"
-        },
-        {
-          "id": "b",
-          "text": "will revolutionise"
-        },
-        {
-          "id": "c",
-          "text": "has been revolutionised"
-        },
-        {
-          "id": "d",
-          "text": "revolutionising"
-        },
-        {
-          "id": "e",
-          "text": "revolutionise"
-        }
-      ],
-      "correct": "a",
-      "explanation": "Geçmişte tamamlanmış olay: revolutionised."
-    },
-    {
-      "position": 23,
-      "category": "cloze",
-      "group": "c2",
-      "passage": "The invention of the printing press in the fifteenth century (1) ---- the way knowledge was shared in Europe. Before then, books were copied by hand, so they were extremely expensive and (2) ---- available only to the wealthy and the clergy. Printing made it possible to produce hundreds of copies (3) ---- a short time. (4) ----, literacy rates rose steadily, and new ideas spread across borders more quickly than ever before. Historians generally agree that this development (5) ---- a key role in the Renaissance and the Reformation.",
-      "question_text": "Blank (2)",
-      "options": [
-        {
-          "id": "a",
-          "text": "nor"
+          "text": "since"
         },
         {
           "id": "b",
@@ -704,1637 +611,1730 @@
         },
         {
           "id": "c",
-          "text": "hence"
+          "text": "before"
         },
         {
           "id": "d",
-          "text": "although"
+          "text": "while"
         },
         {
           "id": "e",
-          "text": "whereas"
+          "text": "lest"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Sınırlı yeraltı suyu rezervlerini korurken ('while conserving') verimliliği sürdürmek anlamıyla 'while + V-ing' uygundur."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Precision agriculture uses soil sensors, satellite imagery, and variable-rate machinery to tailor water and fertilizer applications to small field zones. Rather than treating an entire farm as uniform, growers map variations in moisture, organic matter, and crop vigor. This targeted approach can ---(17)--- excess fertilizer runoff that pollutes nearby waterways while lowering input costs. However, deploying sensor networks ---(18)--- large agricultural estates requires reliable rural connectivity and periodic maintenance. Data collected from multiple seasons must also be calibrated carefully ---(19)--- weather anomalies do not distort long-term yield models. When integrated with agronomic expertise, site-specific management helps farmers sustain productivity ---(20)--- conserving finite groundwater reserves ---(21)--- arid regions.",
+      "question_text": "Blank (21)",
+      "options": [
+        {
+          "id": "a",
+          "text": "off"
+        },
+        {
+          "id": "b",
+          "text": "in"
+        },
+        {
+          "id": "c",
+          "text": "onto"
+        },
+        {
+          "id": "d",
+          "text": "from"
+        },
+        {
+          "id": "e",
+          "text": "with"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Kurak bölgelerde ('in arid regions') ifadesi için standart yer edatı 'in' dir."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Acoustic ecology investigates how soundscapes shape wildlife behavior and ecosystem health. Birds, amphibians, and marine mammals depend on acoustic signals for territory defense, mate attraction, and predator avoidance. Anthropogenic noise from shipping lanes, highway traffic, and industrial sonar can ---(22)--- vital communication calls, a phenomenon known as acoustic masking. In response, some songbirds shift their vocal pitch upward in noisy urban parks, ---(23)--- not all species possess the behavioral plasticity to adapt. Conservationists now incorporate soundscape monitoring ---(24)--- biodiversity assessments to detect habitat disturbance early. Protecting quiet corridors is increasingly viewed as ---(25)--- preserving physical habitats ---(26)--- safeguarding threatened species.",
+      "question_text": "Blank (22)",
+      "options": [
+        {
+          "id": "a",
+          "text": "obscure"
+        },
+        {
+          "id": "b",
+          "text": "clarify"
+        },
+        {
+          "id": "c",
+          "text": "celebrate"
+        },
+        {
+          "id": "d",
+          "text": "reinforce"
+        },
+        {
+          "id": "e",
+          "text": "restore"
+        }
+      ],
+      "correct": "a",
+      "explanation": "İnsan kaynaklı gürültünün hayati iletişim çağrılarını 'maskelemesi/örtmesi' ('acoustic masking') anlamıyla 'obscure' uyumludur."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Acoustic ecology investigates how soundscapes shape wildlife behavior and ecosystem health. Birds, amphibians, and marine mammals depend on acoustic signals for territory defense, mate attraction, and predator avoidance. Anthropogenic noise from shipping lanes, highway traffic, and industrial sonar can ---(22)--- vital communication calls, a phenomenon known as acoustic masking. In response, some songbirds shift their vocal pitch upward in noisy urban parks, ---(23)--- not all species possess the behavioral plasticity to adapt. Conservationists now incorporate soundscape monitoring ---(24)--- biodiversity assessments to detect habitat disturbance early. Protecting quiet corridors is increasingly viewed as ---(25)--- preserving physical habitats ---(26)--- safeguarding threatened species.",
+      "question_text": "Blank (23)",
+      "options": [
+        {
+          "id": "a",
+          "text": "accordingly"
+        },
+        {
+          "id": "b",
+          "text": "so"
+        },
+        {
+          "id": "c",
+          "text": "yet"
+        },
+        {
+          "id": "d",
+          "text": "therefore"
+        },
+        {
+          "id": "e",
+          "text": "thus"
         }
       ],
       "correct": "c",
-      "explanation": "Sonuç bildirir: bu yüzden sadece zenginlere açık: hence."
+      "explanation": "Bazı ötücü kuşların ses perdesini yükseltmesine karşın ('yet') tüm türlerin uyum esnekliğine sahip olmadığı zıtlığını kurar."
     },
     {
       "position": 24,
       "category": "cloze",
       "group": "c2",
-      "passage": "The invention of the printing press in the fifteenth century (1) ---- the way knowledge was shared in Europe. Before then, books were copied by hand, so they were extremely expensive and (2) ---- available only to the wealthy and the clergy. Printing made it possible to produce hundreds of copies (3) ---- a short time. (4) ----, literacy rates rose steadily, and new ideas spread across borders more quickly than ever before. Historians generally agree that this development (5) ---- a key role in the Renaissance and the Reformation.",
-      "question_text": "Blank (3)",
+      "passage": "Acoustic ecology investigates how soundscapes shape wildlife behavior and ecosystem health. Birds, amphibians, and marine mammals depend on acoustic signals for territory defense, mate attraction, and predator avoidance. Anthropogenic noise from shipping lanes, highway traffic, and industrial sonar can ---(22)--- vital communication calls, a phenomenon known as acoustic masking. In response, some songbirds shift their vocal pitch upward in noisy urban parks, ---(23)--- not all species possess the behavioral plasticity to adapt. Conservationists now incorporate soundscape monitoring ---(24)--- biodiversity assessments to detect habitat disturbance early. Protecting quiet corridors is increasingly viewed as ---(25)--- preserving physical habitats ---(26)--- safeguarding threatened species.",
+      "question_text": "Blank (24)",
       "options": [
         {
           "id": "a",
-          "text": "within"
+          "text": "without"
         },
         {
           "id": "b",
-          "text": "unlike"
+          "text": "from"
         },
         {
           "id": "c",
-          "text": "against"
+          "text": "off"
         },
         {
           "id": "d",
-          "text": "among"
+          "text": "into"
         },
         {
           "id": "e",
-          "text": "beyond"
+          "text": "beneath"
         }
       ],
-      "correct": "a",
-      "explanation": "Kısa süre içinde: within a short time."
+      "correct": "d",
+      "explanation": "'Incorporate X into Y' (X'i Y'ye dâhil etmek) kalıbı nedeniyle 'into' doğru edattır."
     },
     {
       "position": 25,
       "category": "cloze",
       "group": "c2",
-      "passage": "The invention of the printing press in the fifteenth century (1) ---- the way knowledge was shared in Europe. Before then, books were copied by hand, so they were extremely expensive and (2) ---- available only to the wealthy and the clergy. Printing made it possible to produce hundreds of copies (3) ---- a short time. (4) ----, literacy rates rose steadily, and new ideas spread across borders more quickly than ever before. Historians generally agree that this development (5) ---- a key role in the Renaissance and the Reformation.",
-      "question_text": "Blank (4)",
+      "passage": "Acoustic ecology investigates how soundscapes shape wildlife behavior and ecosystem health. Birds, amphibians, and marine mammals depend on acoustic signals for territory defense, mate attraction, and predator avoidance. Anthropogenic noise from shipping lanes, highway traffic, and industrial sonar can ---(22)--- vital communication calls, a phenomenon known as acoustic masking. In response, some songbirds shift their vocal pitch upward in noisy urban parks, ---(23)--- not all species possess the behavioral plasticity to adapt. Conservationists now incorporate soundscape monitoring ---(24)--- biodiversity assessments to detect habitat disturbance early. Protecting quiet corridors is increasingly viewed as ---(25)--- preserving physical habitats ---(26)--- safeguarding threatened species.",
+      "question_text": "Blank (25)",
       "options": [
         {
           "id": "a",
-          "text": "For instance"
+          "text": "detached from"
         },
         {
           "id": "b",
-          "text": "In contrast"
+          "text": "contrary to"
         },
         {
           "id": "c",
-          "text": "On the other hand"
+          "text": "indifferent from"
         },
         {
           "id": "d",
-          "text": "Otherwise"
+          "text": "crucial to"
         },
         {
           "id": "e",
-          "text": "As a result"
+          "text": "exempt from"
         }
       ],
-      "correct": "e",
-      "explanation": "Önceki cümlenin sonucu: As a result."
+      "correct": "d",
+      "explanation": "Sessiz koridorları korumanın fiziksel habitatları korumak kadar 'için kritik/hayati' ('crucial to') görüldüğünü belirtir."
     },
     {
       "position": 26,
       "category": "cloze",
       "group": "c2",
-      "passage": "The invention of the printing press in the fifteenth century (1) ---- the way knowledge was shared in Europe. Before then, books were copied by hand, so they were extremely expensive and (2) ---- available only to the wealthy and the clergy. Printing made it possible to produce hundreds of copies (3) ---- a short time. (4) ----, literacy rates rose steadily, and new ideas spread across borders more quickly than ever before. Historians generally agree that this development (5) ---- a key role in the Renaissance and the Reformation.",
-      "question_text": "Blank (5)",
+      "passage": "Acoustic ecology investigates how soundscapes shape wildlife behavior and ecosystem health. Birds, amphibians, and marine mammals depend on acoustic signals for territory defense, mate attraction, and predator avoidance. Anthropogenic noise from shipping lanes, highway traffic, and industrial sonar can ---(22)--- vital communication calls, a phenomenon known as acoustic masking. In response, some songbirds shift their vocal pitch upward in noisy urban parks, ---(23)--- not all species possess the behavioral plasticity to adapt. Conservationists now incorporate soundscape monitoring ---(24)--- biodiversity assessments to detect habitat disturbance early. Protecting quiet corridors is increasingly viewed as ---(25)--- preserving physical habitats ---(26)--- safeguarding threatened species.",
+      "question_text": "Blank (26)",
       "options": [
         {
           "id": "a",
-          "text": "play"
+          "text": "among"
         },
         {
           "id": "b",
-          "text": "playing"
+          "text": "toward"
         },
         {
           "id": "c",
-          "text": "being played"
+          "text": "in"
         },
         {
           "id": "d",
-          "text": "played"
+          "text": "past"
         },
         {
           "id": "e",
-          "text": "to be played"
+          "text": "between"
         }
       ],
-      "correct": "d",
-      "explanation": "Geçmiş etki: played a key role."
+      "correct": "c",
+      "explanation": "Tehdit altındaki türlerin korunmasında ('in safeguarding threatened species') anlamını veren 'in' edatı uygundur."
     },
     {
       "position": 27,
       "category": "sentence_completion",
       "group": null,
       "passage": null,
-      "question_text": "Despite being extremely wealthy, ----.",
+      "question_text": "Even though modular bridge designs speed up construction after flood damage, ----.",
       "options": [
         {
           "id": "a",
-          "text": "so he bought several mansions"
+          "text": "river currents cease completely whenever temporary spans are erected"
         },
         {
           "id": "b",
-          "text": "he often travelled by private jet"
+          "text": "local foundation conditions still require thorough geotechnical testing before installation"
         },
         {
           "id": "c",
-          "text": "therefore he was admired for his luxury"
+          "text": "structural load limits become irrelevant for heavy freight trucks"
         },
         {
           "id": "d",
-          "text": "he led a remarkably simple life"
+          "text": "bridge inspections were eliminated once prefabricated parts became standard"
         },
         {
           "id": "e",
-          "text": "because he enjoyed spending money"
+          "text": "steel girders never corrode when exposed to salt spray over decades"
         }
       ],
-      "correct": "d",
-      "explanation": "Despite karşıtlık bildirir: zengin olmasına rağmen sade yaşadı."
+      "correct": "b",
+      "explanation": "'Even though' zıtlığı, modüler köprülerin montajı hızlandırmasına rağmen temel koşullarının yerinde geoteknik test gerektirmesiyle tutarlı biçimde tamamlanır."
     },
     {
       "position": 28,
       "category": "sentence_completion",
       "group": null,
       "passage": null,
-      "question_text": "The match was postponed until next week ----.",
+      "question_text": "Unless pharmaceutical supply chains diversify raw-material sourcing, ----.",
       "options": [
         {
           "id": "a",
-          "text": "because of the heavy snowfall"
+          "text": "regional factory shutdowns or export restrictions can trigger nationwide drug shortages"
         },
         {
           "id": "b",
-          "text": "in spite the snowfall was heavy"
+          "text": "drug shelf life extends indefinitely regardless of storage temperature"
         },
         {
           "id": "c",
-          "text": "despite the heavy snowfall"
+          "text": "active pharmaceutical ingredients are synthesized without any chemical precursors"
         },
         {
           "id": "d",
-          "text": "so that the heavy snowfall"
+          "text": "clinical trials no longer require batch-to-batch quality verification"
         },
         {
           "id": "e",
-          "text": "although the heavy snowfall"
+          "text": "single-source dependency guarantees lower prices during global emergencies"
         }
       ],
       "correct": "a",
-      "explanation": "Neden bildiren isimle: because of + isim öbeği."
+      "explanation": "Hammadde kaynakları çeşitlendirilmedikçe ('Unless...') yerel fabrika kapanmaları veya ihracat kısıtlamalarının ilaç kıtlığına yol açabileceği mantıklı sonuçtur."
     },
     {
       "position": 29,
       "category": "sentence_completion",
       "group": null,
       "passage": null,
-      "question_text": "Unless you submit the application by Friday, ----.",
+      "question_text": "As cities adopt congestion pricing schemes, ----.",
       "options": [
         {
           "id": "a",
-          "text": "it has been approved yesterday"
+          "text": "peak-hour vehicle volumes inevitably double within the first week of implementation"
         },
         {
           "id": "b",
-          "text": "you would be accepted last week"
+          "text": "toll cameras eliminate the need for any traffic signal coordination"
         },
         {
           "id": "c",
-          "text": "you were accepted for the position"
+          "text": "municipal bus fleets are retired because road demand disappears entirely"
         },
         {
           "id": "d",
-          "text": "you can join us tomorrow"
+          "text": "urban air quality deteriorates whenever fewer cars enter downtown zones"
         },
         {
           "id": "e",
-          "text": "you will not be considered for the position"
+          "text": "commuters often adjust travel times, carpool, or switch to public transit to avoid peak charges"
         }
       ],
       "correct": "e",
-      "explanation": "Unless + present, ana cümlede will + olumsuz sonuç."
+      "explanation": "Sıkışıklık fiyatlandırması uygulandıkça sürücülerin saat değiştirmesi, araç paylaşması veya toplu taşımaya geçmesi ekonomik/davranışsal karşılıktır."
     },
     {
       "position": 30,
       "category": "sentence_completion",
       "group": null,
       "passage": null,
-      "question_text": "As soon as the results were announced, ----.",
+      "question_text": "----, deep-sea hydrothermal vents sustain thriving communities of tube worms, shrimp, and vent crabs.",
       "options": [
         {
           "id": "a",
-          "text": "the results had been unannounced"
+          "text": "Since marine organisms cannot survive pressures above atmospheric level"
         },
         {
           "id": "b",
-          "text": "the students will check them"
+          "text": "Deprived of sunlight, these ecosystems rely on chemosynthetic microbes oxidizing mineral compounds"
         },
         {
           "id": "c",
-          "text": "the students rushed to check their scores"
+          "text": "Although deep-ocean trenches contain no dissolved gases or minerals"
         },
         {
           "id": "d",
-          "text": "the students had been checking them"
+          "text": "Unless hydrothermal fluids freeze solid above tectonic ridges"
         },
         {
           "id": "e",
-          "text": "the announcement is made"
+          "text": "Because surface photosynthesis supplies ninety percent of abyssal seafloor energy"
         }
       ],
-      "correct": "c",
-      "explanation": "Geçmiş zamanlı yan cümleye uygun ana cümle: rushed."
+      "correct": "b",
+      "explanation": "Güneş ışığından yoksun olmalarına rağmen kemosentetik mikroplara dayanan bu ekosistemlerin canlı toplulukları barındırması B seçeneğinde doğru kurulmuştur."
     },
     {
       "position": 31,
       "category": "sentence_completion",
       "group": null,
       "passage": null,
-      "question_text": "Having completed his degree abroad, ----.",
+      "question_text": "Whereas printed encyclopedias required periodic new editions to update entries, ----.",
       "options": [
         {
           "id": "a",
-          "text": "he returned home to start his own business"
+          "text": "digital knowledge bases can be revised continuously as new evidence emerges"
         },
         {
           "id": "b",
-          "text": "a job was offered to him by the company"
+          "text": "physical paper volumes updated their text automatically every morning"
         },
         {
           "id": "c",
-          "text": "many opportunities awaited at home"
+          "text": "online databases never suffer from outdated or incomplete articles"
         },
         {
           "id": "d",
-          "text": "it was difficult to find a job"
+          "text": "encyclopedic entries remained static even in collaborative digital platforms"
         },
         {
           "id": "e",
-          "text": "his parents were very proud"
+          "text": "archival preservation became obsolete once digital editing began"
         }
       ],
       "correct": "a",
-      "explanation": "Participle öznesi ana cümlenin öznesiyle aynı olmalı (he)."
+      "explanation": "'Whereas' karşılaştırması, basılı ansiklopedilerin yeni baskı gerektirmesine karşın dijital bilgi tabanlarının sürekli güncellenebilmesiyle tamamlanır."
     },
     {
       "position": 32,
       "category": "sentence_completion",
       "group": null,
       "passage": null,
-      "question_text": "Rarely ----.",
+      "question_text": "Epidemiologists track wastewater viral loads not to replace diagnostic testing, but ----.",
       "options": [
         {
           "id": "a",
-          "text": "we have met such generous"
+          "text": "to obtain an early community-wide signal of transmission trends regardless of testing rates"
         },
         {
           "id": "b",
-          "text": "we meet such a generous person"
+          "text": "so that sanitation workers no longer need personal protective gear"
         },
         {
           "id": "c",
-          "text": "do we meet such a generous person"
+          "text": "to eliminate the need for any public health surveillance after outbreaks end"
         },
         {
           "id": "d",
-          "text": "meeting we such a generous person"
+          "text": "to prevent hospitals from admitting patients with respiratory symptoms"
         },
         {
           "id": "e",
-          "text": "did we met such a generous person"
+          "text": "because sewage samples can identify individual patients by name"
         }
       ],
-      "correct": "c",
-      "explanation": "Rarely başta ise devrik yapı: do we meet."
+      "correct": "a",
+      "explanation": "'not X, but Y' yapısı, tanı testinin yerini almak için değil, test oranlarından bağımsız erken toplum sinyali almak için ('to obtain...') şeklinde tamamlanır."
     },
     {
       "position": 33,
       "category": "sentence_completion",
       "group": null,
       "passage": null,
-      "question_text": "The government introduced strict measures ---- the rate of inflation.",
+      "question_text": "Given that historical weather instruments were sparse across remote oceans, ----.",
       "options": [
         {
           "id": "a",
-          "text": "in order to reduce"
+          "text": "sea surface temperatures never vary between coastal and open-ocean waters"
         },
         {
           "id": "b",
-          "text": "to reducing"
+          "text": "marine climatologists combine ship logbooks, buoy data, and reanalysis models to reduce bias"
         },
         {
           "id": "c",
-          "text": "in order reduce"
+          "text": "satellite constellations have existed continuously since the early 1800s"
         },
         {
           "id": "d",
-          "text": "so as reduce"
+          "text": "oceanic temperature records from the nineteenth century have zero uncertainty"
         },
         {
           "id": "e",
-          "text": "for reduce"
+          "text": "paleoclimate proxies cannot be compared with modern instrumental observations"
         }
       ],
-      "correct": "a",
-      "explanation": "Amaç bildirir: in order to + V1."
+      "correct": "b",
+      "explanation": "Uzak okyanuslarda eski ölçüm cihazlarının seyrek olması nedeniyle seyir defterleri, şamandıra verileri ve yeniden analiz modellerinin birlikte kullanılması mantıklı sonuçtur."
     },
     {
       "position": 34,
       "category": "sentence_completion",
       "group": null,
       "passage": null,
-      "question_text": "It is not only the cost but also ---- that discourages people from buying electric cars.",
+      "question_text": "No matter how advanced a machine translation model becomes, ----.",
       "options": [
         {
           "id": "a",
-          "text": "charging stations are few"
+          "text": "source texts never require proofreading before high-stakes publication"
         },
         {
           "id": "b",
-          "text": "lacking charging stations to"
+          "text": "bilingual dictionaries become unnecessary for studying historical linguistics"
         },
         {
           "id": "c",
-          "text": "if the charging stations lack"
+          "text": "idiomatic expressions and legal terminology lose all contextual ambiguity automatically"
         },
         {
           "id": "d",
-          "text": "few charging stations exist"
+          "text": "human domain review remains valuable when legal liability or nuanced cultural context is at stake"
         },
         {
           "id": "e",
-          "text": "the lack of charging stations"
+          "text": "every target language translates word-for-word without structural shifts"
         }
       ],
-      "correct": "e",
-      "explanation": "Not only...but also yapısında paralellik: the cost / the lack of ..."
+      "correct": "d",
+      "explanation": "Model ne kadar gelişirse gelişsin ('No matter how advanced...'), hukuki sorumluluk veya incelikli kültürel bağlam söz konusu olduğunda insan incelemesinin değerli kalması tutarlı bir sonuçtur."
     },
     {
       "position": 35,
       "category": "sentence_completion",
       "group": null,
       "passage": null,
-      "question_text": "The more carefully he planned the trip, ----.",
+      "question_text": "Permeable pavements allow rainwater to infiltrate into underlying aggregate layers rather than ----.",
       "options": [
         {
           "id": "a",
-          "text": "less problems did he"
+          "text": "rushing directly into storm drains and overwhelming municipal sewer capacity"
         },
         {
           "id": "b",
-          "text": "the problems were fewer than"
+          "text": "requiring zero sediment maintenance over decades of heavy traffic"
         },
         {
           "id": "c",
-          "text": "the fewer encountered"
+          "text": "preventing groundwater recharge during heavy downpours"
         },
         {
           "id": "d",
-          "text": "fewer problems he encountered"
+          "text": "blocking all water from passing through porous surfaces"
         },
         {
           "id": "e",
-          "text": "the fewer problems he encountered"
+          "text": "increasing urban flash flooding across low-lying streets"
         }
       ],
-      "correct": "e",
-      "explanation": "The more..., the fewer... karşılaştırma yapısı."
+      "correct": "a",
+      "explanation": "'rather than' yapısı, yağmur suyunun alt agregaya sızmasını sağlayıp doğrudan yağmur suyu hatlarına akarak kanalizasyonu taşmasını önlemesiyle tamamlanır."
     },
     {
       "position": 36,
       "category": "sentence_completion",
       "group": null,
       "passage": null,
-      "question_text": "She would have accepted the offer if ----.",
+      "question_text": "Had the archive digitized its fragile glass-plate negatives decades earlier, ----.",
       "options": [
         {
           "id": "a",
-          "text": "she were given more time"
+          "text": "fading emulsions and silver mirror deterioration would not have obscured key historical details"
         },
         {
           "id": "b",
-          "text": "she is given more time to think"
+          "text": "digital scans would erase the original glass plates immediately"
         },
         {
           "id": "c",
-          "text": "she would be given more time"
+          "text": "glass-plate negatives never suffered from chemical degradation over time"
         },
         {
           "id": "d",
-          "text": "they gave her more time next week"
+          "text": "archival preservation ceased to be a concern in the twentieth century"
         },
         {
           "id": "e",
-          "text": "she had been given more time to think"
+          "text": "physical storage conditions had no effect on photographic plates"
         }
       ],
-      "correct": "e",
-      "explanation": "Üçüncü tip şart: would have + V3 ... if + past perfect."
+      "correct": "a",
+      "explanation": "Geçmişte dijitalleştirilmiş olsaydı emülsiyon solması ve gümüş aynalaşmasının tarihsel ayrıntıları kapatmayacağı Type 3 koşul cümlesiyle eksiksiz kurulur."
     },
     {
       "position": 37,
       "category": "translation_en_tr",
       "group": null,
       "passage": null,
-      "question_text": "The report emphasises that renewable energy sources should replace fossil fuels as soon as possible.",
+      "question_text": "Integrating renewable microgrids with battery storage enables remote communities to maintain power supply during prolonged grid outages.",
       "options": [
         {
           "id": "a",
-          "text": "Rapor, fosil yakıt kullanımının gelecekte tamamen sona ereceğini tahmin etmektedir."
+          "text": "Batarya depolama sistemleri, yalnızca uzak yerleşim yerlerinde şebeke kesintileri sona erdikten sonra yenilenebilir mikro şebekelerin yerini alır."
         },
         {
           "id": "b",
-          "text": "Rapor, yenilenebilir enerji kaynaklarının fosil yakıtların yerini mümkün olan en kısa sürede alması gerektiğini vurgulamaktadır."
+          "text": "Yenilenebilir mikro şebekeleri batarya depolama sistemleriyle birleştirmek, uzak yerleşim yerlerinin uzun süreli şebeke kesintileri sırasında enerji beslemesini sürdürmesini sağlar."
         },
         {
           "id": "c",
-          "text": "Yenilenebilir enerji kaynaklarını vurgulayan rapor, fosil yakıtların hâlâ gerekli olduğunu belirtmiştir."
+          "text": "Batarya depolama sistemleriyle birleştirilen mikro şebekeler, şebeke kesintileri sırasında enerji tüketimini artırmaktadır."
         },
         {
           "id": "d",
-          "text": "Rapor, fosil yakıtların yenilenebilir enerji kaynaklarının yerini en kısa sürede alacağını vurgulamaktadır."
+          "text": "Yenilenebilir mikro şebekeler batarya depolama olmadan da uzak yerleşim yerlerinde uzun süreli şebeke kesintilerini tamamen ortadan kaldırır."
         },
         {
           "id": "e",
-          "text": "Rapora göre yenilenebilir enerji kaynakları fosil yakıtlardan daha pahalı olduğu için kullanılmamalıdır."
+          "text": "Uzak yerleşim yerlerinde enerji beslemesini sürdürmek, yenilenebilir mikro şebekeleri ulusal şebekeden tamamen ayırmayı gerektirir."
         }
       ],
       "correct": "b",
-      "explanation": "should replace = yerini alması gerektiği; as soon as possible = en kısa sürede."
+      "explanation": "'Integrating renewable microgrids with battery storage' ('Yenilenebilir mikro şebekeleri batarya depolama sistemleriyle birleştirmek') ve tüm ögeler B seçeneğinde birebir eşleşir."
     },
     {
       "position": 38,
       "category": "translation_en_tr",
       "group": null,
       "passage": null,
-      "question_text": "Had it not been for his timely warning, many people would have been injured in the accident.",
+      "question_text": "Although early warning systems cannot prevent earthquakes from occurring, timely alerts can give residents precious seconds to seek safe cover.",
       "options": [
         {
           "id": "a",
-          "text": "Kazada yaralanan pek çok kişi onun uyarısını dinlememişti."
+          "text": "Erken uyarı sistemleri yalnızca depremler sırasında değil, sarsıntılar bittikten sonra da değerli saniyeler sağlar."
         },
         {
           "id": "b",
-          "text": "Uyarısını zamanında yapmadığı için kazada pek çok kişi yaralandı."
+          "text": "Zamanında yapılan ikazlar depremlerin meydana gelmesini önlese de erken uyarı sistemleri güvenli sığınak bulmada yetersiz kalır."
         },
         {
           "id": "c",
-          "text": "Zamanında yaptığı uyarı olmasaydı, kazada pek çok kişi yaralanırdı."
+          "text": "Erken uyarı sistemleri depremleri önceden engelleyebildiği için sakinlerin güvenli bir yere sığınmak için ek saniyelere ihtiyacı kalmaz."
         },
         {
           "id": "d",
-          "text": "Onun uyarısı sayesinde kazada hiç kimse yaralanmayacaktır."
+          "text": "Erken uyarı sistemleri depremlerin meydana gelmesini engelleyemese de zamanında yapılan ikazlar sakinlere güvenli bir yere sığınmak için değerli saniyeler kazandırabilir."
         },
         {
           "id": "e",
-          "text": "Zamanında uyarı yapılsaydı kazanın olması mümkün değildi."
+          "text": "Sakinlere güvenli bir yere sığınmak için zaman kazandırmak amacıyla erken uyarı sistemleri depremlerin şiddetini azaltır."
         }
       ],
-      "correct": "c",
-      "explanation": "Had it not been for = ...olmasaydı (üçüncü tip şart devrik hali)."
+      "correct": "d",
+      "explanation": "'Although' zıtlığı, 'prevent earthquakes from occurring' ('depremlerin meydana gelmesini engellemek') ve 'precious seconds to seek safe cover' ('güvenli bir yere sığınmak için değerli saniyeler') D seçeneğinde tam karşılığını bulur."
     },
     {
       "position": 39,
       "category": "translation_en_tr",
       "group": null,
       "passage": null,
-      "question_text": "Students who read widely tend to develop a richer vocabulary than those who do not.",
+      "question_text": "While open-access publishing widens global readership for scholarly research, article processing charges can create financial barriers for underfunded researchers.",
       "options": [
         {
           "id": "a",
-          "text": "Daha zengin bir kelime dağarcığı geliştirmek isteyen öğrenciler çok okumalıdır."
+          "text": "Bilimsel araştırmaların küresel okuyucu kitlesini genişletmek, yalnızca makale işleme ücretlerinin artırılmasıyla mümkündür."
         },
         {
           "id": "b",
-          "text": "Geniş kapsamlı okuyan öğrenciler kelime dağarcığını geliştirmeyi bırakmıştır."
+          "text": "Makale işleme ücretleri kaldırıldığı için açık erişimli yayıncılık bilimsel araştırmaların küresel okuyucu kitlesini ve finansmanını artırmıştır."
         },
         {
           "id": "c",
-          "text": "Öğrencilerin çoğu okumadığı için kelime dağarcığı zayıf kalmaktadır."
+          "text": "Yetersiz fonlanan araştırmacılar makale işleme ücretlerinden muaf tutulduğu için açık erişimli yayıncılık küresel ölçekte yaygınlaşmıştır."
         },
         {
           "id": "d",
-          "text": "Okumayan öğrenciler, çok okuyanlardan daha zengin bir kelime dağarcığına sahiptir."
+          "text": "Açık erişimli yayıncılık yetersiz fonlanan araştırmacılar için mali engeller yaratsa da bilimsel araştırmaların küresel erişimini sınırlamaz."
         },
         {
           "id": "e",
-          "text": "Geniş çapta okuyan öğrenciler, okumayanlara kıyasla daha zengin bir kelime dağarcığı geliştirme eğilimindedir."
+          "text": "Açık erişimli yayıncılık, bilimsel araştırmalar için küresel okuyucu kitlesini genişletse de makale işleme ücretleri yetersiz fonlanan araştırmacılar için mali engeller yaratabilir."
         }
       ],
       "correct": "e",
-      "explanation": "tend to = eğilimindedir; richer than = ...dan daha zengin."
+      "explanation": "'While' zıtlığı, 'widens global readership' ('küresel okuyucu kitlesini genişletmek') ve 'article processing charges / underfunded researchers' E seçeneğinde birebir karşılanır."
     },
     {
       "position": 40,
       "category": "translation_tr_en",
       "group": null,
       "passage": null,
-      "question_text": "Yeni teknolojiler sayesinde insanlar artık evlerinden çıkmadan alışveriş yapabiliyor.",
+      "question_text": "İklim değişikliğinin hızlandırdığı kuraklıklar, tarımsal verimliliği koruyabilmek için kuraklığa dayanıklı ürün çeşitlerinin geliştirilmesini daha acil hale getirmektedir.",
       "options": [
         {
           "id": "a",
-          "text": "People who leave their homes can no longer shop because of technology."
+          "text": "Safeguarding agricultural productivity requires accelerating climate change rather than developing drought-tolerant crop varieties."
         },
         {
           "id": "b",
-          "text": "Technology will allow people to leave their homes to shop soon."
+          "text": "Drought-tolerant crop varieties have eliminated droughts accelerated by climate change while reducing agricultural productivity."
         },
         {
           "id": "c",
-          "text": "New technologies prevent people from shopping at home."
+          "text": "Although droughts threaten agricultural productivity, climate change rarely increases the urgency of developing drought-tolerant crop varieties."
         },
         {
           "id": "d",
-          "text": "Thanks to new technologies, people can now shop without leaving their homes."
+          "text": "Droughts accelerated by climate change are making the development of drought-tolerant crop varieties more urgent in order to safeguard agricultural productivity."
         },
         {
           "id": "e",
-          "text": "Because people shop at home, new technologies have not been developed."
+          "text": "Climate change slows down droughts, making the development of drought-tolerant crop varieties unnecessary for agricultural productivity."
         }
       ],
       "correct": "d",
-      "explanation": "sayesinde = thanks to; çıkmadan = without leaving."
+      "explanation": "'İklim değişikliğinin hızlandırdığı kuraklıklar' ('Droughts accelerated by climate change') ve 'tarımsal verimliliği koruyabilmek için' ('in order to safeguard agricultural productivity') D seçeneğinde tam ve doğru aktarılır."
     },
     {
       "position": 41,
       "category": "translation_tr_en",
       "group": null,
       "passage": null,
-      "question_text": "Toplantıya katılamayacağımı daha önce bildirmiş olsaydım, kimse beni beklemezdi.",
+      "question_text": "Tarihsel belgelerin dijitalleştirilmesi, yalnızca kırılgan el yazmalarını fiziksel aşınmadan korumakla kalmaz, aynı zamanda dünyanın dört bir yanındaki araştırmacıların bunlara anında erişmesini de mümkün kılar.",
       "options": [
         {
           "id": "a",
-          "text": "If I informed them that I cannot attend, nobody waits for me."
+          "text": "Digitizing historical documents protects fragile manuscripts from physical wear by preventing researchers around the world from handling them directly."
         },
         {
           "id": "b",
-          "text": "Nobody waited for me because I had informed them I couldn't come."
+          "text": "Researchers around the world can access fragile manuscripts instantaneously even if historical documents are never digitized."
         },
         {
           "id": "c",
-          "text": "Had nobody waited for me, I would have informed them about the meeting."
+          "text": "Digitizing historical documents not only protects fragile manuscripts from physical wear, but also enables researchers around the world to access them instantaneously."
         },
         {
           "id": "d",
-          "text": "I will inform them earlier so that nobody would wait for me at the meeting."
+          "text": "Physical wear on fragile manuscripts has increased because digitizing historical documents encourages wider access."
         },
         {
           "id": "e",
-          "text": "If I had informed them earlier that I could not attend the meeting, nobody would have waited for me."
+          "text": "Although digitizing historical documents enables global access, it fails to protect fragile manuscripts from physical deterioration."
         }
       ],
-      "correct": "e",
-      "explanation": "Geçmişe dönük şart: If + had V3, would have V3."
+      "correct": "c",
+      "explanation": "'Yalnızca ... değil, aynı zamanda ... de' yapısı ('not only ... but also ...') ve tüm temel ögeler C seçeneğinde eksiksiz yer alır."
     },
     {
       "position": 42,
       "category": "translation_tr_en",
       "group": null,
       "passage": null,
-      "question_text": "Araştırmacılar, bu ilacın yan etkilerinin beklenenden çok daha az olduğunu açıkladı.",
+      "question_text": "Kentsel toplu taşıma ağları banliyö bölgelerini istihdam merkezlerine verimli biçimde bağladığında, hane halklarının ulaşım maliyetleri düşer ve hava kalitesi belirgin şekilde iyileşir.",
       "options": [
         {
           "id": "a",
-          "text": "This drug, which the researchers announced, is expected to have no side effects."
+          "text": "Although urban public transit networks link suburban areas to employment hubs, household transportation costs rise and air quality worsens."
         },
         {
           "id": "b",
-          "text": "The side effects that the researchers announced were expected by this drug."
+          "text": "Improving air quality in employment hubs requires disconnecting suburban areas from urban public transit networks."
         },
         {
           "id": "c",
-          "text": "The researchers announced that the side effects of this drug were much fewer than expected."
+          "text": "Urban public transit networks connect suburban areas to employment hubs only after household transportation costs fall and air quality improves."
         },
         {
           "id": "d",
-          "text": "Researchers explain that this drug has fewer side effects than other drugs expected."
+          "text": "Household transportation costs fall noticeably whenever suburban areas replace urban public transit networks with private highways."
         },
         {
           "id": "e",
-          "text": "The researchers expected this drug to have many more side effects."
+          "text": "When urban public transit networks efficiently connect suburban areas to employment hubs, household transportation costs fall and air quality improves noticeably."
         }
       ],
-      "correct": "c",
-      "explanation": "beklenenden çok daha az = much fewer than expected."
+      "correct": "e",
+      "explanation": "'Bağladığında' ('When ... connect'), 'verimli biçimde' ('efficiently') ve sonuç cümlesindeki iki yargı ('costs fall and air quality improves noticeably') E seçeneğinde birebir karşılanmıştır."
     },
     {
       "position": 43,
       "category": "reading",
       "group": "r1",
-      "passage": "Antarctica, the coldest and driest continent, has no permanent residents, yet it hosts dozens of research stations operated by more than thirty countries. Under the Antarctic Treaty of 1959, the continent is reserved for peaceful purposes, and military activity and mineral extraction are prohibited. Scientists working there study everything from penguin populations to the ice sheets, whose layers contain air bubbles that reveal the composition of the atmosphere hundreds of thousands of years ago. Because the ice is thinning in some regions, this research has gained urgency; the melting of Antarctic ice could raise global sea levels significantly. Nevertheless, working conditions remain extremely demanding, and supplies must be delivered by ship or aircraft.",
-      "question_text": "What is the main idea of the passage?",
+      "passage": "For decades, astronomers assumed that planetary systems elsewhere in the galaxy would mirror our own, with small rocky worlds orbiting close to their host stars and gas giants residing farther out. However, the discovery of thousands of exoplanets since the 1990s has overturned that expectation. Among the most surprising finds are 'hot Jupiters'—massive gas giants orbiting so close to their stars that a single year lasts only a few Earth days. Because gas giants cannot easily form in such scorching inner zones where volatile gases evaporate, planetary scientists conclude that these worlds likely formed in colder outer regions and migrated inward through gravitational interactions with the surrounding protoplanetary disk or neighboring planets.",
+      "question_text": "What did astronomers originally expect regarding planetary systems beyond our solar system?",
       "options": [
         {
           "id": "a",
-          "text": "Penguin populations are rapidly declining worldwide."
+          "text": "They would lack any rocky planets capable of forming near host stars."
         },
         {
           "id": "b",
-          "text": "Antarctica is a protected scientific continent whose research is increasingly important."
+          "text": "They would contain planets that never change their orbital distances after formation."
         },
         {
           "id": "c",
-          "text": "The Antarctic Treaty has failed to protect the continent."
+          "text": "They would follow a layout similar to our solar system, with rocky planets near the star and gas giants farther away."
         },
         {
           "id": "d",
-          "text": "Military bases are essential for Antarctic research."
+          "text": "They would consist exclusively of massive gas giants completing orbits within a few days."
         },
         {
           "id": "e",
-          "text": "Antarctica has become a popular tourist destination."
+          "text": "They would be far fewer in number than scientists have observed since the 1990s."
         }
       ],
-      "correct": "b",
-      "explanation": "Parça Antarktika'nın bilimsel araştırmaya ayrılmış ve giderek önem kazanan yapısını anlatır."
+      "correct": "c",
+      "explanation": "İlk cümlede astronomların diğer gezegen sistemlerinin kendi sistemimizi yansıtacağını (kayalık dünyaların yıldıza yakın, gaz devlerinin daha uzakta olacağını) varsaydıkları belirtilir."
     },
     {
       "position": 44,
       "category": "reading",
       "group": "r1",
-      "passage": "Antarctica, the coldest and driest continent, has no permanent residents, yet it hosts dozens of research stations operated by more than thirty countries. Under the Antarctic Treaty of 1959, the continent is reserved for peaceful purposes, and military activity and mineral extraction are prohibited. Scientists working there study everything from penguin populations to the ice sheets, whose layers contain air bubbles that reveal the composition of the atmosphere hundreds of thousands of years ago. Because the ice is thinning in some regions, this research has gained urgency; the melting of Antarctic ice could raise global sea levels significantly. Nevertheless, working conditions remain extremely demanding, and supplies must be delivered by ship or aircraft.",
-      "question_text": "According to the passage, the layers of the ice sheets ----.",
+      "passage": "For decades, astronomers assumed that planetary systems elsewhere in the galaxy would mirror our own, with small rocky worlds orbiting close to their host stars and gas giants residing farther out. However, the discovery of thousands of exoplanets since the 1990s has overturned that expectation. Among the most surprising finds are 'hot Jupiters'—massive gas giants orbiting so close to their stars that a single year lasts only a few Earth days. Because gas giants cannot easily form in such scorching inner zones where volatile gases evaporate, planetary scientists conclude that these worlds likely formed in colder outer regions and migrated inward through gravitational interactions with the surrounding protoplanetary disk or neighboring planets.",
+      "question_text": "According to the passage, why is it unlikely that 'hot Jupiters' formed in their current orbits?",
       "options": [
         {
           "id": "a",
-          "text": "are thickest in coastal regions"
+          "text": "Orbits lasting only a few Earth days prevent planets from rotating on their axes."
         },
         {
           "id": "b",
-          "text": "preserve information about the ancient atmosphere"
+          "text": "Gravitational forces near a host star immediately destroy any newly formed rocky core."
         },
         {
           "id": "c",
-          "text": "are used as a source of drinking water"
+          "text": "Protoplanetary disks contain no gas in the inner regions of young star systems."
         },
         {
           "id": "d",
-          "text": "have melted completely in recent decades"
+          "text": "Extreme heat near the host star causes volatile gases needed for giant-planet formation to evaporate."
         },
         {
           "id": "e",
-          "text": "contain valuable mineral deposits"
+          "text": "Neighboring planets block gas giants from accumulating mass in inner zones."
         }
       ],
-      "correct": "b",
-      "explanation": "Hava kabarcıkları eski atmosferin bileşimini gösterir."
+      "correct": "d",
+      "explanation": "Parçada uçucu gazların buharlaştığı yakıcı iç bölgelerde gaz devlerinin kolayca oluşamayacağı ifade edilmektedir."
     },
     {
       "position": 45,
       "category": "reading",
       "group": "r1",
-      "passage": "Antarctica, the coldest and driest continent, has no permanent residents, yet it hosts dozens of research stations operated by more than thirty countries. Under the Antarctic Treaty of 1959, the continent is reserved for peaceful purposes, and military activity and mineral extraction are prohibited. Scientists working there study everything from penguin populations to the ice sheets, whose layers contain air bubbles that reveal the composition of the atmosphere hundreds of thousands of years ago. Because the ice is thinning in some regions, this research has gained urgency; the melting of Antarctic ice could raise global sea levels significantly. Nevertheless, working conditions remain extremely demanding, and supplies must be delivered by ship or aircraft.",
-      "question_text": "Which of the following is prohibited under the Antarctic Treaty?",
+      "passage": "For decades, astronomers assumed that planetary systems elsewhere in the galaxy would mirror our own, with small rocky worlds orbiting close to their host stars and gas giants residing farther out. However, the discovery of thousands of exoplanets since the 1990s has overturned that expectation. Among the most surprising finds are 'hot Jupiters'—massive gas giants orbiting so close to their stars that a single year lasts only a few Earth days. Because gas giants cannot easily form in such scorching inner zones where volatile gases evaporate, planetary scientists conclude that these worlds likely formed in colder outer regions and migrated inward through gravitational interactions with the surrounding protoplanetary disk or neighboring planets.",
+      "question_text": "How do scientists explain the present-day location of hot Jupiters?",
       "options": [
         {
           "id": "a",
-          "text": "Extracting minerals"
+          "text": "They originated in cooler outer zones and shifted inward via gravitational interactions."
         },
         {
           "id": "b",
-          "text": "Studying penguins"
+          "text": "They were pushed inward by intense radiation pressure from distant galaxies."
         },
         {
           "id": "c",
-          "text": "Analysing ice layers"
+          "text": "They shrank from larger stars that lost their outer hydrogen layers."
         },
         {
           "id": "d",
-          "text": "Operating research stations"
+          "text": "They formed when several small rocky planets collided close to the star."
         },
         {
           "id": "e",
-          "text": "Delivering supplies by ship"
+          "text": "They were captured from interstellar space after their original stars burned out."
         }
       ],
       "correct": "a",
-      "explanation": "Antlaşma askerî faaliyeti ve maden çıkarmayı yasaklar."
+      "explanation": "Son cümlede bu gezegenlerin soğuk dış bölgelerde oluşup kütleçekimsel etkileşimlerle içe göç ettikleri sonucuna varıldığı belirtilir."
     },
     {
       "position": 46,
       "category": "reading",
       "group": "r1",
-      "passage": "Antarctica, the coldest and driest continent, has no permanent residents, yet it hosts dozens of research stations operated by more than thirty countries. Under the Antarctic Treaty of 1959, the continent is reserved for peaceful purposes, and military activity and mineral extraction are prohibited. Scientists working there study everything from penguin populations to the ice sheets, whose layers contain air bubbles that reveal the composition of the atmosphere hundreds of thousands of years ago. Because the ice is thinning in some regions, this research has gained urgency; the melting of Antarctic ice could raise global sea levels significantly. Nevertheless, working conditions remain extremely demanding, and supplies must be delivered by ship or aircraft.",
-      "question_text": "The word 'demanding' in the passage is closest in meaning to ----.",
+      "passage": "For decades, astronomers assumed that planetary systems elsewhere in the galaxy would mirror our own, with small rocky worlds orbiting close to their host stars and gas giants residing farther out. However, the discovery of thousands of exoplanets since the 1990s has overturned that expectation. Among the most surprising finds are 'hot Jupiters'—massive gas giants orbiting so close to their stars that a single year lasts only a few Earth days. Because gas giants cannot easily form in such scorching inner zones where volatile gases evaporate, planetary scientists conclude that these worlds likely formed in colder outer regions and migrated inward through gravitational interactions with the surrounding protoplanetary disk or neighboring planets.",
+      "question_text": "What is the main focus of the passage?",
       "options": [
         {
           "id": "a",
-          "text": "predictable"
+          "text": "The methods used by telescopes to measure the surface temperature of stars"
         },
         {
           "id": "b",
-          "text": "luxurious"
+          "text": "How exoplanet discoveries challenged traditional models of planetary system formation"
         },
         {
           "id": "c",
-          "text": "challenging"
+          "text": "How volatile gases escape from Earth's upper atmosphere over time"
         },
         {
           "id": "d",
-          "text": "temporary"
+          "text": "The timeline of space missions launched to explore outer planets since the 1990s"
         },
         {
           "id": "e",
-          "text": "rewarding"
+          "text": "Why our solar system is the only system capable of hosting gas giants"
         }
       ],
-      "correct": "c",
-      "explanation": "demanding = zorlu (challenging)."
+      "correct": "b",
+      "explanation": "Parça ötegezegen keşiflerinin (özellikle sıcak Jüpiterlerin) geleneksel gezegen sistemi oluşum beklentilerini nasıl altüst ettiğini açıklar."
     },
     {
       "position": 47,
       "category": "reading",
-      "group": "r1",
-      "passage": "Antarctica, the coldest and driest continent, has no permanent residents, yet it hosts dozens of research stations operated by more than thirty countries. Under the Antarctic Treaty of 1959, the continent is reserved for peaceful purposes, and military activity and mineral extraction are prohibited. Scientists working there study everything from penguin populations to the ice sheets, whose layers contain air bubbles that reveal the composition of the atmosphere hundreds of thousands of years ago. Because the ice is thinning in some regions, this research has gained urgency; the melting of Antarctic ice could raise global sea levels significantly. Nevertheless, working conditions remain extremely demanding, and supplies must be delivered by ship or aircraft.",
-      "question_text": "It can be inferred from the passage that ----.",
+      "group": "r2",
+      "passage": "Throughout the nineteenth century, long-distance submarine telegraph cables transformed international commerce and diplomacy by cutting message transit times across oceans from weeks to minutes. Laying insulated copper wires across abyssal plains, however, presented formidable engineering hurdles. Early cables frequently failed because seawater penetrated gutta-percha insulation or electrical signals attenuated over thousands of kilometers, blurring Morse code dots and dashes into unreadable pulses. Physicist William Thomson—later Lord Kelvin—resolved the signal distortion problem by formulating mathematical transmission models and inventing the sensitive mirror galvanometer, which detected faint electrical currents without requiring high voltages that damaged insulation.",
+      "question_text": "What major impact did submarine telegraph cables have in the nineteenth century?",
       "options": [
         {
           "id": "a",
-          "text": "all countries have research stations in Antarctica"
+          "text": "They eliminated the need for Morse code in international business."
         },
         {
           "id": "b",
-          "text": "research there is easy and inexpensive"
+          "text": "They lowered the cost of shipping physical cargo across abyssal plains."
         },
         {
           "id": "c",
-          "text": "the continent's population is increasing"
+          "text": "They dramatically shortened transoceanic communication times for trade and diplomacy."
         },
         {
           "id": "d",
-          "text": "melting Antarctic ice could affect coastal areas far from the continent"
+          "text": "They enabled voice telephone calls across oceans immediately upon installation."
         },
         {
           "id": "e",
-          "text": "the ice is thickening in every region"
+          "text": "They replaced all overland postal services across Europe and North America."
         }
       ],
-      "correct": "d",
-      "explanation": "Deniz seviyesi yükselmesi uzak kıyıları da etkiler."
+      "correct": "c",
+      "explanation": "İlk cümlede denizaltı telgraf kablolarının okyanus aşırı mesaj iletim sürelerini haftalardan dakikalara indirerek uluslararası ticareti ve diplomasiyi dönüştürdüğü belirtilir."
     },
     {
       "position": 48,
       "category": "reading",
       "group": "r2",
-      "passage": "Honeybees play a vital role in agriculture, as roughly one third of the food humans eat depends on pollination by insects. In recent years, however, beekeepers in many countries have reported unusually high colony losses. Researchers have identified several causes, including parasitic mites, pesticides, and the loss of wildflower habitats. No single factor explains the decline; rather, these pressures weaken the bees and make them more vulnerable to disease. To address the problem, some farmers now plant flower strips along their fields, and several governments have restricted the use of certain pesticides. Experts warn, though, that unless such measures are applied widely, food prices could rise.",
-      "question_text": "What is the main purpose of the passage?",
+      "passage": "Throughout the nineteenth century, long-distance submarine telegraph cables transformed international commerce and diplomacy by cutting message transit times across oceans from weeks to minutes. Laying insulated copper wires across abyssal plains, however, presented formidable engineering hurdles. Early cables frequently failed because seawater penetrated gutta-percha insulation or electrical signals attenuated over thousands of kilometers, blurring Morse code dots and dashes into unreadable pulses. Physicist William Thomson—later Lord Kelvin—resolved the signal distortion problem by formulating mathematical transmission models and inventing the sensitive mirror galvanometer, which detected faint electrical currents without requiring high voltages that damaged insulation.",
+      "question_text": "According to the passage, why did early undersea telegraph cables often fail?",
       "options": [
         {
           "id": "a",
-          "text": "To prove that disease is the only cause of decline"
+          "text": "Operators transmitted messages faster than Morse code rules permitted."
         },
         {
           "id": "b",
-          "text": "To describe how honey is produced"
+          "text": "Marine animals severed the cables near shallow coastal harbors."
         },
         {
           "id": "c",
-          "text": "To explain why honeybee populations are declining and what is being done about it"
+          "text": "Copper wires melted under the extreme heat of deep ocean currents."
         },
         {
           "id": "d",
-          "text": "To compare honeybees with other insects"
+          "text": "Seawater breached their insulation and long distances weakened electrical signals."
         },
         {
           "id": "e",
-          "text": "To argue that pesticides are harmless"
+          "text": "Gutta-percha coatings dissolved immediately upon contact with fresh water."
         }
       ],
-      "correct": "c",
-      "explanation": "Parça nedenleri ve alınan önlemleri açıklar."
+      "correct": "d",
+      "explanation": "Parçada erken dönem kabloların deniz suyunun yalıtıma sızması veya elektrik sinyallerinin binlerce kilometre boyunca zayıflaması nedeniyle sıkça arızalandığı yazmaktadır."
     },
     {
       "position": 49,
       "category": "reading",
       "group": "r2",
-      "passage": "Honeybees play a vital role in agriculture, as roughly one third of the food humans eat depends on pollination by insects. In recent years, however, beekeepers in many countries have reported unusually high colony losses. Researchers have identified several causes, including parasitic mites, pesticides, and the loss of wildflower habitats. No single factor explains the decline; rather, these pressures weaken the bees and make them more vulnerable to disease. To address the problem, some farmers now plant flower strips along their fields, and several governments have restricted the use of certain pesticides. Experts warn, though, that unless such measures are applied widely, food prices could rise.",
-      "question_text": "According to the passage, the decline in bee populations ----.",
+      "passage": "Throughout the nineteenth century, long-distance submarine telegraph cables transformed international commerce and diplomacy by cutting message transit times across oceans from weeks to minutes. Laying insulated copper wires across abyssal plains, however, presented formidable engineering hurdles. Early cables frequently failed because seawater penetrated gutta-percha insulation or electrical signals attenuated over thousands of kilometers, blurring Morse code dots and dashes into unreadable pulses. Physicist William Thomson—later Lord Kelvin—resolved the signal distortion problem by formulating mathematical transmission models and inventing the sensitive mirror galvanometer, which detected faint electrical currents without requiring high voltages that damaged insulation.",
+      "question_text": "How did William Thomson's mirror galvanometer improve undersea telegraphy?",
       "options": [
         {
           "id": "a",
-          "text": "has several interacting causes"
+          "text": "It translated Morse code directly into printed English text."
         },
         {
           "id": "b",
-          "text": "is unrelated to farming"
+          "text": "It prevented ships from dropping anchors near submarine cable routes."
         },
         {
           "id": "c",
-          "text": "is caused solely by parasitic mites"
+          "text": "It boosted transmission voltage to burn through seawater leaks automatically."
         },
         {
           "id": "d",
-          "text": "is limited to a single country"
+          "text": "It replaced copper conductors with optical glass fibers."
         },
         {
           "id": "e",
-          "text": "has been completely stopped"
+          "text": "It could sense weak currents at low voltages that did not harm cable insulation."
         }
       ],
-      "correct": "a",
-      "explanation": "Tek bir etken yok; baskılar birlikte etkili."
+      "correct": "e",
+      "explanation": "Son cümlede ayna galvanometresinin yalıtıma zarar veren yüksek voltajlara gerek kalmadan zayıf elektrik akımlarını algıladığı ifade edilir."
     },
     {
       "position": 50,
       "category": "reading",
       "group": "r2",
-      "passage": "Honeybees play a vital role in agriculture, as roughly one third of the food humans eat depends on pollination by insects. In recent years, however, beekeepers in many countries have reported unusually high colony losses. Researchers have identified several causes, including parasitic mites, pesticides, and the loss of wildflower habitats. No single factor explains the decline; rather, these pressures weaken the bees and make them more vulnerable to disease. To address the problem, some farmers now plant flower strips along their fields, and several governments have restricted the use of certain pesticides. Experts warn, though, that unless such measures are applied widely, food prices could rise.",
-      "question_text": "Why do some farmers plant flower strips along their fields?",
+      "passage": "Throughout the nineteenth century, long-distance submarine telegraph cables transformed international commerce and diplomacy by cutting message transit times across oceans from weeks to minutes. Laying insulated copper wires across abyssal plains, however, presented formidable engineering hurdles. Early cables frequently failed because seawater penetrated gutta-percha insulation or electrical signals attenuated over thousands of kilometers, blurring Morse code dots and dashes into unreadable pulses. Physicist William Thomson—later Lord Kelvin—resolved the signal distortion problem by formulating mathematical transmission models and inventing the sensitive mirror galvanometer, which detected faint electrical currents without requiring high voltages that damaged insulation.",
+      "question_text": "The word 'attenuated' in the passage is closest in meaning to ----.",
       "options": [
         {
           "id": "a",
-          "text": "To attract tourists to their farms"
+          "text": "multiplied"
         },
         {
           "id": "b",
-          "text": "To reduce food prices directly"
+          "text": "solidified"
         },
         {
           "id": "c",
-          "text": "To increase pesticide use"
+          "text": "accelerated"
         },
         {
           "id": "d",
-          "text": "To make up for the loss of wildflower habitats"
+          "text": "weakened"
         },
         {
           "id": "e",
-          "text": "To keep parasitic mites away"
+          "text": "illuminated"
         }
       ],
       "correct": "d",
-      "explanation": "Yaban çiçeği habitatı kaybına karşı önlemdir."
+      "explanation": "'Attenuated' binlerce kilometre boyunca elektrik sinyallerinin zayıflamasını/azalmasını ('weakened') ifade eder."
     },
     {
       "position": 51,
       "category": "reading",
-      "group": "r2",
-      "passage": "Honeybees play a vital role in agriculture, as roughly one third of the food humans eat depends on pollination by insects. In recent years, however, beekeepers in many countries have reported unusually high colony losses. Researchers have identified several causes, including parasitic mites, pesticides, and the loss of wildflower habitats. No single factor explains the decline; rather, these pressures weaken the bees and make them more vulnerable to disease. To address the problem, some farmers now plant flower strips along their fields, and several governments have restricted the use of certain pesticides. Experts warn, though, that unless such measures are applied widely, food prices could rise.",
-      "question_text": "What do experts warn about?",
+      "group": "r3",
+      "passage": "The human gut microbiome—comprising trillions of bacteria, fungi, and viruses—plays a pivotal role in digesting complex dietary fibers that human enzymes cannot break down on their own. When gut microbes ferment these fibers, they produce short-chain fatty acids such as butyrate, which nourish intestinal lining cells and help regulate systemic inflammation. Diets low in plant fiber and high in ultra-processed foods can reduce microbial diversity, weakening the gut barrier and increasing susceptibility to metabolic disorders. Consequently, nutrition scientists increasingly emphasize diverse, fiber-rich whole foods not merely for caloric balance, but as essential fuel for beneficial microbial communities.",
+      "question_text": "According to the passage, how do gut microbes assist human digestion?",
       "options": [
         {
           "id": "a",
-          "text": "Food could become more expensive if the measures are not widely applied."
+          "text": "They prevent short-chain fatty acids from entering intestinal lining cells."
         },
         {
           "id": "b",
-          "text": "Wildflowers will disappear entirely."
+          "text": "They ferment complex plant fibers that human digestive enzymes cannot process independently."
         },
         {
           "id": "c",
-          "text": "Bees will soon become extinct everywhere."
+          "text": "They neutralize stomach acid so ultra-processed foods can be absorbed faster."
         },
         {
           "id": "d",
-          "text": "Governments will ban all pesticides."
+          "text": "They convert simple sugars directly into indigestible dietary fibers."
         },
         {
           "id": "e",
-          "text": "Beekeepers will stop producing honey."
+          "text": "They replace all human enzymes required for protein and fat breakdown."
         }
       ],
-      "correct": "a",
-      "explanation": "Son cümle: önlemler yaygınlaşmazsa gıda fiyatları artabilir."
+      "correct": "b",
+      "explanation": "İlk cümlede bağırsak mikrobiyomunun insan enzimlerinin tek başına parçalayamadığı karmaşık diyet liflerini sindirmede kilit rol oynadığı belirtilir."
     },
     {
       "position": 52,
       "category": "reading",
-      "group": "r2",
-      "passage": "Honeybees play a vital role in agriculture, as roughly one third of the food humans eat depends on pollination by insects. In recent years, however, beekeepers in many countries have reported unusually high colony losses. Researchers have identified several causes, including parasitic mites, pesticides, and the loss of wildflower habitats. No single factor explains the decline; rather, these pressures weaken the bees and make them more vulnerable to disease. To address the problem, some farmers now plant flower strips along their fields, and several governments have restricted the use of certain pesticides. Experts warn, though, that unless such measures are applied widely, food prices could rise.",
-      "question_text": "The word 'vulnerable' in the passage is closest in meaning to ----.",
+      "group": "r3",
+      "passage": "The human gut microbiome—comprising trillions of bacteria, fungi, and viruses—plays a pivotal role in digesting complex dietary fibers that human enzymes cannot break down on their own. When gut microbes ferment these fibers, they produce short-chain fatty acids such as butyrate, which nourish intestinal lining cells and help regulate systemic inflammation. Diets low in plant fiber and high in ultra-processed foods can reduce microbial diversity, weakening the gut barrier and increasing susceptibility to metabolic disorders. Consequently, nutrition scientists increasingly emphasize diverse, fiber-rich whole foods not merely for caloric balance, but as essential fuel for beneficial microbial communities.",
+      "question_text": "What role does butyrate play in the body according to the passage?",
       "options": [
         {
           "id": "a",
-          "text": "aggressive"
+          "text": "It feeds cells lining the intestine and helps modulate inflammation throughout the body."
         },
         {
           "id": "b",
-          "text": "numerous"
+          "text": "It increases susceptibility to metabolic disorders in healthy adults."
         },
         {
           "id": "c",
-          "text": "resistant"
+          "text": "It breaks down the intestinal barrier during periods of dietary fasting."
         },
         {
           "id": "d",
-          "text": "easily harmed"
+          "text": "It lowers microbial diversity when people consume fiber-rich whole foods."
         },
         {
           "id": "e",
-          "text": "valuable"
+          "text": "It prevents beneficial bacteria from fermenting plant fibers."
         }
       ],
-      "correct": "d",
-      "explanation": "vulnerable = zarar görmeye açık."
+      "correct": "a",
+      "explanation": "Parçada bütirat gibi kısa zincirli yağ asitlerinin bağırsak iç yüzey hücrelerini beslediği ve sistemik iltihaplanmayı düzenlemeye yardımcı olduğu yazmaktadır."
     },
     {
       "position": 53,
       "category": "reading",
       "group": "r3",
-      "passage": "Public libraries, once seen mainly as places to borrow books, are reinventing themselves for the digital age. Many now lend e-books and audiobooks, offer free internet access, and run workshops on skills such as coding and job-hunting. Critics argued that the spread of online information would make libraries obsolete, but visitor numbers in several countries have in fact risen. Librarians attribute this to the fact that libraries provide something the internet cannot: a quiet, shared space open to everyone, regardless of income. Nevertheless, budget cuts threaten this role, and some branches have been forced to reduce their opening hours.",
-      "question_text": "What is the main idea of the passage?",
+      "passage": "The human gut microbiome—comprising trillions of bacteria, fungi, and viruses—plays a pivotal role in digesting complex dietary fibers that human enzymes cannot break down on their own. When gut microbes ferment these fibers, they produce short-chain fatty acids such as butyrate, which nourish intestinal lining cells and help regulate systemic inflammation. Diets low in plant fiber and high in ultra-processed foods can reduce microbial diversity, weakening the gut barrier and increasing susceptibility to metabolic disorders. Consequently, nutrition scientists increasingly emphasize diverse, fiber-rich whole foods not merely for caloric balance, but as essential fuel for beneficial microbial communities.",
+      "question_text": "It can be inferred from the passage that a diet heavy in ultra-processed foods may ----.",
       "options": [
         {
           "id": "a",
-          "text": "Libraries have been replaced entirely by the internet."
+          "text": "boost butyrate production without requiring any plant fiber"
         },
         {
           "id": "b",
-          "text": "Coding is the most important service libraries offer."
+          "text": "protect individuals against metabolic disorders by simplifying digestion"
         },
         {
           "id": "c",
-          "text": "Library budgets have increased in recent years."
+          "text": "diminish gut microbial variety and compromise intestinal barrier integrity"
         },
         {
           "id": "d",
-          "text": "Libraries are adapting to the digital age and remain valued, although funding is a concern."
+          "text": "provide optimal fuel for beneficial gut bacteria"
         },
         {
           "id": "e",
-          "text": "Only wealthy people use libraries today."
+          "text": "strengthen the gut lining by eliminating viral and fungal populations"
         }
       ],
-      "correct": "d",
-      "explanation": "Parça uyum sağlayan ama bütçe sorunu yaşayan kütüphaneleri anlatır."
+      "correct": "c",
+      "explanation": "Lif oranı düşük ve aşırı işlenmiş gıdalarca zengin diyetlerin mikrobiyal çeşitliliği azaltıp bağırsak bariyerini zayıflattığı belirtilmektedir."
     },
     {
       "position": 54,
       "category": "reading",
       "group": "r3",
-      "passage": "Public libraries, once seen mainly as places to borrow books, are reinventing themselves for the digital age. Many now lend e-books and audiobooks, offer free internet access, and run workshops on skills such as coding and job-hunting. Critics argued that the spread of online information would make libraries obsolete, but visitor numbers in several countries have in fact risen. Librarians attribute this to the fact that libraries provide something the internet cannot: a quiet, shared space open to everyone, regardless of income. Nevertheless, budget cuts threaten this role, and some branches have been forced to reduce their opening hours.",
-      "question_text": "According to librarians, why have visitor numbers risen?",
+      "passage": "The human gut microbiome—comprising trillions of bacteria, fungi, and viruses—plays a pivotal role in digesting complex dietary fibers that human enzymes cannot break down on their own. When gut microbes ferment these fibers, they produce short-chain fatty acids such as butyrate, which nourish intestinal lining cells and help regulate systemic inflammation. Diets low in plant fiber and high in ultra-processed foods can reduce microbial diversity, weakening the gut barrier and increasing susceptibility to metabolic disorders. Consequently, nutrition scientists increasingly emphasize diverse, fiber-rich whole foods not merely for caloric balance, but as essential fuel for beneficial microbial communities.",
+      "question_text": "Why do nutrition scientists recommend diverse, fiber-rich whole foods?",
       "options": [
         {
           "id": "a",
-          "text": "Libraries offer a free, shared space that the internet cannot provide."
+          "text": "They prevent short-chain fatty acids from forming in the colon."
         },
         {
           "id": "b",
-          "text": "Online information has become unreliable."
+          "text": "They reduce microbial diversity to a single dominant bacterial strain."
         },
         {
           "id": "c",
-          "text": "Libraries have extended their opening hours."
+          "text": "They contain zero calories while completely halting fermentation."
         },
         {
           "id": "d",
-          "text": "Libraries now charge lower fees than bookshops."
+          "text": "They serve as vital nourishment for health-supporting gut microbes beyond basic calorie needs."
         },
         {
           "id": "e",
-          "text": "Schools require students to visit them."
+          "text": "They eliminate the need for human digestive enzymes in the small intestine."
         }
       ],
-      "correct": "a",
-      "explanation": "Kütüphaneler internetin sunamayacağı ortak bir alan sağlar."
+      "correct": "d",
+      "explanation": "Son cümlede beslenme bilimcilerin çeşitlilik içeren lifli tam gıdaları yalnızca kalori dengesi için değil, faydalı mikrobiyal toplulukların temel yakıtı olarak vurguladığı belirtilir."
     },
     {
       "position": 55,
       "category": "reading",
-      "group": "r3",
-      "passage": "Public libraries, once seen mainly as places to borrow books, are reinventing themselves for the digital age. Many now lend e-books and audiobooks, offer free internet access, and run workshops on skills such as coding and job-hunting. Critics argued that the spread of online information would make libraries obsolete, but visitor numbers in several countries have in fact risen. Librarians attribute this to the fact that libraries provide something the internet cannot: a quiet, shared space open to everyone, regardless of income. Nevertheless, budget cuts threaten this role, and some branches have been forced to reduce their opening hours.",
-      "question_text": "Critics believed that the spread of online information would ----.",
+      "group": "r4",
+      "passage": "In behavioral psychology, confirmation bias describes the tendency to search for, interpret, and recall information in ways that reinforce preexisting beliefs while discounting contradictory evidence. Even highly trained analysts are not immune to this cognitive shortcut, particularly under tight deadlines or organizational pressure to validate a preferred strategy. To counteract confirmation bias, intelligence agencies and corporate decision-makers increasingly rely on structured analytical techniques such as 'red teaming,' in which an independent group is tasked with challenging core assumptions and constructing alternative explanations before final commitments are made.",
+      "question_text": "What is confirmation bias according to the passage?",
       "options": [
         {
           "id": "a",
-          "text": "increase library budgets"
+          "text": "The inclination to favor evidence supporting existing views while overlooking conflicting facts"
         },
         {
           "id": "b",
-          "text": "improve library services"
+          "text": "The deliberate falsification of data by analysts working under tight deadlines"
         },
         {
           "id": "c",
-          "text": "encourage more reading"
+          "text": "The inability of organizations to make decisions without external consultants"
         },
         {
           "id": "d",
-          "text": "make libraries unnecessary"
+          "text": "A statistical error caused by using overly large research samples"
         },
         {
           "id": "e",
-          "text": "reduce internet access"
+          "text": "The tendency to reject all prior beliefs whenever new information appears"
         }
       ],
-      "correct": "d",
-      "explanation": "obsolete = modası geçmiş / gereksiz."
+      "correct": "a",
+      "explanation": "İlk cümlede doğrulama yanlılığının mevcut inançları pekiştiren bilgileri arayıp yorumlama ve çelişkili kanıtları göz ardı etme eğilimi olduğu tanımlanır."
     },
     {
       "position": 56,
       "category": "reading",
-      "group": "r3",
-      "passage": "Public libraries, once seen mainly as places to borrow books, are reinventing themselves for the digital age. Many now lend e-books and audiobooks, offer free internet access, and run workshops on skills such as coding and job-hunting. Critics argued that the spread of online information would make libraries obsolete, but visitor numbers in several countries have in fact risen. Librarians attribute this to the fact that libraries provide something the internet cannot: a quiet, shared space open to everyone, regardless of income. Nevertheless, budget cuts threaten this role, and some branches have been forced to reduce their opening hours.",
-      "question_text": "Which of the following is NOT mentioned as a service of modern libraries?",
+      "group": "r4",
+      "passage": "In behavioral psychology, confirmation bias describes the tendency to search for, interpret, and recall information in ways that reinforce preexisting beliefs while discounting contradictory evidence. Even highly trained analysts are not immune to this cognitive shortcut, particularly under tight deadlines or organizational pressure to validate a preferred strategy. To counteract confirmation bias, intelligence agencies and corporate decision-makers increasingly rely on structured analytical techniques such as 'red teaming,' in which an independent group is tasked with challenging core assumptions and constructing alternative explanations before final commitments are made.",
+      "question_text": "When are even experienced analysts particularly vulnerable to confirmation bias?",
       "options": [
         {
           "id": "a",
-          "text": "Lending e-books"
+          "text": "When independent teams challenge their assumptions early in a project"
         },
         {
           "id": "b",
-          "text": "Selling second-hand books"
+          "text": "When they have unlimited time to review contradictory datasets"
         },
         {
           "id": "c",
-          "text": "Running job-hunting workshops"
+          "text": "When no preferred strategy has been proposed by leadership"
         },
         {
           "id": "d",
-          "text": "Running coding workshops"
+          "text": "When facing strict time constraints or institutional pressure to support a favored plan"
         },
         {
           "id": "e",
-          "text": "Offering free internet access"
+          "text": "When they rely exclusively on structured analytical techniques"
         }
       ],
-      "correct": "b",
-      "explanation": "İkinci el kitap satışı parçada geçmez."
+      "correct": "d",
+      "explanation": "İkinci cümlede son derece eğitimli analistlerin bile özellikle sıkı teslim tarihleri veya tercih edilen bir stratejiyi doğrulama baskısı altında bu eğilimden muaf olmadığı belirtilir."
     },
     {
       "position": 57,
       "category": "reading",
-      "group": "r3",
-      "passage": "Public libraries, once seen mainly as places to borrow books, are reinventing themselves for the digital age. Many now lend e-books and audiobooks, offer free internet access, and run workshops on skills such as coding and job-hunting. Critics argued that the spread of online information would make libraries obsolete, but visitor numbers in several countries have in fact risen. Librarians attribute this to the fact that libraries provide something the internet cannot: a quiet, shared space open to everyone, regardless of income. Nevertheless, budget cuts threaten this role, and some branches have been forced to reduce their opening hours.",
-      "question_text": "It can be understood from the passage that budget cuts ----.",
+      "group": "r4",
+      "passage": "In behavioral psychology, confirmation bias describes the tendency to search for, interpret, and recall information in ways that reinforce preexisting beliefs while discounting contradictory evidence. Even highly trained analysts are not immune to this cognitive shortcut, particularly under tight deadlines or organizational pressure to validate a preferred strategy. To counteract confirmation bias, intelligence agencies and corporate decision-makers increasingly rely on structured analytical techniques such as 'red teaming,' in which an independent group is tasked with challenging core assumptions and constructing alternative explanations before final commitments are made.",
+      "question_text": "What is the primary function of 'red teaming' as described in the passage?",
       "options": [
         {
           "id": "a",
-          "text": "have led to new digital services"
+          "text": "To filter out contradictory evidence before executives review a proposal"
         },
         {
           "id": "b",
-          "text": "have increased visitor numbers"
+          "text": "To confirm that management's initial strategy requires no modification"
         },
         {
           "id": "c",
-          "text": "may limit the public role of libraries"
+          "text": "To replace human analysts with automated forecasting algorithms"
         },
         {
           "id": "d",
-          "text": "are supported by librarians"
+          "text": "To speed up final decisions by bypassing critical review stages"
         },
         {
           "id": "e",
-          "text": "have made libraries obsolete"
+          "text": "To have an independent group question foundational assumptions and propose rival interpretations"
         }
       ],
-      "correct": "c",
-      "explanation": "Bütçe kesintileri çalışma saatlerini azaltarak bu rolü tehdit eder."
+      "correct": "e",
+      "explanation": "Son cümlede 'red teaming' yönteminde bağımsız bir grubun temel varsayımları sorgulamak ve alternatif açıklamalar geliştirmekle görevlendirildiği ifade edilir."
     },
     {
       "position": 58,
       "category": "reading",
       "group": "r4",
-      "passage": "The Silk Road was not a single road but a network of trade routes that linked China with the Mediterranean for more than a thousand years. Merchants rarely travelled the entire distance; instead, goods passed through many hands, with each trader selling to the next. Besides silk, caravans carried spices, glassware, and precious metals. Just as importantly, the routes carried ideas: Buddhism spread from India to East Asia, and paper-making techniques reached the Islamic world and later Europe. The network declined when sea routes became cheaper and safer, but its cultural legacy endures in the cities that grew prosperous along its path.",
-      "question_text": "What is the main idea of the passage?",
+      "passage": "In behavioral psychology, confirmation bias describes the tendency to search for, interpret, and recall information in ways that reinforce preexisting beliefs while discounting contradictory evidence. Even highly trained analysts are not immune to this cognitive shortcut, particularly under tight deadlines or organizational pressure to validate a preferred strategy. To counteract confirmation bias, intelligence agencies and corporate decision-makers increasingly rely on structured analytical techniques such as 'red teaming,' in which an independent group is tasked with challenging core assumptions and constructing alternative explanations before final commitments are made.",
+      "question_text": "Which statement best summarizes the author's perspective on overcoming confirmation bias?",
       "options": [
         {
           "id": "a",
-          "text": "The Silk Road was a trade network that also spread ideas and left a lasting legacy."
+          "text": "Confirmation bias disappears naturally once analysts gain several years of experience."
         },
         {
           "id": "b",
-          "text": "The Silk Road is still the main trade route today."
+          "text": "Contradictory evidence rarely improves the quality of strategic decisions."
         },
         {
           "id": "c",
-          "text": "The Silk Road was a single paved road across Asia."
+          "text": "Organizations should avoid questioning core assumptions so projects stay on schedule."
         },
         {
           "id": "d",
-          "text": "Sea routes were always more dangerous than land routes."
+          "text": "Structured analytical techniques work only in intelligence agencies and fail in business."
         },
         {
           "id": "e",
-          "text": "Silk was the only product traded along the routes."
+          "text": "Professional expertise alone is insufficient; deliberate institutional safeguards are needed to test assumptions."
         }
       ],
-      "correct": "a",
-      "explanation": "Parça ticaret ağını, fikir aktarımını ve kalıcı mirası anlatır."
+      "correct": "e",
+      "explanation": "Uzman analistlerin dahi bu eğilime kapılabileceği ve bunu dengelemek için yapılandırılmış kurumsal yöntemlerin gerektiği vurgulanmaktadır."
     },
     {
       "position": 59,
       "category": "reading",
-      "group": "r4",
-      "passage": "The Silk Road was not a single road but a network of trade routes that linked China with the Mediterranean for more than a thousand years. Merchants rarely travelled the entire distance; instead, goods passed through many hands, with each trader selling to the next. Besides silk, caravans carried spices, glassware, and precious metals. Just as importantly, the routes carried ideas: Buddhism spread from India to East Asia, and paper-making techniques reached the Islamic world and later Europe. The network declined when sea routes became cheaper and safer, but its cultural legacy endures in the cities that grew prosperous along its path.",
-      "question_text": "According to the passage, goods on the Silk Road usually ----.",
+      "group": "r5",
+      "passage": "Ancient Roman concrete—used in harbors, breakwaters, and monumental domes such as the Pantheon—has proven remarkably durable over two millennia, outlasting many modern Portland cement structures. Recent microscopic and chemical analyses reveal that Roman builders mixed quicklime with volcanic ash and seawater, triggering reactions that grew interlocking crystals of aluminous tobermorite inside the mortar. Rather than weakening when exposed to marine waves, seawater percolating through microscopic cracks dissolved remaining lime inclusions and recrystallized new minerals, effectively self-healing fractures and strengthening the concrete over time.",
+      "question_text": "What makes ancient Roman marine concrete superior in longevity to many modern concretes?",
       "options": [
         {
           "id": "a",
-          "text": "were transported exclusively by sea"
+          "text": "It hardens instantly underwater without any chemical crystallization."
         },
         {
           "id": "b",
-          "text": "were produced only in the Mediterranean"
+          "text": "Chemical reactions with seawater form interlocking minerals that seal cracks and reinforce the structure."
         },
         {
           "id": "c",
-          "text": "were carried by one merchant the whole way"
+          "text": "It was mixed exclusively with distilled rainwater rather than seawater."
         },
         {
           "id": "d",
-          "text": "were exchanged only for silk"
+          "text": "It completely prevents seawater from ever entering microscopic pores."
         },
         {
           "id": "e",
-          "text": "changed hands several times before reaching their destination"
+          "text": "It contains steel reinforcement bars coated in waterproof volcanic resin."
         }
       ],
-      "correct": "e",
-      "explanation": "Mallar çok kişinin elinden geçerdi."
+      "correct": "b",
+      "explanation": "Parçada deniz suyunun mikro çatlaklardan sızarak kalan kireci çözüp yeni mineraller kristalleştirdiği ve çatlakları kendi kendine onararak betonu güçlendirdiği anlatılır."
     },
     {
       "position": 60,
       "category": "reading",
-      "group": "r4",
-      "passage": "The Silk Road was not a single road but a network of trade routes that linked China with the Mediterranean for more than a thousand years. Merchants rarely travelled the entire distance; instead, goods passed through many hands, with each trader selling to the next. Besides silk, caravans carried spices, glassware, and precious metals. Just as importantly, the routes carried ideas: Buddhism spread from India to East Asia, and paper-making techniques reached the Islamic world and later Europe. The network declined when sea routes became cheaper and safer, but its cultural legacy endures in the cities that grew prosperous along its path.",
-      "question_text": "Which of the following spread along the routes?",
+      "group": "r5",
+      "passage": "Ancient Roman concrete—used in harbors, breakwaters, and monumental domes such as the Pantheon—has proven remarkably durable over two millennia, outlasting many modern Portland cement structures. Recent microscopic and chemical analyses reveal that Roman builders mixed quicklime with volcanic ash and seawater, triggering reactions that grew interlocking crystals of aluminous tobermorite inside the mortar. Rather than weakening when exposed to marine waves, seawater percolating through microscopic cracks dissolved remaining lime inclusions and recrystallized new minerals, effectively self-healing fractures and strengthening the concrete over time.",
+      "question_text": "According to the passage, which ingredients were combined by Roman builders to create this durable mortar?",
       "options": [
         {
           "id": "a",
-          "text": "Buddhism"
+          "text": "Crushed marble, tree resin, and river silt"
         },
         {
           "id": "b",
-          "text": "Steam engines"
+          "text": "Sandstone dust, sea salt, and melted lead"
         },
         {
           "id": "c",
-          "text": "Rubber plantations"
+          "text": "Clay bricks, iron filings, and heated bitumen"
         },
         {
           "id": "d",
-          "text": "Electricity"
+          "text": "Quicklime, volcanic ash, and seawater"
         },
         {
           "id": "e",
-          "text": "Printing presses"
+          "text": "Portland cement, crushed granite, and freshwater"
         }
       ],
-      "correct": "a",
-      "explanation": "Budizm Hindistan'dan Doğu Asya'ya yayıldı."
+      "correct": "d",
+      "explanation": "İkinci cümlede Romalı ustaların sönmemiş kireci (quicklime), volkanik külü ve deniz suyunu karıştırdıkları açıkça belirtilir."
     },
     {
       "position": 61,
       "category": "reading",
-      "group": "r4",
-      "passage": "The Silk Road was not a single road but a network of trade routes that linked China with the Mediterranean for more than a thousand years. Merchants rarely travelled the entire distance; instead, goods passed through many hands, with each trader selling to the next. Besides silk, caravans carried spices, glassware, and precious metals. Just as importantly, the routes carried ideas: Buddhism spread from India to East Asia, and paper-making techniques reached the Islamic world and later Europe. The network declined when sea routes became cheaper and safer, but its cultural legacy endures in the cities that grew prosperous along its path.",
-      "question_text": "Why did the network decline?",
+      "group": "r5",
+      "passage": "Ancient Roman concrete—used in harbors, breakwaters, and monumental domes such as the Pantheon—has proven remarkably durable over two millennia, outlasting many modern Portland cement structures. Recent microscopic and chemical analyses reveal that Roman builders mixed quicklime with volcanic ash and seawater, triggering reactions that grew interlocking crystals of aluminous tobermorite inside the mortar. Rather than weakening when exposed to marine waves, seawater percolating through microscopic cracks dissolved remaining lime inclusions and recrystallized new minerals, effectively self-healing fractures and strengthening the concrete over time.",
+      "question_text": "How does seawater affect ancient Roman harbor concrete according to recent findings?",
       "options": [
         {
           "id": "a",
-          "text": "Silk was no longer fashionable."
+          "text": "It dissolves the Pantheon's dome whenever humidity rises."
         },
         {
           "id": "b",
-          "text": "Cities along the path became poor."
+          "text": "It washes away volcanic ash within a few decades of submersion."
         },
         {
           "id": "c",
-          "text": "Sea routes became cheaper and safer."
+          "text": "It prevents aluminous tobermorite crystals from interlocking."
         },
         {
           "id": "d",
-          "text": "Merchants stopped trading with China."
+          "text": "It causes rapid structural collapse similar to modern cement."
         },
         {
           "id": "e",
-          "text": "Paper replaced all other goods."
+          "text": "It promotes mineral recrystallization inside tiny fractures instead of eroding the material."
         }
       ],
-      "correct": "c",
-      "explanation": "Deniz yolları daha ucuz ve güvenli hale geldi."
+      "correct": "e",
+      "explanation": "Deniz dalgalarına maruz kaldığında zayıflamak yerine mikro çatlaklardan sızan deniz suyunun mineral yeniden kristalleşmesini tetiklediği ifade edilmektedir."
     },
     {
       "position": 62,
       "category": "reading",
-      "group": "r4",
-      "passage": "The Silk Road was not a single road but a network of trade routes that linked China with the Mediterranean for more than a thousand years. Merchants rarely travelled the entire distance; instead, goods passed through many hands, with each trader selling to the next. Besides silk, caravans carried spices, glassware, and precious metals. Just as importantly, the routes carried ideas: Buddhism spread from India to East Asia, and paper-making techniques reached the Islamic world and later Europe. The network declined when sea routes became cheaper and safer, but its cultural legacy endures in the cities that grew prosperous along its path.",
-      "question_text": "The word 'endures' in the passage is closest in meaning to ----.",
+      "group": "r5",
+      "passage": "Ancient Roman concrete—used in harbors, breakwaters, and monumental domes such as the Pantheon—has proven remarkably durable over two millennia, outlasting many modern Portland cement structures. Recent microscopic and chemical analyses reveal that Roman builders mixed quicklime with volcanic ash and seawater, triggering reactions that grew interlocking crystals of aluminous tobermorite inside the mortar. Rather than weakening when exposed to marine waves, seawater percolating through microscopic cracks dissolved remaining lime inclusions and recrystallized new minerals, effectively self-healing fractures and strengthening the concrete over time.",
+      "question_text": "The word 'percolating' in the passage is closest in meaning to ----.",
       "options": [
         {
           "id": "a",
-          "text": "changes completely"
+          "text": "evaporating"
         },
         {
           "id": "b",
-          "text": "expands quickly"
+          "text": "bouncing"
         },
         {
           "id": "c",
-          "text": "disappears"
+          "text": "freezing"
         },
         {
           "id": "d",
-          "text": "suffers"
+          "text": "seeping"
         },
         {
           "id": "e",
-          "text": "continues to exist"
+          "text": "condensing"
         }
       ],
-      "correct": "e",
-      "explanation": "endure = varlığını sürdürmek."
+      "correct": "d",
+      "explanation": "Mikroskobik çatlaklardan yavaşça sızan deniz suyunu anlatan 'percolating' sözcüğü 'seeping' (sızan) ile eş anlamlıdır."
     },
     {
       "position": 63,
       "category": "dialogue",
       "group": null,
       "passage": null,
-      "question_text": "A: I'm sorry I'm late. The traffic was terrible.\nB: ----",
+      "question_text": "Emre: Our API response times spiked every evening around eight o'clock, even though CPU usage stayed below forty percent.\nZeynep: ----\nEmre: Good catch—let me inspect the database connection pool metrics during that window.",
       "options": [
         {
           "id": "a",
-          "text": "Thanks, I'd love to come."
+          "text": "Low CPU usage means users are experiencing zero latency."
         },
         {
           "id": "b",
-          "text": "I am not agree with you."
+          "text": "That sounds like lock contention or exhausted database connections rather than a compute bottleneck."
         },
         {
           "id": "c",
-          "text": "The traffic was your fault, so you pay."
+          "text": "Evening traffic spikes never affect response latency in web services."
         },
         {
           "id": "d",
-          "text": "Yes, I will be late too."
+          "text": "Database connection pools automatically reset every five seconds anyway."
         },
         {
           "id": "e",
-          "text": "Don't worry; we've only just started."
+          "text": "You should double the CPU cores immediately without checking any logs."
         }
       ],
-      "correct": "e",
-      "explanation": "Özre uygun, nazik karşılık."
+      "correct": "b",
+      "explanation": "Emre'nin 'İyi yakaladın—o zaman aralığındaki veritabanı bağlantı havuzu metriklerini inceleyeyim' demesi, Zeynep'in işlemci darboğazı yerine kilit çekişmesi veya tükenen veritabanı bağlantıları ihtimalini öne sürmesiyle örtüşür."
     },
     {
       "position": 64,
       "category": "dialogue",
       "group": null,
       "passage": null,
-      "question_text": "A: Would you mind if I opened the window?\nB: ----",
+      "question_text": "Dr. Demir: Why did the ethics board ask us to revise the informed consent form before recruiting participants?\nLevent: ----\nDr. Demir: Makes sense—let's rewrite the risk section in plain, everyday language.",
       "options": [
         {
           "id": "a",
-          "text": "No, it was not opened by me."
+          "text": "Participants are not allowed to read the form before signing it."
         },
         {
           "id": "b",
-          "text": "You are welcome, thanks."
+          "text": "Informed consent forms are supposed to be written exclusively in Latin."
         },
         {
           "id": "c",
-          "text": "I opened it last week."
+          "text": "They felt the medical jargon made it hard for lay volunteers to understand potential side effects."
         },
         {
           "id": "d",
-          "text": "Yes, I'd like a cup of tea."
+          "text": "Ethics boards never review recruitment documents for clinical surveys."
         },
         {
           "id": "e",
-          "text": "Not at all; it's quite stuffy in here."
+          "text": "The board wants us to remove all mention of potential side effects."
         }
       ],
-      "correct": "e",
-      "explanation": "Would you mind...? sorusuna 'Not at all' izin verir."
+      "correct": "c",
+      "explanation": "Dr. Demir'in risk bölümünü sade günlük dille yeniden yazma kararı, kurulun tıbbi jargonu sıradan gönüllüler için anlaşılması güç bulmasıyla doğrudan bağlantılıdır."
     },
     {
       "position": 65,
       "category": "dialogue",
       "group": null,
       "passage": null,
-      "question_text": "A: Do you think we should postpone the launch until next month?\nB: ----",
+      "question_text": "Nihan: We're debating whether to plant fast-growing non-native pines or slower native oaks on the hillside restoration site.\nOkan: ----\nNihan: True—supporting local pollinators and long-term soil stability matters more than quick canopy cover.",
       "options": [
         {
           "id": "a",
-          "text": "I will launch it yesterday."
+          "text": "Soil stability is unaffected by root depth or tree species."
         },
         {
           "id": "b",
-          "text": "The month has thirty days."
+          "text": "Non-native pines always improve native biodiversity faster than indigenous trees."
         },
         {
           "id": "c",
-          "text": "Yes, it was launched last month."
+          "text": "Pollinators avoid native oak woodlands throughout spring and summer."
         },
         {
           "id": "d",
-          "text": "I'd rather not; the market conditions may change by then."
+          "text": "Restoration projects should never consider long-term ecological resilience."
         },
         {
           "id": "e",
-          "text": "No, we should postpone it."
+          "text": "Native oaks take longer to mature, but they sustain far richer local wildlife and resist regional pests better."
         }
       ],
-      "correct": "d",
-      "explanation": "Görüşe uygun, gerekçeli yanıt."
+      "correct": "e",
+      "explanation": "Nihan'ın yerel tozlayıcıları ve uzun vadeli toprak istikrarını desteklemenin hızlı örtüden daha önemli olduğunu kabul etmesi, Okan'ın yerli meşelerin yerel yaban hayatını desteklediğini vurgulamasına dayanır."
     },
     {
       "position": 66,
       "category": "dialogue",
       "group": null,
       "passage": null,
-      "question_text": "A: How long have you been learning Spanish?\nB: ----",
+      "question_text": "Kerim: I've been translating these legal contracts word for word, yet the resulting English sentences sound unnatural.\nMelis: ----\nKerim: I see—so I should look up standard common-law equivalents rather than mirroring Turkish syntax.",
       "options": [
         {
           "id": "a",
-          "text": "Since two years ago, I'm learning."
+          "text": "Unnatural phrasing makes contracts legally binding across jurisdictions."
         },
         {
           "id": "b",
-          "text": "Next year, I will."
+          "text": "You should avoid consulting legal dictionaries when translating contracts."
         },
         {
           "id": "c",
-          "text": "Spanish is spoken in Spain."
+          "text": "Legal translation requires conveying functional legal meaning using established target-language conventions, not literal structure."
         },
         {
           "id": "d",
-          "text": "For about two years now."
+          "text": "English legal contracts share identical sentence order with Turkish statutes."
         },
         {
           "id": "e",
-          "text": "I learned it yesterday."
+          "text": "Word-for-word translation is always preferred by international courts."
         }
       ],
-      "correct": "d",
-      "explanation": "How long sorusuna süre belirten for ile cevap."
+      "correct": "c",
+      "explanation": "Kerim'in Türkçe sözdizimini birebir yansıtmak yerine standart karşılıklara bakması gerektiğini anlaması, Melis'in işlevsel hukuki anlam ve hedef dil gelenekleri vurgusuyla örtüşür."
     },
     {
       "position": 67,
       "category": "dialogue",
       "group": null,
       "passage": null,
-      "question_text": "A: I can't decide whether to take the job in another city.\nB: ----",
+      "question_text": "Pınar: Our museum's new audio guide has high download numbers, yet visitors rarely listen past the first three exhibits.\nCem: ----\nPınar: Good idea—shortening each segment to ninety seconds and tying it to a visual detail could hold their attention.",
       "options": [
         {
           "id": "a",
-          "text": "The city is the capital."
+          "text": "High download numbers prove that everyone finishes the entire tour."
         },
         {
           "id": "b",
-          "text": "It's a big decision; why not list the pros and cons?"
+          "text": "Visual details distract visitors from looking at museum artifacts."
         },
         {
           "id": "c",
-          "text": "I don't take any job."
+          "text": "Visitors prefer thirty-minute lectures for every single painting in a gallery."
         },
         {
           "id": "d",
-          "text": "Yes, I can decide whether it is."
+          "text": "The narrations might be too long and academic; people get fatigued standing in front of one display for five minutes."
         },
         {
           "id": "e",
-          "text": "You decided it yesterday, didn't you?"
+          "text": "We should make each recording twice as long to provide more dates."
         }
       ],
-      "correct": "b",
-      "explanation": "Tavsiye niteliğinde uygun yanıt."
+      "correct": "d",
+      "explanation": "Pınar'ın her bölümü 90 saniyeye indirme fikrini benimsemesi, Cem'in anlatımların fazla uzun ve akademik olup ziyaretçileri yorduğu tespitine yanıt verir."
     },
     {
       "position": 68,
       "category": "close_meaning",
       "group": null,
       "passage": null,
-      "question_text": "Not a single student failed the exam.",
+      "question_text": "Not until independent auditors verified the supply chain records did the retailer receive sustainability certification.",
       "options": [
         {
           "id": "a",
-          "text": "All the students passed the exam."
+          "text": "Independent auditors verified the supply chain records long after the retailer received sustainability certification."
         },
         {
           "id": "b",
-          "text": "A few students did not take the exam."
+          "text": "The retailer obtained sustainability certification only after independent auditors confirmed its supply chain records."
         },
         {
           "id": "c",
-          "text": "Most students failed the exam."
+          "text": "The retailer was denied sustainability certification even though independent auditors approved its records."
         },
         {
           "id": "d",
-          "text": "Only one student passed the exam."
+          "text": "Independent auditors refused to verify the supply chain records until certification expired."
         },
         {
           "id": "e",
-          "text": "Some students failed, but not all."
+          "text": "Sustainability certification is granted automatically without reviewing supply chain records."
         }
       ],
-      "correct": "a",
-      "explanation": "Not a single = hiçbiri; yani hepsi geçti."
+      "correct": "b",
+      "explanation": "'Not until X did Y' (X olana dek Y olmadı / ancak X olduktan sonra Y oldu) devrik yapısı B seçeneğinde 'Y only after X' ile birebir eşleşir."
     },
     {
       "position": 69,
       "category": "close_meaning",
       "group": null,
       "passage": null,
-      "question_text": "She is too tired to continue working.",
+      "question_text": "Despite offering lower upfront installation costs, air-source heat pumps lose efficiency in sub-zero climates compared with ground-source systems.",
       "options": [
         {
           "id": "a",
-          "text": "She is not tired, so she continues."
+          "text": "Although air-source heat pumps are cheaper to install initially, they perform less efficiently in freezing weather than ground-source alternatives."
         },
         {
           "id": "b",
-          "text": "She is so tired that she cannot continue working."
+          "text": "Air-source heat pumps are more expensive upfront because they excel in sub-zero climates."
         },
         {
           "id": "c",
-          "text": "She continues working because she is tired."
+          "text": "Ground-source heat pumps cost less to install initially and lose efficiency faster in sub-zero weather than air-source models."
         },
         {
           "id": "d",
-          "text": "She continues working although she is tired."
+          "text": "Both air-source and ground-source heat pumps operate at identical efficiency regardless of freezing temperatures."
         },
         {
           "id": "e",
-          "text": "She is tired enough to continue working."
+          "text": "In freezing climates, air-source heat pumps outperform ground-source systems despite higher installation costs."
         }
       ],
-      "correct": "b",
-      "explanation": "too ... to = o kadar ... ki yapamaz."
+      "correct": "a",
+      "explanation": "'Despite offering lower upfront installation costs' ('Although ... are cheaper to install initially') ve 'lose efficiency in sub-zero climates compared with...' A seçeneğinde tam karşılığını bulur."
     },
     {
       "position": 70,
       "category": "close_meaning",
       "group": null,
       "passage": null,
-      "question_text": "He would rather stay at home than go out tonight.",
+      "question_text": "The more frequently a language learner encounters new vocabulary in varied contexts, the more effortlessly those words transition into active use.",
       "options": [
         {
           "id": "a",
-          "text": "He is not allowed to go out tonight."
+          "text": "Active vocabulary grows only when learners avoid meeting new words more than once."
         },
         {
           "id": "b",
-          "text": "He prefers staying at home to going out tonight."
+          "text": "Encountering new vocabulary in varied contexts prevents learners from ever using the words actively."
         },
         {
           "id": "c",
-          "text": "He prefers going out to staying at home."
+          "text": "Learners acquire active vocabulary most effortlessly when they memorize isolated word lists without context."
         },
         {
           "id": "d",
-          "text": "He must stay at home tonight."
+          "text": "Varied contexts confuse language learners and slow down the transition to active word usage."
         },
         {
           "id": "e",
-          "text": "He has to go out although he wants to stay."
+          "text": "Repeated exposure to new words across diverse contexts makes it easier for learners to use them actively."
         }
       ],
-      "correct": "b",
-      "explanation": "would rather A than B = B yerine A'yı tercih eder."
+      "correct": "e",
+      "explanation": "'The more ..., the more ...' orantı cümlesi E seçeneğinde anlam kaybı olmadan sadeleştirilmiştir."
     },
     {
       "position": 71,
       "category": "close_meaning",
       "group": null,
       "passage": null,
-      "question_text": "Hardly had the lecture begun when the fire alarm went off.",
+      "question_text": "Were coastal municipalities to restore mangrove forests along estuaries, storm surge damage during tropical cyclones would decline substantially.",
       "options": [
         {
           "id": "a",
-          "text": "The alarm went off long before the lecture."
+          "text": "Tropical cyclones prevent coastal municipalities from planting mangroves in estuaries."
         },
         {
           "id": "b",
-          "text": "The lecture was cancelled before it began."
+          "text": "Restoring mangrove forests along estuaries increases storm surge damage whenever tropical cyclones strike."
         },
         {
           "id": "c",
-          "text": "The alarm went off only at the end of the lecture."
+          "text": "If coastal municipalities rehabilitated mangrove forests in estuaries, destructive storm surges from tropical cyclones would be greatly reduced."
         },
         {
           "id": "d",
-          "text": "The fire alarm went off as soon as the lecture began."
+          "text": "Coastal municipalities have already restored all estuary mangroves, eliminating storm surge damage permanently."
         },
         {
           "id": "e",
-          "text": "The lecture began after the alarm went off."
+          "text": "Storm surge damage would remain unchanged even if coastal municipalities restored estuary mangroves."
         }
       ],
-      "correct": "d",
-      "explanation": "Hardly...when = ...ar ...maz."
+      "correct": "c",
+      "explanation": "Devrik Type 2 koşul yapısı ('Were + subject + to V1 ..., would V1') C seçeneğinde 'If + Past Simple ..., would + V1' biçiminde doğru yeniden ifade edilmiştir."
     },
     {
       "position": 72,
       "category": "paragraph_completion",
       "group": null,
       "passage": null,
-      "question_text": "Tourism brings considerable income to many coastal towns. ---- Rising numbers of visitors strain water supplies, create large amounts of waste, and damage fragile ecosystems. Local authorities must therefore balance economic gains against environmental protection.",
+      "question_text": "Citizen science projects invite members of the public to collect ecological observations, classify astronomical images, or transcribe historical weather logs. By pooling contributions from thousands of volunteers, researchers can assemble datasets far larger than any single laboratory could gather alone. ----. Providing clear protocols, automated plausibility checks, and expert validation helps ensure that volunteer-collected records meet rigorous scientific standards.",
       "options": [
         {
           "id": "a",
-          "text": "However, this benefit comes with significant environmental costs."
+          "text": "Therefore, small laboratories can easily collect global datasets without public participation"
         },
         {
           "id": "b",
-          "text": "For example, most visitors travel only by train."
+          "text": "In contrast, volunteers rarely contribute useful data to ecological or astronomical studies"
         },
         {
           "id": "c",
-          "text": "Moreover, tourists generally prefer cold weather."
+          "text": "Nevertheless, maintaining consistent data quality across non-specialist contributors requires careful oversight"
         },
         {
           "id": "d",
-          "text": "Similarly, income from tourism is always very small."
+          "text": "Similarly, historical weather logs contain no valuable information for modern climatologists"
         },
         {
           "id": "e",
-          "text": "Therefore, coastal towns have no environmental problems."
+          "text": "Consequently, professional scientists no longer need to verify any observations submitted online"
         }
       ],
-      "correct": "a",
-      "explanation": "Sonraki cümleler çevresel zararı anlatır; karşıtlık gerekir."
+      "correct": "c",
+      "explanation": "Gönüllülerden büyük veri toplama avantajının ardından veri kalitesi ve doğrulama protokollerine geçiş yapan cümle C seçeneğidir."
     },
     {
       "position": 73,
       "category": "paragraph_completion",
       "group": null,
       "passage": null,
-      "question_text": "Vaccines train the immune system to recognise a disease without causing it. ---- When the real pathogen later enters the body, the immune system can respond quickly and prevent serious illness. This is why widespread vaccination has greatly reduced many once-common diseases.",
+      "question_text": "Acoustic insulation in modern timber-frame buildings requires careful attention because lightweight wood panels transmit low-frequency impact noise more readily than dense masonry. Architects address this challenge by decoupling wall studs, adding resilient channels, and layering mineral wool between floor joists. ----.",
       "options": [
         {
           "id": "a",
-          "text": "They are usually taken only by those who are already ill."
+          "text": "Urban building codes prohibit the use of acoustic insulation in residential apartments."
         },
         {
           "id": "b",
-          "text": "Most diseases cannot be prevented by any method."
+          "text": "These multi-layered assemblies absorb vibrational energy and allow timber structures to meet strict urban soundproofing codes."
         },
         {
           "id": "c",
-          "text": "They do this by introducing a harmless form or fragment of the germ."
+          "text": "Adding mineral wool between joists increases structural vibration and amplifies footsteps."
         },
         {
           "id": "d",
-          "text": "These are produced mainly in cold climates."
+          "text": "Dense masonry buildings always suffer from worse low-frequency noise transmission than uninsulated wood."
         },
         {
           "id": "e",
-          "text": "Doctors, however, prefer to treat illness with surgery."
+          "text": "Lightweight wood panels block all sound waves naturally without any structural detailing."
         }
       ],
-      "correct": "c",
-      "explanation": "Aşının nasıl çalıştığını açıklayan cümle gerekir."
+      "correct": "b",
+      "explanation": "Mimarların uyguladığı yalıtım yöntemleri sıralandıktan sonra bu katmanlı yapıların titreşim enerjisini emip ses yalıtım yönetmeliklerini karşılamasını anlatan B seçeneği paragrafı tamamlar."
     },
     {
       "position": 74,
       "category": "paragraph_completion",
       "group": null,
       "passage": null,
-      "question_text": "Many companies now allow employees to choose their working hours. ---- Workers can schedule tasks around family duties and their own energy levels, which often boosts morale. Employers, in turn, report lower staff turnover.",
+      "question_text": "Cold-chain logistics is vital for preserving the potency of vaccines and temperature-sensitive biologics from manufacturing plants to rural clinics. Even brief excursions above or below recommended storage thresholds can denature active proteins without altering the liquid's appearance. ----. Continuous digital temperature loggers and phase-change cooling packs now enable health workers to verify integrity immediately before administration.",
       "options": [
         {
           "id": "a",
-          "text": "Employees, therefore, are paid less than before."
+          "text": "Because visual inspection cannot detect thermal damage, reliable monitoring throughout transit is indispensable"
         },
         {
           "id": "b",
-          "text": "This flexibility offers benefits for both sides."
+          "text": "Moreover, active proteins become more potent when frozen and thawed repeatedly"
         },
         {
           "id": "c",
-          "text": "Unfortunately, long working hours are illegal everywhere."
+          "text": "Fortunately, damaged vaccines always change color immediately when exposed to heat"
         },
         {
           "id": "d",
-          "text": "As a result, offices have been closed permanently."
+          "text": "In contrast, manufacturing plants ship biologics without temperature controls"
         },
         {
           "id": "e",
-          "text": "In contrast, factories still require all employees to start together."
+          "text": "Consequently, rural clinics no longer need refrigeration units for biological medicines"
         }
       ],
-      "correct": "b",
-      "explanation": "Sonraki cümleler çalışan ve işveren yararını anlatır."
+      "correct": "a",
+      "explanation": "Sıvının görünümü değişmeden bozulma olabileceği söylendikten sonra görsel incelemenin yetersiz kaldığını ve kesintisiz izlemenin şart olduğunu belirten A seçeneği sonraki cümleyle tam bağlanır."
     },
     {
       "position": 75,
       "category": "paragraph_completion",
       "group": null,
       "passage": null,
-      "question_text": "Volcanic eruptions can be devastating for nearby communities. ---- Ash clouds disrupt air travel, and lava flows destroy homes and farmland. Yet volcanic soil is exceptionally fertile, which explains why many people choose to live near volcanoes despite the risks.",
+      "question_text": "Public-key cryptography revolutionized digital security by allowing two parties to exchange encrypted messages without first sharing a secret password in person. Instead, each user holds a mathematically linked pair of keys: a public key shared openly for encryption and a private key kept secret for decryption. ----. Consequently, securing private keys in hardware security modules remains critical to protecting online banking and digital signatures.",
       "options": [
         {
           "id": "a",
-          "text": "Scientists have never studied volcanoes."
+          "text": "As a result, digital signatures no longer rely on mathematical relationships between keys"
         },
         {
           "id": "b",
-          "text": "Their effects, however, are not limited to the immediate area."
+          "text": "Therefore, sharing both keys publicly makes encrypted messages impossible to read"
         },
         {
           "id": "c",
-          "text": "Volcanoes only exist in cold regions."
+          "text": "Moreover, private keys can be guessed easily from any public key within seconds"
         },
         {
           "id": "d",
-          "text": "Earthquakes are always more dangerous than eruptions."
+          "text": "By contrast, physical passwords exchanged in person are required for every online transaction"
         },
         {
           "id": "e",
-          "text": "Fortunately, no one lives near an active volcano."
+          "text": "If an attacker compromises a user's private key, however, the confidentiality and authenticity of protected communications collapse"
         }
       ],
-      "correct": "b",
-      "explanation": "Hava trafiği örneği etkinin yakın çevreyle sınırlı olmadığını gösterir."
+      "correct": "e",
+      "explanation": "Açık ve gizli anahtar mekanizması açıklandıktan sonra gizli anahtarın ele geçirilmesi halinde gizlilik ve kimlik doğrulamanın çökeceğini belirten E seçeneği, neden donanım güvenlik modüllerinin kritik olduğunu açıklar."
     },
     {
       "position": 76,
       "category": "irrelevant_sentence",
       "group": null,
-      "passage": "(I) Coral reefs are home to about a quarter of all marine species.\n(II) Rising ocean temperatures cause corals to expel the algae that give them colour.\n(III) The Great Wall of China is visible in many tourist brochures.\n(IV) This process, known as bleaching, can kill entire reefs.\n(V) Protecting reefs therefore requires global action on climate change.",
+      "passage": "Peatlands cover only about three percent of Earth's land surface, yet they store roughly twice as much carbon as all the world's forests combined.\n(I) Waterlogged, oxygen-poor conditions slow down plant decomposition, allowing partially decayed organic matter to accumulate over millennia.\n(II) When peatlands are drained for agriculture or forestry, oxygen enters the soil and triggers rapid microbial breakdown that releases vast quantities of carbon dioxide.\n(III) Renaissance fresco painters applied water-based pigments onto freshly laid wet lime plaster.\n(IV) Drained peat soils also become highly susceptible to smoldering underground fires that can burn for months.\n(V) Rewetting degraded peatlands is therefore recognized as one of the most cost-effective nature-based climate mitigation strategies.",
       "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
       "options": [
         {
@@ -2359,13 +2359,13 @@
         }
       ],
       "correct": "c",
-      "explanation": "Konuyla ilgisiz cümle (III): Çin Seddi mercan resiflerinden bahseden akışa uymaz."
+      "explanation": "Metin turbalıkların (peatlands) karbon depolama kapasitesi ve kurutulmasının yol açtığı emisyonlar üzerinedir; (III) numaralı cümle Rönesans fresk ressamlarından bahsederek akışı bozar."
     },
     {
       "position": 77,
       "category": "irrelevant_sentence",
       "group": null,
-      "passage": "(I) The Olympic Games were first held in ancient Greece.\n(II) They took place every four years in honour of Zeus.\n(III) Athletes competed in running, wrestling, and chariot racing.\n(IV) Winners were rewarded with olive wreaths rather than money.\n(V) Lithium-ion batteries power most modern smartphones.",
+      "passage": "Biomimicry draws inspiration from biological structures and processes refined through evolution to solve human engineering problems.\n(I) For example, the streamlined beak of the kingfisher inspired the nose cone of high-speed trains to reduce tunnel boom noise and aerodynamic drag.\n(II) Similarly, micro-structured surfaces modeled on shark skin inhibit bacterial attachment on hospital surfaces and ship hulls.\n(III) Baroque harpsichords plucked strings with quills rather than striking them with felt hammers.\n(IV) Studying termite mounds has also informed passive ventilation designs that cool buildings with minimal electricity.\n(V) By emulating nature's time-tested efficiencies, engineers often achieve higher performance with fewer raw materials.",
       "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
       "options": [
         {
@@ -2389,45 +2389,14 @@
           "text": "V"
         }
       ],
-      "correct": "e",
-      "explanation": "Konuyla ilgisiz cümle (V): piller antik Olimpiyatlarla ilgisiz."
+      "correct": "c",
+      "explanation": "Parça biyomimikri (doğadan esinlenen mühendislik çözümleri) örneklerini sıralamaktadır; (III) numaralı cümle Barok dönem klavsenlerinin çalışma mekanizmasından söz ederek konu dışı kalır."
     },
     {
       "position": 78,
       "category": "irrelevant_sentence",
       "group": null,
-      "passage": "(I) Public speaking is a skill that can be learned with practice.\n(II) The first telephone was patented in 1876.\n(III) Beginners are advised to rehearse their speeches aloud.\n(IV) Recording yourself helps identify distracting habits such as filler words.\n(V) Feedback from a friend can also help.",
-      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
-      "options": [
-        {
-          "id": "a",
-          "text": "I"
-        },
-        {
-          "id": "b",
-          "text": "II"
-        },
-        {
-          "id": "c",
-          "text": "III"
-        },
-        {
-          "id": "d",
-          "text": "IV"
-        },
-        {
-          "id": "e",
-          "text": "V"
-        }
-      ],
-      "correct": "b",
-      "explanation": "Konuyla ilgisiz cümle (II): telefonun patenti topluluk önünde konuşma konusuna uymaz."
-    },
-    {
-      "position": 79,
-      "category": "irrelevant_sentence",
-      "group": null,
-      "passage": "(I) Bread has been a staple food for thousands of years.\n(II) The earliest breads were flat, made from crushed grains and water.\n(III) The discovery of yeast allowed dough to rise.\n(IV) Jupiter is the largest planet in the solar system.\n(V) Today, hundreds of varieties of bread are baked around the world.",
+      "passage": "Lexical ambiguity occurs when a single word carries two or more distinct meanings, creating potential confusion in both human communication and natural language processing.\n(I) Words such as 'bank' or 'pitch' depend heavily on surrounding syntactic and semantic cues for accurate interpretation.\n(II) Human readers resolve most ambiguities effortlessly using world knowledge and conversational context.\n(III) Automated translation and search systems, however, historically struggled when identical spellings pointed to unrelated concepts.\n(IV) Glacial moraines are accumulations of rock and sediment deposited along the edges of moving ice sheets.\n(V) Modern contextual language models address this challenge by computing word representations dynamically from the entire sentence.",
       "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
       "options": [
         {
@@ -2452,13 +2421,13 @@
         }
       ],
       "correct": "d",
-      "explanation": "Konuyla ilgisiz cümle (IV): Jüpiter ekmek tarihiyle ilgisiz."
+      "explanation": "Metin sözcüksel çok anlamlılık (lexical ambiguity) ve bağlamsal dil modelleri hakkındadır; (IV) numaralı cümle buzul morenlerinden bahsederek anlam bütünlüğünü bozar."
     },
     {
-      "position": 80,
+      "position": 79,
       "category": "irrelevant_sentence",
       "group": null,
-      "passage": "(I) Electric cars produce no exhaust emissions while driving.\n(II) Their batteries, however, require minerals that are costly to mine.\n(III) Many people enjoy playing chess at weekends.\n(IV) Recycling programmes aim to recover these materials.\n(V) Charging infrastructure is expanding rapidly in many cities.",
+      "passage": "Pumped-storage hydropower acts like a giant rechargeable battery for electrical grids by moving water between two reservoirs at different elevations.\n(I) During periods of surplus solar or wind generation, excess electricity pumps water uphill into the upper reservoir.\n(II) When electricity demand peaks, water is released downhill through turbines to generate power within seconds.\n(III) Gothic cathedrals utilized flying buttresses to transfer roof weight outward and allow taller stained-glass windows.\n(IV) Because pumped-storage facilities offer long-duration storage and grid-stabilizing inertia, they play a key role in balancing intermittent renewables.\n(V) New closed-loop designs minimize ecological disruption by avoiding natural river channels.",
       "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
       "options": [
         {
@@ -2483,7 +2452,38 @@
         }
       ],
       "correct": "c",
-      "explanation": "Konuyla ilgisiz cümle (III): satranç elektrikli araç akışına uymaz."
+      "explanation": "Parça pompaj depolamalı hidroelektrik santrallerin şebeke dengeleme işlevini anlatmaktadır; (III) numaralı cümle Gotik katedrallerin uçan payandalarından bahsederek konudan kopar."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Archaeobotany examines preserved plant remains—such as charred seeds, pollen grains, and phytoliths—recovered from ancient settlements to reconstruct past diets and farming practices.\n(I) By identifying weed species mixed with harvested grain, specialists can infer whether ancient farmers practiced irrigation, crop rotation, or fallowing.\n(II) Pollen cores from nearby lake sediments further reveal how woodland clearance and cultivation reshaped regional landscapes over centuries.\n(III) Origami artists fold flat sheets of paper into intricate geometric sculptures without cutting or gluing.\n(IV) Combining archaeobotanical findings with animal bone analysis provides a fuller picture of ancient subsistence economies.\n(V) These insights also help modern agronomists understand how heritage crops adapted to historical climate fluctuations.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin arkeobotanik biliminin antik tarım ve beslenme biçimlerini nasıl aydınlattığını ele alır; (III) numaralı cümle origami sanatından söz ederek bütünlüğü bozar."
     }
   ]
 }

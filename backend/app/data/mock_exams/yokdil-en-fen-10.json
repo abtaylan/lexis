@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yokdil",
+  "lang": "en",
+  "field": "fen",
+  "mock_no": 10,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Gradual ---- of coastal cliffs by relentless wave action reshapes shorelines and supplies sediment to nearby beaches.",
+      "options": [
+        {
+          "id": "a",
+          "text": "erosion"
+        },
+        {
+          "id": "b",
+          "text": "dormancy"
+        },
+        {
+          "id": "c",
+          "text": "abstinence"
+        },
+        {
+          "id": "d",
+          "text": "reluctance"
+        },
+        {
+          "id": "e",
+          "text": "cohesion"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Amansız dalga hareketiyle kıyı kayalıklarının kademeli 'aşınması/erozyonu' (erosion) kıyı şeritlerini yeniden şekillendirir."
+    },
+    {
+      "position": 2,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Because diamond consists of carbon atoms locked in a rigid three-dimensional tetrahedral lattice, it is extraordinarily ---- and resistant to scratching.",
+      "options": [
+        {
+          "id": "a",
+          "text": "permeable"
+        },
+        {
+          "id": "b",
+          "text": "volatile"
+        },
+        {
+          "id": "c",
+          "text": "durable"
+        },
+        {
+          "id": "d",
+          "text": "soluble"
+        },
+        {
+          "id": "e",
+          "text": "fragile"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Elmasın karbon atomlarının sıkı bir üç boyutlu kafes yapısında kilitlenmesi nedeniyle olağanüstü 'dayanıklı' (durable) olması bağlama uygundur."
+    },
+    {
+      "position": 3,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Wetland plants naturally ---- heavy metals and excess nitrates from agricultural runoff before the water reaches coastal estuaries.",
+      "options": [
+        {
+          "id": "a",
+          "text": "obstruct"
+        },
+        {
+          "id": "b",
+          "text": "aggravate"
+        },
+        {
+          "id": "c",
+          "text": "absorb"
+        },
+        {
+          "id": "d",
+          "text": "impede"
+        },
+        {
+          "id": "e",
+          "text": "instigate"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Sulak alan bitkilerinin tarımsal yüzey akışındaki ağır metalleri ve fazla nitratları doğal olarak 'emmesi/soğurması' (absorb) doğru fiildir."
+    },
+    {
+      "position": 4,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Superconducting magnets inside particle accelerators must be cooled ---- to temperatures near absolute zero to maintain zero electrical resistance.",
+      "options": [
+        {
+          "id": "a",
+          "text": "reluctantly"
+        },
+        {
+          "id": "b",
+          "text": "continuously"
+        },
+        {
+          "id": "c",
+          "text": "scarcely"
+        },
+        {
+          "id": "d",
+          "text": "negligibly"
+        },
+        {
+          "id": "e",
+          "text": "adversely"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Parçacık hızlandırıcılardaki süperiletken mıknatısların sıfır elektrik direncini koruması için 'sürekli olarak' (continuously) soğutulması gerekir."
+    },
+    {
+      "position": 5,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "To ---- the lifespan of offshore wind turbine blades exposed to salt spray and high winds, engineers apply advanced polyurethane protective coatings.",
+      "options": [
+        {
+          "id": "a",
+          "text": "prolong"
+        },
+        {
+          "id": "b",
+          "text": "curtail"
+        },
+        {
+          "id": "c",
+          "text": "exacerbate"
+        },
+        {
+          "id": "d",
+          "text": "forfeit"
+        },
+        {
+          "id": "e",
+          "text": "mimic"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Tuz spreyine ve şiddetli rüzgârlara maruz kalan açık deniz rüzgâr türbini kanatlarının ömrünü 'uzatmak' (prolong) için koruyucu kaplamalar uygulanır."
+    },
+    {
+      "position": 6,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "When warm, moist air rises rapidly over sun-heated land surfaces, sudden condensation can ---- severe afternoon thunderstorms.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ward off"
+        },
+        {
+          "id": "b",
+          "text": "give rise to"
+        },
+        {
+          "id": "c",
+          "text": "put off"
+        },
+        {
+          "id": "d",
+          "text": "fall back on"
+        },
+        {
+          "id": "e",
+          "text": "filter out"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Ani yoğuşmanın şiddetli öğleden sonra fırtınalarına 'yol açması/neden olması' (give rise to) doğru deyimsel fiildir."
+    },
+    {
+      "position": 7,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Since the discovery of the first exoplanet orbiting a Sun-like star in 1995, astronomers ---- more than five thousand distant worlds that ---- vastly in mass and orbital distance.",
+      "options": [
+        {
+          "id": "a",
+          "text": "have confirmed / vary"
+        },
+        {
+          "id": "b",
+          "text": "confirm / varied"
+        },
+        {
+          "id": "c",
+          "text": "confirmed / varied"
+        },
+        {
+          "id": "d",
+          "text": "were confirming / have varied"
+        },
+        {
+          "id": "e",
+          "text": "had confirmed / are varying"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Since the discovery... in 1995' ile günümüze uzanan süreç için Present Perfect (have confirmed) ve genel bilimsel gerçeklik için Simple Present (vary) uyumludur."
+    },
+    {
+      "position": 8,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Before Marie Curie ---- polonium and radium in 1898, physicists ---- that atoms were indivisible solid spheres incapable of emitting subatomic radiation.",
+      "options": [
+        {
+          "id": "a",
+          "text": "isolated / had assumed"
+        },
+        {
+          "id": "b",
+          "text": "isolates / were assuming"
+        },
+        {
+          "id": "c",
+          "text": "has isolated / would assume"
+        },
+        {
+          "id": "d",
+          "text": "had isolated / assume"
+        },
+        {
+          "id": "e",
+          "text": "was isolating / have assumed"
+        }
+      ],
+      "correct": "a",
+      "explanation": "1898'deki keşiften (isolated) daha önce fizikçilerin atomları bölünmez varsaymış olması Past Perfect (had assumed) gerektirir."
+    },
+    {
+      "position": 9,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Structural engineers determined that the suspension bridge ---- during the winter gale if aerodynamic deck vents had not equalized wind pressure above and below the roadway.",
+      "options": [
+        {
+          "id": "a",
+          "text": "can collapse"
+        },
+        {
+          "id": "b",
+          "text": "could have collapsed"
+        },
+        {
+          "id": "c",
+          "text": "must be collapsing"
+        },
+        {
+          "id": "d",
+          "text": "should collapse"
+        },
+        {
+          "id": "e",
+          "text": "would rather collapse"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Type 3 koşul cümlesi (if aerodynamic deck vents had not equalized) ana cümlede geçmiş olasılık bildiren 'could have collapsed' gerektirir."
+    },
+    {
+      "position": 10,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- primarily by tectonic plate collisions, fold mountain ranges such as the Himalayas continue to rise slowly ---- ongoing crustal compression.",
+      "options": [
+        {
+          "id": "a",
+          "text": "To form / with"
+        },
+        {
+          "id": "b",
+          "text": "Having formed / at"
+        },
+        {
+          "id": "c",
+          "text": "Forming / for"
+        },
+        {
+          "id": "d",
+          "text": "To be formed / on"
+        },
+        {
+          "id": "e",
+          "text": "Formed / due to"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Edilgen ortaç kısaltması 'Formed' (Oluşan/Oluşturulan) ve neden bildiren 'due to' (-den dolayı) edat öbeği doğrudur."
+    },
+    {
+      "position": 11,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Semiconductor manufacturing depends heavily ---- ultrapure water to rinse microscopic contaminants ---- silicon wafers between photolithography steps.",
+      "options": [
+        {
+          "id": "a",
+          "text": "for / in"
+        },
+        {
+          "id": "b",
+          "text": "against / into"
+        },
+        {
+          "id": "c",
+          "text": "with / at"
+        },
+        {
+          "id": "d",
+          "text": "to / on"
+        },
+        {
+          "id": "e",
+          "text": "on / from"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Depend on' (-e bağlı olmak) ve 'rinse X from Y' (X'i Y'den durulayıp arındırmak) edat kullanımları doğrudur."
+    },
+    {
+      "position": 12,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- nuclear fission power plants generate reliable baseload electricity without direct carbon emissions, managing long-lived radioactive waste remains a persistent technical and political challenge.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Unless"
+        },
+        {
+          "id": "b",
+          "text": "Because"
+        },
+        {
+          "id": "c",
+          "text": "Although"
+        },
+        {
+          "id": "d",
+          "text": "In case"
+        },
+        {
+          "id": "e",
+          "text": "Provided that"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Nükleer fisyon santrallerinin doğrudan karbon emisyonu olmadan güvenilir elektrik üretmesine 'rağmen' (Although) radyoaktif atık yönetiminin zorluk oluşturması zıtlık kurar."
+    },
+    {
+      "position": 13,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The Kuiper Belt, ---- thousands of icy bodies and dwarf planets like Pluto orbit beyond Neptune, is a remnant from the early formation of the Solar System.",
+      "options": [
+        {
+          "id": "a",
+          "text": "whose"
+        },
+        {
+          "id": "b",
+          "text": "that"
+        },
+        {
+          "id": "c",
+          "text": "whom"
+        },
+        {
+          "id": "d",
+          "text": "where"
+        },
+        {
+          "id": "e",
+          "text": "which"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Kuiper Kuşağı'nın 'içinde' (= in which) binlerce buzlu cismin yörüngede döndüğünü ifade etmek için yer ilgi zarfı 'where' kullanılır."
+    },
+    {
+      "position": 14,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- their lack of a central nervous system, slime molds can solve complex spatial mazes and optimize nutrient transport networks.",
+      "options": [
+        {
+          "id": "a",
+          "text": "According to"
+        },
+        {
+          "id": "b",
+          "text": "In terms of"
+        },
+        {
+          "id": "c",
+          "text": "Despite"
+        },
+        {
+          "id": "d",
+          "text": "In addition to"
+        },
+        {
+          "id": "e",
+          "text": "Because of"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Merkezi sinir sistemlerinin olmamasına 'rağmen' (Despite) cıvık mantarların karmaşık labirentleri çözebilmesi zıtlık bağlacı gerektirir."
+    },
+    {
+      "position": 15,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Replacing incandescent light bulbs with light-emitting diodes reduces ---- household electricity consumption ---- waste heat generation inside buildings.",
+      "options": [
+        {
+          "id": "a",
+          "text": "whether / or"
+        },
+        {
+          "id": "b",
+          "text": "both / and"
+        },
+        {
+          "id": "c",
+          "text": "neither / nor"
+        },
+        {
+          "id": "d",
+          "text": "so / that"
+        },
+        {
+          "id": "e",
+          "text": "hardly / when"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Akkor ampulleri LED'lerle değiştirmenin 'hem' evsel elektrik tüketimini 'hem de' atık ısı üretimini azalttığını 'both ... and' anlatır."
+    },
+    {
+      "position": 16,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Not until geologists mapped magnetic striping patterns on the ocean floor ---- conclusive physical proof of seafloor spreading.",
+      "options": [
+        {
+          "id": "a",
+          "text": "did they obtain"
+        },
+        {
+          "id": "b",
+          "text": "they obtained"
+        },
+        {
+          "id": "c",
+          "text": "had they obtained"
+        },
+        {
+          "id": "d",
+          "text": "they had obtained"
+        },
+        {
+          "id": "e",
+          "text": "were they obtaining"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Cümle başında 'Not until' olumsuz zaman ifadesi yer aldığında ana cümle devrik (did they obtain) olur."
+    },
+    {
+      "position": 17,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Environmental chemists add trace coagulants to raw municipal water ---- clump suspended clay and organic particles together for easier filtration.",
+      "options": [
+        {
+          "id": "a",
+          "text": "in order to"
+        },
+        {
+          "id": "b",
+          "text": "for fear that"
+        },
+        {
+          "id": "c",
+          "text": "so that"
+        },
+        {
+          "id": "d",
+          "text": "even though"
+        },
+        {
+          "id": "e",
+          "text": "as if"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Arkasından yalın fiil ('clump') geldiği için amaç bildiren 'in order to' (-mek amacıyla) doğrudur."
+    },
+    {
+      "position": 18,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Although thousands of Near-Earth Asteroids have been cataloged by robotic sky surveys, ---- of them pose an immediate impact threat to Earth within the next century.",
+      "options": [
+        {
+          "id": "a",
+          "text": "much"
+        },
+        {
+          "id": "b",
+          "text": "another"
+        },
+        {
+          "id": "c",
+          "text": "few"
+        },
+        {
+          "id": "d",
+          "text": "every"
+        },
+        {
+          "id": "e",
+          "text": "little"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Sayılabilen çoğul 'Near-Earth Asteroids' ismine gönderme yapan 'few of them' (çok azı) dilbilgisi ve anlamca doğrudur."
+    },
+    {
+      "position": 19,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- the deep-sea submersible's titanium hull not withstood the crushing pressure at the bottom of the Mariana Trench, the crew could not have completed the dive safely.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Were"
+        },
+        {
+          "id": "b",
+          "text": "Had"
+        },
+        {
+          "id": "c",
+          "text": "If"
+        },
+        {
+          "id": "d",
+          "text": "Unless"
+        },
+        {
+          "id": "e",
+          "text": "Should"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Type 3 koşul cümlesinin devrik hali olan 'Had + özne + not + V3' yapısı doğru seçenektir."
+    },
+    {
+      "position": 20,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Photovoltaic cells rely on the photoelectric effect to convert incoming solar photons directly ---- direct-current electrical power.",
+      "options": [
+        {
+          "id": "a",
+          "text": "against"
+        },
+        {
+          "id": "b",
+          "text": "into"
+        },
+        {
+          "id": "c",
+          "text": "from"
+        },
+        {
+          "id": "d",
+          "text": "upon"
+        },
+        {
+          "id": "e",
+          "text": "with"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Convert incoming solar photons directly into ... electrical power' (-e dönüştürmek) edatı 'into' doğrudur."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Mycoremediation is an innovative bioremediation technique that uses fungi to degrade or sequester environmental contaminants in polluted soil and water. Unlike bacteria, which often struggle to break down large, complex hydrocarbon molecules, fungi secrete powerful extracellular enzymes capable (21) ---- dismantling stubborn pollutants such as petroleum hydrocarbons, pesticides, and synthetic dyes. (22) ----, dense networks of fungal mycelium act as biological filters that trap heavy metals and prevent them from leaching into groundwater. (23) ---- these promising capabilities, scaling mycoremediation to large industrial sites remains challenging because native soil microbes sometimes outcompete introduced fungal strains. Researchers are therefore developing nutrient-enriched substrates (24) ---- support rapid fungal colonization in contaminated soils. If field trials continue to succeed, mycoremediation (25) ---- a low-cost, sustainable alternative to excavating and incinerating hazardous waste.",
+      "question_text": "Blank (21)",
+      "options": [
+        {
+          "id": "a",
+          "text": "for"
+        },
+        {
+          "id": "b",
+          "text": "to"
+        },
+        {
+          "id": "c",
+          "text": "with"
+        },
+        {
+          "id": "d",
+          "text": "by"
+        },
+        {
+          "id": "e",
+          "text": "of"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Capable of + V-ing' (-ebilen/-me yeteneğine sahip) sabit sıfat-edat eşleşmesidir."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Mycoremediation is an innovative bioremediation technique that uses fungi to degrade or sequester environmental contaminants in polluted soil and water. Unlike bacteria, which often struggle to break down large, complex hydrocarbon molecules, fungi secrete powerful extracellular enzymes capable (21) ---- dismantling stubborn pollutants such as petroleum hydrocarbons, pesticides, and synthetic dyes. (22) ----, dense networks of fungal mycelium act as biological filters that trap heavy metals and prevent them from leaching into groundwater. (23) ---- these promising capabilities, scaling mycoremediation to large industrial sites remains challenging because native soil microbes sometimes outcompete introduced fungal strains. Researchers are therefore developing nutrient-enriched substrates (24) ---- support rapid fungal colonization in contaminated soils. If field trials continue to succeed, mycoremediation (25) ---- a low-cost, sustainable alternative to excavating and incinerating hazardous waste.",
+      "question_text": "Blank (22)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Instead"
+        },
+        {
+          "id": "b",
+          "text": "Otherwise"
+        },
+        {
+          "id": "c",
+          "text": "Furthermore"
+        },
+        {
+          "id": "d",
+          "text": "Nevertheless"
+        },
+        {
+          "id": "e",
+          "text": "Conversely"
+        }
+      ],
+      "correct": "c",
+      "explanation": "İnatçı kirleticileri parçalamasının yanı sıra ağır metalleri hapseden biyolojik filtre görevi görmesi ek bir işlev olduğundan 'Furthermore' (Dahası/Ayrıca) uygundur."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Mycoremediation is an innovative bioremediation technique that uses fungi to degrade or sequester environmental contaminants in polluted soil and water. Unlike bacteria, which often struggle to break down large, complex hydrocarbon molecules, fungi secrete powerful extracellular enzymes capable (21) ---- dismantling stubborn pollutants such as petroleum hydrocarbons, pesticides, and synthetic dyes. (22) ----, dense networks of fungal mycelium act as biological filters that trap heavy metals and prevent them from leaching into groundwater. (23) ---- these promising capabilities, scaling mycoremediation to large industrial sites remains challenging because native soil microbes sometimes outcompete introduced fungal strains. Researchers are therefore developing nutrient-enriched substrates (24) ---- support rapid fungal colonization in contaminated soils. If field trials continue to succeed, mycoremediation (25) ---- a low-cost, sustainable alternative to excavating and incinerating hazardous waste.",
+      "question_text": "Blank (23)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Despite"
+        },
+        {
+          "id": "b",
+          "text": "According to"
+        },
+        {
+          "id": "c",
+          "text": "Because of"
+        },
+        {
+          "id": "d",
+          "text": "In terms of"
+        },
+        {
+          "id": "e",
+          "text": "In addition to"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Bu umut verici yeteneklere 'rağmen' (Despite) büyük endüstriyel alanlara ölçeklendirmenin zorlu kalması zıtlık edat öbeği gerektirir."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Mycoremediation is an innovative bioremediation technique that uses fungi to degrade or sequester environmental contaminants in polluted soil and water. Unlike bacteria, which often struggle to break down large, complex hydrocarbon molecules, fungi secrete powerful extracellular enzymes capable (21) ---- dismantling stubborn pollutants such as petroleum hydrocarbons, pesticides, and synthetic dyes. (22) ----, dense networks of fungal mycelium act as biological filters that trap heavy metals and prevent them from leaching into groundwater. (23) ---- these promising capabilities, scaling mycoremediation to large industrial sites remains challenging because native soil microbes sometimes outcompete introduced fungal strains. Researchers are therefore developing nutrient-enriched substrates (24) ---- support rapid fungal colonization in contaminated soils. If field trials continue to succeed, mycoremediation (25) ---- a low-cost, sustainable alternative to excavating and incinerating hazardous waste.",
+      "question_text": "Blank (24)",
+      "options": [
+        {
+          "id": "a",
+          "text": "whom"
+        },
+        {
+          "id": "b",
+          "text": "that"
+        },
+        {
+          "id": "c",
+          "text": "what"
+        },
+        {
+          "id": "d",
+          "text": "whose"
+        },
+        {
+          "id": "e",
+          "text": "where"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Substrates' ismini niteleyen özne konumundaki ilgi zamiri 'that' (veya which) uygundur."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Mycoremediation is an innovative bioremediation technique that uses fungi to degrade or sequester environmental contaminants in polluted soil and water. Unlike bacteria, which often struggle to break down large, complex hydrocarbon molecules, fungi secrete powerful extracellular enzymes capable (21) ---- dismantling stubborn pollutants such as petroleum hydrocarbons, pesticides, and synthetic dyes. (22) ----, dense networks of fungal mycelium act as biological filters that trap heavy metals and prevent them from leaching into groundwater. (23) ---- these promising capabilities, scaling mycoremediation to large industrial sites remains challenging because native soil microbes sometimes outcompete introduced fungal strains. Researchers are therefore developing nutrient-enriched substrates (24) ---- support rapid fungal colonization in contaminated soils. If field trials continue to succeed, mycoremediation (25) ---- a low-cost, sustainable alternative to excavating and incinerating hazardous waste.",
+      "question_text": "Blank (25)",
+      "options": [
+        {
+          "id": "a",
+          "text": "was providing"
+        },
+        {
+          "id": "b",
+          "text": "could provide"
+        },
+        {
+          "id": "c",
+          "text": "had provided"
+        },
+        {
+          "id": "d",
+          "text": "has provided"
+        },
+        {
+          "id": "e",
+          "text": "provided"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Type 1 koşul cümlesi ('If field trials continue to succeed') ile gelecek olasılık bildiren 'could provide' (sağlayabilir) doğrudur."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Synthetic aperture radar (SAR) is an active remote-sensing technology mounted on satellites and aircraft to generate high-resolution images of Earth's surface. Unlike optical cameras, which depend (26) ---- reflected sunlight and cannot see through thick cloud cover, SAR transmits microwave pulses downward and records the echoes bouncing back from terrain. (27) ---- microwaves penetrate clouds, smoke, and darkness effortlessly, SAR satellites can monitor volcanic deformation, deforestation, and oil spills day and night in any weather. By comparing radar images captured before and after an earthquake, geophysicists can measure ground displacement (28) ---- centimeter-level precision. Consequently, space agencies are launching constellations of SAR satellites (29) ---- disaster response teams can assess flood extent and infrastructure damage immediately after extreme events (30) ----.",
+      "question_text": "Blank (26)",
+      "options": [
+        {
+          "id": "a",
+          "text": "with"
+        },
+        {
+          "id": "b",
+          "text": "to"
+        },
+        {
+          "id": "c",
+          "text": "on"
+        },
+        {
+          "id": "d",
+          "text": "by"
+        },
+        {
+          "id": "e",
+          "text": "into"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Depend on' (-e bağlı olmak) sabit fiil-edat eşleşmesidir."
+    },
+    {
+      "position": 27,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Synthetic aperture radar (SAR) is an active remote-sensing technology mounted on satellites and aircraft to generate high-resolution images of Earth's surface. Unlike optical cameras, which depend (26) ---- reflected sunlight and cannot see through thick cloud cover, SAR transmits microwave pulses downward and records the echoes bouncing back from terrain. (27) ---- microwaves penetrate clouds, smoke, and darkness effortlessly, SAR satellites can monitor volcanic deformation, deforestation, and oil spills day and night in any weather. By comparing radar images captured before and after an earthquake, geophysicists can measure ground displacement (28) ---- centimeter-level precision. Consequently, space agencies are launching constellations of SAR satellites (29) ---- disaster response teams can assess flood extent and infrastructure damage immediately after extreme events (30) ----.",
+      "question_text": "Blank (27)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Unless"
+        },
+        {
+          "id": "b",
+          "text": "Although"
+        },
+        {
+          "id": "c",
+          "text": "Until"
+        },
+        {
+          "id": "d",
+          "text": "Because"
+        },
+        {
+          "id": "e",
+          "text": "Whereas"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Mikrodalgaların bulut, duman ve karanlıktan zahmetsizce geçmesi 'nedeniyle' (Because) SAR uydularının her hava koşulunda izleme yapabilmesi neden-sonuç ilişkisi kurar."
+    },
+    {
+      "position": 28,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Synthetic aperture radar (SAR) is an active remote-sensing technology mounted on satellites and aircraft to generate high-resolution images of Earth's surface. Unlike optical cameras, which depend (26) ---- reflected sunlight and cannot see through thick cloud cover, SAR transmits microwave pulses downward and records the echoes bouncing back from terrain. (27) ---- microwaves penetrate clouds, smoke, and darkness effortlessly, SAR satellites can monitor volcanic deformation, deforestation, and oil spills day and night in any weather. By comparing radar images captured before and after an earthquake, geophysicists can measure ground displacement (28) ---- centimeter-level precision. Consequently, space agencies are launching constellations of SAR satellites (29) ---- disaster response teams can assess flood extent and infrastructure damage immediately after extreme events (30) ----.",
+      "question_text": "Blank (28)",
+      "options": [
+        {
+          "id": "a",
+          "text": "against"
+        },
+        {
+          "id": "b",
+          "text": "without"
+        },
+        {
+          "id": "c",
+          "text": "with"
+        },
+        {
+          "id": "d",
+          "text": "between"
+        },
+        {
+          "id": "e",
+          "text": "under"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'With centimeter-level precision' (santimetre düzeyinde hassasiyetle) edat kullanımı 'with' alır."
+    },
+    {
+      "position": 29,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Synthetic aperture radar (SAR) is an active remote-sensing technology mounted on satellites and aircraft to generate high-resolution images of Earth's surface. Unlike optical cameras, which depend (26) ---- reflected sunlight and cannot see through thick cloud cover, SAR transmits microwave pulses downward and records the echoes bouncing back from terrain. (27) ---- microwaves penetrate clouds, smoke, and darkness effortlessly, SAR satellites can monitor volcanic deformation, deforestation, and oil spills day and night in any weather. By comparing radar images captured before and after an earthquake, geophysicists can measure ground displacement (28) ---- centimeter-level precision. Consequently, space agencies are launching constellations of SAR satellites (29) ---- disaster response teams can assess flood extent and infrastructure damage immediately after extreme events (30) ----.",
+      "question_text": "Blank (29)",
+      "options": [
+        {
+          "id": "a",
+          "text": "whereas"
+        },
+        {
+          "id": "b",
+          "text": "even though"
+        },
+        {
+          "id": "c",
+          "text": "so that"
+        },
+        {
+          "id": "d",
+          "text": "unless"
+        },
+        {
+          "id": "e",
+          "text": "as if"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Uzay ajanslarının SAR uydu takımları fırlatma amacını (afet müdahale ekipleri sel boyutunu değerlendirebilsin diye) 'so that' (-sın diye) bağlacı verir."
+    },
+    {
+      "position": 30,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Synthetic aperture radar (SAR) is an active remote-sensing technology mounted on satellites and aircraft to generate high-resolution images of Earth's surface. Unlike optical cameras, which depend (26) ---- reflected sunlight and cannot see through thick cloud cover, SAR transmits microwave pulses downward and records the echoes bouncing back from terrain. (27) ---- microwaves penetrate clouds, smoke, and darkness effortlessly, SAR satellites can monitor volcanic deformation, deforestation, and oil spills day and night in any weather. By comparing radar images captured before and after an earthquake, geophysicists can measure ground displacement (28) ---- centimeter-level precision. Consequently, space agencies are launching constellations of SAR satellites (29) ---- disaster response teams can assess flood extent and infrastructure damage immediately after extreme events (30) ----.",
+      "question_text": "Blank (30)",
+      "options": [
+        {
+          "id": "a",
+          "text": "will be occurred"
+        },
+        {
+          "id": "b",
+          "text": "occurred"
+        },
+        {
+          "id": "c",
+          "text": "occur"
+        },
+        {
+          "id": "d",
+          "text": "had occurred"
+        },
+        {
+          "id": "e",
+          "text": "were occurring"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'After' zaman bağlacından sonra genel geçer zaman uyumu için çoğul özneyle ('extreme events') Simple Present (occur) kullanılır."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Although vertical indoor farming allows year-round crop production using minimal water and no synthetic pesticides, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "high electricity costs for artificial LED lighting currently restrict its economic viability to leafy greens and herbs"
+        },
+        {
+          "id": "b",
+          "text": "seismologists deploy broadband seismometers to record tectonic tremors along continental fault zones"
+        },
+        {
+          "id": "c",
+          "text": "geostationary satellites relay meteorological data across oceanic basins continuously"
+        },
+        {
+          "id": "d",
+          "text": "noble gases exhibit extremely low boiling points due to weak interatomic dispersion forces"
+        },
+        {
+          "id": "e",
+          "text": "metamorphic marble forms when sedimentary limestone undergoes intense heat and pressure"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Dikey kapalı tarımın minimum suyla yıl boyu üretim sağlamasına 'rağmen' (Although), yapay LED aydınlatmanın yüksek elektrik maliyetlerinin ekonomik uygulanabilirliği yapraklı yeşilliklerle sınırlaması zıtlığı tamamlar."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, mangrove forests absorb up to seventy percent of incoming wave energy and protect tropical coastlines from storm surges.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Thanks to their dense, interlocking networks of submerged prop roots"
+        },
+        {
+          "id": "b",
+          "text": "Unless stratospheric aerosols reflect incoming solar radiation during volcanic winters"
+        },
+        {
+          "id": "c",
+          "text": "Until autonomous underwater vehicles map deep-ocean hydrothermal vents"
+        },
+        {
+          "id": "d",
+          "text": "Whereas crystalline quartz exhibits piezoelectric properties under mechanical compression"
+        },
+        {
+          "id": "e",
+          "text": "Because interstellar dust clouds scatter short-wavelength blue starlight"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Su altındaki sıkı ve birbirine kenetlenen kök ağları sayesinde (Thanks to), mangrov ormanlarının gelen dalga enerjisinin yüzde yetmişine kadarını soğurması uyumludur."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Atmospheric physicists warn that black carbon soot deposited on mountain glaciers accelerates snowmelt, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "whereas deep-sea hydrothermal vents support chemosynthetic ecosystems without sunlight"
+        },
+        {
+          "id": "b",
+          "text": "unless optical fibers transmit laser pulses across transoceanic telecommunications cables"
+        },
+        {
+          "id": "c",
+          "text": "as dark particles lower surface albedo and trap solar heat that clean snow would otherwise reflect"
+        },
+        {
+          "id": "d",
+          "text": "even though Earth's liquid outer core generates a protective geomagnetic field"
+        },
+        {
+          "id": "e",
+          "text": "until catalytic converters oxidize carbon monoxide in automotive exhaust systems"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Dağ buzulları üzerinde biriken siyah karbon kurumunun kar erimesini hızlandırmasının nedenini koyu parçacıkların yüzey albedosunu düşürüp güneş ısısını hapsetmesiyle (as dark particles...) açıklar."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Once a tropical cyclone moves over cold ocean water or makes landfall, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "radio astronomers measure hydrogen line emissions from distant spiral galaxies"
+        },
+        {
+          "id": "b",
+          "text": "civil engineers reinforce steel bridge trusses against thermal expansion"
+        },
+        {
+          "id": "c",
+          "text": "botanists classify gymnosperms based on naked seed structures"
+        },
+        {
+          "id": "d",
+          "text": "it loses its primary source of latent heat and moisture, causing its wind speeds to weaken rapidly"
+        },
+        {
+          "id": "e",
+          "text": "polymer chemists synthesize biodegradable packaging from fermented plant starches"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Tropikal bir siklon soğuk okyanus suyu üzerine hareket ettiğinde veya karaya ulaştığında (Once), birincil gizli ısı ve nem kaynağını kaybederek rüzgâr hızlarının zayıflaması bilimsel sonuçtur."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, early chemists struggled to determine accurate atomic weights and frequently confused mixtures with pure compounds.",
+      "options": [
+        {
+          "id": "a",
+          "text": "If nineteenth-century laboratories had possessed scanning tunneling microscopes"
+        },
+        {
+          "id": "b",
+          "text": "Since covalent bonds involve the sharing of electron pairs between nonmetal atoms"
+        },
+        {
+          "id": "c",
+          "text": "Although modern mass spectrometers can identify single isotopes within fractions of a second"
+        },
+        {
+          "id": "d",
+          "text": "Because precise analytical balances and gas-law measurements had not yet been standardized"
+        },
+        {
+          "id": "e",
+          "text": "Once Antoine Lavoisier demonstrated the law of conservation of mass in closed vessels"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Hassas analitik teraziler ve gaz yasası ölçümleri henüz standartlaştırılmamış olduğu için (Because), erken dönem kimyagerlerin doğru atom ağırlıklarını belirlemekte zorlanması neden-sonuç ilişkisi kurar."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Marine biologists emphasize the importance of protecting seagrass meadows along shallow coasts, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "unless tectonic plates diverge along mid-ocean volcanic ridges"
+        },
+        {
+          "id": "b",
+          "text": "since they sequester carbon up to thirty-five times faster per unit area than tropical rainforests"
+        },
+        {
+          "id": "c",
+          "text": "until desalination facilities remove sodium chloride from seawater"
+        },
+        {
+          "id": "d",
+          "text": "whereas liquid-crystal displays modulate light through polarized glass filters"
+        },
+        {
+          "id": "e",
+          "text": "even though noble gases rarely participate in exothermic reactions"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Deniz biyologlarının sığ kıyılardaki deniz çayırlarını korumanın önemini vurgulamasının nedenini birim alan başına tropikal yağmur ormanlarından otuz beş kata kadar daha hızlı karbon tutmalarıyla (since they sequester...) açıklar."
+    },
+    {
+      "position": 37,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Unlike conventional concrete, which cracks irreversibly when exposed to tensile stress and water infiltration, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "igneous granite crystallizes slowly from cooling magma deep within continental crust"
+        },
+        {
+          "id": "b",
+          "text": "self-healing bio-concrete embeds dormant bacteria that precipitate limestone to seal microcracks automatically"
+        },
+        {
+          "id": "c",
+          "text": "stratospheric ozone absorbs harmful ultraviolet radiation from the Sun"
+        },
+        {
+          "id": "d",
+          "text": "centrifugal pumps accelerate fluid flow through industrial pipelines"
+        },
+        {
+          "id": "e",
+          "text": "photovoltaic silicon wafers convert sunlight into direct-current electricity"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Çekme gerilmesine ve su sızıntısına maruz kaldığında geri döndürülemez biçimde çatlayan geleneksel betonun aksine (Unlike), kendi kendini onaran biyo-betonun mikro çatlakları otomatik kapatması karşılaştırmayı tamamlar."
+    },
+    {
+      "position": 38,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Planetary scientists analyzing radar data from Venus's surface have concluded that the planet ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "because tidal forces from the Moon stabilize Earth's axial tilt"
+        },
+        {
+          "id": "b",
+          "text": "although Jupiter's strong magnetic field traps high-energy radiation belts"
+        },
+        {
+          "id": "c",
+          "text": "unless orbital probes deploy heat-resistant landers through thick sulfuric acid clouds"
+        },
+        {
+          "id": "d",
+          "text": "experienced widespread volcanic resurfacing several hundred million years ago"
+        },
+        {
+          "id": "e",
+          "text": "whereas Mercury lacks a substantial atmosphere to retain daytime solar heat"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'The planet' öznesinin yüklemini tamamlayan tek dilbilgisi ve anlamca doğru seçenek D'dır."
+    },
+    {
+      "position": 39,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, optical engineers coat telescope lenses and mirrors with ultra-thin anti-reflective dielectric layers.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Provided that cryogenic coolers maintain infrared detectors near absolute zero"
+        },
+        {
+          "id": "b",
+          "text": "Although radio telescopes use large parabolic dishes to focus millimeter wavelengths"
+        },
+        {
+          "id": "c",
+          "text": "Because stray reflections at glass surfaces can waste valuable photons and reduce image contrast"
+        },
+        {
+          "id": "d",
+          "text": "Once adaptive optics systems measure atmospheric distortion using laser guide stars"
+        },
+        {
+          "id": "e",
+          "text": "Since gravitational lensing bends light from distant galaxies around massive clusters"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Cam yüzeylerdeki istenmeyen yansımaların değerli fotonları boşa harcayabilmesi ve görüntü kontrastını düşürebilmesi nedeniyle (Because), optik mühendislerinin yansıma önleyici kaplamalar uygulaması uyumludur."
+    },
+    {
+      "position": 40,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Materials researchers test prototype aerospace alloys inside vacuum chambers across extreme thermal cycles ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "even if commercial airliners cruise efficiently in the lower stratosphere"
+        },
+        {
+          "id": "b",
+          "text": "whereas sedimentary rocks form through compaction of mineral grains on ocean floors"
+        },
+        {
+          "id": "c",
+          "text": "because solar wind particles interact with Earth's upper atmosphere near the poles"
+        },
+        {
+          "id": "d",
+          "text": "so that they can verify structural fatigue resistance before deploying components in orbit"
+        },
+        {
+          "id": "e",
+          "text": "until ultrasonic transducers detect subsurface welding defects"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Malzeme araştırmacılarının prototip havacılık alaşımlarını vakum odalarında test etme amacını 'so that' (-sın diye) bağlacı açıklar."
+    },
+    {
+      "position": 41,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Whether a deep-sea organism relies on bioluminescence to attract prey or to confuse approaching predators, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "civil engineers reinforce concrete dams against hydrostatic water pressure"
+        },
+        {
+          "id": "b",
+          "text": "the chemical reaction between luciferin and luciferase enables it to emit light without generating heat"
+        },
+        {
+          "id": "c",
+          "text": "semiconductor fabs purify silicon ingots through zone-refining processes"
+        },
+        {
+          "id": "d",
+          "text": "meteorologists track tropical cyclones using geostationary infrared satellite imagery"
+        },
+        {
+          "id": "e",
+          "text": "glaciologists measure ice core isotopes to reconstruct ancient atmospheric temperatures"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Derin deniz organizması ister av çekmek ister yırtıcıları şaşırtmak için biyolüminesansa güvensin (Whether ... or), lusiferin ve lusiferaz arasındaki kimyasal reaksiyonun ısı üretmeden ışık yaymasını sağlaması cümleyi tamamlar."
+    },
+    {
+      "position": 42,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Although offshore wind turbines capture stronger and more consistent air currents than onshore installations, deep-water foundations and subsea transmission cables substantially increase construction costs.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Derin su temellerine ve deniz altı iletim kablolarına rağmen açık deniz rüzgâr türbinleri karadaki kurulumlardan daha istikrarlı enerji üretememektedir."
+        },
+        {
+          "id": "b",
+          "text": "Derin su temellerinin ve deniz altı iletim kablolarının inşaat maliyetleri düşürüldüğü takdirde açık deniz rüzgâr türbinleri karadaki tüm kurulumların yerini alacaktır."
+        },
+        {
+          "id": "c",
+          "text": "Açık deniz rüzgâr türbinlerinin inşaat maliyetlerini artıran en önemli unsur, karadaki kurulumlara göre daha güçlü hava akımlarına dayanıklı kanatların üretilmesidir."
+        },
+        {
+          "id": "d",
+          "text": "Karadaki kurulumlara kıyasla daha güçlü hava akımlarını yakalayan açık deniz rüzgâr türbinleri, deniz altı iletim kabloları sayesinde inşaat maliyetlerini önemli ölçüde azaltmıştır."
+        },
+        {
+          "id": "e",
+          "text": "Açık deniz rüzgâr türbinleri karadaki kurulumlara kıyasla daha güçlü ve daha istikrarlı hava akımlarını yakalasa da derin su temelleri ve deniz altı iletim kabloları inşaat maliyetlerini önemli ölçüde artırmaktadır."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Although offshore wind turbines capture stronger and more consistent air currents than onshore installations, deep-water foundations and subsea transmission cables substantially increase construction costs' yapısının tam Türkçe karşılığı E seçeneğidir."
+    },
+    {
+      "position": 43,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Materials chemists emphasize that biodegradable bioplastics do not decompose rapidly in cold marine environments unless they are specifically engineered to undergo hydrolysis without industrial composting heat.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Soğuk deniz ortamlarında hızla ayrışmayan biyoplastiklerin yalnızca endüstriyel kompostlama tesislerinde üretilebileceği malzeme kimyagerleri tarafından vurgulanmaktadır."
+        },
+        {
+          "id": "b",
+          "text": "Malzeme kimyagerleri, biyolojik olarak parçalanabilen biyoplastiklerin endüstriyel kompostlama ısısı olmadan hidrolize uğrayacak şekilde özel olarak tasarlanmadıkları sürece soğuk deniz ortamlarında hızla ayrışmadığını vurgulamaktadır."
+        },
+        {
+          "id": "c",
+          "text": "Endüstriyel kompostlama ısısı olmadan hidrolize uğrayamayan geleneksel plastikler, malzeme kimyagerleri tarafından biyoplastiklere tercih edilmektedir."
+        },
+        {
+          "id": "d",
+          "text": "Malzeme kimyagerleri, biyolojik olarak parçalanabilen biyoplastiklerin soğuk deniz ortamlarında hızla ayrışmasını sağlamak için endüstriyel kompostlama ısısının artırılması gerektiğini belirtir."
+        },
+        {
+          "id": "e",
+          "text": "Malzeme kimyagerlerine göre endüstriyel kompostlama ısısı olmadan hidrolize uğrayan tüm biyoplastikler soğuk deniz ortamlarında birkaç gün içinde tamamen çözünür."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'emphasize that biodegradable bioplastics do not decompose rapidly in cold marine environments unless they are specifically engineered to undergo hydrolysis without industrial composting heat' yapısı B şıkkında birebirdir."
+    },
+    {
+      "position": 44,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Had Tim Berners-Lee not invented the World Wide Web protocols in 1989 to help physicists share research data, global scientific collaboration would not have accelerated so dramatically.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eğer Tim Berners-Lee World Wide Web protokollerini icat etmeseydi, fizikçiler araştırma verilerini yalnızca basılı dergiler aracılığıyla paylaşabilirdi."
+        },
+        {
+          "id": "b",
+          "text": "Küresel bilimsel iş birliğini hızlandıran World Wide Web protokolleri, 1989'da ticari ağları birbirine bağlamak amacıyla geliştirilmiştir."
+        },
+        {
+          "id": "c",
+          "text": "1989'da fizikçilerin araştırma verilerini paylaşmasını sağlamak için World Wide Web protokollerini icat eden Tim Berners-Lee, küresel bilimsel iş birliğindeki tüm engelleri ortadan kaldırmıştır."
+        },
+        {
+          "id": "d",
+          "text": "Tim Berners-Lee World Wide Web protokollerini 1989'da icat etmiş olsa bile küresel bilimsel iş birliği on yıllar boyunca yavaş ilerlemeye devam etmiştir."
+        },
+        {
+          "id": "e",
+          "text": "Tim Berners-Lee fizikçilerin araştırma verilerini paylaşmasına yardımcı olmak amacıyla 1989'da World Wide Web protokollerini icat etmemiş olsaydı, küresel bilimsel iş birliği bu denli çarpıcı biçimde hızlanmazdı."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Type 3 devrik koşul cümlesi 'Had ... not invented ..., ... would not have accelerated' E seçeneğinde doğru verilmiştir."
+    },
+    {
+      "position": 45,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "İklim bilimciler, eski Antarktika buz çekirdeklerinin içinde hapsolmuş mikroskobik hava kabarcıklarını analiz ederek son sekiz yüz bin yıldaki atmosferik karbondioksit düzeylerini doğrudan ölçebilmektedir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Climate scientists who analyze ancient Antarctic ice cores have proved that microscopic air bubbles contain no carbon dioxide from earlier geological eras."
+        },
+        {
+          "id": "b",
+          "text": "Measuring atmospheric carbon dioxide levels over the past eight hundred thousand years requires climate scientists to melt Antarctic glaciers completely."
+        },
+        {
+          "id": "c",
+          "text": "Microscopic air bubbles trapped inside Antarctic ice cores allow climate scientists to predict future carbon dioxide emissions accurately."
+        },
+        {
+          "id": "d",
+          "text": "Through the analysis of atmospheric carbon dioxide, climate scientists can determine the exact age of ancient Antarctic ice sheets."
+        },
+        {
+          "id": "e",
+          "text": "By analyzing microscopic air bubbles trapped inside ancient Antarctic ice cores, climate scientists can directly measure atmospheric carbon dioxide levels over the past eight hundred thousand years."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'analiz ederek / doğrudan ölçebilmektedir / son sekiz yüz bin yıldaki atmosferik karbondioksit düzeylerini' ifadeleri E şıkkında tam karşılanmıştır."
+    },
+    {
+      "position": 46,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Yapay sinir ağları, milyonlarca etiketli görüntüdeki ince örüntüleri tanımak üzere eğitilerek tıbbi taramaları ve uydu fotoğraflarını olağanüstü bir doğrulukla sınıflandırabilmektedir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "In satellite photographs, artificial neural networks detect subtle patterns primarily by ignoring labeled training images."
+        },
+        {
+          "id": "b",
+          "text": "What artificial neural networks demonstrate is that labeled images are unnecessary for classifying medical scans accurately."
+        },
+        {
+          "id": "c",
+          "text": "Trained to recognize subtle patterns across millions of labeled images, artificial neural networks can classify medical scans and satellite photographs with remarkable accuracy."
+        },
+        {
+          "id": "d",
+          "text": "Recognizing subtle patterns in medical scans requires artificial neural networks to generate millions of synthetic satellite photographs."
+        },
+        {
+          "id": "e",
+          "text": "Artificial neural networks have completely replaced human specialists in classifying medical scans and satellite photographs with absolute accuracy."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'eğitilerek / olağanüstü bir doğrulukla sınıflandırabilmektedir' (Trained to recognize ... can classify ... with remarkable accuracy) karşılığı C şıkkındadır."
+    },
+    {
+      "position": 47,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Tuzdan arındırma tesisleri, kıyı bölgelerine tatlı su sağlamak amacıyla yarı geçirgen zarlar kullanarak deniz suyundan çözünmüş tuzları ve mineralleri ayırır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Desalination plants separate dissolved salts and minerals from seawater using semipermeable membranes in order to supply fresh water to coastal regions."
+        },
+        {
+          "id": "b",
+          "text": "Using semipermeable membranes allows coastal regions to convert fresh water into mineral-rich seawater for industrial cooling."
+        },
+        {
+          "id": "c",
+          "text": "Desalination plants prove that semipermeable membranes can remove dissolved salts from seawater without consuming any electrical energy."
+        },
+        {
+          "id": "d",
+          "text": "Desalination plants help explain why coastal regions rely exclusively on underground aquifers rather than seawater."
+        },
+        {
+          "id": "e",
+          "text": "Through desalination, semipermeable membranes dissolve salts and minerals back into coastal seawater supplies."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'kıyı bölgelerine tatlı su sağlamak amacıyla yarı geçirgen zarlar kullanarak ... ayırır' (separate ... using semipermeable membranes in order to supply fresh water to coastal regions) yapısı A şıkkındadır."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Quantum dots are nanoscale semiconductor crystals—typically just two to ten nanometers in diameter—whose optical and electronic properties are governed by quantum mechanical confinement. Unlike bulk semiconductor materials, where electrons can occupy continuous energy bands, electrons inside a quantum dot are trapped within a space smaller than their natural wavelength, forcing their energy levels to become discrete, much like those of a single atom. Consequently, when excited by ultraviolet light, quantum dots emit exceptionally pure, vivid colors whose exact wavelength depends directly on the crystal's physical size: smaller dots emit shorter-wavelength blue light, whereas slightly larger dots emit longer-wavelength red light. Because engineers can tune their emission color simply by adjusting crystal diameter during synthesis, quantum dots are widely utilized in ultra-high-definition television displays, biological fluorescence imaging, and next-generation solar cells.",
+      "question_text": "What determines the specific color of light emitted by an excited quantum dot?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The intensity of the ultraviolet lamp used to illuminate the display."
+        },
+        {
+          "id": "b",
+          "text": "The physical diameter of the nanoscale crystal."
+        },
+        {
+          "id": "c",
+          "text": "The temperature at which the television screen operates."
+        },
+        {
+          "id": "d",
+          "text": "The thickness of the protective glass covering the semiconductor."
+        },
+        {
+          "id": "e",
+          "text": "The presence of radioactive isotopes mixed into bulk silicon."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Ultraviyole ışıkla uyarıldıklarında kuantum noktalarının yaydığı rengin tam dalga boyunun doğrudan kristalin fiziksel boyutuna bağlı olduğu (küçüklerin mavi, biraz daha büyüklerin kırmızı yaydığı) belirtilmektedir."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Quantum dots are nanoscale semiconductor crystals—typically just two to ten nanometers in diameter—whose optical and electronic properties are governed by quantum mechanical confinement. Unlike bulk semiconductor materials, where electrons can occupy continuous energy bands, electrons inside a quantum dot are trapped within a space smaller than their natural wavelength, forcing their energy levels to become discrete, much like those of a single atom. Consequently, when excited by ultraviolet light, quantum dots emit exceptionally pure, vivid colors whose exact wavelength depends directly on the crystal's physical size: smaller dots emit shorter-wavelength blue light, whereas slightly larger dots emit longer-wavelength red light. Because engineers can tune their emission color simply by adjusting crystal diameter during synthesis, quantum dots are widely utilized in ultra-high-definition television displays, biological fluorescence imaging, and next-generation solar cells.",
+      "question_text": "How do electrons inside a quantum dot behave differently from those in bulk semiconductors?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They are confined to discrete energy levels rather than moving across continuous energy bands."
+        },
+        {
+          "id": "b",
+          "text": "They stop interacting with photons once the crystal shrinks below ten nanometers."
+        },
+        {
+          "id": "c",
+          "text": "They escape the crystal lattice completely whenever exposed to visible light."
+        },
+        {
+          "id": "d",
+          "text": "They require superconducting cryogenic cooling to emit pure colors."
+        },
+        {
+          "id": "e",
+          "text": "They emit only invisible infrared radiation regardless of crystal dimensions."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Elektronların sürekli enerji bantlarını işgal edebildiği yığın yarı iletken malzemelerin aksine, bir kuantum noktasındaki elektronların doğal dalga boylarından daha küçük bir alana hapsolduğu ve enerji düzeylerinin tek bir atomunki gibi kesikli (discrete) hale geldiği yazmaktadır."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Quantum dots are nanoscale semiconductor crystals—typically just two to ten nanometers in diameter—whose optical and electronic properties are governed by quantum mechanical confinement. Unlike bulk semiconductor materials, where electrons can occupy continuous energy bands, electrons inside a quantum dot are trapped within a space smaller than their natural wavelength, forcing their energy levels to become discrete, much like those of a single atom. Consequently, when excited by ultraviolet light, quantum dots emit exceptionally pure, vivid colors whose exact wavelength depends directly on the crystal's physical size: smaller dots emit shorter-wavelength blue light, whereas slightly larger dots emit longer-wavelength red light. Because engineers can tune their emission color simply by adjusting crystal diameter during synthesis, quantum dots are widely utilized in ultra-high-definition television displays, biological fluorescence imaging, and next-generation solar cells.",
+      "question_text": "Which application of quantum dots is explicitly mentioned in the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Acoustic cloaking panels used in submarine hulls."
+        },
+        {
+          "id": "b",
+          "text": "Magnetic resonance imaging coils in hospital radiology departments."
+        },
+        {
+          "id": "c",
+          "text": "Structural reinforcement for deep-sea oil drilling platforms."
+        },
+        {
+          "id": "d",
+          "text": "Catalytic converters that neutralize automotive exhaust gases."
+        },
+        {
+          "id": "e",
+          "text": "Biological fluorescence imaging and ultra-high-definition television screens."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Son cümlede kuantum noktalarının ultra yüksek çözünürlüklü televizyon ekranlarında, biyolojik floresan görüntülemede ve yeni nesil güneş pillerinde yaygın olarak kullanıldığı belirtilmektedir."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Ice cores drilled from the thick ice sheets of Greenland and Antarctica serve as remarkable natural archives of Earth's past climate. As annual layers of snow accumulate and compress under their own weight into solid glacial ice, tiny pockets of ambient air become sealed inside the ice matrix. By extracting and analyzing these ancient air bubbles in specialized laboratories, paleoclimatologists can directly measure past atmospheric concentrations of greenhouse gases such as carbon dioxide and methane dating back hundreds of thousands of years. Simultaneously, the ratio of heavy to light oxygen isotopes preserved within the frozen water molecules themselves acts as a reliable 'paleothermometer,' revealing local temperatures at the time the snow fell. Together, these records demonstrate a tight historical coupling between atmospheric greenhouse gas levels and global temperature swings across glacial-interglacial cycles.",
+      "question_text": "How do ice cores preserve direct samples of Earth's ancient atmosphere?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wind erosion carves deep tunnels in Greenland ice that fill with modern air."
+        },
+        {
+          "id": "b",
+          "text": "Subglacial lakes absorb atmospheric gases and freeze them into pure methane crystals."
+        },
+        {
+          "id": "c",
+          "text": "Volcanic ash layers seal liquid rainwater beneath coastal Antarctic glaciers."
+        },
+        {
+          "id": "d",
+          "text": "Heavy oxygen isotopes convert snow directly into solid carbon dioxide blocks."
+        },
+        {
+          "id": "e",
+          "text": "Falling snow compacts into solid ice, trapping microscopic bubbles of ambient air inside."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Yıllık kar tabakaları birikip kendi ağırlıkları altında katı buzul buzuna sıkıştıkça küçük ortam havası keseciklerinin buz matrisinin içine hapsolduğu belirtilmektedir."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Ice cores drilled from the thick ice sheets of Greenland and Antarctica serve as remarkable natural archives of Earth's past climate. As annual layers of snow accumulate and compress under their own weight into solid glacial ice, tiny pockets of ambient air become sealed inside the ice matrix. By extracting and analyzing these ancient air bubbles in specialized laboratories, paleoclimatologists can directly measure past atmospheric concentrations of greenhouse gases such as carbon dioxide and methane dating back hundreds of thousands of years. Simultaneously, the ratio of heavy to light oxygen isotopes preserved within the frozen water molecules themselves acts as a reliable 'paleothermometer,' revealing local temperatures at the time the snow fell. Together, these records demonstrate a tight historical coupling between atmospheric greenhouse gas levels and global temperature swings across glacial-interglacial cycles.",
+      "question_text": "How do scientists determine past temperatures from glacial ice cores?",
+      "options": [
+        {
+          "id": "a",
+          "text": "By measuring the thickness of volcanic dust layers deposited during winter storms."
+        },
+        {
+          "id": "b",
+          "text": "By measuring the proportion of heavy to light oxygen isotopes within the frozen water molecules."
+        },
+        {
+          "id": "c",
+          "text": "By calculating the rate at which surface snow melts during Antarctic summers."
+        },
+        {
+          "id": "d",
+          "text": "By recording the current temperature at the bottom of the drilled borehole."
+        },
+        {
+          "id": "e",
+          "text": "By counting the number of methane bubbles trapped per cubic centimeter of snow."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Donmuş su moleküllerinin kendi içinde korunan ağır ve hafif oksijen izotoplarının oranının güvenilir bir 'paleotermometre' görevi gördüğü ve karın yağdığı zamanki yerel sıcaklıkları ortaya çıkardığı yazmaktadır."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Ice cores drilled from the thick ice sheets of Greenland and Antarctica serve as remarkable natural archives of Earth's past climate. As annual layers of snow accumulate and compress under their own weight into solid glacial ice, tiny pockets of ambient air become sealed inside the ice matrix. By extracting and analyzing these ancient air bubbles in specialized laboratories, paleoclimatologists can directly measure past atmospheric concentrations of greenhouse gases such as carbon dioxide and methane dating back hundreds of thousands of years. Simultaneously, the ratio of heavy to light oxygen isotopes preserved within the frozen water molecules themselves acts as a reliable 'paleothermometer,' revealing local temperatures at the time the snow fell. Together, these records demonstrate a tight historical coupling between atmospheric greenhouse gas levels and global temperature swings across glacial-interglacial cycles.",
+      "question_text": "What overarching conclusion do ice core records support according to the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Paleoclimatologists cannot measure greenhouse gases older than ten thousand years."
+        },
+        {
+          "id": "b",
+          "text": "Greenland ice sheets formed only after the end of the most recent ice age."
+        },
+        {
+          "id": "c",
+          "text": "Glacial-interglacial cycles occur independently of atmospheric carbon dioxide fluctuations."
+        },
+        {
+          "id": "d",
+          "text": "Atmospheric methane levels have remained completely unchanged for hundreds of thousands of years."
+        },
+        {
+          "id": "e",
+          "text": "Changes in greenhouse gas concentrations and global temperatures have been closely linked over geological cycles."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Son cümlede bu kayıtların buzul ve buzullar arası döngüler boyunca atmosferik sera gazı düzeyleri ile küresel sıcaklık dalgalanmaları arasında sıkı bir tarihsel bağlantı olduğunu gösterdiği ifade edilmektedir."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "CRISPR-based gene drives represent a powerful genetic engineering strategy capable of rapidly spreading a desired trait through an entire wild population of sexually reproducing organisms. Under normal Mendelian inheritance, an offspring has a fifty percent chance of inheriting a particular gene variant from one parent. A gene drive, however, encodes both the target gene and the CRISPR-Cas9 machinery itself; when inherited, it cuts the partner chromosome and copies itself into the break, ensuring that nearly one hundred percent of offspring inherit the modification. Ecologists have proposed releasing gene-drive mosquitoes engineered either to resist carrying malaria parasites or to produce exclusively sterile female offspring, thereby collapsing disease-vector populations. Nevertheless, because an altered gene drive could spread uncontrollably across ecosystems with irreversible ecological consequences, researchers are developing molecular 'brakes' and reversal drives before any field release.",
+      "question_text": "How does a gene drive bypass standard Mendelian inheritance?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It deletes half of the chromosomes in every developing embryo before fertilization."
+        },
+        {
+          "id": "b",
+          "text": "It prevents organisms from reproducing sexually so that clones inherit identical DNA."
+        },
+        {
+          "id": "c",
+          "text": "It restricts gene transmission exclusively to twenty-five percent of male offspring."
+        },
+        {
+          "id": "d",
+          "text": "It copies itself onto the opposing chromosome, passing the engineered trait to almost all offspring."
+        },
+        {
+          "id": "e",
+          "text": "It relies on environmental pesticides to eliminate individuals lacking the target gene."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Gen sürücüsünün (gene drive) hem hedef geni hem de CRISPR-Cas9 mekanizmasını kodladığı, kalıtıldığında eş kromozomu kesip kendini kırığa kopyalayarak yavruların neredeyse yüzde yüzünün değişikliği miras almasını sağladığı yazmaktadır."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "CRISPR-based gene drives represent a powerful genetic engineering strategy capable of rapidly spreading a desired trait through an entire wild population of sexually reproducing organisms. Under normal Mendelian inheritance, an offspring has a fifty percent chance of inheriting a particular gene variant from one parent. A gene drive, however, encodes both the target gene and the CRISPR-Cas9 machinery itself; when inherited, it cuts the partner chromosome and copies itself into the break, ensuring that nearly one hundred percent of offspring inherit the modification. Ecologists have proposed releasing gene-drive mosquitoes engineered either to resist carrying malaria parasites or to produce exclusively sterile female offspring, thereby collapsing disease-vector populations. Nevertheless, because an altered gene drive could spread uncontrollably across ecosystems with irreversible ecological consequences, researchers are developing molecular 'brakes' and reversal drives before any field release.",
+      "question_text": "What is one proposed ecological application of gene drives discussed in the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Engineering bacteria to break down plastic waste in deep-ocean trenches."
+        },
+        {
+          "id": "b",
+          "text": "Replacing native wildflower species with genetically uniform laboratory plants."
+        },
+        {
+          "id": "c",
+          "text": "Eliminating all sexual reproduction among endangered marine mammals."
+        },
+        {
+          "id": "d",
+          "text": "Modifying mosquito populations so they cannot transmit malaria or cannot reproduce effectively."
+        },
+        {
+          "id": "e",
+          "text": "Increasing the reproductive rate of agricultural pests to boost bird populations."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Ekolojistlerin ya sıtma parazitlerini taşımaya dirençli ya da yalnızca kısır dişi yavrular üreten gen sürücülü sivrisinekler salmayı önerdiği belirtilmektedir."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "CRISPR-based gene drives represent a powerful genetic engineering strategy capable of rapidly spreading a desired trait through an entire wild population of sexually reproducing organisms. Under normal Mendelian inheritance, an offspring has a fifty percent chance of inheriting a particular gene variant from one parent. A gene drive, however, encodes both the target gene and the CRISPR-Cas9 machinery itself; when inherited, it cuts the partner chromosome and copies itself into the break, ensuring that nearly one hundred percent of offspring inherit the modification. Ecologists have proposed releasing gene-drive mosquitoes engineered either to resist carrying malaria parasites or to produce exclusively sterile female offspring, thereby collapsing disease-vector populations. Nevertheless, because an altered gene drive could spread uncontrollably across ecosystems with irreversible ecological consequences, researchers are developing molecular 'brakes' and reversal drives before any field release.",
+      "question_text": "Why are scientists developing molecular brakes before releasing gene-drive organisms into the wild?",
+      "options": [
+        {
+          "id": "a",
+          "text": "To ensure that Mendelian inheritance still limits gene transmission to fifty percent."
+        },
+        {
+          "id": "b",
+          "text": "To allow gene drives to jump spontaneously from mosquitoes into human chromosomes."
+        },
+        {
+          "id": "c",
+          "text": "To speed up the rate at which mosquitoes mutate into insecticide-resistant strains."
+        },
+        {
+          "id": "d",
+          "text": "To prevent unintended, irreversible spread of engineered genes across wild ecosystems."
+        },
+        {
+          "id": "e",
+          "text": "To prevent CRISPR-Cas9 enzymes from functioning inside laboratory containment facilities."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Son cümlede değiştirilmiş bir gen sürücüsünün geri döndürülemez ekolojik sonuçlarla ekosistemlere kontrolsüzce yayılabileceği için araştırmacıların herhangi bir saha salımından önce moleküler 'frenler' ve geri çevirme sürücüleri geliştirdiği ifade edilmektedir."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Piezoelectric energy harvesting is a technique that captures ambient mechanical vibrations—from footsteps, industrial machinery, bridges, or vehicle traffic—and converts them directly into usable electrical power. The technology relies on asymmetric crystalline materials such as lead zirconate titanate (PZT) or polyvinylidene fluoride (PVDF), which develop an internal electric polarization whenever subjected to mechanical strain. While the electrical output of a single piezoelectric element is modest, typically ranging from microwatts to milliwatts, it is often sufficient to power wireless sensor nodes deployed in remote or hard-to-reach locations. By eliminating the need for chemical batteries that require periodic replacement, self-powered piezoelectric sensors enable continuous structural health monitoring of bridges, wind turbines, and aircraft wings.",
+      "question_text": "How do piezoelectric harvesters generate electricity?",
+      "options": [
+        {
+          "id": "a",
+          "text": "By exploiting temperature differences between underground soil and ambient air."
+        },
+        {
+          "id": "b",
+          "text": "By burning small quantities of hydrogen gas inside miniature turbine generators."
+        },
+        {
+          "id": "c",
+          "text": "By absorbing solar photons through thin silicon wafers mounted on highway bridges."
+        },
+        {
+          "id": "d",
+          "text": "By storing chemical energy inside rechargeable lithium-ion battery packs."
+        },
+        {
+          "id": "e",
+          "text": "By converting mechanical stress and vibrations in specialized crystals into an electric charge."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Piezoelektrik enerji hasadının mekanik titreşimleri yakalayıp mekanik gerilime maruz kaldığında iç elektrik polarizasyonu geliştiren asimetrik kristal malzemeler aracılığıyla doğrudan kullanılabilir elektrik gücüne dönüştürdüğü yazmaktadır."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Piezoelectric energy harvesting is a technique that captures ambient mechanical vibrations—from footsteps, industrial machinery, bridges, or vehicle traffic—and converts them directly into usable electrical power. The technology relies on asymmetric crystalline materials such as lead zirconate titanate (PZT) or polyvinylidene fluoride (PVDF), which develop an internal electric polarization whenever subjected to mechanical strain. While the electrical output of a single piezoelectric element is modest, typically ranging from microwatts to milliwatts, it is often sufficient to power wireless sensor nodes deployed in remote or hard-to-reach locations. By eliminating the need for chemical batteries that require periodic replacement, self-powered piezoelectric sensors enable continuous structural health monitoring of bridges, wind turbines, and aircraft wings.",
+      "question_text": "Why is piezoelectric energy harvesting particularly useful for wireless structural sensors?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It powers remote sensors continuously without requiring regular battery replacements."
+        },
+        {
+          "id": "b",
+          "text": "It allows sensors to operate without containing any crystalline or polymer components."
+        },
+        {
+          "id": "c",
+          "text": "It generates enough megawatts of electricity to supply entire urban residential grids."
+        },
+        {
+          "id": "d",
+          "text": "It eliminates the need for wireless data transmission in industrial machinery."
+        },
+        {
+          "id": "e",
+          "text": "It prevents bridges and aircraft wings from vibrating during extreme weather."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Periyodik değişim gerektiren kimyasal pillere olan ihtiyacı ortadan kaldırarak kendi kendine yeten piezoelektrik sensörlerin köprülerin, rüzgâr türbinlerinin ve uçak kanatlarının sürekli yapısal sağlık izlemesini sağladığı belirtilmektedir."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Piezoelectric energy harvesting is a technique that captures ambient mechanical vibrations—from footsteps, industrial machinery, bridges, or vehicle traffic—and converts them directly into usable electrical power. The technology relies on asymmetric crystalline materials such as lead zirconate titanate (PZT) or polyvinylidene fluoride (PVDF), which develop an internal electric polarization whenever subjected to mechanical strain. While the electrical output of a single piezoelectric element is modest, typically ranging from microwatts to milliwatts, it is often sufficient to power wireless sensor nodes deployed in remote or hard-to-reach locations. By eliminating the need for chemical batteries that require periodic replacement, self-powered piezoelectric sensors enable continuous structural health monitoring of bridges, wind turbines, and aircraft wings.",
+      "question_text": "What can be inferred about the power output of a single piezoelectric harvesting element?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It can be generated only when PZT crystals are cooled below freezing."
+        },
+        {
+          "id": "b",
+          "text": "It exceeds the electrical output of conventional coal or nuclear power plants."
+        },
+        {
+          "id": "c",
+          "text": "It is too unstable to operate any electronic device without massive chemical batteries."
+        },
+        {
+          "id": "d",
+          "text": "It decreases whenever mechanical vibrations on a bridge become stronger."
+        },
+        {
+          "id": "e",
+          "text": "Although relatively small, it matches the low power requirements of modern micro-sensors."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Tek bir piezoelektrik elemanın elektrik çıktısının mütevazı (mikrowatt ila miliwatt aralığında) olmasına rağmen uzak veya ulaşılması zor yerlere yerleştirilen kablosuz sensör düğümlerine güç sağlamak için genellikle yeterli olduğu yazmaktadır."
+    },
+    {
+      "position": 60,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Geochemist: When we examined the ancient sedimentary rocks from 2.4 billion years ago, we found abundant banded iron formations and the first clear evidence of oxidized red beds on land.\nGeology Student: Why did iron suddenly begin rusting out of the oceans and across continental surfaces during that era?\nGeochemist: ----\nGeology Student: So the Great Oxidation Event was actually triggered by early photosynthetic cyanobacteria releasing free oxygen as a metabolic byproduct.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because asteroid impacts delivered massive quantities of liquid rust directly onto Earth's continents."
+        },
+        {
+          "id": "b",
+          "text": "Because marine microbes evolved oxygenic photosynthesis, gradually saturating ocean sinks and releasing free oxygen into the atmosphere."
+        },
+        {
+          "id": "c",
+          "text": "Actually, atmospheric oxygen levels dropped to zero 2.4 billion years ago due to volcanic eruptions."
+        },
+        {
+          "id": "d",
+          "text": "Iron cannot oxidize in the presence of water unless temperatures exceed 1,000 degrees Celsius."
+        },
+        {
+          "id": "e",
+          "text": "Because Earth's magnetic field reversed polarity, turning metallic iron into limestone deposits."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Öğrencinin 'Demek ki Büyük Oksidasyon Olayı aslında metabolik bir yan ürün olarak serbest oksijen salan erken fotosentetik siyanobakteriler tarafından tetiklenmiş' yanıtı deniz mikroplarının oksijenli fotosentezi geliştirdiği açıklamasına dayanır."
+    },
+    {
+      "position": 61,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Telecommunications Engineer: Why are we laying low-loss single-mode optical fibers instead of high-capacity copper coaxial cables for this transoceanic data link?\nNetwork Architect: Electrical signals traveling through copper wires suffer severe attenuation and electromagnetic interference over long distances.\nTelecommunications Engineer: ----\nNetwork Architect: Exactly. Laser light pulses inside glass optical fibers can travel dozens of kilometers before needing amplification and carry vastly higher data bandwidths.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Why do glass optical fibers suffer more electromagnetic interference than unshielded copper wires?"
+        },
+        {
+          "id": "b",
+          "text": "Are optical fibers designed primarily to carry high-voltage electrical power across ocean basins?"
+        },
+        {
+          "id": "c",
+          "text": "Can copper coaxial cables transmit signals across the Atlantic Ocean without any repeaters?"
+        },
+        {
+          "id": "d",
+          "text": "Does that mean copper cables transmit data at the speed of light without any electrical resistance?"
+        },
+        {
+          "id": "e",
+          "text": "So optical fibers transmit information using light pulses with far lower signal loss and much greater bandwidth?"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Ağ mimarının 'Kesinlikle. Cam optik fiberlerin içindeki lazer ışık darbeleri yükseltilmeye ihtiyaç duymadan onlarca kilometre yol alabilir ve çok daha yüksek veri bant genişliği taşır' cevabı mühendisin ışık darbeleri ve daha düşük sinyal kaybı sorusunu doğrular."
+    },
+    {
+      "position": 62,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Meteorologist: Even though the air temperature is slightly above freezing at 2°C, our forecast models indicate heavy snowfall rather than rain across the valley this afternoon.\nWeather Forecaster: How can snowflakes reach the ground without melting when surface air is warmer than 0°C?\nMeteorologist: ----\nWeather Forecaster: That makes sense—evaporative cooling chills the falling precipitation and the surrounding air column, keeping the snowflakes frozen all the way down.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because surface temperatures of 2°C are too cold for liquid water to exist in clouds."
+        },
+        {
+          "id": "b",
+          "text": "Because snowflakes fall faster than raindrops and pass through warm air too quickly to absorb any heat."
+        },
+        {
+          "id": "c",
+          "text": "Actually, pure water freezes at 5°C whenever atmospheric pressure rises above normal."
+        },
+        {
+          "id": "d",
+          "text": "Because the lower atmosphere is very dry, partial evaporation of snowflakes absorbs latent heat and cools the air below freezing."
+        },
+        {
+          "id": "e",
+          "text": "Sunlight reflecting off clouds freezes liquid raindrops into solid snow just above the ground."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Hava tahmincisinin 'Bu mantıklı—buharlaşmalı soğuma düşen yağışı ve çevresindeki hava sütununu soğutarak kar tanelerini aşağı kadar donmuş halde tutuyor' yanıtı kuru alt atmosferdeki kısmi buharlaşmanın gizli ısıyı soğurduğu açıklamasına dayanır."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Botanist: Desert cacti and agaves keep their leaf pores closed throughout the scorching daytime heat, opening them only at night.\nEcology Student: If they keep their stomata closed all day, how do they obtain carbon dioxide for daytime photosynthesis?\nBotanist: ----\nEcology Student: Clever—by taking in CO2 at night and storing it chemically as malic acid until sunrise, they drastically reduce water loss through transpiration.",
+      "options": [
+        {
+          "id": "a",
+          "text": "They extract dissolved carbon dioxide directly from deep underground aquifers through their taproots."
+        },
+        {
+          "id": "b",
+          "text": "They absorb carbon dioxide through their waxy outer cuticle during the hottest afternoon hours."
+        },
+        {
+          "id": "c",
+          "text": "They absorb carbon dioxide in the cool night air and store it as organic acids to use once sunlight returns."
+        },
+        {
+          "id": "d",
+          "text": "Desert plants generate their own carbon dioxide internally by burning stored glucose at noon."
+        },
+        {
+          "id": "e",
+          "text": "Actually, desert cacti perform photosynthesis without needing any carbon dioxide or sunlight."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Öğrencinin 'Akıllıca—gece CO2 alıp gün doğumuna kadar kimyasal olarak malik asit şeklinde depolayarak terleme yoluyla su kaybını büyük ölçüde azaltıyorlar' yanıtı serin gece havasında CO2 emip organik asit olarak depoladıkları (CAM fotosentezi) açıklamasına dayanır."
+    },
+    {
+      "position": 64,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Seldom do tropical rainforest soils retain high mineral fertility once cleared of trees, because heavy rainfall rapidly leaches nutrients below the shallow root zone.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Never have tropical rainforests grown in soils lacking deep mineral reserves."
+        },
+        {
+          "id": "b",
+          "text": "Deforestation prevents rainwater from leaching nutrients out of shallow tropical root zones."
+        },
+        {
+          "id": "c",
+          "text": "After deforestation, tropical rainforest soils rarely stay nutrient-rich since intense rains quickly wash minerals out of the upper soil layers."
+        },
+        {
+          "id": "d",
+          "text": "Heavy rainfall enriches cleared tropical soils by depositing deep mineral layers near the surface."
+        },
+        {
+          "id": "e",
+          "text": "Tropical rainforest soils remain exceptionally fertile for decades after trees are cleared due to abundant rainfall."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Seldom do tropical rainforest soils retain high mineral fertility once cleared of trees, because heavy rainfall rapidly leaches nutrients' anlamı C şıkkında doğru yeniden ifade edilmiştir."
+    },
+    {
+      "position": 65,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "While carbon fiber composites are substantially lighter and stronger per unit weight than structural steel, their high manufacturing cost restricts them mainly to aerospace and high-performance engineering.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Although carbon fiber materials offer superior strength-to-weight ratios compared to steel, they are expensive to produce and therefore used mostly in specialized sectors like aviation."
+        },
+        {
+          "id": "b",
+          "text": "High manufacturing costs prevent aerospace engineers from using carbon fiber composites in modern aircraft."
+        },
+        {
+          "id": "c",
+          "text": "Structural steel outperforms carbon fiber composites in weight efficiency across all engineering fields."
+        },
+        {
+          "id": "d",
+          "text": "Structural steel has been entirely replaced by inexpensive carbon fiber composites in commercial construction."
+        },
+        {
+          "id": "e",
+          "text": "Carbon fiber composites are heavier than steel despite being cheaper to manufacture at industrial scale."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'While carbon fiber composites are substantially lighter and stronger ..., their high manufacturing cost restricts them mainly to aerospace...' yapısı A seçeneğinde Cş anlamlıdır."
+    },
+    {
+      "position": 66,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "The shorter the wavelength of electromagnetic radiation, the higher the energy carried by each individual photon.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Long-wavelength radio waves carry far more energy per photon than short-wavelength gamma rays."
+        },
+        {
+          "id": "b",
+          "text": "Electromagnetic radiation carries energy only when wavelengths exceed visible light."
+        },
+        {
+          "id": "c",
+          "text": "Photon energy remains constant across the entire electromagnetic spectrum regardless of wavelength."
+        },
+        {
+          "id": "d",
+          "text": "Individual photons transmit greater energy when electromagnetic waves have shorter wavelengths."
+        },
+        {
+          "id": "e",
+          "text": "As electromagnetic wavelength shortens, the energy of each photon decreases proportionally."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'The shorter the wavelength ..., the higher the energy carried by each individual photon' anlamı D seçeneğindedir."
+    },
+    {
+      "position": 67,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Had James Clerk Maxwell not unified electricity and magnetism into a single set of equations, engineers could not have developed wireless radio communications.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Maxwell's mathematical unification of electromagnetism laid the essential foundation for the invention of wireless radio."
+        },
+        {
+          "id": "b",
+          "text": "Even after Maxwell unified electricity and magnetism, wireless communication remained theoretically impossible."
+        },
+        {
+          "id": "c",
+          "text": "Wireless radio communications were invented long before Maxwell formulated his electromagnetic equations."
+        },
+        {
+          "id": "d",
+          "text": "Maxwell's equations proved that electricity and magnetism operate as completely unrelated physical forces."
+        },
+        {
+          "id": "e",
+          "text": "Engineers developed wireless radio without relying on electromagnetic wave theory."
+        }
+      ],
+      "correct": "a",
+      "explanation": "James Clerk Maxwell elektrik ve manyetizmayı tek bir denklem setinde birleştirmeseydi mühendisler kablosuz radyo iletişimini geliştiremezdi (demek ki Maxwell'in birleştirmesi temel oluşturdu) anlamı A'dadır."
+    },
+    {
+      "position": 68,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Algal biofuels are renewable liquid fuels derived from lipids and carbohydrates synthesized by photosynthetic microalgae. Unlike terrestrial biofuel crops such as corn or soybeans, microalgae grow rapidly in brackish water or wastewater ponds without competing for fertile agricultural land or freshwater resources. ---- Engineers are currently working to lower harvesting and lipid-extraction energy costs so algal aviation fuels can compete economically with petroleum jet fuel.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Similarly, corn and soybeans grow faster in saltwater oceans than photosynthetic microalgae."
+        },
+        {
+          "id": "b",
+          "text": "However, microalgae require vast expanses of prime rainforest soil and heavy chemical pesticides to survive."
+        },
+        {
+          "id": "c",
+          "text": "Consequently, growing microalgae releases more carbon dioxide than burning fossil coal."
+        },
+        {
+          "id": "d",
+          "text": "Moreover, microalgae can yield up to thirty times more oil per hectare than conventional terrestrial oilseed crops."
+        },
+        {
+          "id": "e",
+          "text": "Therefore, algae cannot synthesize lipids when exposed to natural sunlight and carbon dioxide."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Mikroalglerin verimli tarım arazisi veya tatlı su için rekabet etmeden yetiştiğini söyledikten sonra hektar başına geleneksel yağlı tohumlu bitkilerden otuz kata kadar daha fazla yağ verebildiğini ekleyip maliyet düşürme çalışmalarına bağlar."
+    },
+    {
+      "position": 69,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Bacteriophages—literally 'bacteria eaters'—are viruses that exclusively infect and replicate within bacterial cells. Found abundantly in oceans, soil, and the human gut, phages outnumber every other biological entity on Earth combined. ---- Because each phage strain targets only specific bacterial species without harming beneficial microbes or human cells, phage therapy is experiencing a major resurgence as a precision weapon against antibiotic-resistant superbugs.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Consequently, phages strengthen bacterial cell walls against broad-spectrum clinical antibiotics."
+        },
+        {
+          "id": "b",
+          "text": "However, bacteriophages frequently infect human nerve cells and cause severe viral pneumonia."
+        },
+        {
+          "id": "c",
+          "text": "Similarly, bacteria use bacteriophages to synthesize chlorophyll during underwater photosynthesis."
+        },
+        {
+          "id": "d",
+          "text": "After attaching to a host bacterium's surface, a phage injects its genetic material and hijacks cellular machinery to produce new viral particles."
+        },
+        {
+          "id": "e",
+          "text": "Therefore, oceans and soils contain almost no viral particles compared to sterile hospital rooms."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Bakteriyofajların yalnızca bakteri hücrelerini enfekte ettiğini söyledikten sonra konak bakterinin yüzeyine tutunup genetik materyalini enjekte ederek yeni viral parçacıklar ürettiğini açıklar."
+    },
+    {
+      "position": 70,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Seismic base isolation is a structural engineering technique designed to decouple a building's superstructure from shaking ground during an earthquake. By mounting the structure on flexible bearings made of alternating layers of rubber and steel, engineers allow the foundation to move horizontally with seismic waves while the upper building remains relatively still. ---- Consequently, base-isolated hospitals, bridges, and data centers can remain fully operational immediately after a major earthquake.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Studies show that base-isolated buildings suffer greater structural collapse than unreinforced masonry."
+        },
+        {
+          "id": "b",
+          "text": "Similarly, rubber layers harden into brittle glass when subjected to horizontal seismic waves."
+        },
+        {
+          "id": "c",
+          "text": "This decoupling dramatically reduces the lateral accelerations and structural forces transmitted to upper floors."
+        },
+        {
+          "id": "d",
+          "text": "However, rigid steel bearings amplify ground shaking and cause upper floors to sway violently."
+        },
+        {
+          "id": "e",
+          "text": "Therefore, base isolation is effective only in regions that never experience tectonic fault movement."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Esnek mesnetler sayesinde üst binanın nispeten sabit kaldığını söyledikten sonra bu ayrıştırmanın üst katlara iletilen yanal ivmeleri ve yapısal kuvvetleri önemli ölçüde azalttığını belirtir."
+    },
+    {
+      "position": 71,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "---- When incoming solar radiation warms Earth's surface, the ground re-emits thermal infrared radiation upward. Greenhouse gases—principally water vapor, carbon dioxide, methane, and nitrous oxide—absorb a portion of this outgoing infrared energy and re-radiate it in all directions, warming the lower atmosphere. Without this natural radiative trapping, Earth's average surface temperature would plunge from roughly 15°C to a frozen -18°C.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Stratospheric ozone depletion occurs when synthetic chlorine compounds destroy ozone molecules above Antarctica."
+        },
+        {
+          "id": "b",
+          "text": "The natural greenhouse effect is a vital atmospheric process that keeps Earth's surface warm enough to support liquid water."
+        },
+        {
+          "id": "c",
+          "text": "Solar flares eject magnetized plasma clouds that trigger geomagnetic auroras near Earth's poles."
+        },
+        {
+          "id": "d",
+          "text": "Acid rain forms when sulfur dioxide and nitrogen oxides react with atmospheric water droplets."
+        },
+        {
+          "id": "e",
+          "text": "Oceanic upwelling brings cold, nutrient-rich deep water to the surface along western continental margins."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Paragraf sera gazlarının kızılötesi enerjiyi soğurarak alt atmosferi ısıtmasını ve bu olmadan Dünya'nın -18°C'ye donacağını anlattığı için giriş cümlesi A'dır."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Shape-memory alloys (SMAs), such as nickel-titanium (nitinol), are smart metallic materials capable of returning to a predetermined shape when heated above a specific transformation temperature. Even after being bent, twisted, or stretched at room temperature, a deformed SMA component recovers its original geometry smoothly upon warming. ---- In medicine, nitinol stents are compressed into thin catheters for minimally invasive insertion and then expand automatically to prop open blocked arteries once warmed by body heat.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Consequently, shape-memory alloys shatter immediately if bent slightly at room temperature."
+        },
+        {
+          "id": "b",
+          "text": "Similarly, ordinary structural steel recovers its original shape automatically when warmed by sunlight."
+        },
+        {
+          "id": "c",
+          "text": "However, heating nickel-titanium alloys permanently melts them into shapeless liquid puddles."
+        },
+        {
+          "id": "d",
+          "text": "Therefore, nitinol components must be cooled to absolute zero inside human blood vessels."
+        },
+        {
+          "id": "e",
+          "text": "This reversible solid-state phase transformation has enabled innovative applications ranging from aerospace actuators to biomedical implants."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Deforme olmuş bir SMA bileşeninin ısınınca orijinal geometrisine döndüğünü söyledikten sonra bu tersinir katı hal faz dönüşümünün havacılık aktüatörlerinden biyomedikal implantlara kadar yenilikçi uygulamalara olanak tanıdığını belirtip tıbbi stent örneğine geçer."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Atmospheric rivers are long, narrow corridors of concentrated water vapor in the lower atmosphere that transport immense quantities of moisture from the tropics toward mid-latitude regions. A single strong atmospheric river can carry an amount of water vapor roughly equivalent to twenty-five times the average flow at the mouth of the Mississippi River. ---- However, when an intense atmospheric river stalls over saturated soils or steep terrain, it can unleash catastrophic flooding and landslides.",
+      "options": [
+        {
+          "id": "a",
+          "text": "When these moisture plumes encounter coastal mountain ranges, they rise, cool, and release beneficial rain and snow that replenish reservoirs."
+        },
+        {
+          "id": "b",
+          "text": "Similarly, atmospheric rivers flow beneath the ocean floor alongside deep tectonic trenches."
+        },
+        {
+          "id": "c",
+          "text": "Therefore, regions hit by atmospheric rivers experience prolonged multi-year droughts."
+        },
+        {
+          "id": "d",
+          "text": "However, water vapor transported from the tropics evaporates completely before reaching mid-latitudes."
+        },
+        {
+          "id": "e",
+          "text": "Consequently, atmospheric rivers prevent clouds from forming over coastal mountain ranges."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Atmosferik nehirlerin taşıdığı su miktarını belirttikten sonra kıyı dağ sıralarıyla karşılaştıklarında yükselip soğuyarak rezervuarları besleyen yararlı yağmur ve kar bıraktıklarını söyleyip 'However' ile taşkın riskine bağlar."
+    },
+    {
+      "position": 74,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Lagrange points are five specific positions in space where the gravitational pull of two large orbiting bodies—such as the Sun and Earth—precisely balances the centripetal force required for a small object to move with them.\n(II) Spacecraft parked at Lagrange points require minimal propellant to maintain a stable position relative to both bodies.\n(III) The James Webb Space Telescope, for instance, orbits the Sun-Earth L2 point 1.5 million kilometers beyond Earth, keeping its sunshield oriented toward both the Sun and Earth simultaneously.\n(IV) Insulin resistance occurs when muscle, fat, and liver cells fail to respond properly to circulating insulin.\n(V) Similarly, solar observatories occupy the L1 point to monitor incoming solar wind before it reaches Earth.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Lagrange noktalarını ve uzay teleskoplarının yerleşimini anlatan parçada IV. cümle insülin direncinden bahsederek anlam bütünlüğünü bozmaktadır."
+    },
+    {
+      "position": 75,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Thrombocytopenia is a hematological condition characterized by an abnormally low platelet count in circulating blood.\n(II) Phytoremediation uses living green plants to extract, stabilize, or detoxify heavy metals and organic pollutants from contaminated soil and groundwater.\n(III) Certain 'hyperaccumulator' plant species can absorb high concentrations of nickel, zinc, or arsenic through their roots and store them safely in harvestable shoots and leaves.\n(IV) Once harvested, the metal-rich plant biomass can be safely incinerated or processed to recover valuable metals.\n(V) Although slower than mechanical excavation, phytoremediation offers a solar-powered, non-invasive method for restoring polluted industrial land.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Parça bitkilerle toprak ıslahını (fitoremediasyon) anlatırken I. cümle trombositopeniden bahsederek konu dışına çıkmaktadır."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Cherenkov radiation is the characteristic blue glow emitted when a charged particle, such as an electron, travels through a dielectric medium like water faster than the phase velocity of light in that medium.\n(II) While nothing can exceed the speed of light in a vacuum, light slows down considerably when passing through water or glass.\n(III) As a high-energy particle outpaces light in water, it creates an electromagnetic shockwave analogous to the sonic boom produced by a supersonic aircraft.\n(IV) Osteoporosis weakens bone tissue and increases susceptibility to hip and spinal fractures.\n(V) Physicists rely on Cherenkov radiation inside giant underground water tanks to detect elusive neutrinos and cosmic rays.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Cherenkov ışımasını ve parçacık fiziğindeki kullanımını anlatan parçada IV. cümle kemik erimesinden (osteoporoz) bahsederek akışı bozmaktadır."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Thermoelectric generators are solid-state devices that convert temperature differences directly into electrical voltage via the Seebeck effect.\n(II) When one side of a thermoelectric semiconductor module is heated while the opposite side is cooled, charge carriers diffuse from the hot end to the cold end, generating an electric current.\n(III) Because they contain no moving parts and operate silently for decades, radioisotope thermoelectric generators power deep-space probes like Voyager far beyond the reach of sunlight.\n(IV) Engineers are also developing wearable thermoelectric bands that harvest body heat to power medical sensors.\n(V) Photosynthesis converts light energy into chemical sugars inside plant chloroplasts.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Termoelektrik jeneratörleri ve kullanım alanlarını anlatan parçada V. cümle fotosenteze geçerek konu dışı kalmaktadır."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Karst topography is a distinctive landscape formed by the dissolution of soluble carbonate rocks such as limestone, dolomite, and gypsum.\n(II) Slightly acidic rainwater seeping through fractures gradually enlarges underground fissures into extensive cave networks, sinkholes, and disappearing streams.\n(III) Over time, dissolved calcium carbonate re-precipitates inside caverns to form stalactites hanging from ceilings and stalagmites rising from floors.\n(IV) Because water flows rapidly through open conduits rather than filtering through soil, karst aquifers are highly vulnerable to surface contamination.\n(V) Anemia occurs when red blood cells lack sufficient hemoglobin to deliver adequate oxygen to body tissues.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Karstik topografya ve mağara oluşumlarını anlatan parçada V. cümle anemi hastalığına geçerek bütünlüğü bozmaktadır."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Optical tweezers use a highly focused laser beam to trap and manipulate microscopic objects—such as single atoms, nanoparticles, and living biological cells—without physical contact.\n(II) The intense electric field gradient near the focal point of the laser exerts tiny piconewton forces that hold dielectric particles steady at the beam's center.\n(III) By moving the laser beam, biophysicists can stretch single DNA strands and measure the mechanical forces generated by molecular motors inside cells.\n(IV) Glaucoma leads to progressive optic nerve damage due to elevated intraocular fluid pressure.\n(V) Invented by physicist Arthur Ashkin, optical tweezers earned a share of the 2018 Nobel Prize in Physics.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Optik cımbız (optical tweezers) teknolojisini anlatan parçada IV. cümle göz tansiyonu hastalığı glokomdan bahsederek akışı bozmaktadır."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Bioluminescent bays are rare coastal lagoons where high concentrations of microscopic marine dinoflagellates emit bright blue-green flashes whenever the water is disturbed.\n(II) Mechanical agitation from swimming fish, waves, or kayak paddles triggers a chemical reaction inside the single-celled organisms as a defense mechanism to startle predators.\n(III) Preserving surrounding mangrove forests and limiting light pollution are critical for maintaining these fragile ecosystems.\n(IV) Tourism operators regulate boat traffic in bioluminescent bays to prevent fuel spills and propeller damage.\n(V) Appendicitis involves acute inflammation of the appendix requiring prompt medical evaluation.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Biyolüminesan koyları ve dinoflagellatları anlatan parçada V. cümle apandisitten bahsederek anlam bütünlüğünü bozmaktadır."
+    }
+  ]
+}

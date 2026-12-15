@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yokdil",
+  "lang": "en",
+  "field": "saglik",
+  "mock_no": 7,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Prolonged venous stasis in the lower extremities can ---- thrombus formation, particularly in patients recovering from major orthopedic surgery.",
+      "options": [
+        {
+          "id": "a",
+          "text": "trigger"
+        },
+        {
+          "id": "b",
+          "text": "dissolve"
+        },
+        {
+          "id": "c",
+          "text": "postpone"
+        },
+        {
+          "id": "d",
+          "text": "alleviate"
+        },
+        {
+          "id": "e",
+          "text": "conceal"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Trigger' (tetiklemek, yol açmak) alt ekstremitelerde uzamış venöz stazın pıhtı oluşumunu başlatmasını tıbbi bağlamda doğru ifade eder."
+    },
+    {
+      "position": 2,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Because early-stage glaucoma rarely produces noticeable pain or central vision changes, regular ophthalmic screening is crucial before optic nerve loss becomes ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "irreversible"
+        },
+        {
+          "id": "b",
+          "text": "superficial"
+        },
+        {
+          "id": "c",
+          "text": "voluntary"
+        },
+        {
+          "id": "d",
+          "text": "transient"
+        },
+        {
+          "id": "e",
+          "text": "negligible"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Irreversible' (geri dönüşsüz) erken glokomun kalıcı optik sinir hasarı gelişmeden saptanmasının önemini vurgular."
+    },
+    {
+      "position": 3,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Insulin dosages must be adjusted ---- during acute intercurrent illnesses to prevent both severe hyperglycemia and diabetic ketoacidosis.",
+      "options": [
+        {
+          "id": "a",
+          "text": "erratically"
+        },
+        {
+          "id": "b",
+          "text": "carefully"
+        },
+        {
+          "id": "c",
+          "text": "ambiguously"
+        },
+        {
+          "id": "d",
+          "text": "hastily"
+        },
+        {
+          "id": "e",
+          "text": "reluctantly"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Carefully' (dikkatli bir şekilde) araya giren akut hastalıklar sırasında insülin dozunun özenle ayarlanmasını anlatır."
+    },
+    {
+      "position": 4,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Chronic alcohol consumption can ---- hepatic triglyceride accumulation, progressing from simple steatosis to steatohepatitis and cirrhosis.",
+      "options": [
+        {
+          "id": "a",
+          "text": "diminish"
+        },
+        {
+          "id": "b",
+          "text": "withdraw"
+        },
+        {
+          "id": "c",
+          "text": "subside"
+        },
+        {
+          "id": "d",
+          "text": "promote"
+        },
+        {
+          "id": "e",
+          "text": "neutralize"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Promote' (artışına yol açmak, teşvik etmek) kronik alkol kullanımının karaciğerde trigliserid birikimini artırmasını karşılar."
+    },
+    {
+      "position": 5,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Although rapid strep antigen tests provide immediate results in outpatient clinics, negative findings in children should be confirmed to ---- false-negative diagnoses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "multiply"
+        },
+        {
+          "id": "b",
+          "text": "fluctuate"
+        },
+        {
+          "id": "c",
+          "text": "exclude"
+        },
+        {
+          "id": "d",
+          "text": "compensate"
+        },
+        {
+          "id": "e",
+          "text": "interfere"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Exclude' (dışlamak, bertaraf etmek) çocuklarda yanlış negatif sonuçları ekarte etmek için doğrulama yapılmasını ifade eder."
+    },
+    {
+      "position": 6,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Loop diuretics ---- sodium and chloride reabsorption in the thick ascending limb of the loop of Henle, promoting rapid fluid excretion in acute pulmonary edema.",
+      "options": [
+        {
+          "id": "a",
+          "text": "inhibit"
+        },
+        {
+          "id": "b",
+          "text": "provoke"
+        },
+        {
+          "id": "c",
+          "text": "mimic"
+        },
+        {
+          "id": "d",
+          "text": "accelerate"
+        },
+        {
+          "id": "e",
+          "text": "duplicate"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Inhibit' (engellemek, baskılamak) kıvrım diüretiklerinin Henle kulpunda sodyum ve klorür geri emilimini durdurma mekanizmasını açıklar."
+    },
+    {
+      "position": 7,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Splenectomy markedly increases a patient's ---- to overwhelming infections caused by encapsulated bacteria such as Streptococcus pneumoniae.",
+      "options": [
+        {
+          "id": "a",
+          "text": "resistance"
+        },
+        {
+          "id": "b",
+          "text": "adherence"
+        },
+        {
+          "id": "c",
+          "text": "recovery"
+        },
+        {
+          "id": "d",
+          "text": "susceptibility"
+        },
+        {
+          "id": "e",
+          "text": "tolerance"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Susceptibility to' (-e yatkınlık, duyarlılık) dalak alınmasının kapsüllü bakterilerin yol açtığı ağır enfeksiyonlara yatkınlığı artırmasını tamamlar."
+    },
+    {
+      "position": 8,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Anesthesiologists evaluate a patient's airway anatomy ---- during preoperative assessment to anticipate potential intubation difficulties.",
+      "options": [
+        {
+          "id": "a",
+          "text": "vaguely"
+        },
+        {
+          "id": "b",
+          "text": "thoroughly"
+        },
+        {
+          "id": "c",
+          "text": "sporadically"
+        },
+        {
+          "id": "d",
+          "text": "indifferently"
+        },
+        {
+          "id": "e",
+          "text": "coercively"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Thoroughly' (etraflıca, ayrıntılı biçimde) olası entübasyon güçlüklerini öngörmek için ameliyat öncesi hava yolu değerlendirmesinin eksiksiz yapılmasını anlatır."
+    },
+    {
+      "position": 9,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Dietary antioxidant polyphenols found in berries and green tea may help ---- cellular oxidative damage triggered by chronic low-grade inflammation.",
+      "options": [
+        {
+          "id": "a",
+          "text": "exacerbate"
+        },
+        {
+          "id": "b",
+          "text": "mitigate"
+        },
+        {
+          "id": "c",
+          "text": "conceal"
+        },
+        {
+          "id": "d",
+          "text": "trigger"
+        },
+        {
+          "id": "e",
+          "text": "prolong"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Mitigate' (hafifletmek, azaltmak) antioksidan polifenollerin kronik inflamasyon kaynaklı hücresel oksidatif hasarı azaltmasını ifade eder."
+    },
+    {
+      "position": 10,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Untreated congenital hypothyroidism in newborns leads to ---- intellectual disability unless thyroid hormone replacement is started within the first weeks of life.",
+      "options": [
+        {
+          "id": "a",
+          "text": "optional"
+        },
+        {
+          "id": "b",
+          "text": "negligible"
+        },
+        {
+          "id": "c",
+          "text": "benign"
+        },
+        {
+          "id": "d",
+          "text": "transient"
+        },
+        {
+          "id": "e",
+          "text": "profound"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Profound' (derin, ağır) tedavi edilmeyen doğuştan hipotiroidizmin yol açtığı ağır zihinsel gelişim geriliğini nitelendirir."
+    },
+    {
+      "position": 11,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "By the time the surgical team completed the liver resection, the patient ---- four units of packed red blood cells to maintain hemodynamic stability.",
+      "options": [
+        {
+          "id": "a",
+          "text": "had received"
+        },
+        {
+          "id": "b",
+          "text": "has received"
+        },
+        {
+          "id": "c",
+          "text": "will have received"
+        },
+        {
+          "id": "d",
+          "text": "was receiving"
+        },
+        {
+          "id": "e",
+          "text": "is receiving"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'By the time + Simple Past' zaman uyumu gereği ana cümlede daha önce tamamlanan eylem için Past Perfect ('had received') kullanılır."
+    },
+    {
+      "position": 12,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Pathogens ---- biofilms on indwelling urinary catheters exhibit markedly reduced susceptibility to conventional systemic antibiotics.",
+      "options": [
+        {
+          "id": "a",
+          "text": "forming"
+        },
+        {
+          "id": "b",
+          "text": "formed"
+        },
+        {
+          "id": "c",
+          "text": "having formed"
+        },
+        {
+          "id": "d",
+          "text": "to form"
+        },
+        {
+          "id": "e",
+          "text": "form"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Pathogens which form biofilms...' anlamını veren aktif sıfat fiil kısaltması 'forming' doğru seçenektir."
+    },
+    {
+      "position": 13,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- endoscopic screening has substantially lowered colorectal cancer mortality, participation rates remain suboptimal in many underserved communities.",
+      "options": [
+        {
+          "id": "a",
+          "text": "As long as"
+        },
+        {
+          "id": "b",
+          "text": "Provided that"
+        },
+        {
+          "id": "c",
+          "text": "Unless"
+        },
+        {
+          "id": "d",
+          "text": "Because"
+        },
+        {
+          "id": "e",
+          "text": "Although"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Endoskopik taramanın mortaliteyi önemli ölçüde düşürmesine rağmen ('Although') katılım oranlarının düşük kalması zıtlık bağlacı gerektirir."
+    },
+    {
+      "position": 14,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Carbon dioxide is transported in venous blood primarily ---- the form of bicarbonate ions generated inside red blood cells.",
+      "options": [
+        {
+          "id": "a",
+          "text": "in"
+        },
+        {
+          "id": "b",
+          "text": "amid"
+        },
+        {
+          "id": "c",
+          "text": "beneath"
+        },
+        {
+          "id": "d",
+          "text": "onto"
+        },
+        {
+          "id": "e",
+          "text": "against"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'In the form of' ('... biçiminde / halinde') sabit edat öbeğinde 'in' kullanılır."
+    },
+    {
+      "position": 15,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Had the anaphylactic reaction ---- promptly with intramuscular epinephrine, upper airway edema would not have progressed to respiratory arrest.",
+      "options": [
+        {
+          "id": "a",
+          "text": "be treated"
+        },
+        {
+          "id": "b",
+          "text": "have treated"
+        },
+        {
+          "id": "c",
+          "text": "treating"
+        },
+        {
+          "id": "d",
+          "text": "treated"
+        },
+        {
+          "id": "e",
+          "text": "been treated"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Devrik Type 3 edilgen koşul cümlesi ('Had + subject + been + V3') yapısında 'been treated' doğru biçimdir."
+    },
+    {
+      "position": 16,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Osteoblasts synthesize and mineralize new bone matrix, ---- osteoclasts resorb calcified bone tissue during continuous skeletal remodeling.",
+      "options": [
+        {
+          "id": "a",
+          "text": "whereas"
+        },
+        {
+          "id": "b",
+          "text": "consequently"
+        },
+        {
+          "id": "c",
+          "text": "therefore"
+        },
+        {
+          "id": "d",
+          "text": "moreover"
+        },
+        {
+          "id": "e",
+          "text": "otherwise"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Osteoblastların kemik yapması ile osteoklastların kemik yıkması arasındaki karşıt işlevi 'whereas' bağlacı verir."
+    },
+    {
+      "position": 17,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Since the widespread adoption of pneumococcal conjugate vaccines, invasive pneumococcal meningitis cases ---- sharply among young children.",
+      "options": [
+        {
+          "id": "a",
+          "text": "will decline"
+        },
+        {
+          "id": "b",
+          "text": "had declined"
+        },
+        {
+          "id": "c",
+          "text": "have declined"
+        },
+        {
+          "id": "d",
+          "text": "are declined"
+        },
+        {
+          "id": "e",
+          "text": "were declining"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Since + geçmiş zaman noktası' yapısı ana cümlede Present Perfect ('have declined') gerektirir."
+    },
+    {
+      "position": 18,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Chronic exposure to ultraviolet radiation predisposes fair-skinned individuals ---- basal cell carcinoma, squamous cell carcinoma, and melanoma.",
+      "options": [
+        {
+          "id": "a",
+          "text": "upon"
+        },
+        {
+          "id": "b",
+          "text": "beside"
+        },
+        {
+          "id": "c",
+          "text": "off"
+        },
+        {
+          "id": "d",
+          "text": "into"
+        },
+        {
+          "id": "e",
+          "text": "to"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Predispose X to Y' ('X'i Y'ye yatkın hale getirmek') fiil-edat yapısında 'to' standarttır."
+    },
+    {
+      "position": 19,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Pregnant women ---- blood pressure rises above 140/90 mmHg after twenty weeks of gestation require evaluation for preeclampsia.",
+      "options": [
+        {
+          "id": "a",
+          "text": "whom"
+        },
+        {
+          "id": "b",
+          "text": "when"
+        },
+        {
+          "id": "c",
+          "text": "where"
+        },
+        {
+          "id": "d",
+          "text": "which"
+        },
+        {
+          "id": "e",
+          "text": "whose"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Kan basıncı yükselen gebe kadınlar ('women whose blood pressure rises...') anlamında iyelik ilgi zamiri 'whose' kullanılır."
+    },
+    {
+      "position": 20,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- timely antimicrobial therapy and supportive care, bacterial meningitis carries a high risk of permanent neurological sequelae and mortality.",
+      "options": [
+        {
+          "id": "a",
+          "text": "By means of"
+        },
+        {
+          "id": "b",
+          "text": "Along with"
+        },
+        {
+          "id": "c",
+          "text": "Regarding"
+        },
+        {
+          "id": "d",
+          "text": "Without"
+        },
+        {
+          "id": "e",
+          "text": "In addition to"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Zamanında antimikrobiyal tedavi ve destekleyici bakım olmaksızın ('Without') bakteriyel menenjitin yüksek sekel ve ölüm riski taşıması bağlama uygundur."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Vitamin D plays an essential role in calcium homeostasis and skeletal mineralization. Upon exposure to ultraviolet B sunlight, cutaneous 7-dehydrocholesterol is converted (21) ---- cholecalciferol, which subsequently undergoes sequential hydroxylation in the liver and kidneys to form biologically active calcitriol. Calcitriol enhances intestinal absorption of calcium and phosphate, (22) ---- adequate mineral availability for bone matrix formation. Insufficient sun exposure, darker skin pigmentation at high latitudes, and malabsorption syndromes can (23) ---- vitamin D deficiency. In severe cases, deficiency leads to impaired mineralization, manifesting (24) ---- rickets in growing children and osteomalacia in adults, while milder insufficiency contributes (25) ---- secondary hyperparathyroidism and accelerated bone loss.",
+      "question_text": "Blank (21)",
+      "options": [
+        {
+          "id": "a",
+          "text": "off"
+        },
+        {
+          "id": "b",
+          "text": "against"
+        },
+        {
+          "id": "c",
+          "text": "beneath"
+        },
+        {
+          "id": "d",
+          "text": "without"
+        },
+        {
+          "id": "e",
+          "text": "into"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Converted into cholecalciferol' ('kolekalsiferole dönüştürülür') yapısında dönüşüm sonucunu bildiren 'into' edatı kullanılır."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Vitamin D plays an essential role in calcium homeostasis and skeletal mineralization. Upon exposure to ultraviolet B sunlight, cutaneous 7-dehydrocholesterol is converted (21) ---- cholecalciferol, which subsequently undergoes sequential hydroxylation in the liver and kidneys to form biologically active calcitriol. Calcitriol enhances intestinal absorption of calcium and phosphate, (22) ---- adequate mineral availability for bone matrix formation. Insufficient sun exposure, darker skin pigmentation at high latitudes, and malabsorption syndromes can (23) ---- vitamin D deficiency. In severe cases, deficiency leads to impaired mineralization, manifesting (24) ---- rickets in growing children and osteomalacia in adults, while milder insufficiency contributes (25) ---- secondary hyperparathyroidism and accelerated bone loss.",
+      "question_text": "Blank (22)",
+      "options": [
+        {
+          "id": "a",
+          "text": "masking"
+        },
+        {
+          "id": "b",
+          "text": "ensuring"
+        },
+        {
+          "id": "c",
+          "text": "delaying"
+        },
+        {
+          "id": "d",
+          "text": "depleting"
+        },
+        {
+          "id": "e",
+          "text": "blocking"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Kalsitriolün bağırsaktan kalsiyum ve fosfat emilimini artırarak kemik matriksi oluşumu için yeterli mineral bulunurluğunu sağlaması ('ensuring') aktif sıfat fiil yapısıyla ifade edilir."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Vitamin D plays an essential role in calcium homeostasis and skeletal mineralization. Upon exposure to ultraviolet B sunlight, cutaneous 7-dehydrocholesterol is converted (21) ---- cholecalciferol, which subsequently undergoes sequential hydroxylation in the liver and kidneys to form biologically active calcitriol. Calcitriol enhances intestinal absorption of calcium and phosphate, (22) ---- adequate mineral availability for bone matrix formation. Insufficient sun exposure, darker skin pigmentation at high latitudes, and malabsorption syndromes can (23) ---- vitamin D deficiency. In severe cases, deficiency leads to impaired mineralization, manifesting (24) ---- rickets in growing children and osteomalacia in adults, while milder insufficiency contributes (25) ---- secondary hyperparathyroidism and accelerated bone loss.",
+      "question_text": "Blank (23)",
+      "options": [
+        {
+          "id": "a",
+          "text": "precipitate"
+        },
+        {
+          "id": "b",
+          "text": "prevent"
+        },
+        {
+          "id": "c",
+          "text": "cure"
+        },
+        {
+          "id": "d",
+          "text": "resolve"
+        },
+        {
+          "id": "e",
+          "text": "reverse"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Yetersiz güneş ışığı ve emilim bozukluklarının D vitamini eksikliğine yol açması/tetiklemesi ('precipitate') neden-sonuç ilişkisiyle uyumludur."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Vitamin D plays an essential role in calcium homeostasis and skeletal mineralization. Upon exposure to ultraviolet B sunlight, cutaneous 7-dehydrocholesterol is converted (21) ---- cholecalciferol, which subsequently undergoes sequential hydroxylation in the liver and kidneys to form biologically active calcitriol. Calcitriol enhances intestinal absorption of calcium and phosphate, (22) ---- adequate mineral availability for bone matrix formation. Insufficient sun exposure, darker skin pigmentation at high latitudes, and malabsorption syndromes can (23) ---- vitamin D deficiency. In severe cases, deficiency leads to impaired mineralization, manifesting (24) ---- rickets in growing children and osteomalacia in adults, while milder insufficiency contributes (25) ---- secondary hyperparathyroidism and accelerated bone loss.",
+      "question_text": "Blank (24)",
+      "options": [
+        {
+          "id": "a",
+          "text": "under"
+        },
+        {
+          "id": "b",
+          "text": "onto"
+        },
+        {
+          "id": "c",
+          "text": "as"
+        },
+        {
+          "id": "d",
+          "text": "from"
+        },
+        {
+          "id": "e",
+          "text": "into"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Manifesting as rickets...' ('raşitizm olarak ortaya çıkan') kalıbında 'as' edatı kullanılır."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Vitamin D plays an essential role in calcium homeostasis and skeletal mineralization. Upon exposure to ultraviolet B sunlight, cutaneous 7-dehydrocholesterol is converted (21) ---- cholecalciferol, which subsequently undergoes sequential hydroxylation in the liver and kidneys to form biologically active calcitriol. Calcitriol enhances intestinal absorption of calcium and phosphate, (22) ---- adequate mineral availability for bone matrix formation. Insufficient sun exposure, darker skin pigmentation at high latitudes, and malabsorption syndromes can (23) ---- vitamin D deficiency. In severe cases, deficiency leads to impaired mineralization, manifesting (24) ---- rickets in growing children and osteomalacia in adults, while milder insufficiency contributes (25) ---- secondary hyperparathyroidism and accelerated bone loss.",
+      "question_text": "Blank (25)",
+      "options": [
+        {
+          "id": "a",
+          "text": "beneath"
+        },
+        {
+          "id": "b",
+          "text": "against"
+        },
+        {
+          "id": "c",
+          "text": "to"
+        },
+        {
+          "id": "d",
+          "text": "off"
+        },
+        {
+          "id": "e",
+          "text": "amid"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Contributes to secondary hyperparathyroidism' ('ikincil hiperparatiroidizme katkıda bulunur') fiil-edat yapısında 'to' kullanılır."
+    },
+    {
+      "position": 26,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Although selective serotonin reuptake inhibitors are widely prescribed as first-line pharmacotherapy for major depressive disorder, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "patients should discontinue treatment abruptly as soon as mood begins to improve"
+        },
+        {
+          "id": "b",
+          "text": "therapeutic clinical improvement typically requires two to four weeks of consistent daily dosing"
+        },
+        {
+          "id": "c",
+          "text": "serotonin receptors in the central nervous system cease functioning permanently"
+        },
+        {
+          "id": "d",
+          "text": "psychotherapy becomes completely ineffective once antidepressant medication is initiated"
+        },
+        {
+          "id": "e",
+          "text": "they eliminate all depressive symptoms within thirty minutes of the initial tablet"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Although' zıtlığıyla SSRI'ların birinci basamak tedavi olmasına karşın klinik iyileşmenin genellikle 2-4 haftalık düzenli kullanım gerektirmesi ('A') psikiyatrik farmakolojiyle örtüşür."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Pulse oximetry is routinely monitored during procedural sedation so that ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sedative dosages can be escalated indefinitely without airway monitoring"
+        },
+        {
+          "id": "b",
+          "text": "supplemental oxygen is withheld until cyanosis becomes visibly apparent"
+        },
+        {
+          "id": "c",
+          "text": "early arterial oxygen desaturation can be detected and corrected before severe hypoxia develops"
+        },
+        {
+          "id": "d",
+          "text": "anesthesia providers can avoid observing the patient's chest wall movement and breathing rate"
+        },
+        {
+          "id": "e",
+          "text": "carbon dioxide retention is measured directly without arterial blood gas sampling"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'So that' amaç bağlacı, sedasyon sırasında nabız oksimetresi takibinin erken oksijen desatürasyonunu saptayıp ağır hipoksi gelişmeden düzeltmek amacıyla ('A') yapıldığını gösterir."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Because hemoglobin's affinity for carbon monoxide is more than two hundred times greater than its affinity for oxygen, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "standard pulse oximeters accurately distinguish carboxyhemoglobin from oxyhemoglobin"
+        },
+        {
+          "id": "b",
+          "text": "carbon monoxide inhalation enhances aerobic ATP synthesis in cardiac myocytes"
+        },
+        {
+          "id": "c",
+          "text": "hyperbaric oxygen therapy slows the elimination of carbon monoxide from red blood cells"
+        },
+        {
+          "id": "d",
+          "text": "venous oxygen tension rises above arterial levels during acute smoke inhalation"
+        },
+        {
+          "id": "e",
+          "text": "even low ambient concentrations of carbon monoxide can severely impair tissue oxygen delivery"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Because' neden-sonuç ilişkisiyle hemoglobinin karbonmonoksite afinitesinin oksijenden 200 kat fazla olmasının düşük ortamlarda bile dokulara oksijen taşınmasını ciddi biçimde bozması ('A') doğrudur."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "---- unless blood cultures and empirical intravenous antibiotics are initiated promptly upon clinical suspicion.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bacteremia resolves spontaneously without antimicrobial therapy in patients with prosthetic valves"
+        },
+        {
+          "id": "b",
+          "text": "Echocardiography becomes unnecessary once fever subsides after a single oral analgesic"
+        },
+        {
+          "id": "c",
+          "text": "Heart valve vegetations shrink immediately without targeted bactericidal treatment"
+        },
+        {
+          "id": "d",
+          "text": "Infective endocarditis can rapidly cause valvular destruction, septic emboli, and heart failure"
+        },
+        {
+          "id": "e",
+          "text": "Systemic embolic complications occur only after antibiotic therapy has been completed"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Unless' koşuluyla klinik şüphe üzerine kan kültürleri ve ampirik damar içi antibiyotikler hızla başlatılmazsa enfektif endokarditin kapak yıkımı, septik emboli ve kalp yetmezliğine yol açabilmesi ('A') doğrudur."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "In addition to lowering low-density lipoprotein cholesterol through HMG-CoA reductase inhibition, statins ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "increase hepatic cholesterol synthesis during fasting nighttime hours"
+        },
+        {
+          "id": "b",
+          "text": "dissolve calcified coronary stenoses completely within two weeks of therapy"
+        },
+        {
+          "id": "c",
+          "text": "exert pleiotropic anti-inflammatory effects that help stabilize atherosclerotic plaques"
+        },
+        {
+          "id": "d",
+          "text": "prevent all gastrointestinal side effects associated with high-dose aspirin"
+        },
+        {
+          "id": "e",
+          "text": "eliminate the need for smoking cessation and blood pressure control in coronary disease"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'In addition to' ('-e ek olarak') statinlerin LDL kolesterolü düşürmesinin yanı sıra aterosklerotik plakları stabilize etmeye yardımcı olan pleiotropik anti-inflamatuvar etkiler göstermesi ('A') kardiyoloji bilgisiyle uyumludur."
+    },
+    {
+      "position": 31,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "While acute inflammation serves as an essential defense mechanism that eliminates pathogens and initiates tissue repair, chronic unresolved inflammation contributes to tissue damage and fibrosis.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Akut inflamasyon doku onarımını başlatan temel bir savunma mekanizması olsa da patojenleri ortadan kaldırmadan kronik fibrozise katkıda bulunur."
+        },
+        {
+          "id": "b",
+          "text": "Çözümlenmemiş kronik inflamasyon doku hasarına ve fibrozise yol açtığı için akut inflamasyon patojenleri ortadan kaldırmada temel bir savunma mekanizması değildir."
+        },
+        {
+          "id": "c",
+          "text": "Akut inflamasyon patojenleri ortadan kaldıran ve doku onarımını başlatan temel bir savunma mekanizması olarak işlev görse de çözümlenmemiş kronik inflamasyon doku hasarına ve fibrozise katkıda bulunur."
+        },
+        {
+          "id": "d",
+          "text": "Kronik inflamasyon doku hasarına katkıda bulunsa bile akut inflamasyonun savunma mekanizması olmadan fibrozis gelişmez."
+        },
+        {
+          "id": "e",
+          "text": "Patojenleri ortadan kaldıran akut inflamasyon, yalnızca doku onarımı tamamlanmadığında kronik inflamasyona ve fibrozise dönüşür."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'While acute inflammation serves as ..., chronic unresolved inflammation contributes to ...' zıtlık yapısı 'A' seçeneğinde tam ve eksiksiz çevrilmiştir."
+    },
+    {
+      "position": 32,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Regular screening for diabetic nephropathy using urine albumin testing not only detects early renal involvement but also allows timely initiation of nephroprotective therapies.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Böbrek koruyucu tedavilerin zamanında başlatılmasına olanak tanıyan idrar albümin testi, yalnızca diyabetik nefropati ilerlediğinde düzenli olarak yapılmalıdır."
+        },
+        {
+          "id": "b",
+          "text": "Diyabetik nefropati için yapılan düzenli tarama, böbrek koruyucu tedavileri başlatmaktan ziyade ileri böbrek yetmezliğini izlemeye odaklanır."
+        },
+        {
+          "id": "c",
+          "text": "Erken böbrek tutulumunu saptayan düzenli tarama, idrar albümin testi olmadan da diyabetik nefropati tedavisinin zamanında başlatılmasını sağlar."
+        },
+        {
+          "id": "d",
+          "text": "İdrar albümin testi kullanılarak diyabetik nefropati için yapılan düzenli tarama yalnızca erken böbrek tutulumunu saptamakla kalmaz, aynı zamanda böbrek koruyucu tedavilerin zamanında başlatılmasına da olanak tanır."
+        },
+        {
+          "id": "e",
+          "text": "İdrar albümin testi ile yapılan düzenli tarama erken böbrek tutulumunu saptasa da diyabetik nefropatide böbrek koruyucu tedavilerin başlatılmasını her zaman sağlamaz."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Not only detects ... but also allows timely initiation ...' yapısı 'A' şıkkında tüm anlam öğeleriyle doğru biçimde Türkçeye aktarılmıştır."
+    },
+    {
+      "position": 33,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Yenidoğanlarda anne sütüyle beslenme, yalnızca ideal besin ögelerini sağlamakla kalmaz, aynı zamanda enfeksiyonlara karşı pasif bağışıklık da kazandırır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Passive immunity against infections is conferred by breastfeeding only when newborns receive supplemental formula."
+        },
+        {
+          "id": "b",
+          "text": "Breastfeeding in newborns not only provides ideal nutrients but also confers passive immunity against infections."
+        },
+        {
+          "id": "c",
+          "text": "Breastfeeding provides ideal nutrients in newborns even when it fails to confer passive immunity against infections."
+        },
+        {
+          "id": "d",
+          "text": "Providing ideal nutrients is more important than conferring passive immunity during newborn breastfeeding."
+        },
+        {
+          "id": "e",
+          "text": "Newborns acquire passive immunity against infections without breastfeeding once ideal nutrients are introduced."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Yalnızca ideal besin ögelerini sağlamakla kalmaz, aynı zamanda ... pasif bağışıklık da kazandırır' ('not only provides ideal nutrients but also confers passive immunity') 'A'da birebir verilmiştir."
+    },
+    {
+      "position": 34,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Klinik kılavuzlar, akut viral üst solunum yolu enfeksiyonlarının tedavisinde gereksiz antibiyotik reçete edilmesinden kaçınılmasını şiddetle önermektedir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Clinical guidelines suggest prescribing antibiotics for acute viral upper respiratory tract infections only when symptoms persist for two days."
+        },
+        {
+          "id": "b",
+          "text": "Clinical guidelines strongly recommend avoiding unnecessary antibiotic prescribing in the treatment of acute viral upper respiratory tract infections."
+        },
+        {
+          "id": "c",
+          "text": "Acute viral upper respiratory tract infections require antibiotic treatment unless clinical guidelines recommend otherwise."
+        },
+        {
+          "id": "d",
+          "text": "Avoiding unnecessary antibiotic prescribing prevents acute viral upper respiratory tract infections from spreading in clinics."
+        },
+        {
+          "id": "e",
+          "text": "Clinical guidelines recommend antibiotics rather than supportive care for acute viral upper respiratory tract infections."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Gereksiz antibiyotik reçete edilmesinden kaçınılmasını şiddetle önermektedir' ('strongly recommend avoiding unnecessary antibiotic prescribing') 'A' şıkkında tam karşılığını bulur."
+    },
+    {
+      "position": 35,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Neuroplasticity refers to the central nervous system's lifelong capacity to reorganize its synaptic connections, neural pathways, and functional networks in response to learning, environmental stimuli, or injury. Following an ischemic stroke, surviving neurons in peri-infarct regions and contralesional hemispheres can gradually assume functions previously performed by damaged tissue. Intensive, task-specific physical and occupational therapy harnesses this adaptive potential through repetitive, goal-directed practice. However, recovery outcomes depend heavily on lesion location, early rehabilitation initiation, and control of vascular comorbidities such as hypertension and diabetes.",
+      "question_text": "According to the passage, how does task-specific rehabilitation support recovery after an ischemic stroke?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It prevents contralesional brain hemispheres from participating in motor recovery."
+        },
+        {
+          "id": "b",
+          "text": "It eliminates the influence of lesion location and diabetes on neurological outcomes."
+        },
+        {
+          "id": "c",
+          "text": "It utilizes repetitive, goal-directed exercises to promote synaptic reorganization in surviving neural networks."
+        },
+        {
+          "id": "d",
+          "text": "It delays physical movement until spontaneous synaptic remodeling is complete."
+        },
+        {
+          "id": "e",
+          "text": "It immediately regenerates necrotic brain tissue within the central infarcted core."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Parçada yoğun ve göreve özgü fiziksel ve mesleki terapinin tekrarlayıcı, hedefe yönelik pratik yoluyla bu uyum potansiyelinden yararlandığı ('harnesses this adaptive potential through repetitive, goal-directed practice') belirtilmektedir."
+    },
+    {
+      "position": 36,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Neuroplasticity refers to the central nervous system's lifelong capacity to reorganize its synaptic connections, neural pathways, and functional networks in response to learning, environmental stimuli, or injury. Following an ischemic stroke, surviving neurons in peri-infarct regions and contralesional hemispheres can gradually assume functions previously performed by damaged tissue. Intensive, task-specific physical and occupational therapy harnesses this adaptive potential through repetitive, goal-directed practice. However, recovery outcomes depend heavily on lesion location, early rehabilitation initiation, and control of vascular comorbidities such as hypertension and diabetes.",
+      "question_text": "Which factor is mentioned in the passage as strongly influencing stroke recovery outcomes?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The anatomical site of the brain lesion and timely start of rehabilitation"
+        },
+        {
+          "id": "b",
+          "text": "Discontinuing blood pressure and glucose management after hospital discharge"
+        },
+        {
+          "id": "c",
+          "text": "Restricting neuroplasticity exclusively to pediatric stroke patients"
+        },
+        {
+          "id": "d",
+          "text": "Complete avoidance of repetitive physical tasks during the first six months"
+        },
+        {
+          "id": "e",
+          "text": "Replacing occupational therapy entirely with passive bed rest"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Son cümlede iyileşme sonuçlarının lezyonun yerine, rehabilitasyona erken başlanmasına ve hipertansiyon ile diyabet gibi vasküler eşlik eden hastalıkların kontrolüne büyük ölçüde bağlı olduğu ('depend heavily on lesion location, early rehabilitation initiation, and control of vascular comorbidities') açıkça belirtilmiştir."
+    },
+    {
+      "position": 37,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Antimicrobial resistance threatens the effectiveness of modern medicine by rendering standard treatments ineffective against common bacterial infections. When bacteria acquire resistance genes through spontaneous mutation or horizontal gene transfer, infections persist longer and carry higher risks of severe morbidity and mortality. ----. Developing rapid point-of-care diagnostics, strengthening infection prevention, and enforcing antibiotic stewardship are therefore essential global priorities.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Infection prevention measures are unnecessary once new antimicrobial drugs are discovered"
+        },
+        {
+          "id": "b",
+          "text": "Moreover, routine medical procedures such as joint replacement, cesarean delivery, and cancer chemotherapy become far more hazardous"
+        },
+        {
+          "id": "c",
+          "text": "Consequently, broad-spectrum antibiotics become increasingly effective against multidrug-resistant hospital pathogens"
+        },
+        {
+          "id": "d",
+          "text": "Horizontal gene transfer occurs exclusively in sterile laboratory environments rather than clinical settings"
+        },
+        {
+          "id": "e",
+          "text": "Resistant bacterial infections require shorter courses of oral therapy than susceptible strains"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Önceki cümlede enfeksiyonların daha uzun sürmesi ve yüksek morbidite/mortalite riski anlatıldığından, buna ek olarak eklem protezi, sezaryen ve kemoterapi gibi rutin tıbbi işlemlerin çok daha tehlikeli hale geldiğini ('A') ekleyen cümle akışı tamamlar."
+    },
+    {
+      "position": 38,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Clinician: Your fasting lipid panel shows markedly elevated triglycerides at 420 mg/dL, alongside borderline low HDL cholesterol.\nPatient: ----\nClinician: Limiting refined carbohydrates and added sugars, eliminating alcohol, increasing omega-3 fatty acid intake from fatty fish, and engaging in regular aerobic exercise are the most effective first steps.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Should I stop all aerobic exercise so my liver stops producing triglycerides?"
+        },
+        {
+          "id": "b",
+          "text": "Does a triglyceride level of 420 mg/dL mean I should eat more refined sugars and pastries?"
+        },
+        {
+          "id": "c",
+          "text": "Can I ignore high triglycerides completely as long as my blood pressure is normal?"
+        },
+        {
+          "id": "d",
+          "text": "Which specific dietary and lifestyle changes are most effective for bringing my triglycerides down?"
+        },
+        {
+          "id": "e",
+          "text": "Why did my fasting lipid panel measure kidney filtration instead of blood fats?"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Hekimin rafine karbonhidratları sınırlamayı, alkolü kesmeyi, omega-3 alımını artırmayı ve düzenli aerobik egzersizi en etkili ilk adımlar olarak sıralaması, hastanın trigliseridlerini düşürmek için hangi spesifik diyet ve yaşam tarzı değişikliklerinin en etkili olduğunu ('A') sorduğunu doğrular."
+    },
+    {
+      "position": 39,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Although routine colonoscopy is uncomfortable for some patients, detecting and removing precancerous adenomatous polyps during the procedure prevents most colorectal cancers from developing.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Precancerous polyps develop into colorectal cancer only in patients who undergo routine colonoscopy."
+        },
+        {
+          "id": "b",
+          "text": "Even though colonoscopy can cause temporary discomfort, identifying and excising precancerous polyps during the exam stops the majority of colorectal cancers before they form."
+        },
+        {
+          "id": "c",
+          "text": "Routine colonoscopy is recommended solely for patients who already have advanced colorectal cancer symptoms."
+        },
+        {
+          "id": "d",
+          "text": "Colonoscopy should be avoided because removing adenomatous polyps increases the risk of colorectal cancer."
+        },
+        {
+          "id": "e",
+          "text": "Most colorectal cancers cannot be prevented even when adenomatous polyps are detected and removed early."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Rutin kolonoskopinin bazı hastalar için rahatsız edici olmasına rağmen işlem sırasında prekanseröz poliplerin saptanıp çıkarılmasının kolorektal kanserlerin çoğunun gelişmesini önlediği 'A' şıkkında aynı anlamla yeniden ifade edilmiştir."
+    },
+    {
+      "position": 40,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Diabetic peripheral neuropathy is a common microvascular complication resulting from prolonged hyperglycemia and oxidative nerve injury.\n(II) Patients typically experience symmetrical numbness, tingling, or burning pain beginning in the toes and feet in a stocking-glove distribution.\n(III) Loss of protective sensation substantially increases the risk of unnoticed foot trauma, ulceration, and lower-extremity amputation.\n(IV) Renaissance fresco painters applied mineral pigments onto freshly laid wet lime plaster so colors bonded chemically as the wall dried.\n(V) Strict glycemic control and daily foot inspection are essential to slow progression and prevent serious foot complications.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Diğer dört cümle diyabetik periferik nöropatinin mekanizması, belirtileri, ayak ülseri riski ve korunma yolları üzerinedir; (IV) Rönesans fresk ressamlarının tekniğinden söz ederek paragrafın bütünlüğünü bozar."
+    },
+    {
+      "position": 41,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Prompt administration of intravenous calcium gluconate helps ---- myocardial cell membranes against arrhythmias during severe hyperkalemia.",
+      "options": [
+        {
+          "id": "a",
+          "text": "deplete"
+        },
+        {
+          "id": "b",
+          "text": "fragment"
+        },
+        {
+          "id": "c",
+          "text": "stabilize"
+        },
+        {
+          "id": "d",
+          "text": "aggravate"
+        },
+        {
+          "id": "e",
+          "text": "conceal"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Stabilize' (dengelemek, kararlı hale getirmek) şiddetli hiperkalemide intravenöz kalsiyum glukonatın kalp kası hücre zarlarını aritmilere karşı koruyucu etkisini ifade eder."
+    },
+    {
+      "position": 42,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Because celiac disease can present with extraintestinal signs such as unexplained iron deficiency or elevated liver enzymes, clinicians must remain ---- even when gastrointestinal symptoms are absent.",
+      "options": [
+        {
+          "id": "a",
+          "text": "transient"
+        },
+        {
+          "id": "b",
+          "text": "indifferent"
+        },
+        {
+          "id": "c",
+          "text": "voluntary"
+        },
+        {
+          "id": "d",
+          "text": "vigilant"
+        },
+        {
+          "id": "e",
+          "text": "negligible"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Vigilant' (dikkatli, uyanık) sindirim sistemi belirtileri yokken bile bağırsak dışı bulgularda hekimlerin uyanık kalması gerektiğini tanımlar."
+    },
+    {
+      "position": 43,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Parenteral nutrition formulations must be compounded ---- under laminar-airflow hoods to prevent microbial contamination and catheter-related sepsis.",
+      "options": [
+        {
+          "id": "a",
+          "text": "erratically"
+        },
+        {
+          "id": "b",
+          "text": "ambiguously"
+        },
+        {
+          "id": "c",
+          "text": "reluctantly"
+        },
+        {
+          "id": "d",
+          "text": "aseptically"
+        },
+        {
+          "id": "e",
+          "text": "hastily"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Aseptically' (aseptik koşullarda, mikroorganizmalardan arındırılmış biçimde) parenteral beslenme solüsyonlarının hazırlanma standardını anlatır."
+    },
+    {
+      "position": 44,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Uncontrolled systemic hypertension gradually ---- left ventricular hypertrophy as the myocardium adapts to chronically elevated afterload.",
+      "options": [
+        {
+          "id": "a",
+          "text": "alleviates"
+        },
+        {
+          "id": "b",
+          "text": "induces"
+        },
+        {
+          "id": "c",
+          "text": "neutralizes"
+        },
+        {
+          "id": "d",
+          "text": "dissolves"
+        },
+        {
+          "id": "e",
+          "text": "withdraws"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Induces' (yol açmak, tetiklemek) kontrolsüz sistemik hipertansiyonun kronik art yük nedeniyle sol ventrikül hipertrofisine neden olmasını karşılar."
+    },
+    {
+      "position": 45,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Continuous glucose monitoring sensors allow patients with type 1 diabetes to ---- nocturnal hypoglycemia trends that fingerstick testing alone might miss.",
+      "options": [
+        {
+          "id": "a",
+          "text": "identify"
+        },
+        {
+          "id": "b",
+          "text": "suppress"
+        },
+        {
+          "id": "c",
+          "text": "obscure"
+        },
+        {
+          "id": "d",
+          "text": "postpone"
+        },
+        {
+          "id": "e",
+          "text": "withhold"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Identify' (belirlemek, saptamak) sürekli glukoz izleme sensörlerinin parmak ucu ölçümlerinin kaçırabileceği gece hipoglisemisi eğilimlerini yakalamasını ifade eder."
+    },
+    {
+      "position": 46,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Prolonged immobilization in elderly patients hospitalized for hip fracture markedly increases ---- to pressure ulcers and hospital-acquired pneumonia.",
+      "options": [
+        {
+          "id": "a",
+          "text": "resistance"
+        },
+        {
+          "id": "b",
+          "text": "tolerance"
+        },
+        {
+          "id": "c",
+          "text": "adherence"
+        },
+        {
+          "id": "d",
+          "text": "immunity"
+        },
+        {
+          "id": "e",
+          "text": "vulnerability"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Vulnerability to' (-e karşı savunmasızlık, yatkınlık) kalça kırığı sonrası uzun süreli hareketsizliğin bası yaraları ve hastane kökenli pnömoniye yatkınlığı artırmasını tamamlar."
+    },
+    {
+      "position": 47,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Pediatricians should educate parents ---- on safe infant sleep practices, including placing babies on their backs on a firm mattress without loose bedding.",
+      "options": [
+        {
+          "id": "a",
+          "text": "indifferently"
+        },
+        {
+          "id": "b",
+          "text": "consistently"
+        },
+        {
+          "id": "c",
+          "text": "coercively"
+        },
+        {
+          "id": "d",
+          "text": "vaguely"
+        },
+        {
+          "id": "e",
+          "text": "sporadically"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Consistently' (tutarlı ve düzenli bir biçimde) çocuk doktorlarının ebeveynleri güvenli bebek uykusu konusunda sürekli bilgilendirmesini anlatır."
+    },
+    {
+      "position": 48,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Targeted smoking cessation counseling combined with nicotine replacement therapy can substantially ---- long-term abstinence rates among smokers with chronic bronchitis.",
+      "options": [
+        {
+          "id": "a",
+          "text": "diminish"
+        },
+        {
+          "id": "b",
+          "text": "impede"
+        },
+        {
+          "id": "c",
+          "text": "erode"
+        },
+        {
+          "id": "d",
+          "text": "fragment"
+        },
+        {
+          "id": "e",
+          "text": "enhance"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Enhance' (artırmak, güçlendirmek) sigara bırakma danışmanlığı ile nikotin yerine koyma tedavisinin uzun süreli bırakma oranlarını yükseltmesini ifade eder."
+    },
+    {
+      "position": 49,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- noninvasive ventilation fails to reverse severe hypercapnic acidosis in acute COPD exacerbations, endotracheal intubation becomes necessary.",
+      "options": [
+        {
+          "id": "a",
+          "text": "As though"
+        },
+        {
+          "id": "b",
+          "text": "Whereas"
+        },
+        {
+          "id": "c",
+          "text": "Provided that"
+        },
+        {
+          "id": "d",
+          "text": "Unless"
+        },
+        {
+          "id": "e",
+          "text": "When"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Noninvaziv ventilasyonun ağır hiperkapnik asidozu düzeltemediği durumlarda ('When') endotrakeal entübasyonun gerekmesi zaman/koşul ilişkisi kurar."
+    },
+    {
+      "position": 50,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Medications ---- narrow therapeutic indices, such as lithium and digoxin, require routine serum concentration monitoring to avoid toxicity.",
+      "options": [
+        {
+          "id": "a",
+          "text": "to possess"
+        },
+        {
+          "id": "b",
+          "text": "possessing"
+        },
+        {
+          "id": "c",
+          "text": "possessed"
+        },
+        {
+          "id": "d",
+          "text": "possess"
+        },
+        {
+          "id": "e",
+          "text": "having possessed"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Medications which possess narrow therapeutic indices...' anlamını veren aktif sıfat fiil kısaltması 'possessing' doğru seçenektir."
+    },
+    {
+      "position": 51,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Not until widespread handwashing and antiseptic surgical techniques ---- in the nineteenth century did postoperative mortality rates begin to fall dramatically.",
+      "options": [
+        {
+          "id": "a",
+          "text": "were adopted"
+        },
+        {
+          "id": "b",
+          "text": "adopted"
+        },
+        {
+          "id": "c",
+          "text": "have adopted"
+        },
+        {
+          "id": "d",
+          "text": "were adopting"
+        },
+        {
+          "id": "e",
+          "text": "had adopted"
+        }
+      ],
+      "correct": "a",
+      "explanation": "19. yüzyılda el yıkama ve antiseptik tekniklerin benimsenmesi geçmişte gerçekleşen edilgen bir eylem olduğundan 'were adopted' doğru biçimdir."
+    },
+    {
+      "position": 52,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Preoperative fasting guidelines are enforced before elective general anesthesia ---- the risk of pulmonary aspiration of gastric contents is minimized.",
+      "options": [
+        {
+          "id": "a",
+          "text": "so that"
+        },
+        {
+          "id": "b",
+          "text": "unless"
+        },
+        {
+          "id": "c",
+          "text": "although"
+        },
+        {
+          "id": "d",
+          "text": "as if"
+        },
+        {
+          "id": "e",
+          "text": "whereas"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Mide içeriğinin pulmoner aspirasyonu riskinin en aza indirilmesi amacıyla ('so that') ameliyat öncesi açlık kurallarının uygulanması amaç bağlacı gerektirir."
+    },
+    {
+      "position": 53,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Prolonged exposure to loud recreational or occupational noise contributes ---- irreversible damage to cochlear stereocilia.",
+      "options": [
+        {
+          "id": "a",
+          "text": "from"
+        },
+        {
+          "id": "b",
+          "text": "off"
+        },
+        {
+          "id": "c",
+          "text": "to"
+        },
+        {
+          "id": "d",
+          "text": "against"
+        },
+        {
+          "id": "e",
+          "text": "beneath"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Contribute to' ('-e katkıda bulunmak, yol açmak') fiil-edat eşdizimi İngilizcede standarttır."
+    },
+    {
+      "position": 54,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "If a patient with suspected bacterial sepsis ---- hypotensive despite initial intravenous fluid resuscitation, vasopressor therapy should be initiated promptly.",
+      "options": [
+        {
+          "id": "a",
+          "text": "remains"
+        },
+        {
+          "id": "b",
+          "text": "was remaining"
+        },
+        {
+          "id": "c",
+          "text": "remained"
+        },
+        {
+          "id": "d",
+          "text": "had remained"
+        },
+        {
+          "id": "e",
+          "text": "would remain"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Ana cümlede kural/öneri bildiren 'should be initiated' yer aldığı için koşul cümlesinde geniş zaman ('remains') kullanılır."
+    },
+    {
+      "position": 55,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Iron is an indispensable trace element required for oxygen transport in hemoglobin, oxygen storage in myoglobin, and cellular energy production within mitochondrial cytochromes. Dietary iron is absorbed primarily in the duodenum and proximal jejunum, a process tightly regulated (55) ---- the hepatic peptide hormone hepcidin. When body iron stores are adequate or systemic inflammation is present, hepcidin levels rise and (56) ---- ferroportin channels on enterocytes, restricting iron entry into the bloodstream. Conversely, during iron deficiency or heightened erythropoietic demand, hepcidin suppression (57) ---- enhanced intestinal iron absorption and mobilization from macrophage stores. Understanding hepcidin regulation has clarified the pathophysiology of anemia of chronic disease and guided newer strategies (58) ---- optimizing oral and intravenous iron supplementation (59) ---- affected patients.",
+      "question_text": "Blank (55)",
+      "options": [
+        {
+          "id": "a",
+          "text": "off"
+        },
+        {
+          "id": "b",
+          "text": "into"
+        },
+        {
+          "id": "c",
+          "text": "against"
+        },
+        {
+          "id": "d",
+          "text": "beneath"
+        },
+        {
+          "id": "e",
+          "text": "by"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Tightly regulated by the hepatic peptide hormone hepcidin' ('karaciğer peptid hormonu hepsidin tarafından sıkı biçimde düzenlenen') edilgen yapısında 'by' kullanılır."
+    },
+    {
+      "position": 56,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Iron is an indispensable trace element required for oxygen transport in hemoglobin, oxygen storage in myoglobin, and cellular energy production within mitochondrial cytochromes. Dietary iron is absorbed primarily in the duodenum and proximal jejunum, a process tightly regulated (55) ---- the hepatic peptide hormone hepcidin. When body iron stores are adequate or systemic inflammation is present, hepcidin levels rise and (56) ---- ferroportin channels on enterocytes, restricting iron entry into the bloodstream. Conversely, during iron deficiency or heightened erythropoietic demand, hepcidin suppression (57) ---- enhanced intestinal iron absorption and mobilization from macrophage stores. Understanding hepcidin regulation has clarified the pathophysiology of anemia of chronic disease and guided newer strategies (58) ---- optimizing oral and intravenous iron supplementation (59) ---- affected patients.",
+      "question_text": "Blank (56)",
+      "options": [
+        {
+          "id": "a",
+          "text": "restore"
+        },
+        {
+          "id": "b",
+          "text": "multiply"
+        },
+        {
+          "id": "c",
+          "text": "block"
+        },
+        {
+          "id": "d",
+          "text": "activate"
+        },
+        {
+          "id": "e",
+          "text": "expand"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Hepsidin düzeyleri yükseldiğinde enterositlerdeki ferroportin kanallarını bloke etmesi ('block') demirin kan dolaşımına geçişini kısıtlar."
+    },
+    {
+      "position": 57,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Iron is an indispensable trace element required for oxygen transport in hemoglobin, oxygen storage in myoglobin, and cellular energy production within mitochondrial cytochromes. Dietary iron is absorbed primarily in the duodenum and proximal jejunum, a process tightly regulated (55) ---- the hepatic peptide hormone hepcidin. When body iron stores are adequate or systemic inflammation is present, hepcidin levels rise and (56) ---- ferroportin channels on enterocytes, restricting iron entry into the bloodstream. Conversely, during iron deficiency or heightened erythropoietic demand, hepcidin suppression (57) ---- enhanced intestinal iron absorption and mobilization from macrophage stores. Understanding hepcidin regulation has clarified the pathophysiology of anemia of chronic disease and guided newer strategies (58) ---- optimizing oral and intravenous iron supplementation (59) ---- affected patients.",
+      "question_text": "Blank (57)",
+      "options": [
+        {
+          "id": "a",
+          "text": "delays"
+        },
+        {
+          "id": "b",
+          "text": "enables"
+        },
+        {
+          "id": "c",
+          "text": "prevents"
+        },
+        {
+          "id": "d",
+          "text": "masks"
+        },
+        {
+          "id": "e",
+          "text": "impairs"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Demir eksikliğinde hepsidinin baskılanması bağırsaktan demir emiliminin artmasını sağlar/mümkün kılar ('enables')."
+    },
+    {
+      "position": 58,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Iron is an indispensable trace element required for oxygen transport in hemoglobin, oxygen storage in myoglobin, and cellular energy production within mitochondrial cytochromes. Dietary iron is absorbed primarily in the duodenum and proximal jejunum, a process tightly regulated (55) ---- the hepatic peptide hormone hepcidin. When body iron stores are adequate or systemic inflammation is present, hepcidin levels rise and (56) ---- ferroportin channels on enterocytes, restricting iron entry into the bloodstream. Conversely, during iron deficiency or heightened erythropoietic demand, hepcidin suppression (57) ---- enhanced intestinal iron absorption and mobilization from macrophage stores. Understanding hepcidin regulation has clarified the pathophysiology of anemia of chronic disease and guided newer strategies (58) ---- optimizing oral and intravenous iron supplementation (59) ---- affected patients.",
+      "question_text": "Blank (58)",
+      "options": [
+        {
+          "id": "a",
+          "text": "against"
+        },
+        {
+          "id": "b",
+          "text": "beneath"
+        },
+        {
+          "id": "c",
+          "text": "for"
+        },
+        {
+          "id": "d",
+          "text": "off"
+        },
+        {
+          "id": "e",
+          "text": "amid"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Strategies for optimizing oral and intravenous iron supplementation' ('oral ve intravenöz demir takviyesini optimize etmeye yönelik stratejiler') yapısında 'for' kullanılır."
+    },
+    {
+      "position": 59,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Iron is an indispensable trace element required for oxygen transport in hemoglobin, oxygen storage in myoglobin, and cellular energy production within mitochondrial cytochromes. Dietary iron is absorbed primarily in the duodenum and proximal jejunum, a process tightly regulated (55) ---- the hepatic peptide hormone hepcidin. When body iron stores are adequate or systemic inflammation is present, hepcidin levels rise and (56) ---- ferroportin channels on enterocytes, restricting iron entry into the bloodstream. Conversely, during iron deficiency or heightened erythropoietic demand, hepcidin suppression (57) ---- enhanced intestinal iron absorption and mobilization from macrophage stores. Understanding hepcidin regulation has clarified the pathophysiology of anemia of chronic disease and guided newer strategies (58) ---- optimizing oral and intravenous iron supplementation (59) ---- affected patients.",
+      "question_text": "Blank (59)",
+      "options": [
+        {
+          "id": "a",
+          "text": "toward"
+        },
+        {
+          "id": "b",
+          "text": "in"
+        },
+        {
+          "id": "c",
+          "text": "under"
+        },
+        {
+          "id": "d",
+          "text": "from"
+        },
+        {
+          "id": "e",
+          "text": "into"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Supplementation in affected patients' ('etkilenen hastalarda takviye') ifadesinde hasta popülasyonunu belirtirken 'in' edatı kullanılır."
+    },
+    {
+      "position": 60,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Whereas systolic heart failure involves impaired ventricular contractility and a reduced ejection fraction, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "cardiac output increases sharply whenever ventricular diastolic relaxation becomes severely impaired"
+        },
+        {
+          "id": "b",
+          "text": "coronary vasodilators immediately restore normal myocardial compliance in restrictive cardiomyopathy"
+        },
+        {
+          "id": "c",
+          "text": "atrial fibrillation permanently eliminates ventricular filling during sinus rhythm"
+        },
+        {
+          "id": "d",
+          "text": "diastolic heart failure is characterized by stiffened ventricular walls and impaired relaxation despite a preserved ejection fraction"
+        },
+        {
+          "id": "e",
+          "text": "left ventricular hypertrophy prevents pulmonary venous congestion during physical exertion"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Whereas' zıtlığıyla sistolik kalp yetmezliğindeki azalmış ejeksiyon fraksiyonuna karşılık diyastolik kalp yetmezliğinin korunmuş ejeksiyon fraksiyonuna rağmen sertleşmiş ventrikül duvarları ve bozulmuş gevşemeyle seyretmesi ('A') doğrudur."
+    },
+    {
+      "position": 61,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "---- provided that patients complete the full prescribed course of antituberculosis therapy under directly observed treatment.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mycobacterium tuberculosis rapidly acquires multidrug resistance within the first week of treatment"
+        },
+        {
+          "id": "b",
+          "text": "Latent tuberculosis infection inevitably progresses to active cavitary disease despite therapy"
+        },
+        {
+          "id": "c",
+          "text": "Sputum smear microscopy becomes unreliable once active bacterial replication ceases"
+        },
+        {
+          "id": "d",
+          "text": "Respiratory isolation must be maintained permanently even after sputum cultures turn negative"
+        },
+        {
+          "id": "e",
+          "text": "Cure rates for drug-susceptible pulmonary tuberculosis exceed ninety percent and relapse is prevented"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Provided that' ('-mesi koşuluyla') doğrudan gözetimli tedavi altında tüberküloz ilaç kürünün tamamlanması durumunda iyileşme oranlarının %90'ı aşması ve nüksün önlenmesi ('A') klinik olarak doğrudur."
+    },
+    {
+      "position": 62,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Despite extensive public education regarding the importance of regular physical activity, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "cardiovascular mortality has dropped to zero among adults working desk-based jobs"
+        },
+        {
+          "id": "b",
+          "text": "musculoskeletal fitness improves automatically without structured aerobic or strength exercise"
+        },
+        {
+          "id": "c",
+          "text": "type 2 diabetes incidence has declined sharply in populations with low daily step counts"
+        },
+        {
+          "id": "d",
+          "text": "sedentary behavior remains highly prevalent across all age groups and contributes substantially to chronic metabolic disease"
+        },
+        {
+          "id": "e",
+          "text": "physical inactivity no longer influences insulin sensitivity or lipid metabolism"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Despite' zıtlığıyla düzenli fiziksel aktivitenin önemine dair yaygın halk eğitimine rağmen hareketsiz yaşam biçiminin yaygın kalması ve kronik metabolik hastalıklara katkıda bulunması ('A') tutarlıdır."
+    },
+    {
+      "position": 63,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Because neonates possess limited hepatic glycogen stores and immature gluconeogenic enzymes, prolonged fasting after birth can rapidly precipitate symptomatic hypoglycemia.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Doğumdan sonra uzun süreli açlık semptomatik hipoglisemiye yol açsa da yenidoğanlar sınırlı karaciğer glikojen depolarını olgunlaşmamış enzimlerle telafi eder."
+        },
+        {
+          "id": "b",
+          "text": "Yenidoğanlar sınırlı karaciğer glikojen depolarına ve olgunlaşmamış glukoneojenik enzimlere sahip oldukları için doğumdan sonra uzun süreli açlık hızla semptomatik hipoglisemiye yol açabilir."
+        },
+        {
+          "id": "c",
+          "text": "Olgunlaşmamış glukoneojenik enzimler nedeniyle yenidoğanlar doğumdan sonra aç kalsalar bile nadiren semptomatik hipoglisemi geliştirirler."
+        },
+        {
+          "id": "d",
+          "text": "Yenidoğanlarda semptomatik hipoglisemiyi önlemek için doğumdan hemen sonra karaciğer glikojen depoları glukoneojenik enzimlerle artırılmalıdır."
+        },
+        {
+          "id": "e",
+          "text": "Sınırlı karaciğer glikojen depolarına sahip olan yenidoğanlarda semptomatik hipoglisemi, yalnızca glukoneojenik enzimler tamamen olgunlaştığında ortaya çıkar."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Because neonates possess ..., prolonged fasting after birth can rapidly precipitate symptomatic hypoglycemia' yapısı 'A' seçeneğinde tüm neden-sonuç öğeleriyle eksiksiz çevrilmiştir."
+    },
+    {
+      "position": 64,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Aşırı sodyum tüketiminin azaltılması ve potasyum açısından zengin sebze ve meyvelerin artırılması, hipertansif bireylerde kan basıncı kontrolünü anlamlı ölçüde destekler.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Increasing potassium-rich vegetables and fruits lowers blood pressure in hypertensive individuals even when sodium intake remains excessive."
+        },
+        {
+          "id": "b",
+          "text": "Blood pressure control in hypertensive individuals improves solely by reducing sodium intake without adding potassium-rich foods."
+        },
+        {
+          "id": "c",
+          "text": "Reducing excessive sodium intake and increasing potassium-rich vegetables and fruits significantly support blood pressure control in hypertensive individuals."
+        },
+        {
+          "id": "d",
+          "text": "Hypertensive individuals must avoid potassium-rich fruits unless excessive sodium consumption has already been eliminated."
+        },
+        {
+          "id": "e",
+          "text": "Reducing sodium intake supports blood pressure control less effectively than increasing potassium intake in normotensive adults."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Aşırı sodyum tüketiminin azaltılması ve ... artırılması' ('Reducing excessive sodium intake and increasing...') ile 'anlamlı ölçüde destekler' ('significantly support') ifadeleri 'A'da birebir verilmiştir."
+    },
+    {
+      "position": 65,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Chronic obstructive pulmonary disease (COPD) is a progressive respiratory disorder characterized by persistent airflow limitation resulting from small airway remodeling and parenchymal destruction, known as emphysema. Cigarette smoking remains the primary risk factor in industrialized nations, while prolonged exposure to biomass fuel smoke and occupational dusts contributes substantially in developing regions. Although structural lung damage cannot be fully reversed, smoking cessation is the single most effective intervention to slow accelerated decline in forced expiratory volume. Inhaled bronchodilators, pulmonary rehabilitation, and vaccinations against influenza and pneumococcus further reduce exacerbations and improve quality of life.",
+      "question_text": "According to the passage, what is the most effective measure to slow the rapid loss of lung function in COPD?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Discontinuing cigarette smoking"
+        },
+        {
+          "id": "b",
+          "text": "Increasing exposure to indoor biomass fuels in poorly ventilated spaces"
+        },
+        {
+          "id": "c",
+          "text": "Reversing emphysematous parenchymal destruction with oral antibiotics"
+        },
+        {
+          "id": "d",
+          "text": "Avoiding pulmonary rehabilitation until respiratory failure develops"
+        },
+        {
+          "id": "e",
+          "text": "Relying solely on annual influenza vaccination without inhaled therapy"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Parçada yapısal akciğer hasarı tamamen geri döndürülemese de sigarayı bırakmanın zorlu ekspirasyon hacmindeki hızlanmış düşüşü yavaşlatmada en etkili tek müdahale olduğu ('smoking cessation is the single most effective intervention to slow accelerated decline in forced expiratory volume') açıkça belirtilmiştir."
+    },
+    {
+      "position": 66,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Chronic obstructive pulmonary disease (COPD) is a progressive respiratory disorder characterized by persistent airflow limitation resulting from small airway remodeling and parenchymal destruction, known as emphysema. Cigarette smoking remains the primary risk factor in industrialized nations, while prolonged exposure to biomass fuel smoke and occupational dusts contributes substantially in developing regions. Although structural lung damage cannot be fully reversed, smoking cessation is the single most effective intervention to slow accelerated decline in forced expiratory volume. Inhaled bronchodilators, pulmonary rehabilitation, and vaccinations against influenza and pneumococcus further reduce exacerbations and improve quality of life.",
+      "question_text": "What environmental risk factors for COPD in developing regions are highlighted in the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Overconsumption of omega-3 fatty acids and antioxidants"
+        },
+        {
+          "id": "b",
+          "text": "High-altitude atmospheric pressure and cold ambient temperatures"
+        },
+        {
+          "id": "c",
+          "text": "Excessive use of inhaled bronchodilators during childhood"
+        },
+        {
+          "id": "d",
+          "text": "Frequent vaccination against respiratory bacterial pathogens"
+        },
+        {
+          "id": "e",
+          "text": "Long-term inhalation of biomass fuel smoke and workplace dusts"
+        }
+      ],
+      "correct": "e",
+      "explanation": "İkinci cümlede gelişmekte olan bölgelerde biyokütle yakıt dumanına ve mesleki tozlara uzun süreli maruziyetin önemli ölçüde katkıda bulunduğu ('prolonged exposure to biomass fuel smoke and occupational dusts contributes substantially in developing regions') ifade edilmiştir."
+    },
+    {
+      "position": 67,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Chronic obstructive pulmonary disease (COPD) is a progressive respiratory disorder characterized by persistent airflow limitation resulting from small airway remodeling and parenchymal destruction, known as emphysema. Cigarette smoking remains the primary risk factor in industrialized nations, while prolonged exposure to biomass fuel smoke and occupational dusts contributes substantially in developing regions. Although structural lung damage cannot be fully reversed, smoking cessation is the single most effective intervention to slow accelerated decline in forced expiratory volume. Inhaled bronchodilators, pulmonary rehabilitation, and vaccinations against influenza and pneumococcus further reduce exacerbations and improve quality of life.",
+      "question_text": "Which of the following is true about structural lung damage in COPD according to the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It resolves entirely within six months of starting inhaled bronchodilator therapy."
+        },
+        {
+          "id": "b",
+          "text": "It is prevented completely by receiving a single pneumococcal vaccine in adulthood."
+        },
+        {
+          "id": "c",
+          "text": "It improves automatically even when patients continue heavy cigarette smoking."
+        },
+        {
+          "id": "d",
+          "text": "It occurs exclusively in the upper trachea without affecting small airways or alveoli."
+        },
+        {
+          "id": "e",
+          "text": "It cannot be completely undone, though supportive therapies can lessen flare-ups and enhance daily well-being."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metinde yapısal akciğer hasarının tamamen geri döndürülemeyeceği, ancak inhale bronkodilatörler, pulmoner rehabilitasyon ve aşıların alevlenmeleri daha da azaltıp yaşam kalitesini iyileştirdiği ('A') belirtilmektedir."
+    },
+    {
+      "position": 68,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Antibiotic-associated diarrhea occurs when antimicrobial therapy disrupts the normal intestinal microbiota, reducing colonization resistance and allowing opportunistic pathogens such as Clostridioides difficile to proliferate. Broad-spectrum agents—including clindamycin, fluoroquinolones, and third-generation cephalosporins—carry particularly high risk. In susceptible hospitalized patients, C. difficile produces toxins that damage colonic epithelial cells, triggering watery diarrhea, abdominal cramping, and pseudomembranous colitis. Judicious antibiotic prescribing, strict contact precautions, and handwashing with soap and water—since alcohol-based rubs do not inactivate C. difficile spores—are essential to control transmission.",
+      "question_text": "According to the passage, why is handwashing with soap and water emphasized over alcohol-based rubs when managing C. difficile?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Soap and water act as systemic antibiotics inside the intestinal lumen."
+        },
+        {
+          "id": "b",
+          "text": "Hospitalized patients are allergic to all alcohol-based skin disinfectants."
+        },
+        {
+          "id": "c",
+          "text": "Alcohol-based hand sanitizers fail to destroy or inactivate C. difficile spores."
+        },
+        {
+          "id": "d",
+          "text": "Alcohol-based rubs accelerate toxin production by colonic epithelial cells."
+        },
+        {
+          "id": "e",
+          "text": "C. difficile is transmitted exclusively through airborne respiratory droplets."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Son cümlede alkol bazlı el dezenfektanlarının C. difficile sporlarını etkisiz hale getirmemesi nedeniyle sabun ve su ile el yıkamanın bulaşmayı kontrol etmede elzem olduğu ('since alcohol-based rubs do not inactivate C. difficile spores') açıkça belirtilmiştir."
+    },
+    {
+      "position": 69,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Antibiotic-associated diarrhea occurs when antimicrobial therapy disrupts the normal intestinal microbiota, reducing colonization resistance and allowing opportunistic pathogens such as Clostridioides difficile to proliferate. Broad-spectrum agents—including clindamycin, fluoroquinolones, and third-generation cephalosporins—carry particularly high risk. In susceptible hospitalized patients, C. difficile produces toxins that damage colonic epithelial cells, triggering watery diarrhea, abdominal cramping, and pseudomembranous colitis. Judicious antibiotic prescribing, strict contact precautions, and handwashing with soap and water—since alcohol-based rubs do not inactivate C. difficile spores—are essential to control transmission.",
+      "question_text": "How does antibiotic therapy predispose patients to Clostridioides difficile infection according to the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It disturbs normal gut flora, weakening natural defenses against opportunistic bacterial overgrowth."
+        },
+        {
+          "id": "b",
+          "text": "It directly stimulates colonic epithelial cells to secrete inflammatory toxins."
+        },
+        {
+          "id": "c",
+          "text": "It occurs only when narrow-spectrum topical antibiotics are applied to intact skin."
+        },
+        {
+          "id": "d",
+          "text": "It increases colonization resistance and eliminates all spores from the digestive tract."
+        },
+        {
+          "id": "e",
+          "text": "It prevents pseudomembranous colitis by strengthening intestinal mucosal barriers."
+        }
+      ],
+      "correct": "a",
+      "explanation": "İlk cümlede antimikrobiyal tedavinin normal bağırsak mikrobiyotasını bozduğu, kolonizasyon direncini azalttığı ve C. difficile gibi fırsatçı patojenlerin çoğalmasına olanak tanıdığı ('disrupts the normal intestinal microbiota, reducing colonization resistance and allowing opportunistic pathogens... to proliferate') belirtilir."
+    },
+    {
+      "position": 70,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Antibiotic-associated diarrhea occurs when antimicrobial therapy disrupts the normal intestinal microbiota, reducing colonization resistance and allowing opportunistic pathogens such as Clostridioides difficile to proliferate. Broad-spectrum agents—including clindamycin, fluoroquinolones, and third-generation cephalosporins—carry particularly high risk. In susceptible hospitalized patients, C. difficile produces toxins that damage colonic epithelial cells, triggering watery diarrhea, abdominal cramping, and pseudomembranous colitis. Judicious antibiotic prescribing, strict contact precautions, and handwashing with soap and water—since alcohol-based rubs do not inactivate C. difficile spores—are essential to control transmission.",
+      "question_text": "Which class of antibiotics is specifically mentioned in the passage as carrying a high risk for antibiotic-associated diarrhea?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Topical antifungal creams"
+        },
+        {
+          "id": "b",
+          "text": "Inhaled antiviral aerosols"
+        },
+        {
+          "id": "c",
+          "text": "Narrow-spectrum urinary antiseptics"
+        },
+        {
+          "id": "d",
+          "text": "Third-generation cephalosporins"
+        },
+        {
+          "id": "e",
+          "text": "First-line antituberculosis agents"
+        }
+      ],
+      "correct": "d",
+      "explanation": "İkinci cümlede klindamisin, florokinolonlar ve üçüncü kuşak sefalosporinler dahil geniş spektrumlu ajanların özellikle yüksek risk taşıdığı ('including clindamycin, fluoroquinolones, and third-generation cephalosporins') ifade edilmiştir."
+    },
+    {
+      "position": 71,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Neonatal respiratory distress syndrome occurs primarily in premature infants due to developmental insufficiency of pulmonary surfactant production. Without adequate surfactant, high alveolar surface tension causes progressive atelectasis at the end of expiration, leading to hypoxemia and respiratory acidosis. ----. Antenatal corticosteroid administration to mothers at risk of preterm delivery also accelerates fetal lung maturation and markedly reduces disease severity.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Consequently, premature infants exhibit excessive alveolar compliance and hyperventilation immediately after birth"
+        },
+        {
+          "id": "b",
+          "text": "Term infants born after forty weeks of gestation represent the primary population affected by surfactant deficiency"
+        },
+        {
+          "id": "c",
+          "text": "Antenatal corticosteroids inhibit fetal surfactant synthesis and worsen neonatal respiratory failure"
+        },
+        {
+          "id": "d",
+          "text": "Pulmonary surfactant increases alveolar surface tension and promotes airway collapse during inspiration"
+        },
+        {
+          "id": "e",
+          "text": "Exogenous surfactant replacement therapy combined with continuous positive airway pressure has dramatically improved survival"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Sürfaktan eksikliğinin yol açtığı atelektazi ve hipoksemi tablosu ile antenatal kortikosteroidlerin önleyici etkisi arasında, ekzojen sürfaktan tedavisi ve CPAP'ın sağkalımı belirgin biçimde iyileştirdiğini ('A') anlatan cümle bütünlüğü sağlar."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Shared decision-making is an ethical and clinical model in which clinicians and patients collaborate to make healthcare choices based on the best available evidence and the patient's personal values. Rather than adopting a purely paternalistic approach, providers explain the potential benefits, risks, and uncertainties of each diagnostic or therapeutic option in accessible language. ----. Research indicates that patients engaged in shared decision-making experience greater satisfaction, lower decisional conflict, and improved adherence to agreed-upon treatment plans.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Shared decision-making applies exclusively to emergency trauma surgeries where patients are unconscious"
+        },
+        {
+          "id": "b",
+          "text": "Patients are then encouraged to express their preferences, priorities, and concerns before a joint plan is selected"
+        },
+        {
+          "id": "c",
+          "text": "Treatment adherence declines significantly when patients understand the rationale behind their medications"
+        },
+        {
+          "id": "d",
+          "text": "Clinicians subsequently withhold alternative treatment options to prevent patients from feeling overwhelmed"
+        },
+        {
+          "id": "e",
+          "text": "Evidence-based clinical guidelines are disregarded whenever a patient asks questions about side effects"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Hekimlerin seçeneklerin yarar ve risklerini anlaşılır bir dille açıklamasının ardından hastaların tercihlerini, önceliklerini ve kaygılarını dile getirmeye teşvik edilerek ortak karar alınması ('A') paragraf akışını tamamlar."
+    },
+    {
+      "position": 73,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Clinician: Your upper endoscopy confirmed a small duodenal ulcer, and biopsy testing came back positive for Helicobacter pylori infection.\nPatient: ----\nClinician: We will prescribe a fourteen-day course combining a proton pump inhibitor with targeted antibiotics to eradicate the bacteria, followed by a breath or stool test afterward to confirm cure.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Why does Helicobacter pylori infection require surgical removal of the entire stomach?"
+        },
+        {
+          "id": "b",
+          "text": "Can I repeat the upper endoscopy every week until the duodenal ulcer heals overnight?"
+        },
+        {
+          "id": "c",
+          "text": "How is the infection treated, and how will we know whether the bacteria have been completely cleared?"
+        },
+        {
+          "id": "d",
+          "text": "Should I take antacids for two days and skip antibiotics to avoid killing the bacteria?"
+        },
+        {
+          "id": "e",
+          "text": "Does a positive Helicobacter pylori test mean my ulcer is caused solely by spicy food?"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Hekimin 14 günlük ilaç kürünü ve sonrasında iyileşmeyi doğrulamak için nefes veya dışkı testi yapılacağını açıklaması, hastanın enfeksiyonun nasıl tedavi edildiğini ve bakterinin tamamen temizlendiğinin nasıl anlaşılacağını ('A') sorduğunu doğrular."
+    },
+    {
+      "position": 74,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Nurse: Since you have been prescribed an epinephrine auto-injector for severe peanut allergy, I want to make sure you feel confident using it in an emergency.\nPatient: ----\nNurse: Inject it firmly into the outer mid-thigh—even through clothing if necessary—hold it in place for several seconds, and call emergency medical services immediately afterward.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Does using an epinephrine auto-injector eliminate the need for emergency medical evaluation?"
+        },
+        {
+          "id": "b",
+          "text": "Should I inject the epinephrine directly into a vein in my forearm and go back to sleep?"
+        },
+        {
+          "id": "c",
+          "text": "Should I store the auto-injector inside a freezer so the medication stays cold?"
+        },
+        {
+          "id": "d",
+          "text": "Where on my body should I administer the injection, and what should I do right after using it?"
+        },
+        {
+          "id": "e",
+          "text": "Can I wait two hours after throat swelling starts before deciding whether to use the injector?"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Hemşirenin ilacı uyluğun dış orta kısmına uygulamasını ve hemen ardından acil tıbbi yardım çağırmasını söylemesi, hastanın enjeksiyonu vücudunun neresine yapacağını ve kullandıktan hemen sonra ne yapması gerektiğini ('A') sorduğunu gösterir."
+    },
+    {
+      "position": 75,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Although genetic factors influence an individual's baseline susceptibility to hypertension, adopting a low-sodium diet and maintaining regular physical activity can substantially delay or prevent its onset.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A low-sodium diet and regular physical activity prevent hypertension only in people without a family history of the disease."
+        },
+        {
+          "id": "b",
+          "text": "Delaying the onset of hypertension requires genetic modification rather than dietary and lifestyle changes."
+        },
+        {
+          "id": "c",
+          "text": "Heredity plays no role in blood pressure regulation once an individual begins exercising regularly."
+        },
+        {
+          "id": "d",
+          "text": "Genetic predisposition makes hypertension unavoidable regardless of dietary sodium reduction or regular exercise."
+        },
+        {
+          "id": "e",
+          "text": "Even though heredity affects a person's underlying predisposition to high blood pressure, reducing salt intake and exercising regularly can markedly postpone or prevent the condition."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Genetik etkenlerin hipertansiyona yatkınlığı etkilemesine rağmen düşük sodyumlu diyet ve düzenli fiziksel aktivitenin başlangıcını önemli ölçüde geciktirebileceği veya önleyebileceği 'A' şıkkında aynı anlamla yeniden ifade edilmiştir."
+    },
+    {
+      "position": 76,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Early physical therapy following rotator cuff repair helps prevent shoulder stiffness, provided that passive and active exercises are progressed gradually according to tendon healing stages.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Shoulder stiffness is unavoidable after rotator cuff surgery unless physical therapy is delayed for six months."
+        },
+        {
+          "id": "b",
+          "text": "Tendon healing stages do not affect how rapidly physical therapy exercises can be progressed after surgery."
+        },
+        {
+          "id": "c",
+          "text": "Initiating physical therapy soon after rotator cuff surgery avoids joint stiffness, as long as exercises advance step by step in alignment with tendon recovery."
+        },
+        {
+          "id": "d",
+          "text": "Vigorous active weightlifting immediately after rotator cuff repair prevents stiffness without risking tendon damage."
+        },
+        {
+          "id": "e",
+          "text": "Passive exercises cause severe shoulder stiffness and should be avoided following rotator cuff repair."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Provided that' ('-mesi koşuluyla') tendon iyileşme evrelerine göre kademeli ilerletilmesi şartıyla erken fizik tedavinin omuz sertliğini önlediği 'A' seçeneğinde doğru aktarılmıştır."
+    },
+    {
+      "position": 77,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Unless healthcare workers adhere strictly to standard and transmission-based precautions, multidrug-resistant organisms can spread rapidly among vulnerable hospitalized patients.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Failure by medical staff to follow standard and transmission-based infection protocols rigorously allows drug-resistant pathogens to disseminate quickly among at-risk inpatients."
+        },
+        {
+          "id": "b",
+          "text": "Transmission-based precautions are necessary only after a hospital outbreak has already been resolved."
+        },
+        {
+          "id": "c",
+          "text": "Vulnerable hospitalized patients are naturally protected against drug-resistant bacteria without staff precautions."
+        },
+        {
+          "id": "d",
+          "text": "Multidrug-resistant organisms rarely spread among hospitalized patients even when infection control precautions are ignored."
+        },
+        {
+          "id": "e",
+          "text": "Strict adherence to infection precautions accelerates the spread of multidrug-resistant organisms in hospital wards."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Unless healthcare workers adhere strictly...' koşuluyla çoklu ilaca dirençli organizmaların savunmasız hastalar arasında hızla yayılabileceği 'A' şıkkında net biçimde ifade edilmiştir."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Acute otitis media is one of the most frequent bacterial or viral infections in early childhood, often following an upper respiratory tract infection.\n(II) Eustachian tube dysfunction impairs middle-ear ventilation and fluid drainage, creating a favorable environment for microbial proliferation.\n(III) Children typically present with ear pain, irritability, fever, and a bulging, erythematous tympanic membrane on otoscopy.\n(IV) Impressionist painters frequently worked outdoors to capture transient effects of natural sunlight and atmospheric color on landscapes.\n(V) Evidence-based guidelines recommend appropriate analgesia for all patients and judicious antibiotic use based on age and symptom severity.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Diğer dört cümle akut otitis medianın nedeni, patogenezi, belirtileri ve tedavisi üzerinedir; (IV) Empresyonist ressamların açık hava resim tekniğinden söz ederek paragrafın bütünlüğünü bozar."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Gestational diabetes mellitus is defined as glucose intolerance with onset or first recognition during pregnancy, driven largely by placental hormone-induced insulin resistance.\n(II) Universal screening between twenty-four and twenty-eight weeks of gestation identifies affected women who might otherwise remain asymptomatic.\n(III) Dietary modification, blood glucose self-monitoring, and insulin therapy when needed significantly lower risks of macrosomia and birth trauma.\n(IV) Submarine fiber-optic cables laid across ocean basins carry the vast majority of intercontinental digital internet traffic.\n(V) Postpartum glucose testing is also essential because women with gestational diabetes carry an elevated lifetime risk of developing type 2 diabetes.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "İlk üç ve beşinci cümleler gestasyonel diyabetin mekanizması, taraması, tedavisi ve doğum sonrası takibi hakkındadır; (IV) denizaltı fiber optik kablolarından bahsederek tamamen konu dışına çıkar."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Cardiopulmonary resuscitation maintains vital coronary and cerebral perfusion during sudden cardiac arrest until spontaneous circulation can be restored.\n(II) High-quality chest compressions of adequate depth and rate, combined with minimal interruptions, are critical determinants of survival.\n(III) Early defibrillation with an automated external defibrillator rapidly terminates shockable rhythms such as ventricular fibrillation.\n(IV) Paleolithic cave paintings found in southern Europe depict bison, horses, and deer rendered with natural mineral pigments.\n(V) Widespread public training in basic life support empowers bystanders to intervene immediately during out-of-hospital cardiac emergencies.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Paragraf kardiyopulmoner resüsitasyonun amacı, göğüs kompresyonlarının kalitesi, erken defibrilasyon ve temel yaşam desteği eğitimi üzerinedir; (IV) Paleolitik mağara resimlerinden söz ederek paragrafın anlam bütünlüğünü bozar."
+    }
+  ]
+}
