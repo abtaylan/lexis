@@ -182,6 +182,16 @@ export function ExamPrep() {
                 <div className={`flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br ${k.grad} text-white`}><k.icon className="h-5 w-5" /></div>
                 <h4 className="mt-4 text-base font-semibold text-white">{k.t}</h4>
                 <p className="mt-2 text-sm leading-relaxed text-white/60">{k.d}</p>
+                {i === 0 && (
+                  <div className="mt-3 border-t border-white/10 pt-3">
+                    <p className="text-xs leading-relaxed text-white/50">{t('examPoint1Desc')}</p>
+                    <p className="mt-2 text-[11px] font-semibold text-white/70">{t('examListTitle')}</p>
+                    <div className="mt-1.5 flex flex-wrap gap-1">
+                      {exams.slice(2, 12).map((n) => (<span key={n} className="rounded-full bg-white/10 px-2 py-0.5 text-[10px] font-semibold text-white/75">{n}</span>))}
+                      <span className="rounded-full bg-white/10 px-2 py-0.5 text-[10px] font-semibold text-white/75">+{exams.length - 12}</span>
+                    </div>
+                  </div>
+                )}
               </div>
             </Reveal>
           ))}
