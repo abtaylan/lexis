@@ -4,7 +4,7 @@
 |---|---|
 | Belgeler (Aşama A) | yazıldı |
 | Betikler (ses, yükleme, oyun) | hazır, S73–S81'e uyarlandı (Deniz'den sed ile; aranmış sabit sezon kalmadı) |
-| Metin EN + TR | **S73–S79 tamam** (S79 EN 5431 kelime, build uyarısı 0, tr_check TAMAM) · S80–S81: sırada |
+| Metin EN + TR | **S73–S80 tamam** (S80 EN 5945 kelime, build uyarısı 0, build_tr + tr_check TAMAM) · S81: sırada |
 | EN ses / DB / rozet | bekliyor |
 | Kod entegrasyonu (backend `STORIES` story 8, web/mobil `STORY_COUNT=9`, bookApi/books, landing şerit + `/cocuk` kartı `soon`, 13 dilde `story9` ve `afrika`) | yapıldı; tsc landing/web/mobil temiz, `py_compile` temiz; migration 155 dosyası yazıldı, **uygulanmadı** |
 | `.gitignore` (afrika/audio, audio_dry) | eklendi |
@@ -55,3 +55,9 @@
 - Büyük Cami yalnız dıştan; çocuklar dışarıda, Zeytin gölgede. Ezan dışarıdan dinlenir. Büyü/kurban/güvenlik konuları geçmez; efsane "ilk duvar" olarak yumuşatıldı ve hedge'li.
 - E4: çamur şenliği (Lexa kayıp oturur). E7: sel öncesi set onarımı, barınak/dayanışma. E10: Barey herkese şenlik duvarından kuru kil parçası verir; develer yüksek yoldan (Sabr), hacılar tekneyle Timbuktu'ya.
 - Köprü: S80 Timbuktu kapısında develer ve tekne buluşur.
+
+## S80 (Timbuktu: Kitaplar Şehri, C1+)
+- Dostlar: Muhtar (sandık bekçisi, mavi kapılı ev), Hoca Idrissa (ders halkası, Sankore dış avlusu), Madam Fatouma (kütüphane bekçisi), Aisha (kurgusal yazıcı kız, çırak; S81'e katılır), Sidi Alpha (amca, mürekkep ustası). Hacca Meryem devam eder.
+- Ahmed Baba yalnız ad/söz/kitap olarak anılır ("people say"; çizilmez). Cami yalnız dıştan, çocuklar avluda, Zeytin gölgede. Kitap gömme "ağızdan ağıza hikâye", tarih/olay/çatışma yok; yalnız kuraklık ve nem. Tıp/doz içeriği yok (risale dilbilgisi).
+- E3: Muhtar Lexa'ya misafir odasındaki defter sandığının anahtarını verir. E10: söylenti (güneyde büyük hac kervanı), Aisha kervana davet edilir; Lexa "Yarın yola çıkıyoruz" yazar.
+- Köprü: S81 Mali — kervan, Aisha, Niani'den Kahire'ye.

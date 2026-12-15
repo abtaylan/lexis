@@ -23,6 +23,6 @@ Metin yazmadan önce ilgili sezonun maddeleri web'den kontrol edilir; sonuç ve 
 | 17 | S78E3 | Gao Askia türbesi (kerpiç) | DOĞRULANDI (piramit biçimli kerpiç türbe ~17 m, ~1495, iki düz çatılı ibadet binası, mezarlık, açık toplanma alanı; ahşap kirişler; Mısır piramitlerinden esin rivayeti hedge'li) | iç mekân yok; çocuklar avluda; Zeytin gölgede |
 | 18 | S79E3 | Cenne Camii'nin yıllık ortak sıvası (şenlik) | DOĞRULANDI (her yıl yağmurdan önce, tüm kasaba; mahalle ekipleri; kadınlar su, gençler sepetle çamur taşır; imam duası; ustalar yönlendirir; sonra hurma ve tatlı paylaşılır; web taraması 15 Ara 2026) | büyü/kurban ritüelleri ve güvenlik haberleri ANLATILMAZ; kasaba efsanesi yumuşatıldı ("ilk duvar", ortak emek) |
 | 19 | S79E5 | Cenne yapısı, ahşap çıkıntılar (toron) | DOĞRULANDI (toron: kalıcı iskele, takviye ve süs; çamur: kil + pirinç kabuğu/saman, karite yağı hedge'li; sıra devekuşu yumurtası simgesi "some say"; Smarthistory, Google Arts & Culture) | oranlar verilmez ("ustaya göre değişir"); iç mekân yok |
-| 20 | S80E2–4 | Sankore ders halkaları, Ahmed Baba'nın kütüphanesi | bekliyor | Ahmed Baba figürsüz |
-| 21 | S80E6 | Kitapları kuma gömüp korumak | bekliyor | anlatı kipi, tarih/olay verilmez |
+| 20 | S80E2–4 | Sankore ders halkaları, Ahmed Baba'nın kütüphanesi | DOĞRULANDI | Ahmed Baba figürsüz; yalnız kitap/söz, hedge'li ("people say"); Google Arts & Culture ve Gresham College kaynakları |
+| 21 | S80E6 | Kitapları kuma gömüp korumak | DOĞRULANDI | anlatı kipi ("people say", hikâye şekli); tarih/olay/çatışma verilmedi, yalnız kuraklık ve nemden koruma |
 | 22 | S81E1–6 | Mansa Musa'nın hac kervanı (1324), altın dağıtımı ve Kahire'deki etkisi | bekliyor | figür yok; rakamlar hedge ("people say") |
