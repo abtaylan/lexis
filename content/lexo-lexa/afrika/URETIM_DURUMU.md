@@ -4,7 +4,7 @@
 |---|---|
 | Belgeler (Aşama A) | yazıldı |
 | Betikler (ses, yükleme, oyun) | hazır, S73–S81'e uyarlandı (Deniz'den sed ile; aranmış sabit sezon kalmadı) |
-| Metin EN + TR | **S73–S76 tamam** (S76 EN 4416 kelime, build uyarısı 0, tr_check TAMAM) · S77–S81: sırada |
+| Metin EN + TR | **S73–S77 tamam** (S77 EN 4665 kelime, build uyarısı 0, tr_check TAMAM) · S78–S81: sırada |
 | EN ses / DB / rozet | bekliyor |
 | Kod entegrasyonu (backend `STORIES` story 8, web/mobil `STORY_COUNT=9`, bookApi/books, landing şerit + `/cocuk` kartı `soon`, 13 dilde `story9` ve `afrika`) | yapıldı; tsc landing/web/mobil temiz, `py_compile` temiz; migration 155 dosyası yazıldı, **uygulanmadı** |
 | `.gitignore` (afrika/audio, audio_dry) | eklendi |
@@ -37,3 +37,9 @@
 - Dostlar: Memur Hilal (yalnız ses), Salim (dalgıç), Abdi ve ailesi, Hassan (kervan başı), Nasra, Hacca Meryem. Rota: Sevâkin → Zeyla → Harar → kıyıya kervan → Sevâkin'de hac kervanı.
 - Juma E10'da Sevâkin'de dhow ile kalır (vedalaştı; ip kangalı hediye). Kuralı: Harar mescitlerinde iç mekân yok, Zeytin gölgede bekler, mescit sayısı verilmez.
 - Köprü: S77 Sahra kervanı, Hacca Meryem'in kervanı batıya ve çöle gider.
+
+## S77 (Sahra Kervanı, B2)
+- Dostlar: Amastan (Tuareg rehber, çivit mavisi, peçe), Takama (deve bakıcısı), Elhadj Boubé (Agadez minare bekçisi), vaha nine, feribotçu. Hacca Meryem ve deve Sabr devam eder.
+- Rota: tuz madeni → kervan düzeni → yıldız haritası → kum fırtınası → vaha → Agadez → tuz-darı takası → Nijer kıyısı (Amastan ve Takama vedalaşır; Lexa'nın bileğine çivit şerit).
+- Minare camiye girilmez, Zeytin kapı gölgesinde bekler. Tuz-altın hikâyesi hedge'li.
+- Köprü: S78 Gao, Nijer boyunca.

@@ -18,7 +18,7 @@ Metin yazmadan önce ilgili sezonun maddeleri web'den kontrol edilir; sonuç ve 
 | 12 | S76E4 | Harar'da çok sayıda mescit | DOĞRULANDI (UNESCO çok sayıda mescit ve türbe; metinde rakam yok) | rakam verilmez ("many") |
 | 13 | S76E5–6 | Kahvenin Yemen'den İstanbul'a yolculuğu | KISMEN (Kaldi efsane, hedge'li; Yemen/Mokha/Kahire/Şam/İstanbul yolu genel bilgi; kahvaltı etimolojisi "efsane" denir) | |
 | 14 | S76E9 | Hac kervanına katılım (Doğu Afrika'dan hacı yolu) | DOĞRULANDI (Sevâkin hacı limanıydı; rota genel anlatılır) | hedge |
-| 15 | S77E1–9 | Sahra tuz kervanı, Tuareg rehber, indigo, Agadez minaresi (kerpiç, ahşap çıkıntılı) | bekliyor | |
+| 15 | S77E1–9 | Sahra tuz kervanı, Tuareg rehber, indigo, Agadez minaresi (kerpiç, ahşap çıkıntılı) | DOĞRULANDI (Agadez minaresi ~27 m, kerpiç, kalıcı ahşap iskele kirişleri; Bilma tuz kervanları; darı-hurma takası; web taraması 15 Ara 2026) | Yükseklik "people measured about 27 m" hedge'li; yapım/onarım yılı verilmedi. Tuz-altın hikâyesi "people say" ile, tam doğru olmayabilir diye |
 | 16 | S78E2 | Askia Muhammed'in hac yolculuğu (yaklaşık 1496–97) | bekliyor | figür yok, ses/mektup; tarih hedge |
 | 17 | S78E3 | Gao Askia türbesi (kerpiç) | bekliyor | |
 | 18 | S79E3 | Cenne Camii'nin yıllık ortak sıvası (şenlik) | bekliyor | |
