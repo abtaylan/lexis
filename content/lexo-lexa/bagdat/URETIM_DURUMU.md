@@ -26,3 +26,4 @@
 
 - S92 (Beytülhikme, A2+): EN 2990 kelime, build_book 0 uyarı; TR build_tr + tr_check TAMAM; figürsüz tarama temiz (sadece kurgusal kişiler). Ses/kapak/kart/sticker/DB sonra.
 - S93 (Nizamiye Medresesi, B1): EN 4312 kelime, build_book 0 uyarı; TR build_tr + tr_check TAMAM; figürsüz tarama temiz. Adlar: Ziad, Dalia, Ustaz Munir (yalnız ses), Ammo Jabir, Tamim, Basim (Samir/Omar/Hassan önceki hikâyelerde kullanıldığı için değiştirildi). Gazâlî yalnız hocanın sesinde, 'people say' ile anıldı; Nizamülmülk hiç konuşmaz, siyaset/suikast yok.
+- S94 (Basra, B1+): EN 4192 kelime, build_book 0 uyarı; TR build_tr + tr_check TAMAM. Halil yalnız kitap/'people say'; Sinbad açıkça kurgu karakter olarak anlatıldı ('a character in a story'); inci dalışı sade, tehlike ve zor çalışma koşulları işlenmedi. Adlar: Reis Salman, Yara, Ammo Fadil, Ammo Jabir (S93'ten).
