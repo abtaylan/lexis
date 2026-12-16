@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "en",
+  "field": null,
+  "mock_no": 13,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Because deep-sea submarine cables are exposed to strong seabed currents and occasional anchor drags, engineers armor shore-end sections with ---- layers of galvanized steel wire.",
+      "options": [
+        {
+          "id": "a",
+          "text": "arbitrary"
+        },
+        {
+          "id": "b",
+          "text": "negligent"
+        },
+        {
+          "id": "c",
+          "text": "dormant"
+        },
+        {
+          "id": "d",
+          "text": "robust"
+        },
+        {
+          "id": "e",
+          "text": "fragile"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Denizaltı kablolarının güçlü dip akıntılarına ve çapa sürüklenmelerine dayanması için kıyı uçlarının 'sağlam/dayanıklı' anlamına gelen 'robust' galvanizli çelik tel katmanlarıyla zırhlanması gerekir."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "To ---- public skepticism during the rollout of municipal water-recycling facilities, utilities invited residents to tour treatment plants and inspect real-time purity data.",
+      "options": [
+        {
+          "id": "a",
+          "text": "allay"
+        },
+        {
+          "id": "b",
+          "text": "prolong"
+        },
+        {
+          "id": "c",
+          "text": "fabricate"
+        },
+        {
+          "id": "d",
+          "text": "obscure"
+        },
+        {
+          "id": "e",
+          "text": "incite"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Belediye su geri dönüşüm tesislerinin devreye alınması sırasında kamuoyundaki kuşkuyu 'yatıştırmak/gidermek' anlamında 'allay' fiili doğrudur."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Although early quantum computers exhibited ---- error rates that corrupted calculations within microseconds, topological qubit designs are steadily extending coherence times.",
+      "options": [
+        {
+          "id": "a",
+          "text": "benign"
+        },
+        {
+          "id": "b",
+          "text": "prohibitive"
+        },
+        {
+          "id": "c",
+          "text": "coherent"
+        },
+        {
+          "id": "d",
+          "text": "lenient"
+        },
+        {
+          "id": "e",
+          "text": "negligible"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Although' zıtlığı, erken kuantum bilgisayarların hesaplamaları mikrosaniyeler içinde bozan 'engelleyici/aşırı yüksek' ('prohibitive') hata oranları sergilemesine karşın topolojik kübit tasarımlarının tutarlılık sürelerini uzattığını anlatır."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "In comparative linguistics, shared irregular verb paradigms across geographically separated dialects provide ---- proof of a common ancestral language.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ephemeral"
+        },
+        {
+          "id": "b",
+          "text": "ambivalent"
+        },
+        {
+          "id": "c",
+          "text": "superficial"
+        },
+        {
+          "id": "d",
+          "text": "frivolous"
+        },
+        {
+          "id": "e",
+          "text": "compelling"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Coğrafi olarak ayrılmış lehçeler arasındaki ortak düzensiz fiil çekimlerinin ortak bir ata dile dair 'ikna edici/güçlü' ('compelling') kanıt sunduğu ifade edilir."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "The gradual ---- of coastal aquifers by saltwater intrusion forces agricultural districts to shift toward drip irrigation and salt-tolerant crops.",
+      "options": [
+        {
+          "id": "a",
+          "text": "endorsement"
+        },
+        {
+          "id": "b",
+          "text": "proliferation"
+        },
+        {
+          "id": "c",
+          "text": "degradation"
+        },
+        {
+          "id": "d",
+          "text": "restoration"
+        },
+        {
+          "id": "e",
+          "text": "consolidation"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Tuzlu su girişimi nedeniyle kıyı akiferlerinin kademeli olarak 'bozulması/kalitesinin düşmesi' ('degradation') tarım bölgelerini damla sulamaya yöneltir."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Before an experimental aircraft prototype is cleared for piloted flight testing, its flight-control software must pass thousands of simulated fault scenarios ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "erratically"
+        },
+        {
+          "id": "b",
+          "text": "reluctantly"
+        },
+        {
+          "id": "c",
+          "text": "flawlessly"
+        },
+        {
+          "id": "d",
+          "text": "haphazardly"
+        },
+        {
+          "id": "e",
+          "text": "vaguely"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Deneysel bir uçak prototipinin pilotlu uçuş testine onay alabilmesi için uçuş kontrol yazılımının binlerce simüle edilmiş arıza senaryosunu 'kusursuz biçimde' ('flawlessly') geçmesi gerektiği belirtilir."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "By the time the polar icebreaker ---- its autumn supply voyage next November, the oceanographic crew ---- salinity and temperature profiles across the strait for six months.",
+      "options": [
+        {
+          "id": "a",
+          "text": "has completed / were recording"
+        },
+        {
+          "id": "b",
+          "text": "completes / will have been recording"
+        },
+        {
+          "id": "c",
+          "text": "was completing / would record"
+        },
+        {
+          "id": "d",
+          "text": "completed / had recorded"
+        },
+        {
+          "id": "e",
+          "text": "will complete / are recording"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Gelecek zaman bildiren 'By the time' yan cümlesinde Simple Present ('completes'), 'for six months' süre zarfıyla gelecekteki o ana kadar devam edecek eylem için Future Perfect Continuous ('will have been recording') kullanılır."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Ever since automated seismic accelerometers ---- along the metropolitan transit network, civil engineers ---- structural vibrations within seconds of every tremor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "is installed / will monitor"
+        },
+        {
+          "id": "b",
+          "text": "installed / monitored"
+        },
+        {
+          "id": "c",
+          "text": "has been installed / had monitored"
+        },
+        {
+          "id": "d",
+          "text": "were installed / have monitored"
+        },
+        {
+          "id": "e",
+          "text": "had installed / were monitoring"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Ever since' zaman bağlacı geçmişteki başlangıç noktası için Simple Past Passive ('were installed'), ana cümle ise o zamandan günümüze süren izleme faaliyetini bildirmek için Present Perfect ('have monitored') gerektirir."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Had nineteenth-century municipal planners ---- separate storm and sanitary sewer lines from the outset, coastal cities ---- far fewer combined-sewer overflow events today.",
+      "options": [
+        {
+          "id": "a",
+          "text": "constructing / would have experienced"
+        },
+        {
+          "id": "b",
+          "text": "construct / experienced"
+        },
+        {
+          "id": "c",
+          "text": "to construct / had experienced"
+        },
+        {
+          "id": "d",
+          "text": "constructed / would experience"
+        },
+        {
+          "id": "e",
+          "text": "been constructing / will experience"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Geçmişteki gerçekleşmemiş bir koşulun bugünkü ('today') sonucunu anlatan devrik Mixed Conditional yapısında 'Had + özne + V3 ... would + V1' ('constructed / would experience') doğru seçenektir."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Susceptibility ---- noise-induced hearing loss depends not only ---- peak decibel exposure, but also ---- the cumulative duration ---- unprotected listening.",
+      "options": [
+        {
+          "id": "a",
+          "text": "to / on / on / of"
+        },
+        {
+          "id": "b",
+          "text": "in / at / into / over"
+        },
+        {
+          "id": "c",
+          "text": "for / in / with / at"
+        },
+        {
+          "id": "d",
+          "text": "with / beneath / to / from"
+        },
+        {
+          "id": "e",
+          "text": "against / over / by / for"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Susceptibility to' (bir şeye yatkınlık), 'depend on ... on ...' ve 'duration of' edat dizilimi 'to / on / on / of' seçeneğinde doğru eşleşmiştir."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- direct air capture facilities can remove carbon dioxide from ambient air anywhere on Earth, high thermal energy demands currently keep per-ton costs elevated.",
+      "options": [
+        {
+          "id": "a",
+          "text": "While"
+        },
+        {
+          "id": "b",
+          "text": "In case"
+        },
+        {
+          "id": "c",
+          "text": "So that"
+        },
+        {
+          "id": "d",
+          "text": "Unless"
+        },
+        {
+          "id": "e",
+          "text": "As though"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Doğrudan hava yakalama tesislerinin dünyanın her yerinde atmosferden karbondioksit çekebilmesine karşın yüksek ısı enerjisi gereksiniminin ton başı maliyetleri yüksek tutması zıtlık bağlacı ('While') gerektirir."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The botanical expedition documented ninety-five endemic orchid species, nearly a third of ---- grow exclusively on mossy cloud-forest branches.",
+      "options": [
+        {
+          "id": "a",
+          "text": "whom"
+        },
+        {
+          "id": "b",
+          "text": "which"
+        },
+        {
+          "id": "c",
+          "text": "whose"
+        },
+        {
+          "id": "d",
+          "text": "what"
+        },
+        {
+          "id": "e",
+          "text": "where"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Cansız/bitki öncülü olan 'endemic orchid species' ismini niteleyen miktar kalıbından sonra ('nearly a third of which') ilgi zamiri olarak 'which' kullanılır."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- clinical laboratories standardize sample-handling protocols across partner hospitals, subtle pre-analytical variations can distort biomarker measurements.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Once"
+        },
+        {
+          "id": "b",
+          "text": "As if"
+        },
+        {
+          "id": "c",
+          "text": "Whereas"
+        },
+        {
+          "id": "d",
+          "text": "Unless"
+        },
+        {
+          "id": "e",
+          "text": "Because"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Klinik laboratuvarlar ortak hastaneler arasında numune işleme protokollerini standartlaştırmadıkça ('Unless') analiz öncesi ince farklılıkların biyobelirteç ölçümlerini çarpıtabileceği koşulunu kurar."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Rarely ---- medieval European astronomers observe supernovae with such systematic positional accuracy as Tycho Brahe achieved in 1572.",
+      "options": [
+        {
+          "id": "a",
+          "text": "were"
+        },
+        {
+          "id": "b",
+          "text": "are"
+        },
+        {
+          "id": "c",
+          "text": "have"
+        },
+        {
+          "id": "d",
+          "text": "did"
+        },
+        {
+          "id": "e",
+          "text": "does"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Cümle başında yer alan olumsuz sıklık zarfı 'Rarely' devrik yapı gerektirir ve geçmiş zaman bağlamında ('in 1572') 'did' yardımcı fiiliyle ('Rarely did medieval European astronomers observe') kullanılır."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Variable-pitch wind turbine blades adjust their angle continuously during gusts, ---- aerodynamic torque and protecting gearbox bearings from overload.",
+      "options": [
+        {
+          "id": "a",
+          "text": "regulating"
+        },
+        {
+          "id": "b",
+          "text": "having regulated"
+        },
+        {
+          "id": "c",
+          "text": "regulated"
+        },
+        {
+          "id": "d",
+          "text": "to be regulated"
+        },
+        {
+          "id": "e",
+          "text": "regulate"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Değişken açılı rüzgâr türbini kanatlarının rüzgâr hamlelerinde açısını ayarlamasının doğrudan sonucunu bildiren etken ortaç yapısı ('regulating aerodynamic torque...') doğrudur."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Museum lighting designers fit display cases with ultraviolet-filtering acrylic panels ---- shield delicate silk tapestries from photochemical fading.",
+      "options": [
+        {
+          "id": "a",
+          "text": "whereas"
+        },
+        {
+          "id": "b",
+          "text": "for fear that"
+        },
+        {
+          "id": "c",
+          "text": "so that"
+        },
+        {
+          "id": "d",
+          "text": "in order to"
+        },
+        {
+          "id": "e",
+          "text": "in case"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Boşluktan sonra yalın fiil ('shield') geldiği için amaç bildiren 'in order to' yapısı doğru seçenektir."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Noctilucent, or night-shining, clouds are tenuous electric-blue ice clouds that form roughly eighty kilometers above Earth's surface in the upper mesosphere. Unlike ordinary weather clouds confined to the lower atmosphere, noctilucent clouds coalesce around microscopic meteoric dust particles only when summer mesospheric temperatures ---(17)--- below minus 120 degrees Celsius. Because these ice crystals float at extreme altitudes, they continue catching sunlight long ---(18)--- the Sun has dipped below the horizon for ground observers at high latitudes. Satellite observations indicate that noctilucent clouds have grown brighter and spread ---(19)--- lower latitudes over recent decades, ---(20)--- researchers attribute partly to rising atmospheric methane, which oxidizes in the upper atmosphere to ---(21)--- extra water vapor.",
+      "question_text": "Blank (17)",
+      "options": [
+        {
+          "id": "a",
+          "text": "soar"
+        },
+        {
+          "id": "b",
+          "text": "plunge"
+        },
+        {
+          "id": "c",
+          "text": "ignite"
+        },
+        {
+          "id": "d",
+          "text": "stabilize"
+        },
+        {
+          "id": "e",
+          "text": "evaporate"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Yaz mezosfer sıcaklıklarının eksi 120 santigrat derecenin altına 'hızla düşmesi' ('plunge') durumunda gece parlayan bulutların oluştuğu anlatılır."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Noctilucent, or night-shining, clouds are tenuous electric-blue ice clouds that form roughly eighty kilometers above Earth's surface in the upper mesosphere. Unlike ordinary weather clouds confined to the lower atmosphere, noctilucent clouds coalesce around microscopic meteoric dust particles only when summer mesospheric temperatures ---(17)--- below minus 120 degrees Celsius. Because these ice crystals float at extreme altitudes, they continue catching sunlight long ---(18)--- the Sun has dipped below the horizon for ground observers at high latitudes. Satellite observations indicate that noctilucent clouds have grown brighter and spread ---(19)--- lower latitudes over recent decades, ---(20)--- researchers attribute partly to rising atmospheric methane, which oxidizes in the upper atmosphere to ---(21)--- extra water vapor.",
+      "question_text": "Blank (18)",
+      "options": [
+        {
+          "id": "a",
+          "text": "after"
+        },
+        {
+          "id": "b",
+          "text": "whereas"
+        },
+        {
+          "id": "c",
+          "text": "lest"
+        },
+        {
+          "id": "d",
+          "text": "unless"
+        },
+        {
+          "id": "e",
+          "text": "until"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Yüksek enlemlerdeki yer gözlemcileri için Güneş ufkun altına indikten uzun süre sonra bile ('long after the Sun has dipped...') güneş ışığını yakalamaya devam ettikleri belirtilir."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Noctilucent, or night-shining, clouds are tenuous electric-blue ice clouds that form roughly eighty kilometers above Earth's surface in the upper mesosphere. Unlike ordinary weather clouds confined to the lower atmosphere, noctilucent clouds coalesce around microscopic meteoric dust particles only when summer mesospheric temperatures ---(17)--- below minus 120 degrees Celsius. Because these ice crystals float at extreme altitudes, they continue catching sunlight long ---(18)--- the Sun has dipped below the horizon for ground observers at high latitudes. Satellite observations indicate that noctilucent clouds have grown brighter and spread ---(19)--- lower latitudes over recent decades, ---(20)--- researchers attribute partly to rising atmospheric methane, which oxidizes in the upper atmosphere to ---(21)--- extra water vapor.",
+      "question_text": "Blank (19)",
+      "options": [
+        {
+          "id": "a",
+          "text": "without"
+        },
+        {
+          "id": "b",
+          "text": "toward"
+        },
+        {
+          "id": "c",
+          "text": "against"
+        },
+        {
+          "id": "d",
+          "text": "off"
+        },
+        {
+          "id": "e",
+          "text": "beneath"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Daha düşük enlemlere doğru yayıldığını ('spread toward lower latitudes') ifade eden yönelme edatı 'toward' doğrudur."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Noctilucent, or night-shining, clouds are tenuous electric-blue ice clouds that form roughly eighty kilometers above Earth's surface in the upper mesosphere. Unlike ordinary weather clouds confined to the lower atmosphere, noctilucent clouds coalesce around microscopic meteoric dust particles only when summer mesospheric temperatures ---(17)--- below minus 120 degrees Celsius. Because these ice crystals float at extreme altitudes, they continue catching sunlight long ---(18)--- the Sun has dipped below the horizon for ground observers at high latitudes. Satellite observations indicate that noctilucent clouds have grown brighter and spread ---(19)--- lower latitudes over recent decades, ---(20)--- researchers attribute partly to rising atmospheric methane, which oxidizes in the upper atmosphere to ---(21)--- extra water vapor.",
+      "question_text": "Blank (20)",
+      "options": [
+        {
+          "id": "a",
+          "text": "even if"
+        },
+        {
+          "id": "b",
+          "text": "as though"
+        },
+        {
+          "id": "c",
+          "text": "provided that"
+        },
+        {
+          "id": "d",
+          "text": "in case"
+        },
+        {
+          "id": "e",
+          "text": "a trend that"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Önceki cümledeki parlaklaşma ve düşük enlemlere yayılma eğilimini niteleyip 'attribute' fiiline nesne olan 'a trend that' ('araştırmacıların kısmen yükselen atmosferik metana bağladığı bir eğilim') doğru yapıdır."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Noctilucent, or night-shining, clouds are tenuous electric-blue ice clouds that form roughly eighty kilometers above Earth's surface in the upper mesosphere. Unlike ordinary weather clouds confined to the lower atmosphere, noctilucent clouds coalesce around microscopic meteoric dust particles only when summer mesospheric temperatures ---(17)--- below minus 120 degrees Celsius. Because these ice crystals float at extreme altitudes, they continue catching sunlight long ---(18)--- the Sun has dipped below the horizon for ground observers at high latitudes. Satellite observations indicate that noctilucent clouds have grown brighter and spread ---(19)--- lower latitudes over recent decades, ---(20)--- researchers attribute partly to rising atmospheric methane, which oxidizes in the upper atmosphere to ---(21)--- extra water vapor.",
+      "question_text": "Blank (21)",
+      "options": [
+        {
+          "id": "a",
+          "text": "yield"
+        },
+        {
+          "id": "b",
+          "text": "suppress"
+        },
+        {
+          "id": "c",
+          "text": "conceal"
+        },
+        {
+          "id": "d",
+          "text": "forfeit"
+        },
+        {
+          "id": "e",
+          "text": "erode"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Üst atmosferde oksitlenen metanın ilave su buharı 'üretmesi/ortaya çıkarması' ('yield') anlamca uygundur."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Recovered in 1901 from a first-century BCE shipwreck off a Greek island, the Antikythera mechanism is widely regarded as the oldest known analog astronomical computer. Using X-ray computed tomography to peer inside corroded bronze fragments, historians and engineers have ---(22)--- a sophisticated train of at least thirty interlocking triangular-toothed gears housed inside a wooden frame. Turning a hand crank rotated pointers across front and back dials that tracked the motions of the Sun and Moon, predicted solar and lunar eclipses, and even ---(23)--- the four-year cycle of ancient athletic games. Remarkably, a pin-and-slot linkage mounted on the lunar gear train reproduced the Moon's apparent variable speed ---(24)--- its elliptical orbit. This mechanical mastery demonstrates that Hellenistic craftsmen possessed far greater precision gear-cutting expertise ---(25)--- surviving written treatises alone had previously ---(26)---.",
+      "question_text": "Blank (22)",
+      "options": [
+        {
+          "id": "a",
+          "text": "obstructed"
+        },
+        {
+          "id": "b",
+          "text": "reconstructed"
+        },
+        {
+          "id": "c",
+          "text": "dismantled"
+        },
+        {
+          "id": "d",
+          "text": "squandered"
+        },
+        {
+          "id": "e",
+          "text": "concealed"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Korozyona uğramış bronz parçaların içini X-ışını bilgisayarlı tomografiyle inceleyen tarihçi ve mühendislerin en az otuz dişliden oluşan karmaşık Düzeneği 'yeniden yapılandırdığı/ortaya çıkardığı' ('reconstructed') ifade edilir."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Recovered in 1901 from a first-century BCE shipwreck off a Greek island, the Antikythera mechanism is widely regarded as the oldest known analog astronomical computer. Using X-ray computed tomography to peer inside corroded bronze fragments, historians and engineers have ---(22)--- a sophisticated train of at least thirty interlocking triangular-toothed gears housed inside a wooden frame. Turning a hand crank rotated pointers across front and back dials that tracked the motions of the Sun and Moon, predicted solar and lunar eclipses, and even ---(23)--- the four-year cycle of ancient athletic games. Remarkably, a pin-and-slot linkage mounted on the lunar gear train reproduced the Moon's apparent variable speed ---(24)--- its elliptical orbit. This mechanical mastery demonstrates that Hellenistic craftsmen possessed far greater precision gear-cutting expertise ---(25)--- surviving written treatises alone had previously ---(26)---.",
+      "question_text": "Blank (23)",
+      "options": [
+        {
+          "id": "a",
+          "text": "diluted"
+        },
+        {
+          "id": "b",
+          "text": "displayed"
+        },
+        {
+          "id": "c",
+          "text": "impaired"
+        },
+        {
+          "id": "d",
+          "text": "abolished"
+        },
+        {
+          "id": "e",
+          "text": "postponed"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Ön ve arka kadranlardaki ibrelerin Güneş ve Ay'ın hareketlerini izlediği, tutulmaları öngördüğü ve antik atletizm oyunlarının dört yıllık döngüsünü 'gösterdiği' ('displayed') anlamca doğrudur."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Recovered in 1901 from a first-century BCE shipwreck off a Greek island, the Antikythera mechanism is widely regarded as the oldest known analog astronomical computer. Using X-ray computed tomography to peer inside corroded bronze fragments, historians and engineers have ---(22)--- a sophisticated train of at least thirty interlocking triangular-toothed gears housed inside a wooden frame. Turning a hand crank rotated pointers across front and back dials that tracked the motions of the Sun and Moon, predicted solar and lunar eclipses, and even ---(23)--- the four-year cycle of ancient athletic games. Remarkably, a pin-and-slot linkage mounted on the lunar gear train reproduced the Moon's apparent variable speed ---(24)--- its elliptical orbit. This mechanical mastery demonstrates that Hellenistic craftsmen possessed far greater precision gear-cutting expertise ---(25)--- surviving written treatises alone had previously ---(26)---.",
+      "question_text": "Blank (24)",
+      "options": [
+        {
+          "id": "a",
+          "text": "beneath"
+        },
+        {
+          "id": "b",
+          "text": "off"
+        },
+        {
+          "id": "c",
+          "text": "along"
+        },
+        {
+          "id": "d",
+          "text": "against"
+        },
+        {
+          "id": "e",
+          "text": "without"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Eliptik yörüngesi boyunca ('along its elliptical orbit') Ay'ın görünür değişken hızını taklit etmeyi ifade eden 'along' edatı uygundur."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Recovered in 1901 from a first-century BCE shipwreck off a Greek island, the Antikythera mechanism is widely regarded as the oldest known analog astronomical computer. Using X-ray computed tomography to peer inside corroded bronze fragments, historians and engineers have ---(22)--- a sophisticated train of at least thirty interlocking triangular-toothed gears housed inside a wooden frame. Turning a hand crank rotated pointers across front and back dials that tracked the motions of the Sun and Moon, predicted solar and lunar eclipses, and even ---(23)--- the four-year cycle of ancient athletic games. Remarkably, a pin-and-slot linkage mounted on the lunar gear train reproduced the Moon's apparent variable speed ---(24)--- its elliptical orbit. This mechanical mastery demonstrates that Hellenistic craftsmen possessed far greater precision gear-cutting expertise ---(25)--- surviving written treatises alone had previously ---(26)---.",
+      "question_text": "Blank (25)",
+      "options": [
+        {
+          "id": "a",
+          "text": "than"
+        },
+        {
+          "id": "b",
+          "text": "lest"
+        },
+        {
+          "id": "c",
+          "text": "until"
+        },
+        {
+          "id": "d",
+          "text": "unless"
+        },
+        {
+          "id": "e",
+          "text": "whereas"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Önceki 'far greater precision gear-cutting expertise' karşılaştırma yapısını tamamlayan 'than' bağlacı doğru seçenektir."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Recovered in 1901 from a first-century BCE shipwreck off a Greek island, the Antikythera mechanism is widely regarded as the oldest known analog astronomical computer. Using X-ray computed tomography to peer inside corroded bronze fragments, historians and engineers have ---(22)--- a sophisticated train of at least thirty interlocking triangular-toothed gears housed inside a wooden frame. Turning a hand crank rotated pointers across front and back dials that tracked the motions of the Sun and Moon, predicted solar and lunar eclipses, and even ---(23)--- the four-year cycle of ancient athletic games. Remarkably, a pin-and-slot linkage mounted on the lunar gear train reproduced the Moon's apparent variable speed ---(24)--- its elliptical orbit. This mechanical mastery demonstrates that Hellenistic craftsmen possessed far greater precision gear-cutting expertise ---(25)--- surviving written treatises alone had previously ---(26)---.",
+      "question_text": "Blank (26)",
+      "options": [
+        {
+          "id": "a",
+          "text": "eroded"
+        },
+        {
+          "id": "b",
+          "text": "indicated"
+        },
+        {
+          "id": "c",
+          "text": "forfeited"
+        },
+        {
+          "id": "d",
+          "text": "severed"
+        },
+        {
+          "id": "e",
+          "text": "prohibited"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Günümüze ulaşan yazılı incelemelerin tek başına daha önce 'gösterdiğinden/işaret ettiğinden' ('indicated') çok daha ileri hassas dişli kesme uzmanlığına sahip olduklarını ifade eder."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Although vertical-axis wind turbines can capture turbulent gusts blowing from any compass direction without yaw motors, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "utility-scale wind farms rely exclusively on vertical-axis rotors in deep offshore waters"
+        },
+        {
+          "id": "b",
+          "text": "cyclic aerodynamic loads strengthen composite turbine blades over decades of continuous service"
+        },
+        {
+          "id": "c",
+          "text": "their lower aerodynamic efficiency and cyclic blade fatigue still favor horizontal-axis designs at utility scale"
+        },
+        {
+          "id": "d",
+          "text": "horizontal-axis turbines require heavy yaw drives because wind blows steadily from one fixed angle"
+        },
+        {
+          "id": "e",
+          "text": "vertical-axis rotors generate triple the electrical output of offshore horizontal-axis machines"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Although' zıtlığı, dikey eksenli rüzgâr türbinlerinin yönlendirme motoru olmadan her yönden esen türbülanslı rüzgârları yakalayabilmesine karşın daha düşük aerodinamik verimliliklerinin ve döngüsel kanat yorulmasının şebeke ölçeğinde yatay eksenli tasarımları öne çıkarmasıyla tamamlanır."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Unless archival digitization projects embed standardized metadata and persistent identifiers alongside scanned images, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "scanned manuscripts remain effortlessly searchable across global library networks"
+        },
+        {
+          "id": "b",
+          "text": "digital repositories preserve full contextual provenance without descriptive cataloging"
+        },
+        {
+          "id": "c",
+          "text": "raw image files organize themselves automatically by author, date, and provenance"
+        },
+        {
+          "id": "d",
+          "text": "future software systems can infer handwritten archival dates from blank file names"
+        },
+        {
+          "id": "e",
+          "text": "researchers will struggle to locate, cite, or verify historical documents across future repository migrations"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Unless' (-medikçe) bağlacı, arşiv dijitalleştirme projeleri taranmış görüntülerle birlikte standart üstveri ve kalıcı tanımlayıcılar eklemedikçe araştırmacıların gelecekteki depo aktarımlarında belgeleri bulmakta ve doğrulamakta zorlanacağı sonucunu verir."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, early twentieth-century seismologists deduced that Earth possesses a dense liquid outer core by tracking how shear waves vanish beyond certain angular distances.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Analyzing global travel-time curves recorded after major distant earthquakes"
+        },
+        {
+          "id": "b",
+          "text": "Unless seismographs located near epicenters failed to detect primary compression waves"
+        },
+        {
+          "id": "c",
+          "text": "Although seismic waves travel at uniform velocity from crust to inner core"
+        },
+        {
+          "id": "d",
+          "text": "Since deep boreholes had already sampled Earth's outer core directly"
+        },
+        {
+          "id": "e",
+          "text": "Because transverse seismic shear waves travel effortlessly through liquid iron alloys"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Büyük uzak depremlerden sonra kaydedilen küresel varış süresi eğrilerini analiz ederek ('Analyzing...') kesme dalgalarının belirli açısal mesafelerin ötesinde kaybolmasından sıvı dış çekirdeğin varlığının çıkarılması bilimsel olarak doğrudur."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Whereas single-crop monocultures leave regional harvests vulnerable to specialized fungal blights and pest outbreaks, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ecological complementarity reduces soil organic matter during wet growing seasons"
+        },
+        {
+          "id": "b",
+          "text": "intercropping systems spread specialized fungal pathogens faster across neighboring rows"
+        },
+        {
+          "id": "c",
+          "text": "diversified agroforestry and intercropping systems buffer yields through ecological complementarity"
+        },
+        {
+          "id": "d",
+          "text": "monoculture plantations support higher pollinator diversity than mixed forest gardens"
+        },
+        {
+          "id": "e",
+          "text": "diversified farms require heavier synthetic fungicide applications every spring"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Whereas' karşılaştırması, tek ürünlü monokültürlerin bölgesel hasatları mantar hastalıklarına ve zararlı salgınlarına açık bırakmasına karşın çeşitlendirilmiş tarımsal ormancılık ve ara ekim sistemlerinin ekolojik tamamlayıcılıkla verimi korumasıyla kurulur."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Clinical pharmacologists monitor therapeutic drug concentrations in transplant recipients closely because ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "transplant recipients clear all prescribed medications within minutes of oral dosing"
+        },
+        {
+          "id": "b",
+          "text": "higher drug concentrations eliminate transplant rejection without causing organ toxicity"
+        },
+        {
+          "id": "c",
+          "text": "wide therapeutic windows make blood-level monitoring unnecessary after organ surgery"
+        },
+        {
+          "id": "d",
+          "text": "narrow safety margins separate effective immunosuppression from severe kidney or liver toxicity"
+        },
+        {
+          "id": "e",
+          "text": "immunosuppressive medications produce identical blood levels regardless of patient metabolism"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Etkili bağışıklık baskılamayı ciddi böbrek veya karaciğer toksisitesinden ayıran dar güvenlik aralıklarının bulunması, klinik farmakologların nakil hastalarında ilaç derişimlerini neden yakından izlediğini açıklar."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Not only do green roofs retain rainwater and slow urban stormwater runoff during cloudbursts, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "because rooftop vegetation increases peak sewer discharge during heavy downpours"
+        },
+        {
+          "id": "b",
+          "text": "so that bare black tar roofs stay cooler than planted rooftop gardens in July"
+        },
+        {
+          "id": "c",
+          "text": "but they also lower rooftop surface temperatures and extend membrane lifespans"
+        },
+        {
+          "id": "d",
+          "text": "nor do vegetated layers insulate upper-floor apartments against summer heat gain"
+        },
+        {
+          "id": "e",
+          "text": "yet soil substrates accelerate ultraviolet cracking on underlying waterproof membranes"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Not only do ...' yapısının paralel devamı 'but they also ...' ile çatı yüzey sıcaklıklarını düşürmesi ve su yalıtım membranının ömrünü uzatmasıdır."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Given that deep-sea polymetallic nodules take millions of years to precipitate around shell fragments on abyssal plains, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "mined abyssal plains regenerate thick manganese crusts within a single decade"
+        },
+        {
+          "id": "b",
+          "text": "disturbed seabed habitats and benthic communities would require centuries or longer to recover from mining"
+        },
+        {
+          "id": "c",
+          "text": "polymetallic nodules form rapidly wherever ocean currents sweep away sediment"
+        },
+        {
+          "id": "d",
+          "text": "benthic organisms thrive on suspended sediment plumes stirred up by seabed crawlers"
+        },
+        {
+          "id": "e",
+          "text": "deep-sea ecosystems recover faster than shallow coastal kelp forests after disturbance"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Derin deniz polimetalik nodüllerinin abisal düzlüklerde çökelmesinin milyonlarca yıl alması nedeniyle madencilikten etkilenen deniz tabanı habitatlarının ve bentik toplulukların iyileşmesinin yüzyıllar veya daha uzun süreceği mantıklı sonuçtur."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, metallurgists add controlled percentages of chromium and molybdenum to carbon steel alloys.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Unless chromium oxides flake off rapidly when exposed to humid industrial atmospheres"
+        },
+        {
+          "id": "b",
+          "text": "Although molybdenum lowers the melting point and tensile strength of structural steel"
+        },
+        {
+          "id": "c",
+          "text": "To enhance resistance against high-temperature oxidation and pitting corrosion in chemical reactors"
+        },
+        {
+          "id": "d",
+          "text": "Since chemical reactors operate at room temperature without corrosive process fluids"
+        },
+        {
+          "id": "e",
+          "text": "Because pure iron resists acidic chloride solutions without protective alloying elements"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Kimyasal reaktörlerde yüksek sıcaklık oksidasyonuna ve çukurcuk korozyonuna karşı direnci artırmak amacıyla ('To enhance...') metalurjistlerin karbon çeliği alaşımlarına kontrollü oranlarda krom ve molibden eklediği açıklanır."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Wildlife highway engineers construct vegetated overpasses and fenced underpasses along major motorways so that ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "highway fences channel wild animals directly onto high-speed traffic lanes"
+        },
+        {
+          "id": "b",
+          "text": "migratory deer remain isolated within narrow roadside strips between lanes"
+        },
+        {
+          "id": "c",
+          "text": "motorists can accelerate through forested corridors without speed restrictions"
+        },
+        {
+          "id": "d",
+          "text": "terrestrial mammals can cross fragmented habitats safely without risking vehicle collisions"
+        },
+        {
+          "id": "e",
+          "text": "fragmented forest populations lose genetic exchange across regional reserves"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'So that' amaç bağlacı, kara memelilerinin parçalanmış habitatlar arasında araç çarpışması riski olmadan güvenle geçebilmesi için bitkilendirilmiş üst geçitler ve çitli alt geçitler inşa edildiğini belirtir."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "No sooner had the observatory activated its adaptive-optics laser guide star than ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "infrared detectors shut down permanently once the laser beam touched the upper sky"
+        },
+        {
+          "id": "b",
+          "text": "astronomers will schedule calibration runs for the upcoming winter observing season"
+        },
+        {
+          "id": "c",
+          "text": "deformable telescope mirrors had already been dismantled decades before lasers existed"
+        },
+        {
+          "id": "d",
+          "text": "Earth's turbulent atmosphere has distorted ground-based starlight since antiquity"
+        },
+        {
+          "id": "e",
+          "text": "atmospheric blurring vanished from the infrared images of the crowded galactic center"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'No sooner had + V3 ... than + V2' kalıbına uygun olarak gözlemevi uyarlanabilir optik lazer kılavuz yıldızını etkinleştirir etkinleştirmez kalabalık galaksi merkezinin kızılötesi görüntülerindeki atmosferik bulanıklığın kaybolduğunu anlatan Simple Past ('vanished') cümlesi doğrudur."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "By pairing high-resolution satellite imagery with field acoustic surveys, conservation biologists can monitor elusive forest primates without disturbing their canopy habitats.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Saha akustik araştırmalarını uydu görüntülerinden ayırmak, orman primatlarının daha güvenli biçimde izlenmesini sağlar."
+        },
+        {
+          "id": "b",
+          "text": "Koruma biyologları orman primatlarını sahada kolayca gözlemleyebildiği için yüksek çözünürlüklü uydu görüntülerine ihtiyaç duymaz."
+        },
+        {
+          "id": "c",
+          "text": "Yüksek çözünürlüklü uydu görüntülerini saha akustik araştırmalarıyla eşleştirerek koruma biyologları, gözlemlenmesi zor orman primatlarını ağaç tepesi habitatlarını rahatsız etmeden izleyebilir."
+        },
+        {
+          "id": "d",
+          "text": "Orman primatlarının habitatlarını rahatsız etmeden izlenmesi, yalnızca tüm saha araştırmaları tamamen durdurulduğunda mümkündür."
+        },
+        {
+          "id": "e",
+          "text": "Yüksek çözünürlüklü uydu görüntüleri saha akustik araştırmalarıyla eşleştirilse bile koruma biyologları orman primatlarını habitatlarını rahatsız etmeden izleyemez."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'By pairing high-resolution satellite imagery with field acoustic surveys' ve 'can monitor elusive forest primates without disturbing their canopy habitats' ifadeleri doğru seçenekte birebir çevrilmiştir."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Although automated blood-cell analyzers count routine samples within seconds, abnormal microscopic smears still require careful review by experienced hematologists.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Otomatik kan hücresi analizörlerinin hızı, mikroskobik yaymaların deneyimli hematologlarca incelenmesi gerekliliğini ortadan kaldırmıştır."
+        },
+        {
+          "id": "b",
+          "text": "Otomatik kan hücresi analizörleri rutin örnekleri saniyeler içinde saysa da anormal mikroskobik yaymalar hâlâ deneyimli hematologlar tarafından dikkatle incelenmeyi gerektirir."
+        },
+        {
+          "id": "c",
+          "text": "Otomatik kan hücresi analizörleri rutin örnekleri saniyeler içinde saydığı için anormal mikroskobik yaymalarda hematolog incelemesine gerek kalmamıştır."
+        },
+        {
+          "id": "d",
+          "text": "Deneyimli hematologlar anormal yaymaları hızla değerlendirebilse de otomatik analizörler rutin kan örneklerinde yetersiz kalmaktadır."
+        },
+        {
+          "id": "e",
+          "text": "Rutin kan örneklerinin sayılması, yalnızca anormal mikroskobik yaymalar önceden ayrıldığında mümkün hale gelir."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Although' zıtlığı, 'count routine samples within seconds' ve 'abnormal microscopic smears still require careful review by experienced hematologists' ifadeleri doğru seçenekte eksiksiz karşılanmıştır."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Unless regional water authorities curb excessive groundwater pumping for irrigated agriculture, land subsidence will continue damaging aqueducts and urban foundations.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bölgesel su idareleri sulu tarım için aşırı yeraltı suyu çekimini dizginlemedikçe, zemin çökmesi su kemerlerine ve kentsel temellere zarar vermeye devam edecektir."
+        },
+        {
+          "id": "b",
+          "text": "Su kemerleri ve kentsel temeller hasar görmediği sürece bölgesel su idarelerinin yeraltı suyu çekimini sınırlamasına gerek yoktur."
+        },
+        {
+          "id": "c",
+          "text": "Yeraltı suyu çekiminin kısıtlanması zemin çökmesini hızlandırdığı için su idareleri sulama kotalarını kaldırmalıdır."
+        },
+        {
+          "id": "d",
+          "text": "Zemin çökmesinin önlenmesi, yalnızca sulu tarımın tüm kıyı ovalarında tamamen yasaklanmasıyla sağlanabilir."
+        },
+        {
+          "id": "e",
+          "text": "Bölgesel su idareleri aşırı yeraltı suyu çekimini dizginlese bile zemin çökmesi su kemerlerine zarar vermeyi sürdürecektir."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Unless regional water authorities curb excessive groundwater pumping for irrigated agriculture' ve sonuç cümlesi doğru seçenekte anlam kaybı olmadan aktarılmıştır."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Mühendisler, rüzgâr tüneli ölçümlerini hesaplamalı akışkanlar dinamiği simülasyonlarıyla birleştirerek yüksek gökdelenlerin rüzgâr yükü altındaki salınımını daha hassas biçimde öngörebilir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Engineers increase the sway of tall skyscrapers by combining wind-tunnel measurements with fluid dynamics simulations instead of testing wind loads."
+        },
+        {
+          "id": "b",
+          "text": "Tall skyscrapers resist wind loads automatically whenever engineers run computational simulations without physical wind-tunnel tests."
+        },
+        {
+          "id": "c",
+          "text": "By combining wind-tunnel measurements with computational fluid dynamics simulations, engineers can predict the sway of tall skyscrapers under wind loads more accurately."
+        },
+        {
+          "id": "d",
+          "text": "Predicting the sway of tall skyscrapers under wind loads requires avoiding wind-tunnel measurements during structural design."
+        },
+        {
+          "id": "e",
+          "text": "Although combining wind-tunnel measurements with computational simulations models wind loads, tall skyscrapers cannot be tested accurately."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'birleştirerek' ('By combining'), 'rüzgâr tüneli ölçümlerini hesaplamalı akışkanlar dinamiği simülasyonlarıyla' ve 'yüksek gökdelenlerin rüzgâr yükü altındaki salınımını daha hassas biçimde öngörebilir' doğru seçenekte birebir eşleşir."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Klinik karar destek yazılımlarının elektronik sağlık kayıtlarıyla bütünleştirilmesi, hekimlerin reçete yazarken olası ilaç etkileşimlerini anında fark etmesine yardımcı olur.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Spotting potential drug interactions immediately while prescribing requires separating clinical software from electronic health records."
+        },
+        {
+          "id": "b",
+          "text": "Clinical decision-support software prevents electronic health records from alerting physicians to potential drug interactions during consultations."
+        },
+        {
+          "id": "c",
+          "text": "Integrating clinical decision-support software with electronic health records helps physicians spot potential drug interactions immediately while prescribing."
+        },
+        {
+          "id": "d",
+          "text": "Physicians notice potential drug interactions only after electronic health records are disconnected from hospital pharmacies."
+        },
+        {
+          "id": "e",
+          "text": "Although clinical decision-support software is linked to electronic health records, physicians cannot identify drug interactions while prescribing."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Klinik karar destek yazılımlarının elektronik sağlık kayıtlarıyla bütünleştirilmesi' ('Integrating clinical decision-support software with electronic health records') ve 'reçete yazarken olası ilaç etkileşimlerini anında fark etmesine yardımcı olur' doğru seçenekte tam karşılığını bulur."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Liman kentlerinde kıyı elektrik bağlantısı altyapısı yaygınlaştırılmadıkça, demirli yük gemileri yardımcı dizel jeneratörlerini çalıştırmaya ve yoğun egzoz emisyonu yaymaya devam edecektir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Port cities need shore-power connection infrastructure only after berthed cargo ships stop using auxiliary diesel generators."
+        },
+        {
+          "id": "b",
+          "text": "Shore-power connections increase exhaust emissions whenever cargo ships dock in busy metropolitan port cities."
+        },
+        {
+          "id": "c",
+          "text": "Although berthed cargo ships emit heavy exhaust, shore-power infrastructure cannot be built along commercial port terminals."
+        },
+        {
+          "id": "d",
+          "text": "Even when shore-power connection infrastructure is expanded in port cities, berthed cargo ships never run auxiliary diesel generators."
+        },
+        {
+          "id": "e",
+          "text": "Unless shore-power connection infrastructure is expanded in port cities, berthed cargo ships will continue running their auxiliary diesel generators and emitting heavy exhaust."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'yaygınlaştırılmadıkça' ('Unless ... is expanded'), 'kıyı elektrik bağlantısı altyapısı' ve sonuç cümlesi doğru seçenekte eksiksiz çevrilmiştir."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Although bacteria are single-celled organisms, many species coordinate group behaviors through a chemical communication system called quorum sensing. Individual bacterial cells continuously synthesize and secrete small signaling molecules known as autoinducers into their surrounding environment. When a bacterial population is sparse, these molecules diffuse away harmlessly; however, once cell density surpasses a critical threshold, accumulated autoinducers bind to intracellular receptors and trigger synchronized gene expression across the entire colony. Through quorum sensing, bacteria collectively switch on bioluminescence, secrete virulence toxins, or construct protective slimy biofilms that shield them from antibiotics and host immune cells.",
+      "question_text": "When do autoinducer molecules trigger synchronized gene expression in a bacterial colony?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only when antibiotics dissolve the outer membrane of every individual bacterium"
+        },
+        {
+          "id": "b",
+          "text": "Whenever a single isolated bacterium enters a nutrient-poor environment alone"
+        },
+        {
+          "id": "c",
+          "text": "Before bacterial cells begin synthesizing or secreting any chemical signals"
+        },
+        {
+          "id": "d",
+          "text": "Immediately after host immune cells destroy all surrounding signaling molecules"
+        },
+        {
+          "id": "e",
+          "text": "Once bacterial cell density rises above a critical level and autoinducers accumulate sufficiently"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki 'When a bacterial population is sparse, these molecules diffuse away harmlessly; however, once cell density surpasses a critical threshold, accumulated autoinducers bind to intracellular receptors and trigger synchronized gene expression across the entire colony.' cümlesi doğru cevabı verir."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Although bacteria are single-celled organisms, many species coordinate group behaviors through a chemical communication system called quorum sensing. Individual bacterial cells continuously synthesize and secrete small signaling molecules known as autoinducers into their surrounding environment. When a bacterial population is sparse, these molecules diffuse away harmlessly; however, once cell density surpasses a critical threshold, accumulated autoinducers bind to intracellular receptors and trigger synchronized gene expression across the entire colony. Through quorum sensing, bacteria collectively switch on bioluminescence, secrete virulence toxins, or construct protective slimy biofilms that shield them from antibiotics and host immune cells.",
+      "question_text": "What happens to autoinducers when a bacterial population has low cell density?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They immediately activate virulence toxin production inside isolated bacterial cells."
+        },
+        {
+          "id": "b",
+          "text": "They solidify into thick protective biofilms around individual floating bacteria."
+        },
+        {
+          "id": "c",
+          "text": "They disperse into the surrounding environment without triggering a collective response."
+        },
+        {
+          "id": "d",
+          "text": "They bind permanently to host immune cells to neutralize nearby antibiotics."
+        },
+        {
+          "id": "e",
+          "text": "They stop bacterial cells from dividing until population density decreases further."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metindeki 'When a bacterial population is sparse, these molecules diffuse away harmlessly...' ifadesi düşük hücre yoğunluğunda otoindükleyicilerin zararsızca dağıldığını belirtir."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Although bacteria are single-celled organisms, many species coordinate group behaviors through a chemical communication system called quorum sensing. Individual bacterial cells continuously synthesize and secrete small signaling molecules known as autoinducers into their surrounding environment. When a bacterial population is sparse, these molecules diffuse away harmlessly; however, once cell density surpasses a critical threshold, accumulated autoinducers bind to intracellular receptors and trigger synchronized gene expression across the entire colony. Through quorum sensing, bacteria collectively switch on bioluminescence, secrete virulence toxins, or construct protective slimy biofilms that shield them from antibiotics and host immune cells.",
+      "question_text": "How do biofilms formed via quorum sensing benefit bacterial colonies according to the final sentence?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They convert single-celled bacteria into multicellular photosynthetic algae."
+        },
+        {
+          "id": "b",
+          "text": "They prevent bacteria from secreting toxins or producing bioluminescence."
+        },
+        {
+          "id": "c",
+          "text": "They expose inner bacterial layers directly to clinical antimicrobial drugs."
+        },
+        {
+          "id": "d",
+          "text": "They protect the bacterial community against antibiotics and the host's immune defenses."
+        },
+        {
+          "id": "e",
+          "text": "They dilute autoinducer concentrations so neighboring cells stop communicating."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki '...or construct protective slimy biofilms that shield them from antibiotics and host immune cells.' ifadesi biyofilmlerin antibiyotiklere ve konak bağışıklık hücrelerine karşı koruma sağladığını açıkça belirtir."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Although bacteria are single-celled organisms, many species coordinate group behaviors through a chemical communication system called quorum sensing. Individual bacterial cells continuously synthesize and secrete small signaling molecules known as autoinducers into their surrounding environment. When a bacterial population is sparse, these molecules diffuse away harmlessly; however, once cell density surpasses a critical threshold, accumulated autoinducers bind to intracellular receptors and trigger synchronized gene expression across the entire colony. Through quorum sensing, bacteria collectively switch on bioluminescence, secrete virulence toxins, or construct protective slimy biofilms that shield them from antibiotics and host immune cells.",
+      "question_text": "Which of the following is NOT mentioned in the passage as a collective bacterial behavior regulated by quorum sensing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Building protective slimy biofilms against antibiotics"
+        },
+        {
+          "id": "b",
+          "text": "Activating bioluminescence across a bacterial population"
+        },
+        {
+          "id": "c",
+          "text": "Releasing virulence toxins in a coordinated manner"
+        },
+        {
+          "id": "d",
+          "text": "Synchronizing gene expression once a density threshold is passed"
+        },
+        {
+          "id": "e",
+          "text": "Photosynthetic nitrogen fixation in legume root nodules"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metnin son iki cümlesinde eşzamanlı gen ifadesi, biyolüminesansı açma, virülans toksinleri salgılama ve koruyucu biyofilmler oluşturma sayılırken baklagil kök nodüllerinde fotosentetik azot fiksasyonundan söz edilmemektedir."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Although bacteria are single-celled organisms, many species coordinate group behaviors through a chemical communication system called quorum sensing. Individual bacterial cells continuously synthesize and secrete small signaling molecules known as autoinducers into their surrounding environment. When a bacterial population is sparse, these molecules diffuse away harmlessly; however, once cell density surpasses a critical threshold, accumulated autoinducers bind to intracellular receptors and trigger synchronized gene expression across the entire colony. Through quorum sensing, bacteria collectively switch on bioluminescence, secrete virulence toxins, or construct protective slimy biofilms that shield them from antibiotics and host immune cells.",
+      "question_text": "The word 'sparse' in the third sentence is closest in meaning to ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "genetically identical"
+        },
+        {
+          "id": "b",
+          "text": "thinly scattered"
+        },
+        {
+          "id": "c",
+          "text": "rapidly dividing"
+        },
+        {
+          "id": "d",
+          "text": "highly toxic"
+        },
+        {
+          "id": "e",
+          "text": "densely crowded"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'When a bacterial population is sparse, these molecules diffuse away harmlessly; however, once cell density surpasses a critical threshold...' zıtlığında seyrek/dağınık anlamındaki 'sparse' sözcüğü 'thinly scattered' ile eş anlamlıdır."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Between roughly the fourteenth and mid-nineteenth centuries, much of the Northern Hemisphere experienced a prolonged period of cooler regional climate known as the Little Ice Age. Rather than a continuous global freeze, the era was marked by sharp multi-decadal cold spells, advancing mountain glaciers, frozen rivers, and shortened growing seasons that repeatedly disrupted European grain harvests. Paleoclimatologists attribute this cooling to a combination of natural drivers, including clusters of sulfur-rich tropical volcanic eruptions that reflected incoming sunlight and a pronounced lull in solar magnetic activity called the Maunder Minimum (1645–1715). Historical diaries, parish crop tithes, and alpine glacier paintings corroborate tree-ring evidence showing how societies adapted through altered crop rotations and granary reserves.",
+      "question_text": "How does the passage characterize the climate of the Little Ice Age?",
+      "options": [
+        {
+          "id": "a",
+          "text": "As a global warming phase triggered by early nineteenth-century coal factories"
+        },
+        {
+          "id": "b",
+          "text": "As a period of steadily rising summer temperatures and expanding grain surpluses"
+        },
+        {
+          "id": "c",
+          "text": "As a permanent ice sheet covering every continent year-round for five centuries"
+        },
+        {
+          "id": "d",
+          "text": "As a brief single-winter frost confined exclusively to coastal Mediterranean ports"
+        },
+        {
+          "id": "e",
+          "text": "As an interval of recurring cold decades and advancing glaciers rather than an unbroken global freeze"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki 'Rather than a continuous global freeze, the era was marked by sharp multi-decadal cold spells, advancing mountain glaciers, frozen rivers, and shortened growing seasons that repeatedly disrupted European grain harvests.' cümlesi doğru cevabı doğrudan verir."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Between roughly the fourteenth and mid-nineteenth centuries, much of the Northern Hemisphere experienced a prolonged period of cooler regional climate known as the Little Ice Age. Rather than a continuous global freeze, the era was marked by sharp multi-decadal cold spells, advancing mountain glaciers, frozen rivers, and shortened growing seasons that repeatedly disrupted European grain harvests. Paleoclimatologists attribute this cooling to a combination of natural drivers, including clusters of sulfur-rich tropical volcanic eruptions that reflected incoming sunlight and a pronounced lull in solar magnetic activity called the Maunder Minimum (1645–1715). Historical diaries, parish crop tithes, and alpine glacier paintings corroborate tree-ring evidence showing how societies adapted through altered crop rotations and granary reserves.",
+      "question_text": "Which natural factors do paleoclimatologists link to the cooling of the Little Ice Age?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sudden shifts in Earth's axial tilt combined with rapid Antarctic ozone depletion"
+        },
+        {
+          "id": "b",
+          "text": "Warming Pacific ocean currents that blocked winter snowfall over alpine peaks"
+        },
+        {
+          "id": "c",
+          "text": "Widespread deforestation across North America and draining of European wetlands"
+        },
+        {
+          "id": "d",
+          "text": "Continuous asteroid impacts that darkened polar skies throughout the seventeenth century"
+        },
+        {
+          "id": "e",
+          "text": "Sulfur-rich tropical volcanic eruptions that scattered sunlight and reduced solar activity during the Maunder Minimum"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki 'Paleoclimatologists attribute this cooling to a combination of natural drivers, including clusters of sulfur-rich tropical volcanic eruptions that reflected incoming sunlight and a pronounced lull in solar magnetic activity called the Maunder Minimum (1645–1715).' cümlesi doğal etkenleri açıkça belirtir."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Between roughly the fourteenth and mid-nineteenth centuries, much of the Northern Hemisphere experienced a prolonged period of cooler regional climate known as the Little Ice Age. Rather than a continuous global freeze, the era was marked by sharp multi-decadal cold spells, advancing mountain glaciers, frozen rivers, and shortened growing seasons that repeatedly disrupted European grain harvests. Paleoclimatologists attribute this cooling to a combination of natural drivers, including clusters of sulfur-rich tropical volcanic eruptions that reflected incoming sunlight and a pronounced lull in solar magnetic activity called the Maunder Minimum (1645–1715). Historical diaries, parish crop tithes, and alpine glacier paintings corroborate tree-ring evidence showing how societies adapted through altered crop rotations and granary reserves.",
+      "question_text": "How did European societies respond to recurring harvest disruptions during this period?",
+      "options": [
+        {
+          "id": "a",
+          "text": "By relocating all alpine villages onto advancing mountain glacier tongues"
+        },
+        {
+          "id": "b",
+          "text": "By importing tropical rice exclusively via overland Arctic trade routes"
+        },
+        {
+          "id": "c",
+          "text": "By dismantling municipal granaries to reduce winter taxation burdens"
+        },
+        {
+          "id": "d",
+          "text": "By modifying crop rotation practices and maintaining grain storage reserves"
+        },
+        {
+          "id": "e",
+          "text": "By abandoning agriculture entirely in favor of deep-sea whaling expeditions"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metnin son cümlesindeki '...showing how societies adapted through altered crop rotations and granary reserves.' ifadesi toplumsal uyum yöntemlerini doğrudan verir."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Between roughly the fourteenth and mid-nineteenth centuries, much of the Northern Hemisphere experienced a prolonged period of cooler regional climate known as the Little Ice Age. Rather than a continuous global freeze, the era was marked by sharp multi-decadal cold spells, advancing mountain glaciers, frozen rivers, and shortened growing seasons that repeatedly disrupted European grain harvests. Paleoclimatologists attribute this cooling to a combination of natural drivers, including clusters of sulfur-rich tropical volcanic eruptions that reflected incoming sunlight and a pronounced lull in solar magnetic activity called the Maunder Minimum (1645–1715). Historical diaries, parish crop tithes, and alpine glacier paintings corroborate tree-ring evidence showing how societies adapted through altered crop rotations and granary reserves.",
+      "question_text": "Which sources complement tree-ring records in documenting the Little Ice Age according to the final sentence?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deep-sea sediment cores drilled exclusively from equatorial trenches"
+        },
+        {
+          "id": "b",
+          "text": "Modern airport temperature logs and commercial aviation flight records"
+        },
+        {
+          "id": "c",
+          "text": "Roman aqueduct inscriptions and medieval maritime insurance ledgers"
+        },
+        {
+          "id": "d",
+          "text": "Personal diaries, church crop-tax records, and paintings of alpine glaciers"
+        },
+        {
+          "id": "e",
+          "text": "Satellite microwave radiometers and automated ocean weather buoys"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki 'Historical diaries, parish crop tithes, and alpine glacier paintings corroborate tree-ring evidence...' ifadesi ağaç halkası kanıtlarını destekleyen kaynakları sayar."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Between roughly the fourteenth and mid-nineteenth centuries, much of the Northern Hemisphere experienced a prolonged period of cooler regional climate known as the Little Ice Age. Rather than a continuous global freeze, the era was marked by sharp multi-decadal cold spells, advancing mountain glaciers, frozen rivers, and shortened growing seasons that repeatedly disrupted European grain harvests. Paleoclimatologists attribute this cooling to a combination of natural drivers, including clusters of sulfur-rich tropical volcanic eruptions that reflected incoming sunlight and a pronounced lull in solar magnetic activity called the Maunder Minimum (1645–1715). Historical diaries, parish crop tithes, and alpine glacier paintings corroborate tree-ring evidence showing how societies adapted through altered crop rotations and granary reserves.",
+      "question_text": "The word 'corroborate' in the final sentence is closest in meaning to ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "conceal deliberately"
+        },
+        {
+          "id": "b",
+          "text": "exaggerate wildly"
+        },
+        {
+          "id": "c",
+          "text": "replace entirely"
+        },
+        {
+          "id": "d",
+          "text": "confirm and support"
+        },
+        {
+          "id": "e",
+          "text": "contradict sharply"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki 'Historical diaries, parish crop tithes, and alpine glacier paintings corroborate tree-ring evidence...' cümlesinde tarihsel belgelerin ağaç halkası verilerini doğrulayıp desteklediği anlatıldığından 'corroborate' sözcüğü 'confirm and support' ile eş anlamlıdır."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Conventional digital computers rely on the von Neumann architecture, which separates central processing units from main memory and shuttles vast streams of data back and forth across a shared bus. While effective for deterministic arithmetic, this constant data movement creates a speed and energy bottleneck when running modern artificial intelligence workloads. Inspired by the structure of biological brains, neuromorphic computing chips co-locate memory and computation within networks of artificial neurons and synapses. Instead of processing clocked frames continuously, spiking neural networks communicate asynchronously via brief electrical pulses only when an input changes, slashing power consumption for edge sensors, robotics, and real-time pattern recognition.",
+      "question_text": "What limitation of conventional von Neumann computers is highlighted in the opening sentences?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They integrate memory and logic so tightly that processors overheat during idle periods."
+        },
+        {
+          "id": "b",
+          "text": "They cannot perform deterministic arithmetic without specialized biological synapses."
+        },
+        {
+          "id": "c",
+          "text": "Continuously shuttling data between separate memory and processing units slows speed and wastes energy."
+        },
+        {
+          "id": "d",
+          "text": "They process data asynchronously only when external sensor inputs change abruptly."
+        },
+        {
+          "id": "e",
+          "text": "They lack a shared communication bus between central processors and storage."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metindeki 'Conventional digital computers rely on the von Neumann architecture, which separates central processing units from main memory and shuttles vast streams of data back and forth across a shared bus. While effective for deterministic arithmetic, this constant data movement creates a speed and energy bottleneck...' cümleleri doğru cevabı verir."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Conventional digital computers rely on the von Neumann architecture, which separates central processing units from main memory and shuttles vast streams of data back and forth across a shared bus. While effective for deterministic arithmetic, this constant data movement creates a speed and energy bottleneck when running modern artificial intelligence workloads. Inspired by the structure of biological brains, neuromorphic computing chips co-locate memory and computation within networks of artificial neurons and synapses. Instead of processing clocked frames continuously, spiking neural networks communicate asynchronously via brief electrical pulses only when an input changes, slashing power consumption for edge sensors, robotics, and real-time pattern recognition.",
+      "question_text": "How do neuromorphic chips differ structurally from traditional processors?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They place memory and computation together inside interconnected networks of artificial neurons and synapses."
+        },
+        {
+          "id": "b",
+          "text": "They rely on a single high-speed clock that refreshes every pixel frame continuously."
+        },
+        {
+          "id": "c",
+          "text": "They store all synaptic weights on external magnetic tape drives far from logic gates."
+        },
+        {
+          "id": "d",
+          "text": "They eliminate synapses so central processors can read main memory sequentially."
+        },
+        {
+          "id": "e",
+          "text": "They operate exclusively inside liquid-cooled supercomputer data centers."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metindeki 'Inspired by the structure of biological brains, neuromorphic computing chips co-locate memory and computation within networks of artificial neurons and synapses.' cümlesi yapısal farkı açıkça belirtir."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Conventional digital computers rely on the von Neumann architecture, which separates central processing units from main memory and shuttles vast streams of data back and forth across a shared bus. While effective for deterministic arithmetic, this constant data movement creates a speed and energy bottleneck when running modern artificial intelligence workloads. Inspired by the structure of biological brains, neuromorphic computing chips co-locate memory and computation within networks of artificial neurons and synapses. Instead of processing clocked frames continuously, spiking neural networks communicate asynchronously via brief electrical pulses only when an input changes, slashing power consumption for edge sensors, robotics, and real-time pattern recognition.",
+      "question_text": "Why do spiking neural networks consume significantly less power than frame-based systems?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They transmit brief electrical spikes asynchronously only when incoming signals actually change."
+        },
+        {
+          "id": "b",
+          "text": "They operate at higher clock frequencies than conventional graphics processors."
+        },
+        {
+          "id": "c",
+          "text": "They process every static background frame twice to verify sensor accuracy."
+        },
+        {
+          "id": "d",
+          "text": "They convert electrical pulses into mechanical vibrations stored in steel springs."
+        },
+        {
+          "id": "e",
+          "text": "They shut down all artificial neurons permanently once initial training finishes."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metindeki 'Instead of processing clocked frames continuously, spiking neural networks communicate asynchronously via brief electrical pulses only when an input changes, slashing power consumption...' cümlesi enerji tasarrufunun nedenini açıklar."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Conventional digital computers rely on the von Neumann architecture, which separates central processing units from main memory and shuttles vast streams of data back and forth across a shared bus. While effective for deterministic arithmetic, this constant data movement creates a speed and energy bottleneck when running modern artificial intelligence workloads. Inspired by the structure of biological brains, neuromorphic computing chips co-locate memory and computation within networks of artificial neurons and synapses. Instead of processing clocked frames continuously, spiking neural networks communicate asynchronously via brief electrical pulses only when an input changes, slashing power consumption for edge sensors, robotics, and real-time pattern recognition.",
+      "question_text": "Which application domains are cited as benefiting from low-power neuromorphic hardware?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chemical fertilizer synthesis and municipal wastewater chlorination"
+        },
+        {
+          "id": "b",
+          "text": "Deep-earth oil drilling and high-temperature steel smelting"
+        },
+        {
+          "id": "c",
+          "text": "Long-term archival paper manufacturing and textile weaving"
+        },
+        {
+          "id": "d",
+          "text": "Edge sensors, robotics, and real-time pattern recognition"
+        },
+        {
+          "id": "e",
+          "text": "Transoceanic submarine telegraphy and steam locomotive braking"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Son cümlenin sonundaki '...slashing power consumption for edge sensors, robotics, and real-time pattern recognition.' ifadesi yararlanan uygulama alanlarını doğrudan sayar."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Conventional digital computers rely on the von Neumann architecture, which separates central processing units from main memory and shuttles vast streams of data back and forth across a shared bus. While effective for deterministic arithmetic, this constant data movement creates a speed and energy bottleneck when running modern artificial intelligence workloads. Inspired by the structure of biological brains, neuromorphic computing chips co-locate memory and computation within networks of artificial neurons and synapses. Instead of processing clocked frames continuously, spiking neural networks communicate asynchronously via brief electrical pulses only when an input changes, slashing power consumption for edge sensors, robotics, and real-time pattern recognition.",
+      "question_text": "What is the primary purpose of the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "To describe manufacturing defects in early silicon memory wafers"
+        },
+        {
+          "id": "b",
+          "text": "To compare biological neuron anatomy across marine invertebrates and mammals"
+        },
+        {
+          "id": "c",
+          "text": "To argue that artificial intelligence workloads no longer require specialized hardware"
+        },
+        {
+          "id": "d",
+          "text": "To explain how brain-inspired neuromorphic architectures overcome data-movement and energy limits in conventional computers"
+        },
+        {
+          "id": "e",
+          "text": "To trace the biography of John von Neumann during the mid-twentieth century"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Parça, geleneksel von Neumann mimarisindeki veri taşıma ve enerji darboğazını ve beyinden esinlenen nöromorfik çiplerin bu sorunu nasıl çözdüğünü açıklamaktadır."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Phreatomagmatic eruptions occur when rising molten magma comes into direct contact with shallow groundwater, crater lakes, or permafrost. Because water flashes instantaneously into superheated steam upon touching magma at temperatures exceeding a thousand degrees Celsius, the resulting rapid volume expansion triggers violent hydromagmatic explosions. Unlike tall volcanic cones built gradually from piled lava flows, phreatomagmatic blasts excavate broad, low-rimmed craters called maars that cut below the surrounding ground surface. Once volcanic activity subsides, groundwater frequently fills these steep-walled depressions to form deep, circular maar lakes whose annually laminated bottom sediments preserve high-resolution climate records.",
+      "question_text": "What triggers the violent explosions characteristic of phreatomagmatic eruptions?",
+      "options": [
+        {
+          "id": "a",
+          "text": "High-altitude lightning strikes igniting methane gas pockets inside dry limestone caves"
+        },
+        {
+          "id": "b",
+          "text": "The instantaneous conversion of groundwater or surface water into expanding superheated steam upon contact with hot magma"
+        },
+        {
+          "id": "c",
+          "text": "Tectonic subduction pulling cold ocean water straight into Earth's solid inner core"
+        },
+        {
+          "id": "d",
+          "text": "Gradual wind erosion hollowing out dormant granite mountain peaks over millennia"
+        },
+        {
+          "id": "e",
+          "text": "The slow cooling of thick basaltic lava flows beneath deep oceanic abyssal plains"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'Because water flashes instantaneously into superheated steam upon touching magma at temperatures exceeding a thousand degrees Celsius, the resulting rapid volume expansion triggers violent hydromagmatic explosions.' cümlesi patlamaların nedenini açıkça verir."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Phreatomagmatic eruptions occur when rising molten magma comes into direct contact with shallow groundwater, crater lakes, or permafrost. Because water flashes instantaneously into superheated steam upon touching magma at temperatures exceeding a thousand degrees Celsius, the resulting rapid volume expansion triggers violent hydromagmatic explosions. Unlike tall volcanic cones built gradually from piled lava flows, phreatomagmatic blasts excavate broad, low-rimmed craters called maars that cut below the surrounding ground surface. Once volcanic activity subsides, groundwater frequently fills these steep-walled depressions to form deep, circular maar lakes whose annually laminated bottom sediments preserve high-resolution climate records.",
+      "question_text": "How do maar craters differ morphologically from typical volcanic cones?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Maars are narrow vertical fissures filled with solid metallic iron intrusions."
+        },
+        {
+          "id": "b",
+          "text": "Maars lack any surrounding rim and form exclusively along mid-ocean spreading ridges."
+        },
+        {
+          "id": "c",
+          "text": "Maars build steep terraced slopes composed entirely of unfractured coral limestone."
+        },
+        {
+          "id": "d",
+          "text": "Maars rise several kilometers higher than stratovolcanoes due to thick viscous lava domes."
+        },
+        {
+          "id": "e",
+          "text": "Maars are wide, low-rimmed depressions dug below ground level rather than tall peaks built from stacked lava."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki 'Unlike tall volcanic cones built gradually from piled lava flows, phreatomagmatic blasts excavate broad, low-rimmed craters called maars that cut below the surrounding ground surface.' cümlesi biçimsel farkı doğrudan tanımlar."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Phreatomagmatic eruptions occur when rising molten magma comes into direct contact with shallow groundwater, crater lakes, or permafrost. Because water flashes instantaneously into superheated steam upon touching magma at temperatures exceeding a thousand degrees Celsius, the resulting rapid volume expansion triggers violent hydromagmatic explosions. Unlike tall volcanic cones built gradually from piled lava flows, phreatomagmatic blasts excavate broad, low-rimmed craters called maars that cut below the surrounding ground surface. Once volcanic activity subsides, groundwater frequently fills these steep-walled depressions to form deep, circular maar lakes whose annually laminated bottom sediments preserve high-resolution climate records.",
+      "question_text": "Why are maar lakes particularly valuable to paleoclimatologists?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They erupt every summer, depositing fresh molten lava layers across nearby farms."
+        },
+        {
+          "id": "b",
+          "text": "They connect directly to deep ocean currents that regulate global sea-surface temperatures."
+        },
+        {
+          "id": "c",
+          "text": "Their annually layered lake-bed sediments preserve detailed records of past climate conditions."
+        },
+        {
+          "id": "d",
+          "text": "Their boiling waters prevent any sediment or pollen from settling on the crater floor."
+        },
+        {
+          "id": "e",
+          "text": "Their shallow salty waters dissolve volcanic ash before scientists can sample cores."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Son cümledeki '...form deep, circular maar lakes whose annually laminated bottom sediments preserve high-resolution climate records.' ifadesi maar göllerinin paleoklimatologlar için değerini açıklar."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Phreatomagmatic eruptions occur when rising molten magma comes into direct contact with shallow groundwater, crater lakes, or permafrost. Because water flashes instantaneously into superheated steam upon touching magma at temperatures exceeding a thousand degrees Celsius, the resulting rapid volume expansion triggers violent hydromagmatic explosions. Unlike tall volcanic cones built gradually from piled lava flows, phreatomagmatic blasts excavate broad, low-rimmed craters called maars that cut below the surrounding ground surface. Once volcanic activity subsides, groundwater frequently fills these steep-walled depressions to form deep, circular maar lakes whose annually laminated bottom sediments preserve high-resolution climate records.",
+      "question_text": "Which of the following is NOT mentioned in the passage as a water source that can interact with rising magma in phreatomagmatic eruptions?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Shallow groundwater"
+        },
+        {
+          "id": "b",
+          "text": "Crater lakes"
+        },
+        {
+          "id": "c",
+          "text": "Water that flashes into superheated steam"
+        },
+        {
+          "id": "d",
+          "text": "Tropical monsoon cloudbursts"
+        },
+        {
+          "id": "e",
+          "text": "Permafrost"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metnin ilk cümlesinde sığ yeraltı suyu (shallow groundwater), krater gölleri (crater lakes) ve permafrost sayılırken tropikal muson sağanaklarından (tropical monsoon cloudbursts) söz edilmemektedir."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Phreatomagmatic eruptions occur when rising molten magma comes into direct contact with shallow groundwater, crater lakes, or permafrost. Because water flashes instantaneously into superheated steam upon touching magma at temperatures exceeding a thousand degrees Celsius, the resulting rapid volume expansion triggers violent hydromagmatic explosions. Unlike tall volcanic cones built gradually from piled lava flows, phreatomagmatic blasts excavate broad, low-rimmed craters called maars that cut below the surrounding ground surface. Once volcanic activity subsides, groundwater frequently fills these steep-walled depressions to form deep, circular maar lakes whose annually laminated bottom sediments preserve high-resolution climate records.",
+      "question_text": "The word 'excavate' in the third sentence is closest in meaning to ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "elevate slowly"
+        },
+        {
+          "id": "b",
+          "text": "melt smoothly"
+        },
+        {
+          "id": "c",
+          "text": "hollow out"
+        },
+        {
+          "id": "d",
+          "text": "bury deeply"
+        },
+        {
+          "id": "e",
+          "text": "seal tightly"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metindeki '...phreatomagmatic blasts excavate broad, low-rimmed craters called maars that cut below the surrounding ground surface.' cümlesinde patlamaların yer yüzeyinin altına inen kraterler oyması/kazması anlamındaki 'excavate' sözcüğü 'hollow out' ile eş anlamlıdır."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Deniz: Even though our solar farm installed more panels this spring, midday power exports to the grid barely increased.\nEmre: ----\nDeniz: That explains it—adding battery storage at the substation will let us store that curtailed midday electricity and dispatch it after sunset.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Grid operators are likely curtailing your midday output because local transmission lines reach capacity when nearby solar plants peak simultaneously."
+        },
+        {
+          "id": "b",
+          "text": "Battery storage systems prevent substations from dispatching electricity during evening hours."
+        },
+        {
+          "id": "c",
+          "text": "Solar panels generate maximum electricity after midnight when ambient temperatures drop."
+        },
+        {
+          "id": "d",
+          "text": "Transmission lines automatically expand their thermal capacity whenever solar output peaks."
+        },
+        {
+          "id": "e",
+          "text": "Adding extra photovoltaic modules reduces total sunlight reaching existing panels."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Deniz'in trafo merkezine batarya depolama eklemenin kesintiye uğrayan öğle elektriğini depolayıp gün batımından sonra şebekeye vermeyi sağlayacağı yanıtı, Emre'nin yakındaki güneş santralleri aynı anda zirve yaptığında yerel iletim hatları kapasiteye ulaştığı için şebeke operatörlerinin öğle üretimini kısıtlıyor (curtailing) olabileceği tespitine dayanır."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Prof. Aksoy: Your ethnographic interviews contain rich personal narratives, yet you haven't explained how you selected participants or accounted for your own role as an interviewer.\nAraştırmacı: How should I strengthen the methodology chapter?\nProf. Aksoy: ----\nAraştırmacı: Right—documenting our sampling criteria and adding a reflexivity note will make the qualitative findings far more transparent and credible.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Select participants randomly from telephone directories without documenting criteria."
+        },
+        {
+          "id": "b",
+          "text": "Claim that qualitative interviewers exert zero influence on how informants tell stories."
+        },
+        {
+          "id": "c",
+          "text": "Replace all interview transcripts with unverified numerical averages."
+        },
+        {
+          "id": "d",
+          "text": "Omit all participant selection details so readers focus purely on anonymous quotes."
+        },
+        {
+          "id": "e",
+          "text": "Detail your purposive sampling strategy clearly and include a brief reflexivity section examining how your presence may have shaped responses."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Araştırmacının örneklem ölçütlerini belgelemenin ve bir düşünümsellik (reflexivity) notu eklemenin nitel bulguları çok daha şeffaf ve güvenilir kılacağı yanıtı, Prof. Aksoy'un amaçlı örnekleme stratejisini ayrıntılandırma ve varlığının yanıtları nasıl şekillendirmiş olabileceğini inceleyen kısa bir düşünümsellik bölümü ekleme önerisiyle örtüşür."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Burak: Why do conservationists reintroduce beavers into degraded headwater streams in semi-arid watersheds?\nSeda: ----\nBurak: So their dams act like natural check structures that slow runoff, recharge shallow water tables, and keep streams flowing through late summer.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Beaver dams spread fast storm flows across floodplains, trapping sediment and storing water in riparian soils that slowly feed streams during dry months."
+        },
+        {
+          "id": "b",
+          "text": "Beaver dams accelerate soil erosion by channeling flash floods straight downstream."
+        },
+        {
+          "id": "c",
+          "text": "Beavers dig deep concrete canals that drain mountain wetlands within a few days."
+        },
+        {
+          "id": "d",
+          "text": "Semi-arid streams dry up faster whenever woody dams slow down spring snowmelt."
+        },
+        {
+          "id": "e",
+          "text": "Reintroduced beavers consume all riparian willow trees and leave riverbanks barren."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Burak'ın kunduz barajlarının akışı yavaşlatan, sığ yeraltı su tablalarını besleyen ve geç yaz boyunca akarsuları canlı tutan doğal kontrol yapıları gibi işlev gördüğü çıkarımı, Seda'nın kunduz barajlarının taşkın sularını taşkın ovalarına yayarak tortu tuttuğu ve kurak aylarda akarsuları besleyen suyu kıyı topraklarında depoladığı açıklamasına dayanır."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Meltem: Our hospital's emergency department introduced a rapid triage checklist for sepsis symptoms last quarter.\nDr. Karahan: Has it shortened the time to first antibiotic administration?\nMeltem: ----\nDr. Karahan: Encouraging news—every hour saved before targeted antimicrobial therapy significantly improves survival in septic patients.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rapid triage checklists increased emergency-room waiting times for critical infections."
+        },
+        {
+          "id": "b",
+          "text": "Delayed antimicrobial therapy has no measurable impact on septic patient outcomes."
+        },
+        {
+          "id": "c",
+          "text": "Blood cultures and lactate tests are no longer recommended for suspected sepsis cases."
+        },
+        {
+          "id": "d",
+          "text": "No—waiting for complete laboratory results before triage delayed antibiotics by three hours."
+        },
+        {
+          "id": "e",
+          "text": "Yes—median door-to-antibiotic time dropped by nearly forty minutes because nurses now trigger lactate tests and blood cultures immediately at triage."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Dr. Karahan'ın hedefli antimikrobiyal tedaviden önce kazanılan her saatin septik hastalarda sağkalımı önemli ölçüde artırdığı yorumu, Meltem'in hemşirelerin triyajda hemen laktat testleri ve kan kültürleri başlatması sayesinde antibiyotiğe başlama süresinin yaklaşık kırk dakika kısaldığı yanıtından çıkar."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Onur: Why do high-precision optical atomic clocks outperform traditional cesium microwave clocks by two orders of magnitude?\nCansel: ----\nOnur: That makes sense—slicing time into tens of trillions of optical cycles per second yields far finer measurement resolution.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cesium microwave clocks operate at higher frequencies than visible ultraviolet lasers."
+        },
+        {
+          "id": "b",
+          "text": "Microwave resonators divide each second into finer intervals than optical laser beams."
+        },
+        {
+          "id": "c",
+          "text": "Optical atomic clocks ignore atomic energy transitions and measure pendulum swings instead."
+        },
+        {
+          "id": "d",
+          "text": "Slower oscillation frequencies allow atomic clocks to detect tiny gravitational shifts."
+        },
+        {
+          "id": "e",
+          "text": "Optical lasers oscillate roughly fifty thousand times faster than microwaves, dividing each second into much smaller, more precise intervals."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Onur'un zamanı saniyede on trilyonlarca optik döngüye bölmenin çok daha ince ölçüm çözünürlüğü sağladığı çıkarımı, Cansel'in optik lazerlerin mikrodalgalardan yaklaşık elli bin kat daha hızlı salınarak her saniyeyi çok daha küçük ve hassas aralıklara böldüğü açıklamasıyla uyumludur."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Only after paleontologists scanned the fossilized skull with micro-computed tomography could they reconstruct the delicate inner-ear canals of the extinct reptile.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Paleontologists were able to reconstruct the fragile inner-ear canals of the extinct reptile only once they scanned the fossilized skull using micro-computed tomography."
+        },
+        {
+          "id": "b",
+          "text": "Paleontologists had already modeled the extinct reptile's inner-ear canals long before scanning the fossilized skull with micro-computed tomography."
+        },
+        {
+          "id": "c",
+          "text": "Scanning the fossilized skull with micro-computed tomography damaged the delicate inner-ear canals of the extinct reptile."
+        },
+        {
+          "id": "d",
+          "text": "Paleontologists reconstructed the inner-ear canals without needing any tomographic imaging of the fossilized skull."
+        },
+        {
+          "id": "e",
+          "text": "Micro-computed tomography prevented paleontologists from examining the internal skull anatomy of the extinct reptile."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Only after X could Y' devrik zaman yapısı 'Y only once X' biçiminde anlam ve zaman bakımından birebir eşleşir."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Although hydrogen fuel-cell trains emit only water vapor along non-electrified rail lines, producing green hydrogen at scale still demands abundant renewable electricity.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Abundant renewable electricity prevents hydrogen fuel-cell trains from operating along non-electrified rail corridors."
+        },
+        {
+          "id": "b",
+          "text": "While hydrogen-powered trains release nothing but water vapor on unelectrified tracks, generating green hydrogen on a large scale still requires plentiful renewable power."
+        },
+        {
+          "id": "c",
+          "text": "Non-electrified rail lines generate enough green hydrogen automatically without external renewable power plants."
+        },
+        {
+          "id": "d",
+          "text": "Producing green hydrogen at scale consumes minimal electricity and emits heavy exhaust along rural rail lines."
+        },
+        {
+          "id": "e",
+          "text": "Hydrogen fuel-cell trains run on overhead electric wires and require zero renewable electricity to produce fuel."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Although' zıtlığı ('While'), 'emit only water vapor along non-electrified rail lines' ve 'producing green hydrogen at scale still demands abundant renewable electricity' ifadeleri doğru seçenekte tam karşılığını bulur."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Had coastal engineers not reinforced the tidal barrier gates prior to the winter storm surge, saltwater would have flooded the historic port district.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Coastal engineers dismantled the tidal barrier gates before the winter storm, which protected the historic port district from flooding."
+        },
+        {
+          "id": "b",
+          "text": "The historic port district suffered severe saltwater flooding despite the reinforced tidal barrier gates."
+        },
+        {
+          "id": "c",
+          "text": "Winter storm surges never threaten historic port districts even when tidal barrier gates are left unreinforced."
+        },
+        {
+          "id": "d",
+          "text": "Reinforcing the tidal barrier gates caused the winter storm surge to flood the historic port district."
+        },
+        {
+          "id": "e",
+          "text": "The historic port district escaped saltwater flooding during the winter storm surge because coastal engineers strengthened the tidal barrier gates beforehand."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Kıyı mühendisleri kış fırtına kabarmasından önce gelgit bariyer kapılarını güçlendirmemiş olsaydı tuzlu suyun tarihi liman bölgesini basacağını anlatan Type 3 koşul cümlesi, bu kapıların önceden güçlendirilmesi sayesinde su baskınının önlendiği gerçeğiyle eş anlamlıdır."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "So dramatically have solid-state LIDAR sensors shrunk in cost and size that autonomous delivery robots can now map complex sidewalks in real time.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Solid-state LIDAR sensors remain far too costly and bulky for autonomous delivery robots to navigate city sidewalks."
+        },
+        {
+          "id": "b",
+          "text": "Autonomous delivery robots avoid solid-state LIDAR sensors because smaller units lose mapping accuracy."
+        },
+        {
+          "id": "c",
+          "text": "Solid-state LIDAR sensors have decreased so markedly in price and dimensions that autonomous delivery robots can now map intricate sidewalks in real time."
+        },
+        {
+          "id": "d",
+          "text": "Real-time sidewalk mapping became possible only when delivery robots stopped using LIDAR sensors."
+        },
+        {
+          "id": "e",
+          "text": "Complex sidewalks confuse solid-state LIDAR sensors whenever autonomous delivery robots operate in real time."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'So dramatically have X shrunk that Y' devrik neden-sonuç yapısı 'X have decreased so markedly that Y' şeklinde birebir karşılığını bulur."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Continuous glucose monitors use tiny subcutaneous enzymatic sensors to measure interstitial fluid sugar levels every few minutes, sparing patients from frequent finger-prick blood tests. Real-time trend arrows alert users when glucose is rising or falling rapidly, enabling timely insulin or dietary adjustments. ----. Integrating these sensor streams with automated insulin pumps has further reduced dangerous nocturnal hypoglycemia episodes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "However, a brief physiological lag between blood and interstitial fluid changes still requires careful interpretation during rapid exercise or meals."
+        },
+        {
+          "id": "b",
+          "text": "Therefore, enzymatic sensors never require calibration or periodic replacement on the skin."
+        },
+        {
+          "id": "c",
+          "text": "Moreover, rapid exercise eliminates any difference between blood and interstitial glucose readings."
+        },
+        {
+          "id": "d",
+          "text": "Consequently, interstitial fluid glucose levels change several hours before blood sugar shifts."
+        },
+        {
+          "id": "e",
+          "text": "In contrast, finger-prick blood tests provide continuous minute-by-minute trend arrows overnight."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Sürekli glikoz monitörlerinin faydaları anlatıldıktan sonra kan ile interstisyel sıvı değişimleri arasındaki kısa fizyolojik gecikmenin hızlı egzersiz veya öğünler sırasında dikkatli yorumlama gerektirdiğini belirten cümle, son cümledeki otomatik insülin pompası entegrasyonuna akıcı geçiş sağlar."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Karst sinkholes develop in landscapes underlain by soluble carbonate rocks such as limestone or dolomite. As slightly acidic rainwater percolates through fractures in the bedrock over thousands of years, it gradually dissolves the stone and widens underground voids and caverns. ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Moreover, dissolving carbonate rocks prevents caves or underground springs from ever developing."
+        },
+        {
+          "id": "b",
+          "text": "Therefore, slightly acidic rainwater seals underground rock fractures with solid granite."
+        },
+        {
+          "id": "c",
+          "text": "Consequently, limestone bedrock expands upward into tall volcanic peaks during heavy rainstorms."
+        },
+        {
+          "id": "d",
+          "text": "In contrast, karst sinkholes form exclusively atop impermeable basalt lava plateaus."
+        },
+        {
+          "id": "e",
+          "text": "When the roof of a subsurface cavern can no longer support the weight of overlying soil, the ground collapses abruptly into a steep-walled basin."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Hafif asidik yağmur suyunun binlerce yıl boyunca kireçtaşını çözerek yeraltı boşluklarını genişletmesinin ardından bir yeraltı mağarasının tavanı üstteki toprağın ağırlığını taşıyamaz hale geldiğinde zeminin aniden dik duvarlı bir çanağa çöktüğünü belirten cümle paragrafı mantıklı biçimde tamamlar."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Pre-registration of scientific hypotheses and analysis plans before data collection begins helps curb selective reporting and post-hoc statistical fishing. By publicly archiving sample sizes, primary outcome measures, and exclusion rules in advance, researchers make clear which tests were confirmatory and which were exploratory. ----. Journals that offer Registered Reports review study protocols prior to results, ensuring rigorous methods are rewarded regardless of whether outcomes are statistically significant.",
+      "options": [
+        {
+          "id": "a",
+          "text": "In contrast, post-hoc statistical fishing increases transparency when sample sizes remain secret."
+        },
+        {
+          "id": "b",
+          "text": "Yet pre-registration alone cannot prevent poor measurement instruments or flawed experimental controls from weakening data quality."
+        },
+        {
+          "id": "c",
+          "text": "Consequently, archiving analysis plans in advance automatically guarantees statistically significant findings."
+        },
+        {
+          "id": "d",
+          "text": "Therefore, scientific journals should reject studies whose results fail to confirm initial predictions."
+        },
+        {
+          "id": "e",
+          "text": "Moreover, flawed experimental controls produce reliable results whenever hypotheses are registered online."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Ön kaydın (pre-registration) seçici raporlamayı sınırlama faydaları verildikten sonra tek başına zayıf ölçüm araçlarının veya kusurlu deneysel kontrollerin veri kalitesini düşürmesini engelleyemeyeceğini belirten cümle, son cümledeki yöntem odaklı hakem değerlendirmesi uygulamasına dengeli geçiş sağlar."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Kelp forests anchored to rocky temperate coastlines rank among the fastest-growing primary producers in the marine world. Giant kelp fronds can grow tens of centimeters per day, creating towering underwater canopies that shelter rockfish, abalone, and sea otters while dampening coastal wave energy. ----. Restoring sea otter populations and culling overabundant urchins have helped revive barren rocky reefs in several coastal regions.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Moreover, marine heatwaves strengthen kelp fronds against grazing by coastal invertebrates."
+        },
+        {
+          "id": "b",
+          "text": "When marine heatwaves or declines in predatory sea otters allow sea urchin populations to explode, however, hungry urchins can graze entire kelp forests down to bare rock."
+        },
+        {
+          "id": "c",
+          "text": "In contrast, predatory sea otters destroy underwater kelp canopies by uprooting rocky reefs."
+        },
+        {
+          "id": "d",
+          "text": "Consequently, booming sea urchin populations fertilize giant kelp holdfasts and accelerate canopy growth."
+        },
+        {
+          "id": "e",
+          "text": "Therefore, removing predators from rocky coastlines preserves dense kelp forests indefinitely."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Su samuru popülasyonlarını restore etmenin ve aşırı çoğalan deniz kestanelerini azaltmanın çorak kayalık resifleri canlandırdığını belirten son cümleden önce, deniz sıcak dalgaları veya yırtıcı su samurlarındaki azalmanın deniz kestanesi nüfusunu patlatıp tüm kelp ormanlarını çıplak kayaya kadar kemirebildiğini açıklayan cümle tam köprü kurar."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Magnetoencephalography (MEG) measures the faint magnetic fields generated by synchronized electrical currents flowing through active neurons in the human brain.\n(I) Unlike functional MRI, which tracks slow blood-oxygen changes over seconds, MEG captures neural activity with millisecond temporal precision.\n(II) Traditional Japanese woodblock printing (ukiyo-e) carved separate cherrywood blocks for each color layer applied to mulberry paper.\n(III) Superconducting quantum interference devices housed inside magnetically shielded rooms detect brain signals millions of times weaker than Earth's magnetic field.\n(IV) Neurosurgeons routinely use preoperative MEG mapping to locate language and motor cortex areas before removing brain tumors.\n(V) Combining MEG timing with anatomical MRI scans enables researchers to trace how sensory information flows across cortical networks.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Parça manyetoensefalografinin (MEG) beyindeki nöronal akımların oluşturduğu zayıf manyetik alanları milisaniye hassasiyetle ölçmesi ve klinik/araştırma kullanımları hakkındadır; (II) numaralı cümle geleneksel Japon ahşap baskı tekniğinden (ukiyo-e) söz ederek bütünlüğü bozar."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Geothermal heat pumps exploit the relatively constant temperature of shallow subsurface ground—typically ten to sixteen degrees Celsius year-round—to heat and cool buildings efficiently.\n(I) During winter, fluid circulating through buried closed-loop pipes absorbs earth warmth and transfers it via a compressor into indoor heating ducts.\n(II) In summer, the cycle reverses, extracting excess indoor heat and dissipating it back into the cooler ground.\n(III) Because they move existing thermal energy rather than burning fossil fuels, geothermal heat pumps achieve coefficients of performance above three or four.\n(IV) Medieval Gothic cathedrals relied on exterior flying buttresses to transfer heavy stone vault thrust outward away from tall stained-glass walls.\n(V) Higher upfront drilling or trenching costs remain the primary barrier to wider residential adoption.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin jeotermal ısı pompalarının yeraltının sabit sıcaklığından yararlanarak binaları ısıtma ve soğutma prensibi üzerinedir; (IV) numaralı cümle Orta Çağ Gotik katedrallerindeki uçan payandalardan bahsederek konu dışı kalır."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "In pragmatics, conversational implicature refers to meaning that a speaker conveys indirectly beyond the literal semantic content of the words uttered.\n(I) Oceanic hydrothermal circulation cools newly formed basaltic crust along mid-ocean ridges while supporting chemosynthetic tube-worm communities.\n(II) For instance, replying 'I have an early flight tomorrow' to a late-night party invitation implies a polite refusal without stating 'no' explicitly.\n(III) Philosopher Paul Grice proposed that listeners infer such implied meanings by assuming speakers follow cooperative maxims of quantity, quality, relevance, and manner.\n(IV) When a speaker deliberately flouts a maxim—such as giving an obviously ironic compliment—the listener searches for a non-literal interpretation.\n(V) Understanding conversational implicature is essential for second-language learners and natural-language processing systems alike.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Parça edimbilimde konuşma sezdiriminin (conversational implicature) sözcüklerin düz anlamının ötesinde dolaylı anlam aktarma mekanizması hakkındadır; (I) numaralı cümle okyanus ortası sırtlarındaki hidrotermal dolaşımdan söz ederek akışı bozar."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Electrochromic smart windows adjust their tint dynamically in response to a low-voltage electrical signal, controlling solar heat gain and glare inside buildings.\n(I) Applying a brief electrical pulse drives lithium ions between thin metal-oxide coatings, shifting the glass from clear to dark blue within minutes.\n(II) Once tinted, the glass retains its state without continuous power until a reverse voltage restores transparency.\n(III) By blocking peak afternoon solar radiation automatically, electrochromic glazing cuts air-conditioning loads while preserving outdoor views without mechanical blinds.\n(IV) Integration with building automation sensors lets facades respond smoothly to changing cloud cover and sun angles throughout the day.\n(V) Ancient Mesopotamian cylinder seals rolled intricate cuneiform and mythological scenes onto wet clay tablets to authenticate trade shipments.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin elektrokromik akıllı camların düşük voltajla renk tonunu değiştirerek güneş ısısı kazancını ve parlamayı kontrol etmesi hakkındadır; (V) numaralı cümle antik Mezopotamya silindir mühürlerinden bahsederek konudan kopar."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Tephrochronology uses volcanic ash layers preserved in peat bogs, lake sediments, and ice cores as precise time-parallel markers to date archaeological and environmental sequences.\n(I) Because each explosive eruption produces volcanic glass shards with a distinct geochemical fingerprint, electron-microprobe analysis can match an ash horizon back to its exact source volcano.\n(II) Even microscopic, invisible 'cryptotephra' deposits dispersed thousands of kilometers downwind allow scientists to synchronize distant climate records to the exact same year.\n(III) Baroque violin makers in Cremona varnished spruce soundboards with oil-resin mixtures that enhanced acoustic resonance and wood preservation.\n(IV) Combining tephrochronology with radiocarbon dating resolves calibration plateaus where carbon-14 ages alone remain ambiguous.\n(V) Detailed regional tephra catalogs have transformed chronologies of past human migrations and abrupt climate shifts across Eurasia and the Americas.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Parça tefrokronolojinin volkanik kül katmanlarını jeokimyasal parmak iziyle eşleştirerek arkeolojik ve iklimsel dizileri tarihlemesi üzerinedir; (III) numaralı cümle Cremona'daki Barok dönem keman yapımcılarından bahsederek bütünlüğü bozar."
+    }
+  ]
+}

@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "en",
+  "field": null,
+  "mock_no": 23,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Before approving a novel synthetic pesticide for agricultural use, environmental toxicologists must rigorously ---- its long-term impact on non-target soil invertebrates and honeybees.",
+      "options": [
+        {
+          "id": "a",
+          "text": "convene"
+        },
+        {
+          "id": "b",
+          "text": "squander"
+        },
+        {
+          "id": "c",
+          "text": "improvise"
+        },
+        {
+          "id": "d",
+          "text": "assess"
+        },
+        {
+          "id": "e",
+          "text": "flatter"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Tarımsal kullanım için yeni bir sentetik pestisiti onaylamadan önce çevre toksikologlarının bunun hedef dışı toprak omurgasızları ve bal arıları üzerindeki uzun vadeli etkisini titizlikle 'değerlendirmesi' ('assess') gerektiği belirtilmektedir."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Because obsidian forms when viscous volcanic lava cools almost instantaneously without crystal growth, its fracture edges are remarkably ----, enabling prehistoric artisans to craft razor-sharp blades.",
+      "options": [
+        {
+          "id": "a",
+          "text": "plausible"
+        },
+        {
+          "id": "b",
+          "text": "lenient"
+        },
+        {
+          "id": "c",
+          "text": "keen"
+        },
+        {
+          "id": "d",
+          "text": "tedious"
+        },
+        {
+          "id": "e",
+          "text": "frivolous"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Obsidiyenin kristal büyümesi olmaksızın neredeyse anında soğuyan lavdan oluşması nedeniyle kırılma kenarlarının son derece 'keskin' ('keen') olduğu ve tarih öncesi zanaatkârların ustura keskinliğinde bıçaklar yapmasını sağladığı anlatılmaktadır."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Radio astronomers can pinpoint the positions of distant quasars ---- by synchronizing signals collected simultaneously by radio telescopes separated across entire continents.",
+      "options": [
+        {
+          "id": "a",
+          "text": "precisely"
+        },
+        {
+          "id": "b",
+          "text": "reluctantly"
+        },
+        {
+          "id": "c",
+          "text": "trivially"
+        },
+        {
+          "id": "d",
+          "text": "ambiguously"
+        },
+        {
+          "id": "e",
+          "text": "hastily"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Radyo astronomların kıtalara yayılmış radyo teleskopların eşzamanlı topladığı sinyalleri senkronize ederek uzak kuasarların konumlarını 'kesin / tam olarak' ('precisely') belirleyebildiği ifade edilmektedir."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Prolonged ---- to high-decibel industrial machinery without acoustic ear protection gradually destroys delicate hair cells inside the human cochlea.",
+      "options": [
+        {
+          "id": "a",
+          "text": "eloquence"
+        },
+        {
+          "id": "b",
+          "text": "leniency"
+        },
+        {
+          "id": "c",
+          "text": "exposure"
+        },
+        {
+          "id": "d",
+          "text": "consensus"
+        },
+        {
+          "id": "e",
+          "text": "obedience"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Akustik kulak koruması olmaksızın yüksek desibelli endüstriyel makinelere uzun süreli 'maruz kalmanın' ('exposure') insan kokleasındaki hassas tüy hücrelerini kademeli olarak tahrip ettiği vurgulanmaktadır."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "To safeguard endangered amphibian populations from chytrid fungus outbreaks, conservation biologists ---- strict quarantine protocols whenever researchers move between isolated mountain streams.",
+      "options": [
+        {
+          "id": "a",
+          "text": "alienate"
+        },
+        {
+          "id": "b",
+          "text": "jeopardize"
+        },
+        {
+          "id": "c",
+          "text": "enforce"
+        },
+        {
+          "id": "d",
+          "text": "squander"
+        },
+        {
+          "id": "e",
+          "text": "exacerbate"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Nesli tehlike altındaki amfibi popülasyonlarını kitrid mantarı salgınlarından korumak için koruma biyologlarının araştırmacılar izole dağ akarsuları arasında geçiş yaparken sıkı karantina protokolleri 'uyguladığı' ('enforce') belirtilmektedir."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Many seemingly inexplicable neurodegenerative disorders actually ---- the gradual accumulation of misfolded proteins inside aging neurons over several decades.",
+      "options": [
+        {
+          "id": "a",
+          "text": "take over"
+        },
+        {
+          "id": "b",
+          "text": "ward off"
+        },
+        {
+          "id": "c",
+          "text": "call off"
+        },
+        {
+          "id": "d",
+          "text": "stem from"
+        },
+        {
+          "id": "e",
+          "text": "put out"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Görünüşte açıklanamayan birçok nörodejeneratif bozukluğun aslında on yıllar boyunca yaşlanan nöronların içinde yanlış katlanmış proteinlerin kademeli birikiminden 'kaynaklandığı' ('stem from') ifade edilmektedir."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "By the time the Rosetta Stone ---- by French soldiers in Egypt in 1799, scholars ---- unable to read ancient Egyptian hieroglyphs for more than a millennium.",
+      "options": [
+        {
+          "id": "a",
+          "text": "was unearthed / had been"
+        },
+        {
+          "id": "b",
+          "text": "was unearthing / would be"
+        },
+        {
+          "id": "c",
+          "text": "has been unearthed / are"
+        },
+        {
+          "id": "d",
+          "text": "had been unearthed / were"
+        },
+        {
+          "id": "e",
+          "text": "unearthed / have been"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'By the time' geçmiş zaman referansıyla ('in 1799') kullanıldığında yan cümlede edilgen geçmiş zaman ('was unearthed') ve ana cümlede o tarihten önceki bin yılı aşkın süreci ifade eden 'had been' yapısı gereklidir."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Hydrothermal vents ---- along mid-ocean ridges sustain dense ecosystems of giant tubeworms that ---- entirely on chemosynthetic bacteria rather than sunlight.",
+      "options": [
+        {
+          "id": "a",
+          "text": "discovered / depend"
+        },
+        {
+          "id": "b",
+          "text": "having discovered / are depended"
+        },
+        {
+          "id": "c",
+          "text": "to discover / have depended"
+        },
+        {
+          "id": "d",
+          "text": "discovering / depended"
+        },
+        {
+          "id": "e",
+          "text": "discover / had depended"
+        }
+      ],
+      "correct": "a",
+      "explanation": "İlk boşlukta okyanus ortası sırtlar boyunca 'keşfedilen' hidrotermal bacalar anlamında edilgen ortaç ('discovered'), ikinci boşlukta ise güneş ışığı yerine tamamen kemosentetik bakterilere 'bağımlı olan' dev tüp solucanlarını anlatan bilimsel geniş zaman ('depend') kullanılır."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- bumblebees are heavy-bodied insects with relatively small wings, they generate sufficient lift by beating their wings rapidly in a figure-eight motion.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because"
+        },
+        {
+          "id": "b",
+          "text": "Unless"
+        },
+        {
+          "id": "c",
+          "text": "So that"
+        },
+        {
+          "id": "d",
+          "text": "Although"
+        },
+        {
+          "id": "e",
+          "text": "Provided"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Yaban arılarının nispeten küçük kanatlara sahip ağır gövdeli böcekler olmasına rağmen kanatlarını sekiz rakamı çizerek hızla çırparak yeterli kaldırma kuvveti üretmeleri bir zıtlık oluşturduğundan '-e rağmen' anlamındaki 'Although' uygundur."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Were atmospheric carbon dioxide concentrations ---- to pre-industrial levels overnight, global ocean temperatures would still take centuries to cool down completely.",
+      "options": [
+        {
+          "id": "a",
+          "text": "have fallen"
+        },
+        {
+          "id": "b",
+          "text": "falling"
+        },
+        {
+          "id": "c",
+          "text": "to fall"
+        },
+        {
+          "id": "d",
+          "text": "fall"
+        },
+        {
+          "id": "e",
+          "text": "fallen"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Devrik Type 2 koşul cümlesinde 'Were + özne + to V1' ('Were atmospheric carbon dioxide concentrations to fall...') kalıbı olasılığı düşük varsayımsal bir durumu ifade eder."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Astronomers place infrared space telescopes far beyond Earth's orbit ---- thermal radiation from our planet's warm atmosphere interferes with faint signals from distant exoplanets.",
+      "options": [
+        {
+          "id": "a",
+          "text": "provided that"
+        },
+        {
+          "id": "b",
+          "text": "lest"
+        },
+        {
+          "id": "c",
+          "text": "inasmuch as"
+        },
+        {
+          "id": "d",
+          "text": "as though"
+        },
+        {
+          "id": "e",
+          "text": "whereas"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Astronomların kızılötesi uzay teleskoplarını Dünya yörüngesinin çok ötesine yerleştirmesinin amacı, gezegenimizin sıcak atmosferinden gelen ısıl ışınımın uzak ötegezegenlerden gelen zayıf sinyalleri bozmamasıdır; '-mesin diye / korkusuyla' anlamındaki 'lest' doğru seçenektir."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "In classical mechanics, the conservation of angular momentum explains why an ice skater ---- arms are pulled inward spins noticeably faster.",
+      "options": [
+        {
+          "id": "a",
+          "text": "that"
+        },
+        {
+          "id": "b",
+          "text": "whom"
+        },
+        {
+          "id": "c",
+          "text": "whose"
+        },
+        {
+          "id": "d",
+          "text": "which"
+        },
+        {
+          "id": "e",
+          "text": "where"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Buz patencisinin 'kolları' ('an ice skater whose arms are pulled inward') biçiminde iyelik ilişkisi kurulduğu için 'whose' ilgi zamiri kullanılır."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Although archaeologists have excavated dozens of Indus Valley urban settlements, ---- of the short inscriptions carved on steatite seals has yet been conclusively deciphered.",
+      "options": [
+        {
+          "id": "a",
+          "text": "none"
+        },
+        {
+          "id": "b",
+          "text": "both"
+        },
+        {
+          "id": "c",
+          "text": "few"
+        },
+        {
+          "id": "d",
+          "text": "several"
+        },
+        {
+          "id": "e",
+          "text": "many"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Ana cümlede tekil yardımcı fiil ('has yet been conclusively deciphered') bulunduğu ve hiçbir yazıtın henüz kesin olarak çözülemediği ifade edildiği için 'hiçbiri' anlamındaki 'none' doğru seçenektir."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Neutron stars are ---- extraordinarily dense ---- a single teaspoon of their degenerate core material would weigh roughly a billion metric tons on Earth.",
+      "options": [
+        {
+          "id": "a",
+          "text": "so / that"
+        },
+        {
+          "id": "b",
+          "text": "neither / nor"
+        },
+        {
+          "id": "c",
+          "text": "scarcely / when"
+        },
+        {
+          "id": "d",
+          "text": "as / as"
+        },
+        {
+          "id": "e",
+          "text": "whether / or"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Nötron yıldızlarının 'o kadar olağanüstü yoğun olduğunu ki' bir çay kaşığı çekirdek maddesinin Dünya'da yaklaşık bir milyar metrik ton geleceğini ifade eden 'so / that' sonuç kalıbı uygundur."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Migratory bar-tailed godwits fly nonstop ---- the open Pacific Ocean from Alaska to New Zealand, covering over eleven thousand kilometers without landing to feed or rest.",
+      "options": [
+        {
+          "id": "a",
+          "text": "until"
+        },
+        {
+          "id": "b",
+          "text": "against"
+        },
+        {
+          "id": "c",
+          "text": "within"
+        },
+        {
+          "id": "d",
+          "text": "across"
+        },
+        {
+          "id": "e",
+          "text": "among"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Göçmen kıyı çamurçulluklarının Alaska'dan Yeni Zelanda'ya açık Pasifik Okyanusu'nu 'bir uçtan bir uca / boydan boya' ('across the open Pacific Ocean') durmaksızın uçtuğunu belirtmek için 'across' edatı kullanılır."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- well-insulated a deep-sea submersible's titanium pressure hull may be, interior air temperatures rapidly plunge near freezing once the craft descends below the thermocline.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Whenever"
+        },
+        {
+          "id": "b",
+          "text": "No matter how"
+        },
+        {
+          "id": "c",
+          "text": "Whichever"
+        },
+        {
+          "id": "d",
+          "text": "Wherever"
+        },
+        {
+          "id": "e",
+          "text": "Whoever"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Boşluktan hemen sonra 'well-insulated' sıfat öbeği geldiği ve 'derin deniz denizaltısının titanyum basınç gövdesi ne kadar iyi yalıtılmış olursa olsun' anlamında ödünlü zıtlık kurulduğu için 'No matter how' doğru seçenektir."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "In 1854, a virulent cholera outbreak struck London's Soho district, killing hundreds of residents within days and terrifying municipal authorities. At the time, the dominant medical establishment attributed cholera to 'miasma'—noxious vapors rising from rotting organic waste in the air. Physician John Snow, (17) ----, suspected that the disease was transmitted through contaminated drinking water rather than foul smells. By meticulously plotting every cholera fatality on a neighborhood street map, Snow noticed a striking cluster of deaths centered (18) ---- a public water pump on Broad Street. When he interviewed victims' families, he discovered that almost all had drawn water from that specific pump, (19) ---- workers at a nearby brewery who drank only malt liquor remained completely unaffected. Armed with this epidemiological evidence, Snow persuaded local officials to remove the pump's handle, (20) ---- the local epidemic to a rapid halt and laying the methodological foundations (21) ---- modern public health epidemiology.",
+      "question_text": "Blank (17)",
+      "options": [
+        {
+          "id": "a",
+          "text": "similarly"
+        },
+        {
+          "id": "b",
+          "text": "however"
+        },
+        {
+          "id": "c",
+          "text": "moreover"
+        },
+        {
+          "id": "d",
+          "text": "therefore"
+        },
+        {
+          "id": "e",
+          "text": "for instance"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Dönemin egemen tıp çevrelerinin kolerayı kötü kokulu havaya ('miasma') bağlamasına karşılık doktor John Snow'un hastalığın kirli içme suyuyla bulaştığından şüphelenmesi bir zıtlık oluşturduğundan 'however' geçiş zarfı uygundur."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "In 1854, a virulent cholera outbreak struck London's Soho district, killing hundreds of residents within days and terrifying municipal authorities. At the time, the dominant medical establishment attributed cholera to 'miasma'—noxious vapors rising from rotting organic waste in the air. Physician John Snow, (17) ----, suspected that the disease was transmitted through contaminated drinking water rather than foul smells. By meticulously plotting every cholera fatality on a neighborhood street map, Snow noticed a striking cluster of deaths centered (18) ---- a public water pump on Broad Street. When he interviewed victims' families, he discovered that almost all had drawn water from that specific pump, (19) ---- workers at a nearby brewery who drank only malt liquor remained completely unaffected. Armed with this epidemiological evidence, Snow persuaded local officials to remove the pump's handle, (20) ---- the local epidemic to a rapid halt and laying the methodological foundations (21) ---- modern public health epidemiology.",
+      "question_text": "Blank (18)",
+      "options": [
+        {
+          "id": "a",
+          "text": "among"
+        },
+        {
+          "id": "b",
+          "text": "against"
+        },
+        {
+          "id": "c",
+          "text": "without"
+        },
+        {
+          "id": "d",
+          "text": "until"
+        },
+        {
+          "id": "e",
+          "text": "around"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Ölümlerin Broad Caddesi'ndeki halka açık bir su pompasının 'etrafında' yoğunlaştığını ('centered around a public water pump') ifade etmek için 'around' edatı kullanılır."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "In 1854, a virulent cholera outbreak struck London's Soho district, killing hundreds of residents within days and terrifying municipal authorities. At the time, the dominant medical establishment attributed cholera to 'miasma'—noxious vapors rising from rotting organic waste in the air. Physician John Snow, (17) ----, suspected that the disease was transmitted through contaminated drinking water rather than foul smells. By meticulously plotting every cholera fatality on a neighborhood street map, Snow noticed a striking cluster of deaths centered (18) ---- a public water pump on Broad Street. When he interviewed victims' families, he discovered that almost all had drawn water from that specific pump, (19) ---- workers at a nearby brewery who drank only malt liquor remained completely unaffected. Armed with this epidemiological evidence, Snow persuaded local officials to remove the pump's handle, (20) ---- the local epidemic to a rapid halt and laying the methodological foundations (21) ---- modern public health epidemiology.",
+      "question_text": "Blank (19)",
+      "options": [
+        {
+          "id": "a",
+          "text": "until"
+        },
+        {
+          "id": "b",
+          "text": "so that"
+        },
+        {
+          "id": "c",
+          "text": "because"
+        },
+        {
+          "id": "d",
+          "text": "whereas"
+        },
+        {
+          "id": "e",
+          "text": "unless"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Kurbanların neredeyse tamamının o pompadan su içmiş olmasına karşılık yakındaki bir bira fabrikasında çalışanların tamamen etkilenmemiş kalması iki grubu karşılaştırdığından 'whereas' bağlacı uygundur."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "In 1854, a virulent cholera outbreak struck London's Soho district, killing hundreds of residents within days and terrifying municipal authorities. At the time, the dominant medical establishment attributed cholera to 'miasma'—noxious vapors rising from rotting organic waste in the air. Physician John Snow, (17) ----, suspected that the disease was transmitted through contaminated drinking water rather than foul smells. By meticulously plotting every cholera fatality on a neighborhood street map, Snow noticed a striking cluster of deaths centered (18) ---- a public water pump on Broad Street. When he interviewed victims' families, he discovered that almost all had drawn water from that specific pump, (19) ---- workers at a nearby brewery who drank only malt liquor remained completely unaffected. Armed with this epidemiological evidence, Snow persuaded local officials to remove the pump's handle, (20) ---- the local epidemic to a rapid halt and laying the methodological foundations (21) ---- modern public health epidemiology.",
+      "question_text": "Blank (20)",
+      "options": [
+        {
+          "id": "a",
+          "text": "having brought"
+        },
+        {
+          "id": "b",
+          "text": "brought"
+        },
+        {
+          "id": "c",
+          "text": "bring"
+        },
+        {
+          "id": "d",
+          "text": "to be brought"
+        },
+        {
+          "id": "e",
+          "text": "bringing"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Snow'un yetkilileri pompanın kolunu sökmeye ikna ederek yerel salgını hızla durdurduğunu ('bringing the local epidemic to a rapid halt') ve paralelindeki 'laying' yapısıyla uyumlu etken ortaç ('bringing') gerektiğini gösterir."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "In 1854, a virulent cholera outbreak struck London's Soho district, killing hundreds of residents within days and terrifying municipal authorities. At the time, the dominant medical establishment attributed cholera to 'miasma'—noxious vapors rising from rotting organic waste in the air. Physician John Snow, (17) ----, suspected that the disease was transmitted through contaminated drinking water rather than foul smells. By meticulously plotting every cholera fatality on a neighborhood street map, Snow noticed a striking cluster of deaths centered (18) ---- a public water pump on Broad Street. When he interviewed victims' families, he discovered that almost all had drawn water from that specific pump, (19) ---- workers at a nearby brewery who drank only malt liquor remained completely unaffected. Armed with this epidemiological evidence, Snow persuaded local officials to remove the pump's handle, (20) ---- the local epidemic to a rapid halt and laying the methodological foundations (21) ---- modern public health epidemiology.",
+      "question_text": "Blank (21)",
+      "options": [
+        {
+          "id": "a",
+          "text": "toward"
+        },
+        {
+          "id": "b",
+          "text": "against"
+        },
+        {
+          "id": "c",
+          "text": "for"
+        },
+        {
+          "id": "d",
+          "text": "without"
+        },
+        {
+          "id": "e",
+          "text": "upon"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Modern halk sağlığı epidemiyolojisi 'için' yöntemsel temelleri attığını ('laying the methodological foundations for modern public health epidemiology') ifade etmek için 'for' edatı kullanılır."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "In coastal estuaries and sheltered tidal lagoons worldwide, mangrove forests thrive where few other woody plants can survive. Anchored in waterlogged, oxygen-poor saline mud, mangroves have evolved remarkable anatomical adaptations to cope (22) ---- extreme salt stress and tidal inundation. Many species possess specialized salt-excreting glands on their leaves that crystallize excess sodium chloride in the sun, (23) ---- others filter out up to ninety percent of seawater salt directly at their root membranes. To supply oxygen to submerged root tissues, mangroves grow aerial stilt roots or vertical breathing roots called pneumatophores that rise (24) ---- the anoxic mud into the air at low tide. Beyond protecting coastal shorelines (25) ---- storm surges and tsunamis, dense mangrove root tangles trap nutrient-rich sediment and serve (26) ---- vital nurseries for juvenile fish, shrimp, and crabs.",
+      "question_text": "Blank (22)",
+      "options": [
+        {
+          "id": "a",
+          "text": "beneath"
+        },
+        {
+          "id": "b",
+          "text": "from"
+        },
+        {
+          "id": "c",
+          "text": "into"
+        },
+        {
+          "id": "d",
+          "text": "against"
+        },
+        {
+          "id": "e",
+          "text": "with"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Cope with' fiil-edat kalıbı 'başa çıkmak / üstesinden gelmek' ('cope with extreme salt stress') anlamına gelir."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "In coastal estuaries and sheltered tidal lagoons worldwide, mangrove forests thrive where few other woody plants can survive. Anchored in waterlogged, oxygen-poor saline mud, mangroves have evolved remarkable anatomical adaptations to cope (22) ---- extreme salt stress and tidal inundation. Many species possess specialized salt-excreting glands on their leaves that crystallize excess sodium chloride in the sun, (23) ---- others filter out up to ninety percent of seawater salt directly at their root membranes. To supply oxygen to submerged root tissues, mangroves grow aerial stilt roots or vertical breathing roots called pneumatophores that rise (24) ---- the anoxic mud into the air at low tide. Beyond protecting coastal shorelines (25) ---- storm surges and tsunamis, dense mangrove root tangles trap nutrient-rich sediment and serve (26) ---- vital nurseries for juvenile fish, shrimp, and crabs.",
+      "question_text": "Blank (23)",
+      "options": [
+        {
+          "id": "a",
+          "text": "unless"
+        },
+        {
+          "id": "b",
+          "text": "while"
+        },
+        {
+          "id": "c",
+          "text": "as if"
+        },
+        {
+          "id": "d",
+          "text": "because"
+        },
+        {
+          "id": "e",
+          "text": "until"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Birçok türün yapraklarındaki tuz salgılayan bezlerle fazla sodyum klorürü kristalleştirmesine karşılık diğerlerinin deniz suyu tuzunun yüzde doksanına kadarını doğrudan kök zarlarında süzmesi iki farklı adaptasyonu karşılaştırdığından 'while' bağlacı uygundur."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "In coastal estuaries and sheltered tidal lagoons worldwide, mangrove forests thrive where few other woody plants can survive. Anchored in waterlogged, oxygen-poor saline mud, mangroves have evolved remarkable anatomical adaptations to cope (22) ---- extreme salt stress and tidal inundation. Many species possess specialized salt-excreting glands on their leaves that crystallize excess sodium chloride in the sun, (23) ---- others filter out up to ninety percent of seawater salt directly at their root membranes. To supply oxygen to submerged root tissues, mangroves grow aerial stilt roots or vertical breathing roots called pneumatophores that rise (24) ---- the anoxic mud into the air at low tide. Beyond protecting coastal shorelines (25) ---- storm surges and tsunamis, dense mangrove root tangles trap nutrient-rich sediment and serve (26) ---- vital nurseries for juvenile fish, shrimp, and crabs.",
+      "question_text": "Blank (24)",
+      "options": [
+        {
+          "id": "a",
+          "text": "under"
+        },
+        {
+          "id": "b",
+          "text": "among"
+        },
+        {
+          "id": "c",
+          "text": "above"
+        },
+        {
+          "id": "d",
+          "text": "within"
+        },
+        {
+          "id": "e",
+          "text": "until"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Pnömatofor adı verilen dikey solunum köklerinin oksijensiz çamurun 'üzerine / yukarısına' ('rise above the anoxic mud into the air') yükseldiğini ifade etmek için 'above' edatı kullanılır."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "In coastal estuaries and sheltered tidal lagoons worldwide, mangrove forests thrive where few other woody plants can survive. Anchored in waterlogged, oxygen-poor saline mud, mangroves have evolved remarkable anatomical adaptations to cope (22) ---- extreme salt stress and tidal inundation. Many species possess specialized salt-excreting glands on their leaves that crystallize excess sodium chloride in the sun, (23) ---- others filter out up to ninety percent of seawater salt directly at their root membranes. To supply oxygen to submerged root tissues, mangroves grow aerial stilt roots or vertical breathing roots called pneumatophores that rise (24) ---- the anoxic mud into the air at low tide. Beyond protecting coastal shorelines (25) ---- storm surges and tsunamis, dense mangrove root tangles trap nutrient-rich sediment and serve (26) ---- vital nurseries for juvenile fish, shrimp, and crabs.",
+      "question_text": "Blank (25)",
+      "options": [
+        {
+          "id": "a",
+          "text": "toward"
+        },
+        {
+          "id": "b",
+          "text": "from"
+        },
+        {
+          "id": "c",
+          "text": "throughout"
+        },
+        {
+          "id": "d",
+          "text": "upon"
+        },
+        {
+          "id": "e",
+          "text": "into"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Kıyı şeritlerini fırtına kabarmalarından ve tsunamilerden korumak ('protecting coastal shorelines from storm surges and tsunamis') anlamında 'protect ... from' edatı kullanılır."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "In coastal estuaries and sheltered tidal lagoons worldwide, mangrove forests thrive where few other woody plants can survive. Anchored in waterlogged, oxygen-poor saline mud, mangroves have evolved remarkable anatomical adaptations to cope (22) ---- extreme salt stress and tidal inundation. Many species possess specialized salt-excreting glands on their leaves that crystallize excess sodium chloride in the sun, (23) ---- others filter out up to ninety percent of seawater salt directly at their root membranes. To supply oxygen to submerged root tissues, mangroves grow aerial stilt roots or vertical breathing roots called pneumatophores that rise (24) ---- the anoxic mud into the air at low tide. Beyond protecting coastal shorelines (25) ---- storm surges and tsunamis, dense mangrove root tangles trap nutrient-rich sediment and serve (26) ---- vital nurseries for juvenile fish, shrimp, and crabs.",
+      "question_text": "Blank (26)",
+      "options": [
+        {
+          "id": "a",
+          "text": "with"
+        },
+        {
+          "id": "b",
+          "text": "as"
+        },
+        {
+          "id": "c",
+          "text": "over"
+        },
+        {
+          "id": "d",
+          "text": "for"
+        },
+        {
+          "id": "e",
+          "text": "by"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Yoğun mangrov kök yumaklarının genç balıklar, karidesler ve yengeçler için hayati üreme/büyüme alanları 'olarak' işlev gördüğünü ('serve as vital nurseries') belirtmek için 'as' edatı kullanılır."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Although lithium-ion batteries have revolutionized portable electronics and electric vehicles over the past three decades, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "their dependence on scarce cobalt and flammable liquid electrolytes has spurred intensive research into solid-state alternatives"
+        },
+        {
+          "id": "b",
+          "text": "wind turbines generate clean power along breezy offshore continental shelves"
+        },
+        {
+          "id": "c",
+          "text": "copper conductors carry alternating current across regional distribution substations"
+        },
+        {
+          "id": "d",
+          "text": "hydroelectric dams store gravitational potential energy in high-elevation mountain reservoirs"
+        },
+        {
+          "id": "e",
+          "text": "solar photovoltaic panels convert sunlight directly into direct-current electricity without moving parts"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Lityum iyon pillerin son otuz yılda taşınabilir elektroniklerde ve elektrikli araçlarda devrim yaratmasına rağmen ('Although'), kıt kobalta ve yanıcı sıvı elektrolitlere olan bağımlılıklarının katı hal alternatifleri üzerine yoğun araştırmaları tetiklediğini belirten 'their dependence on scarce cobalt and flammable liquid electrolytes has spurred intensive research into solid-state alternatives' cümleyi tamamlar."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, structural biologists can now determine the atomic-level architecture of large membrane proteins without first growing fragile crystals.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Whereas lipid bilayers separate intracellular organelles from the surrounding cytoplasm"
+        },
+        {
+          "id": "b",
+          "text": "Unless X-ray diffraction beams damage delicate protein lattices during prolonged exposure"
+        },
+        {
+          "id": "c",
+          "text": "Although ribosomal RNA catalyzes peptide bond formation inside living cells"
+        },
+        {
+          "id": "d",
+          "text": "Thanks to major breakthroughs in single-particle cryo-electron microscopy and direct electron detectors"
+        },
+        {
+          "id": "e",
+          "text": "Until mass spectrometry identified post-translational phosphorylation sites on cellular enzymes"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Yapısal biyologların kırılgan kristaller büyütmeye gerek kalmadan büyük zar proteinlerinin atom düzeyindeki mimarisini belirleyebilmesinin nedeni, tek parçacıklı kriyo-elektron mikroskopisi ve doğrudan elektron dedektörlerindeki büyük atılımlardır ('Thanks to major breakthroughs in single-particle cryo-electron microscopy and direct electron detectors')."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Because deep-ocean abyssal plains lie far below the sunlit euphotic zone where photosynthesis can occur, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "coral reefs construct massive limestone frameworks in warm, shallow tropical lagoons"
+        },
+        {
+          "id": "b",
+          "text": "kelp forests form dense underwater canopies along nutrient-rich temperate rocky coastlines"
+        },
+        {
+          "id": "c",
+          "text": "phytoplankton blooms color coastal seas bright turquoise during spring upwelling events"
+        },
+        {
+          "id": "d",
+          "text": "benthic scavengers rely primarily on organic detritus sinking slowly from surface waters as marine snow"
+        },
+        {
+          "id": "e",
+          "text": "seagrass meadows oxygenate shallow estuarine sediments through their submerged leaves"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Derin okyanus abisal düzlüklerinin fotosentezin gerçekleşebildiği güneş ışığı alan öfotik bölgenin çok altında yer almasının sonucu, bentik leşçillerin öncelikle yüzey sularından deniz karı ('marine snow') olarak yavaşça batan organik döküntülere dayanmasıdır ('benthic scavengers rely primarily on organic detritus sinking slowly from surface waters as marine snow')."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Geologists conclude that Earth's inner core is solid despite temperatures rivaling the surface of the Sun ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "because immense overlying gravitational pressure forces iron and nickel atoms into a tightly packed crystalline lattice"
+        },
+        {
+          "id": "b",
+          "text": "whereas continental crust consists predominantly of less dense silica-rich granitic rocks"
+        },
+        {
+          "id": "c",
+          "text": "so that convective currents in the liquid outer core can generate our planet's geomagnetic field"
+        },
+        {
+          "id": "d",
+          "text": "until seismographs recorded shadow zones where shear waves failed to penetrate the outer core"
+        },
+        {
+          "id": "e",
+          "text": "even if volcanic hotspots periodically puncture tectonic plates to form island chains"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Jeologların Dünya'nın iç çekirdeğinin Güneş yüzeyine rakip sıcaklıklara rağmen katı olduğu sonucuna varmasının nedeni, üzerindeki muazzam yerçekimi basıncının demir ve nikel atomlarını sıkıca paketlenmiş kristal bir örgüye zorlamasıdır ('because immense overlying gravitational pressure forces iron and nickel atoms into a tightly packed crystalline lattice')."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, forensic anthropologists can reconstruct an ancient individual's childhood geographic origin and adult migration history from excavated skeletal remains.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Whereby ceramic pottery styles reflect regional trade contacts among Neolithic farming villages"
+        },
+        {
+          "id": "b",
+          "text": "Before bronze metallurgy spread across Anatolia and the eastern Mediterranean during the third millennium BCE"
+        },
+        {
+          "id": "c",
+          "text": "Unless acidic forest soils dissolve calcium phosphate minerals in buried human skeletons"
+        },
+        {
+          "id": "d",
+          "text": "By comparing strontium and oxygen isotope ratios locked in tooth enamel with those preserved in cortical bone"
+        },
+        {
+          "id": "e",
+          "text": "Because radiocarbon decay measures the time elapsed since an organism ceased exchanging carbon with the atmosphere"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Adli antropologların kazılardan çıkarılan iskelet kalıntılarından antik bir bireyin çocukluk coğrafi kökenini ve yetişkinlik göç geçmişini yeniden yapılandırabilmesinin yöntemi, diş minesine hapsolmuş stronsiyum ve oksijen izotopu oranlarını kortikal kemikte korunanlarla karşılaştırmaktır ('By comparing strontium and oxygen isotope ratios locked in tooth enamel with those preserved in cortical bone')."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Astronomers equip ground-based optical telescopes with deformable adaptive-optics mirrors ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "unless light pollution from expanding metropolitan streetlights brightens the night sky"
+        },
+        {
+          "id": "b",
+          "text": "whereas refracting telescopes rely on heavy glass lenses that sag under their own weight"
+        },
+        {
+          "id": "c",
+          "text": "although radio interferometers detect centimeter-wavelength emissions through thick interstellar dust clouds"
+        },
+        {
+          "id": "d",
+          "text": "until space agencies launched orbital observatories capable of detecting gamma-ray bursts"
+        },
+        {
+          "id": "e",
+          "text": "so that they can cancel out atmospheric turbulence in real time and capture images rivaling space telescopes in sharpness"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Astronomların yer tabanlı optik teleskopları şekil değiştirebilen uyarlanabilir optik aynalarla donatmasının amacı, atmosferik türbülansı gerçek zamanlı olarak ortadan kaldırabilmek ve keskinlik açısından uzay teleskoplarıyla yarışan görüntüler yakalayabilmektir ('so that they can cancel out atmospheric turbulence in real time and capture images rivaling space telescopes in sharpness')."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Boreal peatlands do not merely store vast reserves of partially decayed organic carbon in waterlogged moss layers; ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "meanwhile, migratory songbirds navigate at night using Earth's magnetic inclination and star patterns"
+        },
+        {
+          "id": "b",
+          "text": "they also regulate regional hydrology by absorbing spring snowmelt and slowly releasing filtered water during dry summers"
+        },
+        {
+          "id": "c",
+          "text": "similarly, alpine glaciers carve U-shaped valleys as heavy ice sheets grind down mountain bedrock"
+        },
+        {
+          "id": "d",
+          "text": "consequently, hydroelectric reservoirs flood low-lying river valleys behind concrete dams"
+        },
+        {
+          "id": "e",
+          "text": "therefore, commercial forestry plantations harvest fast-growing spruce trees for pulp production"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Kuzey turbalıklarının yalnızca suya doymuş yosun katmanlarında muazzam miktarda kısmen çürümüş organik karbon depolamakla kalmadığını belirten cümleyi, ilkbahar kar erimesini emip kurak yazlarda süzülmüş suyu yavaşça salarak bölgesel hidrolojiyi de düzenlediğini ifade eden 'they also regulate regional hydrology by absorbing spring snowmelt and slowly releasing filtered water during dry summers' tamamlar."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, it was not until the invention of scanning tunneling microscopy in 1981 that physicists could directly image and manipulate individual atoms on solid surfaces.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Although atomic theory had successfully explained chemical stoichiometry and gas laws for nearly two centuries"
+        },
+        {
+          "id": "b",
+          "text": "If thermal vibrations cause crystal lattice atoms to oscillate around their equilibrium positions"
+        },
+        {
+          "id": "c",
+          "text": "Once superconducting electromagnets accelerated protons to near-light speeds inside circular colliders"
+        },
+        {
+          "id": "d",
+          "text": "Since quantum mechanical orbitals describe probability clouds rather than fixed planetary trajectories"
+        },
+        {
+          "id": "e",
+          "text": "Because electrons exhibit wave-particle duality when diffracted through narrow crystalline slits"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Atom teorisinin kimyasal stokiyometriyi ve gaz yasalarını neredeyse iki yüzyıl boyunca başarıyla açıklamış olmasına rağmen fizikçilerin katı yüzeylerdeki tekil atomları doğrudan görüntüleyip yönlendirebilmesinin ancak 1981'de taramalı tünelleme mikroskobunun icadıyla mümkün olduğunu belirten 'Although atomic theory had successfully explained chemical stoichiometry and gas laws for nearly two centuries' doğru seçenektir."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Camelids such as dromedaries and Bactrian camels can survive losing more than twenty-five percent of their body weight in water ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "whereas desert kangaroo rats obtain virtually all their moisture metabolically from dry seeds"
+        },
+        {
+          "id": "b",
+          "text": "until seasonal monsoon rains replenish ephemeral wadis along the margins of arid basins"
+        },
+        {
+          "id": "c",
+          "text": "because their oval-shaped red blood cells continue circulating smoothly even when blood viscosity rises sharply during severe dehydration"
+        },
+        {
+          "id": "d",
+          "text": "so that nomadic pastoralists can cross hyper-arid Sahara caravan routes between distant oases"
+        },
+        {
+          "id": "e",
+          "text": "even though nocturnal desert temperatures plunge rapidly after sunset under cloudless skies"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Tek hörgüçlü ve çift hörgüçlü develerin vücut ağırlıklarının yüzde yirmi beşinden fazlasını su olarak kaybetmeye dayanabilmelerinin nedeni, oval şekilli alyuvarlarının şiddetli susuzluk sırasında kan viskozitesi keskin biçimde arttığında bile sorunsuzca dolaşmaya devam etmesidir ('because their oval-shaped red blood cells continue circulating smoothly even when blood viscosity rises sharply during severe dehydration')."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Deep-sea hydrothermal vents support thriving biological communities completely independent of solar energy, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "as though sunlight could penetrate through four kilometers of pitch-black oceanic water"
+        },
+        {
+          "id": "b",
+          "text": "yet each individual vent chimney remains active for only a few decades before tectonic shifts seal off its superheated mineral plumbing"
+        },
+        {
+          "id": "c",
+          "text": "whereby giant clams and blind shrimp cluster densely around black smoker chimneys"
+        },
+        {
+          "id": "d",
+          "text": "although chemosynthetic archaea oxidize hydrogen sulfide to fix dissolved inorganic carbon into organic sugars"
+        },
+        {
+          "id": "e",
+          "text": "unless cold abyssal seawater mixes with mineral-laden fluids erupting at four hundred degrees Celsius"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Derin deniz hidrotermal bacalarının güneş enerjisinden tamamen bağımsız gelişen biyolojik toplulukları desteklemesine rağmen ('yet'), her bir baca yapısının tektonik kaymalar aşırı ısınmış mineral kanallarını kapatmadan önce yalnızca birkaç on yıl aktif kaldığını belirten 'yet each individual vent chimney remains active for only a few decades before tectonic shifts seal off its superheated mineral plumbing' anlamı tamamlar."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Although artificial intelligence algorithms can now detect subtle anomalies in medical scans with remarkable accuracy, clinical judgment by experienced physicians remains indispensable for patient care.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yapay zekâ algoritmaları artık tıbbi taramalardaki ince anormallikleri dikkate değer bir doğrulukla tespit edebilse de deneyimli hekimlerin klinik muhakemesi hasta bakımı için vazgeçilmez olmaya devam etmektedir."
+        },
+        {
+          "id": "b",
+          "text": "Hasta bakımı için vazgeçilmez olan deneyimli hekimlerin klinik muhakemesi desteklenmedikçe yapay zekâ algoritmalarının tıbbi taramalarda doğru sonuç vermesi mümkün değildir."
+        },
+        {
+          "id": "c",
+          "text": "Tıbbi taramalardaki anormallikleri yüksek doğrulukla tespit eden yapay zekâ algoritmaları, hasta bakımında deneyimli hekimlerin klinik muhakemesine olan ihtiyacı ortadan kaldırmıştır."
+        },
+        {
+          "id": "d",
+          "text": "Yapay zekâ algoritmalarının tıbbi taramalardaki anormallikleri dikkate değer bir doğrulukla tespit etmesine rağmen hekimler yalnızca karmaşık vakalarda klinik muhakemeye başvurmaktadır."
+        },
+        {
+          "id": "e",
+          "text": "Deneyimli hekimlerin klinik muhakemesi hasta bakımı için vazgeçilmez olsa da yapay zekâ algoritmaları tıbbi taramalardaki ince anormallikleri henüz yeterli doğrulukla tespit edememektedir."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Although artificial intelligence algorithms can now detect subtle anomalies in medical scans with remarkable accuracy' ('Yapay zekâ algoritmaları artık tıbbi taramalardaki ince anormallikleri dikkate değer bir doğrulukla tespit edebilse de') ve 'clinical judgment by experienced physicians remains indispensable for patient care' ('deneyimli hekimlerin klinik muhakemesi hasta bakımı için vazgeçilmez olmaya devam etmektedir') yapıları eksiksiz olarak ilk seçenekte karşılanmaktadır."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Ice core records drilled from Antarctica demonstrate that abrupt shifts in atmospheric greenhouse gas concentrations have consistently coincided with major global temperature changes over the past eight hundred thousand years.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Antarktika'dan çıkarılan buz çekirdeği kayıtlarına göre atmosferik sera gazı derişimlerindeki ani değişimler son sekiz yüz bin yılda yalnızca yerel sıcaklık dalgalanmalarına yol açmıştır."
+        },
+        {
+          "id": "b",
+          "text": "Antarktika'dan çıkarılan buz çekirdeği kayıtları, atmosferik sera gazı derişimlerindeki ani değişimlerin son sekiz yüz bin yıl boyunca büyük küresel sıcaklık değişimleriyle tutarlı biçimde örtüştüğünü göstermektedir."
+        },
+        {
+          "id": "c",
+          "text": "Antarktika'dan çıkarılan buz çekirdeği kayıtları, küresel sıcaklık değişimlerinin atmosferik sera gazı derişimleri üzerindeki etkisinin son sekiz yüz bin yılda giderek azaldığını ortaya koymaktadır."
+        },
+        {
+          "id": "d",
+          "text": "Son sekiz yüz bin yıl boyunca büyük küresel sıcaklık değişimlerinin atmosferik sera gazı derişimlerindeki ani değişimlerden bağımsız gerçekleştiği Antarktika buz çekirdekleriyle kanıtlanmıştır."
+        },
+        {
+          "id": "e",
+          "text": "Atmosferik sera gazı derişimlerindeki ani değişimleri inceleyen bilim insanları, Antarktika buz çekirdeklerinin son sekiz yüz bin yıllık küresel sıcaklıkları yansıtmadığını belirlemiştir."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Ice core records drilled from Antarctica demonstrate that...' ('Antarktika'dan çıkarılan buz çekirdeği kayıtları ... göstermektedir') ve 'abrupt shifts in atmospheric greenhouse gas concentrations have consistently coincided with major global temperature changes over the past eight hundred thousand years' ('atmosferik sera gazı derişimlerindeki ani değişimlerin son sekiz yüz bin yıl boyunca büyük küresel sıcaklık değişimleriyle tutarlı biçimde örtüştüğünü') ifadeleri tam olarak ilk seçenekte yer almaktadır."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Had early astronomers not meticulously recorded planetary positions over centuries, Johannes Kepler could never have formulated his three mathematical laws of planetary motion.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Johannes Kepler'in gezegen hareketinin üç matematiksel yasasını formüle etmesi, erken dönem astronomlarının gezegen konumlarını kaydetme biçimini tamamen değiştirmiştir."
+        },
+        {
+          "id": "b",
+          "text": "Erken dönem astronomları gezegen konumlarını titizlikle kaydetmemiş olsaydı bile Johannes Kepler gezegen hareketinin üç matematiksel yasasını yine de formüle edebilirdi."
+        },
+        {
+          "id": "c",
+          "text": "Erken dönem astronomları yüzyıllar boyunca gezegen konumlarını titizlikle kaydetmemiş olsaydı, Johannes Kepler gezegen hareketinin üç matematiksel yasasını asla formüle edemezdi."
+        },
+        {
+          "id": "d",
+          "text": "Erken dönem astronomları yüzyıllar boyunca gezegen konumlarını kaydettiği için Johannes Kepler yalnızca üç matematiksel yasa formüle etmekle yetinmiştir."
+        },
+        {
+          "id": "e",
+          "text": "Gezegen hareketinin üç matematiksel yasasını formüle eden Johannes Kepler, erken dönem astronomlarının yüzyıllar süren gözlemlerine güvenmeyi reddetmiştir."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Devrik Type 3 koşul cümlesi 'Had early astronomers not meticulously recorded planetary positions over centuries' ('Erken dönem astronomları yüzyıllar boyunca gezegen konumlarını titizlikle kaydetmemiş olsaydı') ve ana cümle 'Johannes Kepler could never have formulated his three mathematical laws of planetary motion' ('Johannes Kepler gezegen hareketinin üç matematiksel yasasını asla formüle edemezdi') birebir olarak ilk seçenekte karşılanmaktadır."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Küresel tatlı su kıtlığını hafifletmek için ülkeler hem tarımsal sulama verimliliğini artırmalı hem de arıtılmış atık suyun endüstriyel yeniden kullanımına yatırım yapmalıdır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nations are improving agricultural irrigation efficiency so that treated wastewater can alleviate global freshwater scarcity in industrial zones."
+        },
+        {
+          "id": "b",
+          "text": "To alleviate global freshwater scarcity, nations must both improve agricultural irrigation efficiency and invest in the industrial reuse of treated wastewater."
+        },
+        {
+          "id": "c",
+          "text": "Because global freshwater scarcity is intensifying, nations have both modernized agricultural irrigation and banned industrial wastewater discharge."
+        },
+        {
+          "id": "d",
+          "text": "Unless nations invest in the industrial reuse of treated wastewater, improving agricultural irrigation efficiency alone will worsen freshwater scarcity."
+        },
+        {
+          "id": "e",
+          "text": "By improving agricultural irrigation efficiency rather than reusing treated wastewater, nations aim to reduce global freshwater scarcity."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Türkçe cümledeki 'Küresel tatlı su kıtlığını hafifletmek için' ('To alleviate global freshwater scarcity') amaç yan cümlesi ve 'hem ... artırmalı hem de ... yatırım yapmalıdır' ('must both improve ... and invest in ...') yapısı tam olarak ilk seçenekte yer almaktadır."
+    },
+    {
+      "position": 41,
+      "category": "reading",
+      "group": "r1",
+      "passage": "In 1962, marine biologist Rachel Carson published Silent Spring, a meticulously documented investigation into the ecological consequences of indiscriminate synthetic pesticide spraying across the United States. Focusing particularly on organochlorine insecticides such as DDT, Carson explained how persistent chemical residues resisted natural breakdown, accumulated in the fatty tissues of organisms, and became progressively concentrated at higher levels of food chains—a process known as biomagnification. Predatory birds at the top of aquatic and terrestrial food webs, including bald eagles, peregrine falcons, and ospreys, ingested heavily contaminated prey, causing them to lay eggs with abnormally thin shells that crushed under the weight of incubating parents. Although chemical manufacturers mounted an aggressive public-relations campaign accusing Carson of alarmism and anti-scientific bias, a presidential science advisory committee corroborated her central findings in 1963. Within a decade, the United States banned most domestic uses of DDT and established the Environmental Protection Agency, making Silent Spring a catalyst for modern environmental regulation worldwide.",
+      "question_text": "According to the passage, how did DDT affect predatory birds such as bald eagles and peregrine falcons?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It caused them to produce fragile eggshells that broke during incubation."
+        },
+        {
+          "id": "b",
+          "text": "It destroyed their sense of magnetic orientation during seasonal flights."
+        },
+        {
+          "id": "c",
+          "text": "It blinded adult birds during nocturnal migrations across agricultural valleys."
+        },
+        {
+          "id": "d",
+          "text": "It prevented aquatic insects from hatching in coastal marshes during spring."
+        },
+        {
+          "id": "e",
+          "text": "It immediately paralyzed their flight muscles upon contact with sprayed foliage."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metindeki 'Predatory birds at the top of aquatic and terrestrial food webs, including bald eagles, peregrine falcons, and ospreys, ingested heavily contaminated prey, causing them to lay eggs with abnormally thin shells that crushed under the weight of incubating parents.' cümlesi, yırtıcı kuşların kuluçka sırasında kırılan anormal derecede ince kabuklu yumurtalar bırakmasına yol açtığını belirtmektedir."
+    },
+    {
+      "position": 42,
+      "category": "reading",
+      "group": "r1",
+      "passage": "In 1962, marine biologist Rachel Carson published Silent Spring, a meticulously documented investigation into the ecological consequences of indiscriminate synthetic pesticide spraying across the United States. Focusing particularly on organochlorine insecticides such as DDT, Carson explained how persistent chemical residues resisted natural breakdown, accumulated in the fatty tissues of organisms, and became progressively concentrated at higher levels of food chains—a process known as biomagnification. Predatory birds at the top of aquatic and terrestrial food webs, including bald eagles, peregrine falcons, and ospreys, ingested heavily contaminated prey, causing them to lay eggs with abnormally thin shells that crushed under the weight of incubating parents. Although chemical manufacturers mounted an aggressive public-relations campaign accusing Carson of alarmism and anti-scientific bias, a presidential science advisory committee corroborated her central findings in 1963. Within a decade, the United States banned most domestic uses of DDT and established the Environmental Protection Agency, making Silent Spring a catalyst for modern environmental regulation worldwide.",
+      "question_text": "What is 'biomagnification' as described in the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The rapid genetic mutation of crop pests that makes them immune to synthetic insecticides"
+        },
+        {
+          "id": "b",
+          "text": "The dispersal of airborne pesticide droplets across continents by high-altitude jet streams"
+        },
+        {
+          "id": "c",
+          "text": "The natural decomposition of organic pollutants by soil bacteria in wetland sediments"
+        },
+        {
+          "id": "d",
+          "text": "The breeding of beneficial predatory insects to control agricultural pests without chemicals"
+        },
+        {
+          "id": "e",
+          "text": "The increasing concentration of persistent toxic chemicals at successively higher levels of a food chain"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki 'persistent chemical residues resisted natural breakdown, accumulated in the fatty tissues of organisms, and became progressively concentrated at higher levels of food chains—a process known as biomagnification' ifadesi, biyolojik birikimi/büyümeyi ('biomagnification') besin zincirinin üst basamaklarında artan derişim olarak tanımlamaktadır."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "In 1962, marine biologist Rachel Carson published Silent Spring, a meticulously documented investigation into the ecological consequences of indiscriminate synthetic pesticide spraying across the United States. Focusing particularly on organochlorine insecticides such as DDT, Carson explained how persistent chemical residues resisted natural breakdown, accumulated in the fatty tissues of organisms, and became progressively concentrated at higher levels of food chains—a process known as biomagnification. Predatory birds at the top of aquatic and terrestrial food webs, including bald eagles, peregrine falcons, and ospreys, ingested heavily contaminated prey, causing them to lay eggs with abnormally thin shells that crushed under the weight of incubating parents. Although chemical manufacturers mounted an aggressive public-relations campaign accusing Carson of alarmism and anti-scientific bias, a presidential science advisory committee corroborated her central findings in 1963. Within a decade, the United States banned most domestic uses of DDT and established the Environmental Protection Agency, making Silent Spring a catalyst for modern environmental regulation worldwide.",
+      "question_text": "How did chemical manufacturers initially respond to the publication of Silent Spring?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They replaced organochlorine insecticides with biodegradable botanical sprays immediately."
+        },
+        {
+          "id": "b",
+          "text": "They launched a publicity campaign attacking Carson as alarmist and unscientific."
+        },
+        {
+          "id": "c",
+          "text": "They funded independent university studies confirming thin eggshells in ospreys."
+        },
+        {
+          "id": "d",
+          "text": "They voluntarily halted all DDT production before government regulators intervened."
+        },
+        {
+          "id": "e",
+          "text": "They petitioned the president to establish the Environmental Protection Agency."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'chemical manufacturers mounted an aggressive public-relations campaign accusing Carson of alarmism and anti-scientific bias' cümlesi, kimya üreticilerinin Carson'ı felaket tellallığı ve bilim karşıtı önyargıyla suçlayan saldırgan bir halkla ilişkiler kampanyası başlattığını anlatmaktadır."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "In 1962, marine biologist Rachel Carson published Silent Spring, a meticulously documented investigation into the ecological consequences of indiscriminate synthetic pesticide spraying across the United States. Focusing particularly on organochlorine insecticides such as DDT, Carson explained how persistent chemical residues resisted natural breakdown, accumulated in the fatty tissues of organisms, and became progressively concentrated at higher levels of food chains—a process known as biomagnification. Predatory birds at the top of aquatic and terrestrial food webs, including bald eagles, peregrine falcons, and ospreys, ingested heavily contaminated prey, causing them to lay eggs with abnormally thin shells that crushed under the weight of incubating parents. Although chemical manufacturers mounted an aggressive public-relations campaign accusing Carson of alarmism and anti-scientific bias, a presidential science advisory committee corroborated her central findings in 1963. Within a decade, the United States banned most domestic uses of DDT and established the Environmental Protection Agency, making Silent Spring a catalyst for modern environmental regulation worldwide.",
+      "question_text": "What concrete policy outcomes followed the validation of Carson's findings in the United States?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Presidential science advisory committees were disbanded to avoid industrial disputes."
+        },
+        {
+          "id": "b",
+          "text": "Most domestic uses of DDT were prohibited and the Environmental Protection Agency was created."
+        },
+        {
+          "id": "c",
+          "text": "All synthetic fertilizers and agricultural machinery were outlawed on federal farmlands."
+        },
+        {
+          "id": "d",
+          "text": "DDT exports to developing nations were subsidized by federal agricultural agencies."
+        },
+        {
+          "id": "e",
+          "text": "Commercial fishing was suspended across the Great Lakes for twenty years."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metnin son cümlesindeki 'Within a decade, the United States banned most domestic uses of DDT and established the Environmental Protection Agency' ifadesi, DDT'nin yurt içi kullanımının büyük ölçüde yasaklandığını ve Çevre Koruma Ajansı'nın kurulduğunu belirtmektedir."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "In 1962, marine biologist Rachel Carson published Silent Spring, a meticulously documented investigation into the ecological consequences of indiscriminate synthetic pesticide spraying across the United States. Focusing particularly on organochlorine insecticides such as DDT, Carson explained how persistent chemical residues resisted natural breakdown, accumulated in the fatty tissues of organisms, and became progressively concentrated at higher levels of food chains—a process known as biomagnification. Predatory birds at the top of aquatic and terrestrial food webs, including bald eagles, peregrine falcons, and ospreys, ingested heavily contaminated prey, causing them to lay eggs with abnormally thin shells that crushed under the weight of incubating parents. Although chemical manufacturers mounted an aggressive public-relations campaign accusing Carson of alarmism and anti-scientific bias, a presidential science advisory committee corroborated her central findings in 1963. Within a decade, the United States banned most domestic uses of DDT and established the Environmental Protection Agency, making Silent Spring a catalyst for modern environmental regulation worldwide.",
+      "question_text": "What is the main focus of the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rachel Carson's Silent Spring, its findings on pesticide biomagnification, and its lasting impact on environmental policy"
+        },
+        {
+          "id": "b",
+          "text": "The internal organizational structure of the United States Environmental Protection Agency"
+        },
+        {
+          "id": "c",
+          "text": "How modern organic farms control crop pests without synthetic insecticides"
+        },
+        {
+          "id": "d",
+          "text": "The chemical synthesis of organochlorine compounds during World War II"
+        },
+        {
+          "id": "e",
+          "text": "Nesting habits and migration routes of North American peregrine falcons"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin, Rachel Carson'ın Sessiz Bahar ('Silent Spring') kitabını, pestisitlerin biyolojik birikimine dair bulgularını ve çevre politikaları üzerindeki kalıcı etkisini ele almaktadır."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r2",
+      "passage": "In linguistics and cognitive anthropology, the Pirahã language—spoken by a small hunter-gatherer community of roughly seven hundred people living along the Maici River in the Brazilian Amazon—has sparked fierce debate over the relationship between language and human thought. Unlike virtually every other documented human language, Pirahã lacks exact number words such as 'one,' 'two,' or 'three,' relying instead on relative quantity terms roughly translating to 'small amount,' 'somewhat larger amount,' and 'many.' It also contains no grammatical tense markers for the distant past or future, no color terms beyond light and dark, and reportedly no recursive clause embedding, a syntactic feature that linguist Noam Chomsky argued is the universal core of human language. Controlled cognitive experiments conducted with Pirahã speakers showed that while they easily matched small groups of objects one-to-one when items remained visible, their accuracy dropped sharply as soon as quantities exceeded three or had to be recalled from memory. Researchers cite these findings as compelling evidence that cultural tools such as counting systems actively shape numerical cognition rather than emerging automatically from innate biology.",
+      "question_text": "Which linguistic feature distinguishes Pirahã from almost all other known human languages?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It uses an ancient pictographic writing system carved onto river boulders."
+        },
+        {
+          "id": "b",
+          "text": "It relies exclusively on whistled tones rather than spoken vowels and consonants."
+        },
+        {
+          "id": "c",
+          "text": "It possesses more than forty distinct grammatical tenses for describing historical events."
+        },
+        {
+          "id": "d",
+          "text": "It has no words for exact numbers, using only vague relative quantity expressions."
+        },
+        {
+          "id": "e",
+          "text": "It contains hundreds of specialized terms for subtle shades of blue and green."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki 'Unlike virtually every other documented human language, Pirahã lacks exact number words such as \"one,\" \"two,\" or \"three,\" relying instead on relative quantity terms roughly translating to \"small amount,\" \"somewhat larger amount,\" and \"many.\"' cümlesi, kesin sayı sözcüklerinin bulunmadığını belirtmektedir."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r2",
+      "passage": "In linguistics and cognitive anthropology, the Pirahã language—spoken by a small hunter-gatherer community of roughly seven hundred people living along the Maici River in the Brazilian Amazon—has sparked fierce debate over the relationship between language and human thought. Unlike virtually every other documented human language, Pirahã lacks exact number words such as 'one,' 'two,' or 'three,' relying instead on relative quantity terms roughly translating to 'small amount,' 'somewhat larger amount,' and 'many.' It also contains no grammatical tense markers for the distant past or future, no color terms beyond light and dark, and reportedly no recursive clause embedding, a syntactic feature that linguist Noam Chomsky argued is the universal core of human language. Controlled cognitive experiments conducted with Pirahã speakers showed that while they easily matched small groups of objects one-to-one when items remained visible, their accuracy dropped sharply as soon as quantities exceeded three or had to be recalled from memory. Researchers cite these findings as compelling evidence that cultural tools such as counting systems actively shape numerical cognition rather than emerging automatically from innate biology.",
+      "question_text": "Why has the reported absence of recursive clause embedding in Pirahã drawn intense attention from linguists?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because all other Amazonian languages rely exclusively on recursive clauses instead of nouns."
+        },
+        {
+          "id": "b",
+          "text": "Because Noam Chomsky proposed that recursion is a universal defining trait of all human languages."
+        },
+        {
+          "id": "c",
+          "text": "Because without recursion, speakers cannot distinguish between light and dark objects."
+        },
+        {
+          "id": "d",
+          "text": "Because recursive grammar is required for hunter-gatherers to navigate dense rainforest rivers."
+        },
+        {
+          "id": "e",
+          "text": "Because recursion prevents speakers from learning relative quantity terms in childhood."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'reportedly no recursive clause embedding, a syntactic feature that linguist Noam Chomsky argued is the universal core of human language' ifadesi, Noam Chomsky'nin özyinelemeyi insan dilinin evrensel çekirdeği olarak savunması nedeniyle bu bulgunun yoğun tartışma yarattığını açıklamaktadır."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "In linguistics and cognitive anthropology, the Pirahã language—spoken by a small hunter-gatherer community of roughly seven hundred people living along the Maici River in the Brazilian Amazon—has sparked fierce debate over the relationship between language and human thought. Unlike virtually every other documented human language, Pirahã lacks exact number words such as 'one,' 'two,' or 'three,' relying instead on relative quantity terms roughly translating to 'small amount,' 'somewhat larger amount,' and 'many.' It also contains no grammatical tense markers for the distant past or future, no color terms beyond light and dark, and reportedly no recursive clause embedding, a syntactic feature that linguist Noam Chomsky argued is the universal core of human language. Controlled cognitive experiments conducted with Pirahã speakers showed that while they easily matched small groups of objects one-to-one when items remained visible, their accuracy dropped sharply as soon as quantities exceeded three or had to be recalled from memory. Researchers cite these findings as compelling evidence that cultural tools such as counting systems actively shape numerical cognition rather than emerging automatically from innate biology.",
+      "question_text": "What did cognitive experiments with Pirahã speakers reveal about their numerical abilities?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They used secret finger-counting gestures to calculate exact sums up to one hundred."
+        },
+        {
+          "id": "b",
+          "text": "They outperformed urban university students on rapid mental multiplication and division tests."
+        },
+        {
+          "id": "c",
+          "text": "They could not visually tell the difference between a single object and a pile of ten objects."
+        },
+        {
+          "id": "d",
+          "text": "They accurately matched small visible sets one-to-one, but struggled with quantities larger than three or tasks requiring memory."
+        },
+        {
+          "id": "e",
+          "text": "They performed equally well whether objects remained in plain sight or were hidden inside boxes."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki 'while they easily matched small groups of objects one-to-one when items remained visible, their accuracy dropped sharply as soon as quantities exceeded three or had to be recalled from memory' cümlesi, görünür küçük grupları bire bir eşleştirebildiklerini ancak üçü aşan veya bellekten hatırlanması gereken niceliklerde doğruluklarının keskin biçimde düştüğünü belirtmektedir."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "In linguistics and cognitive anthropology, the Pirahã language—spoken by a small hunter-gatherer community of roughly seven hundred people living along the Maici River in the Brazilian Amazon—has sparked fierce debate over the relationship between language and human thought. Unlike virtually every other documented human language, Pirahã lacks exact number words such as 'one,' 'two,' or 'three,' relying instead on relative quantity terms roughly translating to 'small amount,' 'somewhat larger amount,' and 'many.' It also contains no grammatical tense markers for the distant past or future, no color terms beyond light and dark, and reportedly no recursive clause embedding, a syntactic feature that linguist Noam Chomsky argued is the universal core of human language. Controlled cognitive experiments conducted with Pirahã speakers showed that while they easily matched small groups of objects one-to-one when items remained visible, their accuracy dropped sharply as soon as quantities exceeded three or had to be recalled from memory. Researchers cite these findings as compelling evidence that cultural tools such as counting systems actively shape numerical cognition rather than emerging automatically from innate biology.",
+      "question_text": "What broader conclusion do researchers draw from studies of Pirahã numerical cognition?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Human brains are genetically incapable of perceiving quantities larger than three without formal schooling."
+        },
+        {
+          "id": "b",
+          "text": "Grammatical tense markers are strictly necessary for performing basic visual matching tasks."
+        },
+        {
+          "id": "c",
+          "text": "Culturally invented counting systems play an active role in developing exact numerical thought."
+        },
+        {
+          "id": "d",
+          "text": "All human languages inevitably evolve exact number words within a few generations."
+        },
+        {
+          "id": "e",
+          "text": "Hunter-gatherer societies have no practical need to compare larger and smaller quantities of food."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metnin son cümlesindeki 'Researchers cite these findings as compelling evidence that cultural tools such as counting systems actively shape numerical cognition rather than emerging automatically from innate biology.' ifadesi, sayma sistemleri gibi kültürel araçların sayısal bilişi aktif biçimde şekillendirdiğini vurgulamaktadır."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "In linguistics and cognitive anthropology, the Pirahã language—spoken by a small hunter-gatherer community of roughly seven hundred people living along the Maici River in the Brazilian Amazon—has sparked fierce debate over the relationship between language and human thought. Unlike virtually every other documented human language, Pirahã lacks exact number words such as 'one,' 'two,' or 'three,' relying instead on relative quantity terms roughly translating to 'small amount,' 'somewhat larger amount,' and 'many.' It also contains no grammatical tense markers for the distant past or future, no color terms beyond light and dark, and reportedly no recursive clause embedding, a syntactic feature that linguist Noam Chomsky argued is the universal core of human language. Controlled cognitive experiments conducted with Pirahã speakers showed that while they easily matched small groups of objects one-to-one when items remained visible, their accuracy dropped sharply as soon as quantities exceeded three or had to be recalled from memory. Researchers cite these findings as compelling evidence that cultural tools such as counting systems actively shape numerical cognition rather than emerging automatically from innate biology.",
+      "question_text": "What is the primary topic of the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "How deforestation along the Maici River threatens indigenous Amazonian communities"
+        },
+        {
+          "id": "b",
+          "text": "Traditional fishing and foraging techniques practiced in the Brazilian Amazon"
+        },
+        {
+          "id": "c",
+          "text": "The history of Noam Chomsky's contributions to formal computer programming languages"
+        },
+        {
+          "id": "d",
+          "text": "The unusual structural features of the Pirahã language and their implications for theories of language and cognition"
+        },
+        {
+          "id": "e",
+          "text": "How infants acquire color vocabulary during their first two years of life"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin, Pirahã dilinin alışılmadık yapısal özelliklerini ve bunların dil ile biliş kuramları açısından doğurduğu sonuçları ele almaktadır."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r3",
+      "passage": "In 1929, astronomer Edwin Hubble published an epoch-making observational discovery that shattered the centuries-old assumption of a static, eternal universe. Working with the 100-inch Hooker Telescope at Mount Wilson Observatory in California, Hubble measured both the distances to distant spiral nebulae—newly recognized as independent galaxies beyond our Milky Way—and the velocities at which they were moving relative to Earth. By analyzing the spectral lines of starlight emitted by these galaxies, he found that almost all exhibited a pronounced 'redshift,' meaning their light waves were stretched toward longer, redder wavelengths because the galaxies were receding from us. Even more remarkably, Hubble demonstrated a linear relationship now known as Hubble's Law: the farther away a galaxy lies, the faster it recedes. Rather than indicating that Earth occupies a privileged center of cosmic expulsion, this universal recession reflects the metric expansion of space itself—much like raisins embedded in rising bread dough moving farther apart from every other raisin—providing the foundational observational pillar for the Big Bang model of cosmology.",
+      "question_text": "How did Edwin Hubble determine that distant galaxies were moving away from Earth?",
+      "options": [
+        {
+          "id": "a",
+          "text": "By bouncing radar pulses off the outer stars of nearby spiral nebulae"
+        },
+        {
+          "id": "b",
+          "text": "By comparing the brightness of solar eclipses recorded at different observatories"
+        },
+        {
+          "id": "c",
+          "text": "By observing that spectral lines in their emitted starlight were shifted toward longer, redder wavelengths"
+        },
+        {
+          "id": "d",
+          "text": "By tracking changes in the apparent angular size of spiral galaxies over fifty years"
+        },
+        {
+          "id": "e",
+          "text": "By measuring the gravitational pull that neighboring galaxies exerted on the Milky Way"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metindeki 'By analyzing the spectral lines of starlight emitted by these galaxies, he found that almost all exhibited a pronounced \"redshift,\" meaning their light waves were stretched toward longer, redder wavelengths because the galaxies were receding from us.' cümlesi, yıldız ışığındaki tayf çizgilerinin kırmızıya kaymasının analiz edildiğini açıklamaktadır."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r3",
+      "passage": "In 1929, astronomer Edwin Hubble published an epoch-making observational discovery that shattered the centuries-old assumption of a static, eternal universe. Working with the 100-inch Hooker Telescope at Mount Wilson Observatory in California, Hubble measured both the distances to distant spiral nebulae—newly recognized as independent galaxies beyond our Milky Way—and the velocities at which they were moving relative to Earth. By analyzing the spectral lines of starlight emitted by these galaxies, he found that almost all exhibited a pronounced 'redshift,' meaning their light waves were stretched toward longer, redder wavelengths because the galaxies were receding from us. Even more remarkably, Hubble demonstrated a linear relationship now known as Hubble's Law: the farther away a galaxy lies, the faster it recedes. Rather than indicating that Earth occupies a privileged center of cosmic expulsion, this universal recession reflects the metric expansion of space itself—much like raisins embedded in rising bread dough moving farther apart from every other raisin—providing the foundational observational pillar for the Big Bang model of cosmology.",
+      "question_text": "What does Hubble's Law state about the motion of distant galaxies?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Blue-shifted galaxies are always twice as massive as red-shifted galaxies."
+        },
+        {
+          "id": "b",
+          "text": "Galaxies stop moving outward once they reach a fixed boundary in space."
+        },
+        {
+          "id": "c",
+          "text": "Galaxies closest to the Milky Way recede at nearly the speed of light, whereas distant ones stand still."
+        },
+        {
+          "id": "d",
+          "text": "All spiral galaxies orbit a massive central black hole located at the edge of the universe."
+        },
+        {
+          "id": "e",
+          "text": "A galaxy's recession velocity increases proportionally with its distance from Earth."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki 'Hubble demonstrated a linear relationship now known as Hubble's Law: the farther away a galaxy lies, the faster it recedes.' cümlesi, bir galaksi ne kadar uzaktaysa o kadar hızlı uzaklaştığını belirtmektedir."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "In 1929, astronomer Edwin Hubble published an epoch-making observational discovery that shattered the centuries-old assumption of a static, eternal universe. Working with the 100-inch Hooker Telescope at Mount Wilson Observatory in California, Hubble measured both the distances to distant spiral nebulae—newly recognized as independent galaxies beyond our Milky Way—and the velocities at which they were moving relative to Earth. By analyzing the spectral lines of starlight emitted by these galaxies, he found that almost all exhibited a pronounced 'redshift,' meaning their light waves were stretched toward longer, redder wavelengths because the galaxies were receding from us. Even more remarkably, Hubble demonstrated a linear relationship now known as Hubble's Law: the farther away a galaxy lies, the faster it recedes. Rather than indicating that Earth occupies a privileged center of cosmic expulsion, this universal recession reflects the metric expansion of space itself—much like raisins embedded in rising bread dough moving farther apart from every other raisin—providing the foundational observational pillar for the Big Bang model of cosmology.",
+      "question_text": "Why does the author compare galaxies in the expanding universe to raisins in rising bread dough?",
+      "options": [
+        {
+          "id": "a",
+          "text": "To explain why spiral galaxies have flat disk shapes surrounded by spherical halos"
+        },
+        {
+          "id": "b",
+          "text": "To illustrate that space itself is stretching uniformly everywhere rather than galaxies flying away from a central point"
+        },
+        {
+          "id": "c",
+          "text": "To prove that the universe has a solid outer crust containing all visible stars"
+        },
+        {
+          "id": "d",
+          "text": "To show that galaxies expand internally in size at the exact same rate as empty space"
+        },
+        {
+          "id": "e",
+          "text": "To demonstrate that gravitational attraction pulls all galaxies together into a single cluster"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'Rather than indicating that Earth occupies a privileged center of cosmic expulsion, this universal recession reflects the metric expansion of space itself—much like raisins embedded in rising bread dough moving farther apart from every other raisin' ifadesi, uzayın kendisinin her yerde genişlediğini açıklamak için bu benzetmeyi kullanmaktadır."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "In 1929, astronomer Edwin Hubble published an epoch-making observational discovery that shattered the centuries-old assumption of a static, eternal universe. Working with the 100-inch Hooker Telescope at Mount Wilson Observatory in California, Hubble measured both the distances to distant spiral nebulae—newly recognized as independent galaxies beyond our Milky Way—and the velocities at which they were moving relative to Earth. By analyzing the spectral lines of starlight emitted by these galaxies, he found that almost all exhibited a pronounced 'redshift,' meaning their light waves were stretched toward longer, redder wavelengths because the galaxies were receding from us. Even more remarkably, Hubble demonstrated a linear relationship now known as Hubble's Law: the farther away a galaxy lies, the faster it recedes. Rather than indicating that Earth occupies a privileged center of cosmic expulsion, this universal recession reflects the metric expansion of space itself—much like raisins embedded in rising bread dough moving farther apart from every other raisin—providing the foundational observational pillar for the Big Bang model of cosmology.",
+      "question_text": "What major cosmological impact did Hubble's 1929 discovery have?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It overturned the belief in an unchanging static universe and provided key observational support for the Big Bang theory."
+        },
+        {
+          "id": "b",
+          "text": "It demonstrated that optical telescopes cannot observe objects beyond our local star cluster."
+        },
+        {
+          "id": "c",
+          "text": "It confirmed that the universe has remained identical in size for infinite time."
+        },
+        {
+          "id": "d",
+          "text": "It proved that the Milky Way is the only galaxy existing in an otherwise empty cosmos."
+        },
+        {
+          "id": "e",
+          "text": "It showed that light waves shorten in wavelength when traveling across vast cosmic distances."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metnin ilk ve son cümlelerindeki 'shattered the centuries-old assumption of a static, eternal universe... providing the foundational observational pillar for the Big Bang model of cosmology' ifadeleri, durağan evren varsayımını yıktığını ve Büyük Patlama modeline temel gözlemsel dayanak sağladığını belirtmektedir."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "In 1929, astronomer Edwin Hubble published an epoch-making observational discovery that shattered the centuries-old assumption of a static, eternal universe. Working with the 100-inch Hooker Telescope at Mount Wilson Observatory in California, Hubble measured both the distances to distant spiral nebulae—newly recognized as independent galaxies beyond our Milky Way—and the velocities at which they were moving relative to Earth. By analyzing the spectral lines of starlight emitted by these galaxies, he found that almost all exhibited a pronounced 'redshift,' meaning their light waves were stretched toward longer, redder wavelengths because the galaxies were receding from us. Even more remarkably, Hubble demonstrated a linear relationship now known as Hubble's Law: the farther away a galaxy lies, the faster it recedes. Rather than indicating that Earth occupies a privileged center of cosmic expulsion, this universal recession reflects the metric expansion of space itself—much like raisins embedded in rising bread dough moving farther apart from every other raisin—providing the foundational observational pillar for the Big Bang model of cosmology.",
+      "question_text": "The passage is primarily concerned with ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "differences between elliptical galaxies and barred spiral galaxies"
+        },
+        {
+          "id": "b",
+          "text": "how ancient Greek philosophers calculated the circumference of Earth"
+        },
+        {
+          "id": "c",
+          "text": "the chemical elements responsible for absorption lines in stellar spectra"
+        },
+        {
+          "id": "d",
+          "text": "how the 100-inch Hooker Telescope mirror was cast and polished in California"
+        },
+        {
+          "id": "e",
+          "text": "Edwin Hubble's discovery of galactic redshift and the expansion of the universe"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin, Edwin Hubble'ın galaktik kırmızıya kaymayı ve evrenin genişlemesini keşfetmesini ele almaktadır."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r4",
+      "passage": "In veterinary and comparative medicine, zoonotic spillover—the transmission of a pathogen from a vertebrate animal reservoir into human populations—accounts for more than sixty percent of all emerging infectious diseases worldwide. Bats, rodents, birds, and non-human primates frequently harbor diverse RNA viruses such as coronaviruses, filoviruses, and henipaviruses without suffering severe clinical illness themselves, largely because their immune systems have co-evolved over millions of years to tolerate viral replication while dampening destructive inflammatory responses. Spillover events rarely occur spontaneously in intact wilderness; instead, they are overwhelmingly triggered when human activities disrupt natural ecological boundaries. Rapid tropical deforestation, wildlife trafficking, intensive livestock farming adjacent to forest edges, and unregulated wet markets bring stressed wild reservoir hosts into close, repeated contact with domestic animals and humans. Consequently, preventing future pandemics requires a 'One Health' strategy that integrates wildlife conservation, forest protection, and livestock biosecurity alongside human public health surveillance.",
+      "question_text": "Why can wildlife reservoirs such as bats and rodents carry diverse RNA viruses without becoming severely ill?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They lack cellular surface receptors capable of binding to viral envelope proteins."
+        },
+        {
+          "id": "b",
+          "text": "Their high body temperatures immediately destroy all viral genetic material upon infection."
+        },
+        {
+          "id": "c",
+          "text": "Their digestive enzymes neutralize airborne viruses before they enter the bloodstream."
+        },
+        {
+          "id": "d",
+          "text": "They produce synthetic antiviral antibodies by consuming medicinal rainforest plants."
+        },
+        {
+          "id": "e",
+          "text": "Long-term co-evolution has tuned their immune systems to tolerate viral presence while limiting harmful inflammation."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki 'largely because their immune systems have co-evolved over millions of years to tolerate viral replication while dampening destructive inflammatory responses' cümlesi, milyonlarca yıllık ortak evrimin bağışıklık sistemlerini yıkıcı iltihabı baskılayıp viral çoğalmaya tahammül edecek şekilde ayarladığını belirtmektedir."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r4",
+      "passage": "In veterinary and comparative medicine, zoonotic spillover—the transmission of a pathogen from a vertebrate animal reservoir into human populations—accounts for more than sixty percent of all emerging infectious diseases worldwide. Bats, rodents, birds, and non-human primates frequently harbor diverse RNA viruses such as coronaviruses, filoviruses, and henipaviruses without suffering severe clinical illness themselves, largely because their immune systems have co-evolved over millions of years to tolerate viral replication while dampening destructive inflammatory responses. Spillover events rarely occur spontaneously in intact wilderness; instead, they are overwhelmingly triggered when human activities disrupt natural ecological boundaries. Rapid tropical deforestation, wildlife trafficking, intensive livestock farming adjacent to forest edges, and unregulated wet markets bring stressed wild reservoir hosts into close, repeated contact with domestic animals and humans. Consequently, preventing future pandemics requires a 'One Health' strategy that integrates wildlife conservation, forest protection, and livestock biosecurity alongside human public health surveillance.",
+      "question_text": "According to the passage, what primarily drives zoonotic spillover events into human populations?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deep-ocean fishing fleets harvesting pelagic fish far from continental coastlines"
+        },
+        {
+          "id": "b",
+          "text": "Human-induced ecological disturbances such as deforestation, wildlife trade, and farming near forest borders"
+        },
+        {
+          "id": "c",
+          "text": "Seasonal temperature drops that force migratory birds to nest inside urban skyscrapers"
+        },
+        {
+          "id": "d",
+          "text": "Random genetic mutations occurring inside isolated, undisturbed wilderness reserves"
+        },
+        {
+          "id": "e",
+          "text": "Routine childhood vaccination programs that weaken natural human immunity to animal viruses"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'Spillover events rarely occur spontaneously in intact wilderness; instead, they are overwhelmingly triggered when human activities disrupt natural ecological boundaries. Rapid tropical deforestation, wildlife trafficking, intensive livestock farming adjacent to forest edges, and unregulated wet markets...' cümleleri, insan kaynaklı ekolojik bozulmaların temel tetikleyici olduğunu açıklamaktadır."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "In veterinary and comparative medicine, zoonotic spillover—the transmission of a pathogen from a vertebrate animal reservoir into human populations—accounts for more than sixty percent of all emerging infectious diseases worldwide. Bats, rodents, birds, and non-human primates frequently harbor diverse RNA viruses such as coronaviruses, filoviruses, and henipaviruses without suffering severe clinical illness themselves, largely because their immune systems have co-evolved over millions of years to tolerate viral replication while dampening destructive inflammatory responses. Spillover events rarely occur spontaneously in intact wilderness; instead, they are overwhelmingly triggered when human activities disrupt natural ecological boundaries. Rapid tropical deforestation, wildlife trafficking, intensive livestock farming adjacent to forest edges, and unregulated wet markets bring stressed wild reservoir hosts into close, repeated contact with domestic animals and humans. Consequently, preventing future pandemics requires a 'One Health' strategy that integrates wildlife conservation, forest protection, and livestock biosecurity alongside human public health surveillance.",
+      "question_text": "What does the 'One Health' approach advocated in the passage involve?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Banning international air travel between tropical and temperate countries permanently"
+        },
+        {
+          "id": "b",
+          "text": "Combining wildlife habitat protection and livestock biosecurity with human disease monitoring"
+        },
+        {
+          "id": "c",
+          "text": "Replacing domestic livestock agriculture entirely with laboratory-grown synthetic proteins"
+        },
+        {
+          "id": "d",
+          "text": "Focusing medical funding exclusively on hospital emergency rooms after outbreaks begin"
+        },
+        {
+          "id": "e",
+          "text": "Relocating all wild bat and rodent populations into enclosed zoological sanctuaries"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metnin son cümlesindeki 'a \"One Health\" strategy that integrates wildlife conservation, forest protection, and livestock biosecurity alongside human public health surveillance' ifadesi, yaban hayatı koruma, orman koruma ve hayvancılık biyogüvenliğini insan halk sağlığı gözetimiyle birleştirmeyi tanımlamaktadır."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "In veterinary and comparative medicine, zoonotic spillover—the transmission of a pathogen from a vertebrate animal reservoir into human populations—accounts for more than sixty percent of all emerging infectious diseases worldwide. Bats, rodents, birds, and non-human primates frequently harbor diverse RNA viruses such as coronaviruses, filoviruses, and henipaviruses without suffering severe clinical illness themselves, largely because their immune systems have co-evolved over millions of years to tolerate viral replication while dampening destructive inflammatory responses. Spillover events rarely occur spontaneously in intact wilderness; instead, they are overwhelmingly triggered when human activities disrupt natural ecological boundaries. Rapid tropical deforestation, wildlife trafficking, intensive livestock farming adjacent to forest edges, and unregulated wet markets bring stressed wild reservoir hosts into close, repeated contact with domestic animals and humans. Consequently, preventing future pandemics requires a 'One Health' strategy that integrates wildlife conservation, forest protection, and livestock biosecurity alongside human public health surveillance.",
+      "question_text": "What proportion of emerging infectious diseases worldwide originates from zoonotic spillover?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Exactly twenty-five percent"
+        },
+        {
+          "id": "b",
+          "text": "Fewer than ten percent"
+        },
+        {
+          "id": "c",
+          "text": "Nearly ninety-nine percent"
+        },
+        {
+          "id": "d",
+          "text": "Over sixty percent"
+        },
+        {
+          "id": "e",
+          "text": "Roughly one-third"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metnin ilk cümlesindeki 'zoonotic spillover... accounts for more than sixty percent of all emerging infectious diseases worldwide' ifadesi yüzde altmıştan fazlasını oluşturduğunu belirtmektedir."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r4",
+      "passage": "In veterinary and comparative medicine, zoonotic spillover—the transmission of a pathogen from a vertebrate animal reservoir into human populations—accounts for more than sixty percent of all emerging infectious diseases worldwide. Bats, rodents, birds, and non-human primates frequently harbor diverse RNA viruses such as coronaviruses, filoviruses, and henipaviruses without suffering severe clinical illness themselves, largely because their immune systems have co-evolved over millions of years to tolerate viral replication while dampening destructive inflammatory responses. Spillover events rarely occur spontaneously in intact wilderness; instead, they are overwhelmingly triggered when human activities disrupt natural ecological boundaries. Rapid tropical deforestation, wildlife trafficking, intensive livestock farming adjacent to forest edges, and unregulated wet markets bring stressed wild reservoir hosts into close, repeated contact with domestic animals and humans. Consequently, preventing future pandemics requires a 'One Health' strategy that integrates wildlife conservation, forest protection, and livestock biosecurity alongside human public health surveillance.",
+      "question_text": "What is the main subject of the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "How RNA viruses replicate inside human respiratory epithelial cells"
+        },
+        {
+          "id": "b",
+          "text": "Clinical diagnostic tests used to distinguish coronaviruses from filoviruses"
+        },
+        {
+          "id": "c",
+          "text": "The evolutionary origin of mammalian flight in nocturnal fruit bats"
+        },
+        {
+          "id": "d",
+          "text": "Economic subsidies for sustainable timber harvesting in tropical rainforests"
+        },
+        {
+          "id": "e",
+          "text": "The ecological drivers of zoonotic disease spillover and the need for integrated One Health prevention"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin, zoonotik hastalık sıçramalarının ekolojik tetikleyicilerini ve bütüncül Tek Sağlık ('One Health') önleme stratejisine duyulan ihtiyacı ele almaktadır."
+    },
+    {
+      "position": 61,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Seismologist: Unlike primary P-waves that travel through both solids and liquids, secondary S-waves cannot propagate through liquid media at all.\nGeology Student: ----\nSeismologist: Because S-waves disappear completely on the opposite side of Earth after an earthquake, proving that our planet possesses a molten liquid outer core.\nGeology Student: That explains how seismographs on the surface allow geophysicists to map Earth's deep interior without ever drilling into it.",
+      "options": [
+        {
+          "id": "a",
+          "text": "How fast do primary P-waves travel through solid continental granite near the surface?"
+        },
+        {
+          "id": "b",
+          "text": "Can offshore ocean-bottom seismometers detect underwater volcanic eruptions in real time?"
+        },
+        {
+          "id": "c",
+          "text": "Why is that difference between P-waves and S-waves so valuable for studying Earth's internal structure?"
+        },
+        {
+          "id": "d",
+          "text": "Which historic earthquakes caused the most severe structural damage in the twentieth century?"
+        },
+        {
+          "id": "e",
+          "text": "How are Richter magnitude scales converted into modern moment magnitude measurements?"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Sismoloğun 'Because S-waves disappear completely on the opposite side of Earth after an earthquake, proving that our planet possesses a molten liquid outer core.' yanıtı, jeoloji öğrencisinin P-dalgaları ile S-dalgaları arasındaki bu farkın Dünya'nın iç yapısını incelemek için neden bu kadar değerli olduğunu sorduğunu ('Why is that difference between P-waves and S-waves so valuable for studying Earth's internal structure?') doğrulamaktadır."
+    },
+    {
+      "position": 62,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Plant Biologist: Many desert cacti and agaves perform Crassulacean Acid Metabolism, or CAM photosynthesis, rather than the standard C3 pathway used by temperate crops.\nAgronomist: ----\nPlant Biologist: They keep their leaf pores tightly sealed during scorching daytime heat to prevent water loss, opening them only in the cool night air to absorb carbon dioxide.\nAgronomist: Storing that carbon overnight as malic acid lets them complete photosynthesis behind closed pores once sunrise arrives.",
+      "options": [
+        {
+          "id": "a",
+          "text": "How deep do desert agave taproots penetrate beneath rocky alluvial fans?"
+        },
+        {
+          "id": "b",
+          "text": "Do CAM plants grow faster than irrigated maize or wheat under temperate greenhouse conditions?"
+        },
+        {
+          "id": "c",
+          "text": "How does that specialized metabolic pathway help them conserve moisture in hyper-arid climates?"
+        },
+        {
+          "id": "d",
+          "text": "Which desert cactus species produce edible fruits harvested by indigenous communities?"
+        },
+        {
+          "id": "e",
+          "text": "Can genetic engineers transfer CAM genes into commercial rice varieties within the next decade?"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Bitki biyoloğunun 'They keep their leaf pores tightly sealed during scorching daytime heat to prevent water loss, opening them only in the cool night air...' yanıtı, ziraat mühendisinin bu özelleşmiş metabolik yolağın aşırı kurak iklimlerde nemi korumalarına nasıl yardımcı olduğunu sorduğunu ('How does that specialized metabolic pathway help them conserve moisture in hyper-arid climates?') göstermektedir."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Urban Planner: Replacing impermeable asphalt parking lots with permeable porous pavements and rain gardens has significantly reduced flash flooding in several pilot neighborhoods.\nMunicipal Engineer: ----\nUrban Planner: When porous surfaces allow stormwater to infiltrate directly into underlying gravel beds and soil, peak runoff volume into municipal storm drains drops by up to sixty percent.\nMunicipal Engineer: Besides preventing sewer overflows, that groundwater recharge also helps sustain urban street trees during dry spells.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Which neighborhoods experienced the highest property-value increases after park renovations?"
+        },
+        {
+          "id": "b",
+          "text": "How often must street-sweeping trucks vacuum sediment from downtown bike lanes?"
+        },
+        {
+          "id": "c",
+          "text": "Do municipal snowplows damage permeable pavers during severe winter blizzards?"
+        },
+        {
+          "id": "d",
+          "text": "How much more does porous concrete cost per square meter compared with conventional asphalt?"
+        },
+        {
+          "id": "e",
+          "text": "What physical mechanism makes permeable surfaces so much more effective during heavy cloudbursts?"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Şehir plancısının 'When porous surfaces allow stormwater to infiltrate directly into underlying gravel beds and soil, peak runoff volume... drops by up to sixty percent.' açıklaması, belediye mühendisinin geçirgen yüzeyleri şiddetli sağanaklarda bu kadar etkili kılan fiziksel mekanizmanın ne olduğunu sorduğunu ('What physical mechanism makes permeable surfaces so much more effective during heavy cloudbursts?') ortaya koymaktadır."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Neurologist: Patients who experience complete spinal cord transection lose voluntary motor control below the injury site even though the muscles and peripheral nerves in their legs remain intact.\nBiomedical Engineer: ----\nNeurologist: Precisely—by implanting electrode arrays that decode movement intentions from the motor cortex and relay electrical pulses past the damaged spinal segment, we can restore basic stepping.\nBiomedical Engineer: Creating that wireless brain-spine bridge bypasses the severed neural pathway without needing to regenerate damaged axons immediately.",
+      "options": [
+        {
+          "id": "a",
+          "text": "How long does physical rehabilitation typically take after a minor lumbar disc herniation?"
+        },
+        {
+          "id": "b",
+          "text": "Which neurotransmitters carry inhibitory signals across neuromuscular junctions?"
+        },
+        {
+          "id": "c",
+          "text": "Why do peripheral nerves regenerate more readily than neurons inside the central nervous system?"
+        },
+        {
+          "id": "d",
+          "text": "Are robotic exoskeletons powered by lithium batteries used in outpatient stroke clinics?"
+        },
+        {
+          "id": "e",
+          "text": "Could a digital neural bypass reconnect cortical brain signals directly to the lower spinal cord?"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Nöroloğun 'Precisely—by implanting electrode arrays that decode movement intentions from the motor cortex and relay electrical pulses past the damaged spinal segment, we can restore basic stepping.' yanıtı, biyomedikal mühendisinin dijital bir sinirsel köprünün kortikal beyin sinyallerini doğrudan alt omuriliğe yeniden bağlayıp bağlayamayacağını sorduğunu ('Could a digital neural bypass reconnect cortical brain signals directly to the lower spinal cord?') doğrulamaktadır."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Historian of Cartography: During the sixteenth century, Flemish cartographer Gerardus Mercator introduced a cylindrical map projection that revolutionized European oceanic navigation.\nGeography Student: ----\nHistorian of Cartography: Because any straight line drawn on a Mercator chart represents a line of constant compass bearing, allowing mariners to plot courses with a simple ruler.\nGeography Student: Still, that navigational convenience came at the price of dramatically exaggerating the apparent size of landmasses near the poles, such as Greenland.",
+      "options": [
+        {
+          "id": "a",
+          "text": "How did Renaissance navigators determine their exact longitude before mechanical marine chronometers?"
+        },
+        {
+          "id": "b",
+          "text": "Where did Mercator engrave and print his first world atlas in 1569?"
+        },
+        {
+          "id": "c",
+          "text": "Which Portuguese explorers charted the sea route around the Cape of Good Hope?"
+        },
+        {
+          "id": "d",
+          "text": "Are modern satellite navigation systems still based on sixteenth-century copperplate atlases?"
+        },
+        {
+          "id": "e",
+          "text": "Why did sea captains prefer Mercator's projection over earlier maps despite its severe polar distortion?"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Haritacılık tarihçisinin 'Because any straight line drawn on a Mercator chart represents a line of constant compass bearing, allowing mariners to plot courses with a simple ruler.' yanıtı, coğrafya öğrencisinin deniz kaptanlarının şiddetli kutup bozulmasına rağmen Mercator projeksiyonunu önceki haritalara neden tercih ettiğini sorduğunu ('Why did sea captains prefer Mercator's projection over earlier maps despite its severe polar distortion?') göstermektedir."
+    },
+    {
+      "position": 66,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Hardly had Alexander Fleming published his preliminary findings on penicillin when he realized that isolating the unstable compound in pure clinical form would require biochemical expertise beyond his own.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Almost immediately after publishing his initial observations on penicillin, Alexander Fleming recognized that purifying the fragile substance for medical use demanded specialized biochemical skills he did not possess."
+        },
+        {
+          "id": "b",
+          "text": "Biochemists rejected Alexander Fleming's preliminary findings on penicillin because the compound was too stable to test clinically."
+        },
+        {
+          "id": "c",
+          "text": "Even long after publishing his research on penicillin, Alexander Fleming believed he could isolate the compound without assistance from biochemists."
+        },
+        {
+          "id": "d",
+          "text": "Had Alexander Fleming possessed advanced biochemical expertise, he would never have published his preliminary findings on penicillin."
+        },
+        {
+          "id": "e",
+          "text": "Alexander Fleming successfully purified penicillin into a stable clinical drug before publishing any of his preliminary findings."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Hardly had X when Y' kalıbı, X gerçekleşir gerçekleşmez Y'nin olduğunu bildirir; Alexander Fleming penisilin hakkındaki ön bulgularını yayımlar yayımlamaz kararsız bileşiği saf klinik formda izole etmenin kendi uzmanlığının ötesinde biyokimyasal uzmanlık gerektireceğini fark ettiğini ifade eden 'Almost immediately after publishing his initial observations on penicillin, Alexander Fleming recognized that purifying the fragile substance for medical use demanded specialized biochemical skills he did not possess.' cümlesi doğru eş anlamlıdır."
+    },
+    {
+      "position": 67,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Unless coastal municipalities preserve intact mangrove belts and salt marshes, storm surges driven by intensifying tropical cyclones will inflict catastrophic damage on low-lying infrastructure.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Unless tropical cyclones weaken, preserving mangrove belts will have no effect on storm surge damage."
+        },
+        {
+          "id": "b",
+          "text": "Intact mangrove belts and salt marshes can prevent tropical cyclones from forming over warm ocean waters."
+        },
+        {
+          "id": "c",
+          "text": "Coastal municipalities have already restored enough salt marshes to protect low-lying infrastructure from future cyclones."
+        },
+        {
+          "id": "d",
+          "text": "Even when coastal municipalities preserve mangrove belts and salt marshes, storm surges inevitably destroy all low-lying infrastructure."
+        },
+        {
+          "id": "e",
+          "text": "If coastal local governments fail to protect undamaged mangrove forests and salt marshes, storm surges from strengthening tropical cyclones will devastate low-lying infrastructure."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Unless' ('-medikçe / olmazsa') olumsuz koşulunu ve kıyı belediyeleri bozulmamış mangrov kuşaklarını ve tuz bataklıklarını korumadıkça şiddetlenen tropikal kasırgaların yol açtığı fırtına kabarmalarının alçak altyapıya felaket düzeyinde zarar vereceğini en doğru aktaran seçenek 'If coastal local governments fail to protect undamaged mangrove forests and salt marshes, storm surges from strengthening tropical cyclones will devastate low-lying infrastructure.' cümlesidir."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Whereas conventional optical microscopes cannot resolve structures smaller than half the wavelength of visible light, super-resolution fluorescence techniques allow cell biologists to visualize individual protein complexes inside living cells.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Unlike standard light microscopes, which cannot distinguish details finer than half visible light's wavelength, super-resolution fluorescence methods enable biologists to observe single protein assemblies within live cells."
+        },
+        {
+          "id": "b",
+          "text": "Super-resolution fluorescence techniques are limited to viewing dead tissues, whereas conventional optical microscopes visualize individual proteins in living cells."
+        },
+        {
+          "id": "c",
+          "text": "Because conventional optical microscopes resolve structures smaller than visible light's wavelength, super-resolution fluorescence techniques are rarely needed in cell biology."
+        },
+        {
+          "id": "d",
+          "text": "Cell biologists prefer conventional optical microscopes over super-resolution techniques when studying individual protein complexes."
+        },
+        {
+          "id": "e",
+          "text": "Neither conventional optical microscopes nor super-resolution fluorescence techniques can image structures smaller than the wavelength of visible light."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Whereas' ('-e karşılık / iken') karşılaştırmasını ve geleneksel optik mikroskopların görünür ışığın dalga boyunun yarısından küçük yapıları ayırt edememesine karşılık süper çözünürlüklü floresan tekniklerinin hücre biyologlarının canlı hücreler içindeki tekil protein komplekslerini görüntülemesine olanak tanıdığını ifade eden 'Unlike standard light microscopes, which cannot distinguish details finer than half visible light's wavelength, super-resolution fluorescence methods enable biologists to observe single protein assemblies within live cells.' cümlesi doğru seçenektir."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Seldom do nocturnal desert rodents drink free-standing water, as they extract virtually all the moisture they need from metabolizing dry seeds and succulent vegetation.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dry seeds and succulent vegetation provide so little moisture that nocturnal desert rodents must drink water every night."
+        },
+        {
+          "id": "b",
+          "text": "Nocturnal desert rodents frequently search for open water pools because dry seeds dehydrate their bodies rapidly."
+        },
+        {
+          "id": "c",
+          "text": "Night-active desert rodents rarely consume liquid water directly because metabolizing dry seeds and moisture-rich plants supplies almost all their hydration."
+        },
+        {
+          "id": "d",
+          "text": "Metabolizing dry seeds prevents desert rodents from digesting succulent vegetation effectively."
+        },
+        {
+          "id": "e",
+          "text": "Free-standing water is abundant in deserts, yet nocturnal rodents avoid drinking it during hot summer months."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Cümle başındaki 'Seldom do...' devrik yapısı olayın nadiren gerçekleştiğini bildirir; gececil çöl kemirgenlerinin ihtiyaç duydukları nemin neredeyse tamamını kuru tohumları ve etli bitkileri metabolize ederek elde etmeleri nedeniyle nadiren açık su içtiklerini ifade eden 'Night-active desert rodents rarely consume liquid water directly because metabolizing dry seeds and moisture-rich plants supplies almost all their hydration.' cümlesi doğru seçenektir."
+    },
+    {
+      "position": 70,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "In behavioral ecology, brood parasitism is a reproductive strategy employed by birds such as the common cuckoo, which lays its eggs in the nests of smaller host species rather than building a nest of its own. To prevent the host parents from recognizing and ejecting the foreign egg, female cuckoos have evolved to lay eggs that closely mimic the color and speckling pattern of their specific host species. ----. Once the cuckoo chick hatches—usually ahead of the host's own eggs—it instinctively heaves the unhatched host eggs out of the nest so that it monopolizes all food brought by the unsuspecting foster parents.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Albatrosses spend years gliding effortlessly over the Southern Ocean using dynamic soaring across wind gradients."
+        },
+        {
+          "id": "b",
+          "text": "Woodpeckers possess shock-absorbing spongy bone behind their beaks to cushion repeated impacts against tree trunks."
+        },
+        {
+          "id": "c",
+          "text": "Hummingbirds hover motionless in midair by rotating their wings in a rapid figure-eight pattern."
+        },
+        {
+          "id": "d",
+          "text": "Emperor penguins incubate a single egg balanced on top of their feet beneath a warm feathered brood pouch during Antarctic winters."
+        },
+        {
+          "id": "e",
+          "text": "Even if a host bird detects an odd-looking egg, its small beak may prevent it from grasping and removing the larger cuckoo egg."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Dişi guguk kuşlarının ev sahibi türün yumurta rengini ve beneklerini taklit etmesini anlatan cümle ile guguk kuşu yavrusunun yumurtadan çıkar çıkmaz ev sahibi yumurtaları yuvadan atmasını anlatan cümle arasında, ev sahibi kuş yabancı bir yumurtayı fark etse bile küçük gagasının daha büyük olan guguk kuşu yumurtasını kavrayıp atmasını engelleyebileceğini belirten 'Even if a host bird detects an odd-looking egg, its small beak may prevent it from grasping and removing the larger cuckoo egg.' cümlesi akışı sürdürür."
+    },
+    {
+      "position": 71,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "During the Industrial Revolution, Britain's booming iron industry faced a severe bottleneck because smelting iron ore traditionally depended on charcoal made from scarce hardwood forests. By the early eighteenth century, widespread deforestation had driven charcoal prices skyward and forced many ironworks to shut down. ----. By roasting bituminous coal to drive off volatile impurities, Abraham Darby produced clean-burning coke in 1709, unlocking abundant fossil fuel reserves and fueling massive expansion in iron and steel production.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Roman blacksmiths forged iron weapons using charcoal-fired bloomery furnaces across provincial frontier forts."
+        },
+        {
+          "id": "b",
+          "text": "Electric arc furnaces recycle scrap steel efficiently using high-voltage graphite electrodes."
+        },
+        {
+          "id": "c",
+          "text": "Steam locomotives revolutionized overland freight transport by connecting inland coalfields with coastal port cities."
+        },
+        {
+          "id": "d",
+          "text": "Automated power looms accelerated cotton textile weaving in northern English factory towns during the late eighteenth century."
+        },
+        {
+          "id": "e",
+          "text": "Overcoming this resource crisis required finding a way to smelt iron ore using plentiful mineral coal without contaminating the metal with sulfur."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Yaygın ormansızlaşmanın odun kömürü fiyatlarını fırlatıp demir fabrikalarını kapanmaya zorlamasını anlatan cümle ile Abraham Darby'nin 1709'da temiz yanan kok kömürünü üretmesini anlatan cümle arasında, bu kaynak krizini aşmanın metali kükürtle kirletmeden bol miktardaki maden kömürünü kullanarak demir cevherini ergitmenin bir yolunu bulmayı gerektirdiğini belirten 'Overcoming this resource crisis required finding a way to smelt iron ore using plentiful mineral coal without contaminating the metal with sulfur.' cümlesi geçişi sağlar."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "In marine sensory biology, sharks and rays possess an extraordinary sixth sense known as electroreception, mediated by jelly-filled pores called the ampullae of Lorenzini clustered around their snouts. These specialized electroreceptors can detect bioelectric fields as faint as five nanovolts per centimeter—the equivalent of a standard flashlight battery connected across an entire ocean. ----. Even when a flatfish lies completely buried beneath seafloor sand without moving a muscle, the rhythmic electrical impulses generated by its gill muscles betray its exact location to a hunting shark.",
+      "options": [
+        {
+          "id": "a",
+          "text": "This extreme sensitivity allows sharks to pinpoint hidden prey solely from the weak electrical signals produced by heartbeat and muscle contractions."
+        },
+        {
+          "id": "b",
+          "text": "Archerfish shoot precise jets of water from their mouths to knock insects off overhanging riverbank leaves."
+        },
+        {
+          "id": "c",
+          "text": "Dolphins emit high-frequency echolocation clicks through a fatty forehead organ called the melon to image underwater objects."
+        },
+        {
+          "id": "d",
+          "text": "Cleaner wrasses establish coral reef cleaning stations where larger fish line up to have parasites removed."
+        },
+        {
+          "id": "e",
+          "text": "Sea turtles navigate across open ocean basins by sensing subtle variations in Earth's geomagnetic field intensity and inclination."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Lorenzini ampullalarının santimetre başına beş nanovolt kadar zayıf biyoelektrik alanları algılayabilmesini anlatan cümle ile deniz tabanı kumuna gömülü bir pisi balığının solungaç kaslarının ürettiği ritmik elektriksel uyarıların yerini belli etmesini anlatan örnek cümle arasında, bu aşırı duyarlılığın köpekbalıklarının yalnızca kalp atışı ve kas kasılmalarının ürettiği zayıf elektrik sinyallerinden gizli avların yerini tam olarak belirlemesini sağladığını ifade eden 'This extreme sensitivity allows sharks to pinpoint hidden prey solely from the weak electrical signals produced by heartbeat and muscle contractions.' cümlesi yer almalıdır."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Although desalination plants provide vital drinking water for arid coastal cities in the Middle East and North Africa, conventional reverse-osmosis facilities consume large amounts of electricity and generate hypersaline brine waste. When discharged directly back into shallow coastal waters, dense brine plumes sink to the seabed and deplete dissolved oxygen, harming benthic marine habitats. ----. By pairing solar-powered desalination with zero-liquid-discharge mineral recovery, engineers aim to extract valuable magnesium, lithium, and table salt while eliminating marine brine pollution.",
+      "options": [
+        {
+          "id": "a",
+          "text": "To address both energy costs and ecological impacts, researchers are redesigning desalination systems around renewable energy and brine valorization."
+        },
+        {
+          "id": "b",
+          "text": "Glacial meltwater rivers supply seasonal irrigation water to densely populated agricultural valleys across South Asia."
+        },
+        {
+          "id": "c",
+          "text": "Municipal wastewater treatment plants use aerobic bacteria to break down dissolved organic sewage before river discharge."
+        },
+        {
+          "id": "d",
+          "text": "Atmospheric water generators condense humidity from ambient air using electrically cooled metal coils."
+        },
+        {
+          "id": "e",
+          "text": "Ancient Persian engineers excavated underground qanat tunnels to channel mountain groundwater to arid desert settlements by gravity."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Yoğun tuzlu su atığının deniz tabanına çöküp bentik deniz yaşam alanlarına zarar vermesini anlatan cümle ile güneş enerjili tuzdan arındırmayı sıfır sıvı deşarjlı mineral geri kazanımıyla birleştirmeyi anlatan sonuç cümlesi arasında, hem enerji maliyetlerini hem de ekolojik etkileri ele almak için araştırmacıların tuzdan arındırma sistemlerini yenilenebilir enerji ve tuzlu su değerlendirmesi etrafında yeniden tasarladığını belirten 'To address both energy costs and ecological impacts, researchers are redesigning desalination systems around renewable energy and brine valorization.' cümlesi yer almalıdır."
+    },
+    {
+      "position": 74,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Geothermal power plants generate reliable baseload electricity by tapping natural heat stored beneath Earth's crust in tectonically active regions.\n(II) By drilling deep wells into hot fractured rock reservoirs, engineers bring superheated water or steam to the surface to drive turbines connected to electrical generators.\n(III) Unlike intermittent solar and wind installations, geothermal facilities operate continuously twenty-four hours a day regardless of weather conditions.\n(IV) Byzantine mosaic artisans pressed tiny cubes of colored glass and gold leaf into wet plaster at slight angles to catch flickering candlelight.\n(V) Emerging enhanced geothermal systems aim to expand this clean energy source beyond volcanic zones by circulating fluid through artificially fractured deep granite.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Paragraf jeotermal enerji santrallerinin çalışma prensibini, kesintisiz baz yük üretimini ve gelişmiş jeotermal sistemleri anlatırken, IV numaralı cümle Bizans mozaik ustalarının cam ve altın varak küplerini ıslak sıvaya yerleştirme tekniğinden söz ederek anlam bütünlüğünü bozmaktadır."
+    },
+    {
+      "position": 75,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Epigenetics investigates heritable changes in gene expression that occur without altering the underlying sequence of DNA nucleotides.\n(II) Chemical modifications such as DNA methylation and histone acetylation act like molecular switches that tighten or loosen chromatin packaging, controlling whether specific genes are transcribed.\n(III) Environmental factors including nutrition, chronic stress, and exposure to toxins can reshape epigenetic marks across an organism's lifespan.\n(IV) Classical Roman aqueducts carried spring water across valleys on tiered stone arches built without mortar using precisely cut travertine blocks.\n(V) Understanding how abnormal epigenetic silencing turns off tumor-suppressor genes has led to targeted cancer therapies that reverse these chemical tags.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Paragraf epigenetiğin mekanizmasını, çevresel etkenlerle ilişkisini ve kanser tedavisindeki uygulamalarını anlatırken, IV numaralı cümle Antik Roma su kemerlerinin taş kemer mimarisinden bahsederek konu dışı kalmaktadır."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Acoustic levitation uses high-intensity ultrasonic sound waves to suspend small droplets or solid particles motionless in midair against gravity.\n(II) When an ultrasonic transducer faces a concave reflector at a precise distance, outgoing and reflected sound waves interfere to create a standing wave with alternating pressure nodes and antinodes.\n(III) Lightweight objects placed near the low-pressure nodes are trapped stably by acoustic radiation forces without touching any physical container.\n(IV) Venetian glassblowers on the island of Murano guarded their formulas for crystal-clear cristallo glass and vibrant metallic oxides for centuries.\n(V) Pharmaceutical researchers use acoustic levitation to evaporate drug solutions cleanly in midair, preventing container walls from triggering unwanted crystallization.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Paragraf akustik havada tutma ('acoustic levitation') teknolojisinin fiziksel prensibini ve ilaç araştırmalarındaki kullanımını açıklarken, IV numaralı cümle Murano adasındaki Venedikli cam üfleme ustalarından söz ederek akışı bozmaktadır."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Icebreakers are specially reinforced ships engineered to navigate safely through frozen polar waters covered by thick multiyear sea ice.\n(II) Rather than slicing straight through ice like a sharp knife, an icebreaker uses a sloped, spoon-shaped bow that rides up onto the ice sheet and crushes it downward under the vessel's immense weight.\n(III) Their hulls are constructed from extra-thick, low-temperature steel plates supported by closely spaced internal ribs to withstand crushing pack-ice pressure.\n(IV) Medieval Gregorian chant was sung monophonically in unison without instrumental accompaniment inside monastic abbey churches.\n(V) Beyond escorting cargo vessels along Arctic shipping lanes, modern research icebreakers serve as floating laboratories for polar oceanographers and climate scientists.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Paragraf buzkıran gemilerinin buz kırma mekanizmasını, gövde yapısını ve kutup araştırmalarındaki rolünü anlatırken, IV numaralı cümle Orta Çağ Gregoryen ilahilerinin müzik yapısından bahsederek paragrafın bütünlüğünü bozmaktadır."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Biochar is a stable, carbon-rich charcoal produced by heating agricultural crop residues or forestry waste in a low-oxygen chamber through a process called pyrolysis.\n(II) When tilled into degraded soils, biochar's highly porous microscopic structure acts like a sponge that retains moisture and prevents essential nutrients from leaching away.\n(III) Renaissance polyphonic madrigals wove together four to six independent vocal lines to express vernacular Italian poetry.\n(IV) Biochar also provides an ideal microhabitat for beneficial soil bacteria and mycorrhizal fungi that boost crop root health.\n(V) Because the carbon locked inside biochar resists microbial decomposition for centuries, burying it in farmland simultaneously sequesters atmospheric carbon dioxide.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Paragraf biyokömürün ('biochar') üretimini, toprak verimliliğine katkılarını ve karbon tutma işlevini anlatırken, III numaralı cümle Rönesans çoksesli madrigallerinden söz ederek konu dışı kalmaktadır."
+    },
+    {
+      "position": 79,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Tropikal yağmur ormanları hızla tahrip edilmeye devam ettikçe sayısız bitki ve hayvan türü yok olma tehlikesiyle karşı karşıya kalmakta ve gezegenimizin karbon depolama kapasitesi ciddi biçimde zayıflamaktadır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "While tropical rainforests continue to be destroyed, our planet's carbon storage capacity protects countless plant and animal species from extinction."
+        },
+        {
+          "id": "b",
+          "text": "Unless tropical rainforests stop being destroyed rapidly, all plant and animal species on Earth will become extinct within a few decades."
+        },
+        {
+          "id": "c",
+          "text": "As tropical rainforests continue to be destroyed rapidly, countless plant and animal species face the threat of extinction, and our planet's carbon storage capacity is severely weakened."
+        },
+        {
+          "id": "d",
+          "text": "Countless plant and animal species face extinction only when tropical rainforests are destroyed rapidly enough to weaken our planet's carbon storage capacity."
+        },
+        {
+          "id": "e",
+          "text": "Because our planet's carbon storage capacity is weakening, tropical rainforests are being destroyed and countless plant and animal species are facing extinction."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Türkçe cümledeki 'Tropikal yağmur ormanları hızla tahrip edilmeye devam ettikçe' ('As tropical rainforests continue to be destroyed rapidly') ve 'sayısız bitki ve hayvan türü yok olma tehlikesiyle karşı karşıya kalmakta ve gezegenimizin karbon depolama kapasitesi ciddi biçimde zayıflamaktadır' ('countless plant and animal species face the threat of extinction, and our planet's carbon storage capacity is severely weakened') yapıları eksiksiz olarak ilk seçenekte yer almaktadır."
+    },
+    {
+      "position": 80,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Mühendisler köprü tasarımlarını inşaattan önce rüzgâr tünellerinde test etmiş olsaydı, 1940'taki Tacoma Narrows Köprüsü'nün felaketle sonuçlanan çöküşü önlenebilirdi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Engineers are testing bridge designs in wind tunnels prior to construction so that catastrophic collapses like the 1940 Tacoma Narrows Bridge can be prevented."
+        },
+        {
+          "id": "b",
+          "text": "Unless engineers test bridge designs in wind tunnels prior to construction, newly built suspension bridges cannot withstand moderate crosswinds."
+        },
+        {
+          "id": "c",
+          "text": "Even if engineers had tested bridge designs in wind tunnels prior to construction, the Tacoma Narrows Bridge would still have collapsed in 1940."
+        },
+        {
+          "id": "d",
+          "text": "Because engineers tested bridge designs in wind tunnels prior to construction, the collapse of the Tacoma Narrows Bridge in 1940 was easily prevented."
+        },
+        {
+          "id": "e",
+          "text": "Had engineers tested bridge designs in wind tunnels prior to construction, the catastrophic collapse of the Tacoma Narrows Bridge in 1940 could have been prevented."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Türkçe cümledeki 'Mühendisler köprü tasarımlarını inşaattan önce rüzgâr tünellerinde test etmiş olsaydı' ('Had engineers tested bridge designs in wind tunnels prior to construction') devrik Type 3 koşul cümlesi ve '1940'taki Tacoma Narrows Köprüsü'nün felaketle sonuçlanan çöküşü önlenebilirdi' ('the catastrophic collapse of the Tacoma Narrows Bridge in 1940 could have been prevented') ana cümlesi tam olarak ilk seçenekte karşılanmaktadır."
+    }
+  ]
+}

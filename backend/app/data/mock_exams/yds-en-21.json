@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "en",
+  "field": null,
+  "mock_no": 21,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "To prevent invasive zebra mussels from clogging hydroelectric intake pipes, facility engineers apply non-toxic silicone coatings that ---- larval attachment.",
+      "options": [
+        {
+          "id": "a",
+          "text": "bolster"
+        },
+        {
+          "id": "b",
+          "text": "inhibit"
+        },
+        {
+          "id": "c",
+          "text": "convene"
+        },
+        {
+          "id": "d",
+          "text": "endorse"
+        },
+        {
+          "id": "e",
+          "text": "exacerbate"
+        }
+      ],
+      "correct": "b",
+      "explanation": "İstilacı zebra midyelerinin hidroelektrik su alma borularını tıkamasını önlemek için tesis mühendislerinin larva tutunmasını 'engelleyen/durduran' ('inhibit') toksik olmayan silikon kaplamalar uyguladığı belirtilmektedir."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Because astronomical spectroscopy relies on splitting faint starlight into narrow wavelength bands, even ---- atmospheric turbulence can distort delicate absorption lines.",
+      "options": [
+        {
+          "id": "a",
+          "text": "lucrative"
+        },
+        {
+          "id": "b",
+          "text": "obsolete"
+        },
+        {
+          "id": "c",
+          "text": "negligible"
+        },
+        {
+          "id": "d",
+          "text": "hereditary"
+        },
+        {
+          "id": "e",
+          "text": "unanimous"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Astronomik spektroskopi soluk yıldız ışığını dar dalga boyu bantlarına ayırmaya dayandığı için 'önemsiz/çok küçük' ('negligible') atmosferik türbülansın bile hassas soğurma çizgilerini bozabildiği ifade edilmektedir."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Forensic botanists can often place a suspect at a crime scene by matching microscopic pollen grains clinging to clothing with plants growing ---- in a specific wetland.",
+      "options": [
+        {
+          "id": "a",
+          "text": "reluctantly"
+        },
+        {
+          "id": "b",
+          "text": "ambiguously"
+        },
+        {
+          "id": "c",
+          "text": "exclusively"
+        },
+        {
+          "id": "d",
+          "text": "haphazardly"
+        },
+        {
+          "id": "e",
+          "text": "frivolously"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Adli botanikçilerin giysilere yapışan mikroskobik polen tanelerini yalnızca belirli bir sulak alanda 'münhasıran/sadece' ('exclusively') yetişen bitkilerle eşleştirerek şüpheliyi olay yeriyle ilişkilendirebildiği anlatılmaktadır."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "During prolonged spaceflight in microgravity, astronauts experience a measurable ---- in bone mineral density unless they perform daily resistive exercises.",
+      "options": [
+        {
+          "id": "a",
+          "text": "eloquence"
+        },
+        {
+          "id": "b",
+          "text": "surplus"
+        },
+        {
+          "id": "c",
+          "text": "depletion"
+        },
+        {
+          "id": "d",
+          "text": "consensus"
+        },
+        {
+          "id": "e",
+          "text": "lenience"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Mikro yerçekiminde uzun süreli uzay uçuşları sırasında astronotların günlük direnç egzersizleri yapmadıkları takdirde kemik mineral yoğunluğunda ölçülebilir bir 'azalma/tükenme' ('depletion') yaşadıkları vurgulanmaktadır."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Before approving a novel gene therapy for inherited retinal blindness, regulatory agencies ---- clinical trial datasets to verify both long-term safety and visual efficacy.",
+      "options": [
+        {
+          "id": "a",
+          "text": "scrutinize"
+        },
+        {
+          "id": "b",
+          "text": "alienate"
+        },
+        {
+          "id": "c",
+          "text": "procrastinate"
+        },
+        {
+          "id": "d",
+          "text": "fabricate"
+        },
+        {
+          "id": "e",
+          "text": "squander"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Kalıtsal retina körlüğü için yeni bir gen terapisini onaylamadan önce düzenleyici kurumların hem uzun vadeli güvenliği hem de görsel etkinliği doğrulamak amacıyla klinik deney veri setlerini 'titizlikle incelediği' ('scrutinize') belirtilmektedir."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Many modern agricultural pesticides ---- persistent organic pollutants developed in the mid-twentieth century that accumulated dangerously in apex predators.",
+      "options": [
+        {
+          "id": "a",
+          "text": "warded off"
+        },
+        {
+          "id": "b",
+          "text": "took after"
+        },
+        {
+          "id": "c",
+          "text": "ruled out"
+        },
+        {
+          "id": "d",
+          "text": "grew out of"
+        },
+        {
+          "id": "e",
+          "text": "backed down"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Birçok modern tarım ilacının, 20. yüzyılın ortalarında geliştirilen ve süper avcılarda tehlikeli biçimde biriken kalıcı organik kirleticilerden 'türediği/ortaya çıktığı' ('grew out of') ifade edilmektedir."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Scarcely ---- their deep-sea submersible below the euphotic zone when bioluminescent siphonophores ---- the dark water column around the viewport.",
+      "options": [
+        {
+          "id": "a",
+          "text": "the marine biologists lowered / had illuminated"
+        },
+        {
+          "id": "b",
+          "text": "were the marine biologists lowering / illuminated"
+        },
+        {
+          "id": "c",
+          "text": "had the marine biologists lowered / illuminated"
+        },
+        {
+          "id": "d",
+          "text": "have the marine biologists lowered / illuminate"
+        },
+        {
+          "id": "e",
+          "text": "did the marine biologists lower / have illuminated"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Cümle başında 'Scarcely' olumsuz/kısıtlayıcı zarfı bulunduğunda ilk cümle devrik Past Perfect ('had the marine biologists lowered') ve 'when' bağlacından sonraki ikinci cümle Simple Past ('illuminated') olur."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Organic molecules ---- inside carbonaceous chondrite asteroids suggest that chemical precursors essential for life ---- widely across the early solar nebula.",
+      "options": [
+        {
+          "id": "a",
+          "text": "detecting / distributed"
+        },
+        {
+          "id": "b",
+          "text": "to detect / have distributed"
+        },
+        {
+          "id": "c",
+          "text": "detected / were distributed"
+        },
+        {
+          "id": "d",
+          "text": "having detected / distribute"
+        },
+        {
+          "id": "e",
+          "text": "detect / had distributed"
+        }
+      ],
+      "correct": "c",
+      "explanation": "İlk boşlukta karbonlu kondrit asteroitlerin içinde 'tespit edilen' organik moleküller anlamında edilgen ortaç ('detected'), ikinci boşlukta ise yaşam için gerekli kimyasal öncüllerin erken güneş bulutsusuna geniş ölçüde 'dağılmış olduğunu' bildiren geçmiş zaman edilgen yapı ('were distributed') gereklidir."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- geothermal power plants generate electricity continuously regardless of weather conditions, their geographic deployment remains largely restricted to regions with accessible subsurface heat.",
+      "options": [
+        {
+          "id": "a",
+          "text": "While"
+        },
+        {
+          "id": "b",
+          "text": "Provided"
+        },
+        {
+          "id": "c",
+          "text": "So that"
+        },
+        {
+          "id": "d",
+          "text": "Because"
+        },
+        {
+          "id": "e",
+          "text": "Unless"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Jeotermal enerji santrallerinin hava koşullarından bağımsız olarak kesintisiz elektrik üretmesine karşılık coğrafi kurulumlarının büyük ölçüde erişilebilir yer altı ısısına sahip bölgelerle sınırlı kalması bir zıtlık oluşturduğundan '-e karşın / iken' anlamındaki 'While' uygundur."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Were atmospheric carbon dioxide concentrations ---- to pre-industrial levels overnight, thermal inertia in the deep oceans ---- global temperatures elevated for several decades.",
+      "options": [
+        {
+          "id": "a",
+          "text": "falling / had still kept"
+        },
+        {
+          "id": "b",
+          "text": "fallen / will still keep"
+        },
+        {
+          "id": "c",
+          "text": "having fallen / would have still kept"
+        },
+        {
+          "id": "d",
+          "text": "to fall / would still keep"
+        },
+        {
+          "id": "e",
+          "text": "fall / still kept"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Devrik Type 2 koşul cümlesi ('Were + özne + to V1': 'Were atmospheric carbon dioxide concentrations to fall...') ana cümlede 'would + V1' ('would still keep') yapısını gerektirir."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Archaeologists document the exact three-dimensional coordinates of every artifact before removing it from a trench ---- spatial context crucial for dating is permanently lost.",
+      "options": [
+        {
+          "id": "a",
+          "text": "whereas"
+        },
+        {
+          "id": "b",
+          "text": "as though"
+        },
+        {
+          "id": "c",
+          "text": "lest"
+        },
+        {
+          "id": "d",
+          "text": "provided that"
+        },
+        {
+          "id": "e",
+          "text": "inasmuch as"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Arkeologların her eseri açmadan çıkarmadan önce tam üç boyutlu koordinatlarını kaydetmesinin nedeni, tarihlendirme için hayati önem taşıyan mekânsal bağlamın kalıcı olarak kaybolması korkusudur; '-mesin diye / korkusuyla' anlamındaki 'lest' doğru seçenektir."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Migratory bar-tailed godwits undertake nonstop transoceanic flights from Alaska to New Zealand, ---- they replenish depleted fat reserves along tidal mudflats.",
+      "options": [
+        {
+          "id": "a",
+          "text": "where"
+        },
+        {
+          "id": "b",
+          "text": "whom"
+        },
+        {
+          "id": "c",
+          "text": "which"
+        },
+        {
+          "id": "d",
+          "text": "whose"
+        },
+        {
+          "id": "e",
+          "text": "that"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Boşluktan önce yer ismi ('New Zealand') geldiği ve devamında tam bir cümleyle ('they replenish depleted fat reserves along tidal mudflats') orada gerçekleşen eylem anlatıldığı için 'where' ilgi zarfı kullanılır."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Because deep-sea mining vehicles stir up dense sediment plumes on the abyssal seafloor, ---- marine biologists warn that filter-feeding sponges could be suffocated across vast areas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "a great deal"
+        },
+        {
+          "id": "b",
+          "text": "every"
+        },
+        {
+          "id": "c",
+          "text": "little"
+        },
+        {
+          "id": "d",
+          "text": "many"
+        },
+        {
+          "id": "e",
+          "text": "much"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Boşluktan sonra sayılabilen çoğul bir isim ('marine biologists') ve çoğul fiil ('warn') geldiği için 'birçok' anlamındaki 'many' doğru seçenektir."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Modern optical atomic clocks keep time ---- traditional cesium fountain clocks ---- they would neither gain nor lose a single second over the entire age of the universe.",
+      "options": [
+        {
+          "id": "a",
+          "text": "whether / or"
+        },
+        {
+          "id": "b",
+          "text": "neither / nor"
+        },
+        {
+          "id": "c",
+          "text": "hardly / when"
+        },
+        {
+          "id": "d",
+          "text": "as accurately / as"
+        },
+        {
+          "id": "e",
+          "text": "so much more accurately than / that"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Modern optik atom saatlerinin geleneksel sezyum çeşmesi saatlerinden 'o kadar daha hassas zaman tuttuğunu ki' evrenin tüm yaşı boyunca tek bir saniye bile ileri gitmeyeceğini veya geri kalmayacağını belirten 'so much more accurately than / that' kalıbı uygundur."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "During total solar eclipses, the Moon passes directly ---- the Sun and Earth, casting a narrow umbral shadow across the terrestrial surface.",
+      "options": [
+        {
+          "id": "a",
+          "text": "within"
+        },
+        {
+          "id": "b",
+          "text": "beneath"
+        },
+        {
+          "id": "c",
+          "text": "between"
+        },
+        {
+          "id": "d",
+          "text": "against"
+        },
+        {
+          "id": "e",
+          "text": "throughout"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Tam güneş tutulmaları sırasında Ay'ın doğrudan Güneş ve Dünya 'arasından' ('between the Sun and Earth') geçtiğini ifade etmek için 'between' edatı kullanılır."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- form of nitrogen fertilizer farmers apply to croplands, excessive runoff inevitably triggers harmful algal blooms in downstream estuaries.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Whenever"
+        },
+        {
+          "id": "b",
+          "text": "However"
+        },
+        {
+          "id": "c",
+          "text": "Wherever"
+        },
+        {
+          "id": "d",
+          "text": "Whoever"
+        },
+        {
+          "id": "e",
+          "text": "Whichever"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Boşluktan hemen sonra 'form of nitrogen fertilizer' isim tamlaması geldiği ve 'hangi azotlu gübre biçimini uygularlarsa uygulasınlar' anlamı kurulduğu için 'Whichever' doğru seçenektir."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "In 1854, a virulent cholera outbreak struck London's Soho district, killing more than five hundred residents within ten days. At the time, prevailing medical orthodoxy attributed cholera to 'miasma'—noxious vapors allegedly rising from decaying organic waste—(17) ---- physician John Snow suspected that the pathogen spread through contaminated drinking water. Methodically interviewing affected households and plotting every fatality on a street map, Snow noticed that deaths clustered tightly (18) ---- a public water pump on Broad Street. Intriguingly, workers at a nearby brewery who drank only malt beer remained untouched, (19) ---- a widow living miles away who had Broad Street water delivered to her home contracted fatal cholera. Armed with this spatial evidence, Snow persuaded local officials to remove the pump's handle, and new infections immediately (20) ----. Subsequent excavation revealed that a leaking cesspool lay just feet from the pump's brick lining, establishing the foundations of modern epidemiology (21) ---- Robert Koch identified the bacterium Vibrio cholerae nearly thirty years later.",
+      "question_text": "Blank (17)",
+      "options": [
+        {
+          "id": "a",
+          "text": "unless"
+        },
+        {
+          "id": "b",
+          "text": "provided"
+        },
+        {
+          "id": "c",
+          "text": "so that"
+        },
+        {
+          "id": "d",
+          "text": "whereas"
+        },
+        {
+          "id": "e",
+          "text": "in case"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Dönemin yaygın tıp anlayışının kolerayı 'miasma'ya bağlamasına karşılık doktor John Snow'un patojenin kirli içme suyuyla yayıldığından şüphelenmesi bir zıtlık oluşturduğundan 'whereas' bağlacı uygundur."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "In 1854, a virulent cholera outbreak struck London's Soho district, killing more than five hundred residents within ten days. At the time, prevailing medical orthodoxy attributed cholera to 'miasma'—noxious vapors allegedly rising from decaying organic waste—(17) ---- physician John Snow suspected that the pathogen spread through contaminated drinking water. Methodically interviewing affected households and plotting every fatality on a street map, Snow noticed that deaths clustered tightly (18) ---- a public water pump on Broad Street. Intriguingly, workers at a nearby brewery who drank only malt beer remained untouched, (19) ---- a widow living miles away who had Broad Street water delivered to her home contracted fatal cholera. Armed with this spatial evidence, Snow persuaded local officials to remove the pump's handle, and new infections immediately (20) ----. Subsequent excavation revealed that a leaking cesspool lay just feet from the pump's brick lining, establishing the foundations of modern epidemiology (21) ---- Robert Koch identified the bacterium Vibrio cholerae nearly thirty years later.",
+      "question_text": "Blank (18)",
+      "options": [
+        {
+          "id": "a",
+          "text": "against"
+        },
+        {
+          "id": "b",
+          "text": "without"
+        },
+        {
+          "id": "c",
+          "text": "beneath"
+        },
+        {
+          "id": "d",
+          "text": "among"
+        },
+        {
+          "id": "e",
+          "text": "around"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Ölümlerin Broad Street üzerindeki halka açık bir su pompasının 'etrafında/çevresinde' ('around a public water pump') yoğunlaştığını belirtmek için 'around' edatı kullanılır."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "In 1854, a virulent cholera outbreak struck London's Soho district, killing more than five hundred residents within ten days. At the time, prevailing medical orthodoxy attributed cholera to 'miasma'—noxious vapors allegedly rising from decaying organic waste—(17) ---- physician John Snow suspected that the pathogen spread through contaminated drinking water. Methodically interviewing affected households and plotting every fatality on a street map, Snow noticed that deaths clustered tightly (18) ---- a public water pump on Broad Street. Intriguingly, workers at a nearby brewery who drank only malt beer remained untouched, (19) ---- a widow living miles away who had Broad Street water delivered to her home contracted fatal cholera. Armed with this spatial evidence, Snow persuaded local officials to remove the pump's handle, and new infections immediately (20) ----. Subsequent excavation revealed that a leaking cesspool lay just feet from the pump's brick lining, establishing the foundations of modern epidemiology (21) ---- Robert Koch identified the bacterium Vibrio cholerae nearly thirty years later.",
+      "question_text": "Blank (19)",
+      "options": [
+        {
+          "id": "a",
+          "text": "while"
+        },
+        {
+          "id": "b",
+          "text": "lest"
+        },
+        {
+          "id": "c",
+          "text": "as if"
+        },
+        {
+          "id": "d",
+          "text": "because"
+        },
+        {
+          "id": "e",
+          "text": "until"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Yakındaki bir bira fabrikasında yalnızca malt birası içen işçilerin hastalıktan hiç etkilenmemesine karşılık kilometrelerce uzakta yaşayıp evine Broad Street suyu getirten bir dul kadının ölümcül koleraya yakalanması iki durumu karşılaştırdığından 'while' uygundur."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "In 1854, a virulent cholera outbreak struck London's Soho district, killing more than five hundred residents within ten days. At the time, prevailing medical orthodoxy attributed cholera to 'miasma'—noxious vapors allegedly rising from decaying organic waste—(17) ---- physician John Snow suspected that the pathogen spread through contaminated drinking water. Methodically interviewing affected households and plotting every fatality on a street map, Snow noticed that deaths clustered tightly (18) ---- a public water pump on Broad Street. Intriguingly, workers at a nearby brewery who drank only malt beer remained untouched, (19) ---- a widow living miles away who had Broad Street water delivered to her home contracted fatal cholera. Armed with this spatial evidence, Snow persuaded local officials to remove the pump's handle, and new infections immediately (20) ----. Subsequent excavation revealed that a leaking cesspool lay just feet from the pump's brick lining, establishing the foundations of modern epidemiology (21) ---- Robert Koch identified the bacterium Vibrio cholerae nearly thirty years later.",
+      "question_text": "Blank (20)",
+      "options": [
+        {
+          "id": "a",
+          "text": "proliferated"
+        },
+        {
+          "id": "b",
+          "text": "persisted"
+        },
+        {
+          "id": "c",
+          "text": "subsided"
+        },
+        {
+          "id": "d",
+          "text": "recurred"
+        },
+        {
+          "id": "e",
+          "text": "escalated"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Snow'un yerel yetkilileri pompanın kolunu sökmeye ikna etmesinin ardından yeni enfeksiyonların hemen 'azaldığı/yatıştığı' ('subsided') ifade edilmektedir."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "In 1854, a virulent cholera outbreak struck London's Soho district, killing more than five hundred residents within ten days. At the time, prevailing medical orthodoxy attributed cholera to 'miasma'—noxious vapors allegedly rising from decaying organic waste—(17) ---- physician John Snow suspected that the pathogen spread through contaminated drinking water. Methodically interviewing affected households and plotting every fatality on a street map, Snow noticed that deaths clustered tightly (18) ---- a public water pump on Broad Street. Intriguingly, workers at a nearby brewery who drank only malt beer remained untouched, (19) ---- a widow living miles away who had Broad Street water delivered to her home contracted fatal cholera. Armed with this spatial evidence, Snow persuaded local officials to remove the pump's handle, and new infections immediately (20) ----. Subsequent excavation revealed that a leaking cesspool lay just feet from the pump's brick lining, establishing the foundations of modern epidemiology (21) ---- Robert Koch identified the bacterium Vibrio cholerae nearly thirty years later.",
+      "question_text": "Blank (21)",
+      "options": [
+        {
+          "id": "a",
+          "text": "long before"
+        },
+        {
+          "id": "b",
+          "text": "as soon as"
+        },
+        {
+          "id": "c",
+          "text": "even if"
+        },
+        {
+          "id": "d",
+          "text": "so that"
+        },
+        {
+          "id": "e",
+          "text": "in case"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Modern epidemiyolojinin temellerinin, Robert Koch'un Vibrio cholerae bakterisini yaklaşık otuz yıl sonra tanımlamasından 'çok önce' ('long before') atıldığını bildiren zaman bağlacı 'long before' doğru seçenektir."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Every autumn, millions of monarch butterflies across eastern North America embark on an extraordinary multigenerational migration spanning up to four thousand kilometers to overwintering fir forests in central Mexico. (22) ---- individual monarchs weigh less than a gram and have never previously visited these mountain sanctuaries, they navigate with astonishing precision using a time-compensated sun compass in their antennae. Circadian clock proteins in the antennae track the time of day, (23) ---- the butterfly's brain to adjust its flight angle continuously as the sun moves across the sky. On overcast days when direct sunlight is obscured, monarchs switch to detecting the polarization pattern of ultraviolet light filtering (24) ---- cloud cover. Upon reaching the high-altitude oyamel fir groves of Michoacán, tens of millions of butterflies cluster densely on tree branches, (25) ---- microclimates that shield them from freezing temperatures and winter storms. Protecting these fragile mountain forests is therefore vital, (26) ---- deforestation or severe weather events could devastate the entire eastern migratory population.",
+      "question_text": "Blank (22)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Unless"
+        },
+        {
+          "id": "b",
+          "text": "As if"
+        },
+        {
+          "id": "c",
+          "text": "Provided that"
+        },
+        {
+          "id": "d",
+          "text": "Because"
+        },
+        {
+          "id": "e",
+          "text": "Even though"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Bireysel kral kelebeklerinin bir gramdan hafif olmalarına ve bu dağ sığınaklarını daha önce hiç ziyaret etmemiş olmalarına rağmen ('Even though') şaşırtıcı bir hassasiyetle yön bulmaları ödünlü zıtlık bildiren 'Even though' bağlacını gerektirir."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Every autumn, millions of monarch butterflies across eastern North America embark on an extraordinary multigenerational migration spanning up to four thousand kilometers to overwintering fir forests in central Mexico. (22) ---- individual monarchs weigh less than a gram and have never previously visited these mountain sanctuaries, they navigate with astonishing precision using a time-compensated sun compass in their antennae. Circadian clock proteins in the antennae track the time of day, (23) ---- the butterfly's brain to adjust its flight angle continuously as the sun moves across the sky. On overcast days when direct sunlight is obscured, monarchs switch to detecting the polarization pattern of ultraviolet light filtering (24) ---- cloud cover. Upon reaching the high-altitude oyamel fir groves of Michoacán, tens of millions of butterflies cluster densely on tree branches, (25) ---- microclimates that shield them from freezing temperatures and winter storms. Protecting these fragile mountain forests is therefore vital, (26) ---- deforestation or severe weather events could devastate the entire eastern migratory population.",
+      "question_text": "Blank (23)",
+      "options": [
+        {
+          "id": "a",
+          "text": "to be enabled"
+        },
+        {
+          "id": "b",
+          "text": "enabling"
+        },
+        {
+          "id": "c",
+          "text": "having enabled"
+        },
+        {
+          "id": "d",
+          "text": "enable"
+        },
+        {
+          "id": "e",
+          "text": "enabled"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Antenlerdeki sirkadiyen saat proteinlerinin günün saatini takip etmesinin kelebeğin beyninin uçuş açısını sürekli ayarlamasını 'sağladığını/mümkün kıldığını' belirten etken ortaç ('enabling') gereklidir."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Every autumn, millions of monarch butterflies across eastern North America embark on an extraordinary multigenerational migration spanning up to four thousand kilometers to overwintering fir forests in central Mexico. (22) ---- individual monarchs weigh less than a gram and have never previously visited these mountain sanctuaries, they navigate with astonishing precision using a time-compensated sun compass in their antennae. Circadian clock proteins in the antennae track the time of day, (23) ---- the butterfly's brain to adjust its flight angle continuously as the sun moves across the sky. On overcast days when direct sunlight is obscured, monarchs switch to detecting the polarization pattern of ultraviolet light filtering (24) ---- cloud cover. Upon reaching the high-altitude oyamel fir groves of Michoacán, tens of millions of butterflies cluster densely on tree branches, (25) ---- microclimates that shield them from freezing temperatures and winter storms. Protecting these fragile mountain forests is therefore vital, (26) ---- deforestation or severe weather events could devastate the entire eastern migratory population.",
+      "question_text": "Blank (24)",
+      "options": [
+        {
+          "id": "a",
+          "text": "against"
+        },
+        {
+          "id": "b",
+          "text": "beside"
+        },
+        {
+          "id": "c",
+          "text": "among"
+        },
+        {
+          "id": "d",
+          "text": "without"
+        },
+        {
+          "id": "e",
+          "text": "through"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Bulut örtüsünün 'içinden/arasından' ('filtering through cloud cover') süzülen morötesi ışığın polarizasyon desenini algılamak anlamında 'through' edatı kullanılır."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Every autumn, millions of monarch butterflies across eastern North America embark on an extraordinary multigenerational migration spanning up to four thousand kilometers to overwintering fir forests in central Mexico. (22) ---- individual monarchs weigh less than a gram and have never previously visited these mountain sanctuaries, they navigate with astonishing precision using a time-compensated sun compass in their antennae. Circadian clock proteins in the antennae track the time of day, (23) ---- the butterfly's brain to adjust its flight angle continuously as the sun moves across the sky. On overcast days when direct sunlight is obscured, monarchs switch to detecting the polarization pattern of ultraviolet light filtering (24) ---- cloud cover. Upon reaching the high-altitude oyamel fir groves of Michoacán, tens of millions of butterflies cluster densely on tree branches, (25) ---- microclimates that shield them from freezing temperatures and winter storms. Protecting these fragile mountain forests is therefore vital, (26) ---- deforestation or severe weather events could devastate the entire eastern migratory population.",
+      "question_text": "Blank (25)",
+      "options": [
+        {
+          "id": "a",
+          "text": "created"
+        },
+        {
+          "id": "b",
+          "text": "create"
+        },
+        {
+          "id": "c",
+          "text": "to be created"
+        },
+        {
+          "id": "d",
+          "text": "creating"
+        },
+        {
+          "id": "e",
+          "text": "having been created"
+        }
+      ],
+      "correct": "d",
+      "explanation": "On milyonlarca kelebeğin ağaç dallarında yoğun biçimde kümelenerek kendilerini dondurucu sıcaklıklardan koruyan mikro iklimler 'oluşturduğunu' anlatan etken ortaç ('creating') doğru seçenektir."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Every autumn, millions of monarch butterflies across eastern North America embark on an extraordinary multigenerational migration spanning up to four thousand kilometers to overwintering fir forests in central Mexico. (22) ---- individual monarchs weigh less than a gram and have never previously visited these mountain sanctuaries, they navigate with astonishing precision using a time-compensated sun compass in their antennae. Circadian clock proteins in the antennae track the time of day, (23) ---- the butterfly's brain to adjust its flight angle continuously as the sun moves across the sky. On overcast days when direct sunlight is obscured, monarchs switch to detecting the polarization pattern of ultraviolet light filtering (24) ---- cloud cover. Upon reaching the high-altitude oyamel fir groves of Michoacán, tens of millions of butterflies cluster densely on tree branches, (25) ---- microclimates that shield them from freezing temperatures and winter storms. Protecting these fragile mountain forests is therefore vital, (26) ---- deforestation or severe weather events could devastate the entire eastern migratory population.",
+      "question_text": "Blank (26)",
+      "options": [
+        {
+          "id": "a",
+          "text": "until"
+        },
+        {
+          "id": "b",
+          "text": "as"
+        },
+        {
+          "id": "c",
+          "text": "unless"
+        },
+        {
+          "id": "d",
+          "text": "whereas"
+        },
+        {
+          "id": "e",
+          "text": "even though"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Bu kırılgan dağ ormanlarını korumanın hayati önem taşımasının nedeni, ormansızlaşma veya şiddetli hava olaylarının tüm doğu göçmen popülasyonunu yok edebilecek olmasıdır; neden bağlacı 'as' doğru seçenektir."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "While conventional lithium-ion batteries rely on flammable liquid organic electrolytes, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "all-solid-state cells employ non-combustible ceramic or polymer electrolytes that enhance thermal safety"
+        },
+        {
+          "id": "b",
+          "text": "grid-scale storage facilities balance fluctuations between peak electricity demand and solar generation"
+        },
+        {
+          "id": "c",
+          "text": "electric vehicle sales have surged across European and East Asian metropolitan markets"
+        },
+        {
+          "id": "d",
+          "text": "graphite anodes intercalate lithium ions during repeated charging cycles"
+        },
+        {
+          "id": "e",
+          "text": "cobalt mining in central Africa raises serious environmental and labor concerns"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Geleneksel lityum-iyon pillerin yanıcı sıvı organik elektrolitlere dayanmasına karşılık ('While'), zıtlık oluşturan durum tamamen katı hal hücrelerinin termal güvenliği artıran yanmaz seramik veya polimer elektrolitler kullanmasıdır ('all-solid-state cells employ non-combustible ceramic or polymer electrolytes that enhance thermal safety')."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, marine archaeologists can now reconstruct detailed three-dimensional models of ancient shipwrecks without disturbing fragile wooden timbers.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Although Phoenician merchant galleys transported wine amphorae across the Mediterranean"
+        },
+        {
+          "id": "b",
+          "text": "By combining autonomous underwater photogrammetry with multibeam sonar scanning"
+        },
+        {
+          "id": "c",
+          "text": "Unless corrosive seawater dissolves iron cannonballs resting on sandy ocean floors"
+        },
+        {
+          "id": "d",
+          "text": "Until scuba diving regulators allowed researchers to explore shallow coastal reefs"
+        },
+        {
+          "id": "e",
+          "text": "Whereas radiocarbon dating estimates the age of preserved cedar hull planks"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Deniz arkeologlarının kırılgan ahşap kalaslara zarar vermeden antik gemi enkazlarının ayrıntılı üç boyutlu modellerini yeniden oluşturabilmesinin yöntemi, otonom su altı fotogrametrisini çok ışınlı sonar taramasıyla birleştirmektir ('By combining autonomous underwater photogrammetry with multibeam sonar scanning')."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Because tropical peatlands store vast amounts of waterlogged organic carbon accumulated over thousands of years, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "monsoon rainfall replenishes seasonal floodplains across Southeast Asian river deltas"
+        },
+        {
+          "id": "b",
+          "text": "mangrove roots stabilize muddy tropical coastlines against destructive storm surges"
+        },
+        {
+          "id": "c",
+          "text": "epiphytic orchids grow harmlessly on the upper branches of rainforest canopy trees"
+        },
+        {
+          "id": "d",
+          "text": "bauxite mining extracts aluminum ore from weathered tropical laterite soils"
+        },
+        {
+          "id": "e",
+          "text": "draining them for plantation agriculture triggers massive carbon dioxide emissions and persistent subterranean fires"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Tropikal turbalıkların binlerce yıl boyunca birikmiş muazzam miktarda suya doygun organik karbon depolamasının sonucu, bunların plantasyon tarımı için kurutulmasının devasa karbondioksit emisyonlarını ve inatçı yer altı yangınlarını tetiklemesidir ('draining them for plantation agriculture triggers massive carbon dioxide emissions and persistent subterranean fires')."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Astronomers suspect that many rocky exoplanets orbiting close to red dwarf stars may be stripped of their atmospheres ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "even if liquid water oceans formed beneath dense blankets of volcanic carbon dioxide"
+        },
+        {
+          "id": "b",
+          "text": "so that transit photometry can measure slight dips in stellar brightness"
+        },
+        {
+          "id": "c",
+          "text": "whereas gas giants like Jupiter retain thick envelopes of hydrogen and helium"
+        },
+        {
+          "id": "d",
+          "text": "because young red dwarfs emit intense X-ray and ultraviolet flares during their first billion years"
+        },
+        {
+          "id": "e",
+          "text": "until the James Webb Space Telescope analyzed infrared transmission spectra"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Astronomların kırmızı cüce yıldızların yakınında dönen birçok kayalık ötegezegenin atmosferlerinden sıyrılmış olabileceğinden şüphelenmesinin nedeni, genç kırmızı cücelerin ilk milyar yıllarında yoğun X-ışını ve morötesi parlamalar yaymasıdır ('because young red dwarfs emit intense X-ray and ultraviolet flares during their first billion years')."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, behavioral economists have demonstrated that people systematically overweight immediate rewards relative to larger future benefits.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Contrary to classical economic models assuming perfectly rational long-term decision-making"
+        },
+        {
+          "id": "b",
+          "text": "Whereby automated payroll deductions enroll employees in workplace pension plans"
+        },
+        {
+          "id": "c",
+          "text": "Before central banks introduced inflation-targeting monetary frameworks in the 1990s"
+        },
+        {
+          "id": "d",
+          "text": "Because compound interest accelerates retirement savings invested early in a worker's career"
+        },
+        {
+          "id": "e",
+          "text": "Unless sovereign bond yields reflect market expectations of future interest rate hikes"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Mükemmel rasyonel uzun vadeli karar almayı varsayan klasik ekonomi modellerinin aksine ('Contrary to classical economic models assuming perfectly rational long-term decision-making'), davranışsal iktisatçıların insanların anlık ödüllere gelecekteki daha büyük faydalara kıyasla sistematik olarak daha fazla ağırlık verdiğini göstermesi doğru seçenektir."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Conservation geneticists sequence the genomes of isolated island wildlife populations ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "until Charles Darwin observed distinct beak morphologies among Galápagos finches"
+        },
+        {
+          "id": "b",
+          "text": "so that they can detect dangerous levels of inbreeding and guide targeted genetic rescue programs"
+        },
+        {
+          "id": "c",
+          "text": "unless invasive rats and feral cats eradicate ground-nesting seabird colonies"
+        },
+        {
+          "id": "d",
+          "text": "although flightless island birds evolved in the absence of terrestrial mammalian predators"
+        },
+        {
+          "id": "e",
+          "text": "whereas volcanic archipelagos emerge gradually over stationary mantle hotspots"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Koruma genetikçilerinin izole ada yaban hayatı popülasyonlarının genomlarını dizilemesinin amacı, tehlikeli düzeydeki akraba içi üremeyi tespit edebilmek ve hedefe yönelik genetik kurtarma programlarına rehberlik etmektir ('so that they can detect dangerous levels of inbreeding and guide targeted genetic rescue programs')."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "The transition from foraging to sedentary farming did not immediately improve human health; ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "similarly, hunter-gatherers crafted microlithic flint blades mounted in wooden hafts"
+        },
+        {
+          "id": "b",
+          "text": "consequently, domesticated cattle provided both draft power and dairy products"
+        },
+        {
+          "id": "c",
+          "text": "therefore, Neolithic potters decorated ceramic vessels with geometric ochre motifs"
+        },
+        {
+          "id": "d",
+          "text": "meanwhile, wild emmer wheat grew abundantly across the foothills of the Zagros Mountains"
+        },
+        {
+          "id": "e",
+          "text": "on the contrary, skeletal remains from early agricultural villages reveal higher rates of nutritional deficiencies and infectious disease"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Toplayıcılıktan yerleşik tarıma geçişin insan sağlığını hemen iyileştirmediğini belirten cümleyi, tam tersine erken tarım köylerinden elde edilen iskelet kalıntılarının daha yüksek beslenme yetersizliği ve bulaşıcı hastalık oranları ortaya koyduğunu ifade eden 'on the contrary, skeletal remains from early agricultural villages reveal higher rates of nutritional deficiencies and infectious disease' tamamlar."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, it was only after the invention of the Haber-Bosch catalytic process in the early twentieth century that synthetic ammonia fertilizers enabled global food production to surge.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because atmospheric nitrogen gas consists of two atoms joined by an exceptionally strong triple bond"
+        },
+        {
+          "id": "b",
+          "text": "Since excessive nitrogen runoff causes oxygen-depleted dead zones in coastal seas"
+        },
+        {
+          "id": "c",
+          "text": "If leguminous crops harbor symbiotic Rhizobium bacteria inside specialized root nodules"
+        },
+        {
+          "id": "d",
+          "text": "Although farmers had long enriched depleted soils with manure, clover rotations, and imported guano"
+        },
+        {
+          "id": "e",
+          "text": "Once high-pressure steel reactors synthesized ammonia from atmospheric nitrogen and hydrogen"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Çiftçilerin tükenmiş toprakları uzun süre gübre, yonca nöbeti ve ithal guano ile zenginleştirmesine rağmen sentetik amonyak gübrelerinin küresel gıda üretimini hızla artırmasının ancak 20. yüzyılın başlarında Haber-Bosch katalitik sürecinin icadından sonra mümkün olduğunu belirten 'Although farmers had long enriched depleted soils with manure, clover rotations, and imported guano' doğru seçenektir."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Deep-ocean trenches harbor unique piezophilic microorganisms capable of surviving crushing hydrostatic pressures ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "whereas sunlit surface waters support dense blooms of photosynthetic phytoplankton"
+        },
+        {
+          "id": "b",
+          "text": "because specialized unsaturated fatty acids keep their cell membranes fluid under extreme compression"
+        },
+        {
+          "id": "c",
+          "text": "so that bathypelagic fish can locate bioluminescent prey in total darkness"
+        },
+        {
+          "id": "d",
+          "text": "even though continental shelves slope gently downward from coastal beaches"
+        },
+        {
+          "id": "e",
+          "text": "until submersible vehicles collected sediment cores from the Mariana Trench"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Derin okyanus hendeklerinin ezici hidrostatik basınçlara dayanabilen benzersiz basınçsever mikroorganizmalara ev sahipliği yapmasının nedeni, özelleşmiş doymamış yağ asitlerinin aşırı sıkışma altında hücre zarlarını akışkan tutmasıdır ('because specialized unsaturated fatty acids keep their cell membranes fluid under extreme compression')."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "CRISPR-Cas9 genome editing allows molecular biologists to modify targeted DNA sequences with unprecedented speed and accuracy, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "as though restriction enzymes had never been used to cut plasmid DNA in vitro"
+        },
+        {
+          "id": "b",
+          "text": "yet unintended off-target mutations remain a critical safety hurdle for clinical therapies"
+        },
+        {
+          "id": "c",
+          "text": "whereby engineered crops acquire resistance to fungal blights and prolonged drought"
+        },
+        {
+          "id": "d",
+          "text": "although bacteria originally evolved CRISPR arrays as an adaptive immune defense against bacteriophages"
+        },
+        {
+          "id": "e",
+          "text": "unless guide RNA molecules bind complementarily to matching genomic target sites"
+        }
+      ],
+      "correct": "b",
+      "explanation": "CRISPR-Cas9 genom düzenlemesinin moleküler biyologların hedeflenen DNA dizilerini eşi görülmemiş bir hız ve doğrulukla değiştirmesine olanak tanımasına rağmen ('yet'), istenmeyen hedef dışı mutasyonların klinik tedaviler için kritik bir güvenlik engeli olmaya devam ettiğini belirten 'yet unintended off-target mutations remain a critical safety hurdle for clinical therapies' anlamı tamamlar."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Although artificial intelligence algorithms can now detect subtle anomalies in medical scans faster than human radiologists, clinical oversight remains indispensable to preventing diagnostic errors.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yapay zekâ algoritmaları artık tıbbi taramalardaki ince anormallikleri insan radyologlardan daha hızlı tespit edebilse de tanı hatalarını önlemek için klinik gözetim vazgeçilmezliğini korumaktadır."
+        },
+        {
+          "id": "b",
+          "text": "Tıbbi taramalardaki küçük anormallikleri insan radyologlardan daha hızlı saptayan yapay zekâ algoritmaları, tanı hatalarını önlemede klinik gözetimin yerini almaya başlamıştır."
+        },
+        {
+          "id": "c",
+          "text": "İnsan radyologlardan daha hızlı çalışan yapay zekâ algoritmaları tıbbi taramalardaki anormallikleri tespit etse bile klinik gözetim olmadan hiçbir tanı geçerli sayılmamaktadır."
+        },
+        {
+          "id": "d",
+          "text": "Klinik gözetim tanı hatalarını önlemek için vazgeçilmez olsa da yapay zekâ algoritmaları tıbbi taramalardaki anormallikleri insan radyologlar kadar hızlı tespit edememektedir."
+        },
+        {
+          "id": "e",
+          "text": "Yapay zekâ algoritmalarının tıbbi taramalardaki ince anormallikleri insan radyologlardan daha hızlı bulmasına rağmen tanı hataları yalnızca klinik gözetim artırıldığında azalmaktadır."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Although artificial intelligence algorithms can now detect subtle anomalies in medical scans faster than human radiologists' ('Yapay zekâ algoritmaları artık tıbbi taramalardaki ince anormallikleri insan radyologlardan daha hızlı tespit edebilse de') ve 'clinical oversight remains indispensable to preventing diagnostic errors' ('tanı hatalarını önlemek için klinik gözetim vazgeçilmezliğini korumaktadır') yapıları eksiksiz olarak ilk seçenekte karşılanmaktadır."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Satellite observations show that tropical deforestation not only releases stored carbon into the atmosphere, but also disrupts regional rainfall patterns essential for agriculture.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uydu gözlemlerine göre tropikal ormansızlaşma, tarım için gerekli bölgesel yağış desenlerini bozmanın yanı sıra atmosferdeki karbonun ormanlarda depolanmasını da engellemektedir."
+        },
+        {
+          "id": "b",
+          "text": "Depolanmış karbonu atmosfere salan tropikal ormansızlaşma, uydu gözlemlerinin de doğruladığı üzere bölgesel yağış desenlerinden çok tarımsal verimliliği etkilemektedir."
+        },
+        {
+          "id": "c",
+          "text": "Uydu gözlemleri, tropikal ormansızlaşmanın yalnızca depolanmış karbonu atmosfere salmakla kalmayıp aynı zamanda tarım için hayati önem taşıyan bölgesel yağış desenlerini de bozduğunu göstermektedir."
+        },
+        {
+          "id": "d",
+          "text": "Uydu gözlemleri, tarım için hayati önem taşıyan bölgesel yağış desenlerinin tropikal ormansızlaşma ve atmosfere salınan karbon nedeniyle tamamen ortadan kalktığını göstermektedir."
+        },
+        {
+          "id": "e",
+          "text": "Tropikal ormansızlaşmanın depolanmış karbonu atmosfere saldığını ortaya koyan uydu gözlemleri, tarım için önemli olan bölgesel yağış desenlerinin de hızla değiştiğini kanıtlamaktadır."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Satellite observations show that...' ('Uydu gözlemleri ... göstermektedir') ve 'not only releases stored carbon into the atmosphere, but also disrupts regional rainfall patterns essential for agriculture' ('yalnızca depolanmış karbonu atmosfere salmakla kalmayıp aynı zamanda tarım için hayati önem taşıyan bölgesel yağış desenlerini de bozduğunu') ifadeleri tam olarak ilk seçenekte yer almaktadır."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Had ancient mariners not mastered celestial navigation and seasonal monsoon wind patterns, regular maritime trade across the Indian Ocean would have been virtually impossible.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hint Okyanusu boyunca düzenli deniz ticaretinin mümkün olması için antik denizcilerin önce göksel navigasyonda, ardından muson rüzgârlarında ustalaşmaları gerekmiştir."
+        },
+        {
+          "id": "b",
+          "text": "Antik denizcilerin göksel navigasyonu ve mevsimsel muson rüzgârlarını öğrenmeleri sayesinde Hint Okyanusu'ndaki deniz ticareti düzenli hale gelmiştir."
+        },
+        {
+          "id": "c",
+          "text": "Antik denizciler göksel navigasyonda ustalaşmış olsalar da mevsimsel muson rüzgârları olmasaydı Hint Okyanusu'nda düzenli ticaret yürütülemezdi."
+        },
+        {
+          "id": "d",
+          "text": "Göksel navigasyon ve mevsimsel muson rüzgârları hakkında bilgi sahibi olmasalardı bile antik denizciler Hint Okyanusu'nda düzenli ticaret yapabilirlerdi."
+        },
+        {
+          "id": "e",
+          "text": "Antik denizciler göksel navigasyonda ve mevsimsel muson rüzgârı desenlerinde ustalaşmamış olsalardı, Hint Okyanusu boyunca düzenli deniz ticareti neredeyse imkânsız olurdu."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Devrik Type 3 koşul cümlesi 'Had ancient mariners not mastered...' ('Antik denizciler ... ustalaşmamış olsalardı') ve ana cümle 'would have been virtually impossible' ('neredeyse imkânsız olurdu') birebir olarak ilk seçenekte karşılanmaktadır."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Antibiyotik direncinin küresel ölçekte yayılmasını yavaşlatmak için sağlık otoriteleri hem gereksiz reçete yazımını kısıtlamalı hem de yeni antimikrobiyal ilaçların geliştirilmesini teşvik etmelidir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Health authorities are restricting unnecessary prescribing so that the development of new antimicrobial drugs can slow the global spread of antibiotic resistance."
+        },
+        {
+          "id": "b",
+          "text": "Unless health authorities incentivize the development of new antimicrobial drugs, restricting unnecessary prescribing alone will not slow antibiotic resistance."
+        },
+        {
+          "id": "c",
+          "text": "Because antibiotic resistance is spreading globally, health authorities have both restricted unnecessary prescriptions and developed new antimicrobial drugs."
+        },
+        {
+          "id": "d",
+          "text": "To slow the global spread of antibiotic resistance, health authorities must both restrict unnecessary prescribing and incentivize the development of new antimicrobial drugs."
+        },
+        {
+          "id": "e",
+          "text": "By restricting unnecessary prescribing rather than developing new antimicrobial drugs, health authorities hope to slow the global spread of antibiotic resistance."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Türkçe cümledeki 'Antibiyotik direncinin küresel ölçekte yayılmasını yavaşlatmak için' ('To slow the global spread of antibiotic resistance') amaç yan cümlesi ve 'hem ... kısıtlamalı hem de ... teşvik etmelidir' ('must both restrict ... and incentivize ...') yapısı tam olarak ilk seçenekte yer almaktadır."
+    },
+    {
+      "position": 41,
+      "category": "reading",
+      "group": "r1",
+      "passage": "In 1869, Russian chemist Dmitri Mendeleev published the first widely recognized periodic table of the elements, arranging the sixty-three elements then known in order of increasing atomic weight while grouping those with similar chemical properties into vertical columns. What distinguished Mendeleev's table from earlier classification attempts was his bold decision to leave blank spaces wherever strict adherence to chemical periodicity required skipping an atomic weight slot. Rather than assuming the element list was complete, Mendeleev predicted that these gaps corresponded to undiscovered elements and specified their expected atomic masses, densities, and oxide formulas in remarkable detail. Within fifteen years, the discoveries of gallium in 1875, scandium in 1879, and germanium in 1886—each matching Mendeleev's quantitative forecasts with uncanny precision—transformed the periodic table from a tentative organizational chart into a foundational predictive law of chemistry. Subsequent discoveries of noble gases and Henry Moseley's 1913 demonstration that elements should be ordered by atomic number rather than atomic weight refined the framework into the modern periodic system used today.",
+      "question_text": "What made Dmitri Mendeleev's 1869 periodic table superior to previous attempts at classifying chemical elements?",
+      "options": [
+        {
+          "id": "a",
+          "text": "He arranged all elements strictly according to their nuclear proton counts rather than atomic weights."
+        },
+        {
+          "id": "b",
+          "text": "He intentionally left gaps for undiscovered elements and accurately predicted their physical and chemical properties."
+        },
+        {
+          "id": "c",
+          "text": "He synthesized gallium and germanium in his own laboratory to prove his organizational chart."
+        },
+        {
+          "id": "d",
+          "text": "He organized the elements alphabetically by their Latin names to simplify classroom instruction."
+        },
+        {
+          "id": "e",
+          "text": "He excluded metallic elements so that nonmetals could be grouped by boiling points."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'What distinguished Mendeleev's table from earlier classification attempts was his bold decision to leave blank spaces... Mendeleev predicted that these gaps corresponded to undiscovered elements and specified their expected atomic masses, densities, and oxide formulas' cümlesi, keşfedilmemiş elementler için boşluk bırakıp özelliklerini tahmin etmesinin tablosunu öncekilerden ayırdığını belirtmektedir."
+    },
+    {
+      "position": 42,
+      "category": "reading",
+      "group": "r1",
+      "passage": "In 1869, Russian chemist Dmitri Mendeleev published the first widely recognized periodic table of the elements, arranging the sixty-three elements then known in order of increasing atomic weight while grouping those with similar chemical properties into vertical columns. What distinguished Mendeleev's table from earlier classification attempts was his bold decision to leave blank spaces wherever strict adherence to chemical periodicity required skipping an atomic weight slot. Rather than assuming the element list was complete, Mendeleev predicted that these gaps corresponded to undiscovered elements and specified their expected atomic masses, densities, and oxide formulas in remarkable detail. Within fifteen years, the discoveries of gallium in 1875, scandium in 1879, and germanium in 1886—each matching Mendeleev's quantitative forecasts with uncanny precision—transformed the periodic table from a tentative organizational chart into a foundational predictive law of chemistry. Subsequent discoveries of noble gases and Henry Moseley's 1913 demonstration that elements should be ordered by atomic number rather than atomic weight refined the framework into the modern periodic system used today.",
+      "question_text": "How did the discoveries of gallium, scandium, and germanium affect the scientific reception of Mendeleev's periodic table?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They forced chemists to abandon vertical columns in favor of circular spiral diagrams."
+        },
+        {
+          "id": "b",
+          "text": "They showed that Mendeleev had underestimated the number of noble gases in Earth's atmosphere."
+        },
+        {
+          "id": "c",
+          "text": "They proved that atomic weight had no relationship whatsoever to chemical reactivity."
+        },
+        {
+          "id": "d",
+          "text": "Their close match to Mendeleev's predictions validated the table as a reliable predictive law of chemistry."
+        },
+        {
+          "id": "e",
+          "text": "They revealed that elements could transmute spontaneously into lighter elements under normal pressure."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki 'each matching Mendeleev's quantitative forecasts with uncanny precision—transformed the periodic table from a tentative organizational chart into a foundational predictive law of chemistry' ifadesi, bu elementlerin Mendeleev'in öngörüleriyle örtüşmesinin tabloyu kimyanın temel bir öngörü yasasına dönüştürdüğünü açıklamaktadır."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "In 1869, Russian chemist Dmitri Mendeleev published the first widely recognized periodic table of the elements, arranging the sixty-three elements then known in order of increasing atomic weight while grouping those with similar chemical properties into vertical columns. What distinguished Mendeleev's table from earlier classification attempts was his bold decision to leave blank spaces wherever strict adherence to chemical periodicity required skipping an atomic weight slot. Rather than assuming the element list was complete, Mendeleev predicted that these gaps corresponded to undiscovered elements and specified their expected atomic masses, densities, and oxide formulas in remarkable detail. Within fifteen years, the discoveries of gallium in 1875, scandium in 1879, and germanium in 1886—each matching Mendeleev's quantitative forecasts with uncanny precision—transformed the periodic table from a tentative organizational chart into a foundational predictive law of chemistry. Subsequent discoveries of noble gases and Henry Moseley's 1913 demonstration that elements should be ordered by atomic number rather than atomic weight refined the framework into the modern periodic system used today.",
+      "question_text": "What contribution did Henry Moseley make to the periodic system in 1913?",
+      "options": [
+        {
+          "id": "a",
+          "text": "He proposed leaving empty rows between transition metals and halogens."
+        },
+        {
+          "id": "b",
+          "text": "He demonstrated that noble gases form stable compounds with all alkali metals."
+        },
+        {
+          "id": "c",
+          "text": "He showed that ordering elements by atomic number rather than atomic weight resolved remaining anomalies."
+        },
+        {
+          "id": "d",
+          "text": "He isolated the first radioactive actinide elements from pitchblende ore."
+        },
+        {
+          "id": "e",
+          "text": "He replaced chemical symbols with numerical codes representing electron orbitals."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metnin son cümlesindeki 'Henry Moseley's 1913 demonstration that elements should be ordered by atomic number rather than atomic weight refined the framework into the modern periodic system' ifadesi, elementlerin atom ağırlığı yerine atom numarasına göre sıralanması gerektiğini ortaya koyduğunu belirtmektedir."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "In 1869, Russian chemist Dmitri Mendeleev published the first widely recognized periodic table of the elements, arranging the sixty-three elements then known in order of increasing atomic weight while grouping those with similar chemical properties into vertical columns. What distinguished Mendeleev's table from earlier classification attempts was his bold decision to leave blank spaces wherever strict adherence to chemical periodicity required skipping an atomic weight slot. Rather than assuming the element list was complete, Mendeleev predicted that these gaps corresponded to undiscovered elements and specified their expected atomic masses, densities, and oxide formulas in remarkable detail. Within fifteen years, the discoveries of gallium in 1875, scandium in 1879, and germanium in 1886—each matching Mendeleev's quantitative forecasts with uncanny precision—transformed the periodic table from a tentative organizational chart into a foundational predictive law of chemistry. Subsequent discoveries of noble gases and Henry Moseley's 1913 demonstration that elements should be ordered by atomic number rather than atomic weight refined the framework into the modern periodic system used today.",
+      "question_text": "According to the passage, how many chemical elements were known when Mendeleev published his first periodic table?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fifteen"
+        },
+        {
+          "id": "b",
+          "text": "Eighty-six"
+        },
+        {
+          "id": "c",
+          "text": "Sixty-three"
+        },
+        {
+          "id": "d",
+          "text": "One hundred and thirteen"
+        },
+        {
+          "id": "e",
+          "text": "Seventy-five"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metnin ilk cümlesinde 'arranging the sixty-three elements then known' ifadesiyle o dönemde bilinen altmış üç elementin sıralandığı belirtilmektedir."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "In 1869, Russian chemist Dmitri Mendeleev published the first widely recognized periodic table of the elements, arranging the sixty-three elements then known in order of increasing atomic weight while grouping those with similar chemical properties into vertical columns. What distinguished Mendeleev's table from earlier classification attempts was his bold decision to leave blank spaces wherever strict adherence to chemical periodicity required skipping an atomic weight slot. Rather than assuming the element list was complete, Mendeleev predicted that these gaps corresponded to undiscovered elements and specified their expected atomic masses, densities, and oxide formulas in remarkable detail. Within fifteen years, the discoveries of gallium in 1875, scandium in 1879, and germanium in 1886—each matching Mendeleev's quantitative forecasts with uncanny precision—transformed the periodic table from a tentative organizational chart into a foundational predictive law of chemistry. Subsequent discoveries of noble gases and Henry Moseley's 1913 demonstration that elements should be ordered by atomic number rather than atomic weight refined the framework into the modern periodic system used today.",
+      "question_text": "What is the main subject of the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "How Dmitri Mendeleev's periodic table predicted undiscovered elements and evolved into the modern periodic system"
+        },
+        {
+          "id": "b",
+          "text": "Biographical rivalries among Russian and Western European chemists in the 1870s"
+        },
+        {
+          "id": "c",
+          "text": "Laboratory methods for measuring the oxide formulas of newly synthesized alloys"
+        },
+        {
+          "id": "d",
+          "text": "The industrial mining techniques used to extract rare-earth metals during the nineteenth century"
+        },
+        {
+          "id": "e",
+          "text": "Why noble gases remained undetectable until cryogenic distillation was invented"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin, Dmitri Mendeleev'in periyodik tablosunun keşfedilmemiş elementleri nasıl öngördüğünü, doğrulandığını ve Henry Moseley'in katkısıyla modern periyodik sisteme nasıl dönüştüğünü ele almaktadır."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r2",
+      "passage": "In arid regions of the American Southwest, giant saguaro cacti tower up to twelve meters above the Sonoran Desert floor, surviving decades of scorching heat and prolonged drought through remarkable physiological adaptations. Unlike leafy trees that lose vast amounts of water through open daytime stomata, saguaros perform Crassulacean Acid Metabolism (CAM) photosynthesis: they open their microscopic pores only during cool desert nights to absorb carbon dioxide, storing it chemically as malic acid until sunrise fuels photosynthetic sugar production behind tightly sealed pores. Following rare monsoon downpours, accordion-like pleats along the cactus's ribbed stem expand dramatically, allowing a single mature saguaro to absorb and store up to three thousand liters of water in spongy internal parenchyma tissue. Beyond conserving moisture, mature saguaros serve as vital ecological hubs—known as 'nurse plants' and nesting towers—providing shaded microhabitats for young desert seedlings, pollen and nectar for migrating bats and moths, and insulated nesting cavities carved by Gila woodpeckers and gilded flickers.",
+      "question_text": "How does CAM photosynthesis help saguaro cacti conserve water in the Sonoran Desert?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It enables the plant to absorb water vapor directly from midday desert winds through waxy spines."
+        },
+        {
+          "id": "b",
+          "text": "It allows the cactus to take in carbon dioxide at night when temperatures are cooler and keep its pores shut during the hot day."
+        },
+        {
+          "id": "c",
+          "text": "It sheds the outer green skin of the stem during summer heatwaves to prevent evaporation."
+        },
+        {
+          "id": "d",
+          "text": "It eliminates the need for sunlight by generating metabolic energy from underground minerals."
+        },
+        {
+          "id": "e",
+          "text": "It converts stored sugar into liquid water whenever soil moisture drops below five percent."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'they open their microscopic pores only during cool desert nights to absorb carbon dioxide, storing it chemically as malic acid until sunrise fuels photosynthetic sugar production behind tightly sealed pores' cümlesi, gözeneklerin yalnızca serin gecelerde açılıp sıcak gündüz saatlerinde kapalı tutularak su kaybının önlendiğini açıklamaktadır."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r2",
+      "passage": "In arid regions of the American Southwest, giant saguaro cacti tower up to twelve meters above the Sonoran Desert floor, surviving decades of scorching heat and prolonged drought through remarkable physiological adaptations. Unlike leafy trees that lose vast amounts of water through open daytime stomata, saguaros perform Crassulacean Acid Metabolism (CAM) photosynthesis: they open their microscopic pores only during cool desert nights to absorb carbon dioxide, storing it chemically as malic acid until sunrise fuels photosynthetic sugar production behind tightly sealed pores. Following rare monsoon downpours, accordion-like pleats along the cactus's ribbed stem expand dramatically, allowing a single mature saguaro to absorb and store up to three thousand liters of water in spongy internal parenchyma tissue. Beyond conserving moisture, mature saguaros serve as vital ecological hubs—known as 'nurse plants' and nesting towers—providing shaded microhabitats for young desert seedlings, pollen and nectar for migrating bats and moths, and insulated nesting cavities carved by Gila woodpeckers and gilded flickers.",
+      "question_text": "What is the function of the accordion-like pleats along a saguaro cactus's ribbed stem?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They vibrate in desert breezes to disperse airborne seeds across sand dunes."
+        },
+        {
+          "id": "b",
+          "text": "They expand outward after heavy rains so the plant can store thousands of liters of water internally."
+        },
+        {
+          "id": "c",
+          "text": "They reflect ultraviolet radiation away from delicate flower buds at the crown."
+        },
+        {
+          "id": "d",
+          "text": "They channel morning dew downward into deep taproots beneath rocky subsoil."
+        },
+        {
+          "id": "e",
+          "text": "They deter grazing desert tortoises from chewing on the lower trunk."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'accordion-like pleats along the cactus's ribbed stem expand dramatically, allowing a single mature saguaro to absorb and store up to three thousand liters of water' cümlesi, akordeon benzeri kıvrımların yağmur sonrası genişleyerek binlerce litre su depolamayı sağladığını belirtmektedir."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "In arid regions of the American Southwest, giant saguaro cacti tower up to twelve meters above the Sonoran Desert floor, surviving decades of scorching heat and prolonged drought through remarkable physiological adaptations. Unlike leafy trees that lose vast amounts of water through open daytime stomata, saguaros perform Crassulacean Acid Metabolism (CAM) photosynthesis: they open their microscopic pores only during cool desert nights to absorb carbon dioxide, storing it chemically as malic acid until sunrise fuels photosynthetic sugar production behind tightly sealed pores. Following rare monsoon downpours, accordion-like pleats along the cactus's ribbed stem expand dramatically, allowing a single mature saguaro to absorb and store up to three thousand liters of water in spongy internal parenchyma tissue. Beyond conserving moisture, mature saguaros serve as vital ecological hubs—known as 'nurse plants' and nesting towers—providing shaded microhabitats for young desert seedlings, pollen and nectar for migrating bats and moths, and insulated nesting cavities carved by Gila woodpeckers and gilded flickers.",
+      "question_text": "Which of the following ecological roles do mature saguaro cacti play in their desert habitat?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They purify saline groundwater aquifers by filtering dissolved salts through their roots."
+        },
+        {
+          "id": "b",
+          "text": "They fix atmospheric nitrogen into sandy soils, enabling non-native grasses to dominate."
+        },
+        {
+          "id": "c",
+          "text": "They serve as the primary winter food source for migratory herds of mule deer."
+        },
+        {
+          "id": "d",
+          "text": "They prevent flash floods by forming dense, impenetrable thickets across dry riverbeds."
+        },
+        {
+          "id": "e",
+          "text": "They shelter young seedlings in their shade while supplying nectar and nesting cavities for desert animals."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metnin son cümlesi, olgun saguaro kaktüslerinin genç fideler için gölgeli mikro habitatlar, yarasalar ve güveler için polen ve nektar, ağaçkakanlar için ise yalıtımlı yuva oyukları sağladığını belirtmektedir."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "In arid regions of the American Southwest, giant saguaro cacti tower up to twelve meters above the Sonoran Desert floor, surviving decades of scorching heat and prolonged drought through remarkable physiological adaptations. Unlike leafy trees that lose vast amounts of water through open daytime stomata, saguaros perform Crassulacean Acid Metabolism (CAM) photosynthesis: they open their microscopic pores only during cool desert nights to absorb carbon dioxide, storing it chemically as malic acid until sunrise fuels photosynthetic sugar production behind tightly sealed pores. Following rare monsoon downpours, accordion-like pleats along the cactus's ribbed stem expand dramatically, allowing a single mature saguaro to absorb and store up to three thousand liters of water in spongy internal parenchyma tissue. Beyond conserving moisture, mature saguaros serve as vital ecological hubs—known as 'nurse plants' and nesting towers—providing shaded microhabitats for young desert seedlings, pollen and nectar for migrating bats and moths, and insulated nesting cavities carved by Gila woodpeckers and gilded flickers.",
+      "question_text": "What happens to the carbon dioxide that a saguaro absorbs during the night?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It is transferred through underground fungal networks to neighboring desert shrubs."
+        },
+        {
+          "id": "b",
+          "text": "It is immediately released back into the atmosphere through root respiration."
+        },
+        {
+          "id": "c",
+          "text": "It dissolves into stored rainwater to form protective acidic sap against insects."
+        },
+        {
+          "id": "d",
+          "text": "It is converted into woody lignin fibers that reinforce the outer ribs."
+        },
+        {
+          "id": "e",
+          "text": "It is stored chemically as malic acid until daylight enables photosynthesis to proceed."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki 'storing it chemically as malic acid until sunrise fuels photosynthetic sugar production' ifadesi, gece emilen karbondioksitin gün doğumuna kadar malik asit olarak kimyasal biçimde depolandığını göstermektedir."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "In arid regions of the American Southwest, giant saguaro cacti tower up to twelve meters above the Sonoran Desert floor, surviving decades of scorching heat and prolonged drought through remarkable physiological adaptations. Unlike leafy trees that lose vast amounts of water through open daytime stomata, saguaros perform Crassulacean Acid Metabolism (CAM) photosynthesis: they open their microscopic pores only during cool desert nights to absorb carbon dioxide, storing it chemically as malic acid until sunrise fuels photosynthetic sugar production behind tightly sealed pores. Following rare monsoon downpours, accordion-like pleats along the cactus's ribbed stem expand dramatically, allowing a single mature saguaro to absorb and store up to three thousand liters of water in spongy internal parenchyma tissue. Beyond conserving moisture, mature saguaros serve as vital ecological hubs—known as 'nurse plants' and nesting towers—providing shaded microhabitats for young desert seedlings, pollen and nectar for migrating bats and moths, and insulated nesting cavities carved by Gila woodpeckers and gilded flickers.",
+      "question_text": "The passage is primarily concerned with ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "the seasonal migration routes of nectar-feeding bats across North America"
+        },
+        {
+          "id": "b",
+          "text": "the water-conserving adaptations and ecological importance of giant saguaro cacti"
+        },
+        {
+          "id": "c",
+          "text": "how monsoon weather systems form over the Gulf of California each summer"
+        },
+        {
+          "id": "d",
+          "text": "anatomical differences between tree-dwelling woodpeckers and ground-nesting birds"
+        },
+        {
+          "id": "e",
+          "text": "conservation laws protecting Sonoran Desert national parks from urban sprawl"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metnin ana konusu, dev saguaro kaktüslerinin kuraklığa karşı geliştirdiği su koruma uyarlamaları ve çöl ekosistemindeki hayati rolüdür."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r3",
+      "passage": "During the seventeenth century, European natural philosophers fiercely debated the nature of light: Isaac Newton championed a corpuscular theory proposing that light consists of tiny, fast-moving particles, whereas Dutch physicist Christiaan Huygens argued that light propagates as longitudinal waves through an invisible medium. For over a century, Newton's immense scientific authority kept the particle model dominant, particularly because everyday experience showed light casting sharp shadows rather than bending noticeably around corners like sound waves. That consensus shattered in 1801 when English polymath Thomas Young performed his famous double-slit experiment. By shining coherent sunlight through two closely spaced narrow slits onto a distant screen, Young observed alternating bright and dark bands—an interference pattern produced when overlapping waves reinforce or cancel one another out, which simple streams of particles could not explain. Subsequent theoretical work by James Clerk Maxwell unified electricity, magnetism, and optics by showing that light is a transverse electromagnetic wave, though Albert Einstein's 1905 explanation of the photoelectric effect eventually revealed that light exhibits both wave-like and particle-like properties.",
+      "question_text": "Why did Isaac Newton's particle theory of light remain widely accepted throughout the eighteenth century?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Christiaan Huygens retracted his wave hypothesis after failing to measure the speed of light."
+        },
+        {
+          "id": "b",
+          "text": "Telescopes could directly image individual light corpuscles reflecting off polished mirrors."
+        },
+        {
+          "id": "c",
+          "text": "Maxwell's electromagnetic equations initially ruled out the existence of transverse waves."
+        },
+        {
+          "id": "d",
+          "text": "Newton enjoyed towering prestige, and light appeared to cast sharp shadows rather than bending like sound."
+        },
+        {
+          "id": "e",
+          "text": "Early prism experiments had proven that light particles possess measurable gravitational mass."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki 'Newton's immense scientific authority kept the particle model dominant, particularly because everyday experience showed light casting sharp shadows rather than bending noticeably around corners like sound waves' cümlesi, Newton'ın bilimsel otoritesini ve ışığın keskin gölgeler oluşturmasını gerekçe olarak sunmaktadır."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r3",
+      "passage": "During the seventeenth century, European natural philosophers fiercely debated the nature of light: Isaac Newton championed a corpuscular theory proposing that light consists of tiny, fast-moving particles, whereas Dutch physicist Christiaan Huygens argued that light propagates as longitudinal waves through an invisible medium. For over a century, Newton's immense scientific authority kept the particle model dominant, particularly because everyday experience showed light casting sharp shadows rather than bending noticeably around corners like sound waves. That consensus shattered in 1801 when English polymath Thomas Young performed his famous double-slit experiment. By shining coherent sunlight through two closely spaced narrow slits onto a distant screen, Young observed alternating bright and dark bands—an interference pattern produced when overlapping waves reinforce or cancel one another out, which simple streams of particles could not explain. Subsequent theoretical work by James Clerk Maxwell unified electricity, magnetism, and optics by showing that light is a transverse electromagnetic wave, though Albert Einstein's 1905 explanation of the photoelectric effect eventually revealed that light exhibits both wave-like and particle-like properties.",
+      "question_text": "What did Thomas Young observe in his 1801 double-slit experiment?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Complete darkness behind both slits whenever sunlight was passed through polarized lenses"
+        },
+        {
+          "id": "b",
+          "text": "White light splitting into a continuous rainbow spectrum inside a triangular glass prism"
+        },
+        {
+          "id": "c",
+          "text": "A slight deflection of starlight passing near the gravitational field of the Sun"
+        },
+        {
+          "id": "d",
+          "text": "Electrons being ejected from a zinc plate exposed to high-frequency ultraviolet beams"
+        },
+        {
+          "id": "e",
+          "text": "Alternating bright and dark interference fringes on a screen behind two narrow slits"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki 'Young observed alternating bright and dark bands—an interference pattern produced when overlapping waves reinforce or cancel one another out' cümlesi, iki dar yarığın arkasındaki ekranda birbirini izleyen aydınlık ve karanlık girişim bantları gözlemlediğini belirtmektedir."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "During the seventeenth century, European natural philosophers fiercely debated the nature of light: Isaac Newton championed a corpuscular theory proposing that light consists of tiny, fast-moving particles, whereas Dutch physicist Christiaan Huygens argued that light propagates as longitudinal waves through an invisible medium. For over a century, Newton's immense scientific authority kept the particle model dominant, particularly because everyday experience showed light casting sharp shadows rather than bending noticeably around corners like sound waves. That consensus shattered in 1801 when English polymath Thomas Young performed his famous double-slit experiment. By shining coherent sunlight through two closely spaced narrow slits onto a distant screen, Young observed alternating bright and dark bands—an interference pattern produced when overlapping waves reinforce or cancel one another out, which simple streams of particles could not explain. Subsequent theoretical work by James Clerk Maxwell unified electricity, magnetism, and optics by showing that light is a transverse electromagnetic wave, though Albert Einstein's 1905 explanation of the photoelectric effect eventually revealed that light exhibits both wave-like and particle-like properties.",
+      "question_text": "How did James Clerk Maxwell advance the scientific understanding of light?",
+      "options": [
+        {
+          "id": "a",
+          "text": "He proved that light travels faster through dense glass than through empty space."
+        },
+        {
+          "id": "b",
+          "text": "He discovered invisible infrared radiation beyond the red end of the solar spectrum."
+        },
+        {
+          "id": "c",
+          "text": "He invented high-speed rotating mirrors to measure the speed of light in vacuum."
+        },
+        {
+          "id": "d",
+          "text": "He demonstrated theoretically that light is a transverse electromagnetic wave linking electricity and magnetism."
+        },
+        {
+          "id": "e",
+          "text": "He showed that individual photons carry quantized packets of thermal energy."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki 'Subsequent theoretical work by James Clerk Maxwell unified electricity, magnetism, and optics by showing that light is a transverse electromagnetic wave' cümlesi, Maxwell'in ışığın enine bir elektromanyetik dalga olduğunu göstererek elektrik, manyetizma ve optiği birleştirdiğini açıklamaktadır."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "During the seventeenth century, European natural philosophers fiercely debated the nature of light: Isaac Newton championed a corpuscular theory proposing that light consists of tiny, fast-moving particles, whereas Dutch physicist Christiaan Huygens argued that light propagates as longitudinal waves through an invisible medium. For over a century, Newton's immense scientific authority kept the particle model dominant, particularly because everyday experience showed light casting sharp shadows rather than bending noticeably around corners like sound waves. That consensus shattered in 1801 when English polymath Thomas Young performed his famous double-slit experiment. By shining coherent sunlight through two closely spaced narrow slits onto a distant screen, Young observed alternating bright and dark bands—an interference pattern produced when overlapping waves reinforce or cancel one another out, which simple streams of particles could not explain. Subsequent theoretical work by James Clerk Maxwell unified electricity, magnetism, and optics by showing that light is a transverse electromagnetic wave, though Albert Einstein's 1905 explanation of the photoelectric effect eventually revealed that light exhibits both wave-like and particle-like properties.",
+      "question_text": "What twist did Albert Einstein add to the debate over the nature of light in 1905?",
+      "options": [
+        {
+          "id": "a",
+          "text": "He proved that Newton's corpuscular theory was entirely correct at all wavelengths."
+        },
+        {
+          "id": "b",
+          "text": "He disproved Thomas Young's interference pattern as an optical illusion caused by slit edges."
+        },
+        {
+          "id": "c",
+          "text": "His explanation of the photoelectric effect showed that light displays both wave and particle characteristics."
+        },
+        {
+          "id": "d",
+          "text": "He showed that light loses frequency when passing through transparent vacuum tubes."
+        },
+        {
+          "id": "e",
+          "text": "He demonstrated that electromagnetic waves require a rigid luminiferous ether to propagate."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metnin son cümlesindeki 'Albert Einstein's 1905 explanation of the photoelectric effect eventually revealed that light exhibits both wave-like and particle-like properties' ifadesi, ışığın hem dalga hem de parçacık özellikleri sergilediğini ortaya koyduğunu belirtmektedir."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "During the seventeenth century, European natural philosophers fiercely debated the nature of light: Isaac Newton championed a corpuscular theory proposing that light consists of tiny, fast-moving particles, whereas Dutch physicist Christiaan Huygens argued that light propagates as longitudinal waves through an invisible medium. For over a century, Newton's immense scientific authority kept the particle model dominant, particularly because everyday experience showed light casting sharp shadows rather than bending noticeably around corners like sound waves. That consensus shattered in 1801 when English polymath Thomas Young performed his famous double-slit experiment. By shining coherent sunlight through two closely spaced narrow slits onto a distant screen, Young observed alternating bright and dark bands—an interference pattern produced when overlapping waves reinforce or cancel one another out, which simple streams of particles could not explain. Subsequent theoretical work by James Clerk Maxwell unified electricity, magnetism, and optics by showing that light is a transverse electromagnetic wave, though Albert Einstein's 1905 explanation of the photoelectric effect eventually revealed that light exhibits both wave-like and particle-like properties.",
+      "question_text": "What is the main topic of the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Practical industrial applications of the photoelectric effect in modern solar panels"
+        },
+        {
+          "id": "b",
+          "text": "The historical evolution of scientific theories explaining whether light behaves as a particle or a wave"
+        },
+        {
+          "id": "c",
+          "text": "The personal correspondence between Isaac Newton and Christiaan Huygens"
+        },
+        {
+          "id": "d",
+          "text": "How precision optical lenses are manufactured for astronomical observatories"
+        },
+        {
+          "id": "e",
+          "text": "Why sound waves diffract around obstacles more easily than radio waves"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin, ışığın parçacık mı yoksa dalga mı olduğuna dair bilimsel kuramların Newton ve Huygens'ten Young, Maxwell ve Einstein'a uzanan tarihsel gelişimini anlatmaktadır."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r4",
+      "passage": "In cognitive psychology and behavioral neurology, executive functions refer to a suite of top-down mental processes—principally working memory, inhibitory control, and cognitive flexibility—that enable humans to plan ahead, sustain attention, resist impulsive distractions, and adapt to shifting rules. Unlike automatic habits mediated by subcortical basal ganglia circuits, executive control depends heavily on the prefrontal cortex, the evolutionary youngest region of the human brain, which continues maturing into a person's mid-twenties. Because prefrontal neural networks are metabolically demanding and highly sensitive to physiological stress, even moderate sleep deprivation, chronic anxiety, or acute emotional overload can rapidly impair executive performance before affecting routine motor skills. Longitudinal studies tracking children into adulthood have found that early childhood self-regulation predicts academic attainment, financial stability, and physical health more strongly than traditional intelligence quotient scores alone. Crucially, however, executive functions are not fixed traits: structured aerobic exercise, mindfulness training, and progressively challenging cognitive tasks have all been shown to strengthen prefrontal connectivity across the lifespan.",
+      "question_text": "According to the passage, what are the three core components of executive functions?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Reflexive eye movements, balance coordination, and sensory habituation"
+        },
+        {
+          "id": "b",
+          "text": "Auditory perception, emotional empathy, and linguistic fluency"
+        },
+        {
+          "id": "c",
+          "text": "Working memory, inhibitory control, and cognitive flexibility"
+        },
+        {
+          "id": "d",
+          "text": "Visual pattern recognition, numerical estimation, and musical rhythm"
+        },
+        {
+          "id": "e",
+          "text": "Procedural motor habits, long-term episodic recall, and spatial navigation"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metnin ilk cümlesinde yürütücü işlevlerin 'principally working memory, inhibitory control, and cognitive flexibility' (başlıca çalışma belleği, ketleyici kontrol ve bilişsel esneklik) bileşenlerinden oluştuğu açıkça belirtilmektedir."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r4",
+      "passage": "In cognitive psychology and behavioral neurology, executive functions refer to a suite of top-down mental processes—principally working memory, inhibitory control, and cognitive flexibility—that enable humans to plan ahead, sustain attention, resist impulsive distractions, and adapt to shifting rules. Unlike automatic habits mediated by subcortical basal ganglia circuits, executive control depends heavily on the prefrontal cortex, the evolutionary youngest region of the human brain, which continues maturing into a person's mid-twenties. Because prefrontal neural networks are metabolically demanding and highly sensitive to physiological stress, even moderate sleep deprivation, chronic anxiety, or acute emotional overload can rapidly impair executive performance before affecting routine motor skills. Longitudinal studies tracking children into adulthood have found that early childhood self-regulation predicts academic attainment, financial stability, and physical health more strongly than traditional intelligence quotient scores alone. Crucially, however, executive functions are not fixed traits: structured aerobic exercise, mindfulness training, and progressively challenging cognitive tasks have all been shown to strengthen prefrontal connectivity across the lifespan.",
+      "question_text": "Why are executive functions particularly vulnerable to sleep deprivation and chronic stress?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sleep loss accelerates routine motor reflexes at the expense of visual acuity."
+        },
+        {
+          "id": "b",
+          "text": "They are controlled entirely by subcortical basal ganglia that shut down during emotional arousal."
+        },
+        {
+          "id": "c",
+          "text": "They rely on metabolically demanding prefrontal cortex circuits that are highly sensitive to physiological strain."
+        },
+        {
+          "id": "d",
+          "text": "The prefrontal cortex stops forming new synaptic connections immediately after early childhood."
+        },
+        {
+          "id": "e",
+          "text": "Stress hormones permanently destroy sensory receptors in the peripheral nervous system."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metindeki 'Because prefrontal neural networks are metabolically demanding and highly sensitive to physiological stress, even moderate sleep deprivation, chronic anxiety, or acute emotional overload can rapidly impair executive performance' cümlesi, prefrontal sinir ağlarının metabolik açıdan yüksek enerji gerektirdiğini ve fizyolojik strese aşırı duyarlı olduğunu açıklamaktadır."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "In cognitive psychology and behavioral neurology, executive functions refer to a suite of top-down mental processes—principally working memory, inhibitory control, and cognitive flexibility—that enable humans to plan ahead, sustain attention, resist impulsive distractions, and adapt to shifting rules. Unlike automatic habits mediated by subcortical basal ganglia circuits, executive control depends heavily on the prefrontal cortex, the evolutionary youngest region of the human brain, which continues maturing into a person's mid-twenties. Because prefrontal neural networks are metabolically demanding and highly sensitive to physiological stress, even moderate sleep deprivation, chronic anxiety, or acute emotional overload can rapidly impair executive performance before affecting routine motor skills. Longitudinal studies tracking children into adulthood have found that early childhood self-regulation predicts academic attainment, financial stability, and physical health more strongly than traditional intelligence quotient scores alone. Crucially, however, executive functions are not fixed traits: structured aerobic exercise, mindfulness training, and progressively challenging cognitive tasks have all been shown to strengthen prefrontal connectivity across the lifespan.",
+      "question_text": "What have longitudinal studies revealed about childhood self-regulation?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It remains completely unchanged regardless of educational environment or physical activity."
+        },
+        {
+          "id": "b",
+          "text": "It forecasts later academic success, financial stability, and health better than IQ scores alone."
+        },
+        {
+          "id": "c",
+          "text": "It has no measurable impact on adult career outcomes once socioeconomic status is considered."
+        },
+        {
+          "id": "d",
+          "text": "It reaches full neurological maturity before the age of six."
+        },
+        {
+          "id": "e",
+          "text": "It develops faster in children who rely exclusively on habitual routines rather than novel challenges."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'Longitudinal studies tracking children into adulthood have found that early childhood self-regulation predicts academic attainment, financial stability, and physical health more strongly than traditional intelligence quotient scores alone.' cümlesi, erken çocukluk dönemindeki öz düzenlemenin bu alanları tek başına IQ puanlarından daha güçlü yordadığını belirtmektedir."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "In cognitive psychology and behavioral neurology, executive functions refer to a suite of top-down mental processes—principally working memory, inhibitory control, and cognitive flexibility—that enable humans to plan ahead, sustain attention, resist impulsive distractions, and adapt to shifting rules. Unlike automatic habits mediated by subcortical basal ganglia circuits, executive control depends heavily on the prefrontal cortex, the evolutionary youngest region of the human brain, which continues maturing into a person's mid-twenties. Because prefrontal neural networks are metabolically demanding and highly sensitive to physiological stress, even moderate sleep deprivation, chronic anxiety, or acute emotional overload can rapidly impair executive performance before affecting routine motor skills. Longitudinal studies tracking children into adulthood have found that early childhood self-regulation predicts academic attainment, financial stability, and physical health more strongly than traditional intelligence quotient scores alone. Crucially, however, executive functions are not fixed traits: structured aerobic exercise, mindfulness training, and progressively challenging cognitive tasks have all been shown to strengthen prefrontal connectivity across the lifespan.",
+      "question_text": "What does the passage suggest about the trainability of executive functions?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Practicing repetitive automatic habits is the most effective way to expand working memory."
+        },
+        {
+          "id": "b",
+          "text": "Once impaired by stress in adulthood, prefrontal neural pathways can never recover."
+        },
+        {
+          "id": "c",
+          "text": "Only individuals born with unusually large prefrontal cortices benefit from cognitive training."
+        },
+        {
+          "id": "d",
+          "text": "They can only be enhanced through pharmaceutical stimulants prescribed during adolescence."
+        },
+        {
+          "id": "e",
+          "text": "They can be improved throughout life through activities such as aerobic exercise and challenging mental tasks."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metnin son cümlesi olan 'structured aerobic exercise, mindfulness training, and progressively challenging cognitive tasks have all been shown to strengthen prefrontal connectivity across the lifespan' ifadesi, yürütücü işlevlerin yaşam boyu geliştirilebildiğini göstermektedir."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r4",
+      "passage": "In cognitive psychology and behavioral neurology, executive functions refer to a suite of top-down mental processes—principally working memory, inhibitory control, and cognitive flexibility—that enable humans to plan ahead, sustain attention, resist impulsive distractions, and adapt to shifting rules. Unlike automatic habits mediated by subcortical basal ganglia circuits, executive control depends heavily on the prefrontal cortex, the evolutionary youngest region of the human brain, which continues maturing into a person's mid-twenties. Because prefrontal neural networks are metabolically demanding and highly sensitive to physiological stress, even moderate sleep deprivation, chronic anxiety, or acute emotional overload can rapidly impair executive performance before affecting routine motor skills. Longitudinal studies tracking children into adulthood have found that early childhood self-regulation predicts academic attainment, financial stability, and physical health more strongly than traditional intelligence quotient scores alone. Crucially, however, executive functions are not fixed traits: structured aerobic exercise, mindfulness training, and progressively challenging cognitive tasks have all been shown to strengthen prefrontal connectivity across the lifespan.",
+      "question_text": "What is the primary focus of the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Why sleep deprivation impairs athletic endurance in professional runners"
+        },
+        {
+          "id": "b",
+          "text": "The clinical diagnosis and pharmacological treatment of chronic anxiety disorders"
+        },
+        {
+          "id": "c",
+          "text": "Anatomical differences between the human cerebral cortex and subcortical basal ganglia"
+        },
+        {
+          "id": "d",
+          "text": "How standardized intelligence tests are designed to measure working memory in schools"
+        },
+        {
+          "id": "e",
+          "text": "The neural basis, vulnerability, life outcomes, and trainability of human executive functions"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin, insan yürütücü işlevlerinin sinirsel temelini, strese duyarlılığını, yaşam boyu sonuçlarla ilişkisini ve geliştirilebilirliğini ele almaktadır."
+    },
+    {
+      "position": 61,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Glaciologist: Radar sounding beneath the East Antarctic Ice Sheet has revealed dozens of subglacial lakes sealed beneath more than three kilometers of solid ice for millions of years.\nMicrobiologist: ----\nGlaciologist: Yes, geothermal heat from Earth's interior and the immense pressure of the overlying ice keep the basal water liquid, allowing isolated microbial ecosystems to survive in complete darkness.\nMicrobiologist: Sampling those waters without introducing surface contaminants could also help us prepare for future life-detection missions on icy moons like Europa.",
+      "options": [
+        {
+          "id": "a",
+          "text": "How does water remain unfrozen under such extreme polar temperatures?"
+        },
+        {
+          "id": "b",
+          "text": "How many meters per year do coastal Antarctic glaciers slide toward the Southern Ocean?"
+        },
+        {
+          "id": "c",
+          "text": "Which icebreaker vessels are currently supplying research stations along the Ross Sea?"
+        },
+        {
+          "id": "d",
+          "text": "Did ancient Gondwana forests once cover Antarctica before the continent drifted southward?"
+        },
+        {
+          "id": "e",
+          "text": "Can satellite altimeters measure seasonal snowfall accumulation across the polar plateau?"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Buzulbilimcinin 'Yes, geothermal heat from Earth's interior and the immense pressure of the overlying ice keep the basal water liquid...' yanıtı, mikrobiyoloğun bu kadar aşırı kutup sıcaklıkları altında suyun nasıl donmadan kaldığını sorduğunu ('How does water remain unfrozen under such extreme polar temperatures?') doğrulamaktadır."
+    },
+    {
+      "position": 62,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Agronomist: Intercropping legumes such as clover or cowpeas alongside cereal crops reduces the need for synthetic nitrogen fertilizer by nearly forty percent.\nFarmer: ----\nAgronomist: Exactly. Specialized Rhizobium bacteria colonizing nodules on the legume roots convert inert atmospheric nitrogen gas into biologically available ammonium that enriches the surrounding soil.\nFarmer: That lowers my input costs while also preventing excess nitrates from leaching into our local watershed.",
+      "options": [
+        {
+          "id": "a",
+          "text": "How deeply should cereal seeds be planted in clay-rich soils after autumn plowing?"
+        },
+        {
+          "id": "b",
+          "text": "How many tons of composted manure are required per hectare before spring sowing?"
+        },
+        {
+          "id": "c",
+          "text": "Is that because legumes host root bacteria capable of fixing nitrogen from the air?"
+        },
+        {
+          "id": "d",
+          "text": "Which drip-irrigation emitters deliver water most uniformly across sloped hillsides?"
+        },
+        {
+          "id": "e",
+          "text": "Do fungal rust diseases spread faster when two different crops share the same field?"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Ziraat mühendisinin 'Exactly. Specialized Rhizobium bacteria colonizing nodules on the legume roots convert inert atmospheric nitrogen gas...' yanıtı, çiftçinin bunun baklagillerin havadaki azotu bağlayabilen kök bakterilerine ev sahipliği yapmasından kaynaklanıp kaynaklanmadığını sorduğunu ('Is that because legumes host root bacteria capable of fixing nitrogen from the air?') göstermektedir."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Urban Planner: Replacing multi-lane urban highways with tree-lined pedestrian boulevards and dedicated tram corridors actually reduced overall traffic congestion in the city center.\nJournalist: ----\nUrban Planner: It's a well-documented phenomenon called 'induced demand' in reverse: when driving becomes less convenient and public transit becomes faster and safer, many commuters voluntarily switch modes, freeing road space for essential deliveries.\nJournalist: That explains why simply widening highways rarely solves rush-hour gridlock for more than a few years.",
+      "options": [
+        {
+          "id": "a",
+          "text": "How can removing car lanes lead to less congestion rather than worse gridlock?"
+        },
+        {
+          "id": "b",
+          "text": "Which European capitals built underground metro networks during the nineteenth century?"
+        },
+        {
+          "id": "c",
+          "text": "How much did the municipal government spend on paving materials and traffic signals?"
+        },
+        {
+          "id": "d",
+          "text": "Do delivery trucks operate primarily during overnight hours to avoid parking fines?"
+        },
+        {
+          "id": "e",
+          "text": "Are electric buses quieter than light-rail trams along residential avenues?"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Şehir plancısının 'It's a well-documented phenomenon called \"induced demand\" in reverse: when driving becomes less convenient and public transit becomes faster...' açıklaması, gazetecinin araç şeritlerini kaldırmanın daha kötü bir tıkanıklık yerine nasıl daha az yoğunluğa yol açabildiğini sorduğunu ('How can removing car lanes lead to less congestion rather than worse gridlock?') ortaya koymaktadır."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Astrophysicist: Gravitational-wave detectors like LIGO can sense ripples in spacetime smaller than one ten-thousandth the width of a proton when two distant black holes collide.\nStudent: ----\nAstrophysicist: By splitting a high-power laser beam down two perpendicular four-kilometer vacuum tunnels and measuring tiny shifts in the interference pattern when the beams recombine.\nStudent: Isolating those mirrors from ground vibrations like passing trucks or ocean waves must require extraordinary seismic engineering.",
+      "options": [
+        {
+          "id": "a",
+          "text": "How do the instruments measure such unimaginably minuscule distortions in space?"
+        },
+        {
+          "id": "b",
+          "text": "Can optical telescopes see visible flashes of light when two stellar-mass black holes merge?"
+        },
+        {
+          "id": "c",
+          "text": "Why did Albert Einstein initially doubt whether gravitational waves could ever be detected?"
+        },
+        {
+          "id": "d",
+          "text": "How long does it take gravitational radiation to travel from the Virgo cluster to Earth?"
+        },
+        {
+          "id": "e",
+          "text": "How many supermassive black holes exist at the centers of neighboring spiral galaxies?"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Astrofizikçinin 'By splitting a high-power laser beam down two perpendicular four-kilometer vacuum tunnels and measuring tiny shifts...' yanıtı, öğrencinin cihazların uzaydaki bu akıl almaz derecede küçük bozulmaları nasıl ölçtüğünü sorduğunu ('How do the instruments measure such unimaginably minuscule distortions in space?') doğrulamaktadır."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Conservation Biologist: Restoring gray wolves to the mountain park triggered an unexpected ecological cascade that even stabilized eroding riverbanks.\nEcologist: ----\nConservation Biologist: Once wolves returned, elk avoided lingering in open valley bottoms, allowing streamside willows and aspens to regrow whose deep roots bound the soil and cooled the water for trout.\nEcologist: It's remarkable how reintroducing a single apex predator can reshape both wildlife behavior and physical river geography.",
+      "options": [
+        {
+          "id": "a",
+          "text": "How could wolves possibly influence the physical stability of riverbanks?"
+        },
+        {
+          "id": "b",
+          "text": "Which native trout species suffered most from rising summer stream temperatures?"
+        },
+        {
+          "id": "c",
+          "text": "Do grizzly bears compete with gray wolves for winter carcasses in snowy valleys?"
+        },
+        {
+          "id": "d",
+          "text": "Have local ranchers received compensation for livestock losses near park boundaries?"
+        },
+        {
+          "id": "e",
+          "text": "How many wolf packs were relocated from Canada during the initial reintroduction phase?"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Koruma biyoloğunun 'Once wolves returned, elk avoided lingering in open valley bottoms, allowing streamside willows and aspens to regrow whose deep roots bound the soil...' açıklaması, ekoloğun kurtların nehir kıyılarının fiziksel istikrarını nasıl etkileyebildiğini sorduğunu ('How could wolves possibly influence the physical stability of riverbanks?') göstermektedir."
+    },
+    {
+      "position": 66,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "No sooner had pharmacologists isolated artemisinin from sweet wormwood than malaria mortality rates began falling sharply across endemic regions.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Even after artemisinin was isolated from sweet wormwood, malaria mortality rates remained unchanged across endemic regions."
+        },
+        {
+          "id": "b",
+          "text": "Immediately after pharmacologists extracted artemisinin from sweet wormwood, deaths from malaria started declining steeply in affected areas."
+        },
+        {
+          "id": "c",
+          "text": "Pharmacologists isolated artemisinin only after malaria mortality rates had already dropped dramatically in tropical countries."
+        },
+        {
+          "id": "d",
+          "text": "Sweet wormwood extracts proved ineffective against malaria until synthetic alternatives replaced natural artemisinin."
+        },
+        {
+          "id": "e",
+          "text": "Malaria mortality rates fell primarily because mosquitoes developed resistance to sweet wormwood compounds."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'No sooner had X than Y' kalıbı, X gerçekleşir gerçekleşmez Y'nin olduğunu bildirir; farmakologlar tatlı pelin otundan artemisinini ayrıştırır ayrıştırmaz sıtma ölüm oranlarının endemik bölgelerde hızla düşmeye başladığını ifade eden 'Immediately after pharmacologists extracted artemisinin from sweet wormwood, deaths from malaria started declining steeply in affected areas.' cümlesi doğru eş anlamlıdır."
+    },
+    {
+      "position": 67,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Provided that coastal mangrove forests remain intact, they absorb up to seventy percent of incoming wave energy during tropical cyclones.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Coastal mangrove forests can absorb incoming wave energy even after being cleared for shrimp aquaculture."
+        },
+        {
+          "id": "b",
+          "text": "Unless tropical cyclones destroy coastal mangrove forests, incoming ocean waves carry seventy percent more energy ashore."
+        },
+        {
+          "id": "c",
+          "text": "Tropical cyclones rarely strike coastlines where intact mangrove forests absorb seventy percent of solar radiation."
+        },
+        {
+          "id": "d",
+          "text": "Even when coastal mangrove forests remain completely intact, they fail to reduce wave energy during severe storms."
+        },
+        {
+          "id": "e",
+          "text": "As long as coastal mangrove forests are preserved undamaged, they dissipate as much as seventy percent of incoming wave energy during tropical storms."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Provided that' ('-mesi koşuluyla / olduğu sürece') koşulunu ve kıyı mangrov ormanları bozulmadan kaldığı sürece tropikal siklonlar sırasında gelen dalga enerjisinin yüzde yetmişine kadarını soğurduğunu en doğru aktaran seçenek 'As long as coastal mangrove forests are preserved undamaged, they dissipate as much as seventy percent of incoming wave energy during tropical storms.' cümlesidir."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "While medieval alchemists failed in their quest to transmute lead into gold, their experimental apparatus laid essential groundwork for modern analytical chemistry.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Medieval alchemists abandoned laboratory experimentation once they realized that lead could not be converted into gold."
+        },
+        {
+          "id": "b",
+          "text": "Although medieval alchemists never succeeded in turning lead into gold, the laboratory equipment they developed provided crucial foundations for contemporary analytical chemistry."
+        },
+        {
+          "id": "c",
+          "text": "Because medieval alchemists eventually transmuted lead into gold, modern analytical chemistry adopted their theoretical principles."
+        },
+        {
+          "id": "d",
+          "text": "Modern analytical chemistry owes very little to medieval alchemists, whose apparatus proved useless for chemical analysis."
+        },
+        {
+          "id": "e",
+          "text": "Both medieval alchemists and modern analytical chemists focused primarily on transmuting base metals into precious elements."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'While' ('-e rağmen / iken') zıtlığını ve Orta Çağ simyacılarının kurşunu altına dönüştürmede başarısız olmalarına rağmen geliştirdikleri deneysel aygıtların modern analitik kimya için temel zemin hazırladığını ifade eden 'Although medieval alchemists never succeeded in turning lead into gold, the laboratory equipment they developed provided crucial foundations for contemporary analytical chemistry.' cümlesi doğru seçenektir."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Seldom do deep-ocean hydrothermal vent communities experience seasonal temperature fluctuations comparable to those in sunlit coastal waters.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deep-sea hydrothermal vent ecosystems rarely undergo seasonal temperature shifts similar to the variations seen in sunlit coastal seas."
+        },
+        {
+          "id": "b",
+          "text": "Hydrothermal vent communities in the deep ocean experience far greater seasonal temperature swings than shallow coastal habitats."
+        },
+        {
+          "id": "c",
+          "text": "Deep-ocean hydrothermal vents and sunlit coastal waters undergo identical seasonal temperature cycles."
+        },
+        {
+          "id": "d",
+          "text": "Sunlit coastal waters maintain nearly constant temperatures year-round compared with deep-ocean hydrothermal vents."
+        },
+        {
+          "id": "e",
+          "text": "Seasonal temperature fluctuations frequently disrupt biological communities living around deep-ocean hydrothermal vents."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Cümle başındaki 'Seldom do...' devrik yapısı olayın nadiren gerçekleştiğini bildirir; derin okyanus hidrotermal baca ekosistemlerinin güneş ışığı alan kıyı sularındakine benzer mevsimsel sıcaklık değişimlerini nadiren yaşadığını ifade eden 'Deep-sea hydrothermal vent ecosystems rarely undergo seasonal temperature shifts similar to the variations seen in sunlit coastal seas.' cümlesi doğru seçenektir."
+    },
+    {
+      "position": 70,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "In behavioral ecology, brood parasitism occurs when birds such as the common cuckoo lay their eggs in the nests of other bird species, tricking the unwitting host parents into incubating and feeding the foreign chick. To maximize the deception, female cuckoos have evolved to lay eggs whose color and speckling closely mimic those of their specific host species. ----. Once hatched, the newly emerged cuckoo nestling instinctively pushes the host's own eggs or chicks out of the nest, monopolizing all incoming food deliveries.",
+      "options": [
+        {
+          "id": "a",
+          "text": "If a host bird detects a mismatched egg, however, it will promptly eject the intruder or abandon the nest altogether."
+        },
+        {
+          "id": "b",
+          "text": "Albatrosses spend years soaring effortlessly over open southern oceans before returning to rocky islands to breed."
+        },
+        {
+          "id": "c",
+          "text": "Woodpeckers possess shock-absorbing skull structures that prevent brain injury while drumming on tree trunks."
+        },
+        {
+          "id": "d",
+          "text": "Songbirds learn regional vocal dialects by listening to adult tutors during a critical sensitive period."
+        },
+        {
+          "id": "e",
+          "text": "Emperor penguins huddle together in dense groups to conserve body heat during Antarctic winter blizzards."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Dişi guguk kuşlarının ev sahibi türün yumurtalarını taklit eden yumurtalar yumurtlamasını anlatan cümle ile yumurtadan çıkan guguk yavrusunun ev sahibinin yumurtalarını yuvadan atmasını anlatan cümle arasında, ev sahibi kuşun uyumsuz bir yumurtayı fark etmesi halinde davetsiz misafiri derhal yuvadan attığını veya yuvayı terk ettiğini açıklayan 'If a host bird detects a mismatched egg, however, it will promptly eject the intruder or abandon the nest altogether.' cümlesi evrimsel silahlanma yarışını tamamlar."
+    },
+    {
+      "position": 71,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "During the nineteenth century, the global shipping industry relied heavily on natural gutta-percha—a thermoplastic latex harvested from tropical Palaquium trees in Southeast Asia—to insulate the first submarine telegraph cables laid across the Atlantic Ocean. Because gutta-percha remained pliable when warmed yet hardened into a waterproof electrical insulator in frigid deep-sea water, no synthetic substitute could match its performance at the time. ----. Within a few decades, unsustainable felling of mature trees pushed several gutta-percha species toward commercial extinction, spurring chemists to invent synthetic polymers like polyethylene in the twentieth century.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deep-sea cable-laying ships used steam-powered winches to lower armored copper wires onto the abyssal plain."
+        },
+        {
+          "id": "b",
+          "text": "However, harvesting the latex typically involved chopping down entire wild trees rather than tapping their bark sustainably."
+        },
+        {
+          "id": "c",
+          "text": "Samuel Morse demonstrated his electric telegraph code along an experimental line between Washington and Baltimore."
+        },
+        {
+          "id": "d",
+          "text": "Vulcanized natural rubber transformed bicycle and automobile tires by remaining elastic across wide temperature ranges."
+        },
+        {
+          "id": "e",
+          "text": "Fiber-optic submarine cables now transmit terabits of digital data per second using pulses of infrared laser light."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Gutta-perkanın benzersiz yalıtım performansını anlatan cümle ile sürdürülemez kesimin türleri ticari yok oluşun eşiğine getirdiğini anlatan sonuç cümlesi arasında, lateks hasadının genellikle ağaç kabuğunu sürdürülebilir biçimde çizmek yerine tüm yabani ağaçların kesilmesini gerektirdiğini belirten 'However, harvesting the latex typically involved chopping down entire wild trees rather than tapping their bark sustainably.' cümlesi nedensel köprüyü kurar."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "In materials physics, aerogels are synthetic porous ultralight solids derived from a gel in which the liquid component has been replaced with a gas without collapsing the delicate nanoscale silica or carbon network. Because roughly ninety-nine percent of an aerogel's volume consists of trapped air pockets smaller than the mean free path of gas molecules, convective heat transfer is virtually eliminated. ----. Consequently, NASA engineers have used silica aerogel tiles to insulate Mars rovers against extreme subzero Martian nights and to capture hypervelocity comet dust particles intact in space.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Borosilicate laboratory glassware resists thermal shock during rapid heating and cooling cycles."
+        },
+        {
+          "id": "b",
+          "text": "Piezoelectric quartz crystals oscillate at precise frequencies when subjected to alternating electric voltage."
+        },
+        {
+          "id": "c",
+          "text": "Superconducting magnets cooled with liquid helium generate intense magnetic fields inside particle accelerators."
+        },
+        {
+          "id": "d",
+          "text": "Graphene sheets consist of a single hexagonal lattice of carbon atoms with extraordinary tensile strength."
+        },
+        {
+          "id": "e",
+          "text": "This nanostructured architecture makes aerogels among the finest solid thermal insulators ever engineered."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Aerojel hacminin yaklaşık yüzde doksan dokuzunun gaz moleküllerinin ortalama serbest yolundan küçük hava ceplerinden oluşması nedeniyle konvektif ısı transferinin neredeyse ortadan kalkmasını anlatan cümle ile NASA mühendislerinin Mars keşif araçlarını yalıtmak için aerojel kullanmasını anlatan sonuç cümlesi arasında, bu nanoyapılı mimarinin aerojelleri şimdiye kadar tasarlanmış en iyi katı ısı yalıtkanları arasına soktuğunu belirten 'This nanostructured architecture makes aerogels among the finest solid thermal insulators ever engineered.' cümlesi yer almalıdır."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Although human languages exhibit astonishing diversity in their vocabulary and grammatical structures, infants worldwide acquire their native tongue along a remarkably uniform developmental timeline. Within the first few months of life, babies are 'universal listeners' capable of distinguishing phonetic contrasts across all human languages, even sounds absent from their parents' speech. ----. By around ten to twelve months of age, their auditory perception narrows to prioritize native-language phonemes, laying the neural foundation for their first spoken words.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Written alphabetic scripts emerged independently in only a few ancient civilizations around the world."
+        },
+        {
+          "id": "b",
+          "text": "Bilingual children frequently switch seamlessly between languages depending on the social context of a conversation."
+        },
+        {
+          "id": "c",
+          "text": "Adult second-language learners often struggle to master unfamiliar tonal distinctions or complex consonant clusters."
+        },
+        {
+          "id": "d",
+          "text": "Over the second half of the first year, however, statistical learning tunes the infant brain to the specific sound patterns heard most frequently."
+        },
+        {
+          "id": "e",
+          "text": "Sign languages possess full syntactic complexity and activate the same left-hemisphere brain networks as spoken languages."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Yaşamın ilk birkaç ayında bebeklerin tüm insan dillerindeki fonetik karşıtlıkları ayırt edebilen 'evrensel dinleyiciler' olmasını anlatan cümle ile on-on iki aylıkken işitsel algılarının ana dil sesbirimlerine odaklanmasını anlatan cümle arasında, ilk yılın ikinci yarısında istatistiksel öğrenmenin bebek beynini en sık duyulan ses kalıplarına ayarladığını belirten 'Over the second half of the first year, however, statistical learning tunes the infant brain to the specific sound patterns heard most frequently.' cümlesi geçişi sağlar."
+    },
+    {
+      "position": 74,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Magnetoreception allows migratory sea turtles, salmon, and songbirds to sense Earth's geomagnetic field and navigate accurately across thousands of kilometers.\n(II) In migratory birds, light-sensitive cryptochrome proteins in the retina are thought to form radical pairs whose chemical reactions vary with magnetic field inclination.\n(III) Sea turtles similarly imprint on the unique magnetic signature of their natal beach, enabling females to return decades later to lay eggs on the exact same coastline.\n(IV) Gothic cathedrals incorporated flying buttresses and pointed ribbed vaults to support soaring stone walls pierced by large stained-glass windows.\n(V) However, artificial electromagnetic noise from urban electronics and undersea power cables can disorient these finely tuned biological compasses.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Paragraf göçmen hayvanların Dünya'nın manyetik alanını algılayarak yön bulma mekanizmalarını (manyetoresepsiyon) ve yapay elektromanyetik gürültünün etkisini anlatırken, IV numaralı cümle Gotik katedrallerin mimari ögelerinden (uçan payandalar ve sivri tonozlar) söz ederek anlam bütünlüğünü bozmaktadır."
+    },
+    {
+      "position": 75,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Biochar is a carbon-rich charcoal produced by heating agricultural crop residues or forestry waste in a low-oxygen environment through a process called pyrolysis.\n(II) When incorporated into degraded agricultural soils, biochar's porous microstructure enhances water retention and provides habitats for beneficial soil microbes.\n(III) Because the carbon locked inside biochar resists microbial breakdown for centuries, burying it in farmland also serves as a durable carbon-sequestration strategy.\n(IV) Classical Greek tragedy explored moral conflict and human fate through masked actors and a commenting chorus in open-air amphitheaters.\n(V) Nevertheless, scaling up biochar production requires ensuring that biomass feedstocks are sourced sustainably without competing with food crops or driving deforestation.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Paragraf biyokömürün (biochar) pirolizle üretimini, toprak verimliliğine ve karbon tutulumuna faydalarını ele alırken, IV numaralı cümle Antik Yunan tragedyasının sahne özelliklerinden bahsederek konu dışı kalmaktadır."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Tardigrades—microscopic eight-legged invertebrates popularly known as water bears—are renowned for surviving extreme environments that would instantly kill almost any other animal.\n(II) When their mossy habitats dry out, tardigrades expel nearly all intracellular water and enter a desiccated state of suspended animation called cryptobiosis.\n(III) In this shriveled form, protected by specialized glass-forming proteins, they can withstand temperatures near absolute zero, intense ionizing radiation, and even the vacuum of outer space.\n(IV) Impressionist painters abandoned studio chiaroscuro in favor of painting outdoors to capture fleeting effects of natural sunlight.\n(V) Once rehydrated with a drop of water, dormant tardigrades reanimate within hours and resume feeding and reproducing normally.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Paragraf tardigradların (su ayıları) kriptobiyoz durumuna geçerek aşırı koşullara dayanmasını ve suyla temas edince yeniden canlanmasını anlatırken, IV numaralı cümle Empresyonist ressamların açık havada resim yapma tekniklerinden söz ederek akışı bozmaktadır."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Ice-core records from Greenland and Antarctica reveal that Earth's climate has experienced abrupt Dansgaard-Oeschger warming events during past glacial periods.\n(II) Within just a few decades, regional temperatures over the North Atlantic jumped by as much as eight to ten degrees Celsius before gradually cooling again over centuries.\n(III) Paleoceanographers link these rapid shifts to sudden reorganizations of the Atlantic Meridional Overturning Circulation triggered by freshwater pulses from melting ice sheets.\n(IV) Polynesian navigators crossed vast expanses of the Pacific Ocean by reading star paths, ocean swell patterns, and cloud reflections.\n(V) Understanding these past tipping points helps climate scientists assess whether modern Greenland ice melt could destabilize ocean circulation today.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Paragraf Grönland ve Antarktika buz çekirdeklerinde tespit edilen ani iklim ısınma olaylarını (Dansgaard-Oeschger) ve okyanus dolaşımıyla ilişkisini incelerken, IV numaralı cümle Polinezyalı denizcilerin geleneksel yön bulma yöntemlerinden bahsederek paragrafın bütünlüğünü bozmaktadır."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Bacteriophages—viruses that specifically infect and replicate inside bacteria—are the most abundant biological entities on Earth, outnumbering bacterial cells ten to one.\n(II) Because each phage strain targets only a narrow range of bacterial hosts, phage therapy offers a precision alternative to broad-spectrum antibiotics that wipe out beneficial gut flora.\n(III) Cuneiform clay tablets from ancient Uruk document early administrative accounting of grain rations, livestock herds, and textile workshops.\n(IV) As multidrug-resistant bacterial infections rise globally, clinicians are increasingly using personalized phage cocktails to treat refractory lung and wound infections.\n(V) Moreover, phages can co-evolve alongside their bacterial targets, overcoming resistance mechanisms that render conventional chemical antibiotics obsolete.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Paragraf bakteriyofajların biyolojik özelliklerini ve antibiyotik direncine karşı faj terapisi olarak kullanımını anlatırken, III numaralı cümle antik Uruk'tan kalan çivi yazılı kil tabletlerin muhasebe kayıtlarından söz ederek konu dışı kalmaktadır."
+    },
+    {
+      "position": 79,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Derin deniz ekosistemleri güneş ışığından tamamen yoksun olsa da hidrotermal bacaların çevresinde yaşayan organizmalar kimyasal enerjiyi besine dönüştürerek olağanüstü bir biyolojik çeşitlilik sürdürmektedir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Although deep-sea ecosystems are completely devoid of sunlight, organisms living around hydrothermal vents sustain remarkable biodiversity by converting chemical energy into nutrients."
+        },
+        {
+          "id": "b",
+          "text": "While organisms living around hydrothermal vents convert chemical energy into nutrients, deep-sea ecosystems cannot sustain biodiversity without sunlight."
+        },
+        {
+          "id": "c",
+          "text": "Deep-sea ecosystems devoid of sunlight sustain biodiversity only when organisms around hydrothermal vents absorb chemical energy from surface nutrients."
+        },
+        {
+          "id": "d",
+          "text": "Because deep-sea ecosystems lack sunlight entirely, organisms near hydrothermal vents rely on biodiversity rather than chemical energy to produce nutrients."
+        },
+        {
+          "id": "e",
+          "text": "Unless hydrothermal vents supply chemical energy, organisms living in sunlit deep-sea ecosystems cannot maintain their remarkable biodiversity."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Türkçe cümledeki 'Derin deniz ekosistemleri güneş ışığından tamamen yoksun olsa da' ('Although deep-sea ecosystems are completely devoid of sunlight') zıtlık yan cümlesi ve 'kimyasal enerjiyi besine dönüştürerek olağanüstü bir biyolojik çeşitlilik sürdürmektedir' ('sustain remarkable biodiversity by converting chemical energy into nutrients') ana cümlesi eksiksiz olarak ilk seçenekte yer almaktadır."
+    },
+    {
+      "position": 80,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Bilişsel sinirbilim araştırmaları, düzenli uyku ve fiziksel egzersizin yalnızca hafıza pekiştirmesini güçlendirmekle kalmayıp aynı zamanda yaşa bağlı bilişsel gerileme riskini de önemli ölçüde azalttığını ortaya koymaktadır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cognitive neuroscience research shows that regular sleep strengthens memory consolidation, whereas physical exercise merely delays age-related cognitive decline."
+        },
+        {
+          "id": "b",
+          "text": "Unless regular sleep and physical exercise strengthen memory consolidation, cognitive neuroscience research suggests that age-related cognitive decline cannot be reduced."
+        },
+        {
+          "id": "c",
+          "text": "According to cognitive neuroscience studies, reducing the risk of age-related cognitive decline depends more on regular sleep than on physical exercise or memory consolidation."
+        },
+        {
+          "id": "d",
+          "text": "Not only does age-related cognitive decline impair memory consolidation, but cognitive neuroscience also proves that it disrupts regular sleep and physical exercise."
+        },
+        {
+          "id": "e",
+          "text": "Cognitive neuroscience research reveals that regular sleep and physical exercise not only strengthen memory consolidation, but also significantly reduce the risk of age-related cognitive decline."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Türkçe cümledeki 'Bilişsel sinirbilim araştırmaları ... ortaya koymaktadır' ('Cognitive neuroscience research reveals that') ve 'yalnızca hafıza pekiştirmesini güçlendirmekle kalmayıp aynı zamanda yaşa bağlı bilişsel gerileme riskini de önemli ölçüde azalttığını' ('not only strengthen memory consolidation, but also significantly reduce the risk of age-related cognitive decline') yapıları tam olarak ilk seçenekte karşılanmaktadır."
+    }
+  ]
+}

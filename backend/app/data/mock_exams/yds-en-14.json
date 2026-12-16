@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "en",
+  "field": null,
+  "mock_no": 14,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Because tectonic plates along subduction zones remain locked by friction for centuries before slipping suddenly, strain energy accumulates to ---- levels.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tedious"
+        },
+        {
+          "id": "b",
+          "text": "negligible"
+        },
+        {
+          "id": "c",
+          "text": "immense"
+        },
+        {
+          "id": "d",
+          "text": "feeble"
+        },
+        {
+          "id": "e",
+          "text": "trivial"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Dalma-batma zonları boyunca tektonik levhalar yüzyıllarca sürtünmeyle kilitli kaldığı için gerilim enerjisinin 'muazzam/çok büyük' ('immense') düzeylere ulaştığı belirtilir."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "To ---- the spread of invasive zebra mussels between inland lakes, wildlife agencies mandate high-pressure hot-water washing for all trailered watercraft.",
+      "options": [
+        {
+          "id": "a",
+          "text": "fabricate"
+        },
+        {
+          "id": "b",
+          "text": "foster"
+        },
+        {
+          "id": "c",
+          "text": "curtail"
+        },
+        {
+          "id": "d",
+          "text": "accelerate"
+        },
+        {
+          "id": "e",
+          "text": "endorse"
+        }
+      ],
+      "correct": "c",
+      "explanation": "İstilacı zebra midyelerinin iç göller arasında yayılmasını 'dizginlemek/sınırlamak' ('curtail') amacıyla yüksek basınçlı sıcak su yıkamasının zorunlu tutulduğu ifade edilir."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "While synthetic fertilizers boost short-term crop yields, their ---- runoff into coastal estuaries fuels hypoxic dead zones that suffocate benthic marine life.",
+      "options": [
+        {
+          "id": "a",
+          "text": "scarce"
+        },
+        {
+          "id": "b",
+          "text": "frugal"
+        },
+        {
+          "id": "c",
+          "text": "benign"
+        },
+        {
+          "id": "d",
+          "text": "excessive"
+        },
+        {
+          "id": "e",
+          "text": "dormant"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'While' zıtlığı, sentetik gübrelerin kısa vadeli verimi artırmasına karşın kıyı haliçlerine karışan 'aşırı' ('excessive') yüzey akışının oksijensiz ölü bölgeleri beslediğini anlatır."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "In forensic toxicology, mass spectrometry provides ---- identification of trace metabolites even when biological samples have partially degraded.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ambivalent"
+        },
+        {
+          "id": "b",
+          "text": "erratic"
+        },
+        {
+          "id": "c",
+          "text": "unambiguous"
+        },
+        {
+          "id": "d",
+          "text": "tentative"
+        },
+        {
+          "id": "e",
+          "text": "superficial"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Biyolojik örnekler kısmen bozulmuş olsa bile kütle spektrometrisinin eser metabolitlerin 'kesin/tartışmasız' ('unambiguous') tanımlanmasını sağladığı vurgulanır."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "The ---- of high-altitude permafrost in alpine mountain ranges destabilizes rock faces and increases the frequency of summer debris flows.",
+      "options": [
+        {
+          "id": "a",
+          "text": "preservation"
+        },
+        {
+          "id": "b",
+          "text": "accumulation"
+        },
+        {
+          "id": "c",
+          "text": "expansion"
+        },
+        {
+          "id": "d",
+          "text": "thawing"
+        },
+        {
+          "id": "e",
+          "text": "solidification"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Yüksek dağ sıralarındaki donmuş toprağın 'erimesi/çözülmesi' ('thawing') kaya yüzeylerini dengesizleştirir ve yaz moloz akıntılarını artırır."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Deep-ocean autonomous gliders adjust their buoyancy ---- by pumping oil between internal and external bladders, enabling months-long missions on minimal battery power.",
+      "options": [
+        {
+          "id": "a",
+          "text": "efficiently"
+        },
+        {
+          "id": "b",
+          "text": "haphazardly"
+        },
+        {
+          "id": "c",
+          "text": "recklessly"
+        },
+        {
+          "id": "d",
+          "text": "vaguely"
+        },
+        {
+          "id": "e",
+          "text": "reluctantly"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Derin deniz otonom planörlerinin minimum pil gücüyle aylarca görev yapabilmesi için kaldırma kuvvetlerini 'verimli biçimde' ('efficiently') ayarlamaları gerekir."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "By the time the space telescope ---- its primary mirror alignment next spring, optical engineers ---- wavefront calibration tests for nearly four months.",
+      "options": [
+        {
+          "id": "a",
+          "text": "completed / had conducted"
+        },
+        {
+          "id": "b",
+          "text": "has completed / were conducting"
+        },
+        {
+          "id": "c",
+          "text": "was completing / would conduct"
+        },
+        {
+          "id": "d",
+          "text": "completes / will have been conducting"
+        },
+        {
+          "id": "e",
+          "text": "will complete / are conducting"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Gelecek zaman bildiren 'By the time' yan cümlesinde Simple Present ('completes'), 'for nearly four months' süre zarfıyla gelecekteki o ana kadar sürecek eylem için Future Perfect Continuous ('will have been conducting') kullanılır."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Ever since ultrasonic flow meters ---- in municipal water mains, utility operators ---- underground pipe leaks before major sinkholes develop.",
+      "options": [
+        {
+          "id": "a",
+          "text": "deployed / detected"
+        },
+        {
+          "id": "b",
+          "text": "had deployed / were detecting"
+        },
+        {
+          "id": "c",
+          "text": "is deployed / will detect"
+        },
+        {
+          "id": "d",
+          "text": "has been deployed / had detected"
+        },
+        {
+          "id": "e",
+          "text": "were deployed / have detected"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Ever since' zaman bağlacı geçmişteki başlangıç noktası için Simple Past Passive ('were deployed'), ana cümle ise o zamandan günümüze süren tespiti anlatmak için Present Perfect ('have detected') gerektirir."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Had early aviation pioneers ---- wind-tunnel testing before building full-scale gliders, they ---- far fewer structural wing failures during initial flights.",
+      "options": [
+        {
+          "id": "a",
+          "text": "adopt / experienced"
+        },
+        {
+          "id": "b",
+          "text": "adopted / would have experienced"
+        },
+        {
+          "id": "c",
+          "text": "been adopting / will experience"
+        },
+        {
+          "id": "d",
+          "text": "to adopt / had experienced"
+        },
+        {
+          "id": "e",
+          "text": "adopting / would experience"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Geçmişteki gerçekleşmemiş bir koşulun yine geçmişteki sonucunu anlatan devrik Type 3 Conditional yapısında 'Had + özne + V3 ... would have + V3' ('adopted / would have experienced') doğru seçenektir."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Resistance ---- antimicrobial agents emerges not only ---- spontaneous genetic mutations, but also ---- the horizontal transfer ---- plasmids between bacterial species.",
+      "options": [
+        {
+          "id": "a",
+          "text": "with / beneath / to / from"
+        },
+        {
+          "id": "b",
+          "text": "in / at / into / over"
+        },
+        {
+          "id": "c",
+          "text": "for / in / with / at"
+        },
+        {
+          "id": "d",
+          "text": "to / from / through / of"
+        },
+        {
+          "id": "e",
+          "text": "against / over / by / for"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Resistance to' (bir şeye direnç), 'emerge from' (kaynaklanmak), 'through' (aracılığıyla) ve 'transfer of' edat dizilimi 'to / from / through / of' seçeneğinde doğru eşleşmiştir."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- perovskite solar cells have achieved remarkable laboratory power-conversion efficiencies, moisture-induced degradation still limits their outdoor service life.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Unless"
+        },
+        {
+          "id": "b",
+          "text": "So that"
+        },
+        {
+          "id": "c",
+          "text": "As though"
+        },
+        {
+          "id": "d",
+          "text": "In case"
+        },
+        {
+          "id": "e",
+          "text": "Although"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Perovskit güneş hücrelerinin laboratuvarda olağanüstü verimliliklere ulaşmasına karşın nem kaynaklı bozulmanın dış mekân ömürlerini sınırlaması zıtlık bağlacı ('Although') gerektirir."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The archaeological team cataloged sixty-four bronze coins, the oldest of ---- dates back to the reign of Emperor Hadrian.",
+      "options": [
+        {
+          "id": "a",
+          "text": "where"
+        },
+        {
+          "id": "b",
+          "text": "what"
+        },
+        {
+          "id": "c",
+          "text": "whose"
+        },
+        {
+          "id": "d",
+          "text": "whom"
+        },
+        {
+          "id": "e",
+          "text": "which"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Cansız öncül olan 'bronze coins' ismini niteleyen miktar/üstünlük kalıbından sonra ('the oldest of which') ilgi zamiri olarak 'which' kullanılır."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- coastal wetlands are protected from urban dredging and agricultural drainage, storm surges will inflict progressively heavier flood damage on low-lying neighborhoods.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Once"
+        },
+        {
+          "id": "b",
+          "text": "Because"
+        },
+        {
+          "id": "c",
+          "text": "Whereas"
+        },
+        {
+          "id": "d",
+          "text": "Unless"
+        },
+        {
+          "id": "e",
+          "text": "As if"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Kıyı sulak alanları kentsel taramadan ve tarımsal drenajdan korunmadıkça ('Unless') fırtına kabarmalarının alçak mahallelere giderek daha ağır su baskını hasarı vereceği koşulunu kurar."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Seldom ---- Renaissance cartographers depict the southern coastline of South America with such geometric precision as Martin Waldseemüller achieved on his 1507 world map.",
+      "options": [
+        {
+          "id": "a",
+          "text": "did"
+        },
+        {
+          "id": "b",
+          "text": "have"
+        },
+        {
+          "id": "c",
+          "text": "were"
+        },
+        {
+          "id": "d",
+          "text": "are"
+        },
+        {
+          "id": "e",
+          "text": "does"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Cümle başında yer alan olumsuz sıklık zarfı 'Seldom' devrik yapı gerektirir ve geçmiş zaman bağlamında ('1507') 'did' yardımcı fiiliyle ('Seldom did Renaissance cartographers depict') kullanılır."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Regenerative braking systems capture kinetic energy whenever an electric train decelerates, ---- mechanical brake wear and feeding electricity back into overhead lines.",
+      "options": [
+        {
+          "id": "a",
+          "text": "reduced"
+        },
+        {
+          "id": "b",
+          "text": "having reduced"
+        },
+        {
+          "id": "c",
+          "text": "reducing"
+        },
+        {
+          "id": "d",
+          "text": "reduce"
+        },
+        {
+          "id": "e",
+          "text": "to be reduced"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Rejeneratif fren sistemlerinin kinetik enerjiyi yakalamasının doğrudan sonucunu bildiren etken ortaç yapısı ('reducing mechanical brake wear...') doğrudur."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "High-altitude astronomical observatories are constructed on arid mountain peaks ---- minimize atmospheric water vapor that absorbs incoming infrared radiation.",
+      "options": [
+        {
+          "id": "a",
+          "text": "so that"
+        },
+        {
+          "id": "b",
+          "text": "in case"
+        },
+        {
+          "id": "c",
+          "text": "for fear that"
+        },
+        {
+          "id": "d",
+          "text": "so as to"
+        },
+        {
+          "id": "e",
+          "text": "whereas"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Boşluktan sonra yalın fiil ('minimize') geldiği için amaç bildiren 'so as to' yapısı doğru seçenektir."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "For decades, vision scientists assumed that rods and cones were the sole light-detecting cells in the mammalian eye. That view changed dramatically with the discovery of intrinsically photosensitive retinal ganglion cells containing a photopigment called melanopsin. Unlike rods and cones, which form sharp visual images, these specialized neurons ---(17)--- ambient blue-wavelength light and transmit signals directly to the brain's suprachiasmatic nucleus. Through this neural pathway, daily exposure to morning sunlight ---(18)--- the body's internal circadian clock, regulating sleep-wake cycles, core body temperature, and hormone secretion. Conversely, staring at bright LED screens late at night suppresses melatonin release and ---(19)--- sleep onset, ---(20)--- sleep researchers advise dimming artificial blue light two hours before bedtime to ---(21)--- healthy circadian alignment.",
+      "question_text": "Blank (17)",
+      "options": [
+        {
+          "id": "a",
+          "text": "forfeit"
+        },
+        {
+          "id": "b",
+          "text": "ignite"
+        },
+        {
+          "id": "c",
+          "text": "obscure"
+        },
+        {
+          "id": "d",
+          "text": "erode"
+        },
+        {
+          "id": "e",
+          "text": "monitor"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Melanopsin içeren bu özelleşmiş nöronların ortamdaki mavi dalga boylu ışığı 'izlediği/ölçtüğü' ('monitor') ve sinyalleri doğrudan beyindeki suprakiazmatik çekirdeğe ilettiği anlatılır."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "For decades, vision scientists assumed that rods and cones were the sole light-detecting cells in the mammalian eye. That view changed dramatically with the discovery of intrinsically photosensitive retinal ganglion cells containing a photopigment called melanopsin. Unlike rods and cones, which form sharp visual images, these specialized neurons ---(17)--- ambient blue-wavelength light and transmit signals directly to the brain's suprachiasmatic nucleus. Through this neural pathway, daily exposure to morning sunlight ---(18)--- the body's internal circadian clock, regulating sleep-wake cycles, core body temperature, and hormone secretion. Conversely, staring at bright LED screens late at night suppresses melatonin release and ---(19)--- sleep onset, ---(20)--- sleep researchers advise dimming artificial blue light two hours before bedtime to ---(21)--- healthy circadian alignment.",
+      "question_text": "Blank (18)",
+      "options": [
+        {
+          "id": "a",
+          "text": "dilutes"
+        },
+        {
+          "id": "b",
+          "text": "impairs"
+        },
+        {
+          "id": "c",
+          "text": "abolishes"
+        },
+        {
+          "id": "d",
+          "text": "dismantles"
+        },
+        {
+          "id": "e",
+          "text": "synchronizes"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Sabah güneş ışığına günlük maruz kalmanın vücudun iç sirkadiyen saatini 'senkronize ettiği/ayarladığı' ('synchronizes') ifade edilir."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "For decades, vision scientists assumed that rods and cones were the sole light-detecting cells in the mammalian eye. That view changed dramatically with the discovery of intrinsically photosensitive retinal ganglion cells containing a photopigment called melanopsin. Unlike rods and cones, which form sharp visual images, these specialized neurons ---(17)--- ambient blue-wavelength light and transmit signals directly to the brain's suprachiasmatic nucleus. Through this neural pathway, daily exposure to morning sunlight ---(18)--- the body's internal circadian clock, regulating sleep-wake cycles, core body temperature, and hormone secretion. Conversely, staring at bright LED screens late at night suppresses melatonin release and ---(19)--- sleep onset, ---(20)--- sleep researchers advise dimming artificial blue light two hours before bedtime to ---(21)--- healthy circadian alignment.",
+      "question_text": "Blank (19)",
+      "options": [
+        {
+          "id": "a",
+          "text": "guarantees"
+        },
+        {
+          "id": "b",
+          "text": "delays"
+        },
+        {
+          "id": "c",
+          "text": "accelerates"
+        },
+        {
+          "id": "d",
+          "text": "resolves"
+        },
+        {
+          "id": "e",
+          "text": "simplifies"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Gece geç saatlerde parlak LED ekranlara bakmanın melatonin salınımını baskıladığı ve uykuya dalmayı 'geciktirdiği' ('delays') anlamca uygundur."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "For decades, vision scientists assumed that rods and cones were the sole light-detecting cells in the mammalian eye. That view changed dramatically with the discovery of intrinsically photosensitive retinal ganglion cells containing a photopigment called melanopsin. Unlike rods and cones, which form sharp visual images, these specialized neurons ---(17)--- ambient blue-wavelength light and transmit signals directly to the brain's suprachiasmatic nucleus. Through this neural pathway, daily exposure to morning sunlight ---(18)--- the body's internal circadian clock, regulating sleep-wake cycles, core body temperature, and hormone secretion. Conversely, staring at bright LED screens late at night suppresses melatonin release and ---(19)--- sleep onset, ---(20)--- sleep researchers advise dimming artificial blue light two hours before bedtime to ---(21)--- healthy circadian alignment.",
+      "question_text": "Blank (20)",
+      "options": [
+        {
+          "id": "a",
+          "text": "in case"
+        },
+        {
+          "id": "b",
+          "text": "even if"
+        },
+        {
+          "id": "c",
+          "text": "which is why"
+        },
+        {
+          "id": "d",
+          "text": "as though"
+        },
+        {
+          "id": "e",
+          "text": "provided that"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Önceki melatonin baskılanması ve uyku gecikmesi nedeniyle uyku araştırmacılarının yatmadan iki saat önce yapay mavi ışığı kısmayı tavsiye ettiğini bağlayan 'which is why' ('bu yüzden') doğru yapıdır."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "For decades, vision scientists assumed that rods and cones were the sole light-detecting cells in the mammalian eye. That view changed dramatically with the discovery of intrinsically photosensitive retinal ganglion cells containing a photopigment called melanopsin. Unlike rods and cones, which form sharp visual images, these specialized neurons ---(17)--- ambient blue-wavelength light and transmit signals directly to the brain's suprachiasmatic nucleus. Through this neural pathway, daily exposure to morning sunlight ---(18)--- the body's internal circadian clock, regulating sleep-wake cycles, core body temperature, and hormone secretion. Conversely, staring at bright LED screens late at night suppresses melatonin release and ---(19)--- sleep onset, ---(20)--- sleep researchers advise dimming artificial blue light two hours before bedtime to ---(21)--- healthy circadian alignment.",
+      "question_text": "Blank (21)",
+      "options": [
+        {
+          "id": "a",
+          "text": "forfeit"
+        },
+        {
+          "id": "b",
+          "text": "disrupt"
+        },
+        {
+          "id": "c",
+          "text": "erode"
+        },
+        {
+          "id": "d",
+          "text": "conceal"
+        },
+        {
+          "id": "e",
+          "text": "preserve"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Sağlıklı sirkadiyen uyumu 'korumak' ('preserve') amacıyla yapay mavi ışığın azaltılması önerilir."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Although Roman aqueducts are most famous for their towering stone arcades, the vast majority of their length actually ran through subterranean masonry channels. To keep water flowing smoothly across tens of kilometers without mechanical pumps, Roman surveyors maintained a gentle, uniform downward ---(22)--- using water-leveling instruments such as the chorobates. Whenever an aqueduct encountered a deep river valley too wide for standard arches, engineers built pressurized lead or stone inverted siphons that ---(23)--- water down one slope and forced it back up the opposite hillside. Before entering urban distribution tanks, the water passed through settling basins that ---(24)--- suspended silt and mineral debris. This gravity-fed hydraulic network supplied public baths, fountains, and workshops with far cleaner water ---(25)--- shallow urban wells could ever ---(26)---.",
+      "question_text": "Blank (22)",
+      "options": [
+        {
+          "id": "a",
+          "text": "drought"
+        },
+        {
+          "id": "b",
+          "text": "gradient"
+        },
+        {
+          "id": "c",
+          "text": "vacuum"
+        },
+        {
+          "id": "d",
+          "text": "turbulence"
+        },
+        {
+          "id": "e",
+          "text": "obstruction"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Mekanik pompalar olmadan suyun onlarca kilometre boyunca düzgün akmasını sağlamak için Romalı haritacıların 'chorobates' gibi su terazisi aletleriyle hafif ve düzenli bir aşağı yönlü 'eğim' ('gradient') korudukları anlatılır."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Although Roman aqueducts are most famous for their towering stone arcades, the vast majority of their length actually ran through subterranean masonry channels. To keep water flowing smoothly across tens of kilometers without mechanical pumps, Roman surveyors maintained a gentle, uniform downward ---(22)--- using water-leveling instruments such as the chorobates. Whenever an aqueduct encountered a deep river valley too wide for standard arches, engineers built pressurized lead or stone inverted siphons that ---(23)--- water down one slope and forced it back up the opposite hillside. Before entering urban distribution tanks, the water passed through settling basins that ---(24)--- suspended silt and mineral debris. This gravity-fed hydraulic network supplied public baths, fountains, and workshops with far cleaner water ---(25)--- shallow urban wells could ever ---(26)---.",
+      "question_text": "Blank (23)",
+      "options": [
+        {
+          "id": "a",
+          "text": "postponed"
+        },
+        {
+          "id": "b",
+          "text": "abolished"
+        },
+        {
+          "id": "c",
+          "text": "diluted"
+        },
+        {
+          "id": "d",
+          "text": "evaporated"
+        },
+        {
+          "id": "e",
+          "text": "channeled"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Basınçlı kurşun veya taş ters sifonların suyu bir yamaçtan aşağı 'yönlendirdiği/akıttığı' ('channeled') ve karşı yamaca geri çıkardığı ifade edilir."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Although Roman aqueducts are most famous for their towering stone arcades, the vast majority of their length actually ran through subterranean masonry channels. To keep water flowing smoothly across tens of kilometers without mechanical pumps, Roman surveyors maintained a gentle, uniform downward ---(22)--- using water-leveling instruments such as the chorobates. Whenever an aqueduct encountered a deep river valley too wide for standard arches, engineers built pressurized lead or stone inverted siphons that ---(23)--- water down one slope and forced it back up the opposite hillside. Before entering urban distribution tanks, the water passed through settling basins that ---(24)--- suspended silt and mineral debris. This gravity-fed hydraulic network supplied public baths, fountains, and workshops with far cleaner water ---(25)--- shallow urban wells could ever ---(26)---.",
+      "question_text": "Blank (24)",
+      "options": [
+        {
+          "id": "a",
+          "text": "scattered"
+        },
+        {
+          "id": "b",
+          "text": "ignited"
+        },
+        {
+          "id": "c",
+          "text": "trapped"
+        },
+        {
+          "id": "d",
+          "text": "eroded"
+        },
+        {
+          "id": "e",
+          "text": "multiplied"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Çökeltme havuzlarının askıdaki alüvyon ve mineral kalıntılarını 'tuttuğu/yakaladığı' ('trapped') anlamca uygundur."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Although Roman aqueducts are most famous for their towering stone arcades, the vast majority of their length actually ran through subterranean masonry channels. To keep water flowing smoothly across tens of kilometers without mechanical pumps, Roman surveyors maintained a gentle, uniform downward ---(22)--- using water-leveling instruments such as the chorobates. Whenever an aqueduct encountered a deep river valley too wide for standard arches, engineers built pressurized lead or stone inverted siphons that ---(23)--- water down one slope and forced it back up the opposite hillside. Before entering urban distribution tanks, the water passed through settling basins that ---(24)--- suspended silt and mineral debris. This gravity-fed hydraulic network supplied public baths, fountains, and workshops with far cleaner water ---(25)--- shallow urban wells could ever ---(26)---.",
+      "question_text": "Blank (25)",
+      "options": [
+        {
+          "id": "a",
+          "text": "until"
+        },
+        {
+          "id": "b",
+          "text": "lest"
+        },
+        {
+          "id": "c",
+          "text": "unless"
+        },
+        {
+          "id": "d",
+          "text": "than"
+        },
+        {
+          "id": "e",
+          "text": "whereas"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Önceki 'far cleaner water' karşılaştırma yapısını tamamlayan 'than' bağlacı doğru seçenektir."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Although Roman aqueducts are most famous for their towering stone arcades, the vast majority of their length actually ran through subterranean masonry channels. To keep water flowing smoothly across tens of kilometers without mechanical pumps, Roman surveyors maintained a gentle, uniform downward ---(22)--- using water-leveling instruments such as the chorobates. Whenever an aqueduct encountered a deep river valley too wide for standard arches, engineers built pressurized lead or stone inverted siphons that ---(23)--- water down one slope and forced it back up the opposite hillside. Before entering urban distribution tanks, the water passed through settling basins that ---(24)--- suspended silt and mineral debris. This gravity-fed hydraulic network supplied public baths, fountains, and workshops with far cleaner water ---(25)--- shallow urban wells could ever ---(26)---.",
+      "question_text": "Blank (26)",
+      "options": [
+        {
+          "id": "a",
+          "text": "sever"
+        },
+        {
+          "id": "b",
+          "text": "prohibit"
+        },
+        {
+          "id": "c",
+          "text": "forfeit"
+        },
+        {
+          "id": "d",
+          "text": "contaminate"
+        },
+        {
+          "id": "e",
+          "text": "provide"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Sığ kentsel kuyuların asla 'sağlayamayacağı' ('provide') kadar temiz su sağladığını ifade eder."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Although lithium-iron-phosphate batteries store slightly less energy per kilogram than nickel-rich cathodes, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "higher raw material costs prevent iron-phosphate batteries from entering mass production"
+        },
+        {
+          "id": "b",
+          "text": "their superior thermal stability, lower material cost, and longer cycle life make them ideal for grid storage and standard-range vehicles"
+        },
+        {
+          "id": "c",
+          "text": "nickel-rich cathodes rely exclusively on abundant iron and phosphate ores without cobalt"
+        },
+        {
+          "id": "d",
+          "text": "shorter cycle life forces utility operators to replace iron-phosphate packs every year"
+        },
+        {
+          "id": "e",
+          "text": "lithium-iron-phosphate cells catch fire at lower temperatures during rapid charging"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Although' zıtlığı, lityum-demir-fosfat pillerin kilogram başına biraz daha az enerji depolamasına karşın üstün ısıl kararlılıkları, düşük malzeme maliyetleri ve uzun döngü ömürleriyle şebeke depolama ve standart menzilli araçlar için ideal olmasını tamamlar."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Unless clinical trials recruit diverse patient cohorts across age groups, ancestries, and comorbidities, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "side effects disappear automatically once medications leave controlled hospital settings"
+        },
+        {
+          "id": "b",
+          "text": "pharmaceutical regulators reject drugs tested on multi-center international populations"
+        },
+        {
+          "id": "c",
+          "text": "homogeneous trial samples accurately predict drug responses across every demographic group"
+        },
+        {
+          "id": "d",
+          "text": "approved therapies may exhibit unexpected side effects or reduced efficacy when prescribed in routine practice"
+        },
+        {
+          "id": "e",
+          "text": "routine clinical practice eliminates genetic differences in hepatic drug metabolism"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Unless' (-medikçe) bağlacı, klinik araştırmalar yaş grupları, soylar ve eşlik eden hastalıklar açısından çeşitli hasta gruplarını dahil etmedikçe onaylanan tedavilerin rutin uygulamada beklenmedik yan etkiler veya düşük etkinlik gösterebileceği sonucunu verir."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, marine geophysicists mapped the mid-ocean ridge system and confirmed that new oceanic crust forms continuously along divergent plate boundaries.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because oceanic basalt loses all magnetic alignment immediately after cooling below the Curie point"
+        },
+        {
+          "id": "b",
+          "text": "Towing sensitive magnetometers across ocean basins to detect symmetrical magnetic stripes on the seafloor"
+        },
+        {
+          "id": "c",
+          "text": "Although continental crust is younger and denser than abyssal oceanic basalt"
+        },
+        {
+          "id": "d",
+          "text": "Unless sonar depth sounders failed to detect rift valleys along underwater mountain chains"
+        },
+        {
+          "id": "e",
+          "text": "Since deep-sea submersibles had already drilled through Earth's lower mantle"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Deniz tabanındaki simetrik manyetik şeritleri tespit etmek üzere okyanus havzaları boyunca hassas manyetometreler çekerek ('Towing...') okyanus ortası sırt sisteminin haritalanması ve yeni okyanus kabuğu oluşumunun doğrulanması bilimsel olarak doğrudur."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Whereas conventional steel-reinforced concrete bridges suffer corrosion when road de-icing salts penetrate hairline cracks, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "polymer rebars rust faster than unprotected carbon steel when exposed to winter brine"
+        },
+        {
+          "id": "b",
+          "text": "fiber-reinforced polymer rebars resist chloride attack and extend bridge deck durability in harsh winter climates"
+        },
+        {
+          "id": "c",
+          "text": "harsh winter climates prevent fiber-reinforced composites from carrying highway traffic"
+        },
+        {
+          "id": "d",
+          "text": "hairline cracks heal instantaneously whenever chloride ions reach carbon steel rods"
+        },
+        {
+          "id": "e",
+          "text": "de-icing salts strengthen steel reinforcement bars inside porous concrete decks"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Whereas' karşılaştırması, geleneksel çelik donatılı beton köprülerin buz çözücü tuzlar kılcal çatlaklara sızdığında korozyona uğramasına karşın fiber takviyeli polimer donatıların klorür saldırısına direnmesi ve sert kış iklimlerinde köprü tabliyesi dayanıklılığını uzatmasıyla kurulur."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Wildlife epidemiologists screen migratory waterfowl at wetland stopovers each autumn because ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "avian viruses lose all infectivity whenever birds fly across international borders"
+        },
+        {
+          "id": "b",
+          "text": "wild birds can carry avian influenza strains across continents before outbreaks appear in domestic poultry"
+        },
+        {
+          "id": "c",
+          "text": "migratory ducks never interact with resident shorebirds along coastal estuaries"
+        },
+        {
+          "id": "d",
+          "text": "wetland stopovers eliminate viral transmission through ultraviolet sunlight alone"
+        },
+        {
+          "id": "e",
+          "text": "domestic poultry farms remain completely immune to wild waterfowl pathogens"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Yaban kuşlarının evcil kümes hayvanlarında salgınlar görülmeden önce kuş gribi suşlarını kıtalar arasında taşıyabilmesi, yaban hayatı epidemiyologlarının her sonbahar sulak alan duraklarında göçmen su kuşlarını neden taradığını açıklar."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Not only do urban street trees shade asphalt pavements and cool neighborhood air through evapotranspiration, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "but they also intercept airborne particulate matter and absorb stormwater runoff"
+        },
+        {
+          "id": "b",
+          "text": "yet tree roots accelerate flash flooding by sealing permeable sidewalk soils"
+        },
+        {
+          "id": "c",
+          "text": "so that treeless asphalt streets remain cooler than shaded parkways during heatwaves"
+        },
+        {
+          "id": "d",
+          "text": "because urban foliage increases fine particulate pollution along busy avenues"
+        },
+        {
+          "id": "e",
+          "text": "nor do leafy canopies reduce summer cooling demand in adjacent residential buildings"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Not only do ...' yapısının paralel devamı 'but they also ...' ile havadaki partikül maddeyi tutması ve yağmur suyu akışını emmesidir."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Given that old-growth peatlands store twice as much carbon globally as all standing forest biomass combined, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "draining and burning peat swamps releases centuries of accumulated carbon back into the atmosphere"
+        },
+        {
+          "id": "b",
+          "text": "drained peat bogs absorb carbon dioxide ten times faster than intact waterlogged mires"
+        },
+        {
+          "id": "c",
+          "text": "intact waterlogged peatlands decompose rapidly and emit vast plumes of smoke"
+        },
+        {
+          "id": "d",
+          "text": "burning dried peat deposits cools regional climates by reflecting solar radiation"
+        },
+        {
+          "id": "e",
+          "text": "peatland soils contain negligible organic matter below the top few centimeters"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Yaşlı turbalıkların küresel olarak tüm orman biyokütlesinin toplamından iki kat fazla karbon depolaması nedeniyle turba bataklıklarının kurutulup yakılmasının yüzyıllardır biriken karbonu atmosfere geri salacağı mantıklı sonuçtur."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, optical engineers coat camera and telescope lenses with ultra-thin quarter-wave dielectric layers.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Although multi-element lenses perform sharper imaging when internal reflections increase"
+        },
+        {
+          "id": "b",
+          "text": "To suppress surface reflections and maximize light transmission across multi-element lens assemblies"
+        },
+        {
+          "id": "c",
+          "text": "Unless anti-reflective coatings scatter incoming photons into ghost images"
+        },
+        {
+          "id": "d",
+          "text": "Since dielectric coatings block visible wavelengths from reaching digital image sensors"
+        },
+        {
+          "id": "e",
+          "text": "Because uncoated glass surfaces transmit one hundred percent of incident light without glare"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Çok elemanlı mercek düzeneklerinde yüzey yansımalarını bastırmak ve ışık geçirgenliğini en üst düzeye çıkarmak amacıyla ('To suppress...') optik mühendislerinin mercekleri ultra ince çeyrek dalga dielektrik katmanlarla kapladığı açıklanır."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Precision drip irrigation systems deliver water and dissolved nutrients directly to crop root zones so that ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "soil salinity rises sharply across unirrigated furrows between orchard trees"
+        },
+        {
+          "id": "b",
+          "text": "open flood channels evaporate half the irrigation water before reaching plant roots"
+        },
+        {
+          "id": "c",
+          "text": "excess fertilizer washes rapidly into groundwater aquifers beneath sandy fields"
+        },
+        {
+          "id": "d",
+          "text": "weed seeds between crop rows receive continuous moisture throughout dry summers"
+        },
+        {
+          "id": "e",
+          "text": "farmers can sustain high yields while cutting evaporative losses and fertilizer leaching"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'So that' amaç bağlacı, çiftçilerin buharlaşma kayıplarını ve gübre yıkanmasını azaltırken yüksek verimi sürdürebilmesi için hassas damla sulama sistemlerinin suyu ve çözünmüş besinleri doğrudan bitki kök bölgelerine ilettiğini belirtir."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Scarcely had the marine research vessel lowered its remotely operated vehicle into the abyssal trench than ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "fiber-optic tether cables snap automatically whenever submersibles pass two hundred meters"
+        },
+        {
+          "id": "b",
+          "text": "hydraulic thrusters had already been dismantled decades before deep-sea robotics existed"
+        },
+        {
+          "id": "c",
+          "text": "high-definition cameras revealed dense colonies of translucent sea cucumbers grazing on organic snow"
+        },
+        {
+          "id": "d",
+          "text": "oceanographers will plan next year's expedition to shallow tropical coral reefs"
+        },
+        {
+          "id": "e",
+          "text": "abyssal trenches have remained completely devoid of multicellular life since Earth formed"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Scarcely had + V3 ... than + V2' kalıbına uygun olarak deniz araştırma gemisi uzaktan kumandalı aracını abisal çukura indirir indirmez yüksek çözünürlüklü kameraların organik karla beslenen yoğun yarı saydam deniz hıyarı kolonilerini ortaya çıkardığını anlatan Simple Past ('revealed') cümlesi doğrudur."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "By coupling automated weather stations with soil-moisture probes, agronomists can schedule irrigation precisely before crops experience water stress.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bitkiler su stresi yaşamadan sulama planlamak, yalnızca tüm açık hava istasyonları devre dışı bırakıldığında mümkündür."
+        },
+        {
+          "id": "b",
+          "text": "Ziraat mühendisleri bitkilerin su stresini sahada kolayca gözlemleyebildiği için toprak nemi problarına ihtiyaç duymaz."
+        },
+        {
+          "id": "c",
+          "text": "Toprak nemi problarını hava istasyonlarından ayırmak, sulama takviminin daha doğru belirlenmesini sağlar."
+        },
+        {
+          "id": "d",
+          "text": "Otomatik hava istasyonları toprak nemi problarıyla eşleştirilse bile ziraat mühendisleri bitkiler su stresi yaşamadan sulamayı planlayamaz."
+        },
+        {
+          "id": "e",
+          "text": "Otomatik hava istasyonlarını toprak nemi problarıyla eşleştirerek ziraat mühendisleri, bitkiler su stresi yaşamadan önce sulamayı hassas biçimde planlayabilir."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'By coupling automated weather stations with soil-moisture probes' ve 'can schedule irrigation precisely before crops experience water stress' ifadeleri doğru seçenekte birebir çevrilmiştir."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Although modern noise-canceling headphones attenuate low-frequency engine hum effectively, sudden high-pitched voices still penetrate passive ear cushions.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Modern gürültü önleyici kulaklıklar düşük frekanslı motor uğultusunu etkili biçimde azaltsa da ani tiz sesler hâlâ pasif kulak yastıklarından içeri sızar."
+        },
+        {
+          "id": "b",
+          "text": "Modern gürültü önleyici kulaklıklar düşük frekanslı motor uğultusunu tamamen yok ettiği için ani tiz sesler de duyulmaz hale gelmiştir."
+        },
+        {
+          "id": "c",
+          "text": "Modern kulaklıkların pasif yastıkları, düşük frekanslı motor uğultusunu azaltma gerekliliğini ortadan kaldırmıştır."
+        },
+        {
+          "id": "d",
+          "text": "Düşük frekanslı motor uğultusunun azaltılması, yalnızca ani tiz sesler tamamen kesildiğinde mümkün olur."
+        },
+        {
+          "id": "e",
+          "text": "Ani tiz sesler pasif kulak yastıklarından geçemese de düşük frekanslı motor uğultusu kulaklıkları etkisiz kılar."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Although' zıtlığı, 'attenuate low-frequency engine hum effectively' ve 'sudden high-pitched voices still penetrate passive ear cushions' ifadeleri doğru seçenekte eksiksiz karşılanmıştır."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Unless pharmaceutical manufacturers diversify active-ingredient supply chains across multiple regions, localized factory shutdowns will keep triggering global drug shortages.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Küresel ilaç kıtlıklarının önlenmesi, yalnızca tüm etken madde üretiminin tek bir ülkede toplanmasıyla sağlanabilir."
+        },
+        {
+          "id": "b",
+          "text": "Tedarik zincirlerinin çeşitlendirilmesi üretim maliyetlerini artırdığı için ilaç üreticileri tek merkezli fabrikalara dönmelidir."
+        },
+        {
+          "id": "c",
+          "text": "İlaç üreticileri etken madde tedarik zincirlerini birden fazla bölgeye yaysa bile yerel fabrika kapanmaları küresel ilaç kıtlıklarına yol açacaktır."
+        },
+        {
+          "id": "d",
+          "text": "Yerel fabrikalar kapanmadığı sürece ilaç üreticilerinin etken madde tedarik zincirlerini çeşitlendirmesine gerek yoktur."
+        },
+        {
+          "id": "e",
+          "text": "İlaç üreticileri etken madde tedarik zincirlerini birden fazla bölgeye yayarak çeşitlendirmedikçe, yerel fabrika kapanmaları küresel ilaç kıtlıklarını tetiklemeye devam edecektir."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Unless pharmaceutical manufacturers diversify active-ingredient supply chains across multiple regions' ve sonuç cümlesi doğru seçenekte anlam kaybı olmadan aktarılmıştır."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Araştırmacılar, uydu altimetre verilerini otonom şamandıra ölçümleriyle birleştirerek derin okyanus akıntılarındaki ısı taşınımını daha doğru biçimde izleyebilir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deep ocean currents regulate heat transport automatically whenever researchers run models without autonomous float measurements."
+        },
+        {
+          "id": "b",
+          "text": "Researchers disrupt heat transport in deep ocean currents by combining satellite altimeter data with float measurements instead of using buoys."
+        },
+        {
+          "id": "c",
+          "text": "Although combining satellite altimeter data with autonomous float measurements models currents, deep oceans cannot be monitored accurately."
+        },
+        {
+          "id": "d",
+          "text": "Tracking heat transport in deep ocean currents requires avoiding satellite altimeter data during oceanographic surveys."
+        },
+        {
+          "id": "e",
+          "text": "By combining satellite altimeter data with autonomous float measurements, researchers can track heat transport in deep ocean currents more accurately."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'birleştirerek' ('By combining'), 'uydu altimetre verilerini otonom şamandıra ölçümleriyle' ve 'derin okyanus akıntılarındaki ısı taşınımını daha doğru biçimde izleyebilir' doğru seçenekte birebir eşleşir."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Erken uyarı sismik ağlarının yüksek hızlı demiryolu hatlarıyla bütünleştirilmesi, şiddetli yer sarsıntısı ulaşmadan önce trenlerin otomatik olarak yavaşlamasına olanak tanır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Integrating early-warning seismic networks with high-speed railway lines enables trains to decelerate automatically before strong ground shaking arrives."
+        },
+        {
+          "id": "b",
+          "text": "Early-warning seismic networks prevent high-speed railway lines from slowing trains automatically during earthquakes."
+        },
+        {
+          "id": "c",
+          "text": "Trains decelerate automatically only after strong ground shaking damages high-speed railway tracks."
+        },
+        {
+          "id": "d",
+          "text": "Although early-warning seismic networks are linked to railway lines, trains cannot decelerate before strong shaking arrives."
+        },
+        {
+          "id": "e",
+          "text": "Enabling trains to decelerate automatically before ground shaking arrives requires disconnecting railway lines from seismic sensors."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Erken uyarı sismik ağlarının yüksek hızlı demiryolu hatlarıyla bütünleştirilmesi' ('Integrating early-warning seismic networks with high-speed railway lines') ve 'şiddetli yer sarsıntısı ulaşmadan önce trenlerin otomatik olarak yavaşlamasına olanak tanır' doğru seçenekte tam karşılığını bulur."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Tarım havzalarında tampon bitki şeritleri oluşturulmadıkça, şiddetli yağışlar tarlalardan taşınan fosfor ve tortuyu doğrudan tatlı su göllerine akıtmaya devam edecektir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Even when vegetative buffer strips are established in agricultural watersheds, heavy rains never wash sediment into freshwater lakes."
+        },
+        {
+          "id": "b",
+          "text": "Agricultural watersheds need vegetative buffer strips only after freshwater lakes stop receiving sediment from fields."
+        },
+        {
+          "id": "c",
+          "text": "Although heavy rains wash phosphorus from fields, vegetative buffer strips cannot be planted along freshwater lakes."
+        },
+        {
+          "id": "d",
+          "text": "Vegetative buffer strips increase phosphorus runoff whenever heavy rains fall across agricultural watersheds."
+        },
+        {
+          "id": "e",
+          "text": "Unless vegetative buffer strips are established in agricultural watersheds, heavy rains will continue washing phosphorus and sediment from fields directly into freshwater lakes."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'oluşturulmadıkça' ('Unless ... are established'), 'tampon bitki şeritleri' ve sonuç cümlesi doğru seçenekte eksiksiz çevrilmiştir."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Originally discovered as an adaptive immune defense in bacteria and archaea, the CRISPR-Cas9 system enables microbes to recognize and cleave invading viral DNA. When a bacterium survives a viral infection, it integrates short fragments of the pathogen's genetic sequence into its own genome as molecular memories. Upon subsequent infection, these stored sequences are transcribed into guide RNAs that direct the Cas9 endonuclease enzyme to cut matching viral DNA strands. Molecular biologists later repurposed this natural mechanism by engineering synthetic single-guide RNAs, allowing researchers to introduce precise, programmable edits into the genomes of plants, animals, and human cells at a fraction of the cost and time required by earlier nucleases.",
+      "question_text": "How do bacteria naturally acquire molecular memories of viral infections according to the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "By absorbing Cas9 enzymes directly from surrounding eukaryotic plant and animal cells"
+        },
+        {
+          "id": "b",
+          "text": "By synthesizing artificial single-guide RNAs before encountering any foreign pathogens"
+        },
+        {
+          "id": "c",
+          "text": "By deleting their own chromosomal DNA whenever a virus attaches to the cell wall"
+        },
+        {
+          "id": "d",
+          "text": "By inserting brief segments of invading viral DNA into their own genome after surviving an attack"
+        },
+        {
+          "id": "e",
+          "text": "By converting viral RNA permanently into protective outer lipid membranes"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki 'When a bacterium survives a viral infection, it integrates short fragments of the pathogen's genetic sequence into its own genome as molecular memories.' cümlesi doğru cevabı doğrudan verir."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Originally discovered as an adaptive immune defense in bacteria and archaea, the CRISPR-Cas9 system enables microbes to recognize and cleave invading viral DNA. When a bacterium survives a viral infection, it integrates short fragments of the pathogen's genetic sequence into its own genome as molecular memories. Upon subsequent infection, these stored sequences are transcribed into guide RNAs that direct the Cas9 endonuclease enzyme to cut matching viral DNA strands. Molecular biologists later repurposed this natural mechanism by engineering synthetic single-guide RNAs, allowing researchers to introduce precise, programmable edits into the genomes of plants, animals, and human cells at a fraction of the cost and time required by earlier nucleases.",
+      "question_text": "What role do guide RNAs play during a subsequent viral infection in bacteria?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They block bacterial chromosomes from transcribing any stored genetic sequences."
+        },
+        {
+          "id": "b",
+          "text": "They lead the Cas9 enzyme to matching viral DNA sequences so the enzyme can sever them."
+        },
+        {
+          "id": "c",
+          "text": "They repair damaged viral genomes so bacteriophages can replicate inside host cells."
+        },
+        {
+          "id": "d",
+          "text": "They transform Cas9 endonucleases into structural proteins for flagellar movement."
+        },
+        {
+          "id": "e",
+          "text": "They dissolve the bacterial cell wall to release viral particles into the environment."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'Upon subsequent infection, these stored sequences are transcribed into guide RNAs that direct the Cas9 endonuclease enzyme to cut matching viral DNA strands.' cümlesi rehber RNA'ların işlevini açıkça belirtir."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Originally discovered as an adaptive immune defense in bacteria and archaea, the CRISPR-Cas9 system enables microbes to recognize and cleave invading viral DNA. When a bacterium survives a viral infection, it integrates short fragments of the pathogen's genetic sequence into its own genome as molecular memories. Upon subsequent infection, these stored sequences are transcribed into guide RNAs that direct the Cas9 endonuclease enzyme to cut matching viral DNA strands. Molecular biologists later repurposed this natural mechanism by engineering synthetic single-guide RNAs, allowing researchers to introduce precise, programmable edits into the genomes of plants, animals, and human cells at a fraction of the cost and time required by earlier nucleases.",
+      "question_text": "How did molecular biologists adapt CRISPR-Cas9 for laboratory genome editing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "By designing synthetic single-guide RNAs to target specific DNA sites in multicellular organisms"
+        },
+        {
+          "id": "b",
+          "text": "By eliminating RNA molecules entirely so DNA cuts occur randomly across chromosomes"
+        },
+        {
+          "id": "c",
+          "text": "By infecting human patients with live archaea to trigger natural immune responses"
+        },
+        {
+          "id": "d",
+          "text": "By restricting genetic modifications strictly to single-celled marine bacteria"
+        },
+        {
+          "id": "e",
+          "text": "By replacing Cas9 endonucleases with slower, more expensive restriction enzymes"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Son cümledeki 'Molecular biologists later repurposed this natural mechanism by engineering synthetic single-guide RNAs, allowing researchers to introduce precise, programmable edits into the genomes of plants, animals, and human cells...' ifadesi uyarlama yöntemini açıklar."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Originally discovered as an adaptive immune defense in bacteria and archaea, the CRISPR-Cas9 system enables microbes to recognize and cleave invading viral DNA. When a bacterium survives a viral infection, it integrates short fragments of the pathogen's genetic sequence into its own genome as molecular memories. Upon subsequent infection, these stored sequences are transcribed into guide RNAs that direct the Cas9 endonuclease enzyme to cut matching viral DNA strands. Molecular biologists later repurposed this natural mechanism by engineering synthetic single-guide RNAs, allowing researchers to introduce precise, programmable edits into the genomes of plants, animals, and human cells at a fraction of the cost and time required by earlier nucleases.",
+      "question_text": "What advantage does engineered CRISPR-Cas9 offer over earlier genome-editing nucleases according to the final sentence?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It works exclusively on viral genomes without altering plant or mammalian DNA."
+        },
+        {
+          "id": "b",
+          "text": "It enables accurate, programmable genetic edits much faster and at far lower expense."
+        },
+        {
+          "id": "c",
+          "text": "It avoids using any enzymes or nucleic acids during cellular laboratory procedures."
+        },
+        {
+          "id": "d",
+          "text": "It takes several decades longer per edit but guarantees zero off-target mutations."
+        },
+        {
+          "id": "e",
+          "text": "It eliminates the need for laboratory verification after editing human cells."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Son cümledeki '...allowing researchers to introduce precise, programmable edits into the genomes of plants, animals, and human cells at a fraction of the cost and time required by earlier nucleases.' ifadesi önceki nükleazlara kıyasla maliyet ve süre avantajını doğrudan verir."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Originally discovered as an adaptive immune defense in bacteria and archaea, the CRISPR-Cas9 system enables microbes to recognize and cleave invading viral DNA. When a bacterium survives a viral infection, it integrates short fragments of the pathogen's genetic sequence into its own genome as molecular memories. Upon subsequent infection, these stored sequences are transcribed into guide RNAs that direct the Cas9 endonuclease enzyme to cut matching viral DNA strands. Molecular biologists later repurposed this natural mechanism by engineering synthetic single-guide RNAs, allowing researchers to introduce precise, programmable edits into the genomes of plants, animals, and human cells at a fraction of the cost and time required by earlier nucleases.",
+      "question_text": "The word 'cleave' in the first sentence is closest in meaning to ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "shield gently"
+        },
+        {
+          "id": "b",
+          "text": "replicate rapidly"
+        },
+        {
+          "id": "c",
+          "text": "fuse together"
+        },
+        {
+          "id": "d",
+          "text": "cut apart"
+        },
+        {
+          "id": "e",
+          "text": "conceal deeply"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki '...enables microbes to recognize and cleave invading viral DNA' ve üçüncü cümledeki '...to cut matching viral DNA strands' ifadeleri bağlamında kesmek/parçalamak anlamındaki 'cleave' sözcüğü 'cut apart' ile eş anlamlıdır."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Following Christopher Columbus's 1492 transatlantic voyage, sustained maritime contact initiated the Columbian Exchange, an unprecedented biological transfer of crops, livestock, pathogens, and weeds between the Americas and Afro-Eurasia. Staple American crops such as maize, potatoes, cassava, and tomatoes reshaped Old World agriculture because they thrived in soils and climates unsuitable for traditional grains and delivered higher caloric yields per hectare. Conversely, the arrival of Eurasian horses, cattle, wheat, and sugarcane transformed American landscapes and pastoral economies. Yet this ecological convergence also carried devastating human consequences, as Old World infectious diseases—including smallpox, measles, and influenza—decimated Indigenous American populations that lacked prior immunological exposure.",
+      "question_text": "Why did American staple crops like maize and potatoes rapidly transform Afro-Eurasian agriculture?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They rendered all Eurasian horses and cattle unnecessary for plowing farmland."
+        },
+        {
+          "id": "b",
+          "text": "They conferred natural immunity against smallpox and influenza upon European farmers."
+        },
+        {
+          "id": "c",
+          "text": "They required less sunlight and water than native Afro-Eurasian weeds and wildflowers."
+        },
+        {
+          "id": "d",
+          "text": "They grew well in marginal soils and climates while producing more calories per unit of land than traditional grains."
+        },
+        {
+          "id": "e",
+          "text": "They could only be cultivated in tropical greenhouse plantations along coastal ports."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki 'Staple American crops such as maize, potatoes, cassava, and tomatoes reshaped Old World agriculture because they thrived in soils and climates unsuitable for traditional grains and delivered higher caloric yields per hectare.' cümlesi doğru cevabı doğrudan verir."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Following Christopher Columbus's 1492 transatlantic voyage, sustained maritime contact initiated the Columbian Exchange, an unprecedented biological transfer of crops, livestock, pathogens, and weeds between the Americas and Afro-Eurasia. Staple American crops such as maize, potatoes, cassava, and tomatoes reshaped Old World agriculture because they thrived in soils and climates unsuitable for traditional grains and delivered higher caloric yields per hectare. Conversely, the arrival of Eurasian horses, cattle, wheat, and sugarcane transformed American landscapes and pastoral economies. Yet this ecological convergence also carried devastating human consequences, as Old World infectious diseases—including smallpox, measles, and influenza—decimated Indigenous American populations that lacked prior immunological exposure.",
+      "question_text": "Which biological introductions from Afro-Eurasia reshaped American landscapes and economies?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Domesticated livestock such as horses and cattle alongside crops like wheat and sugarcane"
+        },
+        {
+          "id": "b",
+          "text": "Transatlantic timber ships built exclusively from North American pine forests"
+        },
+        {
+          "id": "c",
+          "text": "Arctic reindeer herds transported across the Bering Strait in the sixteenth century"
+        },
+        {
+          "id": "d",
+          "text": "High-yield maize hybrids engineered in Mediterranean monastic gardens"
+        },
+        {
+          "id": "e",
+          "text": "Native Andean tubers such as potatoes, cassava, and heirloom tomatoes"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metindeki 'Conversely, the arrival of Eurasian horses, cattle, wheat, and sugarcane transformed American landscapes and pastoral economies.' cümlesi Avrasya'dan Amerika'ya gelen türleri açıkça belirtir."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Following Christopher Columbus's 1492 transatlantic voyage, sustained maritime contact initiated the Columbian Exchange, an unprecedented biological transfer of crops, livestock, pathogens, and weeds between the Americas and Afro-Eurasia. Staple American crops such as maize, potatoes, cassava, and tomatoes reshaped Old World agriculture because they thrived in soils and climates unsuitable for traditional grains and delivered higher caloric yields per hectare. Conversely, the arrival of Eurasian horses, cattle, wheat, and sugarcane transformed American landscapes and pastoral economies. Yet this ecological convergence also carried devastating human consequences, as Old World infectious diseases—including smallpox, measles, and influenza—decimated Indigenous American populations that lacked prior immunological exposure.",
+      "question_text": "Why did Old World infectious diseases have such catastrophic impacts on Indigenous American societies?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Indigenous populations had no previous immunological exposure to pathogens like smallpox, measles, and influenza."
+        },
+        {
+          "id": "b",
+          "text": "Smallpox and measles originated in the Andes before spreading eastward to Europe."
+        },
+        {
+          "id": "c",
+          "text": "American staple crops depleted essential vitamins from Indigenous diets after 1492."
+        },
+        {
+          "id": "d",
+          "text": "Eurasian livestock transmitted immunity-suppressing toxins through contaminated river water."
+        },
+        {
+          "id": "e",
+          "text": "Maritime sailors intentionally burned all Indigenous herbal medicine gardens upon landing."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Son cümledeki '...as Old World infectious diseases—including smallpox, measles, and influenza—decimated Indigenous American populations that lacked prior immunological exposure.' ifadesi yıkıcı etkinin nedenini doğrudan açıklar."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Following Christopher Columbus's 1492 transatlantic voyage, sustained maritime contact initiated the Columbian Exchange, an unprecedented biological transfer of crops, livestock, pathogens, and weeds between the Americas and Afro-Eurasia. Staple American crops such as maize, potatoes, cassava, and tomatoes reshaped Old World agriculture because they thrived in soils and climates unsuitable for traditional grains and delivered higher caloric yields per hectare. Conversely, the arrival of Eurasian horses, cattle, wheat, and sugarcane transformed American landscapes and pastoral economies. Yet this ecological convergence also carried devastating human consequences, as Old World infectious diseases—including smallpox, measles, and influenza—decimated Indigenous American populations that lacked prior immunological exposure.",
+      "question_text": "Which of the following is NOT mentioned in the passage as an American crop introduced to the Old World?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Potatoes"
+        },
+        {
+          "id": "b",
+          "text": "Sugarcane"
+        },
+        {
+          "id": "c",
+          "text": "Tomatoes"
+        },
+        {
+          "id": "d",
+          "text": "Maize"
+        },
+        {
+          "id": "e",
+          "text": "Cassava"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metnin ikinci cümlesinde Eski Dünya'ya giden Amerikan ürünleri olarak mısır (maize), patates (potatoes), manyok (cassava) ve domates (tomatoes) sayılırken şeker kamışı (sugarcane) üçüncü cümlede Avrasya'dan Amerika'ya gelen ürünler arasında yer alır."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Following Christopher Columbus's 1492 transatlantic voyage, sustained maritime contact initiated the Columbian Exchange, an unprecedented biological transfer of crops, livestock, pathogens, and weeds between the Americas and Afro-Eurasia. Staple American crops such as maize, potatoes, cassava, and tomatoes reshaped Old World agriculture because they thrived in soils and climates unsuitable for traditional grains and delivered higher caloric yields per hectare. Conversely, the arrival of Eurasian horses, cattle, wheat, and sugarcane transformed American landscapes and pastoral economies. Yet this ecological convergence also carried devastating human consequences, as Old World infectious diseases—including smallpox, measles, and influenza—decimated Indigenous American populations that lacked prior immunological exposure.",
+      "question_text": "The word 'decimated' in the final sentence is closest in meaning to ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "isolated briefly"
+        },
+        {
+          "id": "b",
+          "text": "expanded steadily"
+        },
+        {
+          "id": "c",
+          "text": "devastated severely"
+        },
+        {
+          "id": "d",
+          "text": "immunized rapidly"
+        },
+        {
+          "id": "e",
+          "text": "relocated peacefully"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metindeki 'Yet this ecological convergence also carried devastating human consequences, as Old World infectious diseases... decimated Indigenous American populations...' cümlesinde bulaşıcı hastalıkların yerli nüfusları ağır biçimde kırıp geçirmesi anlamındaki 'decimated' sözcüğü 'devastated severely' ile eş anlamlıdır."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Conventional lithium-ion batteries shuttle ions between electrodes through flammable organic liquid electrolytes. While these liquid electrolytes conduct ions efficiently at room temperature, high charging currents can encourage needle-like metallic lithium filaments, called dendrites, to grow across the separator and trigger internal short circuits and thermal runaway. Solid-state batteries replace the volatile liquid with a dense ceramic, glass, or polymer solid electrolyte. Because rigid solid electrolytes physically block dendrite penetration and resist combustion, they allow engineers to pair high-capacity pure lithium-metal anodes with thinner cell packaging, promising higher energy density and enhanced safety once interfacial resistance challenges are resolved.",
+      "question_text": "What safety hazard is associated with flammable liquid electrolytes in conventional lithium-ion batteries?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Flammable liquids prevent lithium ions from reaching the cathode during discharge."
+        },
+        {
+          "id": "b",
+          "text": "Liquid electrolytes freeze solid at room temperature and stop all ion transport."
+        },
+        {
+          "id": "c",
+          "text": "Low charging currents force metallic anodes to expand outside the battery pack."
+        },
+        {
+          "id": "d",
+          "text": "High charging rates can promote lithium dendrites that pierce the separator and cause internal short circuits and fires."
+        },
+        {
+          "id": "e",
+          "text": "Organic liquids dissolve ceramic battery casings within a few charging cycles."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki '...high charging currents can encourage needle-like metallic lithium filaments, called dendrites, to grow across the separator and trigger internal short circuits and thermal runaway.' cümlesi güvenlik riskini doğrudan verir."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Conventional lithium-ion batteries shuttle ions between electrodes through flammable organic liquid electrolytes. While these liquid electrolytes conduct ions efficiently at room temperature, high charging currents can encourage needle-like metallic lithium filaments, called dendrites, to grow across the separator and trigger internal short circuits and thermal runaway. Solid-state batteries replace the volatile liquid with a dense ceramic, glass, or polymer solid electrolyte. Because rigid solid electrolytes physically block dendrite penetration and resist combustion, they allow engineers to pair high-capacity pure lithium-metal anodes with thinner cell packaging, promising higher energy density and enhanced safety once interfacial resistance challenges are resolved.",
+      "question_text": "Which materials are used as solid electrolytes in solid-state battery architectures?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pressurized hydrogen gas and liquid mercury"
+        },
+        {
+          "id": "b",
+          "text": "Dense ceramics, glasses, or solid polymers"
+        },
+        {
+          "id": "c",
+          "text": "Molten sodium chloride and powdered graphite"
+        },
+        {
+          "id": "d",
+          "text": "Porous wood pulp soaked in volatile ether solvents"
+        },
+        {
+          "id": "e",
+          "text": "Distilled water mixed with sulfuric acid"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'Solid-state batteries replace the volatile liquid with a dense ceramic, glass, or polymer solid electrolyte.' cümlesi kullanılan katı elektrolit malzemelerini açıkça belirtir."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Conventional lithium-ion batteries shuttle ions between electrodes through flammable organic liquid electrolytes. While these liquid electrolytes conduct ions efficiently at room temperature, high charging currents can encourage needle-like metallic lithium filaments, called dendrites, to grow across the separator and trigger internal short circuits and thermal runaway. Solid-state batteries replace the volatile liquid with a dense ceramic, glass, or polymer solid electrolyte. Because rigid solid electrolytes physically block dendrite penetration and resist combustion, they allow engineers to pair high-capacity pure lithium-metal anodes with thinner cell packaging, promising higher energy density and enhanced safety once interfacial resistance challenges are resolved.",
+      "question_text": "How do rigid solid electrolytes enable higher energy density in battery cells?",
+      "options": [
+        {
+          "id": "a",
+          "text": "By eliminating the cathode so ions travel in a closed loop inside the anode"
+        },
+        {
+          "id": "b",
+          "text": "By operating exclusively at temperatures above five hundred degrees Celsius"
+        },
+        {
+          "id": "c",
+          "text": "By replacing lithium ions with heavier lead plates inside thick steel tanks"
+        },
+        {
+          "id": "d",
+          "text": "By suppressing dendrites safely enough to use high-capacity pure lithium-metal anodes and slimmer cell packaging"
+        },
+        {
+          "id": "e",
+          "text": "By doubling the weight of liquid cooling pipes wrapped around every battery module"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Son cümledeki 'Because rigid solid electrolytes physically block dendrite penetration and resist combustion, they allow engineers to pair high-capacity pure lithium-metal anodes with thinner cell packaging, promising higher energy density...' ifadesi enerji yoğunluğu artışının mekanizmasını açıklar."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Conventional lithium-ion batteries shuttle ions between electrodes through flammable organic liquid electrolytes. While these liquid electrolytes conduct ions efficiently at room temperature, high charging currents can encourage needle-like metallic lithium filaments, called dendrites, to grow across the separator and trigger internal short circuits and thermal runaway. Solid-state batteries replace the volatile liquid with a dense ceramic, glass, or polymer solid electrolyte. Because rigid solid electrolytes physically block dendrite penetration and resist combustion, they allow engineers to pair high-capacity pure lithium-metal anodes with thinner cell packaging, promising higher energy density and enhanced safety once interfacial resistance challenges are resolved.",
+      "question_text": "What technical obstacle still needs to be overcome for solid-state batteries according to the final clause?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Inability of ceramic electrolytes to resist combustion"
+        },
+        {
+          "id": "b",
+          "text": "Interfacial resistance between solid components"
+        },
+        {
+          "id": "c",
+          "text": "Rapid melting of pure lithium-metal anodes at room temperature"
+        },
+        {
+          "id": "d",
+          "text": "Excessive evaporation of organic liquid solvents"
+        },
+        {
+          "id": "e",
+          "text": "Lack of any ion conductivity in polymer materials"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Son cümlenin sonundaki '...once interfacial resistance challenges are resolved.' ifadesi çözülmesi gereken teknik engeli doğrudan belirtir."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Conventional lithium-ion batteries shuttle ions between electrodes through flammable organic liquid electrolytes. While these liquid electrolytes conduct ions efficiently at room temperature, high charging currents can encourage needle-like metallic lithium filaments, called dendrites, to grow across the separator and trigger internal short circuits and thermal runaway. Solid-state batteries replace the volatile liquid with a dense ceramic, glass, or polymer solid electrolyte. Because rigid solid electrolytes physically block dendrite penetration and resist combustion, they allow engineers to pair high-capacity pure lithium-metal anodes with thinner cell packaging, promising higher energy density and enhanced safety once interfacial resistance challenges are resolved.",
+      "question_text": "The word 'volatile' in the third sentence is closest in meaning to ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "completely frozen"
+        },
+        {
+          "id": "b",
+          "text": "mechanically rigid"
+        },
+        {
+          "id": "c",
+          "text": "exceptionally dense"
+        },
+        {
+          "id": "d",
+          "text": "chemically inert"
+        },
+        {
+          "id": "e",
+          "text": "easily evaporated and flammable"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki 'flammable organic liquid electrolytes' ve 'replace the volatile liquid with a dense ceramic, glass, or polymer solid electrolyte' ifadeleri bağlamında uçucu ve tutuşabilir anlamındaki 'volatile' sözcüğü 'easily evaporated and flammable' ile eş anlamlıdır."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Scattered across the deep seafloor of the Gulf of Mexico, the Red Sea, and the Mediterranean lie underwater lakes known as abyssal brine pools. Formed where seawater dissolves ancient buried salt deposits, these hypersaline pools can be up to five times saltier than surrounding ocean water. Because this extreme salinity makes the brine far denser than normal seawater, it settles into seafloor depressions with a distinct surface shoreline and waves that submersibles can actually float upon. Although the anoxic, super-salty interior is lethal to most marine fish and crustaceans, dense rings of specialized mussels and tube worms thrive along the pool margins by hosting chemosynthetic bacteria that metabolize methane and hydrogen sulfide seeping from the brine.",
+      "question_text": "How do abyssal brine pools form on the deep ocean floor?",
+      "options": [
+        {
+          "id": "a",
+          "text": "By deep-sea currents evaporating ocean water inside sealed basalt caves"
+        },
+        {
+          "id": "b",
+          "text": "By polar sea ice melting rapidly and sinking to the equatorial seafloor"
+        },
+        {
+          "id": "c",
+          "text": "By seawater dissolving ancient salt layers buried beneath the seabed"
+        },
+        {
+          "id": "d",
+          "text": "By freshwater rivers plunging down continental slopes into abyssal trenches"
+        },
+        {
+          "id": "e",
+          "text": "By submarine volcanoes erupting liquid sodium directly onto coral reefs"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metindeki 'Formed where seawater dissolves ancient buried salt deposits, these hypersaline pools can be up to five times saltier than surrounding ocean water.' cümlesi oluşum sürecini doğrudan verir."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Scattered across the deep seafloor of the Gulf of Mexico, the Red Sea, and the Mediterranean lie underwater lakes known as abyssal brine pools. Formed where seawater dissolves ancient buried salt deposits, these hypersaline pools can be up to five times saltier than surrounding ocean water. Because this extreme salinity makes the brine far denser than normal seawater, it settles into seafloor depressions with a distinct surface shoreline and waves that submersibles can actually float upon. Although the anoxic, super-salty interior is lethal to most marine fish and crustaceans, dense rings of specialized mussels and tube worms thrive along the pool margins by hosting chemosynthetic bacteria that metabolize methane and hydrogen sulfide seeping from the brine.",
+      "question_text": "Why do abyssal brine pools maintain a sharp boundary and surface waves distinct from the overlying ocean?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Their extreme salt concentration makes the brine much denser than normal seawater, causing it to pool in seabed basins."
+        },
+        {
+          "id": "b",
+          "text": "Underwater volcanic vents boil the brine continuously so it rises toward the surface."
+        },
+        {
+          "id": "c",
+          "text": "Strong magnetic fields trap salty water molecules inside metallic seabed craters."
+        },
+        {
+          "id": "d",
+          "text": "Thick sheets of solid seafloor ice separate the brine from surrounding currents."
+        },
+        {
+          "id": "e",
+          "text": "Specialized mussels build concrete walls around the perimeter of every brine lake."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metindeki 'Because this extreme salinity makes the brine far denser than normal seawater, it settles into seafloor depressions with a distinct surface shoreline and waves that submersibles can actually float upon.' cümlesi ayrışmanın fiziksel nedenini açıklar."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Scattered across the deep seafloor of the Gulf of Mexico, the Red Sea, and the Mediterranean lie underwater lakes known as abyssal brine pools. Formed where seawater dissolves ancient buried salt deposits, these hypersaline pools can be up to five times saltier than surrounding ocean water. Because this extreme salinity makes the brine far denser than normal seawater, it settles into seafloor depressions with a distinct surface shoreline and waves that submersibles can actually float upon. Although the anoxic, super-salty interior is lethal to most marine fish and crustaceans, dense rings of specialized mussels and tube worms thrive along the pool margins by hosting chemosynthetic bacteria that metabolize methane and hydrogen sulfide seeping from the brine.",
+      "question_text": "How do mussels and tube worms survive along the edges of these toxic brine pools?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They absorb dissolved gold and copper directly through their calcareous shells."
+        },
+        {
+          "id": "b",
+          "text": "They use sunlight filtering down to the abyssal floor for rapid photosynthesis."
+        },
+        {
+          "id": "c",
+          "text": "They swim inside the anoxic pool interior to hunt deep-sea fish and crustaceans."
+        },
+        {
+          "id": "d",
+          "text": "They rely on symbiotic chemosynthetic bacteria that derive energy from methane and hydrogen sulfide escaping the brine."
+        },
+        {
+          "id": "e",
+          "text": "They filter freshwater droplets falling from melting surface icebergs."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Son cümledeki '...dense rings of specialized mussels and tube worms thrive along the pool margins by hosting chemosynthetic bacteria that metabolize methane and hydrogen sulfide seeping from the brine.' ifadesi beslenme ve hayatta kalma mekanizmasını doğrudan verir."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Scattered across the deep seafloor of the Gulf of Mexico, the Red Sea, and the Mediterranean lie underwater lakes known as abyssal brine pools. Formed where seawater dissolves ancient buried salt deposits, these hypersaline pools can be up to five times saltier than surrounding ocean water. Because this extreme salinity makes the brine far denser than normal seawater, it settles into seafloor depressions with a distinct surface shoreline and waves that submersibles can actually float upon. Although the anoxic, super-salty interior is lethal to most marine fish and crustaceans, dense rings of specialized mussels and tube worms thrive along the pool margins by hosting chemosynthetic bacteria that metabolize methane and hydrogen sulfide seeping from the brine.",
+      "question_text": "Which of the following regions is NOT mentioned in the passage as a location where abyssal brine pools occur?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Seafloor depressions where ancient salt deposits dissolve"
+        },
+        {
+          "id": "b",
+          "text": "The Arctic Ocean"
+        },
+        {
+          "id": "c",
+          "text": "The Red Sea"
+        },
+        {
+          "id": "d",
+          "text": "The Gulf of Mexico"
+        },
+        {
+          "id": "e",
+          "text": "The Mediterranean"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metnin ilk cümlesinde Meksika Körfezi (Gulf of Mexico), Kızıldeniz (Red Sea) ve Akdeniz (Mediterranean) sayılırken Arktik Okyanusu'ndan (The Arctic Ocean) söz edilmemektedir."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Scattered across the deep seafloor of the Gulf of Mexico, the Red Sea, and the Mediterranean lie underwater lakes known as abyssal brine pools. Formed where seawater dissolves ancient buried salt deposits, these hypersaline pools can be up to five times saltier than surrounding ocean water. Because this extreme salinity makes the brine far denser than normal seawater, it settles into seafloor depressions with a distinct surface shoreline and waves that submersibles can actually float upon. Although the anoxic, super-salty interior is lethal to most marine fish and crustaceans, dense rings of specialized mussels and tube worms thrive along the pool margins by hosting chemosynthetic bacteria that metabolize methane and hydrogen sulfide seeping from the brine.",
+      "question_text": "The word 'lethal' in the final sentence is closest in meaning to ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "deadly"
+        },
+        {
+          "id": "b",
+          "text": "harmless"
+        },
+        {
+          "id": "c",
+          "text": "buoyant"
+        },
+        {
+          "id": "d",
+          "text": "refreshing"
+        },
+        {
+          "id": "e",
+          "text": "nutritious"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metindeki 'Although the anoxic, super-salty interior is lethal to most marine fish and crustaceans, dense rings of specialized mussels and tube worms thrive along the pool margins...' zıtlığında ölümcül anlamındaki 'lethal' sözcüğü 'deadly' ile eş anlamlıdır."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Kerem: Even though our district upgraded its wastewater treatment plant last year, pharmaceutical residues like antibiotics and anti-inflammatories are still showing up in downstream river samples.\nSelin: ----\nKerem: That makes sense—adding an ozonation or activated-carbon polishing stage after biological treatment should break down those persistent micropollutants.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Conventional biological activated-sludge tanks are designed to remove organic nutrients and pathogens, not trace synthetic drug molecules."
+        },
+        {
+          "id": "b",
+          "text": "Downstream rivers naturally synthesize pharmaceutical compounds whenever water temperatures rise."
+        },
+        {
+          "id": "c",
+          "text": "Biological activated-sludge tanks eliminate one hundred percent of synthetic pharmaceuticals within minutes."
+        },
+        {
+          "id": "d",
+          "text": "Upgrading biological treatment stages increases the concentration of industrial heavy metals."
+        },
+        {
+          "id": "e",
+          "text": "Activated-carbon filters release dissolved antibiotics back into treated municipal drinking water."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Kerem'in biyolojik arıtmadan sonra ozonlama veya aktif karbon arıtma aşaması eklemenin bu kalıcı mikrokirleticileri parçalayacağı çıkarımı, Selin'in geleneksel biyolojik aktif çamur tanklarının eser sentetik ilaç moleküllerini değil organik besinleri ve patojenleri gidermek üzere tasarlandığı tespitine dayanır."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Dr. Yıldız: Your randomized controlled trial reports a statistically significant improvement in test scores, yet the effect size is tiny and you didn't include a delayed post-test.\nDoktora Öğrencisi: What revisions would make the study publishable in a top educational journal?\nDr. Yıldız: ----\nDoktora Öğrencisi: Understood—reporting standardized effect sizes honestly and adding a six-week follow-up assessment will show whether learning gains actually persist.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Exclude control-group data whenever experimental scores show modest gains."
+        },
+        {
+          "id": "b",
+          "text": "Claim that immediate post-test scores guarantee permanent multi-year mastery."
+        },
+        {
+          "id": "c",
+          "text": "Discuss practical significance alongside p-values and run a delayed retention test to verify that gains last beyond immediate recall."
+        },
+        {
+          "id": "d",
+          "text": "Remove all effect-size statistics so readers focus solely on small p-values."
+        },
+        {
+          "id": "e",
+          "text": "Test participants only once before the instructional intervention begins."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Doktora öğrencisinin standartlaştırılmış etki büyüklüklerini dürüstçe raporlamanın ve altı haftalık bir izleme değerlendirmesi eklemenin öğrenme kazanımlarının kalıcı olup olmadığını göstereceği yanıtı, Dr. Yıldız'ın p-değerlerinin yanında pratik anlamlılığı tartışma ve kazanımların anlık hatırlamanın ötesinde sürdüğünü doğrulamak için gecikmeli kalıcılık testi yapma önerisiyle örtüşür."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Tolga: Why do marine biologists attach satellite-linked archival tags to pelagic sharks instead of relying solely on acoustic receivers?\nNihan: ----\nTolga: So pop-up satellite tags record depth, temperature, and geolocation across the open ocean and transmit the summary data once they detach and float to the surface.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Satellite tags remain permanently anchored to the seabed after detaching from sharks."
+        },
+        {
+          "id": "b",
+          "text": "Acoustic receivers transmit real-time video feeds from ten-kilometer abyssal trenches."
+        },
+        {
+          "id": "c",
+          "text": "Pelagic sharks never leave shallow harbor waters once tagged by marine researchers."
+        },
+        {
+          "id": "d",
+          "text": "Coastal listening stations track every shark across the entire Pacific basin continuously."
+        },
+        {
+          "id": "e",
+          "text": "Fixed acoustic receivers only detect tagged sharks when they swim within a few hundred meters of coastal listening stations, missing open-ocean migrations."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Tolga'nın açılır uydu etiketlerinin açık okyanusta derinlik, sıcaklık ve konum verilerini kaydedip yüzeye çıktıklarında özet veriyi ilettiği çıkarımı, Nihan'ın sabit akustik alıcıların etiketli köpekbalıklarını yalnızca kıyı dinleme istasyonlarının birkaç yüz metre yakınından geçerken algılayıp açık okyanus göçlerini kaçırdığı açıklamasına dayanır."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Ebru: Our semiconductor fabrication plant switched to closed-loop ultrapure water recycling six months ago.\nMurat: Has it reduced freshwater withdrawal without affecting wafer defect rates?\nEbru: ----\nMurat: Impressive—cutting municipal water demand by sixty percent while maintaining sub-nanometer purity proves closed-loop systems pay off.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yes—we cut municipal freshwater intake by sixty percent while reverse-osmosis and ion-exchange polishing kept defect rates unchanged."
+        },
+        {
+          "id": "b",
+          "text": "Semiconductor wafers no longer require rinsing between chemical etching steps."
+        },
+        {
+          "id": "c",
+          "text": "No—recycling ultrapure water doubled wafer contamination and halted lithography lines."
+        },
+        {
+          "id": "d",
+          "text": "Closed-loop recycling eliminated the need for ion-exchange purification equipment."
+        },
+        {
+          "id": "e",
+          "text": "Reverse-osmosis membranes increased municipal water consumption by forty percent."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Murat'ın belediye su talebini yüzde altmış azaltırken nanometre altı saflığı korumanın kapalı devre sistemlerin karşılığını verdiğini kanıtladığı yorumu, Ebru'nun ters ozmoz ve iyon değişimi arıtması sayesinde hata oranlarını değiştirmeden belediye tatlı su alımını yüzde altmış azalttıkları yanıtından çıkar."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Kaan: Why do astronomers build radio interferometer arrays like ALMA at high, dry desert plateaus rather than near sea level?\nDefne: ----\nKaan: That explains why sites like the Atacama Desert are ideal—minimal atmospheric water vapor prevents high-frequency millimeter waves from being absorbed before reaching the dishes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Millimeter radio waves bounce off dry desert sand directly into orbiting satellites."
+        },
+        {
+          "id": "b",
+          "text": "High-altitude deserts contain thicker layers of atmospheric moisture than coastal plains."
+        },
+        {
+          "id": "c",
+          "text": "Water vapor in the lower atmosphere strongly absorbs millimeter and submillimeter radio signals, blurring observations from humid low-altitude sites."
+        },
+        {
+          "id": "d",
+          "text": "Dense sea-level fog amplifies weak millimeter signals coming from distant galaxies."
+        },
+        {
+          "id": "e",
+          "text": "Radio dishes require freezing ocean spray to keep superconducting receivers cool."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Kaan'ın Atacama Çölü gibi yerlerin ideal olmasının nedeninin minimum atmosferik su buharının yüksek frekanslı milimetre dalgalarının çanaklara ulaşmadan emilmesini önlemesi olduğu çıkarımı, Defne'nin alt atmosferdeki su buharının milimetre ve milimetre altı radyo sinyallerini güçlü biçimde emerek nemli alçak rakımlı yerlerden yapılan gözlemleri bulanıklaştırdığı açıklamasıyla uyumludur."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Only after atmospheric chemists measured chlorine monoxide spikes inside the polar vortex could they prove that synthetic chlorofluorocarbons were destroying stratospheric ozone.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Atmospheric chemists were able to prove that synthetic chlorofluorocarbons were depleting stratospheric ozone only once they detected surges in chlorine monoxide inside the polar vortex."
+        },
+        {
+          "id": "b",
+          "text": "Synthetic chlorofluorocarbons prevented atmospheric chemists from sampling chlorine monoxide inside the polar vortex."
+        },
+        {
+          "id": "c",
+          "text": "Measuring chlorine monoxide spikes inside the polar vortex showed that synthetic chlorofluorocarbons protected stratospheric ozone."
+        },
+        {
+          "id": "d",
+          "text": "Atmospheric chemists had already proved chlorofluorocarbon-driven ozone loss long before measuring chlorine monoxide inside the polar vortex."
+        },
+        {
+          "id": "e",
+          "text": "Atmospheric chemists proved stratospheric ozone depletion without collecting any chemical measurements inside the polar vortex."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Only after X could Y' devrik zaman yapısı 'Y only once X' biçiminde anlam ve zaman bakımından birebir eşleşir."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Although offshore floating wind turbines can access stronger, steadier winds in deep waters, anchoring them securely to the seabed remains far costlier than fixed-bottom foundations.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Anchoring floating wind turbines to the seabed is cheaper than installing fixed foundations in shallow coastal waters."
+        },
+        {
+          "id": "b",
+          "text": "Stronger deep-water winds prevent floating wind turbines from using seabed mooring cables."
+        },
+        {
+          "id": "c",
+          "text": "While floating offshore wind turbines capture stronger and more consistent winds in deep seas, mooring them reliably to the ocean floor is still much more expensive than fixed-bottom structures."
+        },
+        {
+          "id": "d",
+          "text": "Fixed-bottom offshore wind turbines operate in deeper waters and cost far more to anchor than floating platforms."
+        },
+        {
+          "id": "e",
+          "text": "Offshore floating wind turbines generate less electricity because deep-ocean winds are weaker and erratic."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Although' zıtlığı ('While'), 'access stronger, steadier winds in deep waters' ve 'anchoring them securely to the seabed remains far costlier than fixed-bottom foundations' ifadeleri doğru seçenekte tam karşılığını bulur."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Had aviation metallurgists not developed single-crystal nickel superalloys, modern jet turbine blades could not withstand gas temperatures exceeding their own melting point.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aviation metallurgists abandoned single-crystal nickel superalloys because turbine blades melted at low gas temperatures."
+        },
+        {
+          "id": "b",
+          "text": "Modern jet turbine blades are able to endure gas temperatures hotter than their melting point because aviation metallurgists created single-crystal nickel superalloys."
+        },
+        {
+          "id": "c",
+          "text": "Developing single-crystal nickel superalloys lowered the melting point of modern jet turbine blades."
+        },
+        {
+          "id": "d",
+          "text": "Modern jet turbine blades melt whenever gas temperatures approach the alloy's thermal threshold."
+        },
+        {
+          "id": "e",
+          "text": "Jet engines operate at cool gas temperatures that never require specialized nickel superalloys."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Havacılık metalurjistleri tek kristalli nikel süper alaşımları geliştirmemiş olsaydı modern jet türbin kanatlarının kendi erime noktalarının üzerindeki gaz sıcaklıklarına dayanamayacağını anlatan koşul cümlesi, bu alaşımların geliştirilmesi sayesinde dayanabildikleri gerçeğiyle eş anlamlıdır."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "So rapidly have cryo-electron microscopy detectors improved in resolution that structural biologists can now visualize individual protein side chains without crystallizing samples.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Visualizing individual protein side chains forces structural biologists to crystallize samples before cryo-electron imaging."
+        },
+        {
+          "id": "b",
+          "text": "Sample crystallization became mandatory only after cryo-electron microscopy detectors improved in resolution."
+        },
+        {
+          "id": "c",
+          "text": "Cryo-electron microscopy detectors have advanced so swiftly in resolution that structural biologists can now resolve individual protein side chains without growing sample crystals."
+        },
+        {
+          "id": "d",
+          "text": "Structural biologists avoid cryo-electron microscopy because higher detector resolution blurs protein structures."
+        },
+        {
+          "id": "e",
+          "text": "Cryo-electron microscopy detectors still lack the resolution needed to observe protein side chains without crystallization."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'So rapidly have X improved that Y' devrik neden-sonuç yapısı 'X have advanced so swiftly that Y' şeklinde birebir karşılığını bulur."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Boreal peat bogs preserve remarkably intact organic artifacts—from ancient wooden trackways to Iron Age textiles—for thousands of years. Because waterlogged Sphagnum moss beds restrict oxygen diffusion and release acidic humic compounds, aerobic decay bacteria and fungi cannot survive inside deep peat layers. ----. Consequently, archaeologists treat wetland drainage projects with urgent concern, as exposing buried peat to air rapidly triggers microbial decomposition of irreplaceable heritage.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Therefore, dry desert sands preserve waterlogged textiles better than oxygen-free northern peatlands."
+        },
+        {
+          "id": "b",
+          "text": "Moreover, humic acids dissolve wooden trackways and wool garments shortly after burial."
+        },
+        {
+          "id": "c",
+          "text": "In this cold, oxygen-free, and acidic microenvironment, organic materials that would rot within seasons in dry soil remain chemically stabilized."
+        },
+        {
+          "id": "d",
+          "text": "Conversely, aerobic bacteria multiply rapidly inside acidic Sphagnum bogs and consume wooden artifacts within months."
+        },
+        {
+          "id": "e",
+          "text": "In contrast, draining waterlogged peat bogs halts microbial decay by increasing oxygen circulation."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Suya doygun Sphagnum yosunu yataklarının oksijen difüzyonunu kısıtlayıp asidik hümik bileşikler salgılaması nedeniyle çürütücü bakteri ve mantarların yaşayamadığı belirtildikten sonra, bu soğuk, oksijensiz ve asidik mikro ortamda kuru toprakta birkaç mevsimde çürüyecek organik malzemelerin kimyasal olarak kararlı kaldığını açıklayan cümle son cümledeki drenaj uyarısına tam köprü kurar."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Tidal barrages generate predictable renewable electricity by trapping seawater behind a dam across an estuary at high tide and releasing it through low-head turbines as the tide ebbs. Unlike intermittent wind or solar installations, tidal schedules can be calculated centuries in advance from astronomical mechanics. ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Moreover, low-head tidal turbines require zero civil engineering construction across coastal estuaries."
+        },
+        {
+          "id": "b",
+          "text": "Consequently, tidal barrages operate without dams and never alter estuarine sediment transport."
+        },
+        {
+          "id": "c",
+          "text": "However, altering natural tidal flushing can disrupt estuarine mudflats, block migratory fish passage, and require heavy upfront civil engineering investment."
+        },
+        {
+          "id": "d",
+          "text": "Therefore, astronomical mechanics make wind and solar output more predictable than ocean tides."
+        },
+        {
+          "id": "e",
+          "text": "In contrast, migratory fish populations expand rapidly when turbine barrages seal river mouths."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Gelgit barajlarının astronomik mekanikle yüzyıllar öncesinden hesaplanabilen öngörülebilir elektrik üretme avantajı verildikten sonra, doğal gelgit akışını değiştirmenin haliç çamur düzlüklerini bozabileceğini, göçmen balık geçişini engelleyebileceğini ve yüksek başlangıç inşaat yatırımı gerektirdiğini belirten zıtlık cümlesi paragrafı dengeli biçimde tamamlar."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Double-blind randomized trials remain the gold standard for evaluating clinical treatments because neither patients nor bedside investigators know who receives the active intervention versus an inert placebo. Concealing treatment allocation prevents conscious or subconscious expectations from biasing symptom reporting or clinical assessments. ----. In such cases, researchers rely on blinded independent outcome adjudicators and objective physiological endpoints to minimize measurement bias.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yet full participant blinding is often impossible in surgical, physical-therapy, or behavioral interventions where patients can tell which procedure they underwent."
+        },
+        {
+          "id": "b",
+          "text": "Therefore, objective physiological endpoints increase measurement bias in pharmaceutical trials."
+        },
+        {
+          "id": "c",
+          "text": "Moreover, placebo pills are indistinguishable from major orthopedic surgery in hospital settings."
+        },
+        {
+          "id": "d",
+          "text": "In contrast, unblinded investigators evaluate subjective symptoms more accurately than blinded assessors."
+        },
+        {
+          "id": "e",
+          "text": "Consequently, surgical patients never notice whether they underwent an operation or took an oral pill."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Çift kör randomize deneylerin yanlılığı önleme üstünlüğü açıklandıktan sonra, hastaların hangi işlemi geçirdiğini anlayabildiği cerrahi, fizik tedavi veya davranışsal müdahalelerde tam katılımcı körlemesinin çoğu zaman imkânsız olduğunu belirten cümle, son cümledeki kör bağımsız sonuç değerlendiricileri çözümüne akıcı geçiş sağlar."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Mycorrhizal fungi form mutualistic networks with the roots of over eighty percent of terrestrial plant species. Extending hair-thin hyphal filaments far beyond the root depletion zone, these fungi absorb scarce phosphorus, zinc, and soil moisture and deliver them directly to host plants. ----. When intensive tillage or excessive chemical phosphorus fertilization disrupts these underground fungal networks, crops often become more vulnerable to drought stress and soil-borne pathogens.",
+      "options": [
+        {
+          "id": "a",
+          "text": "In contrast, intensive plowing strengthens underground fungal filaments and boosts drought tolerance."
+        },
+        {
+          "id": "b",
+          "text": "Therefore, excessive chemical fertilizers stimulate mutualistic fungi to absorb more zinc."
+        },
+        {
+          "id": "c",
+          "text": "Moreover, terrestrial plants synthesize phosphorus directly from atmospheric nitrogen without roots."
+        },
+        {
+          "id": "d",
+          "text": "In exchange, host plants supply the fungi with energy-rich sugars synthesized through leaf photosynthesis."
+        },
+        {
+          "id": "e",
+          "text": "Consequently, mycorrhizal fungi poison host plant roots to monopolize soil moisture."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Mikorizal mantarların konak bitkilere fosfor, çinko ve toprak nemi sağladığı cümleden sonra, buna karşılık konak bitkilerin mantarlara yaprak fotosenteziyle sentezlenen enerji zengini şekerler verdiğini belirten cümle karşılıklı fayda (mutualistik) ilişkisini tamamlar."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Synthetic aperture radar (SAR) satellites transmit microwave pulses toward Earth's surface and record the backscattered echoes to construct high-resolution terrain images.\n(I) Unlike optical cameras, which require daylight and clear skies, microwave radar penetrates dense tropical clouds, wildfire smoke, and polar darkness effortlessly.\n(II) By comparing phase shifts between radar passes taken weeks apart—a technique called interferometric SAR—geophysicists can detect millimeter-scale ground uplift or subsidence around volcanoes and fault lines.\n(III) Classical Ottoman tile workshops in İznik fired quartz-frit ceramics decorated with cobalt-blue and coral-red floral motifs under transparent lead glazes.\n(IV) Maritime authorities also use SAR imagery to spot illegal oil spills and track drifting sea ice along Arctic shipping lanes.\n(V) Growing constellations of compact SAR microsatellites now provide near-daily monitoring of flood extents and deforestation worldwide.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Parça sentetik açıklıklı radar (SAR) uydularının çalışma prensibi ve yeryüzü gözlem uygulamaları hakkındadır; (III) numaralı cümle İznik'teki klasik Osmanlı çini atölyelerinden bahsederek bütünlüğü bozar."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Acoustic telemetry allows fisheries scientists to track the fine-scale movements and survival rates of migratory salmon smolts as they navigate river dams and estuaries.\n(I) Surgeons implant miniature battery-powered transmitters into anesthetized juvenile fish before releasing them upstream.\n(II) As each tagged fish swims past moored hydrophone arrays, the receivers log its unique identification code and exact arrival timestamp.\n(III) Analyzing travel times between successive receiver gates reveals where predators or turbine intakes cause the highest mortality.\n(IV) Venetian glassmakers on the island of Murano guarded formulas for cristallo soda-lime glass using metallic oxides to decolorize molten silica.\n(V) Armed with these empirical survival maps, dam operators can adjust spillway flows during peak spring migration windows.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin akustik telemetri ile göçmen somon yavrularının nehir barajları ve haliçlerdeki hareketlerinin ve hayatta kalma oranlarının izlenmesi üzerinedir; (IV) numaralı cümle Murano adasındaki Venedikli cam ustalarından söz ederek konu dışı kalır."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "In cognitive psychology, spaced repetition leverages the spacing effect—the finding that memories are encoded far more durably when study sessions are distributed over time rather than crammed into a single block.\n(I) Ancient Roman concrete mixed volcanic pozzolanic ash with quicklime and seawater to form interlocking crystalline minerals that resisted marine erosion.\n(II) Each time a learner retrieves an item just before forgetting it, neural consolidation strengthens the memory trace and slows subsequent decay.\n(III) Adaptive flashcard algorithms schedule review intervals dynamically, lengthening gaps for well-mastered items while repeating difficult ones sooner.\n(IV) Empirical classroom trials show that spaced practice outperforms massed cramming on delayed exams across vocabulary, mathematics, and medical diagnosis.\n(V) Combining spaced retrieval with self-testing prevents the illusion of fluency caused by passive rereading.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Parça bilişsel psikolojide aralıklı tekrarın (spaced repetition) bellek pekiştirme mekanizması ve öğrenme faydaları hakkındadır; (I) numaralı cümle antik Roma betonunun bileşiminden bahsederek akışı bozar."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Seagrass meadows rooted in shallow coastal lagoons rank among the planet's most efficient carbon sinks, burying organic carbon in marine sediments up to thirty-five times faster per hectare than tropical rainforests.\n(I) Unlike terrestrial forests that store most carbon in above-ground wood vulnerable to wildfires, seagrasses lock carbon away in oxygen-poor underwater soils for millennia.\n(II) Their dense underwater blades also baffle wave energy, stabilize sandy shorelines, and provide nursery habitat for commercially valuable fish and shrimp.\n(III) When dredging, boat anchors, or nutrient runoff destroy seagrass beds, however, disturbed sediments oxidize and release stored 'blue carbon' back into the water column.\n(IV) Protecting and replanting coastal seagrass meadows therefore delivers simultaneous climate-mitigation and fisheries benefits.\n(V) Early mechanical pendulum clocks invented by Christiaan Huygens in 1656 reduced daily timekeeping drift from fifteen minutes to under fifteen seconds.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin kıyı lagünlerindeki deniz çayırı (seagrass) yataklarının mavi karbon depolama kapasitesi ve ekolojik işlevleri hakkındadır; (V) numaralı cümle 1656'da Christiaan Huygens'in icat ettiği mekanik sarkaçlı saatlerden bahsederek konudan kopar."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Optical coherence tomography (OCT) is a non-invasive imaging technique that uses low-coherence near-infrared light to capture micrometer-resolution cross-sections of biological tissue.\n(I) Operating on principles analogous to ultrasound—but measuring reflected light echoes rather than sound waves—OCT reveals individual retinal nerve fiber layers in seconds.\n(II) Medieval Persian astrolabes engraved interchangeable brass climate plates to calculate star altitudes and prayer times across different latitudes.\n(III) Ophthalmologists rely on OCT scans to diagnose macular degeneration, diabetic retinopathy, and glaucoma long before irreversible vision loss occurs.\n(IV) Intravascular OCT catheters are also used in interventional cardiology to inspect coronary artery plaques and verify stent expansion.\n(V) Ongoing advances in swept-source lasers continue to boost imaging speed and tissue penetration depth.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Parça optik koherens tomografinin (OCT) biyolojik dokuları mikrometre çözünürlükle görüntüleme ilkesi ve tıbbi kullanımları üzerinedir; (II) numaralı cümle Orta Çağ Pers usturlaplarından söz ederek bütünlüğü bozar."
+    }
+  ]
+}
