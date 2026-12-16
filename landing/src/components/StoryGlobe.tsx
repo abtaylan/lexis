@@ -5,6 +5,7 @@ import { X } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
 import { LEXO_LEXA_LANDING, LEXO_LEXA_STORY, LEXO_LEXA_YOUTUBE_URL } from '@/lib/lexoLexaStrings';
 import { WORLD_BORDERS } from '@/lib/worldBorders';
+import { STORY_TEXT, ROLE_TEXT } from '@/lib/storyGlobeI18n';
 import { STORY_GEO, STORY_GLOBE_UI, cityName, pickText, type StoryGeo } from '@/lib/storyGlobeData';
 
 /**
@@ -406,13 +407,13 @@ export function StoryGlobe() {
                 <span className="text-white/70">{t.meta}</span>
               </div>
               <h3 className="display mt-2 text-2xl font-bold leading-tight text-white">{title(st.n)}</h3>
-              <p className="mt-2.5 text-[15px] leading-relaxed text-slate-300">{pickText(st.h, locale)}</p>
+              <p className="mt-2.5 text-[15px] leading-relaxed text-slate-300">{pickText(st.h, locale, STORY_TEXT[st.n]?.h)}</p>
               <div className="mt-3 flex flex-wrap gap-1.5">
                 {seasonRange && <span className="rounded-full border border-white/15 bg-white/10 px-2.5 py-1 text-xs text-white">{seasonRange}</span>}
                 {st.lv && <span className="rounded-full border border-white/15 bg-white/10 px-2.5 py-1 text-xs text-white">{ui.level} {st.lv}</span>}
               </div>
               <p className="mb-2 mt-5 text-[11px] font-semibold tracking-[0.14em] text-white/50">{ui.hist}</p>
-              <p className="text-[15px] leading-relaxed text-slate-300">{pickText(st.hist, locale)}</p>
+              <p className="text-[15px] leading-relaxed text-slate-300">{pickText(st.hist, locale, STORY_TEXT[st.n]?.hist)}</p>
               {st.r.length > 1 && (
                 <>
                   <p className="mb-2 mt-5 text-[11px] font-semibold tracking-[0.14em] text-white/50">{ui.route}</p>
@@ -435,7 +436,7 @@ export function StoryGlobe() {
                     </span>
                     <span className="min-w-0">
                       <b className="block truncate text-[13px] text-white">{c[0]}</b>
-                      <span className="block text-[11px] text-white/60">{pickText(c[1], locale)}</span>
+                      <span className="block text-[11px] text-white/60">{pickText(c[1], locale, ROLE_TEXT[c[1].en])}</span>
                     </span>
                   </div>
                 ))}

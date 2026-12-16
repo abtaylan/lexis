@@ -10,7 +10,8 @@ export type StoryGeo = {
   r: [string, number, number][];
   ch: [string, L2, ('lexo' | 'lexa')?][];
 };
-export const pickText = (x: L2, locale: Locale) => (locale === 'tr' ? x.tr : x.en);
+export const pickText = (x: L2, locale: Locale, tr11?: Partial<Record<Locale, string>>) =>
+  locale === 'tr' ? x.tr : (tr11?.[locale] ?? x.en);
 
 export const STORY_GEO: StoryGeo[] = [
 {n:1,c:'#FF8A3D',pos:[18,-34],fake:1,lv:'',s0:1,
@@ -67,7 +68,17 @@ export const STORY_GEO: StoryGeo[] = [
  h:{tr:'Bağdat\'ın Yuvarlak Şehri\'nden Tebriz\'in Kapalı Çarşısı\'na: çeviri, bilim ve şiirin yolu.',en:'From Baghdad\'s Round City to Tabriz\'s covered bazaar: a road of translation, science and poetry.'},
  hist:{tr:'Beytülhikme\'de dünyanın bilgisi çevrildi ve paylaşıldı; Hayyam ve Attâr\'ın Nişabur\'u, İsfahan çinileri, Şiraz gülleri yolda bekler.',en:'In the House of Wisdom, the knowledge of the world was translated and shared; Khayyam and Attar\'s Nishapur, Isfahan tiles and Shiraz roses await.'},
  r:[['Bağdat',33.31,44.37],['Samarra',34.2,43.87],['Basra',30.51,47.78],['Nişabur',36.21,58.8],['İsfahan',32.65,51.67],['Şiraz',29.59,52.58],['Tebriz',38.08,46.29]],
- ch:[['Lexo',{tr:'Abi',en:'Big brother'},'lexo'],['Lexa',{tr:'Kardeş',en:'Little sister'},'lexa'],['Harun',{tr:'Bağdatlı kâğıtçı çocuk',en:'Paper-maker boy of Baghdad'}],['Shirin',{tr:'İsfahanlı çini ustasının kızı',en:'Tile master\'s daughter, Isfahan'}]]}
+ ch:[['Lexo',{tr:'Abi',en:'Big brother'},'lexo'],['Lexa',{tr:'Kardeş',en:'Little sister'},'lexa'],['Harun',{tr:'Bağdatlı kâğıtçı çocuk',en:'Paper-maker boy of Baghdad'}],['Shirin',{tr:'İsfahanlı çini ustasının kızı',en:'Tile master\'s daughter, Isfahan'}]]},
+{n:12,c:'#0F766E',pos:[40.4,49.9],lv:'A2→C2',s0:100,
+ h:{tr:'Dede\'nin on ikinci defteri Kafkasya\'dan Kazan\'a, Kırım\'a uzanır: ortak dil, öğretmenlik ve okullar yolu.',en:'Grandpa\'s twelfth notebook leads north through the Caucasus, along the Volga and across Crimea: a road of shared language, teaching and schools.'},
+ hist:{tr:'Nizami\'nin şiirleri, Şeki\'nin ipek yolu, İbn Fadlan\'ın Bulgar yolculuğu ve Gaspıralı\'nın yeni usul okulları: dilde, fikirde, işte birlik.',en:'Nizami\'s poems, Shaki\'s silk road, Ibn Fadlan\'s journey to Bulgar and Gaspirali\'s new-method schools: "unity in language, thought and deed".'},
+ r:[['Gence',40.68,46.36],['Şeki',41.19,47.17],['Bakü',40.41,49.87],['Derbent',42.06,48.29],['Bulgar',54.97,49.06],['Kazan',55.79,49.11],['Başkurdistan',54.73,55.96],['Bahçesaray',44.75,33.88],['Kefe',45.03,35.38]],
+ ch:[['Lexo',{tr:'Abi',en:'Big brother'},'lexo'],['Lexa',{tr:'Kardeş',en:'Little sister'},'lexa'],['Elnur',{tr:'Şekili ipek böceği çocuğu',en:'Silkworm boy of Shaki'}],['Gülsüm',{tr:'Kazanlı öğretmen kızı',en:"Teacher's daughter, Kazan"}]]},
+{n:13,c:'#B45309',pos:[39.75,37.0],lv:'A2→C2',s0:109,
+ h:{tr:'Dünyayı dolaşan defter evine döner: Sinop\'tan İstanbul\'a, hizmet, adalet ve vakıf kültürü yolu.',en:'The notebook that traveled the world comes home: from Sinop to Istanbul, a road of service, justice and charitable foundations.'},
+ hist:{tr:'Çivisiz cami, müzikle şifa veren bimarhaneler, Selçuklu kervansarayları, Söğüt, Bursa ve Selimiye: halka, başladığı yerde, İstanbul\'da kapanır.',en:'The nail-free wooden mosque, hospitals that healed with music, Seljuk caravanserais, Söğüt, Bursa and Selimiye: the circle closes where it began, in Istanbul.'},
+ r:[['Sinop',42.03,35.15],['Kastamonu',41.38,33.78],['Amasya',40.65,35.83],['Sivas',39.75,37.02],['Divriği',39.37,38.11],['Kayseri',38.73,35.49],['Ahlat',38.75,42.49],['Söğüt',40.02,30.18],['İznik',40.43,29.72],['Bursa',40.19,29.06],['Manisa',38.61,27.43],['Edirne',41.68,26.55],['İstanbul',41.0,28.98]],
+ ch:[['Lexo',{tr:'Abi',en:'Big brother'},'lexo'],['Lexa',{tr:'Kardeş',en:'Little sister'},'lexa'],['Efe',{tr:'Sinoplu balıkçı çocuk',en:'Sinop fisher boy'}],['Selma',{tr:'Kayserili kervansaray bekçisinin kızı',en:"Caravanserai keeper's daughter, Kayseri"}]]},
 ];
 export interface StoryGlobeUi { hint: string; hist: string; route: string; chars: string; level: string; fake: string; cap: string; close: string }
 export const STORY_GLOBE_UI: Record<Locale, StoryGlobeUi> = {
@@ -98,6 +109,8 @@ export const CITY_EN: Record<string, string> = {
   'Kilwa': 'Kilwa', 'Zanzibar': 'Zanzibar', 'Harar': 'Harar', 'Agadez': 'Agadez', 'Gao': 'Gao', 'Cenne': 'Djenné', 'Timbuktu': 'Timbuktu', 'Mali': 'Mali', 'Kahire': 'Cairo',
   'İskenderiye': 'Alexandria', 'Kayravan': 'Kairouan', 'Tunus': 'Tunis', 'Cezayir': 'Algiers',
   'Bağdat': 'Baghdad', 'Samarra': 'Samarra', 'Basra': 'Basra', 'Nişabur': 'Nishapur', 'İsfahan': 'Isfahan', 'Şiraz': 'Shiraz', 'Tebriz': 'Tabriz',
+  'Gence': 'Ganja', 'Şeki': 'Shaki', 'Bakü': 'Baku', 'Derbent': 'Derbent', 'Bulgar': 'Bulgar', 'Kazan': 'Kazan', 'Başkurdistan': 'Bashkortostan', 'Bahçesaray': 'Bakhchysarai', 'Kefe': 'Kaffa',
+  'Sinop': 'Sinop', 'Kastamonu': 'Kastamonu', 'Amasya': 'Amasya', 'Sivas': 'Sivas', 'Divriği': 'Divriği', 'Kayseri': 'Kayseri', 'Ahlat': 'Ahlat', 'Söğüt': 'Söğüt', 'İznik': 'Iznik', 'Bursa': 'Bursa', 'Manisa': 'Manisa',
   'Lexis City': 'Lexis City',
 };
 export const cityName = (n: string, locale: Locale) => (locale === 'tr' ? n : CITY_EN[n] ?? n);
