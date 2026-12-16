@@ -43,6 +43,28 @@ class FinishBody(BaseModel):
     answers: dict[str, str | None]
 
 
+def _all_rows(q, page: int = 1000) -> list[dict]:
+    """Supabase tek istekte en fazla ~1000 satır döndürür (limit(100000) bunu aşmaz); sayfa sayfa hepsini çeker."""
+    out: list[dict] = []
+    start = 0
+    while True:
+        chunk = q.order("id").range(start, start + page - 1).execute().data or []
+        out.extend(chunk)
+        if len(chunk) < page:
+            return out
+        start += page
+
+
+def _sample_rows(make_q, n: int) -> list[dict]:
+    """Önce yalnızca id'leri çeker, rastgele n tanesini seçip tam satırları getirir (tüm havuzdan adil örnek)."""
+    ids = [r["id"] for r in _all_rows(make_q("id"))]
+    random.shuffle(ids)
+    rows: list[dict] = []
+    for i in range(0, min(n, len(ids)), 100):
+        rows += supabase_admin.table("mock_questions").select("*").in_("id", ids[i:min(i + 100, n)]).execute().data or []
+    return rows
+
+
 def _check(exam_type: str, field: str | None) -> None:
     if exam_type not in ("yds", "yokdil"):
         raise HTTPException(400, "Geçersiz sınav türü")
@@ -89,10 +111,10 @@ def build_session_questions(exam_type: str, lang: str, field: str | None, mock_n
 @router.get("/catalog")
 def catalog(lang: str = "en", current_user=Depends(get_current_user)):
     """Her tür/alan için hazır denemeler (80 doğrulanmış soru) ve kullanıcının en iyi puanı."""
-    rows = (
+    rows = _all_rows(
         supabase_admin.table("mock_questions")
         .select("exam_type,field,mock_no")
-        .eq("lang", lang).eq("pool", "practice").eq("status", "verified").limit(100000).execute().data or []
+        .eq("lang", lang).eq("pool", "practice").eq("status", "verified")
     )
     counts: dict[tuple, int] = {}
     for r in rows:
@@ -211,7 +233,7 @@ def rank_of(sess: dict) -> dict:
     )
     q = q.eq("field", sess["field"]) if sess["field"] else q.is_("field", "null")
     q = q.eq("live_exam_id", sess["live_exam_id"]) if sess.get("live_exam_id") else q.eq("mock_no", sess["mock_no"])
-    rows = q.limit(100000).execute().data or []
+    rows = _all_rows(q)
     # kullanıcı başına en iyi sonuç sayılır
     best: dict[str, tuple] = {}
     for r in rows:
@@ -322,7 +344,7 @@ def admin_generate(body: GenerateBody, background: BackgroundTasks, admin=Depend
 
 @router.get("/admin/status")
 def admin_status(admin=Depends(get_current_admin_full)):
-    rows = supabase_admin.table("mock_questions").select("exam_type,lang,field,mock_no,status").eq("pool", "practice").limit(200000).execute().data or []
+    rows = _all_rows(supabase_admin.table("mock_questions").select("exam_type,lang,field,mock_no,status").eq("pool", "practice"))
     agg: dict[str, dict] = {}
     for r in rows:
         k = f"{r['exam_type']}/{r['lang']}/{r['field'] or '-'}/{r['mock_no']}"
@@ -424,7 +446,7 @@ def _ranks_for(sessions: list[dict], uid: str) -> dict[str, dict]:
         q = supabase_admin.table("mock_sessions").select("score,elapsed_sec,user_id").eq("status", "finished").eq("exam_type", et).eq("lang", lang).eq("kind", kind)
         q = q.eq("field", field) if field else q.is_("field", "null")
         q = q.eq("live_exam_id", live_id) if live_id else q.eq("mock_no", mock_no)
-        rows = q.limit(100000).execute().data or []
+        rows = _all_rows(q)
         best: dict[str, tuple] = {}
         for r in rows:
             cur = (float(r["score"] or 0), -(r["elapsed_sec"] or 0))
@@ -590,7 +612,7 @@ def daily(current_user=Depends(get_current_user)):
             supabase_admin.table("mock_sessions").select("mock_no").eq("user_id", uid).eq("exam_type", "yds").eq("kind", "short").eq("status", "finished").execute().data or []
         )
     }
-    ready = supabase_admin.table("mock_questions").select("mock_no").eq("exam_type", "yds").eq("pool", "practice").eq("status", "verified").limit(5000).execute().data or []
+    ready = _all_rows(supabase_admin.table("mock_questions").select("mock_no").eq("exam_type", "yds").eq("pool", "practice").eq("status", "verified"))
     counts: dict[int, int] = {}
     for r in ready:
         counts[r["mock_no"]] = counts.get(r["mock_no"], 0) + 1
@@ -613,9 +635,8 @@ def daily_start(current_user=Depends(get_current_user)):
     # Yanlış havuzu yetersizse, en zayıf kategoriden hazır deneme sorularıyla tamamla
     if len(rows) < DAILY_COUNT:
         have = {r["id"] for r in rows}
-        extra = (
-            supabase_admin.table("mock_questions").select("*").eq("pool", "practice").eq("status", "verified")
-            .in_("exam_type", ["yds", "yokdil"]).limit(400).execute().data or []
+        extra = _sample_rows(
+            lambda sel: supabase_admin.table("mock_questions").select(sel).eq("pool", "practice").eq("status", "verified").in_("exam_type", ["yds", "yokdil"]), 400
         )
         extra = [r for r in extra if r["id"] not in have and not r.get("passage")]
         random.shuffle(extra)
@@ -642,9 +663,9 @@ def category_start(body: CategoryBody, current_user=Depends(get_current_user)):
     uid = current_user.id
     now = datetime.now(UTC)
     wrong = set(_wrong_pool(uid))
-    rows = (
-        supabase_admin.table("mock_questions").select("*").eq("pool", "practice").eq("status", "verified")
-        .eq("exam_type", body.exam_type).eq("category", body.category).limit(600).execute().data or []
+    rows = _sample_rows(
+        lambda sel: supabase_admin.table("mock_questions").select(sel).eq("pool", "practice").eq("status", "verified")
+        .eq("exam_type", body.exam_type).eq("category", body.category), 300
     )
     random.shuffle(rows)
     rows.sort(key=lambda r: r["id"] not in wrong)  # önce daha önce yanlış yapılanlar
