@@ -70,3 +70,11 @@
 - E5/E8/E9: tarih tartışmalı yerler hedge'li. "Mavi kapılar" Sidi Bou Said'e bağlanmadı, medine kapıları olarak anlatıldı.
 - DOGRULAMA #19–#22 DOĞRULANDI.
 - S89E10 sonu: Hedi'nin amcasının arabasıyla kıyı yolu, Cezayir yazılır → S90 (Cezayir). S90'daki "Usta Nizar" yerine yeni ad gerekli (Nizar S86'da var).
+
+## S90 (Cezayir: Denizcilerin Şehri, C2)
+- 10 bölüm, EN 7146 kelime; build uyarısı 0; tr_check TAMAM.
+- Dostlar: Meriem (balıkçı kız) ve ailesi (büyannesi, babası), Reis Kenan (liman görevlisi), Djamel (gemi ustası; plandaki "Usta Nizar" yerine), Kaptan Lamine. Nura yalnız mektupla (E7).
+- Hayreddin Barbaros yalnız ad/ses/pusula/harita; savaş ve siyaset anlatılmaz. Büyük Cami yalnız avlu (iç mekân yok), "insanlar der" hedge'i. Gemi doğuya gider, liman adı verilmez.
+- E10 sonu: gri boş defter (Hikâye 11 köprüsü). Hacca Meryem/Aisha dönüşü kararı hâlâ SERI_BELGESI §8'de açık.
+- DOGRULAMA #23–#25 DOĞRULANDI.
+- Kalan: kapak SVG, 30 karakter kartı, Sticker & Atölye 7 ürün, pack-titles upcoming sayısı, migration 158 uygulaması (yalnız sen istersen), son denetim.

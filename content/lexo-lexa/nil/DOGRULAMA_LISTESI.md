@@ -26,6 +26,6 @@ Metin yazmadan önce ilgili sezonun maddeleri web'den kontrol edilir; sonuç ve 
 | 20 | S89E3–4 | İbn Haldun (1332 Tunus), Mukaddime fikri (ortak emek) | DOĞRULANDI | figürsüz; siyaset/mezhep yok |
 | 21 | S89E5 | Tunus fes (şeşiye) yapımı | DOĞRULANDI | hedge |
 | 22 | S89E6 | Mavi kapılar (Sidi Bou Said / medine kapıları) | DOĞRULANDI | tarih hedge |
-| 23 | S90E1–2,5 | Cezayir Kasbah'ı, Osmanlı Cezayir'i, Büyük Cami | bekliyor | savaş/siyaset anlatılmaz |
-| 24 | S90E3–4 | Hayreddin Barbaros, tersane ustalığı | bekliyor | savaşsız; figürsüz (ses, harita, pusula) |
-| 25 | S90E9–10 | Osmanlı gemisiyle doğuya dönüş | KURGU/hedge | liman adı verilmez |
+| 23 | S90E1–2,5 | Cezayir Kasbah'ı, Osmanlı Cezayir'i, Büyük Cami | DOĞRULANDI | savaş/siyaset anlatılmaz |
+| 24 | S90E3–4 | Hayreddin Barbaros, tersane ustalığı | DOĞRULANDI | savaşsız; figürsüz (ses, harita, pusula) |
+| 25 | S90E9–10 | Osmanlı gemisiyle doğuya dönüş | DOĞRULANDI (KURGU/hedge) | liman adı verilmez |
