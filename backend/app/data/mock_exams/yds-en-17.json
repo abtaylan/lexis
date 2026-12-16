@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "en",
+  "field": null,
+  "mock_no": 17,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "The new regulations were intended to ------ the spread of misinformation on social media platforms.",
+      "options": [
+        {
+          "id": "a",
+          "text": "stimulate"
+        },
+        {
+          "id": "b",
+          "text": "reward"
+        },
+        {
+          "id": "c",
+          "text": "invite"
+        },
+        {
+          "id": "d",
+          "text": "curb"
+        },
+        {
+          "id": "e",
+          "text": "boost"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Curb' bir şeyi sınırlamak, dizginlemek demektir; yanlış bilginin yayılmasını engellemeye yönelik düzenlemelerle uyumludur."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Scientists have ------ evidence that the ancient settlement was abandoned suddenly.",
+      "options": [
+        {
+          "id": "a",
+          "text": "postponed"
+        },
+        {
+          "id": "b",
+          "text": "ignored"
+        },
+        {
+          "id": "c",
+          "text": "dismissed"
+        },
+        {
+          "id": "d",
+          "text": "concealed"
+        },
+        {
+          "id": "e",
+          "text": "uncovered"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Uncover' kanıt ortaya çıkarmak demektir; yerleşimin ani terk edildiğine dair bulgu sunar."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Her ------ approach to problem-solving made her a valuable member of the research team.",
+      "options": [
+        {
+          "id": "a",
+          "text": "arbitrary"
+        },
+        {
+          "id": "b",
+          "text": "meticulous"
+        },
+        {
+          "id": "c",
+          "text": "reluctant"
+        },
+        {
+          "id": "d",
+          "text": "careless"
+        },
+        {
+          "id": "e",
+          "text": "hesitant"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Meticulous' titiz demektir; araştırma ekibinde değerli olmayı açıklar."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "The company's profits ------ sharply after the new product was launched.",
+      "options": [
+        {
+          "id": "a",
+          "text": "soared"
+        },
+        {
+          "id": "b",
+          "text": "dwindled"
+        },
+        {
+          "id": "c",
+          "text": "faded"
+        },
+        {
+          "id": "d",
+          "text": "lingered"
+        },
+        {
+          "id": "e",
+          "text": "stumbled"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Soar' hızla yükselmek demektir; yeni ürünün ardından kârların artışını anlatır."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Despite the ------ weather conditions, the expedition reached the summit on schedule.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ample"
+        },
+        {
+          "id": "b",
+          "text": "trivial"
+        },
+        {
+          "id": "c",
+          "text": "favourable"
+        },
+        {
+          "id": "d",
+          "text": "ideal"
+        },
+        {
+          "id": "e",
+          "text": "adverse"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Adverse' elverişsiz demektir ve 'Despite' ile karşıtlık kurar."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "The professor's lecture was so ------ that many students struggled to follow it.",
+      "options": [
+        {
+          "id": "a",
+          "text": "convoluted"
+        },
+        {
+          "id": "b",
+          "text": "lucid"
+        },
+        {
+          "id": "c",
+          "text": "engaging"
+        },
+        {
+          "id": "d",
+          "text": "plain"
+        },
+        {
+          "id": "e",
+          "text": "concise"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Convoluted' karmaşık, dolambaçlı demektir; öğrencilerin takip etmekte zorlanmasını açıklar."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Not until the experiment was repeated ------ the results confirmed.",
+      "options": [
+        {
+          "id": "a",
+          "text": "being"
+        },
+        {
+          "id": "b",
+          "text": "did"
+        },
+        {
+          "id": "c",
+          "text": "had"
+        },
+        {
+          "id": "d",
+          "text": "to be"
+        },
+        {
+          "id": "e",
+          "text": "were"
+        }
+      ],
+      "correct": "e",
+      "explanation": "''Not until … ' ile başlayan cümlede yardımcı fiil özneden önce gelir: 'were the results confirmed'."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The report, ------ was published last month, has attracted considerable criticism.",
+      "options": [
+        {
+          "id": "a",
+          "text": "whom"
+        },
+        {
+          "id": "b",
+          "text": "who"
+        },
+        {
+          "id": "c",
+          "text": "which"
+        },
+        {
+          "id": "d",
+          "text": "what"
+        },
+        {
+          "id": "e",
+          "text": "whose"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Nesne için kullanılan sıfat cümlesi zamiri 'which' olmalıdır."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "If the committee ------ the proposal earlier, the project would not have been delayed.",
+      "options": [
+        {
+          "id": "a",
+          "text": "had approved"
+        },
+        {
+          "id": "b",
+          "text": "approves"
+        },
+        {
+          "id": "c",
+          "text": "has approved"
+        },
+        {
+          "id": "d",
+          "text": "approved"
+        },
+        {
+          "id": "e",
+          "text": "would approve"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Üçüncü tip koşul cümlesi: If + past perfect, would have + V3."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "She insisted that the report ------ before the meeting started.",
+      "options": [
+        {
+          "id": "a",
+          "text": "is submitted"
+        },
+        {
+          "id": "b",
+          "text": "be submitted"
+        },
+        {
+          "id": "c",
+          "text": "had submit"
+        },
+        {
+          "id": "d",
+          "text": "submitted"
+        },
+        {
+          "id": "e",
+          "text": "was submitting"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Insist that' sonrası subjunctive: be + V3 kullanılır."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "------ in the nineteenth century, the bridge is still in use today.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Be built"
+        },
+        {
+          "id": "b",
+          "text": "To build"
+        },
+        {
+          "id": "c",
+          "text": "Building"
+        },
+        {
+          "id": "d",
+          "text": "Having built"
+        },
+        {
+          "id": "e",
+          "text": "Built"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Edilgen anlamlı zarf-fiil cümleciği: 'Built in the nineteenth century' (which was built)."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The more carefully you read, ------ you will remember.",
+      "options": [
+        {
+          "id": "a",
+          "text": "the more"
+        },
+        {
+          "id": "b",
+          "text": "the most"
+        },
+        {
+          "id": "c",
+          "text": "more"
+        },
+        {
+          "id": "d",
+          "text": "as much"
+        },
+        {
+          "id": "e",
+          "text": "most"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'The more … the more …' karşılaştırma yapısı."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Hardly ------ the door when the phone rang.",
+      "options": [
+        {
+          "id": "a",
+          "text": "did she open"
+        },
+        {
+          "id": "b",
+          "text": "she had opened"
+        },
+        {
+          "id": "c",
+          "text": "had she opened"
+        },
+        {
+          "id": "d",
+          "text": "she opened"
+        },
+        {
+          "id": "e",
+          "text": "she has opened"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Hardly' ile başlayan cümlede 'had + özne + V3' devrik yapı kullanılır."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "He is said ------ the best violinist of his generation.",
+      "options": [
+        {
+          "id": "a",
+          "text": "be"
+        },
+        {
+          "id": "b",
+          "text": "been"
+        },
+        {
+          "id": "c",
+          "text": "being"
+        },
+        {
+          "id": "d",
+          "text": "to be"
+        },
+        {
+          "id": "e",
+          "text": "to have"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'is said to be' kalıbı; genel olarak söylenen bir durum."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "They would rather you ------ the information to anyone else.",
+      "options": [
+        {
+          "id": "a",
+          "text": "not revealing"
+        },
+        {
+          "id": "b",
+          "text": "won't reveal"
+        },
+        {
+          "id": "c",
+          "text": "don't reveal"
+        },
+        {
+          "id": "d",
+          "text": "haven't revealed"
+        },
+        {
+          "id": "e",
+          "text": "didn't reveal"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Would rather + özne + past simple' hâlihazırdaki tercih için kullanılır."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "By the time the rescue team arrived, the climbers ------ for nearly two days.",
+      "options": [
+        {
+          "id": "a",
+          "text": "have been trapped"
+        },
+        {
+          "id": "b",
+          "text": "are trapped"
+        },
+        {
+          "id": "c",
+          "text": "trapped"
+        },
+        {
+          "id": "d",
+          "text": "were trapping"
+        },
+        {
+          "id": "e",
+          "text": "had been trapped"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'By the time' + past simple ile geçmişteki süreyi anlatmak için past perfect gerekir."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Urbanization has transformed the way people live, work and interact. Cities (1) ------ more than half of the world's population today, and this proportion is expected to rise. While urban areas offer better access to education and healthcare, they also (2) ------ serious challenges such as pollution and housing shortages. Planners therefore (3) ------ the importance of sustainable design, (4) ------ green spaces and efficient public transport. If these measures are implemented effectively, cities (5) ------ more liveable in the decades to come.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "would hosted"
+        },
+        {
+          "id": "b",
+          "text": "are hosting by"
+        },
+        {
+          "id": "c",
+          "text": "now host"
+        },
+        {
+          "id": "d",
+          "text": "host to"
+        },
+        {
+          "id": "e",
+          "text": "host now"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Now host' şimdiki durumu ifade eden yalın şimdiki zaman fiilidir."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Urbanization has transformed the way people live, work and interact. Cities (1) ------ more than half of the world's population today, and this proportion is expected to rise. While urban areas offer better access to education and healthcare, they also (2) ------ serious challenges such as pollution and housing shortages. Planners therefore (3) ------ the importance of sustainable design, (4) ------ green spaces and efficient public transport. If these measures are implemented effectively, cities (5) ------ more liveable in the decades to come.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "posed by"
+        },
+        {
+          "id": "b",
+          "text": "poses to"
+        },
+        {
+          "id": "c",
+          "text": "pose"
+        },
+        {
+          "id": "d",
+          "text": "to pose"
+        },
+        {
+          "id": "e",
+          "text": "posing"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Pose challenges' zorluk oluşturmak demektir; özne 'they' (urban areas)."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Urbanization has transformed the way people live, work and interact. Cities (1) ------ more than half of the world's population today, and this proportion is expected to rise. While urban areas offer better access to education and healthcare, they also (2) ------ serious challenges such as pollution and housing shortages. Planners therefore (3) ------ the importance of sustainable design, (4) ------ green spaces and efficient public transport. If these measures are implemented effectively, cities (5) ------ more liveable in the decades to come.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "emphasizing of"
+        },
+        {
+          "id": "b",
+          "text": "emphasize"
+        },
+        {
+          "id": "c",
+          "text": "emphasis"
+        },
+        {
+          "id": "d",
+          "text": "to emphasis"
+        },
+        {
+          "id": "e",
+          "text": "emphasized by"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Emphasize the importance' vurgulamak anlamında; özne planners."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Urbanization has transformed the way people live, work and interact. Cities (1) ------ more than half of the world's population today, and this proportion is expected to rise. While urban areas offer better access to education and healthcare, they also (2) ------ serious challenges such as pollution and housing shortages. Planners therefore (3) ------ the importance of sustainable design, (4) ------ green spaces and efficient public transport. If these measures are implemented effectively, cities (5) ------ more liveable in the decades to come.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "including"
+        },
+        {
+          "id": "b",
+          "text": "to include"
+        },
+        {
+          "id": "c",
+          "text": "included"
+        },
+        {
+          "id": "d",
+          "text": "includes"
+        },
+        {
+          "id": "e",
+          "text": "being included"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Including' zarf-fiil, örnek sayar: yeşil alanlar ve verimli toplu taşıma dâhil."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Urbanization has transformed the way people live, work and interact. Cities (1) ------ more than half of the world's population today, and this proportion is expected to rise. While urban areas offer better access to education and healthcare, they also (2) ------ serious challenges such as pollution and housing shortages. Planners therefore (3) ------ the importance of sustainable design, (4) ------ green spaces and efficient public transport. If these measures are implemented effectively, cities (5) ------ more liveable in the decades to come.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "could become"
+        },
+        {
+          "id": "b",
+          "text": "have become"
+        },
+        {
+          "id": "c",
+          "text": "had become"
+        },
+        {
+          "id": "d",
+          "text": "became"
+        },
+        {
+          "id": "e",
+          "text": "will became"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Koşullu cümlenin ana cümlesi: 'cities could become more liveable'."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "The discovery of penicillin in 1928 is often described as an accident. Alexander Fleming (1) ------ that a mould had killed the bacteria in one of his dishes. However, it took more than a decade (2) ------ the substance could be produced in large quantities. During the Second World War, the drug (3) ------ countless soldiers from infections that would otherwise have been fatal. Today, (4) ------ widespread use of antibiotics has led to the emergence of resistant bacteria, researchers are looking for new ways (5) ------ infections.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "has noticed"
+        },
+        {
+          "id": "b",
+          "text": "would notice"
+        },
+        {
+          "id": "c",
+          "text": "noticed"
+        },
+        {
+          "id": "d",
+          "text": "notices"
+        },
+        {
+          "id": "e",
+          "text": "noticing"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Geçmişte tamamlanan olay için past simple."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "The discovery of penicillin in 1928 is often described as an accident. Alexander Fleming (1) ------ that a mould had killed the bacteria in one of his dishes. However, it took more than a decade (2) ------ the substance could be produced in large quantities. During the Second World War, the drug (3) ------ countless soldiers from infections that would otherwise have been fatal. Today, (4) ------ widespread use of antibiotics has led to the emergence of resistant bacteria, researchers are looking for new ways (5) ------ infections.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "since"
+        },
+        {
+          "id": "b",
+          "text": "unless"
+        },
+        {
+          "id": "c",
+          "text": "when"
+        },
+        {
+          "id": "d",
+          "text": "before"
+        },
+        {
+          "id": "e",
+          "text": "after"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Took more than a decade before …' kalıbı: …-meden önce on yıldan fazla sürdü."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "The discovery of penicillin in 1928 is often described as an accident. Alexander Fleming (1) ------ that a mould had killed the bacteria in one of his dishes. However, it took more than a decade (2) ------ the substance could be produced in large quantities. During the Second World War, the drug (3) ------ countless soldiers from infections that would otherwise have been fatal. Today, (4) ------ widespread use of antibiotics has led to the emergence of resistant bacteria, researchers are looking for new ways (5) ------ infections.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "has saved"
+        },
+        {
+          "id": "b",
+          "text": "would save"
+        },
+        {
+          "id": "c",
+          "text": "saved"
+        },
+        {
+          "id": "d",
+          "text": "saves"
+        },
+        {
+          "id": "e",
+          "text": "is saving"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Geçmiş zamanlı savaş döneminden söz edildiği için past simple."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "The discovery of penicillin in 1928 is often described as an accident. Alexander Fleming (1) ------ that a mould had killed the bacteria in one of his dishes. However, it took more than a decade (2) ------ the substance could be produced in large quantities. During the Second World War, the drug (3) ------ countless soldiers from infections that would otherwise have been fatal. Today, (4) ------ widespread use of antibiotics has led to the emergence of resistant bacteria, researchers are looking for new ways (5) ------ infections.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "therefore"
+        },
+        {
+          "id": "b",
+          "text": "because"
+        },
+        {
+          "id": "c",
+          "text": "despite"
+        },
+        {
+          "id": "d",
+          "text": "so"
+        },
+        {
+          "id": "e",
+          "text": "but"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Because' neden bildirir: antibiyotiklerin yaygın kullanımı dirençli bakterilere yol açtığı için araştırmacılar yeni yollar arıyor."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "The discovery of penicillin in 1928 is often described as an accident. Alexander Fleming (1) ------ that a mould had killed the bacteria in one of his dishes. However, it took more than a decade (2) ------ the substance could be produced in large quantities. During the Second World War, the drug (3) ------ countless soldiers from infections that would otherwise have been fatal. Today, (4) ------ widespread use of antibiotics has led to the emergence of resistant bacteria, researchers are looking for new ways (5) ------ infections.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "treat"
+        },
+        {
+          "id": "b",
+          "text": "to treat"
+        },
+        {
+          "id": "c",
+          "text": "treated"
+        },
+        {
+          "id": "d",
+          "text": "for treat"
+        },
+        {
+          "id": "e",
+          "text": "treating of"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Ways to treat infections': isim + to-mastar."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Because the region receives very little rainfall, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "crops grow without any additional water"
+        },
+        {
+          "id": "b",
+          "text": "the soil is extremely fertile all year"
+        },
+        {
+          "id": "c",
+          "text": "the climate is considered tropical"
+        },
+        {
+          "id": "d",
+          "text": "farmers rely heavily on irrigation systems"
+        },
+        {
+          "id": "e",
+          "text": "water shortages are never reported"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Because' neden belirtir: az yağış → sulama sistemlerine güvenme."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Although the experiment produced promising results, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "no additional research was ever considered"
+        },
+        {
+          "id": "b",
+          "text": "the team abandoned the field entirely"
+        },
+        {
+          "id": "c",
+          "text": "further trials are needed before drawing firm conclusions"
+        },
+        {
+          "id": "d",
+          "text": "it was regarded as a complete failure"
+        },
+        {
+          "id": "e",
+          "text": "the findings were published without review"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Although' karşıtlık: umut verici sonuçlara rağmen daha fazla deneme gerekir."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Unless governments invest in renewable energy, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "carbon emissions will fall dramatically"
+        },
+        {
+          "id": "b",
+          "text": "oil prices will disappear overnight"
+        },
+        {
+          "id": "c",
+          "text": "climate change will be completely reversed"
+        },
+        {
+          "id": "d",
+          "text": "electricity will become free for everyone"
+        },
+        {
+          "id": "e",
+          "text": "dependence on fossil fuels will continue to grow"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Unless' olumsuz koşuldur; yenilenebilir enerji yatırımı yoksa fosil yakıt bağımlılığı sürer."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "------, the museum attracts thousands of visitors every year.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Despite being open to the public all year"
+        },
+        {
+          "id": "b",
+          "text": "In contrast to other well-known galleries"
+        },
+        {
+          "id": "c",
+          "text": "Thanks to its extensive collection of ancient artefacts"
+        },
+        {
+          "id": "d",
+          "text": "Provided that no tickets are sold"
+        },
+        {
+          "id": "e",
+          "text": "As a result of its closure for renovation"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Müzenin binlerce ziyaretçi çekmesinin nedeni geniş eser koleksiyonudur."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "The athlete trained harder than ever so that ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "she could qualify for the national championships"
+        },
+        {
+          "id": "b",
+          "text": "her coach would stop supporting her"
+        },
+        {
+          "id": "c",
+          "text": "she had avoided competing in the event"
+        },
+        {
+          "id": "d",
+          "text": "the injury would never have occurred"
+        },
+        {
+          "id": "e",
+          "text": "the season had already ended"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'So that' amaç bildirir; 'could' ile amaç cümlesi kurulur."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Even though the instructions were clear, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "the task was finished in record time"
+        },
+        {
+          "id": "b",
+          "text": "nobody asked any questions at all"
+        },
+        {
+          "id": "c",
+          "text": "they were not considered necessary"
+        },
+        {
+          "id": "d",
+          "text": "several participants misunderstood the procedure"
+        },
+        {
+          "id": "e",
+          "text": "every participant followed them precisely"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Even though' beklenmeyen sonuç bildirir: net talimatlara rağmen yanlış anlaşıldı."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "The more people use public transport, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "the more cars will be seen on the roads"
+        },
+        {
+          "id": "b",
+          "text": "the better private cars will sell"
+        },
+        {
+          "id": "c",
+          "text": "the higher the fuel prices become"
+        },
+        {
+          "id": "d",
+          "text": "the less traffic congestion there will be in city centres"
+        },
+        {
+          "id": "e",
+          "text": "the fewer buses are likely to operate"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'The more … the less …' karşılaştırma yapısı: toplu taşıma arttıkça trafik azalır."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "------, he was unable to persuade the board to accept his plan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Despite his convincing presentation"
+        },
+        {
+          "id": "b",
+          "text": "Owing to his careless preparation"
+        },
+        {
+          "id": "c",
+          "text": "Because the board had already agreed"
+        },
+        {
+          "id": "d",
+          "text": "As soon as he had left the room"
+        },
+        {
+          "id": "e",
+          "text": "Unless the plan had been rejected"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Ikna edememe sonucu, ikna edici sunuma rağmen gerçekleşti: 'Despite'."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Researchers are now investigating whether ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sleep deprivation affects the ability to learn new skills"
+        },
+        {
+          "id": "b",
+          "text": "learning requires no concentration at all"
+        },
+        {
+          "id": "c",
+          "text": "the experiment has already been completed"
+        },
+        {
+          "id": "d",
+          "text": "dreams are always remembered by everyone"
+        },
+        {
+          "id": "e",
+          "text": "sleep is a type of physical exercise"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Whether' dolaylı soru bağlacıdır; araştırmacıların incelediği konu sorulmaktadır."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Had the company acted sooner, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "no one would have noticed the problem"
+        },
+        {
+          "id": "b",
+          "text": "it had never faced any problem"
+        },
+        {
+          "id": "c",
+          "text": "it might have avoided the financial crisis"
+        },
+        {
+          "id": "d",
+          "text": "it will avoid the financial crisis"
+        },
+        {
+          "id": "e",
+          "text": "the crisis is still going on"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Had + özne + V3' devrik üçüncü tip koşuldur; ana cümle 'might have + V3'."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Many young people today prefer renting a flat to buying one because property prices have risen dramatically.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Günümüzde gençler, ev fiyatları yükselse de kiralamak yerine ev satın alıyor."
+        },
+        {
+          "id": "b",
+          "text": "Günümüzde birçok genç, emlak fiyatları çarpıcı biçimde yükseldiği için ev satın almak yerine kiralamayı tercih ediyor."
+        },
+        {
+          "id": "c",
+          "text": "Birçok genç, emlak fiyatları düştüğü için ev satın almayı kiralamaya tercih ediyor."
+        },
+        {
+          "id": "d",
+          "text": "Emlak fiyatları yükseldiğinden beri gençlerin birçoğu hiçbir yerde kalmak istemiyor."
+        },
+        {
+          "id": "e",
+          "text": "Ev fiyatlarının artması, gençlerin kiracı olma isteğini tamamen ortadan kaldırmıştır."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Prefer A to B' B yerine A'yı tercih etmek; 'because' neden bildirir."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "The findings, which were published in a leading journal, suggest that regular exercise may slow down the ageing process.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yayımlanan bulgular, yaşlanmanın yavaşlamasının egzersizi olumsuz etkilediğini gösteriyor."
+        },
+        {
+          "id": "b",
+          "text": "Bulgular yayımlandığında düzenli egzersiz yapmak artık yaşlanmayı engelliyordu."
+        },
+        {
+          "id": "c",
+          "text": "Önde gelen bir dergide yayımlanan bulgular, düzenli egzersizin yaşlanma sürecini yavaşlatabileceğini düşündürüyor."
+        },
+        {
+          "id": "d",
+          "text": "Dergide yayımlanan bulgulara göre yaşlanma süreci egzersizden tamamen bağımsızdır."
+        },
+        {
+          "id": "e",
+          "text": "Önde gelen bir dergide yayımlanamayan bulgular, egzersizin yaşlanmayı hızlandırdığını gösteriyor."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Suggest that … may' ifadesi olasılığı bildirir; 'which were published' nispi cümle."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Had it not been for the generous donations, the charity would have been forced to close its doors.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cömert bağışlar olmasaydı, yardım kuruluşu kapılarını kapatmak zorunda kalacaktı."
+        },
+        {
+          "id": "b",
+          "text": "Yardım kuruluşu kapanmasaydı cömert bağışlar da yapılmayacaktı."
+        },
+        {
+          "id": "c",
+          "text": "Cömert bağışlar sayesinde, yardım kuruluşu kapılarını kapatmak zorunda kalmıştır."
+        },
+        {
+          "id": "d",
+          "text": "Bağışlar yapılmasına rağmen, kuruluş kapanmak zorunda kaldı."
+        },
+        {
+          "id": "e",
+          "text": "Kuruluş kapılarını kapattığı için bağışlar cömert biçimde azaldı."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Had it not been for' = olmasaydı; üçüncü tip koşul."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Yeni teknolojilerin gelişmesiyle birlikte, birçok geleneksel meslek yavaş yavaş ortadan kalkmaktadır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Many new technologies are developing because traditional professions are expanding."
+        },
+        {
+          "id": "b",
+          "text": "With the development of new technologies, many traditional professions are gradually disappearing."
+        },
+        {
+          "id": "c",
+          "text": "As new technologies slowly vanish, many professions are becoming increasingly traditional."
+        },
+        {
+          "id": "d",
+          "text": "Traditional professions have recently been developed with the help of new technologies."
+        },
+        {
+          "id": "e",
+          "text": "Many traditional professions have developed new technologies in order to survive."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Ortadan kalkmak' = 'disappear'; 'yavaş yavaş' = 'gradually'; 'with the development of' ifadesi uygun."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Araştırmacılar, bu hastalığın nedenini anlayabilmek için yıllardır çalışıyor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Researchers will understand the disease when they stop working for years."
+        },
+        {
+          "id": "b",
+          "text": "This disease has been working for years to understand the researchers."
+        },
+        {
+          "id": "c",
+          "text": "The cause of this disease has been understood by researchers for years."
+        },
+        {
+          "id": "d",
+          "text": "Researchers worked for years because they understood the cause of this disease."
+        },
+        {
+          "id": "e",
+          "text": "Researchers have been working for years to understand the cause of this disease."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Yıllardır çalışıyor' = 'have been working for years'; amaç 'to understand'."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Eğer hava yarın düzelirse, pikniğimizi ertelemek zorunda kalmayacağız.",
+      "options": [
+        {
+          "id": "a",
+          "text": "If the weather improves tomorrow, we will not have to postpone our picnic."
+        },
+        {
+          "id": "b",
+          "text": "If the weather had improved, we would not have postponed our picnic."
+        },
+        {
+          "id": "c",
+          "text": "When the weather improved, we won't have to postponing our picnic."
+        },
+        {
+          "id": "d",
+          "text": "If the weather improved tomorrow, we would not have to postpone our picnic."
+        },
+        {
+          "id": "e",
+          "text": "Unless the weather improves, we do not postpone our picnic tomorrow."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Birinci tip koşul: If + present simple, will + V."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Coral reefs cover less than one percent of the ocean floor, yet they support roughly a quarter of all marine species. This extraordinary biodiversity depends on a delicate partnership between corals and tiny algae that live inside their tissues. When water temperatures rise even slightly, the corals expel these algae, turning white in a process known as bleaching. Although bleached corals can recover if conditions improve quickly, repeated events often lead to widespread death.",
+      "question_text": "What is the passage mainly about?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The vulnerability of coral reefs to rising temperatures"
+        },
+        {
+          "id": "b",
+          "text": "The evolution of marine algae over millions of years"
+        },
+        {
+          "id": "c",
+          "text": "Methods used to build artificial reefs"
+        },
+        {
+          "id": "d",
+          "text": "The economic value of fishing near reefs"
+        },
+        {
+          "id": "e",
+          "text": "The differences between tropical and polar oceans"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin mercan resiflerinin sıcaklık artışına karşı kırılganlığını anlatır."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Coral reefs cover less than one percent of the ocean floor, yet they support roughly a quarter of all marine species. This extraordinary biodiversity depends on a delicate partnership between corals and tiny algae that live inside their tissues. When water temperatures rise even slightly, the corals expel these algae, turning white in a process known as bleaching. Although bleached corals can recover if conditions improve quickly, repeated events often lead to widespread death.",
+      "question_text": "According to the passage, why do corals turn white?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They absorb too much sunlight."
+        },
+        {
+          "id": "b",
+          "text": "They are covered by sand."
+        },
+        {
+          "id": "c",
+          "text": "They stop producing calcium."
+        },
+        {
+          "id": "d",
+          "text": "They expel the algae living inside them."
+        },
+        {
+          "id": "e",
+          "text": "They are attacked by predators."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Ağarma, mercanın içindeki algleri dışarı atmasıyla gerçekleşir."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Coral reefs cover less than one percent of the ocean floor, yet they support roughly a quarter of all marine species. This extraordinary biodiversity depends on a delicate partnership between corals and tiny algae that live inside their tissues. When water temperatures rise even slightly, the corals expel these algae, turning white in a process known as bleaching. Although bleached corals can recover if conditions improve quickly, repeated events often lead to widespread death.",
+      "question_text": "Which statement is supported by the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bleaching has no effect on reef biodiversity."
+        },
+        {
+          "id": "b",
+          "text": "Reefs cover a quarter of the ocean floor."
+        },
+        {
+          "id": "c",
+          "text": "Repeated bleaching strengthens corals."
+        },
+        {
+          "id": "d",
+          "text": "Algae live outside the coral tissue."
+        },
+        {
+          "id": "e",
+          "text": "Corals may recover from bleaching if conditions improve fast."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Son cümle, koşullar hızla düzelirse mercanların toparlanabileceğini söyler."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Coral reefs cover less than one percent of the ocean floor, yet they support roughly a quarter of all marine species. This extraordinary biodiversity depends on a delicate partnership between corals and tiny algae that live inside their tissues. When water temperatures rise even slightly, the corals expel these algae, turning white in a process known as bleaching. Although bleached corals can recover if conditions improve quickly, repeated events often lead to widespread death.",
+      "question_text": "The word 'delicate' in the passage is closest in meaning to",
+      "options": [
+        {
+          "id": "a",
+          "text": "flexible"
+        },
+        {
+          "id": "b",
+          "text": "unusual"
+        },
+        {
+          "id": "c",
+          "text": "ancient"
+        },
+        {
+          "id": "d",
+          "text": "productive"
+        },
+        {
+          "id": "e",
+          "text": "fragile"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Delicate' kırılgan, hassas demektir."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r2",
+      "passage": "The invention of the printing press in the fifteenth century made books cheaper and more widely available. As literacy rates rose, ideas began to circulate far more quickly than before. Religious reformers used printed pamphlets to spread their arguments across Europe, and scientists could now share their findings with colleagues in distant cities. Some authorities, fearing the loss of control, tried to censor printed materials, but the flow of information proved difficult to stop.",
+      "question_text": "What does the passage suggest about the printing press?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It accelerated the exchange of ideas."
+        },
+        {
+          "id": "b",
+          "text": "It was invented to help censors."
+        },
+        {
+          "id": "c",
+          "text": "It made books more expensive."
+        },
+        {
+          "id": "d",
+          "text": "It was rejected by most scholars."
+        },
+        {
+          "id": "e",
+          "text": "It reduced literacy rates."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin matbaanın fikirlerin çok daha hızlı dolaşmasını sağladığını söyler."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "The invention of the printing press in the fifteenth century made books cheaper and more widely available. As literacy rates rose, ideas began to circulate far more quickly than before. Religious reformers used printed pamphlets to spread their arguments across Europe, and scientists could now share their findings with colleagues in distant cities. Some authorities, fearing the loss of control, tried to censor printed materials, but the flow of information proved difficult to stop.",
+      "question_text": "Who benefited from printed pamphlets according to the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Religious reformers"
+        },
+        {
+          "id": "b",
+          "text": "Book collectors only"
+        },
+        {
+          "id": "c",
+          "text": "Royal tax collectors"
+        },
+        {
+          "id": "d",
+          "text": "Local farmers"
+        },
+        {
+          "id": "e",
+          "text": "Medieval architects"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Dini reformcular fikirlerini broşürlerle yaydı."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "The invention of the printing press in the fifteenth century made books cheaper and more widely available. As literacy rates rose, ideas began to circulate far more quickly than before. Religious reformers used printed pamphlets to spread their arguments across Europe, and scientists could now share their findings with colleagues in distant cities. Some authorities, fearing the loss of control, tried to censor printed materials, but the flow of information proved difficult to stop.",
+      "question_text": "Why did some authorities try to censor printed materials?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They were afraid of losing control."
+        },
+        {
+          "id": "b",
+          "text": "They disliked new fonts."
+        },
+        {
+          "id": "c",
+          "text": "They sought to protect scientists."
+        },
+        {
+          "id": "d",
+          "text": "They aimed to increase literacy."
+        },
+        {
+          "id": "e",
+          "text": "They wanted to reduce paper costs."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Yetkililer kontrolü kaybetme korkusuyla sansür uygulamaya çalıştı."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "The invention of the printing press in the fifteenth century made books cheaper and more widely available. As literacy rates rose, ideas began to circulate far more quickly than before. Religious reformers used printed pamphlets to spread their arguments across Europe, and scientists could now share their findings with colleagues in distant cities. Some authorities, fearing the loss of control, tried to censor printed materials, but the flow of information proved difficult to stop.",
+      "question_text": "The word 'circulate' in the passage is closest in meaning to",
+      "options": [
+        {
+          "id": "a",
+          "text": "disappear"
+        },
+        {
+          "id": "b",
+          "text": "decline"
+        },
+        {
+          "id": "c",
+          "text": "invent"
+        },
+        {
+          "id": "d",
+          "text": "repeat"
+        },
+        {
+          "id": "e",
+          "text": "spread"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Circulate' dolaşmak, yayılmak demektir."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Bees play a crucial role in the production of many fruits, vegetables and nuts by transferring pollen from one flower to another. In recent decades, however, honeybee populations have declined in several regions. Scientists point to a combination of factors, including pesticide use, loss of natural habitats and parasitic mites. Because no single cause explains the decline, efforts to protect bees must address several problems at the same time.",
+      "question_text": "What is the main point of the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mites are beneficial for bee populations."
+        },
+        {
+          "id": "b",
+          "text": "Pesticides are the only reason bees are disappearing."
+        },
+        {
+          "id": "c",
+          "text": "Bees have recently increased in number."
+        },
+        {
+          "id": "d",
+          "text": "Bee decline has several causes that must be tackled together."
+        },
+        {
+          "id": "e",
+          "text": "Honeybees do not influence agriculture."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin arı azalmasının tek nedeni olmadığını, birden fazla sorunun birlikte ele alınması gerektiğini vurgular."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Bees play a crucial role in the production of many fruits, vegetables and nuts by transferring pollen from one flower to another. In recent decades, however, honeybee populations have declined in several regions. Scientists point to a combination of factors, including pesticide use, loss of natural habitats and parasitic mites. Because no single cause explains the decline, efforts to protect bees must address several problems at the same time.",
+      "question_text": "Which of the following is NOT mentioned as a cause?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A combination of factors"
+        },
+        {
+          "id": "b",
+          "text": "Pesticide use"
+        },
+        {
+          "id": "c",
+          "text": "Habitat loss"
+        },
+        {
+          "id": "d",
+          "text": "Cold winters"
+        },
+        {
+          "id": "e",
+          "text": "Parasitic mites"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Soğuk kışlar metinde sayılan nedenler arasında yoktur."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Bees play a crucial role in the production of many fruits, vegetables and nuts by transferring pollen from one flower to another. In recent decades, however, honeybee populations have declined in several regions. Scientists point to a combination of factors, including pesticide use, loss of natural habitats and parasitic mites. Because no single cause explains the decline, efforts to protect bees must address several problems at the same time.",
+      "question_text": "Why are bees important?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They destroy harmful insects."
+        },
+        {
+          "id": "b",
+          "text": "They transfer pollen between flowers."
+        },
+        {
+          "id": "c",
+          "text": "They store nuts for animals."
+        },
+        {
+          "id": "d",
+          "text": "They clean the soil."
+        },
+        {
+          "id": "e",
+          "text": "They produce fruit directly."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Arılar polen taşıyarak birçok ürünün üretimini sağlar."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Bees play a crucial role in the production of many fruits, vegetables and nuts by transferring pollen from one flower to another. In recent decades, however, honeybee populations have declined in several regions. Scientists point to a combination of factors, including pesticide use, loss of natural habitats and parasitic mites. Because no single cause explains the decline, efforts to protect bees must address several problems at the same time.",
+      "question_text": "The word 'decline' in the passage is closest in meaning to",
+      "options": [
+        {
+          "id": "a",
+          "text": "movement"
+        },
+        {
+          "id": "b",
+          "text": "improvement"
+        },
+        {
+          "id": "c",
+          "text": "migration"
+        },
+        {
+          "id": "d",
+          "text": "variation"
+        },
+        {
+          "id": "e",
+          "text": "decrease"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Decline' azalma demektir."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Many people assume that creativity is a natural gift that only a few possess. Psychologists, however, argue that creative thinking can be developed through practice. Techniques such as brainstorming, keeping an idea journal, and exposing oneself to unfamiliar fields encourage the mind to make new connections. Moreover, studies indicate that creative ideas are more likely to emerge when people feel relaxed and are allowed to make mistakes.",
+      "question_text": "What do psychologists argue about creativity?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It can be improved with practice."
+        },
+        {
+          "id": "b",
+          "text": "It cannot be measured."
+        },
+        {
+          "id": "c",
+          "text": "It is an inherited ability."
+        },
+        {
+          "id": "d",
+          "text": "It depends on intelligence alone."
+        },
+        {
+          "id": "e",
+          "text": "It disappears with age."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Psikologlara göre yaratıcı düşünme pratikle geliştirilebilir."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Many people assume that creativity is a natural gift that only a few possess. Psychologists, however, argue that creative thinking can be developed through practice. Techniques such as brainstorming, keeping an idea journal, and exposing oneself to unfamiliar fields encourage the mind to make new connections. Moreover, studies indicate that creative ideas are more likely to emerge when people feel relaxed and are allowed to make mistakes.",
+      "question_text": "Which of the following is suggested as a technique?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Working under strict deadlines"
+        },
+        {
+          "id": "b",
+          "text": "Keeping an idea journal"
+        },
+        {
+          "id": "c",
+          "text": "Copying other people's work"
+        },
+        {
+          "id": "d",
+          "text": "Memorizing long lists"
+        },
+        {
+          "id": "e",
+          "text": "Avoiding unfamiliar subjects"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Fikir günlüğü tutmak metinde sayılan tekniklerden biridir."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Many people assume that creativity is a natural gift that only a few possess. Psychologists, however, argue that creative thinking can be developed through practice. Techniques such as brainstorming, keeping an idea journal, and exposing oneself to unfamiliar fields encourage the mind to make new connections. Moreover, studies indicate that creative ideas are more likely to emerge when people feel relaxed and are allowed to make mistakes.",
+      "question_text": "According to studies, when do creative ideas emerge more easily?",
+      "options": [
+        {
+          "id": "a",
+          "text": "When people feel under pressure"
+        },
+        {
+          "id": "b",
+          "text": "When tasks are repeated daily"
+        },
+        {
+          "id": "c",
+          "text": "When people are relaxed and free to err"
+        },
+        {
+          "id": "d",
+          "text": "When mistakes are punished"
+        },
+        {
+          "id": "e",
+          "text": "When people work alone at night"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Çalışmalara göre rahat olunduğunda ve hata yapmaya izin verildiğinde yaratıcı fikirler artar."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Many people assume that creativity is a natural gift that only a few possess. Psychologists, however, argue that creative thinking can be developed through practice. Techniques such as brainstorming, keeping an idea journal, and exposing oneself to unfamiliar fields encourage the mind to make new connections. Moreover, studies indicate that creative ideas are more likely to emerge when people feel relaxed and are allowed to make mistakes.",
+      "question_text": "The word 'assume' in the passage is closest in meaning to",
+      "options": [
+        {
+          "id": "a",
+          "text": "reject"
+        },
+        {
+          "id": "b",
+          "text": "suppose"
+        },
+        {
+          "id": "c",
+          "text": "explain"
+        },
+        {
+          "id": "d",
+          "text": "forget"
+        },
+        {
+          "id": "e",
+          "text": "prove"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Assume' varsaymak demektir."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r5",
+      "passage": "Remote work has changed the way many companies operate. Employees save time that was once spent commuting, and employers can recruit talent from anywhere in the world. Yet the arrangement also brings drawbacks. Some workers report feeling isolated, while managers struggle to maintain team spirit. As a result, many organizations are adopting hybrid models in which staff work from home on some days and come to the office on others.",
+      "question_text": "What is one advantage of remote work mentioned in the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Offices become more crowded."
+        },
+        {
+          "id": "b",
+          "text": "Meetings are no longer necessary."
+        },
+        {
+          "id": "c",
+          "text": "Managers can ignore team spirit."
+        },
+        {
+          "id": "d",
+          "text": "Salaries automatically increase."
+        },
+        {
+          "id": "e",
+          "text": "Employees save commuting time."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin, işe gidip gelme süresinin tasarruf edildiğini belirtir."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r5",
+      "passage": "Remote work has changed the way many companies operate. Employees save time that was once spent commuting, and employers can recruit talent from anywhere in the world. Yet the arrangement also brings drawbacks. Some workers report feeling isolated, while managers struggle to maintain team spirit. As a result, many organizations are adopting hybrid models in which staff work from home on some days and come to the office on others.",
+      "question_text": "Why are many organizations adopting hybrid models?",
+      "options": [
+        {
+          "id": "a",
+          "text": "To make commuting compulsory"
+        },
+        {
+          "id": "b",
+          "text": "To reduce the number of employees"
+        },
+        {
+          "id": "c",
+          "text": "To end flexible working"
+        },
+        {
+          "id": "d",
+          "text": "To avoid hiring talent abroad"
+        },
+        {
+          "id": "e",
+          "text": "To balance the benefits and drawbacks of remote work"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Hibrit modeller, uzaktan çalışmanın avantaj ve dezavantajlarını dengelemek içindir."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r5",
+      "passage": "Remote work has changed the way many companies operate. Employees save time that was once spent commuting, and employers can recruit talent from anywhere in the world. Yet the arrangement also brings drawbacks. Some workers report feeling isolated, while managers struggle to maintain team spirit. As a result, many organizations are adopting hybrid models in which staff work from home on some days and come to the office on others.",
+      "question_text": "What problem do some workers report?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Too much office space"
+        },
+        {
+          "id": "b",
+          "text": "Feeling isolated"
+        },
+        {
+          "id": "c",
+          "text": "Receiving too many holidays"
+        },
+        {
+          "id": "d",
+          "text": "Lack of internet connection"
+        },
+        {
+          "id": "e",
+          "text": "Working too few hours"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Bazı çalışanlar kendilerini yalnız hisseder."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r5",
+      "passage": "Remote work has changed the way many companies operate. Employees save time that was once spent commuting, and employers can recruit talent from anywhere in the world. Yet the arrangement also brings drawbacks. Some workers report feeling isolated, while managers struggle to maintain team spirit. As a result, many organizations are adopting hybrid models in which staff work from home on some days and come to the office on others.",
+      "question_text": "The word 'drawbacks' in the passage is closest in meaning to",
+      "options": [
+        {
+          "id": "a",
+          "text": "habits"
+        },
+        {
+          "id": "b",
+          "text": "choices"
+        },
+        {
+          "id": "c",
+          "text": "predictions"
+        },
+        {
+          "id": "d",
+          "text": "disadvantages"
+        },
+        {
+          "id": "e",
+          "text": "rewards"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Drawbacks' dezavantajlar demektir."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "A: \"Excuse me, could you tell me how to get to the central library?\" B: \"------\"",
+      "options": [
+        {
+          "id": "a",
+          "text": "Actually, I haven't decided which book to buy yet."
+        },
+        {
+          "id": "b",
+          "text": "Sure, just go straight ahead and take the second turning on the left."
+        },
+        {
+          "id": "c",
+          "text": "No, the library has been closed for a long time now."
+        },
+        {
+          "id": "d",
+          "text": "Yes, I have borrowed several books from there last year."
+        },
+        {
+          "id": "e",
+          "text": "I think it is a very interesting library to read about."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Yol tarifi isteğine yanıt yön bilgisi vermelidir."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "A: \"I'm afraid I can't attend tomorrow's meeting.\" B: \"------\"",
+      "options": [
+        {
+          "id": "a",
+          "text": "No problem, you have already attended it twice."
+        },
+        {
+          "id": "b",
+          "text": "Good, I'll make sure the meeting starts earlier then."
+        },
+        {
+          "id": "c",
+          "text": "That's fine. I'll send you the notes afterwards."
+        },
+        {
+          "id": "d",
+          "text": "Really? I didn't know you had been invited to attend."
+        },
+        {
+          "id": "e",
+          "text": "Thank you, I will see you at the meeting tomorrow."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Toplantıya katılamayacağını söyleyen kişiye makul yanıt not göndermeyi önermektir."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "A: \"How did you find the new restaurant?\" B: \"------\"",
+      "options": [
+        {
+          "id": "a",
+          "text": "They opened it in a building built in 1950."
+        },
+        {
+          "id": "b",
+          "text": "I found it by walking along the river last week."
+        },
+        {
+          "id": "c",
+          "text": "It was on the corner of Main Street near the station."
+        },
+        {
+          "id": "d",
+          "text": "Honestly, the food was good but the service was rather slow."
+        },
+        {
+          "id": "e",
+          "text": "Yes, I'm going to book a table for next week."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'How did you find' sorusu görüş sorar; yanıt değerlendirme içermelidir."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "A: \"Would you mind if I opened the window?\" B: \"------\"",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sorry, but you must close it now."
+        },
+        {
+          "id": "b",
+          "text": "Yes, please do. I'd rather keep it closed."
+        },
+        {
+          "id": "c",
+          "text": "Not at all. It is a bit stuffy in here."
+        },
+        {
+          "id": "d",
+          "text": "No, I opened it just a minute ago."
+        },
+        {
+          "id": "e",
+          "text": "I'm afraid I do mind. Go ahead then."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Would you mind' sorusuna 'Not at all' izin anlamına gelir."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "A: \"Have you finished the report yet?\" B: \"------\"",
+      "options": [
+        {
+          "id": "a",
+          "text": "No, I have never written a report before."
+        },
+        {
+          "id": "b",
+          "text": "I finished it before I started it."
+        },
+        {
+          "id": "c",
+          "text": "The report is finished because it is very long."
+        },
+        {
+          "id": "d",
+          "text": "Yes, I will finish it next week as planned."
+        },
+        {
+          "id": "e",
+          "text": "Almost. I just need to check the figures once more."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Rapor bitti mi sorusuna 'neredeyse' yanıtı mantıklıdır."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Hardly had the speaker begun when the lights went out.",
+      "options": [
+        {
+          "id": "a",
+          "text": "The speaker stopped when the lights came on."
+        },
+        {
+          "id": "b",
+          "text": "The speaker began after the lights went out."
+        },
+        {
+          "id": "c",
+          "text": "The lights stayed on until the speaker finished."
+        },
+        {
+          "id": "d",
+          "text": "The lights went out long before the speaker arrived."
+        },
+        {
+          "id": "e",
+          "text": "The lights went out as soon as the speaker began."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Hardly … when' ardışık iki olayı anlatır: konuşmacı başlar başlamaz ışıklar söndü."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "She is too inexperienced to lead the project.",
+      "options": [
+        {
+          "id": "a",
+          "text": "The project is too difficult for anyone to lead."
+        },
+        {
+          "id": "b",
+          "text": "She is not experienced enough to lead the project."
+        },
+        {
+          "id": "c",
+          "text": "She is experienced enough to lead the project."
+        },
+        {
+          "id": "d",
+          "text": "She leads the project because she is inexperienced."
+        },
+        {
+          "id": "e",
+          "text": "She has so much experience that she cannot lead."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Too + sıfat + to' = 'not … enough to'."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Unless you hurry, you will miss the train.",
+      "options": [
+        {
+          "id": "a",
+          "text": "If you hurry, you will miss the train."
+        },
+        {
+          "id": "b",
+          "text": "If you don't hurry, you will miss the train."
+        },
+        {
+          "id": "c",
+          "text": "You will miss the train even if you hurry."
+        },
+        {
+          "id": "d",
+          "text": "Whether you hurry or not, you will catch the train."
+        },
+        {
+          "id": "e",
+          "text": "You will hurry so that you miss the train."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Unless' = 'if … not'."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "It is believed that the company will announce new jobs soon.",
+      "options": [
+        {
+          "id": "a",
+          "text": "It is not believed that jobs will be announced."
+        },
+        {
+          "id": "b",
+          "text": "The company was believed to have announced new jobs."
+        },
+        {
+          "id": "c",
+          "text": "People believe the company never announces jobs."
+        },
+        {
+          "id": "d",
+          "text": "The company is believed to announce new jobs soon."
+        },
+        {
+          "id": "e",
+          "text": "New jobs are believed to be announced by no one."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Kişisiz edilgen yapı 'is believed to + V' ile eşdeğerdir."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Sleep plays a vital role in memory formation. ------ Without enough rest, the brain struggles to store new information effectively.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Some animals sleep standing up in cold climates."
+        },
+        {
+          "id": "b",
+          "text": "Beds were first mass-produced in the early twentieth century."
+        },
+        {
+          "id": "c",
+          "text": "Most people sleep for exactly eight hours every night."
+        },
+        {
+          "id": "d",
+          "text": "During deep sleep, the brain consolidates what has been learned during the day."
+        },
+        {
+          "id": "e",
+          "text": "Students usually revise more effectively in noisy environments."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Boşluk, uykunun belleği nasıl güçlendirdiğini açıklamalıdır."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Many cities have introduced congestion charges. ------ As a result, air quality has improved in several city centres.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Congestion is a medical term describing nasal problems."
+        },
+        {
+          "id": "b",
+          "text": "Cars are more popular than bicycles in most countries."
+        },
+        {
+          "id": "c",
+          "text": "These fees discourage drivers from entering crowded areas by car."
+        },
+        {
+          "id": "d",
+          "text": "Charges for electricity vary significantly between regions."
+        },
+        {
+          "id": "e",
+          "text": "Public parks are often closed during the winter months."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Sonuç cümlesi trafik azalmasına dayanır; boşluk ücretlerin etkisini anlatmalıdır."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Volcanic eruptions can have global consequences. ------ This sometimes causes temperatures to fall for several years.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rain forests grow rapidly in volcanic soil."
+        },
+        {
+          "id": "b",
+          "text": "Large quantities of ash and gas released into the atmosphere can block sunlight."
+        },
+        {
+          "id": "c",
+          "text": "Mountains are usually formed over millions of years."
+        },
+        {
+          "id": "d",
+          "text": "Satellites are used to monitor the weather over oceans."
+        },
+        {
+          "id": "e",
+          "text": "Tourists often visit active volcanoes for photographs."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'This' sonucu, güneş ışığının engellenmesiyle sıcaklığın düşmesi olarak açıklanır."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Learning a second language has cognitive benefits. ------ Therefore, bilingual speakers often perform better in tasks requiring attention.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Many schools teach foreign languages from the age of seven."
+        },
+        {
+          "id": "b",
+          "text": "Switching between languages trains the brain to focus and ignore distractions."
+        },
+        {
+          "id": "c",
+          "text": "Languages are classified into families based on grammar."
+        },
+        {
+          "id": "d",
+          "text": "Dictionaries are now available mostly in digital form."
+        },
+        {
+          "id": "e",
+          "text": "Translation software has become much cheaper recently."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Therefore' ile verilen sonuç, dil değiştirmenin dikkat becerisini geliştirmesine dayanır."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Honey has been used as a natural sweetener for thousands of years.\n(II) It also has antibacterial properties that help heal minor wounds.\n(III) The Great Wall of China stretches across thousands of kilometres.\n(IV) Some studies suggest that it may soothe sore throats.\n(V) However, it should not be given to infants under one year of age.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Paragraf bal ve faydalarını anlatır; üçüncü cümle Çin Seddi'ne geçer."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Electric cars produce no exhaust emissions while driving.\n(II) This makes them attractive in cities struggling with air pollution.\n(III) Their batteries, however, require raw materials that must be mined.\n(IV) Football is the most widely watched sport in the world.\n(V) Researchers are therefore working on more sustainable battery designs.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Paragraf elektrikli araçları ele alır; dördüncü cümle futbola geçer."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) The human heart beats about one hundred thousand times a day.\n(II) Regular exercise helps keep this vital organ strong.\n(III) Mount Everest is the highest mountain above sea level.\n(IV) A balanced diet also reduces the risk of heart disease.\n(V) Doctors therefore recommend regular check-ups for people over forty.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Paragraf kalp sağlığını anlatır; üçüncü cümle Everest'e geçer."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Many species of birds migrate thousands of kilometres each year.\n(II) They rely on the position of the sun and stars to navigate.\n(III) Some also use the Earth's magnetic field as a compass.\n(IV) Pizza is believed to have originated in the city of Naples.\n(V) Changes in climate may disrupt these ancient migration routes.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Paragraf kuş göçünü anlatır; dördüncü cümle pizzanın kökenine geçer."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) The Industrial Revolution began in Britain in the eighteenth century.\n(II) New machines allowed goods to be produced much faster than before.\n(III) As a result, many people moved from villages to growing towns.\n(IV) Chess is a board game that requires strategic thinking.\n(V) Working conditions in the early factories were often harsh.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Paragraf Sanayi Devrimi'ni anlatır; dördüncü cümle satranca geçer."
+    }
+  ]
+}

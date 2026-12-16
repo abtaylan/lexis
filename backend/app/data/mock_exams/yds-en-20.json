@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "en",
+  "field": null,
+  "mock_no": 20,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "The court decided to ------ the sentence after new evidence emerged.",
+      "options": [
+        {
+          "id": "a",
+          "text": "applaud"
+        },
+        {
+          "id": "b",
+          "text": "delay"
+        },
+        {
+          "id": "c",
+          "text": "overturn"
+        },
+        {
+          "id": "d",
+          "text": "confirm"
+        },
+        {
+          "id": "e",
+          "text": "copy"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Overturn' kararı bozmak demektir; yeni kanıtın ortaya çıkmasıyla uyumlu."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Years of ------ in the region have forced thousands of families to leave their homes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "conflict"
+        },
+        {
+          "id": "b",
+          "text": "prosperity"
+        },
+        {
+          "id": "c",
+          "text": "harmony"
+        },
+        {
+          "id": "d",
+          "text": "tourism"
+        },
+        {
+          "id": "e",
+          "text": "migration of birds"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Conflict' çatışma demektir; ailelerin evlerini terk etmesini açıklar."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "The new law is intended to ------ the rights of workers in the gig economy.",
+      "options": [
+        {
+          "id": "a",
+          "text": "safeguard"
+        },
+        {
+          "id": "b",
+          "text": "exploit"
+        },
+        {
+          "id": "c",
+          "text": "undermine"
+        },
+        {
+          "id": "d",
+          "text": "restrict"
+        },
+        {
+          "id": "e",
+          "text": "overlook"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Safeguard' korumak demektir; yasa çalışanların haklarını korumayı amaçlar."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Her ------ remarks during the meeting upset several of her colleagues.",
+      "options": [
+        {
+          "id": "a",
+          "text": "gracious"
+        },
+        {
+          "id": "b",
+          "text": "discreet"
+        },
+        {
+          "id": "c",
+          "text": "tactless"
+        },
+        {
+          "id": "d",
+          "text": "supportive"
+        },
+        {
+          "id": "e",
+          "text": "diplomatic"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Tactless' patavatsız demektir; meslektaşların üzülmesini açıklar."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Despite the setback, the team remained ------ and continued working on the project.",
+      "options": [
+        {
+          "id": "a",
+          "text": "indifferent"
+        },
+        {
+          "id": "b",
+          "text": "resilient"
+        },
+        {
+          "id": "c",
+          "text": "fragile"
+        },
+        {
+          "id": "d",
+          "text": "hesitant"
+        },
+        {
+          "id": "e",
+          "text": "careless"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Resilient' dayanıklı, toparlanabilen demektir."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "The detective was ------ by the lack of evidence at the crime scene.",
+      "options": [
+        {
+          "id": "a",
+          "text": "amused"
+        },
+        {
+          "id": "b",
+          "text": "baffled"
+        },
+        {
+          "id": "c",
+          "text": "satisfied"
+        },
+        {
+          "id": "d",
+          "text": "inspired"
+        },
+        {
+          "id": "e",
+          "text": "relieved"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Baffled' şaşkına dönmüş demektir; kanıt eksikliği ile uyumlu."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The company has been losing money, ------ has forced it to cut jobs.",
+      "options": [
+        {
+          "id": "a",
+          "text": "that"
+        },
+        {
+          "id": "b",
+          "text": "what"
+        },
+        {
+          "id": "c",
+          "text": "who"
+        },
+        {
+          "id": "d",
+          "text": "whom"
+        },
+        {
+          "id": "e",
+          "text": "which"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Bir önceki cümlenin tamamına atıf yapan nispi zamir 'which'."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "She denied ------ the confidential file without permission.",
+      "options": [
+        {
+          "id": "a",
+          "text": "to open"
+        },
+        {
+          "id": "b",
+          "text": "open"
+        },
+        {
+          "id": "c",
+          "text": "having opened"
+        },
+        {
+          "id": "d",
+          "text": "to have opened"
+        },
+        {
+          "id": "e",
+          "text": "having open"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Deny' + V-ing; geçmişte yapılan eylem için 'having opened'."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Seldom ------ such a remarkable performance.",
+      "options": [
+        {
+          "id": "a",
+          "text": "have I seen"
+        },
+        {
+          "id": "b",
+          "text": "do I saw"
+        },
+        {
+          "id": "c",
+          "text": "I did see"
+        },
+        {
+          "id": "d",
+          "text": "I have seen"
+        },
+        {
+          "id": "e",
+          "text": "I saw"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Seldom' ile başlayan cümlede devrik yapı gelir."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The students ------ for the exam all night yesterday, so they looked exhausted.",
+      "options": [
+        {
+          "id": "a",
+          "text": "study"
+        },
+        {
+          "id": "b",
+          "text": "studied"
+        },
+        {
+          "id": "c",
+          "text": "were study"
+        },
+        {
+          "id": "d",
+          "text": "have studied"
+        },
+        {
+          "id": "e",
+          "text": "had been studying"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Geçmişteki bir durumun nedeni olan süreklilik: past perfect continuous."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "It is essential that every applicant ------ the form by Friday.",
+      "options": [
+        {
+          "id": "a",
+          "text": "will submit"
+        },
+        {
+          "id": "b",
+          "text": "submits"
+        },
+        {
+          "id": "c",
+          "text": "is submitting"
+        },
+        {
+          "id": "d",
+          "text": "submitted"
+        },
+        {
+          "id": "e",
+          "text": "submit"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'It is essential that' sonrası subjunctive: yalın fiil."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "He asked me ------ I had finished the report.",
+      "options": [
+        {
+          "id": "a",
+          "text": "who"
+        },
+        {
+          "id": "b",
+          "text": "what"
+        },
+        {
+          "id": "c",
+          "text": "whether"
+        },
+        {
+          "id": "d",
+          "text": "which"
+        },
+        {
+          "id": "e",
+          "text": "that"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Dolaylı evet/hayır sorusu için 'whether'."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "------ the bad weather, the match went ahead as planned.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Whereas"
+        },
+        {
+          "id": "b",
+          "text": "Because of"
+        },
+        {
+          "id": "c",
+          "text": "Unless"
+        },
+        {
+          "id": "d",
+          "text": "Although"
+        },
+        {
+          "id": "e",
+          "text": "In spite of"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'In spite of + isim' karşıtlık bildirir."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The more she practised, ------ she became.",
+      "options": [
+        {
+          "id": "a",
+          "text": "most confident"
+        },
+        {
+          "id": "b",
+          "text": "more confident"
+        },
+        {
+          "id": "c",
+          "text": "confident more"
+        },
+        {
+          "id": "d",
+          "text": "the more confident"
+        },
+        {
+          "id": "e",
+          "text": "the most confident"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'The more … the more …' yapısı."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "I would have called you if I ------ your number.",
+      "options": [
+        {
+          "id": "a",
+          "text": "have"
+        },
+        {
+          "id": "b",
+          "text": "had had"
+        },
+        {
+          "id": "c",
+          "text": "had"
+        },
+        {
+          "id": "d",
+          "text": "would have"
+        },
+        {
+          "id": "e",
+          "text": "have had"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Üçüncü tip koşul: if + past perfect ('had had')."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Neither of the candidates ------ the required qualifications.",
+      "options": [
+        {
+          "id": "a",
+          "text": "to have"
+        },
+        {
+          "id": "b",
+          "text": "has"
+        },
+        {
+          "id": "c",
+          "text": "are having"
+        },
+        {
+          "id": "d",
+          "text": "have"
+        },
+        {
+          "id": "e",
+          "text": "were"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Neither of' tekil fiil alır."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "The rise of artificial intelligence is raising difficult questions about the future of work. Some economists (1) ------ that automation will eliminate millions of jobs, while others believe it will create new ones. Historically, technological revolutions (2) ------ both outcomes. Factory machines, for instance, replaced many craftsmen, yet they also (3) ------ entirely new industries. The key challenge for governments is (4) ------ workers have the skills they need to adapt. Retraining programmes could play a vital role, (5) ------ they are properly funded.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "to warn"
+        },
+        {
+          "id": "b",
+          "text": "warn"
+        },
+        {
+          "id": "c",
+          "text": "warns"
+        },
+        {
+          "id": "d",
+          "text": "warned by"
+        },
+        {
+          "id": "e",
+          "text": "warning"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Çoğul özne 'some economists': present simple."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "The rise of artificial intelligence is raising difficult questions about the future of work. Some economists (1) ------ that automation will eliminate millions of jobs, while others believe it will create new ones. Historically, technological revolutions (2) ------ both outcomes. Factory machines, for instance, replaced many craftsmen, yet they also (3) ------ entirely new industries. The key challenge for governments is (4) ------ workers have the skills they need to adapt. Retraining programmes could play a vital role, (5) ------ they are properly funded.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "would produce"
+        },
+        {
+          "id": "b",
+          "text": "produces"
+        },
+        {
+          "id": "c",
+          "text": "have produced"
+        },
+        {
+          "id": "d",
+          "text": "producing"
+        },
+        {
+          "id": "e",
+          "text": "to produce"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Historically' ile geçmişten bugüne etkili genel durum: present perfect."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "The rise of artificial intelligence is raising difficult questions about the future of work. Some economists (1) ------ that automation will eliminate millions of jobs, while others believe it will create new ones. Historically, technological revolutions (2) ------ both outcomes. Factory machines, for instance, replaced many craftsmen, yet they also (3) ------ entirely new industries. The key challenge for governments is (4) ------ workers have the skills they need to adapt. Retraining programmes could play a vital role, (5) ------ they are properly funded.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "gave up"
+        },
+        {
+          "id": "b",
+          "text": "gave rise to"
+        },
+        {
+          "id": "c",
+          "text": "gave in"
+        },
+        {
+          "id": "d",
+          "text": "gave away"
+        },
+        {
+          "id": "e",
+          "text": "gave out"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Give rise to' = ortaya çıkarmak, yol açmak."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "The rise of artificial intelligence is raising difficult questions about the future of work. Some economists (1) ------ that automation will eliminate millions of jobs, while others believe it will create new ones. Historically, technological revolutions (2) ------ both outcomes. Factory machines, for instance, replaced many craftsmen, yet they also (3) ------ entirely new industries. The key challenge for governments is (4) ------ workers have the skills they need to adapt. Retraining programmes could play a vital role, (5) ------ they are properly funded.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "ensure for"
+        },
+        {
+          "id": "b",
+          "text": "ensured by"
+        },
+        {
+          "id": "c",
+          "text": "to ensure of"
+        },
+        {
+          "id": "d",
+          "text": "ensures that"
+        },
+        {
+          "id": "e",
+          "text": "ensuring that"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Is ensuring that' yerine 'ensuring that' isim-fiil: 'is ensuring that workers have'."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "The rise of artificial intelligence is raising difficult questions about the future of work. Some economists (1) ------ that automation will eliminate millions of jobs, while others believe it will create new ones. Historically, technological revolutions (2) ------ both outcomes. Factory machines, for instance, replaced many craftsmen, yet they also (3) ------ entirely new industries. The key challenge for governments is (4) ------ workers have the skills they need to adapt. Retraining programmes could play a vital role, (5) ------ they are properly funded.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "as though"
+        },
+        {
+          "id": "b",
+          "text": "in case"
+        },
+        {
+          "id": "c",
+          "text": "even though"
+        },
+        {
+          "id": "d",
+          "text": "provided that"
+        },
+        {
+          "id": "e",
+          "text": "so as to"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Provided that' koşul bildirir: finanse edilirse."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Marie Curie is remembered as one of the most influential scientists of the twentieth century. Born in Warsaw in 1867, she (1) ------ to Paris to pursue her studies, as women were not allowed to attend university in Poland. There she met Pierre Curie, (2) ------ she later married and collaborated with on research into radioactivity. In 1903, the couple (3) ------ the Nobel Prize in Physics, and Marie became the first woman to receive the award. After her husband's death, she continued their work and (4) ------ a second Nobel Prize, this time in Chemistry. Her research has had a lasting impact on medicine, (5) ------ radiation is used to treat cancer.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "would move"
+        },
+        {
+          "id": "b",
+          "text": "moved"
+        },
+        {
+          "id": "c",
+          "text": "moves"
+        },
+        {
+          "id": "d",
+          "text": "has moved"
+        },
+        {
+          "id": "e",
+          "text": "was moving"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Geçmişteki belirli olay: past simple."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Marie Curie is remembered as one of the most influential scientists of the twentieth century. Born in Warsaw in 1867, she (1) ------ to Paris to pursue her studies, as women were not allowed to attend university in Poland. There she met Pierre Curie, (2) ------ she later married and collaborated with on research into radioactivity. In 1903, the couple (3) ------ the Nobel Prize in Physics, and Marie became the first woman to receive the award. After her husband's death, she continued their work and (4) ------ a second Nobel Prize, this time in Chemistry. Her research has had a lasting impact on medicine, (5) ------ radiation is used to treat cancer.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "where"
+        },
+        {
+          "id": "b",
+          "text": "whom"
+        },
+        {
+          "id": "c",
+          "text": "whose"
+        },
+        {
+          "id": "d",
+          "text": "who"
+        },
+        {
+          "id": "e",
+          "text": "which"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Whom she later married' nesne konumunda kişi zamiri."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Marie Curie is remembered as one of the most influential scientists of the twentieth century. Born in Warsaw in 1867, she (1) ------ to Paris to pursue her studies, as women were not allowed to attend university in Poland. There she met Pierre Curie, (2) ------ she later married and collaborated with on research into radioactivity. In 1903, the couple (3) ------ the Nobel Prize in Physics, and Marie became the first woman to receive the award. After her husband's death, she continued their work and (4) ------ a second Nobel Prize, this time in Chemistry. Her research has had a lasting impact on medicine, (5) ------ radiation is used to treat cancer.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "had awarded"
+        },
+        {
+          "id": "b",
+          "text": "awarded"
+        },
+        {
+          "id": "c",
+          "text": "were awarded"
+        },
+        {
+          "id": "d",
+          "text": "would award"
+        },
+        {
+          "id": "e",
+          "text": "are awarding"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Edilgen yapı: ödül onlara verildi."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Marie Curie is remembered as one of the most influential scientists of the twentieth century. Born in Warsaw in 1867, she (1) ------ to Paris to pursue her studies, as women were not allowed to attend university in Poland. There she met Pierre Curie, (2) ------ she later married and collaborated with on research into radioactivity. In 1903, the couple (3) ------ the Nobel Prize in Physics, and Marie became the first woman to receive the award. After her husband's death, she continued their work and (4) ------ a second Nobel Prize, this time in Chemistry. Her research has had a lasting impact on medicine, (5) ------ radiation is used to treat cancer.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "has gone to win"
+        },
+        {
+          "id": "b",
+          "text": "was going to winning"
+        },
+        {
+          "id": "c",
+          "text": "went on to win"
+        },
+        {
+          "id": "d",
+          "text": "went on winning"
+        },
+        {
+          "id": "e",
+          "text": "goes on to win"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Go on to + V' = daha sonra yapmak."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Marie Curie is remembered as one of the most influential scientists of the twentieth century. Born in Warsaw in 1867, she (1) ------ to Paris to pursue her studies, as women were not allowed to attend university in Poland. There she met Pierre Curie, (2) ------ she later married and collaborated with on research into radioactivity. In 1903, the couple (3) ------ the Nobel Prize in Physics, and Marie became the first woman to receive the award. After her husband's death, she continued their work and (4) ------ a second Nobel Prize, this time in Chemistry. Her research has had a lasting impact on medicine, (5) ------ radiation is used to treat cancer.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "which of"
+        },
+        {
+          "id": "b",
+          "text": "what"
+        },
+        {
+          "id": "c",
+          "text": "when"
+        },
+        {
+          "id": "d",
+          "text": "where"
+        },
+        {
+          "id": "e",
+          "text": "whom"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Yer bildiren nispi zarf: tıpta, radyasyonun kanser tedavisinde kullanıldığı alan."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "As soon as the doors opened, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "nobody was allowed to enter"
+        },
+        {
+          "id": "b",
+          "text": "the match had already finished"
+        },
+        {
+          "id": "c",
+          "text": "the tickets were refunded"
+        },
+        {
+          "id": "d",
+          "text": "the crowd rushed into the stadium"
+        },
+        {
+          "id": "e",
+          "text": "the stadium was closed for repairs"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'As soon as' ardışık eylem bildirir."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "In order to reduce plastic waste, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "several supermarkets have stopped offering free bags"
+        },
+        {
+          "id": "b",
+          "text": "people are encouraged to use more bottles"
+        },
+        {
+          "id": "c",
+          "text": "many shops have increased their packaging"
+        },
+        {
+          "id": "d",
+          "text": "the government has banned recycling"
+        },
+        {
+          "id": "e",
+          "text": "factories have increased their output"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'In order to reduce' amaç bildirir; plastik atığı azaltmaya yönelik uygulama bekleriz."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "She would never have found the job if ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "the vacancy were advertised"
+        },
+        {
+          "id": "b",
+          "text": "a friend told her about the vacancy"
+        },
+        {
+          "id": "c",
+          "text": "her friend is telling her"
+        },
+        {
+          "id": "d",
+          "text": "a friend had not told her about the vacancy"
+        },
+        {
+          "id": "e",
+          "text": "a friend will tell her about it"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Üçüncü tip koşul: if + past perfect."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "------, the final exam was easier than most students had expected.",
+      "options": [
+        {
+          "id": "a",
+          "text": "On account of the closed library"
+        },
+        {
+          "id": "b",
+          "text": "In spite of being the easiest exam"
+        },
+        {
+          "id": "c",
+          "text": "Unless the lesson was cancelled"
+        },
+        {
+          "id": "d",
+          "text": "As a result of the difficult questions"
+        },
+        {
+          "id": "e",
+          "text": "Contrary to popular belief"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Beklenenin aksine sınav kolay çıktı."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Since she had never travelled abroad before, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "she had visited dozens of countries"
+        },
+        {
+          "id": "b",
+          "text": "she knew every rule by heart"
+        },
+        {
+          "id": "c",
+          "text": "she dismissed all her concerns"
+        },
+        {
+          "id": "d",
+          "text": "she felt quite experienced at airports"
+        },
+        {
+          "id": "e",
+          "text": "she felt nervous about boarding the plane"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Since' neden bildirir."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "No sooner had the lecture ended than ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "the speaker would begin again"
+        },
+        {
+          "id": "b",
+          "text": "the hall had never been used"
+        },
+        {
+          "id": "c",
+          "text": "students began to leave the hall"
+        },
+        {
+          "id": "d",
+          "text": "the lecture was about to start"
+        },
+        {
+          "id": "e",
+          "text": "students started to enter the hall"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'No sooner … than' ardışık eylem."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "The more attention the issue receives, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "the more likely it is that action will be taken"
+        },
+        {
+          "id": "b",
+          "text": "the fewer solutions will exist"
+        },
+        {
+          "id": "c",
+          "text": "the sooner it will be forgotten"
+        },
+        {
+          "id": "d",
+          "text": "the less anyone is concerned about it"
+        },
+        {
+          "id": "e",
+          "text": "the more it is ignored by everyone"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'The more … the more …' yapısı."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Despite being exhausted, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "he insisted on finishing the work that evening"
+        },
+        {
+          "id": "b",
+          "text": "nobody expected him to continue"
+        },
+        {
+          "id": "c",
+          "text": "the work was delayed until the next year"
+        },
+        {
+          "id": "d",
+          "text": "he did not feel tired at all today"
+        },
+        {
+          "id": "e",
+          "text": "he went to bed immediately without a word"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Despite' karşıtlık: yorgunluğa rağmen işi bitirmekte ısrar etti."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Unless the weather improves, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "the event is going to start earlier"
+        },
+        {
+          "id": "b",
+          "text": "the event will be moved to the beach"
+        },
+        {
+          "id": "c",
+          "text": "all tickets will be free of charge"
+        },
+        {
+          "id": "d",
+          "text": "nobody can cancel the plans"
+        },
+        {
+          "id": "e",
+          "text": "the outdoor event will have to be cancelled"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Unless' = 'if not'; hava düzelmezse etkinlik iptal olur."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Should you need any further information, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "we have already told you everything"
+        },
+        {
+          "id": "b",
+          "text": "it will be provided last week"
+        },
+        {
+          "id": "c",
+          "text": "please do not hesitate to contact us"
+        },
+        {
+          "id": "d",
+          "text": "the office is permanently closed"
+        },
+        {
+          "id": "e",
+          "text": "you must not contact anyone here"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Should you need' devrik birinci tip koşul."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "The company, which was founded by two students, has grown into one of the largest technology firms in the world.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Şirketi kuran öğrenciler, teknolojiyi küçültmeye çalışıyor."
+        },
+        {
+          "id": "b",
+          "text": "İki öğrenci tarafından kurulan şirket, dünyanın en büyük teknoloji firmalarından biri hâline geldi."
+        },
+        {
+          "id": "c",
+          "text": "Teknoloji firmasını büyüten iki öğrenci şirketi kapatmak zorunda kaldı."
+        },
+        {
+          "id": "d",
+          "text": "Dünyanın en büyük firması iki öğrencinin teknoloji şirketini satın aldı."
+        },
+        {
+          "id": "e",
+          "text": "İki öğrenciyi kuran şirket, dünyanın en büyük teknoloji okullarından biri olmuştur."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Which was founded by' nispi edilgen cümlecik; 'has grown into' = hâline gelmiştir."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Despite the growing popularity of electric vehicles, a lack of charging stations remains a major obstacle for many drivers.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Şarj istasyonlarının çoğalması, elektrikli araç sürücüleri için sorun yaratmıştır."
+        },
+        {
+          "id": "b",
+          "text": "Elektrikli araçların giderek artan popülerliğine rağmen, şarj istasyonlarının eksikliği birçok sürücü için önemli bir engel olmayı sürdürüyor."
+        },
+        {
+          "id": "c",
+          "text": "Elektrikli araçlar popüler olduğu için şarj istasyonları giderek artmaktadır."
+        },
+        {
+          "id": "d",
+          "text": "Sürücüler, elektrikli araçların popülerliğini artırmak için şarj istasyonları kurdu."
+        },
+        {
+          "id": "e",
+          "text": "Şarj istasyonlarının eksikliği yüzünden elektrikli araçların popülerliği hızla artmıştır."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Despite' karşıtlık; 'remains a major obstacle' önemli bir engel olmayı sürdürüyor."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Not until he had read the contract carefully did he realise how unfavourable the terms were.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sözleşmeyi dikkatle okuyana kadar şartların ne kadar elverişsiz olduğunun farkına varmadı."
+        },
+        {
+          "id": "b",
+          "text": "Sözleşmeyi okumadan önce şartların elverişsiz olduğunu zaten biliyordu."
+        },
+        {
+          "id": "c",
+          "text": "Sözleşmeyi dikkatle okuduğu için şartları değiştirmeyi başardı."
+        },
+        {
+          "id": "d",
+          "text": "Sözleşmeyi okuduktan sonra şartların elverişli olduğunu fark etti."
+        },
+        {
+          "id": "e",
+          "text": "Şartların elverişsiz olması onu sözleşmeyi okumaktan alıkoydu."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Not until' = …-ene kadar …-medi."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Hükümet, enerji tasarrufunu teşvik etmek için yeni bir kampanya başlattı.",
+      "options": [
+        {
+          "id": "a",
+          "text": "The government encouraged a new campaign by saving energy."
+        },
+        {
+          "id": "b",
+          "text": "A new campaign launched the government in order to save energy."
+        },
+        {
+          "id": "c",
+          "text": "The government launched a new campaign to encourage energy saving."
+        },
+        {
+          "id": "d",
+          "text": "The campaign started a government that encouraged energy."
+        },
+        {
+          "id": "e",
+          "text": "Energy saving was launched to encourage the government."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Başlattı' = 'launched'; 'teşvik etmek için' = 'to encourage'."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Toplantıya katılamayanlara, kararların özeti e-posta yoluyla gönderilecek.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Those who sent the summary will be unable to attend by email."
+        },
+        {
+          "id": "b",
+          "text": "A summary of the decisions will be sent by email to those who were unable to attend the meeting."
+        },
+        {
+          "id": "c",
+          "text": "An email was sent so that nobody could summarise the meeting."
+        },
+        {
+          "id": "d",
+          "text": "The decisions were able to attend the meeting by email."
+        },
+        {
+          "id": "e",
+          "text": "The meeting will send decisions to those who cannot write email."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Gönderilecek' = 'will be sent'; 'katılamayanlar' = 'those who were unable to attend'."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Ne kadar çok çalışırsan çalış, bu sınavı geçmek kolay olmayacak.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Working hard is the exam you will not easily pass."
+        },
+        {
+          "id": "b",
+          "text": "No matter how hard you work, passing this exam will not be easy."
+        },
+        {
+          "id": "c",
+          "text": "How much you work will pass this exam easily."
+        },
+        {
+          "id": "d",
+          "text": "However you work hard, this exam passes not easily."
+        },
+        {
+          "id": "e",
+          "text": "You will pass the exam easily as long as you work hard."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Ne kadar … -sa da' = 'no matter how …'."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Urban green spaces such as parks and community gardens offer more than just a pleasant place to relax. Studies have shown that residents with easy access to green areas tend to be more physically active and report lower levels of stress. Trees also reduce air pollution and help cool cities during heatwaves. However, in many fast-growing cities, green space is disappearing as land is converted into housing and commercial buildings. Urban planners argue that protecting these areas should be a priority.",
+      "question_text": "What is the main idea of the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Green spaces bring important benefits to city residents."
+        },
+        {
+          "id": "b",
+          "text": "Housing is more important than gardens."
+        },
+        {
+          "id": "c",
+          "text": "Parks are expensive to maintain."
+        },
+        {
+          "id": "d",
+          "text": "Heatwaves only occur in cities."
+        },
+        {
+          "id": "e",
+          "text": "People should avoid urban areas."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin kentsel yeşil alanların sağlık ve çevre faydalarını anlatır."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Urban green spaces such as parks and community gardens offer more than just a pleasant place to relax. Studies have shown that residents with easy access to green areas tend to be more physically active and report lower levels of stress. Trees also reduce air pollution and help cool cities during heatwaves. However, in many fast-growing cities, green space is disappearing as land is converted into housing and commercial buildings. Urban planners argue that protecting these areas should be a priority.",
+      "question_text": "According to studies, what is true of residents near green areas?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They have higher incomes."
+        },
+        {
+          "id": "b",
+          "text": "They are more likely to move."
+        },
+        {
+          "id": "c",
+          "text": "They work longer hours."
+        },
+        {
+          "id": "d",
+          "text": "They suffer less from heatwaves only."
+        },
+        {
+          "id": "e",
+          "text": "They are more active and less stressed."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Yeşil alana yakın yaşayanlar daha aktif, daha az stresli."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Urban green spaces such as parks and community gardens offer more than just a pleasant place to relax. Studies have shown that residents with easy access to green areas tend to be more physically active and report lower levels of stress. Trees also reduce air pollution and help cool cities during heatwaves. However, in many fast-growing cities, green space is disappearing as land is converted into housing and commercial buildings. Urban planners argue that protecting these areas should be a priority.",
+      "question_text": "What problem is mentioned?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Trees are too expensive."
+        },
+        {
+          "id": "b",
+          "text": "Cities lack housing."
+        },
+        {
+          "id": "c",
+          "text": "Planners dislike gardens."
+        },
+        {
+          "id": "d",
+          "text": "Green space is being converted into buildings."
+        },
+        {
+          "id": "e",
+          "text": "Parks cause air pollution."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Yeşil alanlar konut ve ticari binalara dönüştürülüyor."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Urban green spaces such as parks and community gardens offer more than just a pleasant place to relax. Studies have shown that residents with easy access to green areas tend to be more physically active and report lower levels of stress. Trees also reduce air pollution and help cool cities during heatwaves. However, in many fast-growing cities, green space is disappearing as land is converted into housing and commercial buildings. Urban planners argue that protecting these areas should be a priority.",
+      "question_text": "The word 'priority' in the passage is closest in meaning to",
+      "options": [
+        {
+          "id": "a",
+          "text": "something of first importance"
+        },
+        {
+          "id": "b",
+          "text": "an old habit"
+        },
+        {
+          "id": "c",
+          "text": "a minor detail"
+        },
+        {
+          "id": "d",
+          "text": "a temporary plan"
+        },
+        {
+          "id": "e",
+          "text": "a cheap option"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Priority' öncelik demektir."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Mount Kilimanjaro, the highest mountain in Africa, attracts thousands of climbers every year. Unlike many other high peaks, it can be climbed without technical equipment, which makes it accessible to ordinary hikers. However, the summit stands at nearly six thousand metres, and altitude sickness is a serious risk. Guides advise climbers to ascend slowly, drink plenty of water and be prepared to turn back if symptoms appear.",
+      "question_text": "Why is Kilimanjaro accessible to ordinary hikers?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It does not require technical equipment."
+        },
+        {
+          "id": "b",
+          "text": "It is close to the coast."
+        },
+        {
+          "id": "c",
+          "text": "It is a very low mountain."
+        },
+        {
+          "id": "d",
+          "text": "It has a cable car."
+        },
+        {
+          "id": "e",
+          "text": "It can be climbed in a day."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Teknik ekipman gerektirmez."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Mount Kilimanjaro, the highest mountain in Africa, attracts thousands of climbers every year. Unlike many other high peaks, it can be climbed without technical equipment, which makes it accessible to ordinary hikers. However, the summit stands at nearly six thousand metres, and altitude sickness is a serious risk. Guides advise climbers to ascend slowly, drink plenty of water and be prepared to turn back if symptoms appear.",
+      "question_text": "What is a serious risk mentioned?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Avalanches"
+        },
+        {
+          "id": "b",
+          "text": "Altitude sickness"
+        },
+        {
+          "id": "c",
+          "text": "Lack of guides"
+        },
+        {
+          "id": "d",
+          "text": "Heavy rain"
+        },
+        {
+          "id": "e",
+          "text": "Wild animals"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Yüksek irtifa hastalığı ciddi bir risktir."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Mount Kilimanjaro, the highest mountain in Africa, attracts thousands of climbers every year. Unlike many other high peaks, it can be climbed without technical equipment, which makes it accessible to ordinary hikers. However, the summit stands at nearly six thousand metres, and altitude sickness is a serious risk. Guides advise climbers to ascend slowly, drink plenty of water and be prepared to turn back if symptoms appear.",
+      "question_text": "What do guides advise?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Carrying heavy equipment"
+        },
+        {
+          "id": "b",
+          "text": "Ascending slowly and drinking plenty of water"
+        },
+        {
+          "id": "c",
+          "text": "Climbing at night only"
+        },
+        {
+          "id": "d",
+          "text": "Avoiding any rest"
+        },
+        {
+          "id": "e",
+          "text": "Climbing as fast as possible"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Yavaş çıkmak ve bol su içmek önerilir."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Mount Kilimanjaro, the highest mountain in Africa, attracts thousands of climbers every year. Unlike many other high peaks, it can be climbed without technical equipment, which makes it accessible to ordinary hikers. However, the summit stands at nearly six thousand metres, and altitude sickness is a serious risk. Guides advise climbers to ascend slowly, drink plenty of water and be prepared to turn back if symptoms appear.",
+      "question_text": "The word 'accessible' in the passage is closest in meaning to",
+      "options": [
+        {
+          "id": "a",
+          "text": "easy to reach"
+        },
+        {
+          "id": "b",
+          "text": "difficult to find"
+        },
+        {
+          "id": "c",
+          "text": "costly"
+        },
+        {
+          "id": "d",
+          "text": "dangerous"
+        },
+        {
+          "id": "e",
+          "text": "unpopular"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Accessible' ulaşılabilir demektir."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Bilingualism was once thought to confuse children and delay their language development. Modern research has overturned this view. Bilingual children may take slightly longer to produce their first words in each language, but their overall vocabulary is often as large as, or larger than, that of monolingual peers. Furthermore, they tend to be better at tasks requiring attention control, since they constantly manage two language systems.",
+      "question_text": "What was once believed about bilingualism?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It was unnatural."
+        },
+        {
+          "id": "b",
+          "text": "It was impossible before school."
+        },
+        {
+          "id": "c",
+          "text": "It improved memory."
+        },
+        {
+          "id": "d",
+          "text": "It reduced vocabulary."
+        },
+        {
+          "id": "e",
+          "text": "It confused children and delayed development."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Eskiden çocukları karıştırdığı düşünülürdü."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Bilingualism was once thought to confuse children and delay their language development. Modern research has overturned this view. Bilingual children may take slightly longer to produce their first words in each language, but their overall vocabulary is often as large as, or larger than, that of monolingual peers. Furthermore, they tend to be better at tasks requiring attention control, since they constantly manage two language systems.",
+      "question_text": "What does modern research show?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They have smaller vocabularies."
+        },
+        {
+          "id": "b",
+          "text": "They never speak before age five."
+        },
+        {
+          "id": "c",
+          "text": "They lose their first language."
+        },
+        {
+          "id": "d",
+          "text": "Bilingual children often have vocabularies as large as monolinguals'."
+        },
+        {
+          "id": "e",
+          "text": "They learn only one language well."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Toplam sözcük hazineleri tek dillilerinkine eşit veya daha fazla."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Bilingualism was once thought to confuse children and delay their language development. Modern research has overturned this view. Bilingual children may take slightly longer to produce their first words in each language, but their overall vocabulary is often as large as, or larger than, that of monolingual peers. Furthermore, they tend to be better at tasks requiring attention control, since they constantly manage two language systems.",
+      "question_text": "Why are bilingual children good at attention tasks?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They avoid distractions."
+        },
+        {
+          "id": "b",
+          "text": "They prefer quiet places."
+        },
+        {
+          "id": "c",
+          "text": "They study harder at school."
+        },
+        {
+          "id": "d",
+          "text": "They sleep longer."
+        },
+        {
+          "id": "e",
+          "text": "They constantly manage two language systems."
+        }
+      ],
+      "correct": "e",
+      "explanation": "İki dil sistemini sürekli yönetirler."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Bilingualism was once thought to confuse children and delay their language development. Modern research has overturned this view. Bilingual children may take slightly longer to produce their first words in each language, but their overall vocabulary is often as large as, or larger than, that of monolingual peers. Furthermore, they tend to be better at tasks requiring attention control, since they constantly manage two language systems.",
+      "question_text": "The word 'overturned' in the passage is closest in meaning to",
+      "options": [
+        {
+          "id": "a",
+          "text": "delayed"
+        },
+        {
+          "id": "b",
+          "text": "repeated"
+        },
+        {
+          "id": "c",
+          "text": "confirmed"
+        },
+        {
+          "id": "d",
+          "text": "reversed"
+        },
+        {
+          "id": "e",
+          "text": "ignored"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Overturn' tersine çevirmek demektir."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Hurricanes form over warm ocean waters when moist air rises and begins to rotate. As the storm moves over land, it loses its source of energy and gradually weakens, but not before causing destruction through strong winds, heavy rain and storm surges. Scientists have improved forecasting techniques, allowing authorities to warn residents days in advance. Even so, rising sea levels mean that coastal communities are increasingly vulnerable to flooding.",
+      "question_text": "Where do hurricanes form?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Over warm ocean waters"
+        },
+        {
+          "id": "b",
+          "text": "Over dry forests"
+        },
+        {
+          "id": "c",
+          "text": "Over frozen lakes"
+        },
+        {
+          "id": "d",
+          "text": "Over cold deserts"
+        },
+        {
+          "id": "e",
+          "text": "Over high mountains"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Sıcak okyanus sularında oluşurlar."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Hurricanes form over warm ocean waters when moist air rises and begins to rotate. As the storm moves over land, it loses its source of energy and gradually weakens, but not before causing destruction through strong winds, heavy rain and storm surges. Scientists have improved forecasting techniques, allowing authorities to warn residents days in advance. Even so, rising sea levels mean that coastal communities are increasingly vulnerable to flooding.",
+      "question_text": "Why does a hurricane weaken over land?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It meets stronger winds."
+        },
+        {
+          "id": "b",
+          "text": "It is stopped by buildings."
+        },
+        {
+          "id": "c",
+          "text": "It becomes colder."
+        },
+        {
+          "id": "d",
+          "text": "It loses its energy source."
+        },
+        {
+          "id": "e",
+          "text": "It is blocked by rain."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Enerji kaynağını kaybeder."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Hurricanes form over warm ocean waters when moist air rises and begins to rotate. As the storm moves over land, it loses its source of energy and gradually weakens, but not before causing destruction through strong winds, heavy rain and storm surges. Scientists have improved forecasting techniques, allowing authorities to warn residents days in advance. Even so, rising sea levels mean that coastal communities are increasingly vulnerable to flooding.",
+      "question_text": "What has improved thanks to science?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sea levels"
+        },
+        {
+          "id": "b",
+          "text": "Wind speeds"
+        },
+        {
+          "id": "c",
+          "text": "Ocean temperatures"
+        },
+        {
+          "id": "d",
+          "text": "Building materials"
+        },
+        {
+          "id": "e",
+          "text": "Forecasting"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Tahmin teknikleri gelişti."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Hurricanes form over warm ocean waters when moist air rises and begins to rotate. As the storm moves over land, it loses its source of energy and gradually weakens, but not before causing destruction through strong winds, heavy rain and storm surges. Scientists have improved forecasting techniques, allowing authorities to warn residents days in advance. Even so, rising sea levels mean that coastal communities are increasingly vulnerable to flooding.",
+      "question_text": "The word 'vulnerable' in the passage is closest in meaning to",
+      "options": [
+        {
+          "id": "a",
+          "text": "exposed to harm"
+        },
+        {
+          "id": "b",
+          "text": "unaware"
+        },
+        {
+          "id": "c",
+          "text": "wealthy"
+        },
+        {
+          "id": "d",
+          "text": "protected"
+        },
+        {
+          "id": "e",
+          "text": "isolated"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Vulnerable' savunmasız demektir."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r5",
+      "passage": "Throughout history, trade has connected distant societies, enabling the exchange of goods, technologies and ideas. Goods such as spices and silk were highly valued in Europe and travelled thousands of kilometres. Yet trade also carried risks: diseases could spread along the same routes, and competition for control of lucrative markets often led to conflict. Historians therefore describe trade as both a bridge between cultures and a source of tension.",
+      "question_text": "What did trade enable according to the passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The isolation of societies"
+        },
+        {
+          "id": "b",
+          "text": "The disappearance of spices"
+        },
+        {
+          "id": "c",
+          "text": "The end of conflicts"
+        },
+        {
+          "id": "d",
+          "text": "The exchange of goods, technologies and ideas"
+        },
+        {
+          "id": "e",
+          "text": "The decline of technology"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Ticaret mal, teknoloji ve fikir değişimini sağladı."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r5",
+      "passage": "Throughout history, trade has connected distant societies, enabling the exchange of goods, technologies and ideas. Goods such as spices and silk were highly valued in Europe and travelled thousands of kilometres. Yet trade also carried risks: diseases could spread along the same routes, and competition for control of lucrative markets often led to conflict. Historians therefore describe trade as both a bridge between cultures and a source of tension.",
+      "question_text": "What risk is mentioned?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Diseases spreading along trade routes"
+        },
+        {
+          "id": "b",
+          "text": "Shortage of silk"
+        },
+        {
+          "id": "c",
+          "text": "Lack of markets"
+        },
+        {
+          "id": "d",
+          "text": "Too much cooperation"
+        },
+        {
+          "id": "e",
+          "text": "Low prices"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Hastalıklar ticaret yolları boyunca yayılabilirdi."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r5",
+      "passage": "Throughout history, trade has connected distant societies, enabling the exchange of goods, technologies and ideas. Goods such as spices and silk were highly valued in Europe and travelled thousands of kilometres. Yet trade also carried risks: diseases could spread along the same routes, and competition for control of lucrative markets often led to conflict. Historians therefore describe trade as both a bridge between cultures and a source of tension.",
+      "question_text": "How do historians describe trade?",
+      "options": [
+        {
+          "id": "a",
+          "text": "As purely harmful"
+        },
+        {
+          "id": "b",
+          "text": "As entirely beneficial"
+        },
+        {
+          "id": "c",
+          "text": "As recent"
+        },
+        {
+          "id": "d",
+          "text": "As both a bridge and a source of tension"
+        },
+        {
+          "id": "e",
+          "text": "As unimportant"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Hem köprü hem gerilim kaynağı."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r5",
+      "passage": "Throughout history, trade has connected distant societies, enabling the exchange of goods, technologies and ideas. Goods such as spices and silk were highly valued in Europe and travelled thousands of kilometres. Yet trade also carried risks: diseases could spread along the same routes, and competition for control of lucrative markets often led to conflict. Historians therefore describe trade as both a bridge between cultures and a source of tension.",
+      "question_text": "The word 'lucrative' in the passage is closest in meaning to",
+      "options": [
+        {
+          "id": "a",
+          "text": "small"
+        },
+        {
+          "id": "b",
+          "text": "remote"
+        },
+        {
+          "id": "c",
+          "text": "dangerous"
+        },
+        {
+          "id": "d",
+          "text": "profitable"
+        },
+        {
+          "id": "e",
+          "text": "traditional"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Lucrative' kârlı demektir."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "A: \"Would you like some more tea?\" B: \"------\"",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yes, I have not had it for tea."
+        },
+        {
+          "id": "b",
+          "text": "No, thank you. I've had plenty."
+        },
+        {
+          "id": "c",
+          "text": "I am more than the tea for you."
+        },
+        {
+          "id": "d",
+          "text": "No, you have had my tea last year."
+        },
+        {
+          "id": "e",
+          "text": "Please do not, I'd like some more."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Daha çay ikramına nazikçe ret."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "A: \"I'm terribly sorry I'm late.\" B: \"------\"",
+      "options": [
+        {
+          "id": "a",
+          "text": "You are late because I have just started."
+        },
+        {
+          "id": "b",
+          "text": "No, late people are not sorry for it."
+        },
+        {
+          "id": "c",
+          "text": "That's all right. We've only just started."
+        },
+        {
+          "id": "d",
+          "text": "I'm sorry for the time that you spent."
+        },
+        {
+          "id": "e",
+          "text": "It's not all right because you started it."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Özür dileyene anlayışlı yanıt."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "A: \"Do you know where the nearest pharmacy is?\" B: \"------\"",
+      "options": [
+        {
+          "id": "a",
+          "text": "There's one just around the corner, next to the bank."
+        },
+        {
+          "id": "b",
+          "text": "The pharmacy is near because I do know."
+        },
+        {
+          "id": "c",
+          "text": "I knew where the bank was."
+        },
+        {
+          "id": "d",
+          "text": "Nearest to know is the bank and corner."
+        },
+        {
+          "id": "e",
+          "text": "Yes, I have been sick in the pharmacy."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Yer sorusuna yer tarifi."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "A: \"Why don't we go hiking this weekend?\" B: \"------\"",
+      "options": [
+        {
+          "id": "a",
+          "text": "I hike every weekend of the last forecast."
+        },
+        {
+          "id": "b",
+          "text": "Good idea, as long as the forecast is dry."
+        },
+        {
+          "id": "c",
+          "text": "We went hiking while it was a dry weekend."
+        },
+        {
+          "id": "d",
+          "text": "Weekend is a good day to hike a forecast."
+        },
+        {
+          "id": "e",
+          "text": "It isn't good because it is a forecast."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Teklif kabulü ve koşul belirtme."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "A: \"Can I borrow your pen for a moment?\" B: \"------\"",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sure, here you are."
+        },
+        {
+          "id": "b",
+          "text": "Yes, you can lend me for a moment."
+        },
+        {
+          "id": "c",
+          "text": "A pen is a pen in your moment."
+        },
+        {
+          "id": "d",
+          "text": "I borrow it for my moment."
+        },
+        {
+          "id": "e",
+          "text": "No, a moment is my pen's name."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Ödünç isteğine kabul."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Unless he apologises, I won't speak to him.",
+      "options": [
+        {
+          "id": "a",
+          "text": "I won't speak to him although he apologises."
+        },
+        {
+          "id": "b",
+          "text": "I speak to him because he apologises."
+        },
+        {
+          "id": "c",
+          "text": "He doesn't speak to me unless I apologise."
+        },
+        {
+          "id": "d",
+          "text": "If he doesn't apologise, I won't speak to him."
+        },
+        {
+          "id": "e",
+          "text": "If he apologises, I won't speak to him."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Unless' = 'if … not'."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "The exam was so difficult that few students passed it.",
+      "options": [
+        {
+          "id": "a",
+          "text": "The exam was too easy for many students."
+        },
+        {
+          "id": "b",
+          "text": "Students found the exam easy to pass."
+        },
+        {
+          "id": "c",
+          "text": "Many students passed because it was hard."
+        },
+        {
+          "id": "d",
+          "text": "Few students took it because it was easy."
+        },
+        {
+          "id": "e",
+          "text": "It was such a difficult exam that few students passed it."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'So … that' ile 'such a … that' eş anlamlıdır."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "He is said to be the richest man in the country.",
+      "options": [
+        {
+          "id": "a",
+          "text": "It is said that nobody is rich there."
+        },
+        {
+          "id": "b",
+          "text": "He says that people are the richest."
+        },
+        {
+          "id": "c",
+          "text": "People say that he is the richest man in the country."
+        },
+        {
+          "id": "d",
+          "text": "He was the richest man yesterday."
+        },
+        {
+          "id": "e",
+          "text": "People are said to be rich in the country."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Kişisiz edilgen yapı eşdeğeri."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "I didn't realise how late it was until I looked at my watch.",
+      "options": [
+        {
+          "id": "a",
+          "text": "I never realised that it was late."
+        },
+        {
+          "id": "b",
+          "text": "My watch told me when I had realised."
+        },
+        {
+          "id": "c",
+          "text": "Only when I looked at my watch did I realise how late it was."
+        },
+        {
+          "id": "d",
+          "text": "I looked at my watch after I realised it was late."
+        },
+        {
+          "id": "e",
+          "text": "I looked at my watch because it was late."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Not until … ' = 'Only when …' devrik yapı."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Many companies now offer flexible working hours. ------ As a result, staff often report greater job satisfaction.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Several managers prefer to work in the evenings."
+        },
+        {
+          "id": "b",
+          "text": "Offices are usually located near public transport stations."
+        },
+        {
+          "id": "c",
+          "text": "Lunch breaks are generally between noon and one o'clock."
+        },
+        {
+          "id": "d",
+          "text": "Computers have become faster over the last decade."
+        },
+        {
+          "id": "e",
+          "text": "Employees can adjust their schedules to fit family and personal commitments."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Sonuç (iş memnuniyeti), esnek saatlerin kişisel yaşamla uyumuna dayanır."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Deserts are among the harshest environments on Earth. ------ Nevertheless, a surprising variety of life has adapted to survive there.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sand is used in the production of glass and concrete."
+        },
+        {
+          "id": "b",
+          "text": "Maps of deserts were drawn by early explorers."
+        },
+        {
+          "id": "c",
+          "text": "Camels were first domesticated several thousand years ago."
+        },
+        {
+          "id": "d",
+          "text": "Temperatures can soar during the day and drop sharply at night, and rainfall is extremely rare."
+        },
+        {
+          "id": "e",
+          "text": "Many deserts are popular holiday destinations in winter."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Nevertheless' ile gelen karşıtlıktan önce çölün zorluğu anlatılmalıdır."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "The Renaissance marked a rebirth of interest in art and science. ------ These developments gradually transformed European society.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Many cities in Italy are famous for their ice cream."
+        },
+        {
+          "id": "b",
+          "text": "Paintings were usually sold at fairs during the summer."
+        },
+        {
+          "id": "c",
+          "text": "Printing was introduced to China long before Europe."
+        },
+        {
+          "id": "d",
+          "text": "Wealthy families often travelled on horseback."
+        },
+        {
+          "id": "e",
+          "text": "Thinkers and artists drew inspiration from the classical learning of ancient Greece and Rome."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'These developments' ifadesine atıf için önce gelişmeler (klasik bilgiden ilham) anlatılmalıdır."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Antibiotic resistance is a growing global problem. ------ Therefore, doctors are urged to prescribe antibiotics only when truly necessary.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hospitals have introduced new systems for patient records."
+        },
+        {
+          "id": "b",
+          "text": "Many pharmacies stay open until late at night."
+        },
+        {
+          "id": "c",
+          "text": "Medicines should be kept in a cool and dry place."
+        },
+        {
+          "id": "d",
+          "text": "Doctors typically work long shifts on weekends."
+        },
+        {
+          "id": "e",
+          "text": "Overuse of these drugs allows bacteria to evolve and survive treatment."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Therefore' ile verilen sonuç, antibiyotiklerin aşırı kullanımının direnç doğurmasına dayanır."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Mount Fuji is the highest mountain in Japan.\n(II) Its symmetrical cone makes it one of the most recognisable landmarks in the world.\n(III) Millions of people use mobile phones to take photographs every day.\n(IV) Thousands of climbers attempt to reach the summit each summer.\n(V) The mountain has long been regarded as sacred in Japanese culture.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Paragraf Fuji Dağı'nı anlatır; üçüncü cümle cep telefonu fotoğrafçılığına geçer."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Honeybees communicate with each other through a series of dances.\n(II) A waggle dance indicates the direction and distance of a food source.\n(III) The speed of the dance reflects the quality of the find.\n(IV) Opera singers often train their voices for many years.\n(V) Other bees then follow the information to reach the flowers.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Paragraf arıların dans iletişimini anlatır; dördüncü cümle opera sanatçılarına geçer."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Coffee is one of the most traded commodities in the world.\n(II) Brazil is the largest producer, followed by Vietnam and Colombia.\n(III) The tennis season includes four major tournaments each year.\n(IV) Prices fluctuate depending on weather and demand.\n(V) Small farmers are often most affected by these changes.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Paragraf kahve ticareti üzerinedir; üçüncü cümle tenise geçer."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Penguins are flightless birds adapted to life in cold waters.\n(II) Their dense feathers and thick fat layers keep them warm.\n(III) Breeding colonies can contain hundreds of thousands of individuals.\n(IV) The first printed newspapers appeared in seventeenth-century Europe.\n(V) Climate change threatens the sea ice on which many species depend.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Paragraf penguenleri anlatır; dördüncü cümle gazetelerin tarihine geçer."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Learning to cook at a young age can teach important life skills.\n(II) Children gain confidence while measuring, mixing and following recipes.\n(III) Pyramids in Egypt were built as tombs for pharaohs.\n(IV) Cooking together also strengthens family relationships.\n(V) Parents are therefore encouraged to involve children in meal preparation.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Paragraf çocukların yemek yapmayı öğrenmesini anlatır; üçüncü cümle Mısır piramitlerine geçer."
+    }
+  ]
+}

@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "en",
+  "field": null,
+  "mock_no": 19,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "The charity's main aim is to ------ funds for children living in refugee camps.",
+      "options": [
+        {
+          "id": "a",
+          "text": "lower"
+        },
+        {
+          "id": "b",
+          "text": "waste"
+        },
+        {
+          "id": "c",
+          "text": "raise"
+        },
+        {
+          "id": "d",
+          "text": "reject"
+        },
+        {
+          "id": "e",
+          "text": "borrow"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Raise funds' fon toplamak demektir."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "The politician's speech was full of ------ promises that nobody believed he could keep.",
+      "options": [
+        {
+          "id": "a",
+          "text": "binding"
+        },
+        {
+          "id": "b",
+          "text": "sincere"
+        },
+        {
+          "id": "c",
+          "text": "modest"
+        },
+        {
+          "id": "d",
+          "text": "empty"
+        },
+        {
+          "id": "e",
+          "text": "precise"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Empty promises' boş vaatler demektir; kimsenin inanmaması ile uyumlu."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "A ------ increase in prices has made it difficult for families to afford basic goods.",
+      "options": [
+        {
+          "id": "a",
+          "text": "slight"
+        },
+        {
+          "id": "b",
+          "text": "temporary"
+        },
+        {
+          "id": "c",
+          "text": "steep"
+        },
+        {
+          "id": "d",
+          "text": "gentle"
+        },
+        {
+          "id": "e",
+          "text": "negligible"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Steep increase' sert, keskin artış demektir."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "The committee decided to ------ the meeting until all members could attend.",
+      "options": [
+        {
+          "id": "a",
+          "text": "record"
+        },
+        {
+          "id": "b",
+          "text": "attend"
+        },
+        {
+          "id": "c",
+          "text": "prepare"
+        },
+        {
+          "id": "d",
+          "text": "postpone"
+        },
+        {
+          "id": "e",
+          "text": "accelerate"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Postpone' ertelemek demektir; tüm üyelerin katılmasını beklemekle uyumlu."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Her ------ nature made her popular among colleagues, who often sought her advice.",
+      "options": [
+        {
+          "id": "a",
+          "text": "hostile"
+        },
+        {
+          "id": "b",
+          "text": "arrogant"
+        },
+        {
+          "id": "c",
+          "text": "indifferent"
+        },
+        {
+          "id": "d",
+          "text": "approachable"
+        },
+        {
+          "id": "e",
+          "text": "secretive"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Approachable' yaklaşılabilir, sıcak demektir; tavsiye aranmasını açıklar."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "The scientist's theory was met with ------ by his peers, who demanded further evidence.",
+      "options": [
+        {
+          "id": "a",
+          "text": "gratitude"
+        },
+        {
+          "id": "b",
+          "text": "admiration"
+        },
+        {
+          "id": "c",
+          "text": "enthusiasm"
+        },
+        {
+          "id": "d",
+          "text": "scepticism"
+        },
+        {
+          "id": "e",
+          "text": "relief"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Scepticism' şüphecilik demektir; daha fazla kanıt talebiyle uyumlu."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "If only I ------ the instructions more carefully, I wouldn't have made this mistake.",
+      "options": [
+        {
+          "id": "a",
+          "text": "read"
+        },
+        {
+          "id": "b",
+          "text": "have read"
+        },
+        {
+          "id": "c",
+          "text": "was reading"
+        },
+        {
+          "id": "d",
+          "text": "would read"
+        },
+        {
+          "id": "e",
+          "text": "had read"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Geçmişteki pişmanlık için 'if only + past perfect'."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The film, ------ was shot in Iceland, won several international awards.",
+      "options": [
+        {
+          "id": "a",
+          "text": "who"
+        },
+        {
+          "id": "b",
+          "text": "whom"
+        },
+        {
+          "id": "c",
+          "text": "what"
+        },
+        {
+          "id": "d",
+          "text": "which"
+        },
+        {
+          "id": "e",
+          "text": "whose"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Eşya için kullanılan nispi zamir 'which'."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "She suggested ------ the problem with the manager before making a decision.",
+      "options": [
+        {
+          "id": "a",
+          "text": "to discussing"
+        },
+        {
+          "id": "b",
+          "text": "to discuss"
+        },
+        {
+          "id": "c",
+          "text": "discuss"
+        },
+        {
+          "id": "d",
+          "text": "discussed"
+        },
+        {
+          "id": "e",
+          "text": "discussing"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Suggest' + V-ing kalıbı."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Scarcely ------ the building when the alarm went off.",
+      "options": [
+        {
+          "id": "a",
+          "text": "did they enter"
+        },
+        {
+          "id": "b",
+          "text": "had they entered"
+        },
+        {
+          "id": "c",
+          "text": "they entered"
+        },
+        {
+          "id": "d",
+          "text": "they had entered"
+        },
+        {
+          "id": "e",
+          "text": "have they entered"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Scarcely' ile başlayan devrik cümlede 'had + özne + V3'."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The tickets, ------ were sold out within minutes, were in high demand.",
+      "options": [
+        {
+          "id": "a",
+          "text": "all of which"
+        },
+        {
+          "id": "b",
+          "text": "all what"
+        },
+        {
+          "id": "c",
+          "text": "all of them"
+        },
+        {
+          "id": "d",
+          "text": "which of all"
+        },
+        {
+          "id": "e",
+          "text": "that all"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'All of which' nispi cümlede nicelik belirtir."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "I'd rather you ------ smoking in the house.",
+      "options": [
+        {
+          "id": "a",
+          "text": "weren't"
+        },
+        {
+          "id": "b",
+          "text": "won't"
+        },
+        {
+          "id": "c",
+          "text": "didn't"
+        },
+        {
+          "id": "d",
+          "text": "haven't"
+        },
+        {
+          "id": "e",
+          "text": "don't"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Would rather + özne + past simple' tercih bildirir."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "The building is believed ------ in the sixteenth century.",
+      "options": [
+        {
+          "id": "a",
+          "text": "to be building"
+        },
+        {
+          "id": "b",
+          "text": "to build"
+        },
+        {
+          "id": "c",
+          "text": "having build"
+        },
+        {
+          "id": "d",
+          "text": "to have been built"
+        },
+        {
+          "id": "e",
+          "text": "being built"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Geçmişte yapılan bir eylem için 'to have been built'."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "She is not as ------ as her sister, but she works much harder.",
+      "options": [
+        {
+          "id": "a",
+          "text": "talented"
+        },
+        {
+          "id": "b",
+          "text": "talent"
+        },
+        {
+          "id": "c",
+          "text": "talentedly"
+        },
+        {
+          "id": "d",
+          "text": "most talented"
+        },
+        {
+          "id": "e",
+          "text": "more talented"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'As … as' eşitlik yapısı sıfat ister."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "We were ------ by the beauty of the landscape that we stopped to take photographs.",
+      "options": [
+        {
+          "id": "a",
+          "text": "such impressed"
+        },
+        {
+          "id": "b",
+          "text": "enough impressed"
+        },
+        {
+          "id": "c",
+          "text": "very impress"
+        },
+        {
+          "id": "d",
+          "text": "so impressed"
+        },
+        {
+          "id": "e",
+          "text": "too impressed"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'So + sıfat + that' sonuç yapısı."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Everyone, including the managers, ------ invited to the ceremony.",
+      "options": [
+        {
+          "id": "a",
+          "text": "are"
+        },
+        {
+          "id": "b",
+          "text": "being"
+        },
+        {
+          "id": "c",
+          "text": "was"
+        },
+        {
+          "id": "d",
+          "text": "have been"
+        },
+        {
+          "id": "e",
+          "text": "were"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Everyone' tekil özne; fiil 'was'."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Social media has transformed the way people consume news. Instead of waiting for the evening bulletin, many (1) ------ their phones several times a day to see what is happening. This constant flow of information has clear advantages: events are reported (2) ------ they happen, and anyone can share their perspective. (3) ------, there is a serious downside. False stories can spread so quickly that corrections often (4) ------ too late. Media literacy is therefore becoming an essential skill (5) ------ which young people in particular need to develop.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "to check"
+        },
+        {
+          "id": "b",
+          "text": "check"
+        },
+        {
+          "id": "c",
+          "text": "checks"
+        },
+        {
+          "id": "d",
+          "text": "checking"
+        },
+        {
+          "id": "e",
+          "text": "checked by"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Çoğul özne 'many (people)' için present simple."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Social media has transformed the way people consume news. Instead of waiting for the evening bulletin, many (1) ------ their phones several times a day to see what is happening. This constant flow of information has clear advantages: events are reported (2) ------ they happen, and anyone can share their perspective. (3) ------, there is a serious downside. False stories can spread so quickly that corrections often (4) ------ too late. Media literacy is therefore becoming an essential skill (5) ------ which young people in particular need to develop.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "as soon as"
+        },
+        {
+          "id": "b",
+          "text": "even if"
+        },
+        {
+          "id": "c",
+          "text": "as long as"
+        },
+        {
+          "id": "d",
+          "text": "so that"
+        },
+        {
+          "id": "e",
+          "text": "in case"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'As soon as they happen' = olur olmaz."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Social media has transformed the way people consume news. Instead of waiting for the evening bulletin, many (1) ------ their phones several times a day to see what is happening. This constant flow of information has clear advantages: events are reported (2) ------ they happen, and anyone can share their perspective. (3) ------, there is a serious downside. False stories can spread so quickly that corrections often (4) ------ too late. Media literacy is therefore becoming an essential skill (5) ------ which young people in particular need to develop.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Similarly"
+        },
+        {
+          "id": "b",
+          "text": "Moreover"
+        },
+        {
+          "id": "c",
+          "text": "Therefore"
+        },
+        {
+          "id": "d",
+          "text": "Besides"
+        },
+        {
+          "id": "e",
+          "text": "However"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Karşıtlık bildirir: avantajlar var, ancak dezavantaj da var."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Social media has transformed the way people consume news. Instead of waiting for the evening bulletin, many (1) ------ their phones several times a day to see what is happening. This constant flow of information has clear advantages: events are reported (2) ------ they happen, and anyone can share their perspective. (3) ------, there is a serious downside. False stories can spread so quickly that corrections often (4) ------ too late. Media literacy is therefore becoming an essential skill (5) ------ which young people in particular need to develop.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "to arrive"
+        },
+        {
+          "id": "b",
+          "text": "arriving"
+        },
+        {
+          "id": "c",
+          "text": "arrives"
+        },
+        {
+          "id": "d",
+          "text": "arrive"
+        },
+        {
+          "id": "e",
+          "text": "arrived by"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Corrections often arrive too late' çoğul özne."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Social media has transformed the way people consume news. Instead of waiting for the evening bulletin, many (1) ------ their phones several times a day to see what is happening. This constant flow of information has clear advantages: events are reported (2) ------ they happen, and anyone can share their perspective. (3) ------, there is a serious downside. False stories can spread so quickly that corrections often (4) ------ too late. Media literacy is therefore becoming an essential skill (5) ------ which young people in particular need to develop.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "by"
+        },
+        {
+          "id": "b",
+          "text": "on"
+        },
+        {
+          "id": "c",
+          "text": "in"
+        },
+        {
+          "id": "d",
+          "text": "at"
+        },
+        {
+          "id": "e",
+          "text": "to"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Skill in which' kalıbında 'in which' kullanılır: ilişkili edat 'in'."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Many historians regard the invention of writing as a turning point in human history. The earliest known writing systems (1) ------ in Mesopotamia around 3200 BCE, where clay tablets were used to record trade. Over time, writing (2) ------ from simple symbols into complex alphabets. It allowed knowledge (3) ------ across generations and over long distances. Without writing, it (4) ------ impossible to build large administrative systems or preserve laws. Scholars (5) ------ that its invention was as significant as the discovery of fire.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "would appear"
+        },
+        {
+          "id": "b",
+          "text": "appeared"
+        },
+        {
+          "id": "c",
+          "text": "appearing"
+        },
+        {
+          "id": "d",
+          "text": "have appeared"
+        },
+        {
+          "id": "e",
+          "text": "appears"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Belirli bir tarihte geçmiş olay: past simple."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Many historians regard the invention of writing as a turning point in human history. The earliest known writing systems (1) ------ in Mesopotamia around 3200 BCE, where clay tablets were used to record trade. Over time, writing (2) ------ from simple symbols into complex alphabets. It allowed knowledge (3) ------ across generations and over long distances. Without writing, it (4) ------ impossible to build large administrative systems or preserve laws. Scholars (5) ------ that its invention was as significant as the discovery of fire.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "had evolve"
+        },
+        {
+          "id": "b",
+          "text": "evolving"
+        },
+        {
+          "id": "c",
+          "text": "is evolving"
+        },
+        {
+          "id": "d",
+          "text": "evolves"
+        },
+        {
+          "id": "e",
+          "text": "evolved"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Zaman içinde tamamlanmış değişim: past simple."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Many historians regard the invention of writing as a turning point in human history. The earliest known writing systems (1) ------ in Mesopotamia around 3200 BCE, where clay tablets were used to record trade. Over time, writing (2) ------ from simple symbols into complex alphabets. It allowed knowledge (3) ------ across generations and over long distances. Without writing, it (4) ------ impossible to build large administrative systems or preserve laws. Scholars (5) ------ that its invention was as significant as the discovery of fire.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "to be passed on"
+        },
+        {
+          "id": "b",
+          "text": "pass on"
+        },
+        {
+          "id": "c",
+          "text": "to pass in"
+        },
+        {
+          "id": "d",
+          "text": "being passing"
+        },
+        {
+          "id": "e",
+          "text": "passing on"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Allowed + nesne + to-mastar' yapısı; edilgen 'to be passed on'."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Many historians regard the invention of writing as a turning point in human history. The earliest known writing systems (1) ------ in Mesopotamia around 3200 BCE, where clay tablets were used to record trade. Over time, writing (2) ------ from simple symbols into complex alphabets. It allowed knowledge (3) ------ across generations and over long distances. Without writing, it (4) ------ impossible to build large administrative systems or preserve laws. Scholars (5) ------ that its invention was as significant as the discovery of fire.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "will be"
+        },
+        {
+          "id": "b",
+          "text": "would have been"
+        },
+        {
+          "id": "c",
+          "text": "is being"
+        },
+        {
+          "id": "d",
+          "text": "has been"
+        },
+        {
+          "id": "e",
+          "text": "was being"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Without writing' ifadesi koşul bildirir: would have been."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Many historians regard the invention of writing as a turning point in human history. The earliest known writing systems (1) ------ in Mesopotamia around 3200 BCE, where clay tablets were used to record trade. Over time, writing (2) ------ from simple symbols into complex alphabets. It allowed knowledge (3) ------ across generations and over long distances. Without writing, it (4) ------ impossible to build large administrative systems or preserve laws. Scholars (5) ------ that its invention was as significant as the discovery of fire.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "argue"
+        },
+        {
+          "id": "b",
+          "text": "argued by"
+        },
+        {
+          "id": "c",
+          "text": "arguing"
+        },
+        {
+          "id": "d",
+          "text": "to argue"
+        },
+        {
+          "id": "e",
+          "text": "argues"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Çoğul özne 'scholars' için present simple."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Although the hotel was very expensive, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "everything was provided free of charge"
+        },
+        {
+          "id": "b",
+          "text": "the guests were delighted by the low prices"
+        },
+        {
+          "id": "c",
+          "text": "no rooms were available at all"
+        },
+        {
+          "id": "d",
+          "text": "the service was disappointing"
+        },
+        {
+          "id": "e",
+          "text": "it was the cheapest option available"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Although' karşıtlık: pahalı olmasına rağmen hizmet hayal kırıklığı."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "As the population ages, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "the demand for healthcare services is expected to rise"
+        },
+        {
+          "id": "b",
+          "text": "pensions will no longer be required"
+        },
+        {
+          "id": "c",
+          "text": "the need for hospitals will disappear"
+        },
+        {
+          "id": "d",
+          "text": "young people will retire earlier"
+        },
+        {
+          "id": "e",
+          "text": "fewer people will use medical care"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'As' ile verilen nedene mantıklı sonuç: sağlık hizmetlerine talep artar."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "She would have accepted the job offer if ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "the salary is higher"
+        },
+        {
+          "id": "b",
+          "text": "the salary had been higher"
+        },
+        {
+          "id": "c",
+          "text": "the salary were to rise"
+        },
+        {
+          "id": "d",
+          "text": "her friends asked her"
+        },
+        {
+          "id": "e",
+          "text": "the salary will be raised"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Üçüncü tip koşul: would have + V3, if + past perfect."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "------, the new policy has been welcomed by most employees.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Since it was never announced"
+        },
+        {
+          "id": "b",
+          "text": "Unless it applies to everyone"
+        },
+        {
+          "id": "c",
+          "text": "Provided that nobody agrees with it"
+        },
+        {
+          "id": "d",
+          "text": "Contrary to what many had expected"
+        },
+        {
+          "id": "e",
+          "text": "In case they refuse to follow it"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Beklenenin aksine politika çalışanlarca olumlu karşılandı."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Not only did the team win the championship, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "so nobody noticed the result"
+        },
+        {
+          "id": "b",
+          "text": "because they did not play"
+        },
+        {
+          "id": "c",
+          "text": "but they also broke the league record"
+        },
+        {
+          "id": "d",
+          "text": "though it was a draw"
+        },
+        {
+          "id": "e",
+          "text": "and they lost every match"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Not only … but also' yapısı."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "He worked hard in order that ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "his family was poor"
+        },
+        {
+          "id": "b",
+          "text": "the factory stayed closed"
+        },
+        {
+          "id": "c",
+          "text": "nobody could afford anything"
+        },
+        {
+          "id": "d",
+          "text": "he had been unemployed"
+        },
+        {
+          "id": "e",
+          "text": "his family could enjoy a comfortable life"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'In order that' amaç bildirir."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "However hard she tried, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "she gave up trying immediately"
+        },
+        {
+          "id": "b",
+          "text": "nobody wanted to help her"
+        },
+        {
+          "id": "c",
+          "text": "she couldn't solve the puzzle"
+        },
+        {
+          "id": "d",
+          "text": "the puzzle was easy to solve"
+        },
+        {
+          "id": "e",
+          "text": "she had never seen it"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'However hard' ne kadar uğraşırsa uğraşsın anlamında karşıtlık."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Provided that the weather stays fine, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "the organisers will move indoors"
+        },
+        {
+          "id": "b",
+          "text": "the festival will take place outdoors as planned"
+        },
+        {
+          "id": "c",
+          "text": "all tickets must be returned immediately"
+        },
+        {
+          "id": "d",
+          "text": "the festival has been cancelled for rain"
+        },
+        {
+          "id": "e",
+          "text": "visitors are advised to stay at home"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Provided that' koşul bildirir: hava iyi kalırsa festival açık havada yapılır."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "The report was so detailed that ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "readers requested a shorter one"
+        },
+        {
+          "id": "b",
+          "text": "it took the committee hours to read it"
+        },
+        {
+          "id": "c",
+          "text": "nobody paid attention to it"
+        },
+        {
+          "id": "d",
+          "text": "it was completed in seconds"
+        },
+        {
+          "id": "e",
+          "text": "it contained almost no information"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'So … that' sonuç: ayrıntılı olduğu için okuması saatler aldı."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Were the government to raise taxes, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "the economy had grown rapidly"
+        },
+        {
+          "id": "b",
+          "text": "many businesses would struggle to survive"
+        },
+        {
+          "id": "c",
+          "text": "no changes will occur at all"
+        },
+        {
+          "id": "d",
+          "text": "citizens would receive more money"
+        },
+        {
+          "id": "e",
+          "text": "most people will pay less"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Were + özne + to V' ikinci tip devrik koşuldur; would + V."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Although tourism creates jobs, it can also damage the environment if it is not carefully managed.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Turizm çevreyi korumak için dikkatle yönetilmelidir ve bu da iş yaratmaz."
+        },
+        {
+          "id": "b",
+          "text": "İş yaratan turizm, çevreye hiçbir zaman zarar vermez."
+        },
+        {
+          "id": "c",
+          "text": "Turizm, çevreye zarar vermediği sürece iş olanaklarını azaltır."
+        },
+        {
+          "id": "d",
+          "text": "Çevreye zarar veren turizm, ancak dikkatle yönetilirse iş yaratır."
+        },
+        {
+          "id": "e",
+          "text": "Turizm iş olanakları yaratsa da dikkatle yönetilmezse çevreye zarar verebilir."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Although' karşıtlık; 'if it is not carefully managed' = dikkatle yönetilmezse."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Few people realise how much plastic waste ends up in the oceans each year.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pek çok insan, okyanuslardaki plastiğin her yıl azaldığını fark ediyor."
+        },
+        {
+          "id": "b",
+          "text": "Okyanuslardaki plastik atıkların çoğunu insanlar her yıl topluyor."
+        },
+        {
+          "id": "c",
+          "text": "Her yıl plastik atık miktarını çok az kişi ölçüyor."
+        },
+        {
+          "id": "d",
+          "text": "Birçok insan, plastik atıkların okyanuslara karışmadığını düşünüyor."
+        },
+        {
+          "id": "e",
+          "text": "Çok az insan, her yıl okyanuslara ne kadar plastik atığın karıştığının farkındadır."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Few people realise' çok az insan farkında; 'ends up' sonunda ulaşmak."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Had the data been analysed more carefully, the error would have been detected much earlier.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Veriler dikkatle analiz edildiği için hata erken fark edildi."
+        },
+        {
+          "id": "b",
+          "text": "Hata fark edilse de veriler analiz edilmeye devam etti."
+        },
+        {
+          "id": "c",
+          "text": "Veriler dikkatli analiz edilirse hata fark edilmeyecektir."
+        },
+        {
+          "id": "d",
+          "text": "Hata erken fark edilmediği için veriler analiz edilmedi."
+        },
+        {
+          "id": "e",
+          "text": "Veriler daha dikkatli analiz edilmiş olsaydı, hata çok daha önce fark edilirdi."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Üçüncü tip devrik koşul: 'Had the data been analysed' = analiz edilmiş olsaydı."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Bu yıl düzenlenen konferansa dünyanın dört bir yanından bilim insanları katıldı.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Attending the conference, all over the world was held this year."
+        },
+        {
+          "id": "b",
+          "text": "Scientists from all over the world attended the conference held this year."
+        },
+        {
+          "id": "c",
+          "text": "This year's scientists held conferences all over the world."
+        },
+        {
+          "id": "d",
+          "text": "The scientists were held at the conference in the world."
+        },
+        {
+          "id": "e",
+          "text": "The conference attended scientists from all over the world this year."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Dünyanın dört bir yanından' = 'from all over the world'; 'katıldı' = 'attended'."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Dil öğrenmenin en etkili yollarından biri, o dili konuşulan bir ülkede yaşamaktır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "The most effective country is one in which languages are learned."
+        },
+        {
+          "id": "b",
+          "text": "A language is learned most effectively when a country is lived in it."
+        },
+        {
+          "id": "c",
+          "text": "Learning is a country where it is spoken effectively."
+        },
+        {
+          "id": "d",
+          "text": "One of the most effective ways of learning a language is to live in a country where it is spoken."
+        },
+        {
+          "id": "e",
+          "text": "Living in a language is one of the effective ways in countries."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'En etkili yollarından biri' = 'one of the most effective ways'."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Yaşlılar için yapılan sağlık taramaları sayesinde birçok hastalık erken evrede tespit edilebiliyor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Health screenings for the elderly have been detected by many diseases."
+        },
+        {
+          "id": "b",
+          "text": "Thanks to health screenings for the elderly, many diseases can be detected at an early stage."
+        },
+        {
+          "id": "c",
+          "text": "Because of many diseases, screenings were organised for the elderly."
+        },
+        {
+          "id": "d",
+          "text": "Many diseases detect the elderly in an early stage of screenings."
+        },
+        {
+          "id": "e",
+          "text": "The elderly were able to screen health to detect early stages."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Sayesinde' = 'thanks to'; 'tespit edilebiliyor' = 'can be detected'."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Sleep scientists have long wondered why humans spend nearly a third of their lives asleep. Recent studies suggest that during sleep the brain clears away waste products that accumulate during the day. This cleaning process appears to be most active in deep sleep. Researchers believe that poor sleep over many years may therefore increase the risk of memory-related diseases, although more evidence is needed to confirm the link.",
+      "question_text": "What is the passage mainly about?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The best time of day to go to bed"
+        },
+        {
+          "id": "b",
+          "text": "How dreams influence personality"
+        },
+        {
+          "id": "c",
+          "text": "A possible function of sleep in cleaning the brain"
+        },
+        {
+          "id": "d",
+          "text": "The history of sleep research"
+        },
+        {
+          "id": "e",
+          "text": "Why humans need less sleep than animals"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin uykunun beyni temizleme işlevini anlatır."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Sleep scientists have long wondered why humans spend nearly a third of their lives asleep. Recent studies suggest that during sleep the brain clears away waste products that accumulate during the day. This cleaning process appears to be most active in deep sleep. Researchers believe that poor sleep over many years may therefore increase the risk of memory-related diseases, although more evidence is needed to confirm the link.",
+      "question_text": "When is the cleaning process most active?",
+      "options": [
+        {
+          "id": "a",
+          "text": "During deep sleep"
+        },
+        {
+          "id": "b",
+          "text": "While falling asleep"
+        },
+        {
+          "id": "c",
+          "text": "During the morning"
+        },
+        {
+          "id": "d",
+          "text": "Just before waking"
+        },
+        {
+          "id": "e",
+          "text": "During dreaming"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Temizlik süreci derin uykuda en aktif görünür."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Sleep scientists have long wondered why humans spend nearly a third of their lives asleep. Recent studies suggest that during sleep the brain clears away waste products that accumulate during the day. This cleaning process appears to be most active in deep sleep. Researchers believe that poor sleep over many years may therefore increase the risk of memory-related diseases, although more evidence is needed to confirm the link.",
+      "question_text": "What do researchers suspect about poor sleep?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It may raise the risk of memory-related diseases."
+        },
+        {
+          "id": "b",
+          "text": "It improves concentration."
+        },
+        {
+          "id": "c",
+          "text": "It prevents waste from forming."
+        },
+        {
+          "id": "d",
+          "text": "It changes brain size."
+        },
+        {
+          "id": "e",
+          "text": "It always causes insomnia."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Uzun süreli kötü uyku bellekle ilgili hastalık riskini artırabilir."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Sleep scientists have long wondered why humans spend nearly a third of their lives asleep. Recent studies suggest that during sleep the brain clears away waste products that accumulate during the day. This cleaning process appears to be most active in deep sleep. Researchers believe that poor sleep over many years may therefore increase the risk of memory-related diseases, although more evidence is needed to confirm the link.",
+      "question_text": "The word 'accumulate' in the passage is closest in meaning to",
+      "options": [
+        {
+          "id": "a",
+          "text": "build up"
+        },
+        {
+          "id": "b",
+          "text": "fade away"
+        },
+        {
+          "id": "c",
+          "text": "be replaced"
+        },
+        {
+          "id": "d",
+          "text": "break down"
+        },
+        {
+          "id": "e",
+          "text": "spread out"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Accumulate' birikmek demektir."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r2",
+      "passage": "The Great Fire of London in 1666 destroyed more than thirteen thousand houses and many public buildings. The fire began in a bakery and spread rapidly because the houses were built of wood and packed closely together. Although few deaths were officially recorded, thousands of people lost their homes. In the following years, the city was rebuilt with brick and stone, and new regulations were introduced to reduce the risk of fire.",
+      "question_text": "Why did the fire spread so rapidly?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It was started by a large crowd."
+        },
+        {
+          "id": "b",
+          "text": "The houses were wooden and close together."
+        },
+        {
+          "id": "c",
+          "text": "The streets were very wide."
+        },
+        {
+          "id": "d",
+          "text": "Rain fed the flames."
+        },
+        {
+          "id": "e",
+          "text": "There were no public buildings."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Evler ahşap ve birbirine yakındı."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "The Great Fire of London in 1666 destroyed more than thirteen thousand houses and many public buildings. The fire began in a bakery and spread rapidly because the houses were built of wood and packed closely together. Although few deaths were officially recorded, thousands of people lost their homes. In the following years, the city was rebuilt with brick and stone, and new regulations were introduced to reduce the risk of fire.",
+      "question_text": "What was the result of the fire?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Thousands lost their homes."
+        },
+        {
+          "id": "b",
+          "text": "The bakery was rebuilt first."
+        },
+        {
+          "id": "c",
+          "text": "The city was abandoned."
+        },
+        {
+          "id": "d",
+          "text": "Wooden houses were encouraged."
+        },
+        {
+          "id": "e",
+          "text": "Many deaths were recorded."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Binlerce kişi evini kaybetti."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "The Great Fire of London in 1666 destroyed more than thirteen thousand houses and many public buildings. The fire began in a bakery and spread rapidly because the houses were built of wood and packed closely together. Although few deaths were officially recorded, thousands of people lost their homes. In the following years, the city was rebuilt with brick and stone, and new regulations were introduced to reduce the risk of fire.",
+      "question_text": "How was London rebuilt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "With the help of bakers"
+        },
+        {
+          "id": "b",
+          "text": "By moving to another site"
+        },
+        {
+          "id": "c",
+          "text": "With wood only"
+        },
+        {
+          "id": "d",
+          "text": "With brick and stone and new regulations"
+        },
+        {
+          "id": "e",
+          "text": "Without any rules"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Tuğla ve taşla yeniden inşa edildi ve düzenlemeler getirildi."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "The Great Fire of London in 1666 destroyed more than thirteen thousand houses and many public buildings. The fire began in a bakery and spread rapidly because the houses were built of wood and packed closely together. Although few deaths were officially recorded, thousands of people lost their homes. In the following years, the city was rebuilt with brick and stone, and new regulations were introduced to reduce the risk of fire.",
+      "question_text": "The word 'rapidly' in the passage is closest in meaning to",
+      "options": [
+        {
+          "id": "a",
+          "text": "quickly"
+        },
+        {
+          "id": "b",
+          "text": "rarely"
+        },
+        {
+          "id": "c",
+          "text": "slowly"
+        },
+        {
+          "id": "d",
+          "text": "partly"
+        },
+        {
+          "id": "e",
+          "text": "silently"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Rapidly' hızla demektir."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Many people believe that multitasking makes them more productive, but research suggests otherwise. When people switch between tasks, the brain needs time to refocus, and this switching reduces efficiency and increases the likelihood of mistakes. Studies have found that people who frequently multitask perform worse on tests of attention than those who focus on one thing at a time. Experts therefore advise setting aside specific periods for single tasks and minimising interruptions.",
+      "question_text": "What does research suggest about multitasking?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It saves time for most people."
+        },
+        {
+          "id": "b",
+          "text": "It has no effect on mistakes."
+        },
+        {
+          "id": "c",
+          "text": "It reduces efficiency."
+        },
+        {
+          "id": "d",
+          "text": "It benefits only the young."
+        },
+        {
+          "id": "e",
+          "text": "It improves attention."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Araştırmalara göre verimliliği düşürür."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Many people believe that multitasking makes them more productive, but research suggests otherwise. When people switch between tasks, the brain needs time to refocus, and this switching reduces efficiency and increases the likelihood of mistakes. Studies have found that people who frequently multitask perform worse on tests of attention than those who focus on one thing at a time. Experts therefore advise setting aside specific periods for single tasks and minimising interruptions.",
+      "question_text": "What happens when people switch between tasks?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mistakes become less likely."
+        },
+        {
+          "id": "b",
+          "text": "Attention increases."
+        },
+        {
+          "id": "c",
+          "text": "Tasks are completed twice as fast."
+        },
+        {
+          "id": "d",
+          "text": "The brain rests completely."
+        },
+        {
+          "id": "e",
+          "text": "The brain needs time to refocus."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Görev değiştirirken beynin yeniden odaklanması zaman alır."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Many people believe that multitasking makes them more productive, but research suggests otherwise. When people switch between tasks, the brain needs time to refocus, and this switching reduces efficiency and increases the likelihood of mistakes. Studies have found that people who frequently multitask perform worse on tests of attention than those who focus on one thing at a time. Experts therefore advise setting aside specific periods for single tasks and minimising interruptions.",
+      "question_text": "What do experts recommend?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Working without breaks"
+        },
+        {
+          "id": "b",
+          "text": "Checking messages constantly"
+        },
+        {
+          "id": "c",
+          "text": "Dedicating time to single tasks"
+        },
+        {
+          "id": "d",
+          "text": "Handling many tasks together"
+        },
+        {
+          "id": "e",
+          "text": "Avoiding all planning"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Uzmanlar tek işe ayrılmış dönemler önerir."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Many people believe that multitasking makes them more productive, but research suggests otherwise. When people switch between tasks, the brain needs time to refocus, and this switching reduces efficiency and increases the likelihood of mistakes. Studies have found that people who frequently multitask perform worse on tests of attention than those who focus on one thing at a time. Experts therefore advise setting aside specific periods for single tasks and minimising interruptions.",
+      "question_text": "The word 'interruptions' in the passage is closest in meaning to",
+      "options": [
+        {
+          "id": "a",
+          "text": "rewards"
+        },
+        {
+          "id": "b",
+          "text": "meetings"
+        },
+        {
+          "id": "c",
+          "text": "disturbances"
+        },
+        {
+          "id": "d",
+          "text": "deadlines"
+        },
+        {
+          "id": "e",
+          "text": "habits"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Interruptions' bölünmeler, rahatsız edici kesintiler demektir."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Cheese has been produced for thousands of years, originally as a way of preserving milk. Different varieties are created by varying the type of milk, the bacteria added and the length of ageing. Soft cheeses are usually eaten fresh, whereas hard cheeses can be stored for months or even years. Although cheese is rich in protein and calcium, it is also high in fat and salt, so nutritionists recommend consuming it in moderation.",
+      "question_text": "Why was cheese originally made?",
+      "options": [
+        {
+          "id": "a",
+          "text": "To add flavour to bread"
+        },
+        {
+          "id": "b",
+          "text": "To replace meat"
+        },
+        {
+          "id": "c",
+          "text": "To preserve milk"
+        },
+        {
+          "id": "d",
+          "text": "To sell abroad"
+        },
+        {
+          "id": "e",
+          "text": "To feed animals"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Peynir başlangıçta sütü saklamak için üretildi."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Cheese has been produced for thousands of years, originally as a way of preserving milk. Different varieties are created by varying the type of milk, the bacteria added and the length of ageing. Soft cheeses are usually eaten fresh, whereas hard cheeses can be stored for months or even years. Although cheese is rich in protein and calcium, it is also high in fat and salt, so nutritionists recommend consuming it in moderation.",
+      "question_text": "What differs between varieties?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only the country"
+        },
+        {
+          "id": "b",
+          "text": "The milk, the bacteria and the ageing period"
+        },
+        {
+          "id": "c",
+          "text": "Only the price"
+        },
+        {
+          "id": "d",
+          "text": "Only the packaging"
+        },
+        {
+          "id": "e",
+          "text": "Only the colour"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Çeşitler süt tipi, bakteri ve olgunlaşma süresiyle değişir."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Cheese has been produced for thousands of years, originally as a way of preserving milk. Different varieties are created by varying the type of milk, the bacteria added and the length of ageing. Soft cheeses are usually eaten fresh, whereas hard cheeses can be stored for months or even years. Although cheese is rich in protein and calcium, it is also high in fat and salt, so nutritionists recommend consuming it in moderation.",
+      "question_text": "What do nutritionists advise?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eating cheese in moderation"
+        },
+        {
+          "id": "b",
+          "text": "Replacing milk with cheese"
+        },
+        {
+          "id": "c",
+          "text": "Avoiding all dairy"
+        },
+        {
+          "id": "d",
+          "text": "Choosing only soft cheeses"
+        },
+        {
+          "id": "e",
+          "text": "Eating it daily in large amounts"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Yağ ve tuz oranı nedeniyle ölçülü tüketim önerilir."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Cheese has been produced for thousands of years, originally as a way of preserving milk. Different varieties are created by varying the type of milk, the bacteria added and the length of ageing. Soft cheeses are usually eaten fresh, whereas hard cheeses can be stored for months or even years. Although cheese is rich in protein and calcium, it is also high in fat and salt, so nutritionists recommend consuming it in moderation.",
+      "question_text": "The word 'whereas' in the passage is closest in meaning to",
+      "options": [
+        {
+          "id": "a",
+          "text": "so that"
+        },
+        {
+          "id": "b",
+          "text": "after"
+        },
+        {
+          "id": "c",
+          "text": "because"
+        },
+        {
+          "id": "d",
+          "text": "unless"
+        },
+        {
+          "id": "e",
+          "text": "while"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Whereas' karşıtlık bildirir, 'while' ile eşdeğerdir."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r5",
+      "passage": "Public transport systems are a key factor in the quality of urban life. Cities with reliable and affordable buses and trains tend to have less traffic, cleaner air and lower household transport costs. However, building and maintaining these networks is expensive, and many cities struggle to secure the necessary funding. Some have introduced congestion charges, using the revenue to improve services, while others are experimenting with free fares to encourage more passengers.",
+      "question_text": "What are the benefits of good public transport?",
+      "options": [
+        {
+          "id": "a",
+          "text": "More private cars"
+        },
+        {
+          "id": "b",
+          "text": "Less traffic and cleaner air"
+        },
+        {
+          "id": "c",
+          "text": "Lower public spending"
+        },
+        {
+          "id": "d",
+          "text": "Higher housing prices"
+        },
+        {
+          "id": "e",
+          "text": "Longer commuting times"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Güvenilir toplu taşıma trafiği azaltır, havayı temizler."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r5",
+      "passage": "Public transport systems are a key factor in the quality of urban life. Cities with reliable and affordable buses and trains tend to have less traffic, cleaner air and lower household transport costs. However, building and maintaining these networks is expensive, and many cities struggle to secure the necessary funding. Some have introduced congestion charges, using the revenue to improve services, while others are experimenting with free fares to encourage more passengers.",
+      "question_text": "What problem do cities face?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Too many buses available"
+        },
+        {
+          "id": "b",
+          "text": "Finding enough money to build and maintain networks"
+        },
+        {
+          "id": "c",
+          "text": "Excess funding"
+        },
+        {
+          "id": "d",
+          "text": "Lack of interest from governments"
+        },
+        {
+          "id": "e",
+          "text": "Too few passengers wanting to travel"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Ağları kurmak ve sürdürmek için finansman bulmak zordur."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r5",
+      "passage": "Public transport systems are a key factor in the quality of urban life. Cities with reliable and affordable buses and trains tend to have less traffic, cleaner air and lower household transport costs. However, building and maintaining these networks is expensive, and many cities struggle to secure the necessary funding. Some have introduced congestion charges, using the revenue to improve services, while others are experimenting with free fares to encourage more passengers.",
+      "question_text": "What have some cities introduced?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bans on bicycles"
+        },
+        {
+          "id": "b",
+          "text": "Smaller roads"
+        },
+        {
+          "id": "c",
+          "text": "Higher bus fares"
+        },
+        {
+          "id": "d",
+          "text": "Private railways"
+        },
+        {
+          "id": "e",
+          "text": "Congestion charges"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Bazı şehirler trafik yoğunluğu ücreti uyguluyor."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r5",
+      "passage": "Public transport systems are a key factor in the quality of urban life. Cities with reliable and affordable buses and trains tend to have less traffic, cleaner air and lower household transport costs. However, building and maintaining these networks is expensive, and many cities struggle to secure the necessary funding. Some have introduced congestion charges, using the revenue to improve services, while others are experimenting with free fares to encourage more passengers.",
+      "question_text": "The word 'reliable' in the passage is closest in meaning to",
+      "options": [
+        {
+          "id": "a",
+          "text": "unusual"
+        },
+        {
+          "id": "b",
+          "text": "crowded"
+        },
+        {
+          "id": "c",
+          "text": "costly"
+        },
+        {
+          "id": "d",
+          "text": "dependable"
+        },
+        {
+          "id": "e",
+          "text": "temporary"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Reliable' güvenilir demektir."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "A: \"I've got two tickets for the concert on Friday. Would you like to come?\" B: \"------\"",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yes, the concert will be held by the tickets."
+        },
+        {
+          "id": "b",
+          "text": "That sounds great! I'd love to."
+        },
+        {
+          "id": "c",
+          "text": "Friday is the day when I have two concerts."
+        },
+        {
+          "id": "d",
+          "text": "I have listened to concerts on Fridays before him."
+        },
+        {
+          "id": "e",
+          "text": "No, tickets are expensive on the concert days."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Davete olumlu karşılık verilir."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "A: \"Excuse me, is this seat taken?\" B: \"------\"",
+      "options": [
+        {
+          "id": "a",
+          "text": "No, I took my seat before you stood."
+        },
+        {
+          "id": "b",
+          "text": "Please, take the seat of the nearby shop."
+        },
+        {
+          "id": "c",
+          "text": "It is free from seats for several days."
+        },
+        {
+          "id": "d",
+          "text": "No, it's free. Please go ahead."
+        },
+        {
+          "id": "e",
+          "text": "Yes, I take the seat at home every day."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Boş olup olmadığını soran kişiye olumsuz-izin yanıtı verilir."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "A: \"What do you think of the new manager?\" B: \"------\"",
+      "options": [
+        {
+          "id": "a",
+          "text": "She has managed to think about the new work."
+        },
+        {
+          "id": "b",
+          "text": "I thought it was good for the managers to think."
+        },
+        {
+          "id": "c",
+          "text": "Think about her in the manager's chair."
+        },
+        {
+          "id": "d",
+          "text": "The new one is the manager who is thinking."
+        },
+        {
+          "id": "e",
+          "text": "She seems quite competent, but I haven't worked with her yet."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'What do you think of' görüş sorar; yanıt değerlendirme içermelidir."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "A: \"I'm sorry, I forgot to bring the book you lent me.\" B: \"------\"",
+      "options": [
+        {
+          "id": "a",
+          "text": "Don't worry. Just bring it next time."
+        },
+        {
+          "id": "b",
+          "text": "You should bring me the books you lent yourself."
+        },
+        {
+          "id": "c",
+          "text": "Please lend it to someone else tomorrow."
+        },
+        {
+          "id": "d",
+          "text": "It's not a problem for me to bring the book."
+        },
+        {
+          "id": "e",
+          "text": "I forgot to lend it to you earlier."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Özür dileyene rahatlatıcı yanıt verilir."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "A: \"Could you give me a hand with these boxes?\" B: \"------\"",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yes, you could have a hand without them."
+        },
+        {
+          "id": "b",
+          "text": "Hands are not used for moving boxes."
+        },
+        {
+          "id": "c",
+          "text": "Of course. The boxes gave me a hand."
+        },
+        {
+          "id": "d",
+          "text": "No, my hand is not a box for you."
+        },
+        {
+          "id": "e",
+          "text": "Of course. Where would you like them?"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Yardım isteğine kabul ve ek bilgi sorusu uygundur."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Hardly anyone attended the lecture.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nobody missed the lecture."
+        },
+        {
+          "id": "b",
+          "text": "Many people left after the lecture."
+        },
+        {
+          "id": "c",
+          "text": "Everyone came to the lecture."
+        },
+        {
+          "id": "d",
+          "text": "A large crowd attended the lecture."
+        },
+        {
+          "id": "e",
+          "text": "Very few people came to the lecture."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Hardly anyone' = çok az kişi."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "He is not rich enough to buy a house in the city centre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "He is too poor to buy a house in the city centre."
+        },
+        {
+          "id": "b",
+          "text": "He is rich enough to buy a house anywhere."
+        },
+        {
+          "id": "c",
+          "text": "He has money but doesn't want a house."
+        },
+        {
+          "id": "d",
+          "text": "A house in the centre is cheap for him."
+        },
+        {
+          "id": "e",
+          "text": "He bought a house because he is poor."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Not rich enough' = 'too poor'."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "I haven't seen her since she moved abroad.",
+      "options": [
+        {
+          "id": "a",
+          "text": "I have seen her many times abroad."
+        },
+        {
+          "id": "b",
+          "text": "I saw her after she moved abroad."
+        },
+        {
+          "id": "c",
+          "text": "She hasn't moved abroad yet."
+        },
+        {
+          "id": "d",
+          "text": "The last time I saw her was before she moved abroad."
+        },
+        {
+          "id": "e",
+          "text": "She moved abroad because I saw her."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Since' ile belirtilen noktadan itibaren görmedi; en son hareketten önce gördü."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "The film was so boring that many viewers left early.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Boring viewers left early from the film."
+        },
+        {
+          "id": "b",
+          "text": "Viewers left before the film was boring."
+        },
+        {
+          "id": "c",
+          "text": "Many viewers stayed because it was boring."
+        },
+        {
+          "id": "d",
+          "text": "The film was too exciting to leave."
+        },
+        {
+          "id": "e",
+          "text": "It was such a boring film that many viewers left early."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'So + sıfat + that' = 'such a + sıfat + isim + that'."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Regular reading improves vocabulary and writing skills. ------ As a result, avid readers often perform better in language exams.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Exposure to varied sentence structures helps readers absorb grammar naturally."
+        },
+        {
+          "id": "b",
+          "text": "Most books are printed on recycled paper nowadays."
+        },
+        {
+          "id": "c",
+          "text": "Authors sometimes use pen names to hide their identity."
+        },
+        {
+          "id": "d",
+          "text": "Bookshops often offer discounts during the summer."
+        },
+        {
+          "id": "e",
+          "text": "Libraries are usually quiet places in the evenings."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Sonuç cümlesi, okumanın dil becerisini geliştirmesine dayanır."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Coffee consumption has risen worldwide. ------ Consequently, farmers in producing countries are under pressure to increase output.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Some people prefer drinking coffee without milk."
+        },
+        {
+          "id": "b",
+          "text": "Cafés have become popular meeting places in many major cities."
+        },
+        {
+          "id": "c",
+          "text": "Tea is more popular than coffee in several cultures."
+        },
+        {
+          "id": "d",
+          "text": "Farmers sell their products at local markets on weekends."
+        },
+        {
+          "id": "e",
+          "text": "Sugar prices vary according to the season."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Üretici ülkelerin üretimi artırma baskısı, talebin artmasından kaynaklanır."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Many animals hibernate during the winter months. ------ This helps them survive when food is scarce.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Forests are home to thousands of species."
+        },
+        {
+          "id": "b",
+          "text": "Snow melts quickly in the early spring."
+        },
+        {
+          "id": "c",
+          "text": "Some birds migrate south in groups of hundreds."
+        },
+        {
+          "id": "d",
+          "text": "Deserts receive very little rainfall throughout the year."
+        },
+        {
+          "id": "e",
+          "text": "Their heart rate and body temperature drop, so they use very little energy."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'This helps them survive' için önceki cümle enerji tasarrufunu açıklamalıdır."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Online shopping has changed consumer habits. ------ Meanwhile, traditional shops are adapting by offering personalised service.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Buyers can compare prices easily and have goods delivered to their doors."
+        },
+        {
+          "id": "b",
+          "text": "Credit cards were introduced in the middle of the twentieth century."
+        },
+        {
+          "id": "c",
+          "text": "Large malls were built in the nineteen eighties."
+        },
+        {
+          "id": "d",
+          "text": "Shop assistants wear uniforms in some stores."
+        },
+        {
+          "id": "e",
+          "text": "Cash is still used in many small markets."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Meanwhile' ile karşılaştırma yapılır; önce internet alışverişinin kolaylıkları sıralanır."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Dolphins are highly intelligent marine mammals.\n(II) They communicate using clicks, whistles and body movements.\n(III) The first telephone was patented in 1876.\n(IV) Some dolphins have been observed using sponges as tools.\n(V) Their social groups, called pods, cooperate in hunting.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Paragraf yunusları anlatır; üçüncü cümle telefonun patentine geçer."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Exercise releases chemicals in the brain that improve mood.\n(II) Even a short walk can reduce feelings of anxiety.\n(III) Bananas are grown in tropical regions around the world.\n(IV) Regular activity also helps people sleep better.\n(V) Doctors therefore encourage patients to stay active.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Paragraf egzersizin ruh haline etkisini anlatır; üçüncü cümle muz yetiştiriciliğine geçer."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Glaciers store about two thirds of the world's fresh water.\n(II) As global temperatures rise, many of them are shrinking rapidly.\n(III) The marathon is a long-distance race of about forty-two kilometres.\n(IV) Meltwater contributes to rising sea levels.\n(V) Coastal communities are therefore at increasing risk of flooding.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Paragraf buzulları anlatır; üçüncü cümle maratona geçer."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Bilingual children often switch easily between languages.\n(II) Research suggests that this flexibility may strengthen their problem-solving skills.\n(III) Many old castles in Europe are now open to visitors.\n(IV) Bilingualism may also delay certain age-related memory problems.\n(V) Parents are therefore encouraged to support both languages at home.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Paragraf iki dilliliği anlatır; üçüncü cümle şatolara geçer."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) The Amazon rainforest produces a significant share of the world's oxygen.\n(II) It is also home to millions of species of plants and animals.\n(III) Deforestation threatens this unique ecosystem.\n(IV) Violin strings were traditionally made from animal gut.\n(V) Conservation groups are working to protect the remaining forest.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Paragraf Amazon ormanını anlatır; dördüncü cümle keman tellerine geçer."
+    }
+  ]
+}

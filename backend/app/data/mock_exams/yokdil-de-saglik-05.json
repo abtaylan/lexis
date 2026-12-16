@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yokdil",
+  "lang": "de",
+  "field": "saglik",
+  "mock_no": 5,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Eine frühzeitige -------- der Nierenfunktion ist wichtig, um Schädigungen rechtzeitig zu begegnen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kontrolle"
+        },
+        {
+          "id": "b",
+          "text": "Verschwendung"
+        },
+        {
+          "id": "c",
+          "text": "Einladung"
+        },
+        {
+          "id": "d",
+          "text": "Entladung"
+        },
+        {
+          "id": "e",
+          "text": "Verlegung"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Hasarlara zamanında müdahale edebilmek için böbrek işlevinin erken izlenmesi/kontrolü önemlidir; doğru kelime 'Kontrolle' şeklindedir."
+    },
+    {
+      "position": 2,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Bei einer akuten -------- des Magens kommt es häufig zu Übelkeit und Oberbauchschmerzen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zulassung"
+        },
+        {
+          "id": "b",
+          "text": "Heilung"
+        },
+        {
+          "id": "c",
+          "text": "Kühlung"
+        },
+        {
+          "id": "d",
+          "text": "Reizung"
+        },
+        {
+          "id": "e",
+          "text": "Lagerung"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Midenin akut tahrişinde sıklıkla bulantı ve üst karın ağrıları görülür; uygun isim 'Reizung' kelimesidir."
+    },
+    {
+      "position": 3,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Medikation wurde angepasst, -------- die ersten Ergebnisse eine unzureichende Besserung zeigten.",
+      "options": [
+        {
+          "id": "a",
+          "text": "während"
+        },
+        {
+          "id": "b",
+          "text": "sofern"
+        },
+        {
+          "id": "c",
+          "text": "obwohl"
+        },
+        {
+          "id": "d",
+          "text": "nachdem"
+        },
+        {
+          "id": "e",
+          "text": "damit"
+        }
+      ],
+      "correct": "d",
+      "explanation": "İlk sonuçların yetersiz iyileşme göstermesinin ardından ilaç tedavisinin düzenlendiğini ifade eden ardıllık bağlacı 'nachdem' kelimesidir."
+    },
+    {
+      "position": 4,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Eine -------- Belastung der Stimme kann bei Sprechberufen zu Heiserkeit führen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "zufällige"
+        },
+        {
+          "id": "b",
+          "text": "unsichtbare"
+        },
+        {
+          "id": "c",
+          "text": "anhaltende"
+        },
+        {
+          "id": "d",
+          "text": "kurzfristige"
+        },
+        {
+          "id": "e",
+          "text": "harmlose"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Konuşma mesleklerinde sesin süregelen yüklenmesinin ses kısıklığına yol açabileceğini belirten sıfat 'anhaltende' kelimesidir."
+    },
+    {
+      "position": 5,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "-------- Maßnahmen zur Unfallverhütung helfen dabei, Verletzungen im Alltag zu vermeiden.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Historische"
+        },
+        {
+          "id": "b",
+          "text": "Kulturelle"
+        },
+        {
+          "id": "c",
+          "text": "Wirtschaftliche"
+        },
+        {
+          "id": "d",
+          "text": "Präventive"
+        },
+        {
+          "id": "e",
+          "text": "Ländliche"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Günlük yaşamda yaralanmaları önlemeye yardımcı olan koruyucu/önleyici önlemleri niteleyen sıfat 'Präventive' kelimesidir."
+    },
+    {
+      "position": 6,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Patientin erhielt eine Schmerztherapie, -------- sie wieder ruhig schlafen konnte.",
+      "options": [
+        {
+          "id": "a",
+          "text": "bevor"
+        },
+        {
+          "id": "b",
+          "text": "trotzdem"
+        },
+        {
+          "id": "c",
+          "text": "obwohl"
+        },
+        {
+          "id": "d",
+          "text": "damit"
+        },
+        {
+          "id": "e",
+          "text": "falls"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Yeniden rahat uyuyabilmesi amacıyla ağrı tedavisi uygulandığını gösteren amaç bağlacı 'damit' kelimesidir."
+    },
+    {
+      "position": 7,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Eine -------- der Schilddrüsenfunktion kann Müdigkeit, Kälteempfindlichkeit oder Unruhe auslösen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Reinigung"
+        },
+        {
+          "id": "b",
+          "text": "Erholung"
+        },
+        {
+          "id": "c",
+          "text": "Steigerung"
+        },
+        {
+          "id": "d",
+          "text": "Vermeidung"
+        },
+        {
+          "id": "e",
+          "text": "Störung"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Tiroid işlevindeki bir bozukluğun yorgunluk, soğuğa duyarlılık veya huzursuzluk tetikleyebileceğini ifade eden isim 'Störung' kelimesidir."
+    },
+    {
+      "position": 8,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Der Arzt fragte gezielt nach, -------- die Beschwerden nach der Mahlzeit zunahmen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "wieviel"
+        },
+        {
+          "id": "b",
+          "text": "wem"
+        },
+        {
+          "id": "c",
+          "text": "wohin"
+        },
+        {
+          "id": "d",
+          "text": "wann"
+        },
+        {
+          "id": "e",
+          "text": "woher"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Yemekten sonra yakınmaların ne zaman arttığını soran/bildiren zaman zarfı 'wann' kelimesidir."
+    },
+    {
+      "position": 9,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Bei einer -------- Versorgung von Bisswunden ist eine gründliche Reinigung besonders wichtig.",
+      "options": [
+        {
+          "id": "a",
+          "text": "frühzeitigen"
+        },
+        {
+          "id": "b",
+          "text": "zweifelhaften"
+        },
+        {
+          "id": "c",
+          "text": "oberflächlichen"
+        },
+        {
+          "id": "d",
+          "text": "verspäteten"
+        },
+        {
+          "id": "e",
+          "text": "unvollständigen"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Isırık yaralarının erken aşamadaki bakımında kapsamlı temizlik önemlidir; doğru sıfat 'frühzeitigen' kelimesidir."
+    },
+    {
+      "position": 10,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Ein deutlicher -------- der Fieberwerte sprach für ein Abklingen der Infektion.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zusatz"
+        },
+        {
+          "id": "b",
+          "text": "Rückgang"
+        },
+        {
+          "id": "c",
+          "text": "Einfluss"
+        },
+        {
+          "id": "d",
+          "text": "Anstieg"
+        },
+        {
+          "id": "e",
+          "text": "Austausch"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Ateş değerlerindeki belirgin düşüşün enfeksiyonun gerilediğini gösterdiğini ifade eden isim 'Rückgang' kelimesidir."
+    },
+    {
+      "position": 11,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "-------- die Schmerzen zunächst leicht waren, suchte der Patient eine Praxis auf.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Damit"
+        },
+        {
+          "id": "b",
+          "text": "Falls"
+        },
+        {
+          "id": "c",
+          "text": "Sobald"
+        },
+        {
+          "id": "d",
+          "text": "Obwohl"
+        },
+        {
+          "id": "e",
+          "text": "Indem"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Ağrılar başlangıçta hafif olmasına karşın muayenehaneye başvurulduğunu belirten karşıtlık bağlacı 'Obwohl' kelimesidir."
+    },
+    {
+      "position": 12,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "In der Notfallversorgung ist eine genaue -------- der Vitalzeichen für die nächsten Schritte entscheidend.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Verbindung"
+        },
+        {
+          "id": "b",
+          "text": "Rechnung"
+        },
+        {
+          "id": "c",
+          "text": "Sammlung"
+        },
+        {
+          "id": "d",
+          "text": "Erfassung"
+        },
+        {
+          "id": "e",
+          "text": "Kleidung"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Acil bakımda sonraki adımlar için yaşamsal belirtilerin doğru kaydedilmesi/saptanması belirleyicidir; doğru isim 'Erfassung' kelimesidir."
+    },
+    {
+      "position": 13,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Nach der Untersuchung sollte auf anstrengende Tätigkeiten zunächst -------- werden.",
+      "options": [
+        {
+          "id": "a",
+          "text": "verzichtet"
+        },
+        {
+          "id": "b",
+          "text": "bestanden"
+        },
+        {
+          "id": "c",
+          "text": "gezielt"
+        },
+        {
+          "id": "d",
+          "text": "gewartet"
+        },
+        {
+          "id": "e",
+          "text": "gehofft"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Muayene sonrası yorucu etkinliklerden bir süre vazgeçilmesi/kaçınılması gerektiğini ifade eden fiil biçimi 'verzichtet' kelimesidir."
+    },
+    {
+      "position": 14,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Eine -------- Kost mit frischem Gemüse und Hülsenfrüchten liefert wertvolle Ballaststoffe.",
+      "options": [
+        {
+          "id": "a",
+          "text": "abwechslungsreiche"
+        },
+        {
+          "id": "b",
+          "text": "künstliche"
+        },
+        {
+          "id": "c",
+          "text": "überflüssige"
+        },
+        {
+          "id": "d",
+          "text": "verdorbene"
+        },
+        {
+          "id": "e",
+          "text": "einseitige"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Taze sebze ve baklagiller içeren çeşitli beslenmenin değerli lifler sağladığını niteleyen sıfat 'abwechslungsreiche' kelimesidir."
+    },
+    {
+      "position": 15,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Die -------- der Schwellung nach Hochlagern erleichterte die Bewegung des Fußes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Verzögerung"
+        },
+        {
+          "id": "b",
+          "text": "Linderung"
+        },
+        {
+          "id": "c",
+          "text": "Verbreitung"
+        },
+        {
+          "id": "d",
+          "text": "Verwechslung"
+        },
+        {
+          "id": "e",
+          "text": "Verstärkung"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Yukarı kaldırma sonrası şişliğin hafiflemesinin ayağın hareketini kolaylaştırdığını belirten isim 'Linderung' kelimesidir."
+    },
+    {
+      "position": 16,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Vor einer geplanten Operation erfolgt eine umfassende -------- über Narkose und Ablauf.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Belastung"
+        },
+        {
+          "id": "b",
+          "text": "Verspätung"
+        },
+        {
+          "id": "c",
+          "text": "Entfernung"
+        },
+        {
+          "id": "d",
+          "text": "Verweigerung"
+        },
+        {
+          "id": "e",
+          "text": "Aufklärung"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Planlanan ameliyat öncesinde anestezi ve süreç hakkında kapsamlı bilgilendirme yapılır; doğru isim 'Aufklärung' kelimesidir."
+    },
+    {
+      "position": 17,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "-------- gezieltes Krafttraining lässt sich die Stabilität der Rumpfmuskulatur verbessern.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Trotz"
+        },
+        {
+          "id": "b",
+          "text": "Durch"
+        },
+        {
+          "id": "c",
+          "text": "Statt"
+        },
+        {
+          "id": "d",
+          "text": "Gegen"
+        },
+        {
+          "id": "e",
+          "text": "Ohne"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Hedefli kuvvet antrenmanı aracılığıyla gövde kaslarının dengesinin geliştirilebileceğini gösteren edat 'Durch' kelimesidir."
+    },
+    {
+      "position": 18,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Rücksprache zeigte, -------- die Einnahme vor dem Essen verträglicher war.",
+      "options": [
+        {
+          "id": "a",
+          "text": "wohingegen"
+        },
+        {
+          "id": "b",
+          "text": "dass"
+        },
+        {
+          "id": "c",
+          "text": "bevor"
+        },
+        {
+          "id": "d",
+          "text": "falls"
+        },
+        {
+          "id": "e",
+          "text": "obwohl"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Yemek öncesi alımın daha tolere edilebilir olduğunun görüldüğünü bildiren yan cümle bağlacı 'dass' kelimesidir."
+    },
+    {
+      "position": 19,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Bei einer -------- der Haut durch Kälte sind langsames Erwärmen und Schutz wichtig.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sauberkeit"
+        },
+        {
+          "id": "b",
+          "text": "Heilung"
+        },
+        {
+          "id": "c",
+          "text": "Schädigung"
+        },
+        {
+          "id": "d",
+          "text": "Stärkung"
+        },
+        {
+          "id": "e",
+          "text": "Ruhe"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Soğuğa bağlı cilt hasarında yavaş ısıtma ve koruma önemlidir; doğru isim 'Schädigung' kelimesidir."
+    },
+    {
+      "position": 20,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Eine -------- Einnahme von Schmerzmitteln ohne Rücksprache kann Nebenwirkungen begünstigen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "gezielte"
+        },
+        {
+          "id": "b",
+          "text": "angepasste"
+        },
+        {
+          "id": "c",
+          "text": "einmalige"
+        },
+        {
+          "id": "d",
+          "text": "vorsichtige"
+        },
+        {
+          "id": "e",
+          "text": "dauerhafte"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Danışılmadan ağrı kesicilerin uzun süreli kullanımının yan etkilere zemin hazırlayabileceğini belirten sıfat 'dauerhafte' kelimesidir."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Eine gesunde Leber erfüllt zahlreiche lebenswichtige Aufgaben im Stoffwechsel, bei der Entgiftung und bei der Bildung wichtiger Eiweiße. Viele Lebererkrankungen entwickeln sich zunächst ohne deutliche Beschwerden, sodass Veränderungen oft erst bei Routineuntersuchungen auffallen (1). Übermäßiger Alkoholkonsum, bestimmte Medikamente sowie eine verfettete Leber infolge von Übergewicht und Bewegungsmangel können das Organ belasten (2). Eine ausgewogene Ernährung und regelmäßige körperliche Aktivität helfen dabei, die Leber zu entlasten (3). Zudem sind Impfungen gegen bestimmte Virushepatitiden ein wichtiger Baustein der Vorbeugung (4). Bei erhöhten Leberwerten sollte eine ärztliche Abklärung erfolgen, um die Ursache genau zu bestimmen (5).",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "sofern keine Untersuchung stattfindet"
+        },
+        {
+          "id": "b",
+          "text": "während die Blutwerte stets sinken"
+        },
+        {
+          "id": "c",
+          "text": "was eine rechtzeitige Gegensteuerung erschweren kann"
+        },
+        {
+          "id": "d",
+          "text": "obwohl die Leber dadurch vollständig stillsteht"
+        },
+        {
+          "id": "e",
+          "text": "damit Leberzellen dauerhaft absterben"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Belirtilerin geç fark edilmesinin zamanında önlem almayı güçleştirebileceğini ifade eden seçenek 'was eine rechtzeitige Gegensteuerung erschweren kann' ifadesidir."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Eine gesunde Leber erfüllt zahlreiche lebenswichtige Aufgaben im Stoffwechsel, bei der Entgiftung und bei der Bildung wichtiger Eiweiße. Viele Lebererkrankungen entwickeln sich zunächst ohne deutliche Beschwerden, sodass Veränderungen oft erst bei Routineuntersuchungen auffallen (1). Übermäßiger Alkoholkonsum, bestimmte Medikamente sowie eine verfettete Leber infolge von Übergewicht und Bewegungsmangel können das Organ belasten (2). Eine ausgewogene Ernährung und regelmäßige körperliche Aktivität helfen dabei, die Leber zu entlasten (3). Zudem sind Impfungen gegen bestimmte Virushepatitiden ein wichtiger Baustein der Vorbeugung (4). Bei erhöhten Leberwerten sollte eine ärztliche Abklärung erfolgen, um die Ursache genau zu bestimmen (5).",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "und langfristig zu Gewebeveränderungen führen"
+        },
+        {
+          "id": "b",
+          "text": "falls Bewegung schädlich wirkt"
+        },
+        {
+          "id": "c",
+          "text": "obwohl das Organ unempfindlich ist"
+        },
+        {
+          "id": "d",
+          "text": "um die Entgiftung sofort zu verdoppeln"
+        },
+        {
+          "id": "e",
+          "text": "damit Eiweiße im Blut verschwinden"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Bu etkenlerin organı zorlayıp uzun vadede doku değişikliklerine yol açabileceğini belirten seçenek 'und langfristig zu Gewebeveränderungen führen' ifadesidir."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Eine gesunde Leber erfüllt zahlreiche lebenswichtige Aufgaben im Stoffwechsel, bei der Entgiftung und bei der Bildung wichtiger Eiweiße. Viele Lebererkrankungen entwickeln sich zunächst ohne deutliche Beschwerden, sodass Veränderungen oft erst bei Routineuntersuchungen auffallen (1). Übermäßiger Alkoholkonsum, bestimmte Medikamente sowie eine verfettete Leber infolge von Übergewicht und Bewegungsmangel können das Organ belasten (2). Eine ausgewogene Ernährung und regelmäßige körperliche Aktivität helfen dabei, die Leber zu entlasten (3). Zudem sind Impfungen gegen bestimmte Virushepatitiden ein wichtiger Baustein der Vorbeugung (4). Bei erhöhten Leberwerten sollte eine ärztliche Abklärung erfolgen, um die Ursache genau zu bestimmen (5).",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "und den Stoffwechsel im Gleichgewicht zu halten"
+        },
+        {
+          "id": "b",
+          "text": "obwohl Aktivität schadet"
+        },
+        {
+          "id": "c",
+          "text": "anstatt die Gesundheit zu fördern"
+        },
+        {
+          "id": "d",
+          "text": "während die Leber ausfällt"
+        },
+        {
+          "id": "e",
+          "text": "damit Fettreserven unkontrolliert wachsen"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Dengeli beslenme ve fiziksel aktivitenin karaciğerin yükünü azaltmaya ve metabolizmayı dengede tutmaya yardımcı olduğunu anlatan seçenek 'und den Stoffwechsel im Gleichgewicht zu halten' ifadesidir."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Eine gesunde Leber erfüllt zahlreiche lebenswichtige Aufgaben im Stoffwechsel, bei der Entgiftung und bei der Bildung wichtiger Eiweiße. Viele Lebererkrankungen entwickeln sich zunächst ohne deutliche Beschwerden, sodass Veränderungen oft erst bei Routineuntersuchungen auffallen (1). Übermäßiger Alkoholkonsum, bestimmte Medikamente sowie eine verfettete Leber infolge von Übergewicht und Bewegungsmangel können das Organ belasten (2). Eine ausgewogene Ernährung und regelmäßige körperliche Aktivität helfen dabei, die Leber zu entlasten (3). Zudem sind Impfungen gegen bestimmte Virushepatitiden ein wichtiger Baustein der Vorbeugung (4). Bei erhöhten Leberwerten sollte eine ärztliche Abklärung erfolgen, um die Ursache genau zu bestimmen (5).",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "damit Infektionen zunehmen"
+        },
+        {
+          "id": "b",
+          "text": "die vor bestimmten Erregern schützen können"
+        },
+        {
+          "id": "c",
+          "text": "wohingegen Impfungen schaden"
+        },
+        {
+          "id": "d",
+          "text": "deren Wirkung völlig unbekannt ist"
+        },
+        {
+          "id": "e",
+          "text": "welche jede Vorbeugung verhindern"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Belirli viral hepatitlere karşı aşıların korumanın önemli bir parçası olduğunu ve belirli etkenlere karşı koruyabildiğini ifade eden ilgi cümlesi 'die vor bestimmten Erregern schützen können' seçeneğidir."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Eine gesunde Leber erfüllt zahlreiche lebenswichtige Aufgaben im Stoffwechsel, bei der Entgiftung und bei der Bildung wichtiger Eiweiße. Viele Lebererkrankungen entwickeln sich zunächst ohne deutliche Beschwerden, sodass Veränderungen oft erst bei Routineuntersuchungen auffallen (1). Übermäßiger Alkoholkonsum, bestimmte Medikamente sowie eine verfettete Leber infolge von Übergewicht und Bewegungsmangel können das Organ belasten (2). Eine ausgewogene Ernährung und regelmäßige körperliche Aktivität helfen dabei, die Leber zu entlasten (3). Zudem sind Impfungen gegen bestimmte Virushepatitiden ein wichtiger Baustein der Vorbeugung (4). Bei erhöhten Leberwerten sollte eine ärztliche Abklärung erfolgen, um die Ursache genau zu bestimmen (5).",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "welche die Diagnose blockieren"
+        },
+        {
+          "id": "b",
+          "text": "deren Ergebnis nutzlos ist"
+        },
+        {
+          "id": "c",
+          "text": "damit Beschwerden anwachsen"
+        },
+        {
+          "id": "d",
+          "text": "wohingegen Werte ignoriert werden"
+        },
+        {
+          "id": "e",
+          "text": "und geeignete Schritte einzuleiten"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Yüksek karaciğer değerlerinde tıbbi değerlendirmenin nedeni belirlemeye ve uygun adımları başlatmaya yaradığını belirten seçenek 'und geeignete Schritte einzuleiten' ifadesidir."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Hörbeeinträchtigungen können im Alltag zu Missverständnissen, sozialem Rückzug und Erschöpfung führen. Sie entstehen oft allmählich, etwa durch altersbedingte Veränderungen im Innenohr, Lärmbelastung oder Ohrenschmalzpfropfen (1). Manchmal spielen auch Entzündungen oder bestimmte Medikamente eine Rolle (2). Eine frühzeitige Untersuchung bei der Hals-Nasen-Ohren-Praxis klärt, ob eine einfache Maßnahme ausreicht oder ob eine Hörhilfe sinnvoll ist (3). Moderne Hörsysteme lassen sich individuell anpassen und verbessern das Sprachverstehen in vielen Situationen (4). Regelmäßiger Gehörschutz bei lauten Tätigkeiten hilft dabei, das Gehör langfristig zu bewahren (5).",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "wodurch Betroffene den Verlust zunächst kaum merken"
+        },
+        {
+          "id": "b",
+          "text": "obwohl das Gehör dadurch sofort verschwindet"
+        },
+        {
+          "id": "c",
+          "text": "sofern keine Ohren vorhanden sind"
+        },
+        {
+          "id": "d",
+          "text": "damit Geräusche dauerhaft verstummen"
+        },
+        {
+          "id": "e",
+          "text": "während das Innenohr nachwächst"
+        }
+      ],
+      "correct": "a",
+      "explanation": "İşitme kaybının kademeli gelişmesinin kişilerin kaybı ilk başta pek fark etmemesine yol açabildiğini ifade eden seçenek 'wodurch Betroffene den Verlust zunächst kaum merken' ifadesidir."
+    },
+    {
+      "position": 27,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Hörbeeinträchtigungen können im Alltag zu Missverständnissen, sozialem Rückzug und Erschöpfung führen. Sie entstehen oft allmählich, etwa durch altersbedingte Veränderungen im Innenohr, Lärmbelastung oder Ohrenschmalzpfropfen (1). Manchmal spielen auch Entzündungen oder bestimmte Medikamente eine Rolle (2). Eine frühzeitige Untersuchung bei der Hals-Nasen-Ohren-Praxis klärt, ob eine einfache Maßnahme ausreicht oder ob eine Hörhilfe sinnvoll ist (3). Moderne Hörsysteme lassen sich individuell anpassen und verbessern das Sprachverstehen in vielen Situationen (4). Regelmäßiger Gehörschutz bei lauten Tätigkeiten hilft dabei, das Gehör langfristig zu bewahren (5).",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "falls das Ohr völlig gesund ist"
+        },
+        {
+          "id": "b",
+          "text": "obwohl Ursachen bedeutungslos sind"
+        },
+        {
+          "id": "c",
+          "text": "um das Hören sofort zu beenden"
+        },
+        {
+          "id": "d",
+          "text": "weshalb eine genaue Abklärung ratsam ist"
+        },
+        {
+          "id": "e",
+          "text": "damit Entzündungen dauerhaft bleiben"
+        }
+      ],
+      "correct": "d",
+      "explanation": "İltihap veya ilaçların da rol oynayabilmesinin dikkatli bir değerlendirmeyi anlamlı kıldığını belirten seçenek 'weshalb eine genaue Abklärung ratsam ist' ifadesidir."
+    },
+    {
+      "position": 28,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Hörbeeinträchtigungen können im Alltag zu Missverständnissen, sozialem Rückzug und Erschöpfung führen. Sie entstehen oft allmählich, etwa durch altersbedingte Veränderungen im Innenohr, Lärmbelastung oder Ohrenschmalzpfropfen (1). Manchmal spielen auch Entzündungen oder bestimmte Medikamente eine Rolle (2). Eine frühzeitige Untersuchung bei der Hals-Nasen-Ohren-Praxis klärt, ob eine einfache Maßnahme ausreicht oder ob eine Hörhilfe sinnvoll ist (3). Moderne Hörsysteme lassen sich individuell anpassen und verbessern das Sprachverstehen in vielen Situationen (4). Regelmäßiger Gehörschutz bei lauten Tätigkeiten hilft dabei, das Gehör langfristig zu bewahren (5).",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "obwohl Untersuchungen schaden"
+        },
+        {
+          "id": "b",
+          "text": "damit Hörhilfen unbrauchbar werden"
+        },
+        {
+          "id": "c",
+          "text": "und verhindert unnötige Einschränkungen im Alltag"
+        },
+        {
+          "id": "d",
+          "text": "anstatt die Ursache zu klären"
+        },
+        {
+          "id": "e",
+          "text": "während das Gehör sinkt"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Erken muayenenin uygun önlemi belirlemeye ve günlük yaşamda gereksiz kısıtlamaları önlemeye yardımcı olduğunu anlatan seçenek 'und verhindert unnötige Einschränkungen im Alltag' ifadesidir."
+    },
+    {
+      "position": 29,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Hörbeeinträchtigungen können im Alltag zu Missverständnissen, sozialem Rückzug und Erschöpfung führen. Sie entstehen oft allmählich, etwa durch altersbedingte Veränderungen im Innenohr, Lärmbelastung oder Ohrenschmalzpfropfen (1). Manchmal spielen auch Entzündungen oder bestimmte Medikamente eine Rolle (2). Eine frühzeitige Untersuchung bei der Hals-Nasen-Ohren-Praxis klärt, ob eine einfache Maßnahme ausreicht oder ob eine Hörhilfe sinnvoll ist (3). Moderne Hörsysteme lassen sich individuell anpassen und verbessern das Sprachverstehen in vielen Situationen (4). Regelmäßiger Gehörschutz bei lauten Tätigkeiten hilft dabei, das Gehör langfristig zu bewahren (5).",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "deren Wirkung völlig fehlt"
+        },
+        {
+          "id": "b",
+          "text": "damit Sprache unverständlich wird"
+        },
+        {
+          "id": "c",
+          "text": "wohingegen Lärm nützlich ist"
+        },
+        {
+          "id": "d",
+          "text": "welche jedes Gespräch unmöglich machen"
+        },
+        {
+          "id": "e",
+          "text": "was die Teilhabe am Gespräch erleichtert"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Konuşmayı anlama becerisinin artmasının sohbete katılımı kolaylaştırdığını ifade eden seçenek 'was die Teilhabe am Gespräch erleichtert' ifadesidir."
+    },
+    {
+      "position": 30,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Hörbeeinträchtigungen können im Alltag zu Missverständnissen, sozialem Rückzug und Erschöpfung führen. Sie entstehen oft allmählich, etwa durch altersbedingte Veränderungen im Innenohr, Lärmbelastung oder Ohrenschmalzpfropfen (1). Manchmal spielen auch Entzündungen oder bestimmte Medikamente eine Rolle (2). Eine frühzeitige Untersuchung bei der Hals-Nasen-Ohren-Praxis klärt, ob eine einfache Maßnahme ausreicht oder ob eine Hörhilfe sinnvoll ist (3). Moderne Hörsysteme lassen sich individuell anpassen und verbessern das Sprachverstehen in vielen Situationen (4). Regelmäßiger Gehörschutz bei lauten Tätigkeiten hilft dabei, das Gehör langfristig zu bewahren (5).",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "während Ohren ermüden"
+        },
+        {
+          "id": "b",
+          "text": "sofern kein Schutz erfolgt"
+        },
+        {
+          "id": "c",
+          "text": "und lärmbedingte Schäden zu mindern"
+        },
+        {
+          "id": "d",
+          "text": "damit Schäden zunehmen"
+        },
+        {
+          "id": "e",
+          "text": "obwohl Lärm das Gehör schützt"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Gürültülü işlerde düzenli kulak korumasının işitmeyi korumaya ve gürültüye bağlı hasarları azaltmaya yardımcı olduğunu belirten seçenek 'und lärmbedingte Schäden zu mindern' ifadesidir."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Eine Impfung gegen Keuchhusten wird empfohlen, --------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sofern keine Atemwege im Körper vorhanden sind"
+        },
+        {
+          "id": "b",
+          "text": "obwohl Impfungen bei Säuglingen niemals Wirkung zeigen"
+        },
+        {
+          "id": "c",
+          "text": "weil die Erkrankung besonders für Säuglinge gefährlich sein kann"
+        },
+        {
+          "id": "d",
+          "text": "damit die Krankheit bei allen Geimpften zwingend ausbricht"
+        },
+        {
+          "id": "e",
+          "text": "während das Immunsystem dadurch vollständig ausgeschaltet wird"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Boğmaca aşısının özellikle bebekler için tehlikeli olabilmesi nedeniyle önerildiğini ifade eden seçenek 'weil die Erkrankung besonders für Säuglinge gefährlich sein kann' ifadesidir."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Während leichte Muskelkater nach ungewohnter Belastung rasch abklingen, --------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ist eine Schonung bei jeder Verletzung ausgeschlossen"
+        },
+        {
+          "id": "b",
+          "text": "treten sie ausschließlich beim Schlafen auf"
+        },
+        {
+          "id": "c",
+          "text": "verursachen sie niemals eine Schmerzempfindlichkeit im Gewebe"
+        },
+        {
+          "id": "d",
+          "text": "können Muskelfaserrisse eine längere Pause und gezielte Behandlung erfordern"
+        },
+        {
+          "id": "e",
+          "text": "heilen alle Muskelverletzungen grundsätzlich ohne jede Erholung"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Alışılmadık yüklenmeye bağlı hafif hamlık ağrılarının çabuk geçmesine karşın kas lifi yırtıklarının daha uzun mola ve hedefli tedavi gerektirebileceğini belirten seçenek 'können Muskelfaserrisse eine längere Pause und gezielte Behandlung erfordern' ifadesidir."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Logopädinnen und Logopäden unterstützen Patienten dabei, --------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "eine Therapie ohne individuelle Ziele durchzuführen"
+        },
+        {
+          "id": "b",
+          "text": "alle medizinischen Laborwerte eigenständig zu interpretieren"
+        },
+        {
+          "id": "c",
+          "text": "auf jede Sprachfähigkeit im Alltag dauerhaft zu verzichten"
+        },
+        {
+          "id": "d",
+          "text": "Sprach-, Sprech- und Schluckstörungen nach Krankheit oder Schlaganfall zu bessern"
+        },
+        {
+          "id": "e",
+          "text": "jede Schluckbewegung vollständig zu vermeiden"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Dil ve konuşma terapistlerinin hastalık veya inme sonrası dil, konuşma ve yutma bozukluklarını iyileştirmeye destek olduğunu belirten seçenek 'Sprach-, Sprech- und Schluckstörungen nach Krankheit oder Schlaganfall zu bessern' ifadesidir."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Wenn ein starker Schwindel plötzlich zusammen mit Sprachstörungen auftritt, --------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "darf der Zustand auf keinen Fall ernst genommen werden"
+        },
+        {
+          "id": "b",
+          "text": "ist eine Abklärung grundsätzlich überflüssig"
+        },
+        {
+          "id": "c",
+          "text": "verschwindet das Symptom ohne Hilfe stets sofort"
+        },
+        {
+          "id": "d",
+          "text": "tritt eine Kreislaufbelastung niemals auf"
+        },
+        {
+          "id": "e",
+          "text": "sollte umgehend medizinische Hilfe gerufen werden"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Şiddetli baş dönmesinin konuşma bozukluklarıyla birlikte ani ortaya çıkması durumunda derhal tıbbi yardım çağrılması gerektiğini belirten seçenek 'sollte umgehend medizinische Hilfe gerufen werden' ifadesidir."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Viele Störungen des Flüssigkeitshaushalts entstehen schleichend, --------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "obwohl die Werte bei jeder Routine sofort sichtbar sind"
+        },
+        {
+          "id": "b",
+          "text": "damit der Körper unkontrolliert Wasser speichert"
+        },
+        {
+          "id": "c",
+          "text": "während die Organe dadurch entlastet werden"
+        },
+        {
+          "id": "d",
+          "text": "sofern keine Flüssigkeiten existieren"
+        },
+        {
+          "id": "e",
+          "text": "sodass erste Anzeichen wie Müdigkeit zunächst leicht übersehen werden"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Sıvı dengesi bozukluklarının sinsi gelişmesinin yorgunluk gibi ilk belirtilerin kolayca gözden kaçmasına yol açabileceğini anlatan seçenek 'sodass erste Anzeichen wie Müdigkeit zunächst leicht übersehen werden' ifadesidir."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Damit Verordnungen im Alltag sicher umgesetzt werden können, --------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ist jede Information über den Einnahmezeitpunkt überflüssig"
+        },
+        {
+          "id": "b",
+          "text": "sind klare Anweisungen zur Einnahme und Nachfragen bei Unklarheiten wichtig"
+        },
+        {
+          "id": "c",
+          "text": "sollten Dosierungen ohne Rücksprache ständig geändert werden"
+        },
+        {
+          "id": "d",
+          "text": "werden Verpackungsaufschriften unleserlich gedruckt"
+        },
+        {
+          "id": "e",
+          "text": "darf eine Beratung nicht stattfinden"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Reçetelerin günlük yaşamda güvenli uygulanabilmesi için net kullanım talimatlarının ve belirsizliklerde soru sormanın önemli olduğunu ifade eden seçenek 'sind klare Anweisungen zur Einnahme und Nachfragen bei Unklarheiten wichtig' ifadesidir."
+    },
+    {
+      "position": 37,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Da regelmäßige Bewegung den Energieverbrauch und die Ausdauer unterstützt, --------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "hat körperliche Aktivität keinerlei Einfluss auf die Gesundheit"
+        },
+        {
+          "id": "b",
+          "text": "verhindert Bewegung jede Form von Kreislaufgesundheit"
+        },
+        {
+          "id": "c",
+          "text": "ersetzt Sitzen jede gesunde Gewohnheit"
+        },
+        {
+          "id": "d",
+          "text": "führt Bewegung stets zu einem vollständigen Muskelabbau"
+        },
+        {
+          "id": "e",
+          "text": "kann sie zur Gewichtskontrolle und zum allgemeinen Wohlbefinden beitragen"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Düzenli hareketin enerji tüketimini ve dayanıklılığı desteklemesi nedeniyle kilo kontrolüne ve genel iyilik haline katkı sağlayabileceğini belirten seçenek 'kann sie zur Gewichtskontrolle und zum allgemeinen Wohlbefinden beitragen' ifadesidir."
+    },
+    {
+      "position": 38,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Während kurze Entspannungsphasen den Stressabbau fördern können, --------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ersetzt Anspannung jede Regeneration"
+        },
+        {
+          "id": "b",
+          "text": "beeinträchtigt anhaltende Überlastung oft Schlaf und Konzentrationsfähigkeit"
+        },
+        {
+          "id": "c",
+          "text": "führt chronische Belastung stets zu besserem Schlaf"
+        },
+        {
+          "id": "d",
+          "text": "hat Stress keinerlei Wirkung auf das Nervensystem"
+        },
+        {
+          "id": "e",
+          "text": "verhindert Dauerstress jede Form von Müdigkeit"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Kısa gevşeme molalarının stres azalmasını destekleyebilmesine karşın süregelen yüklenmenin uyku ve dikkat kapasitesini bozduğunu ifade eden seçenek 'beeinträchtigt anhaltende Überlastung oft Schlaf und Konzentrationsfähigkeit' ifadesidir."
+    },
+    {
+      "position": 39,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Eine sachliche Aufklärung über Risiken hilft Patienten dabei, --------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "auf jede Rückfrage an das Behandlungsteam zu verzichten"
+        },
+        {
+          "id": "b",
+          "text": "jede Information als bedeutungslos abzulehnen"
+        },
+        {
+          "id": "c",
+          "text": "eine Therapie ohne Rücksprache abzubrechen"
+        },
+        {
+          "id": "d",
+          "text": "Nutzen und mögliche Folgen einer Maßnahme realistisch einzuschätzen"
+        },
+        {
+          "id": "e",
+          "text": "alle Symptome ohne Prüfung zu ignorieren"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Riskler konusunda nesnel bilgilendirmenin hastaların bir uygulamanın yararını ve olası sonuçlarını gerçekçi değerlendirmesine yardımcı olduğunu belirten seçenek 'Nutzen und mögliche Folgen einer Maßnahme realistisch einzuschätzen' ifadesidir."
+    },
+    {
+      "position": 40,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Präventionsprogramme in Kommunen verfolgen das Ziel, --------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "wichtige Hinweise für Fachleute unzugänglich zu halten"
+        },
+        {
+          "id": "b",
+          "text": "gesundheitliche Risiken durch unklare Begriffe zu verschleiern"
+        },
+        {
+          "id": "c",
+          "text": "Fragen von Bürgerinnen und Bürgern unbeantwortet zu lassen"
+        },
+        {
+          "id": "d",
+          "text": "den Zugang zu Vorsorgeangeboten zu erschweren"
+        },
+        {
+          "id": "e",
+          "text": "gesundheitsfördernde Angebote wohnortnah zugänglich zu machen"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Belediyelerdeki önleme programlarının sağlığı geliştirici olanakları yerleşim yerine yakın erişilebilir kılmayı amaçladığını belirten seçenek 'gesundheitsfördernde Angebote wohnortnah zugänglich zu machen' ifadesidir."
+    },
+    {
+      "position": 41,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Da die Nebenwirkungen bei längerer Einnahme zunehmen können, --------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "darf das Medikament nur in Kombination mit Alkohol genommen werden"
+        },
+        {
+          "id": "b",
+          "text": "ist eine ärztliche Kontrolle grundsätzlich unnötig geworden"
+        },
+        {
+          "id": "c",
+          "text": "verlängert man die Einnahme am besten ohne Rücksprache"
+        },
+        {
+          "id": "d",
+          "text": "treten Nebenwirkungen ausschließlich bei Kindern auf"
+        },
+        {
+          "id": "e",
+          "text": "sollte die Dauer der Behandlung regelmäßig ärztlich überprüft werden"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Da' nedenini (uzun kullanımda yan etkilerin artması) bildirir; mantıklı sonuç tedavi süresinin doktorca düzenli kontrol edilmesidir."
+    },
+    {
+      "position": 42,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Bewegung an der frischen Luft wirkt sich positiv auf die Stimmung aus.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ruh halinin iyi olması açık havadan tamamen bağımsızdır."
+        },
+        {
+          "id": "b",
+          "text": "Açık havada hareket etmenin ruh hali üzerinde olumlu bir etkisi vardır."
+        },
+        {
+          "id": "c",
+          "text": "Olumlu bir ruh hali sadece kapalı alanlarda hareketle sağlanır."
+        },
+        {
+          "id": "d",
+          "text": "Açık havada hareket etmek ruh halini olumsuz etkiler."
+        },
+        {
+          "id": "e",
+          "text": "Taze hava yalnızca hareket etmeyen kişileri olumlu etkiler."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Sich positiv auswirken auf' olumlu etkilemek, 'Stimmung' ruh hali demektir."
+    },
+    {
+      "position": 43,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Obwohl er seit Jahren raucht, hat er keine Atembeschwerden bemerkt.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sigarayı bıraktığından beri nefes darlığı fark etmiyor."
+        },
+        {
+          "id": "b",
+          "text": "Yıllardır sigara içmesine rağmen herhangi bir nefes darlığı fark etmedi."
+        },
+        {
+          "id": "c",
+          "text": "Sigara içmediği hâlde yıllardır nefes darlığı çekiyor."
+        },
+        {
+          "id": "d",
+          "text": "Yıllardır sigara içtiği için nefes darlığı fark etti."
+        },
+        {
+          "id": "e",
+          "text": "Nefes darlığı yaşadığı için sigarayı yıllar önce bıraktı."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Obwohl' karşıtlık bildirir; 'seit Jahren' yıllardır, 'keine … bemerkt' fark etmedi anlamındadır."
+    },
+    {
+      "position": 44,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Zahl der Pflegebedürftigen wird in den kommenden Jahrzehnten voraussichtlich weiter steigen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bakıma muhtaç kişilerin sayısının önümüzdeki on yıllarda artmaya devam etmesi bekleniyor."
+        },
+        {
+          "id": "b",
+          "text": "Bakıma muhtaç kişilerin sayısı değişmeden kalacaktır."
+        },
+        {
+          "id": "c",
+          "text": "Bakım ihtiyacı olan kişiler artık yalnızca evde tedavi ediliyor."
+        },
+        {
+          "id": "d",
+          "text": "Bakıma muhtaç kişi sayısının önümüzdeki on yıllarda azalacağı düşünülüyor."
+        },
+        {
+          "id": "e",
+          "text": "Bakıma muhtaç kişilerin sayısı geçmiş on yıllarda sürekli artmıştır."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Voraussichtlich … steigen' artması bekleniyor; 'in den kommenden Jahrzehnten' önümüzdeki on yıllarda demektir."
+    },
+    {
+      "position": 45,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Hastaların çoğu, doktorun açıklamalarını anlaşılır buluyor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die meisten Patienten finden die Erklärungen des Arztes verständlich."
+        },
+        {
+          "id": "b",
+          "text": "Die meisten Patienten verstehen die Erklärungen nur ungern."
+        },
+        {
+          "id": "c",
+          "text": "Die Erklärungen verstehen die meisten Ärzte nicht mehr."
+        },
+        {
+          "id": "d",
+          "text": "Wenige Patienten erklären dem Arzt, was sie verstanden haben."
+        },
+        {
+          "id": "e",
+          "text": "Der Arzt findet die Erklärungen der meisten Patienten verständlich."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Hastaların çoğu' = 'die meisten Patienten', 'anlaşılır bulmak' = 'verständlich finden'."
+    },
+    {
+      "position": 46,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Düzenli kontrol, hastalığın erken evrede fark edilmesini sağlar.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kontrollen sorgen dafür, dass Krankheiten nicht mehr erkannt werden."
+        },
+        {
+          "id": "b",
+          "text": "Frühe Stadien werden durch seltene Kontrollen ausgeschlossen."
+        },
+        {
+          "id": "c",
+          "text": "Regelmäßige Krankheiten ermöglichen eine frühe Kontrolle der Stadien."
+        },
+        {
+          "id": "d",
+          "text": "Die Krankheit verhindert, dass Kontrollen regelmäßig stattfinden."
+        },
+        {
+          "id": "e",
+          "text": "Regelmäßige Kontrollen ermöglichen es, die Krankheit in einem frühen Stadium zu erkennen."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Sağlar' = 'ermöglichen'; 'erken evrede' = 'in einem frühen Stadium'; 'fark edilmesi' = 'erkannt werden'."
+    },
+    {
+      "position": 47,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Bu klinikte hastalara hem Almanca hem de Türkçe hizmet veriliyor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "In dieser Klinik wird entweder nur Deutsch oder nur Türkisch gesprochen."
+        },
+        {
+          "id": "b",
+          "text": "In dieser Klinik werden die Patienten sowohl auf Deutsch als auch auf Türkisch betreut."
+        },
+        {
+          "id": "c",
+          "text": "In dieser Klinik betreut man die Patienten weder auf Deutsch noch auf Türkisch."
+        },
+        {
+          "id": "d",
+          "text": "Die Patienten betreuen die Klinik sowohl auf Deutsch als auch auf Türkisch."
+        },
+        {
+          "id": "e",
+          "text": "Die Klinik betreut Patienten nur dann, wenn sie Deutsch oder Türkisch lernen."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Hem … hem de' = 'sowohl … als auch'; 'hizmet veriliyor' = 'werden betreut'."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Blutdruckmessgeräte für zu Hause sind inzwischen weit verbreitet. Wer regelmäßig misst, sollte stets zur gleichen Tageszeit, im Sitzen und nach einigen Minuten Ruhe messen, damit die Werte vergleichbar sind. Ein einzelner erhöhter Wert muss nicht bedenklich sein, da der Blutdruck im Tagesverlauf schwankt. Bleiben die Werte jedoch dauerhaft hoch, sollte ein Arzt entscheiden, ob eine Behandlung nötig ist.",
+      "question_text": "Wie sollte man laut Text messen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nur im Stehen und im Gehen"
+        },
+        {
+          "id": "b",
+          "text": "Möglichst nach dem Kaffeetrinken"
+        },
+        {
+          "id": "c",
+          "text": "Direkt nach dem Sport"
+        },
+        {
+          "id": "d",
+          "text": "Jedes Mal zu einer anderen Zeit"
+        },
+        {
+          "id": "e",
+          "text": "Zur gleichen Tageszeit, sitzend und nach kurzer Ruhe"
+        }
+      ],
+      "correct": "e",
+      "explanation": "İkinci cümle, ölçümün aynı saatte, oturarak ve birkaç dakika dinlendikten sonra yapılmasını önerir."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Blutdruckmessgeräte für zu Hause sind inzwischen weit verbreitet. Wer regelmäßig misst, sollte stets zur gleichen Tageszeit, im Sitzen und nach einigen Minuten Ruhe messen, damit die Werte vergleichbar sind. Ein einzelner erhöhter Wert muss nicht bedenklich sein, da der Blutdruck im Tagesverlauf schwankt. Bleiben die Werte jedoch dauerhaft hoch, sollte ein Arzt entscheiden, ob eine Behandlung nötig ist.",
+      "question_text": "Warum muss ein einzelner hoher Wert nicht bedenklich sein?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Weil Ärzte Einzelwerte ignorieren"
+        },
+        {
+          "id": "b",
+          "text": "Weil hoher Druck immer harmlos ist"
+        },
+        {
+          "id": "c",
+          "text": "Weil man nur nachts messen darf"
+        },
+        {
+          "id": "d",
+          "text": "Weil der Blutdruck im Verlauf des Tages schwankt"
+        },
+        {
+          "id": "e",
+          "text": "Weil Messgeräte meist falsch anzeigen"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Üçüncü cümle, tansiyonun gün içinde değişmesi nedeniyle tek bir yüksek değerin endişe verici olmayabileceğini söyler."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Blutdruckmessgeräte für zu Hause sind inzwischen weit verbreitet. Wer regelmäßig misst, sollte stets zur gleichen Tageszeit, im Sitzen und nach einigen Minuten Ruhe messen, damit die Werte vergleichbar sind. Ein einzelner erhöhter Wert muss nicht bedenklich sein, da der Blutdruck im Tagesverlauf schwankt. Bleiben die Werte jedoch dauerhaft hoch, sollte ein Arzt entscheiden, ob eine Behandlung nötig ist.",
+      "question_text": "Wer entscheidet über eine Behandlung?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Das Messgerät"
+        },
+        {
+          "id": "b",
+          "text": "Der Arzt"
+        },
+        {
+          "id": "c",
+          "text": "Die Krankenkasse"
+        },
+        {
+          "id": "d",
+          "text": "Die Apotheke"
+        },
+        {
+          "id": "e",
+          "text": "Der Patient allein"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Son cümleye göre dauerhaft yüksek değerlerde tedavinin gerekli olup olmadığına doktor karar verir."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Blutdruckmessgeräte für zu Hause sind inzwischen weit verbreitet. Wer regelmäßig misst, sollte stets zur gleichen Tageszeit, im Sitzen und nach einigen Minuten Ruhe messen, damit die Werte vergleichbar sind. Ein einzelner erhöhter Wert muss nicht bedenklich sein, da der Blutdruck im Tagesverlauf schwankt. Bleiben die Werte jedoch dauerhaft hoch, sollte ein Arzt entscheiden, ob eine Behandlung nötig ist.",
+      "question_text": "Der Text richtet sich vor allem an ...",
+      "options": [
+        {
+          "id": "a",
+          "text": "Menschen, die zu Hause Blutdruck messen"
+        },
+        {
+          "id": "b",
+          "text": "Apotheker in der Ausbildung"
+        },
+        {
+          "id": "c",
+          "text": "Chirurgen im Krankenhaus"
+        },
+        {
+          "id": "d",
+          "text": "Kinder im Vorschulalter"
+        },
+        {
+          "id": "e",
+          "text": "Hersteller von Messgeräten"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin evde tansiyon ölçen kişilere pratik öneriler verir."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Antioxidantien schützen Zellen vor sogenannten freien Radikalen, die Schäden verursachen können. Sie kommen vor allem in Obst, Gemüse und Nüssen vor. Nahrungsergänzungsmittel mit hohen Dosen haben in Studien jedoch nicht immer die erhofften Vorteile gezeigt, in einigen Fällen sogar Risiken. Fachleute raten deshalb, den Bedarf in erster Linie über eine abwechslungsreiche Ernährung zu decken.",
+      "question_text": "Wovor schützen Antioxidantien laut Text?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vor einem hohen Blutdruck"
+        },
+        {
+          "id": "b",
+          "text": "Vor Müdigkeit am Nachmittag"
+        },
+        {
+          "id": "c",
+          "text": "Vor Erkältungen im Winter"
+        },
+        {
+          "id": "d",
+          "text": "Vor Zellschäden durch freie Radikale"
+        },
+        {
+          "id": "e",
+          "text": "Vor dem Altern der Knochen"
+        }
+      ],
+      "correct": "d",
+      "explanation": "İlk cümle, antioksidanların hücreleri serbest radikallerin yol açtığı hasardan koruduğunu söyler."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Antioxidantien schützen Zellen vor sogenannten freien Radikalen, die Schäden verursachen können. Sie kommen vor allem in Obst, Gemüse und Nüssen vor. Nahrungsergänzungsmittel mit hohen Dosen haben in Studien jedoch nicht immer die erhofften Vorteile gezeigt, in einigen Fällen sogar Risiken. Fachleute raten deshalb, den Bedarf in erster Linie über eine abwechslungsreiche Ernährung zu decken.",
+      "question_text": "Wo kommen sie vor allem vor?",
+      "options": [
+        {
+          "id": "a",
+          "text": "In Fleisch und Fisch"
+        },
+        {
+          "id": "b",
+          "text": "In Obst, Gemüse und Nüssen"
+        },
+        {
+          "id": "c",
+          "text": "In Backwaren aus Weißmehl"
+        },
+        {
+          "id": "d",
+          "text": "In Limonaden"
+        },
+        {
+          "id": "e",
+          "text": "In Zucker und Salz"
+        }
+      ],
+      "correct": "b",
+      "explanation": "İkinci cümle meyve, sebze ve kuruyemişleri sayar."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Antioxidantien schützen Zellen vor sogenannten freien Radikalen, die Schäden verursachen können. Sie kommen vor allem in Obst, Gemüse und Nüssen vor. Nahrungsergänzungsmittel mit hohen Dosen haben in Studien jedoch nicht immer die erhofften Vorteile gezeigt, in einigen Fällen sogar Risiken. Fachleute raten deshalb, den Bedarf in erster Linie über eine abwechslungsreiche Ernährung zu decken.",
+      "question_text": "Wie bewerten Studien hochdosierte Nahrungsergänzungsmittel?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie wurden nie untersucht."
+        },
+        {
+          "id": "b",
+          "text": "Die Vorteile waren nicht immer vorhanden, teils gab es Risiken."
+        },
+        {
+          "id": "c",
+          "text": "Sie sind besser als Obst und Gemüse."
+        },
+        {
+          "id": "d",
+          "text": "Sie sind für alle ausnahmslos ungefährlich."
+        },
+        {
+          "id": "e",
+          "text": "Sie hatten stets große Vorteile."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Üçüncü cümle, yüksek doz takviyelerin her zaman beklenen faydayı göstermediğini, bazı durumlarda risk taşıdığını belirtir."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Antioxidantien schützen Zellen vor sogenannten freien Radikalen, die Schäden verursachen können. Sie kommen vor allem in Obst, Gemüse und Nüssen vor. Nahrungsergänzungsmittel mit hohen Dosen haben in Studien jedoch nicht immer die erhofften Vorteile gezeigt, in einigen Fällen sogar Risiken. Fachleute raten deshalb, den Bedarf in erster Linie über eine abwechslungsreiche Ernährung zu decken.",
+      "question_text": "Was raten Fachleute?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nur noch Nüsse zu essen"
+        },
+        {
+          "id": "b",
+          "text": "Möglichst viele Pillen einzunehmen"
+        },
+        {
+          "id": "c",
+          "text": "Die Ernährung nie zu verändern"
+        },
+        {
+          "id": "d",
+          "text": "Auf Gemüse zu verzichten"
+        },
+        {
+          "id": "e",
+          "text": "Den Bedarf vorrangig über abwechslungsreiche Ernährung zu decken"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Son cümle, ihtiyacın öncelikle çeşitli beslenmeyle karşılanmasını önerir."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Notfallambulanzen sind in vielen Kliniken überlastet, weil auch Patienten mit leichten Beschwerden dorthin kommen. Dadurch verlängern sich die Wartezeiten für lebensbedrohlich Erkrankte. Eine Ersteinschätzung, bei der geschultes Personal die Dringlichkeit festlegt, soll Abhilfe schaffen. Zudem werden Hausarztpraxen mit längeren Öffnungszeiten als Alternative für weniger dringende Fälle ausgebaut.",
+      "question_text": "Warum sind Notfallambulanzen überlastet?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Weil auch Patienten mit leichten Beschwerden kommen"
+        },
+        {
+          "id": "b",
+          "text": "Weil Kliniken zu viele Betten haben"
+        },
+        {
+          "id": "c",
+          "text": "Weil Hausärzte keine Patienten annehmen dürfen"
+        },
+        {
+          "id": "d",
+          "text": "Weil es zu viele Ärzte gibt"
+        },
+        {
+          "id": "e",
+          "text": "Weil nur Kinder behandelt werden"
+        }
+      ],
+      "correct": "a",
+      "explanation": "İlk cümle, hafif şikâyetli hastaların da acile gelmesinin aşırı yüke yol açtığını belirtir."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Notfallambulanzen sind in vielen Kliniken überlastet, weil auch Patienten mit leichten Beschwerden dorthin kommen. Dadurch verlängern sich die Wartezeiten für lebensbedrohlich Erkrankte. Eine Ersteinschätzung, bei der geschultes Personal die Dringlichkeit festlegt, soll Abhilfe schaffen. Zudem werden Hausarztpraxen mit längeren Öffnungszeiten als Alternative für weniger dringende Fälle ausgebaut.",
+      "question_text": "Welche Folge hat das?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Weniger Personal im Dienst"
+        },
+        {
+          "id": "b",
+          "text": "Kürzere Wartezeiten insgesamt"
+        },
+        {
+          "id": "c",
+          "text": "Geringere Behandlungskosten"
+        },
+        {
+          "id": "d",
+          "text": "Längere Wartezeiten für schwer Erkrankte"
+        },
+        {
+          "id": "e",
+          "text": "Mehr Platz für Besucher"
+        }
+      ],
+      "correct": "d",
+      "explanation": "İkinci cümle, hayati tehlikesi olanlar için bekleme sürelerinin uzadığını söyler."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Notfallambulanzen sind in vielen Kliniken überlastet, weil auch Patienten mit leichten Beschwerden dorthin kommen. Dadurch verlängern sich die Wartezeiten für lebensbedrohlich Erkrankte. Eine Ersteinschätzung, bei der geschultes Personal die Dringlichkeit festlegt, soll Abhilfe schaffen. Zudem werden Hausarztpraxen mit längeren Öffnungszeiten als Alternative für weniger dringende Fälle ausgebaut.",
+      "question_text": "Was ist mit 'Ersteinschätzung' gemeint?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eine Impfung bei der Ankunft"
+        },
+        {
+          "id": "b",
+          "text": "Eine Abrechnung mit der Krankenkasse"
+        },
+        {
+          "id": "c",
+          "text": "Eine erste Beurteilung der Dringlichkeit durch geschultes Personal"
+        },
+        {
+          "id": "d",
+          "text": "Ein Gespräch mit Angehörigen"
+        },
+        {
+          "id": "e",
+          "text": "Eine endgültige Operation"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Üçüncü cümle, eğitimli personelin aciliyeti belirlediği ilk değerlendirmeyi tanımlar."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Notfallambulanzen sind in vielen Kliniken überlastet, weil auch Patienten mit leichten Beschwerden dorthin kommen. Dadurch verlängern sich die Wartezeiten für lebensbedrohlich Erkrankte. Eine Ersteinschätzung, bei der geschultes Personal die Dringlichkeit festlegt, soll Abhilfe schaffen. Zudem werden Hausarztpraxen mit längeren Öffnungszeiten als Alternative für weniger dringende Fälle ausgebaut.",
+      "question_text": "Welche weitere Maßnahme nennt der Text?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Längere Öffnungszeiten von Hausarztpraxen"
+        },
+        {
+          "id": "b",
+          "text": "Eine Erhöhung der Eintrittspreise"
+        },
+        {
+          "id": "c",
+          "text": "Die Schließung kleiner Kliniken"
+        },
+        {
+          "id": "d",
+          "text": "Mehr Notrufnummern"
+        },
+        {
+          "id": "e",
+          "text": "Verbot von Hausarztbesuchen"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Son cümle, aile hekimliklerinin çalışma saatlerinin uzatılmasını anar."
+    },
+    {
+      "position": 60,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Patient: \"Meine Hand ist seit dem Sturz stark angeschwollen.\" Arzt: \"--------\"",
+      "options": [
+        {
+          "id": "a",
+          "text": "Der Sturz wurde bereits geröntgt und operiert."
+        },
+        {
+          "id": "b",
+          "text": "Ich schreibe Ihnen ein Rezept für den Sturz."
+        },
+        {
+          "id": "c",
+          "text": "Dann sollten Sie die Hand beim Frühstück einnehmen."
+        },
+        {
+          "id": "d",
+          "text": "Dann machen wir ein Röntgenbild, um einen Bruch auszuschließen."
+        },
+        {
+          "id": "e",
+          "text": "Schwellen Sie bitte gestern wieder in der Praxis an."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Hasta düşme sonrası şişmiş bir elden yakınıyor; doktor kırığı dışlamak için röntgen önerir."
+    },
+    {
+      "position": 61,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Patientin: \"Ich habe vergessen, meine Tabletten mitzubringen.\" Pflegerin: \"--------\"",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tabletten sind in der Klinik grundsätzlich verboten."
+        },
+        {
+          "id": "b",
+          "text": "Kein Problem, wir besorgen sie über die Klinikapotheke."
+        },
+        {
+          "id": "c",
+          "text": "Schade, dann bleibt die Klinikapotheke leider geschlossen."
+        },
+        {
+          "id": "d",
+          "text": "Gut, dann nehmen wir die Tabletten heute nicht in Anspruch."
+        },
+        {
+          "id": "e",
+          "text": "Dann bringen Sie bitte nächstes Jahr zwei mit."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Hasta ilaçlarını unuttuğunu söylüyor; hemşirenin çözüm sunması mantıklıdır."
+    },
+    {
+      "position": 62,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Mutter: \"Mein Sohn hat hohes Fieber.\" Kinderärztin: \"--------\"",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dann sind Ihre Kinder bereits seit gestern gesund."
+        },
+        {
+          "id": "b",
+          "text": "Ihr Sohn sollte eher einen neuen Arzt kontrollieren."
+        },
+        {
+          "id": "c",
+          "text": "Dann soll er sich bitte gestern selbst untersuchen."
+        },
+        {
+          "id": "d",
+          "text": "Fieber ist ein Zeichen vollkommener Gesundheit."
+        },
+        {
+          "id": "e",
+          "text": "Wie lange hat er das Fieber schon, und hat er genug getrunken?"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Çocuk doktoru ateşin süresi ve sıvı alımı hakkında bilgi ister."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Arzt: \"Rauchen Sie?\" Patient: \"--------\"",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ja, mein Arzt raucht seit zwei Jahren das Rezept."
+        },
+        {
+          "id": "b",
+          "text": "Früher ja, aber ich habe vor zwei Jahren aufgehört."
+        },
+        {
+          "id": "c",
+          "text": "Doch, das Rauchen hat mich gestern untersucht."
+        },
+        {
+          "id": "d",
+          "text": "Nein, ich rauche nur die Wartezimmer."
+        },
+        {
+          "id": "e",
+          "text": "Gern, bitte reichen Sie mir ein Röntgenbild."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Sigara içip içmediği soruluyor; yanıt geçmişi ve bırakmayı anlatır."
+    },
+    {
+      "position": 64,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Der Zustand des Patienten hat sich verbessert, sodass er entlassen werden kann.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wegen der Entlassung hat sich der Zustand des Patienten verschlechtert."
+        },
+        {
+          "id": "b",
+          "text": "Der Patient wird entlassen, damit sich sein Zustand verschlechtert."
+        },
+        {
+          "id": "c",
+          "text": "Dank der Besserung seines Zustands kann der Patient die Klinik verlassen."
+        },
+        {
+          "id": "d",
+          "text": "Der Patient kann nicht entlassen werden, obwohl es ihm besser geht."
+        },
+        {
+          "id": "e",
+          "text": "Seine Besserung wird dadurch verhindert, dass er die Klinik verlässt."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Sodass' sonuç bildirir; durumun iyileşmesi taburcu edilmeyi mümkün kılar."
+    },
+    {
+      "position": 65,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Je früher man mit der Therapie beginnt, desto besser ist der Verlauf.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Der Verlauf bestimmt, wann man mit der Therapie anfängt."
+        },
+        {
+          "id": "b",
+          "text": "Ein später Therapiebeginn wirkt sich günstig auf den Verlauf aus."
+        },
+        {
+          "id": "c",
+          "text": "Mit der Therapie sollte man warten, bis der Verlauf endet."
+        },
+        {
+          "id": "d",
+          "text": "Je besser der Verlauf, desto später beginnt man mit der Therapie."
+        },
+        {
+          "id": "e",
+          "text": "Ein früher Therapiebeginn wirkt sich günstig auf den Krankheitsverlauf aus."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Je früher … desto besser' ifadesi erken başlamanın gidişatı olumlu etkilediğini söyler."
+    },
+    {
+      "position": 66,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Ohne ärztliche Verordnung erhält man dieses Medikament nicht.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dieses Medikament ist nur gegen Vorlage eines Rezepts erhältlich."
+        },
+        {
+          "id": "b",
+          "text": "Das Medikament wird ohne jede Kontrolle abgegeben."
+        },
+        {
+          "id": "c",
+          "text": "Ein Rezept erhält man nur, wenn man das Medikament nicht braucht."
+        },
+        {
+          "id": "d",
+          "text": "Ärzte verordnen dieses Medikament grundsätzlich nicht."
+        },
+        {
+          "id": "e",
+          "text": "Dieses Medikament gibt es frei im Supermarkt."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Ohne ärztliche Verordnung nicht' = 'nur mit Rezept'; yani reçete olmadan alınamaz."
+    },
+    {
+      "position": 67,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Weil der Rettungswagen schnell eintraf, konnte das Leben des Patienten gerettet werden.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dank des schnellen Eintreffens des Rettungswagens überlebte der Patient."
+        },
+        {
+          "id": "b",
+          "text": "Der Patient überlebte, weil kein Rettungswagen gerufen wurde."
+        },
+        {
+          "id": "c",
+          "text": "Obwohl der Rettungswagen schnell kam, starb der Patient."
+        },
+        {
+          "id": "d",
+          "text": "Der Rettungswagen traf ein, nachdem der Patient bereits gerettet war."
+        },
+        {
+          "id": "e",
+          "text": "Wegen des langsamen Eintreffens des Rettungswagens überlebte der Patient."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Weil … schnell eintraf' = 'dank des schnellen Eintreffens'; sonuç: hasta hayatta kaldı."
+    },
+    {
+      "position": 68,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Viele Menschen unterschätzen die Bedeutung von Schlaf. ---- Ein dauerhaftes Schlafdefizit kann deshalb die Gesundheit erheblich beeinträchtigen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Das Gehirn schaltet sich nachts vollständig ab und bleibt aus."
+        },
+        {
+          "id": "b",
+          "text": "Im Schlaf regeneriert sich der Körper und das Gehirn verarbeitet Informationen."
+        },
+        {
+          "id": "c",
+          "text": "Im Schlaf verbraucht der Körper deutlich mehr Energie als beim Joggen."
+        },
+        {
+          "id": "d",
+          "text": "Der Körper benötigt Schlaf nur in den Wintermonaten."
+        },
+        {
+          "id": "e",
+          "text": "Schlaf wird in den meisten Ländern nicht untersucht."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Deshalb' ile gelen sonuçtan önce uykunun neden önemli olduğu açıklanmalıdır."
+    },
+    {
+      "position": 69,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Viele Medikamente müssen kühl gelagert werden. ---- Daher sollte man sie auf dem Weg von der Apotheke nicht im heißen Auto lassen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hohe Temperaturen können die Wirkstoffe zersetzen und die Wirkung mindern."
+        },
+        {
+          "id": "b",
+          "text": "Kälte macht jedes Medikament sofort wirkungsvoller."
+        },
+        {
+          "id": "c",
+          "text": "Hitze verbessert die Haltbarkeit bei allen Tabletten."
+        },
+        {
+          "id": "d",
+          "text": "Die Verpackung bestimmt, ob das Medikament eine Wirkung hat."
+        },
+        {
+          "id": "e",
+          "text": "Apotheken lagern Medikamente grundsätzlich im Freien."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Daher' ile gelen uyarıdan önce, sıcaklığın ilaca zarar verdiği açıklanmalıdır."
+    },
+    {
+      "position": 70,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Zahl der Menschen mit Übergewicht nimmt weltweit zu. ---- Dazu tragen kalorienreiche Ernährung und Bewegungsmangel bei.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kürzere Arbeitszeiten sind die alleinige Ursache dieser Entwicklung."
+        },
+        {
+          "id": "b",
+          "text": "Zugleich nimmt die Zahl der Kliniken in vielen Ländern ab."
+        },
+        {
+          "id": "c",
+          "text": "Daher werden Laufschuhe in vielen Ländern verboten."
+        },
+        {
+          "id": "d",
+          "text": "Gleichzeitig sinken die Lebensmittelpreise weltweit stark."
+        },
+        {
+          "id": "e",
+          "text": "Als Folge steigt auch das Risiko für Diabetes und Herz-Kreislauf-Erkrankungen."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Dazu tragen … bei' ifadesi, bir gelişmenin nedenlerine geçer; boşluk bu gelişmenin sonucunu ya da bağlamını vermelidir."
+    },
+    {
+      "position": 71,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Eine gute Handhygiene schützt vor vielen Infektionen. ---- Besonders wichtig ist sie vor dem Essen und nach dem Toilettengang.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Über die Hände werden Krankheitserreger häufig von Oberflächen zu Mund und Nase übertragen."
+        },
+        {
+          "id": "b",
+          "text": "Krankheitserreger bevorzugen ausschließlich die Füße."
+        },
+        {
+          "id": "c",
+          "text": "Hände sind für Erreger eine sehr feindliche Umgebung."
+        },
+        {
+          "id": "d",
+          "text": "Händedesinfektion ist ausschließlich in Hotels vorgeschrieben."
+        },
+        {
+          "id": "e",
+          "text": "Mit sauberen Händen entsteht grundsätzlich Hunger."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Besonders wichtig ist sie' cümlesinden önce el hijyeninin neden önemli olduğu belirtilmelidir."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Ältere Menschen stürzen häufiger als jüngere. ---- Deshalb sind Gleichgewichtstraining und sichere Wohnumgebungen so wichtig.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ältere Menschen stehen im Alltag nie auf."
+        },
+        {
+          "id": "b",
+          "text": "Jüngere Menschen gehen dagegen ausschließlich barfuß."
+        },
+        {
+          "id": "c",
+          "text": "Nachlassende Muskelkraft und schlechteres Sehen erhöhen das Risiko erheblich."
+        },
+        {
+          "id": "d",
+          "text": "Gleichgewicht spielt für das Gehen keinerlei Rolle."
+        },
+        {
+          "id": "e",
+          "text": "Stürze entstehen vorwiegend durch zu viele Treppenlifte."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Boşluk, yaşlılarda düşmenin nedenlerini vermeli; 'deshalb' ile gelen önlemler bunlara dayanır."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Zahl der Impfgegner hat in den letzten Jahren zugenommen. ---- Gesundheitsbehörden versuchen daher, mit sachlicher Aufklärung gegenzusteuern.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Alle Impfungen wurden vollständig abgeschafft."
+        },
+        {
+          "id": "b",
+          "text": "Impfstoffe sind inzwischen in Europa nicht mehr erhältlich."
+        },
+        {
+          "id": "c",
+          "text": "Soziale Netzwerke werden ausschließlich von Ärzten genutzt."
+        },
+        {
+          "id": "d",
+          "text": "Falschinformationen in sozialen Netzwerken verunsichern viele Eltern."
+        },
+        {
+          "id": "e",
+          "text": "Ärzte empfehlen heute keine Impfungen mehr."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Daher' ile gelen önlem (bilgilendirme), sosyal medyada yanlış bilgilerin neden olduğu belirsizliğe karşıdır."
+    },
+    {
+      "position": 74,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Die Leber kann sich bis zu einem gewissen Grad selbst regenerieren.\n(II) Eine anhaltende Belastung durch Alkohol kann sie jedoch dauerhaft schädigen.\n(III) Das Oktoberfest findet jedes Jahr in München statt.\n(IV) Frühe Anzeichen einer Schädigung sind oft unspezifisch, etwa Müdigkeit.\n(V) Deshalb sind Blutuntersuchungen zur Früherkennung sinnvoll.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Paragraf karaciğer hasarını anlatır; üçüncü cümle Oktoberfest'e geçer."
+    },
+    {
+      "position": 75,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Zahnschmelz ist das härteste Gewebe des menschlichen Körpers.\n(II) Säurehaltige Getränke können ihn jedoch allmählich angreifen.\n(III) Gute Weine werden in Frankreich und Italien hergestellt.\n(IV) Nach dem Verzehr säurehaltiger Speisen sollte man mit dem Zähneputzen etwas warten.\n(V) Fluoridhaltige Zahnpasta kann den Schmelz zusätzlich stärken.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Paragraf diş minesini anlatır; üçüncü cümle şaraptan bahseder."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Asthma ist eine chronische Erkrankung der Atemwege.\n(II) Typische Beschwerden sind pfeifende Atmung und Husten, besonders nachts.\n(III) Die Fußballweltmeisterschaft findet alle vier Jahre statt.\n(IV) Auslöser können Allergene, kalte Luft oder körperliche Anstrengung sein.\n(V) Mit Medikamenten lassen sich die Beschwerden meist gut kontrollieren.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Paragraf astımı anlatır; üçüncü cümle dünya kupasına geçer."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Die Wirkung eines Impfstoffs beruht darauf, dass das Immunsystem den Erreger kennenlernt.\n(II) Dadurch kann es bei einer späteren Infektion schneller reagieren.\n(III) Die Briefmarkensammlung des Museums wurde erweitert.\n(IV) Manche Impfungen müssen nach einigen Jahren aufgefrischt werden.\n(V) Ein Impfpass hilft dabei, den Überblick zu behalten.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Paragraf aşıların etkisini anlatır; üçüncü cümle pul koleksiyonundan bahseder."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Beim Gesundheitscheck werden unter anderem Blutdruck und Cholesterin gemessen.\n(II) Auffällige Werte können frühzeitig auf Risiken hinweisen.\n(III) Das Wetter in den Alpen ändert sich im Frühling oft schnell.\n(IV) Der Arzt bespricht anschließend mögliche Maßnahmen mit dem Patienten.\n(V) Häufig genügen schon kleine Veränderungen im Alltag.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Paragraf sağlık taramasını anlatır; üçüncü cümle Alp'lerdeki havaya geçer."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Schwangere sollten auf eine ausreichende Versorgung mit Folsäure achten.\n(II) Der Nährstoff beugt Fehlbildungen beim ungeborenen Kind vor.\n(III) Viele Sportvereine bieten Kurse für Anfänger an.\n(IV) Auch Eisen und Jod sind in dieser Zeit besonders wichtig.\n(V) Regelmäßige Vorsorgetermine begleiten die Schwangerschaft.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Paragraf hamilelikte beslenmeyi anlatır; üçüncü cümle spor kulüplerine geçer."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Eine Tetanusimpfung sollte etwa alle zehn Jahre aufgefrischt werden.\n(II) Der Erreger gelangt über Verletzungen in den Körper.\n(III) Die Kaffeepreise sind im letzten Jahr deutlich gestiegen.\n(IV) Schon kleine Wunden im Garten können eine Eintrittspforte sein.\n(V) Der Impfstatus sollte daher regelmäßig überprüft werden.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Paragraf tetanos aşısını anlatır; üçüncü cümle kahve fiyatlarına geçer."
+    }
+  ]
+}
