@@ -7,6 +7,7 @@ import { LEXO_LEXA_LANDING, LEXO_LEXA_STORY, LEXO_LEXA_TRAILER_ID } from '@/lib/
 import { Reveal } from './Reveal';
 import { WorldBackdrop } from './WorldBackdrop';
 import { StoryGlobe } from './StoryGlobe';
+import { SpaceBackdrop } from './SpaceBackdrop';
 
 /**
  * "Lexo & Lexa ile tanış" — hikâyelerin dünyası (16 Aralık 2026): küre üzerinde işaretli hikâyeler,
@@ -28,6 +29,7 @@ export function LexoLexa() {
   return (
     <section id="lexo-lexa" className="relative overflow-hidden py-24" style={{ background: 'linear-gradient(160deg, #0B1E46 0%, #081A3D 100%)' }}>
       <WorldBackdrop className="pointer-events-none absolute inset-0" opacity={0.1} />
+      <SpaceBackdrop />
       <div className="relative mx-auto max-w-6xl px-5">
         <Reveal className="mx-auto max-w-2xl text-center">
           <span className="inline-block rounded-full border border-sky-400/40 bg-sky-400/10 px-3 py-1 text-[11px] font-bold tracking-wider text-sky-300">{s.kicker}</span>

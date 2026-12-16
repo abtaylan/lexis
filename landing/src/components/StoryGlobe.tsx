@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import { X } from 'lucide-react';
+import { X, BookOpen, Gamepad2 } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
 import { APP_URL } from '@/lib/config';
 import { LEXO_LEXA_LANDING, LEXO_LEXA_STORY, LEXO_LEXA_YOUTUBE_URL } from '@/lib/lexoLexaStrings';
@@ -442,15 +442,15 @@ export function StoryGlobe() {
                   </div>
                 ))}
               </div>
-              <div className="mt-5 flex flex-wrap gap-2.5">
-                <a href={`${APP_URL}/digital-book`} className="inline-flex items-center rounded-xl px-5 py-2.5 text-sm font-semibold text-white transition hover:brightness-110" style={{ background: st.c }}>
-                  {(CTA_TEXT[locale] ?? CTA_TEXT.en).book} →
+              <div className="mt-6 grid grid-cols-1 gap-2.5 sm:grid-cols-3">
+                <a href={`${APP_URL}/digital-book`} className="flex min-h-[52px] items-center justify-center gap-2 rounded-xl px-3 py-2 text-center text-[13px] leading-tight font-semibold text-white transition hover:brightness-110" style={{ background: st.c }}>
+                  <BookOpen size={18} className="shrink-0" aria-hidden /> <span>{(CTA_TEXT[locale] ?? CTA_TEXT.en).book}</span>
                 </a>
-                <a href={`${APP_URL}/lexo-games`} className="inline-flex items-center rounded-xl border border-white/25 bg-white/10 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-white/20">
-                  {(CTA_TEXT[locale] ?? CTA_TEXT.en).games} →
+                <a href={`${APP_URL}/lexo-games`} className="flex min-h-[52px] items-center justify-center gap-2 rounded-xl py-2 text-center text-[13px] leading-tight bg-[#7B5CFA] px-3 text-sm font-semibold text-white transition hover:brightness-110">
+                  <Gamepad2 size={19} className="shrink-0" aria-hidden /> <span>{(CTA_TEXT[locale] ?? CTA_TEXT.en).games}</span>
                 </a>
-                <a href={LEXO_LEXA_YOUTUBE_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center rounded-xl border border-white/25 px-5 py-2.5 text-sm font-semibold text-white/80 transition hover:bg-white/10">
-                  {s.channel} →
+                <a href={LEXO_LEXA_YOUTUBE_URL} target="_blank" rel="noopener noreferrer" className="flex min-h-[52px] items-center justify-center gap-2 rounded-xl py-2 text-center text-[13px] leading-tight bg-[#E5112B] px-3 text-sm font-semibold text-white transition hover:brightness-110">
+                  <svg className="shrink-0" width="22" height="16" viewBox="0 0 22 16" aria-hidden><rect width="22" height="16" rx="4.5" fill="#fff" /><path d="M9 4.6v6.8L15 8z" fill="#E5112B" /></svg> <span>{s.channel}</span>
                 </a>
               </div>
             </div>
