@@ -14,8 +14,8 @@ Metin yazmadan önce ilgili sezonun maddeleri web'den kontrol edilir; sonuç ve 
 | 8 | S92E4 | Yıldız gözlemi ve rasat | DOĞRULANDI | Rasathane Bağdat'ta yaklaşık 828; usturlap; yalnız aletler anlatıldı |
 | 9 | S92E5 | "Kitap tartısı altın" rivayeti | RİVAYET | metinde açıkça "a story people tell" |
 | 10 | S92E7 | Harita çizenler (Me'mun dönemi dünya haritası) | DOĞRULANDI | Memun'un dünya haritası günümüze ulaşmadı; "people say" ile anlatıldı |
-| 11 | S93E2–3 | Nizamülmülk ve Nizamiye Medreseleri, burs ve vakıf | bekliyor | adı geçen kurucu; konuşmaz; siyaset/suikast yok |
-| 12 | S93E5 | Gazâlî'nin "Hakikat nedir?" sorusu | bekliyor | yalnız ses; mezhep tartışması yok |
+| 11 | S93E2–3 | Nizamülmülk ve Nizamiye Medreseleri, burs ve vakıf | DOĞRULANDI | Bağdat Nizamiyesi 1065'te kuruldu, 1067'de açıldı; vakıf geliri ve öğrenci/hoca ödenekleri (Wikipedia, Cambridge BSOAS, encyclopedia.com; 16 Ara 2026); metinde yıl yok, "people say" |
+| 12 | S93E5 | Gazâlî'nin "Hakikat nedir?" sorusu | DOĞRULANDI | Gazâlî 1091'de Nizamiye hocası olarak atandı (Stanford Encyclopedia, Britannica benzeri kaynaklar; 16 Ara 2026); kesinlik/şüphe konusu genel, mezhep tartışması yok, yalnız ses |
 | 13 | S94E2–3 | Halil b. Ahmed, Kitâbü'l-Ayn | bekliyor | ilk Arapça sözlüklerden biri; ses harfleri sırasına göre; yalnız kitap |
 | 14 | S94E4 | Sinbad hikâyeleri (Binbir Gece) | bekliyor | kurgu olduğu belirtilir; Basra ile bağı "people say" |
 | 15 | S94E7 | İnci avcıları (Basra Körfezi) | bekliyor | dalış güvenliği tek cümle; tehlike anlatımı yok |

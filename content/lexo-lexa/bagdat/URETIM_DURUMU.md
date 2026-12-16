@@ -25,3 +25,4 @@
 - Taramada `beard/sakal/walked/yürü`: sonuç temiz.
 
 - S92 (Beytülhikme, A2+): EN 2990 kelime, build_book 0 uyarı; TR build_tr + tr_check TAMAM; figürsüz tarama temiz (sadece kurgusal kişiler). Ses/kapak/kart/sticker/DB sonra.
+- S93 (Nizamiye Medresesi, B1): EN 4312 kelime, build_book 0 uyarı; TR build_tr + tr_check TAMAM; figürsüz tarama temiz. Adlar: Ziad, Dalia, Ustaz Munir (yalnız ses), Ammo Jabir, Tamim, Basim (Samir/Omar/Hassan önceki hikâyelerde kullanıldığı için değiştirildi). Gazâlî yalnız hocanın sesinde, 'people say' ile anıldı; Nizamülmülk hiç konuşmaz, siyaset/suikast yok.
