@@ -3,7 +3,9 @@
 import { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { AxiosError } from 'axios';
-import { User, Save, CheckCircle, Lock, Mail, AtSign, Eye, EyeOff, Globe, GraduationCap, Plus, Ban, Trash2, RotateCcw, Gift, Copy, Check } from 'lucide-react';
+import { User, Save, CheckCircle, Lock, Mail, AtSign, Eye, EyeOff, Globe, GraduationCap, Plus, Ban, Trash2, RotateCcw, Gift, Copy, Check, Target, UserRound } from 'lucide-react';
+import { Mascot } from '@/components/Mascot';
+import { GameStyles } from '@/components/lexo/GameStyles';
 import { authApi, languagesApi, userLanguagesApi, socialApi, referralsApi } from '@/lib/api';
 import { useAuth } from '@/store/auth';
 import { useLocale, LOCALE_META, type Locale } from '@/lib/i18n';
@@ -587,164 +589,270 @@ export default function ProfilePage() {
 
   if (loading) return <div className="p-6 text-sm text-gray-400">{t('loading')}</div>;
 
-  const inputCls = "w-full border border-gray-200 rounded-xl px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition";
-  const selectCls = "w-full border border-gray-200 rounded-xl px-3 py-2 text-sm text-gray-800 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition bg-white";
+  const inputCls = "w-full h-11 border border-gray-200 dark:border-slate-700 bg-gray-50/70 dark:bg-slate-800 text-gray-900 dark:text-slate-100 rounded-xl px-3.5 text-sm placeholder:text-gray-400 focus:outline-none focus:bg-white dark:focus:bg-slate-800 focus:ring-2 focus:ring-[#378ADD] focus:border-transparent transition";
+  const selectCls = inputCls + " appearance-auto";
+  const cardCls = "rounded-2xl border border-gray-100 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm p-5 md:p-6";
+  const titleCls = "flex items-center gap-2 text-sm font-bold text-gray-800 dark:text-slate-100";
+  const iconBox = (c: string) => `w-8 h-8 rounded-lg flex items-center justify-center ${c}`;
+  const labelCls = "flex items-center gap-1.5 text-xs font-semibold text-gray-600 dark:text-slate-400 mb-1.5";
+  const shownName = displayName.trim() || user?.display_name || user?.username || '';
+  const initial = (shownName || user?.email || '?').charAt(0).toUpperCase();
 
   return (
-    <div className="p-6 max-w-lg space-y-6">
-      <div className="flex items-center gap-3">
-        <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center">
-          <User className="w-5 h-5 text-blue-600" />
-        </div>
-        <div>
-          <h1 className="text-2xl font-bold text-gray-900">{t('profile')}</h1>
-          <p className="text-sm text-gray-400">{user?.email}</p>
+    <div className="mx-auto w-full max-w-6xl p-4 md:p-6 space-y-6 pb-10">
+      <GameStyles />
+
+      {/* Kimlik şeridi (16 Aralık 2026 yeniden tasarım) */}
+      <div className="relative overflow-hidden rounded-3xl p-5 md:p-7 text-white shadow-md" style={{ background: 'linear-gradient(120deg,#378ADD 0%,#6D5BD0 60%,#8B5CF6 100%)' }}>
+        <div className="flex flex-wrap items-center gap-4 md:gap-5">
+          <div className="w-16 h-16 md:w-20 md:h-20 shrink-0 rounded-full bg-white/20 ring-4 ring-white/40 flex items-center justify-center text-3xl md:text-4xl font-extrabold">{initial}</div>
+          <div className="min-w-0 flex-1">
+            <h1 className="text-2xl md:text-3xl font-extrabold leading-tight truncate">{shownName || t('profile')}</h1>
+            <p className="text-sm text-white/85 truncate">{user?.username ? `@${user.username} · ` : ''}{user?.email}</p>
+            <div className="mt-2.5 flex flex-wrap gap-2">
+              <span className="rounded-full bg-white/20 px-3 py-1 text-xs font-semibold capitalize">{t('roleLabel')}: {user?.role ?? '—'}</span>
+              <span className="rounded-full bg-white/20 px-3 py-1 text-xs font-semibold">{t('memberSinceLabel')}: {user?.created_at ? new Date(user.created_at).toLocaleDateString(locale) : '—'}</span>
+            </div>
+          </div>
+          <div className="hidden md:flex -space-x-3 shrink-0">
+            <Mascot who="lexo" pose="merhaba" size={80} className="lx-float" />
+            <Mascot who="lexa" pose="mutlu" size={80} className="lx-float" />
+          </div>
         </div>
       </div>
 
-      <form onSubmit={handleSave} className="bg-white rounded-2xl border border-gray-100 shadow-sm p-6 space-y-5">
-        {/* Görünen ad */}
-        <div>
-          <label className="block text-xs font-medium text-gray-600 mb-1">{t('displayNameLabel')}</label>
-          <input type="text" value={displayName} onChange={(e) => setDisplayName(e.target.value)} placeholder="Ahmet Yılmaz" maxLength={60} className={inputCls} />
-        </div>
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 items-start">
+        {/* Sol: düzenleme formu + rozetler */}
+        <div className="lg:col-span-2 space-y-6">
+          <form onSubmit={handleSave} className={`${cardCls} space-y-6`}>
+            <h2 className={titleCls}><span className={iconBox('bg-blue-50 text-blue-600 dark:bg-blue-500/15 dark:text-blue-300')}><UserRound className="w-4 h-4" /></span>{t('accountInfoTitle')}</h2>
 
-        {/* Kullanıcı adı — düzenlenebilir */}
-        <div>
-          <label className="flex items-center gap-1.5 text-xs font-medium text-gray-600 mb-1"><AtSign className="w-3 h-3" />{t('usernameLabel')}</label>
-          <input type="text" value={username} onChange={(e) => setUsername(e.target.value)} placeholder="kullaniciadi" maxLength={50} className={inputCls} />
-        </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label className={labelCls}><User className="w-3.5 h-3.5" />{t('displayNameLabel')}</label>
+                <input type="text" value={displayName} onChange={(e) => setDisplayName(e.target.value)} placeholder="Ahmet Yılmaz" maxLength={60} className={inputCls} />
+              </div>
+              <div>
+                <label className={labelCls}><AtSign className="w-3.5 h-3.5" />{t('usernameLabel')}</label>
+                <input type="text" value={username} onChange={(e) => setUsername(e.target.value)} placeholder="kullaniciadi" maxLength={50} className={inputCls} />
+              </div>
+              <div>
+                <label className={labelCls}><Mail className="w-3.5 h-3.5" />{t('emailLabel')}</label>
+                <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="ornek@email.com" className={inputCls} />
+                <p className="text-[11px] text-gray-400 dark:text-slate-500 mt-1">{t('emailChangeHint')}</p>
+              </div>
+              <div>
+                <label className={labelCls}><Lock className="w-3.5 h-3.5" />{t('newPasswordLabel')}</label>
+                <div className="relative">
+                  <input type={showPw ? 'text' : 'password'} value={password} onChange={(e) => setPassword(e.target.value)} placeholder={t('newPasswordPlaceholder')} className={`${inputCls} pr-10`} />
+                  <button type="button" onClick={() => setShowPw((v) => !v)} className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600 dark:hover:text-slate-300">
+                    {showPw ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+                  </button>
+                </div>
+              </div>
+            </div>
 
-        {/* E-posta — düzenlenebilir */}
-        <div>
-          <label className="flex items-center gap-1.5 text-xs font-medium text-gray-600 mb-1"><Mail className="w-3 h-3" />{t('emailLabel')}</label>
-          <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="ornek@email.com" className={inputCls} />
-          <p className="text-xs text-gray-400 mt-1">{t('emailChangeHint')}</p>
-        </div>
+            {/* Dil tercihleri — arayüz dili (native_lang) + öğrenme dili (learning_lang) */}
+            <div className="border-t border-gray-100 dark:border-slate-800 pt-5">
+              <h3 className={`${titleCls} mb-3`}><span className={iconBox('bg-violet-50 text-violet-600 dark:bg-violet-500/15 dark:text-violet-300')}><Globe className="w-4 h-4" /></span>{t('interfaceLanguageLabel')}</h3>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label className={labelCls}><Globe className="w-3.5 h-3.5" />{t('nativeLangSelectLabel')}</label>
+                  <select value={nativeLang} onChange={(e) => setNativeLang(e.target.value)} className={selectCls}>
+                    {/* Mevcut değer listede kalsın (ör. daha önce ja/pt seçmiş kullanıcı için) */}
+                    {languages.filter((l) => UI_SUPPORTED_CODES.has(l.code) || l.code === nativeLang).map((l) => (
+                      <option key={l.code} value={l.code}>{l.flag_emoji} {l.name_native}</option>
+                    ))}
+                  </select>
+                </div>
+                <div>
+                  <label className={labelCls}><GraduationCap className="w-3.5 h-3.5" />{t('learningLangSelectLabel')}</label>
+                  <select value={learningLang} onChange={(e) => setLearningLang(e.target.value)} className={selectCls}>
+                    {languages.map((l) => (
+                      <option key={l.code} value={l.code}>{l.flag_emoji} {l.name_native}</option>
+                    ))}
+                  </select>
+                </div>
+              </div>
+              {langError && <p className="text-xs text-red-600 mt-2">{langError}</p>}
+            </div>
 
-        {/* Şifre — yeni şifre */}
-        <div>
-          <label className="flex items-center gap-1.5 text-xs font-medium text-gray-600 mb-1"><Lock className="w-3 h-3" />{t('newPasswordLabel')}</label>
-          <div className="relative">
-            <input type={showPw ? 'text' : 'password'} value={password} onChange={(e) => setPassword(e.target.value)} placeholder={t('newPasswordPlaceholder')} className={inputCls} />
-            <button type="button" onClick={() => setShowPw((v) => !v)} className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600">
-              {showPw ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+            {/* Günlük hedef */}
+            <div className="border-t border-gray-100 dark:border-slate-800 pt-5">
+              <h3 className={`${titleCls} mb-3`}><span className={iconBox('bg-amber-50 text-amber-600 dark:bg-amber-500/15 dark:text-amber-300')}><Target className="w-4 h-4" /></span>{t('dailyGoalLabel')}</h3>
+              <div className="flex items-center gap-4">
+                <span className="text-xs text-gray-400 w-4 text-right">1</span>
+                <input type="range" min={1} max={50} value={dailyGoal} onChange={(e) => setDailyGoal(Number(e.target.value))} className="flex-1 h-2 accent-[#378ADD]" />
+                <span className="text-xs text-gray-400 w-5">50</span>
+                <span className="w-16 text-center text-xl font-extrabold text-white rounded-xl py-1.5" style={{ background: 'linear-gradient(135deg,#378ADD,#6D5BD0)' }}>{dailyGoal}</span>
+              </div>
+            </div>
+
+            {error && <p className="text-sm text-red-600 bg-red-50 dark:bg-red-500/10 rounded-xl px-3 py-2">{error}</p>}
+
+            <button type="submit" disabled={saving} className="w-full h-12 flex items-center justify-center gap-2 disabled:opacity-50 text-white rounded-xl text-sm font-bold shadow-sm hover:brightness-110 transition" style={{ background: 'linear-gradient(120deg,#378ADD,#6D5BD0)' }}>
+              {saved ? <><CheckCircle className="w-4 h-4" /> {t('savedLabel')}</> : <><Save className="w-4 h-4" />{saving ? t('savingBtn') : t('saveBtn')}</>}
             </button>
-          </div>
+          </form>
+
+          <BadgeShowcase />
         </div>
 
-        {/* Dil tercihleri — arayüz dili (native_lang) + öğrenme dili (learning_lang) */}
-        <div>
-          <label className="block text-xs font-medium text-gray-600 mb-2">{t('interfaceLanguageLabel')}</label>
-          <div className="grid grid-cols-2 gap-3">
-            <div>
-              <label className="flex items-center gap-1.5 text-xs font-medium text-gray-500 mb-1">
-                <Globe className="w-3 h-3" /> {t('nativeLangSelectLabel')}
-              </label>
-              <select value={nativeLang} onChange={(e) => setNativeLang(e.target.value)} className={selectCls}>
-                {/* Mevcut değer listede kalsın (ör. daha önce ja/pt seçmiş kullanıcı için) */}
-                {languages.filter((l) => UI_SUPPORTED_CODES.has(l.code) || l.code === nativeLang).map((l) => (
-                  <option key={l.code} value={l.code}>{l.flag_emoji} {l.name_native}</option>
-                ))}
-              </select>
+        {/* Sağ: diller, davet, engellenenler */}
+        <div className="space-y-6">
+          {/* Dillerim — birden fazla öğrenme dili yönetimi (Kullanıcı Madde 2) */}
+          <div className={`${cardCls} space-y-4`}>
+            <div className="flex items-center justify-between gap-2">
+              <h2 className={titleCls}><span className={iconBox('bg-emerald-50 text-emerald-600 dark:bg-emerald-500/15 dark:text-emerald-300')}><GraduationCap className="w-4 h-4" /></span>{t('myLanguagesTitle')}</h2>
+              <button
+                type="button"
+                onClick={() => { setAddLangCode(''); setLangActionError(''); setShowAddLangModal(true); }}
+                className="text-xs font-semibold text-[#378ADD] hover:text-[#2d73c4] flex items-center gap-1 rounded-full bg-blue-50 dark:bg-blue-500/10 px-3 py-1.5"
+              >
+                <Plus className="w-3.5 h-3.5" /> {t('addLanguageBtn')}
+              </button>
             </div>
-            <div>
-              <label className="flex items-center gap-1.5 text-xs font-medium text-gray-500 mb-1">
-                <GraduationCap className="w-3 h-3" /> {t('learningLangSelectLabel')}
-              </label>
-              <select value={learningLang} onChange={(e) => setLearningLang(e.target.value)} className={selectCls}>
-                {languages.map((l) => (
-                  <option key={l.code} value={l.code}>{l.flag_emoji} {l.name_native}</option>
-                ))}
-              </select>
-            </div>
+
+            {langsLoading ? (
+              <p className="text-sm text-gray-400">{t('loading')}</p>
+            ) : (
+              <ul className="space-y-2">
+                {userLangs.map((lang) => {
+                  const meta = languages.find((l) => l.code === lang.learning_lang);
+                  return (
+                    <li key={lang.id} className={`rounded-xl border px-3 py-2.5 ${lang.is_active ? 'border-emerald-200 bg-emerald-50/60 dark:border-emerald-500/30 dark:bg-emerald-500/10' : 'border-gray-100 dark:border-slate-800'}`}>
+                      <div className="flex items-center justify-between gap-2">
+                        <div className="flex items-center gap-2 text-sm font-medium text-gray-800 dark:text-slate-200 min-w-0">
+                          <span className="text-lg leading-none">{meta?.flag_emoji}</span>
+                          <span className="truncate">{meta?.name_native ?? lang.learning_lang}</span>
+                          {lang.is_active && (
+                            <span className="text-[10px] font-bold text-emerald-700 bg-emerald-100 dark:bg-emerald-500/20 dark:text-emerald-300 rounded-full px-2 py-0.5">{t('activeBadgeLabel')}</span>
+                          )}
+                        </div>
+                        <div className="flex items-center gap-3 shrink-0">
+                          {!lang.is_active && (
+                            <button type="button" disabled={langActionLoading} onClick={() => handleSetActiveLang(lang.learning_lang)} className="text-xs font-semibold text-[#378ADD] hover:text-[#2d73c4] disabled:opacity-50">{t('setActiveBtn')}</button>
+                          )}
+                          <button type="button" disabled={langActionLoading} onClick={() => handleRemoveLang(lang)} className="text-xs font-semibold text-red-500 hover:text-red-600 disabled:opacity-50">{t('removeLanguageBtn')}</button>
+                        </div>
+                      </div>
+                    </li>
+                  );
+                })}
+              </ul>
+            )}
+
+            {langActionError && <p className="text-xs text-red-600">{langActionError}</p>}
           </div>
-          {langError && <p className="text-xs text-red-600 mt-2">{langError}</p>}
-        </div>
 
-        {/* Günlük hedef */}
-        <div>
-          <label className="block text-xs font-medium text-gray-600 mb-1">{t('dailyGoalLabel')}</label>
-          <div className="flex items-center gap-3">
-            <input type="range" min={1} max={50} value={dailyGoal} onChange={(e) => setDailyGoal(Number(e.target.value))} className="flex-1 accent-blue-600" />
-            <span className="w-12 text-center text-sm font-semibold text-blue-600 bg-blue-50 rounded-lg py-1">{dailyGoal}</span>
-          </div>
-        </div>
+          {/* Referans/Davet Programı — V2 öncelik #8, 12 Eylül 2026 */}
+          <div className="rounded-2xl p-5 md:p-6 text-white shadow-sm space-y-4" style={{ background: 'linear-gradient(135deg,#7B5CD6,#534AB7)' }}>
+            <h2 className="flex items-center gap-2 text-sm font-bold"><span className="w-8 h-8 rounded-lg bg-white/20 flex items-center justify-center"><Gift className="w-4 h-4" /></span>{rt.title}</h2>
+            <p className="text-xs text-white/85 leading-relaxed">{rt.desc}</p>
 
-        {error && <p className="text-sm text-red-600 bg-red-50 rounded-xl px-3 py-2">{error}</p>}
-
-        <button type="submit" disabled={saving} className="w-full flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700 disabled:opacity-50 text-white rounded-xl py-2.5 text-sm font-medium transition-colors">
-          {saved ? <><CheckCircle className="w-4 h-4" /> {t('savedLabel')}</> : <><Save className="w-4 h-4" />{saving ? t('savingBtn') : t('saveBtn')}</>}
-        </button>
-      </form>
-
-      {/* Dillerim — birden fazla öğrenme dili yönetimi (Kullanıcı Madde 2) */}
-      <div className="bg-white rounded-2xl border border-gray-100 shadow-sm p-6 space-y-4">
-        <div className="flex items-center justify-between">
-          <h2 className="text-sm font-semibold text-gray-700 flex items-center gap-1.5">
-            <GraduationCap className="w-4 h-4" /> {t('myLanguagesTitle')}
-          </h2>
-          <button
-            type="button"
-            onClick={() => { setAddLangCode(''); setLangActionError(''); setShowAddLangModal(true); }}
-            className="text-xs font-medium text-blue-600 hover:text-blue-700 flex items-center gap-1"
-          >
-            <Plus className="w-3.5 h-3.5" /> {t('addLanguageBtn')}
-          </button>
-        </div>
-
-        {langsLoading ? (
-          <p className="text-sm text-gray-400">{t('loading')}</p>
-        ) : (
-          <ul className="space-y-2">
-            {userLangs.map((lang) => {
-              const meta = languages.find((l) => l.code === lang.learning_lang);
-              return (
-                <li key={lang.id} className="flex items-center justify-between rounded-xl border border-gray-100 px-3 py-2">
-                  <div className="flex items-center gap-2 text-sm text-gray-700">
-                    <span>{meta?.flag_emoji}</span>
-                    <span>{meta?.name_native ?? lang.learning_lang}</span>
-                    {lang.is_active && (
-                      <span className="text-[10px] font-semibold text-green-700 bg-green-50 rounded-full px-2 py-0.5">
-                        {t('activeBadgeLabel')}
-                      </span>
-                    )}
-                  </div>
-                  <div className="flex items-center gap-3">
-                    {!lang.is_active && (
-                      <button
-                        type="button"
-                        disabled={langActionLoading}
-                        onClick={() => handleSetActiveLang(lang.learning_lang)}
-                        className="text-xs font-medium text-blue-600 hover:text-blue-700 disabled:opacity-50"
-                      >
-                        {t('setActiveBtn')}
-                      </button>
-                    )}
-                    <button
-                      type="button"
-                      disabled={langActionLoading}
-                      onClick={() => handleRemoveLang(lang)}
-                      className="text-xs font-medium text-red-500 hover:text-red-600 disabled:opacity-50"
-                    >
-                      {t('removeLanguageBtn')}
+            {referralsLoading ? (
+              <p className="text-sm text-white/70">{rt.loading}</p>
+            ) : referrals?.referral_code ? (
+              <>
+                <div>
+                  <label className="block text-[11px] font-semibold text-white/80 mb-1">{rt.yourCodeLabel}</label>
+                  <div className="flex items-center gap-2">
+                    <code className="flex-1 rounded-xl px-3 py-2 text-sm font-mono tracking-widest bg-white/15 border border-white/20 text-white text-center">{referrals.referral_code}</code>
+                    <button type="button" onClick={() => handleCopyReferral('code')} className="shrink-0 flex items-center gap-1.5 text-xs font-bold text-[#534AB7] bg-white hover:bg-white/90 rounded-xl px-3 py-2 transition-colors">
+                      {copiedField === 'code' ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
+                      {copiedField === 'code' ? rt.copiedLabel : rt.copyBtn}
                     </button>
                   </div>
-                </li>
-              );
-            })}
-          </ul>
-        )}
+                </div>
 
-        {langActionError && <p className="text-xs text-red-600">{langActionError}</p>}
+                <div>
+                  <label className="block text-[11px] font-semibold text-white/80 mb-1">{rt.linkLabel}</label>
+                  <div className="flex items-center gap-2">
+                    <input type="text" readOnly value={referralLink} onFocus={(e) => e.target.select()} className="min-w-0 flex-1 rounded-xl px-3 py-2 text-xs bg-white/15 border border-white/20 text-white/90 truncate" />
+                    <button type="button" onClick={() => handleCopyReferral('link')} className="shrink-0 flex items-center gap-1.5 text-xs font-bold text-[#534AB7] bg-white hover:bg-white/90 rounded-xl px-3 py-2 transition-colors">
+                      {copiedField === 'link' ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
+                      {copiedField === 'link' ? rt.copiedLabel : rt.copyBtn}
+                    </button>
+                  </div>
+                </div>
+
+                <div className="flex flex-wrap items-center gap-2 text-xs">
+                  <span className="rounded-full bg-white/20 px-3 py-1 font-semibold">{rt.invitedStatTpl(referrals.total_invited)}</span>
+                  <span className="rounded-full bg-emerald-400/30 px-3 py-1 font-semibold">{rt.rewardedStatTpl(referrals.total_rewarded)}</span>
+                </div>
+
+                {referrals.items.length === 0 ? (
+                  <div className="text-center py-1">
+                    <p className="text-sm text-white/85">{rt.listEmpty}</p>
+                    <p className="text-xs text-white/60 mt-1">{rt.listEmptySub}</p>
+                  </div>
+                ) : (
+                  <ul className="space-y-2">
+                    {referrals.items.map((item, idx) => {
+                      const name = item.display_name || item.username || rt.anonymousUser;
+                      return (
+                        <li key={`${item.created_at}-${idx}`} className="flex items-center justify-between rounded-xl bg-white/10 px-3 py-2">
+                          <div className="flex items-center gap-2.5 min-w-0">
+                            <div className="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center text-xs font-bold shrink-0">{name.charAt(0).toUpperCase()}</div>
+                            <div className="min-w-0">
+                              <p className="text-sm font-semibold truncate">{name}</p>
+                              {item.username && <p className="text-xs text-white/70 truncate">@{item.username}</p>}
+                            </div>
+                          </div>
+                          <span className={`text-[10px] font-bold rounded-full px-2 py-0.5 shrink-0 ${item.status === 'rewarded' ? 'bg-emerald-400/30 text-emerald-50' : 'bg-amber-300/30 text-amber-50'}`}>
+                            {item.status === 'rewarded' ? rt.rewardedStatus : rt.pendingStatus}
+                          </span>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                )}
+              </>
+            ) : null}
+          </div>
+
+          {/* Engellenenler — Madde 6, Faz 2 */}
+          <div className={`${cardCls} space-y-4`}>
+            <h2 className={titleCls}><span className={iconBox('bg-slate-100 text-slate-600 dark:bg-slate-700/50 dark:text-slate-300')}><Ban className="w-4 h-4" /></span>{bt.title}</h2>
+
+            {blockedLoading ? (
+              <p className="text-sm text-gray-400">{bt.loading}</p>
+            ) : blockedUsers.length === 0 ? (
+              <div className="text-center py-2">
+                <p className="text-sm text-gray-500 dark:text-slate-400">{bt.empty}</p>
+                <p className="text-xs text-gray-400 dark:text-slate-500 mt-1">{bt.emptySub}</p>
+              </div>
+            ) : (
+              <ul className="space-y-2">
+                {blockedUsers.map((card) => {
+                  const name = card.display_name || card.username || '?';
+                  return (
+                    <li key={card.id} className="flex items-center justify-between rounded-xl border border-gray-100 dark:border-slate-800 px-3 py-2">
+                      <div className="flex items-center gap-2.5 min-w-0">
+                        <div className="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-xs font-semibold text-gray-500 shrink-0">{name.charAt(0).toUpperCase()}</div>
+                        <div className="min-w-0">
+                          <p className="text-sm font-medium text-gray-700 dark:text-slate-200 truncate">{name}</p>
+                          {card.username && <p className="text-xs text-gray-400 truncate">@{card.username}</p>}
+                        </div>
+                      </div>
+                      <button type="button" disabled={unblockBusyId === card.id} onClick={() => handleUnblock(card)} className="text-xs font-semibold text-[#378ADD] hover:text-[#2d73c4] disabled:opacity-50 shrink-0">{bt.unblockBtn}</button>
+                    </li>
+                  );
+                })}
+              </ul>
+            )}
+
+            {blockedActionError && <p className="text-xs text-red-600">{blockedActionError}</p>}
+          </div>
+        </div>
       </div>
 
       {showAddLangModal && (
-        <div className="fixed inset-0 bg-black/40 flex items-center justify-center z-50 p-4" onClick={() => setShowAddLangModal(false)}>
-          <div className="bg-white rounded-2xl shadow-xl p-6 w-full max-w-sm space-y-4" onClick={(e) => e.stopPropagation()}>
-            <h3 className="text-sm font-semibold text-gray-800">{t('addLanguageModalTitle')}</h3>
+        <div className="fixed inset-0 bg-black/40 backdrop-blur-sm flex items-center justify-center z-50 p-4" onClick={() => setShowAddLangModal(false)}>
+          <div className="bg-white dark:bg-slate-900 rounded-2xl shadow-xl p-6 w-full max-w-sm space-y-4" onClick={(e) => e.stopPropagation()}>
+            <h3 className="text-sm font-bold text-gray-800 dark:text-slate-100">{t('addLanguageModalTitle')}</h3>
             <div>
-              <label className="block text-xs font-medium text-gray-600 mb-1">{t('selectLanguageLabel')}</label>
+              <label className={labelCls}>{t('selectLanguageLabel')}</label>
               <select value={addLangCode} onChange={(e) => setAddLangCode(e.target.value)} className={selectCls}>
                 <option value="">—</option>
                 {languages
@@ -756,198 +864,35 @@ export default function ProfilePage() {
             </div>
             {langActionError && <p className="text-xs text-red-600">{langActionError}</p>}
             <div className="flex gap-2 justify-end">
-              <button type="button" onClick={() => setShowAddLangModal(false)} className="text-xs font-medium text-gray-500 hover:text-gray-700 px-3 py-2">
-                {t('cancelBtn')}
-              </button>
-              <button
-                type="button"
-                disabled={!addLangCode || langActionLoading}
-                onClick={handleAddLang}
-                className="text-xs font-medium bg-blue-600 hover:bg-blue-700 disabled:opacity-50 text-white rounded-xl px-4 py-2"
-              >
-                {t('saveBtn')}
-              </button>
+              <button type="button" onClick={() => setShowAddLangModal(false)} className="text-xs font-semibold text-gray-500 hover:text-gray-700 dark:hover:text-slate-300 px-3 py-2">{t('cancelBtn')}</button>
+              <button type="button" disabled={!addLangCode || langActionLoading} onClick={handleAddLang} className="text-xs font-bold text-white disabled:opacity-50 rounded-xl px-5 py-2" style={{ background: 'linear-gradient(120deg,#378ADD,#6D5BD0)' }}>{t('saveBtn')}</button>
             </div>
           </div>
         </div>
       )}
 
-      {/* Engellenenler — Madde 6, Faz 2 */}
-      <div className="bg-white rounded-2xl border border-gray-100 shadow-sm p-6 space-y-4">
-        <h2 className="text-sm font-semibold text-gray-700 flex items-center gap-1.5">
-          <Ban className="w-4 h-4" /> {bt.title}
-        </h2>
-
-        {blockedLoading ? (
-          <p className="text-sm text-gray-400">{bt.loading}</p>
-        ) : blockedUsers.length === 0 ? (
-          <div className="text-center py-3">
-            <p className="text-sm text-gray-400">{bt.empty}</p>
-            <p className="text-xs text-gray-300 mt-1">{bt.emptySub}</p>
-          </div>
-        ) : (
-          <ul className="space-y-2">
-            {blockedUsers.map((card) => {
-              const name = card.display_name || card.username || '?';
-              return (
-                <li key={card.id} className="flex items-center justify-between rounded-xl border border-gray-100 px-3 py-2">
-                  <div className="flex items-center gap-2.5 min-w-0">
-                    <div className="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-xs font-semibold text-gray-500 shrink-0">
-                      {name.charAt(0).toUpperCase()}
-                    </div>
-                    <div className="min-w-0">
-                      <p className="text-sm font-medium text-gray-700 truncate">{name}</p>
-                      {card.username && <p className="text-xs text-gray-400 truncate">@{card.username}</p>}
-                    </div>
-                  </div>
-                  <button
-                    type="button"
-                    disabled={unblockBusyId === card.id}
-                    onClick={() => handleUnblock(card)}
-                    className="text-xs font-medium text-blue-600 hover:text-blue-700 disabled:opacity-50 shrink-0"
-                  >
-                    {bt.unblockBtn}
-                  </button>
-                </li>
-              );
-            })}
-          </ul>
-        )}
-
-        {blockedActionError && <p className="text-xs text-red-600">{blockedActionError}</p>}
-      </div>
-
-      <BadgeShowcase />
-
-      {/* Referans/Davet Programı — V2 öncelik #8, 12 Eylül 2026 */}
-      <div className="bg-white rounded-2xl border border-gray-100 shadow-sm p-6 space-y-4">
-        <h2 className="text-sm font-semibold text-gray-700 flex items-center gap-1.5">
-          <Gift className="w-4 h-4" /> {rt.title}
-        </h2>
-        <p className="text-xs text-gray-400">{rt.desc}</p>
-
-        {referralsLoading ? (
-          <p className="text-sm text-gray-400">{rt.loading}</p>
-        ) : referrals?.referral_code ? (
-          <>
-            <div>
-              <label className="block text-xs font-medium text-gray-600 mb-1">{rt.yourCodeLabel}</label>
-              <div className="flex items-center gap-2">
-                <code className="flex-1 border border-gray-200 rounded-xl px-3 py-2 text-sm font-mono tracking-widest text-gray-800 bg-gray-50">
-                  {referrals.referral_code}
-                </code>
-                <button
-                  type="button"
-                  onClick={() => handleCopyReferral('code')}
-                  className="shrink-0 flex items-center gap-1.5 text-xs font-medium text-blue-600 hover:text-blue-700 border border-blue-100 hover:border-blue-200 rounded-xl px-3 py-2 transition-colors"
-                >
-                  {copiedField === 'code' ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
-                  {copiedField === 'code' ? rt.copiedLabel : rt.copyBtn}
-                </button>
-              </div>
-            </div>
-
-            <div>
-              <label className="block text-xs font-medium text-gray-600 mb-1">{rt.linkLabel}</label>
-              <div className="flex items-center gap-2">
-                <input
-                  type="text"
-                  readOnly
-                  value={referralLink}
-                  onFocus={(e) => e.target.select()}
-                  className="flex-1 border border-gray-200 rounded-xl px-3 py-2 text-xs text-gray-500 bg-gray-50 truncate"
-                />
-                <button
-                  type="button"
-                  onClick={() => handleCopyReferral('link')}
-                  className="shrink-0 flex items-center gap-1.5 text-xs font-medium text-blue-600 hover:text-blue-700 border border-blue-100 hover:border-blue-200 rounded-xl px-3 py-2 transition-colors"
-                >
-                  {copiedField === 'link' ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
-                  {copiedField === 'link' ? rt.copiedLabel : rt.copyBtn}
-                </button>
-              </div>
-            </div>
-
-            <div className="flex items-center gap-4 text-xs text-gray-500">
-              <span className="font-medium text-gray-700">{rt.invitedStatTpl(referrals.total_invited)}</span>
-              <span className="font-medium text-emerald-600">{rt.rewardedStatTpl(referrals.total_rewarded)}</span>
-            </div>
-
-            {referrals.items.length === 0 ? (
-              <div className="text-center py-3">
-                <p className="text-sm text-gray-400">{rt.listEmpty}</p>
-                <p className="text-xs text-gray-300 mt-1">{rt.listEmptySub}</p>
-              </div>
-            ) : (
-              <ul className="space-y-2">
-                {referrals.items.map((item, idx) => {
-                  const name = item.display_name || item.username || rt.anonymousUser;
-                  return (
-                    <li key={`${item.created_at}-${idx}`} className="flex items-center justify-between rounded-xl border border-gray-100 px-3 py-2">
-                      <div className="flex items-center gap-2.5 min-w-0">
-                        <div className="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-xs font-semibold text-gray-500 shrink-0">
-                          {name.charAt(0).toUpperCase()}
-                        </div>
-                        <div className="min-w-0">
-                          <p className="text-sm font-medium text-gray-700 truncate">{name}</p>
-                          {item.username && <p className="text-xs text-gray-400 truncate">@{item.username}</p>}
-                        </div>
-                      </div>
-                      <span
-                        className={`text-[10px] font-semibold rounded-full px-2 py-0.5 shrink-0 ${
-                          item.status === 'rewarded'
-                            ? 'text-emerald-700 bg-emerald-50'
-                            : 'text-amber-700 bg-amber-50'
-                        }`}
-                      >
-                        {item.status === 'rewarded' ? rt.rewardedStatus : rt.pendingStatus}
-                      </span>
-                    </li>
-                  );
-                })}
-              </ul>
-            )}
-          </>
-        ) : null}
-      </div>
-
-      <div className="bg-gray-50 rounded-2xl border border-gray-100 p-5 space-y-3">
-        <h2 className="text-xs font-semibold text-gray-500 uppercase tracking-wide">{t('accountInfoTitle')}</h2>
-        <div className="grid grid-cols-2 gap-3 text-sm">
-          <div><p className="text-gray-400 text-xs">{t('roleLabel')}</p><p className="font-medium text-gray-700 capitalize">{user?.role ?? '—'}</p></div>
-          <div><p className="text-gray-400 text-xs">{t('memberSinceLabel')}</p><p className="font-medium text-gray-700">{user?.created_at ? new Date(user.created_at).toLocaleDateString(locale) : '—'}</p></div>
+      {/* Tehlikeli işlemler: ilerleme sıfırlama + hesap silme */}
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div className="bg-amber-50 dark:bg-amber-500/10 rounded-2xl border border-amber-100 dark:border-amber-500/20 p-5 space-y-3">
+          <h2 className="text-xs font-bold text-amber-600 dark:text-amber-300 uppercase tracking-wide">{rpt.title}</h2>
+          <p className="text-sm text-amber-700 dark:text-amber-200/90">{rpt.desc}</p>
+          {resetProgressError && <p className="text-xs text-red-600">{resetProgressError}</p>}
+          {resetProgressDone && <p className="text-xs text-amber-700 dark:text-amber-200">{rpt.success}</p>}
+          <button type="button" disabled={resettingProgress} onClick={handleResetProgress} className="inline-flex items-center gap-1.5 text-sm font-semibold text-white bg-amber-600 hover:bg-amber-700 disabled:opacity-50 rounded-xl px-4 py-2">
+            <RotateCcw className="w-4 h-4" />
+            {rpt.button}
+          </button>
         </div>
-      </div>
 
-      <div className="bg-amber-50 rounded-2xl border border-amber-100 p-5 space-y-3">
-        <h2 className="text-xs font-semibold text-amber-600 uppercase tracking-wide">{rpt.title}</h2>
-        <p className="text-sm text-amber-700">{rpt.desc}</p>
-        {resetProgressError && <p className="text-xs text-red-600">{resetProgressError}</p>}
-        {resetProgressDone && <p className="text-xs text-amber-700">{rpt.success}</p>}
-        <button
-          type="button"
-          disabled={resettingProgress}
-          onClick={handleResetProgress}
-          className="inline-flex items-center gap-1.5 text-sm font-medium text-white bg-amber-600 hover:bg-amber-700 disabled:opacity-50 rounded-xl px-4 py-2"
-        >
-          <RotateCcw className="w-4 h-4" />
-          {rpt.button}
-        </button>
-      </div>
-
-      <div className="bg-red-50 rounded-2xl border border-red-100 p-5 space-y-3">
-        <h2 className="text-xs font-semibold text-red-500 uppercase tracking-wide">{dt.title}</h2>
-        <p className="text-sm text-red-700">{dt.desc}</p>
-        {deleteAccountError && <p className="text-xs text-red-600">{deleteAccountError}</p>}
-        <button
-          type="button"
-          disabled={deletingAccount}
-          onClick={handleDeleteAccount}
-          className="inline-flex items-center gap-1.5 text-sm font-medium text-white bg-red-600 hover:bg-red-700 disabled:opacity-50 rounded-xl px-4 py-2"
-        >
-          <Trash2 className="w-4 h-4" />
-          {dt.button}
-        </button>
+        <div className="bg-red-50 dark:bg-red-500/10 rounded-2xl border border-red-100 dark:border-red-500/20 p-5 space-y-3">
+          <h2 className="text-xs font-bold text-red-500 dark:text-red-300 uppercase tracking-wide">{dt.title}</h2>
+          <p className="text-sm text-red-700 dark:text-red-200/90">{dt.desc}</p>
+          {deleteAccountError && <p className="text-xs text-red-600">{deleteAccountError}</p>}
+          <button type="button" disabled={deletingAccount} onClick={handleDeleteAccount} className="inline-flex items-center gap-1.5 text-sm font-semibold text-white bg-red-600 hover:bg-red-700 disabled:opacity-50 rounded-xl px-4 py-2">
+            <Trash2 className="w-4 h-4" />
+            {dt.button}
+          </button>
+        </div>
       </div>
     </div>
   );
