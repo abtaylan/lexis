@@ -3,7 +3,7 @@ import type { ScrollView } from 'react-native';
 import { Alert, Pressable, StyleSheet, Text, View } from 'react-native';
 import { router, useFocusEffect } from 'expo-router';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
-import { BookOpen, Plus, Clock, Play, Zap, Layers, BarChart3, Users, GraduationCap, ChevronRight, CalendarDays, Swords, Trophy, Map, FileBarChart2, MessagesSquare, NotebookPen, ScanText, Lightbulb, Printer, Newspaper, Share2, Music, Award, BookMarked, Gamepad2, Sticker, Timer, UserRound, GraduationCap as GradCap, Radio } from 'lucide-react-native';
+import { BookOpen, Plus, Clock, Play, Zap, Layers, BarChart3, Users, GraduationCap, ChevronRight, CalendarDays, Swords, Trophy, Map, FileBarChart2, MessagesSquare, NotebookPen, ScanText, Lightbulb, Printer, Newspaper, Share2, Music, Award, BookMarked, Gamepad2, Sticker, Timer, UserRound, GraduationCap as GradCap, Radio, Wrench } from 'lucide-react-native';
 import { socialT } from '@/constants/socialLinks';
 import { DashboardMenu, type MenuGroup } from '@/components/DashboardMenu';
 import { clipT } from '@/i18n/clipStrings';
@@ -443,6 +443,7 @@ export default function DashboardScreen() {
       mk('mockYokdil', GradCap, L('YÖKDİL Deneme', `YÖKDİL Mock${soonTag}`), '/(app)/mock?type=yokdil', 'accentSoft', 'accent'),
       mk('otherExams', GradCap, otherExamsLabel(locale), '/(app)/exams', 'warningSoft', 'warning'),
       mk('examResults', BarChart3, L('Sınav Sonuç Analizi', `Exam Result Analysis${soonTag}`), '/(app)/exam-results', 'successSoft', 'success'),
+      mk('errorWorkshop', Wrench, L('Hata Atölyesi', `Mistake Workshop${soonTag}`), '/(app)/error-workshop', 'dangerSoft', 'danger'),
     ] },
     { key: 'progress', title: L('İlerleme', 'Progress'), mascots: [{ who: 'lexo', pose: 'mutlu' }], items: [
       mk('stats', BarChart3, t('stats'), '/(app)/stats', 'primarySoft', 'primary'),

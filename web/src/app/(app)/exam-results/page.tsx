@@ -108,7 +108,7 @@ function ExamResultsPageInner() {
   const { locale } = useLocale();
   const t = locale === 'tr' ? T.tr : T.en;
   const { data, isLoading } = useQuery({ queryKey: ['mock-analysis'], queryFn: mockApi.analysis });
-  const { data: daily } = useQuery({ queryKey: ['mock-daily'], queryFn: mockApi.daily });
+  const { data: daily } = useQuery({ queryKey: ['mock-daily'], queryFn: () => mockApi.daily() });
   const [tab, setTab] = useState<Tab>('overview');
   const [open, setOpen] = useState<string | null>(null);
   const [target, setTarget] = useState<number>(() => { try { return Number(localStorage.getItem('exam_target_score')) || 70; } catch { return 70; } });
@@ -132,7 +132,7 @@ function ExamResultsPageInner() {
   const prevOf = (i: number) => { const cur = data!.exams[i]; return data!.exams.slice(i + 1).find((x) => x.exam_type === cur.exam_type && x.field === cur.field); };
 
   const L = (tr: string, en: string) => (locale === 'tr' ? tr : en);
-  const practiceBtn = (cat: string) => (<Link href={`/mock/yds?cat=${encodeURIComponent(cat)}`} className="mt-2 inline-block rounded-lg bg-[#378ADD] px-3 py-1.5 text-xs font-bold text-white hover:bg-[#2f78c4]">⚡ {L('Bu türden 10 soru çöz', 'Practice 10 of this type')}</Link>);
+  const practiceBtn = (cat: string) => (<span className="mt-2 flex flex-wrap gap-2"><Link href={`/mock/yds?cat=${encodeURIComponent(cat)}`} className="inline-block rounded-lg bg-[#378ADD] px-3 py-1.5 text-xs font-bold text-white hover:bg-[#2f78c4]">⚡ {L('Bu türden 10 soru çöz', 'Practice 10 of this type')}</Link><Link href="/error-workshop" className="inline-block rounded-lg border border-[#378ADD] px-3 py-1.5 text-xs font-bold text-[#378ADD]">🛠️ {L('Hata Atölyesi', 'Mistake Workshop')}</Link></span>);
   const lvColor = (p: number) => (p >= 70 ? '#10B981' : p >= 40 ? '#F59E0B' : '#EF4444');
   const tabBtn = (id: Tab, label: string) => (
     <button key={id} onClick={() => setTab(id)} className={`flex-1 rounded-lg px-3 py-2 text-sm font-semibold transition-colors ${tab === id ? 'bg-white text-[#378ADD] shadow-sm dark:bg-slate-900' : 'text-gray-500'}`}>{label}</button>
@@ -159,7 +159,7 @@ function ExamResultsPageInner() {
           <div className="grid gap-2 sm:grid-cols-3">
             {[
               { href: '/flashcards', title: t.dReview, sub: t.dReviewSub, ok: true, done: false },
-              { href: '/mock/yds?daily=1', title: t.dWrong, sub: daily.wrong_pool > 0 || daily.done_today ? t.dWrongSub : t.dWrongEmpty, ok: daily.wrong_pool > 0 && !daily.done_today, done: daily.done_today },
+              { href: '/error-workshop', title: t.dWrong, sub: daily.wrong_pool > 0 || daily.done_today ? t.dWrongSub : t.dWrongEmpty, ok: daily.wrong_pool > 0 && !daily.done_today, done: daily.done_today },
               { href: daily.next_short_mock ? `/mock/yds?short=${daily.next_short_mock}` : '/mock/yds', title: t.dShort, sub: t.dShortSub, ok: true, done: false },
             ].map((x) => (
               <Link key={x.title} href={x.ok ? x.href : '#'} className={`flex items-center justify-between rounded-xl border border-gray-100 px-3 py-2.5 text-sm dark:border-slate-800 ${x.ok ? 'hover:border-[#378ADD]/50' : 'pointer-events-none opacity-50'}`}>

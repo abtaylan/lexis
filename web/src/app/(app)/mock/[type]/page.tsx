@@ -6,7 +6,7 @@ import { Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'rea
 import { notFound, useParams, useRouter, useSearchParams } from 'next/navigation';
 import { useQuery } from '@tanstack/react-query';
 import { CheckCircle2, Clock, FlaskConical, HeartPulse, Landmark, Loader2, Lock, XCircle, Trophy } from 'lucide-react';
-import { liveApi, mockApi, type MockResult, type MockSessionPayload } from '@/lib/api';
+import { liveApi, mockApi, workshopApi, type MockResult, type MockSessionPayload } from '@/lib/api';
 import { useLocale } from '@/lib/i18n';
 import { ComingSoon } from '@/components/exams/ComingSoon';
 import { isExamLocale } from '@/lib/examSoon';
@@ -77,7 +77,8 @@ function MockInner() {
   const sp = useSearchParams();
   const liveId = sp.get('live');
   const catParam = sp.get('cat');
-  const dailyMode = sp.get('daily') === '1' || !!catParam;
+  const wsMode = sp.get('ws') === '1';
+  const dailyMode = sp.get('daily') === '1' || !!catParam || wsMode;
   const shortNo = Number(sp.get('short')) || 0;
   const t = locale === 'tr' ? S.tr : S.en;
   if (type !== 'yds' && type !== 'yokdil') notFound();
@@ -149,12 +150,12 @@ function MockInner() {
   useEffect(() => {
     if ((!liveId && !dailyMode && !shortNo) || joinedRef.current) return;
     joinedRef.current = true;
-    (liveId ? liveApi.join(liveId) : shortNo ? mockApi.start({ exam_type: type, lang: sp.get('lang') || lang, field: null, mock_no: shortNo, kind: 'short' }) : catParam ? mockApi.categoryStart(catParam, type) : mockApi.dailyStart()).then(begin).catch((e: unknown) => {
+    (liveId ? liveApi.join(liveId) : shortNo ? mockApi.start({ exam_type: type, lang: sp.get('lang') || lang, field: null, mock_no: shortNo, kind: 'short' }) : wsMode ? workshopApi.start({ lang: sp.get('lang') || lang, status: sp.get('status') || 'pending', category: catParam, exam_type: type, similar_to: sp.get('sim') || undefined, question_ids: sp.get('ids') ? sp.get('ids')!.split(',') : undefined }) : catParam ? mockApi.categoryStart(catParam, type, sp.get('lang') || lang) : mockApi.dailyStart(sp.get('lang') || lang)).then(begin).catch((e: unknown) => {
       const detail = (e as { response?: { data?: { detail?: string } } })?.response?.data?.detail;
       setErr(detail ?? t.liveErr);
     });
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [liveId, dailyMode, shortNo, type, catParam]);
+  }, [liveId, dailyMode, shortNo, type, catParam, wsMode]);
 
   async function start(mock_no: number, kind: 'short' | 'full') {
     setBusy(true);

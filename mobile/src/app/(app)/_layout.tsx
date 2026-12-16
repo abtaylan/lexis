@@ -191,6 +191,7 @@ function AppTabsLayoutInner() {
       <Tabs.Screen name="mock" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="live-exams" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="exam-results" options={{ href: null, headerShown: false }} />
+      <Tabs.Screen name="error-workshop" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="exam-suggest" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="exam-grammar" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="exam-grammar-detail" options={{ href: null, headerShown: false }} />

@@ -26,7 +26,7 @@ function ExamResultsScreenInner() {
   const t = mockT(locale);
   const c = useThemeColors();
   const { data, isLoading } = useQuery({ queryKey: ['mock-analysis'], queryFn: mockApi.analysis });
-  const { data: daily } = useQuery({ queryKey: ['mock-daily'], queryFn: mockApi.daily });
+  const { data: daily } = useQuery({ queryKey: ['mock-daily'], queryFn: () => mockApi.daily() });
   const [tab, setTab] = useState<Tab>('overview');
   const [target, setTarget] = useState(70);
   useEffect(() => { AsyncStorage.getItem('exam_target_score').then((v) => { if (v) setTarget(Number(v) || 70); }).catch(() => undefined); }, []);
@@ -58,9 +58,14 @@ function ExamResultsScreenInner() {
 
   const L = (a: string, b: string) => (locale === 'tr' ? a : b);
   const PracticeBtn = ({ cat }: { cat: string }) => (
-    <Pressable onPress={() => router.push({ pathname: '/(app)/mock', params: { type: 'yds', cat } })} style={{ alignSelf: 'flex-start', marginTop: 6, backgroundColor: '#378ADD', borderRadius: 10, paddingHorizontal: 12, paddingVertical: 6 }}>
-      <Text style={{ color: '#fff', fontWeight: '800', fontSize: 12 }}>⚡ {L('Bu türden 10 soru çöz', 'Practice 10 of this type')}</Text>
-    </Pressable>
+    <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: 6 }}>
+      <Pressable onPress={() => router.push({ pathname: '/(app)/mock', params: { type: 'yds', cat } })} style={{ backgroundColor: '#378ADD', borderRadius: 10, paddingHorizontal: 12, paddingVertical: 6 }}>
+        <Text style={{ color: '#fff', fontWeight: '800', fontSize: 12 }}>⚡ {L('Bu türden 10 soru çöz', 'Practice 10 of this type')}</Text>
+      </Pressable>
+      <Pressable onPress={() => router.push('/(app)/error-workshop' as never)} style={{ borderWidth: 1, borderColor: '#378ADD', borderRadius: 10, paddingHorizontal: 12, paddingVertical: 6 }}>
+        <Text style={{ color: '#378ADD', fontWeight: '800', fontSize: 12 }}>🛠️ {L('Hata Atölyesi', 'Mistake Workshop')}</Text>
+      </Pressable>
+    </View>
   );
   const Tiles = ({ items }: { items: [string | number, string, string, string][] }) => (
     <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: spacing.md, justifyContent: 'space-between' }}>

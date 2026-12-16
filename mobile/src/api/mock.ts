@@ -48,9 +48,9 @@ export const mockApi = {
     (await api.post<MockSessionPayload>('/mock/start', body)).data,
   finish: async (id: string, answers: Record<string, string | null>): Promise<MockResult> =>
     (await api.post<MockResult>(`/mock/sessions/${id}/finish`, { answers })).data,
-  daily: async (): Promise<{ done_today: boolean; today_score: number | null; wrong_pool: number; next_short_mock: number | null }> => (await api.get('/mock/daily')).data,
-  categoryStart: async (category: string, exam_type = 'yds'): Promise<MockSessionPayload> => (await api.post<MockSessionPayload>('/mock/category/start', { category, exam_type })).data,
-  dailyStart: async (): Promise<MockSessionPayload> => (await api.post<MockSessionPayload>('/mock/daily/start')).data,
+  daily: async (lang = 'en'): Promise<{ done_today: boolean; today_score: number | null; wrong_pool: number; next_short_mock: number | null }> => (await api.get('/mock/daily', { params: { lang } })).data,
+  categoryStart: async (category: string, exam_type = 'yds', lang = 'en'): Promise<MockSessionPayload> => (await api.post<MockSessionPayload>('/mock/category/start', { category, exam_type, lang })).data,
+  dailyStart: async (lang = 'en'): Promise<MockSessionPayload> => (await api.post<MockSessionPayload>('/mock/daily/start', null, { params: { lang } })).data,
   analysis: async (): Promise<MockAnalysis> => (await api.get<MockAnalysis>('/mock/analysis')).data,
 };
 
@@ -72,4 +72,26 @@ export const liveApi = {
   vote: async (id: string, optionId: string): Promise<LiveExam> => (await api.post<LiveExam>(`/live/exams/${id}/vote`, { option_id: optionId })).data,
   join: async (id: string): Promise<MockSessionPayload> => (await api.post<MockSessionPayload>(`/live/exams/${id}/join`)).data,
   leaderboard: async (id: string): Promise<LiveLeaderboard> => (await api.get<LiveLeaderboard>(`/live/exams/${id}/leaderboard`)).data,
+};
+
+// Hata Atölyesi (16 Aralık 2026) — web: lib/api.ts workshopApi ile aynı.
+export interface WorkshopItem {
+  id: string; exam_type: 'yds' | 'yokdil'; lang: string; field: string | null; category: string; mock_no: number | null; position: number | null;
+  question_text: string; wrong_count: number; attempts: number; status: 'pending' | 'fixed' | 'clean'; last_at: string;
+}
+export interface WorkshopSummary {
+  pending: number; fixed: number; fix_rate: number; streak_days: number;
+  categories: { category: string; pending: number; fixed: number }[]; suggest_category: string | null;
+}
+export interface WorkshopDetail extends WorkshopItem {
+  passage: string | null; options: Record<string, string>; correct_option: string; explanation: string | null; topic_tag: string | null;
+  pattern: string | null; history: { at: string; selected: string | null; is_correct: boolean; source: string }[]; can_add_words: boolean;
+}
+export const workshopApi = {
+  summary: async (lang = 'en'): Promise<WorkshopSummary> => (await api.get('/mock/workshop/summary', { params: { lang } })).data,
+  list: async (p: { lang?: string; status?: string; category?: string | null; exam_type?: string | null; limit?: number; offset?: number }): Promise<{ total: number; items: WorkshopItem[] }> =>
+    (await api.get('/mock/workshop/list', { params: Object.fromEntries(Object.entries(p).filter(([, v]) => v != null && v !== '')) })).data,
+  detail: async (id: string): Promise<WorkshopDetail> => (await api.get(`/mock/workshop/question/${id}`)).data,
+  start: async (body: { lang?: string; status?: string; category?: string | null; exam_type?: string | null; question_ids?: string[]; similar_to?: string; count?: number }): Promise<MockSessionPayload> =>
+    (await api.post<MockSessionPayload>('/mock/workshop/start', body)).data,
 };

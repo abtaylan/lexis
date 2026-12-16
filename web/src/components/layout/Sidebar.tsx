@@ -9,7 +9,7 @@ import {
   CalendarDays, ShieldCheck, LogOut, User, BarChart3, Crown,
   Menu, X, Users, GraduationCap, ClipboardCheck, ClipboardList,
   Radio, FileText, Swords, Trophy, Map, Award, FileBarChart2,
-  Building2, MessagesSquare, Route, NotebookPen, ScanText, ChevronDown, Printer, Clapperboard, BookMarked, Sparkles, Newspaper, Share2, Timer, UserRound,
+  Building2, MessagesSquare, Route, NotebookPen, ScanText, ChevronDown, Printer, Clapperboard, BookMarked, Sparkles, Newspaper, Share2, Timer, UserRound, Wrench,
 } from 'lucide-react';
 import { FOCUS_STRINGS } from '@/lib/focusStrings';
 import { CHARACTER_STRINGS } from '@/lib/characterStrings';
@@ -435,6 +435,7 @@ export function useNavGroups() {
         { href: '/mock/yokdil', label: locale === 'tr' ? 'YÖKDİL Deneme' : `YÖKDİL Mock${soonTag}`, icon: FileText },
         { href: '/exams', label: OTHER_EXAMS_LABEL[locale], icon: ClipboardList },
         { href: '/exam-results', label: locale === 'tr' ? 'Sınav Sonuç Analizi' : `Exam Result Analysis${soonTag}`, icon: BarChart3 },
+        { href: '/error-workshop', label: locale === 'tr' ? 'Hata Atölyesi' : `Mistake Workshop${soonTag}`, icon: Wrench },
       ],
     },
     {

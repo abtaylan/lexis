@@ -8,7 +8,7 @@ import { useLocale } from '@/i18n';
 import { isExamLocale } from '@/i18n/examSoon';
 import { ComingSoon } from '@/components/exams/ComingSoon';
 import { mockT } from '@/i18n/mockStrings';
-import { liveApi, mockApi, type MockResult, type MockSessionPayload } from '@/api/mock';
+import { liveApi, mockApi, workshopApi, type MockResult, type MockSessionPayload } from '@/api/mock';
 import { useThemeColors } from '@/hooks/useThemeColors';
 import { spacing } from '@/constants/theme';
 import { ScreenContainer } from '@/components/ui/ScreenContainer';
@@ -31,11 +31,12 @@ function MockScreenInner() {
   const { locale } = useLocale();
   const t = mockT(locale);
   const c = useThemeColors();
-  const { type: typeParam, live: liveId, daily: dailyP, short: shortP, cat: catParam } = useLocalSearchParams<{ type?: string; live?: string; daily?: string; short?: string; cat?: string }>();
-  const dailyMode = dailyP === '1' || !!catParam;
+  const { type: typeParam, live: liveId, daily: dailyP, short: shortP, cat: catParam, ws: wsP, status: statusP, sim: simP, ids: idsP, lang: langP } = useLocalSearchParams<{ type?: string; live?: string; daily?: string; short?: string; cat?: string; ws?: string; status?: string; sim?: string; ids?: string; lang?: string }>();
+  const wsMode = wsP === '1';
+  const dailyMode = dailyP === '1' || !!catParam || wsMode;
   const shortNo = Number(shortP) || 0;
   const autoStart = !!liveId || dailyMode || shortNo > 0;
-  const exitTo = liveId ? '/(app)/live-exams' : '/(app)/exam-results';
+  const exitTo = liveId ? '/(app)/live-exams' : wsMode ? '/(app)/error-workshop' : '/(app)/exam-results';
   const type = typeParam === 'yokdil' ? 'yokdil' : 'yds';
   const langs = EXAM_LANGS[type] ?? ['en'];
   const [lang, setLangState] = useState('en');
@@ -84,7 +85,7 @@ function MockScreenInner() {
   useEffect(() => {
     if (!autoStart || joined.current) return;
     joined.current = true;
-    (liveId ? liveApi.join(liveId) : shortNo ? mockApi.start({ exam_type: 'yds', lang, field: null, mock_no: shortNo, kind: 'short' }) : catParam ? mockApi.categoryStart(catParam, 'yds') : mockApi.dailyStart()).then(async (s) => {
+    (liveId ? liveApi.join(liveId) : shortNo ? mockApi.start({ exam_type: 'yds', lang, field: null, mock_no: shortNo, kind: 'short' }) : wsMode ? workshopApi.start({ lang: langP || lang, status: statusP || 'pending', category: catParam, exam_type: type, similar_to: simP || undefined, question_ids: idsP ? idsP.split(',') : undefined }) : catParam ? mockApi.categoryStart(catParam, type, langP || lang) : mockApi.dailyStart(langP || lang)).then(async (s) => {
       offset.current = new Date(s.server_now).getTime() - Date.now();
       let saved: Record<string, string | null> = {};
       try { saved = JSON.parse((await AsyncStorage.getItem(`mock_${s.session_id}`)) || '{}'); } catch { /* yok say */ }
