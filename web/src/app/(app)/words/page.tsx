@@ -6,6 +6,8 @@ import {
   Archive, RefreshCw, Sparkles, Loader2, Printer,
 } from 'lucide-react';
 import Link from 'next/link';
+import { Mascot } from '@/components/Mascot';
+import { GameStyles } from '@/components/lexo/GameStyles';
 import { wordsApi, dictionaryApi, languagesApi } from '@/lib/api';
 import { useAuth } from '@/store/auth';
 import { useLocale } from '@/lib/i18n';
@@ -299,53 +301,64 @@ export default function WordsPage() {
   const learning = words.filter((w) => w.status === 'learning').length;
   const archived = words.filter((w) => w.status === 'archived').length;
 
+  const STAT = [
+    { label: t('learnedWordsLabel'), value: learned, from: '#10B981', to: '#047857', icon: <CheckCircle2 className="w-5 h-5" /> },
+    { label: t('learningLabel'), value: learning, from: '#F59E0B', to: '#D97706', icon: <RefreshCw className="w-5 h-5" /> },
+    { label: t('archivedWordsLabel'), value: archived, from: '#64748B', to: '#334155', icon: <Archive className="w-5 h-5" /> },
+  ];
+  const EDGE: Record<string, string> = { learned: '#10B981', learning: '#F59E0B', archived: '#94A3B8' };
+
   return (
-    <div className="p-6 space-y-6">
-      <div className="flex items-center justify-between">
-        <div>
-          <h1 className="text-2xl font-bold text-gray-900 dark:text-slate-100">{t('words')}</h1>
-          <p className="text-sm text-gray-500 dark:text-slate-400 mt-0.5">{t('totalWordsCountTpl').replace('{n}', String(total))}</p>
-        </div>
-        <div className="flex items-center gap-2">
-          {/* Kelime Kartı Oluştur (Aralık 2026) — basılabilir kart PDF'i */}
-          <Link href="/word-cards" className="flex items-center gap-2 border border-gray-200 dark:border-slate-700 hover:border-[#378ADD] text-gray-700 dark:text-slate-200 rounded-xl px-4 py-2.5 text-sm font-medium transition-colors">
-            <Printer className="w-4 h-4" />{WORD_CARDS_NAV_LABEL[locale]}
-          </Link>
-          <button onClick={() => setShowCreate(true)} className="flex items-center gap-2 bg-[#378ADD] hover:bg-[#2d73c4] text-white rounded-xl px-4 py-2.5 text-sm font-medium shadow-sm transition-colors">
-            <Plus className="w-4 h-4" />{t('addWordBtn')}
-          </button>
+    <div className="mx-auto w-full max-w-6xl p-4 md:p-6 space-y-6 pb-10">
+      <GameStyles />
+      {/* Başlık şeridi (16 Aralık 2026 yeniden tasarım): maskot, sayı, hızlı eylemler */}
+      <div className="relative overflow-hidden rounded-3xl p-5 md:p-6 text-white shadow-md" style={{ background: 'linear-gradient(120deg,#378ADD 0%,#6D5BD0 60%,#8B5CF6 100%)' }}>
+        <div className="flex flex-wrap items-center gap-4">
+          <div className="flex -space-x-3 shrink-0">
+            <Mascot who="lexo" pose="merhaba" size={64} className="lx-float" />
+            <Mascot who="lexa" pose="mutlu" size={64} className="lx-float" />
+          </div>
+          <div className="min-w-0 flex-1">
+            <h1 className="text-2xl md:text-3xl font-extrabold leading-tight">{t('words')}</h1>
+            <p className="text-sm text-white/85 mt-0.5">{t('totalWordsCountTpl').replace('{n}', String(total))}</p>
+          </div>
+          <div className="flex flex-wrap items-center gap-2">
+            {/* Kelime Kartı Oluştur (Aralık 2026) — basılabilir kart PDF'i */}
+            <Link href="/word-cards" className="flex items-center gap-2 rounded-xl bg-white/15 hover:bg-white/25 border border-white/30 px-4 py-2.5 text-sm font-semibold transition-colors">
+              <Printer className="w-4 h-4" />{WORD_CARDS_NAV_LABEL[locale]}
+            </Link>
+            <button onClick={() => setShowCreate(true)} className="flex items-center gap-2 rounded-xl bg-white text-[#3B3A9E] hover:bg-white/90 px-4 py-2.5 text-sm font-bold shadow-sm transition-colors">
+              <Plus className="w-4 h-4" />{t('addWordBtn')}
+            </button>
+          </div>
         </div>
       </div>
 
-      <div className="grid grid-cols-3 gap-4">
-        {[
-          { label: t('learnedWordsLabel'), value: learned, bg: 'bg-[#EAF3DE]', text: 'text-[#3B6D11]', icon: <CheckCircle2 className="w-5 h-5" /> },
-          { label: t('learningLabel'), value: learning, bg: 'bg-[#FAEEDA]', text: 'text-[#854F0B]', icon: <RefreshCw className="w-5 h-5" /> },
-          { label: t('archivedWordsLabel'), value: archived, bg: 'bg-gray-100 dark:bg-slate-800', text: 'text-gray-500 dark:text-slate-400', icon: <Archive className="w-5 h-5" /> },
-        ].map((s) => (
-          <div key={s.label} className="bg-white dark:bg-slate-900 rounded-2xl border border-gray-100 dark:border-slate-800 shadow-sm p-4 flex items-center gap-3">
-            <div className={`w-9 h-9 rounded-xl ${s.bg} ${s.text} flex items-center justify-center`}>{s.icon}</div>
-            <div><p className="text-xl font-bold text-gray-900 dark:text-slate-100">{s.value}</p><p className="text-xs text-gray-500 dark:text-slate-400">{s.label}</p></div>
+      <div className="grid grid-cols-3 gap-3 md:gap-4">
+        {STAT.map((s) => (
+          <div key={s.label} className="rounded-2xl p-3 md:p-4 text-white shadow-sm flex items-center gap-3" style={{ background: `linear-gradient(135deg,${s.from},${s.to})` }}>
+            <div className="hidden sm:flex w-10 h-10 shrink-0 rounded-xl bg-white/20 items-center justify-center">{s.icon}</div>
+            <div className="min-w-0"><p className="text-2xl md:text-3xl font-extrabold leading-none">{s.value}</p><p className="mt-1 text-[11px] md:text-xs font-semibold text-white/90 truncate">{s.label}</p></div>
           </div>
         ))}
       </div>
 
       <div className="flex flex-wrap gap-3">
-        <div className="relative">
-          <Search className="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 dark:text-slate-500" />
+        <div className="relative flex-1 min-w-[200px] max-w-sm">
+          <Search className="w-4 h-4 absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 dark:text-slate-500" />
           <input type="text" placeholder={t('searchPlaceholder')} value={search}
             onChange={(e) => { setSearch(e.target.value); setPage(1); }}
-            className="pl-9 pr-3 py-2 border border-gray-200 dark:border-slate-700 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#378ADD] focus:border-transparent w-56 transition" />
+            className="w-full pl-10 pr-3 py-2.5 bg-white dark:bg-slate-900 border border-gray-200 dark:border-slate-700 rounded-full text-sm shadow-sm focus:outline-none focus:ring-2 focus:ring-[#378ADD] focus:border-transparent transition" />
         </div>
         <select value={statusFilter} onChange={(e) => { setStatus(e.target.value); setPage(1); }}
-          className="border border-gray-200 dark:border-slate-700 rounded-xl px-3 py-2 text-sm text-gray-700 dark:text-slate-300 focus:outline-none focus:ring-2 focus:ring-[#378ADD] focus:border-transparent transition">
+          className="bg-white dark:bg-slate-900 border border-gray-200 dark:border-slate-700 rounded-full px-4 py-2.5 text-sm text-gray-700 dark:text-slate-300 shadow-sm focus:outline-none focus:ring-2 focus:ring-[#378ADD] focus:border-transparent transition">
           <option value="">{t('allStatuses')}</option>
           <option value="learning">{t('learningLabel')}</option>
           <option value="learned">{t('learnedLabel')}</option>
           <option value="archived">{t('statusArchivedOption')}</option>
         </select>
         <select value={listFilter} onChange={(e) => { setList(e.target.value); setPage(1); }}
-          className="border border-gray-200 dark:border-slate-700 rounded-xl px-3 py-2 text-sm text-gray-700 dark:text-slate-300 focus:outline-none focus:ring-2 focus:ring-[#378ADD] focus:border-transparent transition">
+          className="bg-white dark:bg-slate-900 border border-gray-200 dark:border-slate-700 rounded-full px-4 py-2.5 text-sm text-gray-700 dark:text-slate-300 shadow-sm focus:outline-none focus:ring-2 focus:ring-[#378ADD] focus:border-transparent transition">
           <option value="">{t('allLists')}</option>
           <option value="active">{t('listActive')}</option>
           <option value="passive">{t('listPassive')}</option>
@@ -358,42 +371,37 @@ export default function WordsPage() {
         </div>
       ) : words.length === 0 ? (
         <div className="bg-white dark:bg-slate-900 rounded-2xl border border-gray-100 dark:border-slate-800 shadow-sm p-12 flex flex-col items-center justify-center gap-3 text-gray-400 dark:text-slate-500">
-          <BookOpen className="w-10 h-10 text-gray-200 dark:text-slate-700" />
+          <Mascot who="lexo" pose="bekliyor" size={72} />
           <p className="text-sm font-medium">{t('noWordsFound')}</p>
           <p className="text-xs text-gray-400 dark:text-slate-500">{t('noWordsFoundSub')}</p>
         </div>
       ) : (
-        <div className="bg-white dark:bg-slate-900 rounded-2xl border border-gray-100 dark:border-slate-800 shadow-sm overflow-hidden">
-          <table className="w-full text-sm">
-            <thead>
-              <tr className="border-b border-gray-100 dark:border-slate-800">
-                {[t('colWord'), t('colMeaning'), nativeLabel, t('colType'), t('colStatus'), t('colRepeat'), t('colNext'), ''].map((h, i) => (
-                  <th key={i} className={`px-4 py-3 ${h===t('colRepeat')?'text-center':'text-left'} text-xs font-semibold text-gray-400 dark:text-slate-500 uppercase tracking-wide`}>{h}</th>
-                ))}
-              </tr>
-            </thead>
-            <tbody>
-              {words.map((w) => (
-                <tr key={w.id} className="border-b border-gray-50 dark:border-slate-800 last:border-0 hover:bg-slate-50 hover:dark:bg-slate-800 transition-colors group">
-                  <td className="px-4 py-3"><span className="font-semibold text-gray-900 dark:text-slate-100">{w.word}</span></td>
-                  <td className="px-4 py-3 text-gray-600 dark:text-slate-400 max-w-[200px] truncate">{w.meaning}</td>
-                  <td className="px-4 py-3 text-gray-500 dark:text-slate-400">{w.meaning_native ?? '—'}</td>
-                  <td className="px-4 py-3">
-                    {w.word_type ? <span className="text-xs font-medium bg-[#EEEDFE] text-[#534AB7] px-2 py-0.5 rounded-full">{w.word_type}</span> : <span className="text-gray-300 dark:text-slate-600">—</span>}
-                  </td>
-                  <td className="px-4 py-3"><StatusBadge status={w.status} /></td>
-                  <td className="px-4 py-3 text-center"><span className="text-xs font-semibold text-gray-700 dark:text-slate-300 bg-gray-100 dark:bg-slate-800 rounded-full px-2 py-0.5">{w.repetition_count}</span></td>
-                  <td className="px-4 py-3 text-xs text-gray-400 dark:text-slate-500">{w.next_review_at ? new Date(w.next_review_at).toLocaleDateString(locale, { day:'numeric', month:'short' }) : '—'}</td>
-                  <td className="px-4 py-3">
-                    <div className="flex items-center gap-1 justify-end opacity-0 group-hover:opacity-100 transition-opacity">
-                      <button onClick={() => setEditWord(w)} className="w-7 h-7 rounded-lg flex items-center justify-center text-gray-400 dark:text-slate-500 hover:text-[#185FA5] hover:bg-[#E6F1FB] transition-colors" title={t('editWordModalTitle')}><Pencil className="w-3.5 h-3.5" /></button>
-                      <button onClick={() => handleDelete(w.id)} className="w-7 h-7 rounded-lg flex items-center justify-center text-gray-400 dark:text-slate-500 hover:text-red-500 hover:dark:text-red-400 hover:bg-red-50 hover:dark:bg-red-500/10 transition-colors" title={t('cancelBtn')}><Trash2 className="w-3.5 h-3.5" /></button>
-                    </div>
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3">
+          {words.map((w) => (
+            <div key={w.id} className="group relative rounded-2xl border border-gray-100 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md" style={{ borderLeft: `4px solid ${EDGE[w.status] ?? EDGE.archived}` }}>
+              <div className="flex items-start justify-between gap-2">
+                <div className="min-w-0">
+                  <p className="text-lg font-extrabold leading-tight text-gray-900 dark:text-slate-100 break-words">{w.word}</p>
+                  {w.word_type && <span className="mt-1 inline-block text-[11px] font-semibold bg-[#EEEDFE] text-[#534AB7] px-2 py-0.5 rounded-full">{w.word_type}</span>}
+                </div>
+                <StatusBadge status={w.status} />
+              </div>
+              <p className="mt-2 text-sm text-gray-600 dark:text-slate-300 line-clamp-2">{w.meaning}</p>
+              {w.meaning_native && w.meaning_native !== w.meaning && (
+                <p className="mt-1 text-sm font-semibold text-[#378ADD] line-clamp-1"><span className="text-[10px] uppercase tracking-wide text-gray-400 dark:text-slate-500 mr-1.5">{nativeLabel}</span>{w.meaning_native}</p>
+              )}
+              <div className="mt-3 flex items-center justify-between gap-2 border-t border-gray-100 dark:border-slate-800 pt-2.5">
+                <div className="flex items-center gap-2 text-xs text-gray-500 dark:text-slate-400">
+                  <span title={t('colRepeat')} className="inline-flex items-center gap-1 rounded-full bg-gray-100 dark:bg-slate-800 px-2 py-0.5 font-bold text-gray-700 dark:text-slate-300"><RefreshCw className="w-3 h-3" />{w.repetition_count}</span>
+                  <span title={t('colNext')}>{w.next_review_at ? new Date(w.next_review_at).toLocaleDateString(locale, { day: 'numeric', month: 'short' }) : '—'}</span>
+                </div>
+                <div className="flex items-center gap-1">
+                  <button onClick={() => setEditWord(w)} className="w-8 h-8 rounded-lg flex items-center justify-center text-gray-400 dark:text-slate-500 hover:text-[#185FA5] hover:bg-[#E6F1FB] transition-colors" title={t('editWordModalTitle')}><Pencil className="w-4 h-4" /></button>
+                  <button onClick={() => handleDelete(w.id)} className="w-8 h-8 rounded-lg flex items-center justify-center text-gray-400 dark:text-slate-500 hover:text-red-500 hover:bg-red-50 hover:dark:bg-red-500/10 transition-colors" title={t('cancelBtn')}><Trash2 className="w-4 h-4" /></button>
+                </div>
+              </div>
+            </div>
+          ))}
         </div>
       )}
 

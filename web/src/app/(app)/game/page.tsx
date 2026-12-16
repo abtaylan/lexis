@@ -34,7 +34,7 @@ import {
   AudioLines,
   Music2,
   Fish,
-  ChevronRight,
+  
 } from 'lucide-react';
 import {
   gamesApi,
@@ -49,7 +49,8 @@ import {
 } from '@/lib/api';
 import { useLocale, type Locale } from '@/lib/i18n';
 import { useAuth } from '@/store/auth';
-import { WeakDifficultyCard } from '@/components/layout/WeakDifficultyCard';
+import { gamesT } from '@/lib/lexoGames';
+import { GameStyles } from '@/components/lexo/GameStyles';
 import { Mascot } from '@/components/Mascot';
 
 type Strings = {
@@ -2975,51 +2976,67 @@ export default function GamePage() {
       },
     ];
 
+    // Her oyunun kart rengi / maskotu / emojisi (Lexo & Lexa oyunlar sayfasıyla aynı görünüm — 16 Aralık 2026).
+    const LOOK: Record<string, { emoji: string; from: string; to: string; who: 'lexo' | 'lexa'; pose: 'merhaba' | 'mutlu' | 'dusunuyor' | 'bekliyor' }> = {
+      multiple_choice: { emoji: '✅', from: '#3B82F6', to: '#1D4ED8', who: 'lexo', pose: 'merhaba' },
+      typing: { emoji: '⌨️', from: '#EC4899', to: '#BE185D', who: 'lexa', pose: 'merhaba' },
+      listening: { emoji: '🎧', from: '#0EA5E9', to: '#0369A1', who: 'lexo', pose: 'dusunuyor' },
+      matching: { emoji: '🔀', from: '#10B981', to: '#047857', who: 'lexa', pose: 'mutlu' },
+      wordle: { emoji: '🔡', from: '#F59E0B', to: '#D97706', who: 'lexo', pose: 'merhaba' },
+      lingo: { emoji: '🟩', from: '#F43F5E', to: '#E11D48', who: 'lexa', pose: 'mutlu' },
+      crossword: { emoji: '🧩', from: '#F97316', to: '#EA580C', who: 'lexo', pose: 'dusunuyor' },
+      harf: { emoji: '🔤', from: '#06B6D4', to: '#0E7490', who: 'lexa', pose: 'merhaba' },
+      word_chain: { emoji: '🔗', from: '#8B5CF6', to: '#6D28D9', who: 'lexo', pose: 'mutlu' },
+      sentence_building: { emoji: '🧱', from: '#84CC16', to: '#4D7C0F', who: 'lexa', pose: 'dusunuyor' },
+      fill_blank: { emoji: '✏️', from: '#2FB8A8', to: '#1F8C80', who: 'lexo', pose: 'merhaba' },
+      true_false: { emoji: '⚖️', from: '#7B5CD6', to: '#534AB7', who: 'lexa', pose: 'mutlu' },
+      sprint: { emoji: '⚡', from: '#EF4444', to: '#B91C1C', who: 'lexo', pose: 'bekliyor' },
+      fishing: { emoji: '🎣', from: '#0EA5E9', to: '#1D4ED8', who: 'lexa', pose: 'mutlu' },
+      telaffuz: { emoji: '🎙️', from: '#64748B', to: '#334155', who: 'lexo', pose: 'bekliyor' },
+      clip: { emoji: '🎵', from: '#A855F7', to: '#7E22CE', who: 'lexa', pose: 'merhaba' },
+    };
+    const SEC_EMOJI: Record<string, string> = { core: '🎯', puzzle: '🧩', sentence: '💬', speed: '⚡', audio: '🎧' };
+    const playLabel = gamesT(locale).play;
+
     return (
-      <div className="mx-auto w-full max-w-4xl p-4 md:p-8 space-y-8">
-        <div className="flex items-center gap-4">
-          <div className="w-14 h-14 shrink-0 rounded-2xl bg-gradient-to-br from-[#EEEDFE] to-[#E6F1FB] dark:from-indigo-500/20 dark:to-sky-500/20 flex items-center justify-center">
-            <Gamepad2 className="w-7 h-7 text-[#534AB7] dark:text-indigo-300" />
+      <div className="mx-auto w-full max-w-4xl p-4 md:p-8 space-y-6 pb-10">
+        <GameStyles />
+        <div className="text-center">
+          <div className="flex justify-center -space-x-3">
+            <Mascot who="lexo" pose="merhaba" size={72} className="lx-float" />
+            <Mascot who="lexa" pose="mutlu" size={72} className="lx-float" />
           </div>
-          <div className="min-w-0">
-            <h1 className="text-2xl font-bold text-gray-900 dark:text-slate-100">{t.pageTitle}</h1>
-            <p className="text-sm text-gray-500 dark:text-slate-400 mt-0.5">{t.pageSubtitle}</p>
-          </div>
+          <h1 className="mt-1 text-2xl font-extrabold text-gray-900 dark:text-white">{t.pageTitle}</h1>
+          <p className="text-sm text-gray-500 dark:text-slate-400">{t.pageSubtitle}</p>
         </div>
 
         {sections.map((sec) => (
-          <section key={sec.key} aria-label={sec.title}>
-            <h2 className="text-xs font-semibold uppercase tracking-wider text-gray-400 dark:text-slate-500 mb-3">{sec.title}</h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+          <section key={sec.key} aria-label={sec.title} className="space-y-3">
+            <h2 className="text-xs font-extrabold tracking-wider uppercase text-gray-400 dark:text-slate-500">{SEC_EMOJI[sec.key] ?? '🎮'} {sec.title}</h2>
+            <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
               {sec.cards.map((c) => {
-                const CardIcon = c.icon;
+                const k = LOOK[c.key] ?? { emoji: '🎮', from: '#6366F1', to: '#4338CA', who: 'lexo' as const, pose: 'merhaba' as const };
                 return (
                   <button
                     key={c.key}
                     type="button"
                     onClick={c.onClick}
-                    className="group flex items-start gap-3 text-left rounded-2xl border border-gray-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 shadow-sm transition hover:-translate-y-0.5 hover:border-[#378ADD] hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#378ADD]"
+                    className="group text-left rounded-2xl p-3.5 text-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/80"
+                    style={{ background: `linear-gradient(135deg,${k.from},${k.to})` }}
                   >
-                    <span className="w-11 h-11 shrink-0 rounded-xl flex items-center justify-center" style={{ background: c.tint, color: c.fg }}>
-                      <CardIcon className="w-5 h-5" />
+                    <span className="flex items-start justify-between">
+                      <Mascot who={k.who} pose={k.pose} size={44} />
+                      <span className="text-2xl leading-none">{k.emoji}</span>
                     </span>
-                    <span className="min-w-0 flex-1">
-                      <span className="flex items-center justify-between gap-2">
-                        <span className="text-sm font-semibold text-gray-900 dark:text-slate-100 truncate">{c.label}</span>
-                        <ChevronRight className="w-4 h-4 shrink-0 text-gray-300 dark:text-slate-600 transition group-hover:translate-x-0.5 group-hover:text-[#378ADD] rtl:rotate-180" />
-                      </span>
-                      <span className="mt-1 block text-xs leading-snug text-gray-500 dark:text-slate-400 line-clamp-2">{c.desc}</span>
-                    </span>
+                    <span className="mt-2 block text-sm font-extrabold leading-tight">{c.label}</span>
+                    <span className="mt-0.5 block text-[11px] leading-snug text-white/85 line-clamp-2">{c.desc}</span>
+                    <span className="mt-2 inline-block rounded-full bg-white/95 px-3 py-0.5 text-[11px] font-bold" style={{ color: '#2D2A6E' }}>{playLabel} ▶</span>
                   </button>
                 );
               })}
             </div>
           </section>
         ))}
-
-        {/* Zayıf zorluk seviyesi özeti — 25 Kasım 2026 ana sayfa
-            sadeleştirmesinde dashboard'dan buraya taşındı. */}
-        <WeakDifficultyCard />
       </div>
     );
   }
