@@ -21,3 +21,9 @@
 - Köprü: S82E1 Hikâye 9 S81E10'dan devam eder; hac kervanı yola çıkmadan önce Kahire dışında bekler (DOGRULAMA #2). Dede'nin mektubu: "Kutsal yoldan önce ilmin kapılarından geç." Karar sende (SERI_BELGESI §5, §8.3).
 - Fustat camii "people say" ve "eski hikâye" ile hedge'li; cami içi yok, yalnız avlu ve sütunlar; Zeytin dışarıda bekler.
 - Taramada `walked/yürü` yalnız kurgusal çocuklar ve anonim kişiler için.
+
+## S83 (Ezher: Ders Halkaları, A2+)
+- 10 bölüm, EN ~335 kelime/bölüm; build uyarısı 0; tr_check TAMAM.
+- Dostlar: Yasin, Reda (genç öğrenci), Bay Fahmi (kâğıtçı/kütüphaneci), Ustaz Sami (hoca, kurgusal). Tarihî kişi yok. Cami içi çizilmez, yalnız avlu; Zeytin kapıda.
+- Ezher yalnız "bin yıldan uzun" ve "people say" ile anılır; hanedan/mezhep yok. DOGRULAMA #3 ve #4 DOĞRULANDI.
+- S83E10 sonu: "Yarın Kale'ye çıkıyoruz" → S84 (Selahaddin Kalesi, figürsüz).
