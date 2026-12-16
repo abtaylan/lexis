@@ -33,3 +33,9 @@
 - Dostlar: Yasin, Katip Farid, Zaki (medrese öğrencisi), Sabri (bahçıvan), Fırıncı Mahran, Doktor Fawzi, Ustaza Salwa. Selahaddin yalnız adı geçen kurucu; konuşmaz, savaş yok. Memlükler adsız.
 - DOGRULAMA #5, #6, #8 DOĞRULANDI; #7 (Kudüs mektubu) KURGU, metinde kurgusal aile.
 - S84E10 sonu: "sonraki kapı taştan ve çok yüksek" → S85E1 Sultan Hasan'ın taş kapısı.
+
+## S85 (Memlük Kahire'si: Şifahane, B1+)
+- 10 bölüm, EN ~410 kelime/bölüm; build uyarısı 0; tr_check TAMAM.
+- Dostlar: Yasin, Hekim Fawzi, Çırak Walid, Teyze Safiye (bitki bahçesi), Bay Salim (katip, kurgusal), Ammo Gamal (balıkçı hasta). Sultanlar figürsüz ve adsız; ilaç/doz yok.
+- DOGRULAMA #9 ve #10 DOĞRULANDI (hedge'li).
+- S85E10 sonu: kervan 6 gün sonra yola çıkıyor, "yarın yolu kimin diktiğini göreceğiz" → S86 (Kisve/Surre).

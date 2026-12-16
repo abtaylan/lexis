@@ -12,8 +12,8 @@ Metin yazmadan önce ilgili sezonun maddeleri web'den kontrol edilir; sonuç ve 
 | 6 | S84E2–5,8 | Selahaddin'in adaleti, medreseler, fakirlere ekmek | DOĞRULANDI | Adalet masalı açıkça 'tale/people say'; medrese/vakıf fırın genel anlatım; Selahaddin yalnız adı geçer, konuşmaz |
 | 7 | S84E7 | Kudüs'ten mektup (Hikâye 2 bağı) | KURGU | kurgusal mektup |
 | 8 | S84E10 | Memlük Sultanları (kısa, adlar yok) | DOĞRULANDI | Memlük 1250–1517 (iki buçuk asırdan fazla), adsız, yalnız eserleri (okul, hastane, çeşme) |
-| 9 | S85E1 | Sultan Hasan külliyesi taş kapısı | bekliyor | tarih/boyut hedge |
-| 10 | S85E2–4,7–9 | Kalavun Bimarhanesi (13. yy sonu), herkese ücretsiz bakım, müzik ve su sesi, vakıf kayıtları, taburcu armağanı | bekliyor | ilaç/doz yok; "people say" |
+| 9 | S85E1 | Sultan Hasan külliyesi taş kapısı | DOĞRULANDI | 1356-63 yapım; metinde yalnız "altı yüz yıldan fazla", "people say"; boyut rakamı yok; kurucu konuşmaz/görünmez |
+| 10 | S85E2–4,7–9 | Kalavun Bimarhanesi (13. yy sonu), herkese ücretsiz bakım, müzik ve su sesi, vakıf kayıtları, taburcu armağanı | DOĞRULANDI | 1284-85 civarı; ücretsiz bakım/iyileşene kadar kalma kuralı, dört iwan+çeşme, müzik, kira geliri vakfı; taburcu parası yalnız "people say"; ilaç/doz yok |
 | 11 | S86E1–2 | Kisve dokuma geleneği (Mısır) ve altın işleme | bekliyor | tarih ayrıntısı hedge |
 | 12 | S86E3–4 | Mahmel ve surre alayı | bekliyor | siyaset yok, hediye ve hizmet |
 | 13 | S86E9 | Osmanlı Mısır'ının hac hizmeti | bekliyor | tarih aralığı hedge |
