@@ -36,6 +36,7 @@ const STORIES: { start: number; color: string; known: Known[] }[] = [
   { start: 64, color: '#0E7490', known: [] },
   { start: 73, color: '#CA8A04', known: [] },
   { start: 82, color: '#0369A1', known: [] },
+  { start: 91, color: '#1E40AF', known: [] },
 ];
 const SEASONS_PER_STORY = 9;
 // Yeni hikâye eklemek: STORIES'e satır ekle + lexoLexaStrings.ts'e storyN başlığı. Şerit kendiliğinden uzar.

@@ -137,6 +137,14 @@ export const SERIES: SeriesMeta[] = [
     mascot: false,
     cover: '/book-covers/nil.svg',
   },
+  {
+    slug: 'bagdat',
+    title: { tr: 'Bağdat\'tan Tebriz\'e: Bilgelik Evi', en: 'From Baghdad to Tabriz: The House of Wisdom' },
+    tagline: { tr: 'Bağdat · Beytülhikme · Nizamiye · Basra · Samarra · Nişabur · İsfahan · Şiraz · Tebriz', en: 'Baghdad · House of Wisdom · Nizamiyya · Basra · Samarra · Nishapur · Isfahan · Shiraz · Tabriz' },
+    gradient: 'from-indigo-900 via-blue-800 to-teal-600',
+    mascot: false,
+    cover: '/book-covers/bagdat.svg',
+  },
 ];
 
 export const T = {

@@ -119,6 +119,13 @@ export const SERIES: SeriesMeta[] = [
     colors: ['#0369A1', '#EA580C'],
     mascot: false,
   },
+  {
+    slug: 'bagdat',
+    title: { tr: 'Bağdat\'tan Tebriz\'e: Bilgelik Evi', en: 'From Baghdad to Tabriz: The House of Wisdom' },
+    tagline: { tr: 'Bağdat · Beytülhikme · Nizamiye · Basra · Samarra · Nişabur · İsfahan · Şiraz · Tebriz', en: 'Baghdad · House of Wisdom · Nizamiyya · Basra · Samarra · Nishapur · Isfahan · Shiraz · Tabriz' },
+    colors: ['#1E40AF', '#0D9488'],
+    mascot: false,
+  },
 ];
 
 export const BOOK_STRINGS = {

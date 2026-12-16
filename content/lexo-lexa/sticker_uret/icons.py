@@ -84,3 +84,19 @@ NIL = [
  STAR,
 ]
 NIL = [(n, g(b)) if isinstance(b, str) and not b.startswith('<svg') else (n, b) for n, b in NIL]
+
+BAGDAT = [
+ ('DHOW', f'<path d="M6 66 Q50 90 94 66 L86 76 Q50 94 14 76Z" fill="#8a5a2f" {S}/><path d="M48 62 V14" stroke="#2b2230" stroke-width="4"/><path d="M50 16 L90 62 H50Z" fill="#fbf4e2" {S}/><path d="M2 90 Q14 84 26 90 T50 90 T74 90 T98 90" fill="none" stroke="#2e8a8a" stroke-width="4" stroke-linecap="round"/>'),
+ ('PAPER', f'<path d="M20 78 L14 30 L66 22 L74 70Z" fill="#f7efdc" {S}/><path d="M30 84 L24 36 L76 28 L84 76Z" fill="#fbf4e2" {S}/><path d="M34 48 L68 43 M36 60 L70 55 M38 72 L62 68" stroke="#2b2230" stroke-width="3" stroke-linecap="round"/>'),
+ ('ROUND CITY', f'<circle cx="50" cy="50" r="40" fill="#e3c590" {S}/><circle cx="50" cy="50" r="24" fill="#f7efdc" {S}/><circle cx="50" cy="50" r="8" fill="#1fa39a" {S}/><path d="M50 10 V26 M50 74 V90 M10 50 H26 M74 50 H90" {S}/>'),
+ ('WATER JUG', f'<path d="M34 16 H66 L62 28 Q86 40 82 66 Q78 88 50 88 Q22 88 18 66 Q14 40 38 28Z" fill="#4a90c2" {S}/><path d="M30 52 Q50 62 70 52" fill="none" stroke="#fff" stroke-width="3" opacity=".7"/><path d="M82 40 Q96 44 92 62" fill="none" {S}/>'),
+ ('INK & PEN', AFRIKA[7][1]),
+ ('ASTROLABE', f'<circle cx="50" cy="54" r="34" fill="#d8a45e" {S}/><circle cx="50" cy="54" r="22" fill="#f2c14e" {S}/><path d="M50 32 V76 M28 54 H72 M34 38 L66 70" stroke="#2b2230" stroke-width="3" stroke-linecap="round"/><circle cx="50" cy="54" r="4" fill="#2b2230"/><path d="M42 20 Q50 6 58 20" fill="none" {S}/><circle cx="50" cy="12" r="4" fill="#d8a45e" {S}/>'),
+ ('BLUE DOME', f'<rect x="26" y="58" width="48" height="28" fill="#e3c590" {S}/><path d="M22 60 Q22 24 50 24 Q78 24 78 60Z" fill="#2e6fb0" {S}/><path d="M50 24 V10" {S}/><circle cx="50" cy="8" r="3.5" fill="#f2c14e" {S}/><path d="M42 86 V72 Q50 62 58 72 V86Z" fill="#14213d" {S}/><path d="M32 52 Q36 36 48 32" fill="none" stroke="#fff" stroke-width="3" opacity=".6"/>'),
+ ('BOOK', BOZKIR[7][1]),
+ ('TILE', f'<rect x="10" y="10" width="80" height="80" rx="8" fill="#1fa39a" {S}/><path d="M50 18 L60 40 L82 50 L60 60 L50 82 L40 60 L18 50 L40 40Z" fill="#f7efdc" {S}/><circle cx="50" cy="50" r="7" fill="#2e6fb0" {S}/>'),
+ ('ROSE', HINT[1][1]),
+ ('CARPET', f'<rect x="12" y="22" width="76" height="56" rx="4" fill="#9f1239" {S}/><rect x="22" y="32" width="56" height="36" fill="#f2c14e" {S}/><path d="M50 36 L66 50 L50 64 L34 50Z" fill="#1d4ed8" {S}/><path d="M12 22 V14 M24 22 V14 M36 22 V14 M48 22 V14 M60 22 V14 M72 22 V14 M84 22 V14 M12 78 V86 M24 78 V86 M36 78 V86 M48 78 V86 M60 78 V86 M72 78 V86 M84 78 V86" stroke="#2b2230" stroke-width="3" stroke-linecap="round"/>'),
+ STAR,
+]
+BAGDAT = [(n, g(b)) if isinstance(b, str) and not b.startswith('<svg') else (n, b) for n, b in BAGDAT]

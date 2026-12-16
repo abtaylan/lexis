@@ -19,17 +19,17 @@ Metin yazmadan önce ilgili sezonun maddeleri web'den kontrol edilir; sonuç ve 
 | 13 | S94E2–3 | Halil b. Ahmed, Kitâbü'l-Ayn | DOĞRULANDI | Halil el-Ferâhîdî, 8. yy, Basra; Kitâbü'l-Ayn ilk Arapça sözlük; harfleri çıkış yerine göre dizdi (Wikipedia; 16 Ara 2026); yalnız kitap, "people say" |
 | 14 | S94E4 | Sinbad hikâyeleri (Binbir Gece) | DOĞRULANDI | Sinbad Binbir Gece'ye sonradan eklenen kurgusal bir hikâye döngüsü; yolculuklar Basra'dan başlar (Wikipedia, Story Museum; 16 Ara 2026); metinde açıkça "karakter, gerçek adam değil" |
 | 15 | S94E7 | İnci avcıları (Basra Körfezi) | DOĞRULANDI | Körfez'de inci avcılığı, burun mandalı, taş ağırlık ve halat, mevsimlik iş (QDL, Underwater360; 16 Ara 2026); metinde zorluk dengeli, sade anlatıldı |
-| 16 | S95E1 | Samarra Sarmal Minaresi (Melviye) | bekliyor | dıştan, "people say" yükseklik yok; kullanım hedge'li |
-| 17 | S95E3 | Samarra'nın kısa süreli başkentliği | bekliyor | "yalnız kısa bir süre"; siyaset yok |
-| 18 | S96E2 | Hayyam'ın rasathanesi | bekliyor | hedge'li ("people say", "a guide said") |
-| 19 | S96E3 | Celâlî takvimi | bekliyor | Güneş yılı hesabı; yalnız ölçme fikri; hedge'li |
-| 20 | S96E4 | Rubailer (yalnız uygun örnekler) | bekliyor | metin yazılmaz, tema anlatılır |
-| 21 | S96E5, E8 | Attâr, Mantıku't-Tayr | bekliyor | kuşlar ve yol hikâyesi, kendi sözlerimizle özet |
-| 22 | S97E1–2 | İsfahan Meydanı ve mavi kubbeler | bekliyor | bugünkü şehir; Selçuklu/sonraki dönem ayrımı hedge'li |
-| 23 | S97E4 | Cuma Camii Selçuklu kubbesi | bekliyor | dıştan, "people say"; ölçü yok |
-| 24 | S97E6 | İsfahan köprüleri | bekliyor | adlandırma yok veya hedge'li |
-| 25 | S98E2–3 | Sadî, Gülistan | bekliyor | kendi sözlerimizle özet, alıntı yok |
-| 26 | S98E4 | Hâfız'ın şiiri (fal kullanılmaz) | bekliyor | yalnız şiir ve bahçe; fal anlatılmaz |
-| 27 | S98E6 | Gül suyu yapımı (Şiraz çevresi) | bekliyor | atölye ve koku anlatımı; kimyasal/doz yok |
-| 28 | S99E1–4 | Tebriz Kapalı Çarşısı ve hanlar | bekliyor | yerel kapı/kubbe ayrıntıları hedge'li |
-| 29 | S99E5–6 | Anadolu'ya giden yol, kuzeye bakış | bekliyor | genel anlatım, Hikâye 12 köprüsü |
+| 16 | S95E1 | Samarra Sarmal Minaresi (Melviye) | DOĞRULANDI | Melviye: 52 m, sarmal rampa, Mütevekkil dönemi, yaklaşık 848-851 (Wikipedia, Archnet, MIT OCW; 16 Ara 2026); metinde yükseklik/yıl yok, kuleye çıkılmıyor, "people say" ve benzerlik hedge'li |
+| 17 | S95E3 | Samarra'nın kısa süreli başkentliği | DOĞRULANDI | Samarra 836'da Mutasım tarafından kuruldu, 892'ye kadar başkent (Qatar Müzeleri, Smarthistory; 16 Ara 2026); metinde yalnız "kısa süre / yarım yüzyıl", neden hedge'li, siyaset yok |
+| 18 | S96E2 | Hayyam'ın rasathanesi | DOĞRULANDI | Hayyam Isfahan'da Melikşah'ın çağrısıyla rasathanede çalıştı (1073-74), 18 yıl, 1092 sonrası kapandı; yeri tartışmalı (Isfahan Observatory, MacTutor, Biographical Encyclopedia of Astronomers; 16 Ara 2026); metinde "bilginler tartışır" hedge'i |
+| 19 | S96E3 | Celâlî takvimi | DOĞRULANDI | Celâlî takvimi 1079'da Melikşah döneminde komiteyle düzenlendi, Hayyam üyelerden; yılbaşı ilkbahar ekinoksu (Wikipedia, MacTutor; 16 Ara 2026); metinde yalnız ölçme fikri ve hedge |
+| 20 | S96E4 | Rubailer (yalnız uygun örnekler) | DOĞRULANDI | Rubai: dört dizelik, çoğu dizesi uyaklı; Hayyam rubaileri sade dille; hangilerinin ona ait olduğu tartışmalı (MacTutor genel bilgi); metinde şiir metni yok, şarap teması yok |
+| 21 | S96E5, E8 | Attâr, Mantıku't-Tayr | DOĞRULANDI | Attâr: eczacı/parfümcü (attar = koku/ilaç satıcısı), Mantıku't-Tayr: hüthüt kuşları Simurg'a götürür, otuz kuş varır, ayna; si morgh = otuz kuş (Wikipedia, Encyclopedia.com, NYRB; 16 Ara 2026); kendi sözlerimizle özet, ilaç/doz yok |
+| 22 | S97E1–2 | İsfahan Meydanı ve mavi kubbeler | DOĞRULANDI | Naksh-ı Cihan: 1598-1629 arası inşa, Şah Abbas, 2 katlı kemerli dükkân sırası, güneyde Şah Camii, doğuda Şeyh Lütfullah, batıda Ali Kapu, kuzeyde Kayseriye (Wikipedia, worldheritagesite; 16 Ara 2026); metinde 'yaklaşık dört yüz yıl', rehber hedge'i |
+| 23 | S97E4 | Cuma Camii Selçuklu kubbesi | DOĞRULANDI | Cuma Camii: güney kubbe 1086-87 (Nizamülmülk), kuzey kubbe 1088-89 (Tacülmülk), kuzey kubbenin işlevi belirsiz (Wikipedia, Archnet, Iranica; 16 Ara 2026); metinde ölçü ve rekabet yok, 'bilginler tartışır' |
+| 24 | S97E6 | İsfahan köprüleri | DOĞRULANDI | Köprüler: adlandırma yok, yaş belirsiz bırakıldı ('hangisi eski bilinmiyor'); çay bahçesi genel anlatım |
+| 25 | S98E2–3 | Sadî, Gülistan | DOĞRULANDI | Sadî: Şiraz'da doğdu (~1210), Bostan 1257, Gülistan 1258 (nesir+nazım, kısa hikâyeler); Iranica; 16 Ara 2026; metinde 'yedi yüzyıldan fazla önce', alıntı yok |
+| 26 | S98E4 | Hâfız'ın şiiri (fal kullanılmaz) | DOĞRULANDI | Hâfız: 14. yy Şiraz şairi (~1315-1390), anıt bahçe (Hâfiziye, ilk yapı 1452) şehrin kuzeyinde; Wikipedia/Iranica; 16 Ara 2026; fal ve şarap anlatılmadı, yalnızca dışarıdan bahçe |
+| 27 | S98E6 | Gül suyu yapımı (Şiraz çevresi) | DOĞRULANDI | Gül suyu: Fars/Meymend bölgesi, bakır kazanla damıtma, gül suyu için uzun gelenek; Iranica/ICRO; 16 Ara 2026; doz/ilaç yok, 'uzun zamandır' hedge'i |
+| 28 | S99E1–4 | Tebriz Kapalı Çarşısı ve hanlar | DOĞRULANDI | Tebriz Tarihî Çarşı Kompleksi: birbirine bağlı, kapalı tuğla yapılar; 13. yy'da zengin ve ünlü; UNESCO 2010; ince tuğla tonozların çoğu 15. yy (UNESCO, worldheritagesite, Lonely Planet; 16 Ara 2026); metinde 'yaklaşık altı yüzyıl', han/saray sayısı verilmedi |
+| 29 | S99E5–6 | Anadolu'ya giden yol, kuzeye bakış | DOĞRULANDI | Anadolu yolu/kuzeye bakış: Tebriz doğu-batı ticaret yolu üzerinde (UNESCO); batı yolu Anadolu'ya, ayrıntılı yer adı verilmedi; hedge 'insanlar der'; 16 Ara 2026 |

@@ -15,7 +15,8 @@ Hazırlanış: 15 Aralık 2026. Son güncelleme: 15 Aralık 2026, Hikâye 8 "Den
 ## 0. Çalışma kuralları (Behçet'in kalıcı tercihleri)
 
 - Türkçe yaz. Ortam: Windows/PowerShell, repo `D:\PROJELER\lexis\lexis`.
-- Dosya değişince **PowerShell git komutlarını** her zaman yaz (pull / add / commit / push). Önce `git pull --rebase --autostash`, sonra push. Push reddedilirse `git pull --rebase` + `git push`; çakışma çıkarsa dur, çıktıyı iste.
+- **Commit'leri toplu at (günlük 100 işlem kotası):** Her bölüm, sezon veya sticker için ayrı commit/push YOK. Bir hikâyenin (veya en fazla bir büyük aşamanın) işi bitince TEK commit + TEK push. Dosyalar çalışma klasöründe birikir, `git push` hikâye bitince yapılır. Landing'e dokunan değişiklikler (sticker, kapak) gerçek build tetikler, bu yüzden son tek pakette gider. Sezon sonlarında git komutu verme; yalnız durum özeti ve açık maddeleri yaz, komutları hikâyenin sonunda ver.
+- Dosya değişince **PowerShell git komutlarını** hikâye bitiminde yaz (pull / add / commit / push). Önce `git pull --rebase --autostash`, sonra push. Push reddedilirse `git pull --rebase` + `git push`; çakışma çıkarsa dur, çıktıyı iste.
 - Adım adım onay isteme; kendi başına ilerle. "devam" = bir sonraki adım.
 - **Kredi/ücret harcayan araçları (vidIQ, Windsor, Suno vb.) kullanmadan önce sor.** Müzik için vidIQ kullanılmaz (Suno kullanılır), vidIQ yalnız video içindir.
 - Bir özellik tüm dillerde olmalı; olmayan dilde gizle veya "yakında" yaz.
@@ -102,7 +103,7 @@ python3 tr_check.py NN                            # tek başına çalıştır; "
 
 Toplu yama yöntemi: bulutta Python ile (eski, yeni) çiftleri listesi, her biri `count==1` assert; sonra `device_commit_files` ile cihaza.
 
-**Sezon başına çalışma sırası (Hint'te kanıtlandı):** (1) sezonun ⚠ doğrulama maddelerini web'den kontrol et → (2) EN yaz → cihaza commit → (3) `build_book` → "az kullanilan" uyarılarını tek toplu yamayla gider → (4) TR'yi cümle cümle yansıt → cihaza commit → (5) `build_tr` + `tr_check` (TAMAM) → (6) `URETIM_DURUMU.md` güncelle → (7) Behçet'e git komutları + açık maddeler. Rivayet/tahmin içeren yerleri metinde hedge'le ("people say", "guides say", "some say").
+**Sezon başına çalışma sırası (Hint'te kanıtlandı):** (1) sezonun ⚠ doğrulama maddelerini web'den kontrol et → (2) EN yaz → cihaza commit → (3) `build_book` → "az kullanilan" uyarılarını tek toplu yamayla gider → (4) TR'yi cümle cümle yansıt → cihaza commit → (5) `build_tr` + `tr_check` (TAMAM) → (6) `URETIM_DURUMU.md` güncelle → (7) Behçet'e durum + açık maddeler (git komutu YOK, commit hikâye sonunda tek seferde). Rivayet/tahmin içeren yerleri metinde hedge'le ("people say", "guides say", "some say").
 
 ## 4. Aşama C — Seslendirme (EN) — Behçet'in PC'sinde
 

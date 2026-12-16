@@ -9,7 +9,7 @@ import cairosvg
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageChops
 
 sys.path.insert(0, os.path.dirname(__file__))
-from icons import BOZKIR, HINT, DENIZ, AFRIKA, NIL
+from icons import BOZKIR, HINT, DENIZ, AFRIKA, NIL, BAGDAT
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..'))
 CONTENT = os.path.join(ROOT, 'content', 'lexo-lexa')
@@ -121,6 +121,10 @@ STORIES = {
                 cities=['Cairo', 'Al-Azhar', 'Citadel', 'Mamluk Cairo', 'Kiswa', 'Alexandria', 'Kairouan', 'Tunis', 'Algiers'],
                 chars=[('yasin', 'YASIN', 'SIMIT SELLER', (214, 130, 34)), ('nura', 'NURA', 'PEN ARTIST', (30, 140, 190))],
                 obj=('FELUCCA', 'LIGHTHOUSE')),
+    'bagdat': dict(slug='bagdat', first=91, label='BAGHDAD TO TABRIZ', icons=BAGDAT, region='Baghdad to Tabriz',
+                   cities=['Baghdad', 'House of Wisdom', 'Nizamiyya', 'Basra', 'Samarra', 'Nishapur', 'Isfahan', 'Shiraz', 'Tabriz'],
+                   chars=[('harun', 'HARUN', 'PAPER RUNNER', (214, 130, 34)), ('shirin', 'SHIRIN', 'TILE PAINTER', (30, 140, 190))],
+                   obj=('BLUE DOME', 'ASTROLABE')),
     'andalusia': dict(slug='endulus', first=19, label='ANDALUSIA', region='Andalusia',
                       cities=['Tangier', 'Córdoba', 'Madinat al-Zahra', 'Seville', 'Toledo', 'Granada', 'Murcia', 'Chefchaouen', 'Fez'],
                       chars=[('amina', 'AMINA', 'SWEET TEA MAGIC', (214, 130, 34)), ('rafael', 'RAFAEL', 'MAP MASTER', (132, 84, 200))]),
