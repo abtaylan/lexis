@@ -68,3 +68,19 @@ DENIZ = [(n, g(b)) for n, b in DENIZ]
 
 BOZKIR = [(n, g(b)) for n, b in BOZKIR]
 HINT = [(n, g(b)) for n, b in HINT]
+
+NIL = [
+ ('FELUCCA', f'<path d="M6 66 Q50 92 94 66 L86 76 Q50 96 14 76Z" fill="#8a5a2f" {S}/><path d="M48 62 V14" stroke="#2b2230" stroke-width="4"/><path d="M50 16 Q88 34 90 62 H50Z" fill="#fbf4e2" {S}/><path d="M46 28 Q20 44 18 62 H46Z" fill="#f2e3c0" {S}/><path d="M2 90 Q14 84 26 90 T50 90 T74 90 T98 90" fill="none" stroke="#4a90c2" stroke-width="4" stroke-linecap="round"/>'),
+ ('SIMIT', f'<circle cx="50" cy="52" r="36" fill="#d9993f" {S}/><circle cx="50" cy="52" r="15" fill="white" {S}/><circle cx="30" cy="34" r="2" fill="#fff4cf"/><circle cx="50" cy="22" r="2" fill="#fff4cf"/><circle cx="72" cy="34" r="2" fill="#fff4cf"/><circle cx="80" cy="54" r="2" fill="#fff4cf"/><circle cx="70" cy="76" r="2" fill="#fff4cf"/><circle cx="48" cy="84" r="2" fill="#fff4cf"/><circle cx="26" cy="72" r="2" fill="#fff4cf"/><circle cx="20" cy="52" r="2" fill="#fff4cf"/>'),
+ ('ARCH GATE', f'<path d="M10 90 V40 Q10 8 50 8 Q90 8 90 40 V90Z" fill="#c9a06a" {S}/><path d="M28 90 V48 Q28 28 50 28 Q72 28 72 48 V90Z" fill="#3a2410" {S}/><path d="M50 28 V18" {S}/><circle cx="50" cy="14" r="3" fill="#f2c24a" {S}/>'),
+ ('LIGHTHOUSE', f'<path d="M34 90 L40 38 L60 38 L66 90Z" fill="#f7efdc" {S}/><rect x="36" y="26" width="28" height="12" rx="3" fill="#b5483a" {S}/><path d="M40 26 Q50 6 60 26Z" fill="#f2b441" {S}/><path d="M30 16 L14 8 M70 16 L86 8 M28 24 L10 24 M72 24 L90 24" stroke="#f2b441" stroke-width="4" stroke-linecap="round"/><path d="M42 60 H58 M40 74 H60" {S}/>'),
+ ('INK & PEN', AFRIKA[7][1]),
+ ('RED CAP', f'<path d="M24 74 Q20 28 50 24 Q80 28 76 74Z" fill="#c0392b" {S}/><path d="M18 74 H82 L80 84 H20Z" fill="#8a2a22" {S}/><path d="M50 24 Q60 10 72 18" fill="none" stroke="#2b2230" stroke-width="3"/><path d="M72 18 L70 40" stroke="#2b2230" stroke-width="5" stroke-linecap="round"/>'),
+ ('OLIVE BRANCH', f'<path d="M10 82 Q50 62 90 22" fill="none" stroke="#6b4a1a" stroke-width="5" stroke-linecap="round"/><path d="M30 68 Q22 50 38 48 Q44 60 30 68Z M52 56 Q46 38 62 36 Q66 48 52 56Z M72 40 Q68 24 82 22 Q86 34 72 40Z" fill="#6f9a3a" {S}/><ellipse cx="34" cy="78" rx="8" ry="11" fill="#3a4a2a" {S}/><ellipse cx="60" cy="68" rx="8" ry="11" fill="#2f3a24" {S}/>'),
+ ('BOOK', BOZKIR[7][1]),
+ ('LANTERN', BOZKIR[8][1]),
+ ('COMPASS', DENIZ[1][1]),
+ ('FISH', f'<path d="M12 50 Q40 20 72 40 L92 24 L88 50 L92 76 L72 60 Q40 80 12 50Z" fill="#7ab0c8" {S}/><circle cx="30" cy="46" r="4" fill="#2b2230"/><path d="M44 36 Q52 50 44 64" fill="none" {S}/>'),
+ STAR,
+]
+NIL = [(n, g(b)) if isinstance(b, str) and not b.startswith('<svg') else (n, b) for n, b in NIL]
