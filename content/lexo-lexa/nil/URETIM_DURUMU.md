@@ -62,3 +62,11 @@
 - DOGRULAMA #17, #18 DOĞRULANDI.
 - S88E10 sonu: yağ tüccarının arabasıyla Tunus ufukta → S89 (Tunus). Tahar Kayravan'da kalır (hac yolculuğu için hazırlık).
 - Hikâye 11 köprüsü hâlâ açık (SERI_BELGESI §8). Hacca Meryem ve Aisha'nın kervanla dönüşü S90 sonunda bağlanmalı.
+
+## S89 (Tunus: Zeytuna ve İbn Haldun, C1+)
+- 10 bölüm, EN 6476 kelime; build uyarısı 0; tr_check TAMAM.
+- Dostlar: Hacı Skander (emekli öğretmen), Chedly (takke ustası), Hedi (zeytinci çocuk), Nura (hattat kız; planda "Nur" idi, S87'deki Nour ile karışmasın diye Nura yapıldı, S90'da mektupla "Nura"), Hajer (kütüphaneci), Moncef (yağ tüccarı).
+- İbn Haldun yalnız kitap/ses (resmedilmez, konuşmaz); Zeytuna dışarıdan, iç mekân yok; "insanlar der / tarihçiler tartışır" kalıpları; fes yerine Tunus takkesi (şeşiye) anlatıldı, hedge'li.
+- E5/E8/E9: tarih tartışmalı yerler hedge'li. "Mavi kapılar" Sidi Bou Said'e bağlanmadı, medine kapıları olarak anlatıldı.
+- DOGRULAMA #19–#22 DOĞRULANDI.
+- S89E10 sonu: Hedi'nin amcasının arabasıyla kıyı yolu, Cezayir yazılır → S90 (Cezayir). S90'daki "Usta Nizar" yerine yeni ad gerekli (Nizar S86'da var).

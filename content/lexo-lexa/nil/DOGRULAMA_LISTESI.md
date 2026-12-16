@@ -22,10 +22,10 @@ Metin yazmadan önce ilgili sezonun maddeleri web'den kontrol edilir; sonuç ve 
 | 16 | S87E6 | Ebu'l-Abbas el-Mursî ve camii | DOĞRULANDI | veli: yalnız ses ve ışık |
 | 17 | S88E2–3 | Ukbe Camii sütunları (devşirme/yeniden kullanılmış), su havuzları sistemi | DOĞRULANDI | rakam hedge; iç mekân yok |
 | 18 | S88E5 | Kayravan'da el yazması Kur'an sayfaları (mushaf sanatı) | DOĞRULANDI | sayfa görüntüsü yalnız dıştan/müze anlatımı, "people say" |
-| 19 | S89E2 | Zeytuna Camii-Medresesi | bekliyor | tarih hedge |
-| 20 | S89E3–4 | İbn Haldun (1332 Tunus), Mukaddime fikri (ortak emek) | bekliyor | figürsüz; siyaset/mezhep yok |
-| 21 | S89E5 | Tunus fes (şeşiye) yapımı | bekliyor | hedge |
-| 22 | S89E6 | Mavi kapılar (Sidi Bou Said / medine kapıları) | bekliyor | tarih hedge |
+| 19 | S89E2 | Zeytuna Camii-Medresesi | DOĞRULANDI | tarih hedge |
+| 20 | S89E3–4 | İbn Haldun (1332 Tunus), Mukaddime fikri (ortak emek) | DOĞRULANDI | figürsüz; siyaset/mezhep yok |
+| 21 | S89E5 | Tunus fes (şeşiye) yapımı | DOĞRULANDI | hedge |
+| 22 | S89E6 | Mavi kapılar (Sidi Bou Said / medine kapıları) | DOĞRULANDI | tarih hedge |
 | 23 | S90E1–2,5 | Cezayir Kasbah'ı, Osmanlı Cezayir'i, Büyük Cami | bekliyor | savaş/siyaset anlatılmaz |
 | 24 | S90E3–4 | Hayreddin Barbaros, tersane ustalığı | bekliyor | savaşsız; figürsüz (ses, harita, pusula) |
 | 25 | S90E9–10 | Osmanlı gemisiyle doğuya dönüş | KURGU/hedge | liman adı verilmez |
