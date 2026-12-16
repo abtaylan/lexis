@@ -23,3 +23,5 @@
 - Yuvarlak Şehir "people say" ve "more than twelve hundred years ago" ile hedge'li; yıl, ölçü, tuğla sayısı yok; "eski surlar yok artık" (DOGRULAMA #2). Su taşıyıcılar "in those days, people say" (#3). Kâğıt anlatımı genel, aile/yıl yok (#4). Gece çaycısı: "herb drink", nane-tarçın; başlıkta "Tea" korundu (#5, SERI_BELGESI §8.5).
 - S91E10 sonu: yarın Bilgelik Evi'ne gidiliyor → S92E1.
 - Taramada `beard/sakal/walked/yürü`: sonuç temiz.
+
+- S92 (Beytülhikme, A2+): EN 2990 kelime, build_book 0 uyarı; TR build_tr + tr_check TAMAM; figürsüz tarama temiz (sadece kurgusal kişiler). Ses/kapak/kart/sticker/DB sonra.

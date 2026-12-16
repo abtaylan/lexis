@@ -9,11 +9,11 @@ Metin yazmadan önce ilgili sezonun maddeleri web'den kontrol edilir; sonuç ve 
 | 3 | S91E4 | Su taşıyıcılar Dicle'den deri tulumla hayvan sırtında su taşırdı | DOĞRULANDI | Ancient-history-sites, Abbasid daily life (16 Ara 2026); metinde "in those days, people say" |
 | 4 | S91E6 | Bağdat'ta kâğıt üretimi ve kâğıt dükkânları (Karkh çarşıları, kitapçılar çarşısı) | DOĞRULANDI (genel) | Wikipedia Abbasid/Karkh: Bağdat'ta ilk kayıtlı kâğıt değirmeni; Karkh'ta kitap çarşısı; metinde yıl ve kuran aile adı yok, "people say" |
 | 5 | S91E9 | Gece çaycısı (çay anakronizmi) | KARAR (S91'de uygulandı) | Çay Abbasi Bağdat'ında yaygın değildi; metinde "herb tea" (nane, tarçın, kakule); başlık "Night Tea Seller" korunur; Behçet §8.5 |
-| 6 | S92E1 | Beytülhikme: Bağdat'ta çeviri ve kitap merkezi | bekliyor | tarihçiler kurumun biçimini tartışır; "people say", "a place where books were gathered" |
-| 7 | S92E3 | Harezmî ve cebir ("al-jabr") | bekliyor | yalnız kitap/ses; figürsüz; çocuk dili örnek (denklem anlatılmaz, dengeli terazi benzetmesi) |
-| 8 | S92E4 | Yıldız gözlemi ve rasat | bekliyor | usturlap, gözlem; savaş/siyaset yok |
+| 6 | S92E1 | Beytülhikme: Bağdat'ta çeviri ve kitap merkezi | DOĞRULANDI | Beytülhikme biçimi tarihçilerce tartışmalı; metinde "people say" (web, 16 Ara 2026) |
+| 7 | S92E3 | Harezmî ve cebir ("al-jabr") | DOĞRULANDI | Harezmî'nin Cebir kitabı yaklaşık 820, "tamamlama ve denge"; yalnız kitap/ses olarak anlatıldı |
+| 8 | S92E4 | Yıldız gözlemi ve rasat | DOĞRULANDI | Rasathane Bağdat'ta yaklaşık 828; usturlap; yalnız aletler anlatıldı |
 | 9 | S92E5 | "Kitap tartısı altın" rivayeti | RİVAYET | metinde açıkça "a story people tell" |
-| 10 | S92E7 | Harita çizenler (Me'mun dönemi dünya haritası) | bekliyor | adsız anlatım, "people say" |
+| 10 | S92E7 | Harita çizenler (Me'mun dönemi dünya haritası) | DOĞRULANDI | Memun'un dünya haritası günümüze ulaşmadı; "people say" ile anlatıldı |
 | 11 | S93E2–3 | Nizamülmülk ve Nizamiye Medreseleri, burs ve vakıf | bekliyor | adı geçen kurucu; konuşmaz; siyaset/suikast yok |
 | 12 | S93E5 | Gazâlî'nin "Hakikat nedir?" sorusu | bekliyor | yalnız ses; mezhep tartışması yok |
 | 13 | S94E2–3 | Halil b. Ahmed, Kitâbü'l-Ayn | bekliyor | ilk Arapça sözlüklerden biri; ses harfleri sırasına göre; yalnız kitap |
