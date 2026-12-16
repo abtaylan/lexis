@@ -112,6 +112,13 @@ export const SERIES: SeriesMeta[] = [
     colors: ['#B45309', '#FACC15'],
     mascot: false,
   },
+  {
+    slug: 'nil',
+    title: { tr: 'Nil\'den Atlas\'a: İlmin Kapıları', en: 'From the Nile to the Atlas: The Gates of Knowledge' },
+    tagline: { tr: 'Kahire · Ezher · İskenderiye · Kayravan · Tunus · Cezayir', en: 'Cairo · Al-Azhar · Alexandria · Kairouan · Tunis · Algiers' },
+    colors: ['#0369A1', '#EA580C'],
+    mascot: false,
+  },
 ];
 
 export const BOOK_STRINGS = {

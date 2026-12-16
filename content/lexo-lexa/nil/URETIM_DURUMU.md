@@ -1,0 +1,23 @@
+# Nil (Hikâye 10) — Üretim Durumu (16 Aralık 2026)
+
+| Parça | Durum |
+|---|---|
+| Belgeler (Aşama A) | yazıldı (PROJE, SERI_BELGESI, SEZON_PLANI, DOGRULAMA_LISTESI, KARAKTER_TASARIM, SES_VE_ALTYAZI_PLANI, KAPSAM_SUREC, TASLAK_ORIJINAL) |
+| Betikler (build_tr, tr_check, ses_uret_nil, yukle_nil, oyun_icerik_nil) | hazır, S82–S90'a uyarlandı (Afrika'dan sed ile) |
+| Metin EN + TR | **S82 tamam** (EN 2641 kelime, build uyarısı 0, build_tr + tr_check TAMAM); S83–S90 bekliyor |
+| EN ses / DB / rozet | bekliyor |
+| Kod entegrasyonu | bekliyor |
+| Kapak + karakter kartları | bekliyor |
+| Sticker & Atölye 7 ürün | bekliyor (ZORUNLU) |
+
+## Açık maddeler
+1. DOGRULAMA_LISTESI.md "bekliyor" maddeleri.
+2. SERI_BELGESI §8 kararları (özellikle S81E10 ↔ S82E1 köprüsü).
+3. Supabase Secret key sohbete yapıştırılırsa yenile.
+
+## S82 (Kahire'ye Giriş, A2)
+- 10 bölüm, EN ~264 kelime/bölüm; build uyarısı 0; tr_check TAMAM.
+- Dostlar: Yasin, Teyze Nadia, Ammo Saber, Hatem, Ammo Ragab (gece çaycısı; yalnız S82E9). Tarihî kişi yok; Hacca Meryem ve Aisha Hikâye 9'dan devam eder (Aisha kampta kalır, mektup kopyalar).
+- Köprü: S82E1 Hikâye 9 S81E10'dan devam eder; hac kervanı yola çıkmadan önce Kahire dışında bekler (DOGRULAMA #2). Dede'nin mektubu: "Kutsal yoldan önce ilmin kapılarından geç." Karar sende (SERI_BELGESI §5, §8.3).
+- Fustat camii "people say" ve "eski hikâye" ile hedge'li; cami içi yok, yalnız avlu ve sütunlar; Zeytin dışarıda bekler.
+- Taramada `walked/yürü` yalnız kurgusal çocuklar ve anonim kişiler için.

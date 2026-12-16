@@ -1,0 +1,31 @@
+# Hikâye 10 — Doğrulama Listesi
+
+Metin yazmadan önce ilgili sezonun maddeleri web'den kontrol edilir; sonuç ve kaynak "Not" sütununa yazılır. Doğrulanamayan nokta metinde hedge'lenir (people say, a guide told them) ve URETIM_DURUMU.md'ye açık madde olarak girer.
+
+| # | Bölüm | İddia | Durum | Not |
+|---|---|---|---|---|
+| 1 | S82E3 | Amr İbnü'l-Âs Camii (Fustat), Mısır'ın ilk camisi olarak anılır, yüzyıllar içinde çok kez yenilendi | DOĞRULANDI (Mısır Eski Eserler Bakanlığı, Mısır Müzesi, Archnet, Wikipedia; 641–642, defalarca yenilendi, çadır yerine kuruldu, güvercin/yumurta efsanesi; web taraması 16 Ara 2026) | metinde yıl yok; "people say" ve eski hikâye (efsane) olarak hedge'li |
+| 2 | S82E1–10 | Kahire hac kervanı toplanma alanı (Birket el-Hac) ve kervanın belirli günde çıkışı | DOĞRULANDI (Birkat al-Hajj Kahire yakınında, Matariyya civarı toplanma yeri; mahmal ve kisve alayı Kahire'den çıkar; Kuzey ve Sahra altı Afrikalı hacılar Kahire kervanına katılır; web taraması 16 Ara 2026) | metinde yer adı verilmedi, "wide green field outside Cairo" ve "a guide said" ile hedge'li |
+| 3 | S83E1 | Ezher'in çok eski (1000 yılı aşkın) ilim merkezi olması | bekliyor | kuran hanedan/mezhep anılmaz |
+| 4 | S83E5–6 | Ezher'de ders halkaları, öğrenci vakfı ve yemek | bekliyor | genel anlatım, hedge |
+| 5 | S84E1 | Kahire Kalesi ve su kemeri | bekliyor | siyasi ayrıntı yok |
+| 6 | S84E2–5,8 | Selahaddin'in adaleti, medreseler, fakirlere ekmek | bekliyor | figürsüz; savaş anlatılmaz |
+| 7 | S84E7 | Kudüs'ten mektup (Hikâye 2 bağı) | KURGU | kurgusal mektup |
+| 8 | S84E10 | Memlük Sultanları (kısa, adlar yok) | bekliyor | siyaset yok |
+| 9 | S85E1 | Sultan Hasan külliyesi taş kapısı | bekliyor | tarih/boyut hedge |
+| 10 | S85E2–4,7–9 | Kalavun Bimarhanesi (13. yy sonu), herkese ücretsiz bakım, müzik ve su sesi, vakıf kayıtları, taburcu armağanı | bekliyor | ilaç/doz yok; "people say" |
+| 11 | S86E1–2 | Kisve dokuma geleneği (Mısır) ve altın işleme | bekliyor | tarih ayrıntısı hedge |
+| 12 | S86E3–4 | Mahmel ve surre alayı | bekliyor | siyaset yok, hediye ve hizmet |
+| 13 | S86E9 | Osmanlı Mısır'ının hac hizmeti | bekliyor | tarih aralığı hedge |
+| 14 | S87E2 | İskenderiye Feneri (deprem, kalıntılar kaleye taşındı) | bekliyor | "people say" |
+| 15 | S87E3 | Kütüphane mirası; yok oluş anlatıları tartışmalı | bekliyor | tek anlatı verilmez, "people tell different stories" |
+| 16 | S87E6 | Ebu'l-Abbas el-Mursî ve camii | bekliyor | veli: yalnız ses ve ışık |
+| 17 | S88E2–3 | Ukbe Camii sütunları (devşirme/yeniden kullanılmış), su havuzları sistemi | bekliyor | rakam hedge; iç mekân yok |
+| 18 | S88E5 | Kayravan'da el yazması Kur'an sayfaları (mushaf sanatı) | bekliyor | sayfa görüntüsü yalnız dıştan/müze anlatımı, "people say" |
+| 19 | S89E2 | Zeytuna Camii-Medresesi | bekliyor | tarih hedge |
+| 20 | S89E3–4 | İbn Haldun (1332 Tunus), Mukaddime fikri (ortak emek) | bekliyor | figürsüz; siyaset/mezhep yok |
+| 21 | S89E5 | Tunus fes (şeşiye) yapımı | bekliyor | hedge |
+| 22 | S89E6 | Mavi kapılar (Sidi Bou Said / medine kapıları) | bekliyor | tarih hedge |
+| 23 | S90E1–2,5 | Cezayir Kasbah'ı, Osmanlı Cezayir'i, Büyük Cami | bekliyor | savaş/siyaset anlatılmaz |
+| 24 | S90E3–4 | Hayreddin Barbaros, tersane ustalığı | bekliyor | savaşsız; figürsüz (ses, harita, pusula) |
+| 25 | S90E9–10 | Osmanlı gemisiyle doğuya dönüş | KURGU/hedge | liman adı verilmez |
