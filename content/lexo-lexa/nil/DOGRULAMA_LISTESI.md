@@ -14,9 +14,9 @@ Metin yazmadan önce ilgili sezonun maddeleri web'den kontrol edilir; sonuç ve 
 | 8 | S84E10 | Memlük Sultanları (kısa, adlar yok) | DOĞRULANDI | Memlük 1250–1517 (iki buçuk asırdan fazla), adsız, yalnız eserleri (okul, hastane, çeşme) |
 | 9 | S85E1 | Sultan Hasan külliyesi taş kapısı | DOĞRULANDI | 1356-63 yapım; metinde yalnız "altı yüz yıldan fazla", "people say"; boyut rakamı yok; kurucu konuşmaz/görünmez |
 | 10 | S85E2–4,7–9 | Kalavun Bimarhanesi (13. yy sonu), herkese ücretsiz bakım, müzik ve su sesi, vakıf kayıtları, taburcu armağanı | DOĞRULANDI | 1284-85 civarı; ücretsiz bakım/iyileşene kadar kalma kuralı, dört iwan+çeşme, müzik, kira geliri vakfı; taburcu parası yalnız "people say"; ilaç/doz yok |
-| 11 | S86E1–2 | Kisve dokuma geleneği (Mısır) ve altın işleme | bekliyor | tarih ayrıntısı hedge |
-| 12 | S86E3–4 | Mahmel ve surre alayı | bekliyor | siyaset yok, hediye ve hizmet |
-| 13 | S86E9 | Osmanlı Mısır'ının hac hizmeti | bekliyor | tarih aralığı hedge |
+| 11 | S86E1–2 | Kisve dokuma geleneği (Mısır) ve altın işleme | DOĞRULANDI | Mısır yapımı kisve eski bir gelenek (13. yy'dan itibaren sık anılır); metinde yalnız "centuries" + "people say"; atölye tarihi/isim yok; dokuma ve altın tel genel anlatım |
+| 12 | S86E3–4 | Mahmel ve surre alayı | DOĞRULANDI | mahmel boş törensel tahtırevan; surre = hediye/yardım; kökeni "people say", siyaset yok |
+| 13 | S86E9 | Osmanlı Mısır'ının hac hizmeti | DOĞRULANDI | 1517'den beri eyalet ("a little more than five hundred years"); savaş/sultan adı yok; hac hizmeti sürdürüldü, muhafız/kuyu |
 | 14 | S87E2 | İskenderiye Feneri (deprem, kalıntılar kaleye taşındı) | bekliyor | "people say" |
 | 15 | S87E3 | Kütüphane mirası; yok oluş anlatıları tartışmalı | bekliyor | tek anlatı verilmez, "people tell different stories" |
 | 16 | S87E6 | Ebu'l-Abbas el-Mursî ve camii | bekliyor | veli: yalnız ses ve ışık |

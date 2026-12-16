@@ -39,3 +39,10 @@
 - Dostlar: Yasin, Hekim Fawzi, Çırak Walid, Teyze Safiye (bitki bahçesi), Bay Salim (katip, kurgusal), Ammo Gamal (balıkçı hasta). Sultanlar figürsüz ve adsız; ilaç/doz yok.
 - DOGRULAMA #9 ve #10 DOĞRULANDI (hedge'li).
 - S85E10 sonu: kervan 6 gün sonra yola çıkıyor, "yarın yolu kimin diktiğini göreceğiz" → S86 (Kisve/Surre).
+
+## S86 (Kisve ve Surre, B2)
+- 10 bölüm, EN ~500 kelime/bölüm; build uyarısı 0; tr_check TAMAM.
+- Dostlar: Yasin, Usta Mansur (dokuma ustası), Hoda (altın iplik), Reis Magdy (kervan görevlisi), Umm Zeinab (çeşme), Ustaz Nizar (mektup yazıcısı), kayıkçı (Ammo Saber'in kuzeni), Ustaz Sami. Tarihî kişi yok; Kabe/mahmel içi çizilmez, mahmel boş.
+- DOGRULAMA #11, #12, #13 DOĞRULANDI.
+- KÖPRÜ KARARI (sende): S86E6'da Hacca Meryem ve Aisha kervanla Mekke yoluna çıkar, çocuklar Kahire'de kalır ve E10'da İskenderiye'ye gider. Hikâye 11 köprüsü SERI_BELGESI §8'de açık.
+- S86E10 sonu: İskenderiye limanı görünür → S87.
