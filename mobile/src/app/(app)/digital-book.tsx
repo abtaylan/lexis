@@ -105,7 +105,7 @@ export default function DigitalBookScreen() {
                       <Text style={{ alignSelf: 'flex-start', color: '#fff', fontSize: 11, fontWeight: '700', backgroundColor: '#FFFFFF40', paddingHorizontal: 10, paddingVertical: 2, borderRadius: 99, marginBottom: 6 }}>{s.soon}</Text>
                     ) : null}
                     <Text numberOfLines={3} style={{ color: '#fff', fontSize: 15, fontWeight: '800' }}>{sr.title[lg]}</Text>
-                    <Text numberOfLines={2} style={{ color: '#FFFFFFE6', fontSize: 11, marginTop: 4 }}>{sr.tagline[lg]}</Text>
+                    <Text style={{ color: '#FFFFFFE6', fontSize: 11, marginTop: 4 }}>{sr.tagline[lg]}</Text>
                   </View>
                   {available ? (
                     <View style={{ marginTop: spacing.sm }}>

@@ -68,7 +68,7 @@ export default function DigitalBookHome() {
               <div className={`relative ${!sr.mascot && sr.cover ? 'pr-24' : ''}`}>
                 {!available && <span className="inline-block rounded-full bg-white/25 px-3 py-0.5 text-xs font-bold mb-2">{s.soon}</span>}
                 <h2 className="text-lg font-extrabold leading-tight line-clamp-3">{sr.title[lg]}</h2>
-                <p className="text-xs text-white/90 mt-1 max-w-[16rem] line-clamp-2">{sr.tagline[lg]}</p>
+                <p className="text-xs text-white/90 mt-1 max-w-[16rem]">{sr.tagline[lg]}</p>
               </div>
               {available && (
                 <div className="relative mt-4 max-w-[14rem]">
