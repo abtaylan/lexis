@@ -17,6 +17,13 @@ import { Card } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
 
 type Stage = 'list' | 'playing' | 'result';
+// Sınav dilleri (16 Aralık 2026): YDS beş dilde, YÖKDİL İngilizce/Almanca/Arapça (web ile aynı). Hazır deneme olmayan alan sekmeleri gizlenir.
+const EXAM_LANGS: Record<string, string[]> = { yds: ['en', 'de', 'fr', 'ru', 'ar'], yokdil: ['en', 'de', 'ar'] };
+const LANG_NAMES: Record<string, Record<string, string>> = {
+  tr: { en: 'İngilizce', de: 'Almanca', fr: 'Fransızca', ru: 'Rusça', ar: 'Arapça' },
+  en: { en: 'English', de: 'German', fr: 'French', ru: 'Russian', ar: 'Arabic' },
+};
+const rtl = (s?: string | null) => (s && /[\u0600-\u06FF]/.test(s) ? ({ writingDirection: 'rtl', textAlign: 'right' } as const) : null);
 const LET: Record<string, string> = { a: 'A', b: 'B', c: 'C', d: 'D', e: 'E' };
 const fmt = (s: number) => `${Math.floor(s / 60)}:${String(Math.max(0, s % 60)).padStart(2, '0')}`;
 
@@ -30,8 +37,19 @@ function MockScreenInner() {
   const autoStart = !!liveId || dailyMode || shortNo > 0;
   const exitTo = liveId ? '/(app)/live-exams' : '/(app)/exam-results';
   const type = typeParam === 'yokdil' ? 'yokdil' : 'yds';
-  const { data: catalog, isLoading } = useQuery({ queryKey: ['mock-catalog'], queryFn: () => mockApi.catalog('en') });
+  const langs = EXAM_LANGS[type] ?? ['en'];
+  const [lang, setLangState] = useState('en');
+  useEffect(() => { AsyncStorage.getItem('mock_lang').then((v) => { if (v && langs.includes(v)) setLangState(v); }).catch(() => {}); }, [type]); // eslint-disable-line react-hooks/exhaustive-deps
+  const setLang = (l: string) => { setLangState(l); AsyncStorage.setItem('mock_lang', l).catch(() => {}); };
+  const { data: catalog, isLoading } = useQuery({ queryKey: ['mock-catalog', lang], queryFn: () => mockApi.catalog(lang) });
   const [field, setField] = useState('fen');
+  const fieldTabs = (() => {
+    const all = ['fen', 'saglik', 'sosyal'] as const;
+    if (lang === 'en' || !catalog) return [...all];
+    const ok = all.filter((f) => (catalog.groups.find((g) => g.exam_type === 'yokdil' && g.field === f)?.ready_count ?? 0) > 0);
+    return ok.length ? ok : [...all];
+  })();
+  useEffect(() => { if (!(fieldTabs as readonly string[]).includes(field)) setField(fieldTabs[0]); }, [fieldTabs.join(','), field]); // eslint-disable-line react-hooks/exhaustive-deps
   const [stage, setStage] = useState<Stage>('list');
   const [sess, setSess] = useState<MockSessionPayload | null>(null);
   const [answers, setAnswers] = useState<Record<string, string | null>>({});
@@ -66,7 +84,7 @@ function MockScreenInner() {
   useEffect(() => {
     if (!autoStart || joined.current) return;
     joined.current = true;
-    (liveId ? liveApi.join(liveId) : shortNo ? mockApi.start({ exam_type: 'yds', lang: 'en', field: null, mock_no: shortNo, kind: 'short' }) : catParam ? mockApi.categoryStart(catParam, 'yds') : mockApi.dailyStart()).then(async (s) => {
+    (liveId ? liveApi.join(liveId) : shortNo ? mockApi.start({ exam_type: 'yds', lang, field: null, mock_no: shortNo, kind: 'short' }) : catParam ? mockApi.categoryStart(catParam, 'yds') : mockApi.dailyStart()).then(async (s) => {
       offset.current = new Date(s.server_now).getTime() - Date.now();
       let saved: Record<string, string | null> = {};
       try { saved = JSON.parse((await AsyncStorage.getItem(`mock_${s.session_id}`)) || '{}'); } catch { /* yok say */ }
@@ -81,7 +99,7 @@ function MockScreenInner() {
     setBusy(true);
     setErr(null);
     try {
-      const s = await mockApi.start({ exam_type: type, lang: 'en', field: type === 'yokdil' ? field : null, mock_no, kind });
+      const s = await mockApi.start({ exam_type: type, lang, field: type === 'yokdil' ? field : null, mock_no, kind });
       offset.current = new Date(s.server_now).getTime() - Date.now();
       let saved: Record<string, string | null> = {};
       try { saved = JSON.parse((await AsyncStorage.getItem(`mock_${s.session_id}`)) || '{}'); } catch { /* yok say */ }
@@ -152,14 +170,14 @@ function MockScreenInner() {
         </ScrollView>
         <Card>
           <Text style={{ color: c.textMuted, fontSize: 11, fontWeight: '800', marginBottom: 8 }}>{(t.cats[q.category] ?? q.category).toUpperCase()}</Text>
-          {q.passage ? <Text style={{ color: c.text, backgroundColor: c.primarySoft, padding: 12, borderRadius: 10, marginBottom: 12, lineHeight: 20 }}>{q.passage}</Text> : null}
-          <Text style={{ color: c.text, fontSize: 16, fontWeight: '700', marginBottom: 12 }}>{q.question_text}</Text>
+          {q.passage ? <Text style={[{ color: c.text, backgroundColor: c.primarySoft, padding: 12, borderRadius: 10, marginBottom: 12, lineHeight: 20 }, rtl(q.passage)]}>{q.passage}</Text> : null}
+          <Text style={[{ color: c.text, fontSize: 16, fontWeight: '700', marginBottom: 12 }, rtl(q.question_text)]}>{q.question_text}</Text>
           {q.options.map((o) => (
             <Pressable key={o.id} onPress={() => pick(q.id, o.id)}
               style={{ flexDirection: 'row', gap: 10, padding: 12, borderRadius: 12, marginBottom: 8, borderWidth: answers[q.id] === o.id ? 2 : 1,
                 borderColor: answers[q.id] === o.id ? c.primary : c.border, backgroundColor: answers[q.id] === o.id ? c.primarySoft : 'transparent' }}>
               <Text style={{ color: c.text, fontWeight: '800' }}>{LET[o.id]}</Text>
-              <Text style={{ color: c.text, flex: 1 }}>{o.text}</Text>
+              <Text style={[{ color: c.text, flex: 1 }, rtl(o.text)]}>{o.text}</Text>
             </Pressable>
           ))}
         </Card>
@@ -220,8 +238,8 @@ function MockScreenInner() {
         <Text style={{ color: c.text, fontWeight: '800', marginTop: spacing.lg, marginBottom: 8 }}>{t.review} ({wrong.length})</Text>
         {wrong.map((r) => (
           <Card key={r.id} style={{ marginBottom: 8 }}>
-            {r.passage ? <Text style={{ color: c.textSecondary, fontSize: 12, marginBottom: 6 }}>{r.passage}</Text> : null}
-            <Text style={{ color: c.text, fontWeight: '700' }}>{r.position}. {r.question_text}</Text>
+            {r.passage ? <Text style={[{ color: c.textSecondary, fontSize: 12, marginBottom: 6 }, rtl(r.passage)]}>{r.passage}</Text> : null}
+            <Text style={[{ color: c.text, fontWeight: '700' }, rtl(r.question_text)]}>{r.position}. {r.question_text}</Text>
             <Text style={{ color: c.textSecondary, fontSize: 12, marginTop: 6 }}>{t.yours}: {r.selected ? LET[r.selected] : t.empty} · {t.right}: {LET[r.correct_option]}</Text>
             {r.explanation ? <Text style={{ color: c.textSecondary, fontSize: 12, marginTop: 4 }}>{r.explanation}</Text> : null}
           </Card>
@@ -259,9 +277,18 @@ function MockScreenInner() {
           <Chip v="0" l={t.statPenalty} />
         </View>
       </View>
+      {langs.length > 1 ? (
+        <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: spacing.md }}>
+          {langs.map((l) => (
+            <Pressable key={l} onPress={() => setLang(l)} style={{ paddingHorizontal: 14, paddingVertical: 8, borderRadius: 999, backgroundColor: lang === l ? c.primary : c.border }}>
+              <Text style={{ color: lang === l ? '#fff' : c.textMuted, fontWeight: '800' }}>{(LANG_NAMES[locale === 'tr' ? 'tr' : 'en'] ?? LANG_NAMES.en)[l]}</Text>
+            </Pressable>
+          ))}
+        </View>
+      ) : null}
       {type === 'yokdil' ? (
         <View style={{ flexDirection: 'row', gap: 6, marginTop: spacing.md, padding: 5, borderRadius: 16, backgroundColor: c.border }}>
-          {(['fen', 'saglik', 'sosyal'] as const).map((f) => (
+          {fieldTabs.map((f) => (
             <Pressable key={f} onPress={() => setField(f)} style={{ flex: 1, paddingVertical: 10, borderRadius: 12, alignItems: 'center', backgroundColor: field === f ? c.surface : 'transparent' }}>
               <Text style={{ color: field === f ? c.primary : c.textMuted, fontWeight: '800' }}>{t.fields[f]}</Text>
             </Pressable>

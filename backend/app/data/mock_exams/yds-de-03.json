@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "de",
+  "field": null,
+  "mock_no": 3,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Forscherin gilt als ---- Wissenschaftlerin, denn sie prüft jede ihrer Thesen mehrfach, bevor sie sie veröffentlicht.",
+      "options": [
+        {
+          "id": "a",
+          "text": "gewissenhafte"
+        },
+        {
+          "id": "b",
+          "text": "unzuverlässige"
+        },
+        {
+          "id": "c",
+          "text": "oberflächliche"
+        },
+        {
+          "id": "d",
+          "text": "leichtfertige"
+        },
+        {
+          "id": "e",
+          "text": "nachlässige"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Bir bilim insanının her tezini yayımlamadan önce birkaç kez kontrol etmesi onun titiz ve özenli çalıştığını gösterir; 'gewissenhafte' (titiz, özenli) bu anlamı verir. Doğru seçenek 'gewissenhafte' kelimesidir."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Nach dem langen Flug war die Mannschaft von der Zeitverschiebung so ----, dass sie am ersten Trainingstag kaum einen Ball traf.",
+      "options": [
+        {
+          "id": "a",
+          "text": "begeistert"
+        },
+        {
+          "id": "b",
+          "text": "erschöpft"
+        },
+        {
+          "id": "c",
+          "text": "erleichtert"
+        },
+        {
+          "id": "d",
+          "text": "zuversichtlich"
+        },
+        {
+          "id": "e",
+          "text": "hellwach"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Uzun uçuş ve saat farkından sonra takımın ilk antrenman gününde neredeyse hiç topa vuramaması yorgunluk ve bitkinlikle açıklanır; 'erschöpft' (bitkin, tükenmiş) doğru kelimedir. Doğru seçenek 'erschöpft' kelimesidir."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Der Verlag musste wegen der gestiegenen Papierkosten mehrere Stellen ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "streichen"
+        },
+        {
+          "id": "b",
+          "text": "schaffen"
+        },
+        {
+          "id": "c",
+          "text": "genehmigen"
+        },
+        {
+          "id": "d",
+          "text": "erweitern"
+        },
+        {
+          "id": "e",
+          "text": "besetzen"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Artan kâğıt maliyetleri yüzünden yayınevinin birkaç kadroyu iptal etmek zorunda kalması anlatılır; 'Stellen streichen' (kadro iptal etmek) kalıbı bu anlamı verir. Doğru fiil 'streichen'dir."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Die beiden Nachbarländer haben sich nach langen Verhandlungen auf eine enge ---- bei der Bekämpfung der Schlepperkriminalität verständigt.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Abschottung"
+        },
+        {
+          "id": "b",
+          "text": "Zusammenarbeit"
+        },
+        {
+          "id": "c",
+          "text": "Konkurrenz"
+        },
+        {
+          "id": "d",
+          "text": "Auseinandersetzung"
+        },
+        {
+          "id": "e",
+          "text": "Grenzziehung"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Uzun müzakerelerin ardından iki komşu ülkenin suçla mücadelede yakın işbirliği konusunda anlaşması söz konusudur; 'Zusammenarbeit' (işbirliği) doğru kelimedir. 'Auseinandersetzung' çekişme, 'Abschottung' ise dışa kapanma anlamına gelir."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Der Trainer schätzt an der jungen Spielerin besonders ihre ----: Sie gibt auch nach einem Rückstand nicht auf.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Überheblichkeit"
+        },
+        {
+          "id": "b",
+          "text": "Unentschlossenheit"
+        },
+        {
+          "id": "c",
+          "text": "Nachlässigkeit"
+        },
+        {
+          "id": "d",
+          "text": "Beharrlichkeit"
+        },
+        {
+          "id": "e",
+          "text": "Gleichgültigkeit"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Genç oyuncunun geriye düştükten sonra da pes etmemesi, antrenörün onun hangi özelliğini takdir ettiğini açıklar; 'Beharrlichkeit' (azim, sebat) doğru kelimedir. 'Nachlässigkeit' savrukluk, 'Gleichgültigkeit' kayıtsızlık demektir."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Absage des Konzerts kam für die Fans völlig ----, obwohl die Sängerin schon seit Wochen über Erschöpfung klagte.",
+      "options": [
+        {
+          "id": "a",
+          "text": "vorhersehbar"
+        },
+        {
+          "id": "b",
+          "text": "überraschend"
+        },
+        {
+          "id": "c",
+          "text": "naheliegend"
+        },
+        {
+          "id": "d",
+          "text": "selbstverständlich"
+        },
+        {
+          "id": "e",
+          "text": "berechenbar"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'obwohl' yan cümlesi sürpriz ile çelişki oluşturur: Konserin haftalardır yorgunluktan yakınmasına rağmen iptalin hayranlar için beklenmedik olması 'überraschend' (şaşırtıcı) kelimesiyle anlatılır. Doğru seçenek 'überraschend' kelimesidir."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Wenn der Architekt die Statik früher geprüft ----, wäre das Gebäude nicht eingestürzt.",
+      "options": [
+        {
+          "id": "a",
+          "text": "werde"
+        },
+        {
+          "id": "b",
+          "text": "hätte"
+        },
+        {
+          "id": "c",
+          "text": "hatte"
+        },
+        {
+          "id": "d",
+          "text": "wäre"
+        },
+        {
+          "id": "e",
+          "text": "würde"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Geçmişe yönelik gerçek dışı koşul cümlesinde 'wenn' yan cümlesinin yardımcı fiili 'hätte' olur: 'geprüft hätte'. Ana cümledeki 'wäre ... eingestürzt' de bunu tamamlar. Doğru seçenek 'hätte'dir."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Stadt Köln, ---- Dom jährlich Millionen Touristen anzieht, feiert in diesem Jahr ein großes Jubiläum.",
+      "options": [
+        {
+          "id": "a",
+          "text": "denen"
+        },
+        {
+          "id": "b",
+          "text": "welcher"
+        },
+        {
+          "id": "c",
+          "text": "deren"
+        },
+        {
+          "id": "d",
+          "text": "das"
+        },
+        {
+          "id": "e",
+          "text": "dessen"
+        }
+      ],
+      "correct": "c",
+      "explanation": "İyelik bildiren ilgi zamiri 'deren', dişil isim olan 'die Stadt Köln' ile 'der Dom' arasında iyelik ilişkisi kurar. 'dessen' eril veya nötr için kullanılır. Doğru seçenek 'deren'dir."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Die neuen Leitungen ---- zurzeit von einer Fachfirma im gesamten Altstadtviertel verlegt.",
+      "options": [
+        {
+          "id": "a",
+          "text": "werden"
+        },
+        {
+          "id": "b",
+          "text": "haben"
+        },
+        {
+          "id": "c",
+          "text": "worden"
+        },
+        {
+          "id": "d",
+          "text": "wurden"
+        },
+        {
+          "id": "e",
+          "text": "würden"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'zurzeit' zaman zarfı ve 'von einer Fachfirma' fail belirten edatı, şimdiki zamanda edilgen çatı gerektirir: 'werden ... verlegt'. Doğru seçenek 'werden'dir."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- die Mietpreise in den letzten Jahren stark gestiegen sind, suchen viele junge Familien eine Wohnung außerhalb der Stadt.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Stattdessen"
+        },
+        {
+          "id": "b",
+          "text": "Obwohl"
+        },
+        {
+          "id": "c",
+          "text": "Trotz"
+        },
+        {
+          "id": "d",
+          "text": "Weil"
+        },
+        {
+          "id": "e",
+          "text": "Damit"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Kira fiyatlarının artması, genç ailelerin şehir dışında ev aramasının nedeni olarak sunulur; bu neden-sonuç ilişkisini kuran bağlaç 'Weil'dir ve yan cümlede fiil sonda yer alır. Doğru seçenek 'Weil'dir."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Entwicklung der neuen Software hängt ganz ---- ab, ob das Team die Frist einhalten kann.",
+      "options": [
+        {
+          "id": "a",
+          "text": "daran"
+        },
+        {
+          "id": "b",
+          "text": "dabei"
+        },
+        {
+          "id": "c",
+          "text": "damit"
+        },
+        {
+          "id": "d",
+          "text": "davon"
+        },
+        {
+          "id": "e",
+          "text": "darauf"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'abhängen von' fiili 'von' edatıyla kullanılır ve 'ob' yan cümlesine gönderme yapan zamirsel zarf 'davon' olur. Doğru seçenek 'davon'dur."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Gemeinde ließ die alte Kastanie ----, um Platz für einen neuen Spielplatz zu schaffen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "zu fällen"
+        },
+        {
+          "id": "b",
+          "text": "gefällt"
+        },
+        {
+          "id": "c",
+          "text": "fällen"
+        },
+        {
+          "id": "d",
+          "text": "fällt"
+        },
+        {
+          "id": "e",
+          "text": "fallend"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'lassen' fiili edilgen anlamda yalın mastarla kullanılır: 'ließ ... fällen' (kestirdi). 'zu' mastarı bu kalıpta yer almaz. Doğru seçenek 'fällen'dir."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Der Sprecher des Ministeriums erklärte, die neue Regelung ---- am ersten Januar in Kraft getreten.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ist"
+        },
+        {
+          "id": "b",
+          "text": "wäre"
+        },
+        {
+          "id": "c",
+          "text": "sei"
+        },
+        {
+          "id": "d",
+          "text": "wird"
+        },
+        {
+          "id": "e",
+          "text": "habe"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Dolaylı anlatımda belirtme kipi kullanılır; 'in Kraft treten' fiili 'sein' yardımcı fiiliyle perfect yaptığından bahsedilen kip 'sei' olur. Doğru seçenek 'sei'dir."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Mit einem gut ---- Plan konnten die Ingenieure den Zeitverlust aufholen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "durchdachtem"
+        },
+        {
+          "id": "b",
+          "text": "durchdachte"
+        },
+        {
+          "id": "c",
+          "text": "durchdachten"
+        },
+        {
+          "id": "d",
+          "text": "durchdachtes"
+        },
+        {
+          "id": "e",
+          "text": "durchdachter"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'mit' edatı dativ istediğinden ve 'einem' eril dativ artikeli olduğundan sıfat 'durchdachten' biçimini alır. Doğru seçenek 'durchdachten'dır."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Nicht nur die Schüler, sondern auch der Lehrer ---- von dem Ausflug begeistert.",
+      "options": [
+        {
+          "id": "a",
+          "text": "war"
+        },
+        {
+          "id": "b",
+          "text": "waren"
+        },
+        {
+          "id": "c",
+          "text": "haben"
+        },
+        {
+          "id": "d",
+          "text": "sind"
+        },
+        {
+          "id": "e",
+          "text": "wurden"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'nicht nur ... sondern auch' yapısında yüklem, 'sondern auch'dan sonra gelen en yakın özneye göre çekimlenir; buradaki özne tekil 'der Lehrer' olduğundan 'war' gerekir. Doğru seçenek 'war'dır."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- des starken Regens mussten mehrere Unterführungen gesperrt werden.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Anstatt"
+        },
+        {
+          "id": "b",
+          "text": "Mithilfe"
+        },
+        {
+          "id": "c",
+          "text": "Trotz"
+        },
+        {
+          "id": "d",
+          "text": "Infolge"
+        },
+        {
+          "id": "e",
+          "text": "Trotzdem"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Şiddetli yağmur, alt geçitlerin kapatılmasının nedenidir; bu neden ilişkisini genitivle kuran edat 'Infolge'dir. 'Trotz' karşıtlık bildirir ve bu cümlede anlam bakımından uygun düşmez. Doğru seçenek 'Infolge'dir."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Erdbeben bedrohen besonders jene Städte, in denen viele historische Bauwerke aus Stein stehen. Fachleute aus Denkmalpflege und Ingenieurwesen arbeiten deshalb daran, diese Gebäude (1) ---- zu machen, ohne ihr Aussehen zu verändern. Eine vielversprechende Methode ist die nachträgliche Verstärkung mit modernen Werkstoffen. Dabei werden etwa dünne Seile aus Kohlefasern (2) ---- an den alten Mauern befestigt. Sie nehmen Zugkräfte auf und verhindern, dass Wände bei einem Beben (3) ----. Ein weiterer Ansatz besteht darin, die Fugen zwischen den Steinen mit einem elastischen Mörtel zu (4) ----. So können sich die Steine bei Erschütterungen gegeneinander verschieben, und die Energie des Bebens wird (5) ----, statt sich in den Mauern aufzustauen. In einem Test an einem historischen Turm in Italien zeigte sich, dass die Kombination beider Verfahren die Widerstandskraft deutlich erhöhte.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "nutzbar"
+        },
+        {
+          "id": "b",
+          "text": "sichtbar"
+        },
+        {
+          "id": "c",
+          "text": "wertvoll"
+        },
+        {
+          "id": "d",
+          "text": "sicher"
+        },
+        {
+          "id": "e",
+          "text": "bekannt"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin, tarihi yapıları görünümlerini değiştirmeden depreme karşı güvenceye almayı amaçlar; 'sicher machen' (güvenli hale getirmek) kalıbı bu amaca uygundur. Doğru seçenek 'sicher' kelimesidir."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Erdbeben bedrohen besonders jene Städte, in denen viele historische Bauwerke aus Stein stehen. Fachleute aus Denkmalpflege und Ingenieurwesen arbeiten deshalb daran, diese Gebäude (1) ---- zu machen, ohne ihr Aussehen zu verändern. Eine vielversprechende Methode ist die nachträgliche Verstärkung mit modernen Werkstoffen. Dabei werden etwa dünne Seile aus Kohlefasern (2) ---- an den alten Mauern befestigt. Sie nehmen Zugkräfte auf und verhindern, dass Wände bei einem Beben (3) ----. Ein weiterer Ansatz besteht darin, die Fugen zwischen den Steinen mit einem elastischen Mörtel zu (4) ----. So können sich die Steine bei Erschütterungen gegeneinander verschieben, und die Energie des Bebens wird (5) ----, statt sich in den Mauern aufzustauen. In einem Test an einem historischen Turm in Italien zeigte sich, dass die Kombination beider Verfahren die Widerstandskraft deutlich erhöhte.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "angeblich"
+        },
+        {
+          "id": "b",
+          "text": "teilweise"
+        },
+        {
+          "id": "c",
+          "text": "leider"
+        },
+        {
+          "id": "d",
+          "text": "bisher"
+        },
+        {
+          "id": "e",
+          "text": "zusätzlich"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Karbon fiber halatların eski duvarlara ek bir güçlendirme olarak tutturulması anlatılır; 'zusätzlich' (ilave olarak) bu işlevi doğru biçimde belirtir. Doğru seçenek 'zusätzlich' kelimesidir."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Erdbeben bedrohen besonders jene Städte, in denen viele historische Bauwerke aus Stein stehen. Fachleute aus Denkmalpflege und Ingenieurwesen arbeiten deshalb daran, diese Gebäude (1) ---- zu machen, ohne ihr Aussehen zu verändern. Eine vielversprechende Methode ist die nachträgliche Verstärkung mit modernen Werkstoffen. Dabei werden etwa dünne Seile aus Kohlefasern (2) ---- an den alten Mauern befestigt. Sie nehmen Zugkräfte auf und verhindern, dass Wände bei einem Beben (3) ----. Ein weiterer Ansatz besteht darin, die Fugen zwischen den Steinen mit einem elastischen Mörtel zu (4) ----. So können sich die Steine bei Erschütterungen gegeneinander verschieben, und die Energie des Bebens wird (5) ----, statt sich in den Mauern aufzustauen. In einem Test an einem historischen Turm in Italien zeigte sich, dass die Kombination beider Verfahren die Widerstandskraft deutlich erhöhte.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "verrotten"
+        },
+        {
+          "id": "b",
+          "text": "schmelzen"
+        },
+        {
+          "id": "c",
+          "text": "einstürzen"
+        },
+        {
+          "id": "d",
+          "text": "verrutschen"
+        },
+        {
+          "id": "e",
+          "text": "zerbrechen"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Halatların çekme kuvvetlerini üstlenerek deprem sırasında duvarların çökmesini önlediği belirtilir; 'einstürzen' (çökmek, yıkılmak) bu bağlama uygundur. Doğru seçenek 'einstürzen' fiilidir."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Erdbeben bedrohen besonders jene Städte, in denen viele historische Bauwerke aus Stein stehen. Fachleute aus Denkmalpflege und Ingenieurwesen arbeiten deshalb daran, diese Gebäude (1) ---- zu machen, ohne ihr Aussehen zu verändern. Eine vielversprechende Methode ist die nachträgliche Verstärkung mit modernen Werkstoffen. Dabei werden etwa dünne Seile aus Kohlefasern (2) ---- an den alten Mauern befestigt. Sie nehmen Zugkräfte auf und verhindern, dass Wände bei einem Beben (3) ----. Ein weiterer Ansatz besteht darin, die Fugen zwischen den Steinen mit einem elastischen Mörtel zu (4) ----. So können sich die Steine bei Erschütterungen gegeneinander verschieben, und die Energie des Bebens wird (5) ----, statt sich in den Mauern aufzustauen. In einem Test an einem historischen Turm in Italien zeigte sich, dass die Kombination beider Verfahren die Widerstandskraft deutlich erhöhte.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "ausräumen"
+        },
+        {
+          "id": "b",
+          "text": "beschriften"
+        },
+        {
+          "id": "c",
+          "text": "verkleiden"
+        },
+        {
+          "id": "d",
+          "text": "ausfüllen"
+        },
+        {
+          "id": "e",
+          "text": "aufreißen"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Taşlar arasındaki derzlerin elastik harçla doldurulmasından söz edilir; 'Fugen ausfüllen' (derzleri doldurmak) doğru eşdizimdir. Doğru seçenek 'ausfüllen' fiilidir."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Erdbeben bedrohen besonders jene Städte, in denen viele historische Bauwerke aus Stein stehen. Fachleute aus Denkmalpflege und Ingenieurwesen arbeiten deshalb daran, diese Gebäude (1) ---- zu machen, ohne ihr Aussehen zu verändern. Eine vielversprechende Methode ist die nachträgliche Verstärkung mit modernen Werkstoffen. Dabei werden etwa dünne Seile aus Kohlefasern (2) ---- an den alten Mauern befestigt. Sie nehmen Zugkräfte auf und verhindern, dass Wände bei einem Beben (3) ----. Ein weiterer Ansatz besteht darin, die Fugen zwischen den Steinen mit einem elastischen Mörtel zu (4) ----. So können sich die Steine bei Erschütterungen gegeneinander verschieben, und die Energie des Bebens wird (5) ----, statt sich in den Mauern aufzustauen. In einem Test an einem historischen Turm in Italien zeigte sich, dass die Kombination beider Verfahren die Widerstandskraft deutlich erhöhte.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "abgebaut"
+        },
+        {
+          "id": "b",
+          "text": "aufgebaut"
+        },
+        {
+          "id": "c",
+          "text": "verstärkt"
+        },
+        {
+          "id": "d",
+          "text": "gesammelt"
+        },
+        {
+          "id": "e",
+          "text": "erhöht"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Enerjinin duvarlarda birikmek yerine azaltılması hedeflenir; 'abgebaut' (azaltılmış, sönümlenmiş) bu karşıtlığı tamamlar. Doğru seçenek 'abgebaut' kelimesidir."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Im Herbst verwandeln sich die Blätter vieler Laubbäume in ein leuchtendes Farbenmeer aus Gelb, Orange und Rot. Dieser Prozess beginnt, sobald die Tage kürzer werden und die Temperaturen (1) ----. Die Pflanze stellt dann die Photosynthese ein und baut das grüne Blattgrün ab, das Chlorophyll (2) ----. Zum Vorschein kommen dadurch die gelben und orangefarbenen Pigmente, die von Anfang an in den Blättern (3) ---- waren, im Sommer aber vom Chlorophyll überdeckt wurden. Die roten Farbtöne entstehen dagegen erst im Herbst: Bei Kälte und Sonnenschein produziert der Baum neue Schutzstoffe, die sogenannten Anthocyane. Sie dienen den Blättern (4) ---- Schutz vor zu starkem Licht, solange die Nährstoffe noch in den Stamm zurücktransportiert werden. Schließlich bildet sich am Blattstiel eine trennende Zellschicht, und das Blatt (5) ---- zu Boden.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "schwanken"
+        },
+        {
+          "id": "b",
+          "text": "gleich bleiben"
+        },
+        {
+          "id": "c",
+          "text": "steigen"
+        },
+        {
+          "id": "d",
+          "text": "verschwinden"
+        },
+        {
+          "id": "e",
+          "text": "sinken"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Sonbaharda günlerin kısalmasıyla birlikte sıcaklıkların düşmesi yaprak renklenmesini başlatır; 'sinken' (düşmek) bu anlamı verir. Doğru seçenek 'sinken' fiilidir."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Im Herbst verwandeln sich die Blätter vieler Laubbäume in ein leuchtendes Farbenmeer aus Gelb, Orange und Rot. Dieser Prozess beginnt, sobald die Tage kürzer werden und die Temperaturen (1) ----. Die Pflanze stellt dann die Photosynthese ein und baut das grüne Blattgrün ab, das Chlorophyll (2) ----. Zum Vorschein kommen dadurch die gelben und orangefarbenen Pigmente, die von Anfang an in den Blättern (3) ---- waren, im Sommer aber vom Chlorophyll überdeckt wurden. Die roten Farbtöne entstehen dagegen erst im Herbst: Bei Kälte und Sonnenschein produziert der Baum neue Schutzstoffe, die sogenannten Anthocyane. Sie dienen den Blättern (4) ---- Schutz vor zu starkem Licht, solange die Nährstoffe noch in den Stamm zurücktransportiert werden. Schließlich bildet sich am Blattstiel eine trennende Zellschicht, und das Blatt (5) ---- zu Boden.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "verloren geht"
+        },
+        {
+          "id": "b",
+          "text": "aufgenommen wird"
+        },
+        {
+          "id": "c",
+          "text": "genannt wird"
+        },
+        {
+          "id": "d",
+          "text": "geteilt wird"
+        },
+        {
+          "id": "e",
+          "text": "gespeichert wird"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Cümlede yeşil yaprak boyası olan klorofilin adı verilir: 'das Chlorophyll genannt wird'. Doğru seçenek 'genannt wird' ifadesidir."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Im Herbst verwandeln sich die Blätter vieler Laubbäume in ein leuchtendes Farbenmeer aus Gelb, Orange und Rot. Dieser Prozess beginnt, sobald die Tage kürzer werden und die Temperaturen (1) ----. Die Pflanze stellt dann die Photosynthese ein und baut das grüne Blattgrün ab, das Chlorophyll (2) ----. Zum Vorschein kommen dadurch die gelben und orangefarbenen Pigmente, die von Anfang an in den Blättern (3) ---- waren, im Sommer aber vom Chlorophyll überdeckt wurden. Die roten Farbtöne entstehen dagegen erst im Herbst: Bei Kälte und Sonnenschein produziert der Baum neue Schutzstoffe, die sogenannten Anthocyane. Sie dienen den Blättern (4) ---- Schutz vor zu starkem Licht, solange die Nährstoffe noch in den Stamm zurücktransportiert werden. Schließlich bildet sich am Blattstiel eine trennende Zellschicht, und das Blatt (5) ---- zu Boden.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "zerstört"
+        },
+        {
+          "id": "b",
+          "text": "gespeichert"
+        },
+        {
+          "id": "c",
+          "text": "entstanden"
+        },
+        {
+          "id": "d",
+          "text": "vorhanden"
+        },
+        {
+          "id": "e",
+          "text": "verschwunden"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Sarı ve turuncu pigmentlerin başlangıçtan beri yapraklarda bulunduğu, yazın klorofille örtüldüğü anlatılır; 'vorhanden' (mevcut) doğru kelimedir. Doğru seçenek 'vorhanden'dir."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Im Herbst verwandeln sich die Blätter vieler Laubbäume in ein leuchtendes Farbenmeer aus Gelb, Orange und Rot. Dieser Prozess beginnt, sobald die Tage kürzer werden und die Temperaturen (1) ----. Die Pflanze stellt dann die Photosynthese ein und baut das grüne Blattgrün ab, das Chlorophyll (2) ----. Zum Vorschein kommen dadurch die gelben und orangefarbenen Pigmente, die von Anfang an in den Blättern (3) ---- waren, im Sommer aber vom Chlorophyll überdeckt wurden. Die roten Farbtöne entstehen dagegen erst im Herbst: Bei Kälte und Sonnenschein produziert der Baum neue Schutzstoffe, die sogenannten Anthocyane. Sie dienen den Blättern (4) ---- Schutz vor zu starkem Licht, solange die Nährstoffe noch in den Stamm zurücktransportiert werden. Schließlich bildet sich am Blattstiel eine trennende Zellschicht, und das Blatt (5) ---- zu Boden.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "zu"
+        },
+        {
+          "id": "b",
+          "text": "als"
+        },
+        {
+          "id": "c",
+          "text": "vor"
+        },
+        {
+          "id": "d",
+          "text": "für"
+        },
+        {
+          "id": "e",
+          "text": "bei"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'jemandem als Schutz dienen' (birine koruma olarak hizmet etmek) kalıbında 'als' edatı kullanılır. Doğru seçenek 'als' edatıdır."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Im Herbst verwandeln sich die Blätter vieler Laubbäume in ein leuchtendes Farbenmeer aus Gelb, Orange und Rot. Dieser Prozess beginnt, sobald die Tage kürzer werden und die Temperaturen (1) ----. Die Pflanze stellt dann die Photosynthese ein und baut das grüne Blattgrün ab, das Chlorophyll (2) ----. Zum Vorschein kommen dadurch die gelben und orangefarbenen Pigmente, die von Anfang an in den Blättern (3) ---- waren, im Sommer aber vom Chlorophyll überdeckt wurden. Die roten Farbtöne entstehen dagegen erst im Herbst: Bei Kälte und Sonnenschein produziert der Baum neue Schutzstoffe, die sogenannten Anthocyane. Sie dienen den Blättern (4) ---- Schutz vor zu starkem Licht, solange die Nährstoffe noch in den Stamm zurücktransportiert werden. Schließlich bildet sich am Blattstiel eine trennende Zellschicht, und das Blatt (5) ---- zu Boden.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "hängt"
+        },
+        {
+          "id": "b",
+          "text": "steigt"
+        },
+        {
+          "id": "c",
+          "text": "fliegt"
+        },
+        {
+          "id": "d",
+          "text": "bleibt"
+        },
+        {
+          "id": "e",
+          "text": "fällt"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Yaprak sapında ayırıcı bir hücre tabakası oluştuğunda yaprağın yere düşmesi anlatılır; 'zu Boden fallen' (yere düşmek) doğru eşdizimdir. Doğru seçenek 'fällt' fiilidir."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Konferenz wurde kurzfristig abgesagt, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "weil der Referent erkrankt war"
+        },
+        {
+          "id": "b",
+          "text": "trotzdem der Referent erkrankt war"
+        },
+        {
+          "id": "c",
+          "text": "wegen der Referent erkrankt war"
+        },
+        {
+          "id": "d",
+          "text": "weil der Referent war erkrankt"
+        },
+        {
+          "id": "e",
+          "text": "damit der Referent erkrankt war"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Neden bildiren 'weil' yan cümlesinde çekimli fiil sonda yer alır: 'weil der Referent erkrankt war'. Diğer seçeneklerde ya kelime sırası ya da edat/bağlaç kullanımı hatalıdır. Doğru seçenek 'weil der Referent erkrankt war' ifadesidir."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Der Student kam pünktlich zum Seminar, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "damit sein Zug Verspätung hatte"
+        },
+        {
+          "id": "b",
+          "text": "obwohl sein Zug Verspätung hatte"
+        },
+        {
+          "id": "c",
+          "text": "obwohl sein Zug hatte Verspätung"
+        },
+        {
+          "id": "d",
+          "text": "weil sein Zug Verspätung hatte"
+        },
+        {
+          "id": "e",
+          "text": "trotz sein Zug Verspätung hatte"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Trenin gecikmesine rağmen öğrencinin seminere zamanında gelmesi karşıtlık bildirir; 'obwohl' yan cümlesinde fiil sonda olmalıdır: 'obwohl sein Zug Verspätung hatte'. Doğru seçenek 'obwohl sein Zug Verspätung hatte' ifadesidir."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Lehrerin wiederholte die Aufgabenstellung mehrfach, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "um auch die schwächeren Schüler sie zu verstehen"
+        },
+        {
+          "id": "b",
+          "text": "damit auch die schwächeren Schüler sie verstanden"
+        },
+        {
+          "id": "c",
+          "text": "deshalb auch die schwächeren Schüler sie verstanden"
+        },
+        {
+          "id": "d",
+          "text": "damit auch die schwächeren Schüler verstanden sie"
+        },
+        {
+          "id": "e",
+          "text": "obwohl auch die schwächeren Schüler sie verstanden"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Öğretmenin görevi birkaç kez tekrarlaması, zayıf öğrencilerin de onu anlamasını sağlamaya yönelik bir amaçtır; 'damit' yan cümlesinde çekimli fiil sonda olur: 'damit auch die schwächeren Schüler sie verstanden'. Doğru seçenek 'damit auch die schwächeren Schüler sie verstanden' ifadesidir."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Gemeinde pflanzte zusätzliche Bäume im Zentrum, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "weil die Luftqualität in den Sommermonaten zu verbessern"
+        },
+        {
+          "id": "b",
+          "text": "damit die Luftqualität in den Sommermonaten zu verbessern"
+        },
+        {
+          "id": "c",
+          "text": "um zu die Luftqualität in den Sommermonaten verbessern"
+        },
+        {
+          "id": "d",
+          "text": "um die Luftqualität in den Sommermonaten zu verbessert"
+        },
+        {
+          "id": "e",
+          "text": "um die Luftqualität in den Sommermonaten zu verbessern"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Belediye ek ağaç dikmesinin amacı yaz aylarında hava kalitesini iyileştirmektir; özne aynı olduğunda 'um ... zu + mastar' yapısı kullanılır: 'um die Luftqualität in den Sommermonaten zu verbessern'. Doğru seçenek 'um die Luftqualität in den Sommermonaten zu verbessern' ifadesidir."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Brücke war jahrelang gesperrt, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sodass der Verkehr durch die Altstadt zunahm"
+        },
+        {
+          "id": "b",
+          "text": "damit der Verkehr durch die Altstadt zunahm"
+        },
+        {
+          "id": "c",
+          "text": "sodass der Verkehr durch die Altstadt zunehmen"
+        },
+        {
+          "id": "d",
+          "text": "als dass der Verkehr durch die Altstadt zunahm"
+        },
+        {
+          "id": "e",
+          "text": "sodass der Verkehr durch die Altstadt zugenommen"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Köprünün uzun süre kapalı kalmasının sonucu olarak eski şehirdeki trafiğin arttığı belirtilir; 'sodass' sonuç cümlesinde çekimli fiil sonda olmalıdır: 'sodass der Verkehr durch die Altstadt zunahm'. Doğru seçenek 'sodass der Verkehr durch die Altstadt zunahm' ifadesidir."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Je länger die Diskussion dauerte, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "desto ungeduldiger die Zuhörer wurden"
+        },
+        {
+          "id": "b",
+          "text": "umso ungeduldiger die Zuhörer wurden"
+        },
+        {
+          "id": "c",
+          "text": "desto ungeduldige wurden die Zuhörer"
+        },
+        {
+          "id": "d",
+          "text": "je ungeduldiger wurden die Zuhörer"
+        },
+        {
+          "id": "e",
+          "text": "desto ungeduldiger wurden die Zuhörer"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'je ... desto' karşılaştırma yapısında 'desto' ile başlayan ikinci cümlede çekimli fiil hemen ikinci sırada yer alır: 'desto ungeduldiger wurden die Zuhörer'. Doğru seçenek 'desto ungeduldiger wurden die Zuhörer' ifadesidir."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Das Hotel, ----, liegt direkt an der Promenade.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dessen wir letztes Jahr gewohnt haben"
+        },
+        {
+          "id": "b",
+          "text": "in dem wir letztes Jahr gewohnt"
+        },
+        {
+          "id": "c",
+          "text": "in das wir letztes Jahr gewohnt haben"
+        },
+        {
+          "id": "d",
+          "text": "das wir letztes Jahr gewohnt haben"
+        },
+        {
+          "id": "e",
+          "text": "in dem wir letztes Jahr gewohnt haben"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'wohnen' fiili 'in' edatıyla bulunma hâli ister; nötr isim 'das Hotel' için ilgi zamiri 'in dem' olur ve perfect yardımcı fiil 'haben' cümle sonunda yer alır: 'in dem wir letztes Jahr gewohnt haben'. Doğru seçenek 'in dem wir letztes Jahr gewohnt haben' ifadesidir."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Teilnehmer müssen ---- die schriftliche Prüfung ---- die mündliche Prüfung ablegen, denn beide zählen zu gleichen Teilen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "je ... desto"
+        },
+        {
+          "id": "b",
+          "text": "entweder ... oder"
+        },
+        {
+          "id": "c",
+          "text": "zwar ... aber"
+        },
+        {
+          "id": "d",
+          "text": "weder ... noch"
+        },
+        {
+          "id": "e",
+          "text": "sowohl ... als auch"
+        }
+      ],
+      "correct": "e",
+      "explanation": "İki sınavın da eşit oranda sayıldığı ve ikisinin de zorunlu olduğu belirtilir; ekleme bildiren 'sowohl ... als auch' yapısı bu anlamı verir. Doğru seçenek 'sowohl ... als auch' ifadesidir."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Er tat so, ---- er von dem Problem nichts gewusst hätte.",
+      "options": [
+        {
+          "id": "a",
+          "text": "als ob"
+        },
+        {
+          "id": "b",
+          "text": "als dass"
+        },
+        {
+          "id": "c",
+          "text": "damit"
+        },
+        {
+          "id": "d",
+          "text": "sodass"
+        },
+        {
+          "id": "e",
+          "text": "obwohl"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Gerçek dışı bir karşılaştırma ('sanki hiç haberi yokmuş gibi davrandı') 'als ob' ile kurulur ve yan cümlede Konjunktiv II kullanılır: 'als ob er ... nichts gewusst hätte'. Doğru seçenek 'als ob' ifadesidir."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "---- die neue Umgehungsstraße eröffnet wurde, ist der Verkehr im Ortskern deutlich zurückgegangen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Während"
+        },
+        {
+          "id": "b",
+          "text": "Bevor"
+        },
+        {
+          "id": "c",
+          "text": "Bis"
+        },
+        {
+          "id": "d",
+          "text": "Trotzdem"
+        },
+        {
+          "id": "e",
+          "text": "Seit"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Yeni çevre yolunun açılmasından bu yana merkezdeki trafiğin belirgin biçimde azaldığı anlatılır; geçmişte başlayıp süren durumlar için 'Seit' + geçmiş zaman yan cümlesi kullanılır. Doğru seçenek 'Seit' bağlacıdır."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Obwohl die neue U-Bahn-Linie erst seit einem Monat in Betrieb ist, nutzen bereits Hunderttausende Fahrgäste sie täglich.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eski metro hattı henüz bir aydır hizmette olmasına rağmen, her gün yüz binlerce yolcu onu kullanıyor."
+        },
+        {
+          "id": "b",
+          "text": "Yeni metro hattı bir aydır hizmette olduğu için her gün yüz binlerce yolcu onu kullanıyor."
+        },
+        {
+          "id": "c",
+          "text": "Yeni metro hattı henüz yalnızca bir aydır hizmette olmasına rağmen, her gün yüz binlerce yolcu onu kullanıyor."
+        },
+        {
+          "id": "d",
+          "text": "Yeni metro hattı bir aydır hizmette olmasına rağmen, her gün yüz binlerce yolcu onu henüz kullanmıyor."
+        },
+        {
+          "id": "e",
+          "text": "Yeni metro hattı henüz bir aydır hizmette olmasına rağmen, her gün yalnızca yüz binlerce yolcu onu kullanıyor."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Obwohl ... erst seit einem Monat in Betrieb ist' yapısı 'henüz yalnızca bir aydır hizmette olmasına rağmen' karşıtlığını, 'bereits Hunderttausende Fahrgäste' ise 'her gün yüz binlerce yolcu' anlamını verir. Doğru çeviri 'Yeni metro hattı henüz yalnızca bir aydır hizmette olmasına rağmen, her gün yüz binlerce yolcu onu kullanıyor.' cümlesidir."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Wer die Anmeldefrist verpasst, muss ein ganzes Jahr warten, bevor er sich erneut bewerben kann.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Başvuru süresini kaçıran kişi, tam bir yıl önce yeniden başvurmak zorundadır."
+        },
+        {
+          "id": "b",
+          "text": "Başvuru süresini kaçıran kişi, yeniden başvurabilmek için tam bir yıl beklemek zorundadır."
+        },
+        {
+          "id": "c",
+          "text": "Başvurusunu tam bir yıl önce yapan kişi, süreyi kaçırdığı için yeniden başvurmak zorundadır."
+        },
+        {
+          "id": "d",
+          "text": "Başvuru süresini kaçıran kişi, tam bir yıl bekledikten sonra yeniden başvurmak zorunda değildir."
+        },
+        {
+          "id": "e",
+          "text": "Başvuru süresini kaçırmayan kişi, yeniden başvurmadan önce tam bir yıl beklemek zorundadır."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Wer die Anmeldefrist verpasst' özne yan cümlesi 'başvuru süresini kaçıran kişi' demektir; 'bevor er sich erneut bewerben kann' ise yeniden başvurmadan önce tam bir yıl beklenmesi gerektiğini bildirir. Doğru çeviri 'Başvuru süresini kaçıran kişi, yeniden başvurabilmek için tam bir yıl beklemek zorundadır.' cümlesidir."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Je früher die Landwirte auf chemische Düngemittel verzichten, desto schneller erholt sich das Grundwasser.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Çiftçiler kimyasal gübreleri ne kadar erken kullanırsa, yeraltı suyu o kadar hızlı kirlenir."
+        },
+        {
+          "id": "b",
+          "text": "Çiftçiler kimyasal gübrelerden ne kadar erken vazgeçerse, yeraltı suyu o kadar yavaş toparlanır."
+        },
+        {
+          "id": "c",
+          "text": "Çiftçiler kimyasal gübrelerden ne kadar geç vazgeçerse, yeraltı suyu o kadar hızlı toparlanır."
+        },
+        {
+          "id": "d",
+          "text": "Çiftçiler kimyasal gübrelerden vazgeçtiği sürece yeraltı suyu daha hızlı toparlanmaz."
+        },
+        {
+          "id": "e",
+          "text": "Çiftçiler kimyasal gübrelerden ne kadar erken vazgeçerse, yeraltı suyu o kadar hızlı toparlanır."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Je früher ... verzichten' ile 'ne kadar erken vazgeçerse', 'desto schneller erholt sich das Grundwasser' ile 'yeraltı suyu o kadar hızlı toparlanır' ifadesi birebir örtüşür. Doğru çeviri 'Çiftçiler kimyasal gübrelerden ne kadar erken vazgeçerse, yeraltı suyu o kadar hızlı toparlanır.' cümlesidir."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Kütüphane, sınav döneminde gece yarısına kadar açık kalacağını duyurdu.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Bibliothek hat angekündigt, dass sie während der Prüfungszeit bis Mitternacht geöffnet werden bleibt."
+        },
+        {
+          "id": "b",
+          "text": "Die Bibliothek hat angekündigt, ob sie während der Prüfungszeit bis Mitternacht geöffnet bleibt."
+        },
+        {
+          "id": "c",
+          "text": "Die Bibliothek hat angekündigt, dass sie vor der Prüfungszeit bis Mitternacht schließen wird."
+        },
+        {
+          "id": "d",
+          "text": "Die Bibliothek hat angekündigt, dass sie während der Prüfungszeit bis Mitternacht geöffnet bleibt."
+        },
+        {
+          "id": "e",
+          "text": "Die Bibliothek hat angekündigt, dass sie während der Prüfungszeit erst ab Mitternacht geöffnet bleibt."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'duyurdu' fiili 'hat angekündigt' ile, 'sınav döneminde' 'während der Prüfungszeit' ile ve 'gece yarısına kadar açık kalacağını' ise 'dass sie ... bis Mitternacht geöffnet bleibt' yan cümlesiyle doğru verilir. Doğru çeviri 'Die Bibliothek hat angekündigt, dass sie während der Prüfungszeit bis Mitternacht geöffnet bleibt.' cümlesidir."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Yağmur yağdığı için maçı izlemek yerine evde kalmayı tercih ettik.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Da es regnete, zogen wir es vor, uns das Spiel anzusehen, anstatt zu Hause zu bleiben."
+        },
+        {
+          "id": "b",
+          "text": "Da es regnete, mussten wir zu Hause bleiben, anstatt uns das Spiel anzusehen."
+        },
+        {
+          "id": "c",
+          "text": "Obwohl es regnete, zogen wir es vor, zu Hause zu bleiben, anstatt uns das Spiel anzusehen."
+        },
+        {
+          "id": "d",
+          "text": "Da es regnete, zogen wir es vor, zu Hause zu bleiben, weil wir uns das Spiel ansahen."
+        },
+        {
+          "id": "e",
+          "text": "Da es regnete, zogen wir es vor, zu Hause zu bleiben, anstatt uns das Spiel anzusehen."
+        }
+      ],
+      "correct": "e",
+      "explanation": "' Yağmur yağdığı için' neden bildiren 'Da es regnete' yan cümlesiyle, 'tercih ettik' 'zogen wir es vor' ile, 'izlemek yerine evde kalmayı' ise 'zu Hause zu bleiben, anstatt uns das Spiel anzusehen' yapısıyla karşılanır. Doğru çeviri 'Da es regnete, zogen wir es vor, zu Hause zu bleiben, anstatt uns das Spiel anzusehen.' cümlesidir."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Yeni işe başladığımdan beri, sabahları erken kalkmaya alıştım.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sobald ich die neue Stelle antrete, werde ich mich daran gewöhnen, morgens früh aufzustehen."
+        },
+        {
+          "id": "b",
+          "text": "Seitdem ich die neue Stelle angetreten habe, habe ich mich daran gewöhnt, morgens früh aufzustehen."
+        },
+        {
+          "id": "c",
+          "text": "Seitdem ich die neue Stelle angetreten habe, habe ich mich daran gewöhnt, morgens spät aufzustehen."
+        },
+        {
+          "id": "d",
+          "text": "Bevor ich die neue Stelle angetreten habe, habe ich mich daran gewöhnt, morgens früh aufzustehen."
+        },
+        {
+          "id": "e",
+          "text": "Seitdem ich die neue Stelle angetreten habe, gewöhne ich mich daran, morgens früh aufzustehen."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'...dığımdan beri' yapısı 'Seitdem ich ... angetreten habe' yan cümlesiyle, 'alıştım' ise perfect zamanda 'habe ich mich daran gewöhnt' ile doğru aktarılır; 'erken kalkmak' 'morgens früh aufzustehen' olur. Doğru çeviri 'Seitdem ich die neue Stelle angetreten habe, habe ich mich daran gewöhnt, morgens früh aufzustehen.' cümlesidir."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Seit der britische Vermesser George Everest im 19. Jahrhundert die Region kartierte, gilt der Mount Everest als höchster Berg der Erde. Doch seine genaue Höhe war lange umstritten. 1856 berechneten indische Vermessungstrupps aus mehreren Messpunkten eine Höhe von 8.840 Metern, ohne den Gipfel je zu besteigen. Erst 1954 bestimmte ein indisches Team mit genaueren Geräten 8.848 Meter. Im Jahr 2005 ermittelten chinesische Wissenschaftler 8.844,43 Meter, weil sie die damals übliche Schneedecke auf dem Gipfel nicht mitrechneten. Damit war klar, dass die Angabe von der Definition des Gipfels abhängt. Moderne Messungen nutzen Satellitensignale, die Schwerkraft des Gebirges beeinflusst jedoch die Genauigkeit der Höhenmesser. 2020 erklärten Nepal und China gemeinsam, der Berg sei 8.848,86 Meter hoch.",
+      "question_text": "Warum war die genaue Höhe des Mount Everest lange umstritten?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Weil China und Nepal sich jahrzehntelang nicht auf eine gemeinsame Expedition einigen konnten."
+        },
+        {
+          "id": "b",
+          "text": "Weil je nach Messmethode und Gipfeldefinition unterschiedliche Werte entstanden."
+        },
+        {
+          "id": "c",
+          "text": "Weil Satellitensignale in großer Höhe unzuverlässige Werte liefern."
+        },
+        {
+          "id": "d",
+          "text": "Weil George Everest die Höhe des Berges vermutlich grob geschätzt hatte."
+        },
+        {
+          "id": "e",
+          "text": "Weil indische Vermessungstrupps den Gipfel erst im Jahr 1954 erreichten."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin, 1856'da 8.840, 1954'te 8.848, 2005'te 8.844,43 ve 2020'de 8.848,86 metrelik farklı değerler verir ve bunu 'Damit war klar, dass die Angabe von der Definition des Gipfels abhängt.' cümlesiyle açıklar. Doğru seçenek 'Weil je nach Messmethode und Gipfeldefinition unterschiedliche Werte entstanden.' ifadesidir."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Seit der britische Vermesser George Everest im 19. Jahrhundert die Region kartierte, gilt der Mount Everest als höchster Berg der Erde. Doch seine genaue Höhe war lange umstritten. 1856 berechneten indische Vermessungstrupps aus mehreren Messpunkten eine Höhe von 8.840 Metern, ohne den Gipfel je zu besteigen. Erst 1954 bestimmte ein indisches Team mit genaueren Geräten 8.848 Meter. Im Jahr 2005 ermittelten chinesische Wissenschaftler 8.844,43 Meter, weil sie die damals übliche Schneedecke auf dem Gipfel nicht mitrechneten. Damit war klar, dass die Angabe von der Definition des Gipfels abhängt. Moderne Messungen nutzen Satellitensignale, die Schwerkraft des Gebirges beeinflusst jedoch die Genauigkeit der Höhenmesser. 2020 erklärten Nepal und China gemeinsam, der Berg sei 8.848,86 Meter hoch.",
+      "question_text": "Welche Höhe ermittelte das indische Team im Jahr 1954?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8.848 Meter"
+        },
+        {
+          "id": "b",
+          "text": "8.844,43 Meter"
+        },
+        {
+          "id": "c",
+          "text": "8.848,86 Meter"
+        },
+        {
+          "id": "d",
+          "text": "8.840 Meter"
+        },
+        {
+          "id": "e",
+          "text": "8.850 Meter"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metindeki 'Erst 1954 bestimmte ein indisches Team mit genaueren Geräten 8.848 Meter.' cümlesi sorunun yanıtını doğrudan verir. Doğru seçenek '8.848 Meter' ifadesidir."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Seit der britische Vermesser George Everest im 19. Jahrhundert die Region kartierte, gilt der Mount Everest als höchster Berg der Erde. Doch seine genaue Höhe war lange umstritten. 1856 berechneten indische Vermessungstrupps aus mehreren Messpunkten eine Höhe von 8.840 Metern, ohne den Gipfel je zu besteigen. Erst 1954 bestimmte ein indisches Team mit genaueren Geräten 8.848 Meter. Im Jahr 2005 ermittelten chinesische Wissenschaftler 8.844,43 Meter, weil sie die damals übliche Schneedecke auf dem Gipfel nicht mitrechneten. Damit war klar, dass die Angabe von der Definition des Gipfels abhängt. Moderne Messungen nutzen Satellitensignale, die Schwerkraft des Gebirges beeinflusst jedoch die Genauigkeit der Höhenmesser. 2020 erklärten Nepal und China gemeinsam, der Berg sei 8.848,86 Meter hoch.",
+      "question_text": "Welche Aussage über die Vermessung des Mount Everest wird im Text nicht getroffen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Im Jahr 1954 bestimmte ein indisches Team die Höhe mit genaueren Geräten."
+        },
+        {
+          "id": "b",
+          "text": "Moderne Höhenmesser werden durch die Schwerkraft des Gebirges beeinflusst."
+        },
+        {
+          "id": "c",
+          "text": "Die Angabe von 8.844,43 Metern ließ die Schneedecke auf dem Gipfel außen vor."
+        },
+        {
+          "id": "d",
+          "text": "Der Gipfel des Everest wurde erstmals 1954 von indischen Vermessern bestiegen."
+        },
+        {
+          "id": "e",
+          "text": "Die erste Berechnung von 1856 stützte sich auf mehrere Messpunkte."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metinde 1856 hesabının 'aus mehreren Messpunkten' yapıldığı, 1954'te 'mit genaueren Geräten' ölçüm yapıldığı, 2005'te Schneedecke'nin hesaba katılmadığı ve 'die Schwerkraft des Gebirges' etkisinden söz edilir; ancak tırmanışla ilgili yalnızca 'ohne den Gipfel je zu besteigen' ifadesi geçer, 1954'te zirveye çıkıldığı söylenmez. Metinde geçmediği için doğru seçenek 'Der Gipfel des Everest wurde erstmals 1954 von indischen Vermessern bestiegen.' ifadesidir."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Seit der britische Vermesser George Everest im 19. Jahrhundert die Region kartierte, gilt der Mount Everest als höchster Berg der Erde. Doch seine genaue Höhe war lange umstritten. 1856 berechneten indische Vermessungstrupps aus mehreren Messpunkten eine Höhe von 8.840 Metern, ohne den Gipfel je zu besteigen. Erst 1954 bestimmte ein indisches Team mit genaueren Geräten 8.848 Meter. Im Jahr 2005 ermittelten chinesische Wissenschaftler 8.844,43 Meter, weil sie die damals übliche Schneedecke auf dem Gipfel nicht mitrechneten. Damit war klar, dass die Angabe von der Definition des Gipfels abhängt. Moderne Messungen nutzen Satellitensignale, die Schwerkraft des Gebirges beeinflusst jedoch die Genauigkeit der Höhenmesser. 2020 erklärten Nepal und China gemeinsam, der Berg sei 8.848,86 Meter hoch.",
+      "question_text": "Was verdeutlicht der Vergleich der verschiedenen Messungen im Text?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nepal und China nutzten 2020 dieselben Geräte wie das indische Team 1954."
+        },
+        {
+          "id": "b",
+          "text": "Am zuverlässigsten war die Berechnung von 1856, weil sie ohne moderne Technik auskam."
+        },
+        {
+          "id": "c",
+          "text": "Die chinesische Messung von 2005 hat die indische Angabe von 1954 exakt bestätigt."
+        },
+        {
+          "id": "d",
+          "text": "Der Berg ist zwischen 1954 und 2020 um mehr als zehn Meter gewachsen."
+        },
+        {
+          "id": "e",
+          "text": "Dass bessere Methoden und eine klare Definition des Gipfels die Werte verändern."
+        }
+      ],
+      "correct": "e",
+      "explanation": "1954'te 8.848, 2005'te 8.844,43 ve 2020'de 8.848,86 metre değerlerinin verilmesi, ölçüm tekniği ve zirve tanımı değiştikçe sonuçların da değiştiğini gösterir; metin bunu 'die Angabe von der Definition des Gipfels abhängt' sözüyle destekler. Doğru seçenek 'Dass bessere Methoden und eine klare Definition des Gipfels die Werte verändern.' ifadesidir."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Seit der britische Vermesser George Everest im 19. Jahrhundert die Region kartierte, gilt der Mount Everest als höchster Berg der Erde. Doch seine genaue Höhe war lange umstritten. 1856 berechneten indische Vermessungstrupps aus mehreren Messpunkten eine Höhe von 8.840 Metern, ohne den Gipfel je zu besteigen. Erst 1954 bestimmte ein indisches Team mit genaueren Geräten 8.848 Meter. Im Jahr 2005 ermittelten chinesische Wissenschaftler 8.844,43 Meter, weil sie die damals übliche Schneedecke auf dem Gipfel nicht mitrechneten. Damit war klar, dass die Angabe von der Definition des Gipfels abhängt. Moderne Messungen nutzen Satellitensignale, die Schwerkraft des Gebirges beeinflusst jedoch die Genauigkeit der Höhenmesser. 2020 erklärten Nepal und China gemeinsam, der Berg sei 8.848,86 Meter hoch.",
+      "question_text": "Was bedeutet das Wort 'umstritten' im Text?",
+      "options": [
+        {
+          "id": "a",
+          "text": "gesetzlich verboten und strafbar"
+        },
+        {
+          "id": "b",
+          "text": "international vereinbart"
+        },
+        {
+          "id": "c",
+          "text": "von allen Forschern belegt"
+        },
+        {
+          "id": "d",
+          "text": "technisch noch nicht machbar"
+        },
+        {
+          "id": "e",
+          "text": "strittig, nicht eindeutig geklärt"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metinde 'Doch seine genaue Höhe war lange umstritten.' denir; hemen ardından 1856, 1954, 2005 ve 2020'de birbirinden farklı yüksekliklerin verilmesi sözcüğün 'tartışmalı, kesin olarak açıklığa kavuşmamış' anlamına geldiğini gösterir. Doğru seçenek 'strittig, nicht eindeutig geklärt' ifadesidir."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Die Modeindustrie zählt zu den größten Umweltverschmutzern der Welt, denn jedes Jahr landen Millionen Tonnen Kleidung im Müll. Vor allem billige Artikel werden oft nur wenige Male getragen und dann weggeworfen. Das Konzept der Kreislaufwirtschaft will diesen Verschleiß stoppen, indem Kleidungsstücke möglichst lange im Umlauf bleiben. Konkret bedeutet das: Rohstoffe sollen wiederverwendet, Produkte repariert und Altkleider zu neuen Fasern verarbeitet werden. In der Europäischen Union müssen Textilien seit 2025 getrennt gesammelt werden, damit sie nicht mehr im Restmüll verschwinden. Dennoch warnen Fachleute vor zu viel Optimismus. Viele Kleidungsstücke bestehen aus Mischgeweben, die sich kaum trennen lassen. Zudem fehlt es an Anlagen, die große Mengen Alttextil recyceln können. Ohne strengere Regeln für die Hersteller werde sich das Problem kaum lösen lassen, betonen sie.",
+      "question_text": "Warum gilt die Modeindustrie als einer der größten Umweltverschmutzer?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Weil sie Altkleider seit 2025 nicht mehr getrennt vom Restmüll sammelt."
+        },
+        {
+          "id": "b",
+          "text": "Weil jedes Jahr Millionen Tonnen Kleidung weggeworfen werden."
+        },
+        {
+          "id": "c",
+          "text": "Weil sie für Mischgewebe besonders viel Wasser verbraucht."
+        },
+        {
+          "id": "d",
+          "text": "Weil die EU strengere Regeln für die Hersteller bisher verboten hat."
+        },
+        {
+          "id": "e",
+          "text": "Weil sie vor allem für den Export in Entwicklungsländer produziert."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'Die Modeindustrie zählt zu den größten Umweltverschmutzern der Welt, denn jedes Jahr landen Millionen Tonnen Kleidung im Müll.' cümlesi nedeni doğrudan belirtir. Doğru seçenek 'Weil jedes Jahr Millionen Tonnen Kleidung weggeworfen werden.' ifadesidir."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Die Modeindustrie zählt zu den größten Umweltverschmutzern der Welt, denn jedes Jahr landen Millionen Tonnen Kleidung im Müll. Vor allem billige Artikel werden oft nur wenige Male getragen und dann weggeworfen. Das Konzept der Kreislaufwirtschaft will diesen Verschleiß stoppen, indem Kleidungsstücke möglichst lange im Umlauf bleiben. Konkret bedeutet das: Rohstoffe sollen wiederverwendet, Produkte repariert und Altkleider zu neuen Fasern verarbeitet werden. In der Europäischen Union müssen Textilien seit 2025 getrennt gesammelt werden, damit sie nicht mehr im Restmüll verschwinden. Dennoch warnen Fachleute vor zu viel Optimismus. Viele Kleidungsstücke bestehen aus Mischgeweben, die sich kaum trennen lassen. Zudem fehlt es an Anlagen, die große Mengen Alttextil recyceln können. Ohne strengere Regeln für die Hersteller werde sich das Problem kaum lösen lassen, betonen sie.",
+      "question_text": "Was verlangt die Europäische Union seit 2025 im Umgang mit Textilien?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie müssen getrennt vom Restmüll gesammelt werden."
+        },
+        {
+          "id": "b",
+          "text": "Sie müssen von den Herstellern kostenlos zurückgenommen werden."
+        },
+        {
+          "id": "c",
+          "text": "Sie müssen innerhalb der Europäischen Union recycelt werden."
+        },
+        {
+          "id": "d",
+          "text": "Sie müssen aus reinen Naturfasern hergestellt sein."
+        },
+        {
+          "id": "e",
+          "text": "Sie dürfen künftig in deutlich geringeren Mengen produziert werden."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metindeki 'In der Europäischen Union müssen Textilien seit 2025 getrennt gesammelt werden, damit sie nicht mehr im Restmüll verschwinden.' cümlesi, 2025'ten itibaren tekstillerin evsel atıklardan ayrı toplanması gerektiğini söyler. Doğru seçenek 'Sie müssen getrennt vom Restmüll gesammelt werden.' ifadesidir."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Die Modeindustrie zählt zu den größten Umweltverschmutzern der Welt, denn jedes Jahr landen Millionen Tonnen Kleidung im Müll. Vor allem billige Artikel werden oft nur wenige Male getragen und dann weggeworfen. Das Konzept der Kreislaufwirtschaft will diesen Verschleiß stoppen, indem Kleidungsstücke möglichst lange im Umlauf bleiben. Konkret bedeutet das: Rohstoffe sollen wiederverwendet, Produkte repariert und Altkleider zu neuen Fasern verarbeitet werden. In der Europäischen Union müssen Textilien seit 2025 getrennt gesammelt werden, damit sie nicht mehr im Restmüll verschwinden. Dennoch warnen Fachleute vor zu viel Optimismus. Viele Kleidungsstücke bestehen aus Mischgeweben, die sich kaum trennen lassen. Zudem fehlt es an Anlagen, die große Mengen Alttextil recyceln können. Ohne strengere Regeln für die Hersteller werde sich das Problem kaum lösen lassen, betonen sie.",
+      "question_text": "Welche Aussage über die Textilbranche und ihre Kreislaufwirtschaft wird im Text nicht getroffen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mischgewebe lassen sich kaum in ihre Bestandteile trennen."
+        },
+        {
+          "id": "b",
+          "text": "Billige Kleidung wird oft nur wenige Male getragen und dann weggeworfen."
+        },
+        {
+          "id": "c",
+          "text": "Der Verkauf von billiger Mode wird ab 2025 in der EU verboten."
+        },
+        {
+          "id": "d",
+          "text": "Altkleider sollen zu neuen Fasern verarbeitet werden."
+        },
+        {
+          "id": "e",
+          "text": "Es fehlt an Anlagen für das Recycling großer Mengen Alttextil."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin, ucuz giysilerin az giyilip atıldığını, eski giysilerin yeni liflere dönüştürülmesi gerektiğini, karışık dokuların ayrılmasının zor olduğunu ve büyük miktarlarda eski tekstili geri dönüştürecek tesislerin eksik olduğunu belirtir; ancak 2025'ten itibaren ucuz moda satışının yasaklanacağından söz etmez. Metinde geçmediği için doğru seçenek 'Der Verkauf von billiger Mode wird ab 2025 in der EU verboten.' ifadesidir."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Die Modeindustrie zählt zu den größten Umweltverschmutzern der Welt, denn jedes Jahr landen Millionen Tonnen Kleidung im Müll. Vor allem billige Artikel werden oft nur wenige Male getragen und dann weggeworfen. Das Konzept der Kreislaufwirtschaft will diesen Verschleiß stoppen, indem Kleidungsstücke möglichst lange im Umlauf bleiben. Konkret bedeutet das: Rohstoffe sollen wiederverwendet, Produkte repariert und Altkleider zu neuen Fasern verarbeitet werden. In der Europäischen Union müssen Textilien seit 2025 getrennt gesammelt werden, damit sie nicht mehr im Restmüll verschwinden. Dennoch warnen Fachleute vor zu viel Optimismus. Viele Kleidungsstücke bestehen aus Mischgeweben, die sich kaum trennen lassen. Zudem fehlt es an Anlagen, die große Mengen Alttextil recyceln können. Ohne strengere Regeln für die Hersteller werde sich das Problem kaum lösen lassen, betonen sie.",
+      "question_text": "Was soll nach dem Konzept der Kreislaufwirtschaft mit Altkleidern geschehen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie sollen möglichst schnell durch neue Kollektionen ersetzt werden."
+        },
+        {
+          "id": "b",
+          "text": "Sie sollen auf Märkten in Entwicklungsländern günstig verkauft werden."
+        },
+        {
+          "id": "c",
+          "text": "Sie sollen zusammen mit dem Restmüll thermisch verwertet werden."
+        },
+        {
+          "id": "d",
+          "text": "Sie sollen zu neuen Fasern verarbeitet werden."
+        },
+        {
+          "id": "e",
+          "text": "Sie sollen aus reinen Naturfasern neu gewebt werden."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki 'Konkret bedeutet das: Rohstoffe sollen wiederverwendet, Produkte repariert und Altkleider zu neuen Fasern verarbeitet werden.' cümlesi sorunun yanıtını oluşturur. Doğru seçenek 'Sie sollen zu neuen Fasern verarbeitet werden.' ifadesidir."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Die Modeindustrie zählt zu den größten Umweltverschmutzern der Welt, denn jedes Jahr landen Millionen Tonnen Kleidung im Müll. Vor allem billige Artikel werden oft nur wenige Male getragen und dann weggeworfen. Das Konzept der Kreislaufwirtschaft will diesen Verschleiß stoppen, indem Kleidungsstücke möglichst lange im Umlauf bleiben. Konkret bedeutet das: Rohstoffe sollen wiederverwendet, Produkte repariert und Altkleider zu neuen Fasern verarbeitet werden. In der Europäischen Union müssen Textilien seit 2025 getrennt gesammelt werden, damit sie nicht mehr im Restmüll verschwinden. Dennoch warnen Fachleute vor zu viel Optimismus. Viele Kleidungsstücke bestehen aus Mischgeweben, die sich kaum trennen lassen. Zudem fehlt es an Anlagen, die große Mengen Alttextil recyceln können. Ohne strengere Regeln für die Hersteller werde sich das Problem kaum lösen lassen, betonen sie.",
+      "question_text": "Was bedeutet das Wort 'Anlagen' im Text?",
+      "options": [
+        {
+          "id": "a",
+          "text": "staatliche Vorschriften und Verbote"
+        },
+        {
+          "id": "b",
+          "text": "Gewebe aus mehreren Faserarten"
+        },
+        {
+          "id": "c",
+          "text": "Fabriken und technische Einrichtungen"
+        },
+        {
+          "id": "d",
+          "text": "finanzielle Zuschüsse für Firmen"
+        },
+        {
+          "id": "e",
+          "text": "Ablagerungen im Boden und Wasser"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Zudem fehlt es an Anlagen, die große Mengen Alttextil recyceln können.' cümlesinde geri dönüşüm yapabilecek tesislerden söz edilir; bu nedenle sözcük 'tesisler, teknik kuruluşlar' anlamına gelir. Doğru seçenek 'Fabriken und technische Einrichtungen' ifadesidir."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "In den stockdunklen Zonen des Ozeans, in denen das Sonnenlicht nicht mehr bis zum Meeresboden vordringt, haben zahlreiche Lebewesen eine besondere Fähigkeit entwickelt: Sie können selbst Licht erzeugen. Dieses Phänomen, die Biolumineszenz, entsteht durch eine chemische Reaktion, bei der ein Stoff namens Luciferin mithilfe eines Enzyms oxidiert wird. Die dabei freigesetzte Energie erscheint als kaltes Licht, das kaum Wärme erzeugt. Wissenschaftler schätzen, dass mehr als drei Viertel aller Tiere in der Tiefsee leuchten können. Die Signale dienen ganz unterschiedlichen Zwecken. Räuber wie der Anglerfisch locken mit einer leuchtenden Kugel vor dem Maul ihre Beute an. Andere Tiere nutzen Lichtblitze, um Angreifer zu erschrecken oder zu verwirren. Wieder andere leuchten in genau der Helligkeit der Wasseroberfläche und werden für Feinde von oben nahezu unsichtbar, ein Trick, den Forscher als Gegenschattierung bezeichnen.",
+      "question_text": "Wie entsteht die Biolumineszenz nach dem Text?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Durch Wärme, die von leuchtenden Kugeln am Maul der Räuber abgegeben wird."
+        },
+        {
+          "id": "b",
+          "text": "Durch eine chemische Reaktion zwischen Luciferin und einem Enzym."
+        },
+        {
+          "id": "c",
+          "text": "Durch die Oxidation von Sauerstoff in den Zellen der Anglerfische."
+        },
+        {
+          "id": "d",
+          "text": "Durch die Reflexion geringer Mengen Sonnenlichts am Meeresboden."
+        },
+        {
+          "id": "e",
+          "text": "Durch eine elektrische Spannung, die die Haut der Tiere erzeugt."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'Dieses Phänomen, die Biolumineszenz, entsteht durch eine chemische Reaktion, bei der ein Stoff namens Luciferin mithilfe eines Enzyms oxidiert wird.' cümlesi, ışığın Luciferin adlı maddenin bir enzim yardımıyla oksitlenmesiyle oluştuğunu belirtir. Doğru seçenek 'Durch eine chemische Reaktion zwischen Luciferin und einem Enzym.' ifadesidir."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "In den stockdunklen Zonen des Ozeans, in denen das Sonnenlicht nicht mehr bis zum Meeresboden vordringt, haben zahlreiche Lebewesen eine besondere Fähigkeit entwickelt: Sie können selbst Licht erzeugen. Dieses Phänomen, die Biolumineszenz, entsteht durch eine chemische Reaktion, bei der ein Stoff namens Luciferin mithilfe eines Enzyms oxidiert wird. Die dabei freigesetzte Energie erscheint als kaltes Licht, das kaum Wärme erzeugt. Wissenschaftler schätzen, dass mehr als drei Viertel aller Tiere in der Tiefsee leuchten können. Die Signale dienen ganz unterschiedlichen Zwecken. Räuber wie der Anglerfisch locken mit einer leuchtenden Kugel vor dem Maul ihre Beute an. Andere Tiere nutzen Lichtblitze, um Angreifer zu erschrecken oder zu verwirren. Wieder andere leuchten in genau der Helligkeit der Wasseroberfläche und werden für Feinde von oben nahezu unsichtbar, ein Trick, den Forscher als Gegenschattierung bezeichnen.",
+      "question_text": "Wozu dient die leuchtende Kugel vor dem Maul des Anglerfisches?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie erschreckt Angreifer durch plötzliche Lichtblitze."
+        },
+        {
+          "id": "b",
+          "text": "Sie macht ihn für Feinde von oben nahezu unsichtbar."
+        },
+        {
+          "id": "c",
+          "text": "Sie dient ihm als Köder, um Beute anzulocken."
+        },
+        {
+          "id": "d",
+          "text": "Sie verwirrt Artgenossen bei der Suche nach Partnern."
+        },
+        {
+          "id": "e",
+          "text": "Sie erzeugt Wärme, um die Körpertemperatur zu regeln."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metindeki 'Räuber wie der Anglerfisch locken mit einer leuchtenden Kugel vor dem Maul ihre Beute an.' cümlesine göre bu parlak küre avı çekmeye yarayan bir yem işlevi görür. Doğru seçenek 'Sie dient ihm als Köder, um Beute anzulocken.' ifadesidir."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "In den stockdunklen Zonen des Ozeans, in denen das Sonnenlicht nicht mehr bis zum Meeresboden vordringt, haben zahlreiche Lebewesen eine besondere Fähigkeit entwickelt: Sie können selbst Licht erzeugen. Dieses Phänomen, die Biolumineszenz, entsteht durch eine chemische Reaktion, bei der ein Stoff namens Luciferin mithilfe eines Enzyms oxidiert wird. Die dabei freigesetzte Energie erscheint als kaltes Licht, das kaum Wärme erzeugt. Wissenschaftler schätzen, dass mehr als drei Viertel aller Tiere in der Tiefsee leuchten können. Die Signale dienen ganz unterschiedlichen Zwecken. Räuber wie der Anglerfisch locken mit einer leuchtenden Kugel vor dem Maul ihre Beute an. Andere Tiere nutzen Lichtblitze, um Angreifer zu erschrecken oder zu verwirren. Wieder andere leuchten in genau der Helligkeit der Wasseroberfläche und werden für Feinde von oben nahezu unsichtbar, ein Trick, den Forscher als Gegenschattierung bezeichnen.",
+      "question_text": "Welche Aussage über die Leuchtkräfte der Tiefsee wird im Text nicht getroffen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Manche Tiere erschrecken Angreifer mit Lichtblitzen."
+        },
+        {
+          "id": "b",
+          "text": "Die Gegenschattierung macht Tiere für Feinde von oben schwer erkennbar."
+        },
+        {
+          "id": "c",
+          "text": "Mehr als drei Viertel der Tiefseetiere können leuchten."
+        },
+        {
+          "id": "d",
+          "text": "Auch Pflanzen am Meeresboden nutzen Biolumineszenz zur Abwehr."
+        },
+        {
+          "id": "e",
+          "text": "Das erzeugte Licht gibt so gut wie keine Wärme ab."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metinde ışığın 'kaum Wärme erzeugt' olduğu, 'mehr als drei Viertel aller Tiere in der Tiefsee leuchten können' ifadesi, 'Lichtblitze, um Angreifer zu erschrecken' ve 'für Feinde von oben nahezu unsichtbar' bilgileri yer alır; deniz dibindeki bitkilerin biyolüminesanstan savunmada yararlandığına dair bir ifade yoktur. Metinde geçmediği için doğru seçenek 'Auch Pflanzen am Meeresboden nutzen Biolumineszenz zur Abwehr.' ifadesidir."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "In den stockdunklen Zonen des Ozeans, in denen das Sonnenlicht nicht mehr bis zum Meeresboden vordringt, haben zahlreiche Lebewesen eine besondere Fähigkeit entwickelt: Sie können selbst Licht erzeugen. Dieses Phänomen, die Biolumineszenz, entsteht durch eine chemische Reaktion, bei der ein Stoff namens Luciferin mithilfe eines Enzyms oxidiert wird. Die dabei freigesetzte Energie erscheint als kaltes Licht, das kaum Wärme erzeugt. Wissenschaftler schätzen, dass mehr als drei Viertel aller Tiere in der Tiefsee leuchten können. Die Signale dienen ganz unterschiedlichen Zwecken. Räuber wie der Anglerfisch locken mit einer leuchtenden Kugel vor dem Maul ihre Beute an. Andere Tiere nutzen Lichtblitze, um Angreifer zu erschrecken oder zu verwirren. Wieder andere leuchten in genau der Helligkeit der Wasseroberfläche und werden für Feinde von oben nahezu unsichtbar, ein Trick, den Forscher als Gegenschattierung bezeichnen.",
+      "question_text": "Was lässt sich aus dem Text über die Gegenschattierung schließen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Tiere leuchten so hell, dass Feinde von oben sie schon aus großer Entfernung bemerken."
+        },
+        {
+          "id": "b",
+          "text": "Die Tiere verdunkeln ihre Haut, um sich vor dem einfallenden Licht zu schützen."
+        },
+        {
+          "id": "c",
+          "text": "Ihr Leuchten ähnelt der Helligkeit über ihnen und tarnt sie vor Feinden von oben."
+        },
+        {
+          "id": "d",
+          "text": "Die Tiere passen ihre Lichtblitze an, um Angreifer aus der Tiefe zu erschrecken."
+        },
+        {
+          "id": "e",
+          "text": "Die Tiere locken mit ihren Signalen Beute an, die das Licht für Nahrung hält."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metindeki 'Wieder andere leuchten in genau der Helligkeit der Wasseroberfläche und werden für Feinde von oben nahezu unsichtbar' cümlesi, hayvanların ışığının üstlerindeki su yüzeyinin parlaklığına benzediğini ve yukarıdan gelen düşmanlara karşı kamuflaj sağladığını gösterir. Doğru seçenek 'Ihr Leuchten ähnelt der Helligkeit über ihnen und tarnt sie vor Feinden von oben.' ifadesidir."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "In den stockdunklen Zonen des Ozeans, in denen das Sonnenlicht nicht mehr bis zum Meeresboden vordringt, haben zahlreiche Lebewesen eine besondere Fähigkeit entwickelt: Sie können selbst Licht erzeugen. Dieses Phänomen, die Biolumineszenz, entsteht durch eine chemische Reaktion, bei der ein Stoff namens Luciferin mithilfe eines Enzyms oxidiert wird. Die dabei freigesetzte Energie erscheint als kaltes Licht, das kaum Wärme erzeugt. Wissenschaftler schätzen, dass mehr als drei Viertel aller Tiere in der Tiefsee leuchten können. Die Signale dienen ganz unterschiedlichen Zwecken. Räuber wie der Anglerfisch locken mit einer leuchtenden Kugel vor dem Maul ihre Beute an. Andere Tiere nutzen Lichtblitze, um Angreifer zu erschrecken oder zu verwirren. Wieder andere leuchten in genau der Helligkeit der Wasseroberfläche und werden für Feinde von oben nahezu unsichtbar, ein Trick, den Forscher als Gegenschattierung bezeichnen.",
+      "question_text": "Was bedeutet das Wort 'vordringen' im Text?",
+      "options": [
+        {
+          "id": "a",
+          "text": "sich stark erwärmen"
+        },
+        {
+          "id": "b",
+          "text": "bis zu einem Ort gelangen"
+        },
+        {
+          "id": "c",
+          "text": "nach und nach erstarren"
+        },
+        {
+          "id": "d",
+          "text": "sich rasch ausbreiten und vermehren"
+        },
+        {
+          "id": "e",
+          "text": "plötzlich verschwinden"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'in denen das Sonnenlicht nicht mehr bis zum Meeresboden vordringt' ifadesi, güneş ışığının artık deniz tabanına kadar ulaşamadığını anlatır; 'vordringen' burada 'bir yere kadar ilerlemek, ulaşmak' anlamındadır. Doğru seçenek 'bis zu einem Ort gelangen' ifadesidir."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Die Hanse war ein Bund von Kaufleuten und Städten, der vom 13. bis zum 17. Jahrhundert den Handel in Nord- und Osteuropa prägte. Anders als viele denken, war sie kein Staat mit Hauptstadt und Herrscher, sondern ein lockeres Bündnis, das vor allem wirtschaftliche Interessen vertrat. Die Mitgliedsstädte trafen sich regelmäßig zu Versammlungen, auf denen gemeinsame Regeln beschlossen wurden. Wer sich nicht daran hielt, konnte vom Handel ausgeschlossen werden. Besonders wichtig war der Handel mit Salz, Hering, Tuch und Getreide. Lübeck entwickelte sich zum Zentrum des Bundes und diente oft als Vermittler bei Konflikten. Die Hanse unterhielt eigene Kontore in fernen Städten wie Nowgorod, Bergen und London. Dort genossen die hansischen Kaufleute besondere Rechte, etwa eigene Gerichtsbarkeit. Mit dem Aufstieg mächtiger Nationalstaaten verlor der Bund ab dem 16. Jahrhundert an Einfluss, bis er 1669 letztmals tagte.",
+      "question_text": "Was war die Hanse nach dem Text?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ein lockerer Bund von Kaufleuten und Städten mit wirtschaftlichen Zielen."
+        },
+        {
+          "id": "b",
+          "text": "Ein Verein von Handwerkern, der Preise und Löhne festlegte."
+        },
+        {
+          "id": "c",
+          "text": "Ein religiöser Orden, der Handel mit dem Orient trieb."
+        },
+        {
+          "id": "d",
+          "text": "Ein Staat mit einer Hauptstadt und einem mächtigen Herrscher."
+        },
+        {
+          "id": "e",
+          "text": "Ein militärisches Verteidigungsbündnis norddeutscher Fürsten gegen Nationalstaaten."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metindeki 'Die Hanse war ein Bund von Kaufleuten und Städten' ve 'ein lockeres Bündnis, das vor allem wirtschaftliche Interessen vertrat' ifadeleri, onun ekonomik amaçları olan gevşek bir birlik olduğunu gösterir; metin onun 'kein Staat mit Hauptstadt und Herrscher' olduğunu vurgular. Doğru seçenek 'Ein lockerer Bund von Kaufleuten und Städten mit wirtschaftlichen Zielen.' ifadesidir."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Die Hanse war ein Bund von Kaufleuten und Städten, der vom 13. bis zum 17. Jahrhundert den Handel in Nord- und Osteuropa prägte. Anders als viele denken, war sie kein Staat mit Hauptstadt und Herrscher, sondern ein lockeres Bündnis, das vor allem wirtschaftliche Interessen vertrat. Die Mitgliedsstädte trafen sich regelmäßig zu Versammlungen, auf denen gemeinsame Regeln beschlossen wurden. Wer sich nicht daran hielt, konnte vom Handel ausgeschlossen werden. Besonders wichtig war der Handel mit Salz, Hering, Tuch und Getreide. Lübeck entwickelte sich zum Zentrum des Bundes und diente oft als Vermittler bei Konflikten. Die Hanse unterhielt eigene Kontore in fernen Städten wie Nowgorod, Bergen und London. Dort genossen die hansischen Kaufleute besondere Rechte, etwa eigene Gerichtsbarkeit. Mit dem Aufstieg mächtiger Nationalstaaten verlor der Bund ab dem 16. Jahrhundert an Einfluss, bis er 1669 letztmals tagte.",
+      "question_text": "Welche Folge hatte es, wenn ein Mitglied die gemeinsamen Regeln nicht einhielt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Es wurde aus allen Versammlungen der Fürsten ausgeschlossen."
+        },
+        {
+          "id": "b",
+          "text": "Es musste eine Geldstrafe an den Kaiser zahlen."
+        },
+        {
+          "id": "c",
+          "text": "Es verlor sein Kontor in London und Nowgorod."
+        },
+        {
+          "id": "d",
+          "text": "Es durfte nicht mehr am hansischen Handel teilnehmen."
+        },
+        {
+          "id": "e",
+          "text": "Es musste seine Waren in Lübeck abliefern."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki 'Wer sich nicht daran hielt, konnte vom Handel ausgeschlossen werden.' cümlesi, kurallara uymayan üyenin Hansa ticaretinden dışlanabildiğini söyler. Doğru seçenek 'Es durfte nicht mehr am hansischen Handel teilnehmen.' ifadesidir."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Die Hanse war ein Bund von Kaufleuten und Städten, der vom 13. bis zum 17. Jahrhundert den Handel in Nord- und Osteuropa prägte. Anders als viele denken, war sie kein Staat mit Hauptstadt und Herrscher, sondern ein lockeres Bündnis, das vor allem wirtschaftliche Interessen vertrat. Die Mitgliedsstädte trafen sich regelmäßig zu Versammlungen, auf denen gemeinsame Regeln beschlossen wurden. Wer sich nicht daran hielt, konnte vom Handel ausgeschlossen werden. Besonders wichtig war der Handel mit Salz, Hering, Tuch und Getreide. Lübeck entwickelte sich zum Zentrum des Bundes und diente oft als Vermittler bei Konflikten. Die Hanse unterhielt eigene Kontore in fernen Städten wie Nowgorod, Bergen und London. Dort genossen die hansischen Kaufleute besondere Rechte, etwa eigene Gerichtsbarkeit. Mit dem Aufstieg mächtiger Nationalstaaten verlor der Bund ab dem 16. Jahrhundert an Einfluss, bis er 1669 letztmals tagte.",
+      "question_text": "Welche Rolle spielte Lübeck im Bund?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Es war das Zentrum des Bundes und diente oft als Vermittler."
+        },
+        {
+          "id": "b",
+          "text": "Es besaß als einzige Stadt ein eigenes Kontor in London."
+        },
+        {
+          "id": "c",
+          "text": "Es tagte dort letztmals im Jahr 1669, bevor der Bund zerbrach."
+        },
+        {
+          "id": "d",
+          "text": "Es stellte die meisten Kaufleute in Bergen und Nowgorod."
+        },
+        {
+          "id": "e",
+          "text": "Es war der wichtigste Hafen für den Handel mit dem Orient."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metindeki 'Lübeck entwickelte sich zum Zentrum des Bundes und diente oft als Vermittler bei Konflikten.' cümlesi, Lübeck'in birliğin merkezi olduğunu ve sık sık arabuluculuk yaptığını belirtir. Doğru seçenek 'Es war das Zentrum des Bundes und diente oft als Vermittler.' ifadesidir."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Die Hanse war ein Bund von Kaufleuten und Städten, der vom 13. bis zum 17. Jahrhundert den Handel in Nord- und Osteuropa prägte. Anders als viele denken, war sie kein Staat mit Hauptstadt und Herrscher, sondern ein lockeres Bündnis, das vor allem wirtschaftliche Interessen vertrat. Die Mitgliedsstädte trafen sich regelmäßig zu Versammlungen, auf denen gemeinsame Regeln beschlossen wurden. Wer sich nicht daran hielt, konnte vom Handel ausgeschlossen werden. Besonders wichtig war der Handel mit Salz, Hering, Tuch und Getreide. Lübeck entwickelte sich zum Zentrum des Bundes und diente oft als Vermittler bei Konflikten. Die Hanse unterhielt eigene Kontore in fernen Städten wie Nowgorod, Bergen und London. Dort genossen die hansischen Kaufleute besondere Rechte, etwa eigene Gerichtsbarkeit. Mit dem Aufstieg mächtiger Nationalstaaten verlor der Bund ab dem 16. Jahrhundert an Einfluss, bis er 1669 letztmals tagte.",
+      "question_text": "Welche Aussage über die Hanse wird im Text nicht getroffen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie unterhielt Kontore in Nowgorod, Bergen und London."
+        },
+        {
+          "id": "b",
+          "text": "Die Mitgliedsstädte zahlten regelmäßig Steuern an den Kaiser."
+        },
+        {
+          "id": "c",
+          "text": "Die Hanse bestand vom 13. bis zum 17. Jahrhundert."
+        },
+        {
+          "id": "d",
+          "text": "In den Kontoren hatten die Kaufleute eigene Gerichtsbarkeit."
+        },
+        {
+          "id": "e",
+          "text": "Der Bund verlor mit dem Erstarken von Nationalstaaten an Bedeutung."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metinde birliğin 'vom 13. bis zum 17. Jahrhundert' etkili olduğu, 'Kontore in fernen Städten wie Nowgorod, Bergen und London' bulundurduğu, 'eigene Gerichtsbarkeit' tanındığı ve 'Mit dem Aufstieg mächtiger Nationalstaaten verlor der Bund ab dem 16. Jahrhundert an Einfluss' dendiği görülür; imparatora vergi ödendiğine dair bilgi yoktur. Metinde geçmediği için doğru seçenek 'Die Mitgliedsstädte zahlten regelmäßig Steuern an den Kaiser.' ifadesidir."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Die Hanse war ein Bund von Kaufleuten und Städten, der vom 13. bis zum 17. Jahrhundert den Handel in Nord- und Osteuropa prägte. Anders als viele denken, war sie kein Staat mit Hauptstadt und Herrscher, sondern ein lockeres Bündnis, das vor allem wirtschaftliche Interessen vertrat. Die Mitgliedsstädte trafen sich regelmäßig zu Versammlungen, auf denen gemeinsame Regeln beschlossen wurden. Wer sich nicht daran hielt, konnte vom Handel ausgeschlossen werden. Besonders wichtig war der Handel mit Salz, Hering, Tuch und Getreide. Lübeck entwickelte sich zum Zentrum des Bundes und diente oft als Vermittler bei Konflikten. Die Hanse unterhielt eigene Kontore in fernen Städten wie Nowgorod, Bergen und London. Dort genossen die hansischen Kaufleute besondere Rechte, etwa eigene Gerichtsbarkeit. Mit dem Aufstieg mächtiger Nationalstaaten verlor der Bund ab dem 16. Jahrhundert an Einfluss, bis er 1669 letztmals tagte.",
+      "question_text": "Was bedeutet das Wort 'Kontore' im Text?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Schiffe, die Waren über die Ostsee brachten"
+        },
+        {
+          "id": "b",
+          "text": "Versammlungen der Mitgliedsstädte"
+        },
+        {
+          "id": "c",
+          "text": "Handelsniederlassungen in fremden Städten"
+        },
+        {
+          "id": "d",
+          "text": "besondere Zölle auf Salz und Hering"
+        },
+        {
+          "id": "e",
+          "text": "Gerichte für Streitfälle unter Kaufleuten"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metindeki 'Die Hanse unterhielt eigene Kontore in fernen Städten wie Nowgorod, Bergen und London. Dort genossen die hansischen Kaufleute besondere Rechte' cümleleri, 'Kontore'nin yabancı şehirlerdeki ticari şubeler, yani ticaret temsilcilikleri olduğunu gösterir. Doğru seçenek 'Handelsniederlassungen in fremden Städten' ifadesidir."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Besucherin: Entschuldigung, ich habe am Eingang einen Audioguide ausgeliehen, aber er gibt keinen Ton von sich.\nMitarbeiter: Das tut mir leid. Haben Sie schon versucht, die Kopfhörer an einer anderen Buchse einzustecken?\nBesucherin: Ja, aber auch dann bleibt das Gerät stumm. ----\nMitarbeiter: Natürlich, geben Sie mir das Gerät einfach zurück, und ich tausche es gegen ein neues aus.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Könnte ich es dann gegen ein funktionierendes Gerät tauschen?"
+        },
+        {
+          "id": "b",
+          "text": "Dann brauche ich wohl einen neuen Kopfhörer für zu Hause."
+        },
+        {
+          "id": "c",
+          "text": "Dann lassen Sie mich bitte die Ausstellung allein besichtigen."
+        },
+        {
+          "id": "d",
+          "text": "Dann möchte ich mir lieber einen gedruckten Katalog kaufen."
+        },
+        {
+          "id": "e",
+          "text": "Dann nehme ich das Gerät mit und bezahle es an der Kasse."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Ziyaretçi cihazın hâlâ ses vermediğini söyledikten sonra, görevlinin 'Natürlich, geben Sie mir das Gerät einfach zurück, und ich tausche es gegen ein neues aus.' yanıtı bir değişim talebine karşılık gelir. Boşluğa 'Könnte ich es dann gegen ein funktionierendes Gerät tauschen?' sorusu uygundur."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Bewerber: Guten Tag, ich habe gestern meine Bewerbung für das Praktikum abgeschickt, aber jetzt sehe ich, dass die Frist schon am Freitag abgelaufen ist.\nMitarbeiterin: Das stimmt, die Frist ist leider vorbei. ----\nBewerber: Das wäre großartig! Ich rufe dann sofort meinen Betreuer an, damit er das Schreiben noch heute unterschreibt.\nMitarbeiterin: Machen Sie das, und schicken Sie die unterschriebene Version direkt an mich.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wenn Sie die Bewerbung zurückziehen, erstatten wir Ihnen die anfallende Bearbeitungsgebühr."
+        },
+        {
+          "id": "b",
+          "text": "Wenn Sie die Frist verpasst haben, müssen Sie ein ganzes Jahr warten."
+        },
+        {
+          "id": "c",
+          "text": "Wenn Sie das Schreiben heute noch nachreichen, kann ich Ihre Bewerbung berücksichtigen."
+        },
+        {
+          "id": "d",
+          "text": "Wenn Sie sich für das nächste Semester bewerben, brauchen Sie kein Motivationsschreiben."
+        },
+        {
+          "id": "e",
+          "text": "Wenn Sie möchten, kann ich Ihnen die Stelle in einer anderen Abteilung zeigen."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Adayın 'Ich rufe dann sofort meinen Betreuer an, damit er das Schreiben noch heute unterschreibt.' sözü, görevlinin eksik belgeyi bugün tamamlaması hâlinde başvuruyu değerlendirebileceğini söylediğini gösterir. Bu nedenle boşluğa 'Wenn Sie das Schreiben heute noch nachreichen, kann ich Ihre Bewerbung berücksichtigen.' cümlesi uygundur."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Kundin: Ich warte jetzt schon seit drei Wochen auf das Sofa, das ich bei Ihnen bestellt habe. Können Sie mir sagen, wo es bleibt?\nMitarbeiter: Ich sehe gerade nach. Der Spediteur meldet, dass der Stoffbezug nicht lieferbar ist und sich die Produktion verzögert.\nKundin: ----\nMitarbeiter: Selbstverständlich. Wir stornieren die Bestellung und überweisen Ihnen den Betrag innerhalb von drei Tagen zurück.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dann möchte ich die Bestellung aufheben und mein Geld zurückbekommen."
+        },
+        {
+          "id": "b",
+          "text": "Dann nehme ich das Sofa lieber in einer anderen Farbe und einem anderen Bezug mit."
+        },
+        {
+          "id": "c",
+          "text": "Dann können Sie mir das Sofa doch sicher heute liefern."
+        },
+        {
+          "id": "d",
+          "text": "Dann warte ich eben noch ein paar Wochen geduldig ab."
+        },
+        {
+          "id": "e",
+          "text": "Dann bitte ich um eine Anzahlung für den Stoffbezug."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Müşteri, teslimatın gecikmesinden sonra görevlinin 'Wir stornieren die Bestellung und überweisen Ihnen den Betrag innerhalb von drei Tagen zurück.' yanıtına yol açacak biçimde siparişi iptal edip parasını geri istemelidir. Boşluğa 'Dann möchte ich die Bestellung aufheben und mein Geld zurückbekommen.' cümlesi uygundur."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Teilnehmerin: Ich überlege, ob ich im Herbst den Intensivkurs Spanisch belegen soll. Der Abendkurs ist mir eigentlich zu langsam.\nBerater: Der Intensivkurs umfasst allerdings zwanzig Stunden pro Woche. ----\nTeilnehmerin: Tagsüber arbeite ich leider bis vier Uhr. Gibt es denn eine Alternative?\nBerater: Ja, wir bieten neu einen Kurs am Samstagvormittag an, der zwar langsam vorangeht, aber auf Ihre Arbeitszeiten Rücksicht nimmt.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hätten Sie denn unter der Woche tagsüber genügend Zeit dafür?"
+        },
+        {
+          "id": "b",
+          "text": "Halten Sie den Abendkurs nicht für effektiver?"
+        },
+        {
+          "id": "c",
+          "text": "Wären Sie bereit, dafür Ihre Arbeitsstelle zu kündigen?"
+        },
+        {
+          "id": "d",
+          "text": "Sprechen Sie überhaupt schon so gut Spanisch?"
+        },
+        {
+          "id": "e",
+          "text": "Könnten Sie sich den Kurs mit einem Freund teilen?"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Katılımcının 'Tagsüber arbeite ich leider bis vier Uhr.' yanıtı, danışmanın hafta içi gündüz vakti olup olmadığını sormuş olmasını gerektirir; yoğun kurs haftada yirmi saat olduğundan zaman sorusu yerindedir. Boşluğa 'Hätten Sie denn unter der Woche tagsüber genügend Zeit dafür?' sorusu uygundur."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Mieter: Guten Tag, seit gestern Abend bleibt die Heizung in meiner Wohnung kalt, obwohl ich das Thermostat schon überprüft habe.\nHausverwaltung: Das ist ärgerlich. Wir haben heute leider keinen Techniker mehr frei; der früheste Termin wäre morgen früh.\nMieter: ----\nHausverwaltung: Das lässt sich einrichten. Ich notiere, dass der Handwerker zwischen acht und zehn Uhr kommen soll, damit Sie vor der Arbeit noch zu Hause sind.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Könnten Sie mir für morgen eine elektrische Heizung ausleihen?"
+        },
+        {
+          "id": "b",
+          "text": "Dann rufe ich selbst einen Notdienst an und schicke Ihnen die Rechnung."
+        },
+        {
+          "id": "c",
+          "text": "Dann müsste ich wohl bis morgen Abend warten und die Wohnung früher verlassen."
+        },
+        {
+          "id": "d",
+          "text": "Wäre es möglich, dass er schon am frühen Morgen kommt, bevor ich zur Arbeit gehe?"
+        },
+        {
+          "id": "e",
+          "text": "Würde es Ihnen etwas ausmachen, den Termin auf nächste Woche zu verschieben?"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Yöneticinin 'Ich notiere, dass der Handwerker zwischen acht und zehn Uhr kommen soll, damit Sie vor der Arbeit noch zu Hause sind.' yanıtı, kiracının ustayı işe gitmeden önce sabah erkenden istediğini gösterir. Boşluğa 'Wäre es möglich, dass er schon am frühen Morgen kommt, bevor ich zur Arbeit gehe?' sorusu uygundur."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Erst nach langem Zögern willigte die Firma in den Vergleich ein.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Firma stimmte dem Vergleich sofort zu, ohne zu zögern."
+        },
+        {
+          "id": "b",
+          "text": "Die Firma wollte den Vergleich zögernd abschließen, tat es aber nicht."
+        },
+        {
+          "id": "c",
+          "text": "Die Firma lehnte den Vergleich ab, weil sie lange gezögert hatte."
+        },
+        {
+          "id": "d",
+          "text": "Die Firma zögerte lange, bis sie den Vergleich ablehnte."
+        },
+        {
+          "id": "e",
+          "text": "Die Firma stimmte dem Vergleich erst zu, nachdem sie lange gezögert hatte."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Erst nach langem Zögern einwilligen' uzun süre tereddüt ettikten sonra kabul etmek demektir; 'Die Firma stimmte dem Vergleich erst zu, nachdem sie lange gezögert hatte.' cümlesi bu anlamı korur. Doğru seçenek 'Die Firma stimmte dem Vergleich erst zu, nachdem sie lange gezögert hatte.' cümlesidir."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Die neue Umgehung wird erst ab kommendem Frühjahr für den Verkehr freigegeben.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die neue Umgehung wird erst im kommenden Frühjahr gebaut."
+        },
+        {
+          "id": "b",
+          "text": "Die neue Umgehung ist seit dem letzten Frühjahr für den Verkehr gesperrt."
+        },
+        {
+          "id": "c",
+          "text": "Die neue Umgehung wird noch vor dem kommenden Frühjahr eröffnet."
+        },
+        {
+          "id": "d",
+          "text": "Die neue Umgehung darf erst ab kommendem Frühjahr befahren werden."
+        },
+        {
+          "id": "e",
+          "text": "Der Verkehr auf der neuen Umgehung ist ab sofort eingeschränkt."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'ab kommendem Frühjahr für den Verkehr freigegeben werden' gelecek ilkbahardan itibaren trafiğe açılmak anlamına gelir; 'Die neue Umgehung darf erst ab kommendem Frühjahr befahren werden.' cümlesi aynı zaman koşulunu korur. Doğru seçenek 'Die neue Umgehung darf erst ab kommendem Frühjahr befahren werden.' cümlesidir."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Ohne die Unterstützung ihrer Kollegen hätte sie das Projekt nicht rechtzeitig abschließen können.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie hätte das Projekt auch allein rechtzeitig schaffen können."
+        },
+        {
+          "id": "b",
+          "text": "Trotz der Hilfe ihrer Kollegen wurde das Projekt nicht rechtzeitig fertig."
+        },
+        {
+          "id": "c",
+          "text": "Nur dank der Hilfe ihrer Kollegen konnte sie das Projekt rechtzeitig beenden."
+        },
+        {
+          "id": "d",
+          "text": "Ihre Kollegen haben das Projekt ohne sie rechtzeitig abgeschlossen."
+        },
+        {
+          "id": "e",
+          "text": "Sie hat das Projekt rechtzeitig abgeschlossen, weil ihre Kollegen sie darum baten."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Gerçek dışı koşul cümlesi, iş arkadaşlarının desteği olmasaydı projenin zamanında bitirilemeyeceğini söyler; yani desteğin sayesinde bitirilmiştir. Doğru seçenek 'Nur dank der Hilfe ihrer Kollegen konnte sie das Projekt rechtzeitig beenden.' cümlesidir."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Sitzung findet nicht wie geplant am Montag, sondern erst am Mittwoch statt.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Sitzung wurde abgesagt, weil Montag und Mittwoch ungünstig sind."
+        },
+        {
+          "id": "b",
+          "text": "Die Sitzung wurde von Montag auf Mittwoch verlegt."
+        },
+        {
+          "id": "c",
+          "text": "Die Sitzung fällt am Mittwoch aus und wird am Montag nachgeholt."
+        },
+        {
+          "id": "d",
+          "text": "Die Sitzung ist sowohl am Montag als auch am Mittwoch geplant."
+        },
+        {
+          "id": "e",
+          "text": "Die Sitzung wurde von Mittwoch auf Montag vorverlegt."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Toplantının planlandığı gibi pazartesi değil, çarşamba günü yapılacağı belirtilir; bu da toplantının pazartesiden çarşambaya ertelendiği anlamına gelir. Doğru seçenek 'Die Sitzung wurde von Montag auf Mittwoch verlegt.' cümlesidir."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "In Deutschland gehört das Pfand zum Alltag. Wer eine Getränkeflasche kauft, zahlt einen kleinen Betrag extra, den er bei der Rückgabe im Laden zurückbekommt. Für Einwegflaschen und Mehrwegflaschen gelten dabei unterschiedliche Regelungen. Mehrwegflaschen werden gereinigt und bis zu fünfzig Mal wieder befüllt, während Einwegflaschen nach der Rückgabe meist zu neuem Material verarbeitet werden. ----. Dadurch bleiben viele Verpackungen im Kreislauf, und die Straßen sind sichtbar sauberer.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deshalb landen trotzdem die meisten Flaschen im Restmüll und werden verbrannt."
+        },
+        {
+          "id": "b",
+          "text": "In der Landwirtschaft wird das Pfand dagegen kaum eingesetzt."
+        },
+        {
+          "id": "c",
+          "text": "Das Pfand ist also eher eine Kaution, die den Rücklauf der Flaschen sichern soll."
+        },
+        {
+          "id": "d",
+          "text": "Allerdings hat sich das Pfand in anderen Ländern kaum durchgesetzt."
+        },
+        {
+          "id": "e",
+          "text": "Dafür ist der Preis für Getränke im Ausland deutlich niedriger."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Boşluktan sonraki 'Dadurch bleiben viele Verpackungen im Kreislauf' cümlesi, önceki cümlede geri dönüşüm ve tekrar doldurma sayesinde ambalajların döngüde kalmasını sağlayan bir uygulamadan söz edildiğini gösterir; 'Das Pfand ist also eher eine Kaution, die den Rücklauf der Flaschen sichern soll.' cümlesi bu bağlantıyı kurar. Doğru seçenek 'Das Pfand ist also eher eine Kaution, die den Rücklauf der Flaschen sichern soll.' cümlesidir."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Als der Reißverschluss Ende des 19. Jahrhunderts erfunden wurde, ahnte niemand, dass er einmal aus der Kleidung nicht mehr wegzudenken wäre. Die ersten Modelle funktionierten noch recht unzuverlässig und wurden kaum verkauft. Das änderte sich erst, als der Ingenieur Gideon Sundback 1913 eine verbesserte Version mit ineinandergreifenden Zähnchen vorstellte. ----. Vor allem in Stiefeln und Hosen setzte er sich schnell durch, und heute wird er auch in Zelten, Taschen und sogar in medizinischen Implantaten verwendet.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Menschen bevorzugten damals noch Knöpfe und Schnüre."
+        },
+        {
+          "id": "b",
+          "text": "Davor hatten Handschuhe und Korsetts keine Verschlüsse."
+        },
+        {
+          "id": "c",
+          "text": "Er scheiterte damit jedoch und widmete sich wieder der Elektrotechnik."
+        },
+        {
+          "id": "d",
+          "text": "Die Produktion wurde deshalb noch im selben Jahr ganz eingestellt."
+        },
+        {
+          "id": "e",
+          "text": "Sie war stabil und ließ sich zugleich günstig herstellen."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Boşluk, Sundback'ın 1913'te tanıttığı geliştirilmiş sürümün ('eine verbesserte Version') neden başarılı olduğunu açıklamalıdır; ardından gelen 'setzte er sich schnell durch' cümlesi bu başarıyı doğrular. 'Sie war stabil und ließ sich zugleich günstig herstellen.' cümlesi bu işlevi görür. Doğru seçenek 'Sie war stabil und ließ sich zugleich günstig herstellen.' cümlesidir."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Regelmäßige Bewegung ist auch im hohen Alter noch wichtig für die Gesundheit. Zahlreiche Studien zeigen, dass schon dreißig Minuten Spaziergang pro Tag das Risiko für Herz-Kreislauf-Erkrankungen senken können. Wer zusätzlich zweimal pro Woche leichte Kraftübungen macht, trainiert außerdem seine Muskulatur und verbessert sein Gleichgewicht. ----. Fachleute raten deshalb, Sportangebote für Senioren stärker zu fördern.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Allerdings gilt die Empfehlung vor allem für Menschen unter fünfzig Jahren."
+        },
+        {
+          "id": "b",
+          "text": "Aus diesem Grund sollten sich ältere Menschen möglichst wenig bewegen."
+        },
+        {
+          "id": "c",
+          "text": "Dennoch bleibt die Wirkung von Krafttraining auf die Muskeln umstritten."
+        },
+        {
+          "id": "d",
+          "text": "Das wiederum verringert die Gefahr von Stürzen und Knochenbrüchen."
+        },
+        {
+          "id": "e",
+          "text": "Dadurch steigt allerdings das Risiko, im Alltag zu stürzen, deutlich an."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Boşluk, önceki cümlede sözü edilen denge gelişiminin ('verbessert sein Gleichgewicht') doğal sonucunu vermeli ve sonraki cümledeki 'deshalb' ile uzmanların spor programlarını desteklemesini gerekçelendirmelidir. 'Das wiederum verringert die Gefahr von Stürzen und Knochenbrüchen.' cümlesi bu bağlantıyı kurar. Doğru seçenek 'Das wiederum verringert die Gefahr von Stürzen und Knochenbrüchen.' cümlesidir."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Schon in der Antike versuchten Gelehrte, Wärme und Kälte mit einfachen Vorrichtungen zu messen. Ein wirkliches Thermometer entstand jedoch erst im 17. Jahrhundert, als Glasbläser in Florenz ein Instrument mit einer verschlossenen Flüssigkeitssäule entwickelten. Zunächst gab es noch keine einheitliche Skala, sodass Messwerte aus verschiedenen Städten kaum vergleichbar waren. ----. Erst im 18. Jahrhundert legten Wissenschaftler wie Fahrenheit und Celsius Skalen fest, die auf festen Bezugspunkten wie dem Gefrierpunkt von Wasser beruhten.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Skalen von Fahrenheit und Celsius lösten das Problem der Vergleichbarkeit nicht."
+        },
+        {
+          "id": "b",
+          "text": "Deshalb verzichteten die Gelehrten jener Zeit ganz auf Messungen."
+        },
+        {
+          "id": "c",
+          "text": "Die Florentiner Glasbläser verkauften ihre Instrumente vor allem an Apotheker."
+        },
+        {
+          "id": "d",
+          "text": "Seitdem ist die Temperaturmessung aus der Medizin nicht mehr wegzudenken."
+        },
+        {
+          "id": "e",
+          "text": "Dieser Mangel blieb lange bestehen und erschwerte den Austausch der Forscher."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Önceki cümlede 'keine einheitliche Skala' nedeniyle ölçümlerin karşılaştırılamamasından söz edilir; sonraki cümlede ise ancak 18. yüzyılda sabit referans noktalarına dayanan ölçeklerin belirlendiği söylenir. Boşluğa bu eksikliğin uzun süre devam ettiğini belirten 'Dieser Mangel blieb lange bestehen und erschwerte den Austausch der Forscher.' cümlesi uygundur. Doğru seçenek 'Dieser Mangel blieb lange bestehen und erschwerte den Austausch der Forscher.' cümlesidir."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Der Igel verbringt die kalten Monate in einem geschützten Nest aus Laub und Moos.\n(I) Schon im Oktober beginnt er, sich eine dicke Fettschicht anzufressen, von der er während des Winterschlafs zehrt.\n(II) In dieser Zeit sinken seine Körpertemperatur und sein Herzschlag stark ab, sodass er nur wenige Atemzüge pro Minute macht.\n(III) Würde man ihn im Schlaf stören, kostete ihn das viel Energie und wäre für ihn lebensgefährlich.\n(IV) Die Römer bauten ihre Aquädukte aus Steinbögen und leiteten damit frisches Quellwasser über weite Strecken in die Städte.\n(V) Erst im Frühling, wenn die Temperaturen wieder steigen, wacht der Igel auf und macht sich auf die Suche nach Nahrung.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin, kış uykusuna yatan kirpinin sonbaharda yağ depolamasını, uyku sırasındaki fizyolojik değişimleri ve ilkbaharda uyanmasını anlatır. 'IV' numaralı cümle ise Roma su kemerlerinin yapımından ve şehirlere su taşınmasından söz eder; kirpinin kış uykusuyla hiçbir ilgisi yoktur. Doğru seçenek 'IV' ifadesidir."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Die Röstung von Kaffeebohnen gilt als Handwerk, das viel Erfahrung und Geduld verlangt.\n(II) Polarlichter entstehen, wenn elektrisch geladene Teilchen der Sonne auf das Magnetfeld der Erde treffen.\n(III) Diese Teilchen werden zu den Polargebieten gelenkt und regen dort Gasmoleküle in der Atmosphäre zum Leuchten an.\n(IV) Je nachdem, in welcher Höhe das geschieht und welche Gase beteiligt sind, erscheinen die Lichter grün, rot oder violett.\n(V) Besonders gute Chancen, das Schauspiel zu beobachten, bieten klare, dunkle Nächte in der Nähe der Polarkreise.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin, güneşten gelen yüklü parçacıkların Dünya'nın manyetik alanıyla etkileşimi sonucu oluşan kutup ışıklarının oluşumunu ve gözlemlenmesini açıklar. 'I' numaralı cümle ise kahve çekirdeklerinin kavrulmasından söz eder; konuyla tamamen ilgisizdir. Doğru seçenek 'I' ifadesidir."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Mit der Photosynthese wandeln Pflanzen Lichtenergie in chemische Energie um.\n(II) In den Chloroplasten der Blätter wird dabei Kohlendioxid aus der Luft gebunden und mit Wasser zu Traubenzucker verarbeitet.\n(III) Als Nebenprodukt entsteht Sauerstoff, den die Pflanzen an die Umgebung abgeben und den die meisten Lebewesen zum Atmen benötigen.\n(IV) Ohne diesen Vorgang gäbe es weder unsere Nahrungsgrundlage noch die heutige Atmosphäre.\n(V) Die erste Börse der Welt entstand 1602 in Amsterdam, wo Kaufleute Anteile an Schiffen und Handelsgesellschaften handelten.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin, bitkilerin fotosentezle ışık enerjisini kimyasal enerjiye dönüştürmesini, oksijen üretimini ve bunun canlılar için önemini anlatır. 'V' numaralı cümle ise 1602'de Amsterdam'da ilk borsanın kurulmasını ve hisse ticaretini konu edinir; fotosentezle hiçbir bağlantısı yoktur. Doğru seçenek 'V' ifadesidir."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Jedes Jahr im Herbst machen sich Millionen Zugvögel auf den Weg in wärmere Gebiete.\n(II) Viele Arten orientieren sich dabei am Stand der Sonne und an den Sternen, andere spüren das Erdmagnetfeld.\n(III) Der Bau einer klassischen Gitarre erfordert viel Geschick, denn Decke, Zargen und Hals müssen aus verschiedenen Hölzern genau gearbeitet werden.\n(IV) Vor dem Abflug fressen sich die Vögel eine dicke Fettschicht an, die ihnen als Energievorrat für die weite Reise dient.\n(V) Einige Arten fliegen Tausende Kilometer ohne Pause, andere legen regelmäßig Rast ein, um sich auszuruhen und zu fressen.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin, göçmen kuşların sonbaharda sıcak bölgelere göç etmesini, yön bulma yöntemlerini, uçuş öncesi yağ depolamasını ve göç sırasındaki davranışlarını anlatır. 'III' numaralı cümle ise klasik gitar yapımını ve ahşap işçiliğini konu alır; metnin konusuyla ilgisi yoktur. Doğru seçenek 'III' ifadesidir."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Kaffee wird heute in mehr als siebzig Ländern rund um den Äquator angebaut, vor allem in Brasilien, Vietnam und Kolumbien.\n(II) Tausende Kilometer lange Seekabel auf dem Meeresboden übertragen einen Großteil des weltweiten Datenverkehrs zwischen den Kontinenten.\n(III) Die Kaffeepflanze gedeiht am besten in Höhenlagen, in denen die Temperaturunterschiede zwischen Tag und Nacht groß sind.\n(IV) Nach der Ernte werden die Bohnen getrocknet, geröstet und schließlich in alle Welt exportiert.\n(V) Für viele Anbauländer ist Kaffee deshalb eine wichtige Einnahmequelle und sichert zahlreichen Kleinbauern das Überleben.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin, kahve üretimini, kahve bitkisinin yetişme koşullarını, hasat sonrası işlemleri ve kahvenin üretici ülkeler için ekonomik önemini anlatır. 'II' numaralı cümle ise denizaltı fiber optik kablolarından ve küresel veri trafiğinden söz eder; kahve üretimiyle hiçbir ilgisi yoktur. Doğru seçenek 'II' ifadesidir."
+    }
+  ]
+}

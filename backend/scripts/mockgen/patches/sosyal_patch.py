@@ -19,3 +19,8 @@ NEW = {
 FIX = {
  ("sosyal", 4): {6: {"options": {"A": "welcome", "B": "hostile", "C": "perilous", "D": "barren", "E": "negligible"}}},
 }
+
+
+# 16 Aralık 2026: Arapça denemelerde yinelenen şıkların düzeltilmesi (çeldirici olarak farklı harekeli/çekimli biçim)
+FIX[("yds_ar", 4)] = {9: {"options": {"A": "أربعِ", "B": "أربعٌ", "C": "أربعةَ", "D": "أربعَ", "E": "أربعٍ"}}}
+FIX[("sosyal_ar", 4)] = {16: {"options": {"A": "تَعْمَلُ", "B": "تَعْمَلْنَ", "C": "يَعْمَلونَ", "D": "يَعْمَلانِ", "E": "اعْمَلوا"}}}

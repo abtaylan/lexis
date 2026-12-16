@@ -599,7 +599,7 @@ def _wrong_pool(uid: str) -> list[str]:
 
 
 @router.get("/daily")
-def daily(current_user=Depends(get_current_user)):
+def daily(lang: str = "en", current_user=Depends(get_current_user)):
     uid = current_user.id
     done = (
         supabase_admin.table("mock_sessions").select("id,score").eq("user_id", uid).eq("mock_no", 0).eq("status", "finished")
@@ -609,10 +609,10 @@ def daily(current_user=Depends(get_current_user)):
     # sıradaki kısa test: henüz kısa testini bitirmediği ilk hazır YDS denemesi
     finished_short = {
         r["mock_no"] for r in (
-            supabase_admin.table("mock_sessions").select("mock_no").eq("user_id", uid).eq("exam_type", "yds").eq("kind", "short").eq("status", "finished").execute().data or []
+            supabase_admin.table("mock_sessions").select("mock_no").eq("user_id", uid).eq("exam_type", "yds").eq("lang", lang).eq("kind", "short").eq("status", "finished").execute().data or []
         )
     }
-    ready = _all_rows(supabase_admin.table("mock_questions").select("mock_no").eq("exam_type", "yds").eq("pool", "practice").eq("status", "verified"))
+    ready = _all_rows(supabase_admin.table("mock_questions").select("mock_no").eq("exam_type", "yds").eq("lang", lang).eq("pool", "practice").eq("status", "verified"))
     counts: dict[int, int] = {}
     for r in ready:
         counts[r["mock_no"]] = counts.get(r["mock_no"], 0) + 1
@@ -621,7 +621,7 @@ def daily(current_user=Depends(get_current_user)):
 
 
 @router.post("/daily/start")
-def daily_start(current_user=Depends(get_current_user)):
+def daily_start(lang: str = "en", current_user=Depends(get_current_user)):
     uid = current_user.id
     now = datetime.now(UTC)
     active = supabase_admin.table("mock_sessions").select("*").eq("user_id", uid).eq("mock_no", 0).eq("status", "active").execute().data or []
@@ -631,12 +631,12 @@ def daily_start(current_user=Depends(get_current_user)):
     ids = _wrong_pool(uid)[:DAILY_COUNT]
     rows: list[dict] = []
     for ch in _chunks(ids):
-        rows += supabase_admin.table("mock_questions").select("*").in_("id", ch).eq("status", "verified").execute().data or []
+        rows += supabase_admin.table("mock_questions").select("*").in_("id", ch).eq("status", "verified").eq("lang", lang).execute().data or []
     # Yanlış havuzu yetersizse, en zayıf kategoriden hazır deneme sorularıyla tamamla
     if len(rows) < DAILY_COUNT:
         have = {r["id"] for r in rows}
         extra = _sample_rows(
-            lambda sel: supabase_admin.table("mock_questions").select(sel).eq("pool", "practice").eq("status", "verified").in_("exam_type", ["yds", "yokdil"]), 400
+            lambda sel: supabase_admin.table("mock_questions").select(sel).eq("pool", "practice").eq("status", "verified").eq("lang", lang).in_("exam_type", ["yds", "yokdil"]), 400
         )
         extra = [r for r in extra if r["id"] not in have and not r.get("passage")]
         random.shuffle(extra)
@@ -655,6 +655,7 @@ def daily_start(current_user=Depends(get_current_user)):
 class CategoryBody(BaseModel):
     category: str
     exam_type: str = "yds"
+    lang: str = "en"
 
 
 @router.post("/category/start")
@@ -665,7 +666,7 @@ def category_start(body: CategoryBody, current_user=Depends(get_current_user)):
     wrong = set(_wrong_pool(uid))
     rows = _sample_rows(
         lambda sel: supabase_admin.table("mock_questions").select(sel).eq("pool", "practice").eq("status", "verified")
-        .eq("exam_type", body.exam_type).eq("category", body.category), 300
+        .eq("exam_type", body.exam_type).eq("lang", body.lang).eq("category", body.category), 300
     )
     random.shuffle(rows)
     rows.sort(key=lambda r: r["id"] not in wrong)  # önce daha önce yanlış yapılanlar

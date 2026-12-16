@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "fr",
+  "field": null,
+  "mock_no": 5,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Les linguistes cherchent à ---- les mécanismes cognitifs qui permettent aux jeunes enfants d'acquérir simultanément deux systèmes grammaticaux sans confusion apparente.",
+      "options": [
+        {
+          "id": "a",
+          "text": "élucider"
+        },
+        {
+          "id": "b",
+          "text": "entraver"
+        },
+        {
+          "id": "c",
+          "text": "occulter"
+        },
+        {
+          "id": "d",
+          "text": "dissiper"
+        },
+        {
+          "id": "e",
+          "text": "révoquer"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Dilbilimcilerin küçük çocukların iki dilbilgisi sistemini aynı anda nasıl edindiğini sağlayan bilişsel mekanizmaları aydınlatmaya/açıklamaya çalıştıkları ifade edilmektedir; 'élucider' (aydınlatmak, açıklığa kavuşturmak) fiili doğrudur."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Face à l'augmentation des températures estivales, les urbanistes privilégient désormais des revêtements de sol ---- qui permettent à l'eau de pluie de s'infiltrer dans le sous-sol.",
+      "options": [
+        {
+          "id": "a",
+          "text": "perméables"
+        },
+        {
+          "id": "b",
+          "text": "friables"
+        },
+        {
+          "id": "c",
+          "text": "rigides"
+        },
+        {
+          "id": "d",
+          "text": "étanches"
+        },
+        {
+          "id": "e",
+          "text": "opaques"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Yağmur suyunun yeraltına sızmasına izin veren zemin kaplamaları 'perméables' (geçirgen) olarak tanımlanır; 'étanches' (su geçirmez) tam tersi anlamdadır."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "La ---- des manuscrits médiévaux conservés dans les abbayes européennes a exigé des décennies de travail minutieux de la part des philologues.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dispersion"
+        },
+        {
+          "id": "b",
+          "text": "confiscation"
+        },
+        {
+          "id": "c",
+          "text": "transcription"
+        },
+        {
+          "id": "d",
+          "text": "falsification"
+        },
+        {
+          "id": "e",
+          "text": "lacération"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Filologların on yıllar süren titiz çalışmasıyla manastırlardaki Orta Çağ el yazmalarının okunup yazıya geçirilmesi anlatılmaktadır; 'transcription' (yazıya dökme, kopyalama) doğru seçenektir."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Malgré des conditions météorologiques ----, l'équipage du navire océanographique est parvenu à déployer la sonde jusqu'à quatre mille mètres de profondeur.",
+      "options": [
+        {
+          "id": "a",
+          "text": "clémentes"
+        },
+        {
+          "id": "b",
+          "text": "stables"
+        },
+        {
+          "id": "c",
+          "text": "exécrables"
+        },
+        {
+          "id": "d",
+          "text": "propices"
+        },
+        {
+          "id": "e",
+          "text": "radieuses"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Malgré' (rağmen) edatı sonda indirme başarısına zıt düşen olumsuz hava koşullarını gerektirir; 'exécrables' (berbat, çok kötü) sıfatı bağlama uygundur."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Les chercheurs ont constaté que la déforestation intensive ---- la capacité des bassins versants à retenir les sédiments lors des fortes pluies.",
+      "options": [
+        {
+          "id": "a",
+          "text": "amoindrit"
+        },
+        {
+          "id": "b",
+          "text": "pérennise"
+        },
+        {
+          "id": "c",
+          "text": "raffermit"
+        },
+        {
+          "id": "d",
+          "text": "amplifie"
+        },
+        {
+          "id": "e",
+          "text": "restaure"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Yoğun ormansızlaşmanın şiddetli yağmurlarda su havzalarının çökeltileri tutma kapasitesini azalttığı belirtilmektedir; 'amoindrit' (azaltır, zayıflatır) fiili doğrudur."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Les capteurs sismiques modernes détectent ---- les micro-secousses imperceptibles à l'être humain plusieurs jours avant certaines éruptions volcaniques.",
+      "options": [
+        {
+          "id": "a",
+          "text": "rarement"
+        },
+        {
+          "id": "b",
+          "text": "tardivement"
+        },
+        {
+          "id": "c",
+          "text": "instantanément"
+        },
+        {
+          "id": "d",
+          "text": "maladroitement"
+        },
+        {
+          "id": "e",
+          "text": "arbitrairement"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Modern sismik sensörlerin insanın hissedemediği mikro sarsıntıları anında tespit ettiği vurgulanmaktadır; 'instantanément' (anında, derhal) zarfı doğru cevaptır."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Il est essentiel que les autorités sanitaires ---- rapidement les résultats des analyses bactériologiques afin de rassurer la population.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ont publié"
+        },
+        {
+          "id": "b",
+          "text": "publieront"
+        },
+        {
+          "id": "c",
+          "text": "publieraient"
+        },
+        {
+          "id": "d",
+          "text": "publient"
+        },
+        {
+          "id": "e",
+          "text": "publiaient"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Il est essentiel que' zorunluluk ve önem bildiren kişisiz bir yapıdır ve ardından subjonctif kipi gerektirir; 'publier' fiilinin subjonctif çekimi 'publient' doğrudur."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "L'archipel volcanique ---- les biologistes étudient depuis trente ans les espèces endémiques abrite plusieurs oiseaux uniques au monde.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dont"
+        },
+        {
+          "id": "b",
+          "text": "auquel"
+        },
+        {
+          "id": "c",
+          "text": "par lequel"
+        },
+        {
+          "id": "d",
+          "text": "lequel"
+        },
+        {
+          "id": "e",
+          "text": "où"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Biyologların endemik türleri incelediği yer olan volkanik takımadayı ('dans cet archipel') niteleyen yer ilgi zamiri 'où' kullanılmalıdır."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- les alertes répétées des glaciologues, l'aménagement de nouvelles pistes de ski à haute altitude se poursuit dans plusieurs massifs.",
+      "options": [
+        {
+          "id": "a",
+          "text": "En dépit de"
+        },
+        {
+          "id": "b",
+          "text": "À force de"
+        },
+        {
+          "id": "c",
+          "text": "Grâce à"
+        },
+        {
+          "id": "d",
+          "text": "Faute de"
+        },
+        {
+          "id": "e",
+          "text": "Au moyen de"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Buzulbilimcilerin tekrarlanan uyarılarına rağmen yüksek irtifada yeni kayak pistlerinin yapımının sürmesi zıtlık bildirir; 'En dépit de' (-e rağmen) edatı doğrudur."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Dès que la sonde spatiale ---- son insertion en orbite autour de Jupiter, elle commencera à cartographier les lunes glacées.",
+      "options": [
+        {
+          "id": "a",
+          "text": "aura achevé"
+        },
+        {
+          "id": "b",
+          "text": "achèverait"
+        },
+        {
+          "id": "c",
+          "text": "achevait"
+        },
+        {
+          "id": "d",
+          "text": "a achevé"
+        },
+        {
+          "id": "e",
+          "text": "achève"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Dès que' bağlacında ana cümle gelecek zamanda ('commencera') olduğunda, yan cümledeki öncelikli eylem futur antérieur ('aura achevé') ile çekimlenir."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Les deux hypothèses que les astrophysiciens ont ---- lors du congrès international remettent en question le modèle standard de formation stellaire.",
+      "options": [
+        {
+          "id": "a",
+          "text": "formulé"
+        },
+        {
+          "id": "b",
+          "text": "formuler"
+        },
+        {
+          "id": "c",
+          "text": "formulés"
+        },
+        {
+          "id": "d",
+          "text": "formulant"
+        },
+        {
+          "id": "e",
+          "text": "formulées"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Avoir' yardımcı fiiliyle kurulan passé composé'de düz tümleç ('Les deux hypothèses' — dişil çoğul) fiilden önce ('que') yer aldığı için ortaç cinsiyet ve sayı uyumu alarak 'formulées' olur."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Les ingénieurs ont renforcé l'isolation acoustique du studio d'enregistrement ---- les vibrations du métro souterrain ne perturbent les prises de son.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de crainte que"
+        },
+        {
+          "id": "b",
+          "text": "tandis que"
+        },
+        {
+          "id": "c",
+          "text": "dès lors que"
+        },
+        {
+          "id": "d",
+          "text": "pourvu que"
+        },
+        {
+          "id": "e",
+          "text": "puisque"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Yeraltı metrosunun titreşimlerinin ses kayıtlarını bozmasından kaçınmak amacıyla ses yalıtımı güçlendirilmiştir; sakınma bildiren 'de crainte que (... ne)' bağlacı doğrudur."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Les tarifs des transports ferroviaires réguliers demeurent élevés sur certaines liaisons ; ----, de nombreux voyageurs se tournent vers le covoiturage.",
+      "options": [
+        {
+          "id": "a",
+          "text": "néanmoins"
+        },
+        {
+          "id": "b",
+          "text": "toutefois"
+        },
+        {
+          "id": "c",
+          "text": "pourtant"
+        },
+        {
+          "id": "d",
+          "text": "en revanche"
+        },
+        {
+          "id": "e",
+          "text": "par conséquent"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Demiryolu ücretlerinin yüksek kalmasının doğal sonucu olarak yolcuların araç paylaşımına yönelmesini bağlayan 'par conséquent' (sonuç olarak, bu nedenle) bağlacı uygundur."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Si les archives maritimes du XVIIIe siècle n'avaient pas été numérisées, les historiens ---- beaucoup plus de difficultés à reconstituer les routes commerciales.",
+      "options": [
+        {
+          "id": "a",
+          "text": "avaient"
+        },
+        {
+          "id": "b",
+          "text": "auraient eu"
+        },
+        {
+          "id": "c",
+          "text": "eurent"
+        },
+        {
+          "id": "d",
+          "text": "auraient"
+        },
+        {
+          "id": "e",
+          "text": "ont"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Geçmişte gerçekleşmemiş bir koşulun ('Si + plus-que-parfait': n'avaient pas été numérisées) geçmişteki sonucunu ifade eden cümlede ana fiil conditionnel passé ('auraient eu') ile çekimlenir."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "La biodiversité des prairies naturelles s'appauvrit rapidement ---- l'usage généralisé des engrais chimiques et des pesticides.",
+      "options": [
+        {
+          "id": "a",
+          "text": "grâce à"
+        },
+        {
+          "id": "b",
+          "text": "à l'abri de"
+        },
+        {
+          "id": "c",
+          "text": "au profit de"
+        },
+        {
+          "id": "d",
+          "text": "à cause de"
+        },
+        {
+          "id": "e",
+          "text": "en faveur de"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Doğal çayırların biyoçeşitliliğinin hızla yoksullaşması olumsuz bir durum olduğu için sebep bildiren 'à cause de' (yüzünden, nedeniyle) edatı doğrudur."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Parmi les nombreux instruments optiques inventés à la Renaissance, ---- qui permit à Galilée d'observer les satellites de Jupiter marqua un tournant historique.",
+      "options": [
+        {
+          "id": "a",
+          "text": "celui"
+        },
+        {
+          "id": "b",
+          "text": "ceux"
+        },
+        {
+          "id": "c",
+          "text": "celle"
+        },
+        {
+          "id": "d",
+          "text": "ceci"
+        },
+        {
+          "id": "e",
+          "text": "celles"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Eril tekil olan 'instrument' isminin yerini tutan ve 'qui' ilgi zamiriyle nitelenen işaret zamiri 'celui' olmalıdır."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Bien avant l'invention de la réfrigération mécanique au XIXe siècle, les sociétés méditerranéennes et moyen-orientales avaient mis au point des techniques ingénieuses pour conserver la glace tout au long de l'été. En Perse antique, des architectes bâtissaient d'imposantes structures coniques en briques de terre crue appelées yakhchals, capables de stocker de la glace (17)---- des mois malgré les chaleurs torrides du désert. La glace était récoltée en hiver dans les montagnes voisines ou produite la nuit dans des bassins peu profonds protégés du vent (18)---- de hauts murs d'ombre. Une fois entreposée dans une chambre souterraine profondément enterrée, elle bénéficiait de l'isolation thermique remarquable offerte (19)---- les parois épaisses en mortier traditionnel. De plus, un système de ventilation naturelle évacuait l'air chaud vers le sommet du dôme (20)---- maintenir une température proche de zéro degré à l'intérieur. Ces édifices témoignent d'une compréhension empirique très poussée des lois de la thermodynamique (21)---- la moindre consommation d'énergie fossile.",
+      "question_text": "Blank (17)",
+      "options": [
+        {
+          "id": "a",
+          "text": "pendant"
+        },
+        {
+          "id": "b",
+          "text": "parmi"
+        },
+        {
+          "id": "c",
+          "text": "chez"
+        },
+        {
+          "id": "d",
+          "text": "hormis"
+        },
+        {
+          "id": "e",
+          "text": "selon"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Buzun aylar boyunca saklanabilmesini ifade etmek için süre bildiren 'pendant' (boyunca, süresince) edatı kullanılır."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Bien avant l'invention de la réfrigération mécanique au XIXe siècle, les sociétés méditerranéennes et moyen-orientales avaient mis au point des techniques ingénieuses pour conserver la glace tout au long de l'été. En Perse antique, des architectes bâtissaient d'imposantes structures coniques en briques de terre crue appelées yakhchals, capables de stocker de la glace (17)---- des mois malgré les chaleurs torrides du désert. La glace était récoltée en hiver dans les montagnes voisines ou produite la nuit dans des bassins peu profonds protégés du vent (18)---- de hauts murs d'ombre. Une fois entreposée dans une chambre souterraine profondément enterrée, elle bénéficiait de l'isolation thermique remarquable offerte (19)---- les parois épaisses en mortier traditionnel. De plus, un système de ventilation naturelle évacuait l'air chaud vers le sommet du dôme (20)---- maintenir une température proche de zéro degré à l'intérieur. Ces édifices témoignent d'une compréhension empirique très poussée des lois de la thermodynamique (21)---- la moindre consommation d'énergie fossile.",
+      "question_text": "Blank (18)",
+      "options": [
+        {
+          "id": "a",
+          "text": "vers"
+        },
+        {
+          "id": "b",
+          "text": "outre"
+        },
+        {
+          "id": "c",
+          "text": "contre"
+        },
+        {
+          "id": "d",
+          "text": "sans"
+        },
+        {
+          "id": "e",
+          "text": "par"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Sığ havuzların yüksek gölge duvarları tarafından/aracılığıyla rüzgârdan korunduğunu belirtmek için 'protégés du vent par de hauts murs' yapısında 'par' edatı doğrudur."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Bien avant l'invention de la réfrigération mécanique au XIXe siècle, les sociétés méditerranéennes et moyen-orientales avaient mis au point des techniques ingénieuses pour conserver la glace tout au long de l'été. En Perse antique, des architectes bâtissaient d'imposantes structures coniques en briques de terre crue appelées yakhchals, capables de stocker de la glace (17)---- des mois malgré les chaleurs torrides du désert. La glace était récoltée en hiver dans les montagnes voisines ou produite la nuit dans des bassins peu profonds protégés du vent (18)---- de hauts murs d'ombre. Une fois entreposée dans une chambre souterraine profondément enterrée, elle bénéficiait de l'isolation thermique remarquable offerte (19)---- les parois épaisses en mortier traditionnel. De plus, un système de ventilation naturelle évacuait l'air chaud vers le sommet du dôme (20)---- maintenir une température proche de zéro degré à l'intérieur. Ces édifices témoignent d'une compréhension empirique très poussée des lois de la thermodynamique (21)---- la moindre consommation d'énergie fossile.",
+      "question_text": "Blank (19)",
+      "options": [
+        {
+          "id": "a",
+          "text": "par"
+        },
+        {
+          "id": "b",
+          "text": "sous"
+        },
+        {
+          "id": "c",
+          "text": "hors"
+        },
+        {
+          "id": "d",
+          "text": "dans"
+        },
+        {
+          "id": "e",
+          "text": "chez"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Geleneksel harçtan yapılmış kalın duvarlar tarafından sağlanan ısı yalıtımını ifade etmek için 'offerte par les parois' yapısında 'par' edatı kullanılmalıdır."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Bien avant l'invention de la réfrigération mécanique au XIXe siècle, les sociétés méditerranéennes et moyen-orientales avaient mis au point des techniques ingénieuses pour conserver la glace tout au long de l'été. En Perse antique, des architectes bâtissaient d'imposantes structures coniques en briques de terre crue appelées yakhchals, capables de stocker de la glace (17)---- des mois malgré les chaleurs torrides du désert. La glace était récoltée en hiver dans les montagnes voisines ou produite la nuit dans des bassins peu profonds protégés du vent (18)---- de hauts murs d'ombre. Une fois entreposée dans une chambre souterraine profondément enterrée, elle bénéficiait de l'isolation thermique remarquable offerte (19)---- les parois épaisses en mortier traditionnel. De plus, un système de ventilation naturelle évacuait l'air chaud vers le sommet du dôme (20)---- maintenir une température proche de zéro degré à l'intérieur. Ces édifices témoignent d'une compréhension empirique très poussée des lois de la thermodynamique (21)---- la moindre consommation d'énergie fossile.",
+      "question_text": "Blank (20)",
+      "options": [
+        {
+          "id": "a",
+          "text": "au lieu de"
+        },
+        {
+          "id": "b",
+          "text": "faute de"
+        },
+        {
+          "id": "c",
+          "text": "loin de"
+        },
+        {
+          "id": "d",
+          "text": "de peur de"
+        },
+        {
+          "id": "e",
+          "text": "pour"
+        }
+      ],
+      "correct": "e",
+      "explanation": "İçeride sıfır dereceye yakın bir sıcaklığı korumak amacıyla sıcak havanın kubbenin tepesine tahliye edildiğini belirtmek için amaç edatı 'pour' (-mek için) doğrudur."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Bien avant l'invention de la réfrigération mécanique au XIXe siècle, les sociétés méditerranéennes et moyen-orientales avaient mis au point des techniques ingénieuses pour conserver la glace tout au long de l'été. En Perse antique, des architectes bâtissaient d'imposantes structures coniques en briques de terre crue appelées yakhchals, capables de stocker de la glace (17)---- des mois malgré les chaleurs torrides du désert. La glace était récoltée en hiver dans les montagnes voisines ou produite la nuit dans des bassins peu profonds protégés du vent (18)---- de hauts murs d'ombre. Une fois entreposée dans une chambre souterraine profondément enterrée, elle bénéficiait de l'isolation thermique remarquable offerte (19)---- les parois épaisses en mortier traditionnel. De plus, un système de ventilation naturelle évacuait l'air chaud vers le sommet du dôme (20)---- maintenir une température proche de zéro degré à l'intérieur. Ces édifices témoignent d'une compréhension empirique très poussée des lois de la thermodynamique (21)---- la moindre consommation d'énergie fossile.",
+      "question_text": "Blank (21)",
+      "options": [
+        {
+          "id": "a",
+          "text": "avec"
+        },
+        {
+          "id": "b",
+          "text": "sans"
+        },
+        {
+          "id": "c",
+          "text": "selon"
+        },
+        {
+          "id": "d",
+          "text": "malgré"
+        },
+        {
+          "id": "e",
+          "text": "envers"
+        }
+      ],
+      "correct": "b",
+      "explanation": "En ufak bir fosil enerji tüketimi olmaksızın termodinamik yasalarının kavrandığını ifade etmek için 'sans' (-sız, olmaksızın) edatı doğru seçenektir."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Au cours des dernières décennies, l'étude des anneaux de croissance des arbres et des carottes de glace a permis de reconstituer avec précision les grandes éruptions volcaniques du passé. Lorsqu'un volcan projette d'immenses quantités de dioxyde de soufre jusque dans la stratosphère, ce gaz se transforme en fines gouttelettes d'acide sulfurique qui forment un voile réfléchissant autour du globe. Ce bouclier d'aérosols renvoie une partie du rayonnement solaire vers l'espace, (22)---- un refroidissement temporaire de la surface terrestre pendant un à trois ans. L'éruption du mont Tambora en Indonésie en 1815 illustre parfaitement ce mécanisme : l'année suivante fut marquée (23)---- des chutes de neige estivales en Europe et en Amérique du Nord, provoquant de graves pénuries alimentaires. Les climatologues étudient attentivement ces événements naturels (24)---- ils offrent un laboratoire grandeur nature pour tester la fiabilité des modèles numériques du climat. Toutefois, ces épisodes volcaniques restent brefs et ne sauraient (25)---- le réchauffement durable causé par l'accumulation des gaz à effet de serre d'origine humaine, (26)---- persistent dans l'atmosphère durant des siècles.",
+      "question_text": "Blank (22)",
+      "options": [
+        {
+          "id": "a",
+          "text": "abolissant"
+        },
+        {
+          "id": "b",
+          "text": "entraînant"
+        },
+        {
+          "id": "c",
+          "text": "freinant"
+        },
+        {
+          "id": "d",
+          "text": "dissipant"
+        },
+        {
+          "id": "e",
+          "text": "occultant"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Aerosol kalkanının güneş ışınımının bir kısmını uzaya geri yansıtmasının yeryüzünde geçici bir soğumaya yol açtığını belirtmek için 'entraînant' (yol açarak, neden olarak) participe présent formu uygundur."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Au cours des dernières décennies, l'étude des anneaux de croissance des arbres et des carottes de glace a permis de reconstituer avec précision les grandes éruptions volcaniques du passé. Lorsqu'un volcan projette d'immenses quantités de dioxyde de soufre jusque dans la stratosphère, ce gaz se transforme en fines gouttelettes d'acide sulfurique qui forment un voile réfléchissant autour du globe. Ce bouclier d'aérosols renvoie une partie du rayonnement solaire vers l'espace, (22)---- un refroidissement temporaire de la surface terrestre pendant un à trois ans. L'éruption du mont Tambora en Indonésie en 1815 illustre parfaitement ce mécanisme : l'année suivante fut marquée (23)---- des chutes de neige estivales en Europe et en Amérique du Nord, provoquant de graves pénuries alimentaires. Les climatologues étudient attentivement ces événements naturels (24)---- ils offrent un laboratoire grandeur nature pour tester la fiabilité des modèles numériques du climat. Toutefois, ces épisodes volcaniques restent brefs et ne sauraient (25)---- le réchauffement durable causé par l'accumulation des gaz à effet de serre d'origine humaine, (26)---- persistent dans l'atmosphère durant des siècles.",
+      "question_text": "Blank (23)",
+      "options": [
+        {
+          "id": "a",
+          "text": "sans"
+        },
+        {
+          "id": "b",
+          "text": "hors"
+        },
+        {
+          "id": "c",
+          "text": "par"
+        },
+        {
+          "id": "d",
+          "text": "chez"
+        },
+        {
+          "id": "e",
+          "text": "contre"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Edilgen çatılı 'fut marquée par' (ile damgalandı, ile belirlendi) yapısında etken/vasıta edatı olarak 'par' kullanılır."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Au cours des dernières décennies, l'étude des anneaux de croissance des arbres et des carottes de glace a permis de reconstituer avec précision les grandes éruptions volcaniques du passé. Lorsqu'un volcan projette d'immenses quantités de dioxyde de soufre jusque dans la stratosphère, ce gaz se transforme en fines gouttelettes d'acide sulfurique qui forment un voile réfléchissant autour du globe. Ce bouclier d'aérosols renvoie une partie du rayonnement solaire vers l'espace, (22)---- un refroidissement temporaire de la surface terrestre pendant un à trois ans. L'éruption du mont Tambora en Indonésie en 1815 illustre parfaitement ce mécanisme : l'année suivante fut marquée (23)---- des chutes de neige estivales en Europe et en Amérique du Nord, provoquant de graves pénuries alimentaires. Les climatologues étudient attentivement ces événements naturels (24)---- ils offrent un laboratoire grandeur nature pour tester la fiabilité des modèles numériques du climat. Toutefois, ces épisodes volcaniques restent brefs et ne sauraient (25)---- le réchauffement durable causé par l'accumulation des gaz à effet de serre d'origine humaine, (26)---- persistent dans l'atmosphère durant des siècles.",
+      "question_text": "Blank (24)",
+      "options": [
+        {
+          "id": "a",
+          "text": "malgré"
+        },
+        {
+          "id": "b",
+          "text": "sinon"
+        },
+        {
+          "id": "c",
+          "text": "bien que"
+        },
+        {
+          "id": "d",
+          "text": "quoique"
+        },
+        {
+          "id": "e",
+          "text": "car"
+        }
+      ],
+      "correct": "e",
+      "explanation": "İklimbilimcilerin bu doğa olaylarını dikkatle incelemesinin gerekçesini (iklim modellerinin güvenilirliğini test etmek için gerçek ölçekli bir laboratuvar sunmaları) açıklayan 'car' (çünkü) bağlacı doğrudur."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Au cours des dernières décennies, l'étude des anneaux de croissance des arbres et des carottes de glace a permis de reconstituer avec précision les grandes éruptions volcaniques du passé. Lorsqu'un volcan projette d'immenses quantités de dioxyde de soufre jusque dans la stratosphère, ce gaz se transforme en fines gouttelettes d'acide sulfurique qui forment un voile réfléchissant autour du globe. Ce bouclier d'aérosols renvoie une partie du rayonnement solaire vers l'espace, (22)---- un refroidissement temporaire de la surface terrestre pendant un à trois ans. L'éruption du mont Tambora en Indonésie en 1815 illustre parfaitement ce mécanisme : l'année suivante fut marquée (23)---- des chutes de neige estivales en Europe et en Amérique du Nord, provoquant de graves pénuries alimentaires. Les climatologues étudient attentivement ces événements naturels (24)---- ils offrent un laboratoire grandeur nature pour tester la fiabilité des modèles numériques du climat. Toutefois, ces épisodes volcaniques restent brefs et ne sauraient (25)---- le réchauffement durable causé par l'accumulation des gaz à effet de serre d'origine humaine, (26)---- persistent dans l'atmosphère durant des siècles.",
+      "question_text": "Blank (25)",
+      "options": [
+        {
+          "id": "a",
+          "text": "prolonger"
+        },
+        {
+          "id": "b",
+          "text": "accélérer"
+        },
+        {
+          "id": "c",
+          "text": "compenser"
+        },
+        {
+          "id": "d",
+          "text": "aggraver"
+        },
+        {
+          "id": "e",
+          "text": "déclencher"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Volkanik olayların kısa süreli olduğu ve insan kaynaklı sera gazlarının yol açtığı kalıcı ısınmayı dengeleyemeyeceği/telafi edemeyeceği belirtilmektedir; 'compenser' (dengelemek, telafi etmek) fiili doğrudur."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Au cours des dernières décennies, l'étude des anneaux de croissance des arbres et des carottes de glace a permis de reconstituer avec précision les grandes éruptions volcaniques du passé. Lorsqu'un volcan projette d'immenses quantités de dioxyde de soufre jusque dans la stratosphère, ce gaz se transforme en fines gouttelettes d'acide sulfurique qui forment un voile réfléchissant autour du globe. Ce bouclier d'aérosols renvoie une partie du rayonnement solaire vers l'espace, (22)---- un refroidissement temporaire de la surface terrestre pendant un à trois ans. L'éruption du mont Tambora en Indonésie en 1815 illustre parfaitement ce mécanisme : l'année suivante fut marquée (23)---- des chutes de neige estivales en Europe et en Amérique du Nord, provoquant de graves pénuries alimentaires. Les climatologues étudient attentivement ces événements naturels (24)---- ils offrent un laboratoire grandeur nature pour tester la fiabilité des modèles numériques du climat. Toutefois, ces épisodes volcaniques restent brefs et ne sauraient (25)---- le réchauffement durable causé par l'accumulation des gaz à effet de serre d'origine humaine, (26)---- persistent dans l'atmosphère durant des siècles.",
+      "question_text": "Blank (26)",
+      "options": [
+        {
+          "id": "a",
+          "text": "où"
+        },
+        {
+          "id": "b",
+          "text": "ceux"
+        },
+        {
+          "id": "c",
+          "text": "qui"
+        },
+        {
+          "id": "d",
+          "text": "auxquels"
+        },
+        {
+          "id": "e",
+          "text": "dont"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Atmosferde yüzyıllar boyunca kalıcı olan sera gazlarını ('des gaz à effet de serre') özne konumunda niteleyen ilgi zamiri 'qui' kullanılmalıdır."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Bien que l'énergie géothermique soit disponible en continu indépendamment des conditions météorologiques, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "les centrales solaires produisent davantage d'électricité durant les nuits d'hiver"
+        },
+        {
+          "id": "b",
+          "text": "la chaleur interne de la Terre diminue brutalement chaque fois que le vent tombe"
+        },
+        {
+          "id": "c",
+          "text": "son exploitation exige des forages profonds dont le coût initial demeure très élevé"
+        },
+        {
+          "id": "d",
+          "text": "aucun pays volcanique n'utilise encore cette ressource pour le chauffage urbain"
+        },
+        {
+          "id": "e",
+          "text": "elle génère autant de gaz à effet de serre que les centrales à charbon traditionnelles"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Bien que' (rağmen) bağlacı, jeotermal enerjinin hava koşullarından bağımsız olarak kesintisiz mevcut olmasına karşın işletilmesinin başlangıç maliyeti çok yüksek derin sondajlar gerektirdiği yönündeki zıtlığı tamamlar."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, les océanographes ont pu cartographier avec une précision inédite les chaînes de montagnes sous-marines.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Grâce aux mesures altimétriques réalisées par des satellites radar de nouvelle génération"
+        },
+        {
+          "id": "b",
+          "text": "De peur que la pression hydrostatique n'endommage les instruments acoustiques côtiers"
+        },
+        {
+          "id": "c",
+          "text": "Avant que les premiers navires océanographiques ne quittent les ports européens"
+        },
+        {
+          "id": "d",
+          "text": "À moins que les courants marins ne déplacent chaque semaine les dorsales océaniques"
+        },
+        {
+          "id": "e",
+          "text": "Bien que les fonds océaniques restent totalement inaccessibles aux ondes électromagnétiques"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Oşinografların denizaltı dağ silsilelerini benzeri görülmemiş bir hassasiyetle haritalandırabilmesi, yeni nesil radar uydularının gerçekleştirdiği yükseklik (altimetrik) ölçümleri sayesinde mümkün olmuştur."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Tandis que les langues majoritaires disposent d'immenses corpus numériques pour entraîner des outils de traduction automatique, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "la diversité linguistique mondiale s'accroît rapidement grâce aux réseaux sociaux"
+        },
+        {
+          "id": "b",
+          "text": "les langues régionales ou peu dotées souffrent d'un manque critique de données écrites exploitables"
+        },
+        {
+          "id": "c",
+          "text": "les traducteurs humains refusent désormais d'utiliser l'informatique dans leur travail"
+        },
+        {
+          "id": "d",
+          "text": "les algorithmes linguistiques ne nécessitent plus aucun texte de référence pour fonctionner"
+        },
+        {
+          "id": "e",
+          "text": "les dictionnaires bilingues imprimés ont définitivement disparu de toutes les universités"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Tandis que' (oysa, iken) karşılaştırma bağlacı çoğunluk dillerinin yapay zekâ çeviri araçları için devasa dijital derlemlere sahip olmasına karşılık bölgesel veya az kaynaklı dillerin işlenebilir yazılı veri eksikliği çekmesini bağlar."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Les musées d'histoire naturelle numérisent progressivement leurs collections d'herbiers anciens ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "jusqu'à ce que les archives végétales soient définitivement retirées de la recherche scientifique"
+        },
+        {
+          "id": "b",
+          "text": "bien que les plantes séchées soient totalement insensibles aux manipulations répétées"
+        },
+        {
+          "id": "c",
+          "text": "afin que les botanistes du monde entier puissent les consulter sans fragiliser les spécimens originaux"
+        },
+        {
+          "id": "d",
+          "text": "sans que les chercheurs puissent identifier le lieu ni la date de récolte des échantillons"
+        },
+        {
+          "id": "e",
+          "text": "de crainte que la classification taxonomique ne facilite l'étude de la flore disparue"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Doğa tarihi müzelerinin eski herbaryum koleksiyonlarını dijitalleştirmesinin amacı, dünyadaki tüm botanikçilerin orijinal örneklere zarar vermeden bunları inceleyebilmesini sağlamaktır."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, la sieste courte de vingt minutes améliore sensiblement la vigilance et la mémoire de travail durant l'après-midi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Puisque la somnolence postprandiale stimule naturellement la concentration intellectuelle"
+        },
+        {
+          "id": "b",
+          "text": "Si les travailleurs dormaient plus de trois heures chaque matin avant de commencer"
+        },
+        {
+          "id": "c",
+          "text": "Bien que le cerveau humain soit incapable de récupérer en moins de huit heures continues"
+        },
+        {
+          "id": "d",
+          "text": "Pratiquée en début d'après-midi sans entrer dans les phases de sommeil profond"
+        },
+        {
+          "id": "e",
+          "text": "En dépit de l'épuisement chronique provoqué par tout repos diurne chez l'adulte"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Yirmi dakikalık kısa şekerlemenin öğleden sonra uyanıklığı ve çalışma belleğini belirgin biçimde artırması, derin uyku evrelerine girmeden öğleden sonra erken saatlerde uygulanması koşuluna bağlıdır."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "À condition que les agriculteurs adoptent la rotation diversifiée des cultures et les couverts végétaux, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "les rendements agricoles chutent de moitié quelle que soit la qualité des semences"
+        },
+        {
+          "id": "b",
+          "text": "l'érosion des terres arables diminue fortement tout en réduisant le besoin en engrais azotés"
+        },
+        {
+          "id": "c",
+          "text": "les insectes pollinisateurs désertent définitivement les parcelles cultivées en céréales"
+        },
+        {
+          "id": "d",
+          "text": "la fertilité biologique des sols s'effondre dès la deuxième année d'exploitation"
+        },
+        {
+          "id": "e",
+          "text": "la rétention d'eau dans les champs devient impossible lors des sécheresses estivales"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'À condition que' (-mesi koşuluyla) bağlacı, çiftçilerin çeşitli ürün rotasyonu ve örtü bitkilerini benimsemesi hâlinde ekilebilir toprak erozyonunun büyük ölçüde azalacağını ve azotlu gübre ihtiyacının düşeceğini belirtir."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "La mise au point du vaccin contre la variole à la fin du XVIIIe siècle a ouvert une ère nouvelle en médecine en ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "prouvant que les virus se transmettaient exclusivement par l'eau potable non filtrée"
+        },
+        {
+          "id": "b",
+          "text": "démontrant qu'il était possible d'immuniser préventivement une population contre une maladie infectieuse mortelle"
+        },
+        {
+          "id": "c",
+          "text": "limitant l'accès aux soins médicaux aux seules personnes ayant déjà contracté l'infection"
+        },
+        {
+          "id": "d",
+          "text": "supprimant immédiatement toutes les mesures d'hygiène publique dans les grands ports européens"
+        },
+        {
+          "id": "e",
+          "text": "remplaçant l'ensemble des traitements chirurgicaux par des injections préventives quotidiennes"
+        }
+      ],
+      "correct": "b",
+      "explanation": "18. yüzyıl sonunda çiçek aşısının geliştirilmesinin tıpta yeni bir çağ açması, ölümcül bir bulaşıcı hastalığa karşı bir nüfusu önleyici biçimde bağışıklamanın mümkün olduğunu kanıtlamasıyla açıklanır."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, les archéologues ont découvert que les bâtisseurs néolithiques transportaient déjà des blocs de pierre sur plusieurs dizaines de kilomètres.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bien que toutes les pierres utilisées proviennent des carrières situées sous les monuments"
+        },
+        {
+          "id": "b",
+          "text": "Avant que les premières techniques de taille de la pierre ne soient maîtrisées"
+        },
+        {
+          "id": "c",
+          "text": "En analysant la composition minéralogique et isotopique des mégalithes"
+        },
+        {
+          "id": "d",
+          "text": "De peur que les échanges entre communautés néolithiques ne soient surestimés"
+        },
+        {
+          "id": "e",
+          "text": "Après avoir renoncé à toute datation radiométrique des sites préhistoriques européens"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Arkeologların Neolitik dönem yapıcılarının taş blokları onlarca kilometre uzağa taşıdığını keşfetmesi, megalitlerin mineralojik ve izotopik bileşimini analiz etmeleriyle gerçekleşmiştir."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "L'efficacité d'un système d'alerte précoce aux tsunamis repose non seulement sur un réseau dense de capteurs sous-marins, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sans que les autorités locales disposent de sirènes ou de canaux de diffusion d'urgence"
+        },
+        {
+          "id": "b",
+          "text": "de sorte que les constructions littorales résistent automatiquement à toute submersion marine"
+        },
+        {
+          "id": "c",
+          "text": "tandis que les vagues sismiques se déplacent trop lentement pour menacer les littoraux habités"
+        },
+        {
+          "id": "d",
+          "text": "mais aussi sur l'éducation régulière des populations côtières aux consignes d'évacuation rapide"
+        },
+        {
+          "id": "e",
+          "text": "bien que les séismes sous-marins ne provoquent jamais de déplacement vertical de la colonne d'eau"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Non seulement ..., mais aussi ...' (yalnızca ... değil, aynı zamanda ...) yapısında tsunami erken uyarı sisteminin etkinliğinin yoğun denizaltı sensör ağının yanı sıra kıyı halkının hızlı tahliye talimatları konusunda düzenli eğitilmesine de dayandığı vurgulanmaktadır."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, la spectroscopie infrarouge permet aux conservateurs d'identifier la nature exacte des liants et des vernis sans prélever d'échantillon sur le tableau.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bien que l'analyse chimique exige toujours de gratter une large surface de peinture"
+        },
+        {
+          "id": "b",
+          "text": "En dissolvant les couches picturales supérieures à l'aide de solvants organiques puissants"
+        },
+        {
+          "id": "c",
+          "text": "En mesurant la façon dont les molécules absorbent certaines longueurs d'onde lumineuses"
+        },
+        {
+          "id": "d",
+          "text": "Puisque chaque pigment ancien émet spontanément des rayons X visibles à l'œil nu"
+        },
+        {
+          "id": "e",
+          "text": "Afin d'accélérer le vieillissement artificiel des œuvres exposées dans les galeries"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Kızılötesi spektroskopinin tablodan örnek almadan bağlayıcıların ve verniklerin tam yapısını belirlemesini sağlayan ilke, moleküllerin belirli ışık dalga boylarını soğurma biçimini ölçmesidir."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "L'analyse isotopique de l'émail dentaire des squelettes anciens permet aux anthropologues de retracer les migrations humaines et les habitudes alimentaires du passé.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Antropologlar, geçmişteki insan göçlerini ve beslenme alışkanlıklarını belirlemek için yalnızca eski iskeletlerin diş minesini incelemektedir."
+        },
+        {
+          "id": "b",
+          "text": "Eski iskeletlerde bulunan diş minesi kalıntıları sayesinde, tarih öncesi toplulukların neden göç etmek zorunda kaldıkları kesin olarak anlaşılmıştır."
+        },
+        {
+          "id": "c",
+          "text": "Diş minesinin izotopik analizi, tarıma geçişle birlikte eski toplumların beslenme alışkanlıklarının nasıl bozulduğunu ortaya koymaktadır."
+        },
+        {
+          "id": "d",
+          "text": "Eski iskeletlerin diş minesinin izotopik analizi, antropologların geçmişteki insan göçlerinin ve beslenme alışkanlıklarının izini sürmelerine olanak tanır."
+        },
+        {
+          "id": "e",
+          "text": "İnsan göçlerinin ve beslenme biçimlerinin evrimini araştıran antropologlar, öncelikle eski iskeletlerin diş yapılarını sınıflandırırlar."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'L'analyse isotopique de l'émail dentaire des squelettes anciens' (Eski iskeletlerin diş minesinin izotopik analizi) öznesi ve 'permet aux anthropologues de retracer les migrations humaines et les habitudes alimentaires du passé' (antropologların geçmişteki insan göçlerinin ve beslenme alışkanlıklarının izini sürmelerine olanak tanır) yüklemi tam olarak D seçeneğinde yer almaktadır."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Bien que le dessalement de l'eau de mer offre une solution précieuse aux régions arides, sa forte consommation énergétique soulève d'importants défis environnementaux.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deniz suyunun tuzdan arındırılması sırasındaki yüksek enerji tüketimi azaltıldığı takdirde, kurak bölgelerin su sorunu tamamen çözülecektir."
+        },
+        {
+          "id": "b",
+          "text": "Kurak bölgeler için tek çözüm olarak görülen deniz suyunun tuzdan arındırılması, çevresel zorluklar nedeniyle henüz beklenen düzeye ulaşamamıştır."
+        },
+        {
+          "id": "c",
+          "text": "Kurak bölgelerin su ihtiyacını karşılamak amacıyla geliştirilen deniz suyu arıtma tesisleri, enerji tüketimleri nedeniyle çevreciler tarafından eleştirilmektedir."
+        },
+        {
+          "id": "d",
+          "text": "Yüksek enerji tüketimine rağmen kurak bölgelerde yaygınlaşan deniz suyunun tuzdan arındırılması, önemli çevresel sorunları da beraberinde getirmektedir."
+        },
+        {
+          "id": "e",
+          "text": "Deniz suyunun tuzdan arındırılması kurak bölgelere değerli bir çözüm sunsa da yüksek enerji tüketimi önemli çevresel zorluklar doğurmaktadır."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Bien que le dessalement de l'eau de mer offre une solution précieuse aux régions arides' (Deniz suyunun tuzdan arındırılması kurak bölgelere değerli bir çözüm sunsa da) ve 'sa forte consommation énergétique soulève d'importants défis environnementaux' (yüksek enerji tüketimi önemli çevresel zorluklar doğurmaktadır) ifadelerini birebir aktaran seçenek E'dir."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "La préservation des langues menacées est d'autant plus urgente que chacune d'elles renferme des savoirs écologiques et culturels irremplaçables.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tehlike altındaki dillerin korunmasının tek nedeni, her birinin yeri doldurulamaz ekolojik ve kültürel bilgiler barındırmasıdır."
+        },
+        {
+          "id": "b",
+          "text": "Tehlike altındaki dillerin korunması, ekolojik bilgilerin yanı sıra kültürel çeşitliliğin de sürdürülmesi açısından büyük önem taşır."
+        },
+        {
+          "id": "c",
+          "text": "Tehlike altındaki dillerin korunması, her birinin yeri doldurulamaz ekolojik ve kültürel bilgiler barındırması ölçüsünde acildir."
+        },
+        {
+          "id": "d",
+          "text": "Ekolojik ve kültürel mirasımızı korumak amacıyla, öncelikle yok olma tehlikesiyle karşı karşıya olan diller kayıt altına alınmalıdır."
+        },
+        {
+          "id": "e",
+          "text": "Yok olma tehlikesindeki diller korundukça, bu dillerin taşıdığı ekolojik ve kültürel bilgiler de gelecek kuşaklara daha sağlıklı aktarılacaktır."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'d'autant plus ... que ...' (... ölçüsünde / çünkü ... olduğu için daha da ...) sebep-derece yapısını tam olarak karşılayan seçenek 'Tehlike altındaki dillerin korunması, her birinin yeri doldurulamaz ekolojik ve kültürel bilgiler barındırması ölçüsünde acildir.' cümlesidir."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Işık kirliliğinin artması, yalnızca astronomik gözlemleri zorlaştırmakla kalmaz, aynı zamanda gececi hayvanların biyolojik ritimlerini de bozar.",
+      "options": [
+        {
+          "id": "a",
+          "text": "En plus de compliquer les observations astronomiques, la lumière artificielle menace la survie de nombreuses espèces animales."
+        },
+        {
+          "id": "b",
+          "text": "Les rythmes biologiques des animaux nocturnes sont davantage affectés par la pollution lumineuse que par les variations saisonnières."
+        },
+        {
+          "id": "c",
+          "text": "L'augmentation de la pollution lumineuse complique non seulement les observations astronomiques, mais perturbe également les rythmes biologiques des animaux nocturnes."
+        },
+        {
+          "id": "d",
+          "text": "L'augmentation de la pollution lumineuse perturbe directement les rythmes biologiques des animaux nocturnes tout en gênant les astronomes."
+        },
+        {
+          "id": "e",
+          "text": "Lorsque la pollution lumineuse augmente, les observations astronomiques deviennent impossibles et les animaux nocturnes quittent les villes."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'yalnızca ... -mekle kalmaz, aynı zamanda ... de ...' ('non seulement ..., mais ... également') yapısını eksiksiz karşılayan seçenek C'dir."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Rönesans döneminde geliştirilen doğrusal perspektif kuralları, ressamların iki boyutlu bir yüzey üzerinde derinlik yanılsaması yaratmalarını sağlamıştır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dans la peinture de la Renaissance, l'illusion de profondeur reposait exclusivement sur le contraste entre l'ombre et la lumière."
+        },
+        {
+          "id": "b",
+          "text": "Les premières règles de la perspective ont été élaborées à la Renaissance afin d'unifier les proportions des figures humaines."
+        },
+        {
+          "id": "c",
+          "text": "Les règles de la perspective linéaire développées à la Renaissance ont permis aux peintres de créer une illusion de profondeur sur une surface bidimensionnelle."
+        },
+        {
+          "id": "d",
+          "text": "À la Renaissance, les peintres ont utilisé la perspective linéaire principalement pour représenter des édifices architecturaux en trois dimensions."
+        },
+        {
+          "id": "e",
+          "text": "Grâce aux règles de la perspective linéaire, les artistes de la Renaissance ont abandonné la peinture sur toile au profit des fresques murales."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Rönesans döneminde geliştirilen doğrusal perspektif kuralları' ('Les règles de la perspective linéaire développées à la Renaissance'), 'sağlamıştır' ('ont permis à ... de') ve 'iki boyutlu bir yüzey üzerinde derinlik yanılsaması yaratmalarını' ('créer une illusion de profondeur sur une surface bidimensionnelle') karşılıkları C seçeneğinde tam olarak yer almaktadır."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Binalarda yeşil çatıların kullanılması, hem yaz aylarında iç mekân sıcaklığını düşürür hem de çatı kaplama malzemelerinin ömrünü uzatır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour abaisser la température intérieure des bâtiments en été, les architectes recommandent l'installation de toitures végétalisées."
+        },
+        {
+          "id": "b",
+          "text": "La baisse des températures estivales dans les immeubles urbains dépend principalement de la végétalisation des façades et des toits."
+        },
+        {
+          "id": "c",
+          "text": "L'utilisation de toitures végétalisées dans les bâtiments abaisse à la fois la température intérieure en été et prolonge la durée de vie des matériaux de couverture."
+        },
+        {
+          "id": "d",
+          "text": "Les toitures végétalisées permettent de réduire les dépenses de climatisation tout en améliorant l'isolation acoustique des immeubles."
+        },
+        {
+          "id": "e",
+          "text": "En prolongeant la durée de vie des matériaux de couverture, les toitures végétalisées réduisent les coûts d'entretien des bâtiments modernes."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'hem ... hem de ...' ('à la fois ... et ...'), 'yaz aylarında iç mekân sıcaklığını düşürür' ('abaisse la température intérieure en été') ve 'çatı kaplama malzemelerinin ömrünü uzatır' ('prolonge la durée de vie des matériaux de couverture') ifadelerini eksiksiz karşılayan seçenek C'dir."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Sous la surface des forêts tempérées et boréales s'étend un réseau biologique souterrain d'une complexité remarquable, souvent surnommé par les écologues le « réseau mycorhizien ». Il résulte de la symbiose entre les racines des arbres et les filaments microscopiques de champignons souterrains appelés hyphes. Incapables de réaliser la photosynthèse, les champignons reçoivent des arbres les sucres produits grâce à l'énergie solaire ; en échange, leur immense réseau de filaments multiplie considérablement la surface d'absorption des racines et fournit aux végétaux de l'eau ainsi que des minéraux essentiels comme le phosphore et l'azote. Des recherches récentes menées à l'aide de traceurs isotopiques ont révélé que ce réseau relie également plusieurs arbres entre eux, permettant le transfert de nutriments et même de signaux chimiques d'alerte lorsqu'un individu subit une attaque d'insectes herbivores. Cette coopération souterraine renforce la résilience globale de l'écosystème forestier face aux perturbations climatiques.",
+      "question_text": "Comment s'organise l'échange mutuel entre les arbres et les champignons dans le réseau mycorhizien ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les arbres fournissent des sucres aux champignons, qui leur apportent en retour de l'eau et des minéraux."
+        },
+        {
+          "id": "b",
+          "text": "Les champignons détruisent les racines anciennes afin d'empêcher la croissance des jeunes pousses."
+        },
+        {
+          "id": "c",
+          "text": "Les champignons produisent des sucres par photosynthèse et les cèdent aux racines des arbres."
+        },
+        {
+          "id": "d",
+          "text": "Les arbres absorbent l'azote atmosphérique directement par leurs feuilles pour nourrir le sol."
+        },
+        {
+          "id": "e",
+          "text": "Les deux organismes se disputent les mêmes réserves d'eau sans aucun bénéfice réciproque."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metindeki 'Incapables de réaliser la photosynthèse, les champignons reçoivent des arbres les sucres produits grâce à l'énergie solaire ; en échange, leur immense réseau de filaments... fournit aux végétaux de l'eau ainsi que des minéraux essentiels...' cümlesi karşılıklı alışverişi doğrudan açıklamaktadır."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Sous la surface des forêts tempérées et boréales s'étend un réseau biologique souterrain d'une complexité remarquable, souvent surnommé par les écologues le « réseau mycorhizien ». Il résulte de la symbiose entre les racines des arbres et les filaments microscopiques de champignons souterrains appelés hyphes. Incapables de réaliser la photosynthèse, les champignons reçoivent des arbres les sucres produits grâce à l'énergie solaire ; en échange, leur immense réseau de filaments multiplie considérablement la surface d'absorption des racines et fournit aux végétaux de l'eau ainsi que des minéraux essentiels comme le phosphore et l'azote. Des recherches récentes menées à l'aide de traceurs isotopiques ont révélé que ce réseau relie également plusieurs arbres entre eux, permettant le transfert de nutriments et même de signaux chimiques d'alerte lorsqu'un individu subit une attaque d'insectes herbivores. Cette coopération souterraine renforce la résilience globale de l'écosystème forestier face aux perturbations climatiques.",
+      "question_text": "Qu'ont mis en évidence les études récentes utilisant des traceurs isotopiques ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Que les champignons souterrains empêchent toute communication chimique entre espèces voisines."
+        },
+        {
+          "id": "b",
+          "text": "Que seuls les arbres isolés survivent aux attaques d'insectes herbivores en forêt boréale."
+        },
+        {
+          "id": "c",
+          "text": "Que les traceurs isotopiques bloquent immédiatement l'absorption du phosphore par les racines."
+        },
+        {
+          "id": "d",
+          "text": "Que le réseau mycorhizien n'existe que dans les plantations artificielles d'arbres fruitiers."
+        },
+        {
+          "id": "e",
+          "text": "Que les arbres reliés par le réseau peuvent s'échanger des nutriments et des signaux d'alerte face aux insectes."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki 'Des recherches récentes menées à l'aide de traceurs isotopiques ont révélé que ce réseau relie également plusieurs arbres entre eux, permettant le transfert de nutriments et même de signaux chimiques d'alerte lorsqu'un individu subit une attaque d'insectes herbivores.' cümlesi bu bulguyu açıkça ifade etmektedir."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Sous la surface des forêts tempérées et boréales s'étend un réseau biologique souterrain d'une complexité remarquable, souvent surnommé par les écologues le « réseau mycorhizien ». Il résulte de la symbiose entre les racines des arbres et les filaments microscopiques de champignons souterrains appelés hyphes. Incapables de réaliser la photosynthèse, les champignons reçoivent des arbres les sucres produits grâce à l'énergie solaire ; en échange, leur immense réseau de filaments multiplie considérablement la surface d'absorption des racines et fournit aux végétaux de l'eau ainsi que des minéraux essentiels comme le phosphore et l'azote. Des recherches récentes menées à l'aide de traceurs isotopiques ont révélé que ce réseau relie également plusieurs arbres entre eux, permettant le transfert de nutriments et même de signaux chimiques d'alerte lorsqu'un individu subit une attaque d'insectes herbivores. Cette coopération souterraine renforce la résilience globale de l'écosystème forestier face aux perturbations climatiques.",
+      "question_text": "Pourquoi les champignons souterrains dépendent-ils des arbres pour obtenir des sucres ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parce que les insectes herbivores détruisent leurs réserves nutritives."
+        },
+        {
+          "id": "b",
+          "text": "Parce qu'ils vivent uniquement durant les mois d'hiver sous la neige."
+        },
+        {
+          "id": "c",
+          "text": "Parce que le sol forestier contient trop de phosphore pour leur métabolisme."
+        },
+        {
+          "id": "d",
+          "text": "Parce qu'ils sont dépourvus de la capacité d'effectuer la photosynthèse."
+        },
+        {
+          "id": "e",
+          "text": "Parce que leurs filaments ne peuvent pas absorber l'eau de pluie."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki 'Incapables de réaliser la photosynthèse, les champignons reçoivent des arbres les sucres produits grâce à l'énergie solaire...' ifadesi mantarların fotosentez yapamadıkları için şekerleri ağaçlardan aldıklarını belirtmektedir."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Sous la surface des forêts tempérées et boréales s'étend un réseau biologique souterrain d'une complexité remarquable, souvent surnommé par les écologues le « réseau mycorhizien ». Il résulte de la symbiose entre les racines des arbres et les filaments microscopiques de champignons souterrains appelés hyphes. Incapables de réaliser la photosynthèse, les champignons reçoivent des arbres les sucres produits grâce à l'énergie solaire ; en échange, leur immense réseau de filaments multiplie considérablement la surface d'absorption des racines et fournit aux végétaux de l'eau ainsi que des minéraux essentiels comme le phosphore et l'azote. Des recherches récentes menées à l'aide de traceurs isotopiques ont révélé que ce réseau relie également plusieurs arbres entre eux, permettant le transfert de nutriments et même de signaux chimiques d'alerte lorsqu'un individu subit une attaque d'insectes herbivores. Cette coopération souterraine renforce la résilience globale de l'écosystème forestier face aux perturbations climatiques.",
+      "question_text": "Quel effet global cette coopération souterraine produit-elle sur la forêt ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle élimine complètement la présence d'insectes dans les forêts tempérées."
+        },
+        {
+          "id": "b",
+          "text": "Elle réduit la quantité d'azote disponible dans les couches profondes du sol."
+        },
+        {
+          "id": "c",
+          "text": "Elle ralentit la croissance des arbres adultes au profit des champignons parasites."
+        },
+        {
+          "id": "d",
+          "text": "Elle limite le développement des racines uniquement aux arbres situés en lisière."
+        },
+        {
+          "id": "e",
+          "text": "Elle accroît la résistance d'ensemble de l'écosystème forestier face aux aléas climatiques."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki 'Cette coopération souterraine renforce la résilience globale de l'écosystème forestier face aux perturbations climatiques.' cümlesi yeraltındaki bu işbirliğinin orman ekosisteminin iklimsel bozulmalara karşı genel dayanıklılığını artırdığını belirtmektedir."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Sous la surface des forêts tempérées et boréales s'étend un réseau biologique souterrain d'une complexité remarquable, souvent surnommé par les écologues le « réseau mycorhizien ». Il résulte de la symbiose entre les racines des arbres et les filaments microscopiques de champignons souterrains appelés hyphes. Incapables de réaliser la photosynthèse, les champignons reçoivent des arbres les sucres produits grâce à l'énergie solaire ; en échange, leur immense réseau de filaments multiplie considérablement la surface d'absorption des racines et fournit aux végétaux de l'eau ainsi que des minéraux essentiels comme le phosphore et l'azote. Des recherches récentes menées à l'aide de traceurs isotopiques ont révélé que ce réseau relie également plusieurs arbres entre eux, permettant le transfert de nutriments et même de signaux chimiques d'alerte lorsqu'un individu subit une attaque d'insectes herbivores. Cette coopération souterraine renforce la résilience globale de l'écosystème forestier face aux perturbations climatiques.",
+      "question_text": "Parmi les éléments suivants, lequel n'est PAS mentionné dans le texte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le réseau favorise le transfert de signaux chimiques d'alerte entre les arbres."
+        },
+        {
+          "id": "b",
+          "text": "Les hyphes sont les filaments microscopiques des champignons souterrains."
+        },
+        {
+          "id": "c",
+          "text": "Les champignons comestibles issus de ce réseau constituent la principale ressource économique des régions boréales."
+        },
+        {
+          "id": "d",
+          "text": "Le phosphore et l'azote font partie des minéraux transmis aux arbres."
+        },
+        {
+          "id": "e",
+          "text": "Le réseau mycorhizien s'observe dans les forêts tempérées et boréales."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metinde hiflerin mikroskobik mantar iplikçikleri olduğu, fosfor ve azotun ağaçlara iletildiği, mikorizal ağın ılıman ve kuzey ormanlarında bulunduğu ve kimyasal uyarı sinyallerinin aktarıldığı geçmekte; yenilebilir mantarların ekonomik gelir kaynağından söz edilmemektedir."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "À partir du XVIIe siècle, l'essor des échanges maritimes intercontinentaux et des grandes explorations scientifiques a posé un problème crucial aux navigateurs : comment déterminer avec exactitude la longitude d'un navire en pleine mer ? Si la latitude pouvait être calculée aisément depuis l'Antiquité en mesurant la hauteur du Soleil ou de l'étoile Polaire au-dessus de l'horizon, la longitude exigeait de connaître simultanément l'heure locale du navire et l'heure exacte d'un méridien de référence, tel que Greenwich. Or, les horloges à pendule de l'époque devenaient totalement inutilisables en mer en raison du roulis des vagues, de l'humidité et des variations de température. En 1714, le Parlement britannique institua un prix considérable pour récompenser quiconque résoudrait ce défi. C'est finalement l'horloger autodidacte John Harrison qui releva le gant en concevant des chronomètres marins compacts et insensibles aux mouvements du navire, révolutionnant ainsi la sécurité de la navigation hauturière.",
+      "question_text": "Pourquoi le calcul de la longitude en pleine mer était-il si difficile avant le XVIIIe siècle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parce qu'il fallait connaître l'heure exacte d'un méridien de référence et que les pendules se déréglaient en mer."
+        },
+        {
+          "id": "b",
+          "text": "Parce que les navigateurs ne disposaient d'aucun instrument pour observer l'étoile Polaire."
+        },
+        {
+          "id": "c",
+          "text": "Parce que l'humidité détruisait immédiatement toutes les cartes maritimes imprimées sur papier."
+        },
+        {
+          "id": "d",
+          "text": "Parce que la rotondité de la Terre n'était pas encore admise par les cartographes européens."
+        },
+        {
+          "id": "e",
+          "text": "Parce que les navires ne quittaient jamais les côtes méditerranéennes durant l'hiver."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metindeki '...la longitude exigeait de connaître simultanément l'heure locale du navire et l'heure exacte d'un méridien de référence... Or, les horloges à pendule de l'époque devenaient totalement inutilisables en mer en raison du roulis des vagues, de l'humidité et des variations de température.' cümleleri bu zorluğun nedenini doğrudan açıklamaktadır."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "À partir du XVIIe siècle, l'essor des échanges maritimes intercontinentaux et des grandes explorations scientifiques a posé un problème crucial aux navigateurs : comment déterminer avec exactitude la longitude d'un navire en pleine mer ? Si la latitude pouvait être calculée aisément depuis l'Antiquité en mesurant la hauteur du Soleil ou de l'étoile Polaire au-dessus de l'horizon, la longitude exigeait de connaître simultanément l'heure locale du navire et l'heure exacte d'un méridien de référence, tel que Greenwich. Or, les horloges à pendule de l'époque devenaient totalement inutilisables en mer en raison du roulis des vagues, de l'humidité et des variations de température. En 1714, le Parlement britannique institua un prix considérable pour récompenser quiconque résoudrait ce défi. C'est finalement l'horloger autodidacte John Harrison qui releva le gant en concevant des chronomètres marins compacts et insensibles aux mouvements du navire, révolutionnant ainsi la sécurité de la navigation hauturière.",
+      "question_text": "Comment les marins déterminaient-ils la latitude dès l'Antiquité ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En mesurant la profondeur des fonds marins à l'aide d'un fil à plomb."
+        },
+        {
+          "id": "b",
+          "text": "En mesurant l'angle du Soleil ou de l'étoile Polaire par rapport à l'horizon."
+        },
+        {
+          "id": "c",
+          "text": "En observant la direction des vents dominants et des courants océaniques."
+        },
+        {
+          "id": "d",
+          "text": "En comparant la salinité de l'eau de mer à différentes heures de la journée."
+        },
+        {
+          "id": "e",
+          "text": "En utilisant des horloges hydrauliques transportées dans la cale des navires."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'Si la latitude pouvait être calculée aisément depuis l'Antiquité en mesurant la hauteur du Soleil ou de l'étoile Polaire au-dessus de l'horizon...' ifadesi enlemin Güneş'in veya Kutup Yıldızı'nın ufuk üzerindeki yüksekliği ölçülerek hesaplandığını belirtmektedir."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "À partir du XVIIe siècle, l'essor des échanges maritimes intercontinentaux et des grandes explorations scientifiques a posé un problème crucial aux navigateurs : comment déterminer avec exactitude la longitude d'un navire en pleine mer ? Si la latitude pouvait être calculée aisément depuis l'Antiquité en mesurant la hauteur du Soleil ou de l'étoile Polaire au-dessus de l'horizon, la longitude exigeait de connaître simultanément l'heure locale du navire et l'heure exacte d'un méridien de référence, tel que Greenwich. Or, les horloges à pendule de l'époque devenaient totalement inutilisables en mer en raison du roulis des vagues, de l'humidité et des variations de température. En 1714, le Parlement britannique institua un prix considérable pour récompenser quiconque résoudrait ce défi. C'est finalement l'horloger autodidacte John Harrison qui releva le gant en concevant des chronomètres marins compacts et insensibles aux mouvements du navire, révolutionnant ainsi la sécurité de la navigation hauturière.",
+      "question_text": "Quelle innovation John Harrison a-t-il apportée pour résoudre le problème de la longitude ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il a inventé un télescope géant fixé sur le mât principal des navires marchands."
+        },
+        {
+          "id": "b",
+          "text": "Il a découvert un moyen de supprimer l'influence de l'humidité sur les pendules classiques."
+        },
+        {
+          "id": "c",
+          "text": "Il a remplacé l'usage de la boussole magnétique par des cartes stellaires gravées sur cuivre."
+        },
+        {
+          "id": "d",
+          "text": "Il a conçu des chronomètres marins compacts qui restaient précis malgré les mouvements du bateau."
+        },
+        {
+          "id": "e",
+          "text": "Il a établi le premier observatoire astronomique flottant au milieu de l'océan Atlantique."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki 'C'est finalement l'horloger autodidacte John Harrison qui releva le gant en concevant des chronomètres marins compacts et insensibles aux mouvements du navire...' cümlesi Harrison'ın gemi hareketlerinden etkilenmeyen kompakt deniz kronometreleri tasarladığını ifade etmektedir."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "À partir du XVIIe siècle, l'essor des échanges maritimes intercontinentaux et des grandes explorations scientifiques a posé un problème crucial aux navigateurs : comment déterminer avec exactitude la longitude d'un navire en pleine mer ? Si la latitude pouvait être calculée aisément depuis l'Antiquité en mesurant la hauteur du Soleil ou de l'étoile Polaire au-dessus de l'horizon, la longitude exigeait de connaître simultanément l'heure locale du navire et l'heure exacte d'un méridien de référence, tel que Greenwich. Or, les horloges à pendule de l'époque devenaient totalement inutilisables en mer en raison du roulis des vagues, de l'humidité et des variations de température. En 1714, le Parlement britannique institua un prix considérable pour récompenser quiconque résoudrait ce défi. C'est finalement l'horloger autodidacte John Harrison qui releva le gant en concevant des chronomètres marins compacts et insensibles aux mouvements du navire, révolutionnant ainsi la sécurité de la navigation hauturière.",
+      "question_text": "Quelle mesure le Parlement britannique a-t-il prise en 1714 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il a financé la construction d'un phare géant sur le méridien de Greenwich."
+        },
+        {
+          "id": "b",
+          "text": "Il a créé une récompense financière importante pour stimuler la découverte d'une méthode de calcul de la longitude."
+        },
+        {
+          "id": "c",
+          "text": "Il a ordonné l'installation d'horloges à pendule sur tous les navires de la flotte royale."
+        },
+        {
+          "id": "d",
+          "text": "Il a confié exclusivement aux astronomes universitaires la formation des capitaines de navires."
+        },
+        {
+          "id": "e",
+          "text": "Il a interdit toute traversée océanique tant que de nouvelles cartes ne seraient pas publiées."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'En 1714, le Parlement britannique institua un prix considérable pour récompenser quiconque résoudrait ce défi.' cümlesi İngiliz Parlamentosunun bu sorunu çözecek kişiyi ödüllendirmek üzere büyük bir ödül koyduğunu belirtmektedir."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "À partir du XVIIe siècle, l'essor des échanges maritimes intercontinentaux et des grandes explorations scientifiques a posé un problème crucial aux navigateurs : comment déterminer avec exactitude la longitude d'un navire en pleine mer ? Si la latitude pouvait être calculée aisément depuis l'Antiquité en mesurant la hauteur du Soleil ou de l'étoile Polaire au-dessus de l'horizon, la longitude exigeait de connaître simultanément l'heure locale du navire et l'heure exacte d'un méridien de référence, tel que Greenwich. Or, les horloges à pendule de l'époque devenaient totalement inutilisables en mer en raison du roulis des vagues, de l'humidité et des variations de température. En 1714, le Parlement britannique institua un prix considérable pour récompenser quiconque résoudrait ce défi. C'est finalement l'horloger autodidacte John Harrison qui releva le gant en concevant des chronomètres marins compacts et insensibles aux mouvements du navire, révolutionnant ainsi la sécurité de la navigation hauturière.",
+      "question_text": "Quel est le sujet principal de ce passage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les raisons économiques du déclin des grandes explorations maritimes au XVIIe siècle"
+        },
+        {
+          "id": "b",
+          "text": "L'évolution architecturale des navires marchands entre l'Antiquité et la Renaissance"
+        },
+        {
+          "id": "c",
+          "text": "Les techniques modernes de navigation par satellite utilisées dans le commerce maritime"
+        },
+        {
+          "id": "d",
+          "text": "La biographie détaillée de tous les membres du Parlement britannique au XVIIIe siècle"
+        },
+        {
+          "id": "e",
+          "text": "Le défi historique de la mesure de la longitude en mer et sa résolution par le chronomètre marin"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metnin tamamı denizde boylamın ölçülmesinin tarihsel zorluğunu ve John Harrison'ın deniz kronometresiyle bu sorunun nasıl çözüldüğünü anlatmaktadır."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Les rythmes circadiens désignent l'ensemble des processus biologiques cycliques qui oscillent selon une période d'environ vingt-quatre heures chez la plupart des êtres vivants. Chez l'être humain, cette horloge interne est orchestrée par une minuscule région de l'hypothalamus appelée noyau suprachiasmatique, qui régule notamment la sécrétion de mélatonine, la température corporelle et l'alternance veille-sommeil. Bien que cette horloge fonctionne de manière autonome, elle est quotidiennement resynchronisée par des signaux environnementaux, au premier rang desquels figure la lumière naturelle captée par la rétine. Cependant, nos modes de vie contemporains — marqués par le travail posté de nuit, les décalages horaires fréquents et l'exposition tardive à la lumière bleue des écrans — perturbent profondément cette synchronisation. Des études épidémiologiques montrent qu'une désynchronisation circadienne chronique accroît le risque de troubles du sommeil, de pathologies cardiovasculaires et de dérèglements métaboliques.",
+      "question_text": "Quel rôle joue la lumière naturelle dans le fonctionnement des rythmes circadiens humains ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle empêche l'horloge interne de maintenir un cycle proche de vingt-quatre heures."
+        },
+        {
+          "id": "b",
+          "text": "Elle déclenche directement la sécrétion maximale de mélatonine en milieu de journée."
+        },
+        {
+          "id": "c",
+          "text": "Elle abaisse brutalement la température corporelle dès le lever du soleil."
+        },
+        {
+          "id": "d",
+          "text": "Elle remplace entièrement le rôle du noyau suprachiasmatique dans l'hypothalamus."
+        },
+        {
+          "id": "e",
+          "text": "Elle permet de recalibrer chaque jour l'horloge biologique interne par l'intermédiaire de la rétine."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki 'Bien que cette horloge fonctionne de manière autonome, elle est quotidiennement resynchronisée par des signaux environnementaux, au premier rang desquels figure la lumière naturelle captée par la rétine.' cümlesi doğal ışığın retina aracılığıyla iç saati her gün yeniden senkronize ettiğini belirtmektedir."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Les rythmes circadiens désignent l'ensemble des processus biologiques cycliques qui oscillent selon une période d'environ vingt-quatre heures chez la plupart des êtres vivants. Chez l'être humain, cette horloge interne est orchestrée par une minuscule région de l'hypothalamus appelée noyau suprachiasmatique, qui régule notamment la sécrétion de mélatonine, la température corporelle et l'alternance veille-sommeil. Bien que cette horloge fonctionne de manière autonome, elle est quotidiennement resynchronisée par des signaux environnementaux, au premier rang desquels figure la lumière naturelle captée par la rétine. Cependant, nos modes de vie contemporains — marqués par le travail posté de nuit, les décalages horaires fréquents et l'exposition tardive à la lumière bleue des écrans — perturbent profondément cette synchronisation. Des études épidémiologiques montrent qu'une désynchronisation circadienne chronique accroît le risque de troubles du sommeil, de pathologies cardiovasculaires et de dérèglements métaboliques.",
+      "question_text": "Où se situe le centre principal qui coordonne l'horloge interne chez l'être humain ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dans la glande thyroïde située à la base du cou."
+        },
+        {
+          "id": "b",
+          "text": "Dans une petite zone de l'hypothalamus nommée noyau suprachiasmatique."
+        },
+        {
+          "id": "c",
+          "text": "Dans la rétine de l'œil, juste derrière le nerf optique."
+        },
+        {
+          "id": "d",
+          "text": "Dans le cortex moteur responsable des mouvements volontaires."
+        },
+        {
+          "id": "e",
+          "text": "Dans la moelle épinière au niveau des vertèbres cervicales."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'Chez l'être humain, cette horloge interne est orchestrée par une minuscule région de l'hypothalamus appelée noyau suprachiasmatique...' ifadesi bu merkezin hipotalamustaki suprakiazmatik çekirdek olduğunu açıkça belirtmektedir."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Les rythmes circadiens désignent l'ensemble des processus biologiques cycliques qui oscillent selon une période d'environ vingt-quatre heures chez la plupart des êtres vivants. Chez l'être humain, cette horloge interne est orchestrée par une minuscule région de l'hypothalamus appelée noyau suprachiasmatique, qui régule notamment la sécrétion de mélatonine, la température corporelle et l'alternance veille-sommeil. Bien que cette horloge fonctionne de manière autonome, elle est quotidiennement resynchronisée par des signaux environnementaux, au premier rang desquels figure la lumière naturelle captée par la rétine. Cependant, nos modes de vie contemporains — marqués par le travail posté de nuit, les décalages horaires fréquents et l'exposition tardive à la lumière bleue des écrans — perturbent profondément cette synchronisation. Des études épidémiologiques montrent qu'une désynchronisation circadienne chronique accroît le risque de troubles du sommeil, de pathologies cardiovasculaires et de dérèglements métaboliques.",
+      "question_text": "Quels facteurs liés aux modes de vie modernes perturbent l'horloge biologique selon le passage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le respect d'horaires de coucher identiques tout au long de la semaine."
+        },
+        {
+          "id": "b",
+          "text": "Une exposition prolongée à la lumière naturelle du matin et une activité physique régulière."
+        },
+        {
+          "id": "c",
+          "text": "La consommation d'aliments riches en vitamines et l'obscurité complète durant la nuit."
+        },
+        {
+          "id": "d",
+          "text": "L'absence de variations de température entre les différentes saisons de l'année."
+        },
+        {
+          "id": "e",
+          "text": "Le travail de nuit, les voyages avec décalage horaire et l'usage tardif des écrans."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki 'Cependant, nos modes de vie contemporains — marqués par le travail posté de nuit, les décalages horaires fréquents et l'exposition tardive à la lumière bleue des écrans — perturbent profondément cette synchronisation.' cümlesi bu üç etkeni sıralamaktadır."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Les rythmes circadiens désignent l'ensemble des processus biologiques cycliques qui oscillent selon une période d'environ vingt-quatre heures chez la plupart des êtres vivants. Chez l'être humain, cette horloge interne est orchestrée par une minuscule région de l'hypothalamus appelée noyau suprachiasmatique, qui régule notamment la sécrétion de mélatonine, la température corporelle et l'alternance veille-sommeil. Bien que cette horloge fonctionne de manière autonome, elle est quotidiennement resynchronisée par des signaux environnementaux, au premier rang desquels figure la lumière naturelle captée par la rétine. Cependant, nos modes de vie contemporains — marqués par le travail posté de nuit, les décalages horaires fréquents et l'exposition tardive à la lumière bleue des écrans — perturbent profondément cette synchronisation. Des études épidémiologiques montrent qu'une désynchronisation circadienne chronique accroît le risque de troubles du sommeil, de pathologies cardiovasculaires et de dérèglements métaboliques.",
+      "question_text": "Quelles conséquences sur la santé sont associées à une désynchronisation circadienne chronique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une disparition totale des besoins en mélatonine chez les travailleurs nocturnes."
+        },
+        {
+          "id": "b",
+          "text": "Un risque accru de troubles du sommeil, de maladies cardiovasculaires et de troubles métaboliques."
+        },
+        {
+          "id": "c",
+          "text": "Une stabilisation immédiate de la température corporelle à toute heure."
+        },
+        {
+          "id": "d",
+          "text": "Une amélioration durable de la mémoire et une baisse de la tension artérielle."
+        },
+        {
+          "id": "e",
+          "text": "Une augmentation de la sensibilité rétinienne à la lumière naturelle du jour."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'Des études épidémiologiques montrent qu'une désynchronisation circadienne chronique accroît le risque de troubles du sommeil, de pathologies cardiovasculaires et de dérèglements métaboliques.' cümlesi bu sağlık risklerini doğrudan belirtmektedir."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Les rythmes circadiens désignent l'ensemble des processus biologiques cycliques qui oscillent selon une période d'environ vingt-quatre heures chez la plupart des êtres vivants. Chez l'être humain, cette horloge interne est orchestrée par une minuscule région de l'hypothalamus appelée noyau suprachiasmatique, qui régule notamment la sécrétion de mélatonine, la température corporelle et l'alternance veille-sommeil. Bien que cette horloge fonctionne de manière autonome, elle est quotidiennement resynchronisée par des signaux environnementaux, au premier rang desquels figure la lumière naturelle captée par la rétine. Cependant, nos modes de vie contemporains — marqués par le travail posté de nuit, les décalages horaires fréquents et l'exposition tardive à la lumière bleue des écrans — perturbent profondément cette synchronisation. Des études épidémiologiques montrent qu'une désynchronisation circadienne chronique accroît le risque de troubles du sommeil, de pathologies cardiovasculaires et de dérèglements métaboliques.",
+      "question_text": "Parmi les affirmations suivantes, laquelle n'est PAS mentionnée dans le texte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le noyau suprachiasmatique intervient dans la régulation de la température corporelle."
+        },
+        {
+          "id": "b",
+          "text": "La prise de compléments alimentaires à base de mélatonine guérit définitivement l'insomnie."
+        },
+        {
+          "id": "c",
+          "text": "Les rythmes circadiens suivent un cycle d'approximativement vingt-quatre heures."
+        },
+        {
+          "id": "d",
+          "text": "L'horloge interne est capable de fonctionner de manière autonome."
+        },
+        {
+          "id": "e",
+          "text": "La lumière bleue des écrans en soirée perturbe la synchronisation biologique."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metinde sirkadiyen ritimlerin yaklaşık 24 saatlik döngüsü, suprakiazmatik çekirdeğin vücut sıcaklığını düzenlediği, iç saatin özerk çalıştığı ve ekranların mavi ışığının senkronizasyonu bozduğu geçmekte; melatonin takviyelerinin uykusuzluğu kesin tedavi ettiğinden söz edilmemektedir."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "En économie circulaire, la symbiose industrielle consiste à rapprocher géographiquement plusieurs entreprises de secteurs différents afin que les déchets ou les sous-produits de l'une deviennent les matières premières d'une autre. L'exemple le plus célèbre de ce modèle est celui de Kalundborg, au Danemark, où une centrale électrique, une raffinerie, une usine pharmaceutique et des exploitations agricoles coopèrent depuis plusieurs décennies. Dans ce réseau intégré, la vapeur résiduelle de la centrale thermique alimente les procédés industriels voisins et le réseau de chauffage urbain, tandis que le gypse récupéré lors de la désulfuration des fumées sert à fabriquer des plaques de plâtre pour le bâtiment. De même, les boues organiques issues de la production pharmaceutique sont valorisées comme engrais naturels sur les terres agricoles alentour. Ce fonctionnement en boucle fermée permet de réduire simultanément les coûts d'approvisionnement des entreprises, les prélèvements de ressources vierges et les émissions polluantes.",
+      "question_text": "Quel est le principe fondamental de la symbiose industrielle selon le passage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Supprimer toute coopération entre les activités agricoles et les installations énergétiques."
+        },
+        {
+          "id": "b",
+          "text": "Augmenter l'extraction de matières premières vierges afin de stimuler la production locale."
+        },
+        {
+          "id": "c",
+          "text": "Exporter l'ensemble des déchets industriels vers des sites d'enfouissement éloignés."
+        },
+        {
+          "id": "d",
+          "text": "Regrouper uniquement des usines produisant exactement le même bien manufacturé."
+        },
+        {
+          "id": "e",
+          "text": "Faire en sorte que les résidus ou sous-produits d'une entreprise servent de ressources à une autre."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki '...la symbiose industrielle consiste à rapprocher géographiquement plusieurs entreprises de secteurs différents afin que les déchets ou les sous-produits de l'une deviennent les matières premières d'une autre.' cümlesi endüstriyel simbiyozun temel ilkesini tanımlamaktadır."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "En économie circulaire, la symbiose industrielle consiste à rapprocher géographiquement plusieurs entreprises de secteurs différents afin que les déchets ou les sous-produits de l'une deviennent les matières premières d'une autre. L'exemple le plus célèbre de ce modèle est celui de Kalundborg, au Danemark, où une centrale électrique, une raffinerie, une usine pharmaceutique et des exploitations agricoles coopèrent depuis plusieurs décennies. Dans ce réseau intégré, la vapeur résiduelle de la centrale thermique alimente les procédés industriels voisins et le réseau de chauffage urbain, tandis que le gypse récupéré lors de la désulfuration des fumées sert à fabriquer des plaques de plâtre pour le bâtiment. De même, les boues organiques issues de la production pharmaceutique sont valorisées comme engrais naturels sur les terres agricoles alentour. Ce fonctionnement en boucle fermée permet de réduire simultanément les coûts d'approvisionnement des entreprises, les prélèvements de ressources vierges et les émissions polluantes.",
+      "question_text": "Comment le gypse récupéré dans le réseau de Kalundborg est-il réutilisé ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est rejeté en mer après avoir été dissous dans l'eau de refroidissement."
+        },
+        {
+          "id": "b",
+          "text": "Il est épandu directement sur les champs comme pesticide chimique."
+        },
+        {
+          "id": "c",
+          "text": "Il sert à filtrer les carburants produits par la raffinerie voisine."
+        },
+        {
+          "id": "d",
+          "text": "Il est employé pour produire des plaques de plâtre destinées au secteur de la construction."
+        },
+        {
+          "id": "e",
+          "text": "Il est brûlé dans la centrale thermique pour générer de la vapeur supplémentaire."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki '...tandis que le gypse récupéré lors de la désulfuration des fumées sert à fabriquer des plaques de plâtre pour le bâtiment.' ifadesi geri kazanılan alçıtaşının inşaat sektörü için alçıpan üretiminde kullanıldığını belirtmektedir."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r4",
+      "passage": "En économie circulaire, la symbiose industrielle consiste à rapprocher géographiquement plusieurs entreprises de secteurs différents afin que les déchets ou les sous-produits de l'une deviennent les matières premières d'une autre. L'exemple le plus célèbre de ce modèle est celui de Kalundborg, au Danemark, où une centrale électrique, une raffinerie, une usine pharmaceutique et des exploitations agricoles coopèrent depuis plusieurs décennies. Dans ce réseau intégré, la vapeur résiduelle de la centrale thermique alimente les procédés industriels voisins et le réseau de chauffage urbain, tandis que le gypse récupéré lors de la désulfuration des fumées sert à fabriquer des plaques de plâtre pour le bâtiment. De même, les boues organiques issues de la production pharmaceutique sont valorisées comme engrais naturels sur les terres agricoles alentour. Ce fonctionnement en boucle fermée permet de réduire simultanément les coûts d'approvisionnement des entreprises, les prélèvements de ressources vierges et les émissions polluantes.",
+      "question_text": "Quelle destination reçoivent les boues organiques provenant de l'usine pharmaceutique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elles sont réutilisées comme engrais naturels sur les exploitations agricoles environnantes."
+        },
+        {
+          "id": "b",
+          "text": "Elles sont mélangées au ciment utilisé dans les travaux portuaires."
+        },
+        {
+          "id": "c",
+          "text": "Elles sont incinérées dans des fours spéciaux situés hors du Danemark."
+        },
+        {
+          "id": "d",
+          "text": "Elles sont stockées indéfiniment dans des réservoirs souterrains étanches."
+        },
+        {
+          "id": "e",
+          "text": "Elles sont transformées en matériaux isolants pour les conduites de vapeur."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metindeki 'De même, les boues organiques issues de la production pharmaceutique sont valorisées comme engrais naturels sur les terres agricoles alentour.' cümlesi ilaç üretiminden çıkan organik çamurların çevredeki tarım arazilerinde doğal gübre olarak değerlendirildiğini belirtmektedir."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r4",
+      "passage": "En économie circulaire, la symbiose industrielle consiste à rapprocher géographiquement plusieurs entreprises de secteurs différents afin que les déchets ou les sous-produits de l'une deviennent les matières premières d'une autre. L'exemple le plus célèbre de ce modèle est celui de Kalundborg, au Danemark, où une centrale électrique, une raffinerie, une usine pharmaceutique et des exploitations agricoles coopèrent depuis plusieurs décennies. Dans ce réseau intégré, la vapeur résiduelle de la centrale thermique alimente les procédés industriels voisins et le réseau de chauffage urbain, tandis que le gypse récupéré lors de la désulfuration des fumées sert à fabriquer des plaques de plâtre pour le bâtiment. De même, les boues organiques issues de la production pharmaceutique sont valorisées comme engrais naturels sur les terres agricoles alentour. Ce fonctionnement en boucle fermée permet de réduire simultanément les coûts d'approvisionnement des entreprises, les prélèvements de ressources vierges et les émissions polluantes.",
+      "question_text": "Quels bénéfices économiques et environnementaux ce modèle en boucle fermée génère-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il augmente la consommation d'eau potable tout en réduisant le nombre d'emplois locaux."
+        },
+        {
+          "id": "b",
+          "text": "Il diminue à la fois les coûts d'approvisionnement, l'extraction de ressources vierges et les rejets polluants."
+        },
+        {
+          "id": "c",
+          "text": "Il supprime la nécessité de contrôler la qualité des fumées rejetées par les centrales."
+        },
+        {
+          "id": "d",
+          "text": "Il permet aux usines de fonctionner sans aucun échange d'énergie ni de matière."
+        },
+        {
+          "id": "e",
+          "text": "Il remplace intégralement le chauffage urbain par des générateurs individuels au fioul."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'Ce fonctionnement en boucle fermée permet de réduire simultanément les coûts d'approvisionnement des entreprises, les prélèvements de ressources vierges et les émissions polluantes.' cümlesi bu üç faydayı açıkça saymaktadır."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r4",
+      "passage": "En économie circulaire, la symbiose industrielle consiste à rapprocher géographiquement plusieurs entreprises de secteurs différents afin que les déchets ou les sous-produits de l'une deviennent les matières premières d'une autre. L'exemple le plus célèbre de ce modèle est celui de Kalundborg, au Danemark, où une centrale électrique, une raffinerie, une usine pharmaceutique et des exploitations agricoles coopèrent depuis plusieurs décennies. Dans ce réseau intégré, la vapeur résiduelle de la centrale thermique alimente les procédés industriels voisins et le réseau de chauffage urbain, tandis que le gypse récupéré lors de la désulfuration des fumées sert à fabriquer des plaques de plâtre pour le bâtiment. De même, les boues organiques issues de la production pharmaceutique sont valorisées comme engrais naturels sur les terres agricoles alentour. Ce fonctionnement en boucle fermée permet de réduire simultanément les coûts d'approvisionnement des entreprises, les prélèvements de ressources vierges et les émissions polluantes.",
+      "question_text": "Quel titre résume le mieux le contenu de ce texte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'histoire de l'agriculture biologique dans les pays scandinaves au XIXe siècle"
+        },
+        {
+          "id": "b",
+          "text": "L'impact négatif des centrales thermiques sur l'industrie pharmaceutique"
+        },
+        {
+          "id": "c",
+          "text": "Les normes européennes de construction des bâtiments résidentiels"
+        },
+        {
+          "id": "d",
+          "text": "La symbiose industrielle et le modèle d'économie circulaire de Kalundborg"
+        },
+        {
+          "id": "e",
+          "text": "Les techniques modernes de raffinage pétrolier en Europe du Nord"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metnin tamamı döngüsel ekonomide endüstriyel simbiyoz kavramını ve bunun en ünlü örneği olan Danimarka'daki Kalundborg modelini açıklamaktadır."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Sonia : Notre bibliothèque universitaire envisage de créer une « matériauthèque » où les étudiants en architecture et en design pourraient emprunter des échantillons physiques.\nAdrien : C'est une excellente idée, mais quels types de matériaux comptez-vous y rassembler en priorité ?\nSonia : ----\nAdrien : Parfait, cela leur permettra de comparer concrètement les textures, la résistance et l'empreinte écologique de ces alternatives durables avant de concevoir leurs maquettes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nous avons décidé de n'y exposer que des pierres précieuses importées de musées étrangers."
+        },
+        {
+          "id": "b",
+          "text": "Nous allons commencer par des matériaux biosourcés et recyclés, comme les isolants en chanvre, les briques de terre crue et les composites à base de fibres végétales."
+        },
+        {
+          "id": "c",
+          "text": "Il semble que les architectes n'utilisent plus aucun matériau physique dans leurs projets contemporains."
+        },
+        {
+          "id": "d",
+          "text": "À vrai dire, la bibliothèque va fermer ses salles de lecture pour les transformer en entrepôt industriel."
+        },
+        {
+          "id": "e",
+          "text": "En réalité, les étudiants préfèrent consulter uniquement des photographies en noir et blanc sur Internet."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Adrien'in 'Mükemmel, bu onlara maketlerini tasarlamadan önce bu sürdürülebilir alternatiflerin dokularını, dayanıklılığını ve ekolojik ayak izini somut biçimde karşılaştırma imkânı verecektir.' yanıtı, Sonia'nın kenevir yalıtım malzemeleri, kerpiç tuğlalar ve bitkisel lif bazlı kompozitler gibi biyobazlı ve geri dönüştürülmüş malzemelerle başlayacaklarını söylemesine karşılık gelmektedir."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Olivier : J'ai lu que certaines communes installent désormais des nichoirs à chauves-souris dans les parcs publics et les vergers.\nCamille : Les chauves-souris ont parfois mauvaise réputation auprès du public ; quel est l'intérêt écologique de cette démarche ?\nOlivier : ----\nCamille : Je comprends mieux : c'est donc un moyen naturel et gratuit de limiter les ravageurs sans recourir aux insecticides chimiques.",
+      "options": [
+        {
+          "id": "a",
+          "text": "En réalité, les nichoirs servent uniquement à éloigner les chauves-souris des zones agricoles."
+        },
+        {
+          "id": "b",
+          "text": "En fait, les chauves-souris européennes se nourrissent exclusivement des fruits mûrs dans les vergers."
+        },
+        {
+          "id": "c",
+          "text": "Les municipalités souhaitent surtout remplacer les oiseaux migrateurs par des mammifères nocturnes."
+        },
+        {
+          "id": "d",
+          "text": "Malheureusement, ces animaux dorment toute l'année et ne sortent jamais chasser après le coucher du soleil."
+        },
+        {
+          "id": "e",
+          "text": "Une seule chauve-souris insectivore peut consommer plusieurs centaines de moustiques et de papillons ravageurs des cultures en une seule nuit."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Camille'in 'Daha iyi anlıyorum: o hâlde kimyasal böcek ilaçlarına başvurmadan zararlıları sınırlamanın doğal ve ücretsiz bir yolu.' yanıtı, Olivier'nin tek bir böcekçil yarasanın bir gecede yüzlerce sivrisinek ve tarım zararlısı güveyi tüketebildiğini açıklamasına dayanır."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Prof. Moreau : De nombreux étudiants ont tendance à relire passivement leurs notes de cours plusieurs fois avant un examen.\nDr. Laurent : Cette méthode de révision est-elle réellement efficace pour mémoriser des concepts complexes à long terme ?\nProf. Moreau : ----\nDr. Laurent : En somme, l'effort actif de récupération en mémoire consolide bien davantage les apprentissages que la simple reconnaissance visuelle du texte.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Non, elle donne souvent une illusion de maîtrise ; il est bien plus efficace de s'entraîner à restituer les notions de mémoire ou à se tester régulièrement."
+        },
+        {
+          "id": "b",
+          "text": "Tout à fait, car le cerveau enregistre automatiquement chaque page lue comme une photographie."
+        },
+        {
+          "id": "c",
+          "text": "En réalité, les sciences cognitives montrent qu'il vaut mieux éviter toute forme d'auto-évaluation avant l'examen."
+        },
+        {
+          "id": "d",
+          "text": "Pas vraiment, c'est pourquoi il est conseillé d'abandonner complètement la prise de notes en cours."
+        },
+        {
+          "id": "e",
+          "text": "Oui, relire un manuel cinq fois de suite garantit une rétention parfaite pendant plusieurs années."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Dr. Laurent'ın 'Özetle, bellekte aktif geri çağırma çabası öğrenmeleri metni yalnızca görsel olarak tanımaktan çok daha fazla pekiştiriyor.' değerlendirmesi, Prof. Moreau'nun pasif tekrar okumanın hâkimiyet yanılsaması yarattığını ve kavramları ezberden geri çağırma ya da düzenli kendini test etme pratiğinin çok daha etkili olduğunu söylemesine dayanır."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Hélène : Notre entreprise souhaite réduire l'empreinte carbone liée aux déplacements professionnels de ses collaborateurs.\nMaxime : Avez-vous déjà analysé quels trajets représentent la plus grande part de ces émissions ?\nHélène : ----\nMaxime : C'est un constat très fréquent : remplacer les vols courts intérieurs par le train et privilégier la visioconférence pour les réunions brèves devrait produire un impact immédiat.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui, le bilan montre que les vols domestiques de moins de deux heures et les réunions d'une demi-journée à l'étranger génèrent plus de soixante pour cent des émissions."
+        },
+        {
+          "id": "b",
+          "text": "En réalité, aucun salarié de l'entreprise ne se déplace jamais en dehors du siège social."
+        },
+        {
+          "id": "c",
+          "text": "Il s'avère que les déplacements en train électrique émettent dix fois plus de carbone que l'avion."
+        },
+        {
+          "id": "d",
+          "text": "À vrai dire, la visioconférence consomme autant de kérosène qu'un vol transatlantique."
+        },
+        {
+          "id": "e",
+          "text": "Non, mais nous avons décidé d'encourager tous les cadres à utiliser l'avion pour les trajets de cent kilomètres."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Maxime'in 'Bu çok sık rastlanan bir tespit: kısa iç hat uçuşlarını trenle değiştirmek ve kısa toplantılar için video konferansı tercih etmek anında etki yaratacaktır.' yanıtı, Hélène'in iki saatten kısa iç hat uçuşları ve yurt dışındaki yarım günlük toplantıların salımların %60'ından fazlasını oluşturduğunu belirtmesine karşılıktır."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Yasmine : Tu as vu que le festival du film documentaire propose cette année des séances suivies de débats avec des chercheurs et des réalisateurs ?\nLucas : Oui, je trouve cette formule beaucoup plus enrichissante qu'une simple projection classique.\nYasmine : ----\nLucas : Exactement, cela permet aussi de comprendre les coulisses de l'enquête scientifique et les choix narratifs du cinéaste.",
+      "options": [
+        {
+          "id": "a",
+          "text": "À mon avis, il faudrait interdire aux réalisateurs d'assister aux projections de leurs propres œuvres."
+        },
+        {
+          "id": "b",
+          "text": "En fait, les salles de cinéma restent complètement vides dès qu'un débat est annoncé."
+        },
+        {
+          "id": "c",
+          "text": "Pourtant, je trouve que les échanges avec le public nuisent totalement à la compréhension du film."
+        },
+        {
+          "id": "d",
+          "text": "Je ne savais pas que le festival avait supprimé toutes les projections de films documentaires."
+        },
+        {
+          "id": "e",
+          "text": "D'ailleurs, ces discussions permettent aux spectateurs de poser des questions directes et de nuancer certains enjeux complexes abordés à l'écran."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Lucas'ın 'Kesinlikle, ayrıca bu bilimsel araştırmanın perde arkasını ve yönetmenin anlatım tercihlerini anlamayı da sağlıyor.' onayı, Yasmine'in bu tartışmaların izleyicilere doğrudan soru sorma ve ekranda ele alınan karmaşık meseleleri derinleştirme olanağı tanıdığını eklemesine karşılıktır."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Quoique les énergies renouvelables connaissent une croissance rapide à l'échelle mondiale, leur intégration massive exige une modernisation profonde des réseaux électriques.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La croissance mondiale des énergies renouvelables ralentit en raison du manque de modernisation des réseaux électriques."
+        },
+        {
+          "id": "b",
+          "text": "Bien que les énergies renouvelables progressent rapidement dans le monde, leur déploiement à grande échelle nécessite une transformation approfondie des réseaux électriques."
+        },
+        {
+          "id": "c",
+          "text": "Les réseaux électriques actuels suffisent amplement à absorber la hausse rapide de la production d'énergies renouvelables."
+        },
+        {
+          "id": "d",
+          "text": "La modernisation des réseaux électriques est devenue inutile depuis que les énergies renouvelables se développent rapidement."
+        },
+        {
+          "id": "e",
+          "text": "Seuls les pays disposant déjà de réseaux électriques modernisés peuvent investir dans les énergies renouvelables."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Soru kökündeki 'Quoique ... connaissent une croissance rapide' (hızlı bir büyüme gösterse de) ve 'leur intégration massive exige une modernisation profonde' (geniş ölçekli entegrasyonları derin bir modernizasyon gerektirir) yargıları B seçeneğinde birebir korunmuştur."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Plus les océans absorbent de dioxyde de carbone atmosphérique, plus l'acidité de leurs eaux augmente, menaçant les organismes à coquille calcaire.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'acidification des océans diminue progressivement à mesure que ceux-ci absorbent davantage de dioxyde de carbone."
+        },
+        {
+          "id": "b",
+          "text": "Les organismes à coquille calcaire prospèrent davantage lorsque les océans absorbent de grandes quantités de dioxyde de carbone."
+        },
+        {
+          "id": "c",
+          "text": "L'acidité des eaux océaniques s'accroît proportionnellement à la quantité de dioxyde de carbone qu'elles absorbent, ce qui met en péril les espèces à coquille calcaire."
+        },
+        {
+          "id": "d",
+          "text": "Pour réduire l'acidité des océans, il faut augmenter la capacité des eaux marines à capter le dioxyde de carbone."
+        },
+        {
+          "id": "e",
+          "text": "L'absorption du dioxyde de carbone par les océans n'a aucune incidence sur les organismes marins dotés d'une coquille calcaire."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Plus ..., plus ...' (ne kadar ..., o kadar ...) orantı yapısı, okyanus sularının asitliğinin emdikleri karbondioksit miktarıyla orantılı olarak arttığını ve bunun kireçli kabuklu türleri tehlikeye attığını belirten C seçeneğinde aynı anlamla ifade edilmiştir."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Ce n'est qu'en associant des politiques de sobriété numérique au recyclage des composants électroniques que le secteur informatique limitera son empreinte écologique.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Malgré la sobriété numérique et le recyclage, l'empreinte écologique du secteur informatique continue d'augmenter inexorablement."
+        },
+        {
+          "id": "b",
+          "text": "Le recyclage des composants électroniques suffit à lui seul au secteur informatique pour réduire son impact environnemental."
+        },
+        {
+          "id": "c",
+          "text": "La sobriété numérique rend superflu le recyclage des équipements informatiques en fin de vie."
+        },
+        {
+          "id": "d",
+          "text": "Le secteur informatique ne parviendra à restreindre son impact écologique qu'en combinant la sobriété numérique et le recyclage des composants."
+        },
+        {
+          "id": "e",
+          "text": "Le secteur informatique a déjà considérablement réduit son empreinte écologique grâce à la seule sobriété numérique."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Ce n'est qu'en associant ... que le secteur informatique limitera' (ancak birleştirerek sınırlandıracaktır) kısıtlama yapısı, 'ne parviendra à restreindre ... qu'en combinant' kalıbıyla D seçeneğinde tam olarak karşılanmıştır."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Loin de freiner la créativité des chercheurs, la collaboration interdisciplinaire favorise souvent l'émergence de solutions scientifiques novatrices.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La collaboration interdisciplinaire ralentit généralement l'innovation scientifique en dispersant les efforts des chercheurs."
+        },
+        {
+          "id": "b",
+          "text": "Les chercheurs les plus créatifs préfèrent travailler isolément au sein de leur propre spécialité académique."
+        },
+        {
+          "id": "c",
+          "text": "Les solutions scientifiques novatrices ne peuvent voir le jour que si les frontières entre disciplines sont strictement maintenues."
+        },
+        {
+          "id": "d",
+          "text": "Travailler entre disciplines différentes stimule fréquemment l'apparition d'idées scientifiques originales plutôt que d'entraver la créativité des chercheurs."
+        },
+        {
+          "id": "e",
+          "text": "La créativité des chercheurs dépend davantage du financement matériel que des échanges entre disciplines voisines."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Loin de freiner ... favorise souvent' (frenlemek bir yana, sık sık teşvik eder) yapısı 'stimule fréquemment ... plutôt que d'entraver' ifadesiyle D seçeneğinde birebir eş anlamlıdır."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "La restauration des tourbières dégradées constitue l'un des leviers les plus efficaces pour lutter contre le changement climatique. Bien qu'elles ne couvrent qu'environ trois pour cent des terres émergées de la planète, ces zones humides stockent deux fois plus de carbone que l'ensemble des forêts mondiales. ----. Réhumidifier ces milieux en bloquant les anciens canaux de drainage permet donc de stopper ces émissions et de relancer l'accumulation naturelle de tourbe.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les forêts tropicales accumulent d'ailleurs dix fois plus de carbone par hectare que les tourbières les plus profondes"
+        },
+        {
+          "id": "b",
+          "text": "En revanche, les tourbières intactes rejettent chaque année davantage de gaz à effet de serre que les centrales thermiques"
+        },
+        {
+          "id": "c",
+          "text": "C'est pourquoi les ingénieurs recommandent d'assécher systématiquement toutes les zones humides boréales afin d'y planter des céréales"
+        },
+        {
+          "id": "d",
+          "text": "Lorsqu'elles sont drainées et asséchées pour l'agriculture ou l'extraction de combustible, la matière organique se décompose et libère massivement du dioxyde de carbone"
+        },
+        {
+          "id": "e",
+          "text": "Il en résulte que le niveau de la nappe phréatique n'a aucune influence sur la conservation du carbone dans les sols"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Turbalıkların dünya ormanlarının iki katı karbon depolamasının ardından, tarım veya yakıt çıkarımı için kurutulduklarında organik maddenin ayrışarak yoğun biçimde karbondioksit saldığını belirten D seçeneği, son cümledeki ('Réhumidifier ces milieux... permet donc de stopper ces émissions...') 'bu salımlar' göndermesini açıklar."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Au XIXe siècle, l'introduction de la photographie a profondément bouleversé la pratique des peintres portraitistes et paysagistes. Libérés de l'exigence de reproduire fidèlement l'apparence extérieure du réel, de nombreux artistes ont exploré de nouvelles voies esthétiques centrées sur la lumière, la couleur et la subjectivité. ----. Ainsi, loin de provoquer la disparition de la peinture, l'appareil photographique a catalysé l'émergence de mouvements majeurs tels que l'impressionnisme.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les critiques d'art de l'époque estimaient d'ailleurs que la peinture devait imiter strictement les clichés photographiques"
+        },
+        {
+          "id": "b",
+          "text": "Plutôt que de rivaliser avec l'exactitude mécanique de l'objectif, ils ont privilégié l'interprétation sensible de l'instant et des atmosphères"
+        },
+        {
+          "id": "c",
+          "text": "Les peintres ont alors abandonné définitivement l'usage des pinceaux au profit du développement en chambre noire"
+        },
+        {
+          "id": "d",
+          "text": "En conséquence, les expositions artistiques européennes ont cessé d'accueillir des paysages peints en plein air"
+        },
+        {
+          "id": "e",
+          "text": "Pourtant, les premiers procédés photographiques permettaient déjà de reproduire instantanément toutes les nuances de couleurs vives"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Sanatçıların ışık, renk ve öznelliğe odaklanan yeni estetik yollar keşfetmesinin ardından, objektifin mekanik doğruluğuyla rekabet etmek yerine anın ve atmosferin duyumsal yorumunu öne çıkardıklarını belirten B seçeneği empresyonizme geçişi mantıksal olarak kurar."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Le biomimétisme consiste à observer les stratégies développées par les organismes vivants au fil de l'évolution afin de résoudre des problèmes techniques humains. Par exemple, en étudiant la microstructure des écailles de requin, les ingénieurs ont conçu des revêtements spéciaux qui réduisent la traînée hydrodynamique des coques de navires et limitent la fixation des algues. ----. Ces innovations inspirées du vivant permettent ainsi d'économiser du carburant tout en évitant l'usage de peintures sous-marines toxiques.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il en résulte que les écailles de requin sont entièrement lisses et dépourvues de tout relief microscopique"
+        },
+        {
+          "id": "b",
+          "text": "En revanche, les revêtements inspirés des animaux marins augmentent considérablement la consommation de carburant des navires"
+        },
+        {
+          "id": "c",
+          "text": "C'est pourquoi les biologistes estiment que la nature n'offre aucun modèle applicable à l'ingénierie moderne"
+        },
+        {
+          "id": "d",
+          "text": "De même, la forme aérodynamique du bec du martin-pêcheur a inspiré le nez effilé de certains trains à grande vitesse pour réduire le bruit à la sortie des tunnels"
+        },
+        {
+          "id": "e",
+          "text": "Toutefois, l'observation des espèces sauvages a été abandonnée au profit de simulations purement abstraites"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Köpekbalığı pullarından esinlenen kaplama örneğinin ardından, benzer biçimde yalıçapkını gagasının aerodinamik yapısının tünellerden çıkış gürültüsünü azaltmak için yüksek hızlı trenlerin sivri burnuna ilham verdiğini ekleyen D seçeneği biyomimetik örneklerini pekiştirir."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Dans les régions montagneuses, les forêts d'altitude jouent un rôle vital de protection naturelle contre les risques gravitaires tels que les avalanches, les chutes de pierres et les glissements de terrain. Les troncs serrés des conifères freinent la progression des blocs rocheux, tandis que leur système racinaire profond stabilise le manteau neigeux et les sols en pente. ----. La gestion durable de ces peuplements forestiers est donc considérée par les aménageurs comme une infrastructure de sécurité publique à part entière.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sans cette barrière végétale naturelle, les villages et les axes routiers situés en fond de vallée seraient exposés à des dégâts majeurs"
+        },
+        {
+          "id": "b",
+          "text": "Pourtant, la coupe à blanc des versants boisés réduit considérablement le coût d'entretien des routes de vallée"
+        },
+        {
+          "id": "c",
+          "text": "Par ailleurs, les ouvrages artificiels en béton remplacent avantageusement l'ensemble des forêts alpines"
+        },
+        {
+          "id": "d",
+          "text": "En réalité, les avalanches se déclenchent beaucoup plus fréquemment au cœur des forêts denses que sur les pentes dénudées"
+        },
+        {
+          "id": "e",
+          "text": "C'est la raison pour laquelle les racines des arbres fragilisent la cohésion des sols rocheux en hiver"
+        }
+      ],
+      "correct": "a",
+      "explanation": "İğne yapraklı ağaç gövdelerinin kaya bloklarını yavaşlatması ve köklerin kar örtüsünü sabitlemesinin ardından, bu doğal bitkisel bariyer olmadan vadi tabanındaki köylerin ve yolların büyük hasarlara maruz kalacağını ifade eden A seçeneği paragrafı tamamlar."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Les aqueducs romains figurent parmi les réalisations d'ingénierie hydraulique les plus remarquables de l'Antiquité.\n(II) Grâce à une pente régulière calculée avec une extrême précision sur des dizaines de kilomètres, ils acheminaient l'eau potable par simple gravité jusqu'aux fontaines et aux thermes des cités.\n(III) Les ingénieurs utilisaient des niveaux à eau appelés chorobates pour vérifier l'inclinaison constante des canaux.\n(IV) La découverte de la circulation sanguine par William Harvey au XVIIe siècle a transformé la physiologie moderne.\n(V) Plusieurs de ces ouvrages monumentaux, comme le pont du Gard, témoignent encore aujourd'hui de la maîtrise technique des bâtisseurs romains.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Paragraf Antik Roma su kemerlerinin hidrolik mühendisliğini anlatmaktadır; 17. yüzyılda William Harvey'nin kan dolaşımını keşfetmesinden söz eden dördüncü cümle (IV) tamamen alakasızdır."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) La bioluminescence des lucioles repose sur une réaction chimique très efficace entre une molécule appelée luciférine et une enzyme, la luciférase.\n(II) La culture du caféier arabica exige des altitudes élevées et des précipitations régulières tout au long de l'année.\n(III) Contrairement aux ampoules électriques classiques qui dissipent une grande part de leur énergie sous forme de chaleur, cette réaction produit une lumière dite « froide » avec un rendement proche de cent pour cent.\n(IV) Chaque espèce de luciole émet une séquence de signaux lumineux spécifique afin d'attirer un partenaire de la même espèce.\n(V) L'étude de cette enzyme a d'ailleurs permis de développer des marqueurs lumineux précieux en recherche biomédicale.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Paragraf ateşböceklerinin biyolüminesans mekanizmasını ve biyomedikal araştırmalardaki kullanımını ele almaktadır; arabica kahvesi yetiştiriciliğinden bahseden ikinci cümle (II) konu dışıdır."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Les récifs coralliens abritent près d'un quart de la biodiversité marine mondiale bien qu'ils ne couvrent qu'une infime fraction des fonds océaniques.\n(II) Ces écosystèmes complexes offrent des zones de reproduction, de refuge et d'alimentation à des milliers d'espèces de poissons, de crustacés et de mollusques.\n(III) De plus, les barrières coralliennes atténuent l'énergie des vagues et protègent efficacement les littoraux contre l'érosion et les tempêtes.\n(IV) L'invention du métier à tisser mécanique a accéléré l'industrialisation textile en Grande-Bretagne au XVIIIe siècle.\n(V) Le réchauffement des eaux océaniques provoque toutefois des épisodes de blanchissement qui menacent directement la survie de ces récifs.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Paragraf mercan resiflerinin ekolojik önemi ve karşılaştığı tehditleri açıklamaktadır; 18. yüzyılda Büyük Britanya'da mekanik dokuma tezgâhının icadından söz eden dördüncü cümle (IV) paragrafla ilgisizdir."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) L'écriture cunéiforme, inventée en Mésopotamie vers la fin du IVe millénaire avant notre ère, figure parmi les plus anciens systèmes d'écriture connus.\n(II) Tracés à l'aide d'un calame en roseau taillé en biseau sur des tablettes d'argile fraîche, ces signes en forme de coins servaient initialement à tenir des registres comptables et agricoles.\n(III) Au fil des siècles, ce système s'est adapté pour noter plusieurs langues différentes et transcrire des textes juridiques, littéraires et astronomiques.\n(IV) La photosynthèse artificielle vise à reproduire en laboratoire la conversion de l'énergie solaire en carburants chimiques propres.\n(V) Les dizaines de milliers de tablettes exhumées par les archéologues offrent aujourd'hui un aperçu exceptionnel sur la vie quotidienne des premières cités mésopotamiennes.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Paragraf Mezopotamya'da icat edilen çivi yazısının kökeni ve gelişimini anlatmaktadır; yapay fotosentezden bahseden dördüncü cümle (IV) konu dışıdır."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Les oiseaux migrateurs parcourent chaque année des milliers de kilomètres entre leurs aires de nidification et leurs quartiers d'hivernage.\n(II) Pour s'orienter avec précision au-dessus des océans et des continents, ils combinent plusieurs repères naturels, dont la position du Soleil, les étoiles et le champ magnétique terrestre.\n(III) Avant d'entreprendre ces longs voyages, ils accumulent d'importantes réserves de graisse qui constituent leur principal carburant énergétique.\n(IV) Le recul des zones humides le long des voies migratoires complique toutefois leurs étapes de ravitaillement.\n(V) La fabrication du papier à partir de chiffons de lin s'est répandue en Europe occidentale à partir du XIIIe siècle.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Paragraf göçmen kuşların yön bulma ve göç stratejilerini incelemektedir; 13. yüzyılda Batı Avrupa'da keten paçavralardan kâğıt üretiminden söz eden beşinci cümle (V) konu dışıdır."
+    }
+  ]
+}

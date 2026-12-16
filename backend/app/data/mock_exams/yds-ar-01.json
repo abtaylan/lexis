@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "ar",
+  "field": null,
+  "mock_no": 1,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "تُعَدُّ اللغة العربية من أقدم اللغات السامية التي لا تزال تحتفظ بـ ---- النحوية والصرفية عبر العصور.",
+      "options": [
+        {
+          "id": "a",
+          "text": "مساحاتها"
+        },
+        {
+          "id": "b",
+          "text": "مخازنها"
+        },
+        {
+          "id": "c",
+          "text": "خصائصها"
+        },
+        {
+          "id": "d",
+          "text": "عقوباتها"
+        },
+        {
+          "id": "e",
+          "text": "تذاكرها"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Cümlede Arapçanın yüzyıllar boyunca dilbilgisel ve biçimbilimsel özelliklerini koruduğu ifade edilmektedir; bu bağlama en uygun kelime 'خصائصها' (özelliklerini) sözcüğüdür."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "يسعى الباحثون في مجال الطاقة المتجددة إلى ---- حلول مبتكرة تقلل من الاعتماد على الوقود الأحفوري.",
+      "options": [
+        {
+          "id": "a",
+          "text": "عرقلة"
+        },
+        {
+          "id": "b",
+          "text": "ابتكار"
+        },
+        {
+          "id": "c",
+          "text": "هدم"
+        },
+        {
+          "id": "d",
+          "text": "تجاهل"
+        },
+        {
+          "id": "e",
+          "text": "تأجيل"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Yenilenebilir enerji araştırmacılarının fosil yakıtlara bağımlılığı azaltan yenilikçi çözümler üretmeye çalıştığı belirtilmektedir; doğru seçenek 'ابتكار' (icat etmek/geliştirmek) kelimesidir."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "أدى التوسع العمراني السريع في المدن الكبرى إلى ---- المساحات الخضراء وتراجع جودة الهواء.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ازدهار"
+        },
+        {
+          "id": "b",
+          "text": "تقلص"
+        },
+        {
+          "id": "c",
+          "text": "وفرة"
+        },
+        {
+          "id": "d",
+          "text": "اتساع"
+        },
+        {
+          "id": "e",
+          "text": "تضاعف"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Büyük şehirlerdeki hızlı kentsel genişlemenin yeşil alanların azalmasına ve hava kalitesinin düşmesine yol açtığı anlatılmaktadır; bu nedenle 'تقلص' (azalması/daralması) doğru cevaptır."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "يتطلب النجاح في إدارة المشاريع الكبرى قدرة عالية على ---- التحديات الطارئة واتخاذ القرارات الحاسمة.",
+      "options": [
+        {
+          "id": "a",
+          "text": "الهروب من"
+        },
+        {
+          "id": "b",
+          "text": "تأخير"
+        },
+        {
+          "id": "c",
+          "text": "التغاضي عن"
+        },
+        {
+          "id": "d",
+          "text": "الاستسلام لـ"
+        },
+        {
+          "id": "e",
+          "text": "مواجهة"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Büyük projeleri yönetmede başarının acil zorluklarla yüzleşmeyi ve kararlı adımlar atmayı gerektirdiği vurgulanmaktadır; 'مواجهة' (karşı koyma/yüzleşme) en uygun ifadedir."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "شهدت التجارة الإلكترونية نمواً ---- خلال السنوات الأخيرة بفضل تطور تقنيات الدفع الرقمي.",
+      "options": [
+        {
+          "id": "a",
+          "text": "معدوماً"
+        },
+        {
+          "id": "b",
+          "text": "متواضعاً"
+        },
+        {
+          "id": "c",
+          "text": "ضئيلاً"
+        },
+        {
+          "id": "d",
+          "text": "متباطئاً"
+        },
+        {
+          "id": "e",
+          "text": "ملحوظاً"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Dijital ödeme teknolojilerinin gelişmesi sayesinde e-ticaretin son yıllarda kayda değer bir büyüme gösterdiği belirtilmektedir; 'ملحوظاً' (dikkate değer/belirgin) doğru seçenektir."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "حرصت المكتبات الوطنية على ---- المخطوطات النادرة لحمايتها من التلف والضياع.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ترميم"
+        },
+        {
+          "id": "b",
+          "text": "إهمال"
+        },
+        {
+          "id": "c",
+          "text": "تغليف"
+        },
+        {
+          "id": "d",
+          "text": "إتلاف"
+        },
+        {
+          "id": "e",
+          "text": "تشتيت"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Ulusal kütüphanelerin nadir el yazmalarını yıpranma ve kaybolmaya karşı korumak amacıyla onarmaya özen gösterdiği ifade edilmektedir; doğru cevap 'ترميم' (restore etme/onarma) kelimesidir."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "إنّ العلماء ---- يكرّسون حياتهم للبحث العلمي يستحقون كل التقدير والدعم.",
+      "options": [
+        {
+          "id": "a",
+          "text": "الذين"
+        },
+        {
+          "id": "b",
+          "text": "الذي"
+        },
+        {
+          "id": "c",
+          "text": "اللواتي"
+        },
+        {
+          "id": "d",
+          "text": "اللتين"
+        },
+        {
+          "id": "e",
+          "text": "اللذين"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Çoğul eril 'العلماء' (bilim insanları) kelimesini niteleyen ism-i mevsul (ilgi zamiri) çoğul eril biçimde gelmelidir; bu nedenle 'الذين' doğru seçenektir."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "لم ---- الجهات المعنية عن تقديم المساعدات الإنسانية للمتضررين من الزلزال.",
+      "options": [
+        {
+          "id": "a",
+          "text": "توانت"
+        },
+        {
+          "id": "b",
+          "text": "تتوانين"
+        },
+        {
+          "id": "c",
+          "text": "تتوانَ"
+        },
+        {
+          "id": "d",
+          "text": "تتوانى"
+        },
+        {
+          "id": "e",
+          "text": "يتوانون"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Cezm edatı 'لم' sonu illetli (nakıs) olan muzari fiilin sonundaki illet harfini düşürür ve özne müennes çoğul (الجهات) olduğu için fiil müfret müennes gelir; doğru biçim 'تتوانَ' şeklindedir."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "شارك في المؤتمر الدولي أكثر من ---- باحث وباحثة من مختلف الجامعات.",
+      "options": [
+        {
+          "id": "a",
+          "text": "خمسمائةِ"
+        },
+        {
+          "id": "b",
+          "text": "خمسون"
+        },
+        {
+          "id": "c",
+          "text": "خمسمائةٍ"
+        },
+        {
+          "id": "d",
+          "text": "خمسةِ"
+        },
+        {
+          "id": "e",
+          "text": "خمسمائةَ"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'من' harf-i cerinden sonra gelen sayı mecrur olur ve kendisinden sonra gelen tekil mecrur temyiz (باحث) ile isim tamlaması kurduğu için tenvin almaz; doğru biçim 'خمسمائةِ' şeklindedir."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "كلما ازداد وعي المجتمع بأهمية القراءة، ---- مستوى الثقافة العامة.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ارتفع"
+        },
+        {
+          "id": "b",
+          "text": "فارتفع"
+        },
+        {
+          "id": "c",
+          "text": "يرتفع"
+        },
+        {
+          "id": "d",
+          "text": "مرتفعاً"
+        },
+        {
+          "id": "e",
+          "text": "سيرتفع"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Şart edatı 'كلما' hem şart hem de cevap cümlesinde mazi (geçmiş zaman) fiil gerektirir; şart fiili 'ازداد' mazi olduğu için cevap fiili de 'ارتفع' olmalıdır."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "أصبح الطلاب ---- بأهمية تعلم اللغات الأجنبية في سوق العمل الحديث.",
+      "options": [
+        {
+          "id": "a",
+          "text": "مدركات"
+        },
+        {
+          "id": "b",
+          "text": "مدركين"
+        },
+        {
+          "id": "c",
+          "text": "مدركاً"
+        },
+        {
+          "id": "d",
+          "text": "مدركون"
+        },
+        {
+          "id": "e",
+          "text": "مدركان"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'أصبح' nakıs fiilinin ismi 'الطلاب' merfu çoğul erildir; haberi ise mansup çoğul eril gelmelidir. Bu kurala uyan doğru kelime 'مدركين' biçimidir."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "لا يزال العلماء يبحثون ---- أسباب التغيرات المناخية المفاجئة في القطب الشمالي.",
+      "options": [
+        {
+          "id": "a",
+          "text": "من"
+        },
+        {
+          "id": "b",
+          "text": "عن"
+        },
+        {
+          "id": "c",
+          "text": "على"
+        },
+        {
+          "id": "d",
+          "text": "إلى"
+        },
+        {
+          "id": "e",
+          "text": "بـ"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Arapçada 'araştırmak, aramak' anlamındaki 'بحث' fiili 'عن' harf-i ceri ile kullanılır; bu nedenle doğru seçenek 'عن' edatıdır."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "قرأتُ الكتابين ---- استعرتُهما من مكتبة الجامعة الأسبوع الماضي.",
+      "options": [
+        {
+          "id": "a",
+          "text": "الذين"
+        },
+        {
+          "id": "b",
+          "text": "اللذان"
+        },
+        {
+          "id": "c",
+          "text": "اللتان"
+        },
+        {
+          "id": "d",
+          "text": "اللتين"
+        },
+        {
+          "id": "e",
+          "text": "اللذين"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Nitelediği 'الكتابين' kelimesi ikil, eril ve mansup (mef'ulün bih) konumundadır; bu nedenle sıfatı olan ism-i mevsul de mansup ikil eril 'اللذين' olmalıdır."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "لن ---- الأمم إلا بالعلم والعمل الجاد والتخطيط السليم.",
+      "options": [
+        {
+          "id": "a",
+          "text": "تتقدمُ"
+        },
+        {
+          "id": "b",
+          "text": "تتقدمْ"
+        },
+        {
+          "id": "c",
+          "text": "تقدمت"
+        },
+        {
+          "id": "d",
+          "text": "تتقدمَ"
+        },
+        {
+          "id": "e",
+          "text": "يتقدمون"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Nasb edatı 'لن' muzari fiilin sonunu fetha ile nasb eder; özne 'الأمم' akılsız çoğul olduğu için fiil müfret müennes ve mansup 'تتقدمَ' gelir."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "حضر المدير الاجتماع ---- حرصه الشديد على متابعة سير العمل بنفسه.",
+      "options": [
+        {
+          "id": "a",
+          "text": "حيث أن"
+        },
+        {
+          "id": "b",
+          "text": "كي"
+        },
+        {
+          "id": "c",
+          "text": "نظراً لـ"
+        },
+        {
+          "id": "d",
+          "text": "رغم أن"
+        },
+        {
+          "id": "e",
+          "text": "بسبب أن"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Boşluktan sonra cümle değil isim tamlaması (حرصه الشديد) gelmektedir; bu nedenle 'nedeniyle/dolayısıyla' anlamı veren ve isim alan 'نظراً لـ' bağlacı doğrudur."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "ما زالت الصناعات اليدوية ---- بمكانة مرموقة في الاقتصاد السياحي لكثير من الدول.",
+      "options": [
+        {
+          "id": "a",
+          "text": "يحظون"
+        },
+        {
+          "id": "b",
+          "text": "حظيت"
+        },
+        {
+          "id": "c",
+          "text": "تحظى"
+        },
+        {
+          "id": "d",
+          "text": "حظوا"
+        },
+        {
+          "id": "e",
+          "text": "تحظين"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'ما زالت' fiilinin ismi 'الصناعات' akılsız çoğuldur ve haberi şimdiki/geniş zaman anlamıyla müfret müennes muzari fiil 'تحظى' olarak gelmelidir."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "تُعَدُّ السياحة البيئية من أسرع قطاعات السفر نمواً في العالم؛ إذ يفضل الكثير من المسافرين زيارة المحميات الطبيعية (1) ---- التنوع الحيوي الفريد. وتسهم هذه السياحة في دعم الاقتصاد المحلي (2) ---- توفير فرص عمل لسكان المناطق الريفية. ومع ذلك، يحذر الخبراء من أن التدفق غير المنظم للزوار قد (3) ---- بالأنظمة البيئية الهشة. لذلك، تضع الحكومات ضوابط صارمة تهدف إلى (4) ---- التوازن بين النشاط السياحي وحماية الطبيعة، مما يضمن استدامة هذه الموارد للأجيال (5) ----.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "بفضل"
+        },
+        {
+          "id": "b",
+          "text": "بدلاً من"
+        },
+        {
+          "id": "c",
+          "text": "عوضاً عن"
+        },
+        {
+          "id": "d",
+          "text": "بمناسبة"
+        },
+        {
+          "id": "e",
+          "text": "ضد"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Gezginlerin eşsiz biyolojik çeşitlilik sayesinde doğa koruma alanlarını ziyaret etmeyi tercih ettiği anlatılmaktadır; sebep-sonuç bildiren 'بفضل' (sayesinde) doğru seçenektir."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "تُعَدُّ السياحة البيئية من أسرع قطاعات السفر نمواً في العالم؛ إذ يفضل الكثير من المسافرين زيارة المحميات الطبيعية (1) ---- التنوع الحيوي الفريد. وتسهم هذه السياحة في دعم الاقتصاد المحلي (2) ---- توفير فرص عمل لسكان المناطق الريفية. ومع ذلك، يحذر الخبراء من أن التدفق غير المنظم للزوار قد (3) ---- بالأنظمة البيئية الهشة. لذلك، تضع الحكومات ضوابط صارمة تهدف إلى (4) ---- التوازن بين النشاط السياحي وحماية الطبيعة، مما يضمن استدامة هذه الموارد للأجيال (5) ----.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "إضافة إلى أن"
+        },
+        {
+          "id": "b",
+          "text": "من خلال"
+        },
+        {
+          "id": "c",
+          "text": "مع ذلك"
+        },
+        {
+          "id": "d",
+          "text": "من أجل أن"
+        },
+        {
+          "id": "e",
+          "text": "على الرغم من"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Yerel ekonomiye kırsal bölge sakinlerine iş fırsatları sağlayarak katkıda bulunulduğu belirtilmektedir; araç/yöntem bildiren 'من خلال' (aracılığıyla/yoluyla) doğru cevaptır."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "تُعَدُّ السياحة البيئية من أسرع قطاعات السفر نمواً في العالم؛ إذ يفضل الكثير من المسافرين زيارة المحميات الطبيعية (1) ---- التنوع الحيوي الفريد. وتسهم هذه السياحة في دعم الاقتصاد المحلي (2) ---- توفير فرص عمل لسكان المناطق الريفية. ومع ذلك، يحذر الخبراء من أن التدفق غير المنظم للزوار قد (3) ---- بالأنظمة البيئية الهشة. لذلك، تضع الحكومات ضوابط صارمة تهدف إلى (4) ---- التوازن بين النشاط السياحي وحماية الطبيعة، مما يضمن استدامة هذه الموارد للأجيال (5) ----.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "يضر"
+        },
+        {
+          "id": "b",
+          "text": "يعتني"
+        },
+        {
+          "id": "c",
+          "text": "يرتقي"
+        },
+        {
+          "id": "d",
+          "text": "ينفع"
+        },
+        {
+          "id": "e",
+          "text": "يحتفي"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Düzensiz ziyaretçi akınının hassas ekosistemlere zarar verebileceği uyarısı yapılmaktadır; 'بـ' harf-i ceriyle kullanılan 'يضر' (zarar verir) fiili doğrudur."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "تُعَدُّ السياحة البيئية من أسرع قطاعات السفر نمواً في العالم؛ إذ يفضل الكثير من المسافرين زيارة المحميات الطبيعية (1) ---- التنوع الحيوي الفريد. وتسهم هذه السياحة في دعم الاقتصاد المحلي (2) ---- توفير فرص عمل لسكان المناطق الريفية. ومع ذلك، يحذر الخبراء من أن التدفق غير المنظم للزوار قد (3) ---- بالأنظمة البيئية الهشة. لذلك، تضع الحكومات ضوابط صارمة تهدف إلى (4) ---- التوازن بين النشاط السياحي وحماية الطبيعة، مما يضمن استدامة هذه الموارد للأجيال (5) ----.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "تحقيق"
+        },
+        {
+          "id": "b",
+          "text": "تقويض"
+        },
+        {
+          "id": "c",
+          "text": "تجاهل"
+        },
+        {
+          "id": "d",
+          "text": "تعطيل"
+        },
+        {
+          "id": "e",
+          "text": "إلغاء"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Hükümetlerin turizm faaliyeti ile doğanın korunması arasında dengeyi sağlamayı hedefleyen kurallar koyduğu ifade edilmektedir; 'تحقيق' (gerçekleştirmek/sağlamak) doğru seçenektir."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "تُعَدُّ السياحة البيئية من أسرع قطاعات السفر نمواً في العالم؛ إذ يفضل الكثير من المسافرين زيارة المحميات الطبيعية (1) ---- التنوع الحيوي الفريد. وتسهم هذه السياحة في دعم الاقتصاد المحلي (2) ---- توفير فرص عمل لسكان المناطق الريفية. ومع ذلك، يحذر الخبراء من أن التدفق غير المنظم للزوار قد (3) ---- بالأنظمة البيئية الهشة. لذلك، تضع الحكومات ضوابط صارمة تهدف إلى (4) ---- التوازن بين النشاط السياحي وحماية الطبيعة، مما يضمن استدامة هذه الموارد للأجيال (5) ----.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "الغابرة"
+        },
+        {
+          "id": "b",
+          "text": "القادمة"
+        },
+        {
+          "id": "c",
+          "text": "الماضية"
+        },
+        {
+          "id": "d",
+          "text": "الفائتة"
+        },
+        {
+          "id": "e",
+          "text": "السابقة"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Sürdürülebilirlik kavramı gereği kaynakların gelecek nesiller için korunması kastedilmektedir; 'الأجيال' kelimesinin sıfatı olarak 'القادمة' (gelecek) doğru seçenektir."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "شهدت صناعة الطباعة تحولاً جذرياً منذ اختراع المطبعة ذات الحروف المتحركة في القرن الخامس عشر. فقد أسهم هذا الاختراع في (6) ---- المعرفة ونشر الكتب بتكلفة أقل وبسرعة أكبر مما كان عليه الحال في عصر النسخ اليدوي. ونتيجة لذلك، ارتفعت نسبة القراءة والكتابة في مختلف المجتمعات، (7) ---- مهّد الطريق لظهور الصحف والمجلات العلمية. وفي العصر الحديث، انتقلت الطباعة إلى مرحلة رقمية متطورة (8) ---- طباعة الكتب حسب الطلب دون الحاجة إلى تخزين كميات كبيرة. ورغم انتشار الكتب الإلكترونية، لا يزال الكتاب الورقي (9) ---- بجاذبية خاصة لدى فئة واسعة من القراء الذين يفضلون (10) ---- الورق الملموس.",
+      "question_text": "Blank (6)",
+      "options": [
+        {
+          "id": "a",
+          "text": "تعميم"
+        },
+        {
+          "id": "b",
+          "text": "احتكار"
+        },
+        {
+          "id": "c",
+          "text": "تقليص"
+        },
+        {
+          "id": "d",
+          "text": "تقييد"
+        },
+        {
+          "id": "e",
+          "text": "إخفاء"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Matbaanın icadının bilginin yaygınlaşmasına ve kitapların daha düşük maliyetle yayılmasına katkı sağladığı anlatılmaktadır; 'تعميم' (yaygınlaştırma) doğru cevaptır."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "شهدت صناعة الطباعة تحولاً جذرياً منذ اختراع المطبعة ذات الحروف المتحركة في القرن الخامس عشر. فقد أسهم هذا الاختراع في (6) ---- المعرفة ونشر الكتب بتكلفة أقل وبسرعة أكبر مما كان عليه الحال في عصر النسخ اليدوي. ونتيجة لذلك، ارتفعت نسبة القراءة والكتابة في مختلف المجتمعات، (7) ---- مهّد الطريق لظهور الصحف والمجلات العلمية. وفي العصر الحديث، انتقلت الطباعة إلى مرحلة رقمية متطورة (8) ---- طباعة الكتب حسب الطلب دون الحاجة إلى تخزين كميات كبيرة. ورغم انتشار الكتب الإلكترونية، لا يزال الكتاب الورقي (9) ---- بجاذبية خاصة لدى فئة واسعة من القراء الذين يفضلون (10) ---- الورق الملموس.",
+      "question_text": "Blank (7)",
+      "options": [
+        {
+          "id": "a",
+          "text": "الذي"
+        },
+        {
+          "id": "b",
+          "text": "اللذين"
+        },
+        {
+          "id": "c",
+          "text": "مما"
+        },
+        {
+          "id": "d",
+          "text": "التي"
+        },
+        {
+          "id": "e",
+          "text": "حيثما"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Önceki cümlenin tamamının sonucuna atıfta bulunarak 'bu durum da ... yolunu açtı' anlamı kurmak için 'مما' (ki bu da) bağlacı kullanılır."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "شهدت صناعة الطباعة تحولاً جذرياً منذ اختراع المطبعة ذات الحروف المتحركة في القرن الخامس عشر. فقد أسهم هذا الاختراع في (6) ---- المعرفة ونشر الكتب بتكلفة أقل وبسرعة أكبر مما كان عليه الحال في عصر النسخ اليدوي. ونتيجة لذلك، ارتفعت نسبة القراءة والكتابة في مختلف المجتمعات، (7) ---- مهّد الطريق لظهور الصحف والمجلات العلمية. وفي العصر الحديث، انتقلت الطباعة إلى مرحلة رقمية متطورة (8) ---- طباعة الكتب حسب الطلب دون الحاجة إلى تخزين كميات كبيرة. ورغم انتشار الكتب الإلكترونية، لا يزال الكتاب الورقي (9) ---- بجاذبية خاصة لدى فئة واسعة من القراء الذين يفضلون (10) ---- الورق الملموس.",
+      "question_text": "Blank (8)",
+      "options": [
+        {
+          "id": "a",
+          "text": "تمنع"
+        },
+        {
+          "id": "b",
+          "text": "تعيق"
+        },
+        {
+          "id": "c",
+          "text": "تتيح"
+        },
+        {
+          "id": "d",
+          "text": "تلغي"
+        },
+        {
+          "id": "e",
+          "text": "ترفض"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Gelişmiş dijital aşamanın stok yapmaya gerek kalmadan isteğe bağlı kitap basımına imkan tanıdığı belirtilmektedir; 'تتيح' (imkan tanır/sağlar) doğru seçenektir."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "شهدت صناعة الطباعة تحولاً جذرياً منذ اختراع المطبعة ذات الحروف المتحركة في القرن الخامس عشر. فقد أسهم هذا الاختراع في (6) ---- المعرفة ونشر الكتب بتكلفة أقل وبسرعة أكبر مما كان عليه الحال في عصر النسخ اليدوي. ونتيجة لذلك، ارتفعت نسبة القراءة والكتابة في مختلف المجتمعات، (7) ---- مهّد الطريق لظهور الصحف والمجلات العلمية. وفي العصر الحديث، انتقلت الطباعة إلى مرحلة رقمية متطورة (8) ---- طباعة الكتب حسب الطلب دون الحاجة إلى تخزين كميات كبيرة. ورغم انتشار الكتب الإلكترونية، لا يزال الكتاب الورقي (9) ---- بجاذبية خاصة لدى فئة واسعة من القراء الذين يفضلون (10) ---- الورق الملموس.",
+      "question_text": "Blank (9)",
+      "options": [
+        {
+          "id": "a",
+          "text": "يزهد"
+        },
+        {
+          "id": "b",
+          "text": "يفتقر"
+        },
+        {
+          "id": "c",
+          "text": "يتخلى"
+        },
+        {
+          "id": "d",
+          "text": "ينفر"
+        },
+        {
+          "id": "e",
+          "text": "يتمتع"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Elektronik kitapların yaygınlaşmasına rağmen basılı kitabın geniş bir okur kitlesi nezdinde hala özel bir cazibeye sahip olduğu vurgulanmaktadır; 'بـ' ile kullanılan 'يتمتع' (sahiptir) doğrudur."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "شهدت صناعة الطباعة تحولاً جذرياً منذ اختراع المطبعة ذات الحروف المتحركة في القرن الخامس عشر. فقد أسهم هذا الاختراع في (6) ---- المعرفة ونشر الكتب بتكلفة أقل وبسرعة أكبر مما كان عليه الحال في عصر النسخ اليدوي. ونتيجة لذلك، ارتفعت نسبة القراءة والكتابة في مختلف المجتمعات، (7) ---- مهّد الطريق لظهور الصحف والمجلات العلمية. وفي العصر الحديث، انتقلت الطباعة إلى مرحلة رقمية متطورة (8) ---- طباعة الكتب حسب الطلب دون الحاجة إلى تخزين كميات كبيرة. ورغم انتشار الكتب الإلكترونية، لا يزال الكتاب الورقي (9) ---- بجاذبية خاصة لدى فئة واسعة من القراء الذين يفضلون (10) ---- الورق الملموس.",
+      "question_text": "Blank (10)",
+      "options": [
+        {
+          "id": "a",
+          "text": "عقوبة"
+        },
+        {
+          "id": "b",
+          "text": "تجربة"
+        },
+        {
+          "id": "c",
+          "text": "خسارة"
+        },
+        {
+          "id": "d",
+          "text": "مقاطعة"
+        },
+        {
+          "id": "e",
+          "text": "ضوضاء"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Okurların dokunulabilir kağıt deneyimini tercih ettiği anlamını tamamlamak için 'تجربة' (deneyim) kelimesi en uygun seçenektir."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "على الرغم من التحديات الاقتصادية التي واجهت البلاد في العقد الأخير، ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "حيث انخفضت معدلات الإنتاج في كافة القطاعات"
+        },
+        {
+          "id": "b",
+          "text": "لذلك قررت الشركات إغلاق مصانعها بشكل فوري"
+        },
+        {
+          "id": "c",
+          "text": "مما أدى إلى تراجع الاستثمارات الأجنبية تماماً"
+        },
+        {
+          "id": "d",
+          "text": "إلا أن قطاع الصادرات الصناعية حقق نمواً مستقراً"
+        },
+        {
+          "id": "e",
+          "text": "فقد توقفت جميع المشاريع التنموية دون استثناء"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'على الرغم من' (rağmen) zıtlık bağlacı kullanıldığı için ilk kısımdaki ekonomik zorluklara karşın olumlu bir gelişme gelmelidir; 'إلا أن قطاع الصادرات الصناعية حقق نمواً مستقراً' (sanayi ihracatı sektörü istikrarlı bir büyüme kaydetti) cümlesi anlamı doğru tamamlar."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----، فإن التخطيط المسبق وإدارة الوقت بفعالية يقللان من ضغوط العمل.",
+      "options": [
+        {
+          "id": "a",
+          "text": "مهما كانت المسؤوليات المهنية كثيرة ومعقدة"
+        },
+        {
+          "id": "b",
+          "text": "نظراً لأن الموظفين يفضلون العمل العشوائي"
+        },
+        {
+          "id": "c",
+          "text": "لأن الأهداف المؤسسية تتحقق دون بذل جهد"
+        },
+        {
+          "id": "d",
+          "text": "بما أن المهام اليومية لا تحتاج إلى أي تنظيم"
+        },
+        {
+          "id": "e",
+          "text": "حيث إن الجداول الزمنية تسبب ارتباكاً للمديرين"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Ana cümlede önceden planlama ve etkili zaman yönetiminin iş stresini azalttığı söylenmektedir; 'مهما كانت المسؤوليات المهنية كثيرة ومعقدة' (mesleki sorumluluklar ne kadar çok ve karmaşık olursa olsun) şart yapısı anlamı mantıklı biçimde tamamlar."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "تعمل الجامعات الحديثة على تحديث مناهجها الدراسية باستمرار ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "لتزويد الطلاب بالمهارات التي تتوافق مع متغيرات العصر"
+        },
+        {
+          "id": "b",
+          "text": "من أجل الحفاظ على الأساليب التقليدية القديمة"
+        },
+        {
+          "id": "c",
+          "text": "رغبة في تقليل فرص الخريجين في الحصول على وظائف"
+        },
+        {
+          "id": "d",
+          "text": "كي تبتعد عن متطلبات التطور التكنولوجي المعاصر"
+        },
+        {
+          "id": "e",
+          "text": "بسبب عدم وجود علاقة بين التعليم وسوق العمل"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Modern üniversitelerin müfredatlarını sürekli güncellemesinin amacı sorulmaktadır; 'لتزويد الطلاب بالمهارات التي تتوافق مع متغيرات العصر' (öğrencileri çağın değişimlerine uygun becerilerle donatmak için) bu amacı doğru açıklar."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "لم يقتصر دور الترجمة في الحضارة الإسلامية على نقل العلوم اليونانية فحسب، ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "حيث اقتصرت المكتبات على حفظ النصوص المترجمة فقط"
+        },
+        {
+          "id": "b",
+          "text": "إذ رفض العلماء الاستفادة من المعارف الإنسانية السابقة"
+        },
+        {
+          "id": "c",
+          "text": "بل توقف المترجمون عن تأليف الكتب العلمية الأصلية"
+        },
+        {
+          "id": "d",
+          "text": "بل شمل أيضاً شرحها وتطويرها وإضافة اكتشافات جديدة إليها"
+        },
+        {
+          "id": "e",
+          "text": "لأن اللغات الأخرى لم تكن تحظى بأي اهتمام ثقافي"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'لم يقتصر ... فحسب، بل ...' (sadece ... ile sınırlı kalmadı, bilakis ...) kalıbı ikinci kısımda kapsayıcı bir ekleme gerektirir; 'بل شمل أيضاً شرحها وتطويرها وإضافة اكتشافات جديدة إليها' seçeneği bu yapıyı tamamlar."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----، إلا أن استخدامها المفرط قد يؤثر سلباً في التواصل الاجتماعي المباشر.",
+      "options": [
+        {
+          "id": "a",
+          "text": "منذ أن تراجعت أهمية التكنولوجيا في الحياة اليومية"
+        },
+        {
+          "id": "b",
+          "text": "نظراً لعدم قدرة الشبكات الاجتماعية على ربط الناس"
+        },
+        {
+          "id": "c",
+          "text": "على الرغم من الفوائد الكثيرة لوسائل التواصل الرقمية"
+        },
+        {
+          "id": "d",
+          "text": "بسبب الأضرار التي تسببها الهواتف الذكية للأطفال"
+        },
+        {
+          "id": "e",
+          "text": "لأن التطبيقات الحديثة تمنع تبادل المعلومات بسرعة"
+        }
+      ],
+      "correct": "c",
+      "explanation": "İkinci kısımda 'إلا أن' (ancak/buna rağmen) ile aşırı kullanımın yüz yüze iletişimi olumsuz etkilediği belirtildiğinden, ilk kısımda olumlu bir ifade bulunmalıdır; 'على الرغم من الفوائد الكثيرة لوسائل التواصل الرقمية' doğru seçenektir."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "كلما زاد اهتمام الدول بالبحث العلمي والابتكار، ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ارتفعت قدرتها على تحقيق التنمية المستدامة"
+        },
+        {
+          "id": "b",
+          "text": "زادت حاجتها إلى استيراد التقنيات البسيطة"
+        },
+        {
+          "id": "c",
+          "text": "انخفض مستوى المعيشة لدى المواطنين بشكل حاد"
+        },
+        {
+          "id": "d",
+          "text": "ضعفت المؤسسات الأكاديمية عن أداء مهامها"
+        },
+        {
+          "id": "e",
+          "text": "تراجعت قدرتها التنافسية في الأسواق العالمية"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'كلما' (ne kadar ... o kadar) yapısında bilimsel araştırmaya ilginin artmasıyla sürdürülebilir kalkınma kapasitesinin yükselmesi doğru orantılıdır; 'ارتفعت قدرتها على تحقيق التنمية المستدامة' doğru tamamlayıcıdır."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "ينصح الأطباء بممارسة الرياضة بانتظام واتباع نظام غذائي متوازن ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "للوقاية من الأمراض المزمنة وتعزيز الصحة العامة"
+        },
+        {
+          "id": "b",
+          "text": "كي يفقد الإنسان قدرته على التركيز الذهني"
+        },
+        {
+          "id": "c",
+          "text": "بسبب تأثيرهما السلبي في صحة الجهاز المناعي"
+        },
+        {
+          "id": "d",
+          "text": "رغم أنهما يسببان الإرهاق المستمر للجسم"
+        },
+        {
+          "id": "e",
+          "text": "لزيادة مخاطر الإصابة بأمراض القلب والشرايين"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Doktorların düzenli spor ve dengeli beslenme önermesinin amacı kronik hastalıklardan korunmak ve genel sağlığı güçlendirmektir; 'للوقاية من الأمراض المزمنة وتعزيز الصحة العامة' doğru seçenektir."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "تواجه المناطق الساحلية مخاطر متزايدة جراء ارتفاع منسوب مياه البحار، ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "حيث إن التغير المناخي لا يؤثر في المحيطات"
+        },
+        {
+          "id": "b",
+          "text": "بينما تنخفض درجات الحرارة العالمية بشكل مستمر"
+        },
+        {
+          "id": "c",
+          "text": "لذلك لم تعد هناك حاجة لبناء حواجز وقائية"
+        },
+        {
+          "id": "d",
+          "text": "مما يشجع السكان على التوسع في البناء قرب الشواطئ"
+        },
+        {
+          "id": "e",
+          "text": "الأمر الذي يستدعي وضع خطط عاجلة لحماية السكان"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Deniz seviyesinin yükselmesi nedeniyle kıyı bölgelerinin artan risklerle karşılaşmasının sonucu olarak nüfusu korumaya yönelik acil planlar yapılması gerektiği ifade edilir; 'الأمر الذي يستدعي وضع خطط عاجلة لحماية السكان' doğrudur."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----، فقد تمكن الفريق الهندسي من إنجاز المشروع قبل الموعد المحدد.",
+      "options": [
+        {
+          "id": "a",
+          "text": "بسبب نقص التمويل اللازم لشراء المعدات"
+        },
+        {
+          "id": "b",
+          "text": "رغم أن المهندسين توقفوا عن العمل لأسابيع"
+        },
+        {
+          "id": "c",
+          "text": "لأن الظروف الجوية أعاقت عمليات البناء"
+        },
+        {
+          "id": "d",
+          "text": "نتيجة لغياب التنسيق بين أعضاء الفريق"
+        },
+        {
+          "id": "e",
+          "text": "بفضل التعاون الوثيق واستخدام التقنيات الحديثة"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Mühendislik ekibinin projeyi belirlenen süreden önce tamamlamasının nedeni yakın iş birliği ve modern teknolojilerin kullanımıdır; 'بفضل التعاون الوثيق واستخدام التقنيات الحديثة' doğru cevaptır."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "لا يمكن لأي مجتمع أن يحقق نهضة حضارية حقيقية ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "إذا أولى اهتماماً كبيراً بالثقافة والفنون والعلوم"
+        },
+        {
+          "id": "b",
+          "text": "طالما أنه يحافظ على قيمه الإنسانية والأخلاقية"
+        },
+        {
+          "id": "c",
+          "text": "دون أن يستثمر في تعليم أبنائه وتنمية قدراتهم الفكرية"
+        },
+        {
+          "id": "d",
+          "text": "حين يشجع المبدعين والمفكرين على الابتكار"
+        },
+        {
+          "id": "e",
+          "text": "عندما يربط بين الأصالة والمعاصرة في خططه"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Bir toplumun gerçek bir medeniyet kalkınması gerçekleştirmesinin şartı olarak çocuklarının eğitimine yatırım yapması gerektiği belirtilmektedir; 'دون أن يستثمر في تعليم أبنائه وتنمية قدراتهم الفكرية' doğru seçenektir."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "يؤكد المؤرخون أن طرق التجارة القديمة لم تكن مجرد مسارات لنقل البضائع، بل كانت جسوراً للتواصل الثقافي وتبادل الأفكار بين الشعوب.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tarihçiler, halklar arasındaki kültürel iletişimin eski ticaret yollarından ziyade diplomatik ilişkiler sayesinde geliştiğini vurgulamaktadır."
+        },
+        {
+          "id": "b",
+          "text": "Tarihçiler, eski ticaret yollarının sadece mal taşıma güzergâhları değil, aynı zamanda halklar arasında kültürel iletişim ve fikir alışverişi köprüleri olduğunu vurgulamaktadır."
+        },
+        {
+          "id": "c",
+          "text": "Tarihçilere göre eski ticaret güzergâhları, halklar arasında fikir alışverişini engellemiş ancak mal taşımacılığını hızlandırmıştır."
+        },
+        {
+          "id": "d",
+          "text": "Eski ticaret yollarının kültürel birer köprü olduğunu belirten tarihçiler, bu yollarda mal taşınmasının ikinci planda kaldığını ifade etmektedir."
+        },
+        {
+          "id": "e",
+          "text": "Tarihçiler, eski ticaret yollarının yalnızca mal taşımaya yaradığını ve halklar arasındaki kültürel etkileşimi sınırlandırdığını savunmaktadır."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Arapça cümledeki 'لم تكن مجرد ... بل كانت ...' (sadece ... değil, aynı zamanda ...) yapısı ve ana unsurlar en doğru ve eksiksiz biçimde 'Tarihçiler, eski ticaret yollarının sadece mal taşıma güzergâhları değil, aynı zamanda halklar arasında kültürel iletişim ve fikir alışverişi köprüleri olduğunu vurgulamaktadır.' seçeneğinde yer almaktadır."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "تسهم القراءة المنتظمة في توسيع آفاق الفرد الفكرية وتنمية قدرته على التفكير النقدي والتحليل الموضوعي للقضايا المعاصرة.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Çağdaş meseleleri nesnel biçimde analiz etmek isteyen bireylerin düzenli okuma alışkanlığı kazanarak entelektüel ufuklarını daraltmamaları gerekir."
+        },
+        {
+          "id": "b",
+          "text": "Bireyin eleştirel düşünme becerisini geliştiren düzenli okuma, çağdaş sorunlara karşı öznel yaklaşımlar üretmesine yardımcı olur."
+        },
+        {
+          "id": "c",
+          "text": "Düzenli okuma, bireyin entelektüel ufkunu genişletmeye ve çağdaş meseleleri eleştirel düşünme ile nesnel analiz etme becerisini geliştirmeye katkı sağlar."
+        },
+        {
+          "id": "d",
+          "text": "Nesnel analiz ve eleştirel düşünme becerisi kazanmak, düzenli okumadan ziyade çağdaş meseleleri yakından takip etmeye bağlıdır."
+        },
+        {
+          "id": "e",
+          "text": "Düzenli okuma alışkanlığı, yalnızca entelektüel ufku genişletmekle kalmaz, aynı zamanda bireyi çağdaş meselelerden uzaklaştırır."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'تسهم ... في توسيع آفاق الفرد الفكرية وتنمية قدرته على التفكير النقدي والتحليل الموضوعي للقضايا المعاصرة' ifadesinin tam karşılığı 'Düzenli okuma, bireyin entelektüel ufkunu genişletmeye ve çağdaş meseleleri eleştirel düşünme ile nesnel analiz etme becerisini geliştirmeye katkı sağlar.' çevirisidir."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "أظهرت الدراسات الحديثة أن النوم الكافي يلعب دوراً حاسماً في تعزيز الذاكرة وتحسين التركيز لدى الطلاب أثناء فترات الامتحانات.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Öğrencilerin sınav dönemlerindeki odaklanma sorunlarının temel nedeni, son araştırmalara göre yetersiz uyku uyumalarıdır."
+        },
+        {
+          "id": "b",
+          "text": "Son araştırmalar, sınav dönemlerinde odaklanmayı artırmanın tek yolunun öğrencilerin uyku sürelerini uzatmaları olduğunu vurgulamaktadır."
+        },
+        {
+          "id": "c",
+          "text": "Son araştırmalar, sınav dönemlerinde öğrencilerin hafızasını güçlendirmek için uykudan feragat etmeleri gerektiğini ortaya koymuştur."
+        },
+        {
+          "id": "d",
+          "text": "Son araştırmalar, yeterli uykunun sınav dönemlerinde öğrencilerde hafızayı güçlendirmede ve odaklanmayı iyileştirmede belirleyici bir rol oynadığını göstermiştir."
+        },
+        {
+          "id": "e",
+          "text": "Yeterli uyku uyuyan öğrencilerin sınav dönemlerinde hafızalarının zayıfladığı ancak odaklanma becerilerinin arttığı son araştırmalarla kanıtlanmıştır."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'أظهرت الدراسات الحديثة' (Son araştırmalar göstermiştir) ve 'يلعب دوراً حاسماً في تعزيز الذاكرة وتحسين التركيز' (hafızayı güçlendirmede ve odaklanmayı iyileştirmede belirleyici bir rol oynadığını) ifadelerini eksiksiz karşılayan çeviri 'Son araştırmalar, yeterli uykunun sınav dönemlerinde öğrencilerde hafızayı güçlendirmede ve odaklanmayı iyileştirmede belirleyici bir rol oynadığını göstermiştir.' seçeneğidir."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Çevreyi korumak ve doğal kaynakları israf etmemek, hem bugünkü hem de gelecekteki nesillere karşı ortak bir sorumluluktur.",
+      "options": [
+        {
+          "id": "a",
+          "text": "إن حماية البيئة وعدم هدر الموارد الطبيعية مسؤولية مشتركة تجاه الأجيال الحالية والمستقبلية على حد سواء."
+        },
+        {
+          "id": "b",
+          "text": "إن استهلاك الموارد الطبيعية دون قيود يهدد البيئة ويضع الأجيال الحالية أمام مسؤوليات جسيمة."
+        },
+        {
+          "id": "c",
+          "text": "تقع مسؤولية الحفاظ على البيئة وتنمية الموارد الطبيعية على الحكومات أكثر من الأجيال الحالية."
+        },
+        {
+          "id": "d",
+          "text": "تُعدّ حماية البيئة وترشيد الموارد الطبيعية أمراً ثانوياً مقارنة بمتطلبات الأجيال الحالية."
+        },
+        {
+          "id": "e",
+          "text": "إن حماية البيئة وعدم هدر الموارد الطبيعية مسؤولية فردية تقع على عاتق الأجيال القادمة وحدها."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Türkçe cümledeki 'ortak bir sorumluluktur' (مسؤولية مشتركة) ve 'hem bugünkü hem de gelecekteki nesillere karşı' (تجاه الأجيال الحالية والمستقبلية على حد سواء) ifadelerini tam olarak karşılayan Arapça cümle 'إن حماية البيئة وعدم هدر الموارد الطبيعية مسؤولية مشتركة تجاه الأجيال الحالية والمستقبلية على حد سواء.' seçeneğidir."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Teknolojik gelişmeler eğitim yöntemlerini kökten değiştirmiş ve bilginin dünyanın her yerinden erişilebilir olmasını sağlamıştır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "إن الوصول إلى المعرفة في جميع أنحاء العالم يتطلب التخلي التام عن التطورات التكنولوجية في التعليم."
+        },
+        {
+          "id": "b",
+          "text": "أدت التطورات التكنولوجية إلى تقييد أساليب التعليم وجعلت الوصول إلى المعلومات مقتصراً على مناطق محددة."
+        },
+        {
+          "id": "c",
+          "text": "غيّرت التطورات التكنولوجية أساليب التعليم بشكل طفيف دون أن تؤثر في سرعة انتشار المعرفة."
+        },
+        {
+          "id": "d",
+          "text": "ساهمت التطورات التكنولوجية في الحفاظ على طرق التعليم التقليدية مع صعوبة الوصول إلى المعلومات."
+        },
+        {
+          "id": "e",
+          "text": "غيّرت التطورات التكنولوجية أساليب التعليم جذرياً وجعلت المعرفة متاحة من كل مكان في العالم."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'kökten değiştirmiş' (غيّرت ... جذرياً) ve 'dünyanın her yerinden erişilebilir olmasını sağlamıştır' (جعلت المعرفة متاحة من كل مكان في العالم) ifadelerinin tam karşılığı 'غيّرت التطورات التكنولوجية أساليب التعليم جذرياً وجعلت المعرفة متاحة من كل مكان في العالم.' cümlesidir."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Başarılı bir iletişim kurabilmek için kişinin yalnızca iyi konuşması değil, aynı zamanda karşısındakini dikkatle dinlemesi de gerekir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "يتطلب التواصل الناجح أن يتحدث الإنسان بطلاقة دون الحاجة إلى الاستماع لآراء الآخرين."
+        },
+        {
+          "id": "b",
+          "text": "إن الاستماع الجيد للآخرين يغني الإنسان عن تطوير مهاراته في التحدث وإقامة علاقات ناجحة."
+        },
+        {
+          "id": "c",
+          "text": "يعتمد التواصل الناجح على تجنب الحديث الطويل والاكتفاء بالاستماع الصامت للطرف الآخر."
+        },
+        {
+          "id": "d",
+          "text": "لتحقيق تواصل فعال، يكفي أن يمتلك الشخص قدرة عالية على الحديث المقنع أمام الآخرين."
+        },
+        {
+          "id": "e",
+          "text": "لإقامة تواصل ناجح، لا ينبغي للمرء أن يتحدث جيداً فحسب، بل يجب عليه أيضاً أن يستمع إلى الطرف الآخر باهتمام."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Türkçe cümledeki 'yalnızca ... değil, aynı zamanda ... de gerekir' yapısı Arapçada 'لا ينبغي ... فحسب، بل يجب عليه أيضاً ...' kalıbıyla karşılanır; doğru çeviri 'لإقامة تواصل ناجح، لا ينبغي للمرء أن يتحدث جيداً فحسب، بل يجب عليه أيضاً أن يستمع إلى الطرف الآخر باهتمام.' seçeneğidir."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "تُعَدُّ القهوة العربية رمزاً أصيلاً للكرم والضيافة في الثقافة العربية منذ قرون طويلة. وتعود جذور اكتشاف حبوب البن إلى مرتفعات إثيوبيا، ومنها انتقلت إلى اليمن في القرن الخامس عشر حيث بدأ تحميصها وتحضيرها كمشروب ساخن. وسرعان ما انتشرت المقاهي في مكة المكرمة والقاهرة ودمشق وإسطنبول، لتتحول إلى مراكز ثقافية وأدبية يلتقي فيها الشعراء والمفكرون لتبادل الآراء ومناقشة شؤون المجتمع. وتتميز القهوة العربية بطريقة تحضيرها الخاصة التي تضاف فيها حبوب الهيل والزعفران أحياناً لإضفاء نكهة مميزة، كما تُقدَّم في فناجين صغيرة دون سكر، ويُعَدُّ صبّها للضيف باليد اليمنى تقليداً يعبر عن الاحترام والتقدير.",
+      "question_text": "يتضح من النص أن زراعة البن وتحميصه كمشروب ساخن قد بدأ بعد انتقاله من إثيوبيا في ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "إسطنبول"
+        },
+        {
+          "id": "b",
+          "text": "اليمن"
+        },
+        {
+          "id": "c",
+          "text": "مكة المكرمة"
+        },
+        {
+          "id": "d",
+          "text": "القاهرة"
+        },
+        {
+          "id": "e",
+          "text": "دمشق"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'ومنها انتقلت إلى اليمن في القرن الخامس عشر حيث بدأ تحميصها وتحضيرها كمشروب ساخن' cümlesinden kahvenin Etiyopya'dan Yemen'e geçtikten sonra kavrulup sıcak içecek olarak hazırlanmaya başlandığı anlaşılmaktadır."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "تُعَدُّ القهوة العربية رمزاً أصيلاً للكرم والضيافة في الثقافة العربية منذ قرون طويلة. وتعود جذور اكتشاف حبوب البن إلى مرتفعات إثيوبيا، ومنها انتقلت إلى اليمن في القرن الخامس عشر حيث بدأ تحميصها وتحضيرها كمشروب ساخن. وسرعان ما انتشرت المقاهي في مكة المكرمة والقاهرة ودمشق وإسطنبول، لتتحول إلى مراكز ثقافية وأدبية يلتقي فيها الشعراء والمفكرون لتبادل الآراء ومناقشة شؤون المجتمع. وتتميز القهوة العربية بطريقة تحضيرها الخاصة التي تضاف فيها حبوب الهيل والزعفران أحياناً لإضفاء نكهة مميزة، كما تُقدَّم في فناجين صغيرة دون سكر، ويُعَدُّ صبّها للضيف باليد اليمنى تقليداً يعبر عن الاحترام والتقدير.",
+      "question_text": "وفقاً للنص، تحولت المقاهي بعد انتشارها في المدن الكبرى إلى ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "قاعات رسمية لعقد المعاهدات السياسية"
+        },
+        {
+          "id": "b",
+          "text": "أسواق تجارية لبيع الحبوب والتوابل"
+        },
+        {
+          "id": "c",
+          "text": "مدارس لتعليم فنون الطهي التقليدي"
+        },
+        {
+          "id": "d",
+          "text": "مخازن لتصدير البن إلى الدول الأوروبية"
+        },
+        {
+          "id": "e",
+          "text": "ملتقيات ثقافية وأدبية للشعراء والمفكرين"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki 'لتتحول إلى مراكز ثقافية وأدبية يلتقي فيها الشعراء والمفكرون لتبادل الآراء' ifadesi kahvehanelerin şair ve düşünürlerin buluştuğu kültürel ve edebi merkezlere dönüştüğünü belirtmektedir."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "تُعَدُّ القهوة العربية رمزاً أصيلاً للكرم والضيافة في الثقافة العربية منذ قرون طويلة. وتعود جذور اكتشاف حبوب البن إلى مرتفعات إثيوبيا، ومنها انتقلت إلى اليمن في القرن الخامس عشر حيث بدأ تحميصها وتحضيرها كمشروب ساخن. وسرعان ما انتشرت المقاهي في مكة المكرمة والقاهرة ودمشق وإسطنبول، لتتحول إلى مراكز ثقافية وأدبية يلتقي فيها الشعراء والمفكرون لتبادل الآراء ومناقشة شؤون المجتمع. وتتميز القهوة العربية بطريقة تحضيرها الخاصة التي تضاف فيها حبوب الهيل والزعفران أحياناً لإضفاء نكهة مميزة، كما تُقدَّم في فناجين صغيرة دون سكر، ويُعَدُّ صبّها للضيف باليد اليمنى تقليداً يعبر عن الاحترام والتقدير.",
+      "question_text": "أيٌّ مما يلي لم يُذكر في النص حول خصائص القهوة العربية وطريقة تقديمها؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "تقديمها خالية من السكر"
+        },
+        {
+          "id": "b",
+          "text": "غليها مع الحليب الطازج قبل التقديم"
+        },
+        {
+          "id": "c",
+          "text": "تقديمها في فناجين صغيرة الحجم"
+        },
+        {
+          "id": "d",
+          "text": "إضافة الهيل والزعفران لإعطائها نكهة خاصة"
+        },
+        {
+          "id": "e",
+          "text": "صبّها للضيف باستخدام اليد اليمنى"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metinde kakule ve safran eklenmesi, küçük fincanlarda şekersiz sunulması ve sağ elle ikram edilmesi yer alırken, taze sütle kaynatılmasına dair bir bilgi geçmemektedir."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "تُعَدُّ القهوة العربية رمزاً أصيلاً للكرم والضيافة في الثقافة العربية منذ قرون طويلة. وتعود جذور اكتشاف حبوب البن إلى مرتفعات إثيوبيا، ومنها انتقلت إلى اليمن في القرن الخامس عشر حيث بدأ تحميصها وتحضيرها كمشروب ساخن. وسرعان ما انتشرت المقاهي في مكة المكرمة والقاهرة ودمشق وإسطنبول، لتتحول إلى مراكز ثقافية وأدبية يلتقي فيها الشعراء والمفكرون لتبادل الآراء ومناقشة شؤون المجتمع. وتتميز القهوة العربية بطريقة تحضيرها الخاصة التي تضاف فيها حبوب الهيل والزعفران أحياناً لإضفاء نكهة مميزة، كما تُقدَّم في فناجين صغيرة دون سكر، ويُعَدُّ صبّها للضيف باليد اليمنى تقليداً يعبر عن الاحترام والتقدير.",
+      "question_text": "يرمز صبّ القهوة العربية للضيف باليد اليمنى في الثقافة العربية إلى ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "انتهاء وقت الزيارة واستئذان الضيف"
+        },
+        {
+          "id": "b",
+          "text": "تقدير الضيف واحترامه والترحيب به"
+        },
+        {
+          "id": "c",
+          "text": "جودة حبوب البن المستخدمة في التحضير"
+        },
+        {
+          "id": "d",
+          "text": "رغبة المضيف في تقديم الطعام مباشرة"
+        },
+        {
+          "id": "e",
+          "text": "مكانة المضيف الاجتماعية وثروته"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metnin son cümlesindeki 'ويُعَدُّ صبّها للضيف باليد اليمنى تقليداً يعبر عن الاحترام والتقدير' ifadesi sağ elle kahve ikram etmenin saygı ve takdiri simgelediğini ortaya koymaktadır."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r1",
+      "passage": "تُعَدُّ القهوة العربية رمزاً أصيلاً للكرم والضيافة في الثقافة العربية منذ قرون طويلة. وتعود جذور اكتشاف حبوب البن إلى مرتفعات إثيوبيا، ومنها انتقلت إلى اليمن في القرن الخامس عشر حيث بدأ تحميصها وتحضيرها كمشروب ساخن. وسرعان ما انتشرت المقاهي في مكة المكرمة والقاهرة ودمشق وإسطنبول، لتتحول إلى مراكز ثقافية وأدبية يلتقي فيها الشعراء والمفكرون لتبادل الآراء ومناقشة شؤون المجتمع. وتتميز القهوة العربية بطريقة تحضيرها الخاصة التي تضاف فيها حبوب الهيل والزعفران أحياناً لإضفاء نكهة مميزة، كما تُقدَّم في فناجين صغيرة دون سكر، ويُعَدُّ صبّها للضيف باليد اليمنى تقليداً يعبر عن الاحترام والتقدير.",
+      "question_text": "الموضوع الرئيسي الذي يدور حوله النص السابق هو ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "الأضرار الصحية الناتجة عن الإفراط في شرب القهوة"
+        },
+        {
+          "id": "b",
+          "text": "أنواع التوابل المستخدمة في المطبخ العربي القديم"
+        },
+        {
+          "id": "c",
+          "text": "طرق زراعة البن في المرتفعات الجبلية الإفريقية"
+        },
+        {
+          "id": "d",
+          "text": "التنافس التجاري بين المقاهي في المدن التاريخية"
+        },
+        {
+          "id": "e",
+          "text": "تاريخ القهوة العربية ومكانتها الثقافية وطقوس تقديمها"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metnin genelinde Arap kahvesinin tarihsel kökeni, kültürel buluşma noktası olma işlevi ve kendine özgü ikram ritüelleri anlatılmaktadır."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "تشير الأبحاث الفلكية الحديثة إلى أن التلسكوبات الفضائية أحدثت ثورة حقيقية في فهمنا للكون. فعلى خلاف التلسكوبات الأرضية التي تعاني من تشويش الغلاف الجوي للأرض وتأثير التلوث الضوئي، تعمل التلسكوبات الفضائية في مدار خارج الغلاف الجوي، مما يتيح لها التقاط صور فائقة الوضوح للمجرات البعيدة والنجوم الناشئة. كما تستطيع هذه المراصد رصد الأشعة تحت الحمراء والأشعة السينية التي لا تخترق الغلاف الجوي للأرض، وهو ما ساعد العلماء على دراسة الثقوب السوداء واكتشاف مئات الكواكب خارج المجموعة الشمسية.",
+      "question_text": "تتفوق التلسكوبات الفضائية على التلسكوبات الأرضية لأنها ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "لا تحتاج إلى توجيه من العلماء على سطح الأرض"
+        },
+        {
+          "id": "b",
+          "text": "تقع بالقرب من الكواكب الخارجية خارج المجموعة الشمسية"
+        },
+        {
+          "id": "c",
+          "text": "تعتمد على الطاقة الشمسية في توليد الصور الملونة"
+        },
+        {
+          "id": "d",
+          "text": "تعمل خارج الغلاف الجوي بعيداً عن التشويش والتلوث الضوئي"
+        },
+        {
+          "id": "e",
+          "text": "أقل تكلفة في الصيانة والتشغيل الدوري"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki 'فعلى خلاف التلسكوبات الأرضية التي تعاني من تشويش الغلاف الجوي للأرض وتأثير التلوث الضوئي، تعمل التلسكوبات الفضائية في مدار خارج الغلاف الجوي' cümlesi uzay teleskoplarının atmosfer paraziti ve ışık kirliliğinden uzak çalışmasının üstünlük sağladığını gösterir."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "تشير الأبحاث الفلكية الحديثة إلى أن التلسكوبات الفضائية أحدثت ثورة حقيقية في فهمنا للكون. فعلى خلاف التلسكوبات الأرضية التي تعاني من تشويش الغلاف الجوي للأرض وتأثير التلوث الضوئي، تعمل التلسكوبات الفضائية في مدار خارج الغلاف الجوي، مما يتيح لها التقاط صور فائقة الوضوح للمجرات البعيدة والنجوم الناشئة. كما تستطيع هذه المراصد رصد الأشعة تحت الحمراء والأشعة السينية التي لا تخترق الغلاف الجوي للأرض، وهو ما ساعد العلماء على دراسة الثقوب السوداء واكتشاف مئات الكواكب خارج المجموعة الشمسية.",
+      "question_text": "يُفهم من النص أن الأشعة تحت الحمراء والأشعة السينية ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "يمكن رصدها بسهولة عبر التلسكوبات الأرضية البسيطة"
+        },
+        {
+          "id": "b",
+          "text": "تؤدي إلى تلف عدسات التلسكوبات الفضائية بسرعة"
+        },
+        {
+          "id": "c",
+          "text": "تنبعث فقط من الكواكب القريبة من كوكب الأرض"
+        },
+        {
+          "id": "d",
+          "text": "تُستخدم لتقليل التلوث الضوئي في المدن الكبرى"
+        },
+        {
+          "id": "e",
+          "text": "لا تتمكن من اختراق الغلاف الجوي للأرض"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki 'الأشعة تحت الحمراء والأشعة السينية التي لا تخترق الغلاف الجوي للأرض' ifadesi bu ışınların Dünya atmosferini geçemediğini açıkça belirtmektedir."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "تشير الأبحاث الفلكية الحديثة إلى أن التلسكوبات الفضائية أحدثت ثورة حقيقية في فهمنا للكون. فعلى خلاف التلسكوبات الأرضية التي تعاني من تشويش الغلاف الجوي للأرض وتأثير التلوث الضوئي، تعمل التلسكوبات الفضائية في مدار خارج الغلاف الجوي، مما يتيح لها التقاط صور فائقة الوضوح للمجرات البعيدة والنجوم الناشئة. كما تستطيع هذه المراصد رصد الأشعة تحت الحمراء والأشعة السينية التي لا تخترق الغلاف الجوي للأرض، وهو ما ساعد العلماء على دراسة الثقوب السوداء واكتشاف مئات الكواكب خارج المجموعة الشمسية.",
+      "question_text": "ساعد رصد الأشعة غير المرئية عبر المراصد الفضائية العلماء في ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "دراسة الثقوب السوداء واكتشاف كواكب خارج المجموعة الشمسية"
+        },
+        {
+          "id": "b",
+          "text": "إرسال رواد فضاء إلى النجوم الناشئة"
+        },
+        {
+          "id": "c",
+          "text": "منع اصطدام النيازك بالأقمار الصناعية"
+        },
+        {
+          "id": "d",
+          "text": "تحديد عمر الغلاف الجوي لكوكب الأرض بدقة"
+        },
+        {
+          "id": "e",
+          "text": "تقليل المسافة الفاصلة بين المجرات البعيدة"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metnin son cümlesindeki 'وهو ما ساعد العلماء على دراسة الثقوب السوداء واكتشاف مئات الكواكب خارج المجموعة الشمسية' ifadesi bu gözlemlerin kara delikleri incelemeye ve ötegezegenleri keşfetmeye yardımcı olduğunu bildirmektedir."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "تشير الأبحاث الفلكية الحديثة إلى أن التلسكوبات الفضائية أحدثت ثورة حقيقية في فهمنا للكون. فعلى خلاف التلسكوبات الأرضية التي تعاني من تشويش الغلاف الجوي للأرض وتأثير التلوث الضوئي، تعمل التلسكوبات الفضائية في مدار خارج الغلاف الجوي، مما يتيح لها التقاط صور فائقة الوضوح للمجرات البعيدة والنجوم الناشئة. كما تستطيع هذه المراصد رصد الأشعة تحت الحمراء والأشعة السينية التي لا تخترق الغلاف الجوي للأرض، وهو ما ساعد العلماء على دراسة الثقوب السوداء واكتشاف مئات الكواكب خارج المجموعة الشمسية.",
+      "question_text": "العقبة الأساسية التي تواجه التلسكوبات الأرضية بحسب النص هي ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "صعوبة تخزين الصور الرقمية الملتقطة ليلاً"
+        },
+        {
+          "id": "b",
+          "text": "عدم وجود عدسات كبيرة تكفي لرؤية النجوم"
+        },
+        {
+          "id": "c",
+          "text": "انعدام الجاذبية في المدارات القريبة من الأرض"
+        },
+        {
+          "id": "d",
+          "text": "تشويش الغلاف الجوي والتلوث الضوئي"
+        },
+        {
+          "id": "e",
+          "text": "ارتفاع درجات الحرارة في المناطق الصحراوية"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki 'التلسكوبات الأرضية التي تعاني من تشويش الغلاف الجوي للأرض وتأثير التلوث الضوئي' cümlesi yer teleskoplarının temel engelinin atmosfer paraziti ve ışık kirliliği olduğunu göstermektedir."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "تشير الأبحاث الفلكية الحديثة إلى أن التلسكوبات الفضائية أحدثت ثورة حقيقية في فهمنا للكون. فعلى خلاف التلسكوبات الأرضية التي تعاني من تشويش الغلاف الجوي للأرض وتأثير التلوث الضوئي، تعمل التلسكوبات الفضائية في مدار خارج الغلاف الجوي، مما يتيح لها التقاط صور فائقة الوضوح للمجرات البعيدة والنجوم الناشئة. كما تستطيع هذه المراصد رصد الأشعة تحت الحمراء والأشعة السينية التي لا تخترق الغلاف الجوي للأرض، وهو ما ساعد العلماء على دراسة الثقوب السوداء واكتشاف مئات الكواكب خارج المجموعة الشمسية.",
+      "question_text": "المعنى الأقرب لكلمة «فائقة» في عبارة «صور فائقة الوضوح» هو ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "غامضة"
+        },
+        {
+          "id": "b",
+          "text": "متوسطة"
+        },
+        {
+          "id": "c",
+          "text": "عالية جداً"
+        },
+        {
+          "id": "d",
+          "text": "محدودة"
+        },
+        {
+          "id": "e",
+          "text": "مؤقتة"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'فائقة الوضوح' tamlamasındaki 'فائقة' kelimesi 'üstün, son derece yüksek' anlamına gelir; bu nedenle 'عالية جداً' doğru seçenektir."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "تُعدّ الزراعة المائية أو «الهيدروبونيك» تقنية حديثة لزراعة النباتات دون الحاجة إلى تربة، حيث تنمو جذور النباتات في محاليل مائية غنية بالعناصر الغذائية الأساسية. وتتميز هذه الطريقة بتوفير نحو تسعين بالمئة من المياه المستخدمة في الزراعة التقليدية، لأن الماء يُعاد تدويره داخل نظام مغلق. كما تسمح الزراعة المائية بإنتاج المحاصيل على مدار العام داخل البيوت المحمية، وتقلل من الحاجة إلى المبيدات الحشرية نظراً لغياب الآفات التي تعيش في التربة. ولذلك، بدأت العديد من الدول التي تعاني من ندرة المياه والأراضي الصالحة للزراعة في تبني هذه التقنية لتعزيز أمنها الغذائي.",
+      "question_text": "تعتمد تقنية الزراعة المائية في تغذية النباتات على ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "مياه الأمطار الموسمية المخزنة في السدود"
+        },
+        {
+          "id": "b",
+          "text": "الرمال الصحراوية المعالجة كيميائياً"
+        },
+        {
+          "id": "c",
+          "text": "الأعشاب البحرية المجففة تحت أشعة الشمس"
+        },
+        {
+          "id": "d",
+          "text": "التربة الطينية الغنية بالأسمدة العضوية"
+        },
+        {
+          "id": "e",
+          "text": "محاليل مائية تحتوي على العناصر الغذائية الأساسية"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki 'حيث تنمو جذور النباتات في محاليل مائية غنية بالعناصر الغذائية الأساسية' cümlesi bitkilerin temel besin maddeleri içeren su çözeltilerinde yetiştiğini belirtmektedir."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "تُعدّ الزراعة المائية أو «الهيدروبونيك» تقنية حديثة لزراعة النباتات دون الحاجة إلى تربة، حيث تنمو جذور النباتات في محاليل مائية غنية بالعناصر الغذائية الأساسية. وتتميز هذه الطريقة بتوفير نحو تسعين بالمئة من المياه المستخدمة في الزراعة التقليدية، لأن الماء يُعاد تدويره داخل نظام مغلق. كما تسمح الزراعة المائية بإنتاج المحاصيل على مدار العام داخل البيوت المحمية، وتقلل من الحاجة إلى المبيدات الحشرية نظراً لغياب الآفات التي تعيش في التربة. ولذلك، بدأت العديد من الدول التي تعاني من ندرة المياه والأراضي الصالحة للزراعة في تبني هذه التقنية لتعزيز أمنها الغذائي.",
+      "question_text": "يعود السبب في توفير الزراعة المائية لكميات كبيرة من المياه إلى ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "استخدام مياه البحر المالحة دون تحلية"
+        },
+        {
+          "id": "b",
+          "text": "إعادة تدوير المياه داخل نظام مغلق"
+        },
+        {
+          "id": "c",
+          "text": "اعتمادها الكامل على الرطوبة الجوية"
+        },
+        {
+          "id": "d",
+          "text": "زراعة أنواع نادرة من النباتات الصحراوية فقط"
+        },
+        {
+          "id": "e",
+          "text": "عدم حاجة النباتات إلى الماء في مراحل النمو الأولى"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'لأن الماء يُعاد تدويره داخل نظام مغلق' ifadesi su tasarrufunun temel nedeninin suyun kapalı bir sistemde geri dönüştürülmesi olduğunu açıklamaktadır."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "تُعدّ الزراعة المائية أو «الهيدروبونيك» تقنية حديثة لزراعة النباتات دون الحاجة إلى تربة، حيث تنمو جذور النباتات في محاليل مائية غنية بالعناصر الغذائية الأساسية. وتتميز هذه الطريقة بتوفير نحو تسعين بالمئة من المياه المستخدمة في الزراعة التقليدية، لأن الماء يُعاد تدويره داخل نظام مغلق. كما تسمح الزراعة المائية بإنتاج المحاصيل على مدار العام داخل البيوت المحمية، وتقلل من الحاجة إلى المبيدات الحشرية نظراً لغياب الآفات التي تعيش في التربة. ولذلك، بدأت العديد من الدول التي تعاني من ندرة المياه والأراضي الصالحة للزراعة في تبني هذه التقنية لتعزيز أمنها الغذائي.",
+      "question_text": "تقل الحاجة إلى استخدام المبيدات الحشرية في الزراعة المائية بسبب ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "سرعة حصاد المحاصيل خلال أيام قليلة"
+        },
+        {
+          "id": "b",
+          "text": "قوة جذور النباتات في مقاومة الحشرات الطائرة"
+        },
+        {
+          "id": "c",
+          "text": "انخفاض درجات الحرارة داخل البيوت المحمية"
+        },
+        {
+          "id": "d",
+          "text": "غياب الآفات الزراعية التي تعيش في التربة"
+        },
+        {
+          "id": "e",
+          "text": "ارتفاع تكلفة المبيدات في الأسواق العالمية"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki 'وتقلل من الحاجة إلى المبيدات الحشرية نظراً لغياب الآفات التي تعيش في التربة' cümlesi toprakta yaşayan zararlıların bulunmaması nedeniyle böcek ilacı ihtiyacının azaldığını göstermektedir."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "تُعدّ الزراعة المائية أو «الهيدروبونيك» تقنية حديثة لزراعة النباتات دون الحاجة إلى تربة، حيث تنمو جذور النباتات في محاليل مائية غنية بالعناصر الغذائية الأساسية. وتتميز هذه الطريقة بتوفير نحو تسعين بالمئة من المياه المستخدمة في الزراعة التقليدية، لأن الماء يُعاد تدويره داخل نظام مغلق. كما تسمح الزراعة المائية بإنتاج المحاصيل على مدار العام داخل البيوت المحمية، وتقلل من الحاجة إلى المبيدات الحشرية نظراً لغياب الآفات التي تعيش في التربة. ولذلك، بدأت العديد من الدول التي تعاني من ندرة المياه والأراضي الصالحة للزراعة في تبني هذه التقنية لتعزيز أمنها الغذائي.",
+      "question_text": "تتبنى الدول التي تعاني من ندرة المياه تقنية الهيدروبونيك بهدف ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "إلغاء جميع أشكال الزراعة التقليدية نهائياً"
+        },
+        {
+          "id": "b",
+          "text": "تصدير التربة الخصبة إلى الخارج"
+        },
+        {
+          "id": "c",
+          "text": "زيادة المساحات الغابية في المناطق الجبلية"
+        },
+        {
+          "id": "d",
+          "text": "تعزيز أمنها الغذائي رغم محدودية الموارد"
+        },
+        {
+          "id": "e",
+          "text": "تقليل عدد العاملين في القطاع الصناعي"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metnin sonundaki 'بدأت العديد من الدول التي تعاني من ندرة المياه والأراضي الصالحة للزراعة في تبني هذه التقنية لتعزيز أمنها الغذائي' cümlesi bu teknolojinin gıda güvenliğini güçlendirmek amacıyla benimsendiğini belirtmektedir."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "تُعدّ الزراعة المائية أو «الهيدروبونيك» تقنية حديثة لزراعة النباتات دون الحاجة إلى تربة، حيث تنمو جذور النباتات في محاليل مائية غنية بالعناصر الغذائية الأساسية. وتتميز هذه الطريقة بتوفير نحو تسعين بالمئة من المياه المستخدمة في الزراعة التقليدية، لأن الماء يُعاد تدويره داخل نظام مغلق. كما تسمح الزراعة المائية بإنتاج المحاصيل على مدار العام داخل البيوت المحمية، وتقلل من الحاجة إلى المبيدات الحشرية نظراً لغياب الآفات التي تعيش في التربة. ولذلك، بدأت العديد من الدول التي تعاني من ندرة المياه والأراضي الصالحة للزراعة في تبني هذه التقنية لتعزيز أمنها الغذائي.",
+      "question_text": "نستنتج من النص أن إنتاج المحاصيل في الزراعة المائية ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ينتج محاصيل أقل جودة من الزراعة العادية"
+        },
+        {
+          "id": "b",
+          "text": "يقتصر على فصل الصيف فقط لوفرة أشعة الشمس"
+        },
+        {
+          "id": "c",
+          "text": "يستهلك كميات مياه تفوق الزراعة التقليدية"
+        },
+        {
+          "id": "d",
+          "text": "يمكن أن يستمر طوال فصول السنة داخل البيوت المحمية"
+        },
+        {
+          "id": "e",
+          "text": "يتطلب مساحات شاسعة من الأراضي الطينية"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki 'كما تسمح الزراعة المائية بإنتاج المحاصيل على مدار العام داخل البيوت المحمية' cümlesi üretimin seralar içinde yıl boyunca sürebileceğini ifade etmektedir."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "يُعتبر ابن خلدون أحد أبرز المفكرين في التاريخ الإنساني ومؤسس علم الاجتماع الحديث، الذي أطلق عليه اسم «علم العمران البشري». وُلد في تونس عام 1332م وتلقى تعليماً رفيعاً في الفقه واللغة والأدب والفلسفة، وتنقل بين عدة عواصم في المغرب والأندلس ومصر، مما أتاح له مراقبة صعود الدول وسقوطها عن كثب. وقد خلّد أفكاره في كتابه الشهير «المقدمة»، حيث حلل العوامل الاقتصادية والاجتماعية والجغرافية التي تؤثر في تطور المجتمعات، مؤكداً أن التاريخ ليس مجرد سرد للأحداث، بل علم يبحث في أسباب الوقائع وعللها العميقة.",
+      "question_text": "أطلق ابن خلدون على العلم الذي أسسه اسم ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "علم الفلك المقارن"
+        },
+        {
+          "id": "b",
+          "text": "علم الجغرافيا السياسية"
+        },
+        {
+          "id": "c",
+          "text": "علم العمران البشري"
+        },
+        {
+          "id": "d",
+          "text": "علم المنطق التطبيقي"
+        },
+        {
+          "id": "e",
+          "text": "علم الأخلاق الفلسفي"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metnin ilk cümlesindeki 'الذي أطلق عليه اسم «علم العمران البشري»' ifadesi İbn Haldun'un kurduğu bilime 'İnsan Ümranı İlmi' adını verdiğini bildirmektedir."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "يُعتبر ابن خلدون أحد أبرز المفكرين في التاريخ الإنساني ومؤسس علم الاجتماع الحديث، الذي أطلق عليه اسم «علم العمران البشري». وُلد في تونس عام 1332م وتلقى تعليماً رفيعاً في الفقه واللغة والأدب والفلسفة، وتنقل بين عدة عواصم في المغرب والأندلس ومصر، مما أتاح له مراقبة صعود الدول وسقوطها عن كثب. وقد خلّد أفكاره في كتابه الشهير «المقدمة»، حيث حلل العوامل الاقتصادية والاجتماعية والجغرافية التي تؤثر في تطور المجتمعات، مؤكداً أن التاريخ ليس مجرد سرد للأحداث، بل علم يبحث في أسباب الوقائع وعللها العميقة.",
+      "question_text": "أفادت تنقلات ابن خلدون بين المغرب والأندلس ومصر في تمكينه من ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "قيادة الحملات العسكرية في شمال إفريقيا"
+        },
+        {
+          "id": "b",
+          "text": "مراقبة صعود الدول وسقوطها عن قرب"
+        },
+        {
+          "id": "c",
+          "text": "ترجمة الكتب الفلسفية إلى اللغات الأوروبية"
+        },
+        {
+          "id": "d",
+          "text": "تأسيس جامعات متخصصة في العلوم الطبيعية"
+        },
+        {
+          "id": "e",
+          "text": "جمع الخرائط البحرية للمحيط الأطلسي"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'وتنقل بين عدة عواصم في المغرب والأندلس ومصر، مما أتاح له مراقبة صعود الدول وسقوطها عن كثب' cümlesi seyahatlerinin ona devletlerin yükseliş ve çöküşünü yakından gözlemleme imkanı verdiğini açıklamaktadır."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r4",
+      "passage": "يُعتبر ابن خلدون أحد أبرز المفكرين في التاريخ الإنساني ومؤسس علم الاجتماع الحديث، الذي أطلق عليه اسم «علم العمران البشري». وُلد في تونس عام 1332م وتلقى تعليماً رفيعاً في الفقه واللغة والأدب والفلسفة، وتنقل بين عدة عواصم في المغرب والأندلس ومصر، مما أتاح له مراقبة صعود الدول وسقوطها عن كثب. وقد خلّد أفكاره في كتابه الشهير «المقدمة»، حيث حلل العوامل الاقتصادية والاجتماعية والجغرافية التي تؤثر في تطور المجتمعات، مؤكداً أن التاريخ ليس مجرد سرد للأحداث، بل علم يبحث في أسباب الوقائع وعللها العميقة.",
+      "question_text": "يرى ابن خلدون في كتابه «المقدمة» أن التاريخ هو ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "وسيلة للتنبؤ الدقيق بالكوارث الطبيعية"
+        },
+        {
+          "id": "b",
+          "text": "سرد زمني لأسماء الملوك والحكام فقط"
+        },
+        {
+          "id": "c",
+          "text": "مجموعة من القصص الأدبية الخيالية"
+        },
+        {
+          "id": "d",
+          "text": "فرع من فروع الهندسة المعمارية القديمة"
+        },
+        {
+          "id": "e",
+          "text": "علم يبحث في أسباب الوقائع وعللها العميقة"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metnin son cümlesindeki 'مؤكداً أن التاريخ ليس مجرد سرد للأحداث، بل علم يبحث في أسباب الوقائع وعللها العميقة' ifadesi İbn Haldun'un tarih anlayışını doğrudan vermektedir."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r4",
+      "passage": "يُعتبر ابن خلدون أحد أبرز المفكرين في التاريخ الإنساني ومؤسس علم الاجتماع الحديث، الذي أطلق عليه اسم «علم العمران البشري». وُلد في تونس عام 1332م وتلقى تعليماً رفيعاً في الفقه واللغة والأدب والفلسفة، وتنقل بين عدة عواصم في المغرب والأندلس ومصر، مما أتاح له مراقبة صعود الدول وسقوطها عن كثب. وقد خلّد أفكاره في كتابه الشهير «المقدمة»، حيث حلل العوامل الاقتصادية والاجتماعية والجغرافية التي تؤثر في تطور المجتمعات، مؤكداً أن التاريخ ليس مجرد سرد للأحداث، بل علم يبحث في أسباب الوقائع وعللها العميقة.",
+      "question_text": "أيٌّ من العلوم التالية لم يُذكر ضمن المجالات التي تلقى ابن خلدون تعليمه فيها؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "الفقه"
+        },
+        {
+          "id": "b",
+          "text": "الأدب"
+        },
+        {
+          "id": "c",
+          "text": "الفلسفة"
+        },
+        {
+          "id": "d",
+          "text": "الطب"
+        },
+        {
+          "id": "e",
+          "text": "اللغة"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki 'وتلقى تعليماً رفيعاً في الفقه واللغة والأدب والفلسفة' cümlesinde fıkıh, dil, edebiyat ve felsefe sayılmış; tıp biliminden söz edilmemiştir."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r4",
+      "passage": "يُعتبر ابن خلدون أحد أبرز المفكرين في التاريخ الإنساني ومؤسس علم الاجتماع الحديث، الذي أطلق عليه اسم «علم العمران البشري». وُلد في تونس عام 1332م وتلقى تعليماً رفيعاً في الفقه واللغة والأدب والفلسفة، وتنقل بين عدة عواصم في المغرب والأندلس ومصر، مما أتاح له مراقبة صعود الدول وسقوطها عن كثب. وقد خلّد أفكاره في كتابه الشهير «المقدمة»، حيث حلل العوامل الاقتصادية والاجتماعية والجغرافية التي تؤثر في تطور المجتمعات، مؤكداً أن التاريخ ليس مجرد سرد للأحداث، بل علم يبحث في أسباب الوقائع وعللها العميقة.",
+      "question_text": "حلل ابن خلدون في «المقدمة» العوامل المؤثرة في تطور المجتمعات، ومنها العوامل ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "الوراثية والطبية والبيئية"
+        },
+        {
+          "id": "b",
+          "text": "الموسيقية والفنية والمسرحية"
+        },
+        {
+          "id": "c",
+          "text": "العسكرية والبحرية والتجارية"
+        },
+        {
+          "id": "d",
+          "text": "الاقتصادية والاجتماعية والجغرافية"
+        },
+        {
+          "id": "e",
+          "text": "الكيميائية والفيزيائية والفلكية"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki 'حيث حلل العوامل الاقتصادية والاجتماعية والجغرافية التي تؤثر في تطور المجتمعات' cümlesi incelenen faktörleri doğrudan sıralamaktadır."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "سالم: هل انتهيت من إعداد التقرير السنوي للمشروع؟\nخالد: ليس بعد، لا تزال هناك بعض البيانات الإحصائية التي أحتاج إلى مراجعتها.\nسالم: ----\nخالد: شكراً لك، سأرسل إليك الجدول المالي لتدقيقه خلال ساعة.",
+      "options": [
+        {
+          "id": "a",
+          "text": "لماذا لم تطلب من قسم التسويق إعداد جميع الجداول؟"
+        },
+        {
+          "id": "b",
+          "text": "لقد أرسلتُ التقرير النهائي إلى المدير العام صباح اليوم."
+        },
+        {
+          "id": "c",
+          "text": "يمكنني مساعدتك في مراجعة الأرقام إذا كنت ترغب في ذلك."
+        },
+        {
+          "id": "d",
+          "text": "أعتقد أن الإحصائيات القديمة كافية ولا تحتاج إلى تحديث."
+        },
+        {
+          "id": "e",
+          "text": "لا داعي لتقديم التقرير هذا الأسبوع لأن الاجتماع أُلغي."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Halid'in teşekkür ederek bir saat içinde mali tabloyu kontrol etmesi için göndereceğini söylemesi, Salim'in bir önceki replikte rakamları gözden geçirmede yardım teklif ettiğini gösterir."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "المسافر: عفواً، هل هذه الحافلة تتجه إلى محطة القطار المركزية؟\nالسائق: لا يا سيدي، هذه الحافلة تسير نحو المطار الدولي.\nالمسافر: ----\nالسائق: يمكنك ركوب الحافلة رقم 14 من الرصيف المقابل، فهي تصل إلى هناك مباشرة.",
+      "options": [
+        {
+          "id": "a",
+          "text": "هل يتوفر خصم خاص للطلاب على تذاكر الحافلات؟"
+        },
+        {
+          "id": "b",
+          "text": "كم تستغرق الرحلة من هنا إلى صالة المغادرة في المطار؟"
+        },
+        {
+          "id": "c",
+          "text": "شكراً جزيلاً، سأنتظر هنا حتى تصل الطائرة القادمة."
+        },
+        {
+          "id": "d",
+          "text": "إذن، أي حافلة يجب أن أستقل للوصول إلى محطة القطار؟"
+        },
+        {
+          "id": "e",
+          "text": "هل أستطيع شراء تذكرة القطار من داخل هذه الحافلة؟"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Şoförün karşı perondan 14 numaralı otobüse binilebileceğini söylemesi, yolcunun tren istasyonuna ulaşmak için hangi otobüse binmesi gerektiğini sorduğunu kanıtlar."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "الطالب: أستاذ، أواجه صعوبة في العثور على مصادر موثوقة لبحثي حول الطاقة الشمسية.\nالأستاذ: هل اطلعت على قواعد البيانات العلمية في مكتبة الجامعة؟\nالطالب: ----\nالأستاذ: ممتاز، سأزودك بكلمة المرور الخاصة بالدخول إلى الدوريات المحكّمة اليوم.",
+      "options": [
+        {
+          "id": "a",
+          "text": "أفكر في تغيير موضوع البحث إلى الأدب العربي القديم."
+        },
+        {
+          "id": "b",
+          "text": "لا، فأنا أفضل الاعتماد على المنتديات العامة في الإنترنت."
+        },
+        {
+          "id": "c",
+          "text": "المكتبة مغلقة للصيانة ولن تفتح أبوابها هذا الفصل."
+        },
+        {
+          "id": "d",
+          "text": "نعم، وقد انتهيت من كتابة البحث وتسليمه منذ يومين."
+        },
+        {
+          "id": "e",
+          "text": "حاولت ذلك، لكنني لم أتمكن من فتح المجلات العلمية المقيدة."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Hocanın hakemli dergilere giriş şifresi vereceğini söylemesi, öğrencinin üniversite kütüphanesindeki kısıtlı bilimsel dergilere erişemediğini belirttiğini gösterir."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "ليلى: تبدين متعبة جداً اليوم يا سلمى، هل سهرتِ ليلة أمس؟\nسلمى: نعم، كنت أستعد لتقديم عرضي التقديمي في المؤتمر الصباحي.\nليلى: ----\nسلمى: الحمد لله، لقد نال إعجاب اللجنة وحصلتُ على إشادة كبيرة.",
+      "options": [
+        {
+          "id": "a",
+          "text": "لماذا قررتِ الانسحاب من المؤتمر في اللحظة الأخيرة؟"
+        },
+        {
+          "id": "b",
+          "text": "وكيف سار العرض التقديمي؟ هل سارت الأمور على ما يرام؟"
+        },
+        {
+          "id": "c",
+          "text": "هل نسيتِ إحضار الحاسوب المحمول إلى قاعة الاجتماعات؟"
+        },
+        {
+          "id": "d",
+          "text": "من المؤسف أن اللجنة لم تمنحك وقتاً كافياً للحديث."
+        },
+        {
+          "id": "e",
+          "text": "أنصحك بتأجيل العرض التقديمي إلى الأسبوع المقبل."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Selma'nın sunumun komitenin beğenisini kazandığını ve büyük övgü aldığını söylemesi, Leyla'nın sunumun nasıl geçtiğini sorduğunu ortaya koyar."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "الزبون: أرغب في استبدال هذا المعطف بمقاس أكبر، فقد اشتريته بالأمس.\nالبائع: بكل سرور، هل أحضرت فاتورة الشراء الأصلية معك؟\nالزبون: ----\nالبائع: لا بأس، يمكننا التحقق من عملية الشراء عبر رقم هاتفك المسجل لدينا.",
+      "options": [
+        {
+          "id": "a",
+          "text": "اشتريتُ هذا المعطف من فرع آخر في مدينة مختلفة."
+        },
+        {
+          "id": "b",
+          "text": "للأسف نسيتها في المنزل، هل يمكن إتمام الاستبدال بدونها؟"
+        },
+        {
+          "id": "c",
+          "text": "لا أريد استبداله، بل أفضل استرداد المبلغ نقداً."
+        },
+        {
+          "id": "d",
+          "text": "نعم، ها هي الفاتورة داخل الكيس مع بطاقة الضمان."
+        },
+        {
+          "id": "e",
+          "text": "المقاس مناسب تماماً ولكن اللون لا يعجبني."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Satıcının sorun olmadığını ve kayıtlı telefon numarası üzerinden satın alma işlemini doğrulayabileceklerini söylemesi, müşterinin faturayı evde unuttuğunu belirttiğini gösterir."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "لم يكد القطار يغادر المحطة حتى بدأ المطر يهطل بغزارة.",
+      "options": [
+        {
+          "id": "a",
+          "text": "لم يتمكن القطار من السير نتيجة تراكم المياه على السكة."
+        },
+        {
+          "id": "b",
+          "text": "تأخر القطار عن مغادرة المحطة بسبب هطول الأمطار الغزيرة."
+        },
+        {
+          "id": "c",
+          "text": "بمجرد أن تحرك القطار من المحطة، انهمر المطر بشدة."
+        },
+        {
+          "id": "d",
+          "text": "توقف المطر عن الهطول قبل وصول القطار إلى المحطة."
+        },
+        {
+          "id": "e",
+          "text": "غادر القطار المحطة بعد أن توقفت العاصفة المطرية تماماً."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'لم يكد ... حتى ...' (tam ...mıştı ki ...) yapısı iki olayın hemen art arda gerçekleştiğini bildirir; tren istasyondan ayrılır ayrılmaz yağmurun şiddetle yağmaya başladığını ifade eden 'بمجرد أن تحرك القطار من المحطة، انهمر المطر بشدة.' en yakın anlamlı cümledir."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "كلما ازدادت خبرة الإنسان في الحياة، أدرك أن الصبر مفتاح تجاوز الأزمات.",
+      "options": [
+        {
+          "id": "a",
+          "text": "بزيادة تجارب المرء في الحياة، يتبين له أن التحلي بالصبر هو السبيل لتخطي الشدائد."
+        },
+        {
+          "id": "b",
+          "text": "تؤدي الأزمات المتكررة إلى تقليل خبرة الإنسان في التعامل مع الحياة."
+        },
+        {
+          "id": "c",
+          "text": "يدرك قليل الخبرة أن تجاوز الأزمات لا يحتاج إلى الصبر."
+        },
+        {
+          "id": "d",
+          "text": "لا علاقة بين الخبرة الحياتية والقدرة على تحمل الصعاب."
+        },
+        {
+          "id": "e",
+          "text": "يفقد الإنسان صبره أمام الأزمات كلما تقدم به العمر."
+        }
+      ],
+      "correct": "a",
+      "explanation": "İnsanın hayattaki tecrübesi arttıkça sabrın krizleri aşmanın anahtarı olduğunu anladığını belirten cümleye anlamca en yakın ifade 'بزيادة تجارب المرء في الحياة، يتبين له أن التحلي بالصبر هو السبيل لتخطي الشدائد.' seçeneğidir."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "لا تُقاس قيمة العمل بكثرته، بل بجودته وإتقانه ومدى فائدته للمجتمع.",
+      "options": [
+        {
+          "id": "a",
+          "text": "لا أهمية لجودة العمل إذا لم يحقق أرباحاً مادية سريعة."
+        },
+        {
+          "id": "b",
+          "text": "يتساوى العمل المتقن مع العمل السريع من حيث القيمة الاجتماعية."
+        },
+        {
+          "id": "c",
+          "text": "يعتمد تقييم أي عمل على الكمية الكبيرة المنجزة في وقت قصير."
+        },
+        {
+          "id": "d",
+          "text": "إن معيار قيمة العمل يكمن في إتقانه ونفعه للناس، لا في حجمه أو كثرته."
+        },
+        {
+          "id": "e",
+          "text": "ينبغي التركيز على زيادة كمية الإنتاج دون النظر إلى منفعته العامة."
+        }
+      ],
+      "correct": "d",
+      "explanation": "İşin değerinin çokluğuyla değil kalitesi, sağlamlığı ve topluma faydasıyla ölçüldüğünü anlatan cümleyle eş anlamlı olan seçenek 'إن معيار قيمة العمل يكمن في إتقانه ونفعه للناس، لا في حجمه أو كثرته.' cümlesidir."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "رغم صعوبة البدايات في تعلم أي مهارة جديدة، فإن الاستمرار والمثابرة يذللان العقبات.",
+      "options": [
+        {
+          "id": "a",
+          "text": "على الرغم من مشقة الخطوات الأولى لاكتساب مهارة جديدة، فإن المواظبة تزيل الصعاب."
+        },
+        {
+          "id": "b",
+          "text": "تختفي العقبات تلقائياً دون الحاجة إلى الاستمرار في التدريب."
+        },
+        {
+          "id": "c",
+          "text": "يُعدّ تعلم المهارات الجديدة أمراً يسيراً لا يواجه أي صعوبات."
+        },
+        {
+          "id": "d",
+          "text": "تؤدي البدايات الصعبة غالباً إلى التوقف عن تعلم المهارات الجديدة."
+        },
+        {
+          "id": "e",
+          "text": "لا فائدة من المثابرة إذا كانت الخطوات الأولى في التعلم شاقة."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Yeni bir beceri öğrenirken başlangıçların zor olmasına rağmen devamlılık ve azmin engelleri aştığını ifade eden cümleye en yakın anlam 'على الرغم من مشقة الخطوات الأولى لاكتساب مهارة جديدة، فإن المواظبة تزيل الصعاب.' seçeneğidir."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "تُعَدُّ المتاحف مؤسسات ثقافية وتعليمية مهمة تحفظ التراث الإنساني وتنقله عبر الأجيال. فهي لا تقتصر على عرض القطع الأثرية واللوحات الفنية فحسب، بل تنظم أيضاً ورش عمل ومحاضرات تفاعلية للزوار. ----. وبذلك تسهم المتاحف في تعزيز الهوية الثقافية وتنمية الذائقة الفنية لدى مختلف فئات المجتمع.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ومع ذلك، لا يوجد أي رابط بين المتاحف وتطور الوعي الثقافي لدى الشباب."
+        },
+        {
+          "id": "b",
+          "text": "لذلك يفضل الكثير من السياح تجنب زيارة الأماكن التاريخية أثناء السفر."
+        },
+        {
+          "id": "c",
+          "text": "حيث إن القطع الأثرية تفقد قيمتها التاريخية بمجرد عرضها أمام الجمهور."
+        },
+        {
+          "id": "d",
+          "text": "وقد أدى إغلاق المتاحف إلى زيادة الاهتمام بالفنون المعاصرة في المدارس."
+        },
+        {
+          "id": "e",
+          "text": "كما تتيح للباحثين والطلاب فرصة دراسة التاريخ عن قرب من خلال المصادر المادية الأصلية."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Boşluktan önce müzelerin sadece eser sergilemeyip atölye ve konferanslar düzenlediği, boşluktan sonra ise kültürel kimliği güçlendirdiği belirtilmektedir; araştırmacı ve öğrencilere tarihi yakından inceleme fırsatı sunduğunu belirten 'كما تتيح للباحثين والطلاب فرصة دراسة التاريخ عن قرب من خلال المصادر المادية الأصلية.' cümlesi akışı tamamlar."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "يواجه العالم اليوم تحدياً متزايداً يتمثل في النفايات البلاستيكية التي تستغرق مئات السنين لتتحلل في الطبيعة. وتتراكم ملايين الأطنان من هذه النفايات في المحيطات، مما يهدد الحياة البحرية والسلسلة الغذائية بأكملها. ----. وتشمل هذه الجهود حظر الأكياس البلاستيكية ذات الاستخدام الواحد وتشجيع الابتكار في مجال التعبئة والتغليف القابل للتحلل.",
+      "options": [
+        {
+          "id": "a",
+          "text": "حيث أثبتت الدراسات أن الكائنات البحرية لا تتأثر بتلوث المياه بالمواد الكيميائية."
+        },
+        {
+          "id": "b",
+          "text": "ولهذا السبب ارتفع إنتاج البلاستيك غير القابل لإعادة التدوير في جميع القارات."
+        },
+        {
+          "id": "c",
+          "text": "إذ يرى الخبراء أن المحيطات قادرة على استيعاب النفايات دون أي ضرر بيئي."
+        },
+        {
+          "id": "d",
+          "text": "ولمواجهة هذه المشكلة، بدأت العديد من الدول بتطبيق سياسات صارمة للحد من استهلاك البلاستيك."
+        },
+        {
+          "id": "e",
+          "text": "مما دفع المصانع إلى التوسع في استخدام العبوات البلاستيكية الرخيصة."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Boşluktan önce plastik atıkların deniz yaşamını tehdit ettiği, boşluktan sonra ise 'Bu çabalar tek kullanımlık poşetleri yasaklamayı içerir' dendiği için boşluğa ülkelerin plastik tüketimini azaltmaya yönelik politikalar başlattığını anlatan 'ولمواجهة هذه المشكلة، بدأت العديد من الدول بتطبيق سياسات صارمة للحد من استهلاك البلاستيك.' cümlesi gelmelidir."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "يُعتبر العمل التطوعي ركيزة أساسية في بناء المجتمعات المتماسكة وتعزيز قيم التكافل الاجتماعي. فعندما يبادر الأفراد بتخصيص جزء من وقتهم وجهدهم لخدمة الآخرين دون مقابل مادي، فإنهم يسهمون في سدّ العديد من الاحتياجات الإنسانية. ----. فالمتطوع يكتسب مهارات جديدة في القيادة والعمل الجماعي، ويشعر بالرضا النفسي والانتماء لمجتمعه.",
+      "options": [
+        {
+          "id": "a",
+          "text": "لذلك يرفض الشباب المشاركة في المبادرات الخيرية خلال العطلات الصيفية."
+        },
+        {
+          "id": "b",
+          "text": "ولا تقتصر فوائد العمل التطوعي على المستفيدين منه، بل تمتد لتشمل المتطوع نفسه."
+        },
+        {
+          "id": "c",
+          "text": "غير أن المؤسسات الخيرية لا تحتاج إلى متطوعين في المشاريع الميدانية."
+        },
+        {
+          "id": "d",
+          "text": "حيث يؤدي العمل دون أجر إلى تراجع الكفاءة المهنية لدى الأفراد."
+        },
+        {
+          "id": "e",
+          "text": "بينما يرى البعض أن التكافل الاجتماعي يضعف روح المبادرة الفردية."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Boşluktan sonraki cümlede gönüllünün yeni beceriler kazandığı ve psikolojik tatmin yaşadığı anlatılmaktadır; bu nedenle boşluğa gönüllülüğün faydalarının sadece yararlanıcılarla sınırlı kalmayıp gönüllünün kendisini de kapsadığını belirten 'ولا تقتصر فوائد العمل التطوعي على المستفيدين منه، بل تمتد لتشمل المتطوع نفسه.' cümlesi uygundur."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "شهدت المدن الذكية تطوراً كبيراً في السنوات الأخيرة بفضل توظيف إنترنت الأشياء والذكاء الاصطناعي في إدارة البنية التحتية. إذ تُستخدم أجهزة الاستشعار الذكية لتنظيم حركة المرور وتقليل الازدحام في الشوارع الرئيسية. ----. ونتيجة لذلك، تنخفض انبعاثات الكربون وتتحسن جودة الحياة للسكان بشكل ملموس.",
+      "options": [
+        {
+          "id": "a",
+          "text": "رغم أن التكنولوجيا الحديثة تزيد من صعوبة إدارة شبكات الكهرباء."
+        },
+        {
+          "id": "b",
+          "text": "لذلك قررت البلديات العودة إلى الأنظمة اليدوية في مراقبة الإشارات الضوئية."
+        },
+        {
+          "id": "c",
+          "text": "كما تساعد هذه التقنيات في ترشيد استهلاك الطاقة والمياه في المباني والمرافق العامة."
+        },
+        {
+          "id": "d",
+          "text": "مما أدى إلى زيادة استهلاك الوقود وتفاقم أزمة المواصلات العامة."
+        },
+        {
+          "id": "e",
+          "text": "حيث تتوقف أنظمة النقل الذكية عن العمل في ساعات الذروة الصباحية."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Akıllı sensörlerin trafiği düzenlediği belirtildikten sonra karbon emisyonunun düştüğü ve yaşam kalitesinin arttığı ifade edilmektedir; binalarda enerji ve su tüketimini rasyonelleştirmeye yardımcı olduğunu ekleyen 'كما تساعد هذه التقنيات في ترشيد استهلاك الطاقة والمياه في المباني والمرافق العامة.' cümlesi paragrafı tamamlar."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) يُعدّ الخط العربي أحد أرقى الفنون الإسلامية التي جمعت بين الجمال البصري والدلالة الروحية.\n(II) وقد تطور هذا الفن عبر العصور لتظهر منه أنواع متعددة مثل خط النسخ والثلث والديواني.\n(III) تُستخرج المعادن النفيسة مثل الذهب والفضة من المناجم العميقة باستخدام معدات حفر متطورة.\n(IV) واستُخدم الخط العربي في تزيين المساجد والقصور والمخطوطات النادرة.\n(V) ولا يزال الخطاطون المعاصرون يبدعون لوحات فنية تمزج بين الأصالة والحداثة.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Paragrafta Arap hat sanatının gelişimi, türleri ve kullanım alanları anlatılırken III. cümlede değerli madenlerin derin maden ocaklarından çıkarılmasından söz edilerek konu bütünlüğü bozulmaktadır."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) تلعب الغابات الاستوائية دوراً حيوياً في الحفاظ على التوازن المناخي لكوكب الأرض.\n(II) فهي تمتص كميات هائلة من غاز ثاني أكسيد الكربون وتطلق الأكسجين اللازم للحياة.\n(III) كما تحتضن هذه الغابات أكثر من نصف أنواع النباتات والحيوانات البرية في العالم.\n(IV) وتُعدّ صناعة الساعات السويسرية من أدق الصناعات الميكانيكية وأكثرها شهرة عالمياً.\n(V) لذلك، تحذر المنظمات البيئية من مخاطر إزالة الغابات وتأثيرها المدمر في التنوع الحيوي.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Tropikal ormanların iklim dengesi ve biyolojik çeşitlilik üzerindeki rolünü anlatan parçada IV. cümle İsviçre saat endüstrisinden bahsederek tamamen farklı bir konuya geçmektedir."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) تُعتبر الرياضة الجماعية وسيلة فعالة لتعزيز روح التعاون والانضباط لدى الشباب.\n(II) ففي ألعاب مثل كرة القدم وكرة السلة، يتعلم اللاعبون كيفية العمل ضمن فريق واحد لتحقيق هدف مشترك.\n(III) كما تساعد هذه الأنشطة في تفريغ الطاقة السلبية وتحسين اللياقة البدنية.\n(IV) وتسهم التفاعلات الاجتماعية في الملعب في بناء صداقات متينة قائمة على الاحترام المتبادل.\n(V) يتكون الغلاف الجوي لكوكب المريخ بشكل أساسي من غاز ثاني أكسيد الكربون بنسبة تفوق التسعين بالمئة.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Takım sporlarının gençler üzerindeki iş birliği ve fiziksel faydalarının ele alındığı paragrafta V. cümle Mars gezegeninin atmosfer bileşimini anlatarak akışı bozmaktadır."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) تُعدّ اللغات الإنسانية وسيلة التواصل الأساسية التي تعبر عن ثقافة الشعوب وهويتها.\n(II) وتوجد في العالم آلاف اللغات التي تتفاوت في عدد الناطقين بها وانتشارها الجغرافي.\n(III) تتأثر حركة المد والجزر في المحيطات بجاذبية القمر والشمس ودوران الأرض حول نفسها.\n(IV) ويرى علماء اللسانيات أن تعلم لغة ثانية ينشط الذاكرة ويعزز المرونة الذهنية.\n(V) لذلك تشجع المؤسسات التعليمية على إدراج اللغات الأجنبية في المناهج الدراسية منذ الصغر.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "İnsan dillerinin önemi ve yabancı dil öğreniminin zihinsel faydaları anlatılırken III. cümlede okyanuslardaki gelgit hareketlerinin astronomik nedenlerinden bahsedilmektedir."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) شهدت الطباعة ثلاثية الأبعاد تطورات متسارعة جعلتها تدخل في مجالات صناعية وطبية متعددة.\n(II) فقد أصبح بإمكان الأطباء استخدام هذه التقنية لتصنيع أطراف صناعية مخصصة بدقة عالية لكل مريض.\n(III) كما تُستخدم في قطاع البناء لإنشاء نماذج معمارية بتكلفة أقل ووقت أسرع.\n(IV) يعتمد النحل في إنتاج العسل على جمع رحيق الأزهار وتخزينه داخل خلايا شمعية سداسية الشكل.\n(V) ويتوقع الخبراء أن تحدث هذه التقنية تحولاً أكبر في سلاسل الإمداد العالمية مستقبلاً.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Üç boyutlu yazıcı teknolojisinin tıp ve inşaat alanındaki uygulamalarından söz edilen parçada IV. cümle arıların bal üretme sürecini anlatarak konu bütünlüğünü bozmaktadır."
+    }
+  ]
+}

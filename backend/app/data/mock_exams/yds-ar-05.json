@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "ar",
+  "field": null,
+  "mock_no": 5,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "تسعى الحكومات إلى ---- البنية التحتية للاتصالات لتواكب المتطلبات المتزايدة للاقتصاد الرقمي.",
+      "options": [
+        {
+          "id": "a",
+          "text": "تحديث"
+        },
+        {
+          "id": "b",
+          "text": "إهمال"
+        },
+        {
+          "id": "c",
+          "text": "تقويض"
+        },
+        {
+          "id": "d",
+          "text": "تجميد"
+        },
+        {
+          "id": "e",
+          "text": "عرقلة"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Hükümetlerin dijital ekonominin artan gereksinimlerine ayak uydurmak için iletişim altyapısını yenilemeye çalıştığı belirtilmektedir; doğru seçenek 'تحديث' (güncelleme/modernize etme) kelimesidir."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "أدت الجهود الدبلوماسية المكثفة إلى ---- التوتر بين البلدين والتوصل إلى اتفاقية تعاون مشترك.",
+      "options": [
+        {
+          "id": "a",
+          "text": "تخفيف"
+        },
+        {
+          "id": "b",
+          "text": "تأجيج"
+        },
+        {
+          "id": "c",
+          "text": "تعقيد"
+        },
+        {
+          "id": "d",
+          "text": "تضخيم"
+        },
+        {
+          "id": "e",
+          "text": "إشعال"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Yoğun diplomatik çabaların iki ülke arasındaki gerginliği azaltmaya ve ortak iş birliği anlaşmasına varılmasına yol açtığı ifade edilmektedir; 'تخفيف' (hafifletme/azaltma) doğru cevaptır."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "يُعدّ الالتزام بأخلاقيات المهنة عاملاً حاسماً في ---- سمعة المؤسسة وكسب ثقة العملاء.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ترسيخ"
+        },
+        {
+          "id": "b",
+          "text": "تشويه"
+        },
+        {
+          "id": "c",
+          "text": "تجاهل"
+        },
+        {
+          "id": "d",
+          "text": "إلغاء"
+        },
+        {
+          "id": "e",
+          "text": "إضعاف"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Meslek etiğine bağlılığın kurumun itibarını sağlamlaştırmada ve müşteri güvenini kazanmada belirleyici bir etken olduğu vurgulanmaktadır; 'ترسيخ' (sağlamlaştırma/kökleştirme) doğru seçenektir."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "تواجه الكثير من الأنواع البحرية خطر ---- بسبب الصيد الجائر وتلوث المياه بالنفايات البلاستيكية.",
+      "options": [
+        {
+          "id": "a",
+          "text": "التكاثر"
+        },
+        {
+          "id": "b",
+          "text": "الازدهار"
+        },
+        {
+          "id": "c",
+          "text": "التوسع"
+        },
+        {
+          "id": "d",
+          "text": "الانقراض"
+        },
+        {
+          "id": "e",
+          "text": "الانتشار"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Birçok deniz canlısı türünün aşırı avlanma ve plastik atık kirliliği nedeniyle yok olma tehlikesiyle karşı karşıya olduğu anlatılmaktadır; 'الانقراض' (nesli tükenme) doğru kelimedir."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "أظهر المتطوعون ---- كبيراً في مساعدة المتضررين من الفيضانات وتوزيع الإمدادات الطبية عليهم.",
+      "options": [
+        {
+          "id": "a",
+          "text": "إهمالاً"
+        },
+        {
+          "id": "b",
+          "text": "تقاعساً"
+        },
+        {
+          "id": "c",
+          "text": "تباطؤاً"
+        },
+        {
+          "id": "d",
+          "text": "تردداً"
+        },
+        {
+          "id": "e",
+          "text": "تفانياً"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Gönüllülerin selden etkilenenlere yardım etmede ve tıbbi malzemeleri dağıtmada büyük bir özveri gösterdiği ifade edilmektedir; 'تفانياً' (özveri/kendini adama) doğru seçenektir."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "حذرت تقارير الأرصاد الجوية من ---- الرؤية الأفقية على الطرق السريعة بسبب الضباب الكثيف.",
+      "options": [
+        {
+          "id": "a",
+          "text": "تحسن"
+        },
+        {
+          "id": "b",
+          "text": "وضوح"
+        },
+        {
+          "id": "c",
+          "text": "استقرار"
+        },
+        {
+          "id": "d",
+          "text": "تدني"
+        },
+        {
+          "id": "e",
+          "text": "اتساع"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Meteoroloji raporlarının yoğun sis nedeniyle otoyollarda yatay görüş mesafesinin düşmesine karşı uyardığı belirtilmektedir; 'تدني' (düşme/azalma) doğru cevaptır."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "إنّ المهندسين ---- صمّموا هذا الجسر المعلق اعتمدوا على أحدث التقنيات العالمية.",
+      "options": [
+        {
+          "id": "a",
+          "text": "اللذين"
+        },
+        {
+          "id": "b",
+          "text": "اللتين"
+        },
+        {
+          "id": "c",
+          "text": "الذي"
+        },
+        {
+          "id": "d",
+          "text": "اللواتي"
+        },
+        {
+          "id": "e",
+          "text": "الذين"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Çoğul eril 'المهندسين' (mühendisler) kelimesini niteleyen ism-i mevsul çoğul eril biçimde gelmelidir; bu nedenle 'الذين' doğru seçenektir."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "اجتهد الطلاب في مراجعة دروسهم كي ---- في الاختبارات النهائية بتفوق.",
+      "options": [
+        {
+          "id": "a",
+          "text": "تنجحَ"
+        },
+        {
+          "id": "b",
+          "text": "نجحوا"
+        },
+        {
+          "id": "c",
+          "text": "ينجحوا"
+        },
+        {
+          "id": "d",
+          "text": "ينجحون"
+        },
+        {
+          "id": "e",
+          "text": "ينجحْ"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Nasb edatı 'كي' ef'al-i hamse grubundaki muzari fiilin sonundaki nun harfini düşürerek nasb eder; çoğul eril özneye uygun mansup biçim 'ينجحوا' şeklindedir."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "قرأتُ في هذا الكتاب العلمي نحو ---- صفحة خلال عطلة نهاية الأسبوع.",
+      "options": [
+        {
+          "id": "a",
+          "text": "مائةُ"
+        },
+        {
+          "id": "b",
+          "text": "مائةِ"
+        },
+        {
+          "id": "c",
+          "text": "مئاتِ"
+        },
+        {
+          "id": "d",
+          "text": "مائةٍ"
+        },
+        {
+          "id": "e",
+          "text": "مائةَ"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'نحو' zarfından sonra gelen 'مائة' kelimesi muzafün ileyh olarak mecrur olur ve kendisinden sonra gelen tekil mecrur temyiz (صفحة) ile isim tamlaması kurduğu için tenvin almaz; doğru biçim 'مائةِ' şeklindedir."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "أينما ---- الإنسان في الطبيعة، يجد دلائل بديعة على دقة الخلق وتوازنه.",
+      "options": [
+        {
+          "id": "a",
+          "text": "يتأملُ"
+        },
+        {
+          "id": "b",
+          "text": "تأملَ"
+        },
+        {
+          "id": "c",
+          "text": "يتأملْ"
+        },
+        {
+          "id": "d",
+          "text": "سيتأملُ"
+        },
+        {
+          "id": "e",
+          "text": "فيتأملُ"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Cezmeden şart edatı 'أينما' muzari fiil aldığında fiilin sonunu sükun ile cezm eder; tekil eril özneye uygun meczum biçim 'يتأملْ' şeklindedir."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "أمسى ---- واعين بضرورة ترشيد استهلاك الطاقة والمحافظة على البيئة.",
+      "options": [
+        {
+          "id": "a",
+          "text": "المواطنون"
+        },
+        {
+          "id": "b",
+          "text": "المواطناتِ"
+        },
+        {
+          "id": "c",
+          "text": "المواطنان"
+        },
+        {
+          "id": "d",
+          "text": "المواطنين"
+        },
+        {
+          "id": "e",
+          "text": "المواطنَ"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'أمسى' nakıs fiili ismini ref, haberini nasb eder; haberi olan 'واعين' çoğul eril mansup geldiği için ismi de çoğul eril merfu olarak 'المواطنون' gelmelidir."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "يسعى الباحثون إلى الكشف ---- الآثار المطمورة في المواقع التاريخية القديمة.",
+      "options": [
+        {
+          "id": "a",
+          "text": "إلى"
+        },
+        {
+          "id": "b",
+          "text": "بـ"
+        },
+        {
+          "id": "c",
+          "text": "في"
+        },
+        {
+          "id": "d",
+          "text": "عن"
+        },
+        {
+          "id": "e",
+          "text": "على"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Arapçada 'ortaya çıkarmak, keşfetmek' anlamındaki 'كشف' masdarı ve fiili 'عن' harf-i ceri ile kullanılır; doğru seçenek 'عن' edatıdır."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "فازت الطالبتان ---- شاركتا في مسابقة الخطابة بالمركز الأول على مستوى الجامعة.",
+      "options": [
+        {
+          "id": "a",
+          "text": "اللتان"
+        },
+        {
+          "id": "b",
+          "text": "اللواتي"
+        },
+        {
+          "id": "c",
+          "text": "اللتين"
+        },
+        {
+          "id": "d",
+          "text": "التي"
+        },
+        {
+          "id": "e",
+          "text": "اللذان"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Nitelediği 'الطالبتان' kelimesi ikil, dişil ve fail (merfu) konumundadır; sıfatı olan ism-i mevsul de merfu ikil dişil 'اللتان' olmalıdır."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "لم ---- القوانين البيئية الجديدة دون تعاون جاد من المؤسسات الصناعية.",
+      "options": [
+        {
+          "id": "a",
+          "text": "تنجحُ"
+        },
+        {
+          "id": "b",
+          "text": "تنجحِ"
+        },
+        {
+          "id": "c",
+          "text": "تنجحَ"
+        },
+        {
+          "id": "d",
+          "text": "ينجحون"
+        },
+        {
+          "id": "e",
+          "text": "نجحت"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Cezm edatı 'لم' tekil muzari fiilin sonunu sükun ile cezm eder; ancak kendisinden sonra el-takılı (sakin harfle başlayan) 'القوانين' kelimesi geldiği için iki sükunun yan yana gelmesini önlemek amacıyla kesra ile harekelenerek 'تنجحِ' biçimini alır."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "حقق المشروع نجاحاً باهراً ---- الصعوبات التقنية التي واجهته في مراحله الأولى.",
+      "options": [
+        {
+          "id": "a",
+          "text": "لأن"
+        },
+        {
+          "id": "b",
+          "text": "بالرغم من"
+        },
+        {
+          "id": "c",
+          "text": "كي"
+        },
+        {
+          "id": "d",
+          "text": "بسبب أن"
+        },
+        {
+          "id": "e",
+          "text": "حيث إن"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Boşluktan sonra cümle değil isim tamlaması (الصعوبات التقنية) gelmekte ve iki yargı arasında zıtlık ilişkisi bulunmaktadır; isim alan zıtlık bağlacı 'بالرغم من' (-e rağmen) doğru seçenektir."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "ظلت المدن التاريخية ---- مقصداً رئيسياً لعشاق الثقافة والفنون من شتى أنحاء العالم.",
+      "options": [
+        {
+          "id": "a",
+          "text": "تشكل"
+        },
+        {
+          "id": "b",
+          "text": "يشكل"
+        },
+        {
+          "id": "c",
+          "text": "يشكلون"
+        },
+        {
+          "id": "d",
+          "text": "تشكلين"
+        },
+        {
+          "id": "e",
+          "text": "شكلوا"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'ظلت' fiilinin ismi 'المدن' akılsız çoğuldur ve haberi şimdiki/geniş zaman anlamıyla müfret müennes muzari fiil 'تشكل' olarak gelmelidir."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "تُعَدُّ الرياضة الصباحية من أفضل العادات الصحية التي تمنح الإنسان نشاطاً وحيوية طوال اليوم. فعندما يمارس الفرد التمارين الرياضية في الصباح الباكر، ينشط الدورة الدموية (1) ---- من تدفق الأكسجين إلى الدماغ. كما تساعد هذه العادة على تحسين المزاج وتقليل مستويات التوتر (2) ---- إفراز هرمونات السعادة. وإلى جانب ذلك، يسهم الانتظام في الرياضة الصباحية (3) ---- ضبط الوزن وتعزيز كفاءة الجهاز المناعي. لذلك ينصح الأطباء بتخصيص ثلاثين دقيقة يومياً للحركة البدنية (4) ---- الحفاظ على صحة الجسم والوقاية من الأمراض (5) ----.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "ويمنع"
+        },
+        {
+          "id": "b",
+          "text": "ويزيد"
+        },
+        {
+          "id": "c",
+          "text": "ويضعف"
+        },
+        {
+          "id": "d",
+          "text": "ويقلل"
+        },
+        {
+          "id": "e",
+          "text": "ويبطئ"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Sabah egzersizinin kan dolaşımını canlandırdığı ve beyne oksijen akışını artırdığı belirtilmektedir; 'من' harf-i ceriyle kullanılan 'ويزيد' (ve artırır) doğru seçenektir."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "تُعَدُّ الرياضة الصباحية من أفضل العادات الصحية التي تمنح الإنسان نشاطاً وحيوية طوال اليوم. فعندما يمارس الفرد التمارين الرياضية في الصباح الباكر، ينشط الدورة الدموية (1) ---- من تدفق الأكسجين إلى الدماغ. كما تساعد هذه العادة على تحسين المزاج وتقليل مستويات التوتر (2) ---- إفراز هرمونات السعادة. وإلى جانب ذلك، يسهم الانتظام في الرياضة الصباحية (3) ---- ضبط الوزن وتعزيز كفاءة الجهاز المناعي. لذلك ينصح الأطباء بتخصيص ثلاثين دقيقة يومياً للحركة البدنية (4) ---- الحفاظ على صحة الجسم والوقاية من الأمراض (5) ----.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "عوضاً عن"
+        },
+        {
+          "id": "b",
+          "text": "من أجل أن"
+        },
+        {
+          "id": "c",
+          "text": "عن طريق"
+        },
+        {
+          "id": "d",
+          "text": "على الرغم من"
+        },
+        {
+          "id": "e",
+          "text": "بدلاً من"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Mutluluk hormonlarının salgılanması yoluyla stres seviyelerinin azaltıldığı ifade edilmektedir; yöntem/araç bildiren 'عن طريق' (yoluyla/aracılığıyla) doğru cevaptır."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "تُعَدُّ الرياضة الصباحية من أفضل العادات الصحية التي تمنح الإنسان نشاطاً وحيوية طوال اليوم. فعندما يمارس الفرد التمارين الرياضية في الصباح الباكر، ينشط الدورة الدموية (1) ---- من تدفق الأكسجين إلى الدماغ. كما تساعد هذه العادة على تحسين المزاج وتقليل مستويات التوتر (2) ---- إفراز هرمونات السعادة. وإلى جانب ذلك، يسهم الانتظام في الرياضة الصباحية (3) ---- ضبط الوزن وتعزيز كفاءة الجهاز المناعي. لذلك ينصح الأطباء بتخصيص ثلاثين دقيقة يومياً للحركة البدنية (4) ---- الحفاظ على صحة الجسم والوقاية من الأمراض (5) ----.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "عن"
+        },
+        {
+          "id": "b",
+          "text": "ضد"
+        },
+        {
+          "id": "c",
+          "text": "إلى"
+        },
+        {
+          "id": "d",
+          "text": "في"
+        },
+        {
+          "id": "e",
+          "text": "من"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Arapçada 'katkıda bulunmak' anlamındaki 'أسهم' fiili 'في' harf-i ceri ile kullanılır; doğru seçenek 'في' edatıdır."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "تُعَدُّ الرياضة الصباحية من أفضل العادات الصحية التي تمنح الإنسان نشاطاً وحيوية طوال اليوم. فعندما يمارس الفرد التمارين الرياضية في الصباح الباكر، ينشط الدورة الدموية (1) ---- من تدفق الأكسجين إلى الدماغ. كما تساعد هذه العادة على تحسين المزاج وتقليل مستويات التوتر (2) ---- إفراز هرمونات السعادة. وإلى جانب ذلك، يسهم الانتظام في الرياضة الصباحية (3) ---- ضبط الوزن وتعزيز كفاءة الجهاز المناعي. لذلك ينصح الأطباء بتخصيص ثلاثين دقيقة يومياً للحركة البدنية (4) ---- الحفاظ على صحة الجسم والوقاية من الأمراض (5) ----.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "بسبب"
+        },
+        {
+          "id": "b",
+          "text": "دون"
+        },
+        {
+          "id": "c",
+          "text": "بغية"
+        },
+        {
+          "id": "d",
+          "text": "ضد"
+        },
+        {
+          "id": "e",
+          "text": "رغم"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Vücut sağlığını korumak amacıyla günlük otuz dakika ayırmayı tavsiye ettiklerini anlatmak için amaç bildiren 'بغية' (amacıyla) kelimesi doğrudur."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "تُعَدُّ الرياضة الصباحية من أفضل العادات الصحية التي تمنح الإنسان نشاطاً وحيوية طوال اليوم. فعندما يمارس الفرد التمارين الرياضية في الصباح الباكر، ينشط الدورة الدموية (1) ---- من تدفق الأكسجين إلى الدماغ. كما تساعد هذه العادة على تحسين المزاج وتقليل مستويات التوتر (2) ---- إفراز هرمونات السعادة. وإلى جانب ذلك، يسهم الانتظام في الرياضة الصباحية (3) ---- ضبط الوزن وتعزيز كفاءة الجهاز المناعي. لذلك ينصح الأطباء بتخصيص ثلاثين دقيقة يومياً للحركة البدنية (4) ---- الحفاظ على صحة الجسم والوقاية من الأمراض (5) ----.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "المفيدة"
+        },
+        {
+          "id": "b",
+          "text": "النافعة"
+        },
+        {
+          "id": "c",
+          "text": "الخفيفة"
+        },
+        {
+          "id": "d",
+          "text": "اليسيرة"
+        },
+        {
+          "id": "e",
+          "text": "المزمنة"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Kronik hastalıklardan korunma anlamını tamamlamak için 'الأمراض' kelimesinin sıfatı olarak 'المزمنة' (kronik/müzmin) doğru seçenektir."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "تُعتبر صناعة الورق من الصناعات الحيوية التي رافقت تطور الحضارة الإنسانية لقرون طويلة. وقد اعتمدت هذه الصناعة تقليدياً على قطع الأشجار لاستخلاص ألياف السليلوز، (6) ---- أثار مخاوف بيئية متزايدة بشأن إزالة الغابات. ولمواجهة هذا التحدي، اتجهت المصانع الحديثة إلى (7) ---- الورق المستعمل وتحويله إلى منتجات ورقية جديدة. وتتميز هذه العملية بأنها توفر كميات كبيرة من المياه والطاقة، وتقلل من (8) ---- الغازات الدفيئة. علاوة على ذلك، تسهم التوعية المجتمعية في تشجيع الأفراد والمؤسسات على (9) ---- النفايات الورقية ووضعها في حاويات مخصصة، مما يدعم (10) ---- البيئية ويحمي الغابات الطبيعية.",
+      "question_text": "Blank (6)",
+      "options": [
+        {
+          "id": "a",
+          "text": "اللذين"
+        },
+        {
+          "id": "b",
+          "text": "التي"
+        },
+        {
+          "id": "c",
+          "text": "الذين"
+        },
+        {
+          "id": "d",
+          "text": "مما"
+        },
+        {
+          "id": "e",
+          "text": "اللواتي"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Selüloz lifi elde etmek için ağaç kesilmesine dayanılması yargısının sonucuna bağlanarak 'ki bu durum da artan çevresel endişelere yol açtı' anlamı kuran 'مما' bağlacı doğrudur."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "تُعتبر صناعة الورق من الصناعات الحيوية التي رافقت تطور الحضارة الإنسانية لقرون طويلة. وقد اعتمدت هذه الصناعة تقليدياً على قطع الأشجار لاستخلاص ألياف السليلوز، (6) ---- أثار مخاوف بيئية متزايدة بشأن إزالة الغابات. ولمواجهة هذا التحدي، اتجهت المصانع الحديثة إلى (7) ---- الورق المستعمل وتحويله إلى منتجات ورقية جديدة. وتتميز هذه العملية بأنها توفر كميات كبيرة من المياه والطاقة، وتقلل من (8) ---- الغازات الدفيئة. علاوة على ذلك، تسهم التوعية المجتمعية في تشجيع الأفراد والمؤسسات على (9) ---- النفايات الورقية ووضعها في حاويات مخصصة، مما يدعم (10) ---- البيئية ويحمي الغابات الطبيعية.",
+      "question_text": "Blank (7)",
+      "options": [
+        {
+          "id": "a",
+          "text": "إتلاف"
+        },
+        {
+          "id": "b",
+          "text": "إعادة تدوير"
+        },
+        {
+          "id": "c",
+          "text": "تخزين"
+        },
+        {
+          "id": "d",
+          "text": "تجاهل"
+        },
+        {
+          "id": "e",
+          "text": "حرق"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Modern fabrikaların kullanılmış kağıdı geri dönüştürerek yeni kağıt ürünlerine çevirmeye yöneldiği belirtilmektedir; 'إعادة تدوير' (geri dönüştürme) doğru cevaptır."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "تُعتبر صناعة الورق من الصناعات الحيوية التي رافقت تطور الحضارة الإنسانية لقرون طويلة. وقد اعتمدت هذه الصناعة تقليدياً على قطع الأشجار لاستخلاص ألياف السليلوز، (6) ---- أثار مخاوف بيئية متزايدة بشأن إزالة الغابات. ولمواجهة هذا التحدي، اتجهت المصانع الحديثة إلى (7) ---- الورق المستعمل وتحويله إلى منتجات ورقية جديدة. وتتميز هذه العملية بأنها توفر كميات كبيرة من المياه والطاقة، وتقلل من (8) ---- الغازات الدفيئة. علاوة على ذلك، تسهم التوعية المجتمعية في تشجيع الأفراد والمؤسسات على (9) ---- النفايات الورقية ووضعها في حاويات مخصصة، مما يدعم (10) ---- البيئية ويحمي الغابات الطبيعية.",
+      "question_text": "Blank (8)",
+      "options": [
+        {
+          "id": "a",
+          "text": "تخزين"
+        },
+        {
+          "id": "b",
+          "text": "انبعاثات"
+        },
+        {
+          "id": "c",
+          "text": "امتصاص"
+        },
+        {
+          "id": "d",
+          "text": "تنقية"
+        },
+        {
+          "id": "e",
+          "text": "فوائد"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Sera gazı emisyonlarını azalttığı anlamını tamamlamak için 'الغازات الدفيئة' ile tamlama kuran 'انبعاثات' (emisyonlar/salınımlar) doğru seçenektir."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "تُعتبر صناعة الورق من الصناعات الحيوية التي رافقت تطور الحضارة الإنسانية لقرون طويلة. وقد اعتمدت هذه الصناعة تقليدياً على قطع الأشجار لاستخلاص ألياف السليلوز، (6) ---- أثار مخاوف بيئية متزايدة بشأن إزالة الغابات. ولمواجهة هذا التحدي، اتجهت المصانع الحديثة إلى (7) ---- الورق المستعمل وتحويله إلى منتجات ورقية جديدة. وتتميز هذه العملية بأنها توفر كميات كبيرة من المياه والطاقة، وتقلل من (8) ---- الغازات الدفيئة. علاوة على ذلك، تسهم التوعية المجتمعية في تشجيع الأفراد والمؤسسات على (9) ---- النفايات الورقية ووضعها في حاويات مخصصة، مما يدعم (10) ---- البيئية ويحمي الغابات الطبيعية.",
+      "question_text": "Blank (9)",
+      "options": [
+        {
+          "id": "a",
+          "text": "تراكم"
+        },
+        {
+          "id": "b",
+          "text": "إخفاء"
+        },
+        {
+          "id": "c",
+          "text": "فرز"
+        },
+        {
+          "id": "d",
+          "text": "تبعثر"
+        },
+        {
+          "id": "e",
+          "text": "هدر"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Bireyleri ve kurumları kağıt atıkları ayrıştırmaya ve özel kutulara koymaya teşvik ettiği ifade edilmektedir; 'فرز' (ayrıştırma) doğru seçenektir."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "تُعتبر صناعة الورق من الصناعات الحيوية التي رافقت تطور الحضارة الإنسانية لقرون طويلة. وقد اعتمدت هذه الصناعة تقليدياً على قطع الأشجار لاستخلاص ألياف السليلوز، (6) ---- أثار مخاوف بيئية متزايدة بشأن إزالة الغابات. ولمواجهة هذا التحدي، اتجهت المصانع الحديثة إلى (7) ---- الورق المستعمل وتحويله إلى منتجات ورقية جديدة. وتتميز هذه العملية بأنها توفر كميات كبيرة من المياه والطاقة، وتقلل من (8) ---- الغازات الدفيئة. علاوة على ذلك، تسهم التوعية المجتمعية في تشجيع الأفراد والمؤسسات على (9) ---- النفايات الورقية ووضعها في حاويات مخصصة، مما يدعم (10) ---- البيئية ويحمي الغابات الطبيعية.",
+      "question_text": "Blank (10)",
+      "options": [
+        {
+          "id": "a",
+          "text": "الخسائر"
+        },
+        {
+          "id": "b",
+          "text": "الأزمات"
+        },
+        {
+          "id": "c",
+          "text": "العقبات"
+        },
+        {
+          "id": "d",
+          "text": "المخاطر"
+        },
+        {
+          "id": "e",
+          "text": "الاستدامة"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Çevresel sürdürülebilirliği desteklediği ve doğal ormanları koruduğu anlamını tamamlamak için 'الاستدامة' (sürdürülebilirlik) doğru cevaptır."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "على الرغم من التحديات اللغوية والثقافية التي قد يواجهها الطالب عند الدراسة في الخارج، ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "إلا أن هذه التجربة تصقل شخصيته وتوسع آفاقه المعرفية والمهنية"
+        },
+        {
+          "id": "b",
+          "text": "فإن هذه التجربة تفشل غالباً في إضافة أي قيمة أكاديمية"
+        },
+        {
+          "id": "c",
+          "text": "لذلك يفضل معظم الطلاب عدم السفر لاكتساب خبرات دولية"
+        },
+        {
+          "id": "d",
+          "text": "حيث إن الجامعات العالمية لا تقدم أي برامج لدعم الطلاب الدوليين"
+        },
+        {
+          "id": "e",
+          "text": "مما يؤدي إلى تراجع مهاراته في التواصل مع الثقافات الأخرى"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'على الرغم من' zıtlık bağlacı yurt dışında eğitim alırken karşılaşılan dil ve kültür zorluklarına rağmen bu deneyimin öğrencinin kişiliğini geliştirdiğini ve ufkunu genişlettiğini vurgular; 'إلا أن هذه التجربة تصقل شخصيته وتوسع آفاقه المعرفية والمهنية' doğrudur."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----، فإن الإدارة الناجحة تستطيع تحويل الأزمات إلى فرص للنمو والتطوير.",
+      "options": [
+        {
+          "id": "a",
+          "text": "بما أن التخطيط الاستراتيجي لا يجدي نفعاً في أوقات الركود"
+        },
+        {
+          "id": "b",
+          "text": "نظراً لأن المؤسسات تفتقر عادة إلى الكفاءات القيادية"
+        },
+        {
+          "id": "c",
+          "text": "لأن الأرباح المالية تتحقق تلقائياً دون الحاجة إلى الابتكار"
+        },
+        {
+          "id": "d",
+          "text": "حيث إن الأزمات تمنع الشركات من تطوير منتجاتها"
+        },
+        {
+          "id": "e",
+          "text": "مهما كانت التقلبات الاقتصادية في الأسواق العالمية حادة"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Başarılı yönetimin krizleri büyüme ve gelişme fırsatlarına dönüştürebildiği belirtilmektedir; bunun şartı olarak küresel piyasalardaki ekonomik dalgalanmalar ne kadar sert olursa olsun ifadesini veren 'مهما كانت التقلبات الاقتصادية في الأسواق العالمية حادة' doğru seçenektir."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "تسعى المكتبات الوطنية إلى رقمنة المخطوطات والوثائق التاريخية النادرة ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "من أجل حصر الاطلاع عليها في فئة محدودة من الزوار"
+        },
+        {
+          "id": "b",
+          "text": "بسبب عدم رغبتها في إتاحة المعلومات للباحثين والطلاب"
+        },
+        {
+          "id": "c",
+          "text": "لحمايتها من الضياع وتسهيل وصول الباحثين إليها عبر الإنترنت"
+        },
+        {
+          "id": "d",
+          "text": "رغبة في تقليل الاهتمام بالتراث التاريخي والحضاري"
+        },
+        {
+          "id": "e",
+          "text": "لإتلاف النسخ الورقية الأصلية والتخلص منها نهائياً"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Ulusal kütüphanelerin nadir el yazmalarını ve tarihi belgeleri dijitalleştirmesinin amacı onları kaybolmaktan korumak ve araştırmacıların internet üzerinden erişimini kolaylaştırmaktır; 'لحمايتها من الضياع وتسهيل وصول الباحثين إليها عبر الإنترنت' doğru cevaptır."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "كلما زاد وعي المستهلكين بأهمية المنتجات الصديقة للبيئة، ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "اضطرت المصانع إلى تبني أساليب إنتاج أكثر استدامة"
+        },
+        {
+          "id": "b",
+          "text": "انخفض الطلب على السلع القابلة لإعادة التدوير"
+        },
+        {
+          "id": "c",
+          "text": "زادت كمية النفايات البلاستيكية غير القابلة للتحلل"
+        },
+        {
+          "id": "d",
+          "text": "تراجعت الشركات عن الالتزام بالمعايير البيئية في التصنيع"
+        },
+        {
+          "id": "e",
+          "text": "ارتفعت معدلات التلوث الصناعي في المدن الكبرى"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'كلما' yapısında tüketicilerin çevre dostu ürünlerin önemi konusundaki bilinci arttıkça fabrikaların daha sürdürülebilir üretim yöntemleri benimsemek zorunda kalması doğru orantılıdır; 'اضطرت المصانع إلى تبني أساليب إنتاج أكثر استدامة' doğru seçenektir."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----، فقد تمكن الأطباء من السيطرة على المرض ومنع انتشاره بين السكان.",
+      "options": [
+        {
+          "id": "a",
+          "text": "رغم تجاهل المواطنين للإرشادات الطبية والصحية"
+        },
+        {
+          "id": "b",
+          "text": "نظراً لنقص الكوادر الطبية المتخصصة في المناطق الريفية"
+        },
+        {
+          "id": "c",
+          "text": "بسبب غياب التنسيق بين المراكز الصحية والجهات المعنية"
+        },
+        {
+          "id": "d",
+          "text": "بفضل سرعة التشخيص وتطبيق الإجراءات الوقائية المبكرة"
+        },
+        {
+          "id": "e",
+          "text": "نتيجة لتأخر وصول اللقاحات والأدوية اللازمة للمستشفيات"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Doktorların hastalığı kontrol altına alıp halk arasında yayılmasını önleyebilmelerinin nedeni hızlı teşhis ve erken koruyucu önlemlerin uygulanmasıdır; 'بفضل سرعة التشخيص وتطبيق الإجراءات الوقائية المبكرة' cümleyi mantıklı biçimde tamamlar."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "لم تقتصر فوائد القطار فائق السرعة على اختصار زمن السفر بين المدن فحسب، ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "لأن المسافرين يفضلون وسائل النقل البطيئة على القطارات"
+        },
+        {
+          "id": "b",
+          "text": "بل أسهم أيضاً في تنشيط الحركة التجارية وتقليل انبعاثات الكربون"
+        },
+        {
+          "id": "c",
+          "text": "إذ أدى إلى زيادة الازدحام المروري على الطرق السريعة"
+        },
+        {
+          "id": "d",
+          "text": "مما تسبب في عزلة المدن البعيدة وضعف التواصل الاقتصادي"
+        },
+        {
+          "id": "e",
+          "text": "حيث يستهلك طاقة تفوق ما تستهلكه الطائرات والسيارات"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'لم تقتصر ... فحسب، بل ...' kalıbı yüksek hızlı trenin faydalarının sadece şehirler arası seyahat süresini kısaltmakla kalmayıp ticari hareketliliği canlandırmaya ve karbon emisyonlarını azaltmaya da katkı sağladığını bildirir; 'بل أسهم أيضاً في تنشيط الحركة التجارية وتقليل انبعاثات الكربون' doğrudur."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "ينبغي للمؤسسات التعليمية دمج مهارات التفكير النقدي وحل المشكلات في المناهج الدراسية ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "رغم أن هذه المهارات تعيق فهم المواد العلمية الأساسية"
+        },
+        {
+          "id": "b",
+          "text": "بسبب عدم حاجة سوق العمل الحديث إلى المهارات الذهنية"
+        },
+        {
+          "id": "c",
+          "text": "كي يعتمد الطلاب على الحفظ الآلي دون فهم عميق"
+        },
+        {
+          "id": "d",
+          "text": "لإضعاف قدرة الطلاب على تحليل المعلومات وتقييمها"
+        },
+        {
+          "id": "e",
+          "text": "لإعداد جيل قادر على الإبداع والتكيف مع متغيرات المستقبل"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Eğitim kurumlarının eleştirel düşünme ve problem çözme becerilerini müfredata dahil etmesinin amacı yaratıcılığa ve geleceğin değişimlerine uyum sağlamaya muktedir bir nesil yetiştirmektir; 'لإعداد جيل قادر على الإبداع والتكيف مع متغيرات المستقبل' doğru seçenektir."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "يؤدي الإفراط في استخدام المضادات الحيوية إلى ظهور سلالات بكتيرية مقاومة للأدوية، ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "لذلك ينصح الأطباء بتناولها عند الشعور بأي تعب بسيط"
+        },
+        {
+          "id": "b",
+          "text": "مما يسهل علاج الالتهابات البكتيرية في فترة زمنية قصيرة"
+        },
+        {
+          "id": "c",
+          "text": "بينما تزداد فعالية المضادات الحيوية كلما زاد استهلاكها"
+        },
+        {
+          "id": "d",
+          "text": "الأمر الذي يجعل علاج بعض الأمراض المعدية أكثر صعوبة وخطورة"
+        },
+        {
+          "id": "e",
+          "text": "حيث إن البكتيريا تفقد قدرتها على التكيف مع الأدوية الحديثة"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Antibiyotiklerin aşırı kullanımının ilaca dirençli bakteri suşlarının ortaya çıkmasına yol açmasının sonucu bazı bulaşıcı hastalıkların tedavisini daha zor ve tehlikeli hale getirmesidir; 'الأمر الذي يجعل علاج بعض الأمراض المعدية أكثر صعوبة وخطورة' doğrudur."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----، إلا أن الحفاظ على التوازن بين الحياة المهنية والحياة الشخصية يظل ضرورياً للسعادة.",
+      "options": [
+        {
+          "id": "a",
+          "text": "لأن العمل المتواصل دون راحة يعزز الروابط الأسرية"
+        },
+        {
+          "id": "b",
+          "text": "نظراً لقلة ساعات العمل في الوظائف الإدارية الحديثة"
+        },
+        {
+          "id": "c",
+          "text": "حيث إن التفرغ التام للعمل لا يؤثر في الصحة النفسية"
+        },
+        {
+          "id": "d",
+          "text": "بسبب عدم أهمية الطموح المهني في حياة الإنسان المعاصر"
+        },
+        {
+          "id": "e",
+          "text": "على الرغم من أهمية النجاح الوظيفي وتحقيق الطموحات المهنية"
+        }
+      ],
+      "correct": "e",
+      "explanation": "İkinci kısımda 'إلا أن' bağlacıyla iş hayatı ile özel hayat arasındaki dengeyi korumanın mutluluk için gerekli olduğu söylendiğinden, ilk kısımda kariyer başarısının ve mesleki hedeflere ulaşmanın önemine değinen 'على الرغم من أهمية النجاح الوظيفي وتحقيق الطموحات المهنية' doğru seçenektir."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "تُعدّ الزراعة العضوية خياراً مفضلاً لدى شريحة متزايدة من المستهلكين ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "بسبب انخفاض قيمتها الغذائية مقارنة بالمحاصيل التقليدية"
+        },
+        {
+          "id": "b",
+          "text": "كي تزيد من استخدام الهرمونات الصناعية في إنتاج الغذاء"
+        },
+        {
+          "id": "c",
+          "text": "رغم أنها تسبب تلوث التربة والمياه الجوفية بالمبيدات"
+        },
+        {
+          "id": "d",
+          "text": "حيث إن أسعارها أقل بكثير من المنتجات الزراعية العادية"
+        },
+        {
+          "id": "e",
+          "text": "لأنها تعتمد على الأسمدة الطبيعية وتخلو من المواد الكيميائية الضارة"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Organik tarımın giderek artan bir tüketici kesimi tarafından tercih edilmesinin nedeni doğal gübrelere dayanması ve zararlı kimyasallardan arınmış olmasıdır; 'لأنها تعتمد على الأسمدة الطبيعية وتخلو من المواد الكيميائية الضارة' doğrudur."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "تشير التقارير الاقتصادية إلى أن دعم المشاريع الصغيرة والمتوسطة يسهم بفعالية في خفض معدلات البطالة وتنشيط السوق المحلية.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yerel piyasayı canlandırmak isteyen ekonomik raporlar, küçük işletmeler yerine büyük sanayi kuruluşlarının desteklenmesini önermektedir."
+        },
+        {
+          "id": "b",
+          "text": "Ekonomik raporlar, küçük ve orta ölçekli işletmeleri desteklemenin işsizlik oranlarını düşürmeye ve yerel piyasayı canlandırmaya etkili biçimde katkı sağladığını göstermektedir."
+        },
+        {
+          "id": "c",
+          "text": "Küçük ve orta ölçekli projelerin desteklenmesi, ekonomik raporlara göre yalnızca yerel piyasayı canlandırmakta ancak işsizliği etkilememektedir."
+        },
+        {
+          "id": "d",
+          "text": "Ekonomik raporlara göre işsizlik oranlarını düşürmenin tek yolu, yerel piyasadaki küçük işletmeleri birleştirmektir."
+        },
+        {
+          "id": "e",
+          "text": "Ekonomik raporlar, küçük ve orta ölçekli işletmeleri desteklemenin işsizlik oranlarını artırdığını ve yerel piyasayı yavaşlattığını göstermektedir."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Arapça cümledeki 'تشير التقارير الاقتصادية إلى أن دعم المشاريع الصغيرة والمتوسطة يسهم بفعالية في خفض معدلات البطالة وتنشيط السوق المحلية' ifadesinin en doğru karşılığı 'Ekonomik raporlar, küçük ve orta ölçekli işletmeleri desteklemenin işsizlik oranlarını düşürmeye ve yerel piyasayı canlandırmaya etkili biçimde katkı sağladığını göstermektedir.' seçeneğidir."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "يُعتبر التواضع العلمي والاعتراف بحدود المعرفة البشرية من أبرز السمات التي تميز العلماء الحقيقيين.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bilimsel alçakgönüllülük göstermek, bilim insanlarının yeni araştırmalar yapma konusundaki cesaretlerini sınırlandırmaktadır."
+        },
+        {
+          "id": "b",
+          "text": "İnsan bilgisinin sınırlarını kabul etmek önemli olsa da gerçek bilim insanlarını öne çıkaran temel özellik bilimsel rekabettir."
+        },
+        {
+          "id": "c",
+          "text": "Gerçek bilim insanlarının en belirgin özelliği, bilimsel alçakgönüllülükten uzak durarak kendi görüşlerini mutlak doğru saymalarıdır."
+        },
+        {
+          "id": "d",
+          "text": "Bilimsel alçakgönüllülük ve insan bilgisinin sınırlarını kabul etmek, gerçek bilim insanlarını ayırt eden en belirgin özelliklerdendir."
+        },
+        {
+          "id": "e",
+          "text": "Gerçek bilim insanları, insan bilgisinin sınırlarını kabul etmekten ziyade her konuda kesin bilgiye sahip olduklarını savunurlar."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'يُعتبر التواضع العلمي والاعتراف بحدود المعرفة البشرية من أبرز السمات التي تميز العلماء الحقيقيين' cümlesinin tam ve doğru çevirisi 'Bilimsel alçakgönüllülük ve insan bilgisinin sınırlarını kabul etmek, gerçek bilim insanlarını ayırt eden en belirgin özelliklerdendir.' seçeneğidir."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "أثبتت التجارب التاريخية أن الحضارات المزدهرة هي التي تجمع بين الانفتاح على الثقافات الأخرى والحفاظ على هويتها الأصيلة.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tarihsel deneyimler, gelişmiş medeniyetlerin kendi özgün kimliklerini korumak için diğer kültürlere tamamen kapandıklarını göstermektedir."
+        },
+        {
+          "id": "b",
+          "text": "Diğer kültürlere açık olmak isteyen medeniyetler, tarihsel deneyimlere göre kendi özgün kimliklerinden vazgeçmek zorundadır."
+        },
+        {
+          "id": "c",
+          "text": "Tarihsel deneyimler, medeniyetlerin gelişiminin özgün kimlikten çok dış kültürlerin taklit edilmesine bağlı olduğunu ortaya koymuştur."
+        },
+        {
+          "id": "d",
+          "text": "Özgün kimliğini koruyan medeniyetlerin tarihsel deneyimlerde diğer kültürlerle etkileşime girmeye ihtiyaç duymadıkları kanıtlanmıştır."
+        },
+        {
+          "id": "e",
+          "text": "Tarihsel deneyimler, gelişen medeniyetlerin diğer kültürlere açık olma ile kendi özgün kimliklerini korumayı birleştiren medeniyetler olduğunu kanıtlamıştır."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'أثبتت التجارب التاريخية أن الحضارات المزدهرة هي التي تجمع بين الانفتاح على الثقافات الأخرى والحفاظ على هويتها الأصيلة' ifadesini eksiksiz karşılayan çeviri 'Tarihsel deneyimler, gelişen medeniyetlerin diğer kültürlere açık olma ile kendi özgün kimliklerini korumayı birleştiren medeniyetler olduğunu kanıtlamıştır.' cümlesidir."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "İklim değişikliğiyle mücadelede başarıya ulaşmak için yenilenebilir enerji kaynaklarına yapılan yatırımların hızla artırılması gerekmektedir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "إن زيادة الاستثمارات في الوقود الأحفوري تساعد على تحقيق النجاح في مواجهة تغير المناخ."
+        },
+        {
+          "id": "b",
+          "text": "لتحقيق النجاح في مكافحة تغير المناخ، ينبغي تقليل الاستثمارات الموجهة نحو مصادر الطاقة المتجددة."
+        },
+        {
+          "id": "c",
+          "text": "لا يتطلب النجاح في مكافحة تغير المناخ أي زيادة في الاستثمارات الخاصة بالطاقة المتجددة."
+        },
+        {
+          "id": "d",
+          "text": "لتحقيق النجاح في مكافحة تغير المناخ، يجب زيادة الاستثمارات في مصادر الطاقة المتجددة بسرعة."
+        },
+        {
+          "id": "e",
+          "text": "تؤدي الاستثمارات السريعة في الطاقة المتجددة إلى إبطاء الجهود المبذولة لمواجهة تغير المناخ."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'İklim değişikliğiyle mücadelede başarıya ulaşmak için' (لتحقيق النجاح في مكافحة تغير المناخ), 'yenilenebilir enerji kaynaklarına yapılan yatırımların' (الاستثمارات في مصادر الطاقة المتجددة) ve 'hızla artırılması gerekmektedir' (يجب زيادة ... بسرعة) ifadelerinin tam karşılığı 'لتحقيق النجاح في مكافحة تغير المناخ، يجب زيادة الاستثمارات في مصادر الطاقة المتجددة بسرعة.' seçeneğidir."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Kitap okumak, insanın yalnızca kelime dağarcığını zenginleştirmekle kalmaz, aynı zamanda empati kurma yeteneğini de güçlendirir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "يقتصر دور قراءة الكتب على زيادة الثروة اللغوية للإنسان دون أن تؤثر في قدرته على التعاطف مع الآخرين."
+        },
+        {
+          "id": "b",
+          "text": "إن تنمية القدرة على التعاطف تتطلب التواصل المباشر مع الناس أكثر من الحاجة إلى قراءة الكتب."
+        },
+        {
+          "id": "c",
+          "text": "لا تقتصر قراءة الكتب على إثراء الحصيلة اللغوية للإنسان فحسب، بل تعزز أيضاً قدرته على التعاطف."
+        },
+        {
+          "id": "d",
+          "text": "تساعد قراءة الكتب على تقوية القدرة على التعاطف، لكنها لا تضيف شيئاً إلى الحصيلة اللغوية للقارئ."
+        },
+        {
+          "id": "e",
+          "text": "تؤدي كثرة القراءة إلى إضعاف تفاعل الإنسان العاطفي مع محيطه مقابل زيادة مفرداته اللغوية."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Türkçe cümledeki 'yalnızca ... zenginleştirmekle kalmaz, aynı zamanda ... yeteneğini de güçlendirir' kalıbını Arapçada 'لا تقتصر ... على إثراء ... فحسب، بل تعزز أيضاً ...' yapısıyla tam karşılayan cümle 'لا تقتصر قراءة الكتب على إثراء الحصيلة اللغوية للإنسان فحسب، بل تعزز أيضاً قدرته على التعاطف.' seçeneğidir."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Bilimsel gelişmelerin toplumun refahına hizmet edebilmesi için araştırma sonuçlarının anlaşılır bir dille kamuoyuyla paylaşılması önemlidir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ينبغي حصر نتائج الأبحاث العلمية في الدوائر الأكاديمية الضيقة وعدم مشاركتها مع الرأي العام."
+        },
+        {
+          "id": "b",
+          "text": "لا تؤثر طريقة عرض نتائج الأبحاث العلمية في مدى استفادة المجتمع من التطورات التقنية."
+        },
+        {
+          "id": "c",
+          "text": "لكي تحقق الأبحاث العلمية أهدافها، يجب إخفاء نتائجها عن الجمهور حتى يتم تطبيقها بالكامل."
+        },
+        {
+          "id": "d",
+          "text": "إن استخدام لغة معقدة عند نشر نتائج الأبحاث يزيد من ثقة المجتمع بالتطورات العلمية الحديثة."
+        },
+        {
+          "id": "e",
+          "text": "لكي تخدم التطورات العلمية رفاهية المجتمع، من المهم مشاركة نتائج الأبحاث مع الرأي العام بلغة مفهومة."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Bilimsel gelişmelerin toplumun refahına hizmet edebilmesi için' (لكي تخدم التطورات العلمية رفاهية المجتمع), 'araştırma sonuçlarının' (نتائج الأبحاث), 'anlaşılır bir dille kamuoyuyla paylaşılması önemlidir' (من المهم مشاركة ... مع الرأي العام بلغة مفهومة) ifadelerinin tam karşılığı 'لكي تخدم التطورات العلمية رفاهية المجتمع، من المهم مشاركة نتائج الأبحاث مع الرأي العام بلغة مفهومة.' seçeneğidir."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "يُعدّ الفينيقيون من أشهر الشعوب البحرية والتجارية في العالم القديم، حيث استوطنوا الساحل الشرقي للبحر الأبيض المتوسط في الألفية الأولى قبل الميلاد. وقد برع الفينيقيون في بناء السفن التجارية المتينة من خشب الأرز اللبناني، وأسسوا شبكة واسعة من المستوطنات والموانئ التجارية على طول سواحل المتوسط، كان أبرزها مدينة قرطاج في شمال إفريقيا. وإلى جانب نشاطهم التجاري في بيع الأرجوان والزجاج والأخشاب، قدّم الفينيقيون للبشرية أعظم إسهام ثقافي يتمثل في تطوير الأبجدية الصوتية المكونة من اثنين وعشرين حرفاً، والتي استُمدت منها لاحقاً الأبجديات اليونانية واللاتينية والعربية.",
+      "question_text": "يتضح من النص أن الفينيقيين بنوا سفنهم التجارية المتينة من ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "سيقان نبات البردي المضغوطة"
+        },
+        {
+          "id": "b",
+          "text": "ألواح النحاس والبرونز المصهور"
+        },
+        {
+          "id": "c",
+          "text": "حجارة الجرانيت المنحوتة"
+        },
+        {
+          "id": "d",
+          "text": "خشب الأرز اللبناني"
+        },
+        {
+          "id": "e",
+          "text": "أشجار النخيل الصحراوية"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki 'وقد برع الفينيقيون في بناء السفن التجارية المتينة من خشب الأرز اللبناني' cümlesi Fenikelilerin dayanıklı ticaret gemilerini Lübnan sedir ağacından inşa ettiklerini belirtmektedir."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "يُعدّ الفينيقيون من أشهر الشعوب البحرية والتجارية في العالم القديم، حيث استوطنوا الساحل الشرقي للبحر الأبيض المتوسط في الألفية الأولى قبل الميلاد. وقد برع الفينيقيون في بناء السفن التجارية المتينة من خشب الأرز اللبناني، وأسسوا شبكة واسعة من المستوطنات والموانئ التجارية على طول سواحل المتوسط، كان أبرزها مدينة قرطاج في شمال إفريقيا. وإلى جانب نشاطهم التجاري في بيع الأرجوان والزجاج والأخشاب، قدّم الفينيقيون للبشرية أعظم إسهام ثقافي يتمثل في تطوير الأبجدية الصوتية المكونة من اثنين وعشرين حرفاً، والتي استُمدت منها لاحقاً الأبجديات اليونانية واللاتينية والعربية.",
+      "question_text": "أبرز المستوطنات التجارية التي أسسها الفينيقيون في شمال إفريقيا هي مدينة ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "فاس"
+        },
+        {
+          "id": "b",
+          "text": "الإسكندرية"
+        },
+        {
+          "id": "c",
+          "text": "طنجة"
+        },
+        {
+          "id": "d",
+          "text": "القيروان"
+        },
+        {
+          "id": "e",
+          "text": "قرطاج"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki 'وأسسوا شبكة واسعة من المستوطنات والموانئ التجارية على طول سواحل المتوسط، كان أبرزها مدينة قرطاج في شمال إفريقيا' ifadesi Kuzey Afrika'da kurdukları en belirgin ticaret yerleşiminin Kartaca olduğunu bildirmektedir."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "يُعدّ الفينيقيون من أشهر الشعوب البحرية والتجارية في العالم القديم، حيث استوطنوا الساحل الشرقي للبحر الأبيض المتوسط في الألفية الأولى قبل الميلاد. وقد برع الفينيقيون في بناء السفن التجارية المتينة من خشب الأرز اللبناني، وأسسوا شبكة واسعة من المستوطنات والموانئ التجارية على طول سواحل المتوسط، كان أبرزها مدينة قرطاج في شمال إفريقيا. وإلى جانب نشاطهم التجاري في بيع الأرجوان والزجاج والأخشاب، قدّم الفينيقيون للبشرية أعظم إسهام ثقافي يتمثل في تطوير الأبجدية الصوتية المكونة من اثنين وعشرين حرفاً، والتي استُمدت منها لاحقاً الأبجديات اليونانية واللاتينية والعربية.",
+      "question_text": "أيٌّ من السلع التالية لم يُذكر ضمن المواد التي تاجر بها الفينيقيون في النص؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "السفن التجارية"
+        },
+        {
+          "id": "b",
+          "text": "الزجاج"
+        },
+        {
+          "id": "c",
+          "text": "الأرجوان"
+        },
+        {
+          "id": "d",
+          "text": "التوابل الهندية"
+        },
+        {
+          "id": "e",
+          "text": "الأخشاب"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metinde erguvan boyası (الأرجوان), cam (الزجاج) ve kereste (الأخشاب) ticaretinden söz edilirken Hint baharatlarından bahsedilmemektedir."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "يُعدّ الفينيقيون من أشهر الشعوب البحرية والتجارية في العالم القديم، حيث استوطنوا الساحل الشرقي للبحر الأبيض المتوسط في الألفية الأولى قبل الميلاد. وقد برع الفينيقيون في بناء السفن التجارية المتينة من خشب الأرز اللبناني، وأسسوا شبكة واسعة من المستوطنات والموانئ التجارية على طول سواحل المتوسط، كان أبرزها مدينة قرطاج في شمال إفريقيا. وإلى جانب نشاطهم التجاري في بيع الأرجوان والزجاج والأخشاب، قدّم الفينيقيون للبشرية أعظم إسهام ثقافي يتمثل في تطوير الأبجدية الصوتية المكونة من اثنين وعشرين حرفاً، والتي استُمدت منها لاحقاً الأبجديات اليونانية واللاتينية والعربية.",
+      "question_text": "يتمثل أعظم إسهام ثقافي قدمه الفينيقيون للبشرية في ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "تطوير الأبجدية الصوتية المكونة من 22 حرفاً"
+        },
+        {
+          "id": "b",
+          "text": "وضع قوانين التجارة البحرية الدولية"
+        },
+        {
+          "id": "c",
+          "text": "اختراع البوصلة البحرية المغناطيسية"
+        },
+        {
+          "id": "d",
+          "text": "بناء المنارات الضخمة على الجزر"
+        },
+        {
+          "id": "e",
+          "text": "رسم أول خريطة فلكية للنجوم"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metindeki 'قدّم الفينيقيون للبشرية أعظم إسهام ثقافي يتمثل في تطوير الأبجدية الصوتية المكونة من اثنين وعشرين حرفاً' ifadesi insanlığa en büyük kültürel katkılarının 22 harfli sesçil alfabeyi geliştirmek olduğunu açıkça belirtmektedir."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r1",
+      "passage": "يُعدّ الفينيقيون من أشهر الشعوب البحرية والتجارية في العالم القديم، حيث استوطنوا الساحل الشرقي للبحر الأبيض المتوسط في الألفية الأولى قبل الميلاد. وقد برع الفينيقيون في بناء السفن التجارية المتينة من خشب الأرز اللبناني، وأسسوا شبكة واسعة من المستوطنات والموانئ التجارية على طول سواحل المتوسط، كان أبرزها مدينة قرطاج في شمال إفريقيا. وإلى جانب نشاطهم التجاري في بيع الأرجوان والزجاج والأخشاب، قدّم الفينيقيون للبشرية أعظم إسهام ثقافي يتمثل في تطوير الأبجدية الصوتية المكونة من اثنين وعشرين حرفاً، والتي استُمدت منها لاحقاً الأبجديات اليونانية واللاتينية والعربية.",
+      "question_text": "نستنتج من النص أن الأبجديات اليونانية واللاتينية والعربية ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "تتكون جميعها من اثنين وعشرين حرفاً فقط"
+        },
+        {
+          "id": "b",
+          "text": "استُمدت لاحقاً من الأبجدية الصوتية الفينيقية"
+        },
+        {
+          "id": "c",
+          "text": "اقتصرت على الرموز التصويرية المعقدة"
+        },
+        {
+          "id": "d",
+          "text": "لم تتأثر بالنشاط التجاري في البحر المتوسط"
+        },
+        {
+          "id": "e",
+          "text": "ظهرت قبل اختراع الأبجدية الفينيقية بقرون"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metnin sonundaki 'والتي استُمدت منها لاحقاً الأبجديات اليونانية واللاتينية والعربية' ifadesi Yunan, Latin ve Arap alfabelerinin daha sonra Fenike alfabesinden türetildiğini göstermektedir."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "تُعتبر بطاريات الليثيوم-أيون العمود الفقري لتقنيات التخزين الحديثة للطاقة، حيث تُستخدم على نطاق واسع في الهواتف الذكية والحواسيب المحمولة والسيارات الكهربائية. وتتميز هذه البطاريات بكثافة طاقتها العالية وقدرتها على الاحتفاظ بالشحنة لفترات طويلة مقارنة بالبطاريات التقليدية، فضلاً عن إمكانية إعادة شحنها مئات المرات دون تراجع كبير في أدائها. ومع ذلك، يواصل العلماء أبحاثهم لتطوير بطاريات الحالة الصلبة التي تعد بأمان أعلى وسرعة شحن فائقة وعمر افتراضي أطول.",
+      "question_text": "تتميز بطاريات الليثيوم-أيون مقارنة بالبطاريات التقليدية بـ ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "كثافة طاقتها العالية وقدرتها على الاحتفاظ بالشحنة طويلاً"
+        },
+        {
+          "id": "b",
+          "text": "انخفاض تكلفتها بسبب عدم احتوائها على معادن"
+        },
+        {
+          "id": "c",
+          "text": "وزنها الثقيل وحجمها الكبير جداً"
+        },
+        {
+          "id": "d",
+          "text": "اعتمادها على الفحم الحجري في توليد الكهرباء"
+        },
+        {
+          "id": "e",
+          "text": "عدم قابليتها لإعادة الشحن أكثر من عشر مرات"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metindeki 'وتتميز هذه البطاريات بكثافة طاقتها العالية وقدرتها على الاحتفاظ بالشحنة لفترات طويلة مقارنة بالبطاريات التقليدية' cümlesi lityum-iyon pillerin yüksek enerji yoğunluğu ve şarjı uzun süre koruma özelliğini vurgulamaktadır."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "تُعتبر بطاريات الليثيوم-أيون العمود الفقري لتقنيات التخزين الحديثة للطاقة، حيث تُستخدم على نطاق واسع في الهواتف الذكية والحواسيب المحمولة والسيارات الكهربائية. وتتميز هذه البطاريات بكثافة طاقتها العالية وقدرتها على الاحتفاظ بالشحنة لفترات طويلة مقارنة بالبطاريات التقليدية، فضلاً عن إمكانية إعادة شحنها مئات المرات دون تراجع كبير في أدائها. ومع ذلك، يواصل العلماء أبحاثهم لتطوير بطاريات الحالة الصلبة التي تعد بأمان أعلى وسرعة شحن فائقة وعمر افتراضي أطول.",
+      "question_text": "يسعى العلماء حالياً إلى تطوير «بطاريات الحالة الصلبة» لأنها تعد بـ ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "زيادة وزن الأجهزة المحمولة لتصبح أكثر ثباتاً"
+        },
+        {
+          "id": "b",
+          "text": "إلغاء الحاجة إلى الكهرباء في تشغيل السيارات"
+        },
+        {
+          "id": "c",
+          "text": "تقليل سعة التخزين في الهواتف الذكية"
+        },
+        {
+          "id": "d",
+          "text": "استخدام السوائل القابلة للاشتعال داخل البطارية"
+        },
+        {
+          "id": "e",
+          "text": "أمان أعلى وسرعة شحن فائقة وعمر افتراضي أطول"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metnin son cümlesindeki 'لتطوير بطاريات الحالة الصلبة التي تعد بأمان أعلى وسرعة شحن فائقة وعمر افتراضي أطول' ifadesi katı hal pillerinin daha yüksek güvenlik, süper hızlı şarj ve daha uzun ömür vadettiğini belirtmektedir."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "تُعتبر بطاريات الليثيوم-أيون العمود الفقري لتقنيات التخزين الحديثة للطاقة، حيث تُستخدم على نطاق واسع في الهواتف الذكية والحواسيب المحمولة والسيارات الكهربائية. وتتميز هذه البطاريات بكثافة طاقتها العالية وقدرتها على الاحتفاظ بالشحنة لفترات طويلة مقارنة بالبطاريات التقليدية، فضلاً عن إمكانية إعادة شحنها مئات المرات دون تراجع كبير في أدائها. ومع ذلك، يواصل العلماء أبحاثهم لتطوير بطاريات الحالة الصلبة التي تعد بأمان أعلى وسرعة شحن فائقة وعمر افتراضي أطول.",
+      "question_text": "أيٌّ من الأجهزة التالية لم يُذكر في النص ضمن استخدامات بطاريات الليثيوم-أيون؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "الغواصات النووية"
+        },
+        {
+          "id": "b",
+          "text": "الهواتف الذكية"
+        },
+        {
+          "id": "c",
+          "text": "السيارات الكهربائية"
+        },
+        {
+          "id": "d",
+          "text": "تقنيات تخزين الطاقة الحديثة"
+        },
+        {
+          "id": "e",
+          "text": "الحواسيب المحمولة"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metinde akıllı telefonlar, dizüstü bilgisayarlar ve elektrikli otomobiller geçerken nükleer denizaltılardan söz edilmemektedir."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "تُعتبر بطاريات الليثيوم-أيون العمود الفقري لتقنيات التخزين الحديثة للطاقة، حيث تُستخدم على نطاق واسع في الهواتف الذكية والحواسيب المحمولة والسيارات الكهربائية. وتتميز هذه البطاريات بكثافة طاقتها العالية وقدرتها على الاحتفاظ بالشحنة لفترات طويلة مقارنة بالبطاريات التقليدية، فضلاً عن إمكانية إعادة شحنها مئات المرات دون تراجع كبير في أدائها. ومع ذلك، يواصل العلماء أبحاثهم لتطوير بطاريات الحالة الصلبة التي تعد بأمان أعلى وسرعة شحن فائقة وعمر افتراضي أطول.",
+      "question_text": "يُفهم من النص أن إعادة شحن بطاريات الليثيوم-أيون مئات المرات ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "يتم دون حدوث تراجع كبير في مستوى أدائها"
+        },
+        {
+          "id": "b",
+          "text": "يضاعف حجمها ووزنها بشكل ملحوظ"
+        },
+        {
+          "id": "c",
+          "text": "يجعلها غير صالحة للاستخدام في السيارات"
+        },
+        {
+          "id": "d",
+          "text": "يؤدي إلى تلفها الفوري بعد الشهر الأول"
+        },
+        {
+          "id": "e",
+          "text": "يتطلب استبدال مكوناتها الداخلية كل أسبوع"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metindeki 'فضلاً عن إمكانية إعادة شحنها مئات المرات دون تراجع كبير في أدائها' ifadesi yüzlerce kez yeniden şarj edilebildiğini ve performansında büyük bir düşüş yaşanmadığını belirtmektedir."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "تُعتبر بطاريات الليثيوم-أيون العمود الفقري لتقنيات التخزين الحديثة للطاقة، حيث تُستخدم على نطاق واسع في الهواتف الذكية والحواسيب المحمولة والسيارات الكهربائية. وتتميز هذه البطاريات بكثافة طاقتها العالية وقدرتها على الاحتفاظ بالشحنة لفترات طويلة مقارنة بالبطاريات التقليدية، فضلاً عن إمكانية إعادة شحنها مئات المرات دون تراجع كبير في أدائها. ومع ذلك، يواصل العلماء أبحاثهم لتطوير بطاريات الحالة الصلبة التي تعد بأمان أعلى وسرعة شحن فائقة وعمر افتراضي أطول.",
+      "question_text": "المعنى الأقرب لعبارة «العمود الفقري» في سياق النص هو ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "الأساس والركيزة الرئيسية"
+        },
+        {
+          "id": "b",
+          "text": "الجزء الثانوي البسيط"
+        },
+        {
+          "id": "c",
+          "text": "الغلاف الخارجي الصلب"
+        },
+        {
+          "id": "d",
+          "text": "العائق التقني الكبير"
+        },
+        {
+          "id": "e",
+          "text": "البديل المؤقت القديم"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Mecazi anlamda 'العمود الفقري' (omurga) bir sistemin temel dayanağı ve ana direği anlamına gelir; 'الأساس والركيزة الرئيسية' doğru seçenektir."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "يُعدّ ابن الهيثم من أعظم علماء البصريات والفيزياء في التاريخ، وقد وُلد في البصرة عام 965م وعاش معظم حياته في القاهرة. ويُعرف ابن الهيثم بكونه رائد المنهج العلمي التجريبي الحديث، إذ رفض قبول النظريات القديمة دون إخضاعها للتجربة والملاحظة الدقيقة. وفي كتابه الخالد «المناظر»، صحح ابن الهيثم الاعتقاد السائد آنذاك بأن الرؤية تحدث نتيجة انبعاث أشعة من العين نحو الأجسام، وأثبت علمياً أن الرؤية تتم عندما ينعكس الضوء من الأجسام ويدخل إلى العين، كما شرح آلية عمل «القمرة» أو الغرفة المظلمة التي مهدت لاختراع الكاميرا.",
+      "question_text": "أثبت ابن الهيثم في كتابه «المناظر» أن عملية الرؤية تحدث عندما ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "تتوقف العين عن استقبال الأشعة تحت الحمراء"
+        },
+        {
+          "id": "b",
+          "text": "ينعكس الضوء من الأجسام ويدخل إلى العين"
+        },
+        {
+          "id": "c",
+          "text": "تكون الأجسام في غرفة مظلمة تماماً"
+        },
+        {
+          "id": "d",
+          "text": "تنبعث أشعة ضوئية من العين نحو الأجسام المحيطة"
+        },
+        {
+          "id": "e",
+          "text": "تتحد موجات الصوت مع الضوء في الهواء"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'وأثبت علمياً أن الرؤية تتم عندما ينعكس الضوء من الأجسام ويدخل إلى العين' cümlesi görmenin ışığın cisimlerden yansıyıp göze girmesiyle gerçekleştiğini kanıtladığını belirtmektedir."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "يُعدّ ابن الهيثم من أعظم علماء البصريات والفيزياء في التاريخ، وقد وُلد في البصرة عام 965م وعاش معظم حياته في القاهرة. ويُعرف ابن الهيثم بكونه رائد المنهج العلمي التجريبي الحديث، إذ رفض قبول النظريات القديمة دون إخضاعها للتجربة والملاحظة الدقيقة. وفي كتابه الخالد «المناظر»، صحح ابن الهيثم الاعتقاد السائد آنذاك بأن الرؤية تحدث نتيجة انبعاث أشعة من العين نحو الأجسام، وأثبت علمياً أن الرؤية تتم عندما ينعكس الضوء من الأجسام ويدخل إلى العين، كما شرح آلية عمل «القمرة» أو الغرفة المظلمة التي مهدت لاختراع الكاميرا.",
+      "question_text": "يُعرف ابن الهيثم بكونه رائد المنهج العلمي التجريبي الحديث لأنه ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "اعتمد على الترجمة الحرفية للكتب اليونانية فقط"
+        },
+        {
+          "id": "b",
+          "text": "أنكر وجود أي علاقة بين الضوء وحاسة البصر"
+        },
+        {
+          "id": "c",
+          "text": "رفض قبول النظريات القديمة دون إخضاعها للتجربة والملاحظة"
+        },
+        {
+          "id": "d",
+          "text": "اقتصر في أبحاثه على الفلسفة النظرية والمنطق"
+        },
+        {
+          "id": "e",
+          "text": "تجنب إجراء التجارب العملية في مختبره"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metindeki 'إذ رفض قبول النظريات القديمة دون إخضاعها للتجربة والملاحظة الدقيقة' ifadesi eski teorileri deney ve titiz gözleme tabi tutmadan kabul etmeyi reddettiğini açıklamaktadır."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "يُعدّ ابن الهيثم من أعظم علماء البصريات والفيزياء في التاريخ، وقد وُلد في البصرة عام 965م وعاش معظم حياته في القاهرة. ويُعرف ابن الهيثم بكونه رائد المنهج العلمي التجريبي الحديث، إذ رفض قبول النظريات القديمة دون إخضاعها للتجربة والملاحظة الدقيقة. وفي كتابه الخالد «المناظر»، صحح ابن الهيثم الاعتقاد السائد آنذاك بأن الرؤية تحدث نتيجة انبعاث أشعة من العين نحو الأجسام، وأثبت علمياً أن الرؤية تتم عندما ينعكس الضوء من الأجسام ويدخل إلى العين، كما شرح آلية عمل «القمرة» أو الغرفة المظلمة التي مهدت لاختراع الكاميرا.",
+      "question_text": "مهّد شرح ابن الهيثم لآلية عمل «القمرة» أو الغرفة المظلمة لاختراع ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "المطبعة الآلية"
+        },
+        {
+          "id": "b",
+          "text": "الساعة الرملية"
+        },
+        {
+          "id": "c",
+          "text": "البوصلة البحرية"
+        },
+        {
+          "id": "d",
+          "text": "الكاميرا"
+        },
+        {
+          "id": "e",
+          "text": "المجهر الإلكتروني"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metnin son kelimesindeki 'كما شرح آلية عمل «القمرة» أو الغرفة المظلمة التي مهدت لاختراع الكاميرا' ifadesi karanlık oda (camera obscura) açıklamasının kameranın icadına zemin hazırladığını bildirmektedir."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "يُعدّ ابن الهيثم من أعظم علماء البصريات والفيزياء في التاريخ، وقد وُلد في البصرة عام 965م وعاش معظم حياته في القاهرة. ويُعرف ابن الهيثم بكونه رائد المنهج العلمي التجريبي الحديث، إذ رفض قبول النظريات القديمة دون إخضاعها للتجربة والملاحظة الدقيقة. وفي كتابه الخالد «المناظر»، صحح ابن الهيثم الاعتقاد السائد آنذاك بأن الرؤية تحدث نتيجة انبعاث أشعة من العين نحو الأجسام، وأثبت علمياً أن الرؤية تتم عندما ينعكس الضوء من الأجسام ويدخل إلى العين، كما شرح آلية عمل «القمرة» أو الغرفة المظلمة التي مهدت لاختراع الكاميرا.",
+      "question_text": "وُلد ابن الهيثم في مدينة البصرة وعاش معظم حياته في ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "قرطبة"
+        },
+        {
+          "id": "b",
+          "text": "بغداد"
+        },
+        {
+          "id": "c",
+          "text": "القاهرة"
+        },
+        {
+          "id": "d",
+          "text": "دمشق"
+        },
+        {
+          "id": "e",
+          "text": "تونس"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metindeki 'وقد وُلد في البصرة عام 965م وعاش معظم حياته في القاهرة' ifadesi İbnü'l-Heysem'in hayatının büyük bölümünü Kahire'de geçirdiğini göstermektedir."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "يُعدّ ابن الهيثم من أعظم علماء البصريات والفيزياء في التاريخ، وقد وُلد في البصرة عام 965م وعاش معظم حياته في القاهرة. ويُعرف ابن الهيثم بكونه رائد المنهج العلمي التجريبي الحديث، إذ رفض قبول النظريات القديمة دون إخضاعها للتجربة والملاحظة الدقيقة. وفي كتابه الخالد «المناظر»، صحح ابن الهيثم الاعتقاد السائد آنذاك بأن الرؤية تحدث نتيجة انبعاث أشعة من العين نحو الأجسام، وأثبت علمياً أن الرؤية تتم عندما ينعكس الضوء من الأجسام ويدخل إلى العين، كما شرح آلية عمل «القمرة» أو الغرفة المظلمة التي مهدت لاختراع الكاميرا.",
+      "question_text": "المجال العلمي الرئيسي الذي اشتهر به ابن الهيثم بحسب النص هو ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "علم النبات والصيدلة"
+        },
+        {
+          "id": "b",
+          "text": "الطب البيطري والتشريح"
+        },
+        {
+          "id": "c",
+          "text": "الكيمياء الصناعية والتعدين"
+        },
+        {
+          "id": "d",
+          "text": "البصريات والفيزياء"
+        },
+        {
+          "id": "e",
+          "text": "التاريخ والجغرافيا"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metnin ilk cümlesindeki 'يُعدّ ابن الهيثم من أعظم علماء البصريات والفيزياء في التاريخ' ifadesi onun optik ve fizik alanında ün kazandığını belirtmektedir."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "تُعتبر اللغات المهددة بالانقراض قضية ثقافية وإنسانية بالغة الأهمية في عالمنا المعاصر. وتشير تقارير منظمة اليونسكو إلى أن نحو نصف اللغات المحكية في العالم اليوم، والبالغ عددها قرابة سبعة آلاف لغة، معرضة لخطر الاختفاء بحلول نهاية القرن الحالي. ويعود ذلك إلى عدة عوامل، منها العولمة، والهجرة من الأرياف إلى المدن، وتفضيل الأجيال الشابة للتحدث باللغات العالمية الكبرى لأغراض التعليم والعمل. ويمثل اندثار أي لغة خسارة فادحة للتراث الإنساني، لأن كل لغة تحمل في طياتها معارف بيئية وتاريخية وفلسفية فريدة.",
+      "question_text": "تشير تقارير اليونسكو إلى أن نسبة اللغات المعرضة لخطر الاختفاء بنهاية القرن الحالي تبلغ نحو ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "عشرة بالمئة"
+        },
+        {
+          "id": "b",
+          "text": "خمسين بالمئة"
+        },
+        {
+          "id": "c",
+          "text": "خمسة وعشرين بالمئة"
+        },
+        {
+          "id": "d",
+          "text": "سبعين بالمئة"
+        },
+        {
+          "id": "e",
+          "text": "تسعين بالمئة"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'تشير تقارير منظمة اليونسكو إلى أن نحو نصف اللغات المحكية في العالم اليوم ... معرضة لخطر الاختفاء' cümlesinde geçen 'نصف' (yarısı) ifadesi yüzde elliye karşılık gelmektedir."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "تُعتبر اللغات المهددة بالانقراض قضية ثقافية وإنسانية بالغة الأهمية في عالمنا المعاصر. وتشير تقارير منظمة اليونسكو إلى أن نحو نصف اللغات المحكية في العالم اليوم، والبالغ عددها قرابة سبعة آلاف لغة، معرضة لخطر الاختفاء بحلول نهاية القرن الحالي. ويعود ذلك إلى عدة عوامل، منها العولمة، والهجرة من الأرياف إلى المدن، وتفضيل الأجيال الشابة للتحدث باللغات العالمية الكبرى لأغراض التعليم والعمل. ويمثل اندثار أي لغة خسارة فادحة للتراث الإنساني، لأن كل لغة تحمل في طياتها معارف بيئية وتاريخية وفلسفية فريدة.",
+      "question_text": "تفضل الأجيال الشابة التحدث باللغات العالمية الكبرى لأغراض ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "العودة إلى العيش في المناطق الريفية"
+        },
+        {
+          "id": "b",
+          "text": "الحفاظ على التراث المحلي القديم"
+        },
+        {
+          "id": "c",
+          "text": "السياحة والترفيه فقط"
+        },
+        {
+          "id": "d",
+          "text": "تأليف القصائد الشعبية التقليدية"
+        },
+        {
+          "id": "e",
+          "text": "التعليم والحصول على فرص العمل"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki 'وتفضيل الأجيال الشابة للتحدث باللغات العالمية الكبرى لأغراض التعليم والعمل' ifadesi genç nesillerin büyük dünya dillerini eğitim ve iş amaçlarıyla tercih ettiğini belirtmektedir."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r4",
+      "passage": "تُعتبر اللغات المهددة بالانقراض قضية ثقافية وإنسانية بالغة الأهمية في عالمنا المعاصر. وتشير تقارير منظمة اليونسكو إلى أن نحو نصف اللغات المحكية في العالم اليوم، والبالغ عددها قرابة سبعة آلاف لغة، معرضة لخطر الاختفاء بحلول نهاية القرن الحالي. ويعود ذلك إلى عدة عوامل، منها العولمة، والهجرة من الأرياف إلى المدن، وتفضيل الأجيال الشابة للتحدث باللغات العالمية الكبرى لأغراض التعليم والعمل. ويمثل اندثار أي لغة خسارة فادحة للتراث الإنساني، لأن كل لغة تحمل في طياتها معارف بيئية وتاريخية وفلسفية فريدة.",
+      "question_text": "يبلغ العدد الإجمالي للغات المحكية في العالم اليوم قرابة ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ثلاثة آلاف لغة"
+        },
+        {
+          "id": "b",
+          "text": "خمسة آلاف لغة"
+        },
+        {
+          "id": "c",
+          "text": "عشرة آلاف لغة"
+        },
+        {
+          "id": "d",
+          "text": "ألف لغة"
+        },
+        {
+          "id": "e",
+          "text": "سبعة آلاف لغة"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki 'والبالغ عددها قرابة سبعة آلاف لغة' ifadesi dünyada konuşulan toplam dil sayısının yaklaşık yedi bin olduğunu bildirmektedir."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r4",
+      "passage": "تُعتبر اللغات المهددة بالانقراض قضية ثقافية وإنسانية بالغة الأهمية في عالمنا المعاصر. وتشير تقارير منظمة اليونسكو إلى أن نحو نصف اللغات المحكية في العالم اليوم، والبالغ عددها قرابة سبعة آلاف لغة، معرضة لخطر الاختفاء بحلول نهاية القرن الحالي. ويعود ذلك إلى عدة عوامل، منها العولمة، والهجرة من الأرياف إلى المدن، وتفضيل الأجيال الشابة للتحدث باللغات العالمية الكبرى لأغراض التعليم والعمل. ويمثل اندثار أي لغة خسارة فادحة للتراث الإنساني، لأن كل لغة تحمل في طياتها معارف بيئية وتاريخية وفلسفية فريدة.",
+      "question_text": "يمثل اندثار أي لغة خسارة فادحة للتراث الإنساني لأن كل لغة تحمل معارف ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "عسكرية وهندسية بحتة"
+        },
+        {
+          "id": "b",
+          "text": "تجارية ومالية فقط"
+        },
+        {
+          "id": "c",
+          "text": "رياضية وفيزيائية حديثة"
+        },
+        {
+          "id": "d",
+          "text": "بيئية وتاريخية وفلسفية فريدة"
+        },
+        {
+          "id": "e",
+          "text": "طبية وصيدلانية معقدة"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metnin son cümlesindeki 'لأن كل لغة تحمل في طياتها معارف بيئية وتاريخية وفلسفية فريدة' ifadesi her dilin eşsiz çevresel, tarihsel ve felsefi bilgiler barındırdığını açıkça belirtmektedir."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r4",
+      "passage": "تُعتبر اللغات المهددة بالانقراض قضية ثقافية وإنسانية بالغة الأهمية في عالمنا المعاصر. وتشير تقارير منظمة اليونسكو إلى أن نحو نصف اللغات المحكية في العالم اليوم، والبالغ عددها قرابة سبعة آلاف لغة، معرضة لخطر الاختفاء بحلول نهاية القرن الحالي. ويعود ذلك إلى عدة عوامل، منها العولمة، والهجرة من الأرياف إلى المدن، وتفضيل الأجيال الشابة للتحدث باللغات العالمية الكبرى لأغراض التعليم والعمل. ويمثل اندثار أي لغة خسارة فادحة للتراث الإنساني، لأن كل لغة تحمل في طياتها معارف بيئية وتاريخية وفلسفية فريدة.",
+      "question_text": "أيٌّ من العوامل التالية لم يُذكر في النص كسبب لتهديد اللغات بالانقراض؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "استخدام اللغات الكبرى في التعليم والعمل"
+        },
+        {
+          "id": "b",
+          "text": "تفضيل الشباب للغات العالمية الكبرى"
+        },
+        {
+          "id": "c",
+          "text": "الحروب والنزاعات المسلحة"
+        },
+        {
+          "id": "d",
+          "text": "العولمة"
+        },
+        {
+          "id": "e",
+          "text": "الهجرة من الأرياف إلى المدن"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metinde küreselleşme, kırdan kente göç ve gençlerin eğitim-iş amacıyla büyük dünya dillerini tercih etmesi sayılmış; savaş ve silahlı çatışmalardan söz edilmemiştir."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "سمير: هل اطلعت على نتائج استطلاع الرأي الذي أجريناه حول جودة الخدمات الإلكترونية؟\nنبيل: نعم، لقد أظهرت النتائج رضا الغالبية العظمى من العملاء عن سرعة الاستجابة.\nسمير: ----\nنبيل: اقترح بعضهم إضافة ميزة الدردشة الفورية مع خدمة العملاء على مدار الساعة.",
+      "options": [
+        {
+          "id": "a",
+          "text": "كم عدد العملاء الذين شاركوا في هذا الاستطلاع الإلكتروني؟"
+        },
+        {
+          "id": "b",
+          "text": "أعتقد أن الخدمات التقليدية لا تزال أفضل من الرقمية."
+        },
+        {
+          "id": "c",
+          "text": "هذا مشجع جداً! ولكن هل كانت هناك أي مقترحات للتحسين؟"
+        },
+        {
+          "id": "d",
+          "text": "لماذا لم ترسل لي نسخة من التقرير الإحصائي بالأمس؟"
+        },
+        {
+          "id": "e",
+          "text": "متى سنبدأ بتطبيق النظام الإلكتروني الجديد في الفروع؟"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Nebil'in cevabında bazılarının 24 saat canlı sohbet özelliği eklenmesini önerdiğini söylemesi, Samir'in iyileştirme için herhangi bir öneri olup olmadığını sorduğunu gösterir."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "المسافرة: عفواً، يبدو أن حقيبتي لم تصل على الحزام الناقل مع بقية أمتعة الرحلة.\nالموظف: نأسف لذلك يا سيدتي، هل معكِ بطاقة استلام الأمتعة الملصقة على تذكرتكِ؟\nالمسافرة: ----\nالموظف: شكراً لكِ، سأتحقق من موقع الحقيبة في النظام وسنقوم بتوصيلها إلى فندقكِ فور وصولها.",
+      "options": [
+        {
+          "id": "a",
+          "text": "هل يمكنني السفر على الرحلة القادمة للبحث عنها بنفسي؟"
+        },
+        {
+          "id": "b",
+          "text": "أريد شراء حقيبة جديدة بدلاً من الانتظار في المطار."
+        },
+        {
+          "id": "c",
+          "text": "نعم، تفضل، هذا هو الرقم المرجعي الخاص بالحقيبة المفقودة."
+        },
+        {
+          "id": "d",
+          "text": "لم أقم بتسجيل أي حقيبة في مطار المغادرة قبل الصعود."
+        },
+        {
+          "id": "e",
+          "text": "لا، لقد رميتُ جميع التذاكر والبطاقات بمجرد نزولي من الطائرة."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Görevlinin 'Teşekkür ederim, sistemden çantanın yerini kontrol edeceğim ve ulaşır ulaşmaz otelinize teslim edeceğiz' demesi, yolcunun kayıp bagaj referans numarasını uzattığını ortaya koyar."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "سلمى: ألاحظ أنكِ تقضين وقتاً طويلاً في تعلم الخط العربي مؤخراً يا نور.\nنور: صحيح، فقد التحقتُ بدورة تدريبية لتعلم خط الرقعة والنسخ.\nسلمى: ----\nنور: بالتأكيد، إنها هواية ممتعة وتساعدني على الاسترخاء وتحسين التركيز.",
+      "options": [
+        {
+          "id": "a",
+          "text": "هل اشتريتِ الأقلام والأحبار الخاصة بالخط العربي من المكتبة؟"
+        },
+        {
+          "id": "b",
+          "text": "وهل تجدين متعة وفائدة في ممارسة هذا الفن التقليدي؟"
+        },
+        {
+          "id": "c",
+          "text": "أعتقد أن تعلم الخط العربي لم يعد ضرورياً في عصر الحاسوب."
+        },
+        {
+          "id": "d",
+          "text": "من هو الخطاط المشهور الذي يشرف على تدريبكم في الدورة؟"
+        },
+        {
+          "id": "e",
+          "text": "كم ساعة تستغرق المحاضرة الواحدة في هذا المركز الثقافي؟"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Nur'un 'Kesinlikle, keyifli bir hobi ve rahatlamama, odaklanmamı geliştirmeme yardımcı oluyor' yanıtı, Selma'nın bu geleneksel sanatı icra etmekten keyif ve fayda bulup bulmadığını sorduğunu kanıtlar."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "المدير: نحتاج إلى تنظيم ورشة عمل لتدريب الموظفين الجدد على برامج إدارة المشاريع.\nالمساعد: فكرة سديدة، متى تفضل أن نعقد هذه الورشة التدريبية؟\nالمدير: ----\nالمساعد: سأقوم بحجز القاعة الكبرى وإرسال الدعوات للموظفين اليوم.",
+      "options": [
+        {
+          "id": "a",
+          "text": "أقترح أن تكون يوم الثلاثاء القادم في تمام الساعة العاشرة صباحاً."
+        },
+        {
+          "id": "b",
+          "text": "لا أعتقد أن الموظفين الجدد بحاجة إلى أي تدريب إضافي."
+        },
+        {
+          "id": "c",
+          "text": "يمكننا تأجيلها إلى العام القادم حتى ينتهي ضغط العمل."
+        },
+        {
+          "id": "d",
+          "text": "هل تم تجهيز القاعة الكبرى بأجهزة العرض الصوتية والمرئية؟"
+        },
+        {
+          "id": "e",
+          "text": "يفضل أن يقدم الورشة أحد الخبراء من خارج الشركة."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Asistanın 'Büyük salonu rezerve edeceğim ve bugün çalışanlara davetiyeleri göndereceğim' demesi, müdürün eğitim atölyesi için gelecek Salı saat 10:00'u önerdiğini gösterir."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "العميل: أرغب في فتح حساب توفير جديد، ما هي المستندات المطلوبة لذلك؟\nالموظف: نحتاج فقط إلى بطاقة الهوية الشخصية سارية المفعول وإثبات عنوان السكن.\nالعميل: ----\nالموظف: لا، يمكنك فتح الحساب بأي مبلغ مبدئي، ولا توجد رسوم شهرية على الصيانة.",
+      "options": [
+        {
+          "id": "a",
+          "text": "هل يمكنني تحويل الأموال دولياً عبر التطبيق الهاتفي؟"
+        },
+        {
+          "id": "b",
+          "text": "كم يوماً يستغرق إصدار البطاقة المصرفية الخاصة بالحساب؟"
+        },
+        {
+          "id": "c",
+          "text": "أين يقع أقرب فرع للبنك في المنطقة الصناعية؟"
+        },
+        {
+          "id": "d",
+          "text": "هل أستطيع فتح الحساب بالعملات الأجنبية أم بالعملة المحلية فقط؟"
+        },
+        {
+          "id": "e",
+          "text": "وهل يشترط إيداع حد أدنى من المال عند فتح الحساب؟"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Banka görevlisinin 'Hayır, hesabı herhangi bir başlangıç tutarıyla açabilirsiniz ve aylık bakım ücreti yoktur' yanıtı, müşterinin hesap açılışında asgari bir para yatırma şartı olup olmadığını sorduğunu gösterir."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "لا يكفي أن نمتلك المعرفة النظرية، بل لا بد من تطبيقها عملياً لكي تؤتي ثمارها.",
+      "options": [
+        {
+          "id": "a",
+          "text": "يصعب تحويل الأفكار النظرية إلى مشاريع عملية ناجحة على أرض الواقع."
+        },
+        {
+          "id": "b",
+          "text": "لكي تحقق المعرفة فائدتها المرجوة، يجب مقرنتها بالممارسة العملية وعدم الاكتفاء بالجانب النظري."
+        },
+        {
+          "id": "c",
+          "text": "لا علاقة بين الدراسات النظرية والنجاح العملي في المجالات المهنية."
+        },
+        {
+          "id": "d",
+          "text": "تُغني المعرفة النظرية الواسعة عن الحاجة إلى التطبيق العملي في الحياة."
+        },
+        {
+          "id": "e",
+          "text": "يؤدي التطبيق العملي دون خلفية نظرية إلى تحقيق أفضل النتائج الممكنة."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Teorik bilgiye sahip olmanın yeterli olmadığını, meyvelerini vermesi için pratikte uygulanması gerektiğini belirten cümleye anlamca en yakın ifade 'لكي تحقق المعرفة فائدتها المرجوة، يجب مقرنتها بالممارسة العملية وعدم الاكتفاء بالجانب النظري.' seçeneğidir."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "تُعدّ الثقة المتبادلة حجر الزاوية في استمرار أي شراكة مهنية أو اجتماعية ناجحة.",
+      "options": [
+        {
+          "id": "a",
+          "text": "يمكن للشراكات المهنية أن تستمر طويلاً حتى في غياب الثقة بين الأطراف."
+        },
+        {
+          "id": "b",
+          "text": "تضعف الثقة المتبادلة عندما تزداد المسؤوليات المشتركة بين الشركاء."
+        },
+        {
+          "id": "c",
+          "text": "إن وجود ثقة مشتركة يمثل الأساس الجوهري لديمومة أي تعاون مهني أو اجتماعي مثمر."
+        },
+        {
+          "id": "d",
+          "text": "لا تؤثر الثقة المتبادلة في نجاح المشاريع التجارية المشتركة."
+        },
+        {
+          "id": "e",
+          "text": "تعتمد العلاقات الاجتماعية الناجحة على العقود القانونية أكثر من الثقة."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Karşılıklı güvenin başarılı herhangi bir mesleki veya sosyal ortaklığın devamlılığında temel taş olduğunu söyleyen cümleyle eş anlamlı seçenek 'إن وجود ثقة مشتركة يمثل الأساس الجوهري لديمومة أي تعاون مهني أو اجتماعي مثمر.' cümlesidir."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "أدت التغيرات المناخية إلى ارتفاع وتيرة موجات الحر والجفاف في مناطق لم تكن تشهدها من قبل.",
+      "options": [
+        {
+          "id": "a",
+          "text": "تقتصر موجات الحر والجفاف على المناطق الصحراوية التي اعتادت عليها قديماً."
+        },
+        {
+          "id": "b",
+          "text": "انخفضت درجات الحرارة في المناطق الجافة بفضل التغيرات المناخية الحديثة."
+        },
+        {
+          "id": "c",
+          "text": "تسبب تغير المناخ في تكرار موجات الحر والجفاف بأماكن لم تعرفها سابقاً."
+        },
+        {
+          "id": "d",
+          "text": "ساهمت التغيرات المناخية في زيادة هطول الأمطار بالمناطق القاحلة."
+        },
+        {
+          "id": "e",
+          "text": "لا يوجد ارتباط علمي بين تغير المناخ وزيادة فترات الجفاف حول العالم."
+        }
+      ],
+      "correct": "c",
+      "explanation": "İklim değişikliklerinin daha önce bunlara tanık olmayan bölgelerde sıcak hava dalgaları ve kuraklık sıklığının artmasına yol açtığını ifade eden cümleye en yakın anlam 'تسبب تغير المناخ في تكرار موجات الحر والجفاف بأماكن لم تعرفها سابقاً.' seçeneğidir."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "كلما كان التخطيط للمشروع دقيقاً ومدروساً، قلت احتمالات التعثر أثناء التنفيذ.",
+      "options": [
+        {
+          "id": "a",
+          "text": "يفضل البدء بتنفيذ المشاريع مباشرة دون إضاعة الوقت في التخطيط."
+        },
+        {
+          "id": "b",
+          "text": "إن الإعداد المحكم والمدروس للمشروع يقلل من مخاطر الفشل خلال مرحلة التطبيق."
+        },
+        {
+          "id": "c",
+          "text": "تتساوى فرص النجاح بين المشاريع المخططة والمشاريع العشوائية."
+        },
+        {
+          "id": "d",
+          "text": "تزداد العقبات أثناء تنفيذ المشاريع التي تخضع لتخطيط مسبق ومفصل."
+        },
+        {
+          "id": "e",
+          "text": "لا يمنع التخطيط الدقيق حدوث مشكلات كبيرة تعيق إتمام المشروع."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Proje planlaması ne kadar titiz ve iyi çalışılmış olursa uygulama sırasındaki aksama ihtimallerinin o kadar azaldığını belirten cümleyle eş anlamlı seçenek 'إن الإعداد المحكم والمدروس للمشروع يقلل من مخاطر الفشل خلال مرحلة التطبيق.' cümlesidir."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "تُعدّ الزراعة العمودية أسلوباً مبتكراً لإنتاج الغذاء داخل المدن باستخدام طبقات متعددة من الرفوف الرأسية في بيئات مغلقة. وتعتمد هذه التقنية على الإضاءة الاصطناعية الذكية وأنظمة التحكم الدقيق في درجة الحرارة والرطوبة. ----. وبذلك يمكن توفير خضروات طازجة لسكان المدن على مدار العام دون الحاجة إلى مساحات زراعية شاسعة أو نقل لمسافات طويلة.",
+      "options": [
+        {
+          "id": "a",
+          "text": "رغم أن النباتات لا تستطيع النمو تحت الإضاءة الاصطناعية داخل المباني."
+        },
+        {
+          "id": "b",
+          "text": "كما تتيح زراعة كميات وفيرة من المحاصيل في مساحة أرضية صغيرة جداً."
+        },
+        {
+          "id": "c",
+          "text": "لذلك تستهلك هذه المزارع مساحات تفوق المزارع التقليدية في الأرياف."
+        },
+        {
+          "id": "d",
+          "text": "حيث تتوقف الزراعة العمودية عن الإنتاج خلال فصلي الخريف والشتاء."
+        },
+        {
+          "id": "e",
+          "text": "مما يزيد من تكاليف شحن المنتجات الزراعية عبر القارات والبحار."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Boşluktan önce dikey tarımın kapalı ortamlarda çok katmanlı dikey raflar ve akıllı sistemler kullandığı, boşluktan sonra ise geniş tarım alanlarına gerek kalmadan yıl boyunca taze sebze sağladığı ifade edilmektedir; çok küçük bir zemin alanında bol miktarda ürün yetiştirmeye imkan tanıdığını belirten 'كما تتيح زراعة كميات وفيرة من المحاصيل في مساحة أرضية صغيرة جداً.' cümlesi akışı tamamlar."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "يلعب الاستماع الفعال دوراً أساسياً في نجاح العلاقات المهنية والشخصية على حد سواء. فكثير من سوء الفهم ينشأ عندما ينشغل المستمع بتحضير رده بدلاً من التركيز فيما يقوله المتحدث. ----. وهذا يعزز الثقة المتبادلة ويساعد في الوصول إلى حلول بناءة للمشكلات.",
+      "options": [
+        {
+          "id": "a",
+          "text": "أما الإصغاء باهتمام وطرح الأسئلة التوضيحية فيعكسان احترام الطرف الآخر وفهم مقاصده."
+        },
+        {
+          "id": "b",
+          "text": "لأن التواصل الجيد يعتمد كلياً على كثرة الكلام وسرعة الإجابة."
+        },
+        {
+          "id": "c",
+          "text": "بينما يرى الخبراء أن الاستماع الصامت يضعف قدرة الفرد على الإقناع."
+        },
+        {
+          "id": "d",
+          "text": "مما يؤدي إلى اتساع الفجوة بين الزملاء وتفاقم الخلافات اليومية."
+        },
+        {
+          "id": "e",
+          "text": "حيث يفضل معظم الناس مقاطعة المتحدث لإثبات وجهة نظرهم بسرعة."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Dinleyicinin konuşmacıya odaklanmak yerine cevabını hazırlamakla meşgul olmasının yanlış anlaşılmalara yol açtığı söylendikten sonra dikkatle dinlemenin ve açıklayıcı sorular sormanın karşı tarafa saygıyı ve niyetini anlamayı yansıttığını belirten 'أما الإصغاء باهتمام وطرح الأسئلة التوضيحية فيعكسان احترام الطرف الآخر وفهم مقاصده.' cümlesi paragrafı tamamlar."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "تُعتبر المتاحف العلمية التفاعلية وسيلة تعليمية رائعة لتبسيط المفاهيم الفيزيائية والهندسية المعقدة للطلاب. فعلى خلاف المتاحف التقليدية التي تمنع لمس المعروضات، تشجع هذه المتاحف الزوار على إجراء التجارب بأنفسهم. ----. ونتيجة لذلك، يترسخ الفهم العلمي في أذهان الطلاب ويصبح التعلم تجربة ممتعة لا تُنسى.",
+      "options": [
+        {
+          "id": "a",
+          "text": "حيث تقتصر المعروضات على لوحات نصية طويلة يصعب على الشباب فهمها."
+        },
+        {
+          "id": "b",
+          "text": "ومن خلال التفاعل المباشر مع الأدوات العلمية، يكتشف الطلاب القوانين الطبيعية عملياً."
+        },
+        {
+          "id": "c",
+          "text": "لذلك يشعر الطلاب بالملل الشديد عند زيارة المعارض العلمية الحديثة."
+        },
+        {
+          "id": "d",
+          "text": "رغم أن لمس الأدوات العلمية يؤدي غالباً إلى تشتيت انتباه الزوار."
+        },
+        {
+          "id": "e",
+          "text": "مما يجعل التعليم النظري في الفصول الدراسية أكثر جاذبية من التجريب."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Etkileşimli bilim müzelerinin ziyaretçileri kendi başlarına deney yapmaya teşvik ettiği belirtildikten sonra bilimsel araçlarla doğrudan etkileşim kurarak doğa kanunlarını pratik olarak keşfettiklerini açıklayan 'ومن خلال التفاعل المباشر مع الأدوات العلمية، يكتشف الطلاب القوانين الطبيعية عملياً.' cümlesi anlam bütünlüğünü sağlar."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "تشهد صناعة السياحة الفضائية اهتماماً متزايداً من قبل شركات التكنولوجيا الكبرى في السنوات الأخيرة. وقد نجحت بعض الشركات بالفعل في تنظيم رحلات تجريبية قصيرة إلى حافة الفضاء الخارجي. ----. ومع ذلك، لا تزال هذه الرحلات حكراً على فئة محدودة جداً نظراً لتكلفتها الباهظة والمتطلبات الصحية الصارمة.",
+      "options": [
+        {
+          "id": "a",
+          "text": "وتهدف هذه المشاريع إلى تطوير مركبات آمنة وقابلة لإعادة الاستخدام لتقليل النفقات مستقبلاً."
+        },
+        {
+          "id": "b",
+          "text": "إذ يرى الخبراء أن السفر إلى الفضاء لا يتطلب أي اختبارات طبية مسبقة."
+        },
+        {
+          "id": "c",
+          "text": "ولهذا السبب أصبحت تذاكر السفر إلى الفضاء في متناول جميع المواطنين."
+        },
+        {
+          "id": "d",
+          "text": "مما أدى إلى إلغاء الرحلات الجوية التقليدية بين القارات الكبرى."
+        },
+        {
+          "id": "e",
+          "text": "حيث توقفت الأبحاث المتعلقة بتطوير المركبات الفضائية القابلة لإعادة الاستخدام."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Boşluktan önce bazı şirketlerin dış uzayın sınırına kısa deneme uçuşları düzenlediği, boşluktan sonra ise yüksek maliyet nedeniyle bu gezilerin hala çok sınırlı bir kesime hitap ettiği belirtilmektedir; gelecekte masrafları azaltmak için güvenli ve yeniden kullanılabilir araçlar geliştirmeyi hedeflediklerini söyleyen 'وتهدف هذه المشاريع إلى تطوير مركبات آمنة وقابلة لإعادة الاستخدام لتقليل النفقات مستقبلاً.' cümlesi doğrudur."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) تُعدّ القهوة التركية جزءاً أصيلاً من التراث الثقافي والاجتماعي المدرج على قائمة اليونسكو للتراث غير المادي.\n(II) وتتميز بطريقة تحضيرها الفريدة في وعاء خاص يُسمى «الركوة» أو «الكنكة» على نار هادئة.\n(III) تتكون القشرة الأرضية من صفائح تكتونية تتحرك ببطء شديد فوق طبقة الوشاح المنصهرة.\n(IV) وتُقدَّم القهوة عادة في فناجين صغيرة مع كوب من الماء وقطعة من الحلوى التقليدية.\n(V) ولا تزال جلسات القهوة تمثل مناسبة دافئة للضيافة وتبادل الأحاديث الودية بين الأهل والأصدقاء.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Parçada Türk kahvesinin kültürel önemi, hazırlanışı ve sunumu anlatılırken III. cümlede yer kabuğunun tektonik levhalarından söz edilerek konu bütünlüğü bozulmaktadır."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) يلعب النوم القيلولة القصيرة في منتصف النهار دوراً مفيداً في تجديد النشاط الذهني والبدني.\n(II) وتشير الأبحاث إلى أن غفوة تتراوح مدتها بين عشرين وثلاثين دقيقة تحسن التركيز وتقلل الشعور بالتعب.\n(III) كما تساعد القيلولة القصيرة على تعزيز الذاكرة ورفع مستوى الإنتاجية في فترة ما بعد الظهر.\n(IV) وتُعدّ قناة السويس ممراً مائياً استراتيجياً يربط بين البحر الأبيض المتوسط والبحر الأحمر.\n(V) غير أن إطالة فترة القيلولة لأكثر من ساعة قد تسبب الخمول وتؤثر سلباً في النوم الليلي.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Öğle uykusunun (kaylule) zihinsel ve bedensel faydaları ile ideal süresi anlatılırken IV. cümle Süveyş Kanalı'nın coğrafi konumundan bahsederek tamamen ilgisiz bir konuya geçmektedir."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) تُعتبر التجارة الإلكترونية ركيزة أساسية في الاقتصاد العالمي الحديث بفضل سهولة الوصول إلى الأسواق.\n(II) فهي تتيح للمستهلكين مقارنة الأسعار وشراء المنتجات من أي مكان وفي أي وقت بضغطة زر.\n(III) كما تمكّن الشركات الصغيرة من الوصول إلى شريحة واسعة من العملاء دون الحاجة إلى متاجر تقليدية مكلفة.\n(IV) وتعتمد هذه التجارة على أنظمة دفع رقمية آمنة وشبكات شحن سريعة وفعالة.\n(V) يمتلك الأخطبوط ثلاثة قلوب وثمانية أذرع مرنة ويتميز بقدرته الفائقة على التمويه وتغيير لونه.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "E-ticaretin küresel ekonomideki yeri ve işleyişinin ele alındığı paragrafta V. cümle ahtapotun biyolojik özelliklerini anlatarak akışı bozmaktadır."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) تُعدّ الحدائق النباتية مراكز علمية مهمة لحفظ الأنواع النباتية النادرة ودراستها.\n(II) فهي تضم مجموعات متنوعة من الأشجار والأزهار المجلوبة من بيئات مناخية مختلفة حول العالم.\n(III) يبلغ عدد الكروموسومات في الخلية البشرية الطبيعية ستة وأربعين كروموسوماً مرتبة في أزواج.\n(IV) وتسهم هذه الحدائق في توعية الجمهور بأهمية النباتات في التوازن البيئي والأمن الغذائي.\n(V) كما توفر بيئة هادئة للباحثين والطلاب لإجراء التجارب الزراعية وحماية النباتات المهددة بالانقراض.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Botanik bahçelerinin nadir bitki türlerini koruma ve araştırma işlevleri anlatılırken III. cümlede insan hücresindeki kromozom sayısından söz edilmektedir."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) تسهم القراءة الجماعية ونوادي الكتب في تعزيز ثقافة الحوار وتبادل وجهات النظر بين القراء.\n(II) فعندما يناقش الأعضاء كتاباً واحداً، يكتشف كل منهم زوايا جديدة ربما لم ينتبه إليها أثناء القراءة الفردية.\n(III) وتشجع هذه اللقاءات على الالتزام بالقراءة المنتظمة واكتشاف مؤلفين جدد في مجالات متنوعة.\n(IV) يتكون البرونز تاريخياً من سبيكة معدنية تجمع بين النحاس والقصدير لصناعة الأدوات والتماثيل.\n(V) وبذلك تتحول القراءة من نشاط فردي صامت إلى تجربة اجتماعية ثرية وممتعة.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Kitap kulüplerinin ve toplu okumanın okurlar üzerindeki sosyal ve kültürel faydalarının anlatıldığı parçada IV. cümle bronz alaşımının kimyasal bileşimini anlatarak konu bütünlüğünü bozmaktadır."
+    }
+  ]
+}

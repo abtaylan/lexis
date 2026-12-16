@@ -59,6 +59,13 @@ const S = {
   },
 };
 
+// Sınav dilleri (16 Aralık 2026): YDS beş dilde, YÖKDİL İngilizce/Almanca/Arapça. Hazır deneme olmayan alan sekmeleri gizlenir.
+const EXAM_LANGS: Record<string, string[]> = { yds: ['en', 'de', 'fr', 'ru', 'ar'], yokdil: ['en', 'de', 'ar'] };
+const LANG_NAMES: Record<string, Record<string, string>> = {
+  tr: { en: 'İngilizce', de: 'Almanca', fr: 'Fransızca', ru: 'Rusça', ar: 'Arapça' },
+  en: { en: 'English', de: 'German', fr: 'French', ru: 'Russian', ar: 'Arabic' },
+};
+
 const fmt = (sec: number) => `${Math.floor(sec / 60)}:${String(Math.max(0, sec % 60)).padStart(2, '0')}`;
 const nowMs = () => Date.now(); // olay işleyicilerde / zamanlayıcıda kullanılır (render sırasında değil)
 const LETTER: Record<string, string> = { a: 'A', b: 'B', c: 'C', d: 'D', e: 'E' };
@@ -75,7 +82,15 @@ function MockInner() {
   const t = locale === 'tr' ? S.tr : S.en;
   if (type !== 'yds' && type !== 'yokdil') notFound();
 
-  const { data: catalog, isLoading } = useQuery({ queryKey: ['mock-catalog'], queryFn: () => mockApi.catalog('en') });
+  const langs = EXAM_LANGS[type] ?? ['en'];
+  const [lang, setLangState] = useState<string>(() => {
+    const q = sp.get('lang');
+    if (q && langs.includes(q)) return q;
+    try { const v = localStorage.getItem('mock_lang'); if (v && langs.includes(v)) return v; } catch { /* yok say */ }
+    return 'en';
+  });
+  const setLang = (l: string) => { setLangState(l); try { localStorage.setItem('mock_lang', l); } catch { /* yok say */ } };
+  const { data: catalog, isLoading } = useQuery({ queryKey: ['mock-catalog', lang], queryFn: () => mockApi.catalog(lang) });
   const [field, setField] = useState<string>('fen');
   const [stage, setStage] = useState<Stage>('list');
   const [sess, setSess] = useState<MockSessionPayload | null>(null);
@@ -88,6 +103,14 @@ function MockInner() {
   const [wrongOnly, setWrongOnly] = useState(true);
   const offset = useRef(0);
   const finishing = useRef(false);
+
+  const fieldTabs = useMemo(() => {
+    const all = ['fen', 'saglik', 'sosyal'] as const;
+    if (lang === 'en' || !catalog) return [...all];
+    const ok = all.filter((f) => (catalog.groups.find((g) => g.exam_type === 'yokdil' && g.field === f)?.ready_count ?? 0) > 0);
+    return ok.length ? ok : [...all];
+  }, [catalog, lang]);
+  useEffect(() => { if (!fieldTabs.includes(field as 'fen')) setField(fieldTabs[0]); }, [fieldTabs, field]);
 
   const group = useMemo(
     () => catalog?.groups.find((g) => g.exam_type === type && (type === 'yds' ? g.field === null : g.field === field)),
@@ -126,7 +149,7 @@ function MockInner() {
   useEffect(() => {
     if ((!liveId && !dailyMode && !shortNo) || joinedRef.current) return;
     joinedRef.current = true;
-    (liveId ? liveApi.join(liveId) : shortNo ? mockApi.start({ exam_type: type, lang: 'en', field: null, mock_no: shortNo, kind: 'short' }) : catParam ? mockApi.categoryStart(catParam, type) : mockApi.dailyStart()).then(begin).catch((e: unknown) => {
+    (liveId ? liveApi.join(liveId) : shortNo ? mockApi.start({ exam_type: type, lang: sp.get('lang') || lang, field: null, mock_no: shortNo, kind: 'short' }) : catParam ? mockApi.categoryStart(catParam, type) : mockApi.dailyStart()).then(begin).catch((e: unknown) => {
       const detail = (e as { response?: { data?: { detail?: string } } })?.response?.data?.detail;
       setErr(detail ?? t.liveErr);
     });
@@ -137,7 +160,7 @@ function MockInner() {
     setBusy(true);
     setErr(null);
     try {
-      begin(await mockApi.start({ exam_type: type, lang: 'en', field: type === 'yokdil' ? field : null, mock_no, kind }));
+      begin(await mockApi.start({ exam_type: type, lang, field: type === 'yokdil' ? field : null, mock_no, kind }));
     } catch (e: unknown) {
       const status = (e as { response?: { status?: number } })?.response?.status;
       setErr(status === 402 ? t.premiumNeeded : t.error);
@@ -214,13 +237,13 @@ function MockInner() {
         </div>
         <div className="rounded-2xl border border-gray-100 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
           <p className="mb-3 text-xs font-bold uppercase tracking-wide text-gray-400">{t.cats[q.category] ?? q.category}</p>
-          {q.passage && <p className="mb-4 whitespace-pre-line rounded-xl bg-gray-50 p-4 text-sm leading-relaxed text-gray-800 dark:bg-slate-800 dark:text-slate-200">{q.passage}</p>}
-          <p className="mb-4 whitespace-pre-line text-base font-semibold text-gray-900 dark:text-slate-100">{q.question_text}</p>
+          {q.passage && <p dir="auto" className="mb-4 whitespace-pre-line rounded-xl bg-gray-50 p-4 text-sm leading-relaxed text-gray-800 dark:bg-slate-800 dark:text-slate-200">{q.passage}</p>}
+          <p dir="auto" className="mb-4 whitespace-pre-line text-base font-semibold text-gray-900 dark:text-slate-100">{q.question_text}</p>
           <div className="flex flex-col gap-2">
             {q.options.map((o) => (
               <button key={o.id} onClick={() => pick(q.id, o.id)}
                 className={`flex gap-3 rounded-xl border p-3 text-left text-sm ${answers[q.id] === o.id ? 'border-[#378ADD] bg-blue-50 dark:bg-blue-500/10' : 'border-gray-200 dark:border-slate-700'}`}>
-                <span className="font-bold">{LETTER[o.id]}</span><span>{o.text}</span>
+                <span className="font-bold">{LETTER[o.id]}</span><span dir="auto">{o.text}</span>
               </button>
             ))}
           </div>
@@ -294,8 +317,8 @@ function MockInner() {
                 {r.is_correct ? <CheckCircle2 className="h-4 w-4 text-emerald-500" /> : <XCircle className="h-4 w-4 text-red-500" />}
                 {r.position}. {t.cats[r.category] ?? r.category}
               </div>
-              {r.passage && <p className="mb-2 whitespace-pre-line rounded-lg bg-gray-50 p-3 text-xs dark:bg-slate-800">{r.passage}</p>}
-              <p className="mb-2 whitespace-pre-line font-semibold">{r.question_text}</p>
+              {r.passage && <p dir="auto" className="mb-2 whitespace-pre-line rounded-lg bg-gray-50 p-3 text-xs dark:bg-slate-800">{r.passage}</p>}
+              <p dir="auto" className="mb-2 whitespace-pre-line font-semibold">{r.question_text}</p>
               <p className="text-xs">{t.yourAns}: <b>{r.selected ? LETTER[r.selected] : t.empty}</b> · {t.rightAns}: <b>{LETTER[r.correct_option]}</b></p>
               {r.explanation && <p className="mt-2 text-xs text-gray-600 dark:text-slate-400"><b>{t.explanation}:</b> {r.explanation}</p>}
             </div>
@@ -330,9 +353,19 @@ function MockInner() {
         </div>
       </div>
 
+      {langs.length > 1 && (
+        <div className="mt-4 flex flex-wrap gap-2">
+          {langs.map((l) => (
+            <button key={l} onClick={() => setLang(l)} className={`rounded-full px-4 py-2 text-sm font-bold transition-all ${lang === l ? 'bg-[#378ADD] text-white shadow-sm' : 'bg-gray-100 text-gray-600 dark:bg-slate-800 dark:text-slate-300'}`}>
+              {(LANG_NAMES[locale === 'tr' ? 'tr' : 'en'] ?? LANG_NAMES.en)[l]}
+            </button>
+          ))}
+        </div>
+      )}
+
       {type === 'yokdil' && (
-        <div className="mt-4 grid grid-cols-3 gap-2 rounded-2xl bg-gray-100 p-1.5 dark:bg-slate-800">
-          {(['fen', 'saglik', 'sosyal'] as const).map((f) => {
+        <div className={`mt-4 grid gap-2 rounded-2xl bg-gray-100 p-1.5 dark:bg-slate-800 ${fieldTabs.length === 1 ? 'grid-cols-1' : fieldTabs.length === 2 ? 'grid-cols-2' : 'grid-cols-3'}`}>
+          {fieldTabs.map((f) => {
             const Icon = FIELD_ICON[f];
             return (
               <button key={f} onClick={() => setField(f)} className={`flex items-center justify-center gap-2 rounded-xl py-2.5 text-sm font-bold transition-all ${field === f ? 'bg-white text-[#378ADD] shadow-sm dark:bg-slate-900' : 'text-gray-500'}`}>

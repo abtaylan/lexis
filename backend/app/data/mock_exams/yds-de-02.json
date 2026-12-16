@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "de",
+  "field": null,
+  "mock_no": 2,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Wissenschaftlerin wurde für ihre bahnbrechende Entdeckung mit einem renommierten Preis ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "verhandelt"
+        },
+        {
+          "id": "b",
+          "text": "ausgezeichnet"
+        },
+        {
+          "id": "c",
+          "text": "entschädigt"
+        },
+        {
+          "id": "d",
+          "text": "eingestuft"
+        },
+        {
+          "id": "e",
+          "text": "beurteilt"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'mit einem Preis ausgezeichnet werden' (bir ödüle layık görülmek) kalıbı bilim insanının ödüllendirilmesini anlatır. Doğru seçenek 'ausgezeichnet' kelimesidir."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Der Mediator konnte den jahrelangen Streit der Nachbarn durch einen klugen ---- entschärfen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kompromiss"
+        },
+        {
+          "id": "b",
+          "text": "Rückzug"
+        },
+        {
+          "id": "c",
+          "text": "Verzicht"
+        },
+        {
+          "id": "d",
+          "text": "Antrag"
+        },
+        {
+          "id": "e",
+          "text": "Vorwurf"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Anlaşmazlığı yumuşatıp gideren akıllıca bir orta yol için 'Kompromiss' (uzlaşma) uygundur; 'Vorwurf' suçlama anlamıyla çelişir. Doğru kelime 'Kompromiss'tir."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Die alte Brücke musste gesperrt werden, weil der starke Verkehr sie über die Jahre hinweg ---- hatte.",
+      "options": [
+        {
+          "id": "a",
+          "text": "überspannt"
+        },
+        {
+          "id": "b",
+          "text": "verziert"
+        },
+        {
+          "id": "c",
+          "text": "verlängert"
+        },
+        {
+          "id": "d",
+          "text": "verstärkt"
+        },
+        {
+          "id": "e",
+          "text": "verschlissen"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Yoğun trafiğin yıllar içinde köprüyü yıpratıp aşındırması nedeniyle kapatılması gerekmiştir; 'verschlissen' (yıpranmış, aşınmış) bu anlamı verir. Doğru seçenek 'verschlissen' kelimesidir."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Der Schauspieler erhielt für seine Darstellung begeisterte Kritiken, weil er die Figur mit großer ---- verkörperte.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Schwerfälligkeit"
+        },
+        {
+          "id": "b",
+          "text": "Unachtsamkeit"
+        },
+        {
+          "id": "c",
+          "text": "Gleichgültigkeit"
+        },
+        {
+          "id": "d",
+          "text": "Einfühlsamkeit"
+        },
+        {
+          "id": "e",
+          "text": "Übereilung"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Övgü dolu eleştirilerin nedeni, oyuncunun karakteri büyük bir duyarlılıkla canlandırmasıdır; 'Einfühlsamkeit' (anlayışlılık, duyarlılık) uygundur. Doğru kelime 'Einfühlsamkeit'tir."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Stadt will den Verkehr in der Altstadt ----, indem sie mehr Parkhäuser am Rand baut und Busse häufiger fahren lässt.",
+      "options": [
+        {
+          "id": "a",
+          "text": "bündeln"
+        },
+        {
+          "id": "b",
+          "text": "verlagern"
+        },
+        {
+          "id": "c",
+          "text": "beleben"
+        },
+        {
+          "id": "d",
+          "text": "entlasten"
+        },
+        {
+          "id": "e",
+          "text": "verstärken"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Kenar mahallelere otopark yapmak ve otobüs seferlerini sıklaştırmak, kent merkezindeki trafiği rahatlatmaya yöneliktir; 'den Verkehr entlasten' (trafiği rahatlatmak) doğru eşdizimdir. Doğru fiil 'entlasten'dir."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Ausstellung ---- den Besuchern einen anschaulichen Einblick in das Leben im mittelalterlichen Kloster.",
+      "options": [
+        {
+          "id": "a",
+          "text": "gewährt"
+        },
+        {
+          "id": "b",
+          "text": "verweigert"
+        },
+        {
+          "id": "c",
+          "text": "untersagt"
+        },
+        {
+          "id": "d",
+          "text": "verliert"
+        },
+        {
+          "id": "e",
+          "text": "entnimmt"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'einen Einblick gewähren' (bir konuya dair içgörü sunmak) kalıbı serginin ziyaretçilere manastır yaşamını aktardığını belirtir. Doğru fiil 'gewährt'tir."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Wenn ich früher von den Nebenwirkungen gewusst ----, hätte ich das Medikament nicht genommen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "hatte"
+        },
+        {
+          "id": "b",
+          "text": "habe"
+        },
+        {
+          "id": "c",
+          "text": "wäre"
+        },
+        {
+          "id": "d",
+          "text": "würde"
+        },
+        {
+          "id": "e",
+          "text": "hätte"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Geçmişe yönelik gerçek dışı koşulda 'wenn'-li yan cümlenin yardımcı fiili 'hätte' olur: 'gewusst hätte'. Doğru seçenek 'hätte'dir."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- der zunehmenden Digitalisierung lesen weiterhin viele Menschen lieber in einer gedruckten Zeitung.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ohne"
+        },
+        {
+          "id": "b",
+          "text": "Sobald"
+        },
+        {
+          "id": "c",
+          "text": "Trotz"
+        },
+        {
+          "id": "d",
+          "text": "Während"
+        },
+        {
+          "id": "e",
+          "text": "Für"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Artan dijitalleşmeye karşın gazete okumaya devam edilmesi karşıtlık bildirir; 'der zunehmenden Digitalisierung' Genitiv olduğundan 'Trotz + Genitiv' gerekir. Doğru seçenek 'Trotz' edatıdır."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Daten ---- vor der Veröffentlichung anonymisiert werden müssen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "hätten"
+        },
+        {
+          "id": "b",
+          "text": "haben"
+        },
+        {
+          "id": "c",
+          "text": "wären"
+        },
+        {
+          "id": "d",
+          "text": "würden"
+        },
+        {
+          "id": "e",
+          "text": "hatten"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Yayından önce verilerin anonimleştirilmesi gerektiğini gerçekmiş gibi değil, olması gereken ama olmamış bir durum olarak anlatan Konjunktiv II yapısı 'hätten ... anonymisiert werden müssen' biçimindedir. Doğru seçenek 'hätten'dir."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "In dem Dorf, ---- seine Großeltern einst lebten, verbringt er heute jeden Sommer.",
+      "options": [
+        {
+          "id": "a",
+          "text": "wohin"
+        },
+        {
+          "id": "b",
+          "text": "dessen"
+        },
+        {
+          "id": "c",
+          "text": "wo"
+        },
+        {
+          "id": "d",
+          "text": "woher"
+        },
+        {
+          "id": "e",
+          "text": "welchen"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Yer bildiren ilgi cümlesinde 'leben' fiiliyle birlikte 'wo' kullanılır: 'In dem Dorf, wo seine Großeltern einst lebten'. Doğru seçenek 'wo' edatıdır."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Je besser die Verkehrsmittel im ländlichen Raum ausgebaut werden, ---- sinkt die Abhängigkeit vom eigenen Auto.",
+      "options": [
+        {
+          "id": "a",
+          "text": "umso stärkere"
+        },
+        {
+          "id": "b",
+          "text": "desto starke"
+        },
+        {
+          "id": "c",
+          "text": "je stärker"
+        },
+        {
+          "id": "d",
+          "text": "desto stärker"
+        },
+        {
+          "id": "e",
+          "text": "als stärker"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Je + karşılaştırma, desto + karşılaştırma' yapısının ikinci yarısında 'desto' ile birlikte karşılaştırma sıfatı gelir: 'desto stärker sinkt ...'. Doğru seçenek 'desto stärker'dir."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Er entschuldigte sich nicht für sein Verhalten, ---- er den Fehler einsah.",
+      "options": [
+        {
+          "id": "a",
+          "text": "obwohl"
+        },
+        {
+          "id": "b",
+          "text": "damit"
+        },
+        {
+          "id": "c",
+          "text": "sofern"
+        },
+        {
+          "id": "d",
+          "text": "deshalb"
+        },
+        {
+          "id": "e",
+          "text": "indem"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Hatayı fark etmesine karşın özür dilememesi bir karşıtlıktır; yan cümleyi başlatan 'obwohl' uygundur. Doğru seçenek 'obwohl'dür."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Mit dem Bau der neuen Brücke ---- bereits im kommenden Frühjahr begonnen werden.",
+      "options": [
+        {
+          "id": "a",
+          "text": "möchte"
+        },
+        {
+          "id": "b",
+          "text": "soll"
+        },
+        {
+          "id": "c",
+          "text": "müsste"
+        },
+        {
+          "id": "d",
+          "text": "will"
+        },
+        {
+          "id": "e",
+          "text": "mag"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Bir işin planlandığını edilgen yapıyla bildirmek için 'soll ... begonnen werden' kullanılır; diğer modal fiiller bu edilgen plan anlamına uymaz. Doğru seçenek 'soll'dur."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Das Buch, aus ---- sie vorlas, stammte aus einer alten Dorfbibliothek.",
+      "options": [
+        {
+          "id": "a",
+          "text": "welcher"
+        },
+        {
+          "id": "b",
+          "text": "der"
+        },
+        {
+          "id": "c",
+          "text": "den"
+        },
+        {
+          "id": "d",
+          "text": "dessen"
+        },
+        {
+          "id": "e",
+          "text": "dem"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'aus' edatı Datif ister; nötr tekil 'Buch' için ilgi zamiri 'dem' olur: 'aus dem sie vorlas'. Doğru seçenek 'dem'dir."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Besucher werden gebeten, die Ausstellung leise zu verlassen, ---- andere Gäste nicht zu stören.",
+      "options": [
+        {
+          "id": "a",
+          "text": "bevor"
+        },
+        {
+          "id": "b",
+          "text": "falls"
+        },
+        {
+          "id": "c",
+          "text": "damit"
+        },
+        {
+          "id": "d",
+          "text": "obwohl"
+        },
+        {
+          "id": "e",
+          "text": "um"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Amaç bildiren ve 'zu + mastar' ile kurulan yan cümle için 'um' gerekir: 'um ... nicht zu stören'. 'damit' çekimli fiil isterdi. Doğru seçenek 'um'dur."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Der Antrag muss bis Freitag eingereicht werden, ---- er noch vor den Ferien bearbeitet werden kann.",
+      "options": [
+        {
+          "id": "a",
+          "text": "obwohl"
+        },
+        {
+          "id": "b",
+          "text": "trotzdem"
+        },
+        {
+          "id": "c",
+          "text": "um"
+        },
+        {
+          "id": "d",
+          "text": "während"
+        },
+        {
+          "id": "e",
+          "text": "damit"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Dilekçenin cuma gününe kadar verilmesinin amacı, tatilden önce işleme alınabilmesidir; çekimli fiille ('bearbeitet werden kann') amaç bildiren 'damit' kullanılır. Doğru seçenek 'damit'tir."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Papier, wie wir es heute kennen, wurde vor rund zweitausend Jahren in China erfunden. Der Legende nach (1) ein Hofbeamter namens Cai Lun im Jahr 105 n. Chr. ein Verfahren, bei dem zerkleinerte Pflanzenfasern in Wasser aufgeschwemmt und anschließend auf feinen Sieben getrocknet wurden. Als Rohstoffe (2) unter anderem Hanf, Maulbeerrinde und Lumpen. Der neue Beschreibstoff war wesentlich billiger und leichter als Seide oder Bambus, (3) die Verbreitung von Schrift und Verwaltung erleichterte. Über die Seidenstraße gelangte das Wissen um die Papierherstellung allmählich in den Westen. In Europa entstanden die ersten Papiermühlen erst Jahrhunderte später, (4) die frühesten Belege aus Spanien und Italien stammen. Weil Papier im Gegensatz zu Pergament in großen Mengen hergestellt werden konnte, wurde es zur Grundlage für die rasche Verbreitung des Buchdrucks im 15. Jahrhundert. Heute versuchen Forscher, die historischen Verfahren (5) nachzuvollziehen, um alte Handschriften besser zu verstehen.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "entwickelte"
+        },
+        {
+          "id": "b",
+          "text": "vergaß"
+        },
+        {
+          "id": "c",
+          "text": "veräußerte"
+        },
+        {
+          "id": "d",
+          "text": "verwarf"
+        },
+        {
+          "id": "e",
+          "text": "verbot"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Cai Lun'un bir yöntem geliştirmesi anlatıldığından 'entwickelte' (geliştirdi) fiili uygundur; diğer fiiller yöntemin ortaya çıkışıyla çelişir. Doğru seçenek 'entwickelte'dir."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Papier, wie wir es heute kennen, wurde vor rund zweitausend Jahren in China erfunden. Der Legende nach (1) ein Hofbeamter namens Cai Lun im Jahr 105 n. Chr. ein Verfahren, bei dem zerkleinerte Pflanzenfasern in Wasser aufgeschwemmt und anschließend auf feinen Sieben getrocknet wurden. Als Rohstoffe (2) unter anderem Hanf, Maulbeerrinde und Lumpen. Der neue Beschreibstoff war wesentlich billiger und leichter als Seide oder Bambus, (3) die Verbreitung von Schrift und Verwaltung erleichterte. Über die Seidenstraße gelangte das Wissen um die Papierherstellung allmählich in den Westen. In Europa entstanden die ersten Papiermühlen erst Jahrhunderte später, (4) die frühesten Belege aus Spanien und Italien stammen. Weil Papier im Gegensatz zu Pergament in großen Mengen hergestellt werden konnte, wurde es zur Grundlage für die rasche Verbreitung des Buchdrucks im 15. Jahrhundert. Heute versuchen Forscher, die historischen Verfahren (5) nachzuvollziehen, um alte Handschriften besser zu verstehen.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "schadeten"
+        },
+        {
+          "id": "b",
+          "text": "entgingen"
+        },
+        {
+          "id": "c",
+          "text": "dienten"
+        },
+        {
+          "id": "d",
+          "text": "fehlten"
+        },
+        {
+          "id": "e",
+          "text": "widerstanden"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Kenevir, dut kabuğu ve bez parçalarının ham madde olarak kullanıldığını belirten 'Als Rohstoffe dienten ...' (ham madde olarak hizmet ediyordu) yapısı bağlama uygundur. Doğru fiil 'dienten'dir."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Papier, wie wir es heute kennen, wurde vor rund zweitausend Jahren in China erfunden. Der Legende nach (1) ein Hofbeamter namens Cai Lun im Jahr 105 n. Chr. ein Verfahren, bei dem zerkleinerte Pflanzenfasern in Wasser aufgeschwemmt und anschließend auf feinen Sieben getrocknet wurden. Als Rohstoffe (2) unter anderem Hanf, Maulbeerrinde und Lumpen. Der neue Beschreibstoff war wesentlich billiger und leichter als Seide oder Bambus, (3) die Verbreitung von Schrift und Verwaltung erleichterte. Über die Seidenstraße gelangte das Wissen um die Papierherstellung allmählich in den Westen. In Europa entstanden die ersten Papiermühlen erst Jahrhunderte später, (4) die frühesten Belege aus Spanien und Italien stammen. Weil Papier im Gegensatz zu Pergament in großen Mengen hergestellt werden konnte, wurde es zur Grundlage für die rasche Verbreitung des Buchdrucks im 15. Jahrhundert. Heute versuchen Forscher, die historischen Verfahren (5) nachzuvollziehen, um alte Handschriften besser zu verstehen.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "was"
+        },
+        {
+          "id": "b",
+          "text": "wer"
+        },
+        {
+          "id": "c",
+          "text": "wem"
+        },
+        {
+          "id": "d",
+          "text": "wen"
+        },
+        {
+          "id": "e",
+          "text": "wessen"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Önceki cümlenin tamamına gönderme yapan ilgi zamiri 'was' olur: '..., was die Verbreitung von Schrift und Verwaltung erleichterte'. Doğru seçenek 'was'tır."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Papier, wie wir es heute kennen, wurde vor rund zweitausend Jahren in China erfunden. Der Legende nach (1) ein Hofbeamter namens Cai Lun im Jahr 105 n. Chr. ein Verfahren, bei dem zerkleinerte Pflanzenfasern in Wasser aufgeschwemmt und anschließend auf feinen Sieben getrocknet wurden. Als Rohstoffe (2) unter anderem Hanf, Maulbeerrinde und Lumpen. Der neue Beschreibstoff war wesentlich billiger und leichter als Seide oder Bambus, (3) die Verbreitung von Schrift und Verwaltung erleichterte. Über die Seidenstraße gelangte das Wissen um die Papierherstellung allmählich in den Westen. In Europa entstanden die ersten Papiermühlen erst Jahrhunderte später, (4) die frühesten Belege aus Spanien und Italien stammen. Weil Papier im Gegensatz zu Pergament in großen Mengen hergestellt werden konnte, wurde es zur Grundlage für die rasche Verbreitung des Buchdrucks im 15. Jahrhundert. Heute versuchen Forscher, die historischen Verfahren (5) nachzuvollziehen, um alte Handschriften besser zu verstehen.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "wobei"
+        },
+        {
+          "id": "b",
+          "text": "damit"
+        },
+        {
+          "id": "c",
+          "text": "falls"
+        },
+        {
+          "id": "d",
+          "text": "sobald"
+        },
+        {
+          "id": "e",
+          "text": "obwohl"
+        }
+      ],
+      "correct": "a",
+      "explanation": "İlk değirmenlerin çok sonra ortaya çıktığı bilgisini, en eski kayıtların İspanya ve İtalya'dan geldiği ayrıntısıyla bağlayan 'wobei' (bu sırada, öte yandan) uygundur. Doğru seçenek 'wobei'dir."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Papier, wie wir es heute kennen, wurde vor rund zweitausend Jahren in China erfunden. Der Legende nach (1) ein Hofbeamter namens Cai Lun im Jahr 105 n. Chr. ein Verfahren, bei dem zerkleinerte Pflanzenfasern in Wasser aufgeschwemmt und anschließend auf feinen Sieben getrocknet wurden. Als Rohstoffe (2) unter anderem Hanf, Maulbeerrinde und Lumpen. Der neue Beschreibstoff war wesentlich billiger und leichter als Seide oder Bambus, (3) die Verbreitung von Schrift und Verwaltung erleichterte. Über die Seidenstraße gelangte das Wissen um die Papierherstellung allmählich in den Westen. In Europa entstanden die ersten Papiermühlen erst Jahrhunderte später, (4) die frühesten Belege aus Spanien und Italien stammen. Weil Papier im Gegensatz zu Pergament in großen Mengen hergestellt werden konnte, wurde es zur Grundlage für die rasche Verbreitung des Buchdrucks im 15. Jahrhundert. Heute versuchen Forscher, die historischen Verfahren (5) nachzuvollziehen, um alte Handschriften besser zu verstehen.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "widerwillig"
+        },
+        {
+          "id": "b",
+          "text": "originalgetreu"
+        },
+        {
+          "id": "c",
+          "text": "oberflächlich"
+        },
+        {
+          "id": "d",
+          "text": "versehentlich"
+        },
+        {
+          "id": "e",
+          "text": "nebenbei"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Tarihi yöntemlerin özgün biçimine sadık kalarak yeniden uygulanması amaçlandığından 'originalgetreu' (aslına uygun biçimde) uygundur. Doğru kelime 'originalgetreu'dur."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Wer aus dem Tiefland in große Höhen aufsteigt, bekommt die dünnere Luft oft schon nach wenigen Stunden zu spüren. In der Höhe ist der Luftdruck geringer, sodass mit jedem Atemzug weniger Sauerstoff in die Lunge gelangt. Der Körper reagiert darauf zunächst mit Kopfschmerzen, Müdigkeit und Atemnot. Bei einer langsamen Anpassung, der sogenannten Akklimatisierung, werden innerhalb von Tagen mehr rote Blutkörperchen gebildet, (1) den Sauerstofftransport zu verbessern. Bergsteiger wissen jedoch, dass dieser Prozess Zeit braucht und sich nicht (2) beschleunigen lässt. Steigt man zu rasch auf, kann es zu einem lebensgefährlichen Lungenödem kommen, (3) Flüssigkeit in die Lungenbläschen austritt. Deshalb raten Ärzte, in Höhen über 3.000 Metern pro Tag nicht mehr als 300 bis 500 Höhenmeter aufzusteigen und bei Symptomen (4) in tiefere Lagen zurückzukehren. Wer hingegen langsam aufsteigt und ausreichend trinkt, (5) meist ohne ernste Komplikationen mit der dünnen Luft zurecht.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "wenn"
+        },
+        {
+          "id": "b",
+          "text": "statt"
+        },
+        {
+          "id": "c",
+          "text": "ohne"
+        },
+        {
+          "id": "d",
+          "text": "um"
+        },
+        {
+          "id": "e",
+          "text": "anstatt"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Alyuvarların sayısının artmasının amacı oksijen taşınmasını iyileştirmektir; 'um ... zu verbessern' amaç yapısı doğru kurar. Doğru seçenek 'um' edatıdır."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Wer aus dem Tiefland in große Höhen aufsteigt, bekommt die dünnere Luft oft schon nach wenigen Stunden zu spüren. In der Höhe ist der Luftdruck geringer, sodass mit jedem Atemzug weniger Sauerstoff in die Lunge gelangt. Der Körper reagiert darauf zunächst mit Kopfschmerzen, Müdigkeit und Atemnot. Bei einer langsamen Anpassung, der sogenannten Akklimatisierung, werden innerhalb von Tagen mehr rote Blutkörperchen gebildet, (1) den Sauerstofftransport zu verbessern. Bergsteiger wissen jedoch, dass dieser Prozess Zeit braucht und sich nicht (2) beschleunigen lässt. Steigt man zu rasch auf, kann es zu einem lebensgefährlichen Lungenödem kommen, (3) Flüssigkeit in die Lungenbläschen austritt. Deshalb raten Ärzte, in Höhen über 3.000 Metern pro Tag nicht mehr als 300 bis 500 Höhenmeter aufzusteigen und bei Symptomen (4) in tiefere Lagen zurückzukehren. Wer hingegen langsam aufsteigt und ausreichend trinkt, (5) meist ohne ernste Komplikationen mit der dünnen Luft zurecht.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "beliebig"
+        },
+        {
+          "id": "b",
+          "text": "beinahe"
+        },
+        {
+          "id": "c",
+          "text": "unerwartet"
+        },
+        {
+          "id": "d",
+          "text": "notgedrungen"
+        },
+        {
+          "id": "e",
+          "text": "vorsorglich"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Uyum sürecinin zaman aldığı ve istenildiği gibi hızlandırılamayacağı anlatılır; 'nicht beliebig beschleunigen' (keyfi olarak hızlandırılamaz) ifadesi bağlama uygundur. Doğru kelime 'beliebig'dir."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Wer aus dem Tiefland in große Höhen aufsteigt, bekommt die dünnere Luft oft schon nach wenigen Stunden zu spüren. In der Höhe ist der Luftdruck geringer, sodass mit jedem Atemzug weniger Sauerstoff in die Lunge gelangt. Der Körper reagiert darauf zunächst mit Kopfschmerzen, Müdigkeit und Atemnot. Bei einer langsamen Anpassung, der sogenannten Akklimatisierung, werden innerhalb von Tagen mehr rote Blutkörperchen gebildet, (1) den Sauerstofftransport zu verbessern. Bergsteiger wissen jedoch, dass dieser Prozess Zeit braucht und sich nicht (2) beschleunigen lässt. Steigt man zu rasch auf, kann es zu einem lebensgefährlichen Lungenödem kommen, (3) Flüssigkeit in die Lungenbläschen austritt. Deshalb raten Ärzte, in Höhen über 3.000 Metern pro Tag nicht mehr als 300 bis 500 Höhenmeter aufzusteigen und bei Symptomen (4) in tiefere Lagen zurückzukehren. Wer hingegen langsam aufsteigt und ausreichend trinkt, (5) meist ohne ernste Komplikationen mit der dünnen Luft zurecht.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "von denen"
+        },
+        {
+          "id": "b",
+          "text": "aus dem"
+        },
+        {
+          "id": "c",
+          "text": "bei dem"
+        },
+        {
+          "id": "d",
+          "text": "mit dem"
+        },
+        {
+          "id": "e",
+          "text": "für das"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Sıvının akciğer keseciklerine girmesi, 'Lungenödem' (akciğer ödemi) durumunun içinde gerçekleştiği için Datif ilgi zamiri 'bei dem' gerekir. Doğru seçenek 'bei dem'dir."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Wer aus dem Tiefland in große Höhen aufsteigt, bekommt die dünnere Luft oft schon nach wenigen Stunden zu spüren. In der Höhe ist der Luftdruck geringer, sodass mit jedem Atemzug weniger Sauerstoff in die Lunge gelangt. Der Körper reagiert darauf zunächst mit Kopfschmerzen, Müdigkeit und Atemnot. Bei einer langsamen Anpassung, der sogenannten Akklimatisierung, werden innerhalb von Tagen mehr rote Blutkörperchen gebildet, (1) den Sauerstofftransport zu verbessern. Bergsteiger wissen jedoch, dass dieser Prozess Zeit braucht und sich nicht (2) beschleunigen lässt. Steigt man zu rasch auf, kann es zu einem lebensgefährlichen Lungenödem kommen, (3) Flüssigkeit in die Lungenbläschen austritt. Deshalb raten Ärzte, in Höhen über 3.000 Metern pro Tag nicht mehr als 300 bis 500 Höhenmeter aufzusteigen und bei Symptomen (4) in tiefere Lagen zurückzukehren. Wer hingegen langsam aufsteigt und ausreichend trinkt, (5) meist ohne ernste Komplikationen mit der dünnen Luft zurecht.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "ungern"
+        },
+        {
+          "id": "b",
+          "text": "unverzüglich"
+        },
+        {
+          "id": "c",
+          "text": "zögerlich"
+        },
+        {
+          "id": "d",
+          "text": "gelegentlich"
+        },
+        {
+          "id": "e",
+          "text": "selten"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Belirti görüldüğünde vakit kaybetmeden daha alçak bölgelere dönülmesi tıbbi bir uyarı olduğundan 'unverzüglich' (derhal) uygundur. Doğru kelime 'unverzüglich'dir."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Wer aus dem Tiefland in große Höhen aufsteigt, bekommt die dünnere Luft oft schon nach wenigen Stunden zu spüren. In der Höhe ist der Luftdruck geringer, sodass mit jedem Atemzug weniger Sauerstoff in die Lunge gelangt. Der Körper reagiert darauf zunächst mit Kopfschmerzen, Müdigkeit und Atemnot. Bei einer langsamen Anpassung, der sogenannten Akklimatisierung, werden innerhalb von Tagen mehr rote Blutkörperchen gebildet, (1) den Sauerstofftransport zu verbessern. Bergsteiger wissen jedoch, dass dieser Prozess Zeit braucht und sich nicht (2) beschleunigen lässt. Steigt man zu rasch auf, kann es zu einem lebensgefährlichen Lungenödem kommen, (3) Flüssigkeit in die Lungenbläschen austritt. Deshalb raten Ärzte, in Höhen über 3.000 Metern pro Tag nicht mehr als 300 bis 500 Höhenmeter aufzusteigen und bei Symptomen (4) in tiefere Lagen zurückzukehren. Wer hingegen langsam aufsteigt und ausreichend trinkt, (5) meist ohne ernste Komplikationen mit der dünnen Luft zurecht.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "gerät"
+        },
+        {
+          "id": "b",
+          "text": "kommt"
+        },
+        {
+          "id": "c",
+          "text": "geht"
+        },
+        {
+          "id": "d",
+          "text": "bleibt"
+        },
+        {
+          "id": "e",
+          "text": "findet"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'mit etwas zurechtkommen' (bir şeyle başa çıkmak, uyum sağlamak) kalıbı 'kommt ... zurecht' biçiminde çekimlenir. Doğru fiil 'kommt'tir."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Der Onlinehändler musste viele Bestellungen stornieren, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "denn die Bestellungen wurden allesamt korrekt ausgeliefert"
+        },
+        {
+          "id": "b",
+          "text": "damit die Pakete pünktlich zugestellt werden konnten"
+        },
+        {
+          "id": "c",
+          "text": "sodass die Kunden über die besonders schnelle Zustellung staunten"
+        },
+        {
+          "id": "d",
+          "text": "deshalb wurde das Lagerverwaltungssystem von den Mitarbeitern gelobt"
+        },
+        {
+          "id": "e",
+          "text": "weil das neue Lagerverwaltungssystem die Liefermengen falsch berechnet hatte"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Siparişlerin iptal edilmesinin nedeni, yeni depo yönetim sistemi teslimat miktarlarını yanlış hesapladığı için doğru seçenek 'weil das neue Lagerverwaltungssystem die Liefermengen falsch berechnet hatte' ifadesidir."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Je mehr Menschen sich für Fahrgemeinschaften entscheiden, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "umso mehr Stau entsteht auf den Straßen und in den Innenstädten"
+        },
+        {
+          "id": "b",
+          "text": "desto mehr Autos fahren dann durch die Innenstädte"
+        },
+        {
+          "id": "c",
+          "text": "je häufiger die Straßen ausgebaut werden müssen"
+        },
+        {
+          "id": "d",
+          "text": "umso schlechter ist die Luft in den Städten"
+        },
+        {
+          "id": "e",
+          "text": "desto stärker entlastet das den Berufsverkehr in den Städten"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Daha fazla insanın araç paylaşımına yönelmesi, kentlerdeki iş gidiş geliş trafiğini rahatlatır; 'Je mehr ..., desto stärker entlastet ...' anlam ve yapı bakımından tutarlıdır. Doğru seçenek 'desto stärker entlastet das den Berufsverkehr in den Städten' ifadesidir."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Stadtwerke haben damit begonnen, alte Straßenlaternen durch LED-Leuchten zu ersetzen, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sodass der Stromverbrauch dadurch erheblich steigt"
+        },
+        {
+          "id": "b",
+          "text": "um den Stromverbrauch und die Lichtverschmutzung zu verringern"
+        },
+        {
+          "id": "c",
+          "text": "weil die alten Laternen noch jahrzehntelang zuverlässig funktionierten"
+        },
+        {
+          "id": "d",
+          "text": "deshalb sollen künftig wieder die alten Laternen eingebaut werden"
+        },
+        {
+          "id": "e",
+          "text": "damit die Straßen nachts dunkler bleiben als früher"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Eski sokak lambalarının LED'lerle değiştirilmesinin amacı elektrik tüketimini ve ışık kirliliğini azaltmaktır; 'um ... zu verringern' bu amacı doğru kurar. Doğru seçenek 'um den Stromverbrauch und die Lichtverschmutzung zu verringern' ifadesidir."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Obwohl die Mannschaft in der ersten Halbzeit klar überlegen war, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "erspielte sie sich zahlreiche Torchancen"
+        },
+        {
+          "id": "b",
+          "text": "ließ sie den Gegner kaum aus der eigenen Hälfte kommen"
+        },
+        {
+          "id": "c",
+          "text": "musste der Torwart in der ersten Halbzeit kaum eingreifen"
+        },
+        {
+          "id": "d",
+          "text": "bestimmte sie das Spiel nach Belieben"
+        },
+        {
+          "id": "e",
+          "text": "konnte sie aus ihren Chancen kein Tor erzielen"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Obwohl' beklenmedik bir karşıtlık ister; ilk yarıda açık üstünlük kuran takımın bunca pozisyona karşın gol atamaması bu karşıtlığı kurar. Doğru seçenek 'konnte sie aus ihren Chancen kein Tor erzielen' ifadesidir."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Das Forschungsprojekt wurde von der Europäischen Union gefördert, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sodass die Ergebnisse danach frei zugänglich veröffentlicht wurden"
+        },
+        {
+          "id": "b",
+          "text": "deshalb musste das Projekt vorzeitig eingestellt werden"
+        },
+        {
+          "id": "c",
+          "text": "weil die Ergebnisse anschließend niemandem zugänglich gemacht wurden"
+        },
+        {
+          "id": "d",
+          "text": "damit die Ergebnisse vor der Öffentlichkeit geschützt bleiben konnten"
+        },
+        {
+          "id": "e",
+          "text": "ohne dass die Ergebnisse veröffentlicht werden mussten"
+        }
+      ],
+      "correct": "a",
+      "explanation": "AB tarafından desteklenen bir araştırma projesinin beklenen sonucu, bulguların herkesin erişimine açık biçimde yayımlanabilmesidir; 'sodass ... veröffentlicht werden konnten' bu sonucu doğru bağlar. Doğru seçenek 'sodass die Ergebnisse danach frei zugänglich veröffentlicht wurden' ifadesidir."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Wer beim Wandern plötzlich von einem Gewitter überrascht wird, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "verzichtet besser darauf, den Wetterbericht vor der Tour zu prüfen"
+        },
+        {
+          "id": "b",
+          "text": "klettert am besten weiter bis zum Gipfelkreuz, um das Gewitter zu beobachten"
+        },
+        {
+          "id": "c",
+          "text": "stellt sich am besten unter den höchsten Baum der Umgebung"
+        },
+        {
+          "id": "d",
+          "text": "wartet am besten auf einer freien Wiese, bis der Regen aufhört"
+        },
+        {
+          "id": "e",
+          "text": "sollte möglichst schnell Schutz in einer Hütte oder im Tal suchen"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Dağ yürüyüşünde fırtınaya yakalanan kişinin en kısa sürede bir kulübede ya da vadide korunmaya çalışması güvenlik açısından doğrudur. Doğru seçenek 'sollte möglichst schnell Schutz in einer Hütte oder im Tal suchen' ifadesidir."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Gemeinde hat beschlossen, das leerstehende Schulgebäude in Wohnungen umzubauen, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "weil der Mangel an Wohnraum dadurch verschärft wird"
+        },
+        {
+          "id": "b",
+          "text": "damit die Nachfrage nach Wohnungen weiter steigt"
+        },
+        {
+          "id": "c",
+          "text": "um dem Mangel an bezahlbarem Wohnraum entgegenzuwirken"
+        },
+        {
+          "id": "d",
+          "text": "deshalb soll das Gebäude anschließend sofort abgerissen werden"
+        },
+        {
+          "id": "e",
+          "text": "sodass das Gebäude dauerhaft leer bleibt"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Boş okul binasının konuta dönüştürülmesinin amacı, uygun fiyatlı konut sıkıntısına çözüm bulmaktır; 'um ... entgegenzuwirken' bu amacı doğru anlatır. Doğru seçenek 'um dem Mangel an bezahlbarem Wohnraum entgegenzuwirken' ifadesidir."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Obwohl der neue Schutzzaun am Bahnübergang teuer war, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "verschlang er einen Großteil des knappen Gemeindebudgets"
+        },
+        {
+          "id": "b",
+          "text": "musste für ihn ein Kredit aufgenommen werden"
+        },
+        {
+          "id": "c",
+          "text": "wurde er von den Anwohnern wegen der Kosten scharf kritisiert"
+        },
+        {
+          "id": "d",
+          "text": "hat er seit seiner Errichtung mehrere Unfälle verhindert"
+        },
+        {
+          "id": "e",
+          "text": "wurde die Maßnahme in der Gemeinderatssitzung heftig diskutiert"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Pahalı olmasına karşın güvenlik çitinin kurulduğundan bu yana birkaç kazayı önlemesi 'Obwohl' karşıtlığına uyan tek seçenektir; diğerleri maliyetin beklenen sonuçlarını sıralar. Doğru seçenek 'hat er seit seiner Errichtung mehrere Unfälle verhindert' ifadesidir."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Viele Unternehmen bieten ihren Mitarbeitern inzwischen die Möglichkeit, im Homeoffice zu arbeiten, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "weil die Mitarbeiter dadurch ihre Arbeitszeiten schlechter planen können"
+        },
+        {
+          "id": "b",
+          "text": "weil sie dadurch Fachkräfte binden und Fahrtkosten senken können"
+        },
+        {
+          "id": "c",
+          "text": "deshalb müssen die Beschäftigten künftig an jedem Werktag ins Büro kommen"
+        },
+        {
+          "id": "d",
+          "text": "damit die Mitarbeiter häufiger zur Arbeit pendeln müssen"
+        },
+        {
+          "id": "e",
+          "text": "sodass die Zahl der Bewerbungen deutlich zurückgeht"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Evden çalışma olanağı sunulmasının nedeni, nitelikli personeli elde tutmak ve ulaşım maliyetlerini düşürmektir. Doğru seçenek 'weil sie dadurch Fachkräfte binden und Fahrtkosten senken können' ifadesidir."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Ausstellung kann nicht wie geplant am Samstag eröffnet werden, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "weil einige der ausgestellten Kunstwerke noch nicht aus dem Zoll gekommen sind"
+        },
+        {
+          "id": "b",
+          "text": "deshalb fand die Eröffnung bereits am vergangenen Wochenende statt"
+        },
+        {
+          "id": "c",
+          "text": "damit die Künstler ihre Werke früher als geplant präsentieren können"
+        },
+        {
+          "id": "d",
+          "text": "weil die ausgestellten Werke pünktlich eingetroffen sind und alles vorbereitet ist"
+        },
+        {
+          "id": "e",
+          "text": "sodass alle Gäste zur Eröffnung eingeladen werden konnten"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Serginin cumartesi açılamamasının nedeni, eserlerden bazılarının gümrükten henüz çıkmamış olmasıdır; doğru seçenek 'weil einige der ausgestellten Kunstwerke noch nicht aus dem Zoll gekommen sind' ifadesidir."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Der Mangel an bezahlbarem Wohnraum zwingt viele junge Familien, in die Vororte zu ziehen, obwohl sie dadurch täglich lange Pendelzeiten in Kauf nehmen müssen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uygun fiyatlı konut sıkıntısı birçok genç aileyi banliyölere taşınmaktan alıkoyuyor, çünkü her gün uzun yol çekmek istemiyorlar."
+        },
+        {
+          "id": "b",
+          "text": "Uygun fiyatlı konut sıkıntısı birçok genç aileyi, her gün uzun yol çekmek zorunda kalmalarına rağmen banliyölere taşınmaya zorluyor."
+        },
+        {
+          "id": "c",
+          "text": "Uygun fiyatlı konut yetersizliği yüzünden banliyölere taşınan genç aileler, her gün uzun yol çekmeye artık katlanmak istemiyor."
+        },
+        {
+          "id": "d",
+          "text": "Birçok genç aile, her gün uzun yol çekmemek için banliyölere taşınıyor ve böylece uygun fiyatlı konut bulabiliyor."
+        },
+        {
+          "id": "e",
+          "text": "Banliyölerde uygun fiyatlı konut bulmak isteyen genç aileler, her gün uzun yol çekmeyi göze alarak kent merkezine taşınıyor."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'zwingt viele junge Familien, in die Vororte zu ziehen' (birçok genç aileyi banliyölere taşınmaya zorluyor) ve 'obwohl sie dadurch täglich lange Pendelzeiten in Kauf nehmen müssen' (bu yüzden her gün uzun yol çekmek zorunda kalmalarına rağmen) anlamlarının ikisini de doğru kuran seçenek 'Uygun fiyatlı konut sıkıntısı birçok genç aileyi, her gün uzun yol çekmek zorunda kalmalarına rağmen banliyölere taşınmaya zorluyor.' ifadesidir."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Wer seinen ökologischen Fußabdruck verkleinern möchte, muss nicht auf allen Komfort verzichten; viel wirksamer ist es oft, dort anzusetzen, wo der größte Anteil der Emissionen entsteht.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Emisyonların en büyük kısmının hangi alanlarda ortaya çıktığını bilmek, ekolojik ayak izini küçültmek için tek başına yeterli olmadığı gibi konfordan vazgeçmeyi de gerektirir."
+        },
+        {
+          "id": "b",
+          "text": "Ekolojik ayak izini küçültmenin etkili bir yolu, emisyonların en çok üretildiği alanlarda konfordan vazgeçmek ve yaşam biçimini tümüyle değiştirmeye hazır olmaktır."
+        },
+        {
+          "id": "c",
+          "text": "Ekolojik ayak izini küçültmek isteyen herkes konfordan vazgeçmek zorunda değildir; çoğu zaman çok daha etkili olan şey, emisyonların en büyük kısmının ortaya çıktığı noktadan işe başlamaktır."
+        },
+        {
+          "id": "d",
+          "text": "Ekolojik ayak izini küçültmek isteyen herkesin konfordan vazgeçmesi gerekir, çünkü emisyonların en büyük kısmı tam da konfor için harcanan enerjiden doğar ve ancak böyle bir fedakârlık etkili olur."
+        },
+        {
+          "id": "e",
+          "text": "Konforundan vazgeçmeyi reddedenlerin ekolojik ayak izini küçültmesi mümkün görünmemektedir, çünkü etkili önlemler ancak ciddi fedakârlıklarla alınabilir."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'muss nicht auf allen Komfort verzichten' (konfordan vazgeçmek zorunda değildir) ve 'viel wirksamer ist es oft, dort anzusetzen, wo der größte Anteil der Emissionen entsteht' (çoğu zaman çok daha etkili olan şey, emisyonların en büyük kısmının ortaya çıktığı noktadan işe başlamaktır) ifadeleri 'Ekolojik ayak izini küçültmek isteyen herkes konfordan vazgeçmek zorunda değildir; çoğu zaman çok daha etkili olan şey, emisyonların en büyük kısmının ortaya çıktığı noktadan işe başlamaktır.' seçeneğinde korunur."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Gemeinde verzichtet bewusst auf den Bau eines großen Einkaufszentrums am Ortsrand, um die historische Altstadt mit ihren kleinen Läden zu erhalten.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Belediye, küçük dükkânlarıyla tarihi kent merkezini korumak amacıyla kasaba kenarında büyük bir alışveriş merkezi yapmaktan bilinçli olarak vazgeçiyor."
+        },
+        {
+          "id": "b",
+          "text": "Kasaba kenarına büyük bir alışveriş merkezi yapılması, tarihi kent merkezindeki küçük dükkânların korunmasına beklenmedik bir katkı sağladığı için belediye bu projeyi destekledi."
+        },
+        {
+          "id": "c",
+          "text": "Belediye, tarihi kent merkezindeki küçük dükkânları kapatarak kasaba kenarına büyük bir alışveriş merkezi inşa etmeye karar verdi ve bu projeyi kamuoyuna duyurdu."
+        },
+        {
+          "id": "d",
+          "text": "Tarihi kent merkezini korumak isteyen belediye, büyük alışveriş merkezini kasaba kenarı yerine küçük dükkânların hemen yanına kurmayı planlıyor."
+        },
+        {
+          "id": "e",
+          "text": "Belediye, küçük dükkânların tarihi kent merkezinden taşınmasını önlemek için kasaba kenarında büyük bir alışveriş merkezi açtı ve burayı ücretsiz olarak esnafa tahsis etti."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'verzichtet bewusst auf den Bau' (yapmaktan bilinçli olarak vazgeçiyor) ve 'um die historische Altstadt mit ihren kleinen Läden zu erhalten' (küçük dükkânlarıyla tarihi kent merkezini korumak amacıyla) anlamlarını birlikte taşıyan seçenek 'Belediye, küçük dükkânlarıyla tarihi kent merkezini korumak amacıyla kasaba kenarında büyük bir alışveriş merkezi yapmaktan bilinçli olarak vazgeçiyor.' ifadesidir."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Düzenli bir uyku ritminin korunmasının hem bedensel hem de zihinsel sağlık açısından önemli olduğunu uzmanlar vurguluyor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fachleute betonen, dass ein regelmäßiger Schlafrhythmus zwar für die körperliche, nicht aber für die geistige Gesundheit von Bedeutung ist."
+        },
+        {
+          "id": "b",
+          "text": "Fachleute bezweifeln, dass ein regelmäßiger Schlafrhythmus für die körperliche und die geistige Gesundheit gleichermaßen von Bedeutung sein könnte."
+        },
+        {
+          "id": "c",
+          "text": "Fachleute betonen, dass die Aufrechterhaltung eines regelmäßigen Schlafrhythmus vor allem für die geistige Gesundheit wichtig ist, während die körperliche davon kaum berührt wird."
+        },
+        {
+          "id": "d",
+          "text": "Fachleute betonen, dass die Aufrechterhaltung eines regelmäßigen Schlafrhythmus sowohl für die körperliche als auch für die geistige Gesundheit wichtig ist."
+        },
+        {
+          "id": "e",
+          "text": "Fachleute betonen, dass die Aufrechterhaltung eines regelmäßigen Schlafrhythmus weder für die körperliche noch für die geistige Gesundheit eine wichtige Rolle spielt."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'vurguluyor' (betonen), 'hem ... hem de' (sowohl ... als auch) ve 'düzenli bir uyku ritminin korunması' (die Aufrechterhaltung eines regelmäßigen Schlafrhythmus) ögelerinin tamamı 'Fachleute betonen, dass die Aufrechterhaltung eines regelmäßigen Schlafrhythmus sowohl für die körperliche als auch für die geistige Gesundheit wichtig ist.' seçeneğinde doğru verilmiştir."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Küçük ve orta ölçekli işletmeler, dijitalleşmeyi doğru yönetirlerse büyük şirketlerle rekabet edebileceklerini giderek daha iyi anlıyor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kleine und mittlere Unternehmen erkennen zunehmend, dass sie mit großen Konzernen konkurrieren können, sobald sie auf die Digitalisierung verzichten."
+        },
+        {
+          "id": "b",
+          "text": "Kleine und mittlere Unternehmen erkennen zunehmend, dass sie nur dann mit großen Konzernen konkurrieren können, wenn sie die Digitalisierung richtig gestalten."
+        },
+        {
+          "id": "c",
+          "text": "Kleine und mittlere Unternehmen erkennen zunehmend, dass die Digitalisierung sie daran hindert, mit großen Konzernen erfolgreich zu konkurrieren."
+        },
+        {
+          "id": "d",
+          "text": "Kleine und mittlere Unternehmen erkennen zunehmend, dass sie auch mit einer richtig gestalteten Digitalisierung nicht mit großen Konzernen konkurrieren können."
+        },
+        {
+          "id": "e",
+          "text": "Große Konzerne erkennen zunehmend, dass sie nur dann mit kleinen und mittleren Unternehmen konkurrieren können, wenn sie die Digitalisierung richtig gestalten."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Anlatımındaki koşul ilişkisi ('dijitalleşmeyi doğru yönetirlerse' = wenn sie die Digitalisierung richtig gestalten) ve 'giderek daha iyi anlıyor' (erkennen zunehmend) ifadesi, doğru seçenekte 'nur dann ..., wenn ...' yapısıyla eksiksiz kurulur: 'Kleine und mittlere Unternehmen erkennen zunehmend, dass sie nur dann mit großen Konzernen konkurrieren können, wenn sie die Digitalisierung richtig gestalten.'"
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Araştırma ekibi, elde edilen verileri bağımsız uzmanlara incelettirmeden önce bulgularını kamuoyuyla paylaşmayı reddetti.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Das Forschungsteam weigerte sich, seine Ergebnisse zu veröffentlichen, damit die gewonnenen Daten von unabhängigen Fachleuten geprüft werden konnten."
+        },
+        {
+          "id": "b",
+          "text": "Das Forschungsteam weigerte sich, die gewonnenen Daten von unabhängigen Fachleuten prüfen zu lassen, und veröffentlichte seine Ergebnisse sofort."
+        },
+        {
+          "id": "c",
+          "text": "Die unabhängigen Fachleute weigerten sich, die gewonnenen Daten zu prüfen, bevor das Forschungsteam seine Ergebnisse veröffentlichte."
+        },
+        {
+          "id": "d",
+          "text": "Das Forschungsteam veröffentlichte seine Ergebnisse, bevor die gewonnenen Daten von unabhängigen Fachleuten geprüft worden waren, und löste damit heftige Kritik aus."
+        },
+        {
+          "id": "e",
+          "text": "Das Forschungsteam weigerte sich, seine Ergebnisse zu veröffentlichen, bevor die gewonnenen Daten von unabhängigen Fachleuten geprüft worden waren."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'reddetti' (weigerte sich), 'incelettirmeden önce' (bevor ... geprüft worden waren) ve 'kamuoyuyla paylaşmayı' (veröffentlichen) sıralamasını doğru kuran seçenek 'Das Forschungsteam weigerte sich, seine Ergebnisse zu veröffentlichen, bevor die gewonnenen Daten von unabhängigen Fachleuten geprüft worden waren.' ifadesidir."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Die Keilschrift gehört zu den ältesten Schriftsystemen der Menschheit. Hunderttausende Tontafeln aus dem alten Orient lagern in Museen, doch ein großer Teil davon ist bis heute nicht gelesen, weil die Zeichen oft beschädigt und die Texte sehr umfangreich sind. Assyriologen setzen deshalb seit einigen Jahren auf lernende Computersysteme. Ein neuronales Netz wird mit zehntausenden bereits erschlossenen Tafeln trainiert, sodass es Schriftzeichen auch dort erkennt, wo nur noch Bruchstücke vorhanden sind. Das Programm liefert Vorschläge für fehlende Zeichen und ordnet die Fragmente in bekannte Textgruppen ein. Die Übersetzung übernimmt der Rechner allerdings nicht allein: Jeder Vorschlag wird von Fachleuten überprüft, bevor er in die Datenbank aufgenommen wird. Die Forscher hoffen, auf diese Weise in den kommenden Jahren deutlich mehr Wissen über Handel, Verwaltung und Religion des alten Orients zu gewinnen.",
+      "question_text": "Welches Ziel verfolgen die Assyriologen mit dem lernenden Computersystem?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Es soll die Tontafeln zügig und ganz ohne menschliche Prüfung in alle Sprachen übersetzen."
+        },
+        {
+          "id": "b",
+          "text": "Es soll aus den Texten ein neues Schriftsystem für den Unterricht entwickeln."
+        },
+        {
+          "id": "c",
+          "text": "Es soll beschädigte Keilschrifttexte ergänzen und ungeordnete Fragmente einordnen helfen."
+        },
+        {
+          "id": "d",
+          "text": "Es soll die Tafeln nach dem Alter ihrer Schrift datieren."
+        },
+        {
+          "id": "e",
+          "text": "Es soll die Lagerung der Tafeln in den Museen überwachen und verbessern."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metinde sistemin 'Vorschläge für fehlende Zeichen' liefert ve 'die Fragmente in bekannte Textgruppen einordnet' denilir. Doğru seçenek 'Es soll beschädigte Keilschrifttexte ergänzen und ungeordnete Fragmente einordnen helfen.' ifadesidir."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Die Keilschrift gehört zu den ältesten Schriftsystemen der Menschheit. Hunderttausende Tontafeln aus dem alten Orient lagern in Museen, doch ein großer Teil davon ist bis heute nicht gelesen, weil die Zeichen oft beschädigt und die Texte sehr umfangreich sind. Assyriologen setzen deshalb seit einigen Jahren auf lernende Computersysteme. Ein neuronales Netz wird mit zehntausenden bereits erschlossenen Tafeln trainiert, sodass es Schriftzeichen auch dort erkennt, wo nur noch Bruchstücke vorhanden sind. Das Programm liefert Vorschläge für fehlende Zeichen und ordnet die Fragmente in bekannte Textgruppen ein. Die Übersetzung übernimmt der Rechner allerdings nicht allein: Jeder Vorschlag wird von Fachleuten überprüft, bevor er in die Datenbank aufgenommen wird. Die Forscher hoffen, auf diese Weise in den kommenden Jahren deutlich mehr Wissen über Handel, Verwaltung und Religion des alten Orients zu gewinnen.",
+      "question_text": "Was wird über die Rolle der Fachleute im Text gesagt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie lehnen den Einsatz von Computern bei der Entzifferung generell ab."
+        },
+        {
+          "id": "b",
+          "text": "Sie trainieren das neuronale Netz eigenständig mit selbst angefertigten Zeichnungen."
+        },
+        {
+          "id": "c",
+          "text": "Sie übertragen die Aufgaben der Museen ganz auf die Technik."
+        },
+        {
+          "id": "d",
+          "text": "Sie prüfen jeden Vorschlag des Rechners, bevor er in die Datenbank gelangt."
+        },
+        {
+          "id": "e",
+          "text": "Sie veröffentlichen die Ergebnisse erst, wenn die Tafeln fertig gelesen sind."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki 'Jeder Vorschlag wird von Fachleuten überprüft, bevor er in die Datenbank aufgenommen wird' cümlesi, uzmanların her öneriyi denetlediğini gösterir. Doğru seçenek 'Sie prüfen jeden Vorschlag des Rechners, bevor er in die Datenbank gelangt.' ifadesidir."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Die Keilschrift gehört zu den ältesten Schriftsystemen der Menschheit. Hunderttausende Tontafeln aus dem alten Orient lagern in Museen, doch ein großer Teil davon ist bis heute nicht gelesen, weil die Zeichen oft beschädigt und die Texte sehr umfangreich sind. Assyriologen setzen deshalb seit einigen Jahren auf lernende Computersysteme. Ein neuronales Netz wird mit zehntausenden bereits erschlossenen Tafeln trainiert, sodass es Schriftzeichen auch dort erkennt, wo nur noch Bruchstücke vorhanden sind. Das Programm liefert Vorschläge für fehlende Zeichen und ordnet die Fragmente in bekannte Textgruppen ein. Die Übersetzung übernimmt der Rechner allerdings nicht allein: Jeder Vorschlag wird von Fachleuten überprüft, bevor er in die Datenbank aufgenommen wird. Die Forscher hoffen, auf diese Weise in den kommenden Jahren deutlich mehr Wissen über Handel, Verwaltung und Religion des alten Orients zu gewinnen.",
+      "question_text": "Welche Aussage über die Keilschrift wird im Text NICHT gemacht?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Viele der überlieferten Tafeln sind nur in Teilen erhalten."
+        },
+        {
+          "id": "b",
+          "text": "Ihre Entzifferung soll Aufschluss über Verwaltung und Handel geben."
+        },
+        {
+          "id": "c",
+          "text": "Sie wurde von den assyrischen Fachleuten erst im 19. Jahrhundert erfunden."
+        },
+        {
+          "id": "d",
+          "text": "Sie zählt zu den ältesten Schriftsystemen der Menschheit."
+        },
+        {
+          "id": "e",
+          "text": "Zahlreiche Tontafeln mit Keilschrift sind noch nicht gelesen."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metinde keilschriftin insanlığın en eski yazı sistemlerinden biri olduğu, birçok tableti okunmadığı, birçoğunun yalnızca parçalar halinde kaldığı ve metinlerin yönetim ile ticarete ışık tutacağı belirtilir; yazının 19. yüzyılda icat edildiğine dair bir bilgi yoktur. Metinde geçmeyen ifade 'Sie wurde von den assyrischen Fachleuten erst im 19. Jahrhundert erfunden.' ifadesidir."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Die Keilschrift gehört zu den ältesten Schriftsystemen der Menschheit. Hunderttausende Tontafeln aus dem alten Orient lagern in Museen, doch ein großer Teil davon ist bis heute nicht gelesen, weil die Zeichen oft beschädigt und die Texte sehr umfangreich sind. Assyriologen setzen deshalb seit einigen Jahren auf lernende Computersysteme. Ein neuronales Netz wird mit zehntausenden bereits erschlossenen Tafeln trainiert, sodass es Schriftzeichen auch dort erkennt, wo nur noch Bruchstücke vorhanden sind. Das Programm liefert Vorschläge für fehlende Zeichen und ordnet die Fragmente in bekannte Textgruppen ein. Die Übersetzung übernimmt der Rechner allerdings nicht allein: Jeder Vorschlag wird von Fachleuten überprüft, bevor er in die Datenbank aufgenommen wird. Die Forscher hoffen, auf diese Weise in den kommenden Jahren deutlich mehr Wissen über Handel, Verwaltung und Religion des alten Orients zu gewinnen.",
+      "question_text": "Was lässt sich aus dem letzten Satz des Textes schließen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Auswertung der Tafeln dürfte die Orientforschung künftig deutlich voranbringen."
+        },
+        {
+          "id": "b",
+          "text": "Die Forscher halten das Wissen über den alten Orient bereits für abgeschlossen."
+        },
+        {
+          "id": "c",
+          "text": "Die Texte handeln vor allem von religiösen und wirtschaftlichen Fragen des alten Orients."
+        },
+        {
+          "id": "d",
+          "text": "Die Museen wollen die Tafeln in den kommenden Jahren verkaufen."
+        },
+        {
+          "id": "e",
+          "text": "Die Datenbank wird nur Fachleuten außerhalb Europas zugänglich sein."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Son cümledeki 'hoffen, auf diese Weise in den kommenden Jahren deutlich mehr Wissen ... zu gewinnen' ifadesi, yöntemin araştırmayı hızlandırması beklentisini gösterir. Doğru seçenek 'Die Auswertung der Tafeln dürfte die Orientforschung künftig deutlich voranbringen.' ifadesidir."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Die Keilschrift gehört zu den ältesten Schriftsystemen der Menschheit. Hunderttausende Tontafeln aus dem alten Orient lagern in Museen, doch ein großer Teil davon ist bis heute nicht gelesen, weil die Zeichen oft beschädigt und die Texte sehr umfangreich sind. Assyriologen setzen deshalb seit einigen Jahren auf lernende Computersysteme. Ein neuronales Netz wird mit zehntausenden bereits erschlossenen Tafeln trainiert, sodass es Schriftzeichen auch dort erkennt, wo nur noch Bruchstücke vorhanden sind. Das Programm liefert Vorschläge für fehlende Zeichen und ordnet die Fragmente in bekannte Textgruppen ein. Die Übersetzung übernimmt der Rechner allerdings nicht allein: Jeder Vorschlag wird von Fachleuten überprüft, bevor er in die Datenbank aufgenommen wird. Die Forscher hoffen, auf diese Weise in den kommenden Jahren deutlich mehr Wissen über Handel, Verwaltung und Religion des alten Orients zu gewinnen.",
+      "question_text": "Was bedeutet das Wort 'beschädigt' im zweiten Satz des Textes?",
+      "options": [
+        {
+          "id": "a",
+          "text": "mit moderner Technik kopiert"
+        },
+        {
+          "id": "b",
+          "text": "besonders kunstvoll verziert"
+        },
+        {
+          "id": "c",
+          "text": "in einer fremden Sprache verfasst"
+        },
+        {
+          "id": "d",
+          "text": "erst kürzlich entdeckt"
+        },
+        {
+          "id": "e",
+          "text": "teilweise zerstört oder unvollständig"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metinde 'die Zeichen oft beschädigt' denildiğinde, yazı işaretlerinin kısmen zarar görmüş ya da eksik olduğu anlatılır; bu yüzden metinler zor okunur. Doğru karşılık 'teilweise zerstört oder unvollständig' ifadesidir."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Immer mehr Städte orientieren sich bei der Stadtplanung am Vorbild eines Schwamms. Das Prinzip ist einfach: Statt Regenwasser über Kanäle möglichst schnell abzuleiten, soll der Boden es dort aufnehmen, wo es fällt, es speichern und erst allmählich wieder abgeben. Dafür werden Parks und Plätze tiefer angelegt, Dächer begrünt und versiegelte Flächen aufgebrochen. In dicht bebauten Vierteln entstehen unterirdische Becken, die das Wasser bei starkem Regen auffangen und bei Trockenheit für die Bewässerung bereithalten. Fachleute sehen darin einen doppelten Nutzen: Die Kanalisation wird bei Unwettern entlastet, und zugleich steht in heißen Sommern mehr Wasser für Grünflächen zur Verfügung. Kritisch angemerkt wird allerdings, dass sich bestehende Wohnviertel nur mit hohen Investitionen umbauen lassen. Zudem ist oft unklar, welche Behörde die Anlagen später pflegt und finanziert.",
+      "question_text": "Worin besteht das Grundprinzip der Schwammstadt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Alle Straßen werden mit einer wasserdichten Schicht versiegelt."
+        },
+        {
+          "id": "b",
+          "text": "Regenwasser wird möglichst schnell über große Kanäle aus der Stadt geleitet."
+        },
+        {
+          "id": "c",
+          "text": "Regenwasser wird in unterirdischen Zisternen gesammelt und anschließend in die Kanalisation gepumpt."
+        },
+        {
+          "id": "d",
+          "text": "Städte werden so umgebaut, dass gar kein Regenwasser mehr in die Kanalisation gelangt."
+        },
+        {
+          "id": "e",
+          "text": "Regenwasser wird am Ort des Auftreffens aufgenommen, gespeichert und verzögert abgegeben."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki 'soll der Boden es dort aufnehmen, wo es fällt, es speichern und erst allmählich wieder abgeben' cümlesi temel ilkeyi özetler. Doğru seçenek 'Regenwasser wird am Ort des Auftreffens aufgenommen, gespeichert und verzögert abgegeben.' ifadesidir."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Immer mehr Städte orientieren sich bei der Stadtplanung am Vorbild eines Schwamms. Das Prinzip ist einfach: Statt Regenwasser über Kanäle möglichst schnell abzuleiten, soll der Boden es dort aufnehmen, wo es fällt, es speichern und erst allmählich wieder abgeben. Dafür werden Parks und Plätze tiefer angelegt, Dächer begrünt und versiegelte Flächen aufgebrochen. In dicht bebauten Vierteln entstehen unterirdische Becken, die das Wasser bei starkem Regen auffangen und bei Trockenheit für die Bewässerung bereithalten. Fachleute sehen darin einen doppelten Nutzen: Die Kanalisation wird bei Unwettern entlastet, und zugleich steht in heißen Sommern mehr Wasser für Grünflächen zur Verfügung. Kritisch angemerkt wird allerdings, dass sich bestehende Wohnviertel nur mit hohen Investitionen umbauen lassen. Zudem ist oft unklar, welche Behörde die Anlagen später pflegt und finanziert.",
+      "question_text": "Welche Maßnahme wird im Text als Teil des Schwammstadt-Konzepts genannt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Ableitung des Regenwassers in benachbarte Flüsse"
+        },
+        {
+          "id": "b",
+          "text": "Der vollständige Verzicht auf Grünflächen in dichten Vierteln"
+        },
+        {
+          "id": "c",
+          "text": "Tiefer angelegte Parks und Plätze sowie begrünte Dächer"
+        },
+        {
+          "id": "d",
+          "text": "Der Bau zusätzlicher breiter Betonstraßen in den Außenbezirken"
+        },
+        {
+          "id": "e",
+          "text": "Die Stilllegung aller unterirdischen Wasserbecken"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metinde 'Dafür werden Parks und Plätze tiefer angelegt, Dächer begrünt und ... Flächen aufgebrochen' denilir. Doğru seçenek 'Tiefer angelegte Parks und Plätze sowie begrünte Dächer' ifadesidir."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Immer mehr Städte orientieren sich bei der Stadtplanung am Vorbild eines Schwamms. Das Prinzip ist einfach: Statt Regenwasser über Kanäle möglichst schnell abzuleiten, soll der Boden es dort aufnehmen, wo es fällt, es speichern und erst allmählich wieder abgeben. Dafür werden Parks und Plätze tiefer angelegt, Dächer begrünt und versiegelte Flächen aufgebrochen. In dicht bebauten Vierteln entstehen unterirdische Becken, die das Wasser bei starkem Regen auffangen und bei Trockenheit für die Bewässerung bereithalten. Fachleute sehen darin einen doppelten Nutzen: Die Kanalisation wird bei Unwettern entlastet, und zugleich steht in heißen Sommern mehr Wasser für Grünflächen zur Verfügung. Kritisch angemerkt wird allerdings, dass sich bestehende Wohnviertel nur mit hohen Investitionen umbauen lassen. Zudem ist oft unklar, welche Behörde die Anlagen später pflegt und finanziert.",
+      "question_text": "Welcher kritische Punkt wird am Ende des Textes genannt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Unterirdische Becken lassen sich technisch nicht herstellen."
+        },
+        {
+          "id": "b",
+          "text": "Begrünte Dächer nehmen in heißen Sommern zu wenig Wasser auf."
+        },
+        {
+          "id": "c",
+          "text": "Die Anlagen führen bei starkem Regen zu einer Überlastung der Kanalisation."
+        },
+        {
+          "id": "d",
+          "text": "Der Umbau bestehender Viertel ist teuer, die spätere Pflege oft ungeklärt."
+        },
+        {
+          "id": "e",
+          "text": "Die Bevölkerung lehnt Grünflächen in dichten Vierteln mehrheitlich ab."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Son cümlelerde 'bestehende Wohnviertel nur mit hohen Investitionen umbauen lassen' ve 'oft unklar, welche Behörde die Anlagen später pflegt und finanziert' denilir. Doğru seçenek 'Der Umbau bestehender Viertel ist teuer, die spätere Pflege oft ungeklärt.' ifadesidir."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Immer mehr Städte orientieren sich bei der Stadtplanung am Vorbild eines Schwamms. Das Prinzip ist einfach: Statt Regenwasser über Kanäle möglichst schnell abzuleiten, soll der Boden es dort aufnehmen, wo es fällt, es speichern und erst allmählich wieder abgeben. Dafür werden Parks und Plätze tiefer angelegt, Dächer begrünt und versiegelte Flächen aufgebrochen. In dicht bebauten Vierteln entstehen unterirdische Becken, die das Wasser bei starkem Regen auffangen und bei Trockenheit für die Bewässerung bereithalten. Fachleute sehen darin einen doppelten Nutzen: Die Kanalisation wird bei Unwettern entlastet, und zugleich steht in heißen Sommern mehr Wasser für Grünflächen zur Verfügung. Kritisch angemerkt wird allerdings, dass sich bestehende Wohnviertel nur mit hohen Investitionen umbauen lassen. Zudem ist oft unklar, welche Behörde die Anlagen später pflegt und finanziert.",
+      "question_text": "Welcher Vorteil der Schwammstädte wird im Text genannt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Städte benötigen danach keine Trinkwasserversorgung mehr."
+        },
+        {
+          "id": "b",
+          "text": "Die Pflege der Anlagen kann ohne öffentliche Mittel organisiert werden."
+        },
+        {
+          "id": "c",
+          "text": "Die Kanalisation wird bei Unwettern entlastet und in trockenen Sommern steht Wasser für Grünflächen bereit."
+        },
+        {
+          "id": "d",
+          "text": "Der Bau von Kläranlagen wird langfristig ganz überflüssig, weil das Regenwasser direkt gespeichert wird."
+        },
+        {
+          "id": "e",
+          "text": "Die Grundstückspreise in den umgebauten Vierteln sinken deutlich."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metindeki 'doppelten Nutzen' cümlesi iki yararı sıralar: 'Die Kanalisation wird bei Unwettern entlastet, und zugleich steht in heißen Sommern mehr Wasser für Grünflächen zur Verfügung.' Doğru seçenek bu iki yararı birlikte veren 'Die Kanalisation wird bei Unwettern entlastet und in trockenen Sommern steht Wasser für Grünflächen bereit.' ifadesidir."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Immer mehr Städte orientieren sich bei der Stadtplanung am Vorbild eines Schwamms. Das Prinzip ist einfach: Statt Regenwasser über Kanäle möglichst schnell abzuleiten, soll der Boden es dort aufnehmen, wo es fällt, es speichern und erst allmählich wieder abgeben. Dafür werden Parks und Plätze tiefer angelegt, Dächer begrünt und versiegelte Flächen aufgebrochen. In dicht bebauten Vierteln entstehen unterirdische Becken, die das Wasser bei starkem Regen auffangen und bei Trockenheit für die Bewässerung bereithalten. Fachleute sehen darin einen doppelten Nutzen: Die Kanalisation wird bei Unwettern entlastet, und zugleich steht in heißen Sommern mehr Wasser für Grünflächen zur Verfügung. Kritisch angemerkt wird allerdings, dass sich bestehende Wohnviertel nur mit hohen Investitionen umbauen lassen. Zudem ist oft unklar, welche Behörde die Anlagen später pflegt und finanziert.",
+      "question_text": "Was bedeutet das Wort 'aufgebrochen' im Text?",
+      "options": [
+        {
+          "id": "a",
+          "text": "unter Denkmalschutz gestellt"
+        },
+        {
+          "id": "b",
+          "text": "mit Blumen und Sträuchern bepflanzt und für die Besucher geschmückt"
+        },
+        {
+          "id": "c",
+          "text": "mit einer neuen Schicht aus Asphalt befestigt und verstärkt"
+        },
+        {
+          "id": "d",
+          "text": "aus dem Boden entfernt und für die Versickerung zugänglich gemacht"
+        },
+        {
+          "id": "e",
+          "text": "in einem Bauplan eingezeichnet"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Bağlamda 'sealed Flächen aufgebrochen' ifadesi, yağmurun toprağa sızabilmesi için kaplı yüzeylerin kaldırılıp açılmasını anlatır. Doğru karşılık 'aus dem Boden entfernt und für die Versickerung zugänglich gemacht' ifadesidir."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Vergessen gilt im Alltag meist als Schwäche des Gedächtnisses. Neurowissenschaftler betrachten es dagegen zunehmend als aktive Leistung des Gehirns. Demnach werden Erinnerungen nicht einfach nur schwächer, weil sie verblassen, sondern das Gehirn entfernt gezielt Informationen, die für die Zukunft wenig nützlich erscheinen. Dieser Vorgang findet vor allem im Schlaf statt: Während der Nacht werden die Verbindungen zwischen Nervenzellen, die wenig genutzt wurden, abgebaut, während wichtige Erfahrungen gestärkt werden. Forscher vermuten, dass das Vergessen zwei Aufgaben erfüllt. Es schafft Platz für neue Eindrücke und verhindert zugleich, dass wir uns von einzelnen Erlebnissen beherrschen lassen. Wer sich an jede Einzelheit eines Gesprächs erinnern würde, könnte kaum flexibel auf neue Situationen reagieren. Allerdings lässt sich Vergessen nicht willentlich steuern; niemand kann gezielt eine unangenehme Erinnerung löschen. Ganz vergessen geht also nicht.",
+      "question_text": "Was ist die Hauptaussage des Textes?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vergessen ist keine bloße Schwäche, sondern eine aktive und nützliche Leistung des Gehirns."
+        },
+        {
+          "id": "b",
+          "text": "Das Gedächtnis verliert mit dem Alter alle Erinnerungen, weil Nervenzellen absterben."
+        },
+        {
+          "id": "c",
+          "text": "Vergessen betrifft vor allem unangenehme Erlebnisse aus der Kindheit."
+        },
+        {
+          "id": "d",
+          "text": "Menschen können willentlich bestimmen, welche Erinnerungen sie behalten und welche sie löschen."
+        },
+        {
+          "id": "e",
+          "text": "Schlaf schadet dem Gedächtnis, weil in der Nacht wichtige Erfahrungen verschwinden."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin, unutmanın günlük hayatta sanıldığı gibi bir zayıflık değil, beynin etkin ve yararlı bir işlevi olduğunu savunur. Doğru seçenek 'Vergessen ist keine bloße Schwäche, sondern eine aktive und nützliche Leistung des Gehirns.' ifadesidir."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Vergessen gilt im Alltag meist als Schwäche des Gedächtnisses. Neurowissenschaftler betrachten es dagegen zunehmend als aktive Leistung des Gehirns. Demnach werden Erinnerungen nicht einfach nur schwächer, weil sie verblassen, sondern das Gehirn entfernt gezielt Informationen, die für die Zukunft wenig nützlich erscheinen. Dieser Vorgang findet vor allem im Schlaf statt: Während der Nacht werden die Verbindungen zwischen Nervenzellen, die wenig genutzt wurden, abgebaut, während wichtige Erfahrungen gestärkt werden. Forscher vermuten, dass das Vergessen zwei Aufgaben erfüllt. Es schafft Platz für neue Eindrücke und verhindert zugleich, dass wir uns von einzelnen Erlebnissen beherrschen lassen. Wer sich an jede Einzelheit eines Gesprächs erinnern würde, könnte kaum flexibel auf neue Situationen reagieren. Allerdings lässt sich Vergessen nicht willentlich steuern; niemand kann gezielt eine unangenehme Erinnerung löschen. Ganz vergessen geht also nicht.",
+      "question_text": "Was geschieht laut Text während des Schlafs?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Unangenehme Erlebnisse werden gezielt ausgewählt und dauerhaft entfernt."
+        },
+        {
+          "id": "b",
+          "text": "Nervenzellen im Gedächtniszentrum vermehren sich und vergrößern das Gehirn."
+        },
+        {
+          "id": "c",
+          "text": "Wenig genutzte Nervenverbindungen werden abgebaut, wichtige Erfahrungen gestärkt."
+        },
+        {
+          "id": "d",
+          "text": "Das Gehirn nimmt keine neuen Eindrücke auf und stellt seine Arbeit ein."
+        },
+        {
+          "id": "e",
+          "text": "Die meisten Erinnerungen des Tages werden gelöscht und am Morgen neu gebildet."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metinde 'werden die Verbindungen zwischen Nervenzellen, die wenig genutzt wurden, abgebaut, während wichtige Erfahrungen gestärkt werden' denilir. Doğru seçenek 'Wenig genutzte Nervenverbindungen werden abgebaut, wichtige Erfahrungen gestärkt.' ifadesidir."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Vergessen gilt im Alltag meist als Schwäche des Gedächtnisses. Neurowissenschaftler betrachten es dagegen zunehmend als aktive Leistung des Gehirns. Demnach werden Erinnerungen nicht einfach nur schwächer, weil sie verblassen, sondern das Gehirn entfernt gezielt Informationen, die für die Zukunft wenig nützlich erscheinen. Dieser Vorgang findet vor allem im Schlaf statt: Während der Nacht werden die Verbindungen zwischen Nervenzellen, die wenig genutzt wurden, abgebaut, während wichtige Erfahrungen gestärkt werden. Forscher vermuten, dass das Vergessen zwei Aufgaben erfüllt. Es schafft Platz für neue Eindrücke und verhindert zugleich, dass wir uns von einzelnen Erlebnissen beherrschen lassen. Wer sich an jede Einzelheit eines Gesprächs erinnern würde, könnte kaum flexibel auf neue Situationen reagieren. Allerdings lässt sich Vergessen nicht willentlich steuern; niemand kann gezielt eine unangenehme Erinnerung löschen. Ganz vergessen geht also nicht.",
+      "question_text": "Warum ist Vergessen nach Ansicht der Forscher nützlich?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Es macht das Gehirn unempfindlich gegenüber neuen Situationen."
+        },
+        {
+          "id": "b",
+          "text": "Es sorgt dafür, dass wir jede Einzelheit eines Gesprächs dauerhaft behalten."
+        },
+        {
+          "id": "c",
+          "text": "Es schafft Platz für Neues und verhindert die Herrschaft einzelner Erlebnisse."
+        },
+        {
+          "id": "d",
+          "text": "Es führt dazu, dass wichtige Erfahrungen schneller verblassen als unwichtige."
+        },
+        {
+          "id": "e",
+          "text": "Es ermöglicht uns, unangenehme Erinnerungen jederzeit willentlich zu löschen."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metindeki 'Es schafft Platz für neue Eindrücke und verhindert zugleich, dass wir uns von einzelnen Erlebnissen beherrschen lassen' cümlesi bu yararı açıklar. Doğru seçenek 'Es schafft Platz für Neues und verhindert die Herrschaft einzelner Erlebnisse.' ifadesidir."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Vergessen gilt im Alltag meist als Schwäche des Gedächtnisses. Neurowissenschaftler betrachten es dagegen zunehmend als aktive Leistung des Gehirns. Demnach werden Erinnerungen nicht einfach nur schwächer, weil sie verblassen, sondern das Gehirn entfernt gezielt Informationen, die für die Zukunft wenig nützlich erscheinen. Dieser Vorgang findet vor allem im Schlaf statt: Während der Nacht werden die Verbindungen zwischen Nervenzellen, die wenig genutzt wurden, abgebaut, während wichtige Erfahrungen gestärkt werden. Forscher vermuten, dass das Vergessen zwei Aufgaben erfüllt. Es schafft Platz für neue Eindrücke und verhindert zugleich, dass wir uns von einzelnen Erlebnissen beherrschen lassen. Wer sich an jede Einzelheit eines Gesprächs erinnern würde, könnte kaum flexibel auf neue Situationen reagieren. Allerdings lässt sich Vergessen nicht willentlich steuern; niemand kann gezielt eine unangenehme Erinnerung löschen. Ganz vergessen geht also nicht.",
+      "question_text": "Welche Aussage wird im Text NICHT gemacht?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vergessen schafft Raum für neue Eindrücke."
+        },
+        {
+          "id": "b",
+          "text": "Vergessen kann im Schlaf durch den Abbau wenig genutzter Verbindungen geschehen."
+        },
+        {
+          "id": "c",
+          "text": "Wichtige Erfahrungen werden während des Schlafs gestärkt."
+        },
+        {
+          "id": "d",
+          "text": "Vergessen lässt sich bis zu einem gewissen Grad willentlich steuern."
+        },
+        {
+          "id": "e",
+          "text": "Vergessen kann dazu beitragen, dass wir flexibler auf neue Situationen reagieren."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metinde unutmanın aktive bir süreç olduğu, uyku sırasında az kullanılan bağlantıların çözüldüğü, önemli deneyimlerin güçlendiği ve yeni izlenimlere yer açtığı anlatılır; ancak 'Allerdings lässt sich Vergessen nicht willentlich steuern' denilerek iradeyle yönlendirilemeyeceği vurgulanır. Metinde geçmeyen ifade 'Vergessen lässt sich bis zu einem gewissen Grad willentlich steuern.' ifadesidir."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Vergessen gilt im Alltag meist als Schwäche des Gedächtnisses. Neurowissenschaftler betrachten es dagegen zunehmend als aktive Leistung des Gehirns. Demnach werden Erinnerungen nicht einfach nur schwächer, weil sie verblassen, sondern das Gehirn entfernt gezielt Informationen, die für die Zukunft wenig nützlich erscheinen. Dieser Vorgang findet vor allem im Schlaf statt: Während der Nacht werden die Verbindungen zwischen Nervenzellen, die wenig genutzt wurden, abgebaut, während wichtige Erfahrungen gestärkt werden. Forscher vermuten, dass das Vergessen zwei Aufgaben erfüllt. Es schafft Platz für neue Eindrücke und verhindert zugleich, dass wir uns von einzelnen Erlebnissen beherrschen lassen. Wer sich an jede Einzelheit eines Gesprächs erinnern würde, könnte kaum flexibel auf neue Situationen reagieren. Allerdings lässt sich Vergessen nicht willentlich steuern; niemand kann gezielt eine unangenehme Erinnerung löschen. Ganz vergessen geht also nicht.",
+      "question_text": "Was bedeutet das Wort 'abgebaut' im Text?",
+      "options": [
+        {
+          "id": "a",
+          "text": "in Erinnerungen umgewandelt"
+        },
+        {
+          "id": "b",
+          "text": "mit Medikamenten stillgelegt"
+        },
+        {
+          "id": "c",
+          "text": "in andere Gehirnregionen verschoben"
+        },
+        {
+          "id": "d",
+          "text": "verringert und entfernt"
+        },
+        {
+          "id": "e",
+          "text": "neu aufgebaut und verstärkt"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Bağlamda az kullanılan sinir hücresi bağlantılarının 'abgebaut' olması, bu bağlantıların zayıflayıp ortadan kalkması anlamına gelir. Doğru karşılık 'verringert und entfernt' ifadesidir."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Ultramarinblau galt im Mittelalter als besonders kostspielig. Das leuchtende Pigment wurde aus Lapislazuli gewonnen, einem Gestein, das damals vor allem aus dem Gebiet des heutigen Afghanistan nach Venedig und von dort in die europäischen Werkstätten gelangte. Für ein einziges Kilogramm des Farbstoffs musste eine Werkstatt mitunter mehr zahlen als für Gold. Entsprechend sparsam gingen Maler mit Ultramarin um: In Tafelbildern verwendeten sie es häufig nur für die Gewänder der Heiligen und vor allem für den Mantel der Jungfrau Maria, während der Hintergrund mit billigeren Erdfarben gestaltet wurde. In Verträgen zwischen Auftraggebern und Künstlern wurde bisweilen genau festgelegt, wie viel Ultramarin für welche Bildfläche zu verwenden sei. Im 19. Jahrhundert gelang es Chemikern, den Farbstoff künstlich herzustellen; seitdem ist das tiefe Blau für jedermann erschwinglich.",
+      "question_text": "Warum gingen Maler im Mittelalter sparsam mit Ultramarin um?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Weil der Farbstoff aus weit entfernten Vorkommen stammte und außerordentlich teuer war."
+        },
+        {
+          "id": "b",
+          "text": "Weil das Pigment in Europa leicht und in großen Mengen hergestellt werden konnte."
+        },
+        {
+          "id": "c",
+          "text": "Weil Ultramarin als gesundheitsschädlich galt und nur selten verwendet werden durfte."
+        },
+        {
+          "id": "d",
+          "text": "Weil die Kirche den Gebrauch von blauen Farben in Kirchen generell untersagte."
+        },
+        {
+          "id": "e",
+          "text": "Weil die Farbe auf Tafelbildern schnell verblasste und unansehnlich wurde."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metinde pigmentin lapis lazuli taşından elde edildiği, bu taşın büyük ölçüde bugünkü Afganistan topraklarından geldiği ve altından bile pahalı olabildiği belirtilir. Doğru seçenek 'Weil der Farbstoff aus weit entfernten Vorkommen stammte und außerordentlich teuer war.' ifadesidir."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Ultramarinblau galt im Mittelalter als besonders kostspielig. Das leuchtende Pigment wurde aus Lapislazuli gewonnen, einem Gestein, das damals vor allem aus dem Gebiet des heutigen Afghanistan nach Venedig und von dort in die europäischen Werkstätten gelangte. Für ein einziges Kilogramm des Farbstoffs musste eine Werkstatt mitunter mehr zahlen als für Gold. Entsprechend sparsam gingen Maler mit Ultramarin um: In Tafelbildern verwendeten sie es häufig nur für die Gewänder der Heiligen und vor allem für den Mantel der Jungfrau Maria, während der Hintergrund mit billigeren Erdfarben gestaltet wurde. In Verträgen zwischen Auftraggebern und Künstlern wurde bisweilen genau festgelegt, wie viel Ultramarin für welche Bildfläche zu verwenden sei. Im 19. Jahrhundert gelang es Chemikern, den Farbstoff künstlich herzustellen; seitdem ist das tiefe Blau für jedermann erschwinglich.",
+      "question_text": "Wofür verwendeten Maler Ultramarin laut Text besonders häufig?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Für die Kennzeichnung von Werkstätten in Venedig"
+        },
+        {
+          "id": "b",
+          "text": "Für die Hintergründe von Landschaftsbildern"
+        },
+        {
+          "id": "c",
+          "text": "Für die Gewänder der Heiligen und den Mantel der Jungfrau Maria"
+        },
+        {
+          "id": "d",
+          "text": "Für die Schrift auf Verträgen zwischen Künstlern und Auftraggebern"
+        },
+        {
+          "id": "e",
+          "text": "Für die Umrandung von Fenstern und Türen"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metinde ressamların ultramarini 'häufig nur für die Gewänder der Heiligen und vor allem für den Mantel der Jungfrau Maria' kullandığı yazılıdır. Doğru seçenek 'Für die Gewänder der Heiligen und den Mantel der Jungfrau Maria' ifadesidir."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Ultramarinblau galt im Mittelalter als besonders kostspielig. Das leuchtende Pigment wurde aus Lapislazuli gewonnen, einem Gestein, das damals vor allem aus dem Gebiet des heutigen Afghanistan nach Venedig und von dort in die europäischen Werkstätten gelangte. Für ein einziges Kilogramm des Farbstoffs musste eine Werkstatt mitunter mehr zahlen als für Gold. Entsprechend sparsam gingen Maler mit Ultramarin um: In Tafelbildern verwendeten sie es häufig nur für die Gewänder der Heiligen und vor allem für den Mantel der Jungfrau Maria, während der Hintergrund mit billigeren Erdfarben gestaltet wurde. In Verträgen zwischen Auftraggebern und Künstlern wurde bisweilen genau festgelegt, wie viel Ultramarin für welche Bildfläche zu verwenden sei. Im 19. Jahrhundert gelang es Chemikern, den Farbstoff künstlich herzustellen; seitdem ist das tiefe Blau für jedermann erschwinglich.",
+      "question_text": "Was wurde laut Text in manchen Verträgen geregelt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wann das fertige Tafelbild an die Kirche übergeben werden musste"
+        },
+        {
+          "id": "b",
+          "text": "Zu welchem Preis der Künstler die Werkstatt in Venedig mieten durfte"
+        },
+        {
+          "id": "c",
+          "text": "Welche Erdfarben für die Gewänder der Heiligen zulässig waren"
+        },
+        {
+          "id": "d",
+          "text": "Wie viel Ultramarin für eine bestimmte Bildfläche verwendet werden musste"
+        },
+        {
+          "id": "e",
+          "text": "Wie viele Lehrlinge der Maler in seiner Werkstatt ausbilden sollte"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki 'wurde bisweilen genau festgelegt, wie viel Ultramarin für welche Bildfläche zu verwenden sei' cümlesi sözleşmelerde boyanın miktarı ve kullanılacağı yüzeyin belirlendiğini gösterir. Doğru seçenek 'Wie viel Ultramarin für eine bestimmte Bildfläche verwendet werden musste' ifadesidir."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Ultramarinblau galt im Mittelalter als besonders kostspielig. Das leuchtende Pigment wurde aus Lapislazuli gewonnen, einem Gestein, das damals vor allem aus dem Gebiet des heutigen Afghanistan nach Venedig und von dort in die europäischen Werkstätten gelangte. Für ein einziges Kilogramm des Farbstoffs musste eine Werkstatt mitunter mehr zahlen als für Gold. Entsprechend sparsam gingen Maler mit Ultramarin um: In Tafelbildern verwendeten sie es häufig nur für die Gewänder der Heiligen und vor allem für den Mantel der Jungfrau Maria, während der Hintergrund mit billigeren Erdfarben gestaltet wurde. In Verträgen zwischen Auftraggebern und Künstlern wurde bisweilen genau festgelegt, wie viel Ultramarin für welche Bildfläche zu verwenden sei. Im 19. Jahrhundert gelang es Chemikern, den Farbstoff künstlich herzustellen; seitdem ist das tiefe Blau für jedermann erschwinglich.",
+      "question_text": "Welche Aussage über Ultramarin wird im Text NICHT gemacht?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Seit dem 19. Jahrhundert lässt es sich künstlich herstellen."
+        },
+        {
+          "id": "b",
+          "text": "Es gelangte unter anderem über Venedig in europäische Werkstätten."
+        },
+        {
+          "id": "c",
+          "text": "Es wurde aus dem Gestein Lapislazuli in mühevoller Handarbeit gewonnen."
+        },
+        {
+          "id": "d",
+          "text": "Es konnte teurer sein als Gold."
+        },
+        {
+          "id": "e",
+          "text": "Es wurde im Mittelalter auch zum Färben von Stoffen für den Alltag verwendet."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metinde ultramarinin lapis lazuli taşından çıkarıldığı, Venedik üzerinden Avrupa atölyelerine ulaştığı, altından pahalı olabildiği ve 19. yüzyılda yapay olarak üretildiği anlatılır; günlük kumaşların boyanmasında kullanıldığından söz edilmez. Metinde geçmeyen ifade 'Es wurde im Mittelalter auch zum Färben von Stoffen für den Alltag verwendet.' ifadesidir."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Ultramarinblau galt im Mittelalter als besonders kostspielig. Das leuchtende Pigment wurde aus Lapislazuli gewonnen, einem Gestein, das damals vor allem aus dem Gebiet des heutigen Afghanistan nach Venedig und von dort in die europäischen Werkstätten gelangte. Für ein einziges Kilogramm des Farbstoffs musste eine Werkstatt mitunter mehr zahlen als für Gold. Entsprechend sparsam gingen Maler mit Ultramarin um: In Tafelbildern verwendeten sie es häufig nur für die Gewänder der Heiligen und vor allem für den Mantel der Jungfrau Maria, während der Hintergrund mit billigeren Erdfarben gestaltet wurde. In Verträgen zwischen Auftraggebern und Künstlern wurde bisweilen genau festgelegt, wie viel Ultramarin für welche Bildfläche zu verwenden sei. Im 19. Jahrhundert gelang es Chemikern, den Farbstoff künstlich herzustellen; seitdem ist das tiefe Blau für jedermann erschwinglich.",
+      "question_text": "Was bedeutet das Wort 'kostspielig' im ersten Satz des Textes?",
+      "options": [
+        {
+          "id": "a",
+          "text": "leicht zu bearbeiten"
+        },
+        {
+          "id": "b",
+          "text": "sehr teuer"
+        },
+        {
+          "id": "c",
+          "text": "aus dem Ausland verboten"
+        },
+        {
+          "id": "d",
+          "text": "schnell trocknend"
+        },
+        {
+          "id": "e",
+          "text": "besonders haltbar"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'kostspielig' sözcüğü 'sehr teuer' (çok pahalı) anlamına gelir; metinde ultramarinin Orta Çağ'ın en pahalı boya malzemesi sayıldığı belirtilir. Doğru karşılık 'sehr teuer' ifadesidir."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Studentin: Guten Tag, ich habe das Buch 'Die Vermessung der Welt' seit drei Wochen ausgeliehen. Kann ich die Leihfrist noch einmal verlängern?\nBibliothekar: ----\nStudentin: Schade. Dann bringe ich es eben morgen zurück, bevor die Mahnung kommt.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Leider nein, das Exemplar ist bereits für einen anderen Leser vorgemerkt, der es ab Montag braucht."
+        },
+        {
+          "id": "b",
+          "text": "Ja, gern, Sie können das Buch noch ein weiteres Jahr behalten."
+        },
+        {
+          "id": "c",
+          "text": "Nein, Sie haben das Buch noch gar nicht ausgeliehen."
+        },
+        {
+          "id": "d",
+          "text": "Selbstverständlich, und die Mahnung für die überzogene Frist schicken wir Ihnen dann nächste Woche trotzdem noch zu."
+        },
+        {
+          "id": "e",
+          "text": "Das müssen Sie selbst entscheiden, wir verlängern generell keine Fristen."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Öğrencinin 'Schade' tepkisi ve yarın iade edeceğini söylemesi, kütüphanecinin uzatma isteğini reddettiğini gösterir; doğru seçenek 'Leider nein, das Exemplar ist bereits für einen anderen Leser vorgemerkt, der es ab Montag braucht.' ifadesidir."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Fahrgast: ----\nMitarbeiterin: Der ICE nach Hamburg fällt leider aus. Am besten nehmen Sie den Ersatzbus von Gleis 5, der in wenigen Minuten abfährt.\nFahrgast: Danke. Weiß die Bahn schon, ob ich den Fahrpreis erstattet bekomme?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Entschuldigung, wissen Sie, ob der Zug aus Hamburg pünktlich angekommen ist?"
+        },
+        {
+          "id": "b",
+          "text": "Entschuldigung, können Sie mir sagen, ob der Zug um 14:20 Uhr nach Hamburg heute noch fährt?"
+        },
+        {
+          "id": "c",
+          "text": "Guten Tag, ich möchte gern den Fahrpreis für meine ausgefallene Fahrt erstattet bekommen."
+        },
+        {
+          "id": "d",
+          "text": "Entschuldigung, wo finde ich denn den Ersatzbus nach Hamburg an diesem Bahnhof?"
+        },
+        {
+          "id": "e",
+          "text": "Guten Tag, ich möchte eine Fahrkarte nach Hamburg kaufen und hätte gern einen Fensterplatz."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Görevlinin 'Der ICE nach Hamburg fällt leider aus' ve 'Ersatzbus' yanıtı, yolcunun trenin kalkıp kalkmayacağını sormasıyla anlam kazanır. Doğru seçenek 'Entschuldigung, können Sie mir sagen, ob der Zug um 14:20 Uhr nach Hamburg heute noch fährt?' ifadesidir."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Mitbewohnerin: Der Kühlschrank in unserer Küche kühlt seit gestern nicht mehr richtig. Hast du den Vermieter schon informiert?\nMitbewohner: ----\nMitbewohnerin: Das ist ärgerlich. Dann müssen wir die Lebensmittel wohl für die nächsten Tage in Kühltaschen umfüllen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ich habe keine Zeit, ruf du bitte den Handwerker an und bezahl ihn auch."
+        },
+        {
+          "id": "b",
+          "text": "Ja, aber er meint, der Handwerker schafft es frühestens in fünf Tagen zu uns."
+        },
+        {
+          "id": "c",
+          "text": "Der Kühlschrank funktioniert wieder einwandfrei, ich habe ihn gründlich geputzt."
+        },
+        {
+          "id": "d",
+          "text": "Ja, der Vermieter bringt heute noch einen neuen Kühlschrank vorbei und baut ihn gleich ein."
+        },
+        {
+          "id": "e",
+          "text": "Nein, ich habe den Kühlschrank erst gestern gekauft und angeschlossen."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Ev arkadaşının 'Das ist ärgerlich' sözü ve yiyecekleri soğutucu çantalara taşıma planı, tamirin gecikeceğini bildiren açıklamayla uyumludur. Doğru seçenek 'Ja, aber er meint, der Handwerker schafft es frühestens in fünf Tagen zu uns.' ifadesidir."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Patient: Guten Tag, ich brauche ein neues Rezept für mein Asthma-Spray. Kann ich das bei Ihnen bekommen?\nArzthelferin: ----\nPatient: Ach so. Dann vereinbare ich lieber gleich einen Termin, damit das Rezept rechtzeitig vor unserer Reise fertig ist.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Da müssen Sie leider bis nach Ihrem Urlaub warten, vorher sind wir geschlossen."
+        },
+        {
+          "id": "b",
+          "text": "Ein Rezept können wir Ihnen generell nicht ausstellen, dafür ist die Apotheke zuständig."
+        },
+        {
+          "id": "c",
+          "text": "Sie brauchen kein neues Rezept, das alte ist unbegrenzt gültig und kann beliebig oft eingelöst werden."
+        },
+        {
+          "id": "d",
+          "text": "Das geht leider nur nach einer kurzen Untersuchung, und der nächste freie Termin ist erst nächsten Mittwoch."
+        },
+        {
+          "id": "e",
+          "text": "Selbstverständlich, ich schicke Ihnen das Rezept sofort per Post an Ihre Heimatadresse."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Hastanın hemen randevu almaya karar vermesi, reçetenin ancak kısa bir muayeneden sonra yazılabileceği ve en yakın boş randevunun haftaya çarşamba olduğu bilgisiyle tutarlıdır. Doğru seçenek 'Das geht leider nur nach einer kurzen Untersuchung, und der nächste freie Termin ist erst nächsten Mittwoch.' ifadesidir."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Gast: Entschuldigung, ich habe die Forelle ohne Kartoffeln bestellt, aber das Gericht kam mit Pommes und Salat.\nKellner: ----\nGast: Das wäre nett. Dann können Sie mir bitte auch noch ein Glas Wasser bringen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Das kann ich leider nicht ändern, die Küche ist bereits geschlossen und der Koch nach Hause gegangen."
+        },
+        {
+          "id": "b",
+          "text": "Da haben Sie sich wohl geirrt, unsere Forelle wird hier standardmäßig mit Pommes serviert."
+        },
+        {
+          "id": "c",
+          "text": "Das tut mir leid, ich nehme den Teller sofort mit und lasse Ihnen das Gericht wie bestellt neu zubereiten."
+        },
+        {
+          "id": "d",
+          "text": "Selbstverständlich, ich bringe Ihnen sofort die Rechnung und Sie können das Gericht mitnehmen."
+        },
+        {
+          "id": "e",
+          "text": "Die Forelle ist heute leider aus, möchten Sie stattdessen ein anderes Gericht bestellen?"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Gastın 'Das wäre nett' sözü ve ardından su istemesi, garsonun yemeği değiştirmeyi kabul eden ve yeniden hazırlatacak olan açıklamasına uygun düşer. Doğru seçenek 'Das tut mir leid, ich nehme den Teller sofort mit und lasse Ihnen das Gericht wie bestellt neu zubereiten.' ifadesidir."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Wer regelmäßig nur wenige Stunden schläft, unterschätzt oft, wie stark seine Aufmerksamkeit am Tag nachlässt.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wer regelmäßig zu wenig schläft, kann seine Aufmerksamkeit am Tag besser steuern als gedacht."
+        },
+        {
+          "id": "b",
+          "text": "Der Schlafbedarf lässt sich verringern, ohne dass die Aufmerksamkeit darunter leidet."
+        },
+        {
+          "id": "c",
+          "text": "Menschen, die am Tag unkonzentriert sind, schlafen meist mehr als sie eigentlich brauchen."
+        },
+        {
+          "id": "d",
+          "text": "Nur wer wenige Stunden schläft, bemerkt, wie stark die eigene Aufmerksamkeit zunimmt."
+        },
+        {
+          "id": "e",
+          "text": "Viele merken gar nicht, wie sehr ihre Konzentration tagsüber leidet, wenn sie dauerhaft zu kurz schlafen."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Kaynak cümlede düzenli olarak az uyuyan kişinin gündüz dikkatinin ne kadar azaldığını sıklıkla küçümsediği anlatılır. Bu anlamı koruyan seçenek 'Viele merken gar nicht, wie sehr ihre Konzentration tagsüber leidet, wenn sie dauerhaft zu kurz schlafen.' ifadesidir."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Je stärker sich eine Stadt gegen den Autoverkehr abschottet, desto eher sind ihre Bewohner auf ein gut ausgebautes Netz von Bus und Bahn angewiesen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Städte, die den Autoverkehr einschränken, bauen gleichzeitig das Netz von Bus und Bahn ab."
+        },
+        {
+          "id": "b",
+          "text": "Die Bewohner sind umso mehr auf Busse und Bahnen angewiesen, je konsequenter die Stadt den Autoverkehr zurückdrängt."
+        },
+        {
+          "id": "c",
+          "text": "Der Ausbau von Bus und Bahn führt dazu, dass sich die Stadt dem Autoverkehr wieder öffnet."
+        },
+        {
+          "id": "d",
+          "text": "Wer in der Stadt wohnt, braucht umso weniger Busse und Bahnen, je stärker der Autoverkehr zunimmt."
+        },
+        {
+          "id": "e",
+          "text": "Eine Stadt kann den Autoverkehr nur dann zurückdrängen, wenn die Bewohner auf Busse und Bahnen verzichten."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Kaynak cümlede 'Je stärker ..., desto eher ... angewiesen' karşılaştırması, otomobil trafiği kısıtlandıkça halkın toplu taşımaya daha çok bağımlı hale geldiğini belirtir. Doğru aktarım 'Die Bewohner sind umso mehr auf Busse und Bahnen angewiesen, je konsequenter die Stadt den Autoverkehr zurückdrängt.' ifadesidir."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Die neue Brücke ist zwar teurer geworden als geplant, für die Entlastung der Innenstadt hat sich die Investition dennoch gelohnt.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Investition in die Brücke hat sich nur deshalb gelohnt, weil die Baukosten gesenkt werden konnten."
+        },
+        {
+          "id": "b",
+          "text": "Weil die Brücke teurer war als geplant, hat sie die Innenstadt stärker belastet als vorher."
+        },
+        {
+          "id": "c",
+          "text": "Die Innenstadt wurde durch die Brücke entlastet, doch die geplanten Kosten wurden bei Weitem überschritten."
+        },
+        {
+          "id": "d",
+          "text": "Obwohl die Brücke mehr gekostet hat als vorgesehen, hat sich der Bau für die Innenstadt insgesamt ausgezahlt."
+        },
+        {
+          "id": "e",
+          "text": "Die Brücke wurde genau wie geplant fertig, allerdings ohne die Innenstadt zu entlasten."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Cümledeki 'zwar teurer ... dennoch gelohnt' karşıtlığı, beklenenden yüksek maliyete karşın yatırımın kent merkezini rahatlatma açısından değdiğini söyler. Doğru seçenek 'Obwohl die Brücke mehr gekostet hat als vorgesehen, hat sich der Bau für die Innenstadt insgesamt ausgezahlt.' ifadesidir."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Hätte die Gemeinde nicht rechtzeitig auf den steigenden Meeresspiegel reagiert, stünden die Häuser am Hafen heute bei jedem Sturm unter Wasser.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Häuser am Hafen stehen unter Wasser, weil die Gemeinde rechtzeitig auf den steigenden Meeresspiegel reagiert hat."
+        },
+        {
+          "id": "b",
+          "text": "Die Gemeinde will künftig auf den steigenden Meeresspiegel reagieren, damit die Häuser am Hafen bei Stürmen trocken bleiben."
+        },
+        {
+          "id": "c",
+          "text": "Die Gemeinde hat zu spät auf den steigenden Meeresspiegel reagiert, deshalb stehen die Häuser am Hafen bei jedem Sturm unter Wasser."
+        },
+        {
+          "id": "d",
+          "text": "Dass die Häuser am Hafen heute bei Stürmen trocken bleiben, verdankt die Gemeinde ihrem rechtzeitigen Handeln angesichts des steigenden Meeresspiegels."
+        },
+        {
+          "id": "e",
+          "text": "Der steigende Meeresspiegel hat die Gemeinde dazu gezwungen, die Häuser am Hafen bei Stürmen zu räumen."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Hätte ... nicht rechtzeitig reagiert, stünden ... heute unter Wasser' gerçek dışı koşul yapısı, bugünkü kuru kalma durumunun zamanında önlem alınması sayesinde olduğunu anlatır. Doğru seçenek 'Dass die Häuser am Hafen heute bei Stürmen trocken bleiben, verdankt die Gemeinde ihrem rechtzeitigen Handeln angesichts des steigenden Meeresspiegels.' ifadesidir."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Bevor es Schallplatten gab, wurden Töne mit einem Trichter aufgefangen und auf Wachswalzen festgehalten. Ein dünnes Messer schnitt die Schwingungen der Luft in die rotierende Wachsschicht. ----. Erhaltene Walzen aus dem späten 19. Jahrhundert gelten heute als kostbare Zeugnisse der frühen Tonaufzeichnung.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Zuhörer mussten den Trichter mit beiden Händen festhalten, um überhaupt etwas zu hören"
+        },
+        {
+          "id": "b",
+          "text": "Erst mit der Erfindung des Radios wurden Töne zum ersten Mal über größere Entfernungen übertragen"
+        },
+        {
+          "id": "c",
+          "text": "Aus diesem Grund blieben die Wachswalzen über viele Jahrzehnte extrem leicht und unempfindlich"
+        },
+        {
+          "id": "d",
+          "text": "Deshalb wurden die ersten Aufnahmen sofort nach dem Abspielen vernichtet und durch neue ersetzt"
+        },
+        {
+          "id": "e",
+          "text": "Je nach Lautstärke und Tonhöhe entstanden unterschiedlich tiefe Rillen, die sich wieder in Schall umwandeln ließen"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Boşluktan önce ses dalgalarının dönen balmumu silindire nasıl işlendiği anlatılır; boşluktan sonra ise bu kayıtların sonradan tekrar sese dönüştürülebildiği belirtilir. Aradaki cümle olarak 'Je nach Lautstärke und Tonhöhe entstanden unterschiedlich tiefe Rillen, die sich wieder in Schall umwandeln ließen' uygundur."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Jahrzehntelang war der Fischotter in Deutschland fast vollständig verschwunden. Flüsse waren begradigt, Ufer befestigt und die Tiere wurden eifrig gejagt. In den letzten Jahren ist der scheue Jäger jedoch in viele Regionen zurückgekehrt. ----. Noch ist er nicht überall heimisch, doch Fachleute werten die Entwicklung als Erfolg des Artenschutzes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dafür sind die Fischbestände in den betroffenen Flüssen innerhalb weniger Jahre zusammengebrochen"
+        },
+        {
+          "id": "b",
+          "text": "Jagdverbote, saubereres Wasser und renaturierte Ufer haben die Bestände allmählich sich erholen lassen"
+        },
+        {
+          "id": "c",
+          "text": "Deshalb galt der Fischotter bei den Behörden weiterhin als ausgestorben und wurde nicht mehr beobachtet"
+        },
+        {
+          "id": "d",
+          "text": "Die ausgewilderten Tiere stammen alle aus einem Zoo in Südamerika und vertragen das kalte Wetter nicht"
+        },
+        {
+          "id": "e",
+          "text": "Ohne künstliche Fütterung durch Menschen könnten die Tiere in Europa nicht überleben"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Parça, su samurunun kaybolma nedenlerini anlattıktan sonra son yıllarda pek çok bölgeye geri döndüğünü söyler; boşluk bu dönüşün nedenini içermelidir. Uygun cümle 'Jagdverbote, saubereres Wasser und renaturierte Ufer haben die Bestände allmählich sich erholen lassen' ifadesidir."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "In vielen ländlichen Gemeinden hängt der Brandschutz fast ausschließlich von der freiwilligen Feuerwehr ab. Die Einsatzkräfte arbeiten unentgeltlich und sind oft auch beruflich stark eingebunden. Besonders schwierig ist die Lage an Werktagen. ----. Deshalb werben die Wehren verstärkt um junge Mitglieder und bieten Ausbildungen an, die auch im Beruf nützlich sind.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Weil viele Berufstätige tagsüber auswärts arbeiten, fehlen am Einsatzort oft verfügbare Kräfte"
+        },
+        {
+          "id": "b",
+          "text": "Deshalb sind die Einsatzfahrzeuge in ländlichen Regionen besonders modern ausgestattet"
+        },
+        {
+          "id": "c",
+          "text": "Die Feuerwehrleute müssen ihre Einsätze seit einiger Zeit selbst bezahlen"
+        },
+        {
+          "id": "d",
+          "text": "Dafür können die Gemeinden an Feiertagen und in den Nächten auf genügend Personal zurückgreifen"
+        },
+        {
+          "id": "e",
+          "text": "Aus diesem Grund wurde die freiwillige Feuerwehr in vielen Dörfern aufgelöst"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Boşluktan önceki 'Besonders schwierig ist die Lage an Werktagen' cümlesi, gündüz işte olan gönüllüler yüzünden yeterli personel bulunamamasıyla açıklanır. Doğru seçenek 'Weil viele Berufstätige tagsüber auswärts arbeiten, fehlen am Einsatzort oft verfügbare Kräfte' ifadesidir."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Jahrhundertelang fürchteten Seeleute auf langen Fahrten eine Krankheit, die sich durch Zahnfleischbluten, Müdigkeit und Flecken auf der Haut ankündigte. Skorbut zwang ganze Besatzungen zur Umkehr. Zitronen und Orangen schienen dagegen zu helfen. ----. Erst im 20. Jahrhundert konnte man den genauen Zusammenhang erklären.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aus diesem Grund verboten die Reedereien den Verzehr von Zitrusfrüchten an Bord"
+        },
+        {
+          "id": "b",
+          "text": "Was dahintersteckte, war jedoch lange unklar, denn an einen Vitaminmangel dachte zunächst niemand"
+        },
+        {
+          "id": "c",
+          "text": "Die Matrosen weigerten sich, frisches Obst zu essen, weil sie es für giftig hielten"
+        },
+        {
+          "id": "d",
+          "text": "Deshalb führten die Schiffe auf allen Fahrten vor allem Orangen und Zitronen mit"
+        },
+        {
+          "id": "e",
+          "text": "Dafür wurde die Krankheit bei Seeleuten nach der Erfindung des Kühlschranks rasch seltener"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Parça, skorbüt hastalığını ve narenciyenin işe yaradığını anlatır; son cümlede ancak 20. yüzyılda bunun açıklanabildiği söylenir. Boşluğa, mekanizmanın uzun süre belirsiz kaldığını bildiren 'Was dahintersteckte, war jedoch lange unklar, denn an einen Vitaminmangel dachte zunächst niemand' cümlesi gelir."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Fledermäuse sind die einzigen Säugetiere, die dauerhaft aktiv fliegen können.\n(I) Zur Orientierung in der Dunkelheit senden viele Arten Ultraschalllaute aus und werten das Echo aus, das von Hindernissen und Beutetieren zurückkommt.\n(II) Ein einzelnes Tier fängt in einer Nacht oft mehrere hundert Insekten, darunter Mücken und Nachtfalter.\n(III) Ein Klavierstimmer richtet die Saiten eines Flügels nach Gehör, indem er die Schwebungen zweier Töne vergleicht und die Wirbel vorsichtig dreht.\n(IV) Im Winter suchen viele Arten Höhlen oder Dachböden auf und fallen in einen mehrmonatigen Kälteschlaf.\n(V) Weil ihre Quartiere empfindlich sind, stehen Fledermäuse in vielen Ländern unter strengem Schutz.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin yarasaların uçmasını, ekolokasyonla yön bulmasını, beslenmesini, kış uykusunu ve korunmasını anlatır; 'III' numaralı cümle piyano akort etmekten söz ederek konuyu tamamen değiştirir. Doğru seçenek 'III' ifadesidir."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Die Glasbläserei ist ein Handwerk, bei dem aus geschmolzenem Glas Gefäße und Kunstgegenstände geformt werden.\n(I) Ausgangsstoff ist Quarzsand, der mit Soda und Kalk bei großer Hitze in einem Schmelzofen geschmolzen wird.\n(II) Mit einer langen Pfeife nimmt der Glasbläser etwas von der zähen Masse auf und formt sie durch Blasen und Drehen.\n(III) Anschließend wandern die fertigen Stücke in einen Kühlofen, damit sie langsam abkühlen und nicht springen.\n(IV) In vielen Werkstätten lassen sich Besucher heute bei der Vorführung dieses jahrhundertealten Berufs zusehen.\n(V) Dinosaurier starben vor etwa 66 Millionen Jahren aus, vermutlich nach dem Einschlag eines großen Himmelskörpers.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin cam üfleme zanaatını, hammaddeyi, üfleme tekniğini ve soğutma sürecini anlatır; 'V' numaralı cümle dinozorların yok oluşundan söz ederek bağlamdan kopar. Doğru seçenek 'V' ifadesidir."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Korallenriffe entstehen in warmen, flachen Meeren durch die Ausscheidung von Kalk, den unzählige winzige Polypen bilden.\n(I) Jeder Polyp lebt mit einzelligen Algen zusammen, die ihm Nährstoffe liefern und für seine Farben sorgen.\n(II) Die erste Briefmarke der Welt, die Penny Black, wurde 1840 in Großbritannien herausgegeben und gilt heute als begehrtes Sammlerstück.\n(III) Wachsen die Polypen über Jahrtausende, entstehen mächtige Riffe, die zahlreichen Fischen und Krebsen Schutz bieten.\n(IV) Steigen die Wassertemperaturen zu stark an, stoßen die Korallen ihre Algen ab und bleichen aus.\n(V) Deshalb stehen viele Riffe unter Naturschutz und werden von Forschern regelmäßig kontrolliert.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin mercan resiflerinin oluşumunu, polip-alg ortaklığını, ağarmasını ve korunmasını ele alır; 'II' numaralı cümle ilk posta pulunun tarihinden söz ederek konu bütünlüğünü bozar. Doğru seçenek 'II' ifadesidir."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Die Römer bauten ein Straßennetz, das große Teile Westeuropas, Nordafrikas und des Nahen Ostens verband.\n(I) Die Straßen dienten vor allem dem schnellen Vorankommen von Truppen und Nachrichten.\n(II) Unter der gepflasterten Oberfläche lagen mehrere Schichten aus Kies und Steinen, die Regenwasser ableiteten und die Fahrbahn stabil hielten.\n(III) Meilensteine am Straßenrand gaben Entfernungen und die Namen der Herrscher an.\n(IV) Für die Herstellung von Hartkäse wird Milch erhitzt, mit Lab versetzt und anschließend monatelang in kühlen Kellern gelagert.\n(V) Entlang der Straßen entstanden Siedlungen, Werkstätten und Gasthäuser, deren Reste Archäologen heute ausgraben.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin Roma yollarının işlevini, yapısını, mil taşlarını ve çevresinde oluşan yerleşimleri anlatır; 'IV' numaralı cümle sert peynir üretimine geçerek konu dışına çıkar. Doğru seçenek 'IV' ifadesidir."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Lawinen entstehen, wenn eine Schneedecke an einem Steilhang ins Rutschen gerät.\n(I) Besonders gefährlich sind Hänge mit einer Neigung von etwa 30 bis 45 Grad, an denen sich Schnee nur schwer halten kann.\n(II) Auslöser können starke Neuschneefälle, plötzliche Erwärmung oder die Erschütterung durch einen Skifahrer sein.\n(III) In der Mode des 18. Jahrhunderts spielten Reifrock und Korsett eine zentrale Rolle und unterschied die Gesellschaft nach Ständen und Vermögen.\n(IV) Lawinenwarndienste beobachten deshalb täglich den Schneeaufbau und geben Gefahrenstufen bekannt.\n(V) Wer abseits der Pisten unterwegs ist, trägt heute oft einen Airbag-Rucksack, der im Unglücksfall den Körper an der Oberfläche halten soll.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin çığların oluşum koşullarını, tetikleyicilerini, uyarı servislerini ve koruyucu donanımı anlatır; 'III' numaralı cümle 18. yüzyıl modasından söz ederek bağlama uymaz. Doğru seçenek 'III' ifadesidir."
+    }
+  ]
+}

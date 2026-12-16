@@ -22,8 +22,32 @@ for (_n, _q), _ds in list(fen_len4.OV.items()) + list(fen_len5.OV.items()):
     FEN[_n][_q] = (_o, _ds, _e)
 
 
+def _load_authored():
+    """Claude'un yazdığı tam denemeler (EXTRA[track][n]) ve eksik soru tamamlamaları (COMPLETE[(track, n)])."""
+    extra, complete = {}, {}
+    for name in ("yds_extra", "saglik_de_extra"):
+        try:
+            mod = __import__(name)
+        except ImportError:
+            continue
+        for tr, d in getattr(mod, "EXTRA", {}).items():
+            extra.setdefault(tr, {}).update(d)
+        complete.update(getattr(mod, "COMPLETE", {}))
+    return extra, complete
+
+
+_EXTRA, _COMPLETE = _load_authored()
+
+
+def extra_exams(track: str) -> dict:
+    return dict(_EXTRA.get(track, {}))
+
+
 def patch(track: str, n, raw: list) -> list:
     raw = list(raw)
+    if (track, n) in _COMPLETE and len(raw) < 80:
+        have = {q.get("question_number") for q in raw}
+        raw += [q for q in _COMPLETE[(track, n)] if q["question_number"] not in have]
     by = {q.get("question_number"): q for q in raw}
     if track == "fen" and n in FEN:
         for num, (ok, ds, ex) in FEN[n].items():

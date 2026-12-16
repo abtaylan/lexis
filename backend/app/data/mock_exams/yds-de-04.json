@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "de",
+  "field": null,
+  "mock_no": 4,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Nachdem der Bürgermeister den Haushaltsplan vorgestellt hatte, bat die Opposition um eine kurze Unterbrechung, um die Zahlen in Ruhe zu ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "unterstreichen"
+        },
+        {
+          "id": "b",
+          "text": "prüfen"
+        },
+        {
+          "id": "c",
+          "text": "vorlesen"
+        },
+        {
+          "id": "d",
+          "text": "verzieren"
+        },
+        {
+          "id": "e",
+          "text": "verwechseln"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Bağlamda muhalefet, sunulan bütçe rakamlarını acele etmeden incelemek için ara ister; 'die Zahlen prüfen' (rakamları incelemek) bu anlama uyar. Doğru kelime 'prüfen'dir."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Wanderer mussten ihre Route ----, weil ein Unwetter aufzog und die Sicht im Gebirge rasch abnahm.",
+      "options": [
+        {
+          "id": "a",
+          "text": "beschleunigen"
+        },
+        {
+          "id": "b",
+          "text": "wiederholen"
+        },
+        {
+          "id": "c",
+          "text": "ändern"
+        },
+        {
+          "id": "d",
+          "text": "verlängern"
+        },
+        {
+          "id": "e",
+          "text": "aufzeichnen"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Yaklaşan fırtına ve azalan görüş mesafesi karşısında yürüyüşçülerin planlarını değiştirmesi gerekir; 'die Route ändern' (rotayı değiştirmek) bağlama uygundur. Doğru kelime 'ändern'dir."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Die junge Forscherin erklärte ihren Versuch so ----, dass auch die fachfremden Zuhörer den Zusammenhang sofort verstanden.",
+      "options": [
+        {
+          "id": "a",
+          "text": "wortkarg"
+        },
+        {
+          "id": "b",
+          "text": "übertrieben"
+        },
+        {
+          "id": "c",
+          "text": "anschaulich"
+        },
+        {
+          "id": "d",
+          "text": "widersprüchlich"
+        },
+        {
+          "id": "e",
+          "text": "nachlässig"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Alan dışındaki dinleyicilerin bile bağlantıyı hemen kavraması, anlatımın anlaşılır ve somut olduğunu gösterir; 'anschaulich' (anlaşılır, göz önünde canlandırılabilir) doğru kelimedir."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Nach dem langen Flug und der anschließenden Fahrt durch die Stadt war die Gruppe so ----, dass sie die Besichtigung des Schlosses auf den nächsten Tag verschob.",
+      "options": [
+        {
+          "id": "a",
+          "text": "vorbereitet"
+        },
+        {
+          "id": "b",
+          "text": "erleichtert"
+        },
+        {
+          "id": "c",
+          "text": "aufgeregt"
+        },
+        {
+          "id": "d",
+          "text": "zuversichtlich"
+        },
+        {
+          "id": "e",
+          "text": "erschöpft"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Uzun uçuş ve şehir turundan sonra gezinin ertelenmesi, grubun yorgun ve bitkin olduğunu gösterir; 'erschöpft' (bitkin, tükenmiş) doğru kelimedir."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Regierung will mit dem neuen Gesetz die Genehmigungsverfahren ----, damit Bauprojekte schneller genehmigt werden.",
+      "options": [
+        {
+          "id": "a",
+          "text": "kontrollieren"
+        },
+        {
+          "id": "b",
+          "text": "verlängern"
+        },
+        {
+          "id": "c",
+          "text": "verschärfen"
+        },
+        {
+          "id": "d",
+          "text": "beschleunigen"
+        },
+        {
+          "id": "e",
+          "text": "verzögern"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'damit' yan tümcesi projelerin daha hızlı onaylanmasını amaçladığı için izin süreçlerinin hızlandırılması gerekir; 'beschleunigen' (hızlandırmak) doğru kelimedir."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Trotz der ---- Kritik aus der Nachbarschaft hielt die Gemeinde an dem geplanten Bauprojekt fest.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sachlichen"
+        },
+        {
+          "id": "b",
+          "text": "heftigen"
+        },
+        {
+          "id": "c",
+          "text": "vereinzelten"
+        },
+        {
+          "id": "d",
+          "text": "spärlichen"
+        },
+        {
+          "id": "e",
+          "text": "zögerlichen"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'trotz' ve 'an etwas festhalten' (bir şeyde ısrar etmek) yapıları, eleştirinin güçlü ve yoğun olduğunu gösterir; 'heftige Kritik' (sert eleştiri) kalıbına uyan kelime 'heftigen'dir."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- ich damals von dem Stipendium gewusst, hätte ich mich rechtzeitig beworben.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Habe"
+        },
+        {
+          "id": "b",
+          "text": "Hätte"
+        },
+        {
+          "id": "c",
+          "text": "Werde"
+        },
+        {
+          "id": "d",
+          "text": "Würde"
+        },
+        {
+          "id": "e",
+          "text": "Wäre"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Geçmişe yönelik gerçekleşmemiş koşul cümlelerinde Konjunktiv II kullanılır ve 'wissen' fiili geçmişte 'hätte ... gewusst' biçimini alır. Doğru seçenek 'Hätte'dir."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Das ist die Kollegin, ---- Vorschlag wir gestern in der Sitzung diskutiert haben.",
+      "options": [
+        {
+          "id": "a",
+          "text": "deren"
+        },
+        {
+          "id": "b",
+          "text": "dessen"
+        },
+        {
+          "id": "c",
+          "text": "welche"
+        },
+        {
+          "id": "d",
+          "text": "dem"
+        },
+        {
+          "id": "e",
+          "text": "der"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'die Kollegin' dişil olduğu için tamlayan rolündeki ilgi zamiri dişil 'deren' olur; 'deren Vorschlag' (onun önerisi) doğru yapıdır. Doğru seçenek 'deren'dir."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Die beschädigten Stromleitungen müssen möglichst schnell ---- werden, sonst fällt in mehreren Straßen der Strom aus.",
+      "options": [
+        {
+          "id": "a",
+          "text": "reparierend"
+        },
+        {
+          "id": "b",
+          "text": "reparierte"
+        },
+        {
+          "id": "c",
+          "text": "repariert"
+        },
+        {
+          "id": "d",
+          "text": "zu reparieren"
+        },
+        {
+          "id": "e",
+          "text": "reparieren"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'müssen + Partizip II + werden' yapısı modal fiilli edilgen çatıyı oluşturur; burada 'repariert werden' (onarılmalı) gerekir. Doğru seçenek 'repariert'tir."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Mannschaft spielte in der zweiten Halbzeit deutlich besser, ---- gelang ihr kein weiteres Tor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "deshalb"
+        },
+        {
+          "id": "b",
+          "text": "dennoch"
+        },
+        {
+          "id": "c",
+          "text": "folglich"
+        },
+        {
+          "id": "d",
+          "text": "außerdem"
+        },
+        {
+          "id": "e",
+          "text": "zudem"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Daha iyi oynamakla birlikte gol atılamaması arasında karşıtlık vardır; 'dennoch' (buna rağmen) bu karşıtlığı kurar ve ardından devrik cümle gelir. Doğru seçenek 'dennoch'tur."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Der Fahrer hielt am Zebrastreifen an, ---- eine ältere Dame langsam die Straße überqueren zu lassen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dass"
+        },
+        {
+          "id": "b",
+          "text": "um"
+        },
+        {
+          "id": "c",
+          "text": "statt"
+        },
+        {
+          "id": "d",
+          "text": "damit"
+        },
+        {
+          "id": "e",
+          "text": "ohne"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Amaç bildiren ve 'zu + mastar' ile kurulan yan cümle 'um ... zu' yapısıyla oluşturulur; sürücü yaşlı hanımın geçmesine izin vermek için durmuştur. Doğru seçenek 'um'dur."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Nachdem die Gäste das Lokal verlassen ----, räumte der Wirt die Stühle auf die Terrasse.",
+      "options": [
+        {
+          "id": "a",
+          "text": "waren"
+        },
+        {
+          "id": "b",
+          "text": "würden"
+        },
+        {
+          "id": "c",
+          "text": "haben"
+        },
+        {
+          "id": "d",
+          "text": "hatte"
+        },
+        {
+          "id": "e",
+          "text": "hatten"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'nachdem' yan tümcesi ana cümleden önce gerçekleşen olayı anlattığı için Plusquamperfekt gerekir; 'verlassen' fiili 'haben' ile çekilir ve özne çoğul olduğundan 'hatten' doğrudur."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Mit einem ---- Argument konnte die Verteidigerin die Geschworenen schließlich überzeugen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "überzeugenden"
+        },
+        {
+          "id": "b",
+          "text": "überzeugendem"
+        },
+        {
+          "id": "c",
+          "text": "überzeugender"
+        },
+        {
+          "id": "d",
+          "text": "überzeugende"
+        },
+        {
+          "id": "e",
+          "text": "überzeugendes"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'mit' edatı datif istediği için nötr 'das Argument' adı 'einem überzeugenden Argument' biçiminde sıfat çekimine girer. Doğru seçenek 'überzeugenden'dir."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Der Minister erklärte auf der Pressekonferenz, die Reform ---- bis zum Jahresende abgeschlossen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "worden"
+        },
+        {
+          "id": "b",
+          "text": "würde"
+        },
+        {
+          "id": "c",
+          "text": "wird"
+        },
+        {
+          "id": "d",
+          "text": "werden"
+        },
+        {
+          "id": "e",
+          "text": "werde"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Dolaylı anlatımda bakanın sözleri Konjunktiv I ile aktarılır; üçüncü tekil kişi için 'werden' fiilinin Konjunktiv I biçimi 'werde'dir. Doğru seçenek 'werde'dir."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Forscherin beschäftigt sich seit Jahren ---- den Auswirkungen des Klimawandels auf die Alpen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "auf"
+        },
+        {
+          "id": "b",
+          "text": "über"
+        },
+        {
+          "id": "c",
+          "text": "mit"
+        },
+        {
+          "id": "d",
+          "text": "von"
+        },
+        {
+          "id": "e",
+          "text": "an"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'sich beschäftigen mit + Dativ' (bir şeyle ilgilenmek, onunla uğraşmak) kalıbında fiil 'mit' edatını ister; bu nedenle 'mit den Auswirkungen' doğru tamamlanır. Doğru seçenek 'mit'tir."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Trotz ---- schlechten Wetters fand das Schulfest im Innenhof statt.",
+      "options": [
+        {
+          "id": "a",
+          "text": "der"
+        },
+        {
+          "id": "b",
+          "text": "den"
+        },
+        {
+          "id": "c",
+          "text": "des"
+        },
+        {
+          "id": "d",
+          "text": "dem"
+        },
+        {
+          "id": "e",
+          "text": "das"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'trotz' edatı ilgi eki (Genitiv) ister; nötr 'das Wetter' adının Genitiv biçimi 'des Wetters' olduğundan boşluğa 'des' gelmelidir. Doğru seçenek 'des'tir."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Glas gehört zu den ältesten vom Menschen hergestellten Werkstoffen. Schon im dritten Jahrtausend vor Christus fertigten Handwerker in Mesopotamien aus Sand und Asche ein glasiges Material, das sie zu Perlen und kleinen Gefäßen (1) ----. Der entscheidende Schritt zur optischen Nutzung gelang jedoch erst viel später: Um das Jahr 1300 begannen Glasmacher in Venedig, sorgfältig geschliffene Linsen herzustellen. Damit ließen sich erstmals Gegenstände sichtbar machen, die dem bloßen Auge bis dahin (2) geblieben waren. Die Erfindung des Fernrohrs zu Beginn des siebzehnten Jahrhunderts (3) auf dieser Technik. Galileo Galilei richtete ein solches Rohr an den Himmel und entdeckte die Monde des Jupiter. Die Kirche sah in den neuen Beobachtungen zunächst eine Gefahr für ihr Weltbild, (4) sich die Ergebnisse letztlich durchsetzten. Heute ist Glas aus der Forschung nicht mehr wegzudenken, und Glasfaserkabel, (5) Licht durch hauchdünne Fasern leiten, bilden das Rückgrat der weltweiten Kommunikation.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "verpackten"
+        },
+        {
+          "id": "b",
+          "text": "verarbeiteten"
+        },
+        {
+          "id": "c",
+          "text": "zerstörten"
+        },
+        {
+          "id": "d",
+          "text": "verzierten"
+        },
+        {
+          "id": "e",
+          "text": "transportierten"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'das sie zu Perlen und kleinen Gefäßen (1) ----' cümlesinde ustaların kum ve külden elde ettiği malzemeyi inci ve küçük kaplara dönüştürdüğü anlatılır; 'etwas zu etwas verarbeiten' kalıbına uyan fiil 'verarbeiteten'dir."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Glas gehört zu den ältesten vom Menschen hergestellten Werkstoffen. Schon im dritten Jahrtausend vor Christus fertigten Handwerker in Mesopotamien aus Sand und Asche ein glasiges Material, das sie zu Perlen und kleinen Gefäßen (1) ----. Der entscheidende Schritt zur optischen Nutzung gelang jedoch erst viel später: Um das Jahr 1300 begannen Glasmacher in Venedig, sorgfältig geschliffene Linsen herzustellen. Damit ließen sich erstmals Gegenstände sichtbar machen, die dem bloßen Auge bis dahin (2) geblieben waren. Die Erfindung des Fernrohrs zu Beginn des siebzehnten Jahrhunderts (3) auf dieser Technik. Galileo Galilei richtete ein solches Rohr an den Himmel und entdeckte die Monde des Jupiter. Die Kirche sah in den neuen Beobachtungen zunächst eine Gefahr für ihr Weltbild, (4) sich die Ergebnisse letztlich durchsetzten. Heute ist Glas aus der Forschung nicht mehr wegzudenken, und Glasfaserkabel, (5) Licht durch hauchdünne Fasern leiten, bilden das Rückgrat der weltweiten Kommunikation.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "ähnlich"
+        },
+        {
+          "id": "b",
+          "text": "bekannt"
+        },
+        {
+          "id": "c",
+          "text": "verborgen"
+        },
+        {
+          "id": "d",
+          "text": "gefährlich"
+        },
+        {
+          "id": "e",
+          "text": "erhalten"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metindeki 'Damit ließen sich erstmals Gegenstände sichtbar machen, die dem bloßen Auge bis dahin (2) ---- geblieben waren.' cümlesi, çıplak gözle daha önce gizli kalmış nesnelerin görünür kılındığını söyler; 'verborgen bleiben' (gizli kalmak) kalıbına uyan kelime 'verborgen'dir."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Glas gehört zu den ältesten vom Menschen hergestellten Werkstoffen. Schon im dritten Jahrtausend vor Christus fertigten Handwerker in Mesopotamien aus Sand und Asche ein glasiges Material, das sie zu Perlen und kleinen Gefäßen (1) ----. Der entscheidende Schritt zur optischen Nutzung gelang jedoch erst viel später: Um das Jahr 1300 begannen Glasmacher in Venedig, sorgfältig geschliffene Linsen herzustellen. Damit ließen sich erstmals Gegenstände sichtbar machen, die dem bloßen Auge bis dahin (2) geblieben waren. Die Erfindung des Fernrohrs zu Beginn des siebzehnten Jahrhunderts (3) auf dieser Technik. Galileo Galilei richtete ein solches Rohr an den Himmel und entdeckte die Monde des Jupiter. Die Kirche sah in den neuen Beobachtungen zunächst eine Gefahr für ihr Weltbild, (4) sich die Ergebnisse letztlich durchsetzten. Heute ist Glas aus der Forschung nicht mehr wegzudenken, und Glasfaserkabel, (5) Licht durch hauchdünne Fasern leiten, bilden das Rückgrat der weltweiten Kommunikation.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "bestand"
+        },
+        {
+          "id": "b",
+          "text": "gründete"
+        },
+        {
+          "id": "c",
+          "text": "entstand"
+        },
+        {
+          "id": "d",
+          "text": "beruhte"
+        },
+        {
+          "id": "e",
+          "text": "folgte"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki 'Die Erfindung des Fernrohrs ... (3) auf dieser Technik.' cümlesinde teleskobun icadının bu cam teknolojisine dayandığı belirtilir; 'auf etwas beruhen' (bir şeye dayanmak) kalıbına uyan seçenek 'beruhte'dir."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Glas gehört zu den ältesten vom Menschen hergestellten Werkstoffen. Schon im dritten Jahrtausend vor Christus fertigten Handwerker in Mesopotamien aus Sand und Asche ein glasiges Material, das sie zu Perlen und kleinen Gefäßen (1) ----. Der entscheidende Schritt zur optischen Nutzung gelang jedoch erst viel später: Um das Jahr 1300 begannen Glasmacher in Venedig, sorgfältig geschliffene Linsen herzustellen. Damit ließen sich erstmals Gegenstände sichtbar machen, die dem bloßen Auge bis dahin (2) geblieben waren. Die Erfindung des Fernrohrs zu Beginn des siebzehnten Jahrhunderts (3) auf dieser Technik. Galileo Galilei richtete ein solches Rohr an den Himmel und entdeckte die Monde des Jupiter. Die Kirche sah in den neuen Beobachtungen zunächst eine Gefahr für ihr Weltbild, (4) sich die Ergebnisse letztlich durchsetzten. Heute ist Glas aus der Forschung nicht mehr wegzudenken, und Glasfaserkabel, (5) Licht durch hauchdünne Fasern leiten, bilden das Rückgrat der weltweiten Kommunikation.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "sobald"
+        },
+        {
+          "id": "b",
+          "text": "obwohl"
+        },
+        {
+          "id": "c",
+          "text": "deshalb"
+        },
+        {
+          "id": "d",
+          "text": "weil"
+        },
+        {
+          "id": "e",
+          "text": "damit"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'Die Kirche sah in den neuen Beobachtungen zunächst eine Gefahr für ihr Weltbild, (4) sich die Ergebnisse letztlich durchsetzten.' cümlesinde kilisenin endişesine karşın sonuçların sonunda kabul gördüğü anlatılır; karşıtlık bildiren 'obwohl' (…-e rağmen) doğru bağlaçtır."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Glas gehört zu den ältesten vom Menschen hergestellten Werkstoffen. Schon im dritten Jahrtausend vor Christus fertigten Handwerker in Mesopotamien aus Sand und Asche ein glasiges Material, das sie zu Perlen und kleinen Gefäßen (1) ----. Der entscheidende Schritt zur optischen Nutzung gelang jedoch erst viel später: Um das Jahr 1300 begannen Glasmacher in Venedig, sorgfältig geschliffene Linsen herzustellen. Damit ließen sich erstmals Gegenstände sichtbar machen, die dem bloßen Auge bis dahin (2) geblieben waren. Die Erfindung des Fernrohrs zu Beginn des siebzehnten Jahrhunderts (3) auf dieser Technik. Galileo Galilei richtete ein solches Rohr an den Himmel und entdeckte die Monde des Jupiter. Die Kirche sah in den neuen Beobachtungen zunächst eine Gefahr für ihr Weltbild, (4) sich die Ergebnisse letztlich durchsetzten. Heute ist Glas aus der Forschung nicht mehr wegzudenken, und Glasfaserkabel, (5) Licht durch hauchdünne Fasern leiten, bilden das Rückgrat der weltweiten Kommunikation.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "denen"
+        },
+        {
+          "id": "b",
+          "text": "deren"
+        },
+        {
+          "id": "c",
+          "text": "welcher"
+        },
+        {
+          "id": "d",
+          "text": "die"
+        },
+        {
+          "id": "e",
+          "text": "das"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki 'Glasfaserkabel, (5) Licht durch hauchdünne Fasern leiten, ...' bölümünde ilgi zamiri çoğul 'Glasfaserkabel' adını niteler ve yalın halde olur; 'Licht ... leiten' fiiliyle uyumlu doğru zamir 'die'dir."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Kork wird aus der Rinde der Korkeiche gewonnen, die vor allem in Portugal und Spanien wächst. Anders als bei der Holzernte wird der Baum dabei nicht gefällt: Die Rinde wird alle neun bis zwölf Jahre erneut (1), ohne dass die Eiche ernsthaft geschädigt wird. Der erste Schnitt liefert allerdings eine raue, unregelmäßige Qualität, die sich kaum für Weinflaschen eignet. Erst nach mehreren Ernten entstehen jene feinen, elastischen Schichten, aus (2) die meisten Korken geschnitten werden. Sie sind leicht, wasserabweisend und komprimierbar, weshalb sie den Inhalt einer Flasche jahrzehntelang vor Luft (3). Inzwischen hat die Industrie jedoch ein Problem: Billige Verschlüsse aus Aluminium und Kunststoff (4) den Naturkork immer stärker vom Markt. Dennoch ist die Nachfrage nach ökologischen Baustoffen aus Kork in den letzten Jahren deutlich (5), und Forscher entwickeln sogar Dämmplatten aus recyceltem Kork.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "getrocknet"
+        },
+        {
+          "id": "b",
+          "text": "verkauft"
+        },
+        {
+          "id": "c",
+          "text": "geerntet"
+        },
+        {
+          "id": "d",
+          "text": "gefällt"
+        },
+        {
+          "id": "e",
+          "text": "gepflanzt"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metindeki 'Die Rinde wird alle neun bis zwölf Jahre erneut (1), ohne dass die Eiche ernsthaft geschädigt wird.' cümlesi, ağacın kesilmeden yalnızca kabuğunun toplandığını anlatır; 'Rinde ernten' (kabuk hasat etmek) anlamına uyan seçenek 'geerntet'tir."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Kork wird aus der Rinde der Korkeiche gewonnen, die vor allem in Portugal und Spanien wächst. Anders als bei der Holzernte wird der Baum dabei nicht gefällt: Die Rinde wird alle neun bis zwölf Jahre erneut (1), ohne dass die Eiche ernsthaft geschädigt wird. Der erste Schnitt liefert allerdings eine raue, unregelmäßige Qualität, die sich kaum für Weinflaschen eignet. Erst nach mehreren Ernten entstehen jene feinen, elastischen Schichten, aus (2) die meisten Korken geschnitten werden. Sie sind leicht, wasserabweisend und komprimierbar, weshalb sie den Inhalt einer Flasche jahrzehntelang vor Luft (3). Inzwischen hat die Industrie jedoch ein Problem: Billige Verschlüsse aus Aluminium und Kunststoff (4) den Naturkork immer stärker vom Markt. Dennoch ist die Nachfrage nach ökologischen Baustoffen aus Kork in den letzten Jahren deutlich (5), und Forscher entwickeln sogar Dämmplatten aus recyceltem Kork.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "denen"
+        },
+        {
+          "id": "b",
+          "text": "den"
+        },
+        {
+          "id": "c",
+          "text": "deren"
+        },
+        {
+          "id": "d",
+          "text": "dem"
+        },
+        {
+          "id": "e",
+          "text": "die"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metindeki '... jene feinen, elastischen Schichten, aus (2) die meisten Korken geschnitten werden.' cümlesinde ilgi zamiri çoğul 'Schichten' adına gönderme yapar ve 'aus' edatı datif istediği için 'denen' biçimini alır. Doğru seçenek 'denen'dir."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Kork wird aus der Rinde der Korkeiche gewonnen, die vor allem in Portugal und Spanien wächst. Anders als bei der Holzernte wird der Baum dabei nicht gefällt: Die Rinde wird alle neun bis zwölf Jahre erneut (1), ohne dass die Eiche ernsthaft geschädigt wird. Der erste Schnitt liefert allerdings eine raue, unregelmäßige Qualität, die sich kaum für Weinflaschen eignet. Erst nach mehreren Ernten entstehen jene feinen, elastischen Schichten, aus (2) die meisten Korken geschnitten werden. Sie sind leicht, wasserabweisend und komprimierbar, weshalb sie den Inhalt einer Flasche jahrzehntelang vor Luft (3). Inzwischen hat die Industrie jedoch ein Problem: Billige Verschlüsse aus Aluminium und Kunststoff (4) den Naturkork immer stärker vom Markt. Dennoch ist die Nachfrage nach ökologischen Baustoffen aus Kork in den letzten Jahren deutlich (5), und Forscher entwickeln sogar Dämmplatten aus recyceltem Kork.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "trennt"
+        },
+        {
+          "id": "b",
+          "text": "versorgt"
+        },
+        {
+          "id": "c",
+          "text": "füllt"
+        },
+        {
+          "id": "d",
+          "text": "öffnet"
+        },
+        {
+          "id": "e",
+          "text": "schützt"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki '... weshalb sie den Inhalt einer Flasche jahrzehntelang vor Luft (3).' cümlesinde mantarın şişedeki içeriği havadan koruduğu belirtilir; 'etwas vor etwas schützen' kalıbına uyan fiil 'schützt'tür."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Kork wird aus der Rinde der Korkeiche gewonnen, die vor allem in Portugal und Spanien wächst. Anders als bei der Holzernte wird der Baum dabei nicht gefällt: Die Rinde wird alle neun bis zwölf Jahre erneut (1), ohne dass die Eiche ernsthaft geschädigt wird. Der erste Schnitt liefert allerdings eine raue, unregelmäßige Qualität, die sich kaum für Weinflaschen eignet. Erst nach mehreren Ernten entstehen jene feinen, elastischen Schichten, aus (2) die meisten Korken geschnitten werden. Sie sind leicht, wasserabweisend und komprimierbar, weshalb sie den Inhalt einer Flasche jahrzehntelang vor Luft (3). Inzwischen hat die Industrie jedoch ein Problem: Billige Verschlüsse aus Aluminium und Kunststoff (4) den Naturkork immer stärker vom Markt. Dennoch ist die Nachfrage nach ökologischen Baustoffen aus Kork in den letzten Jahren deutlich (5), und Forscher entwickeln sogar Dämmplatten aus recyceltem Kork.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "ersetzen"
+        },
+        {
+          "id": "b",
+          "text": "erschweren"
+        },
+        {
+          "id": "c",
+          "text": "verdrängen"
+        },
+        {
+          "id": "d",
+          "text": "bevorzugen"
+        },
+        {
+          "id": "e",
+          "text": "beliefern"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metindeki 'Billige Verschlüsse aus Aluminium und Kunststoff (4) den Naturkork immer stärker vom Markt.' cümlesinde ucuz kapakların doğal mantarı piyasadan giderek daha çok ittiği anlatılır; 'jemanden vom Markt verdrängen' kalıbına uyan seçenek 'verdrängen'dir."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Kork wird aus der Rinde der Korkeiche gewonnen, die vor allem in Portugal und Spanien wächst. Anders als bei der Holzernte wird der Baum dabei nicht gefällt: Die Rinde wird alle neun bis zwölf Jahre erneut (1), ohne dass die Eiche ernsthaft geschädigt wird. Der erste Schnitt liefert allerdings eine raue, unregelmäßige Qualität, die sich kaum für Weinflaschen eignet. Erst nach mehreren Ernten entstehen jene feinen, elastischen Schichten, aus (2) die meisten Korken geschnitten werden. Sie sind leicht, wasserabweisend und komprimierbar, weshalb sie den Inhalt einer Flasche jahrzehntelang vor Luft (3). Inzwischen hat die Industrie jedoch ein Problem: Billige Verschlüsse aus Aluminium und Kunststoff (4) den Naturkork immer stärker vom Markt. Dennoch ist die Nachfrage nach ökologischen Baustoffen aus Kork in den letzten Jahren deutlich (5), und Forscher entwickeln sogar Dämmplatten aus recyceltem Kork.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "zurückgegangen"
+        },
+        {
+          "id": "b",
+          "text": "geschrumpft"
+        },
+        {
+          "id": "c",
+          "text": "gespalten"
+        },
+        {
+          "id": "d",
+          "text": "gestiegen"
+        },
+        {
+          "id": "e",
+          "text": "gesunken"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki 'Dennoch ist die Nachfrage nach ökologischen Baustoffen aus Kork in den letzten Jahren deutlich (5)' cümlesinde 'Dennoch' ifadesiyle olumlu bir gelişme kastedilir; talebin arttığını bildiren 'gestiegen' doğru seçenektir."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Der Zug hatte über eine Stunde Verspätung, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "weil unterwegs ein Signal ausgefallen war"
+        },
+        {
+          "id": "b",
+          "text": "damit unterwegs ein Signal ausgefallen ist"
+        },
+        {
+          "id": "c",
+          "text": "obwohl unterwegs ein Signal ausgefallen war"
+        },
+        {
+          "id": "d",
+          "text": "deshalb unterwegs ein Signal ausgefallen war"
+        },
+        {
+          "id": "e",
+          "text": "weil unterwegs ist ein Signal ausgefallen"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Neden bildiren yan cümlede 'weil' çekimli fiili sona iter; geçmişte olmuş bir arıza için 'ein Signal ausgefallen war' sıralaması gerekir. Doğru seçenek 'weil unterwegs ein Signal ausgefallen war'dır."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, ging die Gruppe noch am selben Abend zu Fuß zurück ins Hotel.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Damit der Regen fast ununterbrochen fiel"
+        },
+        {
+          "id": "b",
+          "text": "Obwohl fiel der Regen fast ununterbrochen"
+        },
+        {
+          "id": "c",
+          "text": "Obwohl der Regen fast ununterbrochen fiel"
+        },
+        {
+          "id": "d",
+          "text": "Sobald der Regen fast ununterbrochen fiel"
+        },
+        {
+          "id": "e",
+          "text": "Trotzdem der Regen fast ununterbrochen fiel"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Ön planda yer alan yan cümlede 'obwohl' çekimli fiili sona iter ve ana cümle devrik olur; 'Obwohl der Regen fast ununterbrochen fiel' yapısı doğrudur. Doğru seçenek budur."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Lehrerin schrieb die wichtigsten Regeln noch einmal deutlich an die Tafel, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "damit auch die Schüler in der letzten Reihe konnten sie lesen"
+        },
+        {
+          "id": "b",
+          "text": "deshalb auch die Schüler in der letzten Reihe sie lesen konnten"
+        },
+        {
+          "id": "c",
+          "text": "um auch die Schüler in der letzten Reihe sie lesen konnten"
+        },
+        {
+          "id": "d",
+          "text": "damit auch die Schüler in der letzten Reihe sie lesen konnten"
+        },
+        {
+          "id": "e",
+          "text": "ohne dass auch die Schüler in der letzten Reihe sie lesen konnten"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Amaç yan cümlesi 'damit' ile kurulur ve çekimli fiil sonda yer alır; 'damit auch die Schüler in der letzten Reihe sie lesen konnten' sıralaması doğrudur. Doğru seçenek budur."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Der junge Ingenieur fuhr für ein Jahr nach Schweden, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "um bei einem führenden Windkraftunternehmen dort arbeitete"
+        },
+        {
+          "id": "b",
+          "text": "um dort bei einem führenden Windkraftunternehmen arbeitet"
+        },
+        {
+          "id": "c",
+          "text": "statt dort bei einem führenden Windkraftunternehmen zu arbeiten"
+        },
+        {
+          "id": "d",
+          "text": "damit dort bei einem führenden Windkraftunternehmen zu arbeiten"
+        },
+        {
+          "id": "e",
+          "text": "um dort bei einem führenden Windkraftunternehmen zu arbeiten"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Amaç bildiren 'um ... zu' yapısında fiil mastar olarak 'zu arbeiten' biçiminde sonda yer alır; 'um dort bei einem führenden Windkraftunternehmen zu arbeiten' doğru yapıdır. Doğru seçenek budur."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Der Vortragende sprach sehr leise und undeutlich, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "weil ihn die Zuhörer in den hinteren Reihen kaum verstanden"
+        },
+        {
+          "id": "b",
+          "text": "sodass ihn die Zuhörer in den hinteren Reihen kaum verstehen"
+        },
+        {
+          "id": "c",
+          "text": "sodass konnten ihn die Zuhörer in den hinteren Reihen kaum verstanden"
+        },
+        {
+          "id": "d",
+          "text": "damit ihn die Zuhörer in den hinteren Reihen kaum verstanden"
+        },
+        {
+          "id": "e",
+          "text": "sodass ihn die Zuhörer in den hinteren Reihen kaum verstanden"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'sodass' sonuç bildirir ve yan cümlede fiil sonda yer alır; ana cümledeki geçmiş zamanla uyumlu olarak 'verstanden' kullanılır. Doğru seçenek 'sodass ihn die Zuhörer in den hinteren Reihen kaum verstanden'dır."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Je früher die Verantwortlichen Gegenmaßnahmen ergreifen, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "desto mehr die späteren Schäden fallen aus"
+        },
+        {
+          "id": "b",
+          "text": "desto geringer fallen die späteren Schäden aus"
+        },
+        {
+          "id": "c",
+          "text": "desto geringer die späteren Schäden ausfallen"
+        },
+        {
+          "id": "d",
+          "text": "je geringer fallen die späteren Schäden aus"
+        },
+        {
+          "id": "e",
+          "text": "umso die späteren Schäden geringer ausfallen"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Je ..., desto ...' kalıbında 'desto' ile başlayan bölümde karşılaştırma sıfatından hemen sonra çekimli fiil gelir: 'desto geringer fallen die späteren Schäden aus'. Doğru seçenek budur."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Das neue Medikament, ----, wird seit Monaten in mehreren Kliniken getestet.",
+      "options": [
+        {
+          "id": "a",
+          "text": "das von einem kleinen Team entwickelt wurde"
+        },
+        {
+          "id": "b",
+          "text": "das wurde von einem kleinen Team entwickelt"
+        },
+        {
+          "id": "c",
+          "text": "dem von einem kleinen Team entwickelt wurde"
+        },
+        {
+          "id": "d",
+          "text": "dessen von einem kleinen Team entwickelt wurde"
+        },
+        {
+          "id": "e",
+          "text": "von dem ein kleines Team entwickelt wurde"
+        }
+      ],
+      "correct": "a",
+      "explanation": "İlgi cümlesinde çekimli fiil sonda yer alır ve nötr 'das Medikament' adına yalın halde 'das' ilgi zamiriyle gönderme yapılır; 'das von einem kleinen Team entwickelt wurde' doğru yapıdır. Doğru seçenek budur."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Der Redner beendete seinen Vortrag, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ohne auf die Fragen aus dem Publikum eingegangen"
+        },
+        {
+          "id": "b",
+          "text": "ohne auf die Fragen aus dem Publikum einzugehen"
+        },
+        {
+          "id": "c",
+          "text": "ohne dass auf die Fragen aus dem Publikum einzugehen"
+        },
+        {
+          "id": "d",
+          "text": "damit nicht auf die Fragen aus dem Publikum einzugehen"
+        },
+        {
+          "id": "e",
+          "text": "ohne auf die Fragen aus dem Publikum eingeht"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'ohne' edatı 'zu' ile mastar oluşturur ve ayrılabilir 'eingehen' fiilinde 'zu' köke eklenerek 'einzugehen' biçimi elde edilir. Doğru seçenek 'ohne auf die Fragen aus dem Publikum einzugehen'dir."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, arbeitet die Bibliothek vorübergehend in einem Containergebäude.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Seit das alte Gebäude saniert werden"
+        },
+        {
+          "id": "b",
+          "text": "Seit das alte Gebäude saniert wird"
+        },
+        {
+          "id": "c",
+          "text": "Seitdem das alte Gebäude saniert worden"
+        },
+        {
+          "id": "d",
+          "text": "Seit das alte Gebäude wird saniert"
+        },
+        {
+          "id": "e",
+          "text": "Sobald das alte Gebäude saniert wird"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'seit' yan cümlesi çekimli fiilin sonda olmasını gerektirir ve edilgen çatıda tekil özneyle 'saniert wird' kullanılır; 'Seit das alte Gebäude saniert wird' doğru yapıdır. Doğru seçenek budur."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Ausstellung musste kurzfristig verschoben werden, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "nämlich die zentralen Kunstwerke waren noch nicht eingetroffen"
+        },
+        {
+          "id": "b",
+          "text": "weil die zentralen Kunstwerke waren noch nicht eingetroffen"
+        },
+        {
+          "id": "c",
+          "text": "denn die zentralen Kunstwerke noch nicht eingetroffen waren"
+        },
+        {
+          "id": "d",
+          "text": "trotzdem die zentralen Kunstwerke noch nicht eingetroffen waren"
+        },
+        {
+          "id": "e",
+          "text": "denn die zentralen Kunstwerke waren noch nicht eingetroffen"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'denn' bağlacı ana cümle düzenini korur ve çekimli fiil ikinci sırada kalır: 'denn die zentralen Kunstwerke waren noch nicht eingetroffen'. Doğru seçenek budur."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Je größer die Zahl der Studierenden in einem Seminar ist, desto seltener kommen die einzelnen Teilnehmerinnen und Teilnehmer tatsächlich zu Wort.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bir seminerdeki öğrenci sayısı arttıkça, katılımcıların her biri gerçekten söz alma fırsatını o ölçüde seyrek bulur."
+        },
+        {
+          "id": "b",
+          "text": "Bir seminerdeki öğrenci sayısı azaldıkça, katılımcıların her biri gerçekten söz alma fırsatını o ölçüde seyrek bulur."
+        },
+        {
+          "id": "c",
+          "text": "Bir seminerdeki öğrenci sayısı arttıkça, katılımcıların yalnızca birkaçı gerçekten söz almak için o ölçüde çok çaba harcar."
+        },
+        {
+          "id": "d",
+          "text": "Bir seminerdeki öğrenci sayısı arttıkça, katılımcıların tamamı gerçekten söz alma fırsatını o ölçüde seyrek bulur."
+        },
+        {
+          "id": "e",
+          "text": "Bir seminerdeki öğrenci sayısı arttıkça, katılımcıların her biri gerçekten söz alma fırsatını o ölçüde sık bulur."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Almancadaki 'Je größer ..., desto seltener ...' kalıbı 'öğrenci sayısı arttıkça söz alma o denli seyrekleşir' anlamı verir; 'die einzelnen Teilnehmer' ise tek tek katılımcılar demektir. Anlamı tam koruyan çeviri 'Bir seminerdeki öğrenci sayısı arttıkça, katılımcıların her biri gerçekten söz alma fırsatını o ölçüde seyrek bulur.' cümlesidir."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Obwohl das Unternehmen im vergangenen Jahr hohe Verluste meldete, kündigte die Geschäftsführung an, die Zahl der Ausbildungsplätze nicht zu verringern.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Şirket geçen yıl yüksek zarar açıklamış olmasına rağmen, yönetim mesleki eğitim yerlerinin sayısını azaltacağını duyurdu."
+        },
+        {
+          "id": "b",
+          "text": "Şirket geçen yıl yüksek zarar açıklaması nedeniyle, yönetim mesleki eğitim yerlerinin sayısını azaltmayacağını duyurdu."
+        },
+        {
+          "id": "c",
+          "text": "Şirket geçen yıl yüksek zarar açıklamış olmasına rağmen, yönetim mesleki eğitim yerlerinin sayısını artırmayacağını duyurdu."
+        },
+        {
+          "id": "d",
+          "text": "Şirket geçen yıl yüksek kâr açıklamış olmasına rağmen, yönetim mesleki eğitim yerlerinin sayısını azaltmayacağını duyurdu."
+        },
+        {
+          "id": "e",
+          "text": "Şirket geçen yıl yüksek zarar açıklamış olmasına rağmen, yönetim mesleki eğitim yerlerinin sayısını azaltmayacağını duyurdu."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Obwohl' karşıtlık bildirir, 'hohe Verluste' yüksek zarar demektir ve 'nicht zu verringern' azaltmayacağını anlamına gelir. Anlamı tam koruyan çeviri 'Şirket geçen yıl yüksek zarar açıklamış olmasına rağmen, yönetim mesleki eğitim yerlerinin sayısını azaltmayacağını duyurdu.' cümlesidir."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Wer die Bedienungsanleitung nicht sorgfältig liest, riskiert, das Gerät durch eine falsche Einstellung zu beschädigen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kullanım kılavuzunu dikkatle okumayan kişi, cihazı yanlış ayarla onarma riskini taşır."
+        },
+        {
+          "id": "b",
+          "text": "Kullanım kılavuzunu dikkatle okumayan kişi, cihazı doğru bir ayarla bozma riskini taşır."
+        },
+        {
+          "id": "c",
+          "text": "Kullanım kılavuzunu dikkatle okuyan kişi, cihazı yanlış bir ayarla bozma riskini taşır."
+        },
+        {
+          "id": "d",
+          "text": "Kullanım kılavuzunu dikkatle okumayan kişi, cihazı yanlış ayarla bozmayı önler."
+        },
+        {
+          "id": "e",
+          "text": "Kullanım kılavuzunu dikkatle okumayan kişi, cihazı yanlış bir ayarla bozma riskini taşır."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Wer ... nicht sorgfältig liest' dikkatle okumayan kişi anlamına gelir; 'riskiert, ... zu beschädigen' ise bozma riskini taşır demektir. Anlamı tam koruyan çeviri 'Kullanım kılavuzunu dikkatle okumayan kişi, cihazı yanlış bir ayarla bozma riskini taşır.' cümlesidir."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Yeni uygulama sayesinde hastalar randevularını telefonda beklemeden internet üzerinden de alabilecek.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dank der neuen Anwendung konnten Patienten ihre Termine bisher auch online vereinbaren, ohne am Telefon zu warten."
+        },
+        {
+          "id": "b",
+          "text": "Dank der neuen Anwendung können Patienten ihre Termine künftig auch online vereinbaren, obwohl sie warten."
+        },
+        {
+          "id": "c",
+          "text": "Trotz der neuen Anwendung können Patienten ihre Termine auch online vereinbaren, ohne am Telefon zu warten."
+        },
+        {
+          "id": "d",
+          "text": "Dank der neuen Anwendung können Patienten ihre Termine künftig auch online vereinbaren, ohne am Telefon zu warten."
+        },
+        {
+          "id": "e",
+          "text": "Dank der neuen Anwendung müssen Patienten ihre Termine künftig auch online vereinbaren, ohne am Telefon zu warten."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'sayesinde' için 'dank' edatı, 'alabilecek' için 'können ... vereinbaren' ve 'telefonda beklemeden' için 'ohne am Telefon zu warten' yapısı gerekir. Anlamı tam koruyan çeviri 'Dank der neuen Anwendung können Patienten ihre Termine künftig auch online vereinbaren, ohne am Telefon zu warten.' cümlesidir."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Komşularımız taşındığından beri binanın arka bahçesini düzenli olarak sulayan kimse kalmadı.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Seit unsere Nachbarn weggezogen sind, mäht keiner mehr den Garten hinter dem Haus regelmäßig."
+        },
+        {
+          "id": "b",
+          "text": "Seit unsere Nachbarn weggezogen sind, gießt keiner mehr den Garten hinter dem Haus pünktlich."
+        },
+        {
+          "id": "c",
+          "text": "Bevor unsere Nachbarn weggezogen sind, gießt keiner mehr den Garten hinter dem Haus regelmäßig."
+        },
+        {
+          "id": "d",
+          "text": "Seit unsere Nachbarn weggezogen sind, gießt keiner mehr den Garten hinter dem Haus regelmäßig."
+        },
+        {
+          "id": "e",
+          "text": "Seit unsere Nachbarn eingezogen sind, gießt keiner mehr den Garten hinter dem Haus regelmäßig."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'taşındığından beri' için 'seit ... weggezogen sind', 'düzenli olarak sulamak' için 'regelmäßig gießen' kullanılır. Anlamı tam koruyan çeviri 'Seit unsere Nachbarn weggezogen sind, gießt keiner mehr den Garten hinter dem Haus regelmäßig.' cümlesidir."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Toplantıda alınan kararların çalışanlara zamanında duyurulmaması, şirket içinde güvensizliğe yol açtı.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dass die im Meeting gefassten Beschlüsse den Mitarbeitern nicht rechtzeitig bekannt gegeben wurden, führte zu einem Vertrauensverlust innerhalb der Firma."
+        },
+        {
+          "id": "b",
+          "text": "Dass die im Meeting gefassten Beschlüsse den Mitarbeitern rechtzeitig bekannt gegeben wurden, führte zu einem Vertrauensverlust innerhalb der Firma."
+        },
+        {
+          "id": "c",
+          "text": "Dass die im Meeting gefassten Beschlüsse den Kunden nicht rechtzeitig bekannt gegeben wurden, führte zu einem Vertrauensverlust innerhalb der Firma."
+        },
+        {
+          "id": "d",
+          "text": "Dass die im Meeting gefassten Beschlüsse den Mitarbeitern nicht rechtzeitig bekannt gegeben wurden, führte zu einem Vertrauensverlust außerhalb der Firma."
+        },
+        {
+          "id": "e",
+          "text": "Dass die im Meeting gefassten Beschlüsse den Mitarbeitern nicht rechtzeitig bekannt gegeben wurden, führte zu mehr Vertrauen innerhalb der Firma."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'...-maması' olumsuzluk anlamı için 'nicht ... bekannt gegeben wurden', 'güvensizliğe yol açtı' için 'führte zu einem Vertrauensverlust' ve 'şirket içinde' için 'innerhalb der Firma' gerekir. Anlamı tam koruyan çeviri 'Dass die im Meeting gefassten Beschlüsse den Mitarbeitern nicht rechtzeitig bekannt gegeben wurden, führte zu einem Vertrauensverlust innerhalb der Firma.' cümlesidir."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Risse im Beton gehören zu den häufigsten Schäden an Brücken und Parkhäusern. Bisher mussten Fachleute solche Stellen mühsam von Hand abdichten, oft bevor Wasser eindringen und den Stahl im Inneren rosten konnte. Eine Lösung bieten nun neuartige Betonsorten, die sich gewissermaßen selbst reparieren. In ihre Mischung werden winzige Kapseln aus Ton eingebettet, die mit einer speziellen Flüssigkeit gefüllt sind. Entsteht ein Riss, zerdrücken die Bewegungen im Bauteil einige dieser Kapseln. Die Flüssigkeit tritt aus und füllt die Spalte aus. Dort reagiert sie mit Bestandteilen des Betons zu einem festen Kristall, der den Riss verschließt. Bei Versuchen in den Niederlanden schlossen sich kleinere Risse innerhalb weniger Tage. Größere Schäden kann das Verfahren allerdings noch nicht beheben, und die Herstellung der Kapseln ist bislang teuer.",
+      "question_text": "Was geschieht laut Text, wenn im selbstheilenden Beton ein Riss entsteht?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Der Beton zieht sich stark zusammen und drückt die Spalte zu."
+        },
+        {
+          "id": "b",
+          "text": "Fachleute dichten die schadhafte Stelle zusätzlich von Hand ab."
+        },
+        {
+          "id": "c",
+          "text": "Die Tonkapseln saugen das eingedrungene Wasser wie ein Schwamm auf."
+        },
+        {
+          "id": "d",
+          "text": "Einige der eingebetteten Tonkapseln zerbrechen und setzen Flüssigkeit frei."
+        },
+        {
+          "id": "e",
+          "text": "Der Stahl im Inneren des Bauteils dichtet den Riss selbstständig ab."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki 'Entsteht ein Riss, zerdrücken die Bewegungen im Bauteil einige dieser Kapseln. Die Flüssigkeit tritt aus und füllt die Spalte aus.' cümleleri, çatlak oluştuğunda kapsüllerin kırılıp sıvı saldığını söyler. Doğru seçenek 'Einige der eingebetteten Tonkapseln zerbrechen und setzen Flüssigkeit frei.' ifadesidir."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Risse im Beton gehören zu den häufigsten Schäden an Brücken und Parkhäusern. Bisher mussten Fachleute solche Stellen mühsam von Hand abdichten, oft bevor Wasser eindringen und den Stahl im Inneren rosten konnte. Eine Lösung bieten nun neuartige Betonsorten, die sich gewissermaßen selbst reparieren. In ihre Mischung werden winzige Kapseln aus Ton eingebettet, die mit einer speziellen Flüssigkeit gefüllt sind. Entsteht ein Riss, zerdrücken die Bewegungen im Bauteil einige dieser Kapseln. Die Flüssigkeit tritt aus und füllt die Spalte aus. Dort reagiert sie mit Bestandteilen des Betons zu einem festen Kristall, der den Riss verschließt. Bei Versuchen in den Niederlanden schlossen sich kleinere Risse innerhalb weniger Tage. Größere Schäden kann das Verfahren allerdings noch nicht beheben, und die Herstellung der Kapseln ist bislang teuer.",
+      "question_text": "Welche Aufgabe erfüllt die Flüssigkeit aus den Kapseln?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie löst den Stahl im Inneren des Bauteils auf."
+        },
+        {
+          "id": "b",
+          "text": "Sie verhindert, dass Wasser an die Oberfläche des Betons gelangt."
+        },
+        {
+          "id": "c",
+          "text": "Sie beschleunigt das Trocknen des frisch eingebrachten Betons."
+        },
+        {
+          "id": "d",
+          "text": "Sie reagiert im Riss mit Betonbestandteilen zu einem festen Kristall."
+        },
+        {
+          "id": "e",
+          "text": "Sie macht den ausgehärteten Beton dauerhaft elastischer."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki 'Dort reagiert sie mit Bestandteilen des Betons zu einem festen Kristall, der den Riss verschließt.' cümlesine göre sıvı, çatı içinde beton bileşenleriyle tepkimeye girip katı bir kristale dönüşür. Doğru seçenek 'Sie reagiert im Riss mit Betonbestandteilen zu einem festen Kristall.' ifadesidir."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Risse im Beton gehören zu den häufigsten Schäden an Brücken und Parkhäusern. Bisher mussten Fachleute solche Stellen mühsam von Hand abdichten, oft bevor Wasser eindringen und den Stahl im Inneren rosten konnte. Eine Lösung bieten nun neuartige Betonsorten, die sich gewissermaßen selbst reparieren. In ihre Mischung werden winzige Kapseln aus Ton eingebettet, die mit einer speziellen Flüssigkeit gefüllt sind. Entsteht ein Riss, zerdrücken die Bewegungen im Bauteil einige dieser Kapseln. Die Flüssigkeit tritt aus und füllt die Spalte aus. Dort reagiert sie mit Bestandteilen des Betons zu einem festen Kristall, der den Riss verschließt. Bei Versuchen in den Niederlanden schlossen sich kleinere Risse innerhalb weniger Tage. Größere Schäden kann das Verfahren allerdings noch nicht beheben, und die Herstellung der Kapseln ist bislang teuer.",
+      "question_text": "Welche Angabe zum selbstheilenden Beton ist NICHT im Text genannt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "die Haltbarkeitsdauer der eingebetteten Kapseln"
+        },
+        {
+          "id": "b",
+          "text": "die Verwendung von Ton für die Kapseln"
+        },
+        {
+          "id": "c",
+          "text": "Versuche mit kleineren Rissen in den Niederlanden"
+        },
+        {
+          "id": "d",
+          "text": "die Gefahr, dass der Stahl im Inneren rostet"
+        },
+        {
+          "id": "e",
+          "text": "die Kosten der Herstellung der Kapseln"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metinde kapsüllerin tondan yapıldığı ('winzige Kapseln aus Ton'), Hollanda'daki deneyler ('Bei Versuchen in den Niederlanden'), içerideki çeliğin paslanma tehlikesi ('den Stahl im Inneren rosten konnte') ve kapsül üretiminin pahalılığı ('die Herstellung der Kapseln ist bislang teuer') geçer; kapsüllerin dayanıklılık süresi ise hiç anılmaz. Doğru seçenek 'die Haltbarkeitsdauer der eingebetteten Kapseln' ifadesidir."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Risse im Beton gehören zu den häufigsten Schäden an Brücken und Parkhäusern. Bisher mussten Fachleute solche Stellen mühsam von Hand abdichten, oft bevor Wasser eindringen und den Stahl im Inneren rosten konnte. Eine Lösung bieten nun neuartige Betonsorten, die sich gewissermaßen selbst reparieren. In ihre Mischung werden winzige Kapseln aus Ton eingebettet, die mit einer speziellen Flüssigkeit gefüllt sind. Entsteht ein Riss, zerdrücken die Bewegungen im Bauteil einige dieser Kapseln. Die Flüssigkeit tritt aus und füllt die Spalte aus. Dort reagiert sie mit Bestandteilen des Betons zu einem festen Kristall, der den Riss verschließt. Bei Versuchen in den Niederlanden schlossen sich kleinere Risse innerhalb weniger Tage. Größere Schäden kann das Verfahren allerdings noch nicht beheben, und die Herstellung der Kapseln ist bislang teuer.",
+      "question_text": "Welche Grenze des Verfahrens wird im letzten Satz des Textes genannt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Das Verfahren ist bislang auf kleinere Risse beschränkt und noch kostspielig."
+        },
+        {
+          "id": "b",
+          "text": "Selbstheilender Beton wird inzwischen flächendeckend in Brücken eingesetzt."
+        },
+        {
+          "id": "c",
+          "text": "Das Verfahren wurde nach den Versuchen in den Niederlanden wieder eingestellt."
+        },
+        {
+          "id": "d",
+          "text": "Größere Schäden sollen künftig mit zusätzlichem Stahl geschlossen werden."
+        },
+        {
+          "id": "e",
+          "text": "Die Kapseln lassen sich mittlerweile sehr günstig herstellen."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Son cümle olan 'Größere Schäden kann das Verfahren allerdings noch nicht beheben, und die Herstellung der Kapseln ist bislang teuer.' ifadesi, yöntemin şimdilik küçük çatlaklarla sınırlı olduğunu ve pahalıya mal olduğunu gösterir. Doğru seçenek 'Das Verfahren ist bislang auf kleinere Risse beschränkt und noch kostspielig.' ifadesidir."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Risse im Beton gehören zu den häufigsten Schäden an Brücken und Parkhäusern. Bisher mussten Fachleute solche Stellen mühsam von Hand abdichten, oft bevor Wasser eindringen und den Stahl im Inneren rosten konnte. Eine Lösung bieten nun neuartige Betonsorten, die sich gewissermaßen selbst reparieren. In ihre Mischung werden winzige Kapseln aus Ton eingebettet, die mit einer speziellen Flüssigkeit gefüllt sind. Entsteht ein Riss, zerdrücken die Bewegungen im Bauteil einige dieser Kapseln. Die Flüssigkeit tritt aus und füllt die Spalte aus. Dort reagiert sie mit Bestandteilen des Betons zu einem festen Kristall, der den Riss verschließt. Bei Versuchen in den Niederlanden schlossen sich kleinere Risse innerhalb weniger Tage. Größere Schäden kann das Verfahren allerdings noch nicht beheben, und die Herstellung der Kapseln ist bislang teuer.",
+      "question_text": "Was bedeutet das Wort 'abdichten' im Text?",
+      "options": [
+        {
+          "id": "a",
+          "text": "einen Stahlträger verstärken"
+        },
+        {
+          "id": "b",
+          "text": "einen Schaden genau vermessen"
+        },
+        {
+          "id": "c",
+          "text": "eine Mischung gleichmäßig rühren"
+        },
+        {
+          "id": "d",
+          "text": "einen Riss wasserdicht verschließen"
+        },
+        {
+          "id": "e",
+          "text": "eine Stelle von Schmutz befreien"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki 'Bisher mussten Fachleute solche Stellen mühsam von Hand abdichten, oft bevor Wasser eindringen und den Stahl im Inneren rosten konnte.' cümlesinde suyun girmesini önlemek üzere çatlakların kapatılmasından söz edilir; 'abdichten' 'einen Riss wasserdicht verschließen' (bir çatlağı su geçirmeyecek biçimde kapatmak) anlamına gelir."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Der Ozonabbau über der Antarktis wurde in den 1980er-Jahren entdeckt. Wissenschaftler stellten ein starkes jährliches Schwinden der Ozonschicht über dem Südpol fest. Dies beunruhigte die Weltöffentlichkeit, denn die Ozonschicht wirkt wie ein Filter, der einen Großteil der schädlichen UV-Strahlung der Sonne abhält. Als Hauptursache galten Fluorchlorkohlenwasserstoffe, kurz FCKW, die damals in Kühlschränken, Spraydosen und Schaumstoffen steckten. 1987 unterzeichneten Vertreter von 24 Industrienationen das Montreal-Protokoll, das die Herstellung dieser Stoffe schrittweise verbot. Lange Zeit hielten sich Berichte, das Ozonloch schließe sich trotzdem kaum. Inzwischen zeigen Messungen jedoch, dass sich die Ozonschicht über der Antarktis langsam erholt. Ein Grund dafür ist, dass FCKW jahrzehntelang in der Atmosphäre bleiben: Das Verbot von einst wirkt erst mit großer Verzögerung. Der Erfolg gilt heute als Beispiel dafür, wie eine internationale Vereinbarung die Umwelt schützen kann.",
+      "question_text": "Warum wurde das Schwinden der Ozonschicht als bedrohlich angesehen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Ozonschicht hält einen Großteil der schädlichen UV-Strahlung ab."
+        },
+        {
+          "id": "b",
+          "text": "Die Ozonschicht verstärkt die Sonneneinstrahlung über dem Südpol."
+        },
+        {
+          "id": "c",
+          "text": "Die Ozonschicht entsteht erst durch Fluorchlorkohlenwasserstoffe."
+        },
+        {
+          "id": "d",
+          "text": "Die Ozonschicht verteilt Schadstoffe aus Kühlschränken in der Luft."
+        },
+        {
+          "id": "e",
+          "text": "Die Ozonschicht lässt die Temperaturen über dem Südpol jährlich sinken."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metindeki 'Dies beunruhigte die Weltöffentlichkeit, denn die Ozonschicht wirkt wie ein Filter, der einen Großteil der schädlichen UV-Strahlung der Sonne abhält.' cümlesi endişenin nedenini açıklar: ozon tabakası zararlı UV ışınlarının büyük kısmını tutar. Doğru seçenek 'Die Ozonschicht hält einen Großteil der schädlichen UV-Strahlung ab.' ifadesidir."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Der Ozonabbau über der Antarktis wurde in den 1980er-Jahren entdeckt. Wissenschaftler stellten ein starkes jährliches Schwinden der Ozonschicht über dem Südpol fest. Dies beunruhigte die Weltöffentlichkeit, denn die Ozonschicht wirkt wie ein Filter, der einen Großteil der schädlichen UV-Strahlung der Sonne abhält. Als Hauptursache galten Fluorchlorkohlenwasserstoffe, kurz FCKW, die damals in Kühlschränken, Spraydosen und Schaumstoffen steckten. 1987 unterzeichneten Vertreter von 24 Industrienationen das Montreal-Protokoll, das die Herstellung dieser Stoffe schrittweise verbot. Lange Zeit hielten sich Berichte, das Ozonloch schließe sich trotzdem kaum. Inzwischen zeigen Messungen jedoch, dass sich die Ozonschicht über der Antarktis langsam erholt. Ein Grund dafür ist, dass FCKW jahrzehntelang in der Atmosphäre bleiben: Das Verbot von einst wirkt erst mit großer Verzögerung. Der Erfolg gilt heute als Beispiel dafür, wie eine internationale Vereinbarung die Umwelt schützen kann.",
+      "question_text": "Was sah das Montreal-Protokoll von 1987 vor?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Industrienationen sollten die FCKW-Produktion beenden."
+        },
+        {
+          "id": "b",
+          "text": "Die Antarktis sollte zu einem Schutzgebiet erklärt werden."
+        },
+        {
+          "id": "c",
+          "text": "Die Herstellung von FCKW sollte schrittweise verboten werden."
+        },
+        {
+          "id": "d",
+          "text": "Kühlschränke und Spraydosen sollten aus Schaumstoff bestehen."
+        },
+        {
+          "id": "e",
+          "text": "Die Hersteller von FCKW sollten billigere Produkte anbieten."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metindeki '1987 unterzeichneten Vertreter von 24 Industrienationen das Montreal-Protokoll, das die Herstellung dieser Stoffe schrittweise verbot.' cümlesine göre anlaşma, FCKW üretimini aşamalı olarak yasaklamıştır. Doğru seçenek 'Die Herstellung von FCKW sollte schrittweise verboten werden.' ifadesidir."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Der Ozonabbau über der Antarktis wurde in den 1980er-Jahren entdeckt. Wissenschaftler stellten ein starkes jährliches Schwinden der Ozonschicht über dem Südpol fest. Dies beunruhigte die Weltöffentlichkeit, denn die Ozonschicht wirkt wie ein Filter, der einen Großteil der schädlichen UV-Strahlung der Sonne abhält. Als Hauptursache galten Fluorchlorkohlenwasserstoffe, kurz FCKW, die damals in Kühlschränken, Spraydosen und Schaumstoffen steckten. 1987 unterzeichneten Vertreter von 24 Industrienationen das Montreal-Protokoll, das die Herstellung dieser Stoffe schrittweise verbot. Lange Zeit hielten sich Berichte, das Ozonloch schließe sich trotzdem kaum. Inzwischen zeigen Messungen jedoch, dass sich die Ozonschicht über der Antarktis langsam erholt. Ein Grund dafür ist, dass FCKW jahrzehntelang in der Atmosphäre bleiben: Das Verbot von einst wirkt erst mit großer Verzögerung. Der Erfolg gilt heute als Beispiel dafür, wie eine internationale Vereinbarung die Umwelt schützen kann.",
+      "question_text": "Welche Aussage über die Entwicklung nach dem Verbot steht im Text?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Ozonschicht über der Antarktis erholt sich nur langsam."
+        },
+        {
+          "id": "b",
+          "text": "Die Messungen zeigen seit 1987 unveränderte Werte."
+        },
+        {
+          "id": "c",
+          "text": "Der Zusammenhang zwischen FCKW und Ozonloch ist widerlegt."
+        },
+        {
+          "id": "d",
+          "text": "Die FCKW-Konzentration in der Atmosphäre steigt weiter an."
+        },
+        {
+          "id": "e",
+          "text": "Das Ozonloch hat sich nach dem Verbot rasch geschlossen."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metindeki 'Inzwischen zeigen Messungen jedoch, dass sich die Ozonschicht über der Antarktis langsam erholt.' cümlesi, ozon tabakasının yavaş yavaş kendini topladığını bildirir. Doğru seçenek 'Die Ozonschicht über der Antarktis erholt sich nur langsam.' ifadesidir."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Der Ozonabbau über der Antarktis wurde in den 1980er-Jahren entdeckt. Wissenschaftler stellten ein starkes jährliches Schwinden der Ozonschicht über dem Südpol fest. Dies beunruhigte die Weltöffentlichkeit, denn die Ozonschicht wirkt wie ein Filter, der einen Großteil der schädlichen UV-Strahlung der Sonne abhält. Als Hauptursache galten Fluorchlorkohlenwasserstoffe, kurz FCKW, die damals in Kühlschränken, Spraydosen und Schaumstoffen steckten. 1987 unterzeichneten Vertreter von 24 Industrienationen das Montreal-Protokoll, das die Herstellung dieser Stoffe schrittweise verbot. Lange Zeit hielten sich Berichte, das Ozonloch schließe sich trotzdem kaum. Inzwischen zeigen Messungen jedoch, dass sich die Ozonschicht über der Antarktis langsam erholt. Ein Grund dafür ist, dass FCKW jahrzehntelang in der Atmosphäre bleiben: Das Verbot von einst wirkt erst mit großer Verzögerung. Der Erfolg gilt heute als Beispiel dafür, wie eine internationale Vereinbarung die Umwelt schützen kann.",
+      "question_text": "Welche Angabe über das Ozonloch ist NICHT im Text genannt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "die Zahl der Staaten, die das Montreal-Protokoll unterzeichneten"
+        },
+        {
+          "id": "b",
+          "text": "die Produkte, in denen FCKW damals verwendet wurden"
+        },
+        {
+          "id": "c",
+          "text": "die Namen der Wissenschaftler, die das Ozonloch entdeckten"
+        },
+        {
+          "id": "d",
+          "text": "die jahrzehntelange Verweildauer von FCKW in der Atmosphäre"
+        },
+        {
+          "id": "e",
+          "text": "die jährliche Abnahme der Ozonschicht über dem Südpol"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metinde 24 sanayileşmiş ülkenin anlaşmayı imzaladığı ('Vertreter von 24 Industrienationen'), FCKW'nin buzdolapları, sprey kutuları ve köpüklerde bulunduğu ('in Kühlschränken, Spraydosen und Schaumstoffen'), FCKW'nin onlarca yıl atmosferde kaldığı ('FCKW jahrzehntelang in der Atmosphäre bleiben') ve ozon tabakasındaki yıllık azalma ('ein starkes jährliches Schwinden der Ozonschicht über dem Südpol') geçer; bilim insanlarının adları ise verilmez. Doğru seçenek 'die Namen der Wissenschaftler, die das Ozonloch entdeckten' ifadesidir."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Der Ozonabbau über der Antarktis wurde in den 1980er-Jahren entdeckt. Wissenschaftler stellten ein starkes jährliches Schwinden der Ozonschicht über dem Südpol fest. Dies beunruhigte die Weltöffentlichkeit, denn die Ozonschicht wirkt wie ein Filter, der einen Großteil der schädlichen UV-Strahlung der Sonne abhält. Als Hauptursache galten Fluorchlorkohlenwasserstoffe, kurz FCKW, die damals in Kühlschränken, Spraydosen und Schaumstoffen steckten. 1987 unterzeichneten Vertreter von 24 Industrienationen das Montreal-Protokoll, das die Herstellung dieser Stoffe schrittweise verbot. Lange Zeit hielten sich Berichte, das Ozonloch schließe sich trotzdem kaum. Inzwischen zeigen Messungen jedoch, dass sich die Ozonschicht über der Antarktis langsam erholt. Ein Grund dafür ist, dass FCKW jahrzehntelang in der Atmosphäre bleiben: Das Verbot von einst wirkt erst mit großer Verzögerung. Der Erfolg gilt heute als Beispiel dafür, wie eine internationale Vereinbarung die Umwelt schützen kann.",
+      "question_text": "Was bedeutet das Wort 'abhält' im Text?",
+      "options": [
+        {
+          "id": "a",
+          "text": "in großer Menge aufnimmt"
+        },
+        {
+          "id": "b",
+          "text": "in nutzbares Licht umwandelt"
+        },
+        {
+          "id": "c",
+          "text": "daran hindert, auf die Erde durchzudringen"
+        },
+        {
+          "id": "d",
+          "text": "verstärkt zur Erde durchlässt"
+        },
+        {
+          "id": "e",
+          "text": "in der Atmosphäre gleichmäßig verteilt"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metindeki '... denn die Ozonschicht wirkt wie ein Filter, der einen Großteil der schädlichen UV-Strahlung der Sonne abhält.' cümlesinde ozon tabakasının UV ışınlarını engellediği anlatılır; 'abhalten' burada 'daran hindert, auf die Erde durchzudringen' (yeryüzüne ulaşmasını engellemek) anlamındadır. Doğru seçenek 'daran hindert, auf die Erde durchzudringen' ifadesidir."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Im fränkischen Solnhofen wird seit Jahrhunderten Kalkstein abgebaut, der sich besonders leicht in dünne Platten spalten lässt. Die feinen Platten dienten früher vor allem als Dachschindeln und Fußböden. Berühmt wurde der Stein jedoch durch einen Fund aus dem Jahr 1861: In einer der Platten entdeckte ein Arbeiter das Skelett eines gefiederten Wesens, das später Archaeopteryx genannt wurde. Der Fund erregte großes Aufsehen, weil das Tier Merkmale eines Vogels mit solchen eines Reptils verband. Es besaß bereits Federn und Flügel, zugleich aber Zähne und eine lange knöcherne Schwanzwirbelsäule. Der feinkörnige Schlamm am Grund einer flachen Lagune hatte die Überreste so vollständig eingeschlossen, dass selbst filigrane Knochen und Federn erhalten blieben. Heute gilt der Archaeopteryx als wichtiges Bindeglied in der Evolution der Vögel.",
+      "question_text": "Wofür wurden die Solnhofener Platten früher vor allem verwendet?",
+      "options": [
+        {
+          "id": "a",
+          "text": "als Glas für Kirchenfenster"
+        },
+        {
+          "id": "b",
+          "text": "als Dachschindeln und Fußböden"
+        },
+        {
+          "id": "c",
+          "text": "als Werkzeug für Steinmetze"
+        },
+        {
+          "id": "d",
+          "text": "als Bausteine für Kirchenmauern"
+        },
+        {
+          "id": "e",
+          "text": "als Brennstoff in den Kalköfen"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'Die feinen Platten dienten früher vor allem als Dachschindeln und Fußböden.' cümlesi, levhaların eskiden çatı kaplaması ve döşeme olarak kullanıldığını belirtir. Doğru seçenek 'als Dachschindeln und Fußböden' ifadesidir."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Im fränkischen Solnhofen wird seit Jahrhunderten Kalkstein abgebaut, der sich besonders leicht in dünne Platten spalten lässt. Die feinen Platten dienten früher vor allem als Dachschindeln und Fußböden. Berühmt wurde der Stein jedoch durch einen Fund aus dem Jahr 1861: In einer der Platten entdeckte ein Arbeiter das Skelett eines gefiederten Wesens, das später Archaeopteryx genannt wurde. Der Fund erregte großes Aufsehen, weil das Tier Merkmale eines Vogels mit solchen eines Reptils verband. Es besaß bereits Federn und Flügel, zugleich aber Zähne und eine lange knöcherne Schwanzwirbelsäule. Der feinkörnige Schlamm am Grund einer flachen Lagune hatte die Überreste so vollständig eingeschlossen, dass selbst filigrane Knochen und Federn erhalten blieben. Heute gilt der Archaeopteryx als wichtiges Bindeglied in der Evolution der Vögel.",
+      "question_text": "Warum erregte der Fund von 1861 großes Aufsehen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Es bewies, dass Vögel aus dem Wasser stammen."
+        },
+        {
+          "id": "b",
+          "text": "Das Skelett stammte aus einer jüngeren Schicht."
+        },
+        {
+          "id": "c",
+          "text": "Es war das größte Skelett aus Franken."
+        },
+        {
+          "id": "d",
+          "text": "Der Arbeiter verkaufte die Platte an einen Händler."
+        },
+        {
+          "id": "e",
+          "text": "Das Tier vereinte Merkmale von Vögeln und Reptilien."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki 'Der Fund erregte großes Aufsehen, weil das Tier Merkmale eines Vogels mit solchen eines Reptils verband.' cümlesi heyecanın nedenini doğrudan açıklar. Doğru seçenek 'Das Tier vereinte Merkmale von Vögeln und Reptilien.' ifadesidir."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Im fränkischen Solnhofen wird seit Jahrhunderten Kalkstein abgebaut, der sich besonders leicht in dünne Platten spalten lässt. Die feinen Platten dienten früher vor allem als Dachschindeln und Fußböden. Berühmt wurde der Stein jedoch durch einen Fund aus dem Jahr 1861: In einer der Platten entdeckte ein Arbeiter das Skelett eines gefiederten Wesens, das später Archaeopteryx genannt wurde. Der Fund erregte großes Aufsehen, weil das Tier Merkmale eines Vogels mit solchen eines Reptils verband. Es besaß bereits Federn und Flügel, zugleich aber Zähne und eine lange knöcherne Schwanzwirbelsäule. Der feinkörnige Schlamm am Grund einer flachen Lagune hatte die Überreste so vollständig eingeschlossen, dass selbst filigrane Knochen und Federn erhalten blieben. Heute gilt der Archaeopteryx als wichtiges Bindeglied in der Evolution der Vögel.",
+      "question_text": "Was begünstigte die gute Erhaltung des Skeletts?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Das trockene Klima in Franken verhinderte den Zerfall der Knochen."
+        },
+        {
+          "id": "b",
+          "text": "Ein Arbeiter konservierte die Knochen gleich nach der Entdeckung."
+        },
+        {
+          "id": "c",
+          "text": "Die Überreste lagen lange im salzigen Wasser eines tiefen Meeres."
+        },
+        {
+          "id": "d",
+          "text": "Die Platten wurden rasch in einem Ofen gebrannt und dadurch gehärtet."
+        },
+        {
+          "id": "e",
+          "text": "Der feinkörnige Schlamm einer flachen Lagune schloss die Überreste ein."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki 'Der feinkörnige Schlamm am Grund einer flachen Lagune hatte die Überreste so vollständig eingeschlossen, dass selbst filigrane Knochen und Federn erhalten blieben.' cümlesine göre sığ bir lagünün ince taneli çamuru kalıntıları hava almayacak biçimde örtmüştür. Doğru seçenek 'Der feinkörnige Schlamm einer flachen Lagune schloss die Überreste ein.' ifadesidir."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Im fränkischen Solnhofen wird seit Jahrhunderten Kalkstein abgebaut, der sich besonders leicht in dünne Platten spalten lässt. Die feinen Platten dienten früher vor allem als Dachschindeln und Fußböden. Berühmt wurde der Stein jedoch durch einen Fund aus dem Jahr 1861: In einer der Platten entdeckte ein Arbeiter das Skelett eines gefiederten Wesens, das später Archaeopteryx genannt wurde. Der Fund erregte großes Aufsehen, weil das Tier Merkmale eines Vogels mit solchen eines Reptils verband. Es besaß bereits Federn und Flügel, zugleich aber Zähne und eine lange knöcherne Schwanzwirbelsäule. Der feinkörnige Schlamm am Grund einer flachen Lagune hatte die Überreste so vollständig eingeschlossen, dass selbst filigrane Knochen und Federn erhalten blieben. Heute gilt der Archaeopteryx als wichtiges Bindeglied in der Evolution der Vögel.",
+      "question_text": "Was lässt sich aus dem Text über den Archaeopteryx schließen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er besaß Federn, konnte aber nicht fliegen."
+        },
+        {
+          "id": "b",
+          "text": "Er nimmt eine Zwischenstellung in der Entwicklung der Vögel ein."
+        },
+        {
+          "id": "c",
+          "text": "Er war ein reines Reptil ohne jegliche Vogelmerkmale."
+        },
+        {
+          "id": "d",
+          "text": "Er lebte lange vor den ersten Dinosauriern."
+        },
+        {
+          "id": "e",
+          "text": "Er wurde wegen seines Fleisches von den Arbeitern gejagt."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'Heute gilt der Archaeopteryx als wichtiges Bindeglied in der Evolution der Vögel.' cümlesi ve kuş ile sürüngen özelliklerini birleştirdiğini söyleyen cümle, onun kuşların gelişiminde ara bir konumda olduğunu gösterir. Doğru seçenek 'Er nimmt eine Zwischenstellung in der Entwicklung der Vögel ein.' ifadesidir."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Im fränkischen Solnhofen wird seit Jahrhunderten Kalkstein abgebaut, der sich besonders leicht in dünne Platten spalten lässt. Die feinen Platten dienten früher vor allem als Dachschindeln und Fußböden. Berühmt wurde der Stein jedoch durch einen Fund aus dem Jahr 1861: In einer der Platten entdeckte ein Arbeiter das Skelett eines gefiederten Wesens, das später Archaeopteryx genannt wurde. Der Fund erregte großes Aufsehen, weil das Tier Merkmale eines Vogels mit solchen eines Reptils verband. Es besaß bereits Federn und Flügel, zugleich aber Zähne und eine lange knöcherne Schwanzwirbelsäule. Der feinkörnige Schlamm am Grund einer flachen Lagune hatte die Überreste so vollständig eingeschlossen, dass selbst filigrane Knochen und Federn erhalten blieben. Heute gilt der Archaeopteryx als wichtiges Bindeglied in der Evolution der Vögel.",
+      "question_text": "Was bedeutet das Wort 'spalten' im Text?",
+      "options": [
+        {
+          "id": "a",
+          "text": "zu feinem Staub zermahlen"
+        },
+        {
+          "id": "b",
+          "text": "in Formen gießen"
+        },
+        {
+          "id": "c",
+          "text": "in dünne Platten zerlegen"
+        },
+        {
+          "id": "d",
+          "text": "mit Wasser abwaschen"
+        },
+        {
+          "id": "e",
+          "text": "mit Farbe bemalen"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metindeki 'Im fränkischen Solnhofen wird seit Jahrhunderten Kalkstein abgebaut, der sich besonders leicht in dünne Platten spalten lässt.' cümlesinde kireç taşının kolayca ince levhalara ayrılabilmesi anlatılır; 'spalten' burada 'in dünne Platten zerlegen' (ince levhalara ayırmak) anlamındadır."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Kintsugi ist eine japanische Kunst, zerbrochene Keramik nicht wegzuwerfen, sondern sichtbar zu reparieren. Die Bruchstellen werden dabei mit einem Harz aus Urushi-Lack geklebt und anschließend mit feinem Gold- oder Silberpulver verziert. Auf diese Weise bleibt die Geschichte des Gegenstands sichtbar: Die goldenen Linien erinnern an den Schaden, statt ihn zu verbergen. Die Technik entstand vermutlich im fünfzehnten Jahrhundert, als Teeschalen für die japanische Teezeremonie besonders geschätzt wurden. Einige Forscher vermuten, dass die Kunst auch mit dem Gedanken der Vergänglichkeit zusammenhing, der im japanischen Buddhismus eine zentrale Rolle spielt. Heute hat Kintsugi weltweit Anhänger gefunden, und viele Werkstätten bieten Kurse für Laien an. Der Gedanke dahinter reicht jedoch über die Keramik hinaus: Auch Menschen, die schwere Krisen durchlebt haben, müssen ihre Narben nicht verstecken, sondern können sie als Teil ihrer eigenen Geschichte annehmen.",
+      "question_text": "Was geschieht beim Kintsugi mit den Bruchstellen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie werden mit Urushi-Lack unsichtbar übermalt und anschließend neu gebrannt."
+        },
+        {
+          "id": "b",
+          "text": "Sie werden mit Harz geklebt und mit Gold- oder Silberpulver verziert."
+        },
+        {
+          "id": "c",
+          "text": "Sie werden in einem Ofen geschmolzen und danach von Hand neu geformt."
+        },
+        {
+          "id": "d",
+          "text": "Sie werden durch passende Keramikstücke aus einer anderen Schale ergänzt."
+        },
+        {
+          "id": "e",
+          "text": "Sie werden sorgfältig abgeschliffen und farblich der Schale angepasst."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'Die Bruchstellen werden dabei mit einem Harz aus Urushi-Lack geklebt und anschließend mit feinem Gold- oder Silberpulver verziert.' cümlesi kırık yerlerin nasıl işlendiğini açıklar. Doğru seçenek 'Sie werden mit Harz geklebt und mit Gold- oder Silberpulver verziert.' ifadesidir."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Kintsugi ist eine japanische Kunst, zerbrochene Keramik nicht wegzuwerfen, sondern sichtbar zu reparieren. Die Bruchstellen werden dabei mit einem Harz aus Urushi-Lack geklebt und anschließend mit feinem Gold- oder Silberpulver verziert. Auf diese Weise bleibt die Geschichte des Gegenstands sichtbar: Die goldenen Linien erinnern an den Schaden, statt ihn zu verbergen. Die Technik entstand vermutlich im fünfzehnten Jahrhundert, als Teeschalen für die japanische Teezeremonie besonders geschätzt wurden. Einige Forscher vermuten, dass die Kunst auch mit dem Gedanken der Vergänglichkeit zusammenhing, der im japanischen Buddhismus eine zentrale Rolle spielt. Heute hat Kintsugi weltweit Anhänger gefunden, und viele Werkstätten bieten Kurse für Laien an. Der Gedanke dahinter reicht jedoch über die Keramik hinaus: Auch Menschen, die schwere Krisen durchlebt haben, müssen ihre Narben nicht verstecken, sondern können sie als Teil ihrer eigenen Geschichte annehmen.",
+      "question_text": "Welche Rolle spielt der Schaden nach dem Text?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er wird durch eine Schicht Lack verdeckt."
+        },
+        {
+          "id": "b",
+          "text": "Er macht das Gefäß für den Alltag unbrauchbar."
+        },
+        {
+          "id": "c",
+          "text": "Er mindert den Wert der Schale für die Sammlung."
+        },
+        {
+          "id": "d",
+          "text": "Er bleibt an den goldenen Linien sichtbar."
+        },
+        {
+          "id": "e",
+          "text": "Er wird vor dem Kleben genau dokumentiert."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki 'Die goldenen Linien erinnern an den Schaden, statt ihn zu verbergen.' cümlesi, hasarın altın çizgilerle görünür kaldığını gösterir. Doğru seçenek 'Er bleibt an den goldenen Linien sichtbar.' ifadesidir."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Kintsugi ist eine japanische Kunst, zerbrochene Keramik nicht wegzuwerfen, sondern sichtbar zu reparieren. Die Bruchstellen werden dabei mit einem Harz aus Urushi-Lack geklebt und anschließend mit feinem Gold- oder Silberpulver verziert. Auf diese Weise bleibt die Geschichte des Gegenstands sichtbar: Die goldenen Linien erinnern an den Schaden, statt ihn zu verbergen. Die Technik entstand vermutlich im fünfzehnten Jahrhundert, als Teeschalen für die japanische Teezeremonie besonders geschätzt wurden. Einige Forscher vermuten, dass die Kunst auch mit dem Gedanken der Vergänglichkeit zusammenhing, der im japanischen Buddhismus eine zentrale Rolle spielt. Heute hat Kintsugi weltweit Anhänger gefunden, und viele Werkstätten bieten Kurse für Laien an. Der Gedanke dahinter reicht jedoch über die Keramik hinaus: Auch Menschen, die schwere Krisen durchlebt haben, müssen ihre Narben nicht verstecken, sondern können sie als Teil ihrer eigenen Geschichte annehmen.",
+      "question_text": "Welche Angabe über Kintsugi ist NICHT im Text genannt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kurse, die Werkstätten für Laien anbieten"
+        },
+        {
+          "id": "b",
+          "text": "die Namen bekannter Künstler, die Kintsugi ausüben"
+        },
+        {
+          "id": "c",
+          "text": "die Verwendung von Gold- oder Silberpulver"
+        },
+        {
+          "id": "d",
+          "text": "die Entstehungszeit im fünfzehnten Jahrhundert"
+        },
+        {
+          "id": "e",
+          "text": "die Verbindung zum Gedanken der Vergänglichkeit"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metinde tekniğin on beşinci yüzyılda ortaya çıktığı ('vermutlich im fünfzehnten Jahrhundert'), Japon Budizmindeki geçicilik düşüncesiyle bağlantısı ('Gedanken der Vergänglichkeit'), atölyelerin halka açtığı kurslar ('Kurse für Laien') ve altın ya da gümüş tozu kullanımı ('Gold- oder Silberpulver') geçer; sanatçı adları ise anılmaz. Doğru seçenek 'die Namen bekannter Künstler, die Kintsugi ausüben' ifadesidir."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Kintsugi ist eine japanische Kunst, zerbrochene Keramik nicht wegzuwerfen, sondern sichtbar zu reparieren. Die Bruchstellen werden dabei mit einem Harz aus Urushi-Lack geklebt und anschließend mit feinem Gold- oder Silberpulver verziert. Auf diese Weise bleibt die Geschichte des Gegenstands sichtbar: Die goldenen Linien erinnern an den Schaden, statt ihn zu verbergen. Die Technik entstand vermutlich im fünfzehnten Jahrhundert, als Teeschalen für die japanische Teezeremonie besonders geschätzt wurden. Einige Forscher vermuten, dass die Kunst auch mit dem Gedanken der Vergänglichkeit zusammenhing, der im japanischen Buddhismus eine zentrale Rolle spielt. Heute hat Kintsugi weltweit Anhänger gefunden, und viele Werkstätten bieten Kurse für Laien an. Der Gedanke dahinter reicht jedoch über die Keramik hinaus: Auch Menschen, die schwere Krisen durchlebt haben, müssen ihre Narben nicht verstecken, sondern können sie als Teil ihrer eigenen Geschichte annehmen.",
+      "question_text": "Welche Botschaft vermittelt der Text im letzten Satz?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Schwierige Erfahrungen lassen sich als Teil des eigenen Lebens annehmen."
+        },
+        {
+          "id": "b",
+          "text": "Schwere Krisen sollte man vor anderen Menschen möglichst sorgfältig verbergen."
+        },
+        {
+          "id": "c",
+          "text": "Keramik eignet sich besonders gut als Symbol für technischen Fortschritt."
+        },
+        {
+          "id": "d",
+          "text": "Makellose Gefäße besitzen für Kenner einen höheren ästhetischen Wert."
+        },
+        {
+          "id": "e",
+          "text": "Narben weisen auf handwerkliche Fehler beim Brennen der Keramik hin."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metindeki 'Auch Menschen, die schwere Krisen durchlebt haben, müssen ihre Narben nicht verstecken, sondern können sie als Teil ihrer eigenen Geschichte annehmen.' cümlesi, zor deneyimlerin yaşamın bir parçası olarak kabul edilebileceği mesajını verir. Doğru seçenek 'Schwierige Erfahrungen lassen sich als Teil des eigenen Lebens annehmen.' ifadesidir."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Kintsugi ist eine japanische Kunst, zerbrochene Keramik nicht wegzuwerfen, sondern sichtbar zu reparieren. Die Bruchstellen werden dabei mit einem Harz aus Urushi-Lack geklebt und anschließend mit feinem Gold- oder Silberpulver verziert. Auf diese Weise bleibt die Geschichte des Gegenstands sichtbar: Die goldenen Linien erinnern an den Schaden, statt ihn zu verbergen. Die Technik entstand vermutlich im fünfzehnten Jahrhundert, als Teeschalen für die japanische Teezeremonie besonders geschätzt wurden. Einige Forscher vermuten, dass die Kunst auch mit dem Gedanken der Vergänglichkeit zusammenhing, der im japanischen Buddhismus eine zentrale Rolle spielt. Heute hat Kintsugi weltweit Anhänger gefunden, und viele Werkstätten bieten Kurse für Laien an. Der Gedanke dahinter reicht jedoch über die Keramik hinaus: Auch Menschen, die schwere Krisen durchlebt haben, müssen ihre Narben nicht verstecken, sondern können sie als Teil ihrer eigenen Geschichte annehmen.",
+      "question_text": "Was bedeutet das Wort 'verbergen' im Text?",
+      "options": [
+        {
+          "id": "a",
+          "text": "langsam trocknen"
+        },
+        {
+          "id": "b",
+          "text": "dem Blick entziehen"
+        },
+        {
+          "id": "c",
+          "text": "dauerhaft ersetzen"
+        },
+        {
+          "id": "d",
+          "text": "künstlich verschönern"
+        },
+        {
+          "id": "e",
+          "text": "sichtbar hervorheben"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'Die goldenen Linien erinnern an den Schaden, statt ihn zu verbergen.' cümlesinde hasarın saklanmayıp gösterildiği anlatılır; 'verbergen' burada 'dem Blick entziehen' (gözden gizlemek) anlamına gelir."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Anna: Hallo, ich habe deine Anzeige gelesen. Ist das Zimmer in eurer Wohngemeinschaft noch frei?\nBenedikt: Ja, wir suchen noch jemanden zum nächsten Monat. Du kannst gern vorbeikommen und es dir ansehen.\nAnna: ----\nBenedikt: Am besten morgen um sechs. Und bring etwas Zeit mit, denn danach sitzen wir noch in der Küche zusammen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gern, ich bringe dann meinen Mietvertrag mit."
+        },
+        {
+          "id": "b",
+          "text": "Danke, ich habe mich schon anders entschieden."
+        },
+        {
+          "id": "c",
+          "text": "Schön, dann schicke ich dir meine Unterlagen."
+        },
+        {
+          "id": "d",
+          "text": "Das Zimmer klingt gut, die Küche ist alt."
+        },
+        {
+          "id": "e",
+          "text": "Das klingt gut. Wann würde es dir denn passen?"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Benedikt odayı görmek için gelmesini söylüyor; Anna'nın cevabından sonra 'Am besten morgen um sechs.' diyerek bir saat öneriyor. Bu nedenle boşluğa bir randevu zamanı soran 'Das klingt gut. Wann würde es dir denn passen?' cümlesi uyar."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Patientin: Guten Morgen, ich habe für Donnerstag einen Termin bei Doktor Neumann, aber ich muss leider geschäftlich verreisen. ----\nPraxisassistenz: Kein Problem. Wir hätten noch am Freitag um zehn Uhr etwas frei. Wäre Ihnen das recht?\nPatientin: Ja, das passt mir gut. Vielen Dank für die schnelle Hilfe.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bräuchte ich eine Arbeitsunfähigkeitsbescheinigung?"
+        },
+        {
+          "id": "b",
+          "text": "Dann komme ich am Donnerstag einfach eine Stunde später."
+        },
+        {
+          "id": "c",
+          "text": "Ich hätte gern die Rechnung des letzten Besuchs per Post."
+        },
+        {
+          "id": "d",
+          "text": "Könnten Sie den Termin auf die folgende Woche verschieben?"
+        },
+        {
+          "id": "e",
+          "text": "Ich möchte mich für die gründliche Behandlung bedanken."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Hasta iş seyahati nedeniyle perşembe günkü randevusuna gelemeyeceğini söylüyor; asistanın 'Kein Problem. Wir hätten noch am Freitag um zehn Uhr etwas frei.' cevabı ancak bir erteleme talebinden sonra anlam kazanır. Bu nedenle 'Könnten Sie den Termin auf die folgende Woche verschieben?' cümlesi uygundur."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Angestellter: Guten Tag, wie kann ich Ihnen helfen?\nFrau: Ich habe gestern im Bus meinen Regenschirm liegen lassen. ----\nAngestellter: Dann schauen wir gleich einmal ins Regal. Können Sie mir sagen, welche Farbe er hatte?\nFrau: Ja, er ist dunkelblau und hat einen Holzgriff.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Würden Sie mir den Schirm nach Hause bringen?"
+        },
+        {
+          "id": "b",
+          "text": "Können Sie mir den Fahrplan für morgen ausdrucken?"
+        },
+        {
+          "id": "c",
+          "text": "Ich möchte gern eine Fahrkarte für die Tram kaufen."
+        },
+        {
+          "id": "d",
+          "text": "Ist der Schirm zufällig bei Ihnen abgegeben worden?"
+        },
+        {
+          "id": "e",
+          "text": "Haben Sie meinen Geldbeutel schon gefunden?"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Kadın otobüste şemsiyesini bıraktığını söylüyor; görevli 'Dann schauen wir gleich einmal ins Regal.' diyerek kayıp eşya rafına bakmayı öneriyor. Boşluğa şemsiyenin kendilerine teslim edilip edilmediğini soran 'Ist der Schirm zufällig bei Ihnen abgegeben worden?' cümlesi uyar."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Markus: Sag mal, hast du am kommenden Samstag schon etwas vor? Wir wollen mit ein paar Kollegen eine Radtour an den See machen.\nJulia: ----\nMarkus: Super, dann treffen wir uns um neun am Bahnhof. Ein Ersatzschlauch wäre übrigens nicht schlecht, die Strecke hat viele Schlaglöcher.\nJulia: Gute Idee, den packe ich ein.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tut mir leid, ich habe mein Fahrrad im Winter verkauft."
+        },
+        {
+          "id": "b",
+          "text": "Ich fahre ungern Rad, weil ich lieber schwimmen gehe."
+        },
+        {
+          "id": "c",
+          "text": "Am Samstag muss ich leider arbeiten, doch am Sonntag hätte ich Zeit."
+        },
+        {
+          "id": "d",
+          "text": "Doch, ich war erst letzte Woche mit meiner Familie am See."
+        },
+        {
+          "id": "e",
+          "text": "Bisher nicht. Wie lang ist die Strecke, und was soll ich mitbringen?"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Markus cumartesi bir planı olup olmadığını soruyor; Julia'dan sonra 'Super, dann treffen wir uns um neun am Bahnhof.' diyor ve yedek lastikten söz ediyor. Bu akışa yalnızca 'Bisher nicht. Wie lang ist die Strecke, und was soll ich mitbringen?' cevabı uyar."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Teilnehmer: Guten Tag, ich interessiere mich für das Seminar über wissenschaftliches Schreiben im März. ----\nSekretärin: Der Kurs läuft vom zehnten bis zum zwölften März und kostet für Studierende achtzig Euro.\nTeilnehmer: Das klingt gut. Ich möchte mich gern anmelden.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Können Sie mir bitte meine Prüfungsnoten nennen?"
+        },
+        {
+          "id": "b",
+          "text": "Ich habe das Seminar im März schon einmal besucht."
+        },
+        {
+          "id": "c",
+          "text": "Wie viele Seiten darf die Hausarbeit haben?"
+        },
+        {
+          "id": "d",
+          "text": "Könnte das Seminar auch im April stattfinden?"
+        },
+        {
+          "id": "e",
+          "text": "Sind noch Plätze frei, und wie hoch sind die Gebühren?"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Sekreterin tarih aralığı ve ücret hakkında bilgi verdiğine göre boşlukta yer olup olmadığı ve ücret sorulmuş olmalıdır; 'Sind noch Plätze frei, und wie hoch sind die Gebühren?' cümlesi bu cevabı doğrudan tetikler."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Erst nach langem Zögern willigte die Verkäuferin schließlich in den Preisnachlass ein.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Erst nach langem Überlegen stimmte die Verkäuferin dem niedrigeren Preis schließlich zu."
+        },
+        {
+          "id": "b",
+          "text": "Erst nach langem Überlegen erhöhte die Verkäuferin den Preis für die Kundin."
+        },
+        {
+          "id": "c",
+          "text": "Die Verkäuferin willigte sofort in den Preisnachlass ein, ohne zu zögern."
+        },
+        {
+          "id": "d",
+          "text": "Die Verkäuferin schlug den Preisnachlass schon vor dem Überlegen vor."
+        },
+        {
+          "id": "e",
+          "text": "Die Verkäuferin lehnte den niedrigeren Preis trotz langen Überlegens am Ende ab."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'nach langem Zögern' uzun tereddütten sonra demektir; 'willigte ... in den Preisnachlass ein' ise indirimi kabul etmek anlamına gelir. 'zustimmen' ve 'der niedrigere Preis' bu anlamı korur; doğru seçenek 'Erst nach langem Überlegen stimmte die Verkäuferin dem niedrigeren Preis schließlich zu.' cümlesidir."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Die neue Regelung stieß bei den Beschäftigten auf wenig Gegenliebe.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Beschäftigten wehrten sich geschlossen gegen die neue Regelung."
+        },
+        {
+          "id": "b",
+          "text": "Die Beschäftigten hatten die neue Regelung selbst vorgeschlagen."
+        },
+        {
+          "id": "c",
+          "text": "Die neue Regelung kam bei den Beschäftigten nicht besonders gut an."
+        },
+        {
+          "id": "d",
+          "text": "Die neue Regelung wurde von den Beschäftigten begeistert begrüßt."
+        },
+        {
+          "id": "e",
+          "text": "Die neue Regelung betraf einen kleinen Teil der Beschäftigten."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'auf wenig Gegenliebe stoßen' pek hoş karşılanmamak, az beğeni görmek demektir; 'nicht besonders gut ankommen' bu anlamı korur. Doğru seçenek 'Die neue Regelung kam bei den Beschäftigten nicht besonders gut an.' cümlesidir."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Der Vortrag hätte nicht besser laufen können.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Der Vortrag hätte besser vorbereitet sein müssen."
+        },
+        {
+          "id": "b",
+          "text": "Der Vortrag war deutlich besser als der vorherige."
+        },
+        {
+          "id": "c",
+          "text": "Der Vortrag verlief schlechter als erwartet."
+        },
+        {
+          "id": "d",
+          "text": "Der Vortrag konnte leider nicht stattfinden."
+        },
+        {
+          "id": "e",
+          "text": "Der Vortrag verlief so gut, wie es nur möglich war."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'hätte nicht besser laufen können' daha iyi olamazdı, yani mümkün olan en iyi biçimde geçti anlamına gelir; 'so gut, wie es nur möglich war' bu anlamı verir. Doğru seçenek 'Der Vortrag verlief so gut, wie es nur möglich war.' cümlesidir."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Trotz der widrigen Umstände hielt das Team an seinem Zeitplan fest.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Das Team verschob seinen Zeitplan, obwohl die Bedingungen günstig waren."
+        },
+        {
+          "id": "b",
+          "text": "Das Team gab seinen Zeitplan auf, weil die Bedingungen zu schwierig waren."
+        },
+        {
+          "id": "c",
+          "text": "Unter den schwierigen Bedingungen erstellte das Team einen neuen Zeitplan."
+        },
+        {
+          "id": "d",
+          "text": "Das Team änderte seinen Zeitplan auch unter schwierigen Bedingungen nicht."
+        },
+        {
+          "id": "e",
+          "text": "Die schwierigen Bedingungen zwangen das Team zu einem neuen Zeitplan."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'an etwas festhalten' bir şeyde ısrar etmek, onu değiştirmemektir; 'widrige Umstände' ise çetin, olumsuz koşullar demektir. Doğru seçenek 'Das Team änderte seinen Zeitplan auch unter schwierigen Bedingungen nicht.' cümlesidir."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Einzelne Ameisen verfügen über ein sehr kleines Gehirn und erkennen eine Situation kaum allein. Trotzdem finden ganze Kolonien zuverlässig den kürzesten Weg zu einer Futterquelle. Möglich wird das durch den Austausch von Duftstoffen, die die Tiere auf dem Boden hinterlassen. Je häufiger ein Weg benutzt wird, desto stärker ist seine Duftspur, und immer mehr Ameisen folgen ihr. ---- Auf diese Weise entsteht aus vielen einfachen Einzelschritten eine erstaunlich kluge Entscheidung.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je seltener ein Weg benutzt wird, desto stärker lockt seine Duftspur."
+        },
+        {
+          "id": "b",
+          "text": "Deshalb bevorzugen die Ameisen den längsten Weg durch den Wald."
+        },
+        {
+          "id": "c",
+          "text": "Die Kolonie verlässt sich auf die Erinnerung der Arbeiterinnen."
+        },
+        {
+          "id": "d",
+          "text": "Bald schlagen die Tiere die am besten markierte Route gemeinsam ein."
+        },
+        {
+          "id": "e",
+          "text": "Die Königin erkundet den Weg persönlich und führt die Arbeiterinnen."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Boşluktan önceki cümle, daha sık kullanılan yolun daha güçlü koku izi bıraktığını ve giderek daha çok karıncanın bu izi izlediğini söyler; sonraki cümle ise bu süreçten akıllıca bir kararın doğduğunu belirtir. Boşluğa 'Bald schlagen die Tiere die am besten markierte Route gemeinsam ein.' cümlesi uyar."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Kaffeepflanze stammt ursprünglich aus den Hochländern Äthiopiens, wo aus ihren gerösteten Bohnen zunächst ein stimulierendes Getränk bereitet wurde. Über den Jemen gelangte der Kaffee im fünfzehnten Jahrhundert in arabische Städte, wo die ersten Kaffeehäuser entstanden. ---- Von dort aus verbreiteten sich sowohl die Pflanze als auch die Gewohnheit, Kaffee zu trinken, über weite Teile der Welt. Heute wird Kaffee in zahlreichen tropischen Ländern angebaut und zählt zu den wichtigsten Handelsgütern.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Europäische Kaufleute brachten den Kaffee über Handelsrouten nach Venedig und später nach Amsterdam."
+        },
+        {
+          "id": "b",
+          "text": "Die ersten Kaffeehäuser entstanden erst, als der Kaffee längst in ganz Europa bekannt und beliebt war."
+        },
+        {
+          "id": "c",
+          "text": "Die Kaffeepflanze vertrug das feuchte und kühle Klima in Europa deutlich besser als andere Nutzpflanzen."
+        },
+        {
+          "id": "d",
+          "text": "Die arabischen Kaffeehäuser blieben bis heute auf die Arabische Halbinsel beschränkt und öffneten kaum anderswo."
+        },
+        {
+          "id": "e",
+          "text": "In Äthiopien wurde der Kaffee erst im zwanzigsten Jahrhundert entdeckt und von dort aus weltweit exportiert."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Boşluktan sonraki 'Von dort aus verbreiteten sich ...' ifadesi, boşlukta Avrupa'daki bir liman kentinin anılmasını gerektirir; Venedig ve Amsterdam üzerinden yayılma anlatılır. Doğru seçenek 'Europäische Kaufleute brachten den Kaffee über Handelsrouten nach Venedig und später nach Amsterdam.' cümlesidir."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Immer mehr Menschen in europäischen Städten entdecken das Fahrrad als tägliches Verkehrsmittel. Viele Kommunen bauen dafür neue Radwege und sichere Abstellplätze, weil das Rad auf kurzen Strecken oft schneller ist als das Auto. ---- Dennoch bleibt der Umstieg für manche Pendler schwierig, vor allem wenn der Arbeitsweg mehr als zwanzig Kilometer lang ist. Hier setzen einige Städte inzwischen auf Elektroräder, die auch längere Strecken ohne große Anstrengung ermöglichen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Auf langen Strecken ist das Fahrrad dem Auto deutlich überlegen."
+        },
+        {
+          "id": "b",
+          "text": "Die Kommunen haben den Ausbau der Radwege aus Kostengründen eingestellt."
+        },
+        {
+          "id": "c",
+          "text": "Davon profitieren die Innenstädte: Es gibt weniger Staus und sauberere Luft."
+        },
+        {
+          "id": "d",
+          "text": "Allerdings sinkt die Zahl der Radfahrer dadurch seit Jahren deutlich."
+        },
+        {
+          "id": "e",
+          "text": "Deshalb haben viele Städte ihre Radwege inzwischen geschlossen."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Önceki cümle belediyelerin yeni bisiklet yolları yaptığını, sonraki cümle ise 'Dennoch' ile bazı çalışanlar için geçişin zor kaldığını söyler; araya bu yatırımların olumlu sonuçlarını veren 'Davon profitieren die Innenstädte: Es gibt weniger Staus und sauberere Luft.' cümlesi uyar."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Wer Neues lernt, sollte ausreichend schlafen, denn im Schlaf verarbeitet das Gehirn die Eindrücke des Tages. Besonders der Tiefschlaf spielt dabei eine wichtige Rolle: In dieser Phase werden Erinnerungen vom kurzfristigen in den langfristigen Speicher überführt. ---- Wer vor einer Prüfung die Nacht durchlernt, schadet damit oft genau dem Ziel, das er erreichen möchte. Besser ist es, das Gelernte rechtzeitig zu wiederholen und danach einige Stunden zu ruhen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wird dieser Prozess gestört, sinkt die Gedächtnisleistung am nächsten Tag spürbar."
+        },
+        {
+          "id": "b",
+          "text": "Der Tiefschlaf dient vor allem der Regeneration der Muskulatur nach dem Sport."
+        },
+        {
+          "id": "c",
+          "text": "Deshalb kann man durch nächtliches Lernen besonders viel dauerhaft behalten."
+        },
+        {
+          "id": "d",
+          "text": "Aus diesem Grund sollte man vor Prüfungen möglichst auf Schlaf verzichten."
+        },
+        {
+          "id": "e",
+          "text": "Kurzfristige Erinnerungen werden im Tiefschlaf dagegen gezielt gelöscht."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Boşluktan önceki cümle derin uykuda anıların uzun süreli belleğe aktarıldığını söyler; sonraki cümle ise gece boyu ders çalışmanın hedefe zarar verdiğini belirtir. Bu nedenle boşluğa bu sürecin bozulmasının bellek performansını düşüreceğini bildiren 'Wird dieser Prozess gestört, sinkt die Gedächtnisleistung am nächsten Tag spürbar.' cümlesi uyar."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Wenn eine Honigbiene eine ergiebige Futterquelle entdeckt hat, kehrt sie in den Stock zurück und vollführt dort einen auffälligen Tanz.\n(II) Die gotischen Kathedralen des Mittelalters wurden dagegen mit steinernen Strebebögen errichtet, die das Gewicht der hohen Gewölbe nach außen ableiteten.\n(III) Beim sogenannten Schwänzeltanz läuft die Biene in Form einer Acht und wackelt dabei heftig mit dem Hinterleib.\n(IV) Richtung und Dauer dieses Tanzes verraten den anderen Arbeiterinnen, in welcher Entfernung und Himmelsrichtung sie die Nahrung finden.\n(V) Auf diese Weise können selbst weit entfernte Blütenfelder sehr zielgenau angeflogen werden.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin, arıların besin kaynağının uzaklığını ve yönünü dansla birbirine nasıl bildirdiğini anlatıyor. 'II' numaralı cümle ise Orta Çağ gotik katedrallerinin taş payandalarından söz ediyor ve arı iletişimiyle hiçbir ilgisi yok. Doğru seçenek 'II'dir."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Tsunamis entstehen, wenn der Meeresboden bei einem starken Erdbeben ruckartig angehoben oder abgesenkt wird.\n(II) Die gesamte Wassersäule gerät dadurch in Bewegung, und die Welle kann sich über tausende Kilometer im offenen Ozean ausbreiten.\n(III) Dort ist sie kaum zu bemerken, doch in flachen Küstengewässern türmt sie sich zu gefährlichen Wänden auf.\n(IV) Für die Herstellung eines hochwertigen Parfüms werden duftende Öle aus Blüten, Hölzern und Harzen in Alkohol gelöst und über Wochen sorgfältig gereift.\n(V) Deshalb betreiben viele Länder Warnsysteme, die Erdbeben im Meer registrieren und die Küstenbewohner rechtzeitig alarmieren.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin tsunaminin oluşumunu, açık denizdeki yayılışını ve erken uyarı sistemlerini anlatıyor. 'IV' numaralı cümle ise yüksek kaliteli parfüm üretiminden, kokulu yağların alkolde bekletilmesinden söz ediyor; tsunami konusuyla hiçbir bağlantısı yok. Doğru seçenek 'IV'tür."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Das moderne Tennis entwickelte sich im späten neunzehnten Jahrhundert aus dem englischen Rasenspiel und verbreitete sich rasch auf dem europäischen Festland.\n(II) Moore entstehen in feuchten, kühlen Regionen, in denen abgestorbene Pflanzenreste wegen Sauerstoffmangels nur unvollständig verrotten.\n(III) Im Laufe von Jahrtausenden sammelt sich dort Torf an, der enorme Mengen Kohlenstoff speichert.\n(IV) Werden die Flächen trockengelegt, gelangt dieser Kohlenstoff als Kohlendioxid in die Atmosphäre und heizt den Klimawandel zusätzlich an.\n(V) Aus diesem Grund versuchen Naturschützer, intakte Moore wieder zu vernässen und so als Kohlenstoffspeicher zu erhalten.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin, bataklık alanlarının nasıl oluştuğunu, torfun karbon depoladığını ve bu alanların korunmasının iklim için önemini anlatıyor. 'I' numaralı cümle ise modern tenisin on dokuzuncu yüzyılda İngiltere'deki çim tenisinden doğuşundan söz ediyor; metnin konusuyla ilgisi yok. Doğru seçenek 'I'dir."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Wer als Astronaut zur Raumstation fliegen will, durchläuft eine jahrelange, körperlich anspruchsvolle Ausbildung.\n(II) In großen Wasserbecken üben die Anwärter schwere Montagearbeiten, denn das Wasser simuliert die Schwerelosigkeit.\n(III) Auch Flüge in speziellen Trainingsflugzeugen gehören dazu, in denen kurze Phasen der Gewichtslosigkeit erzeugt werden.\n(IV) Darüber hinaus müssen die Teilnehmer lernen, mit technischen Störungen und mit der Enge der Kapsel umzugehen.\n(V) Für ein gutes Sauerteigbrot benötigt man dagegen nur Roggenmehl, Wasser, Salz und etwas Geduld, bis der Teig genügend Trieb entwickelt hat.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin astronot adaylarının uzay istasyonuna gitmek için geçtiği zorlu bedensel eğitimi anlatıyor. 'V' numaralı cümle ise ekşi mayalı ekmek için gereken malzemeleri ve hamurun kabarmasını beklemeyi anlatıyor; astronot eğitimiyle hiçbir ilgisi yok. Doğru seçenek 'V'dir."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Vulkaninseln entstehen, wenn ein unterseeischer Vulkan so viel Lava ausstößt, dass der Gipfel allmählich über den Meeresspiegel hinauswächst.\n(II) Da die junge Lava schnell abkühlt und oft nur locker gelagert ist, können starke Regenfälle Teile der Insel wieder abtragen.\n(III) Beim Bau einer Geige werden Fichten- und Ahornholz über Jahre sorgfältig getrocknet, bevor der Geigenbauer die Decke wölbt und den Korpus zusammenleimt.\n(IV) Manche Inseln wie die hawaiianischen Eilande sind durch Hotspot-Vulkane entstanden, die langsam über den Meeresboden wandern.\n(V) Im Laufe der Zeit bilden sich auf den nährstoffreichen Böden oft einzigartige Lebensräume für Pflanzen und Tiere.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin, deniz altındaki yanardağların püskürttüğü lavlarla volkanik adaların nasıl oluştuğunu ve bu adaların zamanla nasıl değiştiğini anlatıyor. 'III' numaralı cümle ise keman yapımında ladin ve akçaağaç odununun yıllarca kurutulmasını anlatıyor; volkanik adalarla hiçbir bağlantısı yok. Doğru seçenek 'III'tür."
+    }
+  ]
+}

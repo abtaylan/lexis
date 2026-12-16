@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "fr",
+  "field": null,
+  "mock_no": 2,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Les négociateurs ont finalement réussi à ---- les divergences majeures qui bloquaient depuis plusieurs mois la ratification du traité commercial.",
+      "options": [
+        {
+          "id": "a",
+          "text": "perpétuer"
+        },
+        {
+          "id": "b",
+          "text": "dissimuler"
+        },
+        {
+          "id": "c",
+          "text": "aplanir"
+        },
+        {
+          "id": "d",
+          "text": "exacerber"
+        },
+        {
+          "id": "e",
+          "text": "déclencher"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Ticaret antlaşmasının onaylanmasını aylardır engelleyen büyük görüş ayrılıklarını gidermekten söz edilmektedir; 'aplanir' (gidermek, ortadan kaldırmak, düzeltmek) fiili doğru seçenektir."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "En raison de sa nature extrêmement ----, cet isotope radioactif se désintègre en quelques fractions de seconde, ce qui complique considérablement son observation en laboratoire.",
+      "options": [
+        {
+          "id": "a",
+          "text": "éphémère"
+        },
+        {
+          "id": "b",
+          "text": "stable"
+        },
+        {
+          "id": "c",
+          "text": "opaque"
+        },
+        {
+          "id": "d",
+          "text": "dense"
+        },
+        {
+          "id": "e",
+          "text": "tangible"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Saniyenin kesirleri içinde bozunan radyoaktif izotopun son derece kısa ömürlü olduğu vurgulanmaktadır; 'éphémère' (kısa ömürlü, geçici) sıfatı bağlama uygundur."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "La ---- des données recueillies par plusieurs observatoires indépendants a permis aux astronomes de confirmer l'existence de ce trou noir supermassif.",
+      "options": [
+        {
+          "id": "a",
+          "text": "falsification"
+        },
+        {
+          "id": "b",
+          "text": "convergence"
+        },
+        {
+          "id": "c",
+          "text": "stagnation"
+        },
+        {
+          "id": "d",
+          "text": "négligence"
+        },
+        {
+          "id": "e",
+          "text": "dispersion"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Bağımsız gözlemevlerinden toplanan verilerin aynı noktada birleşmesi ve birbirini doğrulaması sonucunda kara deliğin varlığı onaylanmıştır; 'convergence' (yakınsama, birleşme) doğru cevaptır."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Les historiens de l'art estiment que ce tableau méconnu constitue un jalon ---- dans l'évolution du paysage romantique européen au début du XIXe siècle.",
+      "options": [
+        {
+          "id": "a",
+          "text": "accessoire"
+        },
+        {
+          "id": "b",
+          "text": "charnière"
+        },
+        {
+          "id": "c",
+          "text": "superflu"
+        },
+        {
+          "id": "d",
+          "text": "aléatoire"
+        },
+        {
+          "id": "e",
+          "text": "banal"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Avrupa romantik manzara resminin gelişiminde dönüm noktası niteliğinde bir aşamadan söz edilmektedir; 'charnière' (dönüm noktası niteliğinde, belirleyici) sıfatı uygundur."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "L'Agence sanitaire a publié un rapport détaillé recommandant de ---- progressivement l'usage de certains solvants chimiques dans l'industrie textile.",
+      "options": [
+        {
+          "id": "a",
+          "text": "propager"
+        },
+        {
+          "id": "b",
+          "text": "consolider"
+        },
+        {
+          "id": "c",
+          "text": "légitimer"
+        },
+        {
+          "id": "d",
+          "text": "intensifier"
+        },
+        {
+          "id": "e",
+          "text": "bannir"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Sağlık ajansının tekstil endüstrisinde belirli kimyasal çözücülerin kullanımını kademeli olarak yasaklamayı önerdiği ifade edilmektedir; 'bannir' (yasaklamak, ortadan kaldırmak) doğru seçenektir."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Malgré des conditions météorologiques particulièrement hostiles, l'équipe de secours a poursuivi ---- ses recherches pendant quarante-huit heures sans interruption.",
+      "options": [
+        {
+          "id": "a",
+          "text": "inlassablement"
+        },
+        {
+          "id": "b",
+          "text": "nonchalamment"
+        },
+        {
+          "id": "c",
+          "text": "brièvement"
+        },
+        {
+          "id": "d",
+          "text": "furtivement"
+        },
+        {
+          "id": "e",
+          "text": "vaguement"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Olumsuz hava koşullarına karşın kurtarma ekibinin 48 saat kesintisiz ve yorulmadan arama çalışmalarını sürdürdüğü belirtilmektedir; 'inlassablement' (yorulmadan, bıkmadan) zarfı uygundur."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Les géologues doutent fort que cette faille sismique ---- active au cours des dix derniers millénaires, compte tenu de l'absence de dépôts récents.",
+      "options": [
+        {
+          "id": "a",
+          "text": "a été"
+        },
+        {
+          "id": "b",
+          "text": "était"
+        },
+        {
+          "id": "c",
+          "text": "ait été"
+        },
+        {
+          "id": "d",
+          "text": "serait"
+        },
+        {
+          "id": "e",
+          "text": "sera"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Douter que' şüphe bildiren bir fiil olduğu için ardından subjonctif kipi ister; eylem geçmişte ('au cours des dix derniers millénaires') tamamlandığından subjonctif passé formu olan 'ait été' doğrudur."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Le symposium annuel sur la transition énergétique, ---- participeront plus de trois cents spécialistes internationaux, se tiendra à Lyon en octobre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "lequel"
+        },
+        {
+          "id": "b",
+          "text": "par lequel"
+        },
+        {
+          "id": "c",
+          "text": "où"
+        },
+        {
+          "id": "d",
+          "text": "dont"
+        },
+        {
+          "id": "e",
+          "text": "auquel"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Participer à un symposium' fiili 'à' edatı alır ve 'symposium' eril tekil bir isim olduğundan 'à + lequel' birleşimi olan 'auquel' ilgi zamiri kullanılmalıdır."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- le protocole expérimental ait été rigoureusement suivi par l'ensemble des laboratoires, les résultats obtenus présentent des écarts inattendus.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De sorte que"
+        },
+        {
+          "id": "b",
+          "text": "Puisque"
+        },
+        {
+          "id": "c",
+          "text": "Quoique"
+        },
+        {
+          "id": "d",
+          "text": "Afin que"
+        },
+        {
+          "id": "e",
+          "text": "Dès que"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Deney protokolünün titizlikle izlenmesine rağmen beklenmedik sapmaların ortaya çıkması ödünleme/zıtlık ilişkisi kurar ve ardından subjonctif ('ait été') gerektiren 'quoique' (-mesine rağmen) bağlacı doğrudur."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Dès que les capteurs océanographiques ---- les premières anomalies thermiques, l'alerte sera transmise aux stations météorologiques côtières.",
+      "options": [
+        {
+          "id": "a",
+          "text": "auront détecté"
+        },
+        {
+          "id": "b",
+          "text": "détectent"
+        },
+        {
+          "id": "c",
+          "text": "ont détecté"
+        },
+        {
+          "id": "d",
+          "text": "détectaient"
+        },
+        {
+          "id": "e",
+          "text": "détecteraient"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Dès que' zaman bağlacında ana cümle gelecek zaman ('sera transmise') olduğunda ve yan cümledeki eylem ana cümleden önce tamamlanacağında futur antérieur ('auront détecté') kullanılır."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Les archives diplomatiques que les historiens ont ---- la semaine dernière révèlent des alliances secrètes entre plusieurs principautés italiennes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "consultées"
+        },
+        {
+          "id": "b",
+          "text": "consultant"
+        },
+        {
+          "id": "c",
+          "text": "consultés"
+        },
+        {
+          "id": "d",
+          "text": "consulter"
+        },
+        {
+          "id": "e",
+          "text": "consulté"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Avoir' yardımcı fiiliyle kurulan passé composé yapısında düz tümleç ('Les archives diplomatiques' — dişil çoğul) fiilden önce ('que') geldiği için participe passé tümleçle uyum sağlar ve 'consultées' olur."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "La nouvelle réglementation environnementale impose aux usines chimiques de traiter leurs effluents ---- ils ne contaminent les nappes phréatiques.",
+      "options": [
+        {
+          "id": "a",
+          "text": "pourvu qu'"
+        },
+        {
+          "id": "b",
+          "text": "étant donné qu'"
+        },
+        {
+          "id": "c",
+          "text": "tandis qu'"
+        },
+        {
+          "id": "d",
+          "text": "de crainte qu'"
+        },
+        {
+          "id": "e",
+          "text": "à mesure qu'"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Yer altı sularının kirlenmesini önlemek amacıyla atık suların arıtılması zorunlu kılınmaktadır; olumsuzluk korkusu/önleme bildiren 'de crainte qu' (... ne)' bağlacı doğrudur."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Au terme d'une enquête approfondie, les économistes ont conclu que la baisse de la productivité tenait ---- à un sous-investissement dans la formation professionnelle.",
+      "options": [
+        {
+          "id": "a",
+          "text": "en outre"
+        },
+        {
+          "id": "b",
+          "text": "guère"
+        },
+        {
+          "id": "c",
+          "text": "en revanche"
+        },
+        {
+          "id": "d",
+          "text": "à peine"
+        },
+        {
+          "id": "e",
+          "text": "avant tout"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Tenir à' (-den kaynaklanmak) fiilini pekiştirerek temel nedeni vurgulayan 'avant tout' (her şeyden önce, başlıca) zarf öbeği bağlama en uygun seçenektir."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Si les ingénieurs disposaient actuellement de batteries à densité énergétique double, l'aviation commerciale électrique ---- déjà une réalité rentable.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sera"
+        },
+        {
+          "id": "b",
+          "text": "fut"
+        },
+        {
+          "id": "c",
+          "text": "aura été"
+        },
+        {
+          "id": "d",
+          "text": "serait"
+        },
+        {
+          "id": "e",
+          "text": "était"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Şimdiki zamana ait gerçek dışı bir koşul cümlesinde ('Si + imparfait': disposaient), ana cümle conditionnel présent ('serait') ile çekimlenir."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "L'expédition polaire a dû rebrousser chemin à quelques kilomètres du sommet ---- une tempête de neige soudaine réduisant la visibilité à zéro.",
+      "options": [
+        {
+          "id": "a",
+          "text": "grâce à"
+        },
+        {
+          "id": "b",
+          "text": "au profit d'"
+        },
+        {
+          "id": "c",
+          "text": "à l'aide d'"
+        },
+        {
+          "id": "d",
+          "text": "en raison d'"
+        },
+        {
+          "id": "e",
+          "text": "en vue d'"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Kutup keşif ekibinin geri dönmek zorunda kalmasının olumsuz nedenini (ani kar fırtınası) belirtmek için 'en raison d'' (nedeniyle, yüzünden) edatı kullanılır."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Parmi les nombreuses hypothèses formulées par les astrophysiciens, ---- qui attribue l'accélération de l'expansion cosmique à l'énergie noire reste la plus largement admise.",
+      "options": [
+        {
+          "id": "a",
+          "text": "celui"
+        },
+        {
+          "id": "b",
+          "text": "cela"
+        },
+        {
+          "id": "c",
+          "text": "celle"
+        },
+        {
+          "id": "d",
+          "text": "celles"
+        },
+        {
+          "id": "e",
+          "text": "ceux"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Dişil ve tekil olan 'hypothèse' isminin yerini tutan ve 'qui' ilgi zamiriyle nitelenen işaret zamiri 'celle' olmalıdır."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Chaque automne, des milliards d'oiseaux parcourent des milliers de kilomètres pour rejoindre leurs quartiers d'hiver, faisant preuve d'une précision d'orientation remarquable. Bien que les repères visuels et la position des astres contribuent à leur navigation, les ornithologues ont démontré que ces espèces s'appuient également (17)---- le champ magnétique terrestre. Ce sens appelé magnétoréception reposerait notamment sur des protéines sensibles à la lumière bleue, les cryptochromes, situées dans la rétine de l'oiseau. (18)---- les variations de l'inclinaison magnétique selon la latitude, l'animal parvient à déterminer sa position géographique même par temps couvert. Toutefois, les recherches récentes indiquent que la pollution électromagnétique générée par les activités humaines (19)---- perturber cette boussole biologique interne. Des expériences menées en volière montrent en effet que des oiseaux exposés à des ondes radio de faible intensité perdent temporairement leur capacité à (20)---- la bonne direction. Ces découvertes soulignent l'importance de limiter les nuisances technologiques (21)---- préserver les corridors migratoires naturels.",
+      "question_text": "Blank (17)",
+      "options": [
+        {
+          "id": "a",
+          "text": "chez"
+        },
+        {
+          "id": "b",
+          "text": "dans"
+        },
+        {
+          "id": "c",
+          "text": "sans"
+        },
+        {
+          "id": "d",
+          "text": "hors"
+        },
+        {
+          "id": "e",
+          "text": "sur"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Fransızcada 's'appuyer sur quelque chose' (bir şeye dayanmak, yararlanmak) fiil-edat birleşimi nedeniyle 'sur' edatı doğru seçenektir."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Chaque automne, des milliards d'oiseaux parcourent des milliers de kilomètres pour rejoindre leurs quartiers d'hiver, faisant preuve d'une précision d'orientation remarquable. Bien que les repères visuels et la position des astres contribuent à leur navigation, les ornithologues ont démontré que ces espèces s'appuient également (17)---- le champ magnétique terrestre. Ce sens appelé magnétoréception reposerait notamment sur des protéines sensibles à la lumière bleue, les cryptochromes, situées dans la rétine de l'oiseau. (18)---- les variations de l'inclinaison magnétique selon la latitude, l'animal parvient à déterminer sa position géographique même par temps couvert. Toutefois, les recherches récentes indiquent que la pollution électromagnétique générée par les activités humaines (19)---- perturber cette boussole biologique interne. Des expériences menées en volière montrent en effet que des oiseaux exposés à des ondes radio de faible intensité perdent temporairement leur capacité à (20)---- la bonne direction. Ces découvertes soulignent l'importance de limiter les nuisances technologiques (21)---- préserver les corridors migratoires naturels.",
+      "question_text": "Blank (18)",
+      "options": [
+        {
+          "id": "a",
+          "text": "En détectant"
+        },
+        {
+          "id": "b",
+          "text": "Faute de"
+        },
+        {
+          "id": "c",
+          "text": "Au détriment de"
+        },
+        {
+          "id": "d",
+          "text": "En dépit de"
+        },
+        {
+          "id": "e",
+          "text": "Sans détecter"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Kuşun enleme göre manyetik eğim değişimlerini algılayarak coğrafi konumunu belirleyebildiğini anlatan ulaç yapısı 'En détectant' (algılayarak) doğrudur."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Chaque automne, des milliards d'oiseaux parcourent des milliers de kilomètres pour rejoindre leurs quartiers d'hiver, faisant preuve d'une précision d'orientation remarquable. Bien que les repères visuels et la position des astres contribuent à leur navigation, les ornithologues ont démontré que ces espèces s'appuient également (17)---- le champ magnétique terrestre. Ce sens appelé magnétoréception reposerait notamment sur des protéines sensibles à la lumière bleue, les cryptochromes, situées dans la rétine de l'oiseau. (18)---- les variations de l'inclinaison magnétique selon la latitude, l'animal parvient à déterminer sa position géographique même par temps couvert. Toutefois, les recherches récentes indiquent que la pollution électromagnétique générée par les activités humaines (19)---- perturber cette boussole biologique interne. Des expériences menées en volière montrent en effet que des oiseaux exposés à des ondes radio de faible intensité perdent temporairement leur capacité à (20)---- la bonne direction. Ces découvertes soulignent l'importance de limiter les nuisances technologiques (21)---- préserver les corridors migratoires naturels.",
+      "question_text": "Blank (19)",
+      "options": [
+        {
+          "id": "a",
+          "text": "tarde à"
+        },
+        {
+          "id": "b",
+          "text": "cesse de"
+        },
+        {
+          "id": "c",
+          "text": "peut"
+        },
+        {
+          "id": "d",
+          "text": "craint de"
+        },
+        {
+          "id": "e",
+          "text": "refuse de"
+        }
+      ],
+      "correct": "c",
+      "explanation": "İnsan faaliyetlerinin ürettiği elektromanyetik kirliliğin bu içsel biyolojik pusulayı bozabileceğini ifade etmek için olasılık/yeti bildiren 'peut' (-ebilir) yardımcı fiili uygundur."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Chaque automne, des milliards d'oiseaux parcourent des milliers de kilomètres pour rejoindre leurs quartiers d'hiver, faisant preuve d'une précision d'orientation remarquable. Bien que les repères visuels et la position des astres contribuent à leur navigation, les ornithologues ont démontré que ces espèces s'appuient également (17)---- le champ magnétique terrestre. Ce sens appelé magnétoréception reposerait notamment sur des protéines sensibles à la lumière bleue, les cryptochromes, situées dans la rétine de l'oiseau. (18)---- les variations de l'inclinaison magnétique selon la latitude, l'animal parvient à déterminer sa position géographique même par temps couvert. Toutefois, les recherches récentes indiquent que la pollution électromagnétique générée par les activités humaines (19)---- perturber cette boussole biologique interne. Des expériences menées en volière montrent en effet que des oiseaux exposés à des ondes radio de faible intensité perdent temporairement leur capacité à (20)---- la bonne direction. Ces découvertes soulignent l'importance de limiter les nuisances technologiques (21)---- préserver les corridors migratoires naturels.",
+      "question_text": "Blank (20)",
+      "options": [
+        {
+          "id": "a",
+          "text": "dissocier"
+        },
+        {
+          "id": "b",
+          "text": "contourner"
+        },
+        {
+          "id": "c",
+          "text": "abolir"
+        },
+        {
+          "id": "d",
+          "text": "brouiller"
+        },
+        {
+          "id": "e",
+          "text": "s'orienter vers"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Düşük yoğunluklu radyo dalgalarına maruz kalan kuşların doğru yöne yönelme yetilerini geçici olarak kaybettiklerini belirtmek için 's'orienter vers' (yönelmek) mastarı doğrudur."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Chaque automne, des milliards d'oiseaux parcourent des milliers de kilomètres pour rejoindre leurs quartiers d'hiver, faisant preuve d'une précision d'orientation remarquable. Bien que les repères visuels et la position des astres contribuent à leur navigation, les ornithologues ont démontré que ces espèces s'appuient également (17)---- le champ magnétique terrestre. Ce sens appelé magnétoréception reposerait notamment sur des protéines sensibles à la lumière bleue, les cryptochromes, situées dans la rétine de l'oiseau. (18)---- les variations de l'inclinaison magnétique selon la latitude, l'animal parvient à déterminer sa position géographique même par temps couvert. Toutefois, les recherches récentes indiquent que la pollution électromagnétique générée par les activités humaines (19)---- perturber cette boussole biologique interne. Des expériences menées en volière montrent en effet que des oiseaux exposés à des ondes radio de faible intensité perdent temporairement leur capacité à (20)---- la bonne direction. Ces découvertes soulignent l'importance de limiter les nuisances technologiques (21)---- préserver les corridors migratoires naturels.",
+      "question_text": "Blank (21)",
+      "options": [
+        {
+          "id": "a",
+          "text": "au lieu de"
+        },
+        {
+          "id": "b",
+          "text": "afin de"
+        },
+        {
+          "id": "c",
+          "text": "loin de"
+        },
+        {
+          "id": "d",
+          "text": "faute de"
+        },
+        {
+          "id": "e",
+          "text": "de peur de"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Doğal göç koridorlarını korumak amacıyla teknolojik kirliliğin sınırlandırılması gerektiğinden amaç bildiren 'afin de' (-mek için) bağlacı kullanılmalıdır."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Face à la raréfaction des ressources en eau douce dans les régions arides, le dessalement de l'eau de mer s'est imposé comme une solution stratégique pour approvisionner les populations côtières. La technique la plus répandue aujourd'hui, l'osmose inverse, consiste à faire passer l'eau salée à travers des membranes semi-perméables (22)---- une très haute pression. Bien que ce procédé permette de produire d'importants volumes d'eau potable, il demeure (23)---- énergivore et génère des coûts d'exploitation élevés. De plus, les usines de dessalement rejettent en mer de la saumure, un résidu liquide extrêmement concentré en sel et en produits chimiques, (24)---- menace directement la faune et la flore benthiques. Pour atténuer cet impact écologique, les ingénieurs travaillent désormais à valoriser ces rejets (25)---- en extrayant des minéraux précieux comme le magnésium et le lithium. Parallèlement, le couplage des installations avec des parcs solaires offre une piste prometteuse (26)---- réduire l'empreinte carbone de cette industrie en pleine expansion.",
+      "question_text": "Blank (22)",
+      "options": [
+        {
+          "id": "a",
+          "text": "hors"
+        },
+        {
+          "id": "b",
+          "text": "sous"
+        },
+        {
+          "id": "c",
+          "text": "parmi"
+        },
+        {
+          "id": "d",
+          "text": "chez"
+        },
+        {
+          "id": "e",
+          "text": "vers"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Fransızcada 'sous une très haute pression' (çok yüksek basınç altında) kalıbında 'sous' edatı kullanılır."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Face à la raréfaction des ressources en eau douce dans les régions arides, le dessalement de l'eau de mer s'est imposé comme une solution stratégique pour approvisionner les populations côtières. La technique la plus répandue aujourd'hui, l'osmose inverse, consiste à faire passer l'eau salée à travers des membranes semi-perméables (22)---- une très haute pression. Bien que ce procédé permette de produire d'importants volumes d'eau potable, il demeure (23)---- énergivore et génère des coûts d'exploitation élevés. De plus, les usines de dessalement rejettent en mer de la saumure, un résidu liquide extrêmement concentré en sel et en produits chimiques, (24)---- menace directement la faune et la flore benthiques. Pour atténuer cet impact écologique, les ingénieurs travaillent désormais à valoriser ces rejets (25)---- en extrayant des minéraux précieux comme le magnésium et le lithium. Parallèlement, le couplage des installations avec des parcs solaires offre une piste prometteuse (26)---- réduire l'empreinte carbone de cette industrie en pleine expansion.",
+      "question_text": "Blank (23)",
+      "options": [
+        {
+          "id": "a",
+          "text": "rarement"
+        },
+        {
+          "id": "b",
+          "text": "fortement"
+        },
+        {
+          "id": "c",
+          "text": "à peine"
+        },
+        {
+          "id": "d",
+          "text": "guère"
+        },
+        {
+          "id": "e",
+          "text": "nullement"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Ters ozmoz yönteminin yüksek işletme maliyetleri doğurması, onun yoğun biçimde enerji tükettiğini gösterir; 'fortement' (büyük ölçüde, yoğun biçimde) zarfı doğrudur."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Face à la raréfaction des ressources en eau douce dans les régions arides, le dessalement de l'eau de mer s'est imposé comme une solution stratégique pour approvisionner les populations côtières. La technique la plus répandue aujourd'hui, l'osmose inverse, consiste à faire passer l'eau salée à travers des membranes semi-perméables (22)---- une très haute pression. Bien que ce procédé permette de produire d'importants volumes d'eau potable, il demeure (23)---- énergivore et génère des coûts d'exploitation élevés. De plus, les usines de dessalement rejettent en mer de la saumure, un résidu liquide extrêmement concentré en sel et en produits chimiques, (24)---- menace directement la faune et la flore benthiques. Pour atténuer cet impact écologique, les ingénieurs travaillent désormais à valoriser ces rejets (25)---- en extrayant des minéraux précieux comme le magnésium et le lithium. Parallèlement, le couplage des installations avec des parcs solaires offre une piste prometteuse (26)---- réduire l'empreinte carbone de cette industrie en pleine expansion.",
+      "question_text": "Blank (24)",
+      "options": [
+        {
+          "id": "a",
+          "text": "où"
+        },
+        {
+          "id": "b",
+          "text": "dont"
+        },
+        {
+          "id": "c",
+          "text": "quoi"
+        },
+        {
+          "id": "d",
+          "text": "ce qui"
+        },
+        {
+          "id": "e",
+          "text": "auquel"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Önceki yan cümledeki durumun/atığın bütününü niteleyen ve ardından gelen 'menace' fiilinin öznesi konumunda bulunan ilgi zamiri 'ce qui' (ki bu durum) doğrudur."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Face à la raréfaction des ressources en eau douce dans les régions arides, le dessalement de l'eau de mer s'est imposé comme une solution stratégique pour approvisionner les populations côtières. La technique la plus répandue aujourd'hui, l'osmose inverse, consiste à faire passer l'eau salée à travers des membranes semi-perméables (22)---- une très haute pression. Bien que ce procédé permette de produire d'importants volumes d'eau potable, il demeure (23)---- énergivore et génère des coûts d'exploitation élevés. De plus, les usines de dessalement rejettent en mer de la saumure, un résidu liquide extrêmement concentré en sel et en produits chimiques, (24)---- menace directement la faune et la flore benthiques. Pour atténuer cet impact écologique, les ingénieurs travaillent désormais à valoriser ces rejets (25)---- en extrayant des minéraux précieux comme le magnésium et le lithium. Parallèlement, le couplage des installations avec des parcs solaires offre une piste prometteuse (26)---- réduire l'empreinte carbone de cette industrie en pleine expansion.",
+      "question_text": "Blank (25)",
+      "options": [
+        {
+          "id": "a",
+          "text": "obsolètes"
+        },
+        {
+          "id": "b",
+          "text": "salins"
+        },
+        {
+          "id": "c",
+          "text": "volatils"
+        },
+        {
+          "id": "d",
+          "text": "superflus"
+        },
+        {
+          "id": "e",
+          "text": "intangibles"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Denize bırakılan tuzlu su atığından ('saumure') söz edildiği için 'rejets' (atıklar) ismini niteleyen 'salins' (tuzlu) sıfatı bağlama uygundur."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Face à la raréfaction des ressources en eau douce dans les régions arides, le dessalement de l'eau de mer s'est imposé comme une solution stratégique pour approvisionner les populations côtières. La technique la plus répandue aujourd'hui, l'osmose inverse, consiste à faire passer l'eau salée à travers des membranes semi-perméables (22)---- une très haute pression. Bien que ce procédé permette de produire d'importants volumes d'eau potable, il demeure (23)---- énergivore et génère des coûts d'exploitation élevés. De plus, les usines de dessalement rejettent en mer de la saumure, un résidu liquide extrêmement concentré en sel et en produits chimiques, (24)---- menace directement la faune et la flore benthiques. Pour atténuer cet impact écologique, les ingénieurs travaillent désormais à valoriser ces rejets (25)---- en extrayant des minéraux précieux comme le magnésium et le lithium. Parallèlement, le couplage des installations avec des parcs solaires offre une piste prometteuse (26)---- réduire l'empreinte carbone de cette industrie en pleine expansion.",
+      "question_text": "Blank (26)",
+      "options": [
+        {
+          "id": "a",
+          "text": "malgré"
+        },
+        {
+          "id": "b",
+          "text": "pour"
+        },
+        {
+          "id": "c",
+          "text": "sans"
+        },
+        {
+          "id": "d",
+          "text": "hormis"
+        },
+        {
+          "id": "e",
+          "text": "contre"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Une piste prometteuse pour + infinitif' (-mek için umut verici bir yol/seçenek) yapısında amaç ve işlev bildiren 'pour' edatı kullanılmalıdır."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Tandis que les premières civilisations mésopotamiennes gravaient leurs textes administratifs sur des tablettes d'argile, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "l'écriture cunéiforme était déjà largement pratiquée dans les cités d'Europe occidentale"
+        },
+        {
+          "id": "b",
+          "text": "la cuisson de l'argile empêchait toute conservation durable des contrats commerciaux"
+        },
+        {
+          "id": "c",
+          "text": "aucun système de numération n'avait encore été élaboré pour recenser les récoltes"
+        },
+        {
+          "id": "d",
+          "text": "les archives royales demeuraient inaccessibles aux marchands et aux prêtres de la région"
+        },
+        {
+          "id": "e",
+          "text": "les scribes de l'Égypte antique privilégiaient le papyrus fabriqué à partir des roseaux du Nil"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Tandis que' (oysa, iken) karşılaştırma bağlacı, ilk Mezopotamya uygarlıklarının kil tabletler kullanmasına karşılık Antik Mısır yazıcılarının Nil kamışlarından üretilen papirüsü tercih etmesini karşılaştırır."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, les astronomes amateurs peuvent désormais contribuer activement à la découverte d'astéroïdes géocroiseurs.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De peur que les trajectoires des corps célestes ne soient calculées avec imprécision"
+        },
+        {
+          "id": "b",
+          "text": "Bien que les logiciels d'analyse d'images soient réservés aux agences spatiales nationales"
+        },
+        {
+          "id": "c",
+          "text": "Avant que les premiers observatoires orbitaux ne soient mis en service au XXe siècle"
+        },
+        {
+          "id": "d",
+          "text": "Grâce à la démocratisation des télescopes numériques et des bases de données ouvertes"
+        },
+        {
+          "id": "e",
+          "text": "À moins que la pollution lumineuse ne rende toute observation nocturne impossible"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Amatör gökbilimcilerin Dünya'ya yakın asteroitlerin keşfine aktif biçimde katkıda bulunabilmesinin nedeni, dijital teleskopların ve açık veri tabanlarının yaygınlaşmasıdır."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Bien que le télétravail offre une flexibilité appréciable pour concilier vie professionnelle et vie familiale, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "il peut engendrer un sentiment d'isolement social et brouiller la frontière entre travail et repos"
+        },
+        {
+          "id": "b",
+          "text": "les outils de visioconférence rendent toute communication écrite superflue au bureau"
+        },
+        {
+          "id": "c",
+          "text": "il élimine spontanément les heures supplémentaires dans l'ensemble des entreprises"
+        },
+        {
+          "id": "d",
+          "text": "les salariés résidant en banlieue passent davantage de temps dans les transports quotidiens"
+        },
+        {
+          "id": "e",
+          "text": "la productivité des équipes diminue systématiquement dès la première semaine d'essai"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Bien que' (rağmen) bağlacı uzaktan çalışmanın sunduğu esnekliğe karşın sosyal yalıtılmışlık hissi yaratabileceği ve iş ile dinlenme sınırını belirsizleştirebileceği yönündeki olumsuz etkiyi bağlar."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Les linguistes s'efforcent de documenter les langues minoritaires menacées d'extinction ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "bien que leurs structures grammaticales soient identiques à celles des langues officielles"
+        },
+        {
+          "id": "b",
+          "text": "jusqu'à ce que les derniers locuteurs natifs abandonnent définitivement leur patrimoine oral"
+        },
+        {
+          "id": "c",
+          "text": "afin d'imposer une langue véhiculaire unique dans les établissements scolaires ruraux"
+        },
+        {
+          "id": "d",
+          "text": "sans que les enregistrements sonores puissent servir aux générations futures"
+        },
+        {
+          "id": "e",
+          "text": "avant que les savoirs écologiques et culturels qu'elles véhiculent ne disparaissent avec elles"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Dilbilimcilerin yok olma tehlikesi altındaki azınlık dillerini belgeleme çabasının amacı, bu dillerin taşıdığı ekolojik ve kültürel bilgilerin dillerle birlikte yok olmasından önce kayıt altına alınmasıdır."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, la restauration des zones humides côtières constitue l'un des moyens les plus efficaces pour atténuer l'impact des tempêtes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si les marais salants étaient asséchés au profit de complexes immobiliers touristiques"
+        },
+        {
+          "id": "b",
+          "text": "Bien que la végétation aquatique accélère la montée des eaux lors des marées hautes"
+        },
+        {
+          "id": "c",
+          "text": "Puisque les digues en béton suffisent à absorber la totalité des vagues océaniques"
+        },
+        {
+          "id": "d",
+          "text": "Capables d'agir comme de véritables éponges naturelles face aux submersions marines"
+        },
+        {
+          "id": "e",
+          "text": "En dépit de l'accélération rapide de l'érosion des littoraux sablonneux"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Kıyı sulak alanlarının fırtınaların etkisini azaltmada en etkili yöntemlerden biri olmasının gerekçesi, deniz taşkınları karşısında doğal birer sünger gibi işlev görebilmeleridir."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Pourvu que les musées proposent des médiations interactives adaptées à différents publics, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "la fréquentation des expositions temporaires diminuera sensiblement durant les vacances"
+        },
+        {
+          "id": "b",
+          "text": "les collections permanentes perdront progressivement leur valeur scientifique et historique"
+        },
+        {
+          "id": "c",
+          "text": "les conservateurs renonceront à publier des catalogues détaillés pour les chercheurs"
+        },
+        {
+          "id": "d",
+          "text": "l'accès aux galeries nationales sera désormais réservé aux étudiants en histoire de l'art"
+        },
+        {
+          "id": "e",
+          "text": "les visiteurs jeunes et néophytes s'approprient plus aisément les œuvres contemporaines"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Pourvu que' (-mesi koşuluyla) bağlacı, müzelerin farklı izleyici kitlelerine uygun etkileşimli rehberlik sunması hâlinde genç ve yeni ziyaretçilerin çağdaş eserleri daha kolay benimseyeceğini ifade eder."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "L'essor du commerce maritime au XVIIIe siècle a profondément transformé les villes portuaires européennes en ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "réduisant considérablement la diversité des produits importés depuis les autres continents"
+        },
+        {
+          "id": "b",
+          "text": "supprimant les échanges commerciaux terrestres avec l'arrière-pays agricole"
+        },
+        {
+          "id": "c",
+          "text": "stimulant l'apparition d'infrastructures financières, d'entrepôts et de chantiers navals"
+        },
+        {
+          "id": "d",
+          "text": "entraînant le déclin démographique rapide des principales cités marchandes de l'Atlantique"
+        },
+        {
+          "id": "e",
+          "text": "isolant les régions côtières des grands courants intellectuels et scientifiques de l'époque"
+        }
+      ],
+      "correct": "c",
+      "explanation": "18. yüzyılda deniz ticaretinin yükselişinin Avrupa liman kentlerini dönüştürme biçimi, finansal altyapıların, antrepoların ve tersanelerin ortaya çıkışını teşvik etmesidir."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, les chercheurs ont découvert que certaines bactéries du sol peuvent dégrader efficacement les hydrocarbures.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Avant que la chimie organique ne permette d'identifier la structure des molécules fossiles"
+        },
+        {
+          "id": "b",
+          "text": "Bien que les sols contaminés soient dépourvus de toute activité biologique mesurable"
+        },
+        {
+          "id": "c",
+          "text": "De crainte que la bioremédiation ne ralentisse l'épuration naturelle des nappes d'eau"
+        },
+        {
+          "id": "d",
+          "text": "Après avoir interdit toute analyse microbiologique sur les sites industriels pollués"
+        },
+        {
+          "id": "e",
+          "text": "En étudiant les micro-organismes capables de survivre dans des terrains pollués par le pétrole"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Araştırmacıların bazı toprak bakterilerinin hidrokarbonları etkili biçimde parçalayabildiğini keşfetmesinin yolu, petrolle kirlenmiş arazilerde hayatta kalabilen mikroorganizmaları incelemeleridir."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "La transition vers une économie circulaire exige non seulement le recyclage des matériaux en fin de vie, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sans que les industriels aient besoin de modifier leurs chaînes d'approvisionnement"
+        },
+        {
+          "id": "b",
+          "text": "bien que l'extraction minière demeure moins coûteuse que la récupération des métaux"
+        },
+        {
+          "id": "c",
+          "text": "de sorte que la durée de vie des biens manufacturés soit volontairement raccourcie"
+        },
+        {
+          "id": "d",
+          "text": "mais aussi l'écoconception des produits dès leur fabrication pour faciliter leur réparation"
+        },
+        {
+          "id": "e",
+          "text": "tandis que les consommateurs privilégient encore les appareils électroniques jetables"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Non seulement ..., mais aussi ...' (yalnızca ... değil, aynı zamanda ...) eşdizimli yapısında döngüsel ekonominin hem geri dönüşüm hem de onarımı kolaylaştıracak eko-tasarım gerektirdiği vurgulanmaktadır."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, la photographie documentaire a joué un rôle décisif dans la sensibilisation de l'opinion publique aux conditions de travail ouvrières.",
+      "options": [
+        {
+          "id": "a",
+          "text": "En dissimulant volontairement les réalités sociales derrière des mises en scène idéalisées"
+        },
+        {
+          "id": "b",
+          "text": "En donnant un visage humain et tangible aux statistiques abstraites des rapports sociaux"
+        },
+        {
+          "id": "c",
+          "text": "Afin d'empêcher les législateurs d'adopter des réformes sociales en faveur des mineurs"
+        },
+        {
+          "id": "d",
+          "text": "Puisque les journaux illustrés refusaient de publier des reportages consacrés à l'industrie"
+        },
+        {
+          "id": "e",
+          "text": "Bien que les appareils photographiques du XIXe siècle aient été réservés aux portraits royaux"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Belgesel fotoğrafçılığın işçi çalışma koşulları konusunda kamuoyunu bilinçlendirmede belirleyici rol oynamasının nedeni, soyut sosyal rapor istatistiklerine insani ve somut bir yüz kazandırmasıdır."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Les progrès récents en neuro-imagerie permettent désormais d'observer avec une précision inégalée comment différentes régions du cerveau coopèrent lors de la prise de décision.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nörogörüntüleme alanında kaydedilen ilerlemeler sayesinde, beynin hangi bölgelerinin karar alma mekanizmasını tek başına yönettiği kesin olarak saptanmıştır."
+        },
+        {
+          "id": "b",
+          "text": "Karar verme sürecinde beynin farklı bölgeleri arasındaki iş birliğini inceleyen nörogörüntüleme teknikleri, son yıllarda giderek daha yaygın hâle gelmiştir."
+        },
+        {
+          "id": "c",
+          "text": "Beynin farklı bölgelerinin karar verirken nasıl etkileşime girdiğini anlamak için nörogörüntüleme yöntemlerinin daha da geliştirilmesi gerekmektedir."
+        },
+        {
+          "id": "d",
+          "text": "Nörogörüntülemedeki son gelişmeler, karar verme sırasında beynin farklı bölgelerinin nasıl iş birliği yaptığını artık benzersiz bir kesinlikle gözlemlemeye olanak tanımaktadır."
+        },
+        {
+          "id": "e",
+          "text": "Son dönemdeki nörogörüntüleme araştırmaları, karar alma süreçlerinde beynin yalnızca belirli merkezlerinin eş zamanlı çalıştığını ortaya koymuştur."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Les progrès récents en neuro-imagerie' (Nörogörüntülemedeki son gelişmeler) öznesi ile 'permettent désormais d'observer avec une précision inégalée...' (artık benzersiz bir kesinlikle gözlemlemeye olanak tanımaktadır) yüklemi tam olarak 'Nörogörüntülemedeki son gelişmeler, karar verme sırasında beynin farklı bölgelerinin nasıl iş birliği yaptığını artık benzersiz bir kesinlikle gözlemlemeye olanak tanımaktadır.' seçeneğinde yer almaktadır."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Bien que les énergies renouvelables connaissent une croissance rapide à l'échelle mondiale, le stockage de l'électricité produite de manière intermittente demeure un défi majeur.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kesintili olarak üretilen elektriğin depolanması sorunu çözüldüğü takdirde, yenilenebilir enerjiler dünya genelinde çok daha hızlı büyüyecektir."
+        },
+        {
+          "id": "b",
+          "text": "Yenilenebilir enerjiler küresel ölçekte hızlı bir büyüme gösterse de kesintili olarak üretilen elektriğin depolanması büyük bir sorun olmayı sürdürmektedir."
+        },
+        {
+          "id": "c",
+          "text": "Küresel ölçekte hızla büyüyen yenilenebilir enerjilerin en önemli avantajı, üretilen elektriğin kesintisiz biçimde depolanabilmesidir."
+        },
+        {
+          "id": "d",
+          "text": "Yenilenebilir enerji kaynakları dünya çapında hızla yaygınlaşmasına karşın, elektrik üretimindeki kesintiler tüketici maliyetlerini artırmaktadır."
+        },
+        {
+          "id": "e",
+          "text": "Küresel ölçekte yenilenebilir enerjilere yapılan yatırımlar hızla artsa da mevcut depolama sistemleri bu büyümeye ayak uyduramamaktadır."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Bien que les énergies renouvelables connaissent une croissance rapide à l'échelle mondiale' (Yenilenebilir enerjiler küresel ölçekte hızlı bir büyüme gösterse de) ve 'le stockage de l'électricité produite de manière intermittente demeure un défi majeur' (kesintili olarak üretilen elektriğin depolanması büyük bir sorun olmayı sürdürmektedir) ifadelerini eksiksiz karşılayan seçenek 'Yenilenebilir enerjiler küresel ölçekte hızlı bir büyüme gösterse de kesintili olarak üretilen elektriğin depolanması büyük bir sorun olmayı sürdürmektedir.' cümlesidir."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "La capacité d'une société à innover dépend autant de la qualité de son système éducatif que de l'ouverture de ses institutions aux idées nouvelles.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kurumlarını yeni fikirlere açan ve eğitim sisteminin niteliğini artıran toplumlar, yenilik üretme konusunda her zaman daha başarılı olurlar."
+        },
+        {
+          "id": "b",
+          "text": "Bir toplumun yenilik üretme gücü, eğitim sistemindeki reformların yanı sıra kurumlarının uluslararası iş birliklerine açıklığıyla da ölçülür."
+        },
+        {
+          "id": "c",
+          "text": "Bir toplumun yenilik yapma kapasitesi, kurumlarının yeni fikirlere açıklığı kadar eğitim sisteminin kalitesine de bağlıdır."
+        },
+        {
+          "id": "d",
+          "text": "Eğitim sisteminin niteliği yükseldikçe, bir toplumun kurumları da yeni fikirlere ve yenilikçi yaklaşımlara o ölçüde açık hâle gelir."
+        },
+        {
+          "id": "e",
+          "text": "Bir toplumun yenilik yapma kapasitesi, her şeyden önce eğitim sisteminin kalitesine ve kurumlarının esnekliğine bağlıdır."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'dépend autant de A que de B' (B kadar A'ya da bağlıdır) karşılaştırma yapısını en doğru ve doğal biçimde aktaran seçenek 'Bir toplumun yenilik yapma kapasitesi, kurumlarının yeni fikirlere açıklığı kadar eğitim sisteminin kalitesine de bağlıdır.' cümlesidir."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Arkeolojik kazılarda ortaya çıkarılan antik paralar, yalnızca dönemin ekonomik ilişkilerini değil, aynı zamanda yöneticilerin siyasi propagandalarını da yansıtır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les pièces de monnaie antiques mises au jour durant les fouilles témoignent de la prospérité économique des cités gouvernées par des souverains influents."
+        },
+        {
+          "id": "b",
+          "text": "En plus d'illustrer les échanges économiques anciens, les fouilles archéologiques permettent de mieux comprendre l'organisation politique des sociétés antiques."
+        },
+        {
+          "id": "c",
+          "text": "Les monnaies anciennes découvertes lors des fouilles archéologiques servaient principalement à financer les campagnes politiques des dirigeants de l'époque."
+        },
+        {
+          "id": "d",
+          "text": "Grâce aux fouilles archéologiques, les historiens ont pu établir un lien direct entre les échanges commerciaux antiques et le pouvoir politique."
+        },
+        {
+          "id": "e",
+          "text": "Les monnaies antiques mises au jour lors des fouilles archéologiques reflètent non seulement les relations économiques de l'époque, mais aussi la propagande politique des dirigeants."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'yalnızca ... değil, aynı zamanda ...' yapısı 'non seulement ..., mais aussi ...' kalıbıyla, 'ortaya çıkarılan' ifadesi ise 'mises au jour' ile tam olarak 'Les monnaies antiques mises au jour lors des fouilles archéologiques reflètent non seulement les relations économiques de l'époque, mais aussi la propagande politique des dirigeants.' seçeneğinde karşılanmıştır."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Kentsel alanlarda yeşil koridorların oluşturulması, hem hava kalitesini iyileştirmekte hem de yerli kuş ve böcek türlerinin yaşam alanlarını birbirine bağlamaktadır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dans les zones urbaines, la création de corridors verts contribue à améliorer la qualité de l'air tout en réduisant le bruit de la circulation."
+        },
+        {
+          "id": "b",
+          "text": "La protection des espèces locales d'oiseaux et d'insectes en milieu urbain nécessite avant tout une amélioration durable de la qualité de l'air."
+        },
+        {
+          "id": "c",
+          "text": "Les corridors verts aménagés dans les grandes villes permettent aux oiseaux migrateurs de trouver refuge loin de la pollution atmosphérique."
+        },
+        {
+          "id": "d",
+          "text": "La création de corridors verts dans les zones urbaines améliore à la fois la qualité de l'air et relie les habitats des espèces locales d'oiseaux et d'insectes."
+        },
+        {
+          "id": "e",
+          "text": "En reliant les parcs urbains entre eux, les municipalités cherchent à préserver la biodiversité sans compromettre le développement des quartiers."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'hem ... hem de ...' yapısını ('à la fois ... et ...'), 'hava kalitesini iyileştirmekte' ('améliore la qualité de l'air') ve 'yerli kuş ve böcek türlerinin yaşam alanlarını birbirine bağlamaktadır' ('relie les habitats des espèces locales d'oiseaux et d'insectes') ifadelerini tam veren seçenek 'La création de corridors verts dans les zones urbaines améliore à la fois la qualité de l'air et relie les habitats des espèces locales d'oiseaux et d'insectes.' cümlesidir."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Bilimsel bir kuramın geçerliliği, yeni deneysel gözlemler karşısında sınanabilmesine ve gerektiğinde güncellenebilmesine dayanır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La validité d'une théorie scientifique repose sur sa capacité à être mise à l'épreuve face à de nouvelles observations expérimentales et à être actualisée si nécessaire."
+        },
+        {
+          "id": "b",
+          "text": "La validité d'une théorie scientifique dépend principalement de la rigueur mathématique avec laquelle ses hypothèses initiales ont été formulées."
+        },
+        {
+          "id": "c",
+          "text": "Les nouvelles observations expérimentales obligent souvent les scientifiques à abandonner les théories anciennes au profit de modèles plus récents."
+        },
+        {
+          "id": "d",
+          "text": "Pour qu'une théorie scientifique demeure valide, elle doit être confirmée par toutes les observations expérimentales réalisées après sa formulation."
+        },
+        {
+          "id": "e",
+          "text": "Une théorie scientifique ne peut être actualisée que lorsque des expériences en laboratoire démontrent l'inexactitude de ses principes fondamentaux."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'dayanır' (repose sur), 'sınanabilmesine' (sa capacité à être mise à l'épreuve) ve 'gerektiğinde güncellenebilmesine' (à être actualisée si nécessaire) karşılıkları 'La validité d'une théorie scientifique repose sur sa capacité à être mise à l'épreuve face à de nouvelles observations expérimentales et à être actualisée si nécessaire.' seçeneğinde eksiksiz yer almaktadır."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Apparus dans le bassin méditerranéen à la fin du XIIIe siècle, les portulans marquent un tournant décisif dans l'histoire de la cartographie européenne. Contrairement aux mappemondes médiévales antérieures, qui privilégiaient une représentation symbolique et théologique du monde, ces cartes nautiques étaient conçues comme des outils pratiques destinés aux marins. Dessinés généralement sur du parchemin de peau de mouton, les portulans se reconnaissent immédiatement à leur réseau dense de lignes entrecroisées, appelées rhumbs, rayonnant à partir de roses des vents. Ces tracés permettaient aux navigateurs de calculer leur cap à l'aide de la boussole magnétique, récemment introduite en Méditerranée. Le contour des côtes, les ports, les estuaires et les hauts-fonds y étaient relevés avec une exactitude remarquable pour l'époque, tandis que l'intérieur des terres demeurait souvent vide ou orné de quelques vignettes illustrant les souverains locaux. Transmis et enrichis d'atelier en atelier, notamment à Gênes, Venise et Majorque, ces documents précieux ont ouvert la voie aux grandes explorations maritimes de la Renaissance.",
+      "question_text": "En quoi les portulans se distinguaient-ils des mappemondes médiévales précédentes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ils ignoraient totalement le tracé des littoraux méditerranéens au profit de l'océan Indien."
+        },
+        {
+          "id": "b",
+          "text": "Ils répondaient à un besoin concret de navigation plutôt qu'à une vision théologique."
+        },
+        {
+          "id": "c",
+          "text": "Ils représentaient en détail les chaînes de montagnes et les routes terrestres intérieures."
+        },
+        {
+          "id": "d",
+          "text": "Ils étaient réservés aux bibliothèques monastiques et interdits aux capitaines de navires."
+        },
+        {
+          "id": "e",
+          "text": "Ils étaient gravés exclusivement sur des plaques de bronze pour résister à l'humidité."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'Contrairement aux mappemondes médiévales antérieures, qui privilégiaient une représentation symbolique et théologique du monde, ces cartes nautiques étaient conçues comme des outils pratiques destinés aux marins.' cümlesi portulanların teolojik ve simgesel bir dünya tasviri yerine denizciler için pratik birer araç olarak tasarlandığını belirtmektedir."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Apparus dans le bassin méditerranéen à la fin du XIIIe siècle, les portulans marquent un tournant décisif dans l'histoire de la cartographie européenne. Contrairement aux mappemondes médiévales antérieures, qui privilégiaient une représentation symbolique et théologique du monde, ces cartes nautiques étaient conçues comme des outils pratiques destinés aux marins. Dessinés généralement sur du parchemin de peau de mouton, les portulans se reconnaissent immédiatement à leur réseau dense de lignes entrecroisées, appelées rhumbs, rayonnant à partir de roses des vents. Ces tracés permettaient aux navigateurs de calculer leur cap à l'aide de la boussole magnétique, récemment introduite en Méditerranée. Le contour des côtes, les ports, les estuaires et les hauts-fonds y étaient relevés avec une exactitude remarquable pour l'époque, tandis que l'intérieur des terres demeurait souvent vide ou orné de quelques vignettes illustrant les souverains locaux. Transmis et enrichis d'atelier en atelier, notamment à Gênes, Venise et Majorque, ces documents précieux ont ouvert la voie aux grandes explorations maritimes de la Renaissance.",
+      "question_text": "À quoi servaient les lignes entrecroisées appelées « rhumbs » sur les portulans ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À signaler les régions intérieures où l'eau douce était facilement accessible."
+        },
+        {
+          "id": "b",
+          "text": "À délimiter les frontières fiscales entre les différentes républiques maritimes."
+        },
+        {
+          "id": "c",
+          "text": "À déterminer la direction à suivre en combinaison avec la boussole magnétique."
+        },
+        {
+          "id": "d",
+          "text": "À mesurer la durée exacte des traversées hivernales entre Venise et Alexandrie."
+        },
+        {
+          "id": "e",
+          "text": "À indiquer la profondeur moyenne des fosses abyssales de la Méditerranée."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metindeki 'Ces tracés permettaient aux navigateurs de calculer leur cap à l'aide de la boussole magnétique, récemment introduite en Méditerranée.' cümlesi kerte çizgilerinin (rhumbs) manyetik pusula yardımıyla rotayı hesaplamaya yaradığını ifade etmektedir."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Apparus dans le bassin méditerranéen à la fin du XIIIe siècle, les portulans marquent un tournant décisif dans l'histoire de la cartographie européenne. Contrairement aux mappemondes médiévales antérieures, qui privilégiaient une représentation symbolique et théologique du monde, ces cartes nautiques étaient conçues comme des outils pratiques destinés aux marins. Dessinés généralement sur du parchemin de peau de mouton, les portulans se reconnaissent immédiatement à leur réseau dense de lignes entrecroisées, appelées rhumbs, rayonnant à partir de roses des vents. Ces tracés permettaient aux navigateurs de calculer leur cap à l'aide de la boussole magnétique, récemment introduite en Méditerranée. Le contour des côtes, les ports, les estuaires et les hauts-fonds y étaient relevés avec une exactitude remarquable pour l'époque, tandis que l'intérieur des terres demeurait souvent vide ou orné de quelques vignettes illustrant les souverains locaux. Transmis et enrichis d'atelier en atelier, notamment à Gênes, Venise et Majorque, ces documents précieux ont ouvert la voie aux grandes explorations maritimes de la Renaissance.",
+      "question_text": "Comment l'intérieur des continents était-il généralement traité sur ces cartes nautiques ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il était systématiquement recouvert de tableaux astronomiques destinés aux pilotes."
+        },
+        {
+          "id": "b",
+          "text": "Il n'apparaissait jamais sur le parchemin afin de réduire le format de la carte."
+        },
+        {
+          "id": "c",
+          "text": "Il servait à noter les tarifs douaniers pratiqués dans chaque port de commerce."
+        },
+        {
+          "id": "d",
+          "text": "Il restait le plus souvent vierge ou décoré de petites images de dirigeants locaux."
+        },
+        {
+          "id": "e",
+          "text": "Il faisait l'objet de relevés topographiques encore plus précis que les zones portuaires."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki '...tandis que l'intérieur des terres demeurait souvent vide ou orné de quelques vignettes illustrant les souverains locaux.' cümlesi kara içlerinin çoğunlukla boş bırakıldığını veya yerel hükümdarları betimleyen küçük resimlerle süslendiğini belirtmektedir."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Apparus dans le bassin méditerranéen à la fin du XIIIe siècle, les portulans marquent un tournant décisif dans l'histoire de la cartographie européenne. Contrairement aux mappemondes médiévales antérieures, qui privilégiaient une représentation symbolique et théologique du monde, ces cartes nautiques étaient conçues comme des outils pratiques destinés aux marins. Dessinés généralement sur du parchemin de peau de mouton, les portulans se reconnaissent immédiatement à leur réseau dense de lignes entrecroisées, appelées rhumbs, rayonnant à partir de roses des vents. Ces tracés permettaient aux navigateurs de calculer leur cap à l'aide de la boussole magnétique, récemment introduite en Méditerranée. Le contour des côtes, les ports, les estuaires et les hauts-fonds y étaient relevés avec une exactitude remarquable pour l'époque, tandis que l'intérieur des terres demeurait souvent vide ou orné de quelques vignettes illustrant les souverains locaux. Transmis et enrichis d'atelier en atelier, notamment à Gênes, Venise et Majorque, ces documents précieux ont ouvert la voie aux grandes explorations maritimes de la Renaissance.",
+      "question_text": "Quel rôle historique le passage attribue-t-il aux portulans ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ils ont rendu l'usage de la boussole magnétique inutile lors des voyages hauturiers."
+        },
+        {
+          "id": "b",
+          "text": "Ils ont mis fin à la concurrence commerciale entre Gênes, Venise et Majorque."
+        },
+        {
+          "id": "c",
+          "text": "Ils ont permis de cartographier avec précision l'intérieur de l'Afrique dès le XIIIe siècle."
+        },
+        {
+          "id": "d",
+          "text": "Ils ont remplacé l'apprentissage oral de la navigation dans toutes les universités."
+        },
+        {
+          "id": "e",
+          "text": "Ils ont préparé le terrain aux grandes expéditions maritimes de la Renaissance."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki 'Transmis et enrichis d'atelier en atelier, notamment à Gênes, Venise et Majorque, ces documents précieux ont ouvert la voie aux grandes explorations maritimes de la Renaissance.' cümlesi portulanların Rönesans'ın büyük deniz keşiflerine zemin hazırladığını açıklamaktadır."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Apparus dans le bassin méditerranéen à la fin du XIIIe siècle, les portulans marquent un tournant décisif dans l'histoire de la cartographie européenne. Contrairement aux mappemondes médiévales antérieures, qui privilégiaient une représentation symbolique et théologique du monde, ces cartes nautiques étaient conçues comme des outils pratiques destinés aux marins. Dessinés généralement sur du parchemin de peau de mouton, les portulans se reconnaissent immédiatement à leur réseau dense de lignes entrecroisées, appelées rhumbs, rayonnant à partir de roses des vents. Ces tracés permettaient aux navigateurs de calculer leur cap à l'aide de la boussole magnétique, récemment introduite en Méditerranée. Le contour des côtes, les ports, les estuaires et les hauts-fonds y étaient relevés avec une exactitude remarquable pour l'époque, tandis que l'intérieur des terres demeurait souvent vide ou orné de quelques vignettes illustrant les souverains locaux. Transmis et enrichis d'atelier en atelier, notamment à Gênes, Venise et Majorque, ces documents précieux ont ouvert la voie aux grandes explorations maritimes de la Renaissance.",
+      "question_text": "Parmi les informations suivantes, laquelle n'est PAS mentionnée dans le texte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La date exacte à laquelle le premier portulan fut imprimé sur papier en Allemagne."
+        },
+        {
+          "id": "b",
+          "text": "L'utilisation habituelle de parchemin en peau de mouton comme support de dessin."
+        },
+        {
+          "id": "c",
+          "text": "L'apparition des portulans en Méditerranée à la fin du XIIIe siècle."
+        },
+        {
+          "id": "d",
+          "text": "La représentation précise des ports, des estuaires et des hauts-fonds."
+        },
+        {
+          "id": "e",
+          "text": "Le perfectionnement de ces cartes dans des ateliers à Gênes, Venise et Majorque."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metinde koyun derisi parşömen kullanıldığı ('parchemin de peau de mouton'), limanların, haliçlerin ve sığlıkların doğrulukla çizildiği ('les ports, les estuaires et les hauts-fonds'), 13. yüzyıl sonunda Akdeniz'de ortaya çıktıkları ('Apparus dans le bassin méditerranéen à la fin du XIIIe siècle') ve Cenova, Venedik, Mayorka atölyelerinde geliştirildikleri ('notamment à Gênes, Venise et Majorque') yer almakta; Almanya'da kâğıda basıldığına dair hiçbir bilgi bulunmamaktadır."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Pendant longtemps, les neuroscientifiques ont considéré que le cortex visuel des personnes atteintes de cécité précoce demeurait inactif faute de stimulations lumineuses. Or, des expériences menées depuis les années 1990 ont radicalement réfuté cette hypothèse en mettant en évidence l'extraordinaire plasticité du cerveau humain. Lorsqu'une personne aveugle lit un texte en braille du bout des doigts, l'imagerie par résonance magnétique fonctionnelle révèle une activation intense non seulement des aires somatosensorielles liées au toucher, mais aussi du cortex occipital habituellement dévolu à la vision. Cette réorganisation fonctionnelle montre que les régions cérébrales privées de leur entrée sensorielle d'origine sont recrutées pour traiter des informations tactiles et linguistiques complexes. Fait encore plus surprenant, des études récentes ont montré que des adultes voyants soumis à un entraînement intensif au braille tout en ayant les yeux bandés présentent, dès quelques jours, une mobilisation similaire de leur cortex visuel. Ces résultats confirment que les connexions neuronales sous-jacentes existent déjà à l'état latent et peuvent être activées rapidement par l'expérience.",
+      "question_text": "Quelle conception ancienne concernant le cerveau des personnes aveugles les recherches ont-elles remise en cause ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'idée que les personnes voyantes étaient incapables de reconnaître des reliefs tactiles."
+        },
+        {
+          "id": "b",
+          "text": "L'idée que le sens du toucher était contrôlé exclusivement par le cervelet."
+        },
+        {
+          "id": "c",
+          "text": "L'idée que le cortex visuel restait totalement inactif en l'absence de signaux lumineux."
+        },
+        {
+          "id": "d",
+          "text": "L'idée que l'apprentissage du braille exigeait une mémoire auditive supérieure à la moyenne."
+        },
+        {
+          "id": "e",
+          "text": "L'idée que le cortex occipital se développait uniquement après l'âge de vingt ans."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metindeki 'Pendant longtemps, les neuroscientifiques ont considéré que le cortex visuel des personnes atteintes de cécité précoce demeurait inactif faute de stimulations lumineuses. Or, des expériences menées depuis les années 1990 ont radicalement réfuté cette hypothèse...' cümlesi, ışık uyarımı olmadığında görsel korteksin pasif kaldığı görüşünün çürütüldüğünü belirtmektedir."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Pendant longtemps, les neuroscientifiques ont considéré que le cortex visuel des personnes atteintes de cécité précoce demeurait inactif faute de stimulations lumineuses. Or, des expériences menées depuis les années 1990 ont radicalement réfuté cette hypothèse en mettant en évidence l'extraordinaire plasticité du cerveau humain. Lorsqu'une personne aveugle lit un texte en braille du bout des doigts, l'imagerie par résonance magnétique fonctionnelle révèle une activation intense non seulement des aires somatosensorielles liées au toucher, mais aussi du cortex occipital habituellement dévolu à la vision. Cette réorganisation fonctionnelle montre que les régions cérébrales privées de leur entrée sensorielle d'origine sont recrutées pour traiter des informations tactiles et linguistiques complexes. Fait encore plus surprenant, des études récentes ont montré que des adultes voyants soumis à un entraînement intensif au braille tout en ayant les yeux bandés présentent, dès quelques jours, une mobilisation similaire de leur cortex visuel. Ces résultats confirment que les connexions neuronales sous-jacentes existent déjà à l'état latent et peuvent être activées rapidement par l'expérience.",
+      "question_text": "Qu'observe-t-on par imagerie cérébrale lorsqu'une personne aveugle lit en braille ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une réaction identique à celle provoquée par l'écoute passsive d'une mélodie."
+        },
+        {
+          "id": "b",
+          "text": "Un transfert complet des fonctions linguistiques vers l'hémisphère droit uniquement."
+        },
+        {
+          "id": "c",
+          "text": "Une activation conjointe des aires du toucher et du cortex occipital lié à la vision."
+        },
+        {
+          "id": "d",
+          "text": "Une mise en veille temporaire des régions cérébrales associées à la mémoire verbale."
+        },
+        {
+          "id": "e",
+          "text": "Une diminution marquée de l'activité dans les zones responsables de la motricité fine."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metindeki 'Lorsqu'une personne aveugle lit un texte en braille du bout des doigts, l'imagerie par résonance magnétique fonctionnelle révèle une activation intense non seulement des aires somatosensorielles liées au toucher, mais aussi du cortex occipital habituellement dévolu à la vision.' cümlesi dokunma alanları ile oksipital korteksin birlikte etkinleştiğini ifade etmektedir."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Pendant longtemps, les neuroscientifiques ont considéré que le cortex visuel des personnes atteintes de cécité précoce demeurait inactif faute de stimulations lumineuses. Or, des expériences menées depuis les années 1990 ont radicalement réfuté cette hypothèse en mettant en évidence l'extraordinaire plasticité du cerveau humain. Lorsqu'une personne aveugle lit un texte en braille du bout des doigts, l'imagerie par résonance magnétique fonctionnelle révèle une activation intense non seulement des aires somatosensorielles liées au toucher, mais aussi du cortex occipital habituellement dévolu à la vision. Cette réorganisation fonctionnelle montre que les régions cérébrales privées de leur entrée sensorielle d'origine sont recrutées pour traiter des informations tactiles et linguistiques complexes. Fait encore plus surprenant, des études récentes ont montré que des adultes voyants soumis à un entraînement intensif au braille tout en ayant les yeux bandés présentent, dès quelques jours, une mobilisation similaire de leur cortex visuel. Ces résultats confirment que les connexions neuronales sous-jacentes existent déjà à l'état latent et peuvent être activées rapidement par l'expérience.",
+      "question_text": "Qu'ont révélé les expériences menées auprès d'adultes voyants ayant les yeux bandés ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Que leur cortex visuel se mobilise en quelques jours face à un apprentissage intensif du braille."
+        },
+        {
+          "id": "b",
+          "text": "Que seuls les enfants sont capables de développer de nouvelles connexions tactiles."
+        },
+        {
+          "id": "c",
+          "text": "Que la privation visuelle temporaire entraîne une perte durable de l'acuité tactile."
+        },
+        {
+          "id": "d",
+          "text": "Qu'il faut plusieurs années d'entraînement avant d'observer le moindre changement cérébral."
+        },
+        {
+          "id": "e",
+          "text": "Que le cortex occipital refuse de traiter toute information non visuelle chez l'adulte."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metindeki '...des études récentes ont montré que des adultes voyants soumis à un entraînement intensif au braille tout en ayant les yeux bandés présentent, dès quelques jours, une mobilisation similaire de leur cortex visuel.' cümlesi gözleri bağlı gören yetişkinlerde birkaç gün içinde görsel korteksin devreye girdiğini ortaya koymaktadır."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Pendant longtemps, les neuroscientifiques ont considéré que le cortex visuel des personnes atteintes de cécité précoce demeurait inactif faute de stimulations lumineuses. Or, des expériences menées depuis les années 1990 ont radicalement réfuté cette hypothèse en mettant en évidence l'extraordinaire plasticité du cerveau humain. Lorsqu'une personne aveugle lit un texte en braille du bout des doigts, l'imagerie par résonance magnétique fonctionnelle révèle une activation intense non seulement des aires somatosensorielles liées au toucher, mais aussi du cortex occipital habituellement dévolu à la vision. Cette réorganisation fonctionnelle montre que les régions cérébrales privées de leur entrée sensorielle d'origine sont recrutées pour traiter des informations tactiles et linguistiques complexes. Fait encore plus surprenant, des études récentes ont montré que des adultes voyants soumis à un entraînement intensif au braille tout en ayant les yeux bandés présentent, dès quelques jours, une mobilisation similaire de leur cortex visuel. Ces résultats confirment que les connexions neuronales sous-jacentes existent déjà à l'état latent et peuvent être activées rapidement par l'expérience.",
+      "question_text": "Quelle conclusion les chercheurs tirent-ils de la rapidité avec laquelle le cortex visuel s'adapte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Que les réseaux neuronaux nécessaires préexistent de façon latente et s'activent par la pratique."
+        },
+        {
+          "id": "b",
+          "text": "Que le cerveau humain perd toute capacité d'adaptation passé l'adolescence."
+        },
+        {
+          "id": "c",
+          "text": "Que l'imagerie par résonance magnétique surestime l'activité des zones sensorielles."
+        },
+        {
+          "id": "d",
+          "text": "Que le système visuel est anatomiquement identique chez tous les mammifères marins."
+        },
+        {
+          "id": "e",
+          "text": "Que la lecture tactile remplace progressivement la compréhension du langage parlé."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metindeki 'Ces résultats confirment que les connexions neuronales sous-jacentes existent déjà à l'état latent et peuvent être activées rapidement par l'expérience.' cümlesi altta yatan sinirsel bağlantıların zaten gizil hâlde var olduğunu ve deneyimle hızla etkinleştirilebildiğini vurgulamaktadır."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Pendant longtemps, les neuroscientifiques ont considéré que le cortex visuel des personnes atteintes de cécité précoce demeurait inactif faute de stimulations lumineuses. Or, des expériences menées depuis les années 1990 ont radicalement réfuté cette hypothèse en mettant en évidence l'extraordinaire plasticité du cerveau humain. Lorsqu'une personne aveugle lit un texte en braille du bout des doigts, l'imagerie par résonance magnétique fonctionnelle révèle une activation intense non seulement des aires somatosensorielles liées au toucher, mais aussi du cortex occipital habituellement dévolu à la vision. Cette réorganisation fonctionnelle montre que les régions cérébrales privées de leur entrée sensorielle d'origine sont recrutées pour traiter des informations tactiles et linguistiques complexes. Fait encore plus surprenant, des études récentes ont montré que des adultes voyants soumis à un entraînement intensif au braille tout en ayant les yeux bandés présentent, dès quelques jours, une mobilisation similaire de leur cortex visuel. Ces résultats confirment que les connexions neuronales sous-jacentes existent déjà à l'état latent et peuvent être activées rapidement par l'expérience.",
+      "question_text": "Quel titre résume le mieux l'idée centrale de ce passage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les progrès techniques de l'imagerie médicale dans le diagnostic ophtalmologique"
+        },
+        {
+          "id": "b",
+          "text": "L'histoire de l'invention de l'alphabet braille en France au XIXe siècle"
+        },
+        {
+          "id": "c",
+          "text": "La capacité du cerveau à réaffecter le cortex visuel lors de la lecture tactile"
+        },
+        {
+          "id": "d",
+          "text": "Les limites anatomiques de la perception tactile chez les personnes âgées"
+        },
+        {
+          "id": "e",
+          "text": "Les différences génétiques entre la cécité congénitale et les troubles de l'audition"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metnin bütünü, dokunsal Braille okuması sırasında beynin esnekliği sayesinde görsel (oksipital) korteksin yeniden işlevlendirilmesini ele almaktadır; bunu en iyi özetleyen başlık 'La capacité du cerveau à réaffecter le cortex visuel lors de la lecture tactile' seçeneğidir."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Longtemps perçus comme des sanctuaires environnementaux préservés de l'activité industrielle, les glaciers de haute montagne révèlent aujourd'hui une contamination préoccupante aux microplastiques. Des prélèvements effectués dans plusieurs massifs alpins ont mis en évidence la présence de fragments de polyéthylène, de polypropylène et de fibres synthétiques piégés dans les couches de neige et de glace. Selon les glaciologues, ces particules microscopiques, dont le diamètre est inférieur à cinq millimètres, ne proviennent pas uniquement des équipements abandonnés par les randonneurs ou les stations de ski. Une part importante est en réalité transportée sur des centaines de kilomètres par les courants atmosphériques depuis les grandes agglomérations urbaines, avant de retomber avec les précipitations neigeuses. Ce phénomène soulève une double inquiétude : d'une part, les particules sombres réduisent l'albédo de la glace, accélérant ainsi sa fonte sous l'effet du rayonnement solaire ; d'autre part, lors du dégel estival, ces polluants sont libérés dans les torrents alpins qui alimentent les fleuves et l'eau potable de millions d'habitants en aval.",
+      "question_text": "Comment la majorité des microplastiques atteignent-ils les glaciers de haute montagne selon le texte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Par l'évaporation directe des matières plastiques accumulées dans les océans tropicaux."
+        },
+        {
+          "id": "b",
+          "text": "Par la dégradation chimique des roches granitiques sous l'action du gel hivernal."
+        },
+        {
+          "id": "c",
+          "text": "Exclusivement par les déchets laissés sur place par les alpinistes et les skieurs."
+        },
+        {
+          "id": "d",
+          "text": "Par le transport aérien via les vents depuis les grandes zones urbaines puis par les chutes de neige."
+        },
+        {
+          "id": "e",
+          "text": "Par le ruissellement souterrain des eaux usées provenant des plaines agricoles."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki 'Une part importante est en réalité transportée sur des centaines de kilomètres par les courants atmosphériques depuis les grandes agglomérations urbaines, avant de retomber avec les précipitations neigeuses.' cümlesi mikroplastiklerin büyük kentlerden atmosferik akımlarla taşınıp kar yağışıyla buzullara ulaştığını açıklamaktadır."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Longtemps perçus comme des sanctuaires environnementaux préservés de l'activité industrielle, les glaciers de haute montagne révèlent aujourd'hui une contamination préoccupante aux microplastiques. Des prélèvements effectués dans plusieurs massifs alpins ont mis en évidence la présence de fragments de polyéthylène, de polypropylène et de fibres synthétiques piégés dans les couches de neige et de glace. Selon les glaciologues, ces particules microscopiques, dont le diamètre est inférieur à cinq millimètres, ne proviennent pas uniquement des équipements abandonnés par les randonneurs ou les stations de ski. Une part importante est en réalité transportée sur des centaines de kilomètres par les courants atmosphériques depuis les grandes agglomérations urbaines, avant de retomber avec les précipitations neigeuses. Ce phénomène soulève une double inquiétude : d'une part, les particules sombres réduisent l'albédo de la glace, accélérant ainsi sa fonte sous l'effet du rayonnement solaire ; d'autre part, lors du dégel estival, ces polluants sont libérés dans les torrents alpins qui alimentent les fleuves et l'eau potable de millions d'habitants en aval.",
+      "question_text": "Quel effet physique les particules sombres de plastique exercent-elles sur la glace ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elles isolent la surface du glacier contre les rayons ultraviolets pendant l'été."
+        },
+        {
+          "id": "b",
+          "text": "Elles augmentent l'épaisseur de la couche neigeuse en retenant l'humidité atmosphérique."
+        },
+        {
+          "id": "c",
+          "text": "Elles diminuent le pouvoir réfléchissant de la glace et précipitent sa fonte au soleil."
+        },
+        {
+          "id": "d",
+          "text": "Elles neutralisent l'acidité des précipitations neigeuses en haute altitude."
+        },
+        {
+          "id": "e",
+          "text": "Elles ralentissent le déplacement naturel des glaciers vers les vallées inférieures."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metindeki '...les particules sombres réduisent l'albédo de la glace, accélérant ainsi sa fonte sous l'effet du rayonnement solaire...' cümlesi koyu renkli parçacıkların buzun yansıtma gücünü (albedo) azaltarak güneş ışınımı altında erimesini hızlandırdığını belirtmektedir."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Longtemps perçus comme des sanctuaires environnementaux préservés de l'activité industrielle, les glaciers de haute montagne révèlent aujourd'hui une contamination préoccupante aux microplastiques. Des prélèvements effectués dans plusieurs massifs alpins ont mis en évidence la présence de fragments de polyéthylène, de polypropylène et de fibres synthétiques piégés dans les couches de neige et de glace. Selon les glaciologues, ces particules microscopiques, dont le diamètre est inférieur à cinq millimètres, ne proviennent pas uniquement des équipements abandonnés par les randonneurs ou les stations de ski. Une part importante est en réalité transportée sur des centaines de kilomètres par les courants atmosphériques depuis les grandes agglomérations urbaines, avant de retomber avec les précipitations neigeuses. Ce phénomène soulève une double inquiétude : d'une part, les particules sombres réduisent l'albédo de la glace, accélérant ainsi sa fonte sous l'effet du rayonnement solaire ; d'autre part, lors du dégel estival, ces polluants sont libérés dans les torrents alpins qui alimentent les fleuves et l'eau potable de millions d'habitants en aval.",
+      "question_text": "Que se passe-t-il lorsque les glaces contaminées fondent durant la saison estivale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les polluants rejoignent les rivières et menacent l'eau consommée par des millions de personnes."
+        },
+        {
+          "id": "b",
+          "text": "Les microplastiques s'évaporent entièrement avant d'atteindre les cours d'eau."
+        },
+        {
+          "id": "c",
+          "text": "Les polymères synthétiques se décomposent spontanément en minéraux inoffensifs."
+        },
+        {
+          "id": "d",
+          "text": "Les torrents alpins restent isolés des réseaux d'approvisionnement en eau potable."
+        },
+        {
+          "id": "e",
+          "text": "Les stations d'épuration alpines récupèrent la totalité des fibres avant leur rejet."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metindeki '...lors du dégel estival, ces polluants sont libérés dans les torrents alpins qui alimentent les fleuves et l'eau potable de millions d'habitants en aval.' cümlesi yaz erimesi sırasında kirleticilerin akarsulara karışarak milyonlarca insanın içme suyunu besleyen nehirlere ulaştığını ifade etmektedir."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Longtemps perçus comme des sanctuaires environnementaux préservés de l'activité industrielle, les glaciers de haute montagne révèlent aujourd'hui une contamination préoccupante aux microplastiques. Des prélèvements effectués dans plusieurs massifs alpins ont mis en évidence la présence de fragments de polyéthylène, de polypropylène et de fibres synthétiques piégés dans les couches de neige et de glace. Selon les glaciologues, ces particules microscopiques, dont le diamètre est inférieur à cinq millimètres, ne proviennent pas uniquement des équipements abandonnés par les randonneurs ou les stations de ski. Une part importante est en réalité transportée sur des centaines de kilomètres par les courants atmosphériques depuis les grandes agglomérations urbaines, avant de retomber avec les précipitations neigeuses. Ce phénomène soulève une double inquiétude : d'une part, les particules sombres réduisent l'albédo de la glace, accélérant ainsi sa fonte sous l'effet du rayonnement solaire ; d'autre part, lors du dégel estival, ces polluants sont libérés dans les torrents alpins qui alimentent les fleuves et l'eau potable de millions d'habitants en aval.",
+      "question_text": "Quelle caractéristique dimensionnelle des microplastiques est précisée dans le passage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ils mesurent toujours plus de dix millimètres de longueur."
+        },
+        {
+          "id": "b",
+          "text": "Ils se fragmentent uniquement au-dessus de cinquante millimètres."
+        },
+        {
+          "id": "c",
+          "text": "Ils sont visibles uniquement lorsqu'ils dépassent deux centimètres."
+        },
+        {
+          "id": "d",
+          "text": "Ils ont un diamètre inférieur à cinq millimètres."
+        },
+        {
+          "id": "e",
+          "text": "Ils atteignent la taille de galets au contact de la neige gelée."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki '...ces particules microscopiques, dont le diamètre est inférieur à cinq millimètres...' ifadesi mikroplastiklerin çapının beş milimetreden küçük olduğunu açıkça belirtmektedir."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Longtemps perçus comme des sanctuaires environnementaux préservés de l'activité industrielle, les glaciers de haute montagne révèlent aujourd'hui une contamination préoccupante aux microplastiques. Des prélèvements effectués dans plusieurs massifs alpins ont mis en évidence la présence de fragments de polyéthylène, de polypropylène et de fibres synthétiques piégés dans les couches de neige et de glace. Selon les glaciologues, ces particules microscopiques, dont le diamètre est inférieur à cinq millimètres, ne proviennent pas uniquement des équipements abandonnés par les randonneurs ou les stations de ski. Une part importante est en réalité transportée sur des centaines de kilomètres par les courants atmosphériques depuis les grandes agglomérations urbaines, avant de retomber avec les précipitations neigeuses. Ce phénomène soulève une double inquiétude : d'une part, les particules sombres réduisent l'albédo de la glace, accélérant ainsi sa fonte sous l'effet du rayonnement solaire ; d'autre part, lors du dégel estival, ces polluants sont libérés dans les torrents alpins qui alimentent les fleuves et l'eau potable de millions d'habitants en aval.",
+      "question_text": "Parmi les éléments suivants, lequel n'est PAS mentionné dans le texte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'alimentation en eau potable de millions d'habitants par les fleuves issus des Alpes."
+        },
+        {
+          "id": "b",
+          "text": "La perception passée des glaciers comme des espaces épargnés par l'industrie."
+        },
+        {
+          "id": "c",
+          "text": "La contribution partielle des équipements laissés par les randonneurs et les stations de ski."
+        },
+        {
+          "id": "d",
+          "text": "La présence de fragments de polyéthylène et de polypropylène dans la glace."
+        },
+        {
+          "id": "e",
+          "text": "L'adoption d'une loi européenne interdisant l'accès touristique aux glaciers alpins."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metinde buzda polietilen ve polipropilen parçalarının bulunduğu ('fragments de polyéthylène, de polypropylène'), yürüyüşçüler ve kayak merkezlerinin bıraktığı ekipmanların kısmi katkısı ('équipements abandonnés par les randonneurs ou les stations de ski'), Alplerden doğan nehirlerin milyonlarca insanın içme suyunu beslediği ('alimentent les fleuves et l'eau potable de millions d'habitants') ve buzulların eskiden sanayiden korunmuş sığınaklar olarak görüldüğü ('sanctuaires environnementaux préservés de l'activité industrielle') geçmektedir; Alp buzullarına turistik erişimi yasaklayan bir Avrupa yasasından söz edilmemektedir."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Face aux sécheresses récurrentes et à l'apparition de nouveaux agents pathogènes liés au dérèglement climatique, la sélection variétale classique peine parfois à répondre assez vite aux besoins de l'agriculture mondiale. L'outil d'édition génomique CRISPR-Cas9 offre aux agronomes la possibilité d'intervenir avec une précision chirurgicale sur l'ADN d'une plante cultivée, sans y introduire nécessairement de gènes étrangers. En désactivant ou en modifiant un gène spécifique déjà présent dans le génome de l'espèce, les chercheurs ont ainsi mis au point des variétés de blé résistantes à l'oïdium et des plants de riz capables de tolérer une salinité élevée des sols. Contrairement aux organismes génétiquement modifiés traditionnels, ces plantes éditées reproduisent des mutations qui auraient pu survenir spontanément dans la nature, mais sur une échelle de temps beaucoup plus courte. Néanmoins, l'encadrement juridique de ces technologies suscite d'intenses débats : tandis que plusieurs pays les assimilent à des cultures conventionnelles, d'autres exigent des procédures d'évaluation longues et coûteuses avant toute commercialisation.",
+      "question_text": "Quel avantage principal l'outil CRISPR-Cas9 présente-t-il par rapport à la sélection variétale traditionnelle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il empêche toute mutation génétique naturelle au sein des populations végétales sauvages."
+        },
+        {
+          "id": "b",
+          "text": "Il permet d'obtenir beaucoup plus rapidement des variétés adaptées aux contraintes climatiques."
+        },
+        {
+          "id": "c",
+          "text": "Il remplace l'ensemble des engrais organiques par des bactéries fixatrices d'azote."
+        },
+        {
+          "id": "d",
+          "text": "Il augmente automatiquement la superficie des terres arables disponibles sur chaque continent."
+        },
+        {
+          "id": "e",
+          "text": "Il supprime totalement le besoin d'irriguer les terres agricoles dans les régions désertiques."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'Face aux sécheresses récurrentes et à l'apparition de nouveaux agents pathogènes liés au dérèglement climatique, la sélection variétale classique peine parfois à répondre assez vite aux besoins de l'agriculture mondiale.' ve '...sur une échelle de temps beaucoup plus courte.' cümleleri CRISPR-Cas9'un çok daha kısa sürede iklimsel zorluklara dayanıklı çeşitler geliştirmeyi sağladığını göstermektedir."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Face aux sécheresses récurrentes et à l'apparition de nouveaux agents pathogènes liés au dérèglement climatique, la sélection variétale classique peine parfois à répondre assez vite aux besoins de l'agriculture mondiale. L'outil d'édition génomique CRISPR-Cas9 offre aux agronomes la possibilité d'intervenir avec une précision chirurgicale sur l'ADN d'une plante cultivée, sans y introduire nécessairement de gènes étrangers. En désactivant ou en modifiant un gène spécifique déjà présent dans le génome de l'espèce, les chercheurs ont ainsi mis au point des variétés de blé résistantes à l'oïdium et des plants de riz capables de tolérer une salinité élevée des sols. Contrairement aux organismes génétiquement modifiés traditionnels, ces plantes éditées reproduisent des mutations qui auraient pu survenir spontanément dans la nature, mais sur une échelle de temps beaucoup plus courte. Néanmoins, l'encadrement juridique de ces technologies suscite d'intenses débats : tandis que plusieurs pays les assimilent à des cultures conventionnelles, d'autres exigent des procédures d'évaluation longues et coûteuses avant toute commercialisation.",
+      "question_text": "En quoi les plantes éditées par CRISPR-Cas9 diffèrent-elles des OGM traditionnels selon le texte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elles contiennent systématiquement des gènes provenant d'espèces animales marines."
+        },
+        {
+          "id": "b",
+          "text": "Elles perdent leur capacité de germination dès la deuxième génération de récolte."
+        },
+        {
+          "id": "c",
+          "text": "Elles nécessitent des doses beaucoup plus élevées de pesticides chimiques pour survivre."
+        },
+        {
+          "id": "d",
+          "text": "Elles ne peuvent être cultivées que dans des serres entièrement fermées et stériles."
+        },
+        {
+          "id": "e",
+          "text": "Elles n'impliquent pas obligatoirement l'insertion de gènes étrangers et imitent des mutations naturelles."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki '...sans y introduire nécessairement de gènes étrangers.' ve 'Contrairement aux organismes génétiquement modifiés traditionnels, ces plantes éditées reproduisent des mutations qui auraient pu survenir spontanément dans la nature...' cümleleri bu bitkilerin yabancı gen aktarımı gerektirmediğini ve doğada kendiliğinden oluşabilecek mutasyonları taklit ettiğini belirtmektedir."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Face aux sécheresses récurrentes et à l'apparition de nouveaux agents pathogènes liés au dérèglement climatique, la sélection variétale classique peine parfois à répondre assez vite aux besoins de l'agriculture mondiale. L'outil d'édition génomique CRISPR-Cas9 offre aux agronomes la possibilité d'intervenir avec une précision chirurgicale sur l'ADN d'une plante cultivée, sans y introduire nécessairement de gènes étrangers. En désactivant ou en modifiant un gène spécifique déjà présent dans le génome de l'espèce, les chercheurs ont ainsi mis au point des variétés de blé résistantes à l'oïdium et des plants de riz capables de tolérer une salinité élevée des sols. Contrairement aux organismes génétiquement modifiés traditionnels, ces plantes éditées reproduisent des mutations qui auraient pu survenir spontanément dans la nature, mais sur une échelle de temps beaucoup plus courte. Néanmoins, l'encadrement juridique de ces technologies suscite d'intenses débats : tandis que plusieurs pays les assimilent à des cultures conventionnelles, d'autres exigent des procédures d'évaluation longues et coûteuses avant toute commercialisation.",
+      "question_text": "Quels exemples concrets d'applications agricoles sont cités dans le passage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Des pommes de terre dépourvues d'amidon et des vignes poussant sans lumière solaire."
+        },
+        {
+          "id": "b",
+          "text": "Du maïs produisant ses propres engrais minéraux et des oliviers résistants au gel polaire."
+        },
+        {
+          "id": "c",
+          "text": "Du coton naturellement coloré et des tournesols insensibles aux insectes pollinisateurs."
+        },
+        {
+          "id": "d",
+          "text": "Des céréales capables de se développer uniquement dans l'eau de mer non traitée."
+        },
+        {
+          "id": "e",
+          "text": "Du blé résistant à une maladie fongique et du riz supportant des sols fortement salés."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki '...les chercheurs ont ainsi mis au point des variétés de blé résistantes à l'oïdium et des plants de riz capables de tolérer une salinité élevée des sols.' cümlesi külleme hastalığına dayanıklı buğday ve yüksek tuzluluğa toleranslı pirinç çeşitlerini örnek olarak vermektedir."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Face aux sécheresses récurrentes et à l'apparition de nouveaux agents pathogènes liés au dérèglement climatique, la sélection variétale classique peine parfois à répondre assez vite aux besoins de l'agriculture mondiale. L'outil d'édition génomique CRISPR-Cas9 offre aux agronomes la possibilité d'intervenir avec une précision chirurgicale sur l'ADN d'une plante cultivée, sans y introduire nécessairement de gènes étrangers. En désactivant ou en modifiant un gène spécifique déjà présent dans le génome de l'espèce, les chercheurs ont ainsi mis au point des variétés de blé résistantes à l'oïdium et des plants de riz capables de tolérer une salinité élevée des sols. Contrairement aux organismes génétiquement modifiés traditionnels, ces plantes éditées reproduisent des mutations qui auraient pu survenir spontanément dans la nature, mais sur une échelle de temps beaucoup plus courte. Néanmoins, l'encadrement juridique de ces technologies suscite d'intenses débats : tandis que plusieurs pays les assimilent à des cultures conventionnelles, d'autres exigent des procédures d'évaluation longues et coûteuses avant toute commercialisation.",
+      "question_text": "Quelle divergence existe aujourd'hui entre les pays au sujet des cultures issues de l'édition génomique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Certains États les traitent comme des variétés ordinaires, alors que d'autres imposent des contrôles longs et onéreux."
+        },
+        {
+          "id": "b",
+          "text": "Les pays exportateurs refusent de vendre ces semences aux nations touchées par la sécheresse."
+        },
+        {
+          "id": "c",
+          "text": "Aucun État n'autorise encore les essais en plein champ sur les céréales modifiées par CRISPR."
+        },
+        {
+          "id": "d",
+          "text": "Les gouvernements débattent uniquement du nom commercial à attribuer aux nouvelles variétés de blé."
+        },
+        {
+          "id": "e",
+          "text": "Tous les pays ont signé un moratoire mondial interdisant leur recherche en laboratoire jusqu'en 2040."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metindeki '...tandis que plusieurs pays les assimilent à des cultures conventionnelles, d'autres exigent des procédures d'évaluation longues et coûteuses avant toute commercialisation.' cümlesi bazı ülkelerin bu ürünleri geleneksel tarım ürünleriyle bir tuttuğunu, bazılarının ise uzun ve maliyetli değerlendirme süreçleri şart koştuğunu belirtmektedir."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Face aux sécheresses récurrentes et à l'apparition de nouveaux agents pathogènes liés au dérèglement climatique, la sélection variétale classique peine parfois à répondre assez vite aux besoins de l'agriculture mondiale. L'outil d'édition génomique CRISPR-Cas9 offre aux agronomes la possibilité d'intervenir avec une précision chirurgicale sur l'ADN d'une plante cultivée, sans y introduire nécessairement de gènes étrangers. En désactivant ou en modifiant un gène spécifique déjà présent dans le génome de l'espèce, les chercheurs ont ainsi mis au point des variétés de blé résistantes à l'oïdium et des plants de riz capables de tolérer une salinité élevée des sols. Contrairement aux organismes génétiquement modifiés traditionnels, ces plantes éditées reproduisent des mutations qui auraient pu survenir spontanément dans la nature, mais sur une échelle de temps beaucoup plus courte. Néanmoins, l'encadrement juridique de ces technologies suscite d'intenses débats : tandis que plusieurs pays les assimilent à des cultures conventionnelles, d'autres exigent des procédures d'évaluation longues et coûteuses avant toute commercialisation.",
+      "question_text": "Comment l'auteur décrit-il l'action de CRISPR-Cas9 sur le matériel génétique de la plante ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Comme une duplication aléatoire de l'ensemble des chromosomes de l'espèce."
+        },
+        {
+          "id": "b",
+          "text": "Comme une intervention d'une précision chirurgicale ciblant un gène déjà présent."
+        },
+        {
+          "id": "c",
+          "text": "Comme une suppression totale des mécanismes de défense naturels de la plante."
+        },
+        {
+          "id": "d",
+          "text": "Comme un mélange imprévisible entre plusieurs espèces végétales éloignées."
+        },
+        {
+          "id": "e",
+          "text": "Comme un remplacement complet du génome végétal par un ADN synthétique."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'L'outil d'édition génomique CRISPR-Cas9 offre aux agronomes la possibilité d'intervenir avec une précision chirurgicale sur l'ADN d'une plante cultivée...' ve 'En désactivant ou en modifiant un gène spécifique déjà présent dans le génome de l'espèce...' cümleleri bu müdahalenin türün genomunda zaten mevcut olan belirli bir geni hedefleyen cerrahi bir kesinlik taşıdığını açıklamaktadır."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Amélie : Notre revue scientifique reçoit de plus en plus d'articles rédigés avec l'assistance de modèles de langage. Comment devrions-nous adapter notre politique éditoriale ?\nLaurent : Il me semble essentiel d'exiger des auteurs une transparence totale sur les outils utilisés lors de la rédaction.\nAmélie : ----\nLaurent : Tout à fait, car la responsabilité intellectuelle et la vérification des sources doivent toujours incomber aux chercheurs humains.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tu penses donc que nous devrions confier l'évaluation par les pairs exclusivement à des algorithmes ?"
+        },
+        {
+          "id": "b",
+          "text": "Je suis d'accord : autoriser ces outils pour améliorer la clarté stylistique est acceptable, à condition qu'ils ne figurent pas comme coauteurs."
+        },
+        {
+          "id": "c",
+          "text": "Je ne vois pas pourquoi les auteurs devraient mentionner les logiciels statistiques qu'ils emploient."
+        },
+        {
+          "id": "d",
+          "text": "À mon avis, il vaut mieux supprimer la section bibliographique de tous les manuscrits soumis cette année."
+        },
+        {
+          "id": "e",
+          "text": "Pourtant, les chercheurs n'ont plus besoin de vérifier l'exactitude des citations générées automatiquement."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Laurent'ın 'Kesinlikle, çünkü entelektüel sorumluluk ve kaynak doğrulaması her zaman insan araştırmacılara ait olmalıdır.' yanıtı, Amélie'nin dil netliğini artırmak için bu araçlara izin verilebileceğini ancak ortak yazar olarak gösterilmemeleri gerektiğini belirttiği cümleye tam karşılık vermektedir."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Ingénieur : Les premiers tests sur notre prototype de turbine hydraulique fluviale montrent un rendement légèrement inférieur aux prévisions.\nDirectrice : Avez-vous identifié l'origine de cette perte d'efficacité mécanique ?\nIngénieur : ----\nDirectrice : Très bien, modifiez la courbure des pales sur le modèle numérique et relancez la simulation dès demain matin.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui, les turbulences créées à l'arrière des pales freinent la rotation lorsque le débit devient irrégulier."
+        },
+        {
+          "id": "b",
+          "text": "Non, mais nous avons décidé d'abandonner l'énergie hydraulique au profit de panneaux thermiques."
+        },
+        {
+          "id": "c",
+          "text": "Il semble que les capteurs acoustiques aient été installés à l'envers lors de l'assemblage final."
+        },
+        {
+          "id": "d",
+          "text": "En réalité, le prototype fonctionne déjà bien au-delà des objectifs fixés dans le cahier des charges."
+        },
+        {
+          "id": "e",
+          "text": "Pas encore, nous attendons que le niveau du fleuve baisse complètement cet été pour inspecter le site."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Müdirenin 'Çok iyi, sayısal modelde kanatların eğriliğini değiştirin ve yarın sabah simülasyonu yeniden başlatın.' talimatı, mühendisin akış düzensizleştiğinde kanatların arkasında oluşan türbülansın dönüşü yavaşlattığını tespit etmesine dayanmaktadır."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Élodie : Je viens de visiter l'exposition consacrée aux femmes astronomes du XIXe siècle à l'Observatoire de Paris.\nThomas : Ah oui ? J'ignorais que beaucoup de femmes travaillaient déjà dans les observatoires à cette époque.\nÉlodie : ----\nThomas : C'est fascinant ! On comprend mieux pourquoi leurs contributions ont mis si longtemps à être reconnues officiellement.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Non, l'exposition portait uniquement sur les instruments d'optique fabriqués pendant la Renaissance."
+        },
+        {
+          "id": "b",
+          "text": "Il paraît que les observatoires européens n'ont commencé à recruter du personnel qu'après 1950."
+        },
+        {
+          "id": "c",
+          "text": "À vrai dire, l'astronomie de position n'utilisait encore aucune méthode mathématique au XIXe siècle."
+        },
+        {
+          "id": "d",
+          "text": "Elles étaient souvent employées comme « calculatrices » pour analyser des milliers de plaques photographiques, mais restaient peu citées."
+        },
+        {
+          "id": "e",
+          "text": "En fait, elles dirigeaient toutes les grands télescopes nationaux et publiaient leurs découvertes sous leur propre nom."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Thomas'ın 'Büyüleyici! Katkılarının resmen tanınmasının neden bu kadar uzun sürdüğü şimdi daha iyi anlaşılıyor.' yanıtı, Élodie'nin kadınların binlerce fotoğraf plakasını analiz eden 'hesaplayıcılar' olarak çalıştırılıp adlarının pek anılmadığını söylemesiyle örtüşmektedir."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Professeur : Votre mémoire de master sur l'économie circulaire dans le secteur du bâtiment est très solide, mais la conclusion me paraît un peu abrupte.\nÉtudiante : Que me suggérez-vous d'ajouter pour la rendre plus convaincante ?\nProfesseur : ----\nÉtudiante : C'est une excellente idée, cela permettra de relier mes résultats locaux aux enjeux réglementaires européens.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vous pourriez ouvrir la réflexion sur les incitations fiscales nécessaires pour généraliser le réemploi des matériaux."
+        },
+        {
+          "id": "b",
+          "text": "À votre place, j'éviterais de mentionner les limites méthodologiques de votre enquête de terrain."
+        },
+        {
+          "id": "c",
+          "text": "Il faudrait changer complètement le sujet de votre recherche avant la soutenance de la semaine prochaine."
+        },
+        {
+          "id": "d",
+          "text": "Je vous conseille de supprimer tous les graphiques comparatifs que vous avez intégrés au troisième chapitre."
+        },
+        {
+          "id": "e",
+          "text": "Vous devriez raccourcir la bibliographie en retirant les références juridiques les plus récentes."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Öğrencinin 'Harika bir fikir, bu sayede yerel bulgularımı Avrupa'daki düzenleyici meselelerle ilişkilendirebileceğim.' cevabı, profesörün malzemelerin yeniden kullanımını yaygınlaştırmak için gereken vergi teşviklerine dair bir açılım ekleme önerisine verilmiştir."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Antoine : Notre commune envisage de remplacer l'éclairage public nocturne par des lampadaires équipés de détecteurs de présence.\nValérie : C'est une mesure intéressante pour réduire la facture énergétique, mais qu'en est-il de la sécurité des piétons ?\nAntoine : ----\nValérie : Dans ce cas, ce système semble concilier efficacement économies d'énergie, sécurité et protection de la biodiversité nocturne.",
+      "options": [
+        {
+          "id": "a",
+          "text": "En réalité, ce dispositif consomme deux fois plus d'électricité que les anciens lampadaires au sodium."
+        },
+        {
+          "id": "b",
+          "text": "Des études menées dans plusieurs villes pilotes montrent que l'allumage instantané au passage d'un piéton maintient un sentiment de sécurité équivalent."
+        },
+        {
+          "id": "c",
+          "text": "Nous avons finalement renoncé au projet parce que les insectes nocturnes préfèrent une lumière continue."
+        },
+        {
+          "id": "d",
+          "text": "Malheureusement, les capteurs ne fonctionnent pas lorsque les températures descendent en dessous de dix degrés."
+        },
+        {
+          "id": "e",
+          "text": "Les habitants devront désormais utiliser des lampes de poche individuelles pour traverser les quartiers résidentiels."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Valérie'nin 'Bu durumda bu sistem enerji tasarrufunu, güvenliği ve gece biyoçeşitliliğinin korunmasını etkili biçimde uzlaştırıyor görünüyor.' değerlendirmesi, Antoine'ın pilot şehirlerde yapılan çalışmaların yaya geçişinde anında yanmanın eşdeğer bir güvenlik hissi sağladığını belirtmesine dayanmaktadır."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Bien que les antibiotiques aient révolutionné la médecine moderne, leur usage excessif a favorisé l'émergence de bactéries multirésistantes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bien que les bactéries soient devenues résistantes, les médecins continuent de prescrire des antibiotiques en raison de leur efficacité constante."
+        },
+        {
+          "id": "b",
+          "text": "L'apparition de bactéries multirésistantes a considérablement réduit l'utilité historique des antibiotiques dans le traitement des infections."
+        },
+        {
+          "id": "c",
+          "text": "Si les antibiotiques ont profondément transformé la médecine contemporaine, leur emploi abusif a toutefois encouragé l'apparition de bactéries résistant à plusieurs traitements."
+        },
+        {
+          "id": "d",
+          "text": "Grâce aux progrès de la médecine moderne, les antibiotiques permettent désormais d'éliminer toutes les bactéries multirésistantes sans exception."
+        },
+        {
+          "id": "e",
+          "text": "La médecine moderne a réussi à prévenir la résistance bactérienne en limitant dès le départ la consommation d'antibiotiques."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Soru kökündeki 'Bien que les antibiotiques aient révolutionné la médecine moderne' (antibiyotikler modern tıpta devrim yaratmış olsa da) ve 'leur usage excessif a favorisé l'émergence de bactéries multirésistantes' (aşırı kullanımları çoklu dirençli bakterilerin ortaya çıkmasını teşvik etmiştir) yargıları 'Si les antibiotiques ont profondément transformé la médecine contemporaine, leur emploi abusif a toutefois encouragé l'apparition de bactéries résistant à plusieurs traitements.' seçeneğinde birebir korunmuştur."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Il est peu probable que les récifs coralliens survivent au-delà de ce siècle si le réchauffement des océans se poursuit au rythme actuel.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le rythme actuel du réchauffement océanique n'a pas encore affecté la capacité de survie des récifs coralliens tropicaux."
+        },
+        {
+          "id": "b",
+          "text": "Si la température des océans continue d'augmenter à la cadence actuelle, la survie des récifs coralliens après ce siècle semble fortement compromise."
+        },
+        {
+          "id": "c",
+          "text": "Les récifs coralliens s'adapteront probablement au réchauffement des océans même si les températures continuent d'augmenter au rythme présent."
+        },
+        {
+          "id": "d",
+          "text": "Même si le réchauffement des océans s'accélère, les récifs coralliens parviendront sans doute à se régénérer avant la fin du siècle."
+        },
+        {
+          "id": "e",
+          "text": "La disparition des récifs coralliens au cours de ce siècle est inévitable, quel que soit le ralentissement du réchauffement climatique."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Il est peu probable que ... survivent ... si le réchauffement ... se poursuit au rythme actuel' (mevcut hızda sürerse hayatta kalmaları pek olası değildir) anlamı 'Si la température des océans continue d'augmenter à la cadence actuelle, la survie des récifs coralliens après ce siècle semble fortement compromise.' cümlesiyle aynıdır."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Non seulement la lecture régulière enrichit le vocabulaire, mais elle développe également la capacité d'empathie envers autrui.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La lecture régulière permet de développer l'empathie, bien qu'elle ait peu d'effet sur la maîtrise du vocabulaire."
+        },
+        {
+          "id": "b",
+          "text": "Pour enrichir son lexique, il est préférable de privilégier les échanges avec autrui plutôt que la lecture régulière."
+        },
+        {
+          "id": "c",
+          "text": "En plus d'élargir le lexique, le fait de lire régulièrement renforce aussi l'aptitude à comprendre les émotions d'autrui."
+        },
+        {
+          "id": "d",
+          "text": "L'enrichissement du vocabulaire constitue le seul bénéfice durable que procure la pratique régulière de la lecture."
+        },
+        {
+          "id": "e",
+          "text": "Les personnes dotées d'une grande empathie lisent généralement davantage que celles qui possèdent un vocabulaire étendu."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Non seulement ..., mais ... également ...' yapısı 'En plus d'élargir le lexique, le fait de lire régulièrement renforce aussi l'aptitude à comprendre les émotions d'autrui.' cümlesinde hem kelime dağarcığını genişletme hem de başkalarına karşı empati yeteneğini geliştirme anlamıyla eşdeğerdir."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Faute de financements suffisants, plusieurs projets de recherche fondamentale ont dû être suspendus malgré leur intérêt scientifique reconnu.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Malgré le manque de ressources financières, les laboratoires ont pu mener à terme tous leurs projets de recherche fondamentale."
+        },
+        {
+          "id": "b",
+          "text": "Les projets de recherche fondamentale reconnus par les experts bénéficient systématiquement de financements publics suffisants."
+        },
+        {
+          "id": "c",
+          "text": "Bien que leur valeur scientifique soit établie, plusieurs programmes de recherche fondamentale ont été mis à l'arrêt par manque de fonds."
+        },
+        {
+          "id": "d",
+          "text": "Plusieurs projets de recherche fondamentale ont été interrompus parce que la communauté scientifique doutait de leur utilité."
+        },
+        {
+          "id": "e",
+          "text": "La suspension de plusieurs projets scientifiques a permis de réorienter les financements vers la recherche fondamentale."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Faute de financements suffisants' (yeterli finansman yokluğundan) ve 'malgré leur intérêt scientifique reconnu' (kabul edilen bilimsel değerlerine rağmen) ifadeleri 'Bien que leur valeur scientifique soit établie, plusieurs programmes de recherche fondamentale ont été mis à l'arrêt par manque de fonds.' seçeneğinde aynı anlamı vermektedir."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "La découverte des grottes ornées paléolithiques, telles que Lascaux ou Chauvet, a profondément bouleversé notre vision des sociétés préhistoriques. Longtemps considérés comme rudimentaires, les artistes de cette époque maîtrisaient déjà des techniques sophistiquées de perspective, d'estompe et d'utilisation des reliefs naturels de la paroi rocheuse. ----. Cette continuité stylistique sur plusieurs millénaires suggère l'existence d'une véritable transmission des savoir-faire artistiques et symboliques de génération en génération.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Par conséquent, l'art rupestre européen a disparu brusquement avant même la fin de la dernière période glaciaire"
+        },
+        {
+          "id": "b",
+          "text": "Pourtant, les pigments minéraux utilisés dans ces cavernes s'effaçaient dès qu'ils étaient exposés à l'humidité souterraine"
+        },
+        {
+          "id": "c",
+          "text": "C'est pourquoi les archéologues estiment aujourd'hui que ces peintures ont été réalisées par des voyageurs romains"
+        },
+        {
+          "id": "d",
+          "text": "De plus, ils fabriquaient leurs propres pigments à partir d'oxydes de fer et de charbon de bois afin d'obtenir une palette nuancée"
+        },
+        {
+          "id": "e",
+          "text": "En revanche, les chasseurs-cueilleurs du Paléolithique ignoraient totalement la fabrication d'outils en pierre taillée"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Paleolitik sanatçıların perspektif ve kaya kabartmalarını kullanma tekniklerine hâkim olmalarının ardından, onların demir oksit ve odun kömüründen kendi pigmentlerini ürettiklerini belirten 'De plus, ils fabriquaient leurs propres pigments à partir d'oxydes de fer et de charbon de bois afin d'obtenir une palette nuancée' cümlesi bilgi aktarımını doğal biçimde sürdürür."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Les forêts de mangroves, qui bordent les littoraux tropicaux et subtropicaux, figurent parmi les écosystèmes les plus productifs de la planète. Grâce à leur système racinaire dense et enchevêtré, ces arbres adaptés à l'eau saumâtre stabilisent les sédiments côtiers et atténuent considérablement l'énergie des vagues. ----. En outre, leurs sols gorgés d'eau séquestrent jusqu'à quatre fois plus de carbone par hectare que les forêts terrestres tempérées, ce qui en fait des alliés précieux dans la lutte contre le changement climatique.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elles constituent ainsi un rempart naturel efficace contre l'érosion littorale et les ondes de tempête"
+        },
+        {
+          "id": "b",
+          "text": "Par ailleurs, ces écosystèmes ne peuvent se développer que dans des eaux douces dépourvues de marées"
+        },
+        {
+          "id": "c",
+          "text": "En réalité, les racines des palétuviers empêchent toute accumulation de matière organique dans les estuaires"
+        },
+        {
+          "id": "d",
+          "text": "C'est la raison pour laquelle leur défrichement au profit de l'aquaculture intensive est encouragé dans les régions côtières"
+        },
+        {
+          "id": "e",
+          "text": "Toutefois, l'absence totale de biodiversité marine dans ces zones limite leur intérêt pour les pêcheurs locaux"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Mangrov ağaçlarının sık kök sistemleriyle kıyı tortullarını sabitlemesi ve dalga enerjisini azaltmasının doğal sonucu olarak 'Böylece kıyı erozyonuna ve fırtına dalgalarına karşı etkili bir doğal set oluştururlar' (Elles constituent ainsi un rempart naturel efficace contre l'érosion littorale et les ondes de tempête) cümlesi paragrafı tamamlar."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "L'essor des bibliothèques numériques a considérablement élargi l'accès au patrimoine écrit mondial. Des millions d'ouvrages rares, de revues scientifiques et de manuscrits anciens peuvent désormais être consultés gratuitement à distance par des chercheurs et des étudiants du monde entier. ----. La pérennité des formats de fichiers, l'obsolescence rapide des supports de stockage et le coût énergétique des serveurs exigent une vigilance constante des institutions documentaires.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cependant, la conservation numérique à long terme soulève des défis techniques et financiers souvent sous-estimés"
+        },
+        {
+          "id": "b",
+          "text": "En effet, les fichiers numériques ne subissent aucune altération matérielle au fil des siècles"
+        },
+        {
+          "id": "c",
+          "text": "Ainsi, la numérisation intégrale a rendu inutile toute restauration physique des manuscrits sur parchemin"
+        },
+        {
+          "id": "d",
+          "text": "De plus, les bibliothèques traditionnelles ont définitivement cessé d'acquérir des livres imprimés depuis dix ans"
+        },
+        {
+          "id": "e",
+          "text": "C'est pourquoi la consultation sur place dans les archives nationales est désormais interdite au public"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Boşluktan önce dijital kütüphanelerin sağladığı geniş erişim olanakları anlatılırken, boşluktan sonra dosya formatlarının kalıcılığı ve depolama araçlarının eskimesi gibi zorluklara geçilmektedir; 'Cependant, la conservation numérique à long terme soulève des défis techniques et financiers souvent sous-estimés' cümlesi bu geçişi sağlar."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "En psychologie cognitive, l'effet de génération désigne le phénomène selon lequel une information activement produite par l'apprenant est nettement mieux mémorisée qu'une information simplement lue ou écoutée passivement. Lorsqu'un étudiant reformule un concept avec ses propres mots ou résout un problème sans consulter immédiatement la solution, il mobilise des réseaux neuronaux plus profonds. ----. Cette découverte explique pourquoi les méthodes d'apprentissage actif surpassent durablement la simple relecture répétée des notes de cours.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les enseignants recommandent donc d'éviter toute question ouverte durant les séances de révision"
+        },
+        {
+          "id": "b",
+          "text": "Il en résulte que les manuels scolaires devraient supprimer tous les exercices d'application pratique"
+        },
+        {
+          "id": "c",
+          "text": "Cet effort cognitif supplémentaire renforce l'ancrage mnésique et facilite la récupération ultérieure du savoir"
+        },
+        {
+          "id": "d",
+          "text": "En revanche, la mémorisation passive garantit une restitution plus fidèle lors des examens écrits complexes"
+        },
+        {
+          "id": "e",
+          "text": "Toutefois, l'effet de génération ne s'applique qu'à l'apprentissage des listes de nombres aléatoires"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Öğrencinin kavramı kendi sözcükleriyle ifade etmesinin derin sinir ağlarını harekete geçirmesinin hemen ardından, bu ek bilişsel çabanın bellek izini güçlendirdiğini ve bilginin sonradan hatırlanmasını kolaylaştırdığını belirten 'Cet effort cognitif supplémentaire renforce l'ancrage mnésique et facilite la récupération ultérieure du savoir' cümlesi paragrafı tamamlar."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) La traduction littéraire exige bien plus qu'une simple transposition mécanique des mots d'une langue à l'autre.\n(II) Le traducteur doit restituer le rythme, les registres de langue, les allusions culturelles et la tonalité émotionnelle de l'œuvre originale.\n(III) Chaque choix lexical implique souvent un arbitrage délicat entre fidélité sémantique et fluidité stylistique dans la langue cible.\n(IV) La photosynthèse des plantes aquatiques dépend directement de la quantité de lumière solaire qui traverse la surface de l'eau.\n(V) C'est pourquoi les grands traducteurs sont à juste titre considérés comme de véritables recréateurs littéraires.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Paragraf edebî çevirinin inceliklerini ve çevirmenin rolünü ele almaktadır; su bitkilerinin fotosentezinden söz eden dördüncü cümle (IV) konu dışıdır."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Les récifs coralliens abritent près d'un quart de la biodiversité marine mondiale bien qu'ils couvrent moins d'un pour cent des fonds océaniques.\n(II) L'invention de l'imprimerie à caractères mobiles a favorisé la standardisation de l'orthographe dans plusieurs langues européennes.\n(III) Ces structures calcaires offrent refuge, nourriture et zones de reproduction à des milliers d'espèces de poissons, de crustacés et de mollusques.\n(IV) Elles protègent également les littoraux tropicaux en dissipant une grande partie de l'énergie des vagues océaniques.\n(V) Toutefois, l'acidification des océans et les épisodes de blanchissement menacent gravement leur survie à moyen terme.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Paragraf mercan resiflerinin ekolojik önemi ve karşılaştıkları tehditler hakkındadır; hareketli harfli matbaanın Avrupa dillerindeki yazımı standartlaştırmasından bahseden ikinci cümle (II) paragrafla ilgisizdir."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) L'histoire de la médecine montre que de nombreuses découvertes majeures sont nées d'observations fortuites en laboratoire.\n(II) En 1928, Alexander Fleming remarqua ainsi qu'une moisissure contaminante inhibait la croissance des bactéries dans l'une de ses boîtes de Petri.\n(III) Cette observation inattendue conduisit à l'isolement de la pénicilline, inaugurant l'ère moderne des antibiotiques.\n(IV) Le développement des chemins de fer transcontinentaux au XIXe siècle a profondément modifié le transport des marchandises agricoles.\n(V) Néanmoins, la sérendipité scientifique ne porte ses fruits que lorsque le chercheur possède la rigueur nécessaire pour interpréter l'anomalie observée.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Paragraf tıp tarihinde tesadüfi laboratuvar gözlemlerinin (penisilinin keşfi gibi) rolünü anlatmaktadır; 19. yüzyılda kıtalararası demiryollarının gelişiminden söz eden dördüncü cümle (IV) konu dışıdır."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Les cadrans solaires comptent parmi les plus anciens instruments conçus par l'humanité pour mesurer l'écoulement du temps.\n(II) Utilisés dès l'Antiquité en Égypte et en Mésopotamie, ils reposent sur le déplacement de l'ombre projetée par une tige, appelée gnomon, sur une surface graduée.\n(III) Au fil des siècles, les astronomes ont perfectionné leur tracé afin de tenir compte de la latitude du lieu et de l'inclinaison de l'axe terrestre.\n(IV) Bien que supplantés par les horloges mécaniques puis atomiques, ces instruments témoignent d'une compréhension remarquable des mouvements célestes.\n(V) La fermentation lactique permet de conserver les légumes tout en enrichissant leur teneur en vitamines et en probiotiques.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Paragraf güneş saatlerinin tarihçesi ve çalışma ilkesi üzerinedir; laktik fermantasyonla sebzelerin saklanmasından bahseden beşinci cümle (V) tamamen alakasızdır."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) La restauration écologique des tourbières dégradées constitue une priorité croissante pour les politiques climatiques européennes.\n(II) Bien qu'elles ne représentent que trois pour cent des terres émergées, ces zones humides stockent deux fois plus de carbone que l'ensemble des forêts mondiales.\n(III) Lorsqu'elles sont drainées pour l'agriculture ou l'extraction de tourbe, elles libèrent dans l'atmosphère d'importantes quantités de dioxyde de carbone accumulées pendant des millénaires.\n(IV) La réhumidification de ces milieux permet d'enrayer ces émissions tout en favorisant le retour d'une flore et d'une faune spécialisées.\n(V) Les opéras de Giuseppe Verdi ont profondément marqué le théâtre lyrique italien du XIXe siècle par leur intensité dramatique.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Paragraf turbalık alanların karbon depolama kapasitesi ve ekolojik restorasyonu hakkındadır; 19. yüzyıl İtalyan opera bestecisi Giuseppe Verdi'den söz eden beşinci cümle (V) konu dışıdır."
+    }
+  ]
+}

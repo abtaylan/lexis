@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yokdil",
+  "lang": "de",
+  "field": "sosyal",
+  "mock_no": 1,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Die rasche Digitalisierung hat die traditionellen Arbeitsstrukturen in vielen Branchen grundlegend _______.",
+      "options": [
+        {
+          "id": "a",
+          "text": "verweigert"
+        },
+        {
+          "id": "b",
+          "text": "verhindert"
+        },
+        {
+          "id": "c",
+          "text": "verbraucht"
+        },
+        {
+          "id": "d",
+          "text": "verändert"
+        },
+        {
+          "id": "e",
+          "text": "verschwunden"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Cümle bağlamında dijitalleşmenin geleneksel çalışma yapılarını kökten değiştirdiği ifade edilmektedir; doğru seçenek 'verändert' fiilidir."
+    },
+    {
+      "position": 2,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Historiker untersuchen schriftliche Quellen kritisch, um die _______ der überlieferten Berichte einzuschätzen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Knappheit"
+        },
+        {
+          "id": "b",
+          "text": "Entfernung"
+        },
+        {
+          "id": "c",
+          "text": "Verspätung"
+        },
+        {
+          "id": "d",
+          "text": "Müdigkeit"
+        },
+        {
+          "id": "e",
+          "text": "Zuverlässigkeit"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Tarihçilerin aktarılan anlatıların güvenilirliğini değerlendirmek amacıyla kaynakları eleştirel incelediği belirtilmektedir; doğru seçenek 'Zuverlässigkeit' ismidir."
+    },
+    {
+      "position": 3,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Eine Zentralbank versucht durch Zinsänderungen, die _______ auf dem Finanzmarkt zu stabilisieren.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aufgaben"
+        },
+        {
+          "id": "b",
+          "text": "Grenzen"
+        },
+        {
+          "id": "c",
+          "text": "Schwankungen"
+        },
+        {
+          "id": "d",
+          "text": "Verträge"
+        },
+        {
+          "id": "e",
+          "text": "Wünsche"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Merkez bankasının faiz değişiklikleriyle finans piyasasındaki dalgalanmaları dengelemeye çalıştığı anlatılmaktadır; doğru seçenek 'Schwankungen' kelimesidir."
+    },
+    {
+      "position": 4,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "In der Soziologie bezeichnet der Begriff der sozialen Mobilität den _______ einer Person zwischen verschiedenen Schichten.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Verlust"
+        },
+        {
+          "id": "b",
+          "text": "Abbruch"
+        },
+        {
+          "id": "c",
+          "text": "Verzicht"
+        },
+        {
+          "id": "d",
+          "text": "Wechsel"
+        },
+        {
+          "id": "e",
+          "text": "Widerstand"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Sosyal hareketliliğin tabakalar arasındaki geçişi ifade ettiği vurgulanmaktadır; doğru seçenek 'Wechsel' ismidir."
+    },
+    {
+      "position": 5,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Studie zeigt, dass kulturelle Unterschiede die _______ in internationalen Teams erheblich beeinflussen können.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bewässerung"
+        },
+        {
+          "id": "b",
+          "text": "Produktion"
+        },
+        {
+          "id": "c",
+          "text": "Lagerung"
+        },
+        {
+          "id": "d",
+          "text": "Kommunikation"
+        },
+        {
+          "id": "e",
+          "text": "Reparatur"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Kültürel farklılıkların uluslararası ekiplerdeki iletişimi etkilediği belirtilmektedir; doğru seçenek 'Kommunikation' kelimesidir."
+    },
+    {
+      "position": 6,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Durch den Ausbau des öffentlichen Nahverkehrs konnte die Verkehrsbelastung in der Innenstadt spürbar _______ werden.",
+      "options": [
+        {
+          "id": "a",
+          "text": "gezeichnet"
+        },
+        {
+          "id": "b",
+          "text": "gegründet"
+        },
+        {
+          "id": "c",
+          "text": "gepflanzt"
+        },
+        {
+          "id": "d",
+          "text": "gesammelt"
+        },
+        {
+          "id": "e",
+          "text": "gemindert"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Şehir merkezindeki trafik yükünün azaltılabildiği ifade edilmektedir; doğru seçenek 'gemindert' fiilidir."
+    },
+    {
+      "position": 7,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Viele Gemeinden stehen vor der Herausforderung, ihre _______ Infrastruktur an den demografischen Wandel anzupassen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tierische"
+        },
+        {
+          "id": "b",
+          "text": "metallische"
+        },
+        {
+          "id": "c",
+          "text": "kommunale"
+        },
+        {
+          "id": "d",
+          "text": "musikalische"
+        },
+        {
+          "id": "e",
+          "text": "pflanzliche"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Belediyelerin yerel/belediyeye ait altyapıyı nüfus değişimine uyarlama zorluğu anlatılmaktadır; doğru seçenek 'kommunale' sıfatıdır."
+    },
+    {
+      "position": 8,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Forscher konnten nachweisen, dass der Sprachwandel eng mit _______ Entwicklungen verknüpft ist.",
+      "options": [
+        {
+          "id": "a",
+          "text": "geologischen"
+        },
+        {
+          "id": "b",
+          "text": "medizinischen"
+        },
+        {
+          "id": "c",
+          "text": "chemischen"
+        },
+        {
+          "id": "d",
+          "text": "gesellschaftlichen"
+        },
+        {
+          "id": "e",
+          "text": "elektrischen"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Dil değişiminin toplumsal gelişmelerle bağlantılı olduğu gösterilmektedir; doğru seçenek 'gesellschaftlichen' sıfatıdır."
+    },
+    {
+      "position": 9,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Während der Wirtschaftskrise gingen viele kleine Betriebe _______, weil die Nachfrage stark zurückging.",
+      "options": [
+        {
+          "id": "a",
+          "text": "bankrott"
+        },
+        {
+          "id": "b",
+          "text": "hinein"
+        },
+        {
+          "id": "c",
+          "text": "vorbei"
+        },
+        {
+          "id": "d",
+          "text": "umher"
+        },
+        {
+          "id": "e",
+          "text": "aufwärts"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Talebin düşmesiyle küçük işletmelerin iflas ettiği anlatılmaktadır; doğru seçenek 'bankrott' ifadesidir."
+    },
+    {
+      "position": 10,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Der Bericht liefert eine _______ Analyse der Ursachen, die zu der Reform geführt haben.",
+      "options": [
+        {
+          "id": "a",
+          "text": "umfassende"
+        },
+        {
+          "id": "b",
+          "text": "dünne"
+        },
+        {
+          "id": "c",
+          "text": "stille"
+        },
+        {
+          "id": "d",
+          "text": "flüchtige"
+        },
+        {
+          "id": "e",
+          "text": "leere"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Raporun reforma yol açan nedenlere dair kapsamlı bir analiz sunduğu belirtilmektedir; doğru seçenek 'umfassende' sıfatıdır."
+    },
+    {
+      "position": 11,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Bevor das Gesetz in Kraft trat, _______ das Parlament monatelang über die einzelnen Artikel.",
+      "options": [
+        {
+          "id": "a",
+          "text": "beriet"
+        },
+        {
+          "id": "b",
+          "text": "besaß"
+        },
+        {
+          "id": "c",
+          "text": "berief"
+        },
+        {
+          "id": "d",
+          "text": "begriff"
+        },
+        {
+          "id": "e",
+          "text": "bewarb"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Yasa yürürlüğe girmeden önce parlamentonun maddeler üzerinde müzakere ettiği/danıştığı ifade edilmektedir; doğru seçenek 'beriet' fiilidir."
+    },
+    {
+      "position": 12,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Archäologen entdeckten Münzen, die auf einen regen _______ im Mittelmeerraum hinweisen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Schlaf"
+        },
+        {
+          "id": "b",
+          "text": "Regen"
+        },
+        {
+          "id": "c",
+          "text": "Handel"
+        },
+        {
+          "id": "d",
+          "text": "Traum"
+        },
+        {
+          "id": "e",
+          "text": "Lärm"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Akdeniz havzasındaki canlı ticarete işaret eden sikkeler bulunduğu anlatılmaktadır; doğru seçenek 'Handel' ismidir."
+    },
+    {
+      "position": 13,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Obwohl die Maßnahmen zunächst umstritten waren, _______ sie langfristig zu mehr Stabilität.",
+      "options": [
+        {
+          "id": "a",
+          "text": "führten"
+        },
+        {
+          "id": "b",
+          "text": "flossen"
+        },
+        {
+          "id": "c",
+          "text": "fuhren"
+        },
+        {
+          "id": "d",
+          "text": "fielen"
+        },
+        {
+          "id": "e",
+          "text": "fanden"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Önlemlerin uzun vadede daha fazla istikrara yol açtığı 'führen zu' kalıbıyla kurulmaktadır; doğru seçenek 'führten' fiilidir."
+    },
+    {
+      "position": 14,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Verfassung garantiert die Freiheit der Meinungsäußerung, _______ die Rechte anderer nicht verletzt werden.",
+      "options": [
+        {
+          "id": "a",
+          "text": "trotzdem"
+        },
+        {
+          "id": "b",
+          "text": "währenddessen"
+        },
+        {
+          "id": "c",
+          "text": "sondern"
+        },
+        {
+          "id": "d",
+          "text": "sofern"
+        },
+        {
+          "id": "e",
+          "text": "obwohl"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Başkalarının hakları ihlal edilmediği sürece ifade özgürlüğünün garanti altına alındığı koşul bağlacıyla verilmektedir; doğru seçenek 'sofern' bağlacıdır."
+    },
+    {
+      "position": 15,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Stadtverwaltung plant, historische Gebäude zu sanieren, _______ sie für künftige Generationen erhalten bleiben.",
+      "options": [
+        {
+          "id": "a",
+          "text": "anstatt"
+        },
+        {
+          "id": "b",
+          "text": "weder"
+        },
+        {
+          "id": "c",
+          "text": "obgleich"
+        },
+        {
+          "id": "d",
+          "text": "damit"
+        },
+        {
+          "id": "e",
+          "text": "stattdessen"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Tarihi yapıların korunması amacıyla restore edilmesinin planlandığı amaç cümlesi 'damit' ile kurulur; doğru seçenek 'damit' bağlacıdır."
+    },
+    {
+      "position": 16,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Je höher der Bildungsabschluss der Bevölkerung ist, _______ höher fällt im Durchschnitt die Erwerbsquote aus.",
+      "options": [
+        {
+          "id": "a",
+          "text": "als"
+        },
+        {
+          "id": "b",
+          "text": "denn"
+        },
+        {
+          "id": "c",
+          "text": "wie"
+        },
+        {
+          "id": "d",
+          "text": "oder"
+        },
+        {
+          "id": "e",
+          "text": "desto"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Orantılı karşılaştırma yapısı 'je ..., desto ...' şeklinde tamamlanır; doğru seçenek 'desto' zarfıdır."
+    },
+    {
+      "position": 17,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Ergebnisse der Umfrage _______ darauf hin, dass viele Bürger den digitalen Behördenservice begrüßen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "deuten"
+        },
+        {
+          "id": "b",
+          "text": "dienten"
+        },
+        {
+          "id": "c",
+          "text": "deckten"
+        },
+        {
+          "id": "d",
+          "text": "deutschen"
+        },
+        {
+          "id": "e",
+          "text": "drohten"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Anket sonuçlarının vatandaşların hizmeti olumlu karşıladığına işaret ettiği 'deuten auf' yapısı ile ifade edilir; doğru seçenek 'deuten' fiilidir."
+    },
+    {
+      "position": 18,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Verhandlungen wurden abgebrochen, _______ keine Einigung über die Haushaltsmittel erzielt werden konnte.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ob"
+        },
+        {
+          "id": "b",
+          "text": "weil"
+        },
+        {
+          "id": "c",
+          "text": "wann"
+        },
+        {
+          "id": "d",
+          "text": "wohin"
+        },
+        {
+          "id": "e",
+          "text": "woher"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Bütçe ödeneklerinde uzlaşma sağlanamadığı için görüşmelerin kesildiği neden bağlacıyla açıklanır; doğru seçenek 'weil' bağlacıdır."
+    },
+    {
+      "position": 19,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "In vielen Ländern sind Museen an bestimmten Tagen kostenlos zugänglich, _______ allen Bevölkerungsgruppen den Zugang zu ermöglichen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ohne"
+        },
+        {
+          "id": "b",
+          "text": "um"
+        },
+        {
+          "id": "c",
+          "text": "gegen"
+        },
+        {
+          "id": "d",
+          "text": "statt"
+        },
+        {
+          "id": "e",
+          "text": "durch"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Tüm kesimlere erişim sağlamak amacıyla ücretsiz giriş imkânı tanındığı 'um ... zu' mastar yapısıyla kurulur; doğru seçenek 'um' edatıdır."
+    },
+    {
+      "position": 20,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Die neuen Richtlinien _______ ab dem kommenden Monat für alle öffentlichen Einrichtungen verbindlich.",
+      "options": [
+        {
+          "id": "a",
+          "text": "gewinnen"
+        },
+        {
+          "id": "b",
+          "text": "gelten"
+        },
+        {
+          "id": "c",
+          "text": "gestalten"
+        },
+        {
+          "id": "d",
+          "text": "gelangen"
+        },
+        {
+          "id": "e",
+          "text": "gleichen"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Yeni yönergelerin gelecek aydan itibaren tüm kamu kurumları için geçerli/bağlayıcı olacağı ifade edilmektedir; doğru seçenek 'gelten' fiilidir."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Städte waren im Verlauf der Menschheitsgeschichte oft Zentren des Austauschs und der Innovation. Wenn Menschen aus unterschiedlichen Regionen zusammenkamen, (1) _______ sie nicht nur Waren, sondern auch Ideen, Techniken und Weltbilder. In vielen Epochen förderte diese Nähe den wirtschaftlichen Wohlstand, (2) _______ sie brachte auch soziale Spannungen mit sich. Besonders bei raschem Wachstum (3) _______ der Wohnraum knapp, was zu Ungleichheiten zwischen Stadtteilen führen konnte. Dennoch blieben Städte für viele Menschen attraktiv, weil sie vielfältige (4) _______ für Bildung und Arbeit boten. Stadtplaner versuchen heute, diese Vorzüge zu bewahren und zugleich (5) _______ Herausforderungen wie Lärm und steigenden Mieten zu begegnen.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "sparten"
+        },
+        {
+          "id": "b",
+          "text": "tauschten"
+        },
+        {
+          "id": "c",
+          "text": "übernahmen"
+        },
+        {
+          "id": "d",
+          "text": "versteckten"
+        },
+        {
+          "id": "e",
+          "text": "verglichen"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metinde farklı bölgelerden gelen insanların yalnızca mal değil fikir ve teknik de değiş tokuş ettiği anlatılmaktadır; doğru seçenek 'tauschten' fiilidir."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Städte waren im Verlauf der Menschheitsgeschichte oft Zentren des Austauschs und der Innovation. Wenn Menschen aus unterschiedlichen Regionen zusammenkamen, (1) _______ sie nicht nur Waren, sondern auch Ideen, Techniken und Weltbilder. In vielen Epochen förderte diese Nähe den wirtschaftlichen Wohlstand, (2) _______ sie brachte auch soziale Spannungen mit sich. Besonders bei raschem Wachstum (3) _______ der Wohnraum knapp, was zu Ungleichheiten zwischen Stadtteilen führen konnte. Dennoch blieben Städte für viele Menschen attraktiv, weil sie vielfältige (4) _______ für Bildung und Arbeit boten. Stadtplaner versuchen heute, diese Vorzüge zu bewahren und zugleich (5) _______ Herausforderungen wie Lärm und steigenden Mieten zu begegnen.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "falls"
+        },
+        {
+          "id": "b",
+          "text": "seitdem"
+        },
+        {
+          "id": "c",
+          "text": "während"
+        },
+        {
+          "id": "d",
+          "text": "denn"
+        },
+        {
+          "id": "e",
+          "text": "doch"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Yakınlığın ekonomik refahı desteklediği ancak sosyal gerilimleri de beraberinde getirdiği karşıtlığı vurgulanmaktadır; doğru seçenek 'doch' bağlacıdır."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Städte waren im Verlauf der Menschheitsgeschichte oft Zentren des Austauschs und der Innovation. Wenn Menschen aus unterschiedlichen Regionen zusammenkamen, (1) _______ sie nicht nur Waren, sondern auch Ideen, Techniken und Weltbilder. In vielen Epochen förderte diese Nähe den wirtschaftlichen Wohlstand, (2) _______ sie brachte auch soziale Spannungen mit sich. Besonders bei raschem Wachstum (3) _______ der Wohnraum knapp, was zu Ungleichheiten zwischen Stadtteilen führen konnte. Dennoch blieben Städte für viele Menschen attraktiv, weil sie vielfältige (4) _______ für Bildung und Arbeit boten. Stadtplaner versuchen heute, diese Vorzüge zu bewahren und zugleich (5) _______ Herausforderungen wie Lärm und steigenden Mieten zu begegnen.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "hieß"
+        },
+        {
+          "id": "b",
+          "text": "fiel"
+        },
+        {
+          "id": "c",
+          "text": "blieb"
+        },
+        {
+          "id": "d",
+          "text": "wurde"
+        },
+        {
+          "id": "e",
+          "text": "schien"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Hızlı büyüme durumunda konut alanının kıt hale geldiği 'knapp werden' yapısıyla ifade edilmektedir; doğru seçenek 'wurde' fiilidir."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Städte waren im Verlauf der Menschheitsgeschichte oft Zentren des Austauschs und der Innovation. Wenn Menschen aus unterschiedlichen Regionen zusammenkamen, (1) _______ sie nicht nur Waren, sondern auch Ideen, Techniken und Weltbilder. In vielen Epochen förderte diese Nähe den wirtschaftlichen Wohlstand, (2) _______ sie brachte auch soziale Spannungen mit sich. Besonders bei raschem Wachstum (3) _______ der Wohnraum knapp, was zu Ungleichheiten zwischen Stadtteilen führen konnte. Dennoch blieben Städte für viele Menschen attraktiv, weil sie vielfältige (4) _______ für Bildung und Arbeit boten. Stadtplaner versuchen heute, diese Vorzüge zu bewahren und zugleich (5) _______ Herausforderungen wie Lärm und steigenden Mieten zu begegnen.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Schwierigkeiten"
+        },
+        {
+          "id": "b",
+          "text": "Hindernisse"
+        },
+        {
+          "id": "c",
+          "text": "Beschwerden"
+        },
+        {
+          "id": "d",
+          "text": "Möglichkeiten"
+        },
+        {
+          "id": "e",
+          "text": "Verluste"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Şehirlerin eğitim ve iş için çeşitli olanaklar sunduğu belirtilmektedir; doğru seçenek 'Möglichkeiten' ismidir."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Städte waren im Verlauf der Menschheitsgeschichte oft Zentren des Austauschs und der Innovation. Wenn Menschen aus unterschiedlichen Regionen zusammenkamen, (1) _______ sie nicht nur Waren, sondern auch Ideen, Techniken und Weltbilder. In vielen Epochen förderte diese Nähe den wirtschaftlichen Wohlstand, (2) _______ sie brachte auch soziale Spannungen mit sich. Besonders bei raschem Wachstum (3) _______ der Wohnraum knapp, was zu Ungleichheiten zwischen Stadtteilen führen konnte. Dennoch blieben Städte für viele Menschen attraktiv, weil sie vielfältige (4) _______ für Bildung und Arbeit boten. Stadtplaner versuchen heute, diese Vorzüge zu bewahren und zugleich (5) _______ Herausforderungen wie Lärm und steigenden Mieten zu begegnen.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "alten"
+        },
+        {
+          "id": "b",
+          "text": "leeren"
+        },
+        {
+          "id": "c",
+          "text": "neuen"
+        },
+        {
+          "id": "d",
+          "text": "fernen"
+        },
+        {
+          "id": "e",
+          "text": "leisen"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Gürültü ve artan kiralar gibi yeni zorluklarla başa çıkma çabası anlatılmaktadır; doğru seçenek 'neuen' sıfatıdır."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Die Erforschung von Mehrsprachigkeit hat in den letzten Jahrzehnten stark an Bedeutung gewonnen. Immer mehr Bildungsforscher untersuchen, (1) _______ Kinder beim Erlernen mehrerer Sprachen unterstützt werden können. Dabei zeigt sich, dass eine frühe Förderung der Herkunftssprache den Erwerb der Zweitsprache nicht behindert, (2) _______ oft sogar begünstigt. Voraussetzung dafür ist allerdings ein Umfeld, in dem beide Sprachen (3) _______ wertgeschätzt werden. Lehrerinnen und Lehrer spielen eine zentrale Rolle, wenn es darum geht, sprachliche Vielfalt im Unterricht konstruktiv (4) _______. Auf diese Weise lässt sich nicht nur die Sprachkompetenz stärken, sondern auch das interkulturelle Verständnis (5) _______.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "wohin"
+        },
+        {
+          "id": "b",
+          "text": "wie"
+        },
+        {
+          "id": "c",
+          "text": "weshalb"
+        },
+        {
+          "id": "d",
+          "text": "woher"
+        },
+        {
+          "id": "e",
+          "text": "warum"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Çocukların birden fazla dili öğrenirken nasıl desteklenebileceğinin araştırıldığı ifade edilmektedir; doğru seçenek 'wie' soru zarfıdır."
+    },
+    {
+      "position": 27,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Die Erforschung von Mehrsprachigkeit hat in den letzten Jahrzehnten stark an Bedeutung gewonnen. Immer mehr Bildungsforscher untersuchen, (1) _______ Kinder beim Erlernen mehrerer Sprachen unterstützt werden können. Dabei zeigt sich, dass eine frühe Förderung der Herkunftssprache den Erwerb der Zweitsprache nicht behindert, (2) _______ oft sogar begünstigt. Voraussetzung dafür ist allerdings ein Umfeld, in dem beide Sprachen (3) _______ wertgeschätzt werden. Lehrerinnen und Lehrer spielen eine zentrale Rolle, wenn es darum geht, sprachliche Vielfalt im Unterricht konstruktiv (4) _______. Auf diese Weise lässt sich nicht nur die Sprachkompetenz stärken, sondern auch das interkulturelle Verständnis (5) _______.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "oder"
+        },
+        {
+          "id": "b",
+          "text": "noch"
+        },
+        {
+          "id": "c",
+          "text": "sondern"
+        },
+        {
+          "id": "d",
+          "text": "beziehungsweise"
+        },
+        {
+          "id": "e",
+          "text": "geschweige"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'nicht behindert, sondern ... begünstigt' şeklinde olumsuz cümleyi olumlu karşıtlıkla tamamlayan bağlaç kullanılır; doğru seçenek 'sondern' bağlacıdır."
+    },
+    {
+      "position": 28,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Die Erforschung von Mehrsprachigkeit hat in den letzten Jahrzehnten stark an Bedeutung gewonnen. Immer mehr Bildungsforscher untersuchen, (1) _______ Kinder beim Erlernen mehrerer Sprachen unterstützt werden können. Dabei zeigt sich, dass eine frühe Förderung der Herkunftssprache den Erwerb der Zweitsprache nicht behindert, (2) _______ oft sogar begünstigt. Voraussetzung dafür ist allerdings ein Umfeld, in dem beide Sprachen (3) _______ wertgeschätzt werden. Lehrerinnen und Lehrer spielen eine zentrale Rolle, wenn es darum geht, sprachliche Vielfalt im Unterricht konstruktiv (4) _______. Auf diese Weise lässt sich nicht nur die Sprachkompetenz stärken, sondern auch das interkulturelle Verständnis (5) _______.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "selten"
+        },
+        {
+          "id": "b",
+          "text": "gleichermaßen"
+        },
+        {
+          "id": "c",
+          "text": "gelegentlich"
+        },
+        {
+          "id": "d",
+          "text": "später"
+        },
+        {
+          "id": "e",
+          "text": "kaum"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Her iki dilin de eşit derecede takdir edildiği bir ortamın koşul olduğu belirtilmektedir; doğru seçenek 'gleichermaßen' zarfıdır."
+    },
+    {
+      "position": 29,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Die Erforschung von Mehrsprachigkeit hat in den letzten Jahrzehnten stark an Bedeutung gewonnen. Immer mehr Bildungsforscher untersuchen, (1) _______ Kinder beim Erlernen mehrerer Sprachen unterstützt werden können. Dabei zeigt sich, dass eine frühe Förderung der Herkunftssprache den Erwerb der Zweitsprache nicht behindert, (2) _______ oft sogar begünstigt. Voraussetzung dafür ist allerdings ein Umfeld, in dem beide Sprachen (3) _______ wertgeschätzt werden. Lehrerinnen und Lehrer spielen eine zentrale Rolle, wenn es darum geht, sprachliche Vielfalt im Unterricht konstruktiv (4) _______. Auf diese Weise lässt sich nicht nur die Sprachkompetenz stärken, sondern auch das interkulturelle Verständnis (5) _______.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "auszuschließen"
+        },
+        {
+          "id": "b",
+          "text": "zu ignorieren"
+        },
+        {
+          "id": "c",
+          "text": "abzulehnen"
+        },
+        {
+          "id": "d",
+          "text": "zu verbergen"
+        },
+        {
+          "id": "e",
+          "text": "einzubinden"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Dilsel çeşitliliğin derse yapıcı biçimde dâhil edilmesi ifade edilmektedir; doğru seçenek 'einzubinden' fiilidir."
+    },
+    {
+      "position": 30,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Die Erforschung von Mehrsprachigkeit hat in den letzten Jahrzehnten stark an Bedeutung gewonnen. Immer mehr Bildungsforscher untersuchen, (1) _______ Kinder beim Erlernen mehrerer Sprachen unterstützt werden können. Dabei zeigt sich, dass eine frühe Förderung der Herkunftssprache den Erwerb der Zweitsprache nicht behindert, (2) _______ oft sogar begünstigt. Voraussetzung dafür ist allerdings ein Umfeld, in dem beide Sprachen (3) _______ wertgeschätzt werden. Lehrerinnen und Lehrer spielen eine zentrale Rolle, wenn es darum geht, sprachliche Vielfalt im Unterricht konstruktiv (4) _______. Auf diese Weise lässt sich nicht nur die Sprachkompetenz stärken, sondern auch das interkulturelle Verständnis (5) _______.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "schwächen"
+        },
+        {
+          "id": "b",
+          "text": "stören"
+        },
+        {
+          "id": "c",
+          "text": "fördern"
+        },
+        {
+          "id": "d",
+          "text": "begrenzen"
+        },
+        {
+          "id": "e",
+          "text": "verhindern"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Kültürlerarası anlayışın geliştirilebileceği/desteklenebileceği anlatılmaktadır; doğru seçenek 'fördern' fiilidir."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Wirtschaftshistoriker betonen, dass der Bau von Eisenbahnlinien im 19. Jahrhundert _______.",
+      "options": [
+        {
+          "id": "a",
+          "text": "den Rückgang der Weltbevölkerung im 21. Jahrhundert verursachte"
+        },
+        {
+          "id": "b",
+          "text": "die Erfindung des Buchdrucks im Mittelalter auslöste"
+        },
+        {
+          "id": "c",
+          "text": "den Einsatz von Dampfmaschinen vollständig verbot"
+        },
+        {
+          "id": "d",
+          "text": "alle landwirtschaftlichen Flächen sofort unbrauchbar machte"
+        },
+        {
+          "id": "e",
+          "text": "den Gütertransport beschleunigte und neue Märkte erschloss"
+        }
+      ],
+      "correct": "e",
+      "explanation": "19. yüzyılda demiryolu inşasının mal taşımacılığını hızlandırdığı ve yeni pazarlar açtığı tarihsel bağlama uygundur; doğru seçenek 'den Gütertransport beschleunigte und neue Märkte erschloss' ifadesidir."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Ein Museum kann seine Besucherzahlen oft steigern, _______.",
+      "options": [
+        {
+          "id": "a",
+          "text": "indem es interaktive Ausstellungen und Führungen anbietet"
+        },
+        {
+          "id": "b",
+          "text": "ohne jemals auf Fragen des Publikums einzugehen"
+        },
+        {
+          "id": "c",
+          "text": "obwohl es sämtliche Sammlungen dauerhaft einlagert"
+        },
+        {
+          "id": "d",
+          "text": "wenn es alle Öffnungszeiten auf die Nachtstunden verlegt"
+        },
+        {
+          "id": "e",
+          "text": "damit niemand die Exponate jemals betrachten kann"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Ziyaretçi sayısını artırmanın etkileşimli sergiler ve turlar sunmakla mümkün olduğu mantıklı biçimde tamamlanmaktadır; doğru seçenek 'indem es interaktive Ausstellungen und Führungen anbietet' ifadesidir."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Obwohl die Inflation in einigen Regionen nachgelassen hat, _______.",
+      "options": [
+        {
+          "id": "a",
+          "text": "haben alle Banken ihren Betrieb endgültig eingestellt"
+        },
+        {
+          "id": "b",
+          "text": "spüren viele Haushalte weiterhin hohe Lebenshaltungskosten"
+        },
+        {
+          "id": "c",
+          "text": "wird keine Ware mehr produziert oder verkauft"
+        },
+        {
+          "id": "d",
+          "text": "sind sämtliche Preise auf das Niveau der Antike gesunken"
+        },
+        {
+          "id": "e",
+          "text": "existiert Geld als Zahlungsmittel nicht mehr"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Enflasyonun yavaşlamasına rağmen hanelerin hâlâ yüksek yaşam maliyetlerini hissetmesi karşıtlık bağlamına uygundur; doğru seçenek 'spüren viele Haushalte weiterhin hohe Lebenshaltungskosten' ifadesidir."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Anthropologen vergleichen verschiedene Gesellschaftssysteme, _______.",
+      "options": [
+        {
+          "id": "a",
+          "text": "um Gemeinsamkeiten und Unterschiede im sozialen Verhalten zu erkennen"
+        },
+        {
+          "id": "b",
+          "text": "weil schriftliche Quellen niemals existieren"
+        },
+        {
+          "id": "c",
+          "text": "anstatt jemals über Kultur zu sprechen"
+        },
+        {
+          "id": "d",
+          "text": "damit sie keine Feldstudien durchführen müssen"
+        },
+        {
+          "id": "e",
+          "text": "obgleich menschliche Gemeinschaften keinerlei Regeln kennen"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Antropologların sosyal davranışlardaki ortaklık ve farkları görmek için toplumları karşılaştırdığı belirtilmektedir; doğru seçenek 'um Gemeinsamkeiten und Unterschiede im sozialen Verhalten zu erkennen' ifadesidir."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Einführung neuer Lehrpläne stößt manchmal auf Kritik, _______.",
+      "options": [
+        {
+          "id": "a",
+          "text": "obwohl niemand jemals Unterricht erteilt"
+        },
+        {
+          "id": "b",
+          "text": "wenn Lehrkräfte zu wenig Zeit für die Vorbereitung erhalten"
+        },
+        {
+          "id": "c",
+          "text": "während die Schulfächer abgeschafft werden"
+        },
+        {
+          "id": "d",
+          "text": "sobald alle Schulen vollständig geschlossen werden"
+        },
+        {
+          "id": "e",
+          "text": "damit Bücher aus den Bibliotheken verschwinden"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Öğretmenlere hazırlık için yeterli süre verilmediğinde yeni müfredatların eleştiri alması mantıklı bir nedendir; doğru seçenek 'wenn Lehrkräfte zu wenig Zeit für die Vorbereitung erhalten' ifadesidir."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Sobald eine Stadt ihre historische Altstadt restauriert, _______.",
+      "options": [
+        {
+          "id": "a",
+          "text": "wird jede Straße in einen See verwandelt"
+        },
+        {
+          "id": "b",
+          "text": "verliert sie sämtliche Einwohner innerhalb eines Tages"
+        },
+        {
+          "id": "c",
+          "text": "hört die wirtschaftliche Aktivität vollständig auf"
+        },
+        {
+          "id": "d",
+          "text": "verschwindet das gesamte kulturelle Erbe spurlos"
+        },
+        {
+          "id": "e",
+          "text": "zieht sie häufig mehr Kulturreisende an"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Tarihi kent merkezinin restore edilmesinin kültür gezginlerini çekmesi anlamlı bir sonuçtur; doğru seçenek 'zieht sie häufig mehr Kulturreisende an' ifadesidir."
+    },
+    {
+      "position": 37,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "In vielen Studien zur Arbeitsmotivation zeigt sich, _______.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dass Gehälter in jedem Land gesetzlich gleich hoch sind"
+        },
+        {
+          "id": "b",
+          "text": "dass Wertschätzung und Entwicklungschancen eine wichtige Rolle spielen"
+        },
+        {
+          "id": "c",
+          "text": "dass Menschen keinerlei Interesse an Anerkennung haben"
+        },
+        {
+          "id": "d",
+          "text": "dass Arbeitszeiten keinen Einfluss auf den Alltag haben"
+        },
+        {
+          "id": "e",
+          "text": "dass Teamarbeit in allen Berufen unmöglich ist"
+        }
+      ],
+      "correct": "b",
+      "explanation": "İş motivasyonunda takdir edilmenin ve gelişim fırsatlarının önemli rol oynadığı bulgusu uygundur; doğru seçenek 'dass Wertschätzung und Entwicklungschancen eine wichtige Rolle spielen' ifadesidir."
+    },
+    {
+      "position": 38,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Während einige Ökonomen stärkere staatliche Investitionen fordern, ***.",
+      "options": [
+        {
+          "id": "a",
+          "text": "plädieren andere für schlankere Haushalte und mehr Eigeninitiative"
+        },
+        {
+          "id": "b",
+          "text": "lehnen alle Fachleute jede Form von Handel ab"
+        },
+        {
+          "id": "c",
+          "text": "verlangen viele die Abschaffung aller Unternehmen"
+        },
+        {
+          "id": "d",
+          "text": "behaupten manche, dass Steuern ausschließlich freiwillig sind"
+        },
+        {
+          "id": "e",
+          "text": "glauben alle, dass Währungen keinen Wert besitzen"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Devlet yatırımlarını savunan ekonomistlere karşılık diğerlerinin daha yalın bütçe ve bireysel inisiyatifi savunması karşıtlığı kurar; doğru seçenek 'plädieren andere für schlankere Haushalte und mehr Eigeninitiative' ifadesidir."
+    },
+    {
+      "position": 39,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Ein präziser Umgang mit Fachbegriffen ist in der Wissenschaft unverzichtbar, ***.",
+      "options": [
+        {
+          "id": "a",
+          "text": "damit Missverständnisse zwischen Forschenden vermieden werden"
+        },
+        {
+          "id": "b",
+          "text": "weil Begriffe niemals eindeutig definiert werden dürfen"
+        },
+        {
+          "id": "c",
+          "text": "anstatt Ergebnisse nachvollziehbar zu machen"
+        },
+        {
+          "id": "d",
+          "text": "obwohl Texte dadurch unverständlich werden sollen"
+        },
+        {
+          "id": "e",
+          "text": "damit Quellenangaben überflüssig werden"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Araştırmacılar arasında yanlış anlamaları önlemek için terimlerin titiz kullanımı gereklidir; doğru seçenek 'damit Missverständnisse zwischen Forschenden vermieden werden' ifadesidir."
+    },
+    {
+      "position": 40,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Wenn ein Land seine Exportabhängigkeit verringern möchte, ***.",
+      "options": [
+        {
+          "id": "a",
+          "text": "muss es sämtliche Grenzen dauerhaft schließen"
+        },
+        {
+          "id": "b",
+          "text": "kann es auf jede Produktion verzichten"
+        },
+        {
+          "id": "c",
+          "text": "kann es verstärkt in die Binnennachfrage investieren"
+        },
+        {
+          "id": "d",
+          "text": "soll es den gesamten Handel einstellen"
+        },
+        {
+          "id": "e",
+          "text": "darf es keine ausländischen Güter mehr prüfen"
+        }
+      ],
+      "correct": "c",
+      "explanation": "İhracat bağımlılığını azaltmak isteyen bir ülkenin iç talebe yatırım yapması ekonomik açıdan tutarlıdır; doğru seçenek 'kann es verstärkt in die Binnennachfrage investieren' ifadesidir."
+    },
+    {
+      "position": 41,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Analyse alter Tagebücher erlaubt es Fachleuten, ***.",
+      "options": [
+        {
+          "id": "a",
+          "text": "jede Jahreszeit abzuschaffen"
+        },
+        {
+          "id": "b",
+          "text": "die Zukunft des nächsten Jahrhunderts sicher vorherzusagen"
+        },
+        {
+          "id": "c",
+          "text": "Alltagserfahrungen vergangener Generationen besser nachzuvollziehen"
+        },
+        {
+          "id": "d",
+          "text": "alle historischen Ereignisse zu erfinden"
+        },
+        {
+          "id": "e",
+          "text": "die Sprache der Gegenwart vollständig zu löschen"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Eski günlüklerin geçmiş kuşakların gündelik deneyimlerini anlamaya yardımcı olduğu belirtilmektedir; doğru seçenek 'Alltagserfahrungen vergangener Generationen besser nachzuvollziehen' ifadesidir."
+    },
+    {
+      "position": 42,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Forschung zeigt, dass der Zugang zu öffentlichen Bibliotheken besonders in ländlichen Gebieten die Leseförderung unterstützt.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Araştırma, halk kütüphanelerine erişimin özellikle kırsal bölgelerde okumanın teşvik edilmesini desteklediğini göstermektedir."
+        },
+        {
+          "id": "b",
+          "text": "Araştırma, okuma alışkanlığının yalnızca okul çağındaki çocuklarda incelenebileceğini vurgulamaktadır."
+        },
+        {
+          "id": "c",
+          "text": "Araştırma, özel okulların sayısının artmasının kent merkezlerinde kitap satışlarını azalttığını ortaya koymaktadır."
+        },
+        {
+          "id": "d",
+          "text": "Araştırma, halk kütüphanelerinin yalnızca büyük şehirlerde yeni şubeler açtığını ileri sürmektedir."
+        },
+        {
+          "id": "e",
+          "text": "Araştırma, kırsal bölgelerde yaşayanların dijital kaynakları tercih etmesiyle kütüphanelerin kapandığını belirtmektedir."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Almanca cümle, halk kütüphanelerine erişimin kırsal bölgelerde okuma teşvikini desteklediğine dair araştırma bulgusunu aktarır; doğru seçenek 'Araştırma, halk kütüphanelerine erişimin özellikle kırsal bölgelerde okumanın teşvik edilmesini desteklediğini göstermektedir.' ifadesidir."
+    },
+    {
+      "position": 43,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Viele Historiker sind der Ansicht, dass Handelsrouten nicht nur Güter, sondern auch künstlerische Einflüsse verbreitet haben.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Birçok tarihçi, ticaret yollarının zamanla tüm kültürel farklılıkları ortadan kaldırdığını savunmaktadır."
+        },
+        {
+          "id": "b",
+          "text": "Birçok tarihçi, ticaret yollarının yalnızca malları değil, sanatsal etkileri de yaydığı görüşündedir."
+        },
+        {
+          "id": "c",
+          "text": "Birçok tarihçi, malların taşınmasının sanat eserlerinin üretimini engellediğini ifade etmektedir."
+        },
+        {
+          "id": "d",
+          "text": "Birçok tarihçi, ticaret yollarının yalnızca askeri birliklerin hareketi için kullanıldığına inanmaktadır."
+        },
+        {
+          "id": "e",
+          "text": "Birçok tarihçi, sanatsal etkilerin ticaret yolları kapanmadan önce hiç görülmediğini düşünmektedir."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Cümlede ticaret yollarının mallarla birlikte sanatsal etkileri de yaydığı belirtilmektedir; doğru seçenek 'Birçok tarihçi, ticaret yollarının yalnızca malları değil, sanatsal etkileri de yaydığı görüşündedir.' ifadesidir."
+    },
+    {
+      "position": 44,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Eine transparente Haushaltspolitik stärkt das Vertrauen der Bürger in staatliche Institutionen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Devlet kurumlarının borçlanması, vatandaşların tasarruf eğilimini zayıflatır."
+        },
+        {
+          "id": "b",
+          "text": "Katı bir vergi denetimi, yerel yönetimlerin yetkilerini tamamen ortadan kaldırır."
+        },
+        {
+          "id": "c",
+          "text": "Kamu harcamalarının sınırlandırılması, kurumsal şeffaflığı zorunlu kılar."
+        },
+        {
+          "id": "d",
+          "text": "Şeffaf bir bütçe politikası, yalnızca özel şirketlerin harcamalarını düzenler."
+        },
+        {
+          "id": "e",
+          "text": "Şeffaf bir bütçe politikası, vatandaşların devlet kurumlarına olan güvenini güçlendirir."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Şeffaf bütçe politikasının devlet kurumlarına güveni artırdığı ifade edilmektedir; doğru seçenek 'Şeffaf bir bütçe politikası, vatandaşların devlet kurumlarına olan güvenini güçlendirir.' ifadesidir."
+    },
+    {
+      "position": 45,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Sosyologlar, kentleşmenin aile yapılarını ve sosyal ilişkileri zamanla dönüştürdüğünü vurgulamaktadır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Soziologen erklären, dass die Urbanisierung erst im letzten Jahrzehnt begonnen hat."
+        },
+        {
+          "id": "b",
+          "text": "Soziologen behaupten, dass die Urbanisierung alle traditionellen Feste sofort beendet hat."
+        },
+        {
+          "id": "c",
+          "text": "Soziologen betonen, dass die Urbanisierung Familienstrukturen und soziale Beziehungen im Laufe der Zeit verändert hat."
+        },
+        {
+          "id": "d",
+          "text": "Soziologen vermuten, dass soziale Beziehungen in Städten keinerlei Wandel unterliegen."
+        },
+        {
+          "id": "e",
+          "text": "Soziologen berichten, dass Familienstrukturen ausschließlich durch das Klima bestimmt werden."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Türkçe cümle, kentleşmenin aile yapılarını ve sosyal ilişkileri zaman içinde dönüştürdüğünü vurgular; doğru seçenek 'Soziologen betonen, dass die Urbanisierung Familienstrukturen und soziale Beziehungen im Laufe der Zeit verändert hat.' ifadesidir."
+    },
+    {
+      "position": 46,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Birçok işletme, tedarik zincirindeki aksaklıkları azaltmak için yerel üreticilerle iş birliğini artırmaktadır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Viele Unternehmen verlagern ihre gesamte Produktion ins Ausland, um Kosten zu verdoppeln."
+        },
+        {
+          "id": "b",
+          "text": "Viele Unternehmen verstärken die Zusammenarbeit mit lokalen Herstellern, um Störungen in der Lieferkette zu verringern."
+        },
+        {
+          "id": "c",
+          "text": "Viele Unternehmen beenden jede Kooperation, sobald Lieferzeiten kürzer werden."
+        },
+        {
+          "id": "d",
+          "text": "Viele Unternehmen verzichten auf lokale Hersteller, um die Lieferkette zu verlängern."
+        },
+        {
+          "id": "e",
+          "text": "Viele Unternehmen verkaufen ihre Produkte ausschließlich über Zwischenhändler."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Tedarik zinciri aksaklıklarını azaltmak için yerel üreticilerle iş birliğinin artırılması ifade edilmektedir; doğru seçenek 'Viele Unternehmen verstärken die Zusammenarbeit mit lokalen Herstellern, um Störungen in der Lieferkette zu verringern.' ifadesidir."
+    },
+    {
+      "position": 47,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Eğitim politikaları, öğrencilerin yalnızca sınav başarısına değil, eleştirel düşünme becerilerine de odaklanmalıdır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bildungspolitiken konzentrieren sich ausschließlich auf auswendig gelerntes Wissen ohne Verständnis."
+        },
+        {
+          "id": "b",
+          "text": "Bildungspolitiken sollten Prüfungen vollständig abschaffen und auf jede Lernförderung verzichten."
+        },
+        {
+          "id": "c",
+          "text": "Bildungspolitiken sollten sich nicht nur auf Prüfungserfolge, sondern auch auf kritisches Denken von Schülerinnen und Schülern konzentrieren."
+        },
+        {
+          "id": "d",
+          "text": "Bildungspolitiken gelten nur für Hochschulen und nicht für Schulen."
+        },
+        {
+          "id": "e",
+          "text": "Bildungspolitiken verhindern, dass Schülerinnen und Schüler eigene Fragen stellen."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Eğitim politikalarının sınav başarısının yanında eleştirel düşünmeye de odaklanması gerektiği belirtilmektedir; doğru seçenek 'Bildungspolitiken sollten sich nicht nur auf Prüfungserfolge, sondern auch auf kritisches Denken von Schülerinnen und Schülern konzentrieren.' ifadesidir."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r1",
+      "passage": "In der Wirtschaftsgeschichte galten Post- und Telegraphennetze im 19. Jahrhundert als Wegbereiter moderner Kommunikation. Erstmals ließen sich Nachrichten über weite Entfernungen hinweg nahezu in Echtzeit übermitteln, was zuvor nur durch Boten oder Postkutschen möglich gewesen war. Davon profitierten nicht nur Regierungen und Zeitungen, sondern auch Kaufleute, die aktuelle Marktpreise schneller erfuhren und Risiken besser kalkulieren konnten. Allerdings waren der Aufbau und die Wartung der Leitungen kostspielig, weshalb zunächst oft der Staat oder große Gesellschaften die Infrastruktur finanzierten.",
+      "question_text": "Welchen Vorteil hatten Kaufleute laut dem Text durch die Telegrafie?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie mussten keine Gebühren für die Nutzung zahlen."
+        },
+        {
+          "id": "b",
+          "text": "Sie ersetzten alle Zeitungen durch eigene Berichte."
+        },
+        {
+          "id": "c",
+          "text": "Sie erfuhren Marktpreise schneller und konnten Risiken besser einschätzen."
+        },
+        {
+          "id": "d",
+          "text": "Sie erhielten staatliche Zuschüsse für jeden Verkauf."
+        },
+        {
+          "id": "e",
+          "text": "Sie konnten Güter ohne Transportmittel versenden."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metindeki 'Davon profitierten nicht nur Regierungen und Zeitungen, sondern auch Kaufleute, die aktuelle Marktpreise schneller erfuhren und Risiken besser kalkulieren konnten.' cümlesi yanıtı verir; doğru seçenek 'Sie erfuhren Marktpreise schneller und konnten Risiken besser einschätzen.' ifadesidir."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r1",
+      "passage": "In der Wirtschaftsgeschichte galten Post- und Telegraphennetze im 19. Jahrhundert als Wegbereiter moderner Kommunikation. Erstmals ließen sich Nachrichten über weite Entfernungen hinweg nahezu in Echtzeit übermitteln, was zuvor nur durch Boten oder Postkutschen möglich gewesen war. Davon profitierten nicht nur Regierungen und Zeitungen, sondern auch Kaufleute, die aktuelle Marktpreise schneller erfuhren und Risiken besser kalkulieren konnten. Allerdings waren der Aufbau und die Wartung der Leitungen kostspielig, weshalb zunächst oft der Staat oder große Gesellschaften die Infrastruktur finanzierten.",
+      "question_text": "Warum wurde die Infrastruktur laut dem Text zunächst oft von Staat oder großen Gesellschaften finanziert?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Weil Nachrichten keine Entfernungen überwinden konnten."
+        },
+        {
+          "id": "b",
+          "text": "Weil Zeitungen den Betrieb verboten hatten."
+        },
+        {
+          "id": "c",
+          "text": "Weil Errichtung und Instandhaltung der Leitungen teuer waren."
+        },
+        {
+          "id": "d",
+          "text": "Weil Boten und Postkutschen abgeschafft wurden."
+        },
+        {
+          "id": "e",
+          "text": "Weil Märkte keine Preise mehr festlegten."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metindeki 'Allerdings waren der Aufbau und die Wartung der Leitungen kostspielig, weshalb zunächst oft der Staat oder große Gesellschaften die Infrastruktur finanzierten.' cümlesi gerekçeyi açıklar; doğru seçenek 'Weil Errichtung und Instandhaltung der Leitungen teuer waren.' ifadesidir."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r1",
+      "passage": "In der Wirtschaftsgeschichte galten Post- und Telegraphennetze im 19. Jahrhundert als Wegbereiter moderner Kommunikation. Erstmals ließen sich Nachrichten über weite Entfernungen hinweg nahezu in Echtzeit übermitteln, was zuvor nur durch Boten oder Postkutschen möglich gewesen war. Davon profitierten nicht nur Regierungen und Zeitungen, sondern auch Kaufleute, die aktuelle Marktpreise schneller erfuhren und Risiken besser kalkulieren konnten. Allerdings waren der Aufbau und die Wartung der Leitungen kostspielig, weshalb zunächst oft der Staat oder große Gesellschaften die Infrastruktur finanzierten.",
+      "question_text": "Wie wurden Nachrichten vor der Einführung von Telegrafennetzen über weite Strecken befördert?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Durch drahtlose Funksignale."
+        },
+        {
+          "id": "b",
+          "text": "Durch Luftschiffe im Linienverkehr."
+        },
+        {
+          "id": "c",
+          "text": "Durch automatische Drucker."
+        },
+        {
+          "id": "d",
+          "text": "Durch Boten oder Postkutschen."
+        },
+        {
+          "id": "e",
+          "text": "Durch Unterseekabel mit Satelliten."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki 'was zuvor nur durch Boten oder Postkutschen möglich gewesen war' ifadesi önceki yöntemi gösterir; doğru seçenek 'Durch Boten oder Postkutschen.' ifadesidir."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r1",
+      "passage": "In der Wirtschaftsgeschichte galten Post- und Telegraphennetze im 19. Jahrhundert als Wegbereiter moderner Kommunikation. Erstmals ließen sich Nachrichten über weite Entfernungen hinweg nahezu in Echtzeit übermitteln, was zuvor nur durch Boten oder Postkutschen möglich gewesen war. Davon profitierten nicht nur Regierungen und Zeitungen, sondern auch Kaufleute, die aktuelle Marktpreise schneller erfuhren und Risiken besser kalkulieren konnten. Allerdings waren der Aufbau und die Wartung der Leitungen kostspielig, weshalb zunächst oft der Staat oder große Gesellschaften die Infrastruktur finanzierten.",
+      "question_text": "Worüber wird im Text keine Aussage gemacht?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Über die Finanzierung durch den Staat oder große Gesellschaften."
+        },
+        {
+          "id": "b",
+          "text": "Über den Nutzen für Kaufleute bei der Marktbeobachtung."
+        },
+        {
+          "id": "c",
+          "text": "Über die Kosten für Aufbau und Wartung der Leitungen."
+        },
+        {
+          "id": "d",
+          "text": "Über die Rolle von Post- und Telegraphennetzen im 19. Jahrhundert."
+        },
+        {
+          "id": "e",
+          "text": "Über die genaue Zahl der angestellten Telegrafisten in einzelnen Städten."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Diğer seçeneklerdeki konular metinde yer alırken telgrafçı sayısı metinde geçmez; doğru seçenek 'Über die genaue Zahl der angestellten Telegrafisten in einzelnen Städten.' ifadesidir."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "In der Sprachwissenschaft beschreibt der Begriff Lehnwort Wörter, die aus einer anderen Sprache übernommen und an das eigene Sprachsystem angepasst wurden. Ein bekanntes Beispiel im Deutschen ist das Wort 'Fenster', das auf das lateinische 'fenestra' zurückgeht. Im Gegensatz dazu bleiben Fremdwörter in ihrer Schreibung oder Aussprache oft näher an der Ursprungssprache. Ob ein Wort als Lehnwort oder Fremdwort gilt, kann sich jedoch im Laufe der Zeit ändern, wenn Sprecher es häufig verwenden und stärker integrieren.",
+      "question_text": "Was zeichnet laut dem Text ein Lehnwort aus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Es stammt aus einer anderen Sprache und wurde an das eigene Sprachsystem angepasst."
+        },
+        {
+          "id": "b",
+          "text": "Es behält stets die unveränderte Aussprache des Ursprungs."
+        },
+        {
+          "id": "c",
+          "text": "Es darf niemals in schriftlichen Texten verwendet werden."
+        },
+        {
+          "id": "d",
+          "text": "Es entsteht völlig unabhängig von anderen Sprachen neu."
+        },
+        {
+          "id": "e",
+          "text": "Es kommt ausschließlich in Fachwörterbüchern vor."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metindeki 'beschreibt der Begriff Lehnwort Wörter, die aus einer anderen Sprache übernommen und an das eigene Sprachsystem angepasst wurden' cümlesi tanımı verir; doğru seçenek 'Es stammt aus einer anderen Sprache und wurde an das eigene Sprachsystem angepasst.' ifadesidir."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r2",
+      "passage": "In der Sprachwissenschaft beschreibt der Begriff Lehnwort Wörter, die aus einer anderen Sprache übernommen und an das eigene Sprachsystem angepasst wurden. Ein bekanntes Beispiel im Deutschen ist das Wort 'Fenster', das auf das lateinische 'fenestra' zurückgeht. Im Gegensatz dazu bleiben Fremdwörter in ihrer Schreibung oder Aussprache oft näher an der Ursprungssprache. Ob ein Wort als Lehnwort oder Fremdwort gilt, kann sich jedoch im Laufe der Zeit ändern, wenn Sprecher es häufig verwenden und stärker integrieren.",
+      "question_text": "Welches Beispiel wird im Text für ein Lehnwort im Deutschen genannt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "'Buch', das aus dem Arabischen stammt."
+        },
+        {
+          "id": "b",
+          "text": "'Fenster', das auf das lateinische 'fenestra' zurückgeht."
+        },
+        {
+          "id": "c",
+          "text": "'Wasser', das aus dem Spanischen kommt."
+        },
+        {
+          "id": "d",
+          "text": "'Straße', das aus dem Englischen entlehnt wurde."
+        },
+        {
+          "id": "e",
+          "text": "'Schule', das aus dem Japanischen übernommen wurde."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'Ein bekanntes Beispiel im Deutschen ist das Wort 'Fenster', das auf das lateinische 'fenestra' zurückgeht.' cümlesi örneği verir; doğru seçenek ''Fenster', das auf das lateinische 'fenestra' zurückgeht.' ifadesidir."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r2",
+      "passage": "In der Sprachwissenschaft beschreibt der Begriff Lehnwort Wörter, die aus einer anderen Sprache übernommen und an das eigene Sprachsystem angepasst wurden. Ein bekanntes Beispiel im Deutschen ist das Wort 'Fenster', das auf das lateinische 'fenestra' zurückgeht. Im Gegensatz dazu bleiben Fremdwörter in ihrer Schreibung oder Aussprache oft näher an der Ursprungssprache. Ob ein Wort als Lehnwort oder Fremdwort gilt, kann sich jedoch im Laufe der Zeit ändern, wenn Sprecher es häufig verwenden und stärker integrieren.",
+      "question_text": "Wodurch kann sich die Einordnung eines Wortes laut dem Text im Laufe der Zeit verändern?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wenn die Ursprungssprache ausgestorben ist."
+        },
+        {
+          "id": "b",
+          "text": "Wenn es aus allen Wörterbüchern gestrichen wird."
+        },
+        {
+          "id": "c",
+          "text": "Wenn Akademien seine Bedeutung per Gesetz verbieten."
+        },
+        {
+          "id": "d",
+          "text": "Wenn es nur noch in Gedichten vorkommt."
+        },
+        {
+          "id": "e",
+          "text": "Wenn Sprecher es häufiger nutzen und stärker in die Sprache integrieren."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki 'wenn Sprecher es häufig verwenden und stärker integrieren' ifadesi değişim koşulunu belirtir; doğru seçenek 'Wenn Sprecher es häufiger nutzen und stärker in die Sprache integrieren.' ifadesidir."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r2",
+      "passage": "In der Sprachwissenschaft beschreibt der Begriff Lehnwort Wörter, die aus einer anderen Sprache übernommen und an das eigene Sprachsystem angepasst wurden. Ein bekanntes Beispiel im Deutschen ist das Wort 'Fenster', das auf das lateinische 'fenestra' zurückgeht. Im Gegensatz dazu bleiben Fremdwörter in ihrer Schreibung oder Aussprache oft näher an der Ursprungssprache. Ob ein Wort als Lehnwort oder Fremdwort gilt, kann sich jedoch im Laufe der Zeit ändern, wenn Sprecher es häufig verwenden und stärker integrieren.",
+      "question_text": "Worin unterscheiden sich Fremdwörter laut dem Text typischerweise von Lehnwörtern?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie besitzen grundsätzlich keine Bedeutung."
+        },
+        {
+          "id": "b",
+          "text": "Sie sind immer älter als jedes Lehnwort."
+        },
+        {
+          "id": "c",
+          "text": "Sie bleiben in Schreibung oder Aussprache oft näher an der Ursprungssprache."
+        },
+        {
+          "id": "d",
+          "text": "Sie werden ausschließlich durch Übersetzung gebildet."
+        },
+        {
+          "id": "e",
+          "text": "Sie kommen nur in mündlicher Rede vor."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metindeki 'Im Gegensatz dazu bleiben Fremdwörter in ihrer Schreibung oder Aussprache oft näher an der Ursprungssprache.' cümlesi farkı gösterir; doğru seçenek 'Sie bleiben in Schreibung oder Aussprache oft näher an der Ursprungssprache.' ifadesidir."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Genossenschaften sind wirtschaftliche Vereinigungen, deren Mitglieder gemeinsame Ziele verfolgen, etwa beim Einkauf, beim Wohnen oder bei der landwirtschaftlichen Verarbeitung. Anders als bei vielen Kapitalgesellschaften steht nicht allein die Maximierung des Gewinns für außenstehende Anleger im Vordergrund, sondern die Förderung der Mitglieder. In der Regel hat jedes Mitglied unabhängig von der Höhe seines Anteils eine Stimme bei Abstimmungen. Dadurch soll eine demokratische Mitbestimmung innerhalb der Gemeinschaft gestärkt werden.",
+      "question_text": "Welches Ziel steht bei Genossenschaften laut dem Text im Vordergrund?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die vollständige Abschaffung aller wirtschaftlichen Aktivitäten."
+        },
+        {
+          "id": "b",
+          "text": "Die Übertragung aller Entscheidungen auf ausländische Banken."
+        },
+        {
+          "id": "c",
+          "text": "Die Förderung der Mitglieder statt alleiniger Gewinnmaximierung für Anleger."
+        },
+        {
+          "id": "d",
+          "text": "Die Geheimhaltung aller Mitgliederlisten vor den Beteiligten."
+        },
+        {
+          "id": "e",
+          "text": "Die Begrenzung der Mitgliedschaft auf genau fünf Personen."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metindeki 'sondern die Förderung der Mitglieder' ifadesi temel amacı belirtir; doğru seçenek 'Die Förderung der Mitglieder statt alleiniger Gewinnmaximierung für Anleger.' ifadesidir."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Genossenschaften sind wirtschaftliche Vereinigungen, deren Mitglieder gemeinsame Ziele verfolgen, etwa beim Einkauf, beim Wohnen oder bei der landwirtschaftlichen Verarbeitung. Anders als bei vielen Kapitalgesellschaften steht nicht allein die Maximierung des Gewinns für außenstehende Anleger im Vordergrund, sondern die Förderung der Mitglieder. In der Regel hat jedes Mitglied unabhängig von der Höhe seines Anteils eine Stimme bei Abstimmungen. Dadurch soll eine demokratische Mitbestimmung innerhalb der Gemeinschaft gestärkt werden.",
+      "question_text": "Wie ist das Stimmrecht bei Abstimmungen in Genossenschaften in der Regel geregelt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nur das älteste Mitglied darf bei Entscheidungen abstimmen."
+        },
+        {
+          "id": "b",
+          "text": "Mitglieder ohne eigenes Haus haben kein Stimmrecht."
+        },
+        {
+          "id": "c",
+          "text": "Abstimmungen finden nur alle zwanzig Jahre statt."
+        },
+        {
+          "id": "d",
+          "text": "Jedes Mitglied hat unabhängig von der Anteilshöhe grundsätzlich eine Stimme."
+        },
+        {
+          "id": "e",
+          "text": "Stimmen werden ausschließlich nach dem Alter vergeben."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki 'In der Regel hat jedes Mitglied unabhängig von der Höhe seines Anteils eine Stimme bei Abstimmungen.' cümlesi kuralı açıklar; doğru seçenek 'Jedes Mitglied hat unabhängig von der Anteilshöhe grundsätzlich eine Stimme.' ifadesidir."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Genossenschaften sind wirtschaftliche Vereinigungen, deren Mitglieder gemeinsame Ziele verfolgen, etwa beim Einkauf, beim Wohnen oder bei der landwirtschaftlichen Verarbeitung. Anders als bei vielen Kapitalgesellschaften steht nicht allein die Maximierung des Gewinns für außenstehende Anleger im Vordergrund, sondern die Förderung der Mitglieder. In der Regel hat jedes Mitglied unabhängig von der Höhe seines Anteils eine Stimme bei Abstimmungen. Dadurch soll eine demokratische Mitbestimmung innerhalb der Gemeinschaft gestärkt werden.",
+      "question_text": "Welcher Bereich wird im Text als Beispiel für gemeinsame Ziele von Genossenschaften genannt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Der Einkauf, das Wohnen oder die landwirtschaftliche Verarbeitung."
+        },
+        {
+          "id": "b",
+          "text": "Die Vorhersage von Erdbeben durch Satelliten."
+        },
+        {
+          "id": "c",
+          "text": "Die Herstellung von militärischen U-Booten."
+        },
+        {
+          "id": "d",
+          "text": "Die Raumfahrtforschung in der Stratosphäre."
+        },
+        {
+          "id": "e",
+          "text": "Die Verwaltung von Nationalparks ohne Personal."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metindeki 'etwa beim Einkauf, beim Wohnen oder bei der landwirtschaftlichen Verarbeitung' ifadesi örnekleri verir; doğru seçenek 'Der Einkauf, das Wohnen oder die landwirtschaftliche Verarbeitung.' ifadesidir."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Genossenschaften sind wirtschaftliche Vereinigungen, deren Mitglieder gemeinsame Ziele verfolgen, etwa beim Einkauf, beim Wohnen oder bei der landwirtschaftlichen Verarbeitung. Anders als bei vielen Kapitalgesellschaften steht nicht allein die Maximierung des Gewinns für außenstehende Anleger im Vordergrund, sondern die Förderung der Mitglieder. In der Regel hat jedes Mitglied unabhängig von der Höhe seines Anteils eine Stimme bei Abstimmungen. Dadurch soll eine demokratische Mitbestimmung innerhalb der Gemeinschaft gestärkt werden.",
+      "question_text": "Was soll durch diese Stimmrechtsregelung laut dem Text gestärkt werden?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die demokratische Mitbestimmung innerhalb der Gemeinschaft."
+        },
+        {
+          "id": "b",
+          "text": "Die Abhängigkeit von einzelnen Großaktionären."
+        },
+        {
+          "id": "c",
+          "text": "Die Schließung aller genossenschaftlichen Betriebe."
+        },
+        {
+          "id": "d",
+          "text": "Die Kürzung von Bildungsangeboten für Mitglieder."
+        },
+        {
+          "id": "e",
+          "text": "Der Verzicht auf gemeinschaftliche Abstimmungen."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metindeki 'Dadurch soll eine demokratische Mitbestimmung innerhalb der Gemeinschaft gestärkt werden.' cümlesi sonucu belirtir; doğru seçenek 'Die demokratische Mitbestimmung innerhalb der Gemeinschaft.' ifadesidir."
+    },
+    {
+      "position": 60,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Jonas: 'Unsere Studie zur Stadtgeschichte hat viele Archivdokumente erfasst, aber die Auswertung dauert länger als geplant.'\nMiriam: '***'\nJonas: 'Genau, und eine gründliche Prüfung der Quellen ist am Ende wichtiger als ein überstürzter Abschluss.'",
+      "options": [
+        {
+          "id": "a",
+          "text": "Das ist verständlich, denn historische Quellen erfordern sorgfältige Einordnung."
+        },
+        {
+          "id": "b",
+          "text": "Wir können die Archivarbeit einfach durch Wetterdaten ersetzen."
+        },
+        {
+          "id": "c",
+          "text": "In diesem Fall brauchen wir gar keine Quellen mehr zu lesen."
+        },
+        {
+          "id": "d",
+          "text": "Dann sollten wir alle Dokumente sofort aus dem Archiv entfernen."
+        },
+        {
+          "id": "e",
+          "text": "Das spielt keine Rolle, weil die Studie schon veröffentlicht wurde."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Kaynakların dikkatli değerlendirilmesinin önemini vurgulayan yanıt Jonas'ın sözleriyle uyumludur; doğru seçenek 'Das ist verständlich, denn historische Quellen erfordern sorgfältige Einordnung.' ifadesidir."
+    },
+    {
+      "position": 61,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Katrin: 'Hast du gesehen, wie viele junge Menschen heute ehrenamtlich in Kulturvereinen mitarbeiten?'\nPaul: '***'\nKatrin: 'Stimmt, dadurch bleiben lokale Projekte lebendig und zugänglich.'",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nein, Kulturvereine existieren erst seit dem letzten Monat."
+        },
+        {
+          "id": "b",
+          "text": "Das überrascht mich, weil Ehrenamt gesetzlich verboten ist."
+        },
+        {
+          "id": "c",
+          "text": "Ja, das Engagement zeigt, wie wichtig gemeinschaftliche Kulturarbeit vielen ist."
+        },
+        {
+          "id": "d",
+          "text": "In Vereinen wird ohnehin nie gemeinsam gearbeitet."
+        },
+        {
+          "id": "e",
+          "text": "Das betrifft nur Menschen, die im Ausland leben."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Gönüllü katılımın kültür çalışmalarındaki önemini onaylayan ifade Katrin'in devam cümlesiyle örtüşür; doğru seçenek 'Ja, das Engagement zeigt, wie wichtig gemeinschaftliche Kulturarbeit vielen ist.' ifadesidir."
+    },
+    {
+      "position": 62,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Leiterin: 'Bei der Konferenz wollen wir uns auf die Auswirkungen des demografischen Wandels auf den Arbeitsmarkt konzentrieren.'\nReferent: '***'\nLeiterin: 'Gut, dann legen wir darauf den Schwerpunkt des ersten Panels.'",
+      "options": [
+        {
+          "id": "a",
+          "text": "In diesem Fall reden wir nur über alte Kochrezepte."
+        },
+        {
+          "id": "b",
+          "text": "Arbeitsmärkte haben keinerlei Verbindung zu Bevölkerungszahlen."
+        },
+        {
+          "id": "c",
+          "text": "Dann streichen wir den Arbeitsmarkt komplett aus dem Programm."
+        },
+        {
+          "id": "d",
+          "text": "Das passt gut, dazu liegen bereits aktuelle Daten und Vergleichszahlen vor."
+        },
+        {
+          "id": "e",
+          "text": "Die Konferenz findet ohnehin erst im nächsten Jahrhundert statt."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Güncel verilerin varlığına işaret eden olumlu yanıt oturum planıyla uyumludur; doğru seçenek 'Das passt gut, dazu liegen bereits aktuelle Daten und Vergleichszahlen vor.' ifadesidir."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Tarek: 'Ich finde es bemerkenswert, wie stark regionale Dialekte in manchen Gesprächen erhalten bleiben.'\nHannah: '***'\nTarek: 'Gerade in vertrauten Runden sprechen viele ganz selbstverständlich ihren Dialekt.'",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dialekte werden in allen Regionen seit Jahren nicht mehr gesprochen."
+        },
+        {
+          "id": "b",
+          "text": "Das ist unmöglich, weil alle Menschen exakt gleich sprechen."
+        },
+        {
+          "id": "c",
+          "text": "Dialekte entstehen nur in schriftlichen Gesetzestexten."
+        },
+        {
+          "id": "d",
+          "text": "Allerdings, sie prägen oft das Gefühl von Heimat und Zugehörigkeit."
+        },
+        {
+          "id": "e",
+          "text": "Vertraute Gespräche finden ohne Sprache statt."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Lehçelerin aidiyet ve memleket duygusundaki yerini vurgulayan cevap konuşmanın devamıyla uyumludur; doğru seçenek 'Allerdings, sie prägen oft das Gefühl von Heimat und Zugehörigkeit.' ifadesidir."
+    },
+    {
+      "position": 64,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Reform zielte darauf ab, den Zugang zu Weiterbildungen für Berufstätige zu erleichtern.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Reform erschwerte den Zugang zu Weiterbildungen erheblich."
+        },
+        {
+          "id": "b",
+          "text": "Mit der Reform wurden alle Weiterbildungen auf das Wochenende verlegt."
+        },
+        {
+          "id": "c",
+          "text": "Mit der Reform sollte es Berufstätigen einfacher gemacht werden, an Weiterbildungen teilzunehmen."
+        },
+        {
+          "id": "d",
+          "text": "Die Reform betraf ausschließlich Schülerinnen und Schüler der Grundschule."
+        },
+        {
+          "id": "e",
+          "text": "Durch die Reform wurden Weiterbildungen für alle Berufstätigen abgeschafft."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Çalışanların mesleki eğitimlere erişimini kolaylaştırma amacı 'einfacher gemacht werden, an Weiterbildungen teilzunehmen' ifadesiyle aynı anlamdadır; doğru seçenek 'Mit der Reform sollte es Berufstätigen einfacher gemacht werden, an Weiterbildungen teilzunehmen.' ifadesidir."
+    },
+    {
+      "position": 65,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Trotz wiederholter Warnungen unterschätzten viele Marktteilnehmer die Risiken der schnellen Expansion.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aufgrund der Warnungen stoppten alle Marktteilnehmer jede Expansion."
+        },
+        {
+          "id": "b",
+          "text": "Obwohl mehrfach gewarnt worden war, schätzten zahlreiche Akteure die Gefahren des raschen Wachstums zu gering ein."
+        },
+        {
+          "id": "c",
+          "text": "Weil niemand gewarnt hatte, erkannten alle Akteure sofort jedes Risiko."
+        },
+        {
+          "id": "d",
+          "text": "Nur wenige Marktteilnehmer nahmen an der Expansion überhaupt teil."
+        },
+        {
+          "id": "e",
+          "text": "Die Expansion verlief ohne jegliche wirtschaftliche Risiken."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Tekrarlanan uyarılara rağmen hızlı büyümenin risklerinin küçümsenmesi anlamca doğru seçenekte korunmuştur; doğru seçenek 'Obwohl mehrfach gewarnt worden war, schätzten zahlreiche Akteure die Gefahren des raschen Wachstums zu gering ein.' ifadesidir."
+    },
+    {
+      "position": 66,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "In vielen Regionen ist die Nachfrage nach bezahlbarem Wohnraum in den letzten Jahren gestiegen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Nachfrage nach Wohnraum hat sich nur in einem einzigen Jahr verändert."
+        },
+        {
+          "id": "b",
+          "text": "In zahlreichen Gebieten wird in den vergangenen Jahren vermehrt bezahlbarer Wohnraum nachgefragt."
+        },
+        {
+          "id": "c",
+          "text": "In vielen Regionen gibt es bereits einen Überschuss an kostenlosem Wohnraum."
+        },
+        {
+          "id": "d",
+          "text": "Bezahlbarer Wohnraum wird seit Jahren überhaupt nicht mehr benötigt."
+        },
+        {
+          "id": "e",
+          "text": "In allen Regionen ist der Bedarf an Wohnraum deutlich gesunken."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Uygun fiyatlı konut talebinin son yıllarda artması aynı anlamda yeniden ifade edilmiştir; doğru seçenek 'In zahlreichen Gebieten wird in den vergangenen Jahren vermehrt bezahlbarer Wohnraum nachgefragt.' ifadesidir."
+    },
+    {
+      "position": 67,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Historikerin wies darauf hin, dass archivalische Quellen stets im historischen Kontext gedeutet werden müssen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Historikerin sagte, dass Quellen nur aus dem aktuellen Jahr stammen."
+        },
+        {
+          "id": "b",
+          "text": "Die Historikerin betonte, dass Quellen aus Archiven immer vor ihrem geschichtlichen Hintergrund zu interpretieren sind."
+        },
+        {
+          "id": "c",
+          "text": "Die Historikerin erklärte, dass Archivquellen niemals gedeutet werden dürfen."
+        },
+        {
+          "id": "d",
+          "text": "Die Historikerin behauptete, dass Archive keine historischen Dokumente enthalten."
+        },
+        {
+          "id": "e",
+          "text": "Die Historikerin meinte, dass historische Zusammenhänge für Quellen unwichtig sind."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Arşiv kaynaklarının tarihsel bağlamda yorumlanması gerektiği anlamı doğru seçenekte yer alır; doğru seçenek 'Die Historikerin betonte, dass Quellen aus Archiven immer vor ihrem geschichtlichen Hintergrund zu interpretieren sind.' ifadesidir."
+    },
+    {
+      "position": 68,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Öffentliche Bibliotheken sind mehr als Orte zur Ausleihe von Büchern. Sie bieten Arbeitsplätze, Zugang zu digitalen Medien und Veranstaltungen für unterschiedliche Altersgruppen. ---- Dadurch tragen sie dazu bei, Bildungschancen unabhängig vom Einkommen zu unterstützen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Stattdessen ersetzen sie alle Schulen in der Region."
+        },
+        {
+          "id": "b",
+          "text": "Folglich darf niemand mehr an Veranstaltungen teilnehmen."
+        },
+        {
+          "id": "c",
+          "text": "Gleichzeitig schränken sie die Nutzung von Lesesälen für alle aus."
+        },
+        {
+          "id": "d",
+          "text": "Zudem dienen sie vielen Menschen als ruhiger Begegnungsort im Stadtteil."
+        },
+        {
+          "id": "e",
+          "text": "Deshalb werden sämtliche Bücher aus den Regalen entfernt."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Kütüphanelerin mahallede sakin bir buluşma noktası işlevi görmesi gelirden bağımsız eğitim fırsatlarını destekleme fikriyle uyumludur; doğru seçenek 'Zudem dienen sie vielen Menschen als ruhiger Begegnungsort im Stadtteil.' ifadesidir."
+    },
+    {
+      "position": 69,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Der Übergang von der mündlichen Überlieferung zur Schriftkultur veränderte das Gedächtnis von Gesellschaften. Gesetze, Verträge und Chroniken ließen sich nun dauerhaft festhalten und über Generationen hinweg überprüfen. ---- Zugleich entstanden neue Formen der Verwaltung und der Wissensweitergabe.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Demnach veränderte sich das gesellschaftliche Leben überhaupt nicht."
+        },
+        {
+          "id": "b",
+          "text": "Auf diese Weise wurde Wissen weniger stark vom individuellen Erinnern abhängig."
+        },
+        {
+          "id": "c",
+          "text": "Somit wurde das Lesen in allen Gesellschaften verboten."
+        },
+        {
+          "id": "d",
+          "text": "Infolgedessen gab es keinerlei Gesetze oder Verträge mehr."
+        },
+        {
+          "id": "e",
+          "text": "Dadurch ging jede schriftliche Aufzeichnung sofort verloren."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Bilginin bireysel belleğe daha az bağımlı hale gelmesi sonraki yönetim ve bilgi aktarımı cümlesine zemin hazırlar; doğru seçenek 'Auf diese Weise wurde Wissen weniger stark vom individuellen Erinnern abhängig.' ifadesidir."
+    },
+    {
+      "position": 70,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Ehrenamtliches Engagement spielt in vielen Gemeinden eine wichtige Rolle für den sozialen Zusammenhalt. Menschen unterstützen etwa ältere Nachbarn, organisieren Nachbarschaftshilfe oder engagieren sich im Sportverein. ---- Solche Aktivitäten stärken das gegenseitige Vertrauen vor Ort.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dadurch geht der Kontakt zwischen den Bewohnern verloren."
+        },
+        {
+          "id": "b",
+          "text": "Folglich wird jede Form von Nachbarschaftshilfe abgelehnt."
+        },
+        {
+          "id": "c",
+          "text": "Deshalb sinkt die Bereitschaft zur Zusammenarbeit dauerhaft."
+        },
+        {
+          "id": "d",
+          "text": "Stattdessen werden alle Vereine geschlossen."
+        },
+        {
+          "id": "e",
+          "text": "Auf diese Weise entsteht ein spürbares Gefühl der Verbundenheit."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Yerelde karşılıklı güveni güçlendiren bağlamla uyumlu biçimde bağlılık duygusunun oluştuğu belirtilir; doğru seçenek 'Auf diese Weise entsteht ein spürbares Gefühl der Verbundenheit.' ifadesidir."
+    },
+    {
+      "position": 71,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Bei der Analyse wirtschaftlicher Entwicklungen betrachten Fachleute nicht nur das Bruttoinlandsprodukt. Auch Beschäftigungszahlen, Einkommensverteilung und Umweltindikatoren liefern wichtige Hinweise. ---- Erst im Zusammenspiel dieser Größen lässt sich ein realistisches Bild zeichnen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ein einzelner Kennwert allein greift oft zu kurz."
+        },
+        {
+          "id": "b",
+          "text": "Beschäftigungszahlen spielen bei Analysen keine Rolle."
+        },
+        {
+          "id": "c",
+          "text": "Das Bruttoinlandsprodukt erklärt bereits jedes Detail vollständig."
+        },
+        {
+          "id": "d",
+          "text": "Wirtschaftliche Daten werden in der Forschung nie verglichen."
+        },
+        {
+          "id": "e",
+          "text": "Umweltindikatoren sind für Ökonomen bedeutungslos."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Tek bir göstergenin yetersiz kalabileceği, bütüncül tablonun birlikte değerlendirmeyle oluştuğu ifade edilmektedir; doğru seçenek 'Ein einzelner Kennwert allein greift oft zu kurz.' ifadesidir."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Städtepartnerschaften wurden nach dem Zweiten Weltkrieg häufig gegründet, um den Austausch zwischen Ländern zu fördern. Schulen, Vereine und Verwaltungen organisierten Begegnungen, Ausstellungen und gemeinsame Projekte. ---- Bis heute leisten sie einen Beitrag zur Völkerverständigung.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Stattdessen wurden alle gemeinsamen Projekte eingestellt."
+        },
+        {
+          "id": "b",
+          "text": "Folglich endete die Zusammenarbeit schon nach einem Jahr."
+        },
+        {
+          "id": "c",
+          "text": "Infolgedessen wurden alle grenzüberschreitenden Besuche untersagt."
+        },
+        {
+          "id": "d",
+          "text": "Dadurch gingen sämtliche Kontakte zwischen den Städten verloren."
+        },
+        {
+          "id": "e",
+          "text": "Über Jahrzehnte hinweg entstanden so enge persönliche Kontakte."
+        }
+      ],
+      "correct": "e",
+      "explanation": "On yıllar boyunca kurulan yakın kişisel temasların halkların anlaşmasına katkısı mantıklı bir akış sunar; doğru seçenek 'Über Jahrzehnte hinweg entstanden so enge persönliche Kontakte.' ifadesidir."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Digitalisierung verändert nicht nur die Arbeit, sondern auch die Art, wie Menschen Informationen bewerten. Täglich begegnen Nutzerinnen und Nutzern zahlreiche Nachrichten und Meinungen in sozialen Netzwerken. ---- Medienbildung hilft dabei, Quellen kritisch zu prüfen und zuverlässige Informationen zu erkennen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dabei ist es nicht immer leicht, verlässliche von irreführenden Angaben zu trennen."
+        },
+        {
+          "id": "b",
+          "text": "Deshalb gibt es im Internet keinerlei unterschiedliche Meinungen."
+        },
+        {
+          "id": "c",
+          "text": "Infolgedessen verschwinden alle Nachrichten aus dem Alltag."
+        },
+        {
+          "id": "d",
+          "text": "Dadurch wird jede Information automatisch wahr."
+        },
+        {
+          "id": "e",
+          "text": "Folglich müssen Informationen niemals überprüft werden."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Güvenilir ile yanıltıcı bilgileri ayırt etmenin zorluğu medya okuryazarlığının gerekliliğini açıklar; doğru seçenek 'Dabei ist es nicht immer leicht, verlässliche von irreführenden Angaben zu trennen.' ifadesidir."
+    },
+    {
+      "position": 74,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Der Welthandel hat sich im Laufe der Jahrhunderte durch neue Transportwege stark verändert.\n(II) Früher bestimmten Seewege und Karawanenrouten den Austausch von Gewürzen, Metallen und Textilien.\n(III) Heute ermöglichen Containerschiffe und Luftfracht den Transport in kürzerer Zeit.\n(IV) In der Chemie beschreiben Katalysatoren Stoffe, die die Aktivierungsenergie einer Reaktion senken.\n(V) Zugleich sind internationale Lieferketten empfindlich gegenüber Störungen geworden.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin dünya ticaretinin tarihsel ve modern gelişimini ele alırken kimyadaki katalizörleri anlatan kısım konu dışıdır; doğru seçenek 'IV' ifadesidir."
+    },
+    {
+      "position": 75,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Bibliotheken bewahren nicht nur Bücher, sondern oft auch historische Zeitungen und Handschriften auf.\n(II) Durch Digitalisierungsprojekte werden viele Bestände weltweit zugänglich gemacht.\n(III) Forschende können seltene Dokumente dadurch oft ohne Reiseaufwand einsehen.\n(IV) Gleichzeitig erfordert die langfristige Sicherung digitaler Daten regelmäßige Pflege.\n(V) Die Photosynthese nutzt Sonnenlicht, um in Pflanzen Glukose und Sauerstoff zu bilden.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin kütüphaneler ve dijitalleştirme üzerineyken bitkilerde fotosentezi anlatan ifade tamamen farklı alandandır; doğru seçenek 'V' ifadesidir."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Viele Städte investieren in Radwege, um den innerstädtischen Verkehr zu entlasten.\n(II) Ein dichtes Netz aus sicheren Radwegen kann den Umstieg vom Auto erleichtern.\n(III) Zudem profitiert die Gesundheit vieler Menschen von regelmäßiger Bewegung im Alltag.\n(IV) Bei Erdbeben breiten sich seismische Wellen durch verschiedene Gesteinsschichten der Erde aus.\n(V) Auch die Lärmbelastung an Hauptstraßen kann dadurch sinken.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin kentsel ulaşım ve bisiklet yollarına odaklanırken depremlerde sismik dalgaları anlatan ifade konu dışıdır; doğru seçenek 'IV' ifadesidir."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) In der Demokratieforschung wird untersucht, wie Bürgerinnen und Bürger an politischen Entscheidungen teilhaben.\n(II) Wahlen bilden dabei ein wichtiges Instrument, sind aber nicht die einzige Form der Mitwirkung.\n(III) Auch Bürgerinitiativen, öffentliche Anhörungen und Vereinsarbeit spielen eine Rolle.\n(IV) Der Planet Mars besitzt zwei kleine Monde namens Phobos und Deimos.\n(V) Politische Bildung kann das Verständnis für demokratische Verfahren vertiefen.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin demokrasi araştırmaları ve yurttaş katılımıyla ilgiliyken Mars'ın uydularından söz eden ifade tamamen alakasızdır; doğru seçenek 'IV' ifadesidir."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Der Tourismus bringt vielen Regionen wirtschaftliche Einnahmen und Arbeitsplätze.\n(II) Gleichzeitig kann ein hoher Besucherandrang die Infrastruktur und Umwelt stark belasten.\n(III) Deshalb diskutieren Fachleute über Konzepte für einen nachhaltigen Tourismus.\n(IV) Dabei geht es darum, wirtschaftliche Vorteile mit dem Schutz lokaler Ressourcen zu verbinden.\n(V) In der Astronomie bezeichnet ein Lichtjahr die Strecke, die das Licht in einem Jahr zurücklegt.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin turizmin etkileri ve sürdürülebilirliğini ele alırken astronomide ışık yılını tanımlayan kısım konu dışıdır; doğru seçenek 'V' ifadesidir."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Bildungssysteme unterscheiden sich stark darin, wie früh Schülerinnen und Schüler nach Leistungen getrennt werden.\n(II) Einige Länder setzen lange auf gemeinsame Lerngruppen, während andere früh differenzieren.\n(III) Solche strukturellen Entscheidungen beeinflussen oft die Chancengleichheit im Bildungsweg.\n(IV) Auch die Ausstattung von Schulen und die Ausbildung der Lehrkräfte sind entscheidend.\n(V) Mitose ist ein Prozess der Zellteilung, bei dem zwei genetisch identische Tochterzellen entstehen.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin eğitim sistemlerini ve fırsat eşitliğini incelerken biyolojideki mitoz bölünmeyi anlatan ifade konu dışıdır; doğru seçenek 'V' ifadesidir."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Sprache ist nicht nur ein Mittel zur Übermittlung von Informationen, sondern auch Ausdruck kultureller Identität.\n(II) Sprichwörter und Redewendungen spiegeln oft historische Erfahrungen einer Sprachgemeinschaft wider.\n(III) Wenn Sprachen verloren gehen, geht damit häufig auch lokales Wissen verloren.\n(IV) Viele Sprachgemeinschaften bemühen sich deshalb um Dokumentation und Förderung bedrohter Sprachen.\n(V) Kupfer ist ein rötliches Metall, das elektrische Energie besonders gut leitet.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin dil ve kültürel kimlikle ilgiliyken bakırın elektriksel iletkenliğini anlatan ifade konu dışıdır; doğru seçenek 'V' ifadesidir."
+    }
+  ]
+}

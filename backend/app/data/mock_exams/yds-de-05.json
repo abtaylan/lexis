@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "de",
+  "field": null,
+  "mock_no": 5,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Wegen der starken Erkältung musste der Sänger das Konzert kurzfristig ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "absagen"
+        },
+        {
+          "id": "b",
+          "text": "ansagen"
+        },
+        {
+          "id": "c",
+          "text": "zusagen"
+        },
+        {
+          "id": "d",
+          "text": "vorsagen"
+        },
+        {
+          "id": "e",
+          "text": "nachsagen"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Cümlede sarkıcının sağlık sorunu nedeniyle konseri kısa süre önce iptal etmek zorunda kaldığı anlatılıyor; doğru seçenek 'absagen' (iptal etmek) kelimesidir. 'zusagen' kabul etmek, 'ansagen' duyurmak, 'nachsagen' ardından söylemek, 'vorsagen' ise ipucu vermek anlamlarına gelir."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Die neue Mitarbeiterin hat sich schnell in das Team ---- und fühlt sich inzwischen wohl.",
+      "options": [
+        {
+          "id": "a",
+          "text": "eingesetzt"
+        },
+        {
+          "id": "b",
+          "text": "eingelebt"
+        },
+        {
+          "id": "c",
+          "text": "eingedrungen"
+        },
+        {
+          "id": "d",
+          "text": "eingeschrieben"
+        },
+        {
+          "id": "e",
+          "text": "eingemischt"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Yeni çalışanın ekibe çabucak alıştığı ve artık kendini iyi hissettiği belirtiliyor; 'sich in etwas einleben' yapısıyla doğru seçenek 'eingelebt' kelimesidir. 'eingeschrieben' kaydolmak, 'eingemischt' karışmak, 'eingedrungen' içeri sızmak, 'eingesetzt' ise görevlendirilmek anlamlarını taşır."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Regierung steht wegen der gestiegenen Lebenshaltungskosten unter starkem ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Halt"
+        },
+        {
+          "id": "b",
+          "text": "Druck"
+        },
+        {
+          "id": "c",
+          "text": "Zwang"
+        },
+        {
+          "id": "d",
+          "text": "Antrieb"
+        },
+        {
+          "id": "e",
+          "text": "Einfluss"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'unter starkem Druck stehen' deyimi baskı altında olmak anlamına gelir; artan geçim maliyetleri nedeniyle hükümetin baskı altında olduğu anlatıldığından doğru seçenek 'Druck' kelimesidir. Diğer seçenekler bu deyimsel yapıyı oluşturmaz."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Obwohl der Forscher die Ergebnisse mehrfach überprüfte, blieben einige Messwerte ---- und ließen sich nicht erklären.",
+      "options": [
+        {
+          "id": "a",
+          "text": "widersprüchlich"
+        },
+        {
+          "id": "b",
+          "text": "unauffällig"
+        },
+        {
+          "id": "c",
+          "text": "aussagekräftig"
+        },
+        {
+          "id": "d",
+          "text": "zuverlässig"
+        },
+        {
+          "id": "e",
+          "text": "nachvollziehbar"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'obwohl' bağlacı ve 'ließen sich nicht erklären' ifadesi, bazı ölçüm değerlerinin çelişkili kaldığını gösterir; doğru seçenek 'widersprüchlich' (çelişkili) kelimesidir. 'nachvollziehbar' anlaşılabilir, 'zuverlässig' güvenilir, 'unauffällig' göze çarpmayan, 'aussagekräftig' ise anlamlı bilgi veren demektir."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Firma musste die Produktion ----, weil ein wichtiger Zulieferer die Lieferung nicht mehr garantieren konnte.",
+      "options": [
+        {
+          "id": "a",
+          "text": "drosseln"
+        },
+        {
+          "id": "b",
+          "text": "beschleunigen"
+        },
+        {
+          "id": "c",
+          "text": "ankurbeln"
+        },
+        {
+          "id": "d",
+          "text": "verdoppeln"
+        },
+        {
+          "id": "e",
+          "text": "ausweiten"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Önemli bir tedarikçinin teslimatı garanti edememesi nedeniyle firmanın üretimi azaltmak zorunda kaldığı belirtiliyor; doğru seçenek 'drosseln' (kısmak, azaltmak) kelimesidir. 'ausweiten' genişletmek, 'beschleunigen' hızlandırmak, 'ankurbeln' canlandırmak, 'verdoppeln' ise iki katına çıkarmak anlamına gelir ve bunlar anlamca cümleye uymaz."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Nachdem die Mannschaft drei Spiele in Folge verloren hatte, geriet der Trainer zunehmend in die ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kritik"
+        },
+        {
+          "id": "b",
+          "text": "Anerkennung"
+        },
+        {
+          "id": "c",
+          "text": "Beifall"
+        },
+        {
+          "id": "d",
+          "text": "Zuspruch"
+        },
+        {
+          "id": "e",
+          "text": "Lob"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Takım üst üste üç maç kaybettiği için teknik direktörün giderek eleştirildiği anlatılıyor; 'in die Kritik geraten' deyimiyle doğru seçenek 'Kritik' kelimesidir. 'Beifall', 'Zuspruch', 'Anerkennung' ve 'Lob' olumlu anlamlar taşır ve bu bağlama uymaz."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Wenn er damals das Angebot angenommen hätte, ---- er heute in leitender Position.",
+      "options": [
+        {
+          "id": "a",
+          "text": "werden"
+        },
+        {
+          "id": "b",
+          "text": "hätte"
+        },
+        {
+          "id": "c",
+          "text": "sei"
+        },
+        {
+          "id": "d",
+          "text": "wäre"
+        },
+        {
+          "id": "e",
+          "text": "würde"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Geçmişte gerçekleşmemiş bir koşulun bugünkü sonucu anlatıldığı için Konjunktiv II gerekiyor; 'in leitender Position' ifadesiyle birlikte 'sein' fiilinin Konjunktiv II biçimi olan 'wäre' doğru seçenektir. 'hätte' cümleyi tamamlamaz, 'würde' yanında 'sein' mastarı gerekir, 'sei' ve 'werden' ise bu yapıya uymaz."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Studentin, ---- Vortrag alle Zuhörer überzeugte, wurde für den Wettbewerb nominiert.",
+      "options": [
+        {
+          "id": "a",
+          "text": "denen"
+        },
+        {
+          "id": "b",
+          "text": "dem"
+        },
+        {
+          "id": "c",
+          "text": "dessen"
+        },
+        {
+          "id": "d",
+          "text": "deren"
+        },
+        {
+          "id": "e",
+          "text": "der"
+        }
+      ],
+      "correct": "d",
+      "explanation": "İlgi cümlesi dişil tekil isim olan 'die Studentin' kelimesine gönderim yapıyor ve 'Vortrag' isminden önce iyelik bildiren genitif ilgi zamiri gerekiyor; bu nedenle doğru seçenek 'deren' olur. 'dessen' eril veya nötr için kullanılır, 'denen' çoğul datif, 'dem' eril/nötr datif, 'der' ise burada iyelik anlamı vermez."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Das historische Rathaus ---- im Zweiten Weltkrieg stark beschädigt, bevor es in den 1950er Jahren wieder aufgebaut wurde.",
+      "options": [
+        {
+          "id": "a",
+          "text": "worden"
+        },
+        {
+          "id": "b",
+          "text": "wurde"
+        },
+        {
+          "id": "c",
+          "text": "wurden"
+        },
+        {
+          "id": "d",
+          "text": "werde"
+        },
+        {
+          "id": "e",
+          "text": "hatte"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Cümlede geçmiş zamanda edilgen (Passiv Präteritum) bir olay anlatılıyor; özne tekil nötr olduğu için yardımcı fiil 'wurde' doğru seçenektir. 'wurden' çoğul özne ister, 'worden' tek başına yardımcı fiil olarak kullanılamaz, 'hatte' ve 'werde' ise Partizip II ile bu edilgen yapıyı oluşturmaz."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- die Temperaturen in der Nacht unter null Grad sinken, können empfindliche Pflanzen erfrieren.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bevor"
+        },
+        {
+          "id": "b",
+          "text": "Damit"
+        },
+        {
+          "id": "c",
+          "text": "Obwohl"
+        },
+        {
+          "id": "d",
+          "text": "Trotzdem"
+        },
+        {
+          "id": "e",
+          "text": "Sobald"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Sıcaklıkların gece sıfırın altına düşmesiyle hassas bitkilerin donabileceği anlamı veriliyor; zaman bildiren ve yan cümlede fiili sona atan 'Sobald' (-ar olmaz, ...-ınca) doğru bağlaçtır. 'Bevor' zamanı tersine çevirir, 'Obwohl' ve 'Damit' anlamca uymaz, 'Trotzdem' ise yan cümle sıralamasını bozar."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Der Lehrer empfahl den Schülern, den Aufsatz vor der Abgabe noch einmal ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "abzugeben"
+        },
+        {
+          "id": "b",
+          "text": "auszuhängen"
+        },
+        {
+          "id": "c",
+          "text": "anzukündigen"
+        },
+        {
+          "id": "d",
+          "text": "durchzulesen"
+        },
+        {
+          "id": "e",
+          "text": "zu verlieren"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'empfehlen' fiili 'zu + Infinitiv' yapısıyla kullanılır; ayrılabilir 'durchlesen' fiilinin 'zu' almış biçimi 'durchzulesen' olduğundan doğru seçenek budur. Makale teslimden önce baştan sona okunmalıdır; 'abzugeben', 'anzukündigen', 'auszuhängen' ve 'zu verlieren' fiilleri anlamca bu bağlama yerleşmez."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Wissenschaftlerin beschäftigt sich seit Jahren ---- den Auswirkungen des Klimawandels auf die Arktis.",
+      "options": [
+        {
+          "id": "a",
+          "text": "von"
+        },
+        {
+          "id": "b",
+          "text": "mit"
+        },
+        {
+          "id": "c",
+          "text": "aus"
+        },
+        {
+          "id": "d",
+          "text": "auf"
+        },
+        {
+          "id": "e",
+          "text": "an"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'sich beschäftigen' fiili 'mit + Dativ' edatıyla kullanılır; 'den Auswirkungen' datif çekiminde olduğundan doğru seçenek 'mit' edatıdır. Diğer edatlar bu fiille bu anlamda kullanılmaz."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Wegen des ---- Wetters musste das Freiluftkonzert in die Stadthalle verlegt werden.",
+      "options": [
+        {
+          "id": "a",
+          "text": "schlechtem"
+        },
+        {
+          "id": "b",
+          "text": "schlechtes"
+        },
+        {
+          "id": "c",
+          "text": "schlechten"
+        },
+        {
+          "id": "d",
+          "text": "schlechter"
+        },
+        {
+          "id": "e",
+          "text": "schlechte"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'wegen' edatı genitif istediği için 'des' tanımlığından sonra nötr isim 'Wetter' önünde sıfatın zayıf çekimiyle '-en' eki alması gerekir; doğru seçenek 'schlechten' olur. Diğer seçenekler hâl, cinsiyet veya çekim bakımından uymaz."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Der Sprecher betonte, die Verhandlungen ---- noch nicht abgeschlossen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "wärt"
+        },
+        {
+          "id": "b",
+          "text": "seist"
+        },
+        {
+          "id": "c",
+          "text": "sein"
+        },
+        {
+          "id": "d",
+          "text": "seid"
+        },
+        {
+          "id": "e",
+          "text": "seien"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Dolaylı anlatımda (Konjunktiv I) çoğul üçüncü şahıs için 'sein' fiilinin biçimi 'seien' olur; özne 'die Verhandlungen' çoğul olduğundan doğru seçenek budur. 'seist' ikinci tekil, 'wärt' ikinci çoğul Konjunktiv II biçimi, 'seid' ikinci çoğul, 'sein' ise mastardır."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Der Anwalt half dem ---- bei der Formulierung des Vertrags.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mandanten"
+        },
+        {
+          "id": "b",
+          "text": "Mandate"
+        },
+        {
+          "id": "c",
+          "text": "Mandats"
+        },
+        {
+          "id": "d",
+          "text": "Mandant"
+        },
+        {
+          "id": "e",
+          "text": "Mandantin"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'der Mandant' eril n-deklination grubundan bir isimdir; 'helfen' fiili datif istediğinden tekil datif biçimi 'dem Mandanten' olur ve doğru seçenek 'Mandanten' kelimesidir. 'Mandant' yalın hâl, 'Mandate' ve 'Mandats' farklı isimlere ait biçimler, 'Mandantin' ise dişil olduğu için 'dem' tanımlığıyla uymaz."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Kollegin hat mir bei der Vorbereitung sehr geholfen, ---- ich mich herzlich bedanke.",
+      "options": [
+        {
+          "id": "a",
+          "text": "worüber"
+        },
+        {
+          "id": "b",
+          "text": "worauf"
+        },
+        {
+          "id": "c",
+          "text": "woran"
+        },
+        {
+          "id": "d",
+          "text": "wofür"
+        },
+        {
+          "id": "e",
+          "text": "womit"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'sich bedanken' fiili 'für + Akkusativ' edatıyla kullanılır ve bir olguya gönderim yapan edat zarfı 'wofür' olur; bu nedenle doğru seçenek 'wofür' kelimesidir. Diğer edat zarfları 'bedanken' fiilinin istediği edatla örtüşmez."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Das Wattenmeer an der Nordseeküste ist eine einzigartige Landschaft, die von den Gezeiten geprägt wird. Zweimal täglich zieht sich das Wasser zurück und legt weite Flächen aus Schlick und Sand (1) ----. Dieses Gebiet, das man als Watt bezeichnet, ist für viele Menschen zunächst unscheinbar, doch es beherbergt eine erstaunliche Vielfalt an Lebewesen. Würmer, Muscheln und kleine Krebse finden im Schlick reichlich (2) ---- und Schutz; zugleich sind sie für Millionen von Zugvögeln eine wichtige Futterquelle. Touristen sollten das Watt daher nur mit einem erfahrenen Führer betreten, (3) ---- bei auflaufendem Wasser können die Priele schnell gefährlich werden. Die Gezeiten entstehen durch die Anziehungskraft des Mondes und der Sonne. Stehen beide in einer Linie, (4) ---- die Unterschiede zwischen Hoch- und Niedrigwasser besonders stark aus. Für das Ökosystem ist dieser ständige Wechsel lebensnotwendig: Ohne die regelmäßige Überflutung (5) ---- die Nährstoffe nicht bis in die oberen Schichten des Watts.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "frei"
+        },
+        {
+          "id": "b",
+          "text": "bloß"
+        },
+        {
+          "id": "c",
+          "text": "nieder"
+        },
+        {
+          "id": "d",
+          "text": "leer"
+        },
+        {
+          "id": "e",
+          "text": "offen"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Cümlede gelgit sırasında suyun çekilip çamur ve kum alanlarını açığa çıkardığı anlatılıyor; 'freilegen' (açığa çıkarmak) ayrılabilir fiilinin parçası olan 'frei' doğru seçenektir: 'legt weite Flächen aus Schlick und Sand frei'. 'offen' daha çok 'offenlegen' (bir gerçeği ifşa etmek) fiiliyle kullanılır, 'bloß', 'leer' ve 'nieder' ise bu bağlamda doğru fiilsel yapıyı oluşturmaz."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Das Wattenmeer an der Nordseeküste ist eine einzigartige Landschaft, die von den Gezeiten geprägt wird. Zweimal täglich zieht sich das Wasser zurück und legt weite Flächen aus Schlick und Sand (1) ----. Dieses Gebiet, das man als Watt bezeichnet, ist für viele Menschen zunächst unscheinbar, doch es beherbergt eine erstaunliche Vielfalt an Lebewesen. Würmer, Muscheln und kleine Krebse finden im Schlick reichlich (2) ---- und Schutz; zugleich sind sie für Millionen von Zugvögeln eine wichtige Futterquelle. Touristen sollten das Watt daher nur mit einem erfahrenen Führer betreten, (3) ---- bei auflaufendem Wasser können die Priele schnell gefährlich werden. Die Gezeiten entstehen durch die Anziehungskraft des Mondes und der Sonne. Stehen beide in einer Linie, (4) ---- die Unterschiede zwischen Hoch- und Niedrigwasser besonders stark aus. Für das Ökosystem ist dieser ständige Wechsel lebensnotwendig: Ohne die regelmäßige Überflutung (5) ---- die Nährstoffe nicht bis in die oberen Schichten des Watts.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Freiheit"
+        },
+        {
+          "id": "b",
+          "text": "Nähe"
+        },
+        {
+          "id": "c",
+          "text": "Nahrung"
+        },
+        {
+          "id": "d",
+          "text": "Schatten"
+        },
+        {
+          "id": "e",
+          "text": "Wärme"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Solucan, midye ve küçük kabukluların çamurda bolca yiyecek ve koruma bulduğu, ayrıca göçmen kuşlara besin kaynağı oldukları belirtiliyor; 'Nahrung und Schutz finden' kalıbıyla doğru seçenek 'Nahrung' kelimesidir. 'Schatten', 'Freiheit', 'Wärme' ve 'Nähe' kelimeleri bu kalıbı ve metnin anlam bütünlüğünü sağlamaz."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Das Wattenmeer an der Nordseeküste ist eine einzigartige Landschaft, die von den Gezeiten geprägt wird. Zweimal täglich zieht sich das Wasser zurück und legt weite Flächen aus Schlick und Sand (1) ----. Dieses Gebiet, das man als Watt bezeichnet, ist für viele Menschen zunächst unscheinbar, doch es beherbergt eine erstaunliche Vielfalt an Lebewesen. Würmer, Muscheln und kleine Krebse finden im Schlick reichlich (2) ---- und Schutz; zugleich sind sie für Millionen von Zugvögeln eine wichtige Futterquelle. Touristen sollten das Watt daher nur mit einem erfahrenen Führer betreten, (3) ---- bei auflaufendem Wasser können die Priele schnell gefährlich werden. Die Gezeiten entstehen durch die Anziehungskraft des Mondes und der Sonne. Stehen beide in einer Linie, (4) ---- die Unterschiede zwischen Hoch- und Niedrigwasser besonders stark aus. Für das Ökosystem ist dieser ständige Wechsel lebensnotwendig: Ohne die regelmäßige Überflutung (5) ---- die Nährstoffe nicht bis in die oberen Schichten des Watts.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "obgleich"
+        },
+        {
+          "id": "b",
+          "text": "deswegen"
+        },
+        {
+          "id": "c",
+          "text": "weil"
+        },
+        {
+          "id": "d",
+          "text": "während"
+        },
+        {
+          "id": "e",
+          "text": "denn"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Cümlede ziyaretçilerin watt alanına deneyimli bir rehberle girmesi gerektiği, çünkü yükselen suda kanalların hızla tehlikeli olabileceği açıklanıyor; iki ana cümleyi nedensellikle bağlayan ve devrik yapı gerektirmeyen 'denn' doğru seçenektir. 'weil', 'obgleich', 'deswegen' ve 'während' hem anlamca hem de cümle yapısı bakımından uymaz."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Das Wattenmeer an der Nordseeküste ist eine einzigartige Landschaft, die von den Gezeiten geprägt wird. Zweimal täglich zieht sich das Wasser zurück und legt weite Flächen aus Schlick und Sand (1) ----. Dieses Gebiet, das man als Watt bezeichnet, ist für viele Menschen zunächst unscheinbar, doch es beherbergt eine erstaunliche Vielfalt an Lebewesen. Würmer, Muscheln und kleine Krebse finden im Schlick reichlich (2) ---- und Schutz; zugleich sind sie für Millionen von Zugvögeln eine wichtige Futterquelle. Touristen sollten das Watt daher nur mit einem erfahrenen Führer betreten, (3) ---- bei auflaufendem Wasser können die Priele schnell gefährlich werden. Die Gezeiten entstehen durch die Anziehungskraft des Mondes und der Sonne. Stehen beide in einer Linie, (4) ---- die Unterschiede zwischen Hoch- und Niedrigwasser besonders stark aus. Für das Ökosystem ist dieser ständige Wechsel lebensnotwendig: Ohne die regelmäßige Überflutung (5) ---- die Nährstoffe nicht bis in die oberen Schichten des Watts.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "nehmen"
+        },
+        {
+          "id": "b",
+          "text": "wachsen"
+        },
+        {
+          "id": "c",
+          "text": "gehen"
+        },
+        {
+          "id": "d",
+          "text": "bleiben"
+        },
+        {
+          "id": "e",
+          "text": "fallen"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Güneş ve Ay aynı hizada olduğunda gelgit farklarının özellikle belirgin olduğu anlatılıyor; 'stark ausfallen' (belirgin olmak, sonuçlanmak) ayrılabilir fiilinin çekimi olan 'fallen' doğru seçenektir. 'bleiben', 'gehen', 'wachsen' ve 'nehmen' fiilleri 'aus' önekiyle bu anlamı vermez."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Das Wattenmeer an der Nordseeküste ist eine einzigartige Landschaft, die von den Gezeiten geprägt wird. Zweimal täglich zieht sich das Wasser zurück und legt weite Flächen aus Schlick und Sand (1) ----. Dieses Gebiet, das man als Watt bezeichnet, ist für viele Menschen zunächst unscheinbar, doch es beherbergt eine erstaunliche Vielfalt an Lebewesen. Würmer, Muscheln und kleine Krebse finden im Schlick reichlich (2) ---- und Schutz; zugleich sind sie für Millionen von Zugvögeln eine wichtige Futterquelle. Touristen sollten das Watt daher nur mit einem erfahrenen Führer betreten, (3) ---- bei auflaufendem Wasser können die Priele schnell gefährlich werden. Die Gezeiten entstehen durch die Anziehungskraft des Mondes und der Sonne. Stehen beide in einer Linie, (4) ---- die Unterschiede zwischen Hoch- und Niedrigwasser besonders stark aus. Für das Ökosystem ist dieser ständige Wechsel lebensnotwendig: Ohne die regelmäßige Überflutung (5) ---- die Nährstoffe nicht bis in die oberen Schichten des Watts.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "kamen"
+        },
+        {
+          "id": "b",
+          "text": "kommen"
+        },
+        {
+          "id": "c",
+          "text": "käme"
+        },
+        {
+          "id": "d",
+          "text": "kämen"
+        },
+        {
+          "id": "e",
+          "text": "gekommen"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Ohne die regelmäßige Überflutung' ifadesi gerçekleşmeyen bir koşulu dile getirdiği için Konjunktiv II gerekiyor; özne çoğul 'die Nährstoffe' olduğundan 'kommen' fiilinin Konjunktiv II biçimi olan 'kämen' doğru seçenektir. 'kamen' geçmiş zaman, 'kommen' geniş zaman, 'käme' tekil, 'gekommen' ise Partizip II biçimidir."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Der Bumerang ist eine der ältesten Erfindungen der Menschheit und wird seit Jahrtausenden von den Ureinwohnern Australiens hergestellt. Seine charakteristische Flugbahn, bei der er zum Werfer zurückkehrt, beruht auf physikalischen Prinzipien, die erst im 20. Jahrhundert genauer untersucht wurden. Entscheidend für den Rückflug ist die Form der beiden Flügel: Sie sind wie die Tragflächen eines Flugzeugs (1) ---- und leicht gegeneinander verdreht. Beim Wurf erzeugt diese Verdrehung einen (2) ---- zwischen den Luftströmungen an den beiden Flügeln, wodurch eine kreisende Bewegung entsteht. Da sich der Bumerang dabei ständig um die eigene Achse dreht, ändert sich die Richtung dieser Kraft fortwährend, und die Flugbahn krümmt sich zu einer Schleife. Damit der Bumerang tatsächlich zurückkehrt, muss er (3) ---- geworfen werden, also nicht zu steil nach oben. Außerdem spielt der Wind eine wichtige Rolle: Bei starkem Wind (4) ---- die Flugbahn erheblich von der geplanten Bahn ab. Wer den Bumerang nur zum Spaß wirft, sollte darauf achten, dass er aus leichtem Holz (5) ---- ist, damit niemand verletzt wird.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "gefaltet"
+        },
+        {
+          "id": "b",
+          "text": "verlängert"
+        },
+        {
+          "id": "c",
+          "text": "verziert"
+        },
+        {
+          "id": "d",
+          "text": "gewölbt"
+        },
+        {
+          "id": "e",
+          "text": "geteilt"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Bumerangın kanatları uçak kanatları gibi kavislidir; 'wie die Tragflächen eines Flugzeugs gewölbt' ifadesiyle doğru seçenek 'gewölbt' (kavisli, bombeli) kelimesidir. 'gefaltet' katlanmış, 'verlängert' uzatılmış, 'geteilt' bölünmüş, 'verziert' ise süslenmiş anlamına gelir ve fiziksel biçimi açıklamaz."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Der Bumerang ist eine der ältesten Erfindungen der Menschheit und wird seit Jahrtausenden von den Ureinwohnern Australiens hergestellt. Seine charakteristische Flugbahn, bei der er zum Werfer zurückkehrt, beruht auf physikalischen Prinzipien, die erst im 20. Jahrhundert genauer untersucht wurden. Entscheidend für den Rückflug ist die Form der beiden Flügel: Sie sind wie die Tragflächen eines Flugzeugs (1) ---- und leicht gegeneinander verdreht. Beim Wurf erzeugt diese Verdrehung einen (2) ---- zwischen den Luftströmungen an den beiden Flügeln, wodurch eine kreisende Bewegung entsteht. Da sich der Bumerang dabei ständig um die eigene Achse dreht, ändert sich die Richtung dieser Kraft fortwährend, und die Flugbahn krümmt sich zu einer Schleife. Damit der Bumerang tatsächlich zurückkehrt, muss er (3) ---- geworfen werden, also nicht zu steil nach oben. Außerdem spielt der Wind eine wichtige Rolle: Bei starkem Wind (4) ---- die Flugbahn erheblich von der geplanten Bahn ab. Wer den Bumerang nur zum Spaß wirft, sollte darauf achten, dass er aus leichtem Holz (5) ---- ist, damit niemand verletzt wird.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ausgleich"
+        },
+        {
+          "id": "b",
+          "text": "Widerstand"
+        },
+        {
+          "id": "c",
+          "text": "Zusammenhang"
+        },
+        {
+          "id": "d",
+          "text": "Unterschied"
+        },
+        {
+          "id": "e",
+          "text": "Übergang"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Kanatların burulması iki kanattaki hava akımları arasında bir fark yaratır; 'einen Unterschied zwischen ... erzeugen' ifadesiyle doğru seçenek 'Unterschied' kelimesidir. 'Ausgleich' dengelemek, 'Zusammenhang' bağlantı, 'Widerstand' direnç, 'Übergang' ise geçiş anlamlarına gelir."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Der Bumerang ist eine der ältesten Erfindungen der Menschheit und wird seit Jahrtausenden von den Ureinwohnern Australiens hergestellt. Seine charakteristische Flugbahn, bei der er zum Werfer zurückkehrt, beruht auf physikalischen Prinzipien, die erst im 20. Jahrhundert genauer untersucht wurden. Entscheidend für den Rückflug ist die Form der beiden Flügel: Sie sind wie die Tragflächen eines Flugzeugs (1) ---- und leicht gegeneinander verdreht. Beim Wurf erzeugt diese Verdrehung einen (2) ---- zwischen den Luftströmungen an den beiden Flügeln, wodurch eine kreisende Bewegung entsteht. Da sich der Bumerang dabei ständig um die eigene Achse dreht, ändert sich die Richtung dieser Kraft fortwährend, und die Flugbahn krümmt sich zu einer Schleife. Damit der Bumerang tatsächlich zurückkehrt, muss er (3) ---- geworfen werden, also nicht zu steil nach oben. Außerdem spielt der Wind eine wichtige Rolle: Bei starkem Wind (4) ---- die Flugbahn erheblich von der geplanten Bahn ab. Wer den Bumerang nur zum Spaß wirft, sollte darauf achten, dass er aus leichtem Holz (5) ---- ist, damit niemand verletzt wird.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "zufällig"
+        },
+        {
+          "id": "b",
+          "text": "senkrecht"
+        },
+        {
+          "id": "c",
+          "text": "waagerecht"
+        },
+        {
+          "id": "d",
+          "text": "ruckartig"
+        },
+        {
+          "id": "e",
+          "text": "kräftig"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Cümlede 'also nicht zu steil nach oben' açıklaması, bumerangın yatay biçimde fırlatılması gerektiğini gösterir; doğru seçenek 'waagerecht' (yatay) kelimesidir. 'senkrecht' dikey, 'ruckartig' ani sarsıntılı, 'zufällig' rastgele, 'kräftig' ise güçlü anlamına gelir."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Der Bumerang ist eine der ältesten Erfindungen der Menschheit und wird seit Jahrtausenden von den Ureinwohnern Australiens hergestellt. Seine charakteristische Flugbahn, bei der er zum Werfer zurückkehrt, beruht auf physikalischen Prinzipien, die erst im 20. Jahrhundert genauer untersucht wurden. Entscheidend für den Rückflug ist die Form der beiden Flügel: Sie sind wie die Tragflächen eines Flugzeugs (1) ---- und leicht gegeneinander verdreht. Beim Wurf erzeugt diese Verdrehung einen (2) ---- zwischen den Luftströmungen an den beiden Flügeln, wodurch eine kreisende Bewegung entsteht. Da sich der Bumerang dabei ständig um die eigene Achse dreht, ändert sich die Richtung dieser Kraft fortwährend, und die Flugbahn krümmt sich zu einer Schleife. Damit der Bumerang tatsächlich zurückkehrt, muss er (3) ---- geworfen werden, also nicht zu steil nach oben. Außerdem spielt der Wind eine wichtige Rolle: Bei starkem Wind (4) ---- die Flugbahn erheblich von der geplanten Bahn ab. Wer den Bumerang nur zum Spaß wirft, sollte darauf achten, dass er aus leichtem Holz (5) ---- ist, damit niemand verletzt wird.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "dreht"
+        },
+        {
+          "id": "b",
+          "text": "wendet"
+        },
+        {
+          "id": "c",
+          "text": "neigt"
+        },
+        {
+          "id": "d",
+          "text": "weicht"
+        },
+        {
+          "id": "e",
+          "text": "entfernt"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Şiddetli rüzgârda uçuş yolunun planlanandan sapacağı anlatılıyor; 'von etwas abweichen' (bir şeyden sapmak) ayrılabilir fiilinin çekimi olan 'weicht' doğru seçenektir. 'neigt', 'wendet', 'entfernt' ve 'dreht' fiilleri 'von ... ab' yapısıyla bu anlamı oluşturmaz."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Der Bumerang ist eine der ältesten Erfindungen der Menschheit und wird seit Jahrtausenden von den Ureinwohnern Australiens hergestellt. Seine charakteristische Flugbahn, bei der er zum Werfer zurückkehrt, beruht auf physikalischen Prinzipien, die erst im 20. Jahrhundert genauer untersucht wurden. Entscheidend für den Rückflug ist die Form der beiden Flügel: Sie sind wie die Tragflächen eines Flugzeugs (1) ---- und leicht gegeneinander verdreht. Beim Wurf erzeugt diese Verdrehung einen (2) ---- zwischen den Luftströmungen an den beiden Flügeln, wodurch eine kreisende Bewegung entsteht. Da sich der Bumerang dabei ständig um die eigene Achse dreht, ändert sich die Richtung dieser Kraft fortwährend, und die Flugbahn krümmt sich zu einer Schleife. Damit der Bumerang tatsächlich zurückkehrt, muss er (3) ---- geworfen werden, also nicht zu steil nach oben. Außerdem spielt der Wind eine wichtige Rolle: Bei starkem Wind (4) ---- die Flugbahn erheblich von der geplanten Bahn ab. Wer den Bumerang nur zum Spaß wirft, sollte darauf achten, dass er aus leichtem Holz (5) ---- ist, damit niemand verletzt wird.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "gefertigt"
+        },
+        {
+          "id": "b",
+          "text": "verpackt"
+        },
+        {
+          "id": "c",
+          "text": "befestigt"
+        },
+        {
+          "id": "d",
+          "text": "bestellt"
+        },
+        {
+          "id": "e",
+          "text": "geschmückt"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'aus leichtem Holz gefertigt sein' hafif ahşaptan üretilmiş olmak anlamına gelir; doğru seçenek 'gefertigt' kelimesidir. 'bestellt' sipariş edilmiş, 'verpackt' paketlenmiş, 'befestigt' sabitlenmiş, 'geschmückt' ise süslenmiş demektir."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Stadt plant den Bau eines neuen Radwegs, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "weil ist die bisherige Strecke für Pendler zu gefährlich"
+        },
+        {
+          "id": "b",
+          "text": "damit die bisherige Strecke für Pendler zu gefährlich ist"
+        },
+        {
+          "id": "c",
+          "text": "deshalb die bisherige Strecke für Pendler zu gefährlich ist"
+        },
+        {
+          "id": "d",
+          "text": "obwohl die bisherige Strecke für Pendler zu gefährlich ist"
+        },
+        {
+          "id": "e",
+          "text": "weil die bisherige Strecke für Pendler deutlich zu gefährlich ist"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Yeni bisiklet yolu yapılmasının nedeni mevcut güzergâhın tehlikeli olmasıdır; 'weil' yan cümlede fiilin sonda olmasını gerektirir ve doğru seçenek 'weil die bisherige Strecke für Pendler deutlich zu gefährlich ist' ifadesidir. 'obwohl' ve 'damit' anlamca uymaz, 'weil ist ...' ile 'deshalb ... ist' ise sözcük dizilişi bakımından yanlıştır."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Der junge Geiger übte jeden Tag mehrere Stunden, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "damit er mit seiner Leistung eigentlich schon zufrieden war"
+        },
+        {
+          "id": "b",
+          "text": "trotzdem er mit seiner Leistung schon zufrieden war"
+        },
+        {
+          "id": "c",
+          "text": "obwohl er mit seiner Leistung eigentlich schon zufrieden war"
+        },
+        {
+          "id": "d",
+          "text": "obwohl war er mit seiner Leistung schon zufrieden"
+        },
+        {
+          "id": "e",
+          "text": "weil er mit seiner Leistung eigentlich schon zufrieden war"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Genç kemancının performansından memnun olmasına rağmen her gün saatlerce çalışması bir karşıtlık içerdiği için 'obwohl' gerekir; yan cümlede fiil sonda olduğundan doğru seçenek 'obwohl er mit seiner Leistung eigentlich schon zufrieden war' ifadesidir. 'weil' ve 'damit' anlamca uymaz, 'obwohl war ...' devrik yapısı ve 'trotzdem er ...' kullanımı dilbilgisi bakımından yanlıştır."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Eltern schickten ihren Sohn früh ins Bett, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "damit er am nächsten Morgen ausgeschlafen zur Prüfung erscheinen konnte"
+        },
+        {
+          "id": "b",
+          "text": "obwohl er am nächsten Morgen ausgeschlafen zur Prüfung erscheinen konnte"
+        },
+        {
+          "id": "c",
+          "text": "damit konnte er am nächsten Morgen ausgeschlafen zur Prüfung erscheinen"
+        },
+        {
+          "id": "d",
+          "text": "um er am nächsten Morgen ausgeschlafen zur Prüfung erscheinen konnte"
+        },
+        {
+          "id": "e",
+          "text": "weil er am nächsten Morgen ausgeschlafen zur Prüfung erscheinen konnte"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Çocuğu erken yatırma eyleminin amacı, ertesi sabah sınava dinlenmiş gitmesini sağlamaktır; 'damit' amaç yan cümlesi fiilin sonda olmasını gerektirir ve doğru seçenek 'damit er am nächsten Morgen ausgeschlafen zur Prüfung erscheinen konnte' ifadesidir. 'um er ...' yapısı dilbilgisi bakımından yanlıştır, 'damit konnte er ...' devriktir, 'weil' ve 'obwohl' ise anlamca uymaz."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Der Student lieh sich zusätzliche Fachbücher aus der Bibliothek aus, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "damit seine Abschlussarbeit schneller fertigzustellen"
+        },
+        {
+          "id": "b",
+          "text": "ohne seine Abschlussarbeit schneller fertigzustellen"
+        },
+        {
+          "id": "c",
+          "text": "um zu seine Abschlussarbeit schneller fertigstellen"
+        },
+        {
+          "id": "d",
+          "text": "um seine Abschlussarbeit schneller fertigstellen"
+        },
+        {
+          "id": "e",
+          "text": "um seine Abschlussarbeit deutlich schneller fertigzustellen"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Öğrencinin ek kaynak ödünç almasının amacı bitirme tezini daha çabuk tamamlamaktır; 'um ... zu + Infinitiv' yapısında ayrılabilir 'fertigstellen' fiili 'fertigzustellen' biçimini alır, dolayısıyla doğru seçenek 'um seine Abschlussarbeit deutlich schneller fertigzustellen' ifadesidir. 'damit ... zu' kullanımı yanlış, 'um ... fertigstellen' ifadesinde 'zu' eksik, 'um zu seine ...' sıralaması bozuk, 'ohne ...' ise anlamca çelişkilidir."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Der neue Zug verkehrt alle zwanzig Minuten, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "deshalb Pendler kaum noch lange auf den nächsten Anschluss warten müssen"
+        },
+        {
+          "id": "b",
+          "text": "sodass Pendler kaum noch lange auf den nächsten Anschluss warten müssen"
+        },
+        {
+          "id": "c",
+          "text": "weil Pendler kaum noch lange auf den nächsten Anschluss warten müssen"
+        },
+        {
+          "id": "d",
+          "text": "obwohl Pendler kaum noch lange auf den nächsten Anschluss warten müssen"
+        },
+        {
+          "id": "e",
+          "text": "sodass Pendler müssen kaum noch lange auf den nächsten Anschluss warten"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Trenin yirmi dakikada bir kalkmasının sonucu olarak yolcuların bir sonraki aktarmaya uzun süre beklemediği anlatılıyor; 'sodass' sonuç yan cümlesi kurar ve fiil sonda olur, bu yüzden doğru seçenek 'sodass Pendler kaum noch lange auf den nächsten Anschluss warten müssen' ifadesidir. 'sodass Pendler müssen ...' devrik olduğu için, 'deshalb Pendler ...' ise fiil sonda olduğu için yanlıştır; 'obwohl' ve 'weil' anlamca uymaz."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, desto häufiger kommt es auf den Straßen zu Staus.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je Menschen mehr mit dem Auto pendeln"
+        },
+        {
+          "id": "b",
+          "text": "Desto mehr Menschen mit dem Auto pendeln"
+        },
+        {
+          "id": "c",
+          "text": "Je mehr Menschen mit dem Auto pendeln"
+        },
+        {
+          "id": "d",
+          "text": "Je mehr Menschen pendeln mit dem Auto"
+        },
+        {
+          "id": "e",
+          "text": "Weil mehr Menschen mit dem Auto pendeln"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Araba ile gidip gelen insan sayısı arttıkça trafik sıkışıklığının da sıklaştığı anlatılan karşılaştırmalı bir yapıdır; 'je + karşılaştırma + yan cümle (fiil sonda), desto + karşılaştırma + ana cümle (fiil ikinci)' düzeninde doğru seçenek 'Je mehr Menschen mit dem Auto pendeln' ifadesidir. Diğer seçeneklerde sözcük dizilişi veya bağlaç yapısı bozuktur."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Wissenschaftlerin, ----, erhielt für ihre Studie einen internationalen Preis.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dessen Forschungen zur Meeresbiologie weltweit beachtet werden"
+        },
+        {
+          "id": "b",
+          "text": "die Forschungen zur Meeresbiologie weltweit beachtet werden"
+        },
+        {
+          "id": "c",
+          "text": "denen Forschungen zur Meeresbiologie weltweit beachtet werden"
+        },
+        {
+          "id": "d",
+          "text": "deren Forschungen zur Meeresbiologie weltweit beachtet werden"
+        },
+        {
+          "id": "e",
+          "text": "welche Forschungen zur Meeresbiologie stark beachtet werden"
+        }
+      ],
+      "correct": "d",
+      "explanation": "İlgi cümlesi dişil tekil 'die Wissenschaftlerin' ismine gönderim yapıyor ve 'Forschungen' isminden önce iyelik bildiren genitif ilgi zamiri gerekiyor; doğru seçenek 'deren Forschungen zur Meeresbiologie weltweit beachtet werden' ifadesidir. 'dessen' eril/nötr, 'denen' çoğul datif, 'die' ve 'welche' ise bu bağlamda iyelik ilgisi kurmaz."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, müssen die Fenster geschlossen werden.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Obwohl das Gebäude renoviert ist"
+        },
+        {
+          "id": "b",
+          "text": "Während wird das Gebäude renoviert"
+        },
+        {
+          "id": "c",
+          "text": "Während das Gebäude renoviert werden"
+        },
+        {
+          "id": "d",
+          "text": "Damit das Gebäude renoviert wird"
+        },
+        {
+          "id": "e",
+          "text": "Während das Gebäude gerade renoviert wird"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Bina yenilenirken pencerelerin kapalı tutulması gerektiği anlamı veriliyor; 'während' zaman yan cümlesi fiilin sonda olmasını gerektirir ve edilgen yapı için 'wird' gerekir, dolayısıyla doğru seçenek 'Während das Gebäude gerade renoviert wird' ifadesidir. 'renoviert werden' cümleyi eksik bırakır, 'Während wird ...' devriktir, 'Damit' ve 'Obwohl' ise anlamca uymaz."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Der Redner verließ die Bühne, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ohne die Fragen des Publikums beantworten zu"
+        },
+        {
+          "id": "b",
+          "text": "ohne dass die Fragen des Publikums zu beantworten"
+        },
+        {
+          "id": "c",
+          "text": "ohne beantwortet die Fragen des Publikums zu"
+        },
+        {
+          "id": "d",
+          "text": "ohne die Fragen des Publikums zu beantworten"
+        },
+        {
+          "id": "e",
+          "text": "ohne die Fragen des Publikums zu beantwortet"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Konuşmacının dinleyicilerin sorularını yanıtlamadan sahneden ayrıldığı anlatılıyor; 'ohne ... zu + Infinitiv' yapısında fiil mastar hâlinde ve 'zu' ile birlikte sonda yer alır, bu nedenle doğru seçenek 'ohne die Fragen des Publikums zu beantworten' ifadesidir. Diğer seçeneklerde 'zu' ile Partizip II birlikte kullanılmış, 'dass' yanlış bağlanmış veya sözcük dizilişi bozulmuştur."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Der neue Kollege ist fachlich sehr erfahren, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "doch in Gesprächen wirkt er manchmal etwas zurückhaltend"
+        },
+        {
+          "id": "b",
+          "text": "obwohl in Gesprächen wirkt er manchmal etwas zurückhaltend"
+        },
+        {
+          "id": "c",
+          "text": "weil in Gesprächen wirkt er manchmal etwas zurückhaltend"
+        },
+        {
+          "id": "d",
+          "text": "trotzdem in Gesprächen wirkt er manchmal etwas zurückhaltend"
+        },
+        {
+          "id": "e",
+          "text": "damit in Gesprächen wirkt er manchmal etwas zurückhaltend"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Yeni iş arkadaşının mesleki olarak çok deneyimli olduğu, ancak sohbetlerde bazen biraz çekingen göründüğü karşıtlığı kuruluyor; 'doch' koordine bağlaç olarak ana cümleyi devrik yapıyla (fiil ikinci sırada) bağlar, bu yüzden doğru seçenek 'doch in Gesprächen wirkt er manchmal etwas zurückhaltend' ifadesidir. 'obwohl', 'weil' ve 'damit' yan cümle sıralaması ister; 'trotzdem' ise zarf olduğu için 'wirkt' fiilinden önce gelmelidir."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Trotz der wirtschaftlichen Schwierigkeiten gelang es dem Unternehmen, seine Investitionen in erneuerbare Energien im vergangenen Jahr deutlich zu erhöhen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ekonomik zorluklara rağmen şirket, geçen yıl yenilenebilir enerjiye yönelik yatırımlarını belirgin biçimde azaltmayı başardı."
+        },
+        {
+          "id": "b",
+          "text": "Ekonomik zorluklara rağmen şirket, geçen yıl yenilenebilir enerjiye yönelik yatırımlarını ancak yabancı ortaklarla artırabildi."
+        },
+        {
+          "id": "c",
+          "text": "Ekonomik zorluklara rağmen şirket, önümüzdeki yıl yenilenebilir enerjiye yönelik yatırımlarını belirgin biçimde artırmayı planlıyor."
+        },
+        {
+          "id": "d",
+          "text": "Ekonomik zorluklar yüzünden şirket, geçen yıl yenilenebilir enerjiye yönelik yatırımlarını belirgin biçimde artırmayı başaramadı."
+        },
+        {
+          "id": "e",
+          "text": "Ekonomik zorluklara rağmen şirket, geçen yıl yenilenebilir enerjiye yönelik yatırımlarını belirgin biçimde artırmayı başardı."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Doğru çeviri 'Ekonomik zorluklara rağmen şirket, geçen yıl yenilenebilir enerjiye yönelik yatırımlarını belirgin biçimde artırmayı başardı.' cümlesidir: 'trotz' rağmen, 'gelang es' başardı, 'im vergangenen Jahr' geçen yıl ve 'deutlich zu erhöhen' belirgin biçimde artırmak anlamındadır. Diğer seçeneklerde başaramama, gelecek yıla erteleme, azaltma veya yabancı ortak şartı gibi metinde bulunmayan anlam değişiklikleri vardır."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Wer die Bedeutung des Schlafes unterschätzt, riskiert nicht nur Müdigkeit am Arbeitsplatz, sondern auch ernsthafte gesundheitliche Probleme.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uykunun önemini küçümseyen kişi, yalnızca iş yerinde yorgunluğu değil, aynı zamanda ciddi sağlık sorunlarını da göze almış olur."
+        },
+        {
+          "id": "b",
+          "text": "Uykunun önemini küçümseyen kişi, iş yerinde yorgunluk yaşamamak için ciddi sağlık sorunlarını baştan kabul etmeyi göze alır."
+        },
+        {
+          "id": "c",
+          "text": "Uykuyu önemseyen herkes, iş yerinde yorgunluktan ve ciddi sağlık sorunlarından kolayca kaçınabilir."
+        },
+        {
+          "id": "d",
+          "text": "Uykunun önemini abartan kişi, yalnızca iş yerinde yorgunluğu değil, aynı zamanda ciddi sağlık sorunlarını da göze almış olur."
+        },
+        {
+          "id": "e",
+          "text": "Uykunun önemini küçümseyen kişi, yalnızca iş yerinde yorgunluk yaşar; ciddi sağlık sorunlarıyla ise nadiren karşılaşır."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Doğru çeviri 'Uykunun önemini küçümseyen kişi, yalnızca iş yerinde yorgunluğu değil, aynı zamanda ciddi sağlık sorunlarını da göze almış olur.' cümlesidir: 'wer ... unterschätzt' küçümseyen kişi, 'nicht nur ... sondern auch' yalnızca ... değil aynı zamanda, 'riskiert' ise göze almak anlamına gelir. Diğer seçeneklerde abartmak, amaç tersine çevrilmesi, sağlık sorunlarının hafife alınması veya uykuyu önemseyenlerle ilgili yanlış bir genelleme yapılmıştır."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Je früher Kinder mit einer zweiten Sprache in Kontakt kommen, desto leichter fällt es ihnen in der Regel, diese Sprache später fließend zu sprechen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Çocukların ikinci bir dille erken tanışması, kural olarak bu dili sonradan akıcı biçimde konuşmalarını büyük ölçüde engeller."
+        },
+        {
+          "id": "b",
+          "text": "Çocuklar ikinci bir dille ne kadar erken tanışırsa, kural olarak bu dili daha sonra akıcı biçimde konuşmakta o kadar zorlanır."
+        },
+        {
+          "id": "c",
+          "text": "Çocuklar ikinci bir dille ne kadar erken tanışırsa, kural olarak bu dili daha sonra akıcı biçimde konuşmaları o kadar kolay olur."
+        },
+        {
+          "id": "d",
+          "text": "Çocuklar ikinci bir dili ne kadar erken öğrenirse, kural olarak bu dili daha sonra o kadar az akıcı konuşur."
+        },
+        {
+          "id": "e",
+          "text": "Çocuklar ikinci bir dille ne kadar geç tanışırsa, kural olarak bu dili daha sonra akıcı biçimde konuşmaları o kadar kolay olur."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Doğru çeviri 'Çocuklar ikinci bir dille ne kadar erken tanışırsa, kural olarak bu dili daha sonra akıcı biçimde konuşmaları o kadar kolay olur.' cümlesidir: 'je früher ..., desto leichter' ne kadar erken ... o kadar kolay yapısını, 'in der Regel' kural olarak, 'fließend zu sprechen' ise akıcı konuşmayı ifade eder. Diğer seçeneklerde erken yerine geç, kolay yerine zorlama, engelleme veya az akıcılık anlamları verilmiştir."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Sınav sonuçları açıklandıktan sonra öğrenciler, itirazlarını en geç bir hafta içinde dilekçeyle bildirebilir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nachdem die Prüfungsergebnisse bekannt gegeben worden sind, können die Studierenden ihre Einwände innerhalb von mindestens einer Woche mündlich einreichen."
+        },
+        {
+          "id": "b",
+          "text": "Sobald die Prüfungsergebnisse bekannt gegeben worden sind, sollen die Studierenden ihre Einwände innerhalb von höchstens einer Woche schriftlich zurückziehen."
+        },
+        {
+          "id": "c",
+          "text": "Nachdem die Prüfungsergebnisse bekannt gegeben worden sind, dürfen die Studierenden ihre Einwände erst nach einer Woche schriftlich einreichen."
+        },
+        {
+          "id": "d",
+          "text": "Bevor die Prüfungsergebnisse bekannt gegeben werden, müssen die Studierenden ihre Einwände innerhalb von höchstens einer Woche schriftlich einreichen."
+        },
+        {
+          "id": "e",
+          "text": "Nachdem die Prüfungsergebnisse bekannt gegeben worden sind, können die Studierenden ihre Einwände innerhalb von höchstens einer Woche schriftlich einreichen."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Doğru çeviri 'Nachdem die Prüfungsergebnisse bekannt gegeben worden sind, können die Studierenden ihre Einwände innerhalb von höchstens einer Woche schriftlich einreichen.' cümlesidir: 'nachdem' -dıktan sonra, 'können' -abilir, 'innerhalb von höchstens einer Woche' en geç bir hafta içinde, 'schriftlich einreichen' ise dilekçeyle bildirmek anlamındadır. Diğer seçeneklerde önce/sonra sırası, 'erst nach' ifadesi, 'mindestens' ve 'mündlich' kelimeleri ya da 'zurückziehen' fiiliyle anlam bozulmuştur."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Uzmanlar, düzenli fiziksel aktivitenin yalnızca kalp sağlığını korumakla kalmayıp aynı zamanda ruh halini de iyileştirdiğini vurguluyor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fachleute betonen, dass regelmäßige körperliche Aktivität sowohl die Herzgesundheit als auch die Stimmung schädigt."
+        },
+        {
+          "id": "b",
+          "text": "Fachleute betonen, dass gelegentliche körperliche Aktivität sowohl die Herzgesundheit schützt als auch die Stimmung verbessert."
+        },
+        {
+          "id": "c",
+          "text": "Fachleute bezweifeln, dass regelmäßige körperliche Aktivität sowohl die Herzgesundheit schützt als auch die Stimmung verbessert."
+        },
+        {
+          "id": "d",
+          "text": "Fachleute betonen, dass regelmäßige körperliche Aktivität zwar die Stimmung verbessert, die Herzgesundheit aber kaum beeinflusst."
+        },
+        {
+          "id": "e",
+          "text": "Fachleute betonen, dass regelmäßige körperliche Aktivität nicht nur die Herzgesundheit schützt, sondern auch die Stimmung verbessert."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Doğru çeviri 'Fachleute betonen, dass regelmäßige körperliche Aktivität nicht nur die Herzgesundheit schützt, sondern auch die Stimmung verbessert.' cümlesidir: 'vurguluyor' betonen, 'düzenli' regelmäßig, 'yalnızca ... kalmayıp aynı zamanda' nicht nur ... sondern auch ve 'iyileştirdiğini' verbessert ile karşılanır. Diğer seçeneklerde zarar verme, şüphe etme, kalp sağlığını etkilememe veya düzensiz aktivite gibi anlam kaymaları vardır."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Kent kütüphanesi yeniden açıldığından beri öğrenciler, sessiz çalışma salonlarını eskisinden çok daha fazla kullanıyor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Seitdem die Stadtbibliothek wieder geöffnet ist, nutzen die Studierenden die ruhigen Arbeitsräume kaum noch."
+        },
+        {
+          "id": "b",
+          "text": "Seitdem die Stadtbibliothek wieder geöffnet ist, meiden die Studierenden die ruhigen Arbeitsräume weitaus häufiger als früher."
+        },
+        {
+          "id": "c",
+          "text": "Seitdem die Stadtbibliothek wieder geöffnet ist, nutzen die Studierenden die ruhigen Arbeitsräume weitaus häufiger als früher."
+        },
+        {
+          "id": "d",
+          "text": "Sobald die Stadtbibliothek wieder geöffnet ist, werden die Studierenden die ruhigen Arbeitsräume weitaus häufiger nutzen als früher."
+        },
+        {
+          "id": "e",
+          "text": "Bevor die Stadtbibliothek wieder geöffnet wurde, nutzten die Studierenden die ruhigen Arbeitsräume weitaus häufiger als früher."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Doğru çeviri 'Seitdem die Stadtbibliothek wieder geöffnet ist, nutzen die Studierenden die ruhigen Arbeitsräume weitaus häufiger als früher.' cümlesidir: 'seitdem' -dığından beri, 'wieder geöffnet' yeniden açılmış, 'weitaus häufiger als früher' eskisinden çok daha fazla anlamına gelir. Diğer seçeneklerde Eçılmadan önceki zaman, kaçınma, neredeyse hiç kullanmama veya gelecek zaman anlamı verilmiştir."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Gewitter, Starkregen und Hagel entstehen oft innerhalb weniger Minuten, und herkömmliche Wettermodelle können solche kleinräumigen Ereignisse nur unzureichend vorhersagen. Wissenschaftler setzen deshalb zunehmend auf Verfahren der künstlichen Intelligenz, um aus Radarbildern und Satellitendaten kurzfristige Vorhersagen zu erstellen. Ein Team des Deutschen Wetterdienstes trainiert neuronale Netze mit historischen Messdaten, damit das System erkennt, welche Wolkenstrukturen sich zu einem Unwetter entwickeln. In ersten Tests übertraf das KI-Modell die bisherigen Prognosen bei der Vorhersage von Starkregen um mehrere Minuten. Diese zusätzliche Zeit ist für Rettungskräfte und Betreiber von Stromnetzen wertvoll, da sie Maßnahmen früher einleiten können. Allerdings ersetzen die Algorithmen die klassischen physikalischen Modelle nicht: Sie ergänzen sie lediglich. Kritiker warnen zudem, dass fehlerhafte Trainingsdaten zu falschen Warnungen führen können, die das Vertrauen der Bevölkerung in den Wetterdienst untergraben.",
+      "question_text": "Warum setzen Wissenschaftler laut Text Verfahren der künstlichen Intelligenz in der Wettervorhersage ein?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Weil die physikalischen Modelle keine verlässlichen Daten mehr liefern sollen."
+        },
+        {
+          "id": "b",
+          "text": "Weil Rettungskräfte und Netzbetreiber Warnungen nicht mehr rechtzeitig erhalten."
+        },
+        {
+          "id": "c",
+          "text": "Weil herkömmliche Modelle kleinräumige Unwetter nur unzureichend vorhersagen können."
+        },
+        {
+          "id": "d",
+          "text": "Weil fehlerhafte Trainingsdaten zu zahlreichen Fehlwarnungen führen."
+        },
+        {
+          "id": "e",
+          "text": "Weil Radarbilder und Satellitendaten die bisherigen Wettermodelle längst ersetzt haben."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metindeki 'Gewitter, Starkregen und Hagel entstehen oft innerhalb weniger Minuten, und herkömmliche Wettermodelle können solche kleinräumigen Ereignisse nur unzureichend vorhersagen.' cümlesi, yapay zekâ yöntemlerinin neden kullanıldığını doğrudan açıklar. Bu cümleye göre doğru seçenek 'Weil herkömmliche Modelle kleinräumige Unwetter nur unzureichend vorhersagen können.' ifadesidir; diğer seçenekler metinde yer almayan veya metne aykırı nedenler sunar."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Gewitter, Starkregen und Hagel entstehen oft innerhalb weniger Minuten, und herkömmliche Wettermodelle können solche kleinräumigen Ereignisse nur unzureichend vorhersagen. Wissenschaftler setzen deshalb zunehmend auf Verfahren der künstlichen Intelligenz, um aus Radarbildern und Satellitendaten kurzfristige Vorhersagen zu erstellen. Ein Team des Deutschen Wetterdienstes trainiert neuronale Netze mit historischen Messdaten, damit das System erkennt, welche Wolkenstrukturen sich zu einem Unwetter entwickeln. In ersten Tests übertraf das KI-Modell die bisherigen Prognosen bei der Vorhersage von Starkregen um mehrere Minuten. Diese zusätzliche Zeit ist für Rettungskräfte und Betreiber von Stromnetzen wertvoll, da sie Maßnahmen früher einleiten können. Allerdings ersetzen die Algorithmen die klassischen physikalischen Modelle nicht: Sie ergänzen sie lediglich. Kritiker warnen zudem, dass fehlerhafte Trainingsdaten zu falschen Warnungen führen können, die das Vertrauen der Bevölkerung in den Wetterdienst untergraben.",
+      "question_text": "Was stellte sich in den ersten Tests des KI-Modells heraus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Es erkannte Wolkenstrukturen schneller als jedes herkömmliche Radarbild."
+        },
+        {
+          "id": "b",
+          "text": "Es ersetzte die physikalischen Modelle ohne jeden Verlust an Genauigkeit."
+        },
+        {
+          "id": "c",
+          "text": "Es übertraf die bisherigen Prognosen bei Starkregen um mehrere Minuten."
+        },
+        {
+          "id": "d",
+          "text": "Es verlängerte die Vorhersagezeiträume für Hagel um mehrere Tage."
+        },
+        {
+          "id": "e",
+          "text": "Es erreichte bei der Vorhersage von Starkregen eine Trefferquote von neunzig Prozent."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metindeki 'In ersten Tests übertraf das KI-Modell die bisherigen Prognosen bei der Vorhersage von Starkregen um mehrere Minuten.' cümlesi test sonucunu doğrudan verir; doğru seçenek 'Es übertraf die bisherigen Prognosen bei Starkregen um mehrere Minuten.' ifadesidir. Diğer seçeneklerdeki modelin değiştirilmesi, radar görüntülerinden hızlı olması, sürenin günlerce uzatılması veya yüzde doksan başarı oranı metinde geçmez."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Gewitter, Starkregen und Hagel entstehen oft innerhalb weniger Minuten, und herkömmliche Wettermodelle können solche kleinräumigen Ereignisse nur unzureichend vorhersagen. Wissenschaftler setzen deshalb zunehmend auf Verfahren der künstlichen Intelligenz, um aus Radarbildern und Satellitendaten kurzfristige Vorhersagen zu erstellen. Ein Team des Deutschen Wetterdienstes trainiert neuronale Netze mit historischen Messdaten, damit das System erkennt, welche Wolkenstrukturen sich zu einem Unwetter entwickeln. In ersten Tests übertraf das KI-Modell die bisherigen Prognosen bei der Vorhersage von Starkregen um mehrere Minuten. Diese zusätzliche Zeit ist für Rettungskräfte und Betreiber von Stromnetzen wertvoll, da sie Maßnahmen früher einleiten können. Allerdings ersetzen die Algorithmen die klassischen physikalischen Modelle nicht: Sie ergänzen sie lediglich. Kritiker warnen zudem, dass fehlerhafte Trainingsdaten zu falschen Warnungen führen können, die das Vertrauen der Bevölkerung in den Wetterdienst untergraben.",
+      "question_text": "Was lässt sich aus dem Text über das Verhältnis von KI-Verfahren und klassischen Modellen schließen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die klassischen Modelle liefern bei kleinräumigen Unwettern genauere Ergebnisse als KI."
+        },
+        {
+          "id": "b",
+          "text": "Die KI-Verfahren sollen die physikalischen Modelle sinnvoll unterstützen und nicht ersetzen."
+        },
+        {
+          "id": "c",
+          "text": "Die KI-Verfahren kommen derzeit vor allem bei der Vorhersage von Hagel zum Einsatz."
+        },
+        {
+          "id": "d",
+          "text": "Die neuronalen Netze arbeiten unabhängig von historischen Messdaten und Radarbildern."
+        },
+        {
+          "id": "e",
+          "text": "Die physikalischen Modelle sollen langfristig durch neuronale Netze abgelöst werden."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'Allerdings ersetzen die Algorithmen die klassischen physikalischen Modelle nicht: Sie ergänzen sie lediglich.' cümlesi, yapay zekâ yöntemlerinin fiziksel modellerin yerini almak yerine onları tamamladığını gösterir; doğru seçenek 'Die KI-Verfahren sollen die physikalischen Modelle sinnvoll unterstützen und nicht ersetzen.' ifadesidir. Diğer seçenekler metindeki bilgilerle çelişir veya metinde desteklenmez."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Gewitter, Starkregen und Hagel entstehen oft innerhalb weniger Minuten, und herkömmliche Wettermodelle können solche kleinräumigen Ereignisse nur unzureichend vorhersagen. Wissenschaftler setzen deshalb zunehmend auf Verfahren der künstlichen Intelligenz, um aus Radarbildern und Satellitendaten kurzfristige Vorhersagen zu erstellen. Ein Team des Deutschen Wetterdienstes trainiert neuronale Netze mit historischen Messdaten, damit das System erkennt, welche Wolkenstrukturen sich zu einem Unwetter entwickeln. In ersten Tests übertraf das KI-Modell die bisherigen Prognosen bei der Vorhersage von Starkregen um mehrere Minuten. Diese zusätzliche Zeit ist für Rettungskräfte und Betreiber von Stromnetzen wertvoll, da sie Maßnahmen früher einleiten können. Allerdings ersetzen die Algorithmen die klassischen physikalischen Modelle nicht: Sie ergänzen sie lediglich. Kritiker warnen zudem, dass fehlerhafte Trainingsdaten zu falschen Warnungen führen können, die das Vertrauen der Bevölkerung in den Wetterdienst untergraben.",
+      "question_text": "Welche Aussage über die KI-gestützte Wettervorhersage wird im Text NICHT genannt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie birgt das Risiko falscher Warnungen durch fehlerhafte Trainingsdaten."
+        },
+        {
+          "id": "b",
+          "text": "Sie wird mit historischen Messdaten trainiert."
+        },
+        {
+          "id": "c",
+          "text": "Sie liefert langfristige Monatsprognosen für die Landwirtschaft."
+        },
+        {
+          "id": "d",
+          "text": "Sie kann vor Starkregen einige Minuten früher warnen."
+        },
+        {
+          "id": "e",
+          "text": "Sie wertet Radarbilder und Satellitendaten aus."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metinde 'aus Radarbildern und Satellitendaten', 'trainiert neuronale Netze mit historischen Messdaten', die um mehrere Minuten bessere Vorhersage bei Starkregen ve 'fehlerhafte Trainingsdaten zu falschen Warnungen führen können' ifadeleri geçer. Tarım için uzun vadeli aylık tahminler sağladığı ise metinde hiç geçmediğinden doğru seçenek 'Sie liefert langfristige Monatsprognosen für die Landwirtschaft.' ifadesidir."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Gewitter, Starkregen und Hagel entstehen oft innerhalb weniger Minuten, und herkömmliche Wettermodelle können solche kleinräumigen Ereignisse nur unzureichend vorhersagen. Wissenschaftler setzen deshalb zunehmend auf Verfahren der künstlichen Intelligenz, um aus Radarbildern und Satellitendaten kurzfristige Vorhersagen zu erstellen. Ein Team des Deutschen Wetterdienstes trainiert neuronale Netze mit historischen Messdaten, damit das System erkennt, welche Wolkenstrukturen sich zu einem Unwetter entwickeln. In ersten Tests übertraf das KI-Modell die bisherigen Prognosen bei der Vorhersage von Starkregen um mehrere Minuten. Diese zusätzliche Zeit ist für Rettungskräfte und Betreiber von Stromnetzen wertvoll, da sie Maßnahmen früher einleiten können. Allerdings ersetzen die Algorithmen die klassischen physikalischen Modelle nicht: Sie ergänzen sie lediglich. Kritiker warnen zudem, dass fehlerhafte Trainingsdaten zu falschen Warnungen führen können, die das Vertrauen der Bevölkerung in den Wetterdienst untergraben.",
+      "question_text": "Was bedeutet das Wort 'untergraben' im Text?",
+      "options": [
+        {
+          "id": "a",
+          "text": "verändern"
+        },
+        {
+          "id": "b",
+          "text": "verschärfen"
+        },
+        {
+          "id": "c",
+          "text": "schwächen"
+        },
+        {
+          "id": "d",
+          "text": "stärken"
+        },
+        {
+          "id": "e",
+          "text": "überprüfen"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metindeki '...die das Vertrauen der Bevölkerung in den Wetterdienst untergraben.' cümlesinde 'untergraben' fiili halkın hava durumu servisine duyduğu güveni zayıflatmak, sarsmak anlamında kullanılmıştır; doğru seçenek 'schwächen' kelimesidir. 'stärken' güçlendirmek, 'verändern' değiştirmek, 'überprüfen' kontrol etmek, 'verschärfen' ise keskinleştirmek, ağırlaştırmak demektir."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "In der Tiefsee, weit entfernt von jedem Sonnenlicht, entdeckten Forscher vor wenigen Jahrzehnten eigentümliche Gebilde, die sie wegen ihrer dunklen Rauchwolken als schwarze Raucher bezeichneten. Es handelt sich um Hydrothermalquellen, aus denen extrem heißes, mit Mineralien angereichertes Wasser austritt. Das Wasser wird im Inneren der Erdkruste durch Magma erhitzt und steigt dann durch Spalten im Meeresboden nach oben. Beim Austritt bilden sich durch die Abkühlung winzige Partikel, die das Wasser wie schwarzer Rauch aussehen lassen. Obwohl in diesen Zonen kein Tageslicht eindringt, haben sich dort erstaunliche Ökosysteme entwickelt. Bakterien nutzen die im Wasser gelösten Schwefelverbindungen, um Energie zu gewinnen, und bilden die Grundlage für das gesamte Nahrungsnetz. Zahlreiche spezialisierte Krebse, Würmer und Muscheln leben in unmittelbarer Nähe der heißen Quellen. Für die Wissenschaft sind diese Lebensgemeinschaften besonders interessant, weil sie zeigen, dass Leben nicht zwingend auf Sonnenlicht angewiesen ist.",
+      "question_text": "Wie entsteht der Eindruck von schwarzem Rauch an den Hydrothermalquellen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gelöste Mineralien verdampfen schlagartig und bilden eine dunkle Wolke."
+        },
+        {
+          "id": "b",
+          "text": "Beim Austritt des heißen Wassers bilden sich durch Abkühlung winzige dunkle Partikel."
+        },
+        {
+          "id": "c",
+          "text": "Der hohe Druck der Tiefsee zermahlt Gesteinsbrocken zu feinem schwarzen Staub."
+        },
+        {
+          "id": "d",
+          "text": "Bakterien färben das austretende Wasser mit Schwefelverbindungen dunkel."
+        },
+        {
+          "id": "e",
+          "text": "Magma steigt durch Spalten im Meeresboden bis an die Wasseroberfläche auf."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'Beim Austritt bilden sich durch die Abkühlung winzige Partikel, die das Wasser wie schwarzer Rauch aussehen lassen.' cümlesine göre koyu renkli görünüm, sıcak suyun soğumasıyla oluşan küçük parçacıklardan kaynaklanır; doğru seçenek 'Beim Austritt des heißen Wassers bilden sich durch Abkühlung winzige dunkle Partikel.' ifadesidir. Magmanın yüzeye çıkması, bakterilerin suyu boyaması, minerallerin buharlaşması ve basıncın kayaları öğütmesi metinde anlatılmaz."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "In der Tiefsee, weit entfernt von jedem Sonnenlicht, entdeckten Forscher vor wenigen Jahrzehnten eigentümliche Gebilde, die sie wegen ihrer dunklen Rauchwolken als schwarze Raucher bezeichneten. Es handelt sich um Hydrothermalquellen, aus denen extrem heißes, mit Mineralien angereichertes Wasser austritt. Das Wasser wird im Inneren der Erdkruste durch Magma erhitzt und steigt dann durch Spalten im Meeresboden nach oben. Beim Austritt bilden sich durch die Abkühlung winzige Partikel, die das Wasser wie schwarzer Rauch aussehen lassen. Obwohl in diesen Zonen kein Tageslicht eindringt, haben sich dort erstaunliche Ökosysteme entwickelt. Bakterien nutzen die im Wasser gelösten Schwefelverbindungen, um Energie zu gewinnen, und bilden die Grundlage für das gesamte Nahrungsnetz. Zahlreiche spezialisierte Krebse, Würmer und Muscheln leben in unmittelbarer Nähe der heißen Quellen. Für die Wissenschaft sind diese Lebensgemeinschaften besonders interessant, weil sie zeigen, dass Leben nicht zwingend auf Sonnenlicht angewiesen ist.",
+      "question_text": "Welche Rolle spielen Bakterien in den Ökosystemen der Tiefsee?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie produzieren aus Sonnenlicht Sauerstoff für die heißen Quellen."
+        },
+        {
+          "id": "b",
+          "text": "Sie zersetzen die heißen Mineralien und kühlen das austretende Wasser ab."
+        },
+        {
+          "id": "c",
+          "text": "Sie wandeln das einfallende Tageslicht in den heißen Quellen in chemische Energie um."
+        },
+        {
+          "id": "d",
+          "text": "Sie halten das Wasser in der Umgebung der Quellen dauerhaft klar."
+        },
+        {
+          "id": "e",
+          "text": "Sie gewinnen aus Schwefelverbindungen Energie und bilden dessen Grundlage."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki 'Bakterien nutzen die im Wasser gelösten Schwefelverbindungen, um Energie zu gewinnen, und bilden die Grundlage für das gesamte Nahrungsnetz.' cümlesi bakterilerin rolünü açıklar; doğru seçenek 'Sie gewinnen aus Schwefelverbindungen Energie und bilden dessen Grundlage.' ifadesidir. Metinde bu bölgelere gün ışığının girmediği belirtildiği için güneş ışığına dayalı seçenekler geçersizdir; diğer seçenekler de metinde yer almaz."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "In der Tiefsee, weit entfernt von jedem Sonnenlicht, entdeckten Forscher vor wenigen Jahrzehnten eigentümliche Gebilde, die sie wegen ihrer dunklen Rauchwolken als schwarze Raucher bezeichneten. Es handelt sich um Hydrothermalquellen, aus denen extrem heißes, mit Mineralien angereichertes Wasser austritt. Das Wasser wird im Inneren der Erdkruste durch Magma erhitzt und steigt dann durch Spalten im Meeresboden nach oben. Beim Austritt bilden sich durch die Abkühlung winzige Partikel, die das Wasser wie schwarzer Rauch aussehen lassen. Obwohl in diesen Zonen kein Tageslicht eindringt, haben sich dort erstaunliche Ökosysteme entwickelt. Bakterien nutzen die im Wasser gelösten Schwefelverbindungen, um Energie zu gewinnen, und bilden die Grundlage für das gesamte Nahrungsnetz. Zahlreiche spezialisierte Krebse, Würmer und Muscheln leben in unmittelbarer Nähe der heißen Quellen. Für die Wissenschaft sind diese Lebensgemeinschaften besonders interessant, weil sie zeigen, dass Leben nicht zwingend auf Sonnenlicht angewiesen ist.",
+      "question_text": "Warum sind die Lebensgemeinschaften an den Hydrothermalquellen für die Wissenschaft besonders bedeutsam?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie belegen, dass Leben ohne Sonnenlicht möglich ist."
+        },
+        {
+          "id": "b",
+          "text": "Sie beweisen, dass es im Meeresboden kein Magma gibt."
+        },
+        {
+          "id": "c",
+          "text": "Sie erforschen das Tageslicht in der Tiefsee."
+        },
+        {
+          "id": "d",
+          "text": "Sie erklären, warum Bakterien in der Tiefsee fehlen."
+        },
+        {
+          "id": "e",
+          "text": "Sie zeigen, dass heiße Quellen artenarm sind."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metindeki 'Für die Wissenschaft sind diese Lebensgemeinschaften besonders interessant, weil sie zeigen, dass Leben nicht zwingend auf Sonnenlicht angewiesen ist.' cümlesi bu canlı topluluklarının bilim için önemini açıklar; doğru seçenek 'Sie belegen, dass Leben ohne Sonnenlicht möglich ist.' ifadesidir. Diğer seçenekler metindeki bilgilerle çelişir veya metinde bulunmayan iddialar içerir."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "In der Tiefsee, weit entfernt von jedem Sonnenlicht, entdeckten Forscher vor wenigen Jahrzehnten eigentümliche Gebilde, die sie wegen ihrer dunklen Rauchwolken als schwarze Raucher bezeichneten. Es handelt sich um Hydrothermalquellen, aus denen extrem heißes, mit Mineralien angereichertes Wasser austritt. Das Wasser wird im Inneren der Erdkruste durch Magma erhitzt und steigt dann durch Spalten im Meeresboden nach oben. Beim Austritt bilden sich durch die Abkühlung winzige Partikel, die das Wasser wie schwarzer Rauch aussehen lassen. Obwohl in diesen Zonen kein Tageslicht eindringt, haben sich dort erstaunliche Ökosysteme entwickelt. Bakterien nutzen die im Wasser gelösten Schwefelverbindungen, um Energie zu gewinnen, und bilden die Grundlage für das gesamte Nahrungsnetz. Zahlreiche spezialisierte Krebse, Würmer und Muscheln leben in unmittelbarer Nähe der heißen Quellen. Für die Wissenschaft sind diese Lebensgemeinschaften besonders interessant, weil sie zeigen, dass Leben nicht zwingend auf Sonnenlicht angewiesen ist.",
+      "question_text": "Welche Aussage über die Hydrothermalquellen wird im Text NICHT genannt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie wurden schon im neunzehnten Jahrhundert systematisch erforscht."
+        },
+        {
+          "id": "b",
+          "text": "Bakterien nutzen Schwefelverbindungen, um Energie zu gewinnen."
+        },
+        {
+          "id": "c",
+          "text": "Ihr Wasser wird im Inneren der Erdkruste durch Magma erhitzt."
+        },
+        {
+          "id": "d",
+          "text": "In ihrer Umgebung leben spezialisierte Krebse, Würmer und Muscheln."
+        },
+        {
+          "id": "e",
+          "text": "Das austretende Wasser ist mit gelösten Mineralien angereichert."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metinde kaynakların 'vor wenigen Jahrzehnten' keşfedildiği, suyun Erdkruste içinde magmayla ısıtıldığı, 'mit Mineralien angereichertes Wasser' bulunduğu, 'spezialisierte Krebse, Würmer und Muscheln' yaşadığı ve bakterilerin 'Schwefelverbindungen' ile enerji kazandığı belirtilir. On dokuzuncu yüzyılda sistematik olarak araştırıldıkları ise metinde geçmez; doğru seçenek 'Sie wurden schon im neunzehnten Jahrhundert systematisch erforscht.' ifadesidir."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "In der Tiefsee, weit entfernt von jedem Sonnenlicht, entdeckten Forscher vor wenigen Jahrzehnten eigentümliche Gebilde, die sie wegen ihrer dunklen Rauchwolken als schwarze Raucher bezeichneten. Es handelt sich um Hydrothermalquellen, aus denen extrem heißes, mit Mineralien angereichertes Wasser austritt. Das Wasser wird im Inneren der Erdkruste durch Magma erhitzt und steigt dann durch Spalten im Meeresboden nach oben. Beim Austritt bilden sich durch die Abkühlung winzige Partikel, die das Wasser wie schwarzer Rauch aussehen lassen. Obwohl in diesen Zonen kein Tageslicht eindringt, haben sich dort erstaunliche Ökosysteme entwickelt. Bakterien nutzen die im Wasser gelösten Schwefelverbindungen, um Energie zu gewinnen, und bilden die Grundlage für das gesamte Nahrungsnetz. Zahlreiche spezialisierte Krebse, Würmer und Muscheln leben in unmittelbarer Nähe der heißen Quellen. Für die Wissenschaft sind diese Lebensgemeinschaften besonders interessant, weil sie zeigen, dass Leben nicht zwingend auf Sonnenlicht angewiesen ist.",
+      "question_text": "Was bedeutet das Wort 'eigentümlich' im Text?",
+      "options": [
+        {
+          "id": "a",
+          "text": "künstlich"
+        },
+        {
+          "id": "b",
+          "text": "langlebig"
+        },
+        {
+          "id": "c",
+          "text": "gefährlich"
+        },
+        {
+          "id": "d",
+          "text": "eigenartig"
+        },
+        {
+          "id": "e",
+          "text": "wertvoll"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki 'eigentümliche Gebilde' ifadesinde bu sıfat tuhaf, olağan dışı, kendine özgü görünen yapılar anlamındadır; doğru seçenek 'eigenartig' kelimesidir. 'künstlich' yapay, 'wertvoll' değerli, 'gefährlich' tehlikeli, 'langlebig' ise uzun ömürlü demektir."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Die Kartoffel stammt ursprünglich aus den Anden Südamerikas, wo sie bereits lange vor der Ankunft der Europäer angebaut wurde. Spanische Eroberer brachten die Knolle im sechzehnten Jahrhundert nach Europa, doch zunächst fand sie dort wenig Beachtung. Viele Menschen hielten sie für giftig oder betrachteten sie als reine Zierpflanze für die Gärten wohlhabender Bürger. Erst in Zeiten wiederkehrender Hungersnöte änderte sich diese Haltung. Vor allem preußische Beamte erkannten, dass die Kartoffel auch auf kargen Böden gute Erträge lieferte und damit die Ernährung der wachsenden Bevölkerung sichern konnte. Friedrich der Große förderte den Anbau deshalb mit besonderen Anreizen, und im Laufe des neunzehnten Jahrhunderts wurde die Knolle in weiten Teilen Europas zu einem Grundnahrungsmittel. Ihre Geschichte zeigt, wie eng landwirtschaftliche Neuerungen mit sozialen und politischen Veränderungen verbunden sein können.",
+      "question_text": "Woher stammt die Kartoffel ursprünglich?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aus den kolonialen Plantagen, die spanische Beamte in Übersee anlegten."
+        },
+        {
+          "id": "b",
+          "text": "Aus Preußen, wo Friedrich der Große sie erstmals anpflanzen ließ."
+        },
+        {
+          "id": "c",
+          "text": "Aus den Gärten wohlhabender spanischer Eroberer im sechzehnten Jahrhundert."
+        },
+        {
+          "id": "d",
+          "text": "Aus den Küstenregionen Europas, in denen wiederkehrende Hungersnöte herrschten."
+        },
+        {
+          "id": "e",
+          "text": "Aus den Anden Südamerikas, wo sie lange vor den Europäern angebaut wurde."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki 'Die Kartoffel stammt ursprünglich aus den Anden Südamerikas, wo sie bereits lange vor der Ankunft der Europäer angebaut wurde.' cümlesi kökeni doğrudan verir; doğru seçenek 'Aus den Anden Südamerikas, wo sie lange vor den Europäern angebaut wurde.' ifadesidir. Diğer seçeneklerdeki bahçeler, Prusya, Avrupa kıyıları ve sömürge plantasyonları metinde köken olarak gösterilmez."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Die Kartoffel stammt ursprünglich aus den Anden Südamerikas, wo sie bereits lange vor der Ankunft der Europäer angebaut wurde. Spanische Eroberer brachten die Knolle im sechzehnten Jahrhundert nach Europa, doch zunächst fand sie dort wenig Beachtung. Viele Menschen hielten sie für giftig oder betrachteten sie als reine Zierpflanze für die Gärten wohlhabender Bürger. Erst in Zeiten wiederkehrender Hungersnöte änderte sich diese Haltung. Vor allem preußische Beamte erkannten, dass die Kartoffel auch auf kargen Böden gute Erträge lieferte und damit die Ernährung der wachsenden Bevölkerung sichern konnte. Friedrich der Große förderte den Anbau deshalb mit besonderen Anreizen, und im Laufe des neunzehnten Jahrhunderts wurde die Knolle in weiten Teilen Europas zu einem Grundnahrungsmittel. Ihre Geschichte zeigt, wie eng landwirtschaftliche Neuerungen mit sozialen und politischen Veränderungen verbunden sein können.",
+      "question_text": "Wie wurde die Kartoffel in Europa zunächst wahrgenommen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie galt sofort als wichtigstes Grundnahrungsmittel der wachsenden Städte."
+        },
+        {
+          "id": "b",
+          "text": "Viele hielten sie für giftig oder sahen in ihr eine reine Zierpflanze für Gärten."
+        },
+        {
+          "id": "c",
+          "text": "Sie wurde von spanischen Eroberern als Heilpflanze empfohlen."
+        },
+        {
+          "id": "d",
+          "text": "Sie diente preußischen Beamten als Mittel zur Kontrolle der Bevölkerung."
+        },
+        {
+          "id": "e",
+          "text": "Sie wurde vor allem auf kargen Böden gewinnbringend angebaut."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'Viele Menschen hielten sie für giftig oder betrachteten sie als reine Zierpflanze für die Gärten wohlhabender Bürger.' cümlesi patatesin Avrupa'daki ilk algısını açıklar; doğru seçenek 'Viele hielten sie für giftig oder sahen in ihr eine reine Zierpflanze für Gärten.' ifadesidir. Diğer seçenekler metinde anlatılan ilk tutumla çelişir veya metinde yer almaz."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Die Kartoffel stammt ursprünglich aus den Anden Südamerikas, wo sie bereits lange vor der Ankunft der Europäer angebaut wurde. Spanische Eroberer brachten die Knolle im sechzehnten Jahrhundert nach Europa, doch zunächst fand sie dort wenig Beachtung. Viele Menschen hielten sie für giftig oder betrachteten sie als reine Zierpflanze für die Gärten wohlhabender Bürger. Erst in Zeiten wiederkehrender Hungersnöte änderte sich diese Haltung. Vor allem preußische Beamte erkannten, dass die Kartoffel auch auf kargen Böden gute Erträge lieferte und damit die Ernährung der wachsenden Bevölkerung sichern konnte. Friedrich der Große förderte den Anbau deshalb mit besonderen Anreizen, und im Laufe des neunzehnten Jahrhunderts wurde die Knolle in weiten Teilen Europas zu einem Grundnahrungsmittel. Ihre Geschichte zeigt, wie eng landwirtschaftliche Neuerungen mit sozialen und politischen Veränderungen verbunden sein können.",
+      "question_text": "Was bewirkte Friedrich der Große laut Text?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er verbot den Anbau von Getreide auf kargen Böden."
+        },
+        {
+          "id": "b",
+          "text": "Er förderte den Anbau der Kartoffel mit besonderen staatlichen Anreizen."
+        },
+        {
+          "id": "c",
+          "text": "Er untersagte den Bauern den Verkauf von Grundnahrungsmitteln."
+        },
+        {
+          "id": "d",
+          "text": "Er ließ die Kartoffel erstmals aus Südamerika nach Europa bringen."
+        },
+        {
+          "id": "e",
+          "text": "Er führte die Knolle als Zierpflanze in preußische Gärten ein."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'Friedrich der Große förderte den Anbau deshalb mit besonderen Anreizen, und im Laufe des neunzehnten Jahrhunderts wurde die Knolle in weiten Teilen Europas zu einem Grundnahrungsmittel.' cümlesine göre doğru seçenek 'Er förderte den Anbau der Kartoffel mit besonderen staatlichen Anreizen.' ifadesidir. Getreide yasağı, patatesin Avrupa'ya ilk getirilmesi, süs bitkisi olarak kullanımı ve satış yasağı metinde Friedrich ile ilişkilendirilmez."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Die Kartoffel stammt ursprünglich aus den Anden Südamerikas, wo sie bereits lange vor der Ankunft der Europäer angebaut wurde. Spanische Eroberer brachten die Knolle im sechzehnten Jahrhundert nach Europa, doch zunächst fand sie dort wenig Beachtung. Viele Menschen hielten sie für giftig oder betrachteten sie als reine Zierpflanze für die Gärten wohlhabender Bürger. Erst in Zeiten wiederkehrender Hungersnöte änderte sich diese Haltung. Vor allem preußische Beamte erkannten, dass die Kartoffel auch auf kargen Böden gute Erträge lieferte und damit die Ernährung der wachsenden Bevölkerung sichern konnte. Friedrich der Große förderte den Anbau deshalb mit besonderen Anreizen, und im Laufe des neunzehnten Jahrhunderts wurde die Knolle in weiten Teilen Europas zu einem Grundnahrungsmittel. Ihre Geschichte zeigt, wie eng landwirtschaftliche Neuerungen mit sozialen und politischen Veränderungen verbunden sein können.",
+      "question_text": "Was macht der Text über die Geschichte der Kartoffel deutlich?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Ernährung der Bevölkerung lässt sich durch Verbote langfristig sichern."
+        },
+        {
+          "id": "b",
+          "text": "Landwirtschaftliche Neuerungen sind eng mit sozialen Veränderungen verbunden."
+        },
+        {
+          "id": "c",
+          "text": "Zierpflanzen entwickeln sich häufig zu wichtigen Grundnahrungsmitteln."
+        },
+        {
+          "id": "d",
+          "text": "Hungersnöte werden vor allem durch staatliche Anreize für Bauern ausgelöst."
+        },
+        {
+          "id": "e",
+          "text": "Neue Nutzpflanzen setzen sich in Europa meist innerhalb weniger Jahre durch."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metnin son cümlesi olan 'Ihre Geschichte zeigt, wie eng landwirtschaftliche Neuerungen mit sozialen und politischen Veränderungen verbunden sein können.' ifadesi metnin ana çıkarımını verir; doğru seçenek 'Landwirtschaftliche Neuerungen sind eng mit sozialen Veränderungen verbunden.' ifadesidir. Diğer seçenekler metinden çıkarılamayan genellemeler veya yanlış nedensellikler içerir."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Die Kartoffel stammt ursprünglich aus den Anden Südamerikas, wo sie bereits lange vor der Ankunft der Europäer angebaut wurde. Spanische Eroberer brachten die Knolle im sechzehnten Jahrhundert nach Europa, doch zunächst fand sie dort wenig Beachtung. Viele Menschen hielten sie für giftig oder betrachteten sie als reine Zierpflanze für die Gärten wohlhabender Bürger. Erst in Zeiten wiederkehrender Hungersnöte änderte sich diese Haltung. Vor allem preußische Beamte erkannten, dass die Kartoffel auch auf kargen Böden gute Erträge lieferte und damit die Ernährung der wachsenden Bevölkerung sichern konnte. Friedrich der Große förderte den Anbau deshalb mit besonderen Anreizen, und im Laufe des neunzehnten Jahrhunderts wurde die Knolle in weiten Teilen Europas zu einem Grundnahrungsmittel. Ihre Geschichte zeigt, wie eng landwirtschaftliche Neuerungen mit sozialen und politischen Veränderungen verbunden sein können.",
+      "question_text": "Was bedeutet das Wort 'karg' im Text?",
+      "options": [
+        {
+          "id": "a",
+          "text": "feucht"
+        },
+        {
+          "id": "b",
+          "text": "unfruchtbar"
+        },
+        {
+          "id": "c",
+          "text": "steinig"
+        },
+        {
+          "id": "d",
+          "text": "unzugänglich"
+        },
+        {
+          "id": "e",
+          "text": "weitläufig"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'auf kargen Böden gute Erträge lieferte' ifadesinde 'karg' sıfatı verimsiz, az besinli toprakları anlatır; doğru seçenek 'unfruchtbar' kelimesidir. 'steinig' taşlı, 'feucht' nemli, 'weitläufig' geniş, 'unzugänglich' ise ulaşılamaz anlamına gelir."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Als Sprachinseln bezeichnet man Regionen, in denen eine Minderheit über Generationen hinweg eine andere Sprache spricht als die Mehrheit der umgebenden Bevölkerung. Solche Gebiete entstehen häufig durch Migration oder durch historische Grenzziehungen, die eine Gemeinschaft von ihrem ursprünglichen Sprachraum trennen. Ein bekanntes Beispiel sind die wolgadeutschen Siedlungen, deren Bewohner ihre Mundart trotz widriger Umstände lange bewahrten. Sprachinseln gelten für die Linguistik als wertvolle Forschungsfelder, weil sich an ihnen beobachten lässt, wie sich Sprachen unter dem Einfluss einer Mehrheitssprache verändern. Zugleich sind sie besonders gefährdet: Sobald die jüngere Generation die angestammte Sprache nur noch passiv versteht, kann der Übergang zum vollständigen Sprachverlust rasch erfolgen. Fachleute empfehlen daher, den Unterricht in den Minderheitensprachen zu stärken und zweisprachige Angebote in Kindergärten und Schulen auszubauen.",
+      "question_text": "Was versteht man laut Text unter dem Begriff 'Sprachinsel'?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eine Schule, in der Kinder die Sprache ihrer Eltern zusätzlich lernen."
+        },
+        {
+          "id": "b",
+          "text": "Eine Region, in der eine Minderheit über Generationen eine andere Sprache spricht."
+        },
+        {
+          "id": "c",
+          "text": "Ein Gebiet, in dem die Mehrheit der Bevölkerung zweisprachig aufwächst."
+        },
+        {
+          "id": "d",
+          "text": "Eine historische Grenze, welche zwei Gemeinschaften dauerhaft voneinander trennt."
+        },
+        {
+          "id": "e",
+          "text": "Ein Forschungsfeld, das sich mit dem Verlust von Minderheitensprachen befasst."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metnin ilk cümlesi olan 'Als Sprachinseln bezeichnet man Regionen, in denen eine Minderheit über Generationen hinweg eine andere Sprache spricht als die Mehrheit der umgebenden Bevölkerung.' tanımı doğrudan verir; doğru seçenek 'Eine Region, in der eine Minderheit über Generationen eine andere Sprache spricht.' ifadesidir. Diğer seçenekler tanımın yalnızca bir parçasını yanlış biçimde genelleştirir veya konuyu başka bir kavramla karıştırır."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Als Sprachinseln bezeichnet man Regionen, in denen eine Minderheit über Generationen hinweg eine andere Sprache spricht als die Mehrheit der umgebenden Bevölkerung. Solche Gebiete entstehen häufig durch Migration oder durch historische Grenzziehungen, die eine Gemeinschaft von ihrem ursprünglichen Sprachraum trennen. Ein bekanntes Beispiel sind die wolgadeutschen Siedlungen, deren Bewohner ihre Mundart trotz widriger Umstände lange bewahrten. Sprachinseln gelten für die Linguistik als wertvolle Forschungsfelder, weil sich an ihnen beobachten lässt, wie sich Sprachen unter dem Einfluss einer Mehrheitssprache verändern. Zugleich sind sie besonders gefährdet: Sobald die jüngere Generation die angestammte Sprache nur noch passiv versteht, kann der Übergang zum vollständigen Sprachverlust rasch erfolgen. Fachleute empfehlen daher, den Unterricht in den Minderheitensprachen zu stärken und zweisprachige Angebote in Kindergärten und Schulen auszubauen.",
+      "question_text": "Wie können Sprachinseln laut Text entstehen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Durch Migration oder durch historische Grenzziehungen."
+        },
+        {
+          "id": "b",
+          "text": "Durch den Rückgang des Unterrichts in den angestammten Sprachen."
+        },
+        {
+          "id": "c",
+          "text": "Durch den Ausbau zweisprachiger Angebote in Kindergärten."
+        },
+        {
+          "id": "d",
+          "text": "Durch die rasche Anpassung der jüngeren Generation an die Mehrheit."
+        },
+        {
+          "id": "e",
+          "text": "Durch staatliche Verbote von Minderheitensprachen in Schulen."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metindeki 'Solche Gebiete entstehen häufig durch Migration oder durch historische Grenzziehungen, die eine Gemeinschaft von ihrem ursprünglichen Sprachraum trennen.' cümlesi oluşum nedenlerini açıklar; doğru seçenek 'Durch Migration oder durch historische Grenzziehungen.' ifadesidir. Diğer seçeneklerdeki okul yasakları, iki dilli anaokulu programları, gençlerin hızlı uyumu ve derslerin azalması metinde oluşum nedeni olarak sayılmaz."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Als Sprachinseln bezeichnet man Regionen, in denen eine Minderheit über Generationen hinweg eine andere Sprache spricht als die Mehrheit der umgebenden Bevölkerung. Solche Gebiete entstehen häufig durch Migration oder durch historische Grenzziehungen, die eine Gemeinschaft von ihrem ursprünglichen Sprachraum trennen. Ein bekanntes Beispiel sind die wolgadeutschen Siedlungen, deren Bewohner ihre Mundart trotz widriger Umstände lange bewahrten. Sprachinseln gelten für die Linguistik als wertvolle Forschungsfelder, weil sich an ihnen beobachten lässt, wie sich Sprachen unter dem Einfluss einer Mehrheitssprache verändern. Zugleich sind sie besonders gefährdet: Sobald die jüngere Generation die angestammte Sprache nur noch passiv versteht, kann der Übergang zum vollständigen Sprachverlust rasch erfolgen. Fachleute empfehlen daher, den Unterricht in den Minderheitensprachen zu stärken und zweisprachige Angebote in Kindergärten und Schulen auszubauen.",
+      "question_text": "Warum sind Sprachinseln für die Linguistik besonders wertvoll?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie belegen, dass Migration historische Grenzziehungen langfristig ersetzt."
+        },
+        {
+          "id": "b",
+          "text": "An ihnen lässt sich beobachten, wie die Mehrheitssprache die Minderheitssprache verändert."
+        },
+        {
+          "id": "c",
+          "text": "Sie ermöglichen es, den Unterricht in Kindergärten und Schulen einheitlich zu gestalten."
+        },
+        {
+          "id": "d",
+          "text": "Sie zeigen, dass Mundarten in abgeschiedenen Regionen dauerhaft unverändert bleiben."
+        },
+        {
+          "id": "e",
+          "text": "Sie liefern Beispiele für Gemeinschaften, welche die eigene Sprache aufgaben."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'Sprachinseln gelten für die Linguistik als wertvolle Forschungsfelder, weil sich an ihnen beobachten lässt, wie sich Sprachen unter dem Einfluss einer Mehrheitssprache verändern.' cümlesi nedeni açıklar; doğru seçenek 'An ihnen lässt sich beobachten, wie die Mehrheitssprache die Minderheitssprache verändert.' ifadesidir. Diğer seçenekler metindeki nedene uymayan, çoğunlukla konuyu tersine çeviren yargılar içerir."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Als Sprachinseln bezeichnet man Regionen, in denen eine Minderheit über Generationen hinweg eine andere Sprache spricht als die Mehrheit der umgebenden Bevölkerung. Solche Gebiete entstehen häufig durch Migration oder durch historische Grenzziehungen, die eine Gemeinschaft von ihrem ursprünglichen Sprachraum trennen. Ein bekanntes Beispiel sind die wolgadeutschen Siedlungen, deren Bewohner ihre Mundart trotz widriger Umstände lange bewahrten. Sprachinseln gelten für die Linguistik als wertvolle Forschungsfelder, weil sich an ihnen beobachten lässt, wie sich Sprachen unter dem Einfluss einer Mehrheitssprache verändern. Zugleich sind sie besonders gefährdet: Sobald die jüngere Generation die angestammte Sprache nur noch passiv versteht, kann der Übergang zum vollständigen Sprachverlust rasch erfolgen. Fachleute empfehlen daher, den Unterricht in den Minderheitensprachen zu stärken und zweisprachige Angebote in Kindergärten und Schulen auszubauen.",
+      "question_text": "Welche Aussage über Sprachinseln wird im Text NICHT genannt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie können durch historische Grenzziehungen entstehen."
+        },
+        {
+          "id": "b",
+          "text": "Zweisprachige Schulen gefährden ihren Fortbestand besonders."
+        },
+        {
+          "id": "c",
+          "text": "Für ihren Erhalt werden zweisprachige Angebote empfohlen."
+        },
+        {
+          "id": "d",
+          "text": "Sie können durch Migration entstehen."
+        },
+        {
+          "id": "e",
+          "text": "Bei ihnen kann ein Sprachverlust rasch voranschreiten."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metinde 'durch Migration oder durch historische Grenzziehungen' oluşabildikleri, 'kann der Übergang zum vollständigen Sprachverlust rasch erfolgen' ve 'zweisprachige Angebote in Kindergärten und Schulen auszubauen' ifadeleriyle iki dilli hizmetlerin desteklenmesi önerildiği geçer. İki dilli okulların varlıklarını tehlikeye attığı ise söylenmez; doğru seçenek 'Zweisprachige Schulen gefährden ihren Fortbestand besonders.' ifadesidir."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Als Sprachinseln bezeichnet man Regionen, in denen eine Minderheit über Generationen hinweg eine andere Sprache spricht als die Mehrheit der umgebenden Bevölkerung. Solche Gebiete entstehen häufig durch Migration oder durch historische Grenzziehungen, die eine Gemeinschaft von ihrem ursprünglichen Sprachraum trennen. Ein bekanntes Beispiel sind die wolgadeutschen Siedlungen, deren Bewohner ihre Mundart trotz widriger Umstände lange bewahrten. Sprachinseln gelten für die Linguistik als wertvolle Forschungsfelder, weil sich an ihnen beobachten lässt, wie sich Sprachen unter dem Einfluss einer Mehrheitssprache verändern. Zugleich sind sie besonders gefährdet: Sobald die jüngere Generation die angestammte Sprache nur noch passiv versteht, kann der Übergang zum vollständigen Sprachverlust rasch erfolgen. Fachleute empfehlen daher, den Unterricht in den Minderheitensprachen zu stärken und zweisprachige Angebote in Kindergärten und Schulen auszubauen.",
+      "question_text": "Was bedeutet das Wort 'angestammt' im Text?",
+      "options": [
+        {
+          "id": "a",
+          "text": "veraltet"
+        },
+        {
+          "id": "b",
+          "text": "anerkannt"
+        },
+        {
+          "id": "c",
+          "text": "zugewandert"
+        },
+        {
+          "id": "d",
+          "text": "ererbt"
+        },
+        {
+          "id": "e",
+          "text": "erlaubt"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki 'die angestammte Sprache nur noch passiv versteht' ifadesinde 'angestammt' kuşaktan kuşağa aktarılan, atalardan kalma anlamındadır; doğru seçenek 'ererbt' kelimesidir. 'erlaubt' izin verilmiş, 'veraltet' modası geçmiş, 'anerkannt' tanınmış, 'zugewandert' ise göçle gelmiş demektir."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Anna: Entschuldige, Lukas, hast du vielleicht noch Platz in deinem Auto?\nLukas: Ja, warum? Brauchst du eine Mitfahrgelegenheit?\nAnna: Nicht direkt. Ich halte heute Nachmittag ein Referat, aber unser Beamer im Seminarraum ist kaputt.\n----\nAnna: Das wäre großartig! Ich passe auch gut darauf auf und bringe ihn morgen früh zurück.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dann musst du dein Referat wohl oder übel auf nächste Woche verschieben."
+        },
+        {
+          "id": "b",
+          "text": "Ich habe mein Auto heute leider in der Werkstatt, ich kann dich nicht fahren."
+        },
+        {
+          "id": "c",
+          "text": "Meinen portablen Beamer kannst du gern ausleihen, ich brauche ihn heute nicht."
+        },
+        {
+          "id": "d",
+          "text": "Meinen eigenen Beamer habe ich leider schon vor einigen Wochen verkauft."
+        },
+        {
+          "id": "e",
+          "text": "Frag am besten mal den Hausmeister, der müsste deinen Laptop reparieren."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Anna'nın sonraki cevabındaki 'Das wäre großartig! Ich passe auch gut darauf auf und bringe ihn morgen früh zurück.' ifadesi, ödünç verilen şeyin ertesi sabah iade edilecek bir cihaz olduğunu gösterir. Anna'nın seminer odasındaki projeksiyon cihazı bozuk olduğundan Lukas'ın önerisi 'Meinen portablen Beamer kannst du gern ausleihen, ich brauche ihn heute nicht.' cümlesi olur. Satılmış cihaz, referansı erteleme, dizüstü tamiri veya arabanın tamirde olması sonraki cevapla uyumlu değildir."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Studentin: Sag mal, kannst du dich hier überhaupt konzentrieren?\nMitstudent: Ehrlich gesagt nicht. Die Gruppe am Fenster redet seit einer halben Stunde ziemlich laut.\n----\nMitstudent: Gute Idee, die Bibliothekarin ist dafür zuständig. Ich gehe gleich mit.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Bibliothek schließt heute wegen einer Veranstaltung sowieso schon früher."
+        },
+        {
+          "id": "b",
+          "text": "Wir sollten die Bibliothekarin bitten, sie auf die Ruheregel hinzuweisen."
+        },
+        {
+          "id": "c",
+          "text": "Ich habe meinen Laptop zu Hause vergessen, könntest du mir vielleicht kurz helfen?"
+        },
+        {
+          "id": "d",
+          "text": "Wir setzen uns am besten direkt neben die Gruppe, dann stört uns das Gerede nicht."
+        },
+        {
+          "id": "e",
+          "text": "Dann sollten wir selbst etwas lauter sprechen, damit die Gruppe uns besser versteht."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Mitstudent'un cevabındaki 'Gute Idee, die Bibliothekarin ist dafür zuständig. Ich gehe gleich mit.' ifadesi, kütüphanecinin ilgilenmesini gerektiren bir öneri yapıldığını gösterir. Gürültü yapan grubun uyarılması için kütüphaneye başvurulmasını öneren doğru seçenek 'Wir sollten die Bibliothekarin bitten, sie auf die Ruheregel hinzuweisen.' cümlesidir. Grubun yanına oturmak, daha yüksek sesle konuşmak, dizüstü bilgisayar yardımı istemek veya kütüphanenin erken kapanması bu karşılığa uymaz."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Kollegin: Hast du schon davon gehört, dass Frau Weber am Ende des Schuljahres in den Ruhestand geht?\nKollege: Ja, aber wir haben noch nichts für ihren Abschied organisiert.\n----\nKollege: Einverstanden. Ich kümmere mich um die Einladungen und frage die Schulleitung nach dem Musikraum.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dann verschieben wir die ganze Feier lieber auf das nächste Schuljahr."
+        },
+        {
+          "id": "b",
+          "text": "Ich habe ihr bereits gestern ein kleines Abschiedsgeschenk überreicht."
+        },
+        {
+          "id": "c",
+          "text": "Wir sollten sie bitten, ihren Ruhestand noch etwas aufzuschieben."
+        },
+        {
+          "id": "d",
+          "text": "Dann lass uns doch gemeinsam eine kleine Feier in der Aula vorbereiten."
+        },
+        {
+          "id": "e",
+          "text": "Am besten informieren wir die Schulleitung erst nach den Sommerferien."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Kollege'nin cevabındaki 'Einverstanden. Ich kümmere mich um die Einladungen und frage die Schulleitung nach dem Musikraum.' ifadesi, ortak bir kutlama hazırlığı önerisinin kabul edildiğini gösterir. Bu nedenle doğru seçenek 'Dann lass uns doch gemeinsam eine kleine Feier in der Aula vorbereiten.' cümlesidir. Emekliliği ertelemek, kutlamayı gelecek yıla bırakmak, hediyenin çoktan verilmiş olması veya okul yönetimine geç haber vermek bu cevapla bağdaşmaz."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Kunde: Guten Tag, ich möchte diesen Drucker reklamieren. Er zieht schon seit dem ersten Tag das Papier schief ein.\nMitarbeiterin: Das tut mir leid. Haben Sie das Gerät in unserer Filiale gekauft?\nKunde: Ja, hier auf dem Kassenzettel steht das Datum von vorletzter Woche.\n----\nKunde: Vielen Dank, ein Austauschgerät wäre tatsächlich die beste Lösung.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Reparatur dauert etwa vier Wochen, ein Ersatzgerät haben wir nicht."
+        },
+        {
+          "id": "b",
+          "text": "Dann müssen Sie sich leider an den Hersteller in Übersee wenden."
+        },
+        {
+          "id": "c",
+          "text": "Dann tauschen wir das Gerät direkt gegen ein neues aus."
+        },
+        {
+          "id": "d",
+          "text": "Dann können wir Ihnen den Kaufpreis leider nicht zurückerstatten."
+        },
+        {
+          "id": "e",
+          "text": "Ohne den Originalkarton können wir den Drucker hier nicht annehmen."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Müşterinin son sözü olan 'Vielen Dank, ein Austauschgerät wäre tatsächlich die beste Lösung.' ifadesi, çalışanın ona yeni bir cihazla değişim teklif ettiğini gösterir. Müşteri ürünü iki hafta önce satın aldığını fişle kanıtladığından doğru seçenek 'Dann tauschen wir das Gerät direkt gegen ein neues aus.' cümlesidir. Üreticiye yönlendirme, kutu eksikliği bahanesi, yedek cihaz olmadan uzun tamir süresi veya ücret iadesinin reddedilmesi sonraki teşekkür ve değişim isteğiyle uyuşmaz."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Interessentin: Guten Abend, ich habe im Internet gesehen, dass Ihr Verein Probetrainings anbietet. Darf ich einfach vorbeikommen?\nTrainer: Grundsätzlich ja, aber wir bitten darum, sich vorher anzumelden. In welcher Sportart möchten Sie denn trainieren?\nInteressentin: Am liebsten Schwimmen, und ich habe früher schon einmal in einem Vereinstraining mitgemacht.\n----\nInteressentin: Perfekt, dann komme ich am Dienstag um sechs Uhr mit meinen Schwimmsachen vorbei.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Für Schwimmen benötigen Sie zuerst ein ärztliches Attest, das dauert etwa vier Wochen."
+        },
+        {
+          "id": "b",
+          "text": "Da Schwimmen sehr beliebt ist, gibt es derzeit leider eine Warteliste von mehreren Monaten."
+        },
+        {
+          "id": "c",
+          "text": "Am Dienstag ist die Schwimmhalle wegen einer Reinigung geschlossen."
+        },
+        {
+          "id": "d",
+          "text": "Unsere Schwimmkurse finden im Winter leider nicht statt, wir starten erst im Sommer."
+        },
+        {
+          "id": "e",
+          "text": "Dann schicke ich Ihnen den Termin für Dienstag um sechs Uhr per Kurznachricht."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Interessentin'in son cevabındaki 'Perfekt, dann komme ich am Dienstag um sechs Uhr mit meinen Schwimmsachen vorbei.' ifadesi, antrenörün ona salı günü saat altı için randevu verdiğini gösterir. Bu bağlama uyan doğru seçenek 'Dann schicke ich Ihnen den Termin für Dienstag um sechs Uhr per Kurznachricht.' cümlesidir. Aylarca süren bekleme listesi, dört hafta sürecek sağlık raporu, kursların kışın yapılmaması veya havuzun salı günü kapalı olması, belirtilen gün ve saatte gelme kararıyla çelişir."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Obwohl das Programm erst seit Kurzem läuft, hat es sich bereits in der ganzen Stadt herumgesprochen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Weil das Programm noch jung ist, wird es in der Stadt bislang selten genutzt."
+        },
+        {
+          "id": "b",
+          "text": "Das Programm läuft seit Langem, und deshalb ist es in der Stadt weithin bekannt."
+        },
+        {
+          "id": "c",
+          "text": "Die Stadt hat das Programm gerade erst beschlossen, aber viele kennen es noch nicht."
+        },
+        {
+          "id": "d",
+          "text": "Seit das Programm gestartet wurde, spricht man in der Stadt über kaum etwas anderes."
+        },
+        {
+          "id": "e",
+          "text": "Das Programm ist noch jung, dennoch kennen es bereits viele Menschen in der Stadt."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Cümlede programın kısa süre önce başlamasına rağmen şehirde çoktan duyulduğu anlatılıyor; bu anlamı koruyan doğru seçenek 'Das Programm ist noch jung, dennoch kennen es bereits viele Menschen in der Stadt.' cümlesidir. 'seit Langem' ifadesi süreyi tersine çevirir, diğer seçenekler ise duyulmuş olmayı yok sayar, konuyu saptırır veya programın az kullanıldığını söyleyerek anlamı bozar."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Der Vortrag war zwar gut besucht, doch die Diskussion im Anschluss fiel deutlich kürzer aus als geplant.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Der Vortrag zog wenige Besucher an, dafür wurde die Diskussion danach umso länger."
+        },
+        {
+          "id": "b",
+          "text": "Die Diskussion nach dem gut besuchten Vortrag musste verschoben werden, weil die Zeit nicht reichte."
+        },
+        {
+          "id": "c",
+          "text": "Zum Vortrag kamen viele Zuhörer, doch die Diskussion danach dauerte kürzer als geplant."
+        },
+        {
+          "id": "d",
+          "text": "Obwohl viele Menschen zum Vortrag kamen, verlief die Diskussion danach länger als ursprünglich geplant."
+        },
+        {
+          "id": "e",
+          "text": "Weil der Vortrag kaum Zuhörer erreichte, wurde die geplante Diskussion vorzeitig beendet."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Cümlede sunumun iyi katılımlı olduğu, ancak ardından yapılan tartışmanın planlanandan belirgin biçimde kısa sürdüğü belirtiliyor; doğru seçenek 'Zum Vortrag kamen viele Zuhörer, doch die Diskussion danach dauerte kürzer als geplant.' cümlesidir. Seyirci sayısını az gösteren, tartışmayı uzun gösteren, tartışmanın ertelendiğini veya sunumun boş geçtiğini söyleyen seçenekler anlamı değiştirir."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Maßnahme zielt darauf ab, den Verkehr in der Innenstadt zu verringern, ohne den Einzelhandel zu beeinträchtigen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mit der Maßnahme soll der Innenstadtverkehr abnehmen, während der Einzelhandel keinen Schaden nehmen soll."
+        },
+        {
+          "id": "b",
+          "text": "Die Maßnahme soll den Einzelhandel in der Innenstadt stärken und gleichzeitig den Verkehr erhöhen."
+        },
+        {
+          "id": "c",
+          "text": "Mit der Maßnahme will man den Verkehr in der Innenstadt verringern, nimmt dabei aber Schäden für den Einzelhandel in Kauf."
+        },
+        {
+          "id": "d",
+          "text": "Durch die Maßnahme soll der Verkehr in der Innenstadt zunehmen, ohne dass der Einzelhandel darunter leidet."
+        },
+        {
+          "id": "e",
+          "text": "Die Maßnahme dient dazu, den Einzelhandel vor den Folgen des sinkenden Innenstadtverkehrs zu schützen."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Cümlede önlemin şehir merkezindeki trafiği azaltmayı amaçladığı ve perakende sektörünü olumsuz etkilememesi gerektiği vurgulanıyor; bu anlamı koruyan doğru seçenek 'Mit der Maßnahme soll der Innenstadtverkehr abnehmen, während der Einzelhandel keinen Schaden nehmen soll.' cümlesidir. Perakendeyi güçlendirip trafiği artıran, trafiğin artmasını isteyen, perakendeyi korumayı tek amaç yapan veya perakende için zararı kabullenen seçenekler anlamı bozar."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Kaum jemand hatte damit gerechnet, dass die Mannschaft nach dem frühen Rückstand noch gewinnen würde.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Viele hatten erwartet, dass die Mannschaft trotz des frühen Rückstands noch siegreich sein würde."
+        },
+        {
+          "id": "b",
+          "text": "Dass die Mannschaft früh in Rückstand geriet, war für die Zuschauer keine Überraschung."
+        },
+        {
+          "id": "c",
+          "text": "Die Mannschaft lag früh zurück, und viele hatten mit einer Niederlage gerechnet."
+        },
+        {
+          "id": "d",
+          "text": "Dass die Mannschaft nach dem frühen Rückstand noch gewann, überraschte die meisten."
+        },
+        {
+          "id": "e",
+          "text": "Die Mannschaft gewann das Spiel deutlich, obwohl sie von Anfang an in Führung lag."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Cümlede erken geriye düşmesine rağmen takımın yine de kazanacağını neredeyse kimsenin beklemediği anlatılıyor; doğru seçenek 'Dass die Mannschaft nach dem frühen Rückstand noch gewann, überraschte die meisten.' cümlesidir. Bu seçenekte 'kaum jemand' ifadesi 'die meisten' ile, beklenmemesi ise 'überraschte' fiiliyle doğru biçimde karşılanmıştır. Diğer seçenekler kazanmayı beklenti hâline getirir, yenilgi beklentisini öne çıkarır veya takımın baştan önde olduğunu söyler."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Jahrzehntelang wurden viele Flüsse in Deutschland begradigt, um Platz für Siedlungen und landwirtschaftliche Flächen zu gewinnen. Die Ufer wurden mit Beton befestigt und die natürlichen Überschwemmungsgebiete verschwanden. Bei starkem Regen kann das Wasser dadurch nicht mehr seitlich ausweichen und schießt viel schneller durch die engen Flussbetten. ----. Inzwischen werden vielerorts Ufermauern entfernt und Altarme wieder an den Fluss angeschlossen, damit das Wasser bei Hochwasser zurückgehalten wird.",
+      "options": [
+        {
+          "id": "a",
+          "text": "In der Landwirtschaft hat sich der Ertrag der Felder dadurch verdoppelt."
+        },
+        {
+          "id": "b",
+          "text": "Folglich können die Flüsse bei Hochwasser besonders viel Wasser aufnehmen."
+        },
+        {
+          "id": "c",
+          "text": "Aus diesem Grund hat sich die Wasserqualität in den Städten deutlich verbessert."
+        },
+        {
+          "id": "d",
+          "text": "Dadurch wächst die Hochwassergefahr für die Orte weiter flussabwärts erheblich."
+        },
+        {
+          "id": "e",
+          "text": "Deshalb werden die betroffenen Flüsse heute wieder möglichst gerade angelegt."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Önceki cümlelerde nehirlerin düzleştirilmesi, kıyıların betonla kaplanması ve taşkın alanlarının yok olması nedeniyle suyun daha hızlı aktığı anlatılıyor; bunun doğal sonucu, mansap yönündeki yerleşimler için taşkın tehlikesinin artmasıdır. Bu nedenle boşluğa 'Dadurch wächst die Hochwassergefahr für die Orte weiter flussabwärts erheblich.' cümlesi uyar. Sonraki cümlede setlerin kaldırılıp eski kolların yeniden bağlanması da bu tehlikenin azaltılması amacına hizmet eder; diğer seçenekler önceki cümlelerle çelişir veya konuyla bağlantısızdır."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Kakaopflanze wurde bereits von den Hochkulturen Mesoamerikas kultiviert, wo ihre Bohnen als Zahlungsmittel und als Grundlage eines bitteren Getränks dienten. Die spanischen Eroberer lernten das Getränk kennen und brachten den Kakao im sechzehnten Jahrhundert nach Europa. Dort blieb Schokolade zunächst ein teures Vergnügen, das sich nur wohlhabende Familien leisten konnten. Erst mit der Industrialisierung und der Erfindung leistungsfähiger Mahlwerke wurde die Herstellung günstiger. ----. Heute ist Schokolade in den meisten Ländern ein alltägliches Produkt, dessen Herstellung jedoch häufig mit ökologischen und sozialen Problemen verbunden ist.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Seitdem verzichten viele Hersteller auf Kakao und verwenden geröstetes Getreide."
+        },
+        {
+          "id": "b",
+          "text": "Infolgedessen gaben die Kakaobauern ihre Plantagen in Europa auf und zogen nach Asien."
+        },
+        {
+          "id": "c",
+          "text": "Dadurch wurde Schokolade allmählich billiger und auch für ärmere Schichten erschwinglich."
+        },
+        {
+          "id": "d",
+          "text": "Deshalb wurde das bittere Getränk in Europa sofort wieder von den Märkten verdrängt."
+        },
+        {
+          "id": "e",
+          "text": "Trotzdem blieb Schokolade bis ins zwanzigste Jahrhundert hinein ein Luxusgut für Adelige."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Boşluktan önceki cümlede sanayileşme ve güçlü öğütme makineleri sayesinde üretimin ucuzladığı belirtiliyor; boşluktan sonraki cümlede ise çikolatanın bugün günlük bir ürün hâline geldiği söyleniyor. Bu bağlamda doğru cümle 'Dadurch wurde Schokolade allmählich billiger und auch für ärmere Schichten erschwinglich.' olur. Diğer seçenekler fiyatın düşmesini inkâr eder, çikolatanın lüks kaldığını, kakaoplantasyonlarının Avrupa'dan Asya'ya taşındığını, üreticilerin kakaodan vazgeçtiğini veya içeceğin pazarlardan silindiğini iddia ederek metnin akışına ters düşer."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Musik spielt für die Entwicklung von Kindern eine wichtige Rolle, denn sie fördert nicht nur das Gehör, sondern auch die Konzentration und das Gedächtnis. Wer als Kind ein Instrument lernt, übt außerdem Geduld und Ausdauer. Untersuchungen zeigen, dass Kinder, die regelmäßig musizieren, oft besser mit Frustration umgehen können. ----. Aus diesem Grund fordern viele Pädagogen, dass Musikunterricht an Grundschulen nicht aus Spargründen gestrichen wird.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Allerdings sollten Kinder erst als Erwachsene ein Instrument lernen."
+        },
+        {
+          "id": "b",
+          "text": "Trotzdem hat Musikunterricht keinen nachweisbaren Einfluss auf die Konzentration."
+        },
+        {
+          "id": "c",
+          "text": "Aus diesem Grund wird Musik an vielen Schulen seit Jahren nicht mehr unterrichtet."
+        },
+        {
+          "id": "d",
+          "text": "Deshalb ist Musikunterricht für die schulische Leistung der Kinder eher hinderlich."
+        },
+        {
+          "id": "e",
+          "text": "Davon profitieren die Kinder auch in anderen Schulfächern und im späteren Leben."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Önceki cümlede düzenli müzik yapan çocukların hayal kırıklığıyla daha iyi baş edebildiği anlatılıyor; boşluktan sonraki cümlede ise pedagogların müzik dersinin kaldırılmamasını istemesi bundan dolayıdır. Çocukların bu becerilerden diğer derslerde ve ileriki yaşamlarında da yararlandığını söyleyen 'Davon profitieren die Kinder auch in anderen Schulfächern und im späteren Leben.' cümlesi akışı doğru tamamlar. Diğer seçenekler müziğin yararını inkâr eder, derse ancak yetişkinlikte başlanmasını önerir veya müzik dersinin zaten kaldırıldığını söyleyerek sonraki cümleyle çelişir."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Wasserstoff gilt als wichtiger Baustein für eine klimafreundliche Zukunft, weil bei seiner Verbrennung kein Kohlendioxid entsteht. Allerdings kommt er in der Natur kaum in reiner Form vor und muss mit großem Energieaufwand hergestellt werden. Wird dafür Strom aus Wind- oder Solaranlagen verwendet, spricht man von grünem Wasserstoff. ----. Noch fehlen jedoch leistungsfähige Leitungen und Speicher, um den Wasserstoff dort einzusetzen, wo er gebraucht wird.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er gilt als klimaneutral, wenn der Strom aus erneuerbaren Quellen stammt."
+        },
+        {
+          "id": "b",
+          "text": "Deshalb wird Wasserstoff bis heute überwiegend aus Erdgas und Kohle gewonnen."
+        },
+        {
+          "id": "c",
+          "text": "Aus diesem Grund wird grüner Wasserstoff heute vor allem in Privathaushalten eingesetzt."
+        },
+        {
+          "id": "d",
+          "text": "Sein Anteil am gesamten Energieverbrauch liegt heute bereits bei über achtzig Prozent."
+        },
+        {
+          "id": "e",
+          "text": "Infolgedessen ist grüner Wasserstoff heute schon deutlich günstiger als fossile Brennstoffe."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Boşluktan önceki cümlede rüzgâr veya güneş enerjisiyle üretilen hidrojene yeşil hidrojen dendiği tanımlanıyor; boşluktan sonraki cümlede ise hidrojeni ihtiyaç duyulan yere iletmek için hatların ve depoların eksik olduğu belirtiliyor. 'grüner Wasserstoff' ifadesine gönderim yapan 'Er gilt als klimaneutral, wenn der Strom aus erneuerbaren Quellen stammt.' cümlesi bu tanımı pekiştirerek akışı sağlar. Diğer seçenekler fosil yakıtlarla üretimi öne çıkarır, yeşil hidrojeni fosil yakıtlardan ucuz gösterir, tüketim payını gerçekçi olmayan biçimde yüksek verir veya evlerde yaygın kullanıldığını iddia ederek sonraki cümleyle çelişir."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Auf der Zugspitze, Deutschlands höchstem Berg, befindet sich eine der höchstgelegenen Wetterstationen Europas.\n(I) Seit mehr als hundert Jahren messen Wissenschaftler dort Temperatur, Windgeschwindigkeit und Niederschlag.\n(II) Die extremen Wetterbedingungen auf über zweitausendneunhundert Metern machen die Station zu einem wichtigen Standort für die Klimaforschung.\n(III) Im Winter sind die Forscher auf Seilbahnen und geräumte Wege angewiesen, um zu den Messgeräten zu gelangen.\n(IV) Die gewonnenen Daten fließen in Vorhersagemodelle ein und helfen auch bei der Sicherung der umliegenden Skigebiete.\n(V) Im fünfzehnten Jahrhundert entwickelte Johannes Gutenberg in Mainz ein Verfahren, mit dem sich Bücher mithilfe beweglicher Metalllettern kostengünstig vervielfältigen ließen.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin, Zugspitze'deki yüksek irtifa meteoroloji istasyonunu, yapılan ölçümleri ve bu verilerin iklim araştırmaları ile hava tahminlerindeki önemini anlatıyor. 'V' numaralı cümle ise Johannes Gutenberg'in Mainz'da geliştirdiği matbaa tekniği ve kitapların nasıl çoğaltıldığıyla ilgilidir; dağdaki istasyonla hiçbir bağlantısı olmadığı için konu dışıdır."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "In modernen Seehäfen werden heute Containerschiffe mit riesigen Krananlagen entladen, die täglich Tausende Kisten bewegen.\n(I) Damit die Waren schnell weitertransportiert werden können, plant die Hafenverwaltung den Umschlag mithilfe computergesteuerter Systeme.\n(II) Besonders wichtig ist die reibungslose Zusammenarbeit mit Bahn und Lkw, denn Verzögerungen im Hinterland verursachen hohe Kosten.\n(III) Honigbienen leben in großen Staaten, in denen jede Arbeiterin im Laufe ihres kurzen Lebens unterschiedliche Aufgaben im Bienenstock übernimmt.\n(IV) Zunehmend setzen die Betreiber auch auf umweltfreundliche Antriebe für die Transportschiffe und Kräne.\n(V) So soll der Hafen trotz wachsender Warenmengen konkurrenzfähig und möglichst emissionsarm bleiben.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin modern limanlarda konteyner gemilerinin boşaltılmasını, aktarma lojistiğini, demir yolu ve kara yoluyla iş birliğini ve çevre dostu teknolojileri ele alıyor. 'III' numaralı cümle ise bal arılarının kolonilerde yaşamasını ve işçi arıların kovan içindeki görevlerini anlatır; liman lojistiğiyle ilgisi olmadığından konu dışıdır."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Die Gletscher der Alpen verlieren seit Jahrzehnten an Eismasse, und viele von ihnen könnten bis zum Ende des Jahrhunderts verschwinden.\n(I) Forscher beobachten diese Entwicklung mit Satelliten und Messstationen im Gebirge.\n(II) Im Römischen Reich entstand ein umfangreiches Rechtssystem, dessen Grundsätze bis heute in viele europäische Gesetzbücher eingeflossen sind.\n(III) Schmelzende Gletscher geben immer mehr Wasser frei, das in Flüssen und Stauseen gespeichert werden müsste.\n(IV) Gleichzeitig kommen dadurch alte Funde zum Vorschein, die Jahrtausende im Eis verborgen waren.\n(V) Für die Trinkwasserversorgung und den Tourismus der Alpenregion sind die Veränderungen eine große Herausforderung.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin Alpler'deki buzulların erimesini, bu gelişmenin uydu ve ölçüm istasyonlarıyla izlenmesini, açığa çıkan suları ve eski buluntuları, bunların içme suyu ve turizm açısından oluşturduğu sorunları anlatıyor. 'II' numaralı cümle ise Roma İmparatorluğu'nda doğan hukuk sisteminin Avrupa yasalarına etkisini ele alır; buzullarla hiçbir ilgisi olmadığı için konu dışıdır."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Für einen saftigen Schokoladenkuchen benötigt man unter anderem weiche Butter, Eier, Zucker und ein gutes Kakaopulver.\n(II) Windräder wandeln die Bewegungsenergie des Windes mithilfe ihrer Rotorblätter in elektrischen Strom um.\n(III) An günstigen Standorten an der Küste oder auf dem offenen Meer liefern sie inzwischen einen erheblichen Teil der benötigten Energie.\n(IV) Allerdings schwankt die Stromproduktion je nach Wetterlage, weshalb Stromnetze und Speicher flexibler werden müssen.\n(V) Auch der Ausbau der Leitungen und die Akzeptanz in der Bevölkerung gelten als wichtige Voraussetzungen für die Energiewende.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin rüzgâr türbinlerinin rüzgâr enerjisini elektriğe çevirmesini, deniz ve kıyıdaki verimli konumları, üretimin hava durumuna göre dalgalanmasını ve enerji dönüşümü için şebeke yatırımlarının önemini anlatıyor. 'I' numaralı cümle ise çikolatalı kek tarifi için gereken malzemeleri sıralar; rüzgâr enerjisiyle ilgisi olmadığından konu dışıdır."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "Jedes Jahr im Herbst machen sich Millionen von Zugvögeln auf den Weg in wärmere Regionen, um dort den Winter zu verbringen.\n(I) Viele Arten orientieren sich dabei am Stand der Sonne und an markanten Landschaften, andere nutzen das Erdmagnetfeld.\n(II) Bevor sie aufbrechen, fressen sich die Vögel eine dicke Fettschicht an, die ihnen als Energievorrat für die lange Reise dient.\n(III) Einige ziehen in großen Schwärmen über Tausende von Kilometern, während andere die Alpen oder das Mittelmeer auf bestimmten Routen überqueren.\n(IV) An der Börse hingegen werden Aktien von Unternehmen gehandelt, deren Kurse sich je nach Gewinnaussichten und Nachrichtenlage ändern.\n(V) Wissenschaftler nutzen Satelliten und Ringe, um die Flugrouten zu verfolgen und Schutzmaßnahmen für bedrohte Arten zu verbessern.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin göçmen kuşların sonbaharda sıcak bölgelere yaptığı yolculuğu, yön bulma yöntemlerini, yolculuk öncesi yağ depolamayı, göç yollarını ve bilim insanlarının izleme çalışmalarını anlatıyor. 'IV' numaralı cümle ise borsada hisse senetlerinin alınıp satılmasını ve fiyatların kâr beklentilerine göre değişmesini ele alır; kuş göçüyle ilgisi olmadığı için konu dışıdır."
+    }
+  ]
+}

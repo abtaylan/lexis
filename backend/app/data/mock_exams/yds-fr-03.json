@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "fr",
+  "field": null,
+  "mock_no": 3,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Les autorités locales ont mis en place un programme d'aide financière afin de ---- l'exode des jeunes diplômés vers les grandes métropoles.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dissiper"
+        },
+        {
+          "id": "b",
+          "text": "amplifier"
+        },
+        {
+          "id": "c",
+          "text": "enrayer"
+        },
+        {
+          "id": "d",
+          "text": "provoquer"
+        },
+        {
+          "id": "e",
+          "text": "imiter"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Genç mezunların büyük kentlere göçünü durdurmak/önlemek için mali destek programı başlatıldığından söz edilmektedir; 'enrayer' (durdurmak, önlemek) fiili doğrudur."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "L'observation de ce phénomène géologique demeure ---- en raison de l'épaisseur de la croûte terrestre qui recouvre la zone d'étude.",
+      "options": [
+        {
+          "id": "a",
+          "text": "évidente"
+        },
+        {
+          "id": "b",
+          "text": "inévitable"
+        },
+        {
+          "id": "c",
+          "text": "malaisée"
+        },
+        {
+          "id": "d",
+          "text": "unanime"
+        },
+        {
+          "id": "e",
+          "text": "abondante"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Çalışma bölgesini örten yer kabuğunun kalınlığı nedeniyle jeolojik olgunun gözlemlenmesinin güç/zor olduğu belirtilmektedir; 'malaisée' (güç, zor, zahmetli) sıfatı bağlama uygundur."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "La ---- des ressources énergétiques a contraint les ménages et les industries à revoir leurs habitudes de consommation durant l'hiver.",
+      "options": [
+        {
+          "id": "a",
+          "text": "redondance"
+        },
+        {
+          "id": "b",
+          "text": "surabondance"
+        },
+        {
+          "id": "c",
+          "text": "uniformité"
+        },
+        {
+          "id": "d",
+          "text": "raréfaction"
+        },
+        {
+          "id": "e",
+          "text": "prolifération"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Enerji kaynaklarının azalması/kıtlaşmasının tüketim alışkanlıklarını değiştirmeye zorladığı ifade edilmektedir; 'raréfaction' (azalma, kıtlaşma) doğru seçenektir."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Cet architecte s'est acquis une réputation ---- grâce à la conception de bâtiments publics sobres, durables et parfaitement intégrés à leur paysage.",
+      "options": [
+        {
+          "id": "a",
+          "text": "solide"
+        },
+        {
+          "id": "b",
+          "text": "fragile"
+        },
+        {
+          "id": "c",
+          "text": "douteuse"
+        },
+        {
+          "id": "d",
+          "text": "marginale"
+        },
+        {
+          "id": "e",
+          "text": "éphémère"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Sürdürülebilir ve çevreyle uyumlu kamu yapıları tasarlayarak sağlam/yerleşik bir ün kazandığı vurgulanmaktadır; 'solide' (sağlam, yerleşik) sıfatı uygundur."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Les climatologues s'accordent à dire qu'il faut ---- les émissions de gaz à effet de serre dès cette décennie pour limiter le réchauffement global.",
+      "options": [
+        {
+          "id": "a",
+          "text": "décupler"
+        },
+        {
+          "id": "b",
+          "text": "accroître"
+        },
+        {
+          "id": "c",
+          "text": "tolérer"
+        },
+        {
+          "id": "d",
+          "text": "juguler"
+        },
+        {
+          "id": "e",
+          "text": "générer"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Küresel ısınmayı sınırlamak için sera gazı emisyonlarının bu on yıldan itibaren dizginlenmesi/azaltılması gerektiği belirtilmektedir; 'juguler' (dizginlemek, durdurmak/azaltmak) fiili doğrudur."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Le manuscrit médiéval a été restauré ---- afin de préserver les enluminures délicates et l'encre végétale d'origine.",
+      "options": [
+        {
+          "id": "a",
+          "text": "superficiellement"
+        },
+        {
+          "id": "b",
+          "text": "hâtivement"
+        },
+        {
+          "id": "c",
+          "text": "méticuleusement"
+        },
+        {
+          "id": "d",
+          "text": "aléatoirement"
+        },
+        {
+          "id": "e",
+          "text": "brutalement"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Hassas tezhipleri ve özgün bitkisel mürekkebi korumak için el yazmasının titizlikle/özenle restore edildiği ifade edilmektedir; 'méticuleusement' (titizlikle, özenle) zarfı uygundur."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Les archéologues craignent que l'élévation du niveau de la mer ne ---- irrémédiablement les vestiges côtiers avant la fin du siècle.",
+      "options": [
+        {
+          "id": "a",
+          "text": "submerge"
+        },
+        {
+          "id": "b",
+          "text": "a submergé"
+        },
+        {
+          "id": "c",
+          "text": "submergerait"
+        },
+        {
+          "id": "d",
+          "text": "submergera"
+        },
+        {
+          "id": "e",
+          "text": "submergeait"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Craindre que' endişe bildiren bir fiil olduğu için yan cümlede subjonctif kipi ('submerge') kullanılmalıdır."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Les chercheurs ---- les travaux portent sur la dynamique des glaciers alpins ont publié une synthèse détaillée dans une revue internationale.",
+      "options": [
+        {
+          "id": "a",
+          "text": "que"
+        },
+        {
+          "id": "b",
+          "text": "auquel"
+        },
+        {
+          "id": "c",
+          "text": "dont"
+        },
+        {
+          "id": "d",
+          "text": "où"
+        },
+        {
+          "id": "e",
+          "text": "lesquels"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Les travaux des chercheurs portent sur...' tamlayan/aitlik ilişkisinde 'dont' ilgi zamiri ('les chercheurs dont les travaux...') doğru yapıdır."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- les capteurs aient enregistré plusieurs secousses mineures, aucune évacuation de la population n'a été jugée nécessaire.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Puisque"
+        },
+        {
+          "id": "b",
+          "text": "Dès que"
+        },
+        {
+          "id": "c",
+          "text": "Parce que"
+        },
+        {
+          "id": "d",
+          "text": "Tandis que"
+        },
+        {
+          "id": "e",
+          "text": "Bien que"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Sensörlerin hafif sarsıntılar kaydetmesine rağmen tahliye gerekmemesini ifade eden ödünleme bağlacı ve subjonctif ('aient enregistré') gerektiren 'Bien que' (-mesine rağmen) doğrudur."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Lorsque la sonde spatiale ---- en orbite autour de la planète naine, elle transmettra ses premières images haute résolution.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sera entrée"
+        },
+        {
+          "id": "b",
+          "text": "entrait"
+        },
+        {
+          "id": "c",
+          "text": "entrerait"
+        },
+        {
+          "id": "d",
+          "text": "est entrée"
+        },
+        {
+          "id": "e",
+          "text": "entre"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Lorsque' zaman bağlacında ana cümle gelecek zaman ('transmettra') olduğunda, ondan önce gerçekleşecek eylem için futur antérieur ('sera entrée') kullanılır."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Les nouvelles variétés de céréales que les sélectionneurs ont ---- ces dernières années résistent mieux aux périodes de sécheresse prolongée.",
+      "options": [
+        {
+          "id": "a",
+          "text": "développé"
+        },
+        {
+          "id": "b",
+          "text": "développer"
+        },
+        {
+          "id": "c",
+          "text": "développées"
+        },
+        {
+          "id": "d",
+          "text": "développés"
+        },
+        {
+          "id": "e",
+          "text": "développant"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Avoir' ile çekimlenen passé composé'de düz tümleç ('Les nouvelles variétés de céréales' — dişil çoğul) fiilden önce ('que') geldiği için participe passé uyum sağlar ve 'développées' olur."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Les organisateurs ont reporté la conférence en plein air ---- un orage violent n'interrompe les interventions des orateurs.",
+      "options": [
+        {
+          "id": "a",
+          "text": "vu qu'"
+        },
+        {
+          "id": "b",
+          "text": "de peur qu'"
+        },
+        {
+          "id": "c",
+          "text": "alors qu'"
+        },
+        {
+          "id": "d",
+          "text": "au fur et à mesure qu'"
+        },
+        {
+          "id": "e",
+          "text": "bien qu'"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Şiddetli fırtınanın konuşmaları bölmesini önleme/çekinme amacıyla etkinliğin ertelendiğini belirten 'de peur qu' (... ne)' bağlacı doğrudur."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Les transports en commun sont devenus nettement plus ponctuels ; ----, la fréquentation des lignes ferroviaires a augmenté de quinze pour cent.",
+      "options": [
+        {
+          "id": "a",
+          "text": "du moins"
+        },
+        {
+          "id": "b",
+          "text": "en revanche"
+        },
+        {
+          "id": "c",
+          "text": "pourtant"
+        },
+        {
+          "id": "d",
+          "text": "par conséquent"
+        },
+        {
+          "id": "e",
+          "text": "sinon"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Toplu taşımanın daha dakiklik kazanmasının sonucu olarak demiryolu kullanımının %15 arttığını ifade eden sonuç zarfı 'par conséquent' (dolayısıyla, bu nedenle) uygundur."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Si les gouvernements avaient investi davantage dans les réseaux électriques intelligents dès les années 2000, la transition énergétique ---- plus rapide.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sera"
+        },
+        {
+          "id": "b",
+          "text": "était"
+        },
+        {
+          "id": "c",
+          "text": "serait"
+        },
+        {
+          "id": "d",
+          "text": "fut"
+        },
+        {
+          "id": "e",
+          "text": "aurait été"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Geçmişe dönük gerçek dışı koşul cümlesinde ('Si + plus-que-parfait': avaient investi), ana cümlede conditionnel passé ('aurait été') kullanılır."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "L'hôpital universitaire a pu acquérir un scanner de dernière génération ---- un legs important laissé par un ancien professeur.",
+      "options": [
+        {
+          "id": "a",
+          "text": "au détriment de"
+        },
+        {
+          "id": "b",
+          "text": "grâce à"
+        },
+        {
+          "id": "c",
+          "text": "faute de"
+        },
+        {
+          "id": "d",
+          "text": "hors de"
+        },
+        {
+          "id": "e",
+          "text": "à l'insu de"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Olumlu ve yardımcı bir etken sayesinde (eski bir profesörün bıraktığı önemli miras) son model tarayıcının edinildiğini belirtmek için 'grâce à' (sayesinde) edatı kullanılır."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Parmi les stratégies de conservation forestière, ---- qui favorisent la régénération naturelle des essences locales s'avèrent souvent les plus durables.",
+      "options": [
+        {
+          "id": "a",
+          "text": "celle"
+        },
+        {
+          "id": "b",
+          "text": "cela"
+        },
+        {
+          "id": "c",
+          "text": "celui"
+        },
+        {
+          "id": "d",
+          "text": "ce"
+        },
+        {
+          "id": "e",
+          "text": "celles"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Dişil ve çoğul olan 'stratégies' isminin yerini tutan ve 'qui' ilgi zamiriyle nitelenen işaret zamiri 'celles' olmalıdır."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Sous la surface apparemment paisible d'une forêt, un vaste réseau souterrain relie les racines des arbres aux filaments microscopiques de champignons, appelés hyphes. Cette association symbiotique, connue sous le nom de mycorhize, permet aux champignons de puiser dans le sol des sels minéraux et de l'eau (17)---- les arbres, tandis qu'ils reçoivent en échange des sucres produits par la photosynthèse. Les écologues forestiers ont constaté que ces connexions fongiques facilitent également l'échange de nutriments et de signaux chimiques (18)---- différents individus, y compris entre des arbres adultes et de jeunes semis situés à l'ombre. Lorsqu'un arbre subit l'attaque d'insectes ravageurs, il (19)---- transmettre des messages biochimiques via ce réseau qui incitent les arbres voisins à renforcer leurs défenses. Toutefois, les scientifiques invitent à la prudence et rappellent que ces échanges ne relèvent pas d'une intentionnalité humaine, mais de mécanismes évolutifs (20)---- par la sélection naturelle. Protéger la diversité des sols forestiers demeure donc indispensable (21)---- maintenir la résilience des écosystèmes face aux perturbations climatiques.",
+      "question_text": "Blank (17)",
+      "options": [
+        {
+          "id": "a",
+          "text": "jusque"
+        },
+        {
+          "id": "b",
+          "text": "hors"
+        },
+        {
+          "id": "c",
+          "text": "contre"
+        },
+        {
+          "id": "d",
+          "text": "pour"
+        },
+        {
+          "id": "e",
+          "text": "parmi"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Mantarların ağaçlar için/yararına topraktan mineral tuz ve su çektiğini ifade etmek için yarar/amaç bildiren 'pour' edatı uygundur."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Sous la surface apparemment paisible d'une forêt, un vaste réseau souterrain relie les racines des arbres aux filaments microscopiques de champignons, appelés hyphes. Cette association symbiotique, connue sous le nom de mycorhize, permet aux champignons de puiser dans le sol des sels minéraux et de l'eau (17)---- les arbres, tandis qu'ils reçoivent en échange des sucres produits par la photosynthèse. Les écologues forestiers ont constaté que ces connexions fongiques facilitent également l'échange de nutriments et de signaux chimiques (18)---- différents individus, y compris entre des arbres adultes et de jeunes semis situés à l'ombre. Lorsqu'un arbre subit l'attaque d'insectes ravageurs, il (19)---- transmettre des messages biochimiques via ce réseau qui incitent les arbres voisins à renforcer leurs défenses. Toutefois, les scientifiques invitent à la prudence et rappellent que ces échanges ne relèvent pas d'une intentionnalité humaine, mais de mécanismes évolutifs (20)---- par la sélection naturelle. Protéger la diversité des sols forestiers demeure donc indispensable (21)---- maintenir la résilience des écosystèmes face aux perturbations climatiques.",
+      "question_text": "Blank (18)",
+      "options": [
+        {
+          "id": "a",
+          "text": "au-delà de"
+        },
+        {
+          "id": "b",
+          "text": "envers"
+        },
+        {
+          "id": "c",
+          "text": "entre"
+        },
+        {
+          "id": "d",
+          "text": "depuis"
+        },
+        {
+          "id": "e",
+          "text": "malgré"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Farklı ağaç bireyleri arasında besin ve kimyasal sinyal alışverişini anlatmak için 'entre' (arasında) edatı kullanılmalıdır."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Sous la surface apparemment paisible d'une forêt, un vaste réseau souterrain relie les racines des arbres aux filaments microscopiques de champignons, appelés hyphes. Cette association symbiotique, connue sous le nom de mycorhize, permet aux champignons de puiser dans le sol des sels minéraux et de l'eau (17)---- les arbres, tandis qu'ils reçoivent en échange des sucres produits par la photosynthèse. Les écologues forestiers ont constaté que ces connexions fongiques facilitent également l'échange de nutriments et de signaux chimiques (18)---- différents individus, y compris entre des arbres adultes et de jeunes semis situés à l'ombre. Lorsqu'un arbre subit l'attaque d'insectes ravageurs, il (19)---- transmettre des messages biochimiques via ce réseau qui incitent les arbres voisins à renforcer leurs défenses. Toutefois, les scientifiques invitent à la prudence et rappellent que ces échanges ne relèvent pas d'une intentionnalité humaine, mais de mécanismes évolutifs (20)---- par la sélection naturelle. Protéger la diversité des sols forestiers demeure donc indispensable (21)---- maintenir la résilience des écosystèmes face aux perturbations climatiques.",
+      "question_text": "Blank (19)",
+      "options": [
+        {
+          "id": "a",
+          "text": "peut"
+        },
+        {
+          "id": "b",
+          "text": "évite de"
+        },
+        {
+          "id": "c",
+          "text": "cesse de"
+        },
+        {
+          "id": "d",
+          "text": "refuse de"
+        },
+        {
+          "id": "e",
+          "text": "nie"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Zararlı böcek saldırısına uğrayan ağacın bu ağ üzerinden biyokimyasal mesajlar iletebildiğini ifade eden 'peut' (-ebilir) yardımcı fiili doğrudur."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Sous la surface apparemment paisible d'une forêt, un vaste réseau souterrain relie les racines des arbres aux filaments microscopiques de champignons, appelés hyphes. Cette association symbiotique, connue sous le nom de mycorhize, permet aux champignons de puiser dans le sol des sels minéraux et de l'eau (17)---- les arbres, tandis qu'ils reçoivent en échange des sucres produits par la photosynthèse. Les écologues forestiers ont constaté que ces connexions fongiques facilitent également l'échange de nutriments et de signaux chimiques (18)---- différents individus, y compris entre des arbres adultes et de jeunes semis situés à l'ombre. Lorsqu'un arbre subit l'attaque d'insectes ravageurs, il (19)---- transmettre des messages biochimiques via ce réseau qui incitent les arbres voisins à renforcer leurs défenses. Toutefois, les scientifiques invitent à la prudence et rappellent que ces échanges ne relèvent pas d'une intentionnalité humaine, mais de mécanismes évolutifs (20)---- par la sélection naturelle. Protéger la diversité des sols forestiers demeure donc indispensable (21)---- maintenir la résilience des écosystèmes face aux perturbations climatiques.",
+      "question_text": "Blank (20)",
+      "options": [
+        {
+          "id": "a",
+          "text": "façonnés"
+        },
+        {
+          "id": "b",
+          "text": "compromis"
+        },
+        {
+          "id": "c",
+          "text": "dissous"
+        },
+        {
+          "id": "d",
+          "text": "abolis"
+        },
+        {
+          "id": "e",
+          "text": "négligés"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Doğal seçilim tarafından biçimlendirilmiş/şekillendirilmiş evrimsel mekanizmalar anlamını veren 'façonnés' (biçimlendirilmiş) sıfatı bağlama tam uygundur."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Sous la surface apparemment paisible d'une forêt, un vaste réseau souterrain relie les racines des arbres aux filaments microscopiques de champignons, appelés hyphes. Cette association symbiotique, connue sous le nom de mycorhize, permet aux champignons de puiser dans le sol des sels minéraux et de l'eau (17)---- les arbres, tandis qu'ils reçoivent en échange des sucres produits par la photosynthèse. Les écologues forestiers ont constaté que ces connexions fongiques facilitent également l'échange de nutriments et de signaux chimiques (18)---- différents individus, y compris entre des arbres adultes et de jeunes semis situés à l'ombre. Lorsqu'un arbre subit l'attaque d'insectes ravageurs, il (19)---- transmettre des observations biochimiques via ce réseau qui incitent les arbres voisins à renforcer leurs défenses. Toutefois, les scientifiques invitent à la prudence et rappellent que ces échanges ne relèvent pas d'une intentionnalité humaine, mais de mécanismes évolutifs (20)---- par la sélection naturelle. Protéger la diversité des sols forestiers demeure donc indispensable (21)---- maintenir la résilience des écosystèmes face aux perturbations climatiques.",
+      "question_text": "Blank (21)",
+      "options": [
+        {
+          "id": "a",
+          "text": "sans"
+        },
+        {
+          "id": "b",
+          "text": "faute de"
+        },
+        {
+          "id": "c",
+          "text": "pour"
+        },
+        {
+          "id": "d",
+          "text": "au lieu de"
+        },
+        {
+          "id": "e",
+          "text": "loin de"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Ekosistemlerin dayanıklılığını korumak için/amacıyla orman topraklarının çeşitliliğini korumanın vazgeçilmez olduğunu belirten 'pour' (+ mastar) edatı doğrudur."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Dans l'océan, où la lumière s'atténue rapidement avec la profondeur, le son se propage environ quatre fois plus vite que dans l'air et constitue le principal vecteur d'information pour de nombreuses espèces marines. Les cétacés, les poissons et certains invertébrés utilisent les signaux acoustiques pour chasser, communiquer ou repérer des obstacles. Or, l'intensification du trafic maritime commercial, des prospections sismiques et des travaux côtiers a considérablement (22)---- le niveau sonore ambiant des mers au cours des dernières décennies. Ce brouhaha continu peut masquer les appels sociaux des mammifères marins et réduire la distance à laquelle ils s'entendent, (23)---- parfois leur alimentation ou leur reproduction. Pour répondre à ce problème, les autorités portuaires expérimentent des limitations de vitesse pour les cargos, (24)---- une réduction de la vitesse diminue sensiblement le bruit généré par les hélices. Des hydrophones installés en continu permettent (25)---- aux chercheurs de surveiller l'évolution de ces paysages sonores en temps réel. Ces mesures montrent qu'une gestion acoustique concertée peut contribuer (26)---- apaiser les milieux marins sans paralyser le commerce international.",
+      "question_text": "Blank (22)",
+      "options": [
+        {
+          "id": "a",
+          "text": "restreint"
+        },
+        {
+          "id": "b",
+          "text": "accru"
+        },
+        {
+          "id": "c",
+          "text": "étouffé"
+        },
+        {
+          "id": "d",
+          "text": "simplifié"
+        },
+        {
+          "id": "e",
+          "text": "effacé"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Ticari deniz trafiği ve sismik araştırmaların yoğunlaşmasının denizlerdeki ortam gürültüsü düzeyini artırdığı ifade edilmektedir; 'accru' (artırmış) participe passé formu doğrudur."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Dans l'océan, où la lumière s'atténue rapidement avec la profondeur, le son se propage environ quatre fois plus vite que dans l'air et constitue le principal vecteur d'information pour de nombreuses espèces marines. Les cétacés, les poissons et certains invertébrés utilisent les signaux acoustiques pour chasser, communiquer ou repérer des obstacles. Or, l'intensification du trafic maritime commercial, des prospections sismiques et des travaux côtiers a considérablement (22)---- le niveau sonore ambiant des mers au cours des dernières décennies. Ce brouhaha continu peut masquer les appels sociaux des mammifères marins et réduire la distance à laquelle ils s'entendent, (23)---- parfois leur alimentation ou leur reproduction. Pour répondre à ce problème, les autorités portuaires expérimentent des limitations de vitesse pour les cargos, (24)---- une réduction de la vitesse diminue sensiblement le bruit généré par les hélices. Des hydrophones installés en continu permettent (25)---- aux chercheurs de surveiller l'évolution de ces paysages sonores en temps réel. Ces mesures montrent qu'une gestion acoustique concertée peut contribuer (26)---- apaiser les milieux marins sans paralyser le commerce international.",
+      "question_text": "Blank (23)",
+      "options": [
+        {
+          "id": "a",
+          "text": "favorisant"
+        },
+        {
+          "id": "b",
+          "text": "entravant"
+        },
+        {
+          "id": "c",
+          "text": "simplifiant"
+        },
+        {
+          "id": "d",
+          "text": "garantissant"
+        },
+        {
+          "id": "e",
+          "text": "accélérant"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Sinyallerin maskelenmesi ve duyulma mesafesinin azalması deniz memelilerinin beslenmesini veya üremesini aksatır/engeller; 'entravant' (engelleyerek, aksatarak) participe présent formu uygundur."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Dans l'océan, où la lumière s'atténue rapidement avec la profondeur, le son se propage environ quatre fois plus vite que dans l'air et constitue le principal vecteur d'information pour de nombreuses espèces marines. Les cétacés, les poissons et certains invertébrés utilisent les signaux acoustiques pour chasser, communiquer ou repérer des obstacles. Or, l'intensification du trafic maritime commercial, des prospections sismiques et des travaux côtiers a considérablement (22)---- le niveau sonore ambiant des mers au cours des dernières décennies. Ce brouhaha continu peut masquer les appels sociaux des mammifères marins et réduire la distance à laquelle ils s'entendent, (23)---- parfois leur alimentation ou leur reproduction. Pour répondre à ce problème, les autorités portuaires expérimentent des limitations de vitesse pour les cargos, (24)---- une réduction de la vitesse diminue sensiblement le bruit généré par les hélices. Des hydrophones installés en continu permettent (25)---- aux chercheurs de surveiller l'évolution de ces paysages sonores en temps réel. Ces mesures montrent qu'une gestion acoustique concertée peut contribuer (26)---- apaiser les milieux marins sans paralyser le commerce international.",
+      "question_text": "Blank (24)",
+      "options": [
+        {
+          "id": "a",
+          "text": "avant que"
+        },
+        {
+          "id": "b",
+          "text": "bien que"
+        },
+        {
+          "id": "c",
+          "text": "à moins que"
+        },
+        {
+          "id": "d",
+          "text": "puisque"
+        },
+        {
+          "id": "e",
+          "text": "sans que"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Hız düşürmenin pervane gürültüsünü belirgin biçimde azalttığı bilinen bir gerekçe olarak sunulduğundan neden bildiren 'puisque' (-dığı için, mademki) bağlacı doğrudur."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Dans l'océan, où la lumière s'atténue rapidement avec la profondeur, le son se propage environ quatre fois plus vite que dans l'air et constitue le principal vecteur d'information pour de nombreuses espèces marines. Les cétacés, les poissons et certains invertébrés utilisent les signaux acoustiques pour chasser, communiquer ou repérer des obstacles. Or, l'intensification du trafic maritime commercial, des prospections sismiques et des travaux côtiers a considérablement (22)---- le niveau sonore ambiant des mers au cours des dernières décennies. Ce brouhaha continu peut masquer les appels sociaux des mammifères marins et réduire la distance à laquelle ils s'entendent, (23)---- parfois leur alimentation ou leur reproduction. Pour répondre à ce problème, les autorités portuaires expérimentent des limitations de vitesse pour les cargos, (24)---- une réduction de la vitesse diminue sensiblement le bruit généré par les hélices. Des hydrophones installés en continu permettent (25)---- aux chercheurs de surveiller l'évolution de ces paysages sonores en temps réel. Ces mesures montrent qu'une gestion acoustique concertée peut contribuer (26)---- apaiser les milieux marins sans paralyser le commerce international.",
+      "question_text": "Blank (25)",
+      "options": [
+        {
+          "id": "a",
+          "text": "naguère"
+        },
+        {
+          "id": "b",
+          "text": "ainsi"
+        },
+        {
+          "id": "c",
+          "text": "autrefois"
+        },
+        {
+          "id": "d",
+          "text": "auparavant"
+        },
+        {
+          "id": "e",
+          "text": "guère"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Sürekli kurulan hidrofonların bu sayede araştırmacılara gerçek zamanlı izleme olanağı sağladığını anlatan 'ainsi' (böylece, bu sayede) zarfı doğrudur."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Dans l'océan, où la lumière s'atténue rapidement avec la profondeur, le son se propage environ quatre fois plus vite que dans l'air et constitue le principal vecteur d'information pour de nombreuses espèces marines. Les cétacés, les poissons et certains invertébrés utilisent les signaux acoustiques pour chasser, communiquer ou repérer des obstacles. Or, l'intensification du trafic maritime commercial, des prospections sismiques et des travaux côtiers a considérablement (22)---- le niveau sonore ambiant des mers au cours des dernières décennies. Ce brouhaha continu peut masquer les appels sociaux des mammifères marins et réduire la distance à laquelle ils s'entendent, (23)---- parfois leur alimentation ou leur reproduction. Pour répondre à ce problème, les autorités portuaires expérimentent des limitations de vitesse pour les cargos, (24)---- une réduction de la vitesse diminue sensiblement le bruit généré par les hélices. Des hydrophones installés en continu permettent (25)---- aux chercheurs de surveiller l'évolution de ces paysages sonores en temps réel. Ces mesures montrent qu'une gestion acoustique concertée peut contribuer (26)---- apaiser les milieux marins sans paralyser le commerce international.",
+      "question_text": "Blank (26)",
+      "options": [
+        {
+          "id": "a",
+          "text": "en"
+        },
+        {
+          "id": "b",
+          "text": "sur"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        },
+        {
+          "id": "d",
+          "text": "à"
+        },
+        {
+          "id": "e",
+          "text": "par"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Fransızcada 'contribuer à faire quelque chose' (bir şeyin gerçekleşmesine katkıda bulunmak) fiil kalıbı nedeniyle 'à' edatı kullanılmalıdır."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Alors que l'énergie éolienne offshore bénéficie de vents plus réguliers et plus forts qu'à terre, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "les lignes à haute tension terrestres deviennent superflues pour acheminer l'électricité produite"
+        },
+        {
+          "id": "b",
+          "text": "la fabrication des pales ne nécessite aucun matériau composite résistant à la corrosion marine"
+        },
+        {
+          "id": "c",
+          "text": "la production d'électricité reste constante même en l'absence complète de vent pendant plusieurs semaines"
+        },
+        {
+          "id": "d",
+          "text": "les zones côtières sont totalement dépourvues de courants atmosphériques exploitables tout au long de l'année"
+        },
+        {
+          "id": "e",
+          "text": "l'installation et la maintenance des turbines en haute mer entraînent des coûts techniques plus élevés"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Alors que' (oysa, iken) bağlacı açık deniz rüzgâr enerjisinin daha güçlü ve düzenli rüzgâr avantajına karşılık deniz üstünde kurulum ve bakım maliyetlerinin daha yüksek olduğunu karşılaştırır."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, les océanographes peuvent cartographier avec une précision inédite le relief des dorsales médio-océaniques.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De peur que les sédiments abyssaux ne masquent la totalité des structures volcaniques"
+        },
+        {
+          "id": "b",
+          "text": "Grâce aux progrès des navires équipés de sonars multifaisceaux et de véhicules sous-marins autonomes"
+        },
+        {
+          "id": "c",
+          "text": "À moins que la pression hydrostatique n'empêche toute mesure acoustique en profondeur"
+        },
+        {
+          "id": "d",
+          "text": "Avant que la cartographie marine ne soit abandonnée au profit de l'observation satellitaire"
+        },
+        {
+          "id": "e",
+          "text": "Bien que les sondeurs multifaisceaux soient interdits dans les eaux internationales"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Okyanus ortası sırtların kabartmasının benzeri görülmemiş kesinlikle haritalanabilmesinin nedeni, çok ışınlı sonarlı gemiler ve otonom sualtı araçlarındaki ilerlemelerdir."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Quoique la standardisation des conteneurs maritimes ait considérablement accéléré le commerce mondial au XXe siècle, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "elle a également accentué la dépendance des chaînes d'approvisionnement face aux blocages portuaires"
+        },
+        {
+          "id": "b",
+          "text": "elle a supprimé toute nécessité de ports en eau profonde dans les grands carrefours maritimes"
+        },
+        {
+          "id": "c",
+          "text": "les marchandises ne peuvent plus être transbordées entre navires, trains et camions"
+        },
+        {
+          "id": "d",
+          "text": "les navires porte-conteneurs ont cessé de naviguer sur les routes transocéaniques"
+        },
+        {
+          "id": "e",
+          "text": "le coût du transport international a doublé dès l'adoption des dimensions normalisées"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Quoique' (-mesine rağmen) bağlacı konteynerleşmenin ticareti hızlandırmasına karşın tedarik zincirlerinin liman tıkanıklıklarına kırılganlığını/bağımlılığını artırdığını vurgular."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Les botanistes collectent des graines d'espèces sauvages dans des banques génétiques ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "bien que les plantes cultivées aient déjà perdu toute variabilité héréditaire dans la nature"
+        },
+        {
+          "id": "b",
+          "text": "afin de préserver une réserve de diversité génétique utile face aux maladies et aux sécheresses futures"
+        },
+        {
+          "id": "c",
+          "text": "de crainte que la conservation des semences n'accélère l'érosion des sols arables"
+        },
+        {
+          "id": "d",
+          "text": "sans que ces échantillons puissent servir à la sélection de cultures résistantes"
+        },
+        {
+          "id": "e",
+          "text": "jusqu'à ce que l'agriculture moderne renonce définitivement aux variétés adaptées au climat"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Botanikçilerin yabani tür tohumlarını gen bankalarında toplamasının amacı, gelecekteki hastalık ve kuraklıklara karşı yararlı genetik çeşitlilik rezervi korumaktır."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, la réhabilitation des friches industrielles permet de limiter l'étalement urbain tout en redynamisant des quartiers délaissés.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si les terrains contaminés restaient inaccessibles à toute dépollution technique"
+        },
+        {
+          "id": "b",
+          "text": "Bien que les friches industrielles empêchent toute réutilisation des infrastructures existantes"
+        },
+        {
+          "id": "c",
+          "text": "Capable de transformer d'anciens sites productifs en espaces mixtes de logements, d'activités et de parcs"
+        },
+        {
+          "id": "d",
+          "text": "Puisque la destruction des espaces verts périphériques constitue l'unique solution foncière"
+        },
+        {
+          "id": "e",
+          "text": "En dépit de la disparition complète des besoins en logements dans les centres urbains"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Sanayi atıl alanlarının yeniden kazandırılmasının kentsel yayılmayı sınırlayıp ihmal edilen semtleri canlandırması, eski üretim alanlarını karma kullanıma dönüştürebilme kapasitesiyle ilişkilidir."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "À condition que les entreprises partagent des données anonymisées sur leurs chaînes logistiques, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "les autorités douanières renonceront à tout contrôle sanitaire aux frontières"
+        },
+        {
+          "id": "b",
+          "text": "les livraisons urbaines deviendront impossibles dans les zones à faibles émissions"
+        },
+        {
+          "id": "c",
+          "text": "la confidentialité commerciale sera systématiquement violée au profit des concurrents directs"
+        },
+        {
+          "id": "d",
+          "text": "les chercheurs peuvent modéliser plus finement les goulots d'étranglement et réduire les transports à vide"
+        },
+        {
+          "id": "e",
+          "text": "le volume des déchets d'emballage augmentera de manière incontrôlée dans les entrepôts"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'À condition que' (-mesi koşuluyla) bağlacı, işletmelerin anonimleştirilmiş lojistik verilerini paylaşması hâlinde araştırmacıların darboğazları daha iyi modelleyip boş taşımacılığı azaltabileceğini belirtir."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "L'introduction de la vaccination préventive au XIXe siècle a transformé la santé publique en ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "rendant les maladies infectieuses contagieuses pour l'ensemble de la population"
+        },
+        {
+          "id": "b",
+          "text": "empêchant l'étude scientifique des agents pathogènes dans les hôpitaux"
+        },
+        {
+          "id": "c",
+          "text": "supprimant toute mesure d'hygiène collective dans les villes européennes"
+        },
+        {
+          "id": "d",
+          "text": "réduisant considérablement la mortalité liée à des affections autrefois redoutées comme la variole"
+        },
+        {
+          "id": "e",
+          "text": "limitant l'espérance de vie moyenne aux seuls habitants des régions rurales"
+        }
+      ],
+      "correct": "d",
+      "explanation": "19. yüzyılda koruyucu aşılamanın kamu sağlığını dönüştürmesi, çiçek hastalığı gibi eskiden korkulan rahatsızlıklara bağlı ölümleri önemli ölçüde azaltmasıyla açıklanır."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, les historiens des sciences ont mis au jour l'importance des échanges de lettres entre savants européens aux XVIIe et XVIIIe siècles.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Après avoir détruit les archives épistolaires conservées dans les académies scientifiques"
+        },
+        {
+          "id": "b",
+          "text": "De peur que les échanges intellectuels n'accélèrent la diffusion des idées expérimentales"
+        },
+        {
+          "id": "c",
+          "text": "En analysant les vastes correspondances qui tenaient lieu de réseaux d'information avant les revues spécialisées"
+        },
+        {
+          "id": "d",
+          "text": "Avant que l'alphabet latin ne soit adopté pour rédiger les traités de physique"
+        },
+        {
+          "id": "e",
+          "text": "Bien que les savants de cette époque aient refusé de communiquer par écrit entre pays voisins"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Bilim tarihçilerinin 17. ve 18. yüzyıl bilginleri arasındaki mektuplaşmaların önemini ortaya çıkarması, uzmanlaşmış dergilerden önce bilgi ağı işlevi gören yazışmaların incelenmesine dayanır."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Une politique efficace d'adaptation climatique nécessite non seulement de renforcer les infrastructures existantes, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tandis que les événements météorologiques extrêmes deviennent moins fréquents dans les régions tempérées"
+        },
+        {
+          "id": "b",
+          "text": "mais aussi de protéger les écosystèmes naturels qui amortissent les aléas climatiques"
+        },
+        {
+          "id": "c",
+          "text": "bien que la planification urbaine n'ait aucun impact sur la vulnérabilité des quartiers"
+        },
+        {
+          "id": "d",
+          "text": "de sorte que les assurances agricoles soient supprimées dans les zones exposées"
+        },
+        {
+          "id": "e",
+          "text": "sans que les collectivités locales aient besoin d'évaluer les risques à long terme"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Non seulement ..., mais aussi ...' yapısı mevcut altyapıları güçlendirmenin yanı sıra iklim risklerini tamponlayan doğal ekosistemlerin de korunması gerektiğini ifade eder."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, l'archéologie expérimentale permet de tester la faisabilité technique de procédés anciens.",
+      "options": [
+        {
+          "id": "a",
+          "text": "En renonçant à toute vérification matérielle des hypothèses formulées sur le terrain"
+        },
+        {
+          "id": "b",
+          "text": "En reproduisant dans des conditions contrôlées la métallurgie, la poterie ou la navigation d'autrefois"
+        },
+        {
+          "id": "c",
+          "text": "Bien que la reproduction d'objets anciens soit sans lien avec la compréhension des sociétés passées"
+        },
+        {
+          "id": "d",
+          "text": "Afin d'interdire toute comparaison entre les outils préhistoriques et les traces archéologiques"
+        },
+        {
+          "id": "e",
+          "text": "Puisque les artisans antiques utilisaient des machines électriques pour façonner la pierre"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Deneysel arkeolojinin eski yöntemlerin teknik uygulanabilirliğini sınaması, geçmişteki metalurji, çömlekçilik veya denizciliğin kontrollü koşullarda yeniden canlandırılmasıyla gerçekleşir."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "La reforestation des versants montagneux contribue non seulement à stabiliser les sols contre l'érosion, mais aussi à réguler le débit des cours d'eau en aval.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aşağı akıştaki akarsuların debisini düzenlemek için dağ yamaçlarının yeniden ağaçlandırılması, toprak erozyonunu önlemenin en etkili yoludur."
+        },
+        {
+          "id": "b",
+          "text": "Dağ yamaçlarının yeniden ağaçlandırılması, akarsu debisini düzenlese de yalnızca belirli iklim kuşaklarındaki toprak erozyonunu önleyebilmektedir."
+        },
+        {
+          "id": "c",
+          "text": "Dağ yamaçlarında ağaçlandırma yapılması, hem erozyon riskini azaltmakta hem de akarsu yataklarındaki tortu birikimini tamamen ortadan kaldırmaktadır."
+        },
+        {
+          "id": "d",
+          "text": "Dağ yamaçlarının yeniden ağaçlandırılması, yalnızca toprakları erozyona karşı sabitlemeye değil, aynı zamanda aşağı akıştaki akarsuların debisini düzenlemeye de katkıda bulunur."
+        },
+        {
+          "id": "e",
+          "text": "Toprak erozyonunu durdurmak ve akarsuların su seviyesini korumak amacıyla yürütülen ağaçlandırma çalışmaları dağlık bölgelerde yoğunlaşmıştır."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'La reforestation des versants montagneux contribue non seulement à stabiliser les sols contre l'érosion, mais aussi à réguler le débit des cours d'eau en aval.' cümlesinin tüm öğelerini eksiksiz ve doğru sırayla aktaran seçenek 'Dağ yamaçlarının yeniden ağaçlandırılması, yalnızca toprakları erozyona karşı sabitlemeye değil, aynı zamanda aşağı akıştaki akarsuların debisini düzenlemeye de katkıda bulunur.' cümlesidir."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Bien que les capteurs portables fournissent des données physiologiques continues, leur interprétation clinique exige encore la validation d'équipes médicales spécialisées.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Giyilebilir sensörlerden elde edilen veriler tıbbi ekiplerce doğrulandığında, klinik tanı süreçleri çok daha hızlı tamamlanmaktadır."
+        },
+        {
+          "id": "b",
+          "text": "Giyilebilir sensörler klinik yorumlama açısından yetersiz kalsa da günlük yaşamda fizyolojik değişimlerin izlenmesini kolaylaştırmaktadır."
+        },
+        {
+          "id": "c",
+          "text": "Giyilebilir sensörler sürekli fizyolojik veriler sağlasa da bunların klinik açıdan yorumlanması hâlâ uzman tıbbi ekiplerin onayını/doğrulamasını gerektirmektedir."
+        },
+        {
+          "id": "d",
+          "text": "Sürekli fizyolojik veri elde etmek için kullanılan giyilebilir sensörler, klinik değerlendirmelerde tıbbi ekiplerin yerini almaya başlamıştır."
+        },
+        {
+          "id": "e",
+          "text": "Uzman tıbbi ekiplerin doğrulamasını gerektiren giyilebilir sensörler, hastalar için sürekli fizyolojik veri sağlayan modern araçlardır."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Bien que les capteurs portables fournissent des données physiologiques continues' (Giyilebilir sensörler sürekli fizyolojik veriler sağlasa da) ve 'leur interprétation clinique exige encore la validation d'équipes médicales spécialisées' (bunların klinik yorumlanması hâlâ uzman tıbbi ekiplerin doğrulamasını gerektirmektedir) ifadelerini tam karşılayan seçenek B'dir."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "La préservation du patrimoine architectural urbain ne consiste pas à figer les villes dans le passé, mais à adapter harmonieusement des édifices anciens aux usages contemporains.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eski yapıların çağdaş kullanımlara uyumlu hâle getirilmesi, kentsel mimari mirası korurken kentlerin tarihsel dokusunu dönüştürmektedir."
+        },
+        {
+          "id": "b",
+          "text": "Kentsel mimari mirası korumak, kentleri geçmişte dondurmak anlamına gelmez; aksine eski yapıları çağdaş kullanımlara uyumlu biçimde uyarlamaktır."
+        },
+        {
+          "id": "c",
+          "text": "Kentsel mimari mirası korumak, tarihi yapıları çağdaş işlevlere uyarlarken kentlerin geçmişteki kimliğini de yaşatmayı amaçlar."
+        },
+        {
+          "id": "d",
+          "text": "Tarihi yapıların çağdaş kullanımlara uyarlanması, kentsel mimari mirası korumanın yanı sıra kentlerin kültürel sürekliliğini de güçlendirir."
+        },
+        {
+          "id": "e",
+          "text": "Kentsel mimari mirası korumanın amacı, kentleri geçmişte dondurmak değil, eski yapıları gelecek nesillere bozulmadan aktarmaktır."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'ne consiste pas à figer les villes dans le passé, mais à adapter harmonieusement des édifices anciens aux usages contemporains' (kentleri geçmişte dondurmak değil, eski yapıları çağdaş kullanımlara uyumlu biçimde uyarlamaktır) karşıtlığını tam aktaran seçenek D'dir."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Güneş ve rüzgâr santrallerinin şebekeye entegrasyonu, iletim hatlarının güçlendirilmesini ve esnek enerji depolama çözümlerinin yaygınlaştırılmasını zorunlu kılmaktadır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le renforcement des lignes de transport et l'adoption de systèmes de stockage permettent d'accroître la part des énergies solaire et éolienne dans le réseau."
+        },
+        {
+          "id": "b",
+          "text": "Pour intégrer les centrales solaires et éoliennes au réseau électrique, il convient d'abord de moderniser les lignes de transport et de réduire les pertes de stockage."
+        },
+        {
+          "id": "c",
+          "text": "L'intégration des énergies renouvelables au réseau exige non seulement de nouvelles lignes électriques, mais aussi une meilleure prévision météorologique."
+        },
+        {
+          "id": "d",
+          "text": "L'intégration des centrales solaires et éoliennes au réseau nécessite le renforcement des lignes de transport et le déploiement de solutions flexibles de stockage d'énergie."
+        },
+        {
+          "id": "e",
+          "text": "Les centrales solaires et éoliennes ne peuvent être raccordées efficacement au réseau sans développer des infrastructures de stockage à grande échelle."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Güneş ve rüzgâr santrallerinin şebekeye entegrasyonu' ('L'intégration des centrales solaires et éoliennes au réseau'), 'iletim hatlarının güçlendirilmesini' ('le renforcement des lignes de transport') ve 'esnek enerji depolama çözümlerinin yaygınlaştırılmasını' ('le déploiement de solutions flexibles de stockage d'énergie') tam karşılayan seçenek E'dır."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Akdeniz havzasındaki antik liman kentleri, hem deniz ticareti ağlarının düğüm noktasıydı hem de farklı kültürler arasında bilgi alışverişine aracılık ediyordu.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les ports antiques de la Méditerranée servaient principalement d'escales commerciales qui reliaient les marchés régionaux aux routes lointaines."
+        },
+        {
+          "id": "b",
+          "text": "Dans le bassin méditerranéen antique, les échanges culturels entre civilisations se développaient surtout autour des grands ports marchands."
+        },
+        {
+          "id": "c",
+          "text": "Les cités portuaires antiques du bassin méditerranéen dominaient le commerce maritime tout en favorisant l'essor des arts et des sciences."
+        },
+        {
+          "id": "d",
+          "text": "Les cités portuaires antiques du bassin méditerranéen étaient à la fois des carrefours des réseaux de commerce maritime et des lieux d'échange de savoirs entre différentes cultures."
+        },
+        {
+          "id": "e",
+          "text": "Grâce au commerce maritime, les villes côtières de la Méditerranée antique sont devenues d'importants centres d'échange culturel et artisanal."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'hem ... hem de ...' ('à la fois ... et ...'), 'deniz ticareti ağlarının düğüm noktasıydı' ('des carrefours des réseaux de commerce maritime') ve 'farklı kültürler arasında bilgi alışverişine aracılık ediyordu' ('des lieux d'échange de savoirs entre différentes cultures') karşılıkları B seçeneğindedir."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Erken çocukluk döneminde iki dilli ortamda büyümek, dikkat kontrolü ve bilişsel esneklik gibi yürütücü işlevlerin gelişimini destekleyebilir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Grandir dans un environnement bilingue dès la petite enfance peut favoriser le développement des fonctions exécutives telles que le contrôle de l'attention et la flexibilité cognitive."
+        },
+        {
+          "id": "b",
+          "text": "Un environnement bilingue durant l'enfance permet aux jeunes enfants de maîtriser plus aisément le contrôle de l'attention et la résolution de problèmes."
+        },
+        {
+          "id": "c",
+          "text": "Les enfants élevés dans un contexte bilingue développent souvent une flexibilité cognitive supérieure à celle des enfants monolingues."
+        },
+        {
+          "id": "d",
+          "text": "La pratique quotidienne de deux langues dès le plus jeune âge stimule l'attention sélective et réduit les difficultés d'apprentissage."
+        },
+        {
+          "id": "e",
+          "text": "L'apprentissage précoce de deux langues renforce la mémoire à long terme et améliore la capacité d'adaptation des enfants à l'école."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Erken çocukluk döneminde iki dilli ortamda büyümek' ('Grandir dans un environnement bilingue dès la petite enfance'), 'destekleyebilir' ('peut favoriser') ve 'dikkat kontrolü ve bilişsel esneklik gibi yürütücü işlevlerin gelişimini' ('le développement des fonctions exécutives telles que le contrôle de l'attention et la flexibilité cognitive') ifadelerini eksiksiz karşılayan seçenek E'dır."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Bien avant l'essor de la parfumerie industrielle moderne, l'extraction des essences végétales reposait sur des procédés artisanaux qui ont évolué au fil des échanges culturels et techniques. Dans l'Antiquité méditerranéenne, les aromates tels que la myrrhe, l'encens ou la rose étaient surtout obtenus par macération dans des huiles végétales ou par combustion lors de rites religieux et funéraires. Le perfectionnement de la distillation à la vapeur et l'usage systématique de l'alambic, largement développés dans le monde savant médiéval puis diffusés vers l'Europe, ont permis d'isoler des huiles essentielles plus pures et plus concentrées. Ces extraits, plus légers et plus stables que les huiles grasses de macération, ont transformé non seulement la préparation des parfums et des eaux aromatiques, mais aussi la fabrication de remèdes et d'onguents. Au fil des siècles, l'accès aux épices, résines et fleurs cultivées sur d'autres continents a élargi la palette des parfumeurs, faisant de la création olfactive un savoir-faire à la croisée de la chimie empirique et de l'art.",
+      "question_text": "Comment obtenait-on principalement les substances aromatiques dans l'Antiquité méditerranéenne selon le texte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Par distillation fractionnée sous haute pression dans des appareils en verre soufflé."
+        },
+        {
+          "id": "b",
+          "text": "Par extraction à l'aide de solvants synthétiques produits en laboratoire."
+        },
+        {
+          "id": "c",
+          "text": "Par macération dans des huiles végétales ou par combustion lors de cérémonies."
+        },
+        {
+          "id": "d",
+          "text": "Par congélation rapide des pétales de fleurs dans des caves souterraines."
+        },
+        {
+          "id": "e",
+          "text": "Par fermentation alcoolique prolongée de résines importées d'Amérique."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metindeki 'Dans l'Antiquité méditerranéenne, les aromates tels que la myrrhe, l'encens ou la rose étaient surtout obtenus par macération dans des huiles végétales ou par combustion lors de rites religieux et funéraires.' cümlesi antik Akdeniz'de aromatik maddelerin başlıca bitkisel yağlarda maserasyonla veya ritüellerde yakılarak elde edildiğini belirtmektedir."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Bien avant l'essor de la parfumerie industrielle moderne, l'extraction des essences végétales reposait sur des procédés artisanaux qui ont évolué au fil des échanges culturels et techniques. Dans l'Antiquité méditerranéenne, les aromates tels que la myrrhe, l'encens ou la rose étaient surtout obtenus par macération dans des huiles végétales ou par combustion lors de rites religieux et funéraires. Le perfectionnement de la distillation à la vapeur et l'usage systématique de l'alambic, largement développés dans le monde savant médiéval puis diffusés vers l'Europe, ont permis d'isoler des huiles essentielles plus pures et plus concentrées. Ces extraits, plus légers et plus stables que les huiles grasses de macération, ont transformé non seulement la préparation des parfums et des eaux aromatiques, mais aussi la fabrication de remèdes et d'onguents. Au fil des siècles, l'accès aux épices, résines et fleurs cultivées sur d'autres continents a élargi la palette des parfumeurs, faisant de la création olfactive un savoir-faire à la croisée de la chimie empirique et de l'art.",
+      "question_text": "Quel avantage présentaient les extraits obtenus par distillation par rapport aux huiles de macération ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ils exigeaient davantage de matières premières végétales pour un résultat moins concentré."
+        },
+        {
+          "id": "b",
+          "text": "Ils empêchaient toute conservation des onguents et des préparations médicinales."
+        },
+        {
+          "id": "c",
+          "text": "Ils étaient plus légers et plus stables que les huiles grasses issues de la macération."
+        },
+        {
+          "id": "d",
+          "text": "Ils ne pouvaient être utilisés que dans la teinture des tissus de soie."
+        },
+        {
+          "id": "e",
+          "text": "Ils perdaient immédiatement leur parfum dès qu'ils étaient mélangés à de l'eau."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metindeki 'Ces extraits, plus légers et plus stables que les huiles grasses de macération...' ifadesi damıtma ile elde edilen özlerin maserasyon yağlarına kıyasla daha hafif ve daha kararlı olduğunu açıkça belirtmektedir."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Bien avant l'essor de la parfumerie industrielle moderne, l'extraction des essences végétales reposait sur des procédés artisanaux qui ont évolué au fil des échanges culturels et techniques. Dans l'Antiquité méditerranéenne, les aromates tels que la myrrhe, l'encens ou la rose étaient surtout obtenus par macération dans des huiles végétales ou par combustion lors de rites religieux et funéraires. Le perfectionnement de la distillation à la vapeur et l'usage systématique de l'alambic, largement développés dans le monde savant médiéval puis diffusés vers l'Europe, ont permis d'isoler des huiles essentielles plus pures et plus concentrées. Ces extraits, plus légers et plus stables que les huiles grasses de macération, ont transformé non seulement la préparation des parfums et des eaux aromatiques, mais aussi la fabrication de remèdes et d'onguents. Au fil des siècles, l'accès aux épices, résines et fleurs cultivées sur d'autres continents a élargi la palette des parfumeurs, faisant de la création olfactive un savoir-faire à la croisée de la chimie empirique et de l'art.",
+      "question_text": "Outre la parfumerie, quel autre domaine a été transformé par ces extraits d'huiles essentielles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La construction navale et l'imperméabilisation des coques en bois."
+        },
+        {
+          "id": "b",
+          "text": "La fabrication de remèdes et d'onguents médicinaux."
+        },
+        {
+          "id": "c",
+          "text": "La fonte des alliages métalliques utilisés dans l'horlogerie."
+        },
+        {
+          "id": "d",
+          "text": "La gravure sur pierre des inscriptions monumentales."
+        },
+        {
+          "id": "e",
+          "text": "La conservation des céréales dans les greniers fortifiés."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki '...ont transformé non seulement la préparation des parfums et des eaux aromatiques, mais aussi la fabrication de remèdes et d'onguents.' cümlesi ilaç ve merhem yapımının da dönüştüğünü göstermektedir."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Bien avant l'essor de la parfumerie industrielle moderne, l'extraction des essences végétales reposait sur des procédés artisanaux qui ont évolué au fil des échanges culturels et techniques. Dans l'Antiquité méditerranéenne, les aromates tels que la myrrhe, l'encens ou la rose étaient surtout obtenus par macération dans des huiles végétales ou par combustion lors de rites religieux et funéraires. Le perfectionnement de la distillation à la vapeur et l'usage systématique de l'alambic, largement développés dans le monde savant médiéval puis diffusés vers l'Europe, ont permis d'isoler des huiles essentielles plus pures et plus concentrées. Ces extraits, plus légers et plus stables que les huiles grasses de macération, ont transformé non seulement la préparation des parfums et des eaux aromatiques, mais aussi la fabrication de remèdes et d'onguents. Au fil des siècles, l'accès aux épices, résines et fleurs cultivées sur d'autres continents a élargi la palette des parfumeurs, faisant de la création olfactive un savoir-faire à la croisée de la chimie empirique et de l'art.",
+      "question_text": "Comment l'auteur qualifie-t-il finalement la création olfactive à la fin du texte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Comme une activité qui a cessé d'évoluer dès l'introduction de l'alambic."
+        },
+        {
+          "id": "b",
+          "text": "Comme une discipline limitée aux plantes poussant uniquement dans le bassin méditerranéen."
+        },
+        {
+          "id": "c",
+          "text": "Comme un savoir-faire situé à la rencontre de la chimie empirique et de l'art."
+        },
+        {
+          "id": "d",
+          "text": "Comme un procédé exclusivement réservé aux laboratoires pharmaceutiques du XXe siècle."
+        },
+        {
+          "id": "e",
+          "text": "Comme une pratique purement aléatoire sans lien avec les échanges commerciaux."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metindeki '...faisant de la création olfactive un savoir-faire à la croisée de la chimie empirique et de l'art.' ifadesi koku yaratımını deneysel kimya ile sanatın kesişiminde bir ustalık olarak tanımlamaktadır."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Bien avant l'essor de la parfumerie industrielle moderne, l'extraction des essences végétales reposait sur des procédés artisanaux qui ont évolué au fil des échanges culturels et techniques. Dans l'Antiquité méditerranéenne, les aromates tels que la myrrhe, l'encens ou la rose étaient surtout obtenus par macération dans des huiles végétales ou par combustion lors de rites religieux et funéraires. Le perfectionnement de la distillation à la vapeur et l'usage systématique de l'alambic, largement développés dans le monde savant médiéval puis diffusés vers l'Europe, ont permis d'isoler des huiles essentielles plus pures et plus concentrées. Ces extraits, plus légers et plus stables que les huiles grasses de macération, ont transformé non seulement la préparation des parfums et des eaux aromatiques, mais aussi la fabrication de remèdes et d'onguents. Au fil des siècles, l'accès aux épices, résines et fleurs cultivées sur d'autres continents a élargi la palette des parfumeurs, faisant de la création olfactive un savoir-faire à la croisée de la chimie empirique et de l'art.",
+      "question_text": "Parmi les affirmations suivantes, laquelle n'est PAS soutenue par le texte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La distillation à la vapeur a été inventée en Europe dès la préhistoire."
+        },
+        {
+          "id": "b",
+          "text": "L'utilisation de l'alambic et de la distillation à la vapeur a permis d'obtenir des huiles essentielles plus pures."
+        },
+        {
+          "id": "c",
+          "text": "Les techniques d'extraction ont évolué à travers les échanges culturels et techniques."
+        },
+        {
+          "id": "d",
+          "text": "La myrrhe, l'encens et la rose figuraient parmi les aromates de l'Antiquité méditerranéenne."
+        },
+        {
+          "id": "e",
+          "text": "L'accès à des végétaux provenant d'autres continents a enrichi les ressources des parfumeurs."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metinde buhar distilasyonu ve imbik kullanımının Orta Çağ bilgin dünyasında geliştiği ve Avrupa'ya yayıldığı belirtilmektedir ('largement développés dans le monde savant médiéval puis diffusés vers l'Europe'); tarihöncesinde Avrupa'da icat edildiği iddiası metinle çelişmektedir."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Pendant des siècles, l'existence de planètes orbitant autour d'autres étoiles que le Soleil relevait de la spéculation philosophique. Au cours des trois dernières décennies, l'astronomie observationnelle a bouleversé cette perspective en cataloguant des milliers d'exoplanètes grâce à des méthodes indirectes, notamment la photométrie de transit et la vélocimétrie radiale. Lorsque la photométrie de transit est employée, les astronomes mesurent la légère baisse de luminosité d'une étoile lorsqu'une planète passe devant son disque depuis la ligne de visée terrestre. Cette diminution périodique renseigne sur la taille de l'exoplanète et la durée de sa révolution autour de son étoile. Aujourd'hui, l'objectif majeur ne se limite plus à détecter ces mondes lointains, mais vise à caractériser leur atmosphère en étudiant la lumière stellaire filtrée par les gaz planétaires lors du transit. L'identification de molécules telles que la vapeur d'eau, le dioxyde de carbone ou le méthane aide les astrophysiciens à évaluer l'habitabilité potentielle d'une planète, tout en exigeant de distinguer soigneusement les signaux atmosphériques des variations propres à l'étoile hôte.",
+      "question_text": "Qu'observe-t-on concrètement avec la méthode de photométrie de transit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La déviation des rayons cosmiques par le champ magnétique terrestre."
+        },
+        {
+          "id": "b",
+          "text": "L'explosion d'une supernova à la fin de son cycle d'évolution stellaire."
+        },
+        {
+          "id": "c",
+          "text": "La collision directe de deux étoiles binaires au sein d'un amas globulaire."
+        },
+        {
+          "id": "d",
+          "text": "La formation de nuages moléculaires au centre d'une galaxie spirale."
+        },
+        {
+          "id": "e",
+          "text": "Une légère diminution périodique de l'éclat d'une étoile lors du passage d'une planète devant elle."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki 'Lorsque la photométrie de transit est employée, les astronomes mesurent la légère baisse de luminosité d'une étoile lorsqu'une planète passe devant son disque depuis la ligne de visée terrestre.' cümlesi geçiş fotometrisinde bir gezegen yıldızın önünden geçerken yıldız parlaklığındaki hafif azalmanın ölçüldüğünü ifade etmektedir."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Pendant des siècles, l'existence de planètes orbitant autour d'autres étoiles que le Soleil relevait de la spéculation philosophique. Au cours des trois dernières décennies, l'astronomie observationnelle a bouleversé cette perspective en cataloguant des milliers d'exoplanètes grâce à des méthodes indirectes, notamment la photométrie de transit et la vélocimétrie radiale. Lorsque la photométrie de transit est employée, les astronomes mesurent la légère baisse de luminosité d'une étoile lorsqu'une planète passe devant son disque depuis la ligne de visée terrestre. Cette diminution périodique renseigne sur la taille de l'exoplanète et la durée de sa révolution autour de son étoile. Aujourd'hui, l'objectif majeur ne se limite plus à détecter ces mondes lointains, mais vise à caractériser leur atmosphère en étudiant la lumière stellaire filtrée par les gaz planétaires lors du transit. L'identification de molécules telles que la vapeur d'eau, le dioxyde de carbone ou le méthane aide les astrophysiciens à évaluer l'habitabilité potentielle d'une planète, tout en exigeant de distinguer soigneusement les signaux atmosphériques des variations propres à l'étoile hôte.",
+      "question_text": "Quelles informations la baisse périodique de luminosité permet-elle notamment de déterminer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La taille de l'exoplanète et la durée de son orbite autour de son étoile."
+        },
+        {
+          "id": "b",
+          "text": "La composition chimique exacte du noyau métallique de l'étoile."
+        },
+        {
+          "id": "c",
+          "text": "La vitesse d'expansion de l'Univers à l'échelle intergalactique."
+        },
+        {
+          "id": "d",
+          "text": "La masse totale de la galaxie dans laquelle se situe le système planétaire."
+        },
+        {
+          "id": "e",
+          "text": "La température de surface des lunes glacées du Système solaire."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metindeki 'Cette diminution périodique renseigne sur la taille de l'exoplanète et la durée de sa révolution autour de son étoile.' cümlesi ötegezegenin boyutunu ve yıldızı etrafındaki dolanım süresini belirlemeye yardımcı olduğunu belirtmektedir."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Pendant des siècles, l'existence de planètes orbitant autour d'autres étoiles que le Soleil relevait de la spéculation philosophique. Au cours des trois dernières décennies, l'astronomie observationnelle a bouleversé cette perspective en cataloguant des milliers d'exoplanètes grâce à des méthodes indirectes, notamment la photométrie de transit et la vélocimétrie radiale. Lorsque la photométrie de transit est employée, les astronomes mesurent la légère baisse de luminosité d'une étoile lorsqu'une planète passe devant son disque depuis la ligne de visée terrestre. Cette diminution périodique renseigne sur la taille de l'exoplanète et la durée de sa révolution autour de son étoile. Aujourd'hui, l'objectif majeur ne se limite plus à détecter ces mondes lointains, mais vise à caractériser leur atmosphère en étudiant la lumière stellaire filtrée par les gaz planétaires lors du transit. L'identification de molécules telles que la vapeur d'eau, le dioxyde de carbone ou le méthane aide les astrophysiciens à évaluer l'habitabilité potentielle d'une planète, tout en exigeant de distinguer soigneusement les signaux atmosphériques des variations propres à l'étoile hôte.",
+      "question_text": "Comment les chercheurs cherchent-ils à caractériser l'atmosphère d'une exoplanète lors d'un transit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En supprimant toutes les observations effectuées durant les nuits sans lune."
+        },
+        {
+          "id": "b",
+          "text": "En comparant la couleur du ciel nocturne terrestre avec celle de Mars."
+        },
+        {
+          "id": "c",
+          "text": "En envoyant des sondes atmosphériques en chute libre dans la haute atmosphère stellaire."
+        },
+        {
+          "id": "d",
+          "text": "En mesurant uniquement les ondes radio émises par les ceintures d'astéroïdes proches."
+        },
+        {
+          "id": "e",
+          "text": "En analysant la lumière de l'étoile qui a traversé les gaz atmosphériques de la planète."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki '...vise à caractériser leur atmosphère en étudiant la lumière stellaire filtrée par les gaz planétaires lors du transit.' ifadesi geçiş sırasında gezegen gazlarından süzülen yıldız ışığının incelendiğini ortaya koymaktadır."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Pendant des siècles, l'existence de planètes orbitant autour d'autres étoiles que le Soleil relevait de la spéculation philosophique. Au cours des trois dernières décennies, l'astronomie observationnelle a bouleversé cette perspective en cataloguant des milliers d'exoplanètes grâce à des méthodes indirectes, notamment la photométrie de transit et la vélocimétrie radiale. Lorsque la photométrie de transit est employée, les astronomes mesurent la légère baisse de luminosité d'une étoile lorsqu'une planète passe devant son disque depuis la ligne de visée terrestre. Cette diminution périodique renseigne sur la taille de l'exoplanète et la durée de sa révolution autour de son étoile. Aujourd'hui, l'objectif majeur ne se limite plus à détecter ces mondes lointains, mais vise à caractériser leur atmosphère en étudiant la lumière stellaire filtrée par les gaz planétaires lors du transit. L'identification de molécules telles que la vapeur d'eau, le dioxyde de carbone ou le méthane aide les astrophysiciens à évaluer l'habitabilité potentielle d'une planète, tout en exigeant de distinguer soigneusement les signaux atmosphériques des variations propres à l'étoile hôte.",
+      "question_text": "Quelle difficulté méthodologique est soulignée à la fin du passage lors de l'analyse atmosphérique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La nécessité de séparer avec soin les signaux liés à l'atmosphère planétaire de ceux provenant de l'étoile elle-même."
+        },
+        {
+          "id": "b",
+          "text": "L'absence totale de vapeur d'eau et de dioxyde de carbone dans l'Univers observable."
+        },
+        {
+          "id": "c",
+          "text": "La disparition systématique des molécules de méthane dès qu'une étoile brille."
+        },
+        {
+          "id": "d",
+          "text": "Le fait que les exoplanètes n'effectuent jamais de passage devant leur étoile."
+        },
+        {
+          "id": "e",
+          "text": "L'impossibilité d'observer des exoplanètes à l'aide de télescopes modernes."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metindeki '...tout en exigeant de distinguer soigneusement les signaux atmosphériques des variations propres à l'étoile hôte.' ifadesi gezegen atmosferine ait sinyaller ile ana yıldıza özgü değişimlerin dikkatle ayırt edilmesi gerektiğini vurgulamaktadır."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Pendant des siècles, l'existence de planètes orbitant autour d'autres étoiles que le Soleil relevait de la spéculation philosophique. Au cours des trois dernières décennies, l'astronomie observationnelle a bouleversé cette perspective en cataloguant des milliers d'exoplanètes grâce à des méthodes indirectes, notamment la photométrie de transit et la vélocimétrie radiale. Lorsque la photométrie de transit est employée, les astronomes mesurent la légère baisse de luminosité d'une étoile lorsqu'une planète passe devant son disque depuis la ligne de visée terrestre. Cette diminution périodique renseigne sur la taille de l'exoplanète et la durée de sa révolution autour de son étoile. Aujourd'hui, l'objectif majeur ne se limite plus à détecter ces mondes lointains, mais vise à caractériser leur atmosphère en étudiant la lumière stellaire filtrée par les gaz planétaires lors du transit. L'identification de molécules telles que la vapeur d'eau, le dioxyde de carbone ou le méthane aide les astrophysiciens à évaluer l'habitabilité potentielle d'une planète, tout en exigeant de distinguer soigneusement les signaux atmosphériques des variations propres à l'étoile hôte.",
+      "question_text": "Quel aspect caractérise l'évolution décrite entre le passé lointain et les trois dernières décennies ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le remplacement de l'astronomie par la météorologie spatiale des planètes géantes."
+        },
+        {
+          "id": "b",
+          "text": "Le passage d'une simple spéculation philosophique à l'identification observationnelle de milliers d'exoplanètes."
+        },
+        {
+          "id": "c",
+          "text": "L'abandon de toutes les méthodes indirectes au profit de voyages habités vers d'autres systèmes."
+        },
+        {
+          "id": "d",
+          "text": "La réduction du nombre d'exoplanètes répertoriées en raison de nouvelles règles de classification."
+        },
+        {
+          "id": "e",
+          "text": "La conviction que le Soleil est la seule étoile entourée de corps planétaires."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metnin ilk iki cümlesi ('Pendant des siècles, l'existence de planètes orbitant autour d'autres étoiles que le Soleil relevait de la spéculation philosophique. Au cours des trois dernières décennies, l'astronomie observationnelle a bouleversé cette perspective en cataloguant des milliers d'exoplanètes...') bu geçişi net biçimde ortaya koymaktadır."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Face à l'urbanisation croissante et à la pression exercée sur les terres cultivables, l'agriculture verticale en intérieur attire une attention soutenue. En empilant des cultures hydroponiques ou aéroponiques sur plusieurs niveaux au sein de bâtiments urbains, ces fermes permettent de produire des légumes-feuilles et des herbes aromatiques toute l'année, indépendamment des aléas météorologiques et avec une consommation d'eau nettement réduite par rapport aux champs ouverts. De plus, la proximité des lieux de consommation limite les pertes liées au transport sur de longues distances. Toutefois, la viabilité économique et écologique de ces installations se heurte à un obstacle majeur : la demande énergétique élevée nécessaire pour assurer l'éclairage artificiel, la climatisation et la circulation des fluides nutritifs. Lorsque l'électricité provient majoritairement de sources fossiles, le bilan carbone de ces productions peut dépasser celui d'une agriculture de plein champ. C'est pourquoi les opérateurs cherchent à optimiser l'efficacité des diodes électroluminescentes (LED) et à s'approvisionner en énergie bas carbone afin de rendre ce modèle plus compétitif.",
+      "question_text": "Quels avantages majeurs l'agriculture verticale en intérieur offre-t-elle selon le passage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une autonomie complète vis-à-vis de l'électricité et une culture aisée des céréales à haute teneur en amidon."
+        },
+        {
+          "id": "b",
+          "text": "Une suppression totale des engrais minéraux et une résistance absolue aux maladies fongiques."
+        },
+        {
+          "id": "c",
+          "text": "Une réduction de la surface des bâtiments urbains et une hausse des pertes de transport."
+        },
+        {
+          "id": "d",
+          "text": "Une dépendance accrue aux saisons agricoles et une irrigation par eaux pluviales non filtrées."
+        },
+        {
+          "id": "e",
+          "text": "Une production continue toute l'année, une moindre consommation d'eau et une proximité des marchés urbains."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki '...permettent de produire des légumes-feuilles et des herbes aromatiques toute l'année, indépendamment des aléas météorologiques et avec une consommation d'eau nettement réduite... De plus, la proximité des lieux de consommation limite les pertes liées au transport...' cümleleri bu üç temel avantajı özetlemektedir."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Face à l'urbanisation croissante et à la pression exercée sur les terres cultivables, l'agriculture verticale en intérieur attire une attention soutenue. En empilant des cultures hydroponiques ou aéroponiques sur plusieurs niveaux au sein de bâtiments urbains, ces fermes permettent de produire des légumes-feuilles et des herbes aromatiques toute l'année, indépendamment des aléas météorologiques et avec une consommation d'eau nettement réduite par rapport aux champs ouverts. De plus, la proximité des lieux de consommation limite les pertes liées au transport sur de longues distances. Toutefois, la viabilité économique et écologique de ces installations se heurte à un obstacle majeur : la demande énergétique élevée nécessaire pour assurer l'éclairage artificiel, la climatisation et la circulation des fluides nutritifs. Lorsque l'électricité provient majoritairement de sources fossiles, le bilan carbone de ces productions peut dépasser celui d'une agriculture de plein champ. C'est pourquoi les opérateurs cherchent à optimiser l'efficacité des diodes électroluminescentes (LED) et à s'approvisionner en énergie bas carbone afin de rendre ce modèle plus compétitif.",
+      "question_text": "Quel obstacle principal freine la viabilité économique et écologique des fermes verticales ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'impossibilité technique d'installer des systèmes hydroponiques à l'intérieur des villes."
+        },
+        {
+          "id": "b",
+          "text": "L'excès de lumière solaire directe qui brûle les cultures sur les étages supérieurs."
+        },
+        {
+          "id": "c",
+          "text": "L'interdiction légale de cultiver des légumes-feuilles hors des zones rurales."
+        },
+        {
+          "id": "d",
+          "text": "La lenteur de croissance des plantes aromatiques en milieu contrôlé."
+        },
+        {
+          "id": "e",
+          "text": "L'importante consommation d'énergie requise pour l'éclairage, la climatisation et la circulation des fluides."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki '...se heurte à un obstacle majeur : la demande énergétique élevée nécessaire pour assurer l'éclairage artificiel, la climatisation et la circulation des fluides nutritifs.' ifadesi temel engelin yüksek enerji talebi olduğunu belirtmektedir."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Face à l'urbanisation croissante et à la pression exercée sur les terres cultivables, l'agriculture verticale en intérieur attire une attention soutenue. En empilant des cultures hydroponiques ou aéroponiques sur plusieurs niveaux au sein de bâtiments urbains, ces fermes permettent de produire des légumes-feuilles et des herbes aromatiques toute l'année, indépendamment des aléas météorologiques et avec une consommation d'eau nettement réduite par rapport aux champs ouverts. De plus, la proximité des lieux de consommation limite les pertes liées au transport sur de longues distances. Toutefois, la viabilité économique et écologique de ces installations se heurte à un obstacle majeur : la demande énergétique élevée nécessaire pour assurer l'éclairage artificiel, la climatisation et la circulation des fluides nutritifs. Lorsque l'électricité provient majoritairement de sources fossiles, le bilan carbone de ces productions peut dépasser celui d'une agriculture de plein champ. C'est pourquoi les opérateurs cherchent à optimiser l'efficacité des diodes électroluminescentes (LED) et à s'approvisionner en énergie bas carbone afin de rendre ce modèle plus compétitif.",
+      "question_text": "Dans quel cas le bilan carbone de l'agriculture verticale peut-il surpasser celui de la culture en plein champ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lorsque les bâtiments sont situés à proximité des zones urbaines denses."
+        },
+        {
+          "id": "b",
+          "text": "Lorsque l'eau d'irrigation est recyclée en circuit fermé dans la ferme."
+        },
+        {
+          "id": "c",
+          "text": "Lorsque seules des herbes aromatiques sont cultivées sur des étagères."
+        },
+        {
+          "id": "d",
+          "text": "Lorsque les récoltes sont vendues uniquement sur les marchés de proximité."
+        },
+        {
+          "id": "e",
+          "text": "Lorsque l'électricité utilisée provient principalement de sources fossiles."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki 'Lorsque l'électricité provient majoritairement de sources fossiles, le bilan carbone de ces productions peut dépasser celui d'une agriculture de plein champ.' cümlesi bu koşulu açıkça ortaya koymaktadır."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Face à l'urbanisation croissante et à la pression exercée sur les terres cultivables, l'agriculture verticale en intérieur attire une attention soutenue. En empilant des cultures hydroponiques ou aéroponiques sur plusieurs niveaux au sein de bâtiments urbains, ces fermes permettent de produire des légumes-feuilles et des herbes aromatiques toute l'année, indépendamment des aléas météorologiques et avec une consommation d'eau nettement réduite par rapport aux champs ouverts. De plus, la proximité des lieux de consommation limite les pertes liées au transport sur de longues distances. Toutefois, la viabilité économique et écologique de ces installations se heurte à un obstacle majeur : la demande énergétique élevée nécessaire pour assurer l'éclairage artificiel, la climatisation et la circulation des fluides nutritifs. Lorsque l'électricité provient majoritairement de sources fossiles, le bilan carbone de ces productions peut dépasser celui d'une agriculture de plein champ. C'est pourquoi les opérateurs cherchent à optimiser l'efficacité des diodes électroluminescentes (LED) et à s'approvisionner en énergie bas carbone afin de rendre ce modèle plus compétitif.",
+      "question_text": "Quelles pistes d'amélioration les exploitants explorent-ils à la fin du texte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'augmentation délibérée de la consommation d'eau pour diluer les nutriments."
+        },
+        {
+          "id": "b",
+          "text": "L'amélioration de l'efficacité des LED et le recours à une énergie bas carbone."
+        },
+        {
+          "id": "c",
+          "text": "L'abandon des systèmes LED au profit de lampes à incandescence traditionnelles."
+        },
+        {
+          "id": "d",
+          "text": "Le déplacement systématique des fermes vers des déserts isolés de toute ville."
+        },
+        {
+          "id": "e",
+          "text": "La limitation de la production à un seul mois par année civile."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki '...les opérateurs cherchent à optimiser l'efficacité des diodes électroluminescentes (LED) et à s'approvisionner en énergie bas carbone afin de rendre ce modèle plus compétitif.' cümlesi işletmecilerin izlediği iki yolu göstermektedir."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Face à l'urbanisation croissante et à la pression exercée sur les terres cultivables, l'agriculture verticale en intérieur attire une attention soutenue. En empilant des cultures hydroponiques ou aéroponiques sur plusieurs niveaux au sein de bâtiments urbains, ces fermes permettent de produire des légumes-feuilles et des herbes aromatiques toute l'année, indépendamment des aléas météorologiques et avec une consommation d'eau nettement réduite par rapport aux champs ouverts. De plus, la proximité des lieux de consommation limite les pertes liées au transport sur de longues distances. Toutefois, la viabilité économique et écologique de ces installations se heurte à un obstacle majeur : la demande énergétique élevée nécessaire pour assurer l'éclairage artificiel, la climatisation et la circulation des fluides nutritifs. Lorsque l'électricité provient majoritairement de sources fossiles, le bilan carbone de ces productions peut dépasser celui d'une agriculture de plein champ. C'est pourquoi les opérateurs cherchent à optimiser l'efficacité des diodes électroluminescentes (LED) et à s'approvisionner en énergie bas carbone afin de rendre ce modèle plus compétitif.",
+      "question_text": "Parmi les éléments suivants, lequel n'est PAS mentionné dans le texte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La réduction de la consommation d'eau par rapport aux champs ouverts."
+        },
+        {
+          "id": "b",
+          "text": "La culture de légumes-feuilles et d'herbes aromatiques sur plusieurs niveaux."
+        },
+        {
+          "id": "c",
+          "text": "L'adoption d'un label international garantissant la gratuité des récoltes."
+        },
+        {
+          "id": "d",
+          "text": "La nécessité d'assurer la climatisation et la circulation des fluides nutritifs."
+        },
+        {
+          "id": "e",
+          "text": "La diminution des pertes liées au transport longue distance grâce à la proximité urbaine."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metinde su tüketiminin azalması, yapraklı sebzeler ve aromatik bitkilerin çok katlı yetiştirilmesi, taşıma kayıplarının sınırlanması ve iklimlendirme ile besin sıvısı dolaşımı yer almakta; hasatların ücretsiz olmasını sağlayan uluslararası bir etiketten söz edilmemektedir."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Avec le vieillissement démographique mondial, comprendre les facteurs susceptibles de préserver les fonctions cognitives à un âge avancé constitue un enjeu majeur de santé publique. Parmi les pistes étudiées en neuropsychologie figure le bilinguisme pratiqué de manière régulière tout au long de la vie. Des travaux suggèrent que la gestion simultanée de deux systèmes linguistiques sollicite constamment des mécanismes de contrôle exécutif, tels que l'inhibition de la langue non pertinente et l'alternance rapide entre deux codes. Cette gymnastique mentale continue contribuerait à renforcer la réserve cognitive, c'est-à-dire la capacité du cerveau à mobiliser des réseaux alternatifs ou à compenser efficacement certaines altérations liées à l'âge. Pour autant, les chercheurs soulignent que le bilinguisme n'agit pas isolément : le niveau d'instruction, l'activité physique, la stimulation intellectuelle et la richesse des liens sociaux jouent également un rôle déterminant. De plus, l'ampleur des effets observés varie selon la fréquence d'usage des langues et les méthodes d'évaluation employées selon les études.",
+      "question_text": "Quels mécanismes de contrôle exécutif sont constamment sollicités lors de la gestion de deux langues selon le texte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'inhibition de la langue non pertinente et l'alternance rapide entre deux systèmes linguistiques."
+        },
+        {
+          "id": "b",
+          "text": "La suppression définitive de la langue maternelle et la perte de la mémoire épisodique."
+        },
+        {
+          "id": "c",
+          "text": "L'isolement social volontaire et l'évitement des tâches intellectuelles complexes."
+        },
+        {
+          "id": "d",
+          "text": "La mémorisation mécanique de chiffres et la diminution de l'attention soutenue."
+        },
+        {
+          "id": "e",
+          "text": "La réduction de l'activité cérébrale pendant le sommeil paradoxal et la lecture rapide."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metindeki '...sollicite constamment des mécanismes de contrôle exécutif, tels que l'inhibition de la langue non pertinente et l'alternance rapide entre deux codes.' cümlesi bu mekanizmaları açıkça belirtmektedir."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Avec le vieillissement démographique mondial, comprendre les facteurs susceptibles de préserver les fonctions cognitives à un âge avancé constitue un enjeu majeur de santé publique. Parmi les pistes étudiées en neuropsychologie figure le bilinguisme pratiqué de manière régulière tout au long de la vie. Des travaux suggèrent que la gestion simultanée de deux systèmes linguistiques sollicite constamment des mécanismes de contrôle exécutif, tels que l'inhibition de la langue non pertinente et l'alternance rapide entre deux codes. Cette gymnastique mentale continue contribuerait à renforcer la réserve cognitive, c'est-à-dire la capacité du cerveau à mobiliser des réseaux alternatifs ou à compenser efficacement certaines altérations liées à l'âge. Pour autant, les chercheurs soulignent que le bilinguisme n'agit pas isolément : le niveau d'instruction, l'activité physique, la stimulation intellectuelle et la richesse des liens sociaux jouent également un rôle déterminant. De plus, l'ampleur des effets observés varie selon la fréquence d'usage des langues et les méthodes d'évaluation employées selon les études.",
+      "question_text": "Comment le texte définit-il la « réserve cognitive » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Comme un traitement médical destiné uniquement à remplacer l'activité physique régulière."
+        },
+        {
+          "id": "b",
+          "text": "Comme la capacité de ne parler qu'une seule langue sans jamais hésiter à l'oral."
+        },
+        {
+          "id": "c",
+          "text": "Comme un stock fixe d'informations linguistiques qui diminue dès la fin de l'enfance."
+        },
+        {
+          "id": "d",
+          "text": "Comme l'aptitude du cerveau à activer des réseaux alternatifs ou à compenser certains changements liés à l'âge."
+        },
+        {
+          "id": "e",
+          "text": "Comme l'absence totale de modifications cérébrales chez les personnes âgées de plus de quatre-vingts ans."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki '...la réserve cognitive, c'est-à-dire la capacité du cerveau à mobiliser des réseaux alternatifs ou à compenser efficacement certaines altérations liées à l'âge.' ifadesi bilişsel rezervi doğrudan tanımlamaktadır."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Avec le vieillissement démographique mondial, comprendre les facteurs susceptibles de préserver les fonctions cognitives à un âge avancé constitue un enjeu majeur de santé publique. Parmi les pistes étudiées en neuropsychologie figure le bilinguisme pratiqué de manière régulière tout au long de la vie. Des travaux suggèrent que la gestion simultanée de deux systèmes linguistiques sollicite constamment des mécanismes de contrôle exécutif, tels que l'inhibition de la langue non pertinente et l'alternance rapide entre deux codes. Cette gymnastique mentale continue contribuerait à renforcer la réserve cognitive, c'est-à-dire la capacité du cerveau à mobiliser des réseaux alternatifs ou à compenser efficacement certaines altérations liées à l'âge. Pour autant, les chercheurs soulignent que le bilinguisme n'agit pas isolément : le niveau d'instruction, l'activité physique, la stimulation intellectuelle et la richesse des liens sociaux jouent également un rôle déterminant. De plus, l'ampleur des effets observés varie selon la fréquence d'usage des langues et les méthodes d'évaluation employées selon les études.",
+      "question_text": "Quelle réserve les chercheurs émettent-ils quant au rôle du bilinguisme ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ils estiment que l'usage fréquent de deux langues nuit gravement aux fonctions exécutives."
+        },
+        {
+          "id": "b",
+          "text": "Ils concluent que la réserve cognitive n'existe que chez les personnes parlant trois langues ou plus."
+        },
+        {
+          "id": "c",
+          "text": "Ils précisent qu'il n'agit pas isolément et que d'autres facteurs comme l'instruction, l'activité physique et les liens sociaux comptent aussi."
+        },
+        {
+          "id": "d",
+          "text": "Ils affirment que le bilinguisme rend tout autre facteur de mode de vie inutile."
+        },
+        {
+          "id": "e",
+          "text": "Ils soutiennent que les résultats sont identiques dans toutes les études, quelle que soit la méthode."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metindeki 'Pour autant, les chercheurs soulignent que le bilinguisme n'agit pas isolément : le niveau d'instruction, l'activité physique, la stimulation intellectuelle et la richesse des liens sociaux jouent également un rôle déterminant.' cümlesi bu vurguyu içermektedir."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Avec le vieillissement démographique mondial, comprendre les facteurs susceptibles de préserver les fonctions cognitives à un âge avancé constitue un enjeu majeur de santé publique. Parmi les pistes étudiées en neuropsychologie figure le bilinguisme pratiqué de manière régulière tout au long de la vie. Des travaux suggèrent que la gestion simultanée de deux systèmes linguistiques sollicite constamment des mécanismes de contrôle exécutif, tels que l'inhibition de la langue non pertinente et l'alternance rapide entre deux codes. Cette gymnastique mentale continue contribuerait à renforcer la réserve cognitive, c'est-à-dire la capacité du cerveau à mobiliser des réseaux alternatifs ou à compenser efficacement certaines altérations liées à l'âge. Pour autant, les chercheurs soulignent que le bilinguisme n'agit pas isolément : le niveau d'instruction, l'activité physique, la stimulation intellectuelle et la richesse des liens sociaux jouent également un rôle déterminant. De plus, l'ampleur des effets observés varie selon la fréquence d'usage des langues et les méthodes d'évaluation employées selon les études.",
+      "question_text": "De quels éléments l'ampleur des effets observés dépend-elle notamment à la fin du texte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De la proximité géographique entre les hôpitaux et les centres culturels."
+        },
+        {
+          "id": "b",
+          "text": "De l'âge auquel l'individu cesse toute lecture quotidienne."
+        },
+        {
+          "id": "c",
+          "text": "De la taille géographique du pays dans lequel réside le participant."
+        },
+        {
+          "id": "d",
+          "text": "Du nombre d'heures passées devant un écran de télévision chaque semaine."
+        },
+        {
+          "id": "e",
+          "text": "De la fréquence d'utilisation des langues et des méthodes d'évaluation utilisées dans les recherches."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metindeki 'De plus, l'ampleur des effets observés varie selon la fréquence d'usage des langues et les méthodes d'évaluation employées selon les études.' cümlesi bunu açıkça ifade etmektedir."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Avec le vieillissement démographique mondial, comprendre les facteurs susceptibles de préserver les fonctions cognitives à un âge avancé constitue un enjeu majeur de santé publique. Parmi les pistes étudiées en neuropsychologie figure le bilinguisme pratiqué de manière régulière tout au long de la vie. Des travaux suggèrent que la gestion simultanée de deux systèmes linguistiques sollicite constamment des mécanismes de contrôle exécutif, tels que l'inhibition de la langue non pertinente et l'alternance rapide entre deux codes. Cette gymnastique mentale continue contribuerait à renforcer la réserve cognitive, c'est-à-dire la capacité du cerveau à mobiliser des réseaux alternatifs ou à compenser efficacement certaines altérations liées à l'âge. Pour autant, les chercheurs soulignent que le bilinguisme n'agit pas isolément : le niveau d'instruction, l'activité physique, la stimulation intellectuelle et la richesse des liens sociaux jouent également un rôle déterminant. De plus, l'ampleur des effets observés varie selon la fréquence d'usage des langues et les méthodes d'évaluation employées selon les études.",
+      "question_text": "Quel contexte général ouvre le passage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'augmentation du taux de natalité dans les régions rurales isolées."
+        },
+        {
+          "id": "b",
+          "text": "Le vieillissement démographique mondial et l'importance de préserver les fonctions cognitives aux âges avancés."
+        },
+        {
+          "id": "c",
+          "text": "La mise au point de médicaments remplaçant l'apprentissage des langues étrangères."
+        },
+        {
+          "id": "d",
+          "text": "La disparition progressive des écoles bilingues dans les pays industrialisés."
+        },
+        {
+          "id": "e",
+          "text": "Le déclin de la recherche en neuropsychologie au cours des vingt dernières années."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metnin ilk cümlesi ('Avec le vieillissement démographique mondial, comprendre les facteurs susceptibles de préserver les fonctions cognitives à un âge avancé constitue un enjeu majeur de santé publique.') bu çerçeveyi çizmektedir."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Claire : Nos capteurs d'humidité du sol montrent que certaines parcelles reçoivent trop d'eau tandis que d'autres manquent d'irrigation.\nMarc : Comment pouvons-nous corriger ce déséquilibre sans augmenter la consommation globale d'eau ?\nClaire : ----\nMarc : Bonne approche : ajuster l'apport parcelle par parcelle réduira le gaspillage tout en homogénéisant la croissance des cultures.",
+      "options": [
+        {
+          "id": "a",
+          "text": "En adaptant le débit des vannes à chaque zone selon les relevés des capteurs plutôt qu'en appliquant une durée uniforme."
+        },
+        {
+          "id": "b",
+          "text": "En doublant la pression dans les canalisations principales afin d'arroser toutes les parcelles simultanément."
+        },
+        {
+          "id": "c",
+          "text": "En remplaçant les cultures actuelles par des espèces qui nécessitent deux fois plus d'eau."
+        },
+        {
+          "id": "d",
+          "text": "En ignorant les mesures des capteurs et en maintenant l'ancien calendrier fixe."
+        },
+        {
+          "id": "e",
+          "text": "En débranchant complètement le système d'irrigation goutte-à-goutte pendant toute la saison chaude."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Marc'ın 'İyi yaklaşım: her parsel için debisini ayarlamak israfı azaltırken ürün büyümesini de homojenleştirecektir.' sözü, Claire'in sabit süre yerine sensör verilerine göre her bölgenin vana debisini uyarlama önerisine karşılık gelmektedir."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Paul : As-tu remarqué que notre nouvelle bibliothèque de quartier accueille beaucoup plus d'adolescents depuis la rentrée ?\nSophie : Oui, c'est frappant ! À quoi attribues-tu ce changement de fréquentation ?\nPaul : ----\nSophie : Cela explique pourquoi les tables de travail collaboratif sont presque toujours occupées en fin d'après-midi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "À la diminution du nombre de bibliothécaires chargés d'orienter les lecteurs."
+        },
+        {
+          "id": "b",
+          "text": "À l'ouverture d'espaces de travail en groupe, à l'élargissement des horaires en soirée et à la mise à disposition de postes informatiques."
+        },
+        {
+          "id": "c",
+          "text": "À l'interdiction faite aux élèves de préparer leurs exposés scolaires dans l'établissement."
+        },
+        {
+          "id": "d",
+          "text": "À la fermeture des salles d'étude et à la suppression de l'accès aux ouvrages de référence."
+        },
+        {
+          "id": "e",
+          "text": "Au fait que les livres imprimés ont été remplacés par des catalogues uniquement en latin."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Sophie'nin 'İşte bu yüzden ortak çalışma masaları öğleden sonraları neredeyse hep dolu.' yanıtı, Paul'ün grup çalışma alanlarının açılması, akşam saatlerinin uzatılması ve bilgisayar istasyonlarının sunulması yönündeki açıklamasıyla uyumludur."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Julien : Les archéologues ont découvert que les briques de ce rempart antique contenaient des fibres végétales hachées.\nNadia : Quel était l'intérêt d'ajouter des fibres végétales dans l'argile avant le séchage ?\nJulien : ----\nNadia : Remarquable : une compréhension empirique des matériaux permettait ainsi d'éviter la fissuration des murs.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cela limitait les fissures lors du séchage et renforçait la cohésion mécanique des briques crues."
+        },
+        {
+          "id": "b",
+          "text": "Cela rendait l'argile soluble dans l'eau de pluie dès la première averse automnale."
+        },
+        {
+          "id": "c",
+          "text": "Cela servait uniquement à alléger les briques pour qu'elles flottent sur les rivières."
+        },
+        {
+          "id": "d",
+          "text": "Cela empêchait les briques de durcir et réduisait la hauteur possible des remparts."
+        },
+        {
+          "id": "e",
+          "text": "Cela remplaçait la cuisson au four à très haute température dans toutes les cités."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Nadia'nın 'Dikkat çekici: malzemelere dair deneysel kavrayış böylece duvarların çatlamasını önliyordu.' sözü, Julien'in kuruma sırasındaki çatlakları azalttığı ve kerpiç tuğlaların mekanik bütünlüğünü güçlendirdiği açıklamasına yanıt niteliğindedir."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Dr. Bernard : Les résultats de cette étude clinique sont prometteurs, mais l'échantillon reste trop restreint pour généraliser nos conclusions.\nDr. Lefèvre : Quelle étape devrions-nous privilégier avant de soumettre l'article à une revue à comité de lecture ?\nDr. Bernard : ----\nDr. Lefèvre : Parfait, une cohorte élargie et diversifiée renforcera nettement la robustesse statistique de nos observations.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mener une étude multicentrique incluant davantage de participants issus de profils variés pour confirmer ces tendances."
+        },
+        {
+          "id": "b",
+          "text": "Remplacer toutes les mesures objectives par des impressions subjectives des enquêteurs."
+        },
+        {
+          "id": "c",
+          "text": "Réduire encore davantage le nombre de volontaires afin d'accélérer la rédaction du manuscrit."
+        },
+        {
+          "id": "d",
+          "text": "Publier immédiatement les résultats préliminaires en omettant les critères d'inclusion des participants."
+        },
+        {
+          "id": "e",
+          "text": "Éliminer le groupe témoin afin de simplifier l'analyse des données recueillies."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Dr. Lefèvre'nin 'Mükemmel, genişletilmiş ve çeşitlendirilmiş bir kohort gözlemlerimizin istatistiksel sağlamlığını belirgin biçimde güçlendirecektir.' yanıtı, çok merkezli ve çeşitli profillerden daha fazla katılımcı içeren bir çalışma yürütme önerisine karşılık gelir."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Hélène : La municipalité veut installer des revêtements perméables sur plusieurs parkings publics de la ville.\nYannick : En quoi ce choix diffère-t-il d'un enrobé bitumineux classique lors de fortes pluies ?\nHélène : ----\nYannick : C'est un atout précieux pour soulager les réseaux d'assainissement et recharger les sols en eau.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il interdit le stationnement des véhicules légers dès que l'humidité dépasse cinquante pour cent."
+        },
+        {
+          "id": "b",
+          "text": "Il favorise l'infiltration directe de l'eau de pluie dans le sol, diminuant ainsi le ruissellement de surface et les risques d'inondation locale."
+        },
+        {
+          "id": "c",
+          "text": "Il empêche toute pénétration d'eau et dirige la totalité des précipitations vers les sous-sols voisins."
+        },
+        {
+          "id": "d",
+          "text": "Il se dissout progressivement au contact de l'eau et doit être refait chaque mois."
+        },
+        {
+          "id": "e",
+          "text": "Il augmente la température de surface en été bien davantage que le bitume sombre."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Yannick'in 'Kanalizasyon şebekelerini rahatlatmak ve toprağı suyla beslemek için değerli bir avantaj.' değerlendirmesi, Hélène'nin yağmur suyunun toprağa doğrudan sızmasını sağlayarak yüzey akışını ve yerel su baskını riskini azalttığını belirtmesine dayanır."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "À moins que des mesures urgentes ne soient prises pour protéger les pollinisateurs, la production de plusieurs fruits et légumes risque de diminuer.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La diminution de la production de fruits et légumes a déjà entraîné la disparition de la plupart des insectes pollinisateurs."
+        },
+        {
+          "id": "b",
+          "text": "La protection des pollinisateurs garantit à elle seule une hausse continue de la production agricole mondiale."
+        },
+        {
+          "id": "c",
+          "text": "Même si l'on protège les pollinisateurs sans délai, la récolte de nombreux fruits et légumes continuera de baisser."
+        },
+        {
+          "id": "d",
+          "text": "Si des actions rapides ne sont pas engagées afin de préserver les pollinisateurs, le rendement de plusieurs cultures fruitières et maraîchères pourrait s'amoindrir."
+        },
+        {
+          "id": "e",
+          "text": "Les cultures fruitières et maraîchères ne dépendent pas des pollinisateurs lorsque les conditions climatiques sont favorables."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'À moins que des mesures urgentes ne soient prises pour protéger les pollinisateurs, la production de plusieurs fruits et légumes risque de diminuer' anlamını tam koruyan seçenek 'Si des actions rapides ne sont pas engagées afin de préserver les pollinisateurs, le rendement de plusieurs cultures fruitières et maraîchères pourrait s'amoindrir.' cümlesidir."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "L'automatisation de certaines tâches répétitives a libéré du temps pour des activités plus créatives, mais elle a aussi suscité des inquiétudes quant à l'emploi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les inquiétudes liées à l'emploi ont conduit les entreprises à renoncer totalement à l'automatisation des tâches répétitives."
+        },
+        {
+          "id": "b",
+          "text": "L'automatisation a réduit le temps disponible pour les tâches créatives afin de préserver les postes existants."
+        },
+        {
+          "id": "c",
+          "text": "Seules les activités créatives ont été touchées par l'automatisation, tandis que les emplois répétitifs sont restés inchangés."
+        },
+        {
+          "id": "d",
+          "text": "L'automatisation des tâches répétitives a mis fin à toute activité créative tout en garantissant le plein emploi dans tous les secteurs."
+        },
+        {
+          "id": "e",
+          "text": "Bien que l'automatisation des tâches répétitives ait permis de consacrer plus de temps à la création, elle a également soulevé des préoccupations sur l'avenir de l'emploi."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Soru cümlesindeki yaratıcı faaliyetlere zaman kazandırma ve istihdam kaygılarına yol açma karşıtlığını eksiksiz veren seçenek E'dır."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "La qualité de l'air intérieur dans les bâtiments dépend étroitement d'une ventilation adéquate et du choix de matériaux peu émissifs.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une ventilation suffisante et l'emploi de matériaux à faibles émissions jouent un rôle déterminant dans la salubrité de l'air à l'intérieur des bâtiments."
+        },
+        {
+          "id": "b",
+          "text": "La ventilation des bâtiments dégrade souvent la qualité de l'air intérieur lorsqu'on utilise des matériaux de construction ordinaires."
+        },
+        {
+          "id": "c",
+          "text": "La qualité de l'air intérieur est indépendante des matériaux employés dès lors que les fenêtres restent fermées."
+        },
+        {
+          "id": "d",
+          "text": "Les matériaux peu émissifs suffisent à maintenir un air sain à l'intérieur des bâtiments, quelle que soit l'efficacité de la ventilation."
+        },
+        {
+          "id": "e",
+          "text": "Seule la qualité de l'air extérieur détermine la salubrité des espaces clos dans les immeubles modernes."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'dépend étroitement d'une ventilation adéquate et du choix de matériaux peu émissifs' anlamı 'Une ventilation suffisante et l'emploi de matériaux à faibles émissions jouent un rôle déterminant dans la salubrité de l'air à l'intérieur des bâtiments.' cümlesiyle birebir örtüşür."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Les découvertes archéologiques récentes montrent que les échanges commerciaux à longue distance étaient déjà actifs bien avant l'Antiquité classique.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'Antiquité classique a mis un terme aux échanges commerciaux à longue distance qui s'étaient développés auparavant."
+        },
+        {
+          "id": "b",
+          "text": "Les échanges commerciaux anciens se limitaient aux régions voisines jusqu'à l'apparition des premières routes maritimes classiques."
+        },
+        {
+          "id": "c",
+          "text": "Les archéologues doutent encore que des biens aient circulé sur de longues distances avant l'Antiquité classique."
+        },
+        {
+          "id": "d",
+          "text": "Selon des fouilles récentes, le commerce sur de longues distances n'a débuté qu'avec l'essor des empires de l'Antiquité classique."
+        },
+        {
+          "id": "e",
+          "text": "De récentes trouvailles archéologiques indiquent que des réseaux d'échanges lointains existaient déjà longtemps avant l'Antiquité classique."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Les découvertes archéologiques récentes montrent que les échanges commerciaux à longue distance étaient déjà actifs bien avant l'Antiquité classique' cümlesinin eşanlamlı karşılığı A seçeneğindedir."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "La cartographie des fonds marins a longtemps progressé plus lentement que celle de la surface lunaire ou martienne, en partie parce que les ondes électromagnétiques et la lumière pénètrent mal sous l'eau. Les sonars acoustiques ont permis de surmonter cet obstacle en mesurant le temps de retour des échos sur le plancher océanique. ----. Ces cartes détaillées aident non seulement à sécuriser la navigation et la pose de câbles sous-marins, mais aussi à repérer des habitats vulnérables comme les récifs profonds ou les sources hydrothermales.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pourtant, les ondes sonores sont totalement incapables de traverser l'eau salée sur plus de quelques mètres"
+        },
+        {
+          "id": "b",
+          "text": "En revanche, l'exploration spatiale a été suspendue afin de concentrer tous les budgets sur les abysses"
+        },
+        {
+          "id": "c",
+          "text": "Ainsi, des zones autrefois presque inconnues révèlent désormais des canyons sous-marins, des failles et des monts volcaniques"
+        },
+        {
+          "id": "d",
+          "text": "C'est pourquoi les câbles sous-marins sont désormais posés directement sur la surface des vagues"
+        },
+        {
+          "id": "e",
+          "text": "Par ailleurs, la cartographie acoustique interdit toute étude des écosystèmes marins profonds"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Akustik sonarların okyanus tabanındaki yankıları ölçmesinin ardından, eskiden neredeyse bilinmeyen bölgelerin sualtı kanyonlarını, fayları ve volkanik dağları ortaya çıkardığını belirten 'Ainsi, des zones autrefois presque inconnues révèlent désormais des canyons sous-marins, des failles et des monts volcaniques' cümlesi sonraki cümledeki ('Ces cartes détaillées...') kullanımla doğal bir bağ kurar."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "L'éclairage urbain nocturne facilite les déplacements et met en valeur le patrimoine architectural, mais un éclairage excessif ou mal orienté perturbe les écosystèmes. De nombreux insectes pollinisateurs, oiseaux migrateurs et chauves-souris voient leurs cycles d'activité, d'orientation ou de prédation modifiés par la lumière artificielle nocturne. ----. Des luminaires orientés vers le bas, dotés de températures de couleur plus chaudes et limités aux heures d'usage réel permettent de réduire ces impacts tout en préservant le confort visuel.",
+      "options": [
+        {
+          "id": "a",
+          "text": "En conséquence, les municipalités renoncent à toute mesure d'éclairage public dans les centres-villes"
+        },
+        {
+          "id": "b",
+          "text": "De plus, les animaux nocturnes bénéficient toujours d'un éclairage artificiel continu toute la nuit"
+        },
+        {
+          "id": "c",
+          "text": "Au contraire, l'augmentation de l'intensité lumineuse restaure les rythmes biologiques naturels"
+        },
+        {
+          "id": "d",
+          "text": "Toutefois, la pollution lumineuse nocturne ne concerne que les régions polaires inhabitées"
+        },
+        {
+          "id": "e",
+          "text": "Face à ce constat, des solutions d'éclairage plus sobres et mieux ciblées sont progressivement adoptées"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Yapay gece ışığının böcekleri, kuşları ve yarasaları olumsuz etkilediğinin belirtilmesinin ardından, daha ölçülü ve hedefli aydınlatma çözümlerinin benimsendiğini ifade eden 'Face à ce constat, des solutions d'éclairage plus sobres et mieux ciblées sont progressivement adoptées' cümlesi paragrafı akıcı biçimde tamamlar."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "L'utilisation de matériaux biosourcés, tels que le chanvre, la paille ou le bois issu de forêts gérées durablement, gagne du terrain dans la construction contemporaine. Ces matériaux stockent du carbone atmosphérique durant la croissance des végétaux dont ils proviennent et offrent souvent de bonnes propriétés d'isolation thermique. ----. Leur intégration à grande échelle suppose donc des normes techniques adaptées, une formation des professionnels et une filière d'approvisionnement fiable.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cependant, leur mise en œuvre exige de maîtriser les règles de sécurité incendie, l'humidité et la durabilité des ouvrages"
+        },
+        {
+          "id": "b",
+          "text": "Ainsi, les matériaux biosourcés rendent inutiles toute réglementation thermique dans les bâtiments neufs"
+        },
+        {
+          "id": "c",
+          "text": "C'est pourquoi les matériaux biosourcés sont interdits dans l'ensemble des projets de rénovation urbaine"
+        },
+        {
+          "id": "d",
+          "text": "Par ailleurs, ils ne présentent aucune propriété isolante face aux variations de température"
+        },
+        {
+          "id": "e",
+          "text": "En effet, la croissance des arbres libère d'immenses quantités de carbone dans l'atmosphère avant la récolte"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Biyobazlı malzemelerin karbon depolama ve yalıtım avantajlarının ardından, yangın güvenliği, nem ve dayanıklılık kurallarının yönetilmesi gerektiğini söyleyen 'Cependant, leur mise en œuvre exige de maîtriser les règles de sécurité incendie, l'humidité et la durabilité des ouvrages' cümlesi, son cümledeki ('Leur intégration à grande échelle suppose donc des normes techniques adaptées...') geçişi sağlar."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Dans les études climatiques, les carottes de glace extraites des calottes polaires ou des glaciers de haute altitude constituent de véritables archives atmosphériques. Chaque couche annuelle emprisonne de minuscules bulles d'air qui conservent la composition de l'atmosphère passée ainsi que des traces de poussières ou d'éruptions volcaniques anciennes. ----. En comparant ces séries anciennes aux mesures instrumentales récentes, les scientifiques peuvent situer l'ampleur des changements actuels dans une perspective historique longue.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Par conséquent, les mesures instrumentales récentes sont antérieures de plusieurs millénaires aux carottes de glace"
+        },
+        {
+          "id": "b",
+          "text": "Toutefois, les bulles d'air piégées dans la glace ne contiennent jamais de traces de gaz atmosphériques"
+        },
+        {
+          "id": "c",
+          "text": "Il en résulte que les carottes de glace ne fournissent aucune information sur les éruptions volcaniques passées"
+        },
+        {
+          "id": "d",
+          "text": "En revanche, la glace polaire fond instantanément dès qu'elle est extraite en laboratoire"
+        },
+        {
+          "id": "e",
+          "text": "Grâce à ces échantillons, les chercheurs reconstituent l'évolution des gaz à effet de serre et des températures sur des dizaines ou centaines de milliers d'années"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Buz çekirdeklerindeki hava kabarcıklarının geçmiş atmosfer bileşimini ve volkanik izleri saklamasının ardından, araştırmacıların on binlerce veya yüz binlerce yıllık sera gazı ve sıcaklık değişimlerini yeniden oluşturabildiğini belirten 'Grâce à ces échantillons, les chercheurs reconstituent l'évolution des gaz à effet de serre et des températures sur des dizaines ou centaines de milliers d'années' cümlesi paragrafı tamamlar."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) La rotation des cultures consiste à alterner différentes familles de plantes sur une même parcelle au fil des saisons.\n(II) Cette pratique agricole aide à limiter l'épuisement de certains nutriments du sol et à réduire la prolifération de parasites spécifiques.\n(III) L'introduction des légumineuses dans la rotation favorise notamment la fixation de l'azote atmosphérique grâce aux bactéries de leurs racines.\n(IV) Les premiers téléscopes à lentilles ont permis d'observer les phases de Vénus et les satellites de Jupiter au début du XVIIe siècle.\n(V) Ainsi, la rotation des cultures contribue à maintenir la fertilité des terres tout en diminuant le recours aux intrants chimiques.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Paragraf tarımda ürün rotasyonunun (münavebenin) toprak verimliliği ve zararlı kontrolündeki faydalarını ele almaktadır; 17. yüzyıl başında mercekli teleskoplarla Venüs ve Jüpiter'in gözlemlenmesinden söz eden dördüncü cümle (IV) konu dışıdır."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) La conservation préventive dans les musées vise à ralentir la dégradation des œuvres avant même qu'une restauration curative ne devienne nécessaire.\n(II) Elle repose sur le contrôle rigoureux de l'humidité relative, de la température, de l'éclairage et de la qualité de l'air dans les réserves et les salles d'exposition.\n(III) Les variations brusques d'humidité peuvent provoquer le gonflement ou la fissuration du bois, des peintures sur toile ou des parchemins.\n(IV) L'histoire de l'aviation commerciale a connu une expansion rapide après la Seconde Guerre mondiale avec l'introduction des avions à réaction.\n(V) Une manipulation soigneuse et des conditions de stockage adaptées prolongent ainsi durablement la vie du patrimoine culturel.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Paragraf müzelerde koruyucu koruma (conservation préventive) ilkeleri ve nem/sıcaklık/ışık kontrolü hakkındadır; İkinci Dünya Savaşı sonrası ticari havacılık ve jet uçaklarından bahseden dördüncü cümle (IV) paragrafla ilgisizdir."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Les récifs ostréicoles et les bancs de moules jouent un rôle écologique important dans les zones estuariennes et côtières.\n(II) En filtrant l'eau de mer pour se nourrir, ces mollusques bivalves contribuent à clarifier l'eau et à limiter l'excès de particules en suspension.\n(III) Leurs amas créent également des habitats tridimensionnels qui abritent de nombreuses espèces de petits poissons et de crustacés.\n(IV) La composition des alliages de bronze a évolué selon la disponibilité locale de l'étain et du cuivre durant l'âge du bronze.\n(V) De plus, ces structures biologiques peuvent atténuer l'énergie des petites vagues sur certains littoraux abrités.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Paragraf haliç ve kıyı bölgelerindeki istiridye ve midye yataklarının ekolojik işlevlerini anlatmaktadır; Tunç Çağı'ndaki bronz alaşımlarından söz eden dördüncü cümle (IV) konu dışıdır."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) La chronobiologie étudie l'organisation temporelle des processus biologiques chez les organismes vivants, notamment les rythmes circadiens.\n(II) Chez l'humain, l'horloge biologique interne est synchronisée principalement par l'alternance naturelle du jour et de la nuit perçue par le système visuel.\n(III) Ce rythme d'environ vingt-quatre heures influence la sécrétion hormonale, la température corporelle, la vigilance et le sommeil.\n(IV) L'exposition prolongée à une lumière vive tard le soir peut retarder l'endormissement et perturber l'alignement entre horloge interne et horaires sociaux.\n(V) Les techniques de gravure sur cuivre ont permis de reproduire des cartes géographiques et des illustrations scientifiques à grande échelle dès la Renaissance.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Paragraf kronobiyoloji ve sirkadiyen ritimler üzerinedir; Rönesans'tan itibaren bakır gravür teknikleriyle harita ve bilimsel illüstrasyon basılmasından bahseden beşinci cümle (V) konu dışıdır."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Les aquifères souterrains constituent une source essentielle d'eau douce pour l'irrigation agricole et l'alimentation en eau potable de nombreuses régions.\n(II) Contrairement aux rivières de surface, l'eau souterraine s'écoule souvent très lentement à travers les couches géologiques, ce qui rend sa reconstitution parfois longue après une surexploitation.\n(III) L'infiltration des eaux de pluie à travers des sols perméables alimente progressivement ces réserves naturelles.\n(IV) Les nitrates issus d'engrais ou les polluants industriels peuvent toutefois s'y accumuler et compromettre la potabilité de l'eau captée.\n(V) L'acoustique architecturale des salles de concert cherche à optimiser la réverbération afin que chaque instrument soit perçu clairement dans l'ensemble de la salle.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Paragraf yeraltı akiferlerinin önemi, yavaş beslenmesi ve kirlenme riskleri hakkındadır; konser salonlarının mimari akustiği ve yankılanmasından söz eden beşinci cümle (V) konu dışıdır."
+    }
+  ]
+}

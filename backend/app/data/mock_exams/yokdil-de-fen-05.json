@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yokdil",
+  "lang": "de",
+  "field": "fen",
+  "mock_no": 5,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Die ---- von Metalloberflächen durch Luftsauerstoff und Feuchtigkeit stellt in der Industrie ein erhebliches wirtschaftliches Problem dar.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Verfestigung"
+        },
+        {
+          "id": "b",
+          "text": "Isolierung"
+        },
+        {
+          "id": "c",
+          "text": "Korrosion"
+        },
+        {
+          "id": "d",
+          "text": "Schmierung"
+        },
+        {
+          "id": "e",
+          "text": "Legierung"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metal yüzeylerin atmosferik oksijen ve nem nedeniyle aşınması (korozyonu) endüstride önemli bir ekonomik sorun oluşturmaktadır. 'Aşınma, korozyon' anlamındaki 'Korrosion' kelimesi doğrudur."
+    },
+    {
+      "position": 2,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "In einem geschlossenen Ökosystem werden Nährstoffe ---- zwischen Produzenten, Konsumenten und Destruenten ausgetauscht und wiederverwertet.",
+      "options": [
+        {
+          "id": "a",
+          "text": "vergeblich"
+        },
+        {
+          "id": "b",
+          "text": "einmalig"
+        },
+        {
+          "id": "c",
+          "text": "selten"
+        },
+        {
+          "id": "d",
+          "text": "widerwillig"
+        },
+        {
+          "id": "e",
+          "text": "fortlaufend"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Kapalı bir ekosistemde besin maddelerinin üreticiler, tüketiciler ve ayrıştırıcılar arasında sürekli olarak alışverişinin yapıldığı ve geri dönüştürüldüğü anlatılmaktadır. 'Sürekli, kesintisiz' anlamındaki 'fortlaufend' zarfı doğrudur."
+    },
+    {
+      "position": 3,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Kohlendioxid ist unter Normalbedingungen ein farbloses, geruchloses und nicht ---- Gas, das schwerer als Luft ist.",
+      "options": [
+        {
+          "id": "a",
+          "text": "lösliches"
+        },
+        {
+          "id": "b",
+          "text": "messbares"
+        },
+        {
+          "id": "c",
+          "text": "flüssiges"
+        },
+        {
+          "id": "d",
+          "text": "brennbares"
+        },
+        {
+          "id": "e",
+          "text": "sichtbares"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Karbondioksit normal koşullar altında renksiz, kokusuz ve yanıcı olmayan, havadan ağır bir gazdır. 'Yanıcı' anlamındaki 'brennbares' sıfatı ('nicht brennbares' = yanıcı olmayan) doğrudur."
+    },
+    {
+      "position": 4,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Dank moderner Elektronenmikroskope lassen sich heute selbst einzelne Atomlagen auf Kristalloberflächen präzise ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "abbilden"
+        },
+        {
+          "id": "b",
+          "text": "auflösen"
+        },
+        {
+          "id": "c",
+          "text": "verbieten"
+        },
+        {
+          "id": "d",
+          "text": "vernichten"
+        },
+        {
+          "id": "e",
+          "text": "ersetzen"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Modern elektron mikroskopları sayesinde kristal yüzeylerindeki tekil atom katmanlarının bile hassas biçimde görüntülenebildiği belirtilmektedir. 'Görüntülemek, resmetmek' anlamındaki 'abbilden' fiili doğrudur."
+    },
+    {
+      "position": 5,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Bei einer Sonnenfinsternis schiebt sich der Mond genau zwischen Sonne und Erde und wirft seinen ---- auf die Erdoberfläche.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Äquator"
+        },
+        {
+          "id": "b",
+          "text": "Lichtstrahl"
+        },
+        {
+          "id": "c",
+          "text": "Magnetpol"
+        },
+        {
+          "id": "d",
+          "text": "Sonnenwind"
+        },
+        {
+          "id": "e",
+          "text": "Kernschatten"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Güneş tutulmasında Ay tam olarak Güneş ile Dünya'nın arasına girer ve tam gölgesini yeryüzüne düşürür. 'Tam gölge' anlamındaki 'Kernschatten' kelimesi doğrudur."
+    },
+    {
+      "position": 6,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Chemische Elemente mit ähnlichen Eigenschaften weisen in ihren Atomen die gleiche Anzahl ---- Valenzelektronen auf.",
+      "options": [
+        {
+          "id": "a",
+          "text": "um"
+        },
+        {
+          "id": "b",
+          "text": "über"
+        },
+        {
+          "id": "c",
+          "text": "aus"
+        },
+        {
+          "id": "d",
+          "text": "an"
+        },
+        {
+          "id": "e",
+          "text": "gegen"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Almancada 'Anzahl an + Dativ' (belirli bir şeyin sayısı/adedi) yaygın bir tamlama yapısıdır. Bu nedenle 'an' edatı doğrudur."
+    },
+    {
+      "position": 7,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Viele Amphibien reagieren äußerst empfindlich ---- Schadstoffe in Gewässern und gelten daher als zuverlässige Bioindikatoren.",
+      "options": [
+        {
+          "id": "a",
+          "text": "unter"
+        },
+        {
+          "id": "b",
+          "text": "auf"
+        },
+        {
+          "id": "c",
+          "text": "von"
+        },
+        {
+          "id": "d",
+          "text": "mit"
+        },
+        {
+          "id": "e",
+          "text": "aus"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'empfindlich reagieren auf + Akkusativ' (bir şeye karşı hassas tepki vermek) kalıplaşmış bir kullanımdır. Bu nedenle 'auf' doğrudur."
+    },
+    {
+      "position": 8,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- der extremen Hitze von über 460 Grad Celsius auf der Venusoberfläche würden herkömmliche Raumsonden dort innerhalb kurzer Zeit schmelzen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Entlang"
+        },
+        {
+          "id": "b",
+          "text": "Abseits"
+        },
+        {
+          "id": "c",
+          "text": "Ungeachtet"
+        },
+        {
+          "id": "d",
+          "text": "Anstelle"
+        },
+        {
+          "id": "e",
+          "text": "Angesichts"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Venüs yüzeyindeki 460 derecenin üzerindeki aşırı sıcaklık göz önüne alındığında geleneksel uzay sondalarının kısa sürede eriyeceği ifade edilmektedir. Neden/koşul bildiren Genitiv edatı 'Angesichts' doğrudur."
+    },
+    {
+      "position": 9,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Wasserstoff gilt als sauberer Energieträger der Zukunft, ---- bei seiner Verbrennung in einer Brennstoffzelle lediglich reiner Wasserdampf entsteht.",
+      "options": [
+        {
+          "id": "a",
+          "text": "obgleich"
+        },
+        {
+          "id": "b",
+          "text": "da"
+        },
+        {
+          "id": "c",
+          "text": "bevor"
+        },
+        {
+          "id": "d",
+          "text": "damit"
+        },
+        {
+          "id": "e",
+          "text": "falls"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Hidrojenin geleceğin temiz enerji taşıyıcısı sayılmasının nedeni, bir yakıt hücresinde yakıldığında yalnızca saf su buharı oluşmasıdır. Neden bildiren 'da' bağlacı doğrudur."
+    },
+    {
+      "position": 10,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- ein Erdbeben unter dem Meeresboden stattfindet, kann die plötzliche Verschiebung der Erdkruste gewaltige Tsunamis auslösen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Damit"
+        },
+        {
+          "id": "b",
+          "text": "Obwohl"
+        },
+        {
+          "id": "c",
+          "text": "Wenn"
+        },
+        {
+          "id": "d",
+          "text": "Nachdem"
+        },
+        {
+          "id": "e",
+          "text": "Ohne dass"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Deniz tabanının altında bir deprem meydana geldiğinde yer kabuğunun ani kayması dev tsunamileri tetikleyebilir. Koşul/zaman bildiren 'Wenn' bağlacı doğrudur."
+    },
+    {
+      "position": 11,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Die meisten Säugetiere besitzen eine konstante Körpertemperatur, ---- Reptilien ihre Körperwärme weitgehend an die Umgebungstemperatur anpassen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "wodurch"
+        },
+        {
+          "id": "b",
+          "text": "worauf"
+        },
+        {
+          "id": "c",
+          "text": "womit"
+        },
+        {
+          "id": "d",
+          "text": "weshalb"
+        },
+        {
+          "id": "e",
+          "text": "während"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Memelilerin çoğu sabit vücut sıcaklığına sahipken sürüngenlerin vücut ısılarını büyük ölçüde ortam sıcaklığına uyarladığı karşılaştırılmaktadır. Karşıtlık bildiren 'während' bağlacı doğrudur."
+    },
+    {
+      "position": 12,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Zellmembran, ---- Hauptaufgabe darin besteht, das Zellinnere von der Umgebung abzugrenzen, reguliert zugleich den Stoffaustausch.",
+      "options": [
+        {
+          "id": "a",
+          "text": "deren"
+        },
+        {
+          "id": "b",
+          "text": "dessen"
+        },
+        {
+          "id": "c",
+          "text": "denen"
+        },
+        {
+          "id": "d",
+          "text": "der"
+        },
+        {
+          "id": "e",
+          "text": "die"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Nitelediği 'Die Zellmembran' dişil (die) tekil bir isimdir. İlgi zamirinin Genitiv dişil hali olan 'deren' kullanılmalıdır."
+    },
+    {
+      "position": 13,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Hätte die Erde kein schützendes Magnetfeld, ---- der energiereiche Sonnenwind die Atmosphäre unseres Planeten längst fortgerissen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "habe"
+        },
+        {
+          "id": "b",
+          "text": "wäre"
+        },
+        {
+          "id": "c",
+          "text": "hätte"
+        },
+        {
+          "id": "d",
+          "text": "hat"
+        },
+        {
+          "id": "e",
+          "text": "würde"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Geçmişe yönelik gerçek dışı koşul cümlesinde (Irrealis der Vergangenheit) 'fortreißen' fiili geçişli olduğu için Konjunktiv II 'hätte ... fortgerissen' yapısı doğrudur."
+    },
+    {
+      "position": 14,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Bevor ein neues Medikament für den klinischen Einsatz zugelassen wird, muss seine Wirksamkeit und Sicherheit in mehreren Studienphasen ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "überprüfen werden"
+        },
+        {
+          "id": "b",
+          "text": "überprüft werden"
+        },
+        {
+          "id": "c",
+          "text": "überprüft haben"
+        },
+        {
+          "id": "d",
+          "text": "zu überprüfen sein"
+        },
+        {
+          "id": "e",
+          "text": "überprüfen können"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'muss' modal fiili ile birlikte ilacın etkinliğinin ve güvenliğinin test edilmesi gerektiği edilgen (Passiv) yapıda belirtilmektedir. 'überprüft werden' doğrudur."
+    },
+    {
+      "position": 15,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Je dichter ein optisches Medium ist, ---- stärker wird ein hindurchtretender Lichtstrahl zum Einfallslot hin gebrochen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "desto"
+        },
+        {
+          "id": "b",
+          "text": "zwar"
+        },
+        {
+          "id": "c",
+          "text": "sowohl"
+        },
+        {
+          "id": "d",
+          "text": "entweder"
+        },
+        {
+          "id": "e",
+          "text": "weder"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Almancada 'Je + Komparativ ..., desto/umso + Komparativ ...' kalıbı orantılı artış bildirir. Bu nedenle 'desto' doğru seçenektir."
+    },
+    {
+      "position": 16,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "In der Astronomie untersucht man Exoplaneten, ---- um ferne Sterne außerhalb unseres eigenen Sonnensystems kreisen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "deren"
+        },
+        {
+          "id": "b",
+          "text": "welchen"
+        },
+        {
+          "id": "c",
+          "text": "dessen"
+        },
+        {
+          "id": "d",
+          "text": "denen"
+        },
+        {
+          "id": "e",
+          "text": "die"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Nitelediği 'Exoplaneten' çoğul bir isimdir ve yan cümlede özne konumundadır. Nominativ çoğul ilgi zamiri 'die' doğrudur."
+    },
+    {
+      "position": 17,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Einige Bakterienarten bilden widerstandsfähige Sporen aus, ---- extreme Trockenheit, Hitze oder Nährstoffmangel über Jahrzehnte hinweg zu überdauern.",
+      "options": [
+        {
+          "id": "a",
+          "text": "anstatt"
+        },
+        {
+          "id": "b",
+          "text": "ohne"
+        },
+        {
+          "id": "c",
+          "text": "indem"
+        },
+        {
+          "id": "d",
+          "text": "um"
+        },
+        {
+          "id": "e",
+          "text": "damit"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Bazı bakteri türlerinin aşırı kuraklığa, sıcağa veya besin kıtlığına onlarca yıl dayanmak amacıyla dirençli sporlar oluşturduğu belirtilmektedir. 'um ... zu + Infinitiv' amaç kalıbı için 'um' doğrudur."
+    },
+    {
+      "position": 18,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "---- der Luftdruck mit zunehmender Höhe abnimmt, sinkt auch der Siedepunkt von Wasser auf hohen Bergen deutlich unter 100 Grad Celsius.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bevor"
+        },
+        {
+          "id": "b",
+          "text": "Damit"
+        },
+        {
+          "id": "c",
+          "text": "Falls"
+        },
+        {
+          "id": "d",
+          "text": "Obwohl"
+        },
+        {
+          "id": "e",
+          "text": "Weil"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Yükseklik arttıkça hava basıncı azaldığı için yüksek dağlarda suyun kaynama noktası da 100 santigrat derecenin belirgin biçimde altına düşer. Neden bildiren 'Weil' bağlacı doğrudur."
+    },
+    {
+      "position": 19,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Bei der Elektrolyse von Wasser wird elektrischer Strom genutzt, um Wassermoleküle in Wasserstoff und Sauerstoff ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "aufspaltend"
+        },
+        {
+          "id": "b",
+          "text": "aufgespalten"
+        },
+        {
+          "id": "c",
+          "text": "aufzuspalten"
+        },
+        {
+          "id": "d",
+          "text": "aufspalten"
+        },
+        {
+          "id": "e",
+          "text": "spaltete auf"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'um ... zu + Infinitiv' yapısında 'aufspalten' ayrılabilen bir fiil olduğu için 'zu' öneki ile kök arasına girer: 'aufzuspalten'."
+    },
+    {
+      "position": 20,
+      "category": "vocab_grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Viren besitzen ---- einen eigenen Stoffwechsel ---- eigene Ribosomen und sind daher zur Vermehrung zwingend auf Wirtszellen angewiesen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sowohl / als auch"
+        },
+        {
+          "id": "b",
+          "text": "je / desto"
+        },
+        {
+          "id": "c",
+          "text": "weder / noch"
+        },
+        {
+          "id": "d",
+          "text": "nicht nur / sondern auch"
+        },
+        {
+          "id": "e",
+          "text": "entweder / oder"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Virüslerin ne kendi metabolizmasına ne de kendi ribozomlarına sahip olduğu, bu nedenle çoğalmak için konak hücrelere muhtaç olduğu belirtilmektedir. Olumsuz iki öğeyi bağlayan 'weder / noch' doğrudur."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Wird auf bestimmte Kristalle wie Quarz oder spezielle Keramiken mechanischer Druck ausgeübt, entsteht an ihren Oberflächen eine elektrische Spannung. Dieses Phänomen wird als piezoelektrischer Effekt bezeichnet und wurde bereits 1880 von den Brüdern Pierre und Jacques Curie entdeckt. Die Ursache dafür liegt in der asymmetrischen Kristallstruktur: Durch die Verformung verschieben sich positive und negative Ladungsschwerpunkte gegeneinander, (21) ---- ein elektrisches Dipolmoment entsteht. Umgekehrt verformen sich piezoelektrische Materialien minimal, (22) ---- man eine elektrische Spannung an sie anlegt. Dank dieser wechselseitigen Umwandlung von mechanischer und elektrischer Energie sind Piezoelemente heute aus der Technik nicht mehr (23) ----. Sie kommen sowohl in hochpräzisen Drucksensoren und Ultraschallgeräten (24) ---- in Feuerzeugen und Quarzuhrwerken zum Einsatz, wo sie für äußerst genaue Taktfrequenzen (25) ----.",
+      "question_text": "Blank (21)",
+      "options": [
+        {
+          "id": "a",
+          "text": "wofür"
+        },
+        {
+          "id": "b",
+          "text": "wodurch"
+        },
+        {
+          "id": "c",
+          "text": "wovon"
+        },
+        {
+          "id": "d",
+          "text": "wogegen"
+        },
+        {
+          "id": "e",
+          "text": "worüber"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Deformasyon nedeniyle pozitif ve negatif yük merkezlerinin birbirine göre kayması sonucunda bir elektrik dipol momenti oluştuğu ifade edilmektedir. Sonuç/araç bağlacı 'wodurch' doğrudur."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Wird auf bestimmte Kristalle wie Quarz oder spezielle Keramiken mechanischer Druck ausgeübt, entsteht an ihren Oberflächen eine elektrische Spannung. Dieses Phänomen wird als piezoelektrischer Effekt bezeichnet und wurde bereits 1880 von den Brüdern Pierre und Jacques Curie entdeckt. Die Ursache dafür liegt in der asymmetrischen Kristallstruktur: Durch die Verformung verschieben sich positive und negative Ladungsschwerpunkte gegeneinander, (21) ---- ein elektrisches Dipolmoment entsteht. Umgekehrt verformen sich piezoelektrische Materialien minimal, (22) ---- man eine elektrische Spannung an sie anlegt. Dank dieser wechselseitigen Umwandlung von mechanischer und elektrischer Energie sind Piezoelemente heute aus der Technik nicht mehr (23) ----. Sie kommen sowohl in hochpräzisen Drucksensoren und Ultraschallgeräten (24) ---- in Feuerzeugen und Quarzuhrwerken zum Einsatz, wo sie für äußerst genaue Taktfrequenzen (25) ----.",
+      "question_text": "Blank (22)",
+      "options": [
+        {
+          "id": "a",
+          "text": "seitdem"
+        },
+        {
+          "id": "b",
+          "text": "bevor"
+        },
+        {
+          "id": "c",
+          "text": "obwohl"
+        },
+        {
+          "id": "d",
+          "text": "damit"
+        },
+        {
+          "id": "e",
+          "text": "wenn"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Tersine olarak piezoelektrik malzemelere elektrik gerilimi uygulandığında şekillerinin minimal düzeyde değiştiği anlatılmaktadır. Koşul/zaman bildiren 'wenn' bağlacı doğrudur."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Wird auf bestimmte Kristalle wie Quarz oder spezielle Keramiken mechanischer Druck ausgeübt, entsteht an ihren Oberflächen eine elektrische Spannung. Dieses Phänomen wird als piezoelektrischer Effekt bezeichnet und wurde bereits 1880 von den Brüdern Pierre und Jacques Curie entdeckt. Die Ursache dafür liegt in der asymmetrischen Kristallstruktur: Durch die Verformung verschieben sich positive und negative Ladungsschwerpunkte gegeneinander, (21) ---- ein elektrisches Dipolmoment entsteht. Umgekehrt verformen sich piezoelektrische Materialien minimal, (22) ---- man eine elektrische Spannung an sie anlegt. Dank dieser wechselseitigen Umwandlung von mechanischer und elektrischer Energie sind Piezoelemente heute aus der Technik nicht mehr (23) ----. Sie kommen sowohl in hochpräzisen Drucksensoren und Ultraschallgeräten (24) ---- in Feuerzeugen und Quarzuhrwerken zum Einsatz, wo sie für äußerst genaue Taktfrequenzen (25) ----.",
+      "question_text": "Blank (23)",
+      "options": [
+        {
+          "id": "a",
+          "text": "abzuschalten"
+        },
+        {
+          "id": "b",
+          "text": "aufzulösen"
+        },
+        {
+          "id": "c",
+          "text": "umzukehren"
+        },
+        {
+          "id": "d",
+          "text": "auszuschließen"
+        },
+        {
+          "id": "e",
+          "text": "wegzudenken"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'nicht mehr wegzudenken sein aus + Dativ' (bir alandan artık ayrı düşünülememek, vazgeçilmez olmak) Almancada kalıplaşmış bir deyimdir. 'wegzudenken' doğrudur."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Wird auf bestimmte Kristalle wie Quarz oder spezielle Keramiken mechanischer Druck ausgeübt, entsteht an ihren Oberflächen eine elektrische Spannung. Dieses Phänomen wird als piezoelektrischer Effekt bezeichnet und wurde bereits 1880 von den Brüdern Pierre und Jacques Curie entdeckt. Die Ursache dafür liegt in der asymmetrischen Kristallstruktur: Durch die Verformung verschieben sich positive und negative Ladungsschwerpunkte gegeneinander, (21) ---- ein elektrisches Dipolmoment entsteht. Umgekehrt verformen sich piezoelektrische Materialien minimal, (22) ---- man eine elektrische Spannung an sie anlegt. Dank dieser wechselseitigen Umwandlung von mechanischer und elektrischer Energie sind Piezoelemente heute aus der Technik nicht mehr (23) ----. Sie kommen sowohl in hochpräzisen Drucksensoren und Ultraschallgeräten (24) ---- in Feuerzeugen und Quarzuhrwerken zum Einsatz, wo sie für äußerst genaue Taktfrequenzen (25) ----.",
+      "question_text": "Blank (24)",
+      "options": [
+        {
+          "id": "a",
+          "text": "aber"
+        },
+        {
+          "id": "b",
+          "text": "sondern"
+        },
+        {
+          "id": "c",
+          "text": "als auch"
+        },
+        {
+          "id": "d",
+          "text": "oder"
+        },
+        {
+          "id": "e",
+          "text": "noch"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Cümlede 'sowohl ... als auch ...' (hem ... hem de ...) ikili bağlaç yapısı bulunmaktadır. Bu nedenle 'als auch' doğrudur."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "Wird auf bestimmte Kristalle wie Quarz oder spezielle Keramiken mechanischer Druck ausgeübt, entsteht an ihren Oberflächen eine elektrische Spannung. Dieses Phänomen wird als piezoelektrischer Effekt bezeichnet und wurde bereits 1880 von den Brüdern Pierre und Jacques Curie entdeckt. Die Ursache dafür liegt in der asymmetrischen Kristallstruktur: Durch die Verformung verschieben sich positive und negative Ladungsschwerpunkte gegeneinander, (21) ---- ein elektrisches Dipolmoment entsteht. Umgekehrt verformen sich piezoelektrische Materialien minimal, (22) ---- man eine elektrische Spannung an sie anlegt. Dank dieser wechselseitigen Umwandlung von mechanischer und elektrischer Energie sind Piezoelemente heute aus der Technik nicht mehr (23) ----. Sie kommen sowohl in hochpräzisen Drucksensoren und Ultraschallgeräten (24) ---- in Feuerzeugen und Quarzuhrwerken zum Einsatz, wo sie für äußerst genaue Taktfrequenzen (25) ----.",
+      "question_text": "Blank (25)",
+      "options": [
+        {
+          "id": "a",
+          "text": "leiden"
+        },
+        {
+          "id": "b",
+          "text": "sinken"
+        },
+        {
+          "id": "c",
+          "text": "fliehen"
+        },
+        {
+          "id": "d",
+          "text": "schmelzen"
+        },
+        {
+          "id": "e",
+          "text": "sorgen"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'sorgen für + Akkusativ' (bir şeyi sağlamak, temin etmek) kalıplaşmış bir fiil-edat yapısıdır. Çoğul 'sie' öznesi için 'sorgen' doğrudur."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Fleischfressende Pflanzen wie die Venusfliegenfalle oder der Sonnentau wachsen meist auf extrem nährstoffarmen Böden, beispielsweise in Hochmooren. Da ihnen dort wichtige Mineralstoffe wie Stickstoff und Phosphor fehlen, haben sie im Laufe der Evolution raffinierte Fallensysteme entwickelt, (26) ---- sie Insekten und andere Kleintiere fangen können. Sobald ein Beutetier die empfindlichen Sinneshaare im Inneren einer Falle berührt, schließt sich diese blitzschnell (27) ---- hält das Tier gefangen. Anschließend scheidet die Pflanze spezielle Verdauungsenzyme aus, (28) ---- die Weichteile der Beute zersetzt und die gelösten Nährstoffe über die Blattoberfläche aufgenommen werden. Dennoch betreiben fleischfressende Pflanzen weiterhin normale Photosynthese, (29) ---- das Fangen von Tieren lediglich als zusätzliche Nährstoffquelle dient und keineswegs ihren gesamten Energiebedarf (30) ----.",
+      "question_text": "Blank (26)",
+      "options": [
+        {
+          "id": "a",
+          "text": "mit denen"
+        },
+        {
+          "id": "b",
+          "text": "ohne die"
+        },
+        {
+          "id": "c",
+          "text": "dessen"
+        },
+        {
+          "id": "d",
+          "text": "gegen die"
+        },
+        {
+          "id": "e",
+          "text": "deren"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Nitelediği 'raffinierte Fallensysteme' çoğul bir isimdir; 'mit + Dativ' edatıyla 'kendileriyle böcekleri yakalayabildikleri tuzak sistemleri' anlamını veren çoğul Dativ ilgi zamiri 'mit denen' doğrudur."
+    },
+    {
+      "position": 27,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Fleischfressende Pflanzen wie die Venusfliegenfalle oder der Sonnentau wachsen meist auf extrem nährstoffarmen Böden, beispielsweise in Hochmooren. Da ihnen dort wichtige Mineralstoffe wie Stickstoff und Phosphor fehlen, haben sie im Laufe der Evolution raffinierte Fallensysteme entwickelt, (26) ---- sie Insekten und andere Kleintiere fangen können. Sobald ein Beutetier die empfindlichen Sinneshaare im Inneren einer Falle berührt, schließt sich diese blitzschnell (27) ---- hält das Tier gefangen. Anschließend scheidet die Pflanze spezielle Verdauungsenzyme aus, (28) ---- die Weichteile der Beute zersetzt und die gelösten Nährstoffe über die Blattoberfläche aufgenommen werden. Dennoch betreiben fleischfressende Pflanzen weiterhin normale Photosynthese, (29) ---- das Fangen von Tieren lediglich als zusätzliche Nährstoffquelle dient und keineswegs ihren gesamten Energiebedarf (30) ----.",
+      "question_text": "Blank (27)",
+      "options": [
+        {
+          "id": "a",
+          "text": "falls"
+        },
+        {
+          "id": "b",
+          "text": "und"
+        },
+        {
+          "id": "c",
+          "text": "während"
+        },
+        {
+          "id": "d",
+          "text": "sondern"
+        },
+        {
+          "id": "e",
+          "text": "obwohl"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Tuzağın şimşek hızıyla kapandığı ve hayvanı içeride tuttuğu ardışık iki eylem eşgüdüm bağlacı 'und' ile bağlanmaktadır."
+    },
+    {
+      "position": 28,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Fleischfressende Pflanzen wie die Venusfliegenfalle oder der Sonnentau wachsen meist auf extrem nährstoffarmen Böden, beispielsweise in Hochmooren. Da ihnen dort wichtige Mineralstoffe wie Stickstoff und Phosphor fehlen, haben sie im Laufe der Evolution raffinierte Fallensysteme entwickelt, (26) ---- sie Insekten und andere Kleintiere fangen können. Sobald ein Beutetier die empfindlichen Sinneshaare im Inneren einer Falle berührt, schließt sich diese blitzschnell (27) ---- hält das Tier gefangen. Anschließend scheidet die Pflanze spezielle Verdauungsenzyme aus, (28) ---- die Weichteile der Beute zersetzt und die gelösten Nährstoffe über die Blattoberfläche aufgenommen werden. Dennoch betreiben fleischfressende Pflanzen weiterhin normale Photosynthese, (29) ---- das Fangen von Tieren lediglich als zusätzliche Nährstoffquelle dient und keineswegs ihren gesamten Energiebedarf (30) ----.",
+      "question_text": "Blank (28)",
+      "options": [
+        {
+          "id": "a",
+          "text": "dessen"
+        },
+        {
+          "id": "b",
+          "text": "vor denen"
+        },
+        {
+          "id": "c",
+          "text": "neben denen"
+        },
+        {
+          "id": "d",
+          "text": "woraus"
+        },
+        {
+          "id": "e",
+          "text": "durch die"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Nitelediği 'spezielle Verdauungsenzyme' çoğul bir isimdir; 'durch + Akkusativ' edatıyla 'aracılığıyla avın yumuşak dokularının parçalandığı sindirim enzimleri' anlamını veren 'durch die' doğrudur."
+    },
+    {
+      "position": 29,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Fleischfressende Pflanzen wie die Venusfliegenfalle oder der Sonnentau wachsen meist auf extrem nährstoffarmen Böden, beispielsweise in Hochmooren. Da ihnen dort wichtige Mineralstoffe wie Stickstoff und Phosphor fehlen, haben sie im Laufe der Evolution raffinierte Fallensysteme entwickelt, (26) ---- sie Insekten und andere Kleintiere fangen können. Sobald ein Beutetier die empfindlichen Sinneshaare im Inneren einer Falle berührt, schließt sich diese blitzschnell (27) ---- hält das Tier gefangen. Anschließend scheidet die Pflanze spezielle Verdauungsenzyme aus, (28) ---- die Weichteile der Beute zersetzt und die gelösten Nährstoffe über die Blattoberfläche aufgenommen werden. Dennoch betreiben fleischfressende Pflanzen weiterhin normale Photosynthese, (29) ---- das Fangen von Tieren lediglich als zusätzliche Nährstoffquelle dient und keineswegs ihren gesamten Energiebedarf (30) ----.",
+      "question_text": "Blank (29)",
+      "options": [
+        {
+          "id": "a",
+          "text": "weil"
+        },
+        {
+          "id": "b",
+          "text": "falls"
+        },
+        {
+          "id": "c",
+          "text": "bevor"
+        },
+        {
+          "id": "d",
+          "text": "obgleich"
+        },
+        {
+          "id": "e",
+          "text": "damit"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Etçil bitkilerin normal fotosentez yapmayı sürdürmelerinin nedeni, hayvan yakalamanın yalnızca ek bir besin kaynağı işlevi görmesidir. Neden bildiren 'weil' bağlacı doğrudur."
+    },
+    {
+      "position": 30,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Fleischfressende Pflanzen wie die Venusfliegenfalle oder der Sonnentau wachsen meist auf extrem nährstoffarmen Böden, beispielsweise in Hochmooren. Da ihnen dort wichtige Mineralstoffe wie Stickstoff und Phosphor fehlen, haben sie im Laufe der Evolution raffinierte Fallensysteme entwickelt, (26) ---- sie Insekten und andere Kleintiere fangen können. Sobald ein Beutetier die empfindlichen Sinneshaare im Inneren einer Falle berührt, schließt sich diese blitzschnell (27) ---- hält das Tier gefangen. Anschließend scheidet die Pflanze spezielle Verdauungsenzyme aus, (28) ---- die Weichteile der Beute zersetzt und die gelösten Nährstoffe über die Blattoberfläche aufgenommen werden. Dennoch betreiben fleischfressende Pflanzen weiterhin normale Photosynthese, (29) ---- das Fangen von Tieren lediglich als zusätzliche Nährstoffquelle dient und keineswegs ihren gesamten Energiebedarf (30) ----.",
+      "question_text": "Blank (30)",
+      "options": [
+        {
+          "id": "a",
+          "text": "verdampft"
+        },
+        {
+          "id": "b",
+          "text": "verliert"
+        },
+        {
+          "id": "c",
+          "text": "friert"
+        },
+        {
+          "id": "d",
+          "text": "zerstört"
+        },
+        {
+          "id": "e",
+          "text": "deckt"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Almancada 'den Energiebedarf decken' (enerji ihtiyacını karşılamak) kalıplaşmış bir ifadedir. Tekil özne ('das Fangen') için 'deckt' doğrudur."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Da die atmosphärische Ozonschicht einen Großteil der energiereichen UV-Strahlung der Sonne absorbiert, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "führt ein Anstieg der Ozonkonzentration zu einer sofortigen Vereisung der Ozeane"
+        },
+        {
+          "id": "b",
+          "text": "verhindert sie vollständig, dass sichtbares Licht die Erdoberfläche erreicht"
+        },
+        {
+          "id": "c",
+          "text": "kann auf der Erde keinerlei Photosynthese durch Landpflanzen stattfinden"
+        },
+        {
+          "id": "d",
+          "text": "schützt sie Lebewesen auf der Erde vor schweren Erbgutschäden und Hautkrebs"
+        },
+        {
+          "id": "e",
+          "text": "steigt die Durchschnittstemperatur am Äquator auf über hundert Grad Celsius"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Atmosferik ozon tabakası Güneş'in yüksek enerjili UV radyasyonunun büyük kısmını soğurduğu için yeryüzündeki canlıları ağır genetik hasarlardan ve cilt kanserinden korur. Doğru seçenek 'schützt sie Lebewesen auf der Erde vor schweren Erbgutschäden und Hautkrebs' cümlesidir."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, nutzen U-Boote und Forschungsschiffe Echolote, die Schallimpulse aussenden und deren Reflexion messen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Damit Meeresströmungen ihre Richtung an der Wasseroberfläche umkehren"
+        },
+        {
+          "id": "b",
+          "text": "Um die Wassertiefe und das Relief des Meeresbodens präzise zu kartieren"
+        },
+        {
+          "id": "c",
+          "text": "Obwohl Schallwellen sich im Meerwasser überhaupt nicht ausbreiten können"
+        },
+        {
+          "id": "d",
+          "text": "Weil elektromagnetische Radiowellen tiefes Salzwasser mühelos durchdringen"
+        },
+        {
+          "id": "e",
+          "text": "Nachdem sämtliche Ozeane bis zum Meeresboden vollständig vereist sind"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Denizaltıların ve araştırma gemilerinin ses atımları gönderip yansımalarını ölçen iskandil cihazlarını (Echolote) kullanmasının amacı su derinliğini ve deniz tabanının yüzey şekillerini hassas biçimde haritalamaktır. Doğru seçenek 'Um die Wassertiefe und das Relief des Meeresbodens präzise zu kartieren' cümlesidir."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Während bei einer Kernspaltung schwere Atomkerne wie Uran in leichtere Bruchstücke zerlegt werden, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "verschmelzen bei der Kernfusion leichte Atomkerne wie Wasserstoff zu schwereren Kernen"
+        },
+        {
+          "id": "b",
+          "text": "wird bei der Kernfusion überhaupt keine thermische Energie freigesetzt"
+        },
+        {
+          "id": "c",
+          "text": "bleiben bei der Kernfusion sämtliche Atomkerne völlig unverändert"
+        },
+        {
+          "id": "d",
+          "text": "findet die Kernfusion ausschließlich bei Temperaturen nahe dem absoluten Nullpunkt statt"
+        },
+        {
+          "id": "e",
+          "text": "zerfallen bei der Kernfusion Elektronen in einzelne Neutronen und Protonen"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Çekirdek bölünmesinde (fisyon) uranyum gibi ağır atom çekirdekleri daha hafif parçalara ayrılırken çekirdek kaynaşmasında (füzyon) hidrojen gibi hafif atom çekirdekleri birleşerek daha ağır çekirdeklere dönüşür. Karşıtlık bağlacı 'Während' ile uyumlu seçenek budur."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Sobald die Temperatur eines Ferromagneten wie Eisen über die sogenannte Curie-Temperatur ansteigt, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "verliert das Material seine dauerhaften magnetischen Eigenschaften"
+        },
+        {
+          "id": "b",
+          "text": "nimmt seine magnetische Anziehungskraft um das Zehnfache zu"
+        },
+        {
+          "id": "c",
+          "text": "sinkt seine Dichte unter die von gasförmigem Wasserstoff ab"
+        },
+        {
+          "id": "d",
+          "text": "erstarrt das Eisen zu einem durchsichtigen Kristallgitter"
+        },
+        {
+          "id": "e",
+          "text": "verwandelt sich das Metall sofort in einen elektrischen Supraleiter"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Demir gibi ferromanyetik bir maddenin sıcaklığı Curie sıcaklığının üzerine çıktığı anda malzeme kalıcı manyetik özelliklerini kaybeder. Doğru seçenek 'verliert das Material seine dauerhaften magnetischen Eigenschaften' cümlesidir."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "----, können bestimmte Schimmelpilze wie Penicillium Substanzen produzieren, die das Wachstum von Bakterien hemmen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bevor Pilze überhaupt über eigene Erbinformationen verfügten"
+        },
+        {
+          "id": "b",
+          "text": "Damit menschliche Zellen durch Antibiotika vollständig zerstört werden"
+        },
+        {
+          "id": "c",
+          "text": "Obwohl Bakterien keinerlei Zellwand oder Stoffwechsel besitzen"
+        },
+        {
+          "id": "d",
+          "text": "Indem sie in die Zellwandsynthese der Bakterien eingreifen"
+        },
+        {
+          "id": "e",
+          "text": "Während Viren sich außerhalb lebender Wirtszellen rasch teilen"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Penicillium gibi belirli küf mantarlarının bakterilerin büyümesini engelleyen maddeler üretebilmesinin yolu bakterilerin hücre duvarı sentezine müdahale etmeleridir. Yöntem bildiren 'Indem sie in die Zellwandsynthese der Bakterien eingreifen' doğrudur."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Obwohl die Venus der Sonne nicht so nahe ist wie der Merkur, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dreht sie sich innerhalb von nur zwei Stunden einmal um ihre eigene Achse"
+        },
+        {
+          "id": "b",
+          "text": "besitzt sie eine dünnere Atmosphäre als der nahezu luftleere Merkur"
+        },
+        {
+          "id": "c",
+          "text": "ist ihre Oberfläche das ganze Jahr über von dicken Wassereis-Gletschern bedeckt"
+        },
+        {
+          "id": "d",
+          "text": "herrschen auf ihrer Oberfläche aufgrund eines extremen Treibhauseffekts deutlich höhere Temperaturen"
+        },
+        {
+          "id": "e",
+          "text": "kühlt ihr Boden während der Nacht auf minus zweihundert Grad Celsius ab"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Venüs Güneş'e Merkür kadar yakın olmamasına rağmen aşırı sera etkisi nedeniyle yüzeyinde çok daha yüksek sıcaklıklar hüküm sürer. Zıtlık bağlacı 'Obwohl' ile uyumlu seçenek budur."
+    },
+    {
+      "position": 37,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Je höher die Konzentration von gelöstem Salz in einer wässrigen Lösung ist, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "umso niedriger fällt ihr Siedepunkt unter Normaldruck aus"
+        },
+        {
+          "id": "b",
+          "text": "umso schneller gefriert die Flüssigkeit bereits bei plus zehn Grad Celsius"
+        },
+        {
+          "id": "c",
+          "text": "desto niedriger liegt ihr Gefrierpunkt im Vergleich zu reinem Wasser"
+        },
+        {
+          "id": "d",
+          "text": "desto weniger Wasser wird zum Auflösen weiterer Salzkristalle benötigt"
+        },
+        {
+          "id": "e",
+          "text": "desto geringer wird ihre Fähigkeit, elektrischen Strom zu leiten"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Je ..., desto ...' yapısında sulu bir çözeltide çözünmüş tuz yoğunluğu ne kadar yüksekse donma noktasının saf suya kıyasla o kadar düşük olduğu ifade edilmektedir. Doğru seçenek 'desto niedriger liegt ihr Gefrierpunkt im Vergleich zu reinem Wasser' cümlesidir."
+    },
+    {
+      "position": 38,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Moderne Windkraftanlagen werden häufig auf hoher See errichtet, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "obwohl auf dem offenen Meer das ganze Jahr über völlige Windstille herrscht"
+        },
+        {
+          "id": "b",
+          "text": "weil der Bau und die Wartung auf See deutlich billiger sind als auf dem Festland"
+        },
+        {
+          "id": "c",
+          "text": "weil der Wind dort wesentlich stärker und gleichmäßiger weht als an Land"
+        },
+        {
+          "id": "d",
+          "text": "während an Land keinerlei elektrische Energie aus Wind erzeugt werden kann"
+        },
+        {
+          "id": "e",
+          "text": "damit die Rotorblätter unter der Wasseroberfläche durch Meeresströmungen angetrieben werden"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Modern rüzgar türbinlerinin sıklıkla açık denizde kurulmasının nedeni, rüzgarın orada karadakine kıyasla çok daha güçlü ve düzenli esmesidir. Neden bildiren 'weil der Wind dort wesentlich stärker und gleichmäßiger weht als an Land' doğrudur."
+    },
+    {
+      "position": 39,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Wenn ein Lichtstrahl schräg aus der Luft in Wasser eintritt, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ändert er weder seine Richtung noch seine Wellenlänge im dichteren Medium"
+        },
+        {
+          "id": "b",
+          "text": "verliert er seine gesamte Energie und verwandelt sich sofort in Schallwellen"
+        },
+        {
+          "id": "c",
+          "text": "wird er an der Grenzfläche aufgrund der unterschiedlichen Ausbreitungsgeschwindigkeit gebrochen"
+        },
+        {
+          "id": "d",
+          "text": "beschleunigt er im Wasser auf das Doppelte der Vakuumlichtgeschwindigkeit"
+        },
+        {
+          "id": "e",
+          "text": "wird er zu hundert Prozent an der Wasseroberfläche zurück in den Weltraum reflektiert"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Bir ışık ışını havadan suya eğik olarak girdiğinde farklı yayılma hızı nedeniyle ara yüzeyde kırılır. Doğru seçenek 'wird er an der Grenzfläche aufgrund der unterschiedlichen Ausbreitungsgeschwindigkeit gebrochen' cümlesidir."
+    },
+    {
+      "position": 40,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Viele Hülsenfrüchte wie Erbsen und Bohnen gehen in ihren Wurzeln eine Symbiose mit Knöllchenbakterien ein, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "während die Bakterien sämtliche Wurzeln der Wirtspflanze innerhalb kurzer Zeit zerstören"
+        },
+        {
+          "id": "b",
+          "text": "obwohl diese Bakterien den gesamten Sauerstoff aus dem Boden verdrängen"
+        },
+        {
+          "id": "c",
+          "text": "damit die Blätter der Pflanze keine Photosynthese mehr durchführen müssen"
+        },
+        {
+          "id": "d",
+          "text": "weil Hülsenfrüchte überhaupt keine Mineralstoffe für ihr Wachstum benötigen"
+        },
+        {
+          "id": "e",
+          "text": "die Luftstickstoff binden und ihn für die Pflanze in verwertbare Verbindungen umwandeln"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Bezelye ve fasulye gibi pek çok baklagilin köklerinde hava azotunu bağlayıp bitki için kullanılabilir bileşiklere Aönüştüren yumru bakterileriyle simbiyoz kurduğu belirtilmektedir. Doğru seçenek budur."
+    },
+    {
+      "position": 41,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Obwohl Glas bei Raumtemperatur wie ein fester, starrer Körper erscheint, ----.",
+      "options": [
+        {
+          "id": "a",
+          "text": "besteht es ausschließlich aus organischen Kohlenstoffketten wie Kunststoffe"
+        },
+        {
+          "id": "b",
+          "text": "besitzt es im Gegensatz zu Kristallen keine geordnete Gitterstruktur und gilt als unterkühlte Schmelze"
+        },
+        {
+          "id": "c",
+          "text": "leitet es elektrischen Strom ebenso gut wie reines Kupfer oder Silber"
+        },
+        {
+          "id": "d",
+          "text": "verformt es sich innerhalb weniger Minuten sichtbar unter seinem eigenen Gewicht"
+        },
+        {
+          "id": "e",
+          "text": "schmilzt es bereits bei einer Temperatur von dreißig Grad Celsius zu einer dünnen Flüssigkeit"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Cam oda sıcaklığında katı ve sert bir cisim gibi görünmesine rağmen kristallerin aksine düzenli bir kafes yapısına sahip değildir ve aşırı soğutulmuş eriyik (amorf katı) sayılır. Zıtlık bağlacı 'Obwohl' ile uyumlu seçenek budur."
+    },
+    {
+      "position": 42,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Während der Photosynthese wandeln grüne Pflanzen mithilfe des Sonnenlichts Kohlendioxid und Wasser in energiereiche Glukose und Sauerstoff um.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Güneş ışığı olmadığında bile yeşil bitkiler karbondioksit ve suyu birleştirerek sürekli oksijen ve glikoz üretirler."
+        },
+        {
+          "id": "b",
+          "text": "Yeşil bitkilerin ürettiği yüksek enerjili glikoz ve oksijen, güneş ışığı yardımıyla yeniden karbondioksite dönüşür."
+        },
+        {
+          "id": "c",
+          "text": "Fotosentez sürecinde yeşil bitkiler yalnızca güneş ışığını soğurur, ancak karbondioksit ve suya ihtiyaç duymazlar."
+        },
+        {
+          "id": "d",
+          "text": "Fotosentez sırasında yeşil bitkiler, güneş ışığı yardımıyla karbondioksit ve suyu yüksek enerjili glikoza ve oksijene dönüştürürler."
+        },
+        {
+          "id": "e",
+          "text": "Yeşil bitkiler fotosentez sırasında güneş ışığını kullanarak oksijen ve glikozu karbondioksit ile suya parçalarlar."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Während der Photosynthese' (Fotosentez sırasında), 'wandeln grüne Pflanzen mithilfe des Sonnenlichts Kohlendioxid und Wasser in energiereiche Glukose und Sauerstoff um' (yeşil bitkiler güneş ışığı yardımıyla karbondioksit ve suyu yüksek enerjili glikoza ve oksijene dönüştürürler) şeklinde doğru çevrilmiştir."
+    },
+    {
+      "position": 43,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Da die Geschwindigkeit des Lichts im Vakuum eine universelle Naturkonstante ist, wird sie in der Astronomie zur Messung gewaltiger Entfernungen genutzt.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Evrensel bir doğa sabiti olan ışık hızı yalnızca Dünya atmosferinde sabit kalır, vakumda ise giderek yavaşlar."
+        },
+        {
+          "id": "b",
+          "text": "Astronomide büyük mesafeler ölçülürken ışığın vakumdaki hızından ziyade ses dalgalarının yayılma süresi dikkate alınır."
+        },
+        {
+          "id": "c",
+          "text": "Işığın vakumdaki hızı evrensel bir doğa sabiti olduğu için astronomide muazzam mesafelerin ölçülmesinde kullanılır."
+        },
+        {
+          "id": "d",
+          "text": "Astronomide muazzam mesafeleri ölçmek için kullanılan ışığın hızı, vakum ortamında bile sürekli değişkenlik gösterir."
+        },
+        {
+          "id": "e",
+          "text": "Işığın vakumdaki hızı evrensel bir sabit olmasına rağmen astronomide uzak yıldızların mesafesini ölçmek için yeterli değildir."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Da die Geschwindigkeit des Lichts im Vakuum eine universelle Naturkonstante ist' neden yan cümlesi 'Işığın vakumdaki hızı evrensel bir doğa sabiti olduğu için', 'wird sie in der Astronomie zur Messung gewaltiger Entfernungen genutzt' ise 'astronomide muazzam mesafelerin ölçülmesinde kullanılır' olarak doğru aktarılmıştır."
+    },
+    {
+      "position": 44,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Obwohl antibiotikaresistente Bakterien weltweit eine wachsende Bedrohung darstellen, werden Antibiotika in vielen Bereichen noch immer zu häufig eingesetzt.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Antibiyotiğe dirençli bakteriler dünya çapında büyüyen bir tehdit oluşturmasına rağmen, antibiyotikler pek çok alanda hala çok sık kullanılmaktadır."
+        },
+        {
+          "id": "b",
+          "text": "Antibiyotiklerin pek çok alanda çok sık kullanılması sonucunda antibiyotiğe dirençli bakteriler dünya çapında tamamen ortadan kalkmıştır."
+        },
+        {
+          "id": "c",
+          "text": "Dünya çapında büyüyen bir tehdit oluşturan antibiyotiğe dirençli bakteriler nedeniyle antibiyotik kullanımı tüm alanlarda yasaklanmıştır."
+        },
+        {
+          "id": "d",
+          "text": "Antibiyotikler yalnızca gerekli durumlarda kullanıldığı için antibiyotiğe dirençli bakteriler artık ciddi bir tehdit oluşturmamaktadır."
+        },
+        {
+          "id": "e",
+          "text": "Antibiyotiğe dirençli bakterilerin dünya çapında yayılmasını önlemek amacıyla pek çok alanda antibiyotik üretimi artırılmıştır."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Obwohl antibiotikaresistente Bakterien weltweit eine wachsende Bedrohung darstellen' yan cümlesi 'Antibiyotiğe dirençli bakteriler dünya çapında büyüyen bir tehdit oluşturmasına rağmen', 'werden Antibiotika in vielen Bereichen noch immer zu häufig eingesetzt' temel cümlesi ise 'antibiyotikler pek çok alanda hala çok sık kullanılmaktadır' karşılığını verir."
+    },
+    {
+      "position": 45,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Bir maddenin yoğunluğu, kütlesinin hacmine bölünmesiyle hesaplanır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je größer das Volumen eines Stoffes ist, desto höher steigt seine Dichte bei gleichbleibender Masse."
+        },
+        {
+          "id": "b",
+          "text": "Die Masse eines Stoffes lässt sich nur dann bestimmen, wenn sein Volumen zuvor verdoppelt wurde."
+        },
+        {
+          "id": "c",
+          "text": "Ohne die Temperatur eines Stoffes zu kennen, kann man weder seine Masse noch sein Volumen messen."
+        },
+        {
+          "id": "d",
+          "text": "Obwohl ein Stoff eine große Masse besitzt, hängt seine Dichte niemals von seinem Volumen ab."
+        },
+        {
+          "id": "e",
+          "text": "Die Dichte eines Stoffes wird berechnet, indem seine Masse durch sein Volumen geteilt wird."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Bir maddenin yoğunluğu' öznesi 'Die Dichte eines Stoffes', 'kütlesinin hacmine bölünmesiyle hesaplanır' ifadesi ise 'wird berechnet, indem seine Masse durch sein Volumen geteilt wird' olarak doğru çevrilmiştir."
+    },
+    {
+      "position": 46,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Kutup buzulları küresel ısınma nedeniyle erimeye devam ederse, kıyı bölgelerindeki pek çok şehir su altında kalma tehlikesiyle karşı karşıya kalacaktır.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Da die Polkappen nicht mehr schmelzen, besteht für Städte in Küstenregionen keinerlei Gefahr durch steigende Meeresspiegel."
+        },
+        {
+          "id": "b",
+          "text": "Wenn die Polkappen infolge der globalen Erwärmung weiter schmelzen, werden viele Städte in Küstenregionen von Überschwemmungen bedroht sein."
+        },
+        {
+          "id": "c",
+          "text": "Viele Städte in Küstenregionen tragen durch ihre Lage dazu bei, dass die Polkappen trotz globaler Erwärmung gefroren bleiben."
+        },
+        {
+          "id": "d",
+          "text": "Obwohl die Polkappen durch die globale Erwärmung schmelzen, sinkt der Meeresspiegel in den Küstenregionen stetig ab."
+        },
+        {
+          "id": "e",
+          "text": "Sobald die globale Erwärmung gestoppt wird, werden alle Küstenstädte sofort durch schmelzende Polkappen überflutet."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Kutup buzulları küresel ısınma nedeniyle erimeye devam ederse' koşul cümlesi 'Wenn die Polkappen infolge der globalen Erwärmung weiter schmelzen', 'kıyı bölgelerindeki pek çok şehir su altında kalma tehlikesiyle karşı karşıya kalacaktır' ise 'werden viele Städte in Küstenregionen von Überschwemmungen bedroht sein' olarak doğru aktarılmıştır."
+    },
+    {
+      "position": 47,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "İnsan beyni vücut ağırlığının yalnızca yaklaşık yüzde ikisini oluşturmasına rağmen, vücudun toplam enerjisinin neredeyse yüzde yirmisini tüketir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je schwerer das menschliche Gehirn wird, desto weniger Energie verbraucht es für die Steuerung des Körpers."
+        },
+        {
+          "id": "b",
+          "text": "Während das menschliche Gehirn zwei Prozent der Energie liefert, speichert der restliche Körper zwanzig Prozent davon."
+        },
+        {
+          "id": "c",
+          "text": "Obwohl das menschliche Gehirn nur etwa zwei Prozent des Körpergewichts ausmacht, verbraucht es fast zwanzig Prozent der gesamten Energie des Körpers."
+        },
+        {
+          "id": "d",
+          "text": "Da das menschliche Gehirn zwanzig Prozent des Körpergewichts ausmacht, benötigt es nur zwei Prozent der gesamten Körperenergie."
+        },
+        {
+          "id": "e",
+          "text": "Das menschliche Gehirn verbraucht kaum Energie, weil es im Vergleich zum restlichen Körper extrem leicht ist."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'İnsan beyni vücut ağırlığının yalnızca yaklaşık yüzde ikisini oluşturmasına rağmen' yan cümlesi 'Obwohl das menschliche Gehirn nur etwa zwei Prozent des Körpergewichts ausmacht', 'vücudun toplam enerjisinin neredeyse yüzde yirmisini tüketir' ise 'verbraucht es fast zwanzig Prozent der gesamten Energie des Körpers' olarak eksiksiz çevrilmiştir."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Wenn ein massereicher Stern am Ende seines Lebenszyklus in einer gewaltigen Supernova explodiert, stürzt sein verbleibender Kern unter der eigenen Schwerkraft zusammen. Dabei werden Elektronen und Protonen so stark zusammengepresst, dass sie zu Neutronen verschmelzen und ein extrem dichter Neutronenstern entsteht. Obwohl ein solcher Stern oft nur einen Durchmesser von rund zwanzig Kilometern besitzt, vereint er in sich mehr Masse als unsere gesamte Sonne. Einige dieser Objekte rotieren mehrmals pro Sekunde um ihre eigene Achse und senden entlang ihrer Magnetpole gebündelte Radiowellen aus. Streichen diese Strahlungskegel wie bei einem Leuchtturm regelmäßig über die Erde hinweg, nehmen Astronominnen und Astronomen sie als gleichmäßige Signale wahr und bezeichnen das Objekt als Pulsar.",
+      "question_text": "Wie entsteht laut dem Text ein Neutronenstern?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Durch den gravitativen Kollaps des verbleibenden Kerns eines massereichen Sterns nach einer Supernova-Explosion"
+        },
+        {
+          "id": "b",
+          "text": "Durch die Ansammlung von interstellarem Staub ohne Beteiligung von Schwerkraft"
+        },
+        {
+          "id": "c",
+          "text": "Durch die langsame Abkühlung eines kleinen Planeten am Rande einer Galaxie"
+        },
+        {
+          "id": "d",
+          "text": "Durch den Zusammenstoß zweier Kometen im inneren Bereich unseres Sonnensystems"
+        },
+        {
+          "id": "e",
+          "text": "Durch die Ausdehnung unserer Sonne zu einem kühlen Roten Riesen"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metnin ilk iki cümlesi olan 'Wenn ein massereicher Stern am Ende seines Lebenszyklus in einer gewaltigen Supernova explodiert, stürzt sein verbleibender Kern unter der eigenen Schwerkraft zusammen. Dabei werden Elektronen und Protonen so stark zusammengepresst, dass sie zu Neutronen verschmelzen und ein extrem dichter Neutronenstern entsteht.' oluşum sürecini açıkça anlatmaktadır."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Wenn ein massereicher Stern am Ende seines Lebenszyklus in einer gewaltigen Supernova explodiert, stürzt sein verbleibender Kern unter der eigenen Schwerkraft zusammen. Dabei werden Elektronen und Protonen so stark zusammengepresst, dass sie zu Neutronen verschmelzen und ein extrem dichter Neutronenstern entsteht. Obwohl ein solcher Stern oft nur einen Durchmesser von rund zwanzig Kilometern besitzt, vereint er in sich mehr Masse als unsere gesamte Sonne. Einige dieser Objekte rotieren mehrmals pro Sekunde um ihre eigene Achse und senden entlang ihrer Magnetpole gebündelte Radiowellen aus. Streichen diese Strahlungskegel wie bei einem Leuchtturm regelmäßig über die Erde hinweg, nehmen Astronominnen und Astronomen sie als gleichmäßige Signale wahr und bezeichnen das Objekt als Pulsar.",
+      "question_text": "Welche Eigenschaft verdeutlicht die extreme Dichte eines Neutronensterns?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Er ist hundertmal größer als unsere Sonne, wiegt aber weniger als ein gewöhnlicher Asteroid."
+        },
+        {
+          "id": "b",
+          "text": "Er hat meist nur etwa zwanzig Kilometer Durchmesser, besitzt aber mehr Masse als unsere gesamte Sonne."
+        },
+        {
+          "id": "c",
+          "text": "Er besteht ausschließlich aus leichtem Wasserstoffgas und schwebt frei im Weltraum."
+        },
+        {
+          "id": "d",
+          "text": "Er strahlt überhaupt keine elektromagnetischen Wellen oder Radiowellen in den Raum aus."
+        },
+        {
+          "id": "e",
+          "text": "Er benötigt mehrere tausend Jahre für eine einzige Umdrehung um seine eigene Achse."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'Obwohl ein solcher Stern oft nur einen Durchmesser von rund zwanzig Kilometern besitzt, vereint er in sich mehr Masse als unsere gesamte Sonne.' cümlesi aşırı yoğunluğu vurgulamaktadır."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r1",
+      "passage": "Wenn ein massereicher Stern am Ende seines Lebenszyklus in einer gewaltigen Supernova explodiert, stürzt sein verbleibender Kern unter der eigenen Schwerkraft zusammen. Dabei werden Elektronen und Protonen so stark zusammengepresst, dass sie zu Neutronen verschmelzen und ein extrem dichter Neutronenstern entsteht. Obwohl ein solcher Stern oft nur einen Durchmesser von rund zwanzig Kilometern besitzt, vereint er in sich mehr Masse als unsere gesamte Sonne. Einige dieser Objekte rotieren mehrmals pro Sekunde um ihre eigene Achse und senden entlang ihrer Magnetpole gebündelte Radiowellen aus. Streichen diese Strahlungskegel wie bei einem Leuchtturm regelmäßig über die Erde hinweg, nehmen Astronominnen und Astronomen sie als gleichmäßige Signale wahr und bezeichnen das Objekt als Pulsar.",
+      "question_text": "Wann bezeichnen Astronominnen und Astronomen einen rotierenden Neutronenstern als Pulsar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wenn der Stern aufhört zu rotieren und sein Magnetfeld vollständig verliert"
+        },
+        {
+          "id": "b",
+          "text": "Wenn er ausschließlich sichtbares blaues Licht, aber keinerlei Radiowellen aussendet"
+        },
+        {
+          "id": "c",
+          "text": "Wenn seine gebündelten Radiowellenkegel wie bei einem Leuchtturm regelmäßig über die Erde streichen"
+        },
+        {
+          "id": "d",
+          "text": "Wenn sich um ihn herum ein dichter Ring aus gefrorenem Wassereis bildet"
+        },
+        {
+          "id": "e",
+          "text": "Wenn er in eine benachbarte Spiralgalaxie stürzt und dort verglüht"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metnin son cümlesi olan 'Streichen diese Strahlungskegel wie bei einem Leuchtturm regelmäßig über die Erde hinweg, nehmen Astronominnen und Astronomen sie als gleichmäßige Signale wahr und bezeichnen das Objekt als Pulsar.' pulsar tanımını vermektedir."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Bärtierchen sind meist weniger als einen Millimeter große wirbellose Tiere, die weltweit in feuchten Lebensräumen wie Moospolstern, Böden oder Gewässern vorkommen. Bekannt geworden sind diese winzigen Organismen vor allem durch ihre außergewöhnliche Widerstandsfähigkeit gegenüber extremen Umweltbedingungen. Droht ihr Lebensraum auszutrocknen oder einzufrieren, fallen Bärtierchen in einen Zustand der sogenannten Kryptobiose: Sie ziehen ihre acht Beine ein, geben fast ihr gesamtes Körperwasser ab und fahren ihren Stoffwechsel auf ein kaum messbares Minimum herunter. In diesem tönnchenförmigen Ruhezustand überleben sie selbst Temperaturen nahe dem absoluten Nullpunkt, enorme Strahlendosen sowie das Vakuum des Weltraums, bis wieder Wasser verfügbar ist und sie zu neuem Leben erwachen.",
+      "question_text": "Was geschieht mit Bärtierchen, wenn sie in den Zustand der Kryptobiose eintreten?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie verwandeln sich in einzellige Algen und beginnen mit der Photosynthese."
+        },
+        {
+          "id": "b",
+          "text": "Sie erhöhen ihre Körpertemperatur auf über hundert Grad Celsius, um Wasser zu erzeugen."
+        },
+        {
+          "id": "c",
+          "text": "Sie wachsen innerhalb weniger Stunden auf das Zehnfache ihrer normalen Körpergröße an."
+        },
+        {
+          "id": "d",
+          "text": "Sie ziehen ihre Beine ein, verlieren fast ihr gesamtes Körperwasser und senken ihren Stoffwechsel extrem ab."
+        },
+        {
+          "id": "e",
+          "text": "Sie wandern tausende Kilometer weit bis in die tiefsten Gräben der Ozeane."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metindeki 'Sie ziehen ihre acht Beine ein, geben fast ihr gesamtes Körperwasser ab und fahren ihren Stoffwechsel auf ein kaum messbares Minimum herunter.' cümlesi kriptobiyoz sürecini açıklamaktadır."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Bärtierchen sind meist weniger als einen Millimeter große wirbellose Tiere, die weltweit in feuchten Lebensräumen wie Moospolstern, Böden oder Gewässern vorkommen. Bekannt geworden sind diese winzigen Organismen vor allem durch ihre außergewöhnliche Widerstandsfähigkeit gegenüber extremen Umweltbedingungen. Droht ihr Lebensraum auszutrocknen oder einzufrieren, fallen Bärtierchen in einen Zustand der sogenannten Kryptobiose: Sie ziehen ihre acht Beine ein, geben fast ihr gesamtes Körperwasser ab und fahren ihren Stoffwechsel auf ein kaum messbares Minimum herunter. In diesem tönnchenförmigen Ruhezustand überleben sie selbst Temperaturen nahe dem absoluten Nullpunkt, enorme Strahlendosen sowie das Vakuum des Weltraums, bis wieder Wasser verfügbar ist und sie zu neuem Leben erwachen.",
+      "question_text": "Welche extremen Bedingungen können Bärtierchen im Ruhezustand laut dem Text überstehen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Temperaturen nahe dem absoluten Nullpunkt, starke Strahlung und das Weltraumvakuum"
+        },
+        {
+          "id": "b",
+          "text": "Starke Säurebäder, in denen alle ihre Körperzellen vollständig aufgelöst werden"
+        },
+        {
+          "id": "c",
+          "text": "Jahrzehntelanges Leben ohne Wasser bei gleichbleibend hohem Stoffwechsel"
+        },
+        {
+          "id": "d",
+          "text": "Den dauerhaften Aufenthalt im flüssigen Magma aktiver Vulkane"
+        },
+        {
+          "id": "e",
+          "text": "Ausschließlich milde Frühlingstemperaturen in feuchten tropischen Gewächshäusern"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metindeki 'In diesem tönnchenförmigen Ruhezustand überleben sie selbst Temperaturen nahe dem absoluten Nullpunkt, enorme Strahlendosen sowie das Vakuum des Weltraums...' ifadesi dayanabildikleri koşulları sıralamaktadır."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Bärtierchen sind meist weniger als einen Millimeter große wirbellose Tiere, die weltweit in feuchten Lebensräumen wie Moospolstern, Böden oder Gewässern vorkommen. Bekannt geworden sind diese winzigen Organismen vor allem durch ihre außergewöhnliche Widerstandsfähigkeit gegenüber extremen Umweltbedingungen. Droht ihr Lebensraum auszutrocknen oder einzufrieren, fallen Bärtierchen in einen Zustand der sogenannten Kryptobiose: Sie ziehen ihre acht Beine ein, geben fast ihr gesamtes Körperwasser ab und fahren ihren Stoffwechsel auf ein kaum messbares Minimum herunter. In diesem tönnchenförmigen Ruhezustand überleben sie selbst Temperaturen nahe dem absoluten Nullpunkt, enorme Strahlendosen sowie das Vakuum des Weltraums, bis wieder Wasser verfügbar ist und sie zu neuem Leben erwachen.",
+      "question_text": "Wann kehren Bärtierchen aus der Kryptobiose wieder in ihren aktiven Zustand zurück?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sobald wieder Wasser in ihrer Umgebung verfügbar ist"
+        },
+        {
+          "id": "b",
+          "text": "Nach genau hundert Jahren, unabhängig von den äußeren Umweltbedingungen"
+        },
+        {
+          "id": "c",
+          "text": "Sobald die Umgebungstemperatur unter minus zweihundert Grad sinkt"
+        },
+        {
+          "id": "d",
+          "text": "Wenn sie im Weltraum einer intensiven UV-Strahlung ausgesetzt werden"
+        },
+        {
+          "id": "e",
+          "text": "Wenn der Sauerstoffgehalt der Luft vollständig auf null absinkt"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metnin sonundaki '...bis wieder Wasser verfügbar ist und sie zu neuem Leben erwachen.' ifadesi uyanma koşulunu açıkça belirtmektedir."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Das Magnetfeld der Erde wird durch Strömungen von flüssigem Eisen im äußeren Erdkern erzeugt und schützt unseren Planeten vor geladener kosmischer Strahlung. Geologische Untersuchungen von magnetischen Mineralien in erstarrtem Vulkangestein belegen jedoch, dass dieses Feld keineswegs unveränderlich ist: Im Laufe der Erdgeschichte haben sich der magnetische Nord- und Südpol bereits hunderte Male umgekehrt. Während einer solchen Polumkehr schwächt sich das Erdmagnetfeld über einen Zeitraum von mehreren tausend Jahren deutlich ab, bevor es sich mit umgekehrter Polarität wieder aufbaut. Die letzte vollständige Umpolung ereignete sich vor rund 780.000 Jahren, ohne dass es dabei zu einem Massenaussterben von Lebewesen kam.",
+      "question_text": "Wodurch wird das Erdmagnetfeld laut dem Text erzeugt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Durch Strömungen von flüssigem Eisen im äußeren Erdkern"
+        },
+        {
+          "id": "b",
+          "text": "Durch die elektrostatische Aufladung der oberen Wolkenschichten"
+        },
+        {
+          "id": "c",
+          "text": "Durch den regelmäßigen Einschlag eisenhaltiger Meteoriten"
+        },
+        {
+          "id": "d",
+          "text": "Durch die Rotation der Ozeane um die Kontinentalplatten"
+        },
+        {
+          "id": "e",
+          "text": "Durch riesige Magneteisenstein-Gebirge an den geografischen Polen"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metnin ilk cümlesi olan 'Das Magnetfeld der Erde wird durch Strömungen von flüssigem Eisen im äußeren Erdkern erzeugt...' manyetik alanın kaynağını doğrudan açıklamaktadır."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Das Magnetfeld der Erde wird durch Strömungen von flüssigem Eisen im äußeren Erdkern erzeugt und schützt unseren Planeten vor geladener kosmischer Strahlung. Geologische Untersuchungen von magnetischen Mineralien in erstarrtem Vulkangestein belegen jedoch, dass dieses Feld keineswegs unveränderlich ist: Im Laufe der Erdgeschichte haben sich der magnetische Nord- und Südpol bereits hunderte Male umgekehrt. Während einer solchen Polumkehr schwächt sich das Erdmagnetfeld über einen Zeitraum von mehreren tausend Jahren deutlich ab, bevor es sich mit umgekehrter Polarität wieder aufbaut. Die letzte vollständige Umpolung ereignete sich vor rund 780.000 Jahren, ohne dass es dabei zu einem Massenaussterben von Lebewesen kam.",
+      "question_text": "Woher wissen Geologen, dass sich die magnetischen Pole der Erde in der Vergangenheit mehrfach umgekehrt haben?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aus Untersuchungen magnetischer Mineralien in erstarrtem Vulkangestein"
+        },
+        {
+          "id": "b",
+          "text": "Aus der Messung des Salzgehalts in tiefen arktischen Eisbohrkernen"
+        },
+        {
+          "id": "c",
+          "text": "Aus direkten Bohrungen bis in den flüssigen äußeren Erdkern"
+        },
+        {
+          "id": "d",
+          "text": "Aus historischen Aufzeichnungen antiker Seefahrer vor tausenden Jahren"
+        },
+        {
+          "id": "e",
+          "text": "Aus der Beobachtung von Sonnenflecken mit modernen Weltraumteleskopen"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metindeki 'Geologische Untersuchungen von magnetischen Mineralien in erstarrtem Vulkangestein belegen jedoch, dass dieses Feld keineswegs unveränderlich ist...' cümlesi kanıt kaynağını belirtmektedir."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Das Magnetfeld der Erde wird durch Strömungen von flüssigem Eisen im äußeren Erdkern erzeugt und schützt unseren Planeten vor geladener kosmischer Strahlung. Geologische Untersuchungen von magnetischen Mineralien in erstarrtem Vulkangestein belegen jedoch, dass dieses Feld keineswegs unveränderlich ist: Im Laufe der Erdgeschichte haben sich der magnetische Nord- und Südpol bereits hunderte Male umgekehrt. Während einer solchen Polumkehr schwächt sich das Erdmagnetfeld über einen Zeitraum von mehreren tausend Jahren deutlich ab, bevor es sich mit umgekehrter Polarität wieder aufbaut. Die letzte vollständige Umpolung ereignete sich vor rund 780.000 Jahren, ohne dass es dabei zu einem Massenaussterben von Lebewesen kam.",
+      "question_text": "Welche Aussage über die letzte vollständige Polumkehr trifft laut dem Text zu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie wurde durch den Zusammenstoß der Erde mit einem großen Asteroiden ausgelöst."
+        },
+        {
+          "id": "b",
+          "text": "Sie fand vor etwa 780.000 Jahren statt und führte nicht zu einem Massenaussterben."
+        },
+        {
+          "id": "c",
+          "text": "Sie führte dazu, dass die Erde ihre schützende Atmosphäre vollständig verlor."
+        },
+        {
+          "id": "d",
+          "text": "Sie vollzog sich innerhalb weniger Tage und zerstörte fast das gesamte Leben auf der Erde."
+        },
+        {
+          "id": "e",
+          "text": "Sie ereignete sich erst im vergangenen Jahrhundert und dauerte nur wenige Monate."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metnin son cümlesi olan 'Die letzte vollständige Umpolung ereignete sich vor rund 780.000 Jahren, ohne dass es dabei zu einem Massenaussterben von Lebewesen kam.' bu bilgiyi doğrudan doğrulamaktadır."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Herkömmliche Kunststoffe werden aus Erdöl hergestellt und belasten die Umwelt, da sie in der Natur oft über Jahrhunderte hinweg nicht abgebaut werden. Eine vielversprechende Alternative stellen sogenannte Polyhydroxyalkanoate, kurz PHA, dar. Dabei handelt es sich um natürliche Biopolymere, die von bestimmten Bakterienarten als Energiespeicher in ihren Zellen gebildet werden, wenn ihnen im Überschuss Kohlenstoffquellen wie Zucker oder Pflanzenöle zur Verfügung stehen. Im Gegensatz zu konventionellem Plastik lassen sich PHA-Kunststoffe sowohl im Boden als auch im Meerwasser durch Mikroorganismen vollständig zu Wasser und Kohlendioxid abbauen, ohne schädliches Mikroplastik zu hinterlassen.",
+      "question_text": "Unter welcher Bedingung produzieren bestimmte Bakterien laut dem Text Polyhydroxyalkanoate (PHA)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wenn ihnen reichlich Kohlenstoffquellen wie Zucker oder Pflanzenöle zur Verfügung stehen"
+        },
+        {
+          "id": "b",
+          "text": "Wenn sie über Monate hinweg keinerlei Nahrung oder Energie erhalten"
+        },
+        {
+          "id": "c",
+          "text": "Wenn die Umgebungstemperatur unter den Gefrierpunkt von Wasser sinkt"
+        },
+        {
+          "id": "d",
+          "text": "Wenn sie mit herkömmlichem Erdölplastik im Meerwasser vermischt werden"
+        },
+        {
+          "id": "e",
+          "text": "Wenn sie in einer sauerstofffreien Atmosphäre ausschließlich Metallionen aufnehmen"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metindeki '...die von bestimmten Bakterienarten als Energiespeicher in ihren Zellen gebildet werden, wenn ihnen im Überschuss Kohlenstoffquellen wie Zucker oder Pflanzenöle zur Verfügung stehen.' cümlesi üretim koşulunu açıklamaktadır."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Herkömmliche Kunststoffe werden aus Erdöl hergestellt und belasten die Umwelt, da sie in der Natur oft über Jahrhunderte hinweg nicht abgebaut werden. Eine vielversprechende Alternative stellen sogenannte Polyhydroxyalkanoate, kurz PHA, dar. Dabei handelt es sich um natürliche Biopolymere, die von bestimmten Bakterienarten als Energiespeicher in ihren Zellen gebildet werden, wenn ihnen im Überschuss Kohlenstoffquellen wie Zucker oder Pflanzenöle zur Verfügung stehen. Im Gegensatz zu konventionellem Plastik lassen sich PHA-Kunststoffe sowohl im Boden als auch im Meerwasser durch Mikroorganismen vollständig zu Wasser und Kohlendioxid abbauen, ohne schädliches Mikroplastik zu hinterlassen.",
+      "question_text": "Welche Funktion erfüllen PHA-Moleküle ursprünglich in den Bakterienzellen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie ermöglichen es den Bakterien, sich schneller im Wasser fortzubewegen."
+        },
+        {
+          "id": "b",
+          "text": "Sie dienen den Bakterien als intrazellulärer Energiespeicher."
+        },
+        {
+          "id": "c",
+          "text": "Sie schützen die Bakterien vor starker UV-Strahlung an der Meeresoberfläche."
+        },
+        {
+          "id": "d",
+          "text": "Sie dienen als Giftstoff zur Abwehr von Fressfeinden im Boden."
+        },
+        {
+          "id": "e",
+          "text": "Sie ersetzen die Zellmembran und verhindern jeglichen Stoffaustausch."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metindeki 'Dabei handelt es sich um natürliche Biopolymere, die von bestimmten Bakterienarten als Energiespeicher in ihren Zellen gebildet werden...' ifadesi PHA'nın hücre içindeki işlevini belirtmektedir."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Herkömmliche Kunststoffe werden aus Erdöl hergestellt und belasten die Umwelt, da sie in der Natur oft über Jahrhunderte hinweg nicht abgebaut werden. Eine vielversprechende Alternative stellen sogenannte Polyhydroxyalkanoate, kurz PHA, dar. Dabei handelt es sich um natürliche Biopolymere, die von bestimmten Bakterienarten als Energiespeicher in ihren Zellen gebildet werden, wenn ihnen im Überschuss Kohlenstoffquellen wie Zucker oder Pflanzenöle zur Verfügung stehen. Im Gegensatz zu konventionellem Plastik lassen sich PHA-Kunststoffe sowohl im Boden als auch im Meerwasser durch Mikroorganismen vollständig zu Wasser und Kohlendioxid abbauen, ohne schädliches Mikroplastik zu hinterlassen.",
+      "question_text": "Welchen ökologischen Vorteil bieten PHA-Kunststoffe gegenüber herkömmlichem Plastik?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie können nur in speziellen Hochtemperatur-Verbrennungsanlagen entsorgt werden."
+        },
+        {
+          "id": "b",
+          "text": "Sie werden aus tief liegenden Erdölvorkommen gewonnen und sind daher besonders billig."
+        },
+        {
+          "id": "c",
+          "text": "Sie sind in der Natur völlig unzerstörbar und überdauern selbst vulkanische Hitze."
+        },
+        {
+          "id": "d",
+          "text": "Sie zerfallen beim Kontakt mit Luft sofort zu reinem Wasserstoff und Methan."
+        },
+        {
+          "id": "e",
+          "text": "Sie werden im Boden und im Meerwasser vollständig zu Wasser und Kohlendioxid abgebaut, ohne Mikroplastik zu hinterlassen."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metnin son cümlesi olan 'Im Gegensatz zu konventionellem Plastik lassen sich PHA-Kunststoffe sowohl im Boden als auch im Meerwasser durch Mikroorganismen vollständig zu Wasser und Kohlendioxid abbauen, ohne schädliches Mikroplastik zu hinterlassen.' ekolojik avantajı açıkça ortaya koymaktadır."
+    },
+    {
+      "position": 60,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Astronom: Auf den neuesten Aufnahmen des Mars-Rovers erkennen wir deutlich feine Sedimentschichten in einem alten Kratersee.\nGeologin: ----\nAstronom: Ganz genau, und bestimmte Tonminerale in diesen Schichten entstehen nur, wenn Gestein über lange Zeiträume mit flüssigem Wasser reagiert.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Warum untersuchen wir eigentlich Gesteine auf dem Mars statt auf der Sonne?"
+        },
+        {
+          "id": "b",
+          "text": "Können wir daraus schließen, dass der Krater erst gestern durch einen Vulkanausbruch entstanden ist?"
+        },
+        {
+          "id": "c",
+          "text": "Das spricht doch stark dafür, dass sich dort über Millionen von Jahren regelmäßig Sedimente abgelagert haben."
+        },
+        {
+          "id": "d",
+          "text": "Bedeutet das, dass auf dem Mars heute dichte tropische Regenwälder wachsen?"
+        },
+        {
+          "id": "e",
+          "text": "Damit ist bewiesen, dass der Mars niemals eine Atmosphäre oder Wasser besessen hat."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Astronomun 'Kesinlikle öyle ve bu katmanlardaki belirli kil mineralleri yalnızca kayaç uzun süreler boyunca sıvı suyla tepkimeye girdiğinde oluşur.' yanıtı, jeoloğun orada milyonlarca yıl boyunca düzenli olarak tortul birikimi gerçekleştiğini belirttiği ifadeye uygundur."
+    },
+    {
+      "position": 61,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Biochemikerin: Unser neues Enzym baut Polyethylen-Folien im Labor bereits deutlich schneller ab als frühere Varianten.\nProjektleiter: Das klingt vielversprechend. Funktioniert dieser Abbauprozess auch bei normalen Umgebungstemperaturen?\nBiochemikerin: ----\nProjektleiter: Das ist ein großer Vorteil, weil wir dann für industrielle Recyclinganlagen viel weniger Heizenergie benötigen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tatsächlich baut das Enzym überhaupt keine Kunststoffe ab, sondern produziert neues Erdöl."
+        },
+        {
+          "id": "b",
+          "text": "Ja, seine höchste Aktivität erreicht es schon bei etwa dreißig Grad Celsius, sodass keine aufwendige Erhitzung nötig ist."
+        },
+        {
+          "id": "c",
+          "text": "Nein, wir müssen die gesamte Anlage ständig auf minus hundert Grad herunterkühlen."
+        },
+        {
+          "id": "d",
+          "text": "Leider zerfällt das Enzym sofort, sobald es mit Kunststoff oder Wasser in Berührung kommt."
+        },
+        {
+          "id": "e",
+          "text": "Nein, das Enzym arbeitet ausschließlich bei Temperaturen von über fünfhundert Grad Celsius."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Proje yöneticisinin 'Bu büyük bir avantaj, çünkü o zaman endüstriyel geri dönüşüm tesisleri için çok daha az ısıtma enerjisine ihtiyaç duyarız.' yorumu, biyokimyagerin enzimin en yüksek aktivitesine yaklaşık 30 santigrat derecede ulaştığını ve zahmetli bir ısıtmaya gerek olmadığını söylediği cevaba uygundur."
+    },
+    {
+      "position": 62,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Botaniker: Mir ist aufgefallen, dass die Blätter dieser Waldpflanzen im tiefen Schatten deutlich dünner und größer sind als die der Lichtblätter in der Baumkrone.\nÖkologe: ----\nBotaniker: Richtig, und gleichzeitig sparen sie durch die geringere Blattdicke wertvolle Baustoffe, da dort unten ohnehin kaum Starklicht ankommt.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Weil Pflanzen im tiefen Schatten überhaupt keine Photosynthese mehr betreiben können."
+        },
+        {
+          "id": "b",
+          "text": "Weil große, dünne Blätter bei starker Mittagshitze weniger Wasser verdunsten als kleine."
+        },
+        {
+          "id": "c",
+          "text": "Das hängt damit zusammen, dass in der Baumkrone deutlich weniger Sonnenlicht ankommt als am Waldboden."
+        },
+        {
+          "id": "d",
+          "text": "Tatsächlich benötigen Schattenblätter überhaupt kein Chlorophyll für ihren Stoffwechsel."
+        },
+        {
+          "id": "e",
+          "text": "Das liegt daran, dass sie mit einer größeren Oberfläche möglichst viele der wenigen einfallenden Lichtstrahlen einfangen müssen."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Botanikçinin 'Doğru ve aynı zamanda daha düşük yaprak kalınlığı sayesinde değerli yapı maddelerinden tasarruf ediyorlar, çünkü aşağıya zaten neredeyse hiç güçlü ışık ulaşmıyor.' onayı, ekoloğun daha geniş bir yüzeyle az sayıdaki ışık ışınını yakalamaları gerektiğini açıkladığı cevaba karşılık verir."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "Physiker: Wenn wir zwei Polarisationsfilter genau im rechten Winkel zueinander hintereinanderstellen, kommt dahinter praktisch kein Licht mehr an.\nStudentin: ----\nPhysiker: Exakt! Das beweist anschaulich, dass Lichtwellen transversale Wellen sind, die senkrecht zu ihrer Ausbreitungsrichtung schwingen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Weil das Glas der Filter bei Raumtemperatur sofort undurchsichtig schwarz wird?"
+        },
+        {
+          "id": "b",
+          "text": "Weil Polarisationsfilter sämtliche Lichtteilchen in schwere Metallatome umwandeln?"
+        },
+        {
+          "id": "c",
+          "text": "Weil der erste Filter nur Licht einer bestimmten Schwingungsebene durchlässt, die der zweite Filter dann vollständig blockiert?"
+        },
+        {
+          "id": "d",
+          "text": "Weil der zweite Filter das gesamte Licht wieder zurück in die Lichtquelle beschleunigt?"
+        },
+        {
+          "id": "e",
+          "text": "Weil sich Lichtwellen genau wie Schallwellen in der Luft ausschließlich longitudinal ausbreiten?"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Fizikçinin 'Kesinlikle! Bu, ışık dalgalarının yayılma yönüne dik titreşen enine dalgalar olduğunu açıkça kanıtlar.' onayı, öğrencinin ilk filtrenin yalnızca belirli bir titreşim düzlemindeki ışığı geçirdiğini ve ikinci filtrenin bunu tamamen engellediğini sorduğu soruya uygundur."
+    },
+    {
+      "position": 64,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Obwohl Viren genetisches Material besitzen, werden sie von den meisten Biologen nicht als echte Lebewesen angesehen, da ihnen ein eigener Stoffwechsel fehlt.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Trotz ihres eigenen Erbguts gelten Viren in der Biologie überwiegend nicht als vollwertige Organismen, weil sie keinen eigenständigen Stoffwechsel haben."
+        },
+        {
+          "id": "b",
+          "text": "Da Viren sowohl genetisches Material als auch einen eigenen Stoffwechsel aufweisen, zählen sie zu den komplexesten Lebewesen."
+        },
+        {
+          "id": "c",
+          "text": "Biologen betrachten Viren nur deshalb nicht als Lebewesen, weil sie keinerlei Erbinformationen in sich tragen."
+        },
+        {
+          "id": "d",
+          "text": "Obwohl Viren einen aktiven Stoffwechsel besitzen, fehlt ihnen jegliches genetische Material zur Vermehrung."
+        },
+        {
+          "id": "e",
+          "text": "Wegen ihres eigenständigen Stoffwechsels können sich Viren auch ohne fremde Wirtszellen problemlos vermehren."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Virüslerin genetik materyale sahip olmalarına rağmen kendi metabolizmaları bulunmadığı için çoğu biyolog tarafından gerçek canlılar olarak görülmediği belirtilmektedir. 'Trotz ihres eigenen Erbguts gelten Viren in der Biologie überwiegend nicht als vollwertige Organismen, weil sie keinen eigenständigen Stoffwechsel haben.' doğrudur."
+    },
+    {
+      "position": 65,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Je schneller sich ein Objekt durch die Erdatmosphäre bewegt, desto stärker erwärmt es sich durch die Reibung und Kompression der Luft vor ihm.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je höher die Geschwindigkeit eines Objekts in der Luft ist, desto geringer fällt die Kompression der Luft vor ihm aus."
+        },
+        {
+          "id": "b",
+          "text": "Bewegt sich ein Objekt langsamer durch die Atmosphäre, nimmt die Erwärmung durch Luftreibung erheblich zu."
+        },
+        {
+          "id": "c",
+          "text": "In der oberen Erdatmosphäre entsteht selbst bei extrem hohen Geschwindigkeiten keinerlei Reibungswärme."
+        },
+        {
+          "id": "d",
+          "text": "Mit zunehmender Geschwindigkeit eines Körpers in der Erdatmosphäre steigt seine Erhitzung infolge von Luftreibung und Luftverdichtung."
+        },
+        {
+          "id": "e",
+          "text": "Unabhängig von seiner Geschwindigkeit kühlt ein Körper beim Eintritt in die Erdatmosphäre sofort stark ab."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Bir nesne Dünya atmosferinde ne kadar hızlı hareket ederse önündeki havanın sürtünmesi ve sıkışması nedeniyle o kadar fazla ısındığı ifade edilmektedir. 'Mit zunehmender Geschwindigkeit eines Körpers in der Erdatmosphäre steigt seine Erhitzung infolge von Luftreibung und Luftverdichtung.' doğrudur."
+    },
+    {
+      "position": 66,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Erst durch die Entwicklung leistungsfähiger Teleskope im 17. Jahrhundert wurde deutlich, dass die Milchstraße aus unzähligen einzelnen Sternen besteht.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Selbst mit den leistungsfähigen Teleskopen des 17. Jahrhunderts ließen sich in der Milchstraße keine einzelnen Sterne erkennen."
+        },
+        {
+          "id": "b",
+          "text": "Bevor im 17. Jahrhundert lichtstarke Teleskope erfunden wurden, war nicht bekannt, dass sich die Milchstraße aus zahllosen Einzelsternen zusammensetzt."
+        },
+        {
+          "id": "c",
+          "text": "Nach der Erfindung des Teleskops im 17. Jahrhundert verloren Astronomen das Interesse an der Erforschung der Milchstraße."
+        },
+        {
+          "id": "d",
+          "text": "Im 17. Jahrhundert bewiesen Teleskope, dass die Milchstraße lediglich aus einer einzigen leuchtenden Gaswolke besteht."
+        },
+        {
+          "id": "e",
+          "text": "Bereits lange vor dem 17. Jahrhundert wussten Astronomen genau, wie viele einzelne Sterne die Milchstraße enthält."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Samanyolu'nun sayısız tekil yıldızdan oluştuğunun ancak 17. yüzyılda güçlü teleskopların geliştirilmesiyle anlaşıldığı belirtilmektedir. 'Bevor im 17. Jahrhundert lichtstarke Teleskope erfunden wurden, war nicht bekannt, dass sich die Milchstraße aus zahllosen Einzelsternen zusammensetzt.' doğrudur."
+    },
+    {
+      "position": 67,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Wenn Pflanzen nicht ausreichend mit Magnesium versorgt werden, können sie kein Chlorophyll bilden und ihre Blätter verfärben sich gelblich.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pflanzen benötigen kein Magnesium für die Chlorophyllsynthese, solange ihre Blätter ausreichend Sonnenlicht bekommen."
+        },
+        {
+          "id": "b",
+          "text": "Erhalten Pflanzen zu viel Magnesium, stellen sie die Bildung von Chlorophyll ein und verlieren sämtliche Blätter."
+        },
+        {
+          "id": "c",
+          "text": "Gelblich verfärbte Blätter zeigen an, dass eine Pflanze über einen Überschuss an Magnesium und Chlorophyll verfügt."
+        },
+        {
+          "id": "d",
+          "text": "Ein Mangel an Magnesium verhindert bei Pflanzen die Produktion von Chlorophyll und führt zu einer Gelbfärbung der Blätter."
+        },
+        {
+          "id": "e",
+          "text": "Obwohl Magnesiummangel die Chlorophyllbildung fördert, färben sich die Blätter der Pflanzen dadurch dunkelgrün."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Bitkilere yeterince magnezyum sağlanmazsa klorofil üretemedikleri ve yapraklarının sarardığı ifade edilmektedir. 'Ein Mangel an Magnesium verhindert bei Pflanzen die Produktion von Chlorophyll und führt zu einer Gelbfärbung der Blätter.' doğrudur."
+    },
+    {
+      "position": 68,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Halbwertszeit ist eine zentrale Kenngröße in der Kernphysik und Radiochemie. Sie gibt an, nach welcher Zeitspanne genau die Hälfte der ursprünglich vorhandenen Atomkerne eines radioaktiven Nuklids zerfallen ist. ---- Daher lässt sich anhand des Verhältnisses zwischen Mutter- und Tochterisotopen in Gesteinen oder organischen Funden deren Alter sehr präzise bestimmen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Allerdings schwankt die Halbwertszeit je nach Luftfeuchtigkeit und Sonneneinstrahlung täglich um mehrere Jahre."
+        },
+        {
+          "id": "b",
+          "text": "Tatsächlich können radioaktive Isotope in der Natur überhaupt nicht zur Altersbestimmung herangezogen werden."
+        },
+        {
+          "id": "c",
+          "text": "Dieser Wert ist für jedes radioaktive Isotop charakteristisch und lässt sich durch äußere Einflüsse wie Temperatur oder Druck nicht verändern."
+        },
+        {
+          "id": "d",
+          "text": "Aus diesem Grund besitzen sämtliche chemischen Elemente im Periodensystem exakt dieselbe Halbwertszeit."
+        },
+        {
+          "id": "e",
+          "text": "Sobald die erste Halbwertszeit verstrichen ist, zerfallen alle verbliebenen Atomkerne innerhalb einer einzigen Sekunde."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Boşluktan önce yarı ömrün radyoaktif çekirdeklerin yarısının bozunma süresi olduğu, boşluktan sonra ise bu nedenle ana ve kız izotop oranlarından kayaçların yaşının kesin olarak belirlenebildiği anlatılmaktadır. Yarı ömrün her izotop için karakteristik olduğunu ve dış etkilerle değişmediğini belirten 'Dieser Wert ist für jedes radioaktive Isotop charakteristisch und lässt sich durch äußere Einflüsse wie Temperatur oder Druck nicht verändern.' doğrudur."
+    },
+    {
+      "position": 69,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "In trockenen Wüstenregionen haben viele Kakteen im Laufe der Evolution ihre ursprünglichen Laubblätter zu spitzen Dornen umgebildet. Diese Anpassung erfüllt gleich mehrere lebenswichtige Funktionen für das Überleben in extrem wasserarmen Gebieten. ---- Gleichzeitig dienen die scharfen Dornen als wirksamer Schutz gegen durstige Pflanzenfresser, die es auf das im Inneren gespeicherte Wasser abgesehen haben.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zum einen wird dadurch die Oberfläche drastisch verkleinert, sodass kaum noch Wasser über Verdunstung verloren geht."
+        },
+        {
+          "id": "b",
+          "text": "Zum einen nutzen Kakteen ihre Dornen, um tief im Grundwasser nach gelösten Mineralien zu graben."
+        },
+        {
+          "id": "c",
+          "text": "Zum einen erhöhen die spitzen Dornen die Wasserverdunstung bei starker Mittagshitze um ein Vielfaches."
+        },
+        {
+          "id": "d",
+          "text": "Zum einen führen Kakteen ihre gesamte Photosynthese ausschließlich über die Spitzen dieser trockenen Dornen durch."
+        },
+        {
+          "id": "e",
+          "text": "Zum einen ziehen die Dornen Fressfeinde gezielt an, damit diese die äußere Rinde des Kaktus aufreißen."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Boşluktan önce dikenlere dönüşen yaprakların birden fazla hayati işlevi olduğu, boşluktan sonra ise 'Gleichzeitig' (Aynı zamanda) ifadesiyle ikinci işlev olan otçullara karşı koruma anlatılmaktadır. İlk işlev olan yüzey alanını küçültüp buharlaşma yoluyla su kaybını önlemeyi açıklayan 'Zum einen wird dadurch die Oberfläche drastisch verkleinert, sodass kaum noch Wasser über Verdunstung verloren geht.' doğrudur."
+    },
+    {
+      "position": 70,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Supramolekulare Chemie befasst sich nicht mit starken kovalenten Bindungen innerhalb einzelner Moleküle, sondern mit den deutlich schwächeren Wechselwirkungen zwischen mehreren Molekülen. Dazu zählen beispielsweise Wasserstoffbrückenbindungen, elektrostatische Anziehungskräfte oder Van-der-Waals-Kräfte. ---- In der Natur bildet dieses Prinzip die Grundlage für hochkomplexe Strukturen wie die Doppelhelix der DNA oder die Faltung von Proteinen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aus diesem Grund spielen schwache Wechselwirkungen in lebenden Zellen keinerlei biologische Rolle."
+        },
+        {
+          "id": "b",
+          "text": "Obwohl jede einzelne dieser Bindungen schwach ist, führen sie im Zusammenspiel zu stabilen und dennoch reversiblen molekularen Verbänden."
+        },
+        {
+          "id": "c",
+          "text": "Im Gegensatz zu kovalenten Bindungen treten Wasserstoffbrückenbindungen ausschließlich in reinen Edelgasen auf."
+        },
+        {
+          "id": "d",
+          "text": "Da diese Bindungen stärker sind als kovalente Atombindungen, lassen sie sich selbst bei extremen Temperaturen niemals lösen."
+        },
+        {
+          "id": "e",
+          "text": "Deshalb zerfällt die DNA-Doppelhelix in wässriger Lösung sofort in einzelne ungebundene Kohlenstoffatome."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Boşluktan önce hidrojen bağları ve Van der Waals kuvvetleri gibi zayıf moleküller arası etkileşimler sayılmakta, boşluktan sonra ise doğada bunun DNA çift sarmalı gibi karmaşık yapıların temelini oluşturduğu belirtilmektedir. Tek tek zayıf olsalar da bir arada kararlı yapılar oluşturduklarını açıklayan 'Obwohl jede einzelne dieser Bindungen schwach ist, führen sie im Zusammenspiel zu stabilen und dennoch reversiblen molekularen Verbänden.' doğrudur."
+    },
+    {
+      "position": 71,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Atmosphäre der Erde ist nicht homogen aufgebaut, sondern gliedert sich aufgrund des Temperaturverlaufs in mehrere übereinanderliegende Schichten. Die unterste Schicht, die Troposphäre, reicht je nach geografischer Breite bis in eine Höhe von etwa acht bis achtzehn Kilometern. ---- Darüber schließt sich die Stratosphäre an, in der die Temperatur aufgrund der Absorption von UV-Strahlung durch die Ozonschicht mit zunehmender Höhe wieder ansteigt.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aus diesem Grund steigen Verkehrsflugzeuge niemals in die obere Troposphäre oder untere Stratosphäre auf."
+        },
+        {
+          "id": "b",
+          "text": "In ihr spielt sich nahezu das gesamte Wettergeschehen ab, und die Temperatur sinkt dort mit zunehmender Höhe kontinuierlich ab."
+        },
+        {
+          "id": "c",
+          "text": "Sie beginnt erst in einer Höhe von über hundert Kilometern und geht nahtlos in den Weltraum über."
+        },
+        {
+          "id": "d",
+          "text": "Dort befindet sich überhaupt kein Wasserdampf, sodass sich niemals Wolken oder Niederschläge bilden können."
+        },
+        {
+          "id": "e",
+          "text": "In dieser untersten Schicht herrschen konstante Temperaturen von über tausend Grad Celsius."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Boşluktan önce en alt katman olan troposferin yüksekliği verilmekte, boşluktan sonra ise ozon tabakası nedeniyle sıcaklığın yeniden arttığı stratosfer anlatılmaktadır. Troposferde hava olaylarının gerçekleştiğini ve sıcaklığın yükseklikle düştüğünü belirten 'In ihr spielt sich nahezu das gesamte Wettergeschehen ab, und die Temperatur sinkt dort mit zunehmender Höhe kontinuierlich ab.' doğrudur."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Die Konvektion ist neben Wärmeleitung und Wärmestrahlung einer der drei grundlegenden Mechanismen der Wärmeübertragung. Sie tritt ausschließlich in Flüssigkeiten und Gasen auf, da nur dort die Teilchen frei beweglich sind. ---- Auf diese Weise entstehen in der Erdatmosphäre großräumige Luftströmungen und in den Ozeanen gewaltige Wasserzirkulationen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kühlt sich ein Gas ab, sinkt seine Dichte rapide ab, sodass es mit hoher Geschwindigkeit in die obere Atmosphäre aufsteigt."
+        },
+        {
+          "id": "b",
+          "text": "Auch im vollkommen luftleeren Vakuum des Weltraums wird Wärme hauptsächlich durch Konvektionsströmungen transportiert."
+        },
+        {
+          "id": "c",
+          "text": "Da kalte Luft leichter ist als warme Luft, sammelt sie sich in geschlossenen Räumen stets direkt unter der Zimmerdecke."
+        },
+        {
+          "id": "d",
+          "text": "Erwärmt sich ein Fluid von unten, dehnt es sich aus, wird dadurch spezifisch leichter und steigt nach oben, während kühleres, dichteres Material absinkt."
+        },
+        {
+          "id": "e",
+          "text": "In festen Metallen funktioniert die Konvektion besonders gut, weil die Atomrümpfe ihre festen Gitterplätze ständig verlassen."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Boşluktan önce konveksiyonun yalnızca parçacıkların serbestçe hareket edebildiği sıvı ve gazlarda görüldüğü, boşluktan sonra ise bu yolla atmosferde hava akımlarının oluştuğu belirtilmektedir. Konveksiyonun fiziksel mekanizmasını (ısınan akışkanın genleşip hafiflemesi ve yükselmesi, soğuk olanın alçalması) açıklayan seçenek doğrudur."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Antibiotika haben seit der Entdeckung des Penicillins Millionen Menschenleben gerettet, doch ihre Wirksamkeit richtet sich ausschließlich gegen Bakterien. Gegen Infektionen, die durch Viren ausgelöst werden – wie etwa gewöhnliche Erkältungen oder die echte Grippe –, sind sie völlig wirkungslos. ---- Dennoch werden Antibiotika in der Praxis noch immer häufig bei viralen Atemwegsinfekten verschrieben, was die Entstehung gefährlicher Resistenzen zusätzlich beschleunigt.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tatsächlich besitzen Viren dickere Zellwände als Bakterien, weshalb herkömmliche Antibiotika sie nicht durchdringen können."
+        },
+        {
+          "id": "b",
+          "text": "Das liegt daran, dass Antibiotika gezielt bakterielle Strukturen wie die Zellwand angreifen, über die Viren gar nicht verfügen."
+        },
+        {
+          "id": "c",
+          "text": "Im Gegensatz zu Bakterien lassen sich Viren jedoch problemlos durch hohe Dosen von Penicillin abtöten."
+        },
+        {
+          "id": "d",
+          "text": "Aus diesem Grund sollten Antibiotika bei jeder leichten Virusinfektion vorsorglich in hoher Dosis eingenommen werden."
+        },
+        {
+          "id": "e",
+          "text": "Vielmehr vermehren sich Viren durch die Einnahme von Antibiotika wesentlich langsamer als ohne Medikamente."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Boşluktan önce antibiyotiklerin virüs kaynaklı enfeksiyonlara karşı tamamen etkisiz olduğu, boşluktan sonra ise buna rağmen reçete edilmelerinin direnci hızlandırdığı belirtilmektedir. Antibiyotiklerin neden virüslere etki etmediğini (hücre duvarı gibi bakteriyel yapıları hedef almaları) açıklayan seçenek doğrudur."
+    },
+    {
+      "position": 74,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Fledermäuse sind die einzigen Säugetiere, die zum aktiven Fliegen befähigt sind.\n(II) Um sich in völliger Dunkelheit zu orientieren und Beuteinsekten aufzuspüren, nutzen die meisten Arten die Echoortung.\n(III) Dabei stoßen sie hochfrequente Ultraschallrufe aus und werten die von Hindernissen oder Beutetieren zurückgeworfenen Echos mit ihrem äußerst empfindlichen Gehör aus.\n(IV) Der Siedepunkt von reinem Ethanol liegt unter Normaldruck bei etwa 78 Grad Celsius.\n(V) Anhand der Zeitverzögerung und Frequenzänderung des Echos können sie Entfernung, Größe und Flugrichtung eines Objekts millimetergenau bestimmen.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Paragrafta yarasaların uçma yeteneği ve karanlıkta ekolokasyon (yankıyla yön bulma) mekanizması anlatılmaktadır. IV numaralı cümle saf etanolün kaynama noktasından bahsederek akışı bozmaktadır."
+    },
+    {
+      "position": 75,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Die Gezeiten, also Ebbe und Flut, entstehen vor allem durch die Anziehungskraft des Mondes auf die Wassermassen der Erde.\n(II) Auf der dem Mond zugewandten Erdseite wird das Wasser besonders stark angezogen, wodurch dort ein Flutberg entsteht.\n(III) Gleichzeitig bildet sich auf der mondabgewandten Seite durch die Fliehkraft der Erd-Mond-Bewegung ein zweiter Flutberg.\n(IV) In der menschlichen Netzhaut sind Stäbchen für das Sehen bei Dämmerung und Zapfen für das Farbsehen zuständig.\n(V) Da sich die Erde einmal pro Tag unter diesen beiden Wasserbergen hinwegdreht, erleben die meisten Küsten zweimal täglich Flut und zweimal Ebbe.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Paragrafta gelgit olayının (medcezir) Ay'ın çekim kuvveti ve merkezkaç kuvveti nedeniyle oluşumu açıklanmaktadır. IV numaralı cümle insan retinasındaki çubuk ve koni hücrelerinden bahsederek konu dışı kalmaktadır."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Aktivkohle ist ein extrem feinkörniger Kohlenstoff mit einer hochporösen Struktur und einer riesigen inneren Oberfläche.\n(II) Bereits wenige Gramm Aktivkohle können durch ihre zahllosen mikroskopisch kleinen Poren eine innere Oberfläche von mehreren tausend Quadratmetern aufweisen.\n(III) Aufgrund dieser Eigenschaft vermag sie organische Schadstoffe, Gase und Giftstoffe effektiv an ihrer Oberfläche zu binden.\n(IV) Der Planet Saturn ist für sein auffälliges Ringsystem aus Eis- und Gesteinspartikeln bekannt.\n(V) Deshalb wird Aktivkohle sowohl in der Trinkwasseraufbereitung und Luftreinigung als auch in der Medizin bei Vergiftungen eingesetzt.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Paragrafta aktif karbonun gözenekli yapısı, geniş yüzey alanı ve zararlı maddeleri tutma özelliği nedeniyle kullanım alanları anlatılmaktadır. IV numaralı cümle Satürn gezegeninin halkalarından söz ederek parça bütünlüğünü bozmaktadır."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Chamäleons sind berühmt für ihre Fähigkeit, die Farbe ihrer Haut innerhalb kurzer Zeit dramatisch zu verändern.\n(II) Lange Zeit nahm man an, dass dieser Farbwechsel hauptsächlich der Tarnung vor Fressfeinden dient.\n(III) Neuere Studien zeigen jedoch, dass Chamäleons ihre Färbung vor allem zur Kommunikation mit Artgenossen sowie zur Regulation ihrer Körpertemperatur nutzen.\n(IV) Edelgase wie Helium, Neon und Argon gehen unter Normalbedingungen kaum chemische Verbindungen ein.\n(V) Verantwortlich für das Farbenspiel sind spezielle Zellen in der Haut, die winzige Nanokristalle enthalten und deren Abstände aktiv verändern können.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Paragrafta bukalemunların renk değiştirme işlevleri (iletişim, vücut ısısı düzenleme) ve derilerindeki nanokristal mekanizması anlatılmaktadır. IV numaralı cümle soy gazların kimyasal tepkimeye girmemesinden bahsederek tamamen ilgisiz bir konuya geçmektedir."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Geothermie bezeichnet die im zugänglichen Teil der Erdkruste gespeicherte Wärmeenergie.\n(II) Diese Wärme stammt teils aus der Entstehungszeit unseres Planeten und teils aus dem kontinuierlichen Zerfall radioaktiver Isotope im Erdinneren.\n(III) Die Photosyntheserate einer Pflanze hängt unter anderem von der Lichtintensität und der Kohlendioxidkonzentration ab.\n(IV) In vulkanisch aktiven Regionen wie Island lässt sich diese Erdwärme direkt zur Stromerzeugung und zum Beheizen von Gebäuden nutzen.\n(V) Im Gegensatz zu Wind- und Sonnenenergie steht Geothermie rund um die Uhr und unabhängig von den Wetterbedingungen zur Verfügung.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Paragrafta jeotermal enerjinin kaynağı, elektrik ve ısıtma amaçlı kullanımı ve hava koşullarından bağımsızlığı anlatılmaktadır. III numaralı cümle bitkilerin fotosentez hızından bahsederek akışı bozmaktadır."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Kometen sind eisreiche Kleinkörper aus den äußeren Bereichen unseres Sonnensystems, die auf stark elliptischen Bahnen um die Sonne kreisen.\n(II) Solange sie sich weit entfernt von der Sonne aufhalten, bestehen sie lediglich aus einem festen Kern aus Eis, Staub und Gestein.\n(III) Nähern sie sich jedoch der Sonne, erwärmt sich ihre Oberfläche und gefrorene Gase beginnen direkt vom festen in den gasförmigen Zustand überzugehen.\n(IV) Dadurch bildet sich eine leuchtende Gashülle, die Koma, sowie ein oft Millionen Kilometer langer Schweif, der stets von der Sonne wegweist.\n(V) Die menschlichen Nieren filtern täglich rund 180 Liter Primärharn aus dem Blutkreislauf.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Paragrafta kuyruklu yıldızların yapısı ve Güneş'e yaklaştıklarında koma ve kuyruk oluşturma süreci anlatılmaktadır. V numaralı cümle insan böbreklerinin kanı süzmesinden bahsederek konu dışı kalmaktadır."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Bakterielle Biofilme sind strukturierte Lebensgemeinschaften von Mikroorganismen, die an feuchten Oberflächen haften.\n(II) Die Bakterien betten sich dabei in eine selbst produzierte schleimige Matrix aus Polysacchariden und Proteinen ein.\n(III) Diese Schutzschicht erschwert das Eindringen von Desinfektionsmitteln und Antibiotika erheblich, weshalb Biofilme in der Medizin oft schwer zu bekämpfen sind.\n(IV) Die Schallgeschwindigkeit in trockener Luft steigt mit zunehmender Lufttemperatur leicht an.\n(V) In der Abwasserreinigung hingegen werden gezielt angesiedelte Biofilme genutzt, um organische Schadstoffe biologisch abzubauen.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Paragrafta bakteriyel biyofilmlerin yapısı, tıptaki direnç sorunu ve atık su arıtmadaki faydalı kullanımı anlatılmaktadır. IV numaralı cümle kuru havadaki ses hızından söz ederek parça bütünlüğünü bozmaktadır."
+    }
+  ]
+}
