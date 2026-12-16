@@ -280,3 +280,9 @@ Sonra `pack-titles.json`'a hikâyeyi ekle; `node scripts/gen-sticker-packs.mjs` 
 24. Betikler (`ses_uret`, `yukle`, `oyun_icerik`) önceki hikâyeden `sed` ile üretilir (slug, sezon aralığı, STORY_NO); sonra `grep -n "64\|72"` benzeri taramayla sabit sezon kalmadığı doğrulanır.
 25. `pack-titles.json` satırı kod aşamasında eklendi (mağazada "Yakında" karosu); `upcoming` sayısına dokunulmadı, Behçet'e sorulacak.
 26. Önceki hikâyedeki bir yan karakterin torunu/akrabası yeni hikâyede ana arkadaş olabilir (Juma): çakışma tuzağını çözer; SERI_BELGESI §7'ye yazılır.
+
+## Ek notlar (Hikâye 11 sonrası, 16 Aralık 2026)
+- Dijital Kitap kartında `tagline` ülke değil, hikâyenin ŞEHİR listesidir (TR'de Kudüs, Gazze, Halep gibi Türkçe adlar; EN'de Jerusalem, Gaza vb.). Kart tagline'ı kesilmez (line-clamp/numberOfLines yok), uzun liste alt satıra iner.
+- Yayın sırası: git push → Vercel (landing+web) yeşil → backend deploy → rozet migration (159 gibi) → `yukle_<slug>.py` (kapalı yükler) → doğrulama SQL → yayına alma SQL → oyun içeriği `--yaz` + push → mobil sürüm → Secret key yenile.
+- Landing/web `tsc` ve `npm run build` yerel diskte çok yavaş olabilir; asıl doğrulama Vercel build'idir (`list_deployments`, commit SHA ile).
+- `pack-titles.json` içindeki `upcoming` sayısı her yeni hikâyede Behçet'e sorulur.
