@@ -17,9 +17,9 @@ Metin yazmadan önce ilgili sezonun maddeleri web'den kontrol edilir; sonuç ve 
 | 11 | S86E1–2 | Kisve dokuma geleneği (Mısır) ve altın işleme | DOĞRULANDI | Mısır yapımı kisve eski bir gelenek (13. yy'dan itibaren sık anılır); metinde yalnız "centuries" + "people say"; atölye tarihi/isim yok; dokuma ve altın tel genel anlatım |
 | 12 | S86E3–4 | Mahmel ve surre alayı | DOĞRULANDI | mahmel boş törensel tahtırevan; surre = hediye/yardım; kökeni "people say", siyaset yok |
 | 13 | S86E9 | Osmanlı Mısır'ının hac hizmeti | DOĞRULANDI | 1517'den beri eyalet ("a little more than five hundred years"); savaş/sultan adı yok; hac hizmeti sürdürüldü, muhafız/kuyu |
-| 14 | S87E2 | İskenderiye Feneri (deprem, kalıntılar kaleye taşındı) | bekliyor | "people say" |
-| 15 | S87E3 | Kütüphane mirası; yok oluş anlatıları tartışmalı | bekliyor | tek anlatı verilmez, "people tell different stories" |
-| 16 | S87E6 | Ebu'l-Abbas el-Mursî ve camii | bekliyor | veli: yalnız ses ve ışık |
+| 14 | S87E2 | İskenderiye Feneri (deprem, kalıntılar kaleye taşındı) | DOĞRULANDI | "people say" |
+| 15 | S87E3 | Kütüphane mirası; yok oluş anlatıları tartışmalı | DOĞRULANDI | tek anlatı verilmez, "people tell different stories" |
+| 16 | S87E6 | Ebu'l-Abbas el-Mursî ve camii | DOĞRULANDI | veli: yalnız ses ve ışık |
 | 17 | S88E2–3 | Ukbe Camii sütunları (devşirme/yeniden kullanılmış), su havuzları sistemi | bekliyor | rakam hedge; iç mekân yok |
 | 18 | S88E5 | Kayravan'da el yazması Kur'an sayfaları (mushaf sanatı) | bekliyor | sayfa görüntüsü yalnız dıştan/müze anlatımı, "people say" |
 | 19 | S89E2 | Zeytuna Camii-Medresesi | bekliyor | tarih hedge |

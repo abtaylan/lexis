@@ -46,3 +46,10 @@
 - DOGRULAMA #11, #12, #13 DOĞRULANDI.
 - KÖPRÜ KARARI (sende): S86E6'da Hacca Meryem ve Aisha kervanla Mekke yoluna çıkar, çocuklar Kahire'de kalır ve E10'da İskenderiye'ye gider. Hikâye 11 köprüsü SERI_BELGESI §8'de açık.
 - S86E10 sonu: İskenderiye limanı görünür → S87.
+
+## S87 (İskenderiye: Fener ve Kütüphane, B2+)
+- 10 bölüm, EN ~560 kelime/bölüm (5649); build uyarısı 0; tr_check TAMAM.
+- Dostlar: Yasin (E10'da veda), Reis Yunus (balıkçı), Tamer, Bay Nabil (kitapçı), Sherif, Nour, Basma, Kaptan Barakat, Hosni Amca. Kayıp mektup: "Anwar oğlu Hamza" (kurgusal).
+- Fener: "people say", depremler, taşlar kaleye; Kaytbay figürsüz/adsız. Kütüphane: "people tell different stories", tek anlatı yok. Ebu'l-Abbas el-Mursî yalnız ad ve camii dıştan (ezan, ışık); çocuklar içeri girmez.
+- DOGRULAMA #14, #15, #16 DOĞRULANDI (hedge'li).
+- S87E9: mektup teslimi S88'e taşınır; S87E10 sonu: gemi batıya yolda → S88 (Kayravan).
