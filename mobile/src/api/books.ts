@@ -133,6 +133,13 @@ export const SERIES: SeriesMeta[] = [
     colors: ['#7C2D12', '#15803D'],
     mascot: false,
   },
+  {
+    slug: 'anadolu',
+    title: { tr: 'Anadolu\'da: Yurdun Yolu', en: 'In Anatolia: The Road Home' },
+    tagline: { tr: 'Sinop · Kastamonu · Amasya · Divriği · Kayseri · Ahlat · Söğüt · İznik · Bursa · Manisa · Edirne · İstanbul', en: 'Sinop · Kastamonu · Amasya · Divriği · Kayseri · Ahlat · Söğüt · İznik · Bursa · Manisa · Edirne · Istanbul' },
+    colors: ['#4D7C0F', '#B45309'],
+    mascot: false,
+  },
 ];
 
 export const BOOK_STRINGS = {

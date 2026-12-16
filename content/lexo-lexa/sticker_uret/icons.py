@@ -116,3 +116,19 @@ KAFKASYA = [
  STAR,
 ]
 KAFKASYA = [(n, g(b)) if isinstance(b, str) and not b.startswith('<svg') else (n, b) for n, b in KAFKASYA]
+
+ANADOLU = [
+ ('WHEAT', f'<path d="M50 94 V30" stroke="#2b2230" stroke-width="4" stroke-linecap="round" fill="none"/><ellipse cx="50" cy="20" rx="7" ry="13" fill="#e0a830" {S}/><ellipse cx="36" cy="34" rx="7" ry="13" transform="rotate(-28 36 34)" fill="#e0a830" {S}/><ellipse cx="64" cy="34" rx="7" ry="13" transform="rotate(28 64 34)" fill="#e0a830" {S}/><ellipse cx="34" cy="54" rx="7" ry="13" transform="rotate(-28 34 54)" fill="#e8b84a" {S}/><ellipse cx="66" cy="54" rx="7" ry="13" transform="rotate(28 66 54)" fill="#e8b84a" {S}/><ellipse cx="36" cy="74" rx="6" ry="11" transform="rotate(-28 36 74)" fill="#e0a830" {S}/><ellipse cx="64" cy="74" rx="6" ry="11" transform="rotate(28 64 74)" fill="#e0a830" {S}/>'),
+ ('STONE BRIDGE', f'<path d="M4 38 H96 V76 H4Z" fill="#c9a06a" {S}/><path d="M12 76 Q28 40 44 76Z" fill="#7fb8d8" {S}/><path d="M56 76 Q72 40 88 76Z" fill="#7fb8d8" {S}/><path d="M4 38 V28 H96 V38" fill="none" {S}/><path d="M2 90 Q14 82 26 90 T50 90 T74 90 T98 90" fill="none" stroke="#4a90c2" stroke-width="4" stroke-linecap="round"/>'),
+ ('MOSQUE DOME', f'<path d="M26 80 V54 Q26 18 50 18 Q74 18 74 54 V80Z" fill="#f4e6c4" {S}/><path d="M50 18 V8" stroke="#2b2230" stroke-width="4" stroke-linecap="round"/><circle cx="50" cy="8" r="3" fill="#f7c948" {S}/><path d="M12 86 V30 H20 V86Z" fill="#f4e6c4" {S}/><path d="M80 86 V30 H88 V86Z" fill="#f4e6c4" {S}/><path d="M10 30 L16 16 L22 30Z" fill="#c4553a" {S}/><path d="M78 30 L84 16 L90 30Z" fill="#c4553a" {S}/><path d="M42 80 V62 Q50 52 58 62 V80Z" fill="#4a6a8a" {S}/><path d="M8 86 H92" {S}/>'),
+ ('BLUE TILE', f'<rect x="10" y="10" width="80" height="80" rx="8" fill="#2f6bb0" {S}/><circle cx="50" cy="30" r="10" fill="#fff" {S}/><circle cx="50" cy="70" r="10" fill="#fff" {S}/><circle cx="30" cy="50" r="10" fill="#fff" {S}/><circle cx="70" cy="50" r="10" fill="#fff" {S}/><circle cx="50" cy="50" r="9" fill="#e8553a" {S}/>'),
+ KAFKASYA[1],
+ BOZKIR[7],
+ ('FISHING BOAT', KAFKASYA[3][1]),
+ KAFKASYA[7],
+ KAFKASYA[9],
+ ('LANTERN', f'<path d="M38 18 H62 L66 28 H34Z" fill="#8a5a2f" {S}/><path d="M50 8 V18" stroke="#2b2230" stroke-width="4" stroke-linecap="round"/><path d="M32 28 H68 V72 Q68 82 50 82 Q32 82 32 72Z" fill="#ffe08a" {S}/><path d="M50 40 Q42 54 50 66 Q58 54 50 40Z" fill="#f08a3a" {S}/><path d="M34 86 H66" {S}/>'),
+ ('OPEN DOOR', f'<path d="M20 90 V16 Q50 4 80 16 V90Z" fill="#fff0b8" {S}/><path d="M20 90 V16 L50 28 V80Z" fill="#4d7c0f" {S}/><circle cx="42" cy="52" r="3" fill="#f7c948" {S}/><path d="M60 40 L76 34 M62 56 H80 M60 72 L76 78" stroke="#f7c948" stroke-width="3" stroke-linecap="round" fill="none"/>'),
+ STAR,
+]
+ANADOLU = [(n, g(b)) if isinstance(b, str) and not b.startswith('<svg') else (n, b) for n, b in ANADOLU]

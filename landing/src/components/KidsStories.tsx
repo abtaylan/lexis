@@ -5,11 +5,11 @@
 // tek yerden değiştirilir (status: 'live' | 'soon'). Siyer Yolunda ve İlahi Grubu başka çalışmalardan gelecek (şimdilik "yakında"). Hikâye 1–7 canlı (yalnızca videolar sonra eklenecek).
 // Karta imleç/parmak gelince hafifçe eğilir (prefers-reduced-motion'da eğilme yok).
 import type { PointerEvent as RPE } from 'react';
-import { Castle, Compass, Flower2, Landmark, Library, Moon, Mountain, Music2, PenLine, Route, Sailboat, ScrollText, Tent, type LucideIcon } from 'lucide-react';
+import { Castle, Compass, Flower2, Landmark, Library, Moon, Mountain, Music2, PenLine, Route, Sailboat, ScrollText, Tent, Wheat, type LucideIcon } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
 import { KIDS_EXTRA, type KidsExtra } from '@/lib/kidsLandingStrings';
 
-type Key = 'journey' | 'andalus' | 'balkan' | 'uzbek' | 'bozkir' | 'hint' | 'deniz' | 'afrika' | 'nil' | 'bagdat' | 'kafkasya' | 'seerah' | 'ilahi';
+type Key = 'journey' | 'andalus' | 'balkan' | 'uzbek' | 'bozkir' | 'hint' | 'deniz' | 'afrika' | 'nil' | 'bagdat' | 'kafkasya' | 'anadolu' | 'seerah' | 'ilahi';
 const SERIES: { key: Key; icon: LucideIcon; color: string; ink: string; status: 'live' | 'soon'; type: 'cartoon' | 'song'; brand: boolean }[] = [
   { key: 'journey', icon: Compass, color: '#FF8A3D', ink: '#fff', status: 'live', type: 'cartoon', brand: true },
   { key: 'andalus', icon: Landmark, color: '#2FB8A8', ink: '#fff', status: 'live', type: 'cartoon', brand: true },
@@ -22,6 +22,7 @@ const SERIES: { key: Key; icon: LucideIcon; color: string; ink: string; status: 
   { key: 'nil', icon: ScrollText, color: '#0369A1', ink: '#fff', status: 'soon', type: 'cartoon', brand: true },
   { key: 'bagdat', icon: PenLine, color: '#1E40AF', ink: '#fff', status: 'soon', type: 'cartoon', brand: true },
   { key: 'kafkasya', icon: Route, color: '#7C2D12', ink: '#fff', status: 'soon', type: 'cartoon', brand: true },
+  { key: 'anadolu', icon: Wheat, color: '#B45309', ink: '#fff', status: 'soon', type: 'cartoon', brand: true },
   { key: 'seerah', icon: Moon, color: '#14286E', ink: '#fff', status: 'soon', type: 'cartoon', brand: true },
   { key: 'ilahi', icon: Music2, color: '#FFC83D', ink: '#14286E', status: 'soon', type: 'song', brand: true },
 ];
