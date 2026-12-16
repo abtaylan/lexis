@@ -20,8 +20,8 @@ Metin yazmadan önce ilgili sezonun maddeleri web'den kontrol edilir; sonuç ve 
 | 14 | S87E2 | İskenderiye Feneri (deprem, kalıntılar kaleye taşındı) | DOĞRULANDI | "people say" |
 | 15 | S87E3 | Kütüphane mirası; yok oluş anlatıları tartışmalı | DOĞRULANDI | tek anlatı verilmez, "people tell different stories" |
 | 16 | S87E6 | Ebu'l-Abbas el-Mursî ve camii | DOĞRULANDI | veli: yalnız ses ve ışık |
-| 17 | S88E2–3 | Ukbe Camii sütunları (devşirme/yeniden kullanılmış), su havuzları sistemi | bekliyor | rakam hedge; iç mekân yok |
-| 18 | S88E5 | Kayravan'da el yazması Kur'an sayfaları (mushaf sanatı) | bekliyor | sayfa görüntüsü yalnız dıştan/müze anlatımı, "people say" |
+| 17 | S88E2–3 | Ukbe Camii sütunları (devşirme/yeniden kullanılmış), su havuzları sistemi | DOĞRULANDI | rakam hedge; iç mekân yok |
+| 18 | S88E5 | Kayravan'da el yazması Kur'an sayfaları (mushaf sanatı) | DOĞRULANDI | sayfa görüntüsü yalnız dıştan/müze anlatımı, "people say" |
 | 19 | S89E2 | Zeytuna Camii-Medresesi | bekliyor | tarih hedge |
 | 20 | S89E3–4 | İbn Haldun (1332 Tunus), Mukaddime fikri (ortak emek) | bekliyor | figürsüz; siyaset/mezhep yok |
 | 21 | S89E5 | Tunus fes (şeşiye) yapımı | bekliyor | hedge |

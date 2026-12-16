@@ -49,7 +49,16 @@
 
 ## S87 (İskenderiye: Fener ve Kütüphane, B2+)
 - 10 bölüm, EN ~560 kelime/bölüm (5649); build uyarısı 0; tr_check TAMAM.
-- Dostlar: Yasin (E10'da veda), Reis Yunus (balıkçı), Tamer, Bay Nabil (kitapçı), Sherif, Nour, Basma, Kaptan Barakat, Hosni Amca. Kayıp mektup: "Anwar oğlu Hamza" (kurgusal).
+- Dostlar: Yasin (E10'da veda), Reis Yunus (balıkçı), Tamer, Bay Nabil (kitapçı), Sherif, Nour, Basma, Kaptan Barakat, Hosni Amca. Kayıp mektup: "Anwar oğlu Lotfi" (kurgusal).
 - Fener: "people say", depremler, taşlar kaleye; Kaytbay figürsüz/adsız. Kütüphane: "people tell different stories", tek anlatı yok. Ebu'l-Abbas el-Mursî yalnız ad ve camii dıştan (ezan, ışık); çocuklar içeri girmez.
 - DOGRULAMA #14, #15, #16 DOĞRULANDI (hedge'li).
 - S87E9: mektup teslimi S88'e taşınır; S87E10 sonu: gemi batıya yolda → S88 (Kayravan).
+
+## S88 (Kayravan: Ukbe Camii, C1)
+- 10 bölüm, EN ~625 kelime/bölüm (6284); build uyarısı 0; tr_check TAMAM.
+- Dostlar: Tahar (köylü hacı adayı, Lotfi'nin kuzeni; not: planda "Hacı Ragab", Ragab S82-86'da kullanıldığı için Tahar yapıldı), Lotfi (E1 mektup alıcısı, kıyı köyü), Hoca Mourad, Ammar (havuz bekçisi), Bechir (baharatçı), Latifa (müze bekçisi/restoratör), Amel (küçük kız), yağ tüccarı.
+- E1: S87E9 mektubu teslim edilir (özür mektubu; içeriği çocuklar okumaz). Gemi (Batının Martısı) kıyıdan devam eder, çocuklar köyde kalır; Tahar'ın arabasıyla Kayravan.
+- Cami yalnız avlu/revak dışarıdan; namaz salonu girilmez, iç mekân yok. Sütunlar "people say / âlimler tartışır", sayı yok. Havuzlar "people say", sayı yok. Kur'an sayfaları müze vitrininde, metin okunmaz, tarih "bazıları 10. yy der, uzmanlar aynı fikirde değil". Fetih/savaş anlatılmaz.
+- DOGRULAMA #17, #18 DOĞRULANDI.
+- S88E10 sonu: yağ tüccarının arabasıyla Tunus ufukta → S89 (Tunus). Tahar Kayravan'da kalır (hac yolculuğu için hazırlık).
+- Hikâye 11 köprüsü hâlâ açık (SERI_BELGESI §8). Hacca Meryem ve Aisha'nın kervanla dönüşü S90 sonunda bağlanmalı.
