@@ -27,3 +27,9 @@
 - Dostlar: Yasin, Reda (genç öğrenci), Bay Fahmi (kâğıtçı/kütüphaneci), Ustaz Sami (hoca, kurgusal). Tarihî kişi yok. Cami içi çizilmez, yalnız avlu; Zeytin kapıda.
 - Ezher yalnız "bin yıldan uzun" ve "people say" ile anılır; hanedan/mezhep yok. DOGRULAMA #3 ve #4 DOĞRULANDI.
 - S83E10 sonu: "Yarın Kale'ye çıkıyoruz" → S84 (Selahaddin Kalesi, figürsüz).
+
+## S84 (Selahaddin'in Kahire'si, B1)
+- 10 bölüm, EN ~373 kelime/bölüm; build uyarısı 0; tr_check TAMAM.
+- Dostlar: Yasin, Katip Farid, Zaki (medrese öğrencisi), Sabri (bahçıvan), Fırıncı Mahran, Doktor Fawzi, Ustaza Salwa. Selahaddin yalnız adı geçen kurucu; konuşmaz, savaş yok. Memlükler adsız.
+- DOGRULAMA #5, #6, #8 DOĞRULANDI; #7 (Kudüs mektubu) KURGU, metinde kurgusal aile.
+- S84E10 sonu: "sonraki kapı taştan ve çok yüksek" → S85E1 Sultan Hasan'ın taş kapısı.

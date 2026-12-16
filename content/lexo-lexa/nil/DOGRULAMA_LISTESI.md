@@ -8,10 +8,10 @@ Metin yazmadan önce ilgili sezonun maddeleri web'den kontrol edilir; sonuç ve 
 | 2 | S82E1–10 | Kahire hac kervanı toplanma alanı (Birket el-Hac) ve kervanın belirli günde çıkışı | DOĞRULANDI (Birkat al-Hajj Kahire yakınında, Matariyya civarı toplanma yeri; mahmal ve kisve alayı Kahire'den çıkar; Kuzey ve Sahra altı Afrikalı hacılar Kahire kervanına katılır; web taraması 16 Ara 2026) | metinde yer adı verilmedi, "wide green field outside Cairo" ve "a guide said" ile hedge'li |
 | 3 | S83E1 | Ezher'in çok eski (1000 yılı aşkın) ilim merkezi olması | DOĞRULANDI | Ezher ~970–972'de kuruldu, 1000 yıldan eski; metinde yalnız 'bin yıldan uzun' + 'people say'; büyük avlu en eski bölüm, 3 minare sonraki dönem; hanedan/mezhep anılmaz |
 | 4 | S83E5–6 | Ezher'de ders halkaları, öğrenci vakfı ve yemek | DOĞRULANDI | Avluda/sütun diplerinde ders halkaları; sonraki dönemde öğretmen maaşı, öğrenci ödeneği, vakıf geliri; metinde 'people say' ile hedge, dönem/hanedan yok |
-| 5 | S84E1 | Kahire Kalesi ve su kemeri | bekliyor | siyasi ayrıntı yok |
-| 6 | S84E2–5,8 | Selahaddin'in adaleti, medreseler, fakirlere ekmek | bekliyor | figürsüz; savaş anlatılmaz |
+| 5 | S84E1 | Kahire Kalesi ve su kemeri | DOĞRULANDI | Kale 1176'da başladı (Selahaddin), Nil suyu kemerle kaleye taşındı; metinde 'people say', amaç/savaş anlatılmaz, yalnız su ve ev |
+| 6 | S84E2–5,8 | Selahaddin'in adaleti, medreseler, fakirlere ekmek | DOĞRULANDI | Adalet masalı açıkça 'tale/people say'; medrese/vakıf fırın genel anlatım; Selahaddin yalnız adı geçer, konuşmaz |
 | 7 | S84E7 | Kudüs'ten mektup (Hikâye 2 bağı) | KURGU | kurgusal mektup |
-| 8 | S84E10 | Memlük Sultanları (kısa, adlar yok) | bekliyor | siyaset yok |
+| 8 | S84E10 | Memlük Sultanları (kısa, adlar yok) | DOĞRULANDI | Memlük 1250–1517 (iki buçuk asırdan fazla), adsız, yalnız eserleri (okul, hastane, çeşme) |
 | 9 | S85E1 | Sultan Hasan külliyesi taş kapısı | bekliyor | tarih/boyut hedge |
 | 10 | S85E2–4,7–9 | Kalavun Bimarhanesi (13. yy sonu), herkese ücretsiz bakım, müzik ve su sesi, vakıf kayıtları, taburcu armağanı | bekliyor | ilaç/doz yok; "people say" |
 | 11 | S86E1–2 | Kisve dokuma geleneği (Mısır) ve altın işleme | bekliyor | tarih ayrıntısı hedge |
