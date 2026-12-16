@@ -3,9 +3,10 @@
 import { useEffect, useRef, useState } from 'react';
 import { X } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
+import { APP_URL } from '@/lib/config';
 import { LEXO_LEXA_LANDING, LEXO_LEXA_STORY, LEXO_LEXA_YOUTUBE_URL } from '@/lib/lexoLexaStrings';
 import { WORLD_BORDERS } from '@/lib/worldBorders';
-import { STORY_TEXT, ROLE_TEXT } from '@/lib/storyGlobeI18n';
+import { STORY_TEXT, ROLE_TEXT, CTA_TEXT } from '@/lib/storyGlobeI18n';
 import { STORY_GEO, STORY_GLOBE_UI, cityName, pickText, type StoryGeo } from '@/lib/storyGlobeData';
 
 /**
@@ -441,9 +442,17 @@ export function StoryGlobe() {
                   </div>
                 ))}
               </div>
-              <a href={LEXO_LEXA_YOUTUBE_URL} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex items-center rounded-xl px-5 py-2.5 text-sm font-semibold text-white transition hover:brightness-110" style={{ background: st.c }}>
-                {s.channel} →
-              </a>
+              <div className="mt-5 flex flex-wrap gap-2.5">
+                <a href={`${APP_URL}/digital-book`} className="inline-flex items-center rounded-xl px-5 py-2.5 text-sm font-semibold text-white transition hover:brightness-110" style={{ background: st.c }}>
+                  {(CTA_TEXT[locale] ?? CTA_TEXT.en).book} →
+                </a>
+                <a href={`${APP_URL}/lexo-games`} className="inline-flex items-center rounded-xl border border-white/25 bg-white/10 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-white/20">
+                  {(CTA_TEXT[locale] ?? CTA_TEXT.en).games} →
+                </a>
+                <a href={LEXO_LEXA_YOUTUBE_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center rounded-xl border border-white/25 px-5 py-2.5 text-sm font-semibold text-white/80 transition hover:bg-white/10">
+                  {s.channel} →
+                </a>
+              </div>
             </div>
           )}
         </aside>

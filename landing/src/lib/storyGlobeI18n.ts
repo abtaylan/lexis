@@ -44,3 +44,20 @@ export const ROLE_TEXT: Record<string, Tr11> = {
   "Sinop fisher boy": { de: "Fischerjunge aus Sinop", fr: "Jeune pêcheur de Sinop", es: "Niño pescador de Sinope", it: "Ragazzo pescatore di Sinope", pt: "Menino pescador de Sinope", nl: "Visserjongen uit Sinop", ru: "Мальчик-рыбак из Синопа", ar: "فتى صياد من سينوب", ja: "シノプの漁師の少年", ko: "시노프의 어부 소년", zh: "锡诺普渔童" },
   "Caravanserai keeper's daughter, Kayseri": { de: "Tochter des Karawanserei-Wächters, Kayseri", fr: "Fille du gardien de caravansérail, Kayseri", es: "Hija del guardián del caravasar, Kayseri", it: "Figlia del custode del caravanserraglio, Kayseri", pt: "Filha do guardião do caravançarai, Kayseri", nl: "Dochter van de karavanserai-bewaker, Kayseri", ru: "Дочь смотрителя караван-сарая, Кайсери", ar: "ابنة حارس الخان في قيصري", ja: "カイセリのキャラバンサライ番の娘", ko: "카이세리 대상 숙소지기의 딸", zh: "开塞利商旅驿站看守人的女儿" },
 };
+
+// Panel alt butonları: dijital kitap ve oyunlar (YouTube'da şimdilik yalnız ilk hikâye var).
+export const CTA_TEXT: Record<Locale, { book: string; games: string }> = {
+  tr: { book: 'Dijital kitapta oku', games: 'Oyunlarda oyna' },
+  en: { book: 'Read in the digital book', games: 'Play the games' },
+  de: { book: 'Im digitalen Buch lesen', games: 'In den Spielen spielen' },
+  fr: { book: 'Lire dans le livre numérique', games: 'Jouer aux jeux' },
+  es: { book: 'Leer en el libro digital', games: 'Jugar a los juegos' },
+  it: { book: 'Leggi nel libro digitale', games: 'Gioca ai giochi' },
+  pt: { book: 'Ler no livro digital', games: 'Jogar os jogos' },
+  nl: { book: 'Lees in het digitale boek', games: 'Speel de spellen' },
+  ru: { book: 'Читать в цифровой книге', games: 'Играть в играх' },
+  ar: { book: 'اقرأ في الكتاب الرقمي', games: 'العب في الألعاب' },
+  ja: { book: 'デジタルブックで読む', games: 'ゲームで遊ぶ' },
+  ko: { book: '디지털 북에서 읽기', games: '게임으로 즐기기' },
+  zh: { book: '在电子书中阅读', games: '在游戏中玩' },
+};
