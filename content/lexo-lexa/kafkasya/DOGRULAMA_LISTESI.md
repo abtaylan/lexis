@@ -1,0 +1,32 @@
+# Hikâye 12 — Doğrulama Listesi
+
+Metin yazmadan önce ilgili sezonun maddeleri web'den kontrol edilir; sonuç ve kaynak "Not" sütununa yazılır. Doğrulanamayan nokta metinde hedge'lenir (people say, a guide told them) ve URETIM_DURUMU.md'ye açık madde olarak girer.
+
+| # | Bölüm | İddia | Durum | Not |
+|---|---|---|---|---|
+| 1 | S100E2 | Aras üzerindeki taş köprü | DOĞRULANDI | Aras'ta çok kemerli eski taş köprüler var; yapım tarihi kaynaklara göre 11.–13. yy arasında değişiyor, sınır ve siyasi bağlam taşıyor (Wikipedia, UNESCO geçici liste; 16 Ara 2026); metinde köprü adı, devlet, sınır yok; "çok eski, rehberler yaşı konusunda anlaşamaz" hedge'i |
+| 2 | S100E3 | Gence'nin kapıları | KARAR | Meşhur kapı hikâyesi savaşla ilgili; kullanılmaz. Bölüm kervan giriş kapısı/kapı sokağı üzerine (SERI_BELGESI §8.3) |
+| 3 | S100E4 | Nizami Gencevî | DOĞRULANDI | yaklaşık 1141–1209, Gence'de yaşadı, Hamse (beş uzun şiir), saray şairi olmadı, şiirlerini Farsça yazdı (Wikipedia, World History Encyclopedia, Azerbaijan.travel; 16 Ara 2026); metinde "sekiz yüz yıldan fazla önce", şiir metni yok, kendi masalımız "in the spirit of", kimlik tartışması yok, figürsüz (yalnız kitap/defter) |
+| 4 | S100E4/E6 | Nizami Türbesi | DOĞRULANDI | 1991'de yeniden yapıldı, ilk kez 1606 tarihlerinde anılır; metinde yalnız dışarıdan "bahçeli anıt", hedge'li |
+| 5 | S101E2 | Şeki ipek böcekçiliği | DOĞRULANDI | Şeki'nin zenginliği ipek böcekçiliği, dut ve koza ticaretinden; evlerde büyük çatı katları; ipekçilik en az 6. yy'a uzanır (birden çok kaynak; 16 Ara 2026); metinde yalnız genel anlatım, "nenelerimiz der" hedge'i |
+| 6 | S101E3, E5 | Şeki Han Sarayı, şebeke (çivisiz, tutkalsız renkli cam) | DOĞRULANDI | Saray 1797 civarı yazlık (kaynaklar 1760–1797 arası değişir) → metinde "iki yüz yıldan fazla, rehberler yılda anlaşamaz"; şebeke: ahşap kafes + renkli cam, çivi/tutkal yok, parçalar olukla birleşir; "binlerce parça" hedge'li ("people say"); duvar resimlerindeki av/savaş sahneleri anlatılmadı; ayakkabı kapıda, Zeytin dışarıda |
+| 7 | S101E4 | Şeki kervansarayları | DOĞRULANDI | Yukarı ve Aşağı Kervansaray var (han+depo+ticaret); yaş hedge'li; anahtar bekçisi Ammo Aslan kurgusal |
+| 8 | S101E6 | Şeki halvası/baklavası | DOĞRULANDI | Şeki halvası: kat kat ince hamur + fındık/ceviz (baharatlı pirinç unu tarzı); metinde baklava tarzı hamur işi, genel anlatım, alkolsüz |
+| 9 | S102E1, E3 | İçerişehir, Şirvanşahlar Sarayı | DOĞRULANDI | UNESCO 2000: surlar 12. yy, Saray 15. yy (UNESCO WHC 958; 16 Ara 2026); metinde "sekiz yüz yıldan eski, kitaplar öyle diyor" ve "yaklaşık beş yüz yıl"; ayakkabılar girişte, Zeytin dışarıda, yalnız oyma/kubbe tarifi, figürsüz |
+| 10 | S102E2 | Kız Kulesi efsaneleri (yalnız masum sürüm) | DOĞRULANDI | Kule 12. yy, daha eski temellere dayandığı öne sürülür (UNESCO); metinde "kimse tam yaşını bilmiyor" gizemi; efsane: kral kızı denizi seyretsin diye kule yaptırır, "başka anlatıcıların başka sonları var" denip trajik sürümler anlatılmadı |
+| 11 | S102E7 | Ateşgah / "Yangın Kulesi" (yalnız tarihî mekân) | KARAR | Başlık "Old Fire Courtyard / Eski Ateş Avlusu" yapıldı; yalnız dıştan, eski yolcu avlusu, müze; "insanlar der" ile doğal gaz alevi; ibadet/ritüel anlatılmadı; adı geçmiyor |
+| 12 | S103E1, E3 | Derbent surları | DOĞRULANDI | UNESCO 2003; iki sur 300–400 m arayla, dağdaki kaleden denize ≈3,6 km; yapımı 6. yy (Sasani dönemi) ve sonrası onarımlar (UNESCO WHC 1070, World History Encyclopedia; 16 Ara 2026); metinde "on dört yüzyıldan eski, insanlar der", ülke/sınır/siyaset yok, savunma "anı" olarak yumuşatıldı |
+| 13 | S103E2 | Derbent Cuma Camii tarihi | DOĞRULANDI | 8. yy (≈734) yapılmış, bölgenin en eski camilerinden; 15. yy medrese; metinde "bin yıldan fazla, insanlar der"; yalnız avlu ve minare, ibadet salonu çizilmez/anlatılmaz, ayakkabılar kapıda, Zeytin dışarıda, Lexa başörtülü |
+| 14 | S104E2–3 | İbn Fadlan heyeti ve Almış Han'ın mektubu | DOĞRULANDI | Heyet 21 Haziran 921'de Bağdat'tan yola çıktı, Halife el-Muktedir'in elçiliği, Bulgar hükümdarı Almış'a; kaynak İbn Fadlan'ın Risale'si; Almış öğretmen ve cami (ve kale) istedi (Wikipedia, Mako, Montgomery, Penguin ed.; 16 Ara 2026); metinde yalnız defter kopyası ve mektup kopyası, "insanlar der", kale/Hazar/siyaset ve zor kısımlar anlatılmadı, İbn Fadlan ve Almış figürsüz (yalnız defter, ses, mühür) |
+| 15 | S104E7 | Bulgar Camisi / Bulgar tarihî yerleşimi | KARAR | Cami olarak değil "ilk ibadet evlerinden biri, yaşlılar öyle der" diye kalıntı/temel ve arkeologlar anlatıldı; yalnız dışarıdan, içeri girilmez, Lexa başörtülü, Zeytin sessiz; kesin cami adı/tarihi verilmedi (UNESCO yerleşim adı kontrolü için bkz. açık madde) |
+| 16 | S105E2 | Kul Şerif Camii (yeniden yapıldı) | doğrulandı: Kazan Kremlini UNESCO 2000; cami eskisinin yerinde 1996–2005 yeniden inşa; yalnız dıştan, kuşatma anlatılmadı | |
+| 17 | S105E3–4 | Kazan medreseleri, kitap matbaası | genel/kurgusal düzeyde; tarih ve rakam verilmedi | |
+| 18 | S105E5 | Gabdulla Tukay (yalnız kitap/ses) | kitap/ses, şiir metni yok; öksüzlük işlenmedi ("akrabalar arasında köyde büyüdü") | |
+| 19 | S106E2–3 | Başkurt balı, yabani arıcılık (bortnichestvo) | doğrulandı: ağaç oyuğunda yabani arıcılık, Burzyan arısı, ıhlamur balı, Shulgan-Tash/Bashkir Ural biyosfer (UNESCO 2012); "yaklaşık bin yıl" hedge'li | |
+| 20 | S106E5 | Kımız/ayran (alkol yok) | kımız yalnız adı geçer, çocuklara sunulmaz; ayran ikram edilir | |
+| 21 | S106E7 | Başkurt destanları (yalnız anlatı) | sözlü gelenek, anlatıcı sesi ve flüt; metin alıntısı yok, hikâye kurgusal | |
+| 22 | S106E8 | At yarışı şenliği (bahis yok) | bekliyor | |
+| 23 | S107E2 | Bahçesaray Han Sarayı, Gözyaşı Çeşmesi (efsane, hedge'li) | doğrulandı: Han Sarayı 1532, "bahçe sarayı" anlamı, çeşme "insanlar söyler" diye anlatıldı; harem/esir/ölüm hikâyesi yok; büyük cami yalnız dıştan | |
+| 24 | S107E4–6 | Gaspıralı, Tercüman, yeni usul okul, "dilde, fikirde, işte birlik" | doğrulandı: Tercüman Nisan 1883 Bahçesaray, iki dilli; yeni usul okul 1884; söz yalnız ifade olarak; Gaspıralı figür değil, lamba ve gazete; "otuz yıldan uzun" | |
+| 25 | S107E8 | Kırım Tatar müziği | genel düzeyde (keman, davul, flüt, telli çalgı); köken "insanlar söyler" | |
+| 26 | S108E1–6 | Kefe–Sinop deniz yolu, Karadeniz | TAMAM — Sinop: Karadeniz'in güney kıyısında, Boztepe yarımadasının boynunda korunaklı doğal liman; Kırım'a en yakın liman (cities.blacksea.gr, ebsco, pontosworld). Metinde yalnız liman/yarımada/deniz feneri; kale, savaş, siyaset anılmadı. | |

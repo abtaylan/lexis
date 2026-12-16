@@ -175,7 +175,7 @@ async def game_story(current_user=Depends(get_current_user)):
     published = {(e["season"], e["episode"]) for e in eps}
     # Kutsal Yolculuk (S10+), Endülüs (S19+), Balkanlar (S28+), Özbekistan (S37+), Bozkır (S46+), Hint (S55+), Deniz (S64+), Afrika (S73+), Nil (S82+) ve Bağdat (S91+) için çizgi film bölümü yok; yayındaki kitap bölümleri sayılır.
     kbooks = (
-        supabase_admin.table("cartoon_books").select("id, season").in_("series", ["kutsal-yolculuk", "endulus", "balkanlar", "ozbekistan", "bozkir", "hint", "deniz", "afrika", "nil", "bagdat"]).eq("is_published", True).execute()
+        supabase_admin.table("cartoon_books").select("id, season").in_("series", ["kutsal-yolculuk", "endulus", "balkanlar", "ozbekistan", "bozkir", "hint", "deniz", "afrika", "nil", "bagdat", "kafkasya"]).eq("is_published", True).execute()
     ).data or []
     if kbooks:
         by_id = {b["id"]: b["season"] for b in kbooks}
@@ -235,6 +235,7 @@ STORIES = [
     {"story": 8, "key": "afrika", "first_season": 73, "seasons": 9, "title": {"tr": "Afrika'nın Altın Yolunda: Kervanlar ve Kitaplar", "en": "On Africa's Golden Road: Caravans and Books"}},
     {"story": 9, "key": "nil", "first_season": 82, "seasons": 9, "title": {"tr": "Nil'den Atlas'a: İlmin Kapıları", "en": "From the Nile to the Atlas: The Gates of Knowledge"}},
     {"story": 10, "key": "bagdat", "first_season": 91, "seasons": 9, "title": {"tr": "Bağdat'tan Tebriz'e: Bilgelik Evi", "en": "From Baghdad to Tabriz: The House of Wisdom"}},
+    {"story": 11, "key": "kafkasya", "first_season": 100, "seasons": 9, "title": {"tr": "Kafkasya'dan İdil'e: Bozkırın Yolları", "en": "From the Caucasus to the Volga: Roads of the Steppe"}},
 ]
 MAX_SEASON = max(st["first_season"] + st["seasons"] - 1 for st in STORIES)
 _TZ = ZoneInfo("Europe/Istanbul")

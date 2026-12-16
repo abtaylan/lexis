@@ -145,6 +145,14 @@ export const SERIES: SeriesMeta[] = [
     mascot: false,
     cover: '/book-covers/bagdat.svg',
   },
+  {
+    slug: 'kafkasya',
+    title: { tr: 'Kafkasya\'dan İdil\'e: Bozkırın Yolları', en: 'From the Caucasus to the Volga: Roads of the Steppe' },
+    tagline: { tr: 'Gence · Şeki · Bakü · Derbent · Bulgar · Kazan · Başkurdistan · Bahçesaray · Kefe · Sinop', en: 'Ganja · Sheki · Baku · Derbent · Bulgar · Kazan · Bashkortostan · Bakhchysarai · Kefe · Sinop' },
+    gradient: 'from-amber-900 via-red-800 to-emerald-700',
+    mascot: false,
+    cover: '/book-covers/kafkasya.svg',
+  },
 ];
 
 export const T = {

@@ -100,3 +100,19 @@ BAGDAT = [
  STAR,
 ]
 BAGDAT = [(n, g(b)) if isinstance(b, str) and not b.startswith('<svg') else (n, b) for n, b in BAGDAT]
+
+KAFKASYA = [
+ ('POMEGRANATE', f'<circle cx="50" cy="56" r="34" fill="#c8423a" {S}/><path d="M38 24 L44 14 L50 22 L56 14 L62 24Z" fill="#a8322c" {S}/><path d="M30 50 Q50 64 70 50" fill="none" stroke="#fff" stroke-width="3" opacity=".6"/><circle cx="40" cy="44" r="3" fill="#f7c948"/><circle cx="58" cy="52" r="3" fill="#f7c948"/>'),
+ ('SILK COCOON', f'<ellipse cx="50" cy="54" rx="26" ry="34" fill="#f7efdc" {S}/><path d="M28 40 Q50 52 72 40 M26 56 Q50 68 74 56 M30 72 Q50 82 70 72" fill="none" stroke="#c9b48a" stroke-width="3"/><path d="M50 20 Q60 8 78 12" fill="none" stroke="#e0a030" stroke-width="4" stroke-linecap="round"/>'),
+ ('STONE WALL', f'<path d="M6 88 V40 H18 V30 H30 V40 H42 V30 H54 V40 H66 V30 H78 V40 H94 V88Z" fill="#c9a06a" {S}/><path d="M6 58 H94 M6 74 H94 M30 40 V58 M58 40 V58 M18 58 V74 M46 58 V74 M74 58 V74" fill="none" stroke="#2b2230" stroke-width="2.6"/><path d="M38 88 V70 Q46 60 54 70 V88Z" fill="#2b2230"/>'),
+ ('RIVER BOAT', f'<path d="M6 60 H94 L82 82 Q50 90 18 82Z" fill="#8a5a2f" {S}/><path d="M50 60 V22" stroke="#2b2230" stroke-width="4"/><path d="M52 24 L80 56 H52Z" fill="#f7efdc" {S}/><path d="M2 92 Q14 86 26 92 T50 92 T74 92 T98 92" fill="none" stroke="#2e6fb0" stroke-width="4" stroke-linecap="round"/>'),
+ ('GOLD TULIP', f'<path d="M50 90 V50" stroke="#4f8a3a" stroke-width="5" stroke-linecap="round"/><path d="M50 78 Q28 74 24 56 Q40 62 50 74Z" fill="#6aa04a" {S}/><path d="M30 20 Q30 52 50 54 Q70 52 70 20 Q60 30 50 22 Q40 30 30 20Z" fill="#f2c14e" {S}/>'),
+ ('BOOK', BOZKIR[7][1]),
+ ('HONEY JAR', f'<path d="M30 30 H70 V40 Q82 48 80 70 Q78 88 50 88 Q22 88 20 70 Q18 48 30 40Z" fill="#e8a020" {S}/><rect x="28" y="20" width="44" height="12" rx="4" fill="#8a5a2f" {S}/><rect x="34" y="52" width="32" height="22" rx="4" fill="#fbf4e2" {S}/><path d="M40 60 H60 M40 68 H54" stroke="#2b2230" stroke-width="2.4" stroke-linecap="round"/>'),
+ ('FOUNTAIN', f'<path d="M20 86 H80 L74 70 H26Z" fill="#c9a06a" {S}/><path d="M50 70 V36" stroke="#2b2230" stroke-width="4"/><path d="M50 36 Q30 30 28 56 M50 36 Q70 30 72 56" fill="none" stroke="#4a90c2" stroke-width="5" stroke-linecap="round"/><circle cx="50" cy="30" r="5" fill="#8fc7ee" {S}/>'),
+ ('SHIP', f'<path d="M8 62 Q50 84 92 62 L82 76 Q50 90 18 76Z" fill="#8a5a2f" {S}/><path d="M36 60 V12 M64 60 V22" stroke="#2b2230" stroke-width="4"/><path d="M38 14 L16 56 H38Z" fill="#fbf4e2" {S}/><path d="M66 24 L88 56 H66Z" fill="#fbf4e2" {S}/><path d="M2 92 Q14 86 26 92 T50 92 T74 92 T98 92" fill="none" stroke="#2e6fb0" stroke-width="4" stroke-linecap="round"/>'),
+ ('KEY', f'<circle cx="30" cy="34" r="20" fill="#d8a45e" {S}/><circle cx="30" cy="34" r="8" fill="#fbf4e2" {S}/><path d="M44 48 L86 90 M70 74 L80 64 M60 64 L68 56" fill="none" stroke="#2b2230" stroke-width="12" stroke-linecap="round"/><path d="M44 48 L86 90 M70 74 L80 64 M60 64 L68 56" fill="none" stroke="#d8a45e" stroke-width="6" stroke-linecap="round"/>'),
+ ('LIGHTHOUSE', BOZKIR[8][1]),
+ STAR,
+]
+KAFKASYA = [(n, g(b)) if isinstance(b, str) and not b.startswith('<svg') else (n, b) for n, b in KAFKASYA]
