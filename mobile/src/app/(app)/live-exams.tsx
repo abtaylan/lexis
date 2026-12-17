@@ -119,7 +119,7 @@ function LiveExamsInner() {
       {exams.length === 0 ? (
         <View style={{ marginTop: spacing.lg }}>
           <Text style={{ color: c.text, fontWeight: '900', fontSize: 15 }}>{L('Yıllık sınav planı: 16 canlı sınav', 'Yearly plan: 16 live exams')}</Text>
-          <Text style={{ color: c.textMuted, fontSize: 12, marginTop: 2, marginBottom: 8 }}>{L('YDS ve her YÖKDİL alanı (Fen, Sağlık, Sosyal) için yılda 4 canlı sınav yapılır. Tarihler belli olunca tarih anketi açılır.', '4 live exams a year for YDS and each YÖKDİL field (Natural, Health, Social). The date poll opens once dates are set.')}</Text>
+          <Text style={{ color: c.textMuted, fontSize: 12, marginTop: 2, marginBottom: 8 }}>{L('YDS ve her YÖKDİL alanı (Fen, Sağlık, Sosyal) için yılda 4 canlı sınav yapılır. Her sezon için üç aday pazar günü (10:00) vardır; anket açılınca en çok oy alan tarih kesinleşir.', '4 live exams a year for YDS and each YÖKDİL field (Natural, Health, Social). Each season has three candidate Sundays (10:00); the most-voted date is chosen when the poll opens.')}</Text>
           <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 10 }}>
             {([['YDS', '#378ADD'], [`YÖKDİL ${L('Fen', 'Natural')}`, '#10B981'], [`YÖKDİL ${L('Sağlık', 'Health')}`, '#EF4444'], [`YÖKDİL ${L('Sosyal', 'Social')}`, '#7B5CFA']] as const).map(([name, col]) => (
               <Card key={name} style={{ width: '48%', borderTopWidth: 4, borderTopColor: col }}>
@@ -127,7 +127,7 @@ function LiveExamsInner() {
                 {[1, 2, 3, 4].map((n) => (
                   <View key={n} style={{ flexDirection: 'row', justifyContent: 'space-between', marginTop: 6 }}>
                     <Text style={{ color: c.text, fontSize: 12, fontWeight: '800' }}>{n}. {L('sınav', 'exam')}</Text>
-                    <Text style={{ color: c.textMuted, fontSize: 11 }}>{L('Tarih belli değil', 'Date not set')}</Text>
+                    <Text style={{ color: c.textMuted, fontSize: 11 }}>{L(PLAN_DATES[n][0], PLAN_DATES[n][1])}</Text>
                   </View>
                 ))}
               </Card>
@@ -248,6 +248,8 @@ function LiveExamsInner() {
     </ScreenContainer>
   );
 }
+
+const PLAN_DATES: Record<number, [string, string]> = { 1: ['14 · 21 · 28 Şub 2027', '14 · 21 · 28 Feb 2027'], 2: ['9 · 16 · 23 May 2027', '9 · 16 · 23 May 2027'], 3: ['8 · 15 · 22 Ağu 2027', '8 · 15 · 22 Aug 2027'], 4: ['14 · 21 · 28 Kas 2027', '14 · 21 · 28 Nov 2027'] };
 
 export default function LiveExamsScreen() {
   const { locale } = useLocale();

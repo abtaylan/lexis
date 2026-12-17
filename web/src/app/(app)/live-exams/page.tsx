@@ -186,14 +186,14 @@ function LiveExamsPageInner() {
       {exams.length === 0 && (
         <section className="mt-6">
           <h2 className="mb-1 text-sm font-bold">{L('Yıllık sınav planı: 16 canlı sınav', 'Yearly plan: 16 live exams')}</h2>
-          <p className="mb-3 text-xs text-gray-500">{L('YDS ve her YÖKDİL alanı (Fen, Sağlık, Sosyal) için yılda 4 canlı sınav yapılır. Tarihler belli olunca burada tarih anketi açılır.', 'There are 4 live exams a year for YDS and each YÖKDİL field (Natural, Health, Social). The date poll opens here once dates are set.')}</p>
+          <p className="mb-3 text-xs text-gray-500">{L('YDS ve her YÖKDİL alanı (Fen, Sağlık, Sosyal) için yılda 4 canlı sınav yapılır. Her sezon için üç aday pazar günü (10:00) vardır; anket açılınca en çok oy alan tarih kesinleşir.', 'There are 4 live exams a year for YDS and each YÖKDİL field (Natural, Health, Social). Each season has three candidate Sundays (10:00); the most-voted date is chosen when the poll opens.')}</p>
           <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
             {([['YDS', '#378ADD'], [`YÖKDİL ${t.fields.fen}`, '#10B981'], [`YÖKDİL ${t.fields.saglik}`, '#EF4444'], [`YÖKDİL ${t.fields.sosyal}`, '#7B5CFA']] as const).map(([name, col]) => (
               <div key={name} className="rounded-2xl border border-gray-100 bg-white p-3 shadow-sm dark:border-slate-800 dark:bg-slate-900" style={{ borderTop: `4px solid ${col}` }}>
                 <p className="text-sm font-extrabold" style={{ color: col }}>{name}</p>
                 <div className="mt-2 flex flex-col gap-1.5">
                   {[1, 2, 3, 4].map((n) => (
-                    <div key={n} className="flex items-center justify-between rounded-lg bg-gray-50 px-2 py-1.5 text-xs dark:bg-slate-800"><b>{n}. {L('sınav', 'exam')}</b><span className="text-gray-400">{L('Tarih belli değil', 'Date not set')}</span></div>
+                    <div key={n} className="flex items-center justify-between rounded-lg bg-gray-50 px-2 py-1.5 text-xs dark:bg-slate-800"><b>{n}. {L('sınav', 'exam')}</b><span className="text-gray-400">{L(PLAN_DATES[n][0], PLAN_DATES[n][1])}</span></div>
                   ))}
                 </div>
               </div>
@@ -294,6 +294,8 @@ function LiveExamsPageInner() {
     </div>
   );
 }
+
+const PLAN_DATES: Record<number, [string, string]> = { 1: ['14 · 21 · 28 Şub 2027', '14 · 21 · 28 Feb 2027'], 2: ['9 · 16 · 23 May 2027', '9 · 16 · 23 May 2027'], 3: ['8 · 15 · 22 Ağu 2027', '8 · 15 · 22 Aug 2027'], 4: ['14 · 21 · 28 Kas 2027', '14 · 21 · 28 Nov 2027'] };
 
 export default function LiveExamsPage() {
   const { locale } = useLocale();
