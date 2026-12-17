@@ -1,14 +1,12 @@
 // moreAppStrings.ts — landing "Uygulamada daha neler var" şeridi (17 Aralık 2026).
-// 6 özellik, sıra sabit: Dijital Kitap, Lexo Oyunları, Sticker & Atölye, Rol Yapma (Diyalog), Görsel Tara, Lig.
-// Sadece 13 dilin tamamında çalışan özellikler burada; Makaleler / Hata Atölyesi gibi bazı dillerde "yakında"
-// olanlar bilerek eklenmedi (kural: bir özellik tüm dillerde olmalı, yoksa gizle/"yakında").
+// 8 özellik, sıra sabit: Dijital Kitap, Lexo Oyunları, Sticker & Atölye, Diyalog, Görsel Tara, Lig, Makale, Hata Atölyesi.
 import type { Locale } from './i18n';
 
 export interface MoreAppStrings {
   kicker: string;
   title: string;
   subtitle: string;
-  items: { t: string; d: string }[]; // 6 öğe
+  items: { t: string; d: string }[]; // 8 öğe (son 2'si yalnız tr/en'de canlı)
 }
 
 export const MORE_APP: Record<Locale, MoreAppStrings> = {
@@ -23,6 +21,8 @@ export const MORE_APP: Record<Locale, MoreAppStrings> = {
       { t: 'Diyalog Pratiği', d: 'Bir kategori ve senaryo seç, günlük hayattaki konuşmaları adım adım çalış.' },
       { t: 'Görsel Tara', d: 'Fotoğraftaki metni oku, anında çevir, kelimeleri tek dokunuşla listene ekle.' },
       { t: 'Ligler', d: 'Bronzdan Efsane’ye uzanan liglerde sıralamaya gir, yukarı tırman.' },
+      { t: 'Haftalık Makale', d: 'Her hafta yeni bir makale: aynı konu, seviye yükseldikçe daha uzun ve zengin metin.' },
+      { t: 'Hata Atölyesi', d: 'Sınavlarda yanlış yaptığın soruları topla, yeniden çöz ve zayıf noktalarını güçlendir.' },
     ],
   },
   en: {
@@ -36,6 +36,8 @@ export const MORE_APP: Record<Locale, MoreAppStrings> = {
       { t: 'Dialogue Practice', d: 'Pick a category and a scenario and practise everyday conversations step by step.' },
       { t: 'Scan Image', d: 'Read text from a photo, translate it instantly, and add words to your list in one tap.' },
       { t: 'Leagues', d: 'Climb the ranking in leagues that run from Bronze all the way to Legend.' },
+      { t: 'Weekly Article', d: 'A new article every week: the same topic, with longer and richer text as your level rises.' },
+      { t: 'Mistake Workshop', d: 'Collect the exam questions you got wrong, solve them again and strengthen your weak spots.' },
     ],
   },
   de: {
@@ -49,6 +51,8 @@ export const MORE_APP: Record<Locale, MoreAppStrings> = {
       { t: 'Dialogtraining', d: 'Wähle eine Kategorie und ein Szenario und übe Alltagsgespräche Schritt für Schritt.' },
       { t: 'Bild scannen', d: 'Lies Text aus einem Foto, übersetze ihn sofort und füge Wörter mit einem Tipp deiner Liste hinzu.' },
       { t: 'Ligen', d: 'Steige in Ligen von Bronze bis Legende in der Rangliste auf.' },
+      { t: 'Wochenartikel', d: 'Jede Woche ein neuer Artikel: dasselbe Thema, mit längerem und reicherem Text, je höher dein Niveau.' },
+      { t: 'Fehlerwerkstatt', d: 'Sammle die falsch beantworteten Prüfungsfragen, löse sie erneut und stärke deine Schwächen.' },
     ],
   },
   fr: {
@@ -62,6 +66,8 @@ export const MORE_APP: Record<Locale, MoreAppStrings> = {
       { t: 'Pratique du dialogue', d: 'Choisis une catégorie et un scénario, et entraîne-toi aux conversations du quotidien pas à pas.' },
       { t: 'Scanner une image', d: 'Lis le texte d’une photo, traduis-le instantanément et ajoute des mots à ta liste en un geste.' },
       { t: 'Ligues', d: 'Grimpe au classement dans des ligues allant de Bronze à Légende.' },
+      { t: 'Article hebdomadaire', d: 'Un nouvel article chaque semaine : le même sujet, avec un texte plus long et plus riche à mesure que ton niveau monte.' },
+      { t: 'Atelier des erreurs', d: 'Rassemble les questions d’examen ratées, refais-les et renforce tes points faibles.' },
     ],
   },
   es: {
@@ -75,6 +81,8 @@ export const MORE_APP: Record<Locale, MoreAppStrings> = {
       { t: 'Práctica de diálogos', d: 'Elige una categoría y un escenario y practica conversaciones cotidianas paso a paso.' },
       { t: 'Escanear imagen', d: 'Lee el texto de una foto, tradúcelo al instante y añade palabras a tu lista con un toque.' },
       { t: 'Ligas', d: 'Sube en la clasificación en ligas que van de Bronce a Leyenda.' },
+      { t: 'Artículo semanal', d: 'Un artículo nuevo cada semana: el mismo tema, con un texto más largo y rico según subes de nivel.' },
+      { t: 'Taller de errores', d: 'Reúne las preguntas de examen que fallaste, resuélvelas de nuevo y refuerza tus puntos débiles.' },
     ],
   },
   it: {
@@ -88,6 +96,8 @@ export const MORE_APP: Record<Locale, MoreAppStrings> = {
       { t: 'Pratica del dialogo', d: 'Scegli una categoria e uno scenario ed esercitati con le conversazioni di tutti i giorni, passo dopo passo.' },
       { t: 'Scansiona immagine', d: 'Leggi il testo di una foto, traducilo subito e aggiungi parole alla tua lista con un tocco.' },
       { t: 'Leghe', d: 'Scala la classifica in leghe che vanno da Bronzo a Leggenda.' },
+      { t: 'Articolo settimanale', d: 'Ogni settimana un nuovo articolo: lo stesso argomento, con un testo più lungo e ricco man mano che sali di livello.' },
+      { t: 'Laboratorio degli errori', d: 'Raccogli le domande d’esame sbagliate, rifalle e rafforza i tuoi punti deboli.' },
     ],
   },
   pt: {
@@ -101,6 +111,8 @@ export const MORE_APP: Record<Locale, MoreAppStrings> = {
       { t: 'Prática de diálogo', d: 'Escolha uma categoria e um cenário e pratique conversas do dia a dia passo a passo.' },
       { t: 'Escanear imagem', d: 'Leia o texto de uma foto, traduza na hora e adicione palavras à sua lista com um toque.' },
       { t: 'Ligas', d: 'Suba no ranking em ligas que vão de Bronze a Lenda.' },
+      { t: 'Artigo semanal', d: 'Um novo artigo toda semana: o mesmo tema, com texto mais longo e rico conforme seu nível sobe.' },
+      { t: 'Oficina de erros', d: 'Reúna as questões de prova que errou, resolva-as de novo e fortaleça seus pontos fracos.' },
     ],
   },
   nl: {
@@ -114,6 +126,8 @@ export const MORE_APP: Record<Locale, MoreAppStrings> = {
       { t: 'Dialoogoefening', d: 'Kies een categorie en een scenario en oefen alledaagse gesprekken stap voor stap.' },
       { t: 'Afbeelding scannen', d: 'Lees tekst uit een foto, vertaal hem meteen en voeg woorden met één tik toe aan je lijst.' },
       { t: 'Competities', d: 'Klim in de ranglijst in competities van Brons tot Legende.' },
+      { t: 'Wekelijks artikel', d: 'Elke week een nieuw artikel: hetzelfde onderwerp, met een langere en rijkere tekst naarmate je niveau stijgt.' },
+      { t: 'Foutenwerkplaats', d: 'Verzamel de examenvragen die je fout had, maak ze opnieuw en versterk je zwakke punten.' },
     ],
   },
   ru: {
@@ -127,6 +141,8 @@ export const MORE_APP: Record<Locale, MoreAppStrings> = {
       { t: 'Практика диалогов', d: 'Выбери категорию и сценарий и шаг за шагом отрабатывай повседневные разговоры.' },
       { t: 'Скан изображения', d: 'Считай текст с фотографии, мгновенно переведи его и добавь слова в список одним касанием.' },
       { t: 'Лиги', d: 'Поднимайся в рейтинге в лигах от Бронзы до Легенды.' },
+      { t: 'Статья недели', d: 'Каждую неделю новая статья: одна тема, а текст становится длиннее и богаче по мере роста уровня.' },
+      { t: 'Мастерская ошибок', d: 'Собирай вопросы экзаменов, в которых ошибся, решай их заново и подтягивай слабые места.' },
     ],
   },
   ar: {
@@ -140,6 +156,8 @@ export const MORE_APP: Record<Locale, MoreAppStrings> = {
       { t: 'تدريب الحوار', d: 'اختر فئة وسيناريو وتدرّب على محادثات الحياة اليومية خطوة بخطوة.' },
       { t: 'مسح الصور', d: 'اقرأ النص من صورة، وترجمه فورًا، وأضف الكلمات إلى قائمتك بلمسة واحدة.' },
       { t: 'الدوريات', d: 'تسلّق الترتيب في دوريات تمتد من البرونزي حتى الأسطورة.' },
+      { t: 'مقال أسبوعي', d: 'مقال جديد كل أسبوع: الموضوع نفسه، بنص أطول وأغنى كلما ارتفع مستواك.' },
+      { t: 'ورشة الأخطاء', d: 'اجمع أسئلة الاختبارات التي أخطأت فيها، وأعد حلّها وقوِّ نقاط ضعفك.' },
     ],
   },
   ja: {
@@ -153,6 +171,8 @@ export const MORE_APP: Record<Locale, MoreAppStrings> = {
       { t: '会話練習', d: 'カテゴリとシナリオを選んで、日常会話を一歩ずつ練習しよう。' },
       { t: '画像スキャン', d: '写真の文字を読み取り、すぐに翻訳して、ワンタップで単語リストに追加。' },
       { t: 'リーグ', d: 'ブロンズからレジェンドまでのリーグでランキングを駆け上がろう。' },
+      { t: '週替わり記事', d: '毎週新しい記事が登場。同じテーマで、レベルが上がるほど長く豊かな文章になります。' },
+      { t: 'ミス・ワークショップ', d: '試験で間違えた問題を集めて解き直し、苦手を強化します。' },
     ],
   },
   ko: {
@@ -166,6 +186,8 @@ export const MORE_APP: Record<Locale, MoreAppStrings> = {
       { t: '대화 연습', d: '카테고리와 시나리오를 고르고 일상 대화를 차근차근 연습하세요.' },
       { t: '이미지 스캔', d: '사진 속 글자를 읽고 바로 번역한 뒤 한 번의 터치로 단어를 목록에 추가하세요.' },
       { t: '리그', d: '브론즈부터 레전드까지 이어지는 리그에서 순위를 올려 보세요.' },
+      { t: '주간 아티클', d: '매주 새로운 아티클: 같은 주제를 레벨이 오를수록 더 길고 풍부한 글로 만나요.' },
+      { t: '오답 워크숍', d: '시험에서 틀린 문제를 모아 다시 풀고 약점을 보완하세요.' },
     ],
   },
   zh: {
@@ -179,6 +201,14 @@ export const MORE_APP: Record<Locale, MoreAppStrings> = {
       { t: '对话练习', d: '选择一个分类和场景，一步步练习日常对话。' },
       { t: '图片扫描', d: '读取照片中的文字，立即翻译，一键把单词加入你的列表。' },
       { t: '联赛', d: '在从青铜到传奇的联赛中不断攀升排名。' },
+      { t: '每周文章', d: '每周一篇新文章：同一主题，随着等级提升，文本更长更丰富。' },
+      { t: '错题工坊', d: '收集考试中答错的题目，重新作答，强化薄弱环节。' },
     ],
   },
+};
+
+// Makaleler ve Hata Atölyesi uygulamada şimdilik yalnız tr/en; diğer dillerde kartta "yakında" rozeti gösterilir.
+export const MORE_APP_SOON: Record<Locale, string> = {
+  tr: 'Yakında', en: 'Soon', de: 'Bald', fr: 'Bientôt', es: 'Próximamente', it: 'In arrivo', pt: 'Em breve',
+  nl: 'Binnenkort', ru: 'Скоро', ar: 'قريبًا', ja: '近日公開', ko: '곧 출시', zh: '即将推出',
 };
