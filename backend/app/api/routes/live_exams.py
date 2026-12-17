@@ -24,6 +24,7 @@ TR = ZoneInfo("Europe/Istanbul")
 # Canlı sınav premium: bronz 40, gümüş 60, altın tüm 80 soru (ücretsiz üyeler giremez). Soru sayısı kullanıcıya göre
 # eşit aralıklı seçilir (blueprint dağılımı korunur); puan kullanıcının kendi soru sayısı üzerinden yüzde olarak hesaplanır.
 LIVE_QUESTIONS = {"bronze": 40, "silver": 60, "gold": 80}
+POLL_OPEN_DAYS = 21  # anket, kapanışından bu kadar gün önce görünür olur; öncesinde sınav kullanıcıdan gizlidir (zamanı gelince otomatik yayınlanır)
 LANG = "en"  # varsayılan dil; schedule-year `lang` ile başka dil için de sınav açabilir (soru bankası hazır oldukça)
 LANGS = {"en": "", "de": "Almanca", "fr": "Fransızca", "ru": "Rusça", "ar": "Arapça", "es": "İspanyolca", "it": "İtalyanca"}
 # Dil başına açılabilecek sınav türleri (gerçek ÖSYM: YÖKDİL'de Almanca/Fransızca/Arapça yalnız Sosyal, Rusça/İspanyolca/İtalyanca YDS)
@@ -49,6 +50,14 @@ def _fetch_all(make_query) -> list[dict]:
         if len(chunk) < PAGE:
             return out
         start += PAGE
+
+
+def _hidden(exam: dict, now: datetime) -> bool:
+    """Anket aşamasındaki sınav, anket açılış zamanından (kapanış - POLL_OPEN_DAYS) önce kullanıcıya gösterilmez."""
+    if exam.get("status") != "polling":
+        return False
+    closes = _dt(exam.get("poll_closes_at"))
+    return bool(closes and now < closes - timedelta(days=POLL_OPEN_DAYS))
 
 
 def _title(exam_type: str, field: str | None, year: int, season: int, lang: str = "en") -> str:
@@ -103,6 +112,8 @@ def list_exams(current_user=Depends(get_current_user)):
     out = []
     for r in rows:
         r = refresh(r, now)
+        if _hidden(r, now):
+            continue
         if r["status"] == "finished" and _dt(r["starts_at"]) and _dt(r["starts_at"]) < now - timedelta(days=60):
             continue
         out.append(_view(r, current_user.id, now, tier))
@@ -120,6 +131,8 @@ def vote(exam_id: str, body: VoteBody, current_user=Depends(get_current_user)):
     if not ex:
         raise HTTPException(404, "Sınav bulunamadı")
     exam = refresh(ex[0], now)
+    if _hidden(exam, now):
+        raise HTTPException(404, "Sınav bulunamadı")
     if exam["status"] != "polling":
         raise HTTPException(409, "Tarih anketi kapandı")
     opt = supabase_admin.table("live_exam_options").select("id").eq("id", body.option_id).eq("live_exam_id", exam_id).execute().data
