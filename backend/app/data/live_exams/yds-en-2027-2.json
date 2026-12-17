@@ -1,0 +1,2490 @@
+{
+ "exam_type": "yds",
+ "lang": "en",
+ "field": null,
+ "source": "claude-author-live",
+ "questions": [
+  {
+   "position": 1,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "The mayor's ---- support for the new library surprised those who had expected her to oppose the project.",
+   "options": [
+    {
+     "id": "a",
+     "text": "wholehearted"
+    },
+    {
+     "id": "b",
+     "text": "unwilling"
+    },
+    {
+     "id": "c",
+     "text": "half-hearted"
+    },
+    {
+     "id": "d",
+     "text": "sceptical"
+    },
+    {
+     "id": "e",
+     "text": "indifferent"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Muhalefet bekleyenleri şaşırtan şey tam gönüllü destektir: 'wholehearted'."
+  },
+  {
+   "position": 2,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Years of ---- exposure to sunlight had left the old fabric faded and extremely fragile.",
+   "options": [
+    {
+     "id": "a",
+     "text": "prolonged"
+    },
+    {
+     "id": "b",
+     "text": "negligible"
+    },
+    {
+     "id": "c",
+     "text": "casual"
+    },
+    {
+     "id": "d",
+     "text": "fleeting"
+    },
+    {
+     "id": "e",
+     "text": "occasional"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Kumaşın solması uzun süreli maruziyetle olur: 'prolonged'."
+  },
+  {
+   "position": 3,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "The negotiators agreed to ---- their differences and concentrate on the issues on which they could cooperate.",
+   "options": [
+    {
+     "id": "a",
+     "text": "build on"
+    },
+    {
+     "id": "b",
+     "text": "bring up"
+    },
+    {
+     "id": "c",
+     "text": "pass down"
+    },
+    {
+     "id": "d",
+     "text": "set aside"
+    },
+    {
+     "id": "e",
+     "text": "draw out"
+    }
+   ],
+   "correct": "d",
+   "explanation": "'Set aside differences' = anlaşmazlıkları bir kenara bırakmak."
+  },
+  {
+   "position": 4,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Because the evidence was largely ----, the court decided not to convict the defendant.",
+   "options": [
+    {
+     "id": "a",
+     "text": "voluntary"
+    },
+    {
+     "id": "b",
+     "text": "unanimous"
+    },
+    {
+     "id": "c",
+     "text": "substantial"
+    },
+    {
+     "id": "d",
+     "text": "conclusive"
+    },
+    {
+     "id": "e",
+     "text": "inconclusive"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Delil dolaylı ('circumstantial') olduğu için mahkûmiyet verilmedi."
+  },
+  {
+   "position": 5,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "The tourist board hopes that the festival will ---- visitors from neighbouring countries as well as local families.",
+   "options": [
+    {
+     "id": "a",
+     "text": "restrain"
+    },
+    {
+     "id": "b",
+     "text": "attract"
+    },
+    {
+     "id": "c",
+     "text": "dismiss"
+    },
+    {
+     "id": "d",
+     "text": "evade"
+    },
+    {
+     "id": "e",
+     "text": "isolate"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Festivalin amacı ziyaretçi çekmektir: 'attract'."
+  },
+  {
+   "position": 6,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "After weeks of heavy rain, the river finally ---- its banks and flooded the surrounding farmland.",
+   "options": [
+    {
+     "id": "a",
+     "text": "burst"
+    },
+    {
+     "id": "b",
+     "text": "crossed"
+    },
+    {
+     "id": "c",
+     "text": "shaped"
+    },
+    {
+     "id": "d",
+     "text": "sealed"
+    },
+    {
+     "id": "e",
+     "text": "drained"
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Burst its banks' = nehir taşmak."
+  },
+  {
+   "position": 7,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Only when the lights went out ---- how much the whole building depended on electricity.",
+   "options": [
+    {
+     "id": "a",
+     "text": "we realised"
+    },
+    {
+     "id": "b",
+     "text": "we did realise"
+    },
+    {
+     "id": "c",
+     "text": "had we realised"
+    },
+    {
+     "id": "d",
+     "text": "did we realise"
+    },
+    {
+     "id": "e",
+     "text": "realised we"
+    }
+   ],
+   "correct": "d",
+   "explanation": "'Only when' ile başlayan cümlede devrik yapı: 'did we realise'."
+  },
+  {
+   "position": 8,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "She wishes she ---- more time on her studies when she was at university.",
+   "options": [
+    {
+     "id": "a",
+     "text": "had spent"
+    },
+    {
+     "id": "b",
+     "text": "was spending"
+    },
+    {
+     "id": "c",
+     "text": "spent"
+    },
+    {
+     "id": "d",
+     "text": "would spend"
+    },
+    {
+     "id": "e",
+     "text": "has spent"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Geçmiş pişmanlık: 'wish + past perfect'."
+  },
+  {
+   "position": 9,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "The film was ---- boring that half of the audience left before the end.",
+   "options": [
+    {
+     "id": "a",
+     "text": "too"
+    },
+    {
+     "id": "b",
+     "text": "such"
+    },
+    {
+     "id": "c",
+     "text": "that"
+    },
+    {
+     "id": "d",
+     "text": "very"
+    },
+    {
+     "id": "e",
+     "text": "so"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'So + sıfat + that' sonuç cümlesi."
+  },
+  {
+   "position": 10,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "I'd rather you ---- anyone about our plan until the board has approved it.",
+   "options": [
+    {
+     "id": "a",
+     "text": "haven't told"
+    },
+    {
+     "id": "b",
+     "text": "don't tell"
+    },
+    {
+     "id": "c",
+     "text": "didn't tell"
+    },
+    {
+     "id": "d",
+     "text": "aren't telling"
+    },
+    {
+     "id": "e",
+     "text": "won't tell"
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Would rather + özne + past' yapısı."
+  },
+  {
+   "position": 11,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "The bridge, ---- construction took nearly a decade, was finally opened to traffic last week.",
+   "options": [
+    {
+     "id": "a",
+     "text": "of which the"
+    },
+    {
+     "id": "b",
+     "text": "that"
+    },
+    {
+     "id": "c",
+     "text": "which"
+    },
+    {
+     "id": "d",
+     "text": "who"
+    },
+    {
+     "id": "e",
+     "text": "whose"
+    }
+   ],
+   "correct": "e",
+   "explanation": "İyelik bildiren ilgi zamiri: 'whose construction'."
+  },
+  {
+   "position": 12,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Not until the end of the interview ---- that the candidate had worked for a rival firm.",
+   "options": [
+    {
+     "id": "a",
+     "text": "had we discovered"
+    },
+    {
+     "id": "b",
+     "text": "did we discover"
+    },
+    {
+     "id": "c",
+     "text": "we discovered"
+    },
+    {
+     "id": "d",
+     "text": "discovered we"
+    },
+    {
+     "id": "e",
+     "text": "we did discover"
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Not until' ile devrik yapı."
+  },
+  {
+   "position": 13,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "It is essential that every passenger ---- a valid ticket before boarding the train.",
+   "options": [
+    {
+     "id": "a",
+     "text": "had"
+    },
+    {
+     "id": "b",
+     "text": "have"
+    },
+    {
+     "id": "c",
+     "text": "has"
+    },
+    {
+     "id": "d",
+     "text": "is having"
+    },
+    {
+     "id": "e",
+     "text": "will have"
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Essential that' + subjunctive: yalın fiil."
+  },
+  {
+   "position": 14,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "By next June, the engineers ---- the new tunnel for almost three years.",
+   "options": [
+    {
+     "id": "a",
+     "text": "will have been building"
+    },
+    {
+     "id": "b",
+     "text": "would have been building"
+    },
+    {
+     "id": "c",
+     "text": "had been building"
+    },
+    {
+     "id": "d",
+     "text": "have been building"
+    },
+    {
+     "id": "e",
+     "text": "are going to build"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Gelecekte bir noktaya kadar süren eylem: future perfect continuous."
+  },
+  {
+   "position": 15,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "He couldn't have won the race ---- he had trained so hard throughout the winter.",
+   "options": [
+    {
+     "id": "a",
+     "text": "if"
+    },
+    {
+     "id": "b",
+     "text": "because"
+    },
+    {
+     "id": "c",
+     "text": "as long as"
+    },
+    {
+     "id": "d",
+     "text": "unless"
+    },
+    {
+     "id": "e",
+     "text": "whereas"
+    }
+   ],
+   "correct": "d",
+   "explanation": "'Couldn't have won unless he had trained' = çalışmamış olsaydı kazanamazdı."
+  },
+  {
+   "position": 16,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "The more carefully you plan the trip, ---- unexpected problems you are likely to face.",
+   "options": [
+    {
+     "id": "a",
+     "text": "the least"
+    },
+    {
+     "id": "b",
+     "text": "fewer"
+    },
+    {
+     "id": "c",
+     "text": "the fewer"
+    },
+    {
+     "id": "d",
+     "text": "less"
+    },
+    {
+     "id": "e",
+     "text": "the lesser"
+    }
+   ],
+   "correct": "c",
+   "explanation": "'The more ..., the fewer ...' kalıbı (sayılabilir isim)."
+  },
+  {
+   "position": 17,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Tea is the most widely consumed drink in the world after water, yet its origins are surprisingly modest. According to legend, the Chinese emperor Shennong was boiling water in the shade of a tree around 2700 BC when a few leaves (17) ---- into his cup. Whether or not the story is true, tea was certainly cultivated in China for centuries before it (18) ---- other countries. It reached Europe only in the seventeenth century, where, because of its high price, it was (19) ---- as a luxury for the wealthy. Over time, increased imports lowered the price, and by the nineteenth century the drink had become a daily habit (20) ---- all social classes. Today, tea is grown on every continent (21) ---- Antarctica.",
+   "question_text": "Blank (1)",
+   "options": [
+    {
+     "id": "a",
+     "text": "drifted"
+    },
+    {
+     "id": "b",
+     "text": "borrowed"
+    },
+    {
+     "id": "c",
+     "text": "wandered off"
+    },
+    {
+     "id": "d",
+     "text": "melted"
+    },
+    {
+     "id": "e",
+     "text": "scored"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Yapraklar fincana sürüklenerek düşmüştür: 'drifted'."
+  },
+  {
+   "position": 18,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Tea is the most widely consumed drink in the world after water, yet its origins are surprisingly modest. According to legend, the Chinese emperor Shennong was boiling water in the shade of a tree around 2700 BC when a few leaves (17) ---- into his cup. Whether or not the story is true, tea was certainly cultivated in China for centuries before it (18) ---- other countries. It reached Europe only in the seventeenth century, where, because of its high price, it was (19) ---- as a luxury for the wealthy. Over time, increased imports lowered the price, and by the nineteenth century the drink had become a daily habit (20) ---- all social classes. Today, tea is grown on every continent (21) ---- Antarctica.",
+   "question_text": "Blank (2)",
+   "options": [
+    {
+     "id": "a",
+     "text": "came across"
+    },
+    {
+     "id": "b",
+     "text": "spread to"
+    },
+    {
+     "id": "c",
+     "text": "fell for"
+    },
+    {
+     "id": "d",
+     "text": "held out for"
+    },
+    {
+     "id": "e",
+     "text": "gave way to"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Çayın başka ülkelere yayılması: 'spread to'."
+  },
+  {
+   "position": 19,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Tea is the most widely consumed drink in the world after water, yet its origins are surprisingly modest. According to legend, the Chinese emperor Shennong was boiling water in the shade of a tree around 2700 BC when a few leaves (17) ---- into his cup. Whether or not the story is true, tea was certainly cultivated in China for centuries before it (18) ---- other countries. It reached Europe only in the seventeenth century, where, because of its high price, it was (19) ---- as a luxury for the wealthy. Over time, increased imports lowered the price, and by the nineteenth century the drink had become a daily habit (20) ---- all social classes. Today, tea is grown on every continent (21) ---- Antarctica.",
+   "question_text": "Blank (3)",
+   "options": [
+    {
+     "id": "a",
+     "text": "pursued"
+    },
+    {
+     "id": "b",
+     "text": "preserved"
+    },
+    {
+     "id": "c",
+     "text": "pretended"
+    },
+    {
+     "id": "d",
+     "text": "pierced"
+    },
+    {
+     "id": "e",
+     "text": "regarded"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Be regarded as a luxury' = lüks sayılmak."
+  },
+  {
+   "position": 20,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Tea is the most widely consumed drink in the world after water, yet its origins are surprisingly modest. According to legend, the Chinese emperor Shennong was boiling water in the shade of a tree around 2700 BC when a few leaves (17) ---- into his cup. Whether or not the story is true, tea was certainly cultivated in China for centuries before it (18) ---- other countries. It reached Europe only in the seventeenth century, where, because of its high price, it was (19) ---- as a luxury for the wealthy. Over time, increased imports lowered the price, and by the nineteenth century the drink had become a daily habit (20) ---- all social classes. Today, tea is grown on every continent (21) ---- Antarctica.",
+   "question_text": "Blank (4)",
+   "options": [
+    {
+     "id": "a",
+     "text": "beyond"
+    },
+    {
+     "id": "b",
+     "text": "beneath"
+    },
+    {
+     "id": "c",
+     "text": "toward"
+    },
+    {
+     "id": "d",
+     "text": "against"
+    },
+    {
+     "id": "e",
+     "text": "among"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Habit among all classes' = tüm sınıflar arasında alışkanlık."
+  },
+  {
+   "position": 21,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Tea is the most widely consumed drink in the world after water, yet its origins are surprisingly modest. According to legend, the Chinese emperor Shennong was boiling water in the shade of a tree around 2700 BC when a few leaves (17) ---- into his cup. Whether or not the story is true, tea was certainly cultivated in China for centuries before it (18) ---- other countries. It reached Europe only in the seventeenth century, where, because of its high price, it was (19) ---- as a luxury for the wealthy. Over time, increased imports lowered the price, and by the nineteenth century the drink had become a daily habit (20) ---- all social classes. Today, tea is grown on every continent (21) ---- Antarctica.",
+   "question_text": "Blank (5)",
+   "options": [
+    {
+     "id": "a",
+     "text": "except"
+    },
+    {
+     "id": "b",
+     "text": "including"
+    },
+    {
+     "id": "c",
+     "text": "unlike"
+    },
+    {
+     "id": "d",
+     "text": "besides"
+    },
+    {
+     "id": "e",
+     "text": "despite"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Antarktika dışında her kıtada yetiştirilir: 'except'."
+  },
+  {
+   "position": 22,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Noise is often treated as a mere annoyance, but a growing body of research suggests that it can harm our health. Studies of people living near airports show that they are more likely to develop high blood pressure than those in quieter areas, (22) ---- other factors such as age and income are taken into account. The reason may be that the body reacts to loud sounds as it would to danger, (23) ---- stress hormones even during sleep. Children are especially (24) ----: pupils in noisy classrooms tend to read less well than those in quiet ones. City planners are therefore being urged to (25) ---- sound levels as seriously as air pollution, for instance by building quieter roads and (26) ---- homes from flight paths.",
+   "question_text": "Blank (1)",
+   "options": [
+    {
+     "id": "a",
+     "text": "ever since"
+    },
+    {
+     "id": "b",
+     "text": "so long as"
+    },
+    {
+     "id": "c",
+     "text": "even after"
+    },
+    {
+     "id": "d",
+     "text": "as though"
+    },
+    {
+     "id": "e",
+     "text": "not unless"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Diğer etkenler hesaba katıldıktan sonra bile: 'even after'."
+  },
+  {
+   "position": 23,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Noise is often treated as a mere annoyance, but a growing body of research suggests that it can harm our health. Studies of people living near airports show that they are more likely to develop high blood pressure than those in quieter areas, (22) ---- other factors such as age and income are taken into account. The reason may be that the body reacts to loud sounds as it would to danger, (23) ---- stress hormones even during sleep. Children are especially (24) ----: pupils in noisy classrooms tend to read less well than those in quiet ones. City planners are therefore being urged to (25) ---- sound levels as seriously as air pollution, for instance by building quieter roads and (26) ---- homes from flight paths.",
+   "question_text": "Blank (2)",
+   "options": [
+    {
+     "id": "a",
+     "text": "forgiving"
+    },
+    {
+     "id": "b",
+     "text": "adopting"
+    },
+    {
+     "id": "c",
+     "text": "absorbing"
+    },
+    {
+     "id": "d",
+     "text": "releasing"
+    },
+    {
+     "id": "e",
+     "text": "avoiding"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Vücut stres hormonu salgılar: 'releasing'."
+  },
+  {
+   "position": 24,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Noise is often treated as a mere annoyance, but a growing body of research suggests that it can harm our health. Studies of people living near airports show that they are more likely to develop high blood pressure than those in quieter areas, (22) ---- other factors such as age and income are taken into account. The reason may be that the body reacts to loud sounds as it would to danger, (23) ---- stress hormones even during sleep. Children are especially (24) ----: pupils in noisy classrooms tend to read less well than those in quiet ones. City planners are therefore being urged to (25) ---- sound levels as seriously as air pollution, for instance by building quieter roads and (26) ---- homes from flight paths.",
+   "question_text": "Blank (3)",
+   "options": [
+    {
+     "id": "a",
+     "text": "pleased"
+    },
+    {
+     "id": "b",
+     "text": "isolated"
+    },
+    {
+     "id": "c",
+     "text": "excused"
+    },
+    {
+     "id": "d",
+     "text": "invited"
+    },
+    {
+     "id": "e",
+     "text": "affected"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Çocuklar gürültüden özellikle etkilenir: 'affected'."
+  },
+  {
+   "position": 25,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Noise is often treated as a mere annoyance, but a growing body of research suggests that it can harm our health. Studies of people living near airports show that they are more likely to develop high blood pressure than those in quieter areas, (22) ---- other factors such as age and income are taken into account. The reason may be that the body reacts to loud sounds as it would to danger, (23) ---- stress hormones even during sleep. Children are especially (24) ----: pupils in noisy classrooms tend to read less well than those in quiet ones. City planners are therefore being urged to (25) ---- sound levels as seriously as air pollution, for instance by building quieter roads and (26) ---- homes from flight paths.",
+   "question_text": "Blank (4)",
+   "options": [
+    {
+     "id": "a",
+     "text": "exceed"
+    },
+    {
+     "id": "b",
+     "text": "hide"
+    },
+    {
+     "id": "c",
+     "text": "treat"
+    },
+    {
+     "id": "d",
+     "text": "spare"
+    },
+    {
+     "id": "e",
+     "text": "borrow"
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Treat ... as seriously as' = ...i ... kadar ciddiye almak."
+  },
+  {
+   "position": 26,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Noise is often treated as a mere annoyance, but a growing body of research suggests that it can harm our health. Studies of people living near airports show that they are more likely to develop high blood pressure than those in quieter areas, (22) ---- other factors such as age and income are taken into account. The reason may be that the body reacts to loud sounds as it would to danger, (23) ---- stress hormones even during sleep. Children are especially (24) ----: pupils in noisy classrooms tend to read less well than those in quiet ones. City planners are therefore being urged to (25) ---- sound levels as seriously as air pollution, for instance by building quieter roads and (26) ---- homes from flight paths.",
+   "question_text": "Blank (5)",
+   "options": [
+    {
+     "id": "a",
+     "text": "reaching"
+    },
+    {
+     "id": "b",
+     "text": "sending"
+    },
+    {
+     "id": "c",
+     "text": "moving"
+    },
+    {
+     "id": "d",
+     "text": "walking"
+    },
+    {
+     "id": "e",
+     "text": "pointing"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Evleri uçuş yollarından uzaklaştırmak: 'moving ... away from'."
+  },
+  {
+   "position": 27,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Although the museum had been closed for renovation for two years, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "it drew record crowds once it reopened"
+    },
+    {
+     "id": "b",
+     "text": "the building was redesigned by a famous architect"
+    },
+    {
+     "id": "c",
+     "text": "the workers finished the repairs ahead of schedule"
+    },
+    {
+     "id": "d",
+     "text": "a new café was added on the ground floor"
+    },
+    {
+     "id": "e",
+     "text": "its collection of paintings had been moved to storage"
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Although' karşıtlık bekler: uzun kapanıştan sonra bile rekor ziyaretçi."
+  },
+  {
+   "position": 28,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "The surgeon explained the risks in detail so that ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "most patients recover within a couple of weeks"
+    },
+    {
+     "id": "b",
+     "text": "the hospital had invested in new equipment last year"
+    },
+    {
+     "id": "c",
+     "text": "the operation was scheduled for the following Monday"
+    },
+    {
+     "id": "d",
+     "text": "the patient could make an informed decision"
+    },
+    {
+     "id": "e",
+     "text": "the nurses would not need to attend the meeting"
+    }
+   ],
+   "correct": "d",
+   "explanation": "'So that' amaç bildirir: hasta bilinçli karar verebilsin."
+  },
+  {
+   "position": 29,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "No sooner had the speaker finished his talk than ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "the audience was largely made up of students"
+    },
+    {
+     "id": "b",
+     "text": "he had been invited to give another lecture"
+    },
+    {
+     "id": "c",
+     "text": "a number of journalists wanted to interview him"
+    },
+    {
+     "id": "d",
+     "text": "the organisers began to plan the next conference"
+    },
+    {
+     "id": "e",
+     "text": "the audience rose to their feet and applauded"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'No sooner ... than' kalıbı art arda iki olayı bildirir."
+  },
+  {
+   "position": 30,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Had the company listened to its customers earlier, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "it did not lose much of the market share"
+    },
+    {
+     "id": "b",
+     "text": "it would not have lost so many customers"
+    },
+    {
+     "id": "c",
+     "text": "it is not losing so much of its market share"
+    },
+    {
+     "id": "d",
+     "text": "it had not lost so much of the market share"
+    },
+    {
+     "id": "e",
+     "text": "it will not lose so much of its market share"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Üçüncü tip koşul (devrik): 'would not have lost'."
+  },
+  {
+   "position": 31,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "The old factory was demolished not because it was unsafe but because ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "the owner lived in another part of the country"
+    },
+    {
+     "id": "b",
+     "text": "the workers had refused to enter the building"
+    },
+    {
+     "id": "c",
+     "text": "it had been closed for more than twenty years"
+    },
+    {
+     "id": "d",
+     "text": "many of the windows had been broken by storms"
+    },
+    {
+     "id": "e",
+     "text": "the council wanted to turn it into a park"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Not because ... but because ...' kalıbı gerçek nedeni verir."
+  },
+  {
+   "position": 32,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Despite the heavy traffic on the motorway, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "the airport is situated a long way from the city"
+    },
+    {
+     "id": "b",
+     "text": "it started to rain just after midday"
+    },
+    {
+     "id": "c",
+     "text": "the road was widened by the local authorities"
+    },
+    {
+     "id": "d",
+     "text": "many drivers had left earlier that morning"
+    },
+    {
+     "id": "e",
+     "text": "we arrived at the airport well before our flight"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Despite' karşıtlık: yoğun trafiğe rağmen zamanında varıldı."
+  },
+  {
+   "position": 33,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Whereas some species of fish can survive in fresh water only, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "scientists have identified thousands of new species"
+    },
+    {
+     "id": "b",
+     "text": "fishermen usually leave the harbour early in the morning"
+    },
+    {
+     "id": "c",
+     "text": "others are able to live in both fresh and salt water"
+    },
+    {
+     "id": "d",
+     "text": "rivers often flood after periods of heavy rain"
+    },
+    {
+     "id": "e",
+     "text": "the oceans cover most of the surface of the Earth"
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Whereas' karşıtlık bildirir: bazıları yalnızca tatlı suda, diğerleri her ikisinde."
+  },
+  {
+   "position": 34,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "The chairman will resign immediately unless ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "he has been in the post for more than ten years"
+    },
+    {
+     "id": "b",
+     "text": "the company announced record profits last week"
+    },
+    {
+     "id": "c",
+     "text": "the shareholders vote to support his proposal"
+    },
+    {
+     "id": "d",
+     "text": "the other directors were in favour of a change"
+    },
+    {
+     "id": "e",
+     "text": "the annual meeting is held in the spring"
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Unless' koşulu: hissedarlar desteklemezse istifa edecek."
+  },
+  {
+   "position": 35,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "If it hadn't been for the quick action of the lifeguard, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "the child would have drowned there"
+    },
+    {
+     "id": "b",
+     "text": "the child will drown in the pool"
+    },
+    {
+     "id": "c",
+     "text": "the child had drowned in the pool"
+    },
+    {
+     "id": "d",
+     "text": "the child is drowning in the pool"
+    },
+    {
+     "id": "e",
+     "text": "the child would drown in the pool"
+    }
+   ],
+   "correct": "a",
+   "explanation": "'If it hadn't been for' + would have + V3."
+  },
+  {
+   "position": 36,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "It was only when she opened the letter that ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "her neighbour had asked about the contents"
+    },
+    {
+     "id": "b",
+     "text": "the postman had delivered it earlier than usual"
+    },
+    {
+     "id": "c",
+     "text": "the envelope was addressed to her sister"
+    },
+    {
+     "id": "d",
+     "text": "she understood how serious things were"
+    },
+    {
+     "id": "e",
+     "text": "she usually reads her mail after breakfast"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Yarık cümle yapısı: 'It was only when ... that ...'."
+  },
+  {
+   "position": 37,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "The research team concluded that the decline in the bee population was largely due to the widespread use of certain pesticides.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Araştırma ekibi, bazı böcek ilaçlarının yaygın kullanımının arı popülasyonundaki artışa yol açtığı sonucuna vardı."
+    },
+    {
+     "id": "b",
+     "text": "Ekip, arı sayısındaki düşüşün büyük ölçüde bazı böcek ilaçlarının yaygın kullanımından kaynaklandığını saptadı."
+    },
+    {
+     "id": "c",
+     "text": "Araştırma ekibine göre arıların azalması, böcek ilaçlarının yaygın olarak yasaklanmasının bir sonucudur."
+    },
+    {
+     "id": "d",
+     "text": "Araştırma ekibi, arı popülasyonundaki düşüşün böcek ilaçlarıyla hiçbir ilgisi bulunmadığı sonucuna vardı."
+    },
+    {
+     "id": "e",
+     "text": "Arı popülasyonundaki düşüş, araştırma ekibinin yaygın biçimde kullandığı böcek ilaçlarından kaynaklanmıştır."
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Largely due to' = büyük ölçüde ...den kaynaklanıyor."
+  },
+  {
+   "position": 38,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "Had it not been for the generous donation of an anonymous benefactor, the orphanage would have been forced to close.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Hayırseverin cömert bağışı olmasaydı yetimhanenin neden kapandığı bilinemezdi."
+    },
+    {
+     "id": "b",
+     "text": "Yetimhane, adı açıklanmayan bir hayırseverin bağışıyla kapanmaktan kurtulmuş olabilir."
+    },
+    {
+     "id": "c",
+     "text": "Yetimhane kapanmak zorunda kalmadığı için hayırseverin cömert bağışı açıklanmamıştır."
+    },
+    {
+     "id": "d",
+     "text": "Adı açıklanmayan hayırseverin cömert bağışına rağmen yetimhane kapanmak zorunda kalmıştır."
+    },
+    {
+     "id": "e",
+     "text": "Adı bilinmeyen bir hayırseverin bağışı olmasaydı, yetimhane kapanmak zorunda kalacaktı."
+    }
+   ],
+   "correct": "e",
+   "explanation": "Devrik 'Had it not been for' = ...olmasaydı."
+  },
+  {
+   "position": 39,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "Not only did the new law reduce the number of accidents, but it also encouraged more people to use public transport.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Yeni yasa kaza sayısını artırmadı, ancak daha fazla insanın toplu taşıma kullanmasını engelledi."
+    },
+    {
+     "id": "b",
+     "text": "Kaza sayısının azalması, yeni yasanın toplu taşımayı kullanmaya teşvik edildiğini gösteriyor."
+    },
+    {
+     "id": "c",
+     "text": "Yeni yasa yalnızca kaza sayısını azaltmakla kalmadı, daha fazla insanı toplu taşımaya da yöneltti."
+    },
+    {
+     "id": "d",
+     "text": "Toplu taşımayı kullanan insanların sayısı arttığı için yeni yasa kaza sayısını azaltmak zorunda kaldı."
+    },
+    {
+     "id": "e",
+     "text": "Yeni yasa, hem kaza sayısını hem de toplu taşıma kullanan insan sayısını sabit tutmayı amaçlıyordu."
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Not only ... but also' = yalnızca ... değil, aynı zamanda ..."
+  },
+  {
+   "position": 40,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Son yıllarda yapılan araştırmalar, düzenli egzersizin yalnızca bedeni değil, zihni de güçlendirdiğini göstermektedir.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Studies carried out regularly in recent years have strengthened both the body and the mind."
+    },
+    {
+     "id": "b",
+     "text": "Recent studies show that the mind and body are not strengthened by exercising regularly."
+    },
+    {
+     "id": "c",
+     "text": "Recent studies show that regular exercise strengthens not just the body but the mind too."
+    },
+    {
+     "id": "d",
+     "text": "Regular exercise has shown that recent studies strengthen neither the body nor the mind."
+    },
+    {
+     "id": "e",
+     "text": "The body, not the mind, is strengthened in recent years by studies of regular exercise."
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Not only ... but also' ve 'göstermektedir' = have shown."
+  },
+  {
+   "position": 41,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Yeni binanın yapımı tamamlanır tamamlanmaz, bütün çalışanlar yeni ofislerine taşınacak.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Once the employees move, the new building's construction will be completed in the new offices."
+    },
+    {
+     "id": "b",
+     "text": "When the construction of the new building was completed, all the employees would move to their old offices."
+    },
+    {
+     "id": "c",
+     "text": "The new building will be constructed by all the employees after they have moved to the offices."
+    },
+    {
+     "id": "d",
+     "text": "All the employees will complete the construction of the new building as soon as they move."
+    },
+    {
+     "id": "e",
+     "text": "As soon as the new building is completed, all the employees will move into their new offices."
+    }
+   ],
+   "correct": "e",
+   "explanation": "Zaman bağlacı sonrası şimdiki zaman, ana cümlede gelecek zaman kullanılır."
+  },
+  {
+   "position": 42,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Ne kadar çok çalışırsan çalış, bu sınavı bir gecede geçmen mümkün değil.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Although you pass this exam overnight, it is not possible for you to work hard."
+    },
+    {
+     "id": "b",
+     "text": "You must work very hard because it is not possible to pass this exam in one night."
+    },
+    {
+     "id": "c",
+     "text": "No matter how hard you work, it is impossible for you to pass this exam overnight."
+    },
+    {
+     "id": "d",
+     "text": "However hard the exam is, it is impossible to work for you in a single night."
+    },
+    {
+     "id": "e",
+     "text": "It is not possible for this exam to be passed unless you work hard overnight."
+    }
+   ],
+   "correct": "c",
+   "explanation": "'No matter how hard' = ne kadar çok ... olursa olsun."
+  },
+  {
+   "position": 43,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Octopuses have long fascinated biologists because they behave in ways that seem out of keeping with their invertebrate ancestry. Lacking a skeleton, they can squeeze through any gap larger than their beak; lacking parents, they must learn everything for themselves, since females die soon after their eggs hatch. Even so, captive octopuses have been seen unscrewing jars, escaping from tanks at night and recognising individual keepers, squirting water at those they dislike. Their nervous system is unusual: roughly two-thirds of their neurons are located in the arms, which can continue to react to touch even after being severed. Whether this distributed arrangement counts as a form of intelligence, or merely as extraordinary reflexes, remains disputed.",
+   "question_text": "What is the passage mainly about?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The difficulty of finding octopuses in the open ocean"
+    },
+    {
+     "id": "b",
+     "text": "A comparison between octopuses and animals that have skeletons"
+    },
+    {
+     "id": "c",
+     "text": "The reasons why octopuses live shorter lives than other animals"
+    },
+    {
+     "id": "d",
+     "text": "The best methods of keeping octopuses in laboratory tanks"
+    },
+    {
+     "id": "e",
+     "text": "The unusual abilities and nervous system of octopuses"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Metin ahtapotların şaşırtıcı davranışlarını ve sinir sistemini anlatır."
+  },
+  {
+   "position": 44,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Octopuses have long fascinated biologists because they behave in ways that seem out of keeping with their invertebrate ancestry. Lacking a skeleton, they can squeeze through any gap larger than their beak; lacking parents, they must learn everything for themselves, since females die soon after their eggs hatch. Even so, captive octopuses have been seen unscrewing jars, escaping from tanks at night and recognising individual keepers, squirting water at those they dislike. Their nervous system is unusual: roughly two-thirds of their neurons are located in the arms, which can continue to react to touch even after being severed. Whether this distributed arrangement counts as a form of intelligence, or merely as extraordinary reflexes, remains disputed.",
+   "question_text": "According to the passage, why must octopuses learn everything for themselves?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Their skeletons prevent them from living in groups."
+    },
+    {
+     "id": "b",
+     "text": "Their eggs hatch only when they are kept in captivity."
+    },
+    {
+     "id": "c",
+     "text": "Females die shortly after their eggs hatch."
+    },
+    {
+     "id": "d",
+     "text": "Their brains are too small to pass on instincts."
+    },
+    {
+     "id": "e",
+     "text": "Young octopuses are born in laboratory tanks."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Anneler yumurtalar çıktıktan kısa süre sonra ölür."
+  },
+  {
+   "position": 45,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Octopuses have long fascinated biologists because they behave in ways that seem out of keeping with their invertebrate ancestry. Lacking a skeleton, they can squeeze through any gap larger than their beak; lacking parents, they must learn everything for themselves, since females die soon after their eggs hatch. Even so, captive octopuses have been seen unscrewing jars, escaping from tanks at night and recognising individual keepers, squirting water at those they dislike. Their nervous system is unusual: roughly two-thirds of their neurons are located in the arms, which can continue to react to touch even after being severed. Whether this distributed arrangement counts as a form of intelligence, or merely as extraordinary reflexes, remains disputed.",
+   "question_text": "Octopuses are able to squeeze through narrow gaps because they ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "keep their neurons in the arms"
+    },
+    {
+     "id": "b",
+     "text": "can shrink their beaks to fit through any gap"
+    },
+    {
+     "id": "c",
+     "text": "recognise their keepers' voices"
+    },
+    {
+     "id": "d",
+     "text": "have extremely flexible beaks"
+    },
+    {
+     "id": "e",
+     "text": "do not have a skeleton"
+    }
+   ],
+   "correct": "e",
+   "explanation": "İskeletleri olmadığı için gagalarından büyük her boşluktan geçebilirler."
+  },
+  {
+   "position": 46,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Octopuses have long fascinated biologists because they behave in ways that seem out of keeping with their invertebrate ancestry. Lacking a skeleton, they can squeeze through any gap larger than their beak; lacking parents, they must learn everything for themselves, since females die soon after their eggs hatch. Even so, captive octopuses have been seen unscrewing jars, escaping from tanks at night and recognising individual keepers, squirting water at those they dislike. Their nervous system is unusual: roughly two-thirds of their neurons are located in the arms, which can continue to react to touch even after being severed. Whether this distributed arrangement counts as a form of intelligence, or merely as extraordinary reflexes, remains disputed.",
+   "question_text": "Where are most of an octopus's neurons located?",
+   "options": [
+    {
+     "id": "a",
+     "text": "In its eyes"
+    },
+    {
+     "id": "b",
+     "text": "In its arms"
+    },
+    {
+     "id": "c",
+     "text": "In its beak"
+    },
+    {
+     "id": "d",
+     "text": "In its eggs"
+    },
+    {
+     "id": "e",
+     "text": "In its skin"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Nöronların yaklaşık üçte ikisi kollardadır."
+  },
+  {
+   "position": 47,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Octopuses have long fascinated biologists because they behave in ways that seem out of keeping with their invertebrate ancestry. Lacking a skeleton, they can squeeze through any gap larger than their beak; lacking parents, they must learn everything for themselves, since females die soon after their eggs hatch. Even so, captive octopuses have been seen unscrewing jars, escaping from tanks at night and recognising individual keepers, squirting water at those they dislike. Their nervous system is unusual: roughly two-thirds of their neurons are located in the arms, which can continue to react to touch even after being severed. Whether this distributed arrangement counts as a form of intelligence, or merely as extraordinary reflexes, remains disputed.",
+   "question_text": "What does the writer say about octopus intelligence?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Scientists agree that it is greater than that of any other invertebrate."
+    },
+    {
+     "id": "b",
+     "text": "It has been proved to be equal to the intelligence of dogs."
+    },
+    {
+     "id": "c",
+     "text": "It is limited to the ability to escape from tanks."
+    },
+    {
+     "id": "d",
+     "text": "Scientists disagree on whether the arm system is intelligence."
+    },
+    {
+     "id": "e",
+     "text": "It exists only in octopuses that have been kept in captivity."
+    }
+   ],
+   "correct": "d",
+   "explanation": "Dağıtılmış sistemin zekâ sayılıp sayılmayacağı tartışmalıdır."
+  },
+  {
+   "position": 48,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Venice has always been vulnerable to flooding, but the problem has become far more severe. The city's islands sit on soft sediment that has been compressing for centuries, and the drawing of groundwater in the twentieth century accelerated the sinking. Meanwhile sea levels have been rising, so that the exceptionally high tides known as acqua alta, once a few days a year, now occur dozens of times. An ambitious project, a system of mobile barriers across the three lagoon inlets, was designed to close during storms. Although it has reduced the worst flooding, critics note that it was years behind schedule and far over budget, and that rising seas may eventually require the barriers to be raised almost continuously, harming the lagoon's ecosystem.",
+   "question_text": "What does the passage say about the causes of Venice's flooding?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Fewer tourists now visit the lagoon than in the past."
+    },
+    {
+     "id": "b",
+     "text": "The islands were built on solid rock that has been eroded."
+    },
+    {
+     "id": "c",
+     "text": "The lagoon has grown shallower because of years of overfishing."
+    },
+    {
+     "id": "d",
+     "text": "The barriers across the inlets have blocked the movement of water."
+    },
+    {
+     "id": "e",
+     "text": "The city is sinking while the sea is rising."
+    }
+   ],
+   "correct": "e",
+   "explanation": "Şehir hem çökmekte hem de deniz seviyesi yükselmektedir."
+  },
+  {
+   "position": 49,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Venice has always been vulnerable to flooding, but the problem has become far more severe. The city's islands sit on soft sediment that has been compressing for centuries, and the drawing of groundwater in the twentieth century accelerated the sinking. Meanwhile sea levels have been rising, so that the exceptionally high tides known as acqua alta, once a few days a year, now occur dozens of times. An ambitious project, a system of mobile barriers across the three lagoon inlets, was designed to close during storms. Although it has reduced the worst flooding, critics note that it was years behind schedule and far over budget, and that rising seas may eventually require the barriers to be raised almost continuously, harming the lagoon's ecosystem.",
+   "question_text": "Why did groundwater extraction matter?",
+   "options": [
+    {
+     "id": "a",
+     "text": "It sped up the sinking of the city."
+    },
+    {
+     "id": "b",
+     "text": "It increased the number of tourists in the city."
+    },
+    {
+     "id": "c",
+     "text": "It caused the barrier project to be delayed."
+    },
+    {
+     "id": "d",
+     "text": "It raised the level of the lagoon's tides directly."
+    },
+    {
+     "id": "e",
+     "text": "It polluted the water of the lagoon for several decades."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Yer altı suyu çekimi çökmeyi hızlandırmıştır."
+  },
+  {
+   "position": 50,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Venice has always been vulnerable to flooding, but the problem has become far more severe. The city's islands sit on soft sediment that has been compressing for centuries, and the drawing of groundwater in the twentieth century accelerated the sinking. Meanwhile sea levels have been rising, so that the exceptionally high tides known as acqua alta, once a few days a year, now occur dozens of times. An ambitious project, a system of mobile barriers across the three lagoon inlets, was designed to close during storms. Although it has reduced the worst flooding, critics note that it was years behind schedule and far over budget, and that rising seas may eventually require the barriers to be raised almost continuously, harming the lagoon's ecosystem.",
+   "question_text": "The word 'severe' in the first sentence is closest in meaning to ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "visible"
+    },
+    {
+     "id": "b",
+     "text": "mild"
+    },
+    {
+     "id": "c",
+     "text": "unusual"
+    },
+    {
+     "id": "d",
+     "text": "serious"
+    },
+    {
+     "id": "e",
+     "text": "rare"
+    }
+   ],
+   "correct": "d",
+   "explanation": "'Severe' = ciddi/şiddetli."
+  },
+  {
+   "position": 51,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Venice has always been vulnerable to flooding, but the problem has become far more severe. The city's islands sit on soft sediment that has been compressing for centuries, and the drawing of groundwater in the twentieth century accelerated the sinking. Meanwhile sea levels have been rising, so that the exceptionally high tides known as acqua alta, once a few days a year, now occur dozens of times. An ambitious project, a system of mobile barriers across the three lagoon inlets, was designed to close during storms. Although it has reduced the worst flooding, critics note that it was years behind schedule and far over budget, and that rising seas may eventually require the barriers to be raised almost continuously, harming the lagoon's ecosystem.",
+   "question_text": "According to the passage, critics of the barrier project complain that it ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "is unpopular with most of the city's visitors"
+    },
+    {
+     "id": "b",
+     "text": "was never actually completed by the engineers"
+    },
+    {
+     "id": "c",
+     "text": "protects only a small part of the lagoon"
+    },
+    {
+     "id": "d",
+     "text": "took longer and cost more than planned"
+    },
+    {
+     "id": "e",
+     "text": "has made the flooding worse than before"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Eleştirmenlere göre proje geç kaldı ve bütçeyi aştı."
+  },
+  {
+   "position": 52,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Venice has always been vulnerable to flooding, but the problem has become far more severe. The city's islands sit on soft sediment that has been compressing for centuries, and the drawing of groundwater in the twentieth century accelerated the sinking. Meanwhile sea levels have been rising, so that the exceptionally high tides known as acqua alta, once a few days a year, now occur dozens of times. An ambitious project, a system of mobile barriers across the three lagoon inlets, was designed to close during storms. Although it has reduced the worst flooding, critics note that it was years behind schedule and far over budget, and that rising seas may eventually require the barriers to be raised almost continuously, harming the lagoon's ecosystem.",
+   "question_text": "What might happen if sea levels continue to rise?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The barriers will no longer be needed at all."
+    },
+    {
+     "id": "b",
+     "text": "The barriers may stay closed most of the time."
+    },
+    {
+     "id": "c",
+     "text": "Venice will receive much less rain during the winter."
+    },
+    {
+     "id": "d",
+     "text": "Tourists will be banned from entering the lagoon."
+    },
+    {
+     "id": "e",
+     "text": "The islands will stop sinking into the sediment."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Bariyerlerin neredeyse sürekli kapalı kalması lagün ekosistemine zarar verebilir."
+  },
+  {
+   "position": 53,
+   "category": "reading",
+   "group": "r3",
+   "passage": "For most of history, the 'work' that people did could not be separated from the places where they lived. Farmers, craftsmen and shopkeepers typically worked at or beside their homes, and children grew up watching and joining in. The factory changed this arrangement, gathering workers into a single building where the pace was set by machines and the clock. Later, the office extended the separation, creating the daily commute that many now regard as an unavoidable part of life. Recent years have, however, seen a partial reversal. Improvements in communications technology allow many employees to carry out their duties from home, and surveys suggest that most would like to keep some freedom to do so. Employers are divided, with some arguing that creativity requires people to meet in person.",
+   "question_text": "What is the main idea of the passage?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Factories were more popular with workers than small workshops."
+    },
+    {
+     "id": "b",
+     "text": "Most employers now prefer their staff to work from home."
+    },
+    {
+     "id": "c",
+     "text": "The link between home and work has changed and may change again."
+    },
+    {
+     "id": "d",
+     "text": "Children no longer learn useful skills from their parents."
+    },
+    {
+     "id": "e",
+     "text": "Offices were invented long before factories existed."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Metin evle iş arasındaki ilişkinin tarihsel değişimini anlatır."
+  },
+  {
+   "position": 54,
+   "category": "reading",
+   "group": "r3",
+   "passage": "For most of history, the 'work' that people did could not be separated from the places where they lived. Farmers, craftsmen and shopkeepers typically worked at or beside their homes, and children grew up watching and joining in. The factory changed this arrangement, gathering workers into a single building where the pace was set by machines and the clock. Later, the office extended the separation, creating the daily commute that many now regard as an unavoidable part of life. Recent years have, however, seen a partial reversal. Improvements in communications technology allow many employees to carry out their duties from home, and surveys suggest that most would like to keep some freedom to do so. Employers are divided, with some arguing that creativity requires people to meet in person.",
+   "question_text": "According to the passage, how did the factory change work?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Craftsmen were able to work next to their homes."
+    },
+    {
+     "id": "b",
+     "text": "Workers were allowed to choose their own hours."
+    },
+    {
+     "id": "c",
+     "text": "Machines and the clock set the pace."
+    },
+    {
+     "id": "d",
+     "text": "Children were employed to operate the machines."
+    },
+    {
+     "id": "e",
+     "text": "Workers began to commute to work by train."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Fabrikada tempoyu makineler ve saat belirledi."
+  },
+  {
+   "position": 55,
+   "category": "reading",
+   "group": "r3",
+   "passage": "For most of history, the 'work' that people did could not be separated from the places where they lived. Farmers, craftsmen and shopkeepers typically worked at or beside their homes, and children grew up watching and joining in. The factory changed this arrangement, gathering workers into a single building where the pace was set by machines and the clock. Later, the office extended the separation, creating the daily commute that many now regard as an unavoidable part of life. Recent years have, however, seen a partial reversal. Improvements in communications technology allow many employees to carry out their duties from home, and surveys suggest that most would like to keep some freedom to do so. Employers are divided, with some arguing that creativity requires people to meet in person.",
+   "question_text": "The 'daily commute' mentioned in the passage results from ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "the high price of housing in rural areas"
+    },
+    {
+     "id": "b",
+     "text": "employees' wish to meet in person"
+    },
+    {
+     "id": "c",
+     "text": "the split between home and workplace"
+    },
+    {
+     "id": "d",
+     "text": "the improvement of communications technology"
+    },
+    {
+     "id": "e",
+     "text": "the growth of small craft workshops"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Ofis, işi evden ayırarak günlük işe gidip gelmeyi yarattı."
+  },
+  {
+   "position": 56,
+   "category": "reading",
+   "group": "r3",
+   "passage": "For most of history, the 'work' that people did could not be separated from the places where they lived. Farmers, craftsmen and shopkeepers typically worked at or beside their homes, and children grew up watching and joining in. The factory changed this arrangement, gathering workers into a single building where the pace was set by machines and the clock. Later, the office extended the separation, creating the daily commute that many now regard as an unavoidable part of life. Recent years have, however, seen a partial reversal. Improvements in communications technology allow many employees to carry out their duties from home, and surveys suggest that most would like to keep some freedom to do so. Employers are divided, with some arguing that creativity requires people to meet in person.",
+   "question_text": "Which of the following do surveys suggest?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Most employees dislike working with modern technology."
+    },
+    {
+     "id": "b",
+     "text": "Most employees want some freedom to work from home."
+    },
+    {
+     "id": "c",
+     "text": "Most workers would like to return to the factory."
+    },
+    {
+     "id": "d",
+     "text": "Most employers believe creativity needs no meetings."
+    },
+    {
+     "id": "e",
+     "text": "Most employees would prefer to work in larger offices."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Anketler çalışanların çoğunun bir miktar evden çalışma özgürlüğü istediğini gösterir."
+  },
+  {
+   "position": 57,
+   "category": "reading",
+   "group": "r3",
+   "passage": "For most of history, the 'work' that people did could not be separated from the places where they lived. Farmers, craftsmen and shopkeepers typically worked at or beside their homes, and children grew up watching and joining in. The factory changed this arrangement, gathering workers into a single building where the pace was set by machines and the clock. Later, the office extended the separation, creating the daily commute that many now regard as an unavoidable part of life. Recent years have, however, seen a partial reversal. Improvements in communications technology allow many employees to carry out their duties from home, and surveys suggest that most would like to keep some freedom to do so. Employers are divided, with some arguing that creativity requires people to meet in person.",
+   "question_text": "Why are some employers opposed to remote working?",
+   "options": [
+    {
+     "id": "a",
+     "text": "They think face-to-face contact encourages creativity."
+    },
+    {
+     "id": "b",
+     "text": "They fear that technology is too expensive to buy."
+    },
+    {
+     "id": "c",
+     "text": "They believe workers become less honest at home."
+    },
+    {
+     "id": "d",
+     "text": "They want to keep the factory model unchanged."
+    },
+    {
+     "id": "e",
+     "text": "They believe that homes are too small for proper offices."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Bazı işverenler yaratıcılığın yüz yüze buluşma gerektirdiğini savunur."
+  },
+  {
+   "position": 58,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Tardigrades, microscopic animals less than a millimetre long, are famous for surviving conditions that would kill almost any other creature. They have endured temperatures close to absolute zero, doses of radiation hundreds of times higher than the lethal level for humans, and even exposure to the vacuum of space. Their secret is a state called cryptobiosis: when water becomes scarce, they shrivel into a dry husk, suspend their metabolism almost completely and wait, sometimes for years, until moisture returns. Researchers have identified proteins that appear to protect their cells from drying out, and some hope to apply the discovery to the storage of vaccines without refrigeration. Yet tardigrades are not indestructible; in their active state they die from heat and lack of oxygen as readily as other animals.",
+   "question_text": "What is cryptobiosis?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A state in which metabolism almost stops during dryness"
+    },
+    {
+     "id": "b",
+     "text": "A process by which the animals grow new limbs"
+    },
+    {
+     "id": "c",
+     "text": "A disease that spreads among tardigrades in dry weather"
+    },
+    {
+     "id": "d",
+     "text": "A kind of radiation that the animals absorb in space"
+    },
+    {
+     "id": "e",
+     "text": "A method by which tardigrades produce large numbers of young"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Kriptobiyoz, su azalınca metabolizmanın neredeyse durmasıdır."
+  },
+  {
+   "position": 59,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Tardigrades, microscopic animals less than a millimetre long, are famous for surviving conditions that would kill almost any other creature. They have endured temperatures close to absolute zero, doses of radiation hundreds of times higher than the lethal level for humans, and even exposure to the vacuum of space. Their secret is a state called cryptobiosis: when water becomes scarce, they shrivel into a dry husk, suspend their metabolism almost completely and wait, sometimes for years, until moisture returns. Researchers have identified proteins that appear to protect their cells from drying out, and some hope to apply the discovery to the storage of vaccines without refrigeration. Yet tardigrades are not indestructible; in their active state they die from heat and lack of oxygen as readily as other animals.",
+   "question_text": "According to the passage, tardigrades have survived ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "the vacuum of space and very high doses of radiation"
+    },
+    {
+     "id": "b",
+     "text": "a total absence of water for more than a century"
+    },
+    {
+     "id": "c",
+     "text": "temperatures much hotter than boiling water for years"
+    },
+    {
+     "id": "d",
+     "text": "a total lack of oxygen in their active state"
+    },
+    {
+     "id": "e",
+     "text": "extreme loss of body size without any drying"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Uzay boşluğu ve yüksek radyasyon dozlarına dayanmışlardır."
+  },
+  {
+   "position": 60,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Tardigrades, microscopic animals less than a millimetre long, are famous for surviving conditions that would kill almost any other creature. They have endured temperatures close to absolute zero, doses of radiation hundreds of times higher than the lethal level for humans, and even exposure to the vacuum of space. Their secret is a state called cryptobiosis: when water becomes scarce, they shrivel into a dry husk, suspend their metabolism almost completely and wait, sometimes for years, until moisture returns. Researchers have identified proteins that appear to protect their cells from drying out, and some hope to apply the discovery to the storage of vaccines without refrigeration. Yet tardigrades are not indestructible; in their active state they die from heat and lack of oxygen as readily as other animals.",
+   "question_text": "Why are scientists interested in the proteins of tardigrades?",
+   "options": [
+    {
+     "id": "a",
+     "text": "They would allow doctors to cure most infections."
+    },
+    {
+     "id": "b",
+     "text": "They might help to make fabrics that never get wet."
+    },
+    {
+     "id": "c",
+     "text": "They might be used to make humans immune to radiation."
+    },
+    {
+     "id": "d",
+     "text": "They may help to store vaccines without a fridge."
+    },
+    {
+     "id": "e",
+     "text": "They could be used to produce water in dry regions."
+    }
+   ],
+   "correct": "d",
+   "explanation": "Proteinler aşıların soğutmasız saklanmasında kullanılabilir."
+  },
+  {
+   "position": 61,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Tardigrades, microscopic animals less than a millimetre long, are famous for surviving conditions that would kill almost any other creature. They have endured temperatures close to absolute zero, doses of radiation hundreds of times higher than the lethal level for humans, and even exposure to the vacuum of space. Their secret is a state called cryptobiosis: when water becomes scarce, they shrivel into a dry husk, suspend their metabolism almost completely and wait, sometimes for years, until moisture returns. Researchers have identified proteins that appear to protect their cells from drying out, and some hope to apply the discovery to the storage of vaccines without refrigeration. Yet tardigrades are not indestructible; in their active state they die from heat and lack of oxygen as readily as other animals.",
+   "question_text": "The word 'husk' in the passage is closest in meaning to ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "hidden nest"
+    },
+    {
+     "id": "b",
+     "text": "dry shell"
+    },
+    {
+     "id": "c",
+     "text": "tiny egg"
+    },
+    {
+     "id": "d",
+     "text": "frozen layer"
+    },
+    {
+     "id": "e",
+     "text": "liquid body"
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Husk' = kuru kabuk."
+  },
+  {
+   "position": 62,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Tardigrades, microscopic animals less than a millimetre long, are famous for surviving conditions that would kill almost any other creature. They have endured temperatures close to absolute zero, doses of radiation hundreds of times higher than the lethal level for humans, and even exposure to the vacuum of space. Their secret is a state called cryptobiosis: when water becomes scarce, they shrivel into a dry husk, suspend their metabolism almost completely and wait, sometimes for years, until moisture returns. Researchers have identified proteins that appear to protect their cells from drying out, and some hope to apply the discovery to the storage of vaccines without refrigeration. Yet tardigrades are not indestructible; in their active state they die from heat and lack of oxygen as readily as other animals.",
+   "question_text": "What does the writer say about tardigrades in their active state?",
+   "options": [
+    {
+     "id": "a",
+     "text": "They can survive without water for several months."
+    },
+    {
+     "id": "b",
+     "text": "They are as vulnerable to heat as other animals."
+    },
+    {
+     "id": "c",
+     "text": "They are unable to feed during the winter months."
+    },
+    {
+     "id": "d",
+     "text": "They grow larger than a millimetre in length."
+    },
+    {
+     "id": "e",
+     "text": "They can live without water for several centuries."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Aktif durumda sıcaklığa ve oksijensizliğe diğer hayvanlar kadar duyarlıdırlar."
+  },
+  {
+   "position": 63,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— I'm thinking of applying for the position in the marketing department.\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "The department was founded last year by a famous professor."
+    },
+    {
+     "id": "b",
+     "text": "Sounds good; your experience would really help."
+    },
+    {
+     "id": "c",
+     "text": "I'm afraid the position was advertised in the newspaper."
+    },
+    {
+     "id": "d",
+     "text": "You should have told me that it was a Monday."
+    },
+    {
+     "id": "e",
+     "text": "Yes, the marketing department is on the third floor."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Başvuru fikrine destek veren yanıt uygundur."
+  },
+  {
+   "position": 64,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Would you mind if I borrowed your notes from yesterday's lecture?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "I'm sure you will enjoy the lecture."
+    },
+    {
+     "id": "b",
+     "text": "I'm sorry, but I don't have any lectures on Sundays."
+    },
+    {
+     "id": "c",
+     "text": "Yes, please do; I don't want them any more."
+    },
+    {
+     "id": "d",
+     "text": "Not at all; I'll bring them to class tomorrow."
+    },
+    {
+     "id": "e",
+     "text": "No, thanks; I've already eaten lunch."
+    }
+   ],
+   "correct": "d",
+   "explanation": "'Would you mind' sorusuna 'Not at all' = sorun değil."
+  },
+  {
+   "position": 65,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— The train to Ankara has been cancelled because of the snow.\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Great, I always travel by train in the snow."
+    },
+    {
+     "id": "b",
+     "text": "That's a pity; we'll have to find another way."
+    },
+    {
+     "id": "c",
+     "text": "Don't worry; the snow was yesterday's news."
+    },
+    {
+     "id": "d",
+     "text": "Good, snow always makes the trains arrive earlier."
+    },
+    {
+     "id": "e",
+     "text": "Yes, Ankara has a population of five million."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Kötü habere uygun bir tepki ve çözüm arayışı."
+  },
+  {
+   "position": 66,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Do you think we should hire a professional to repair the roof?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Definitely; it's too dangerous to try it ourselves."
+    },
+    {
+     "id": "b",
+     "text": "No, roofs are always repaired in the evening."
+    },
+    {
+     "id": "c",
+     "text": "No, I think the roof is too high for any professional."
+    },
+    {
+     "id": "d",
+     "text": "Of course; I hired a professional last summer."
+    },
+    {
+     "id": "e",
+     "text": "I don't think the roof has a professional."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Güvenlik gerekçesi sunan yanıt mantıklıdır."
+  },
+  {
+   "position": 67,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Have you decided which university you'll go to next year?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "I'm going to the cinema tonight."
+    },
+    {
+     "id": "b",
+     "text": "Not yet; I'm still waiting for one more reply."
+    },
+    {
+     "id": "c",
+     "text": "Yes, universities start in September every year."
+    },
+    {
+     "id": "d",
+     "text": "Yes, I decided that next year is coming."
+    },
+    {
+     "id": "e",
+     "text": "No, universities are always built in cities."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Henüz karar vermediğini belirten doğal yanıt."
+  },
+  {
+   "position": 68,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "She would have accepted the offer if the salary had been higher.",
+   "options": [
+    {
+     "id": "a",
+     "text": "She turned it down because the pay was too low."
+    },
+    {
+     "id": "b",
+     "text": "She refused the offer in spite of the high salary."
+    },
+    {
+     "id": "c",
+     "text": "She will accept the offer if the salary is raised."
+    },
+    {
+     "id": "d",
+     "text": "She accepted the offer, so the salary was higher."
+    },
+    {
+     "id": "e",
+     "text": "She accepted the offer although the salary was low."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Üçüncü tip koşul gerçekte olmayanı anlatır: maaş düşüktü, kabul etmedi."
+  },
+  {
+   "position": 69,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Hardly had the match started when it began to rain heavily.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The rain stopped as soon as the match began."
+    },
+    {
+     "id": "b",
+     "text": "The rain began as soon as the match had started."
+    },
+    {
+     "id": "c",
+     "text": "It rained for a long time before the match began."
+    },
+    {
+     "id": "d",
+     "text": "The match started after the rain had stopped."
+    },
+    {
+     "id": "e",
+     "text": "The match was cancelled because of heavy rain."
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Hardly ... when' = ...r ...mez."
+  },
+  {
+   "position": 70,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "The manager insisted on being given a full report by Friday.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The manager suggested that the report should be shortened."
+    },
+    {
+     "id": "b",
+     "text": "The manager demanded a full report by Friday."
+    },
+    {
+     "id": "c",
+     "text": "The manager promised to write the report by Friday."
+    },
+    {
+     "id": "d",
+     "text": "The manager refused to read the report on Friday."
+    },
+    {
+     "id": "e",
+     "text": "The manager refused to give anyone a report on Friday."
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Insist on' = ısrar etmek / talep etmek."
+  },
+  {
+   "position": 71,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Few of the students in the class could answer the question.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Some students knew the answer but refused to give it."
+    },
+    {
+     "id": "b",
+     "text": "Several students refused to answer the question."
+    },
+    {
+     "id": "c",
+     "text": "Most of the students in the class answered the question easily."
+    },
+    {
+     "id": "d",
+     "text": "All the students were asked to answer the question."
+    },
+    {
+     "id": "e",
+     "text": "Hardly any students in the class could answer it."
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Few' = çok az; neredeyse hiçbiri."
+  },
+  {
+   "position": 72,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Coffee was first discovered in Ethiopia, where, according to legend, a goatherd noticed that his goats became lively after eating the berries of a certain shrub. ---- By the fifteenth century, it was being cultivated in Yemen, and from there it spread across the Islamic world.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ethiopia has one of the oldest Christian traditions in Africa."
+    },
+    {
+     "id": "b",
+     "text": "Goats are kept mainly for their milk and meat in mountainous regions."
+    },
+    {
+     "id": "c",
+     "text": "Coffee is now grown in more than fifty countries around the world."
+    },
+    {
+     "id": "d",
+     "text": "The shrub grows best at high altitudes with plenty of rain."
+    },
+    {
+     "id": "e",
+     "text": "Monks found that a drink made from the berries helped them stay awake."
+    }
+   ],
+   "correct": "e",
+   "explanation": "Efsane anlatımından kahvenin yayılmasına geçiş, içeceğin keşfini anlatan cümleyi gerektirir."
+  },
+  {
+   "position": 73,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Volunteer work is often described as helping others, but research shows that the helper benefits too. ---- This may explain why many retired people who volunteer report higher levels of happiness than those who do not.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Giving time to a cause gives people purpose and friendships."
+    },
+    {
+     "id": "b",
+     "text": "Hospitals and schools are the most common places where people volunteer."
+    },
+    {
+     "id": "c",
+     "text": "Charities depend on donations from companies and private individuals."
+    },
+    {
+     "id": "d",
+     "text": "Many retired people prefer to spend their time travelling abroad."
+    },
+    {
+     "id": "e",
+     "text": "Some organisations pay a small fee to their volunteers."
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Bu da açıklıyor' ifadesi, gönüllülüğün yardım edene yararını belirten cümleyi gerektirir."
+  },
+  {
+   "position": 74,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "The invention of the refrigerator changed the way people lived. ---- As a result, families no longer had to shop every day, and a far greater variety of food could be kept at home.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Electricity reached most rural homes only in the twentieth century."
+    },
+    {
+     "id": "b",
+     "text": "Frozen foods were first sold commercially in the 1920s."
+    },
+    {
+     "id": "c",
+     "text": "Cold storage slows the growth of bacteria and keeps food safe for days."
+    },
+    {
+     "id": "d",
+     "text": "The first refrigerators were large machines used in breweries."
+    },
+    {
+     "id": "e",
+     "text": "Many people still prefer to buy fish from markets near the sea."
+    }
+   ],
+   "correct": "c",
+   "explanation": "'As a result' sonucu, soğuk depolamanın gıdayı saklamasıyla ilgilidir."
+  },
+  {
+   "position": 75,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Sharks are often portrayed as dangerous predators, yet they are responsible for very few human deaths each year. ---- Scientists point out that people kill millions of sharks annually, mostly for their fins.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Many films about sharks have been very successful at the cinema."
+    },
+    {
+     "id": "b",
+     "text": "Sharks have been present in the world's oceans for hundreds of millions of years."
+    },
+    {
+     "id": "c",
+     "text": "In fact, sharks are far more threatened by humans than the reverse."
+    },
+    {
+     "id": "d",
+     "text": "Fins are used in a soup that is popular in some countries."
+    },
+    {
+     "id": "e",
+     "text": "There are more than five hundred known species of shark."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Takip eden cümledeki balina avı karşılaştırması, insanların köpekbalıklarını daha çok tehdit ettiğini söyleyen cümleyle uyumludur."
+  },
+  {
+   "position": 76,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Coral reefs are among the most diverse ecosystems on Earth.\n(II) They provide shelter and food for about a quarter of all marine species.\n(III) Many coastal communities also depend on reefs for fishing and tourism.\n(IV) The first photographs were taken in the early nineteenth century.\n(V) Warming oceans, however, are causing corals to lose their colour and die.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "d",
+   "explanation": "(IV) fotoğrafın tarihçesine geçer; mercan resifi konusundan kopar."
+  },
+  {
+   "position": 77,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Mount Everest is the highest mountain above sea level.\n(II) Hundreds of climbers attempt to reach its summit each spring.\n(III) The air at the top contains about a third of the oxygen found at sea level.\n(IV) Many violins are made from maple and spruce wood.\n(V) Because of this, most climbers use bottled oxygen above eight thousand metres.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "d",
+   "explanation": "(IV) kemanların yapımına geçer; Everest anlatımını bozar."
+  },
+  {
+   "position": 78,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) The Maya built an advanced civilisation in Central America.\n(II) They developed a complex writing system and a sophisticated calendar.\n(III) Their cities contained impressive pyramids and observatories.\n(IV) Chocolate is produced from the seeds of the cacao tree.\n(V) Around the ninth century, many of the great cities were abandoned.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "d",
+   "explanation": "(IV) çikolata üretimine geçer; Maya medeniyeti anlatımını bozar."
+  },
+  {
+   "position": 79,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Meditation is an ancient practice found in many cultures.\n(II) Recent studies suggest that it can reduce anxiety and improve concentration.\n(III) Brain scans show changes in the regions linked to attention.\n(IV) The Atlantic Ocean is the second largest ocean in the world.\n(V) Even a few minutes a day may bring some benefits.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "d",
+   "explanation": "(IV) okyanuslara geçer; meditasyon anlatımını bozar."
+  },
+  {
+   "position": 80,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) The monsoon is a seasonal wind that brings heavy rain to South Asia.\n(II) Farmers depend on it to water their crops during the summer.\n(III) In years when it arrives late, harvests can be seriously reduced.\n(IV) Many languages use different words for the same colours.\n(V) Forecasters therefore watch the progress of the monsoon very closely.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "d",
+   "explanation": "(IV) dillerdeki renk sözcüklerine geçer; muson anlatımını bozar."
+  }
+ ],
+ "year": 2027,
+ "season": 2
+}

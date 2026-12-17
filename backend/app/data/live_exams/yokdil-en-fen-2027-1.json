@@ -1,0 +1,2490 @@
+{
+ "exam_type": "yokdil",
+ "lang": "en",
+ "field": "fen",
+ "source": "claude-author-live",
+ "questions": [
+  {
+   "position": 1,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Unlike classical computers, quantum machines can ---- an enormous number of possibilities at the same time.",
+   "options": [
+    {
+     "id": "a",
+     "text": "evaluate"
+    },
+    {
+     "id": "b",
+     "text": "inherit"
+    },
+    {
+     "id": "c",
+     "text": "withdraw"
+    },
+    {
+     "id": "d",
+     "text": "rehearse"
+    },
+    {
+     "id": "e",
+     "text": "conceal"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Kuantum bilgisayarlar çok sayıda olasılığı aynı anda 'değerlendirir/işler'."
+  },
+  {
+   "position": 2,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "The geologists were ---- by the unusually rapid retreat of the glacier, which had been stable for centuries.",
+   "options": [
+    {
+     "id": "a",
+     "text": "exempted"
+    },
+    {
+     "id": "b",
+     "text": "relieved"
+    },
+    {
+     "id": "c",
+     "text": "amused"
+    },
+    {
+     "id": "d",
+     "text": "alarmed"
+    },
+    {
+     "id": "e",
+     "text": "entitled"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Yüzyıllardır sabit buzulun hızla çekilmesi jeologları endişelendirir: 'alarmed by'."
+  },
+  {
+   "position": 3,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Lead is a highly ---- metal, so it has been banned from many products such as paint and fuel.",
+   "options": [
+    {
+     "id": "a",
+     "text": "porous"
+    },
+    {
+     "id": "b",
+     "text": "toxic"
+    },
+    {
+     "id": "c",
+     "text": "feeble"
+    },
+    {
+     "id": "d",
+     "text": "fertile"
+    },
+    {
+     "id": "e",
+     "text": "elastic"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Yasaklanma gerekçesi metalin zehirli ('toxic') olmasıdır."
+  },
+  {
+   "position": 4,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Ecologists have ---- that the removal of a single predator can trigger a chain of unexpected changes.",
+   "options": [
+    {
+     "id": "a",
+     "text": "postponed"
+    },
+    {
+     "id": "b",
+     "text": "misrepresented"
+    },
+    {
+     "id": "c",
+     "text": "mimicked"
+    },
+    {
+     "id": "d",
+     "text": "underestimated"
+    },
+    {
+     "id": "e",
+     "text": "demonstrated"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Demonstrate that' = ... olduğunu göstermek/kanıtlamak."
+  },
+  {
+   "position": 5,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "The vaccine proved ---- against the new strain, reducing hospital admissions by almost ninety percent.",
+   "options": [
+    {
+     "id": "a",
+     "text": "reluctant"
+    },
+    {
+     "id": "b",
+     "text": "tolerant"
+    },
+    {
+     "id": "c",
+     "text": "adjacent"
+    },
+    {
+     "id": "d",
+     "text": "effective"
+    },
+    {
+     "id": "e",
+     "text": "redundant"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Hastane yatışlarını %90 azaltan aşı yeni suşa karşı 'effective' (etkili) çıkmıştır."
+  },
+  {
+   "position": 6,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Because the sample was contaminated, the results of the analysis were ---- and had to be discarded.",
+   "options": [
+    {
+     "id": "a",
+     "text": "unreliable"
+    },
+    {
+     "id": "b",
+     "text": "inevitable"
+    },
+    {
+     "id": "c",
+     "text": "spontaneous"
+    },
+    {
+     "id": "d",
+     "text": "adequate"
+    },
+    {
+     "id": "e",
+     "text": "immune"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Kirlenmiş örneğin sonuçları güvenilmez ('unreliable') olduğu için atılır."
+  },
+  {
+   "position": 7,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "The satellite will ---- the Earth's surface every ninety minutes, sending detailed images to the control station.",
+   "options": [
+    {
+     "id": "a",
+     "text": "inflate"
+    },
+    {
+     "id": "b",
+     "text": "forbid"
+    },
+    {
+     "id": "c",
+     "text": "shelter"
+    },
+    {
+     "id": "d",
+     "text": "scan"
+    },
+    {
+     "id": "e",
+     "text": "bargain"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Uydu yüzeyi düzenli olarak tarar ('scan') ve görüntü gönderir."
+  },
+  {
+   "position": 8,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Excessive use of fertilisers can ---- the quality of drinking water in nearby rivers and wells.",
+   "options": [
+    {
+     "id": "a",
+     "text": "adorn"
+    },
+    {
+     "id": "b",
+     "text": "enrol"
+    },
+    {
+     "id": "c",
+     "text": "sanction"
+    },
+    {
+     "id": "d",
+     "text": "impair"
+    },
+    {
+     "id": "e",
+     "text": "accompany"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Aşırı gübre su kalitesini bozar/zayıflatır: 'impair'."
+  },
+  {
+   "position": 9,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "The new alloy is remarkably ---- to corrosion, which makes it ideal for ships and offshore platforms.",
+   "options": [
+    {
+     "id": "a",
+     "text": "sensitive"
+    },
+    {
+     "id": "b",
+     "text": "vulnerable"
+    },
+    {
+     "id": "c",
+     "text": "exposed"
+    },
+    {
+     "id": "d",
+     "text": "resistant"
+    },
+    {
+     "id": "e",
+     "text": "prone"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Gemiler için ideal olması paslanmaya dirençli ('resistant to') olmasındandır."
+  },
+  {
+   "position": 10,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Researchers are ---- the possibility that the signal comes from a previously unknown type of star.",
+   "options": [
+    {
+     "id": "a",
+     "text": "trimming"
+    },
+    {
+     "id": "b",
+     "text": "mourning"
+    },
+    {
+     "id": "c",
+     "text": "rejoicing"
+    },
+    {
+     "id": "d",
+     "text": "exploring"
+    },
+    {
+     "id": "e",
+     "text": "disguising"
+    }
+   ],
+   "correct": "d",
+   "explanation": "'Explore the possibility' = olasılığı araştırmak."
+  },
+  {
+   "position": 11,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "The patient showed ---- improvement after the new drug was introduced and was discharged within a week.",
+   "options": [
+    {
+     "id": "a",
+     "text": "fatal"
+    },
+    {
+     "id": "b",
+     "text": "hollow"
+    },
+    {
+     "id": "c",
+     "text": "reluctant"
+    },
+    {
+     "id": "d",
+     "text": "scarce"
+    },
+    {
+     "id": "e",
+     "text": "marked"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Bir haftada taburcu olma, belirgin ('marked') bir düzelmeye işaret eder."
+  },
+  {
+   "position": 12,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Volcanic ash can ---- air travel for days, as engines may stall when they ingest fine particles.",
+   "options": [
+    {
+     "id": "a",
+     "text": "exceed"
+    },
+    {
+     "id": "b",
+     "text": "disrupt"
+    },
+    {
+     "id": "c",
+     "text": "cherish"
+    },
+    {
+     "id": "d",
+     "text": "ratify"
+    },
+    {
+     "id": "e",
+     "text": "assist"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Motor sorunu nedeniyle uçuşlar aksar: 'disrupt'."
+  },
+  {
+   "position": 13,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Had the engineers tested the bridge more carefully, the collapse ---- avoided.",
+   "options": [
+    {
+     "id": "a",
+     "text": "must not have had"
+    },
+    {
+     "id": "b",
+     "text": "could have been"
+    },
+    {
+     "id": "c",
+     "text": "might not be being"
+    },
+    {
+     "id": "d",
+     "text": "should already be"
+    },
+    {
+     "id": "e",
+     "text": "can only have been"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Devrik üçüncü tip koşul: 'would/could have been' ana cümlede kullanılır."
+  },
+  {
+   "position": 14,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "The greater the pressure inside the container, ---- the gas molecules collide with its walls.",
+   "options": [
+    {
+     "id": "a",
+     "text": "so frequent"
+    },
+    {
+     "id": "b",
+     "text": "the most frequently"
+    },
+    {
+     "id": "c",
+     "text": "the more frequently"
+    },
+    {
+     "id": "d",
+     "text": "as frequently"
+    },
+    {
+     "id": "e",
+     "text": "more frequent"
+    }
+   ],
+   "correct": "c",
+   "explanation": "'The + karşılaştırma, the + karşılaştırma' kalıbı; fiili niteleyen zarf gerekir."
+  },
+  {
+   "position": 15,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "The experiment, ---- was carried out in a vacuum chamber, yielded surprisingly consistent data.",
+   "options": [
+    {
+     "id": "a",
+     "text": "whom"
+    },
+    {
+     "id": "b",
+     "text": "whose"
+    },
+    {
+     "id": "c",
+     "text": "which"
+    },
+    {
+     "id": "d",
+     "text": "what"
+    },
+    {
+     "id": "e",
+     "text": "in which"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Cümle öznesini niteleyen tanımlayıcı olmayan yan cümlede 'which' kullanılır."
+  },
+  {
+   "position": 16,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Neither the researchers nor the director ---- aware of the error until the data were re-examined.",
+   "options": [
+    {
+     "id": "a",
+     "text": "have been"
+    },
+    {
+     "id": "b",
+     "text": "are"
+    },
+    {
+     "id": "c",
+     "text": "being"
+    },
+    {
+     "id": "d",
+     "text": "was"
+    },
+    {
+     "id": "e",
+     "text": "were"
+    }
+   ],
+   "correct": "d",
+   "explanation": "'Neither ... nor' yapısında fiil, yakın özneye (director) uyar: 'was'."
+  },
+  {
+   "position": 17,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Scarcely ---- the first results appeared when the team began to question the calibration of the device.",
+   "options": [
+    {
+     "id": "a",
+     "text": "has"
+    },
+    {
+     "id": "b",
+     "text": "did"
+    },
+    {
+     "id": "c",
+     "text": "had"
+    },
+    {
+     "id": "d",
+     "text": "was"
+    },
+    {
+     "id": "e",
+     "text": "were"
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Scarcely ... when' kalıbı past perfect ile devrik yapı gerektirir: 'had the first results appeared'."
+  },
+  {
+   "position": 18,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "The sample must be kept at a constant temperature, ---- the reaction would proceed unpredictably.",
+   "options": [
+    {
+     "id": "a",
+     "text": "therefore"
+    },
+    {
+     "id": "b",
+     "text": "moreover"
+    },
+    {
+     "id": "c",
+     "text": "meanwhile"
+    },
+    {
+     "id": "d",
+     "text": "whereas"
+    },
+    {
+     "id": "e",
+     "text": "otherwise"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Otherwise' = aksi takdirde; koşulun olumsuz sonucunu bildirir."
+  },
+  {
+   "position": 19,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Water expands ---- it freezes, which is why pipes may burst in winter.",
+   "options": [
+    {
+     "id": "a",
+     "text": "until"
+    },
+    {
+     "id": "b",
+     "text": "unless"
+    },
+    {
+     "id": "c",
+     "text": "so that"
+    },
+    {
+     "id": "d",
+     "text": "whereas"
+    },
+    {
+     "id": "e",
+     "text": "as"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'As it freezes' = donarken; eşzamanlılık bildirir."
+  },
+  {
+   "position": 20,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "The committee is expected ---- its decision on the new reactor design next month.",
+   "options": [
+    {
+     "id": "a",
+     "text": "to announce"
+    },
+    {
+     "id": "b",
+     "text": "to have announced"
+    },
+    {
+     "id": "c",
+     "text": "announcing"
+    },
+    {
+     "id": "d",
+     "text": "having announced"
+    },
+    {
+     "id": "e",
+     "text": "announce"
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Is expected to + fiil' kalıbı; gelecek zamanlı olduğundan yalın 'to announce'."
+  },
+  {
+   "position": 21,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Coral reefs cover less than one percent of the ocean floor, yet they (21) ---- about a quarter of all marine species. Corals are extremely sensitive to temperature; (22) ---- the water warms by only one or two degrees, they expel the algae living in their tissues and turn white. This process, known as bleaching, (23) ---- the coral of its main food source. If the heat subsides quickly, the algae may return, (24) ---- prolonged warming usually leads to death. Because reefs also protect coastlines from storms, their loss would have consequences that (25) ---- far beyond the sea.",
+   "question_text": "Blank (1)",
+   "options": [
+    {
+     "id": "a",
+     "text": "support"
+    },
+    {
+     "id": "b",
+     "text": "outgrow"
+    },
+    {
+     "id": "c",
+     "text": "resemble"
+    },
+    {
+     "id": "d",
+     "text": "imitate"
+    },
+    {
+     "id": "e",
+     "text": "forbid"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Resifler deniz türlerinin dörtte birini barındırır/destekler: 'support'."
+  },
+  {
+   "position": 22,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Coral reefs cover less than one percent of the ocean floor, yet they (21) ---- about a quarter of all marine species. Corals are extremely sensitive to temperature; (22) ---- the water warms by only one or two degrees, they expel the algae living in their tissues and turn white. This process, known as bleaching, (23) ---- the coral of its main food source. If the heat subsides quickly, the algae may return, (24) ---- prolonged warming usually leads to death. Because reefs also protect coastlines from storms, their loss would have consequences that (25) ---- far beyond the sea.",
+   "question_text": "Blank (2)",
+   "options": [
+    {
+     "id": "a",
+     "text": "whereas"
+    },
+    {
+     "id": "b",
+     "text": "unless"
+    },
+    {
+     "id": "c",
+     "text": "if"
+    },
+    {
+     "id": "d",
+     "text": "until"
+    },
+    {
+     "id": "e",
+     "text": "although"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Suyun 1-2 derece ısınması koşul belirtir: 'if'."
+  },
+  {
+   "position": 23,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Coral reefs cover less than one percent of the ocean floor, yet they (21) ---- about a quarter of all marine species. Corals are extremely sensitive to temperature; (22) ---- the water warms by only one or two degrees, they expel the algae living in their tissues and turn white. This process, known as bleaching, (23) ---- the coral of its main food source. If the heat subsides quickly, the algae may return, (24) ---- prolonged warming usually leads to death. Because reefs also protect coastlines from storms, their loss would have consequences that (25) ---- far beyond the sea.",
+   "question_text": "Blank (3)",
+   "options": [
+    {
+     "id": "a",
+     "text": "supplies"
+    },
+    {
+     "id": "b",
+     "text": "credits"
+    },
+    {
+     "id": "c",
+     "text": "accuses"
+    },
+    {
+     "id": "d",
+     "text": "informs"
+    },
+    {
+     "id": "e",
+     "text": "deprives"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Deprive ... of' = ...i ...den yoksun bırakmak."
+  },
+  {
+   "position": 24,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Coral reefs cover less than one percent of the ocean floor, yet they (21) ---- about a quarter of all marine species. Corals are extremely sensitive to temperature; (22) ---- the water warms by only one or two degrees, they expel the algae living in their tissues and turn white. This process, known as bleaching, (23) ---- the coral of its main food source. If the heat subsides quickly, the algae may return, (24) ---- prolonged warming usually leads to death. Because reefs also protect coastlines from storms, their loss would have consequences that (25) ---- far beyond the sea.",
+   "question_text": "Blank (4)",
+   "options": [
+    {
+     "id": "a",
+     "text": "but"
+    },
+    {
+     "id": "b",
+     "text": "so"
+    },
+    {
+     "id": "c",
+     "text": "besides"
+    },
+    {
+     "id": "d",
+     "text": "since"
+    },
+    {
+     "id": "e",
+     "text": "unless"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Kısa ısınma ile uzun ısınma arasında karşıtlık: 'but'."
+  },
+  {
+   "position": 25,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Coral reefs cover less than one percent of the ocean floor, yet they (21) ---- about a quarter of all marine species. Corals are extremely sensitive to temperature; (22) ---- the water warms by only one or two degrees, they expel the algae living in their tissues and turn white. This process, known as bleaching, (23) ---- the coral of its main food source. If the heat subsides quickly, the algae may return, (24) ---- prolonged warming usually leads to death. Because reefs also protect coastlines from storms, their loss would have consequences that (25) ---- far beyond the sea.",
+   "question_text": "Blank (5)",
+   "options": [
+    {
+     "id": "a",
+     "text": "vanish"
+    },
+    {
+     "id": "b",
+     "text": "retreat"
+    },
+    {
+     "id": "c",
+     "text": "extend"
+    },
+    {
+     "id": "d",
+     "text": "descend"
+    },
+    {
+     "id": "e",
+     "text": "depend"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Sonuçlar denizin çok ötesine uzanır: 'extend far beyond'."
+  },
+  {
+   "position": 26,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Since the discovery of penicillin, antibiotics have saved millions of lives. However, bacteria are able to (26) ---- to these drugs through random mutations, and those that survive treatment pass on their resistance. The problem has been made (27) ---- by the habit of prescribing antibiotics for viral infections, against (28) ---- they are useless. Health authorities therefore urge doctors to prescribe them only when (29) ----. Without such measures, even minor infections might one day (30) ---- untreatable.",
+   "question_text": "Blank (1)",
+   "options": [
+    {
+     "id": "a",
+     "text": "admire"
+    },
+    {
+     "id": "b",
+     "text": "adapt"
+    },
+    {
+     "id": "c",
+     "text": "arrange"
+    },
+    {
+     "id": "d",
+     "text": "ascend"
+    },
+    {
+     "id": "e",
+     "text": "detach"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Bakteriler mutasyonlarla ilaçlara uyum sağlar: 'adapt to'."
+  },
+  {
+   "position": 27,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Since the discovery of penicillin, antibiotics have saved millions of lives. However, bacteria are able to (26) ---- to these drugs through random mutations, and those that survive treatment pass on their resistance. The problem has been made (27) ---- by the habit of prescribing antibiotics for viral infections, against (28) ---- they are useless. Health authorities therefore urge doctors to prescribe them only when (29) ----. Without such measures, even minor infections might one day (30) ---- untreatable.",
+   "question_text": "Blank (2)",
+   "options": [
+    {
+     "id": "a",
+     "text": "better"
+    },
+    {
+     "id": "b",
+     "text": "lighter"
+    },
+    {
+     "id": "c",
+     "text": "worse"
+    },
+    {
+     "id": "d",
+     "text": "calmer"
+    },
+    {
+     "id": "e",
+     "text": "rarer"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Gereksiz reçeteler sorunu daha kötü hâle getirir: 'made worse'."
+  },
+  {
+   "position": 28,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Since the discovery of penicillin, antibiotics have saved millions of lives. However, bacteria are able to (26) ---- to these drugs through random mutations, and those that survive treatment pass on their resistance. The problem has been made (27) ---- by the habit of prescribing antibiotics for viral infections, against (28) ---- they are useless. Health authorities therefore urge doctors to prescribe them only when (29) ----. Without such measures, even minor infections might one day (30) ---- untreatable.",
+   "question_text": "Blank (3)",
+   "options": [
+    {
+     "id": "a",
+     "text": "which"
+    },
+    {
+     "id": "b",
+     "text": "what"
+    },
+    {
+     "id": "c",
+     "text": "them"
+    },
+    {
+     "id": "d",
+     "text": "that"
+    },
+    {
+     "id": "e",
+     "text": "whose"
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Against which' = ki bunlara karşı; edat + ilgi zamiri."
+  },
+  {
+   "position": 29,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Since the discovery of penicillin, antibiotics have saved millions of lives. However, bacteria are able to (26) ---- to these drugs through random mutations, and those that survive treatment pass on their resistance. The problem has been made (27) ---- by the habit of prescribing antibiotics for viral infections, against (28) ---- they are useless. Health authorities therefore urge doctors to prescribe them only when (29) ----. Without such measures, even minor infections might one day (30) ---- untreatable.",
+   "question_text": "Blank (4)",
+   "options": [
+    {
+     "id": "a",
+     "text": "coincidental"
+    },
+    {
+     "id": "b",
+     "text": "fictional"
+    },
+    {
+     "id": "c",
+     "text": "necessary"
+    },
+    {
+     "id": "d",
+     "text": "negligible"
+    },
+    {
+     "id": "e",
+     "text": "voluntary"
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Only when necessary' = yalnızca gerektiğinde."
+  },
+  {
+   "position": 30,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Since the discovery of penicillin, antibiotics have saved millions of lives. However, bacteria are able to (26) ---- to these drugs through random mutations, and those that survive treatment pass on their resistance. The problem has been made (27) ---- by the habit of prescribing antibiotics for viral infections, against (28) ---- they are useless. Health authorities therefore urge doctors to prescribe them only when (29) ----. Without such measures, even minor infections might one day (30) ---- untreatable.",
+   "question_text": "Blank (5)",
+   "options": [
+    {
+     "id": "a",
+     "text": "reveal"
+    },
+    {
+     "id": "b",
+     "text": "conduct"
+    },
+    {
+     "id": "c",
+     "text": "prevent"
+    },
+    {
+     "id": "d",
+     "text": "become"
+    },
+    {
+     "id": "e",
+     "text": "perform"
+    }
+   ],
+   "correct": "d",
+   "explanation": "'Become untreatable' = tedavi edilemez hâle gelmek."
+  },
+  {
+   "position": 31,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Although the new battery technology is highly promising, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "several manufacturers are already interested in making it"
+    },
+    {
+     "id": "b",
+     "text": "its inventors were invited to many conferences abroad"
+    },
+    {
+     "id": "c",
+     "text": "the first prototypes were tested in the same laboratory"
+    },
+    {
+     "id": "d",
+     "text": "it will not reach the market for several more years"
+    },
+    {
+     "id": "e",
+     "text": "scientists say that the older models were very efficient"
+    }
+   ],
+   "correct": "d",
+   "explanation": "'Although' karşıtlık bekler; geliştirmenin henüz pazara ulaşmaması bu beklentiyi karşılar."
+  },
+  {
+   "position": 32,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Since light travels far faster than sound, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "the speed of both is measured with the same instruments"
+    },
+    {
+     "id": "b",
+     "text": "clouds are always darker than the sky around them"
+    },
+    {
+     "id": "c",
+     "text": "thunder is normally heard at the same moment as the flash"
+    },
+    {
+     "id": "d",
+     "text": "sound waves cannot pass through water or solid walls"
+    },
+    {
+     "id": "e",
+     "text": "we usually see lightning before we hear the thunder"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Işığın sesten hızlı olması, şimşeğin gök gürültüsünden önce görülmesini açıklar."
+  },
+  {
+   "position": 33,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Unless the emission of greenhouse gases is reduced significantly, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "the ozone layer will recover much more quickly"
+    },
+    {
+     "id": "b",
+     "text": "polar ice will be replaced by thick forests"
+    },
+    {
+     "id": "c",
+     "text": "scientists will no longer need to monitor the oceans"
+    },
+    {
+     "id": "d",
+     "text": "temperatures in most regions will fall to historic lows"
+    },
+    {
+     "id": "e",
+     "text": "sea levels are likely to keep rising for decades"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Emisyonlar azalmazsa deniz seviyesinin yükselmeye devam etmesi beklenir."
+  },
+  {
+   "position": 34,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "The doctor advised the patient to rest for a week; otherwise, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "the infection might spread to other parts of his body"
+    },
+    {
+     "id": "b",
+     "text": "the medicine would have worked much sooner than expected"
+    },
+    {
+     "id": "c",
+     "text": "he had already recovered before the appointment began"
+    },
+    {
+     "id": "d",
+     "text": "his temperature was measured twice every single day"
+    },
+    {
+     "id": "e",
+     "text": "the nurses were told to change his bed every morning"
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Otherwise' dinlenmemenin olası sonucunu bekler: enfeksiyonun yayılması."
+  },
+  {
+   "position": 35,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Nuclear fusion could provide almost limitless energy, yet ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "engineers have shown that it creates much more waste than coal does"
+    },
+    {
+     "id": "b",
+     "text": "nobody has so far managed to sustain the reaction economically"
+    },
+    {
+     "id": "c",
+     "text": "its fuel exists only on planets that lie very far from the Sun"
+    },
+    {
+     "id": "d",
+     "text": "the Sun stopped producing it several billion years ago in space"
+    },
+    {
+     "id": "e",
+     "text": "it is already used to heat most of the homes across Europe"
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Yet' ile karşıtlık: potansiyel büyük ama tepkime henüz ekonomik biçimde sürdürülemiyor."
+  },
+  {
+   "position": 36,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Not only did the storm destroy several villages, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "while it also cut off power to the entire valley"
+    },
+    {
+     "id": "b",
+     "text": "but it also cut off power to the entire valley"
+    },
+    {
+     "id": "c",
+     "text": "since it also cut off power to the entire valley"
+    },
+    {
+     "id": "d",
+     "text": "and it also cut off power to the entire valley"
+    },
+    {
+     "id": "e",
+     "text": "so it also cut off power to the entire valley"
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Not only ... but also' kalıbı."
+  },
+  {
+   "position": 37,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "The astronomers were unable to observe the comet clearly because ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "comets are made mostly of ice and frozen dust and small rocks"
+    },
+    {
+     "id": "b",
+     "text": "it will return to the inner solar system again in about a century"
+    },
+    {
+     "id": "c",
+     "text": "the telescope had been used for several decades without any repair"
+    },
+    {
+     "id": "d",
+     "text": "its long tail always points directly away from the Sun at night"
+    },
+    {
+     "id": "e",
+     "text": "the sky above the observatory was covered with thick clouds"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Gözlemin engellenme nedeni olarak yalnızca kalın bulut örtüsü mantıklıdır."
+  },
+  {
+   "position": 38,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Had the mixture been heated any further, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "the container will probably explode in the next few minutes"
+    },
+    {
+     "id": "b",
+     "text": "the container would probably have exploded"
+    },
+    {
+     "id": "c",
+     "text": "the container probably had exploded some time earlier"
+    },
+    {
+     "id": "d",
+     "text": "the container would probably explode very soon afterwards"
+    },
+    {
+     "id": "e",
+     "text": "the container has probably exploded already by now"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Üçüncü tip koşul (devrik): 'would have + V3'."
+  },
+  {
+   "position": 39,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Many animals living in deserts are active mainly at night, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "whereas they sleep through the whole night in burrows"
+    },
+    {
+     "id": "b",
+     "text": "although the heat of the day is pleasant for them"
+    },
+    {
+     "id": "c",
+     "text": "because the night is much hotter than the daytime"
+    },
+    {
+     "id": "d",
+     "text": "unless they can find enough shade after sunset"
+    },
+    {
+     "id": "e",
+     "text": "so that they can avoid the extreme heat of the day"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Amaç bildiren 'so that': gündüz sıcağından kaçınmak için geceleri aktif olurlar."
+  },
+  {
+   "position": 40,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Marie Curie, ----, was the first person to win Nobel Prizes in two different sciences.",
+   "options": [
+    {
+     "id": "a",
+     "text": "that discovered both polonium and radium"
+    },
+    {
+     "id": "b",
+     "text": "who discovered both polonium and radium"
+    },
+    {
+     "id": "c",
+     "text": "whose she discovered polonium and radium"
+    },
+    {
+     "id": "d",
+     "text": "whom discovered both polonium and radium"
+    },
+    {
+     "id": "e",
+     "text": "what discovered both polonium and radium"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Özel isimden sonra virgüllü tanımlayıcı olmayan yan cümle: 'who'."
+  },
+  {
+   "position": 41,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "If the Earth's axis were not tilted, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "we would not experience the seasons as we know them"
+    },
+    {
+     "id": "b",
+     "text": "we are not experiencing the seasons as we know them"
+    },
+    {
+     "id": "c",
+     "text": "we could not have experienced the seasons as we know them"
+    },
+    {
+     "id": "d",
+     "text": "we will not experience the seasons as we know them"
+    },
+    {
+     "id": "e",
+     "text": "we had not experienced the seasons as we knew them"
+    }
+   ],
+   "correct": "a",
+   "explanation": "İkinci tip koşul: 'were ... , would + yalın fiil'."
+  },
+  {
+   "position": 42,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "Although the drug proved effective in laboratory animals, its safety in humans has yet to be established.",
+   "options": [
+    {
+     "id": "a",
+     "text": "İlaç, laboratuvar hayvanlarında etkili olduğunu kanıtlamış olsa da insanlardaki güvenliği henüz kanıtlanmış değildir."
+    },
+    {
+     "id": "b",
+     "text": "Laboratuvar hayvanları üzerinde yapılan deneyler, ilacın insanlardaki güvenliğini göstermek için yeterlidir."
+    },
+    {
+     "id": "c",
+     "text": "İlacın insanlar üzerindeki etkisi, laboratuvar hayvanlarında olduğu gibi henüz güvenli bulunmamıştır."
+    },
+    {
+     "id": "d",
+     "text": "İlaç laboratuvar hayvanlarında etkili olduğundan, insanlardaki güvenliği de çoktan kanıtlanmış sayılmaktadır."
+    },
+    {
+     "id": "e",
+     "text": "İlaç, insanlarda etkili olmasına rağmen laboratuvar hayvanlarındaki güvenliği henüz belirlenememiştir."
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Although' karşıtlığı ve 'has yet to be established' (henüz kanıtlanmadı) doğru aktarılmalı."
+  },
+  {
+   "position": 43,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "The findings suggest that the rapid decline in insect populations may have serious consequences for food production.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Bulgular, gıda üretimindeki hızlı düşüşün böcek popülasyonları üzerinde de ciddi etkileri olduğunu göstermiştir."
+    },
+    {
+     "id": "b",
+     "text": "Bulgular, böcek popülasyonlarındaki hızlı düşüşün gıda üretimi için ciddi sonuçlar doğurabileceğini düşündürmektedir."
+    },
+    {
+     "id": "c",
+     "text": "Bulgular, böcek sayısındaki hızlı düşüşün gıda üretimini kesinlikle etkilemeyeceğini ortaya koymaktadır."
+    },
+    {
+     "id": "d",
+     "text": "Araştırmacılar, böceklerin hızla azalmasının gıda üretimi için ciddi sonuçlar doğurduğunu da kanıtlamıştır."
+    },
+    {
+     "id": "e",
+     "text": "Bulgulara göre böcek popülasyonlarının bu denli hızla artması gıda üretimini ciddi biçimde tehlikeye sokmaktadır."
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Suggest' (düşündürmek) ve 'may' (olabilir) ifadelerinin belirsizliği korunmalı; düşüş böceklerde."
+  },
+  {
+   "position": 44,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "Few scientists would deny that human activity has contributed to the warming of the planet over the past century.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Birçok bilim insanı, gezegenin son yüzyıldaki ısınmasının insan faaliyetlerinden kaynaklandığını reddetmektedir."
+    },
+    {
+     "id": "b",
+     "text": "Çok az bilim insanı, son yüzyılda insan faaliyetlerinin gezegenin ısınmasına katkıda bulunduğunu inkâr eder."
+    },
+    {
+     "id": "c",
+     "text": "Hiçbir bilim insanı, gezegenin ısınmasında insan faaliyetlerinin payı olduğunu kabul etmemiştir."
+    },
+    {
+     "id": "d",
+     "text": "Son yüzyılda gezegenin ısınmasına katkıda bulunan bilim insanlarının sayısı hiç de az değildir."
+    },
+    {
+     "id": "e",
+     "text": "Bazı bilim insanları, insan faaliyetlerinin son yüzyılda gezegenin ısınmasını durdurduğunu savunur."
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Few ... would deny' = çok az kişi inkâr eder; yani çoğu kabul eder."
+  },
+  {
+   "position": 45,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Deprem sırasında ortaya çıkan enerjinin büyük bölümü, kayaların kırılmasıyla açığa çıkar.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The energy that rocks release when they break is mostly caused by earthquakes."
+    },
+    {
+     "id": "b",
+     "text": "Much of the rocks broken during an earthquake are released as energy from fractures."
+    },
+    {
+     "id": "c",
+     "text": "During an earthquake, the greater part of fractured rocks is turned into energy."
+    },
+    {
+     "id": "d",
+     "text": "Most of the energy released during an earthquake comes from the fracturing of rocks."
+    },
+    {
+     "id": "e",
+     "text": "Most earthquakes occur when the energy released by rocks is fractured in the ground."
+    }
+   ],
+   "correct": "d",
+   "explanation": "Enerji kayaların kırılmasından açığa çıkar; özne ve neden-sonuç ilişkisi doğru kurulmalı."
+  },
+  {
+   "position": 46,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Bu bitki türünün yok olmasını önlemek için, doğal yaşam alanlarının korunması gerekmektedir.",
+   "options": [
+    {
+     "id": "a",
+     "text": "To prevent this plant species from becoming extinct, its natural habitats need to be protected."
+    },
+    {
+     "id": "b",
+     "text": "Protecting this plant species from natural habitats is necessary to prevent its extinction."
+    },
+    {
+     "id": "c",
+     "text": "In order that this species is extinct, its natural habitats must have been protected."
+    },
+    {
+     "id": "d",
+     "text": "To prevent its natural habitats from becoming extinct, this plant species needs to be protected."
+    },
+    {
+     "id": "e",
+     "text": "This plant species has to be protected because its natural habitats might be prevented from extinction."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Yok olması önlenen bitki türüdür; korunması gereken ise yaşam alanlarıdır."
+  },
+  {
+   "position": 47,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Araştırmacılar, deneyin sonuçlarını açıklamadan önce verileri bir kez daha gözden geçirmeye karar verdi.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The researchers decided to announce the results of the experiment before going over the data again."
+    },
+    {
+     "id": "b",
+     "text": "The researchers, who reviewed the data once more, decided that the results would not be announced."
+    },
+    {
+     "id": "c",
+     "text": "Before deciding to review the data, the researchers explained the results of the experiment once more."
+    },
+    {
+     "id": "d",
+     "text": "The researchers decided to go over the data once more before announcing the results of the experiment."
+    },
+    {
+     "id": "e",
+     "text": "The researchers had decided to review the data once again after the results of the experiment were announced."
+    }
+   ],
+   "correct": "d",
+   "explanation": "Sıralama: önce verilerin gözden geçirilmesi, sonra sonuçların açıklanması."
+  },
+  {
+   "position": 48,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Beneath a forest floor lies a web of fungal threads that connects the roots of many trees. These mycorrhizal networks, as they are called, trade nutrients with the trees: the fungi receive sugars produced by photosynthesis, while the trees gain phosphorus and water that the fungi have gathered from the surrounding soil. Some ecologists claim that the networks also allow older trees to send carbon to shaded seedlings, thereby increasing the young plants' chances of survival. Others caution that the evidence for such cooperation is thin, because most experiments have been carried out in laboratories rather than in real forests. They argue that the fungi may simply be serving their own interests, and that popular accounts have romanticised the whole system.",
+   "question_text": "What is the main point of the passage?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Fungal networks link trees, but how far they enable cooperation is disputed."
+    },
+    {
+     "id": "b",
+     "text": "Mature trees deliberately sacrifice themselves in order to feed their young."
+    },
+    {
+     "id": "c",
+     "text": "Laboratory experiments are always inferior to any research in the field."
+    },
+    {
+     "id": "d",
+     "text": "Fungi are far more important to forests than the trees themselves are."
+    },
+    {
+     "id": "e",
+     "text": "Photosynthesis would be impossible without the help of soil fungi below."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Metin ağları tanıtır ve iş birliği iddiasının tartışmalı olduğunu vurgular."
+  },
+  {
+   "position": 49,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Beneath a forest floor lies a web of fungal threads that connects the roots of many trees. These mycorrhizal networks, as they are called, trade nutrients with the trees: the fungi receive sugars produced by photosynthesis, while the trees gain phosphorus and water that the fungi have gathered from the surrounding soil. Some ecologists claim that the networks also allow older trees to send carbon to shaded seedlings, thereby increasing the young plants' chances of survival. Others caution that the evidence for such cooperation is thin, because most experiments have been carried out in laboratories rather than in real forests. They argue that the fungi may simply be serving their own interests, and that popular accounts have romanticised the whole system.",
+   "question_text": "According to the passage, which of the following do trees obtain from the fungi?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Light and warmth"
+    },
+    {
+     "id": "b",
+     "text": "Phosphorus and water"
+    },
+    {
+     "id": "c",
+     "text": "Seeds and spores"
+    },
+    {
+     "id": "d",
+     "text": "Protection from insects"
+    },
+    {
+     "id": "e",
+     "text": "Sugars and carbon"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Ağaçlar mantarlardan fosfor ve su alır; şekeri mantarlar alır."
+  },
+  {
+   "position": 50,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Beneath a forest floor lies a web of fungal threads that connects the roots of many trees. These mycorrhizal networks, as they are called, trade nutrients with the trees: the fungi receive sugars produced by photosynthesis, while the trees gain phosphorus and water that the fungi have gathered from the surrounding soil. Some ecologists claim that the networks also allow older trees to send carbon to shaded seedlings, thereby increasing the young plants' chances of survival. Others caution that the evidence for such cooperation is thin, because most experiments have been carried out in laboratories rather than in real forests. They argue that the fungi may simply be serving their own interests, and that popular accounts have romanticised the whole system.",
+   "question_text": "Critics of the cooperation theory mainly object that ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "most of the supporting studies were not conducted in natural forests"
+    },
+    {
+     "id": "b",
+     "text": "older trees do not produce any sugars through photosynthesis today"
+    },
+    {
+     "id": "c",
+     "text": "laboratories cannot reproduce the temperature of the forest soil"
+    },
+    {
+     "id": "d",
+     "text": "shaded seedlings never receive carbon from any older plants nearby"
+    },
+    {
+     "id": "e",
+     "text": "fungi cannot survive in the soil of an established forest at all"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Eleştiri, çalışmaların çoğunun gerçek ormanlarda değil laboratuvarda yapılmasınadır."
+  },
+  {
+   "position": 51,
+   "category": "reading",
+   "group": "r2",
+   "passage": "The Moon's gravity pulls on the Earth's oceans, creating a bulge of water on the side facing it. A second bulge forms on the opposite side, because the Earth is pulled toward the Moon more strongly than the distant water is. As the planet rotates, any given coastline passes through both bulges each day, which is why most places experience two high tides. The Sun also contributes, although its effect is less than half that of the Moon despite its enormous mass, because it is so much farther away. When the Sun, Moon and Earth line up at new and full moon, their combined pull produces especially large tides known as spring tides, which have nothing to do with the season.",
+   "question_text": "Why does a second bulge form on the side of the Earth facing away from the Moon?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The Earth is drawn toward the Moon more strongly than the water far from it."
+    },
+    {
+     "id": "b",
+     "text": "The oceans on that side are heated by the direct rays of the Sun."
+    },
+    {
+     "id": "c",
+     "text": "The Moon's gravity pushes the water away from its own surface entirely."
+    },
+    {
+     "id": "d",
+     "text": "The Sun pulls the water on that side much more strongly than the Moon does."
+    },
+    {
+     "id": "e",
+     "text": "The rotation of the planet throws all of the water toward the far side."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Metne göre Dünya, uzaktaki sudan daha güçlü çekilir; bu da ikinci kabarmayı oluşturur."
+  },
+  {
+   "position": 52,
+   "category": "reading",
+   "group": "r2",
+   "passage": "The Moon's gravity pulls on the Earth's oceans, creating a bulge of water on the side facing it. A second bulge forms on the opposite side, because the Earth is pulled toward the Moon more strongly than the distant water is. As the planet rotates, any given coastline passes through both bulges each day, which is why most places experience two high tides. The Sun also contributes, although its effect is less than half that of the Moon despite its enormous mass, because it is so much farther away. When the Sun, Moon and Earth line up at new and full moon, their combined pull produces especially large tides known as spring tides, which have nothing to do with the season.",
+   "question_text": "The passage implies that the Sun's effect on tides is smaller than the Moon's mainly because the Sun ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "is much farther away from the Earth"
+    },
+    {
+     "id": "b",
+     "text": "has far less mass than the Moon"
+    },
+    {
+     "id": "c",
+     "text": "exerts no gravitational pull on water at all"
+    },
+    {
+     "id": "d",
+     "text": "is hidden from the oceans during the night"
+    },
+    {
+     "id": "e",
+     "text": "rotates around the Earth only once a day"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Güneş'in kütlesi çok büyük olsa da çok uzakta olduğu için etkisi daha azdır."
+  },
+  {
+   "position": 53,
+   "category": "reading",
+   "group": "r2",
+   "passage": "The Moon's gravity pulls on the Earth's oceans, creating a bulge of water on the side facing it. A second bulge forms on the opposite side, because the Earth is pulled toward the Moon more strongly than the distant water is. As the planet rotates, any given coastline passes through both bulges each day, which is why most places experience two high tides. The Sun also contributes, although its effect is less than half that of the Moon despite its enormous mass, because it is so much farther away. When the Sun, Moon and Earth line up at new and full moon, their combined pull produces especially large tides known as spring tides, which have nothing to do with the season.",
+   "question_text": "What does the passage say about spring tides?",
+   "options": [
+    {
+     "id": "a",
+     "text": "They affect only the coastlines that face the full Moon."
+    },
+    {
+     "id": "b",
+     "text": "They happen only during the spring season each year."
+    },
+    {
+     "id": "c",
+     "text": "They occur when the Sun, Moon and Earth are in a line."
+    },
+    {
+     "id": "d",
+     "text": "They are caused by the Sun acting against the Moon's pull."
+    },
+    {
+     "id": "e",
+     "text": "They are weaker than the tides at other times of the month."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Yaz-bahar ile ilgisi olmayan 'spring tide', hizalanma sırasında oluşan büyük gelgitlerdir."
+  },
+  {
+   "position": 54,
+   "category": "reading",
+   "group": "r3",
+   "passage": "In 2016, Japanese researchers announced that they had discovered a bacterium living in a recycling plant that could break down PET, the plastic used in drinks bottles. The microbe produces an enzyme that cuts the plastic's long molecular chains into smaller pieces it can use as food. Since then, laboratories have modified the enzyme so that it works faster and at higher temperatures, and some can now reduce a bottle to its basic building blocks within days. Yet industrial use remains distant. The plastic must be shredded and heated first, which is costly, and the enzyme struggles with the mixed, dirty waste that actually arrives at recycling centres. Many experts therefore regard it as a supplement to, not a replacement for, existing recycling methods.",
+   "question_text": "The passage is mainly about ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "a new type of plastic that bacteria are able to eat very quickly indeed"
+    },
+    {
+     "id": "b",
+     "text": "the cost of shredding and heating every kind of household waste in cities"
+    },
+    {
+     "id": "c",
+     "text": "the reasons why Japan leads the world in plastic recycling at present"
+    },
+    {
+     "id": "d",
+     "text": "an enzyme that digests a common plastic and the obstacles to using it widely"
+    },
+    {
+     "id": "e",
+     "text": "a recycling plant that has stopped producing drinks bottles for good in Japan"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Metin PET'i sindiren enzimi ve geniş kullanımın önündeki engelleri anlatır."
+  },
+  {
+   "position": 55,
+   "category": "reading",
+   "group": "r3",
+   "passage": "In 2016, Japanese researchers announced that they had discovered a bacterium living in a recycling plant that could break down PET, the plastic used in drinks bottles. The microbe produces an enzyme that cuts the plastic's long molecular chains into smaller pieces it can use as food. Since then, laboratories have modified the enzyme so that it works faster and at higher temperatures, and some can now reduce a bottle to its basic building blocks within days. Yet industrial use remains distant. The plastic must be shredded and heated first, which is costly, and the enzyme struggles with the mixed, dirty waste that actually arrives at recycling centres. Many experts therefore regard it as a supplement to, not a replacement for, existing recycling methods.",
+   "question_text": "According to the passage, what has been done to the original enzyme?",
+   "options": [
+    {
+     "id": "a",
+     "text": "It has been replaced with a stronger enzyme found in drinking water."
+    },
+    {
+     "id": "b",
+     "text": "It has been mixed with other plastics to lower the price of bottles."
+    },
+    {
+     "id": "c",
+     "text": "It has been used to turn dirty waste into clean drinking bottles."
+    },
+    {
+     "id": "d",
+     "text": "It has been moved from the laboratory to a large recycling factory."
+    },
+    {
+     "id": "e",
+     "text": "It has been altered so that it works faster and tolerates heat better."
+    }
+   ],
+   "correct": "e",
+   "explanation": "Laboratuvarlar enzimi daha hızlı ve yüksek sıcaklıkta çalışacak biçimde değiştirmiştir."
+  },
+  {
+   "position": 56,
+   "category": "reading",
+   "group": "r3",
+   "passage": "In 2016, Japanese researchers announced that they had discovered a bacterium living in a recycling plant that could break down PET, the plastic used in drinks bottles. The microbe produces an enzyme that cuts the plastic's long molecular chains into smaller pieces it can use as food. Since then, laboratories have modified the enzyme so that it works faster and at higher temperatures, and some can now reduce a bottle to its basic building blocks within days. Yet industrial use remains distant. The plastic must be shredded and heated first, which is costly, and the enzyme struggles with the mixed, dirty waste that actually arrives at recycling centres. Many experts therefore regard it as a supplement to, not a replacement for, existing recycling methods.",
+   "question_text": "Which of the following can be inferred from the passage?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The enzyme cannot yet deal well with the waste found in real recycling centres."
+    },
+    {
+     "id": "b",
+     "text": "The enzyme works best when plastic is mixed with other kinds of waste."
+    },
+    {
+     "id": "c",
+     "text": "The bacterium was first found in a laboratory rather than in a plant."
+    },
+    {
+     "id": "d",
+     "text": "Experts believe the enzyme will soon make existing recycling obsolete."
+    },
+    {
+     "id": "e",
+     "text": "Shredding and heating the plastic is no longer necessary for the process."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Enzim karışık, kirli atıkla başa çıkmakta zorlanmaktadır; bu yüzden tamamlayıcı yöntemdir."
+  },
+  {
+   "position": 57,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Deep in the Antarctic ice sheet, each year's snowfall is compressed into a distinct layer, trapping tiny bubbles of the air that existed when the snow fell. By drilling cores several kilometres long, scientists can analyse these bubbles and reconstruct the composition of the atmosphere over the past 800,000 years. The cores show that concentrations of carbon dioxide have risen and fallen in step with temperature through repeated ice ages. They also show that today's level is higher than at any time in the record, and that it has climbed far more rapidly than in any natural cycle. Researchers caution, however, that the oldest layers are thinned and distorted by the weight above, so that a single centimetre may represent several centuries.",
+   "question_text": "What can scientists learn from the air bubbles trapped in Antarctic ice?",
+   "options": [
+    {
+     "id": "a",
+     "text": "How fast the ice sheet will melt in the future"
+    },
+    {
+     "id": "b",
+     "text": "Why ice ages have always lasted the same length"
+    },
+    {
+     "id": "c",
+     "text": "How many expeditions have visited the continent"
+    },
+    {
+     "id": "d",
+     "text": "What the atmosphere was like in the distant past"
+    },
+    {
+     "id": "e",
+     "text": "Where the snow forming each layer originally fell"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Kabarcıklar geçmiş atmosferin bileşimini yeniden kurmayı sağlar."
+  },
+  {
+   "position": 58,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Deep in the Antarctic ice sheet, each year's snowfall is compressed into a distinct layer, trapping tiny bubbles of the air that existed when the snow fell. By drilling cores several kilometres long, scientists can analyse these bubbles and reconstruct the composition of the atmosphere over the past 800,000 years. The cores show that concentrations of carbon dioxide have risen and fallen in step with temperature through repeated ice ages. They also show that today's level is higher than at any time in the record, and that it has climbed far more rapidly than in any natural cycle. Researchers caution, however, that the oldest layers are thinned and distorted by the weight above, so that a single centimetre may represent several centuries.",
+   "question_text": "According to the passage, present carbon dioxide levels ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "have changed no faster than during natural cycles"
+    },
+    {
+     "id": "b",
+     "text": "are higher than any recorded in the ice cores"
+    },
+    {
+     "id": "c",
+     "text": "are about the same as those of 800,000 years ago"
+    },
+    {
+     "id": "d",
+     "text": "have followed the same pattern as in earlier ice ages"
+    },
+    {
+     "id": "e",
+     "text": "can no longer be compared with the ancient record"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Bugünkü düzey kayıttaki tüm dönemlerden yüksektir ve çok daha hızlı artmıştır."
+  },
+  {
+   "position": 59,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Deep in the Antarctic ice sheet, each year's snowfall is compressed into a distinct layer, trapping tiny bubbles of the air that existed when the snow fell. By drilling cores several kilometres long, scientists can analyse these bubbles and reconstruct the composition of the atmosphere over the past 800,000 years. The cores show that concentrations of carbon dioxide have risen and fallen in step with temperature through repeated ice ages. They also show that today's level is higher than at any time in the record, and that it has climbed far more rapidly than in any natural cycle. Researchers caution, however, that the oldest layers are thinned and distorted by the weight above, so that a single centimetre may represent several centuries.",
+   "question_text": "The word 'distorted' in the last sentence is closest in meaning to ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "dissolved"
+    },
+    {
+     "id": "b",
+     "text": "enlarged"
+    },
+    {
+     "id": "c",
+     "text": "deformed"
+    },
+    {
+     "id": "d",
+     "text": "coloured"
+    },
+    {
+     "id": "e",
+     "text": "preserved"
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Distorted' = biçimi bozulmuş; en yakın anlam 'deformed'."
+  },
+  {
+   "position": 60,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— I can't believe the results of the second trial were so different from those of the first.\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Yes, the second trial simply had a much more expensive name."
+    },
+    {
+     "id": "b",
+     "text": "Right, that's why the first trial was named after the director himself."
+    },
+    {
+     "id": "c",
+     "text": "Perhaps the equipment wasn't calibrated properly the second time."
+    },
+    {
+     "id": "d",
+     "text": "Well, at least the weather was pleasant on both of the occasions."
+    },
+    {
+     "id": "e",
+     "text": "Of course not; different machines always give exactly the same data."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Sonuç farkının makul bir nedenini öneren yanıt uygundur."
+  },
+  {
+   "position": 61,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— The fumes from the experiment are giving me a headache.\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Then let's open the windows and turn on the fan."
+    },
+    {
+     "id": "b",
+     "text": "Great, then we won't need the fume cupboard any longer."
+    },
+    {
+     "id": "c",
+     "text": "Good; let's keep every window and door tightly closed."
+    },
+    {
+     "id": "d",
+     "text": "In that case, let's leave the experiment running overnight."
+    },
+    {
+     "id": "e",
+     "text": "Really? I thought you were fond of strong smells."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Baş ağrısına çözüm öneren yanıt mantıklıdır."
+  },
+  {
+   "position": 62,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— How long will the telescope need to collect enough light from that distant galaxy?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Not long, as the weather has nothing to do with it."
+    },
+    {
+     "id": "b",
+     "text": "A few minutes, because galaxies are very close by."
+    },
+    {
+     "id": "c",
+     "text": "Probably several nights, since the object is so faint."
+    },
+    {
+     "id": "d",
+     "text": "Only a few seconds, as the object is so faint."
+    },
+    {
+     "id": "e",
+     "text": "About a year, since telescopes need regular repairs."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Soluk ve uzak bir cisim için uzun poz süresi gerekir."
+  },
+  {
+   "position": 63,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— I've just read that coffee drinkers live longer. Should I drink more of it?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Definitely; the study proves that coffee causes a long life."
+    },
+    {
+     "id": "b",
+     "text": "Yes, because a correlation is always a cause as well."
+    },
+    {
+     "id": "c",
+     "text": "Not necessarily; a link between two things doesn't prove that one causes the other."
+    },
+    {
+     "id": "d",
+     "text": "Sure, but only if you drink it before breakfast every day."
+    },
+    {
+     "id": "e",
+     "text": "No, scientists have never carried out any studies on coffee."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Korelasyonun nedensellik olmadığını belirten yanıt bilimsel olarak doğrudur."
+  },
+  {
+   "position": 64,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Despite the fact that the experiment was carefully planned, it failed to produce any usable data.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Carefully planned data were not usable in the experiment that failed."
+    },
+    {
+     "id": "b",
+     "text": "The experiment was carefully planned, but it did not yield any usable data."
+    },
+    {
+     "id": "c",
+     "text": "Since the experiment failed, it had to be planned again with care."
+    },
+    {
+     "id": "d",
+     "text": "The experiment produced usable data because it was planned carefully."
+    },
+    {
+     "id": "e",
+     "text": "The experiment was not planned carefully, so it produced no data at all."
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Despite' karşıtlık bildirir: iyi planlandı ama veri vermedi."
+  },
+  {
+   "position": 65,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "The astronomers could hardly have anticipated such a bright supernova.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The supernova was so bright that the astronomers could not see it."
+    },
+    {
+     "id": "b",
+     "text": "The astronomers barely noticed how bright the supernova actually was."
+    },
+    {
+     "id": "c",
+     "text": "The brightness of the supernova was exactly what had been anticipated."
+    },
+    {
+     "id": "d",
+     "text": "The astronomers easily predicted that the supernova would be bright."
+    },
+    {
+     "id": "e",
+     "text": "Such a bright supernova was almost impossible for the astronomers to predict."
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Could hardly have anticipated' = neredeyse hiç tahmin edemezdi."
+  },
+  {
+   "position": 66,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Unless the samples are refrigerated, they will deteriorate within hours.",
+   "options": [
+    {
+     "id": "a",
+     "text": "As the samples deteriorate, they are refrigerated within a few hours."
+    },
+    {
+     "id": "b",
+     "text": "Refrigerating the samples is possible only after they have deteriorated."
+    },
+    {
+     "id": "c",
+     "text": "If the samples are not kept cold, they will spoil within a few hours."
+    },
+    {
+     "id": "d",
+     "text": "The samples will be refrigerated only if they stay fresh for some hours."
+    },
+    {
+     "id": "e",
+     "text": "The samples will deteriorate within hours even if they are refrigerated."
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Unless' = 'if ... not'; soğutulmazsa bozulur."
+  },
+  {
+   "position": 67,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Only after the engine had cooled down did the technicians begin the inspection.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The technicians inspected the engine while it was still cooling down."
+    },
+    {
+     "id": "b",
+     "text": "The technicians cooled the engine down before they inspected it."
+    },
+    {
+     "id": "c",
+     "text": "The inspection ended as soon as the engine had cooled down."
+    },
+    {
+     "id": "d",
+     "text": "The technicians did not start inspecting until the engine had cooled."
+    },
+    {
+     "id": "e",
+     "text": "The engine cooled only because the technicians began the inspection."
+    }
+   ],
+   "correct": "d",
+   "explanation": "'Only after ... did' = ...ince/ancak ...den sonra; önce soğuma, sonra inceleme."
+  },
+  {
+   "position": 68,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "The human heart beats about one hundred thousand times a day, pumping blood through a network of vessels that would stretch for tens of thousands of kilometres. ---- Doctors therefore regard regular exercise as one of the best ways to protect it.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Athletes often have a lower resting heart rate than other people."
+    },
+    {
+     "id": "b",
+     "text": "The heart is located slightly to the left of the centre of the chest."
+    },
+    {
+     "id": "c",
+     "text": "Like any muscle, however, the heart grows stronger with use and weaker without it."
+    },
+    {
+     "id": "d",
+     "text": "Blood vessels are classified as arteries, veins or capillaries by their size."
+    },
+    {
+     "id": "e",
+     "text": "Most people can feel their pulse at the wrist or on the neck."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Son cümledeki 'bu yüzden egzersiz' sonucu, kalbin kas gibi kullanıldıkça güçlendiğini söyleyen cümleyle bağlanır."
+  },
+  {
+   "position": 69,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Glass is made by heating sand together with soda ash and limestone until the mixture melts. ---- This is why glass can be shaped into everything from windows to fibre-optic cables.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sand is found in deserts, on beaches and at the bottom of rivers."
+    },
+    {
+     "id": "b",
+     "text": "Limestone is a sedimentary rock formed mostly from marine organisms."
+    },
+    {
+     "id": "c",
+     "text": "Ancient civilisations traded glass beads along distant sea routes."
+    },
+    {
+     "id": "d",
+     "text": "Soda ash is also used in the manufacture of soap and detergents."
+    },
+    {
+     "id": "e",
+     "text": "While still hot, the molten material stays soft and can be stretched, blown or moulded."
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Bu yüzden her şekle sokulabilir' ifadesi, sıcakken yumuşak kalma bilgisiyle tutarlıdır."
+  },
+  {
+   "position": 70,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Lightning heats the air around it to roughly thirty thousand degrees Celsius, five times hotter than the surface of the Sun. ---- We hear this shock wave as thunder.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Lightning kills more people each year in some regions than floods do."
+    },
+    {
+     "id": "b",
+     "text": "Metal rods fixed to buildings can safely conduct the charge to the ground."
+    },
+    {
+     "id": "c",
+     "text": "Clouds become electrically charged as ice particles collide inside them."
+    },
+    {
+     "id": "d",
+     "text": "Most lightning strikes occur over the tropics in the afternoon."
+    },
+    {
+     "id": "e",
+     "text": "The air expands so violently that it creates a powerful shock wave."
+    }
+   ],
+   "correct": "e",
+   "explanation": "'This shock wave' ifadesi, boşluktaki cümlede şok dalgasının anılmasını gerektirir."
+  },
+  {
+   "position": 71,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Early astronomers assumed that the planets moved in perfect circles. ---- His discovery that orbits are ellipses laid the foundations of modern celestial mechanics.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Many ancient cultures built stone monuments aligned with the rising Sun."
+    },
+    {
+     "id": "b",
+     "text": "Telescopes of that period were made from simple lenses mounted in tubes."
+    },
+    {
+     "id": "c",
+     "text": "Galileo was the first person to observe the four largest moons of Jupiter."
+    },
+    {
+     "id": "d",
+     "text": "Ptolemy's model placed the Earth at the centre of the universe."
+    },
+    {
+     "id": "e",
+     "text": "Johannes Kepler, after years of analysing precise observations, showed this to be wrong."
+    }
+   ],
+   "correct": "e",
+   "explanation": "'His discovery' özneye gönderme yapar; Kepler'in adı geçmelidir."
+  },
+  {
+   "position": 72,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Bats are the only mammals capable of true flight. ---- Some species can catch hundreds of mosquitoes in a single hour in complete darkness.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Female bats usually give birth to a single pup each year."
+    },
+    {
+     "id": "b",
+     "text": "Many species spend the winter hibernating in caves and old mines."
+    },
+    {
+     "id": "c",
+     "text": "They navigate and hunt by emitting high-pitched sounds and listening for the echoes."
+    },
+    {
+     "id": "d",
+     "text": "Some bats roost in colonies of several million individuals."
+    },
+    {
+     "id": "e",
+     "text": "Fruit-eating varieties help to spread the seeds of tropical trees."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Karanlıkta avlanma, yankı konumlandırma bilgisiyle açıklanır."
+  },
+  {
+   "position": 73,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "The speed of a chemical reaction usually rises with temperature. ---- That is why food kept in a refrigerator stays fresh longer than food left on a kitchen table.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Catalysts are substances that speed up reactions without being consumed."
+    },
+    {
+     "id": "b",
+     "text": "Conversely, lowering the temperature slows reactions down."
+    },
+    {
+     "id": "c",
+     "text": "Chemists measure reaction rates by monitoring changes in colour or pressure."
+    },
+    {
+     "id": "d",
+     "text": "Some reactions release heat while others absorb it from their surroundings."
+    },
+    {
+     "id": "e",
+     "text": "Acids and bases neutralise each other to form salt and water."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Soğutmanın yavaşlatması, 'bu yüzden buzdolabı' sonucunu doğurur."
+  },
+  {
+   "position": 74,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Honeybees communicate the location of food by performing a waggle dance.\n(II) The angle of the dance relative to vertical shows the direction of the source compared with the Sun.\n(III) The length of the waggle indicates how far away the flowers are.\n(IV) Honey is stored in wax cells until it becomes thick enough to be sealed.\n(V) Other bees watch the dancer in the dark hive and then fly straight to the food.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "d",
+   "explanation": "(IV) bal depolama konusuna geçer; dans ile iletişim akışını bozar."
+  },
+  {
+   "position": 75,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Auroras occur when charged particles from the Sun collide with gases in the upper atmosphere.\n(II) Mount Kilimanjaro is the highest free-standing mountain in the world.\n(III) Oxygen atoms produce green and red light, while nitrogen gives blue and purple hues.\n(IV) The displays are most frequent near the poles, where the magnetic field guides the particles.\n(V) Strong solar storms can push the lights to unusually low latitudes.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "b",
+   "explanation": "(II) dağ coğrafyasına kayar; aurora konusuyla ilgisizdir."
+  },
+  {
+   "position": 76,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Mitochondria are often described as the power plants of the cell.\n(II) They convert the energy in food molecules into a form that cells can use.\n(III) Unlike most organelles, they contain a small amount of their own DNA.\n(IV) This DNA is inherited almost exclusively from the mother.\n(V) Skin cells are replaced every few weeks as old ones are shed.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "e",
+   "explanation": "(V) deri hücrelerinin yenilenmesine geçer; mitokondri akışını bozar."
+  },
+  {
+   "position": 77,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Desalination removes salt from seawater to produce drinking water.\n(II) In reverse osmosis, high pressure forces water through a membrane that blocks the salt.\n(III) Glass bottles can be recycled almost endlessly without losing quality.\n(IV) However, the process consumes large amounts of electricity.\n(V) Researchers are therefore developing solar-powered plants to cut the cost.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "c",
+   "explanation": "(III) cam geri dönüşümüne kayar; tuzdan arındırma akışıyla ilgisizdir."
+  },
+  {
+   "position": 78,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Emperor penguins breed during the harsh Antarctic winter.\n(II) After the female lays a single egg, she leaves to feed at sea.\n(III) The male balances the egg on his feet and keeps it warm under a flap of skin.\n(IV) The Antarctic Treaty, signed in 1959, prohibits military activity on the continent.\n(V) When the female returns, the parents take turns caring for the chick.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "d",
+   "explanation": "(IV) antlaşma konusuna geçer; penguenlerin üremesi anlatımını bozar."
+  },
+  {
+   "position": 79,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Vaccines train the immune system to recognise a disease-causing organism without making the person ill.\n(II) Fossil fuels still supply most of the world's electricity.\n(III) They contain weakened or inactivated germs, or just a harmless fragment of one.\n(IV) If the person later meets the real pathogen, the body responds quickly and strongly.\n(V) Widespread vaccination also protects those who cannot be vaccinated, an effect known as herd immunity.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "b",
+   "explanation": "(II) fosil yakıtlara kayar; aşı anlatımıyla ilgisizdir."
+  },
+  {
+   "position": 80,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Most craters on the Moon were formed by asteroids and comets that struck its surface billions of years ago.\n(II) Since the Moon has no atmosphere, even small objects reach the ground at full speed.\n(III) It also has no wind or rain, so the craters erode extremely slowly.\n(IV) The impacts are therefore preserved for an immense length of time.\n(V) The Apollo programme employed hundreds of thousands of people.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "e",
+   "explanation": "(V) Apollo programının istihdamına geçer; krater oluşumu akışını bozar."
+  }
+ ],
+ "year": 2027,
+ "season": 1
+}

@@ -1,0 +1,2490 @@
+{
+ "exam_type": "yds",
+ "lang": "it",
+ "field": null,
+ "source": "claude-author-live",
+ "questions": [
+  {
+   "position": 1,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Il governo ha deciso di ---- gli aiuti per le famiglie con meno risorse.",
+   "options": [
+    {
+     "id": "a",
+     "text": "nascondere"
+    },
+    {
+     "id": "b",
+     "text": "sbadigliare"
+    },
+    {
+     "id": "c",
+     "text": "sciogliere"
+    },
+    {
+     "id": "d",
+     "text": "imitare"
+    },
+    {
+     "id": "e",
+     "text": "ampliare"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Yardımları genişletmek: 'ampliare'."
+  },
+  {
+   "position": 2,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Dopo il temporale, i vicini hanno dovuto ---- i danni causati alle loro case.",
+   "options": [
+    {
+     "id": "a",
+     "text": "ereditare"
+    },
+    {
+     "id": "b",
+     "text": "riparare"
+    },
+    {
+     "id": "c",
+     "text": "mietere"
+    },
+    {
+     "id": "d",
+     "text": "ballare"
+    },
+    {
+     "id": "e",
+     "text": "travestire"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Hasarı onarmak: 'riparare'."
+  },
+  {
+   "position": 3,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "L'azienda si è ---- a pagare un risarcimento ai lavoratori coinvolti.",
+   "options": [
+    {
+     "id": "a",
+     "text": "nascosta"
+    },
+    {
+     "id": "b",
+     "text": "impegnata"
+    },
+    {
+     "id": "c",
+     "text": "annoiata"
+    },
+    {
+     "id": "d",
+     "text": "pettinata"
+    },
+    {
+     "id": "e",
+     "text": "svenuta"
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Impegnarsi a' = taahhüt etmek."
+  },
+  {
+   "position": 4,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Gli scienziati hanno avvertito del ---- di una nuova epidemia.",
+   "options": [
+    {
+     "id": "a",
+     "text": "fazzoletto"
+    },
+    {
+     "id": "b",
+     "text": "ripieno"
+    },
+    {
+     "id": "c",
+     "text": "soffitto"
+    },
+    {
+     "id": "d",
+     "text": "rischio"
+    },
+    {
+     "id": "e",
+     "text": "applauso"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Yeni salgın riski: 'rischio'."
+  },
+  {
+   "position": 5,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "È molto importante ---- le istruzioni prima di usare l'apparecchio.",
+   "options": [
+    {
+     "id": "a",
+     "text": "friggere"
+    },
+    {
+     "id": "b",
+     "text": "scavare"
+    },
+    {
+     "id": "c",
+     "text": "tessere"
+    },
+    {
+     "id": "d",
+     "text": "leggere"
+    },
+    {
+     "id": "e",
+     "text": "dipingere"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Talimatları okumak: 'leggere'."
+  },
+  {
+   "position": 6,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "La conferenza è stata così ---- che molti partecipanti si sono addormentati.",
+   "options": [
+    {
+     "id": "a",
+     "text": "brillante"
+    },
+    {
+     "id": "b",
+     "text": "divertente"
+    },
+    {
+     "id": "c",
+     "text": "appassionante"
+    },
+    {
+     "id": "d",
+     "text": "emozionante"
+    },
+    {
+     "id": "e",
+     "text": "noiosa"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Uyumaya neden olan: 'noiosa'."
+  },
+  {
+   "position": 7,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Se avessi avuto più tempo, ---- a trovarti.",
+   "options": [
+    {
+     "id": "a",
+     "text": "verrò"
+    },
+    {
+     "id": "b",
+     "text": "venni"
+    },
+    {
+     "id": "c",
+     "text": "sarò venuto da te"
+    },
+    {
+     "id": "d",
+     "text": "verrei"
+    },
+    {
+     "id": "e",
+     "text": "sarei venuto"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Üçüncü tip koşul: condizionale passato."
+  },
+  {
+   "position": 8,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Spero che ---- bene all'esame di domani.",
+   "options": [
+    {
+     "id": "a",
+     "text": "ti vada"
+    },
+    {
+     "id": "b",
+     "text": "ti andrà"
+    },
+    {
+     "id": "c",
+     "text": "ti andava"
+    },
+    {
+     "id": "d",
+     "text": "ti andò"
+    },
+    {
+     "id": "e",
+     "text": "ti va"
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Sperare che' + congiuntivo."
+  },
+  {
+   "position": 9,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "La casa ---- abitiamo è molto antica.",
+   "options": [
+    {
+     "id": "a",
+     "text": "a cui"
+    },
+    {
+     "id": "b",
+     "text": "il quale in"
+    },
+    {
+     "id": "c",
+     "text": "di cui"
+    },
+    {
+     "id": "d",
+     "text": "cui di"
+    },
+    {
+     "id": "e",
+     "text": "in cui"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Yer ilgi zamiri: 'in cui'."
+  },
+  {
+   "position": 10,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Quando siamo arrivati al cinema, il film ---- già iniziato.",
+   "options": [
+    {
+     "id": "a",
+     "text": "sarà"
+    },
+    {
+     "id": "b",
+     "text": "fosse"
+    },
+    {
+     "id": "c",
+     "text": "era"
+    },
+    {
+     "id": "d",
+     "text": "sia"
+    },
+    {
+     "id": "e",
+     "text": "è"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Trapassato prossimo: 'era iniziato'."
+  },
+  {
+   "position": 11,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Non credo che ---- la verità.",
+   "options": [
+    {
+     "id": "a",
+     "text": "disse"
+    },
+    {
+     "id": "b",
+     "text": "dice"
+    },
+    {
+     "id": "c",
+     "text": "dirà"
+    },
+    {
+     "id": "d",
+     "text": "dica"
+    },
+    {
+     "id": "e",
+     "text": "diceva"
+    }
+   ],
+   "correct": "d",
+   "explanation": "'Non credere che' + congiuntivo."
+  },
+  {
+   "position": 12,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "La relazione ---- dal direttore la settimana scorsa.",
+   "options": [
+    {
+     "id": "a",
+     "text": "ha presentato"
+    },
+    {
+     "id": "b",
+     "text": "presentò"
+    },
+    {
+     "id": "c",
+     "text": "è stata presentata"
+    },
+    {
+     "id": "d",
+     "text": "presentava"
+    },
+    {
+     "id": "e",
+     "text": "sarebbe stata presentata ieri"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Edilgen: 'è stata presentata'."
+  },
+  {
+   "position": 13,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Mi piacerebbe che ---- più spesso.",
+   "options": [
+    {
+     "id": "a",
+     "text": "venga"
+    },
+    {
+     "id": "b",
+     "text": "venisti"
+    },
+    {
+     "id": "c",
+     "text": "verrai"
+    },
+    {
+     "id": "d",
+     "text": "vieni"
+    },
+    {
+     "id": "e",
+     "text": "venissi"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Mi piacerebbe che' + congiuntivo imperfetto."
+  },
+  {
+   "position": 14,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "---- piova, faremo comunque una gita.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Poiché"
+    },
+    {
+     "id": "b",
+     "text": "Visto che"
+    },
+    {
+     "id": "c",
+     "text": "Siccome"
+    },
+    {
+     "id": "d",
+     "text": "Benché"
+    },
+    {
+     "id": "e",
+     "text": "Dato che"
+    }
+   ],
+   "correct": "d",
+   "explanation": "'Benché' + congiuntivo = olsa da."
+  },
+  {
+   "position": 15,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Ho sempre voluto imparare a suonare ---- pianoforte.",
+   "options": [
+    {
+     "id": "a",
+     "text": "lo"
+    },
+    {
+     "id": "b",
+     "text": "un"
+    },
+    {
+     "id": "c",
+     "text": "del"
+    },
+    {
+     "id": "d",
+     "text": "al"
+    },
+    {
+     "id": "e",
+     "text": "il"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Çalgı adından önce belirli tanımlık: 'il'."
+  },
+  {
+   "position": 16,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Abbiamo aspettato ---- il treno è arrivato, quasi due ore dopo.",
+   "options": [
+    {
+     "id": "a",
+     "text": "da quando"
+    },
+    {
+     "id": "b",
+     "text": "affinché"
+    },
+    {
+     "id": "c",
+     "text": "prima di"
+    },
+    {
+     "id": "d",
+     "text": "finché"
+    },
+    {
+     "id": "e",
+     "text": "mentre"
+    }
+   ],
+   "correct": "d",
+   "explanation": "'Finché' = ...e kadar."
+  },
+  {
+   "position": 17,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Il caffè arrivò in Europa nel Seicento, ma la sua origine si trova in Etiopia, dove secondo la leggenda un pastore (17) ---- che le sue capre diventavano più vivaci mangiando i frutti di un certo arbusto. I mercanti arabi (18) ---- la coltivazione nello Yemen e da lì la bevanda si diffuse in tutto il mondo musulmano. Nelle città europee i caffè divennero luoghi (19) ---- si discutevano idee politiche e letterarie. Oggi il Brasile è il maggiore produttore, (20) ---- paesi come la Colombia e l'Etiopia sono noti per la qualità dei chicchi. Si calcola che ogni giorno si bevano più di due miliardi di tazze, il che dimostra (21) ---- popolare sia questa bevanda.",
+   "question_text": "Blank (1)",
+   "options": [
+    {
+     "id": "a",
+     "text": "notasse già"
+    },
+    {
+     "id": "b",
+     "text": "noterebbe"
+    },
+    {
+     "id": "c",
+     "text": "notò"
+    },
+    {
+     "id": "d",
+     "text": "notando"
+    },
+    {
+     "id": "e",
+     "text": "notare"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Geçmiş olay: passato remoto."
+  },
+  {
+   "position": 18,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Il caffè arrivò in Europa nel Seicento, ma la sua origine si trova in Etiopia, dove secondo la leggenda un pastore (17) ---- che le sue capre diventavano più vivaci mangiando i frutti di un certo arbusto. I mercanti arabi (18) ---- la coltivazione nello Yemen e da lì la bevanda si diffuse in tutto il mondo musulmano. Nelle città europee i caffè divennero luoghi (19) ---- si discutevano idee politiche e letterarie. Oggi il Brasile è il maggiore produttore, (20) ---- paesi come la Colombia e l'Etiopia sono noti per la qualità dei chicchi. Si calcola che ogni giorno si bevano più di due miliardi di tazze, il che dimostra (21) ---- popolare sia questa bevanda.",
+   "question_text": "Blank (2)",
+   "options": [
+    {
+     "id": "a",
+     "text": "svilupperanno"
+    },
+    {
+     "id": "b",
+     "text": "sviluppando"
+    },
+    {
+     "id": "c",
+     "text": "sviluppi"
+    },
+    {
+     "id": "d",
+     "text": "sviluppare"
+    },
+    {
+     "id": "e",
+     "text": "svilupparono"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Geçmiş zaman yüklem."
+  },
+  {
+   "position": 19,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Il caffè arrivò in Europa nel Seicento, ma la sua origine si trova in Etiopia, dove secondo la leggenda un pastore (17) ---- che le sue capre diventavano più vivaci mangiando i frutti di un certo arbusto. I mercanti arabi (18) ---- la coltivazione nello Yemen e da lì la bevanda si diffuse in tutto il mondo musulmano. Nelle città europee i caffè divennero luoghi (19) ---- si discutevano idee politiche e letterarie. Oggi il Brasile è il maggiore produttore, (20) ---- paesi come la Colombia e l'Etiopia sono noti per la qualità dei chicchi. Si calcola che ogni giorno si bevano più di due miliardi di tazze, il che dimostra (21) ---- popolare sia questa bevanda.",
+   "question_text": "Blank (3)",
+   "options": [
+    {
+     "id": "a",
+     "text": "il cui"
+    },
+    {
+     "id": "b",
+     "text": "dove"
+    },
+    {
+     "id": "c",
+     "text": "quale"
+    },
+    {
+     "id": "d",
+     "text": "come"
+    },
+    {
+     "id": "e",
+     "text": "chi"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Yer ilgi zarfı: 'luoghi dove'."
+  },
+  {
+   "position": 20,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Il caffè arrivò in Europa nel Seicento, ma la sua origine si trova in Etiopia, dove secondo la leggenda un pastore (17) ---- che le sue capre diventavano più vivaci mangiando i frutti di un certo arbusto. I mercanti arabi (18) ---- la coltivazione nello Yemen e da lì la bevanda si diffuse in tutto il mondo musulmano. Nelle città europee i caffè divennero luoghi (19) ---- si discutevano idee politiche e letterarie. Oggi il Brasile è il maggiore produttore, (20) ---- paesi come la Colombia e l'Etiopia sono noti per la qualità dei chicchi. Si calcola che ogni giorno si bevano più di due miliardi di tazze, il che dimostra (21) ---- popolare sia questa bevanda.",
+   "question_text": "Blank (4)",
+   "options": [
+    {
+     "id": "a",
+     "text": "affinché"
+    },
+    {
+     "id": "b",
+     "text": "perché"
+    },
+    {
+     "id": "c",
+     "text": "a meno che"
+    },
+    {
+     "id": "d",
+     "text": "mentre"
+    },
+    {
+     "id": "e",
+     "text": "finché"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Karşıtlık: 'mentre'."
+  },
+  {
+   "position": 21,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Il caffè arrivò in Europa nel Seicento, ma la sua origine si trova in Etiopia, dove secondo la leggenda un pastore (17) ---- che le sue capre diventavano più vivaci mangiando i frutti di un certo arbusto. I mercanti arabi (18) ---- la coltivazione nello Yemen e da lì la bevanda si diffuse in tutto il mondo musulmano. Nelle città europee i caffè divennero luoghi (19) ---- si discutevano idee politiche e letterarie. Oggi il Brasile è il maggiore produttore, (20) ---- paesi come la Colombia e l'Etiopia sono noti per la qualità dei chicchi. Si calcola che ogni giorno si bevano più di due miliardi di tazze, il che dimostra (21) ---- popolare sia questa bevanda.",
+   "question_text": "Blank (5)",
+   "options": [
+    {
+     "id": "a",
+     "text": "quale"
+    },
+    {
+     "id": "b",
+     "text": "quando"
+    },
+    {
+     "id": "c",
+     "text": "come mai"
+    },
+    {
+     "id": "d",
+     "text": "quanti"
+    },
+    {
+     "id": "e",
+     "text": "quanto"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Dimostra quanto ... sia' kalıbı."
+  },
+  {
+   "position": 22,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "I primi film, girati alla fine dell'Ottocento, duravano appena qualche minuto e non avevano il sonoro. Eppure il pubblico (22) ---- con fascino davanti alle immagini in movimento. Col tempo i registi iniziarono a (23) ---- storie più lunghe, con attori e scenografie. La musica dal vivo accompagnava la proiezione, (24) ---- contribuiva a creare l'atmosfera. Nel 1927 uscì il primo film sonoro, (25) ---- fece perdere il lavoro a molti attori del muto. Da allora l'industria non ha mai smesso di (26) ---- con nuove tecnologie.",
+   "question_text": "Blank (1)",
+   "options": [
+    {
+     "id": "a",
+     "text": "reagisca"
+    },
+    {
+     "id": "b",
+     "text": "reagiva"
+    },
+    {
+     "id": "c",
+     "text": "reagire"
+    },
+    {
+     "id": "d",
+     "text": "reagendo"
+    },
+    {
+     "id": "e",
+     "text": "reagirà"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Geçmişte süregelen: imperfetto."
+  },
+  {
+   "position": 23,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "I primi film, girati alla fine dell'Ottocento, duravano appena qualche minuto e non avevano il sonoro. Eppure il pubblico (22) ---- con fascino davanti alle immagini in movimento. Col tempo i registi iniziarono a (23) ---- storie più lunghe, con attori e scenografie. La musica dal vivo accompagnava la proiezione, (24) ---- contribuiva a creare l'atmosfera. Nel 1927 uscì il primo film sonoro, (25) ---- fece perdere il lavoro a molti attori del muto. Da allora l'industria non ha mai smesso di (26) ---- con nuove tecnologie.",
+   "question_text": "Blank (2)",
+   "options": [
+    {
+     "id": "a",
+     "text": "raccontato"
+    },
+    {
+     "id": "b",
+     "text": "racconti"
+    },
+    {
+     "id": "c",
+     "text": "racconto"
+    },
+    {
+     "id": "d",
+     "text": "raccontare"
+    },
+    {
+     "id": "e",
+     "text": "raccontando"
+    }
+   ],
+   "correct": "d",
+   "explanation": "'Iniziare a' + mastar."
+  },
+  {
+   "position": 24,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "I primi film, girati alla fine dell'Ottocento, duravano appena qualche minuto e non avevano il sonoro. Eppure il pubblico (22) ---- con fascino davanti alle immagini in movimento. Col tempo i registi iniziarono a (23) ---- storie più lunghe, con attori e scenografie. La musica dal vivo accompagnava la proiezione, (24) ---- contribuiva a creare l'atmosfera. Nel 1927 uscì il primo film sonoro, (25) ---- fece perdere il lavoro a molti attori del muto. Da allora l'industria non ha mai smesso di (26) ---- con nuove tecnologie.",
+   "question_text": "Blank (3)",
+   "options": [
+    {
+     "id": "a",
+     "text": "il che"
+    },
+    {
+     "id": "b",
+     "text": "chi"
+    },
+    {
+     "id": "c",
+     "text": "il cui"
+    },
+    {
+     "id": "d",
+     "text": "quando"
+    },
+    {
+     "id": "e",
+     "text": "dove"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Önceki cümleye gönderme: 'il che'."
+  },
+  {
+   "position": 25,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "I primi film, girati alla fine dell'Ottocento, duravano appena qualche minuto e non avevano il sonoro. Eppure il pubblico (22) ---- con fascino davanti alle immagini in movimento. Col tempo i registi iniziarono a (23) ---- storie più lunghe, con attori e scenografie. La musica dal vivo accompagnava la proiezione, (24) ---- contribuiva a creare l'atmosfera. Nel 1927 uscì il primo film sonoro, (25) ---- fece perdere il lavoro a molti attori del muto. Da allora l'industria non ha mai smesso di (26) ---- con nuove tecnologie.",
+   "question_text": "Blank (4)",
+   "options": [
+    {
+     "id": "a",
+     "text": "da cui"
+    },
+    {
+     "id": "b",
+     "text": "cosa che"
+    },
+    {
+     "id": "c",
+     "text": "a cui"
+    },
+    {
+     "id": "d",
+     "text": "per la qual cosa"
+    },
+    {
+     "id": "e",
+     "text": "di cui"
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Cosa che' = bu da."
+  },
+  {
+   "position": 26,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "I primi film, girati alla fine dell'Ottocento, duravano appena qualche minuto e non avevano il sonoro. Eppure il pubblico (22) ---- con fascino davanti alle immagini in movimento. Col tempo i registi iniziarono a (23) ---- storie più lunghe, con attori e scenografie. La musica dal vivo accompagnava la proiezione, (24) ---- contribuiva a creare l'atmosfera. Nel 1927 uscì il primo film sonoro, (25) ---- fece perdere il lavoro a molti attori del muto. Da allora l'industria non ha mai smesso di (26) ---- con nuove tecnologie.",
+   "question_text": "Blank (5)",
+   "options": [
+    {
+     "id": "a",
+     "text": "sperimentando"
+    },
+    {
+     "id": "b",
+     "text": "sperimento"
+    },
+    {
+     "id": "c",
+     "text": "sperimenti"
+    },
+    {
+     "id": "d",
+     "text": "sperimentare"
+    },
+    {
+     "id": "e",
+     "text": "sperimentato"
+    }
+   ],
+   "correct": "d",
+   "explanation": "'Smettere di' + mastar."
+  },
+  {
+   "position": 27,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Anche se era molto stanco, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "perché aveva sonno e si è arreso"
+    },
+    {
+     "id": "b",
+     "text": "e così non ha potuto finire niente"
+    },
+    {
+     "id": "c",
+     "text": "quindi ha rimandato tutto al giorno dopo"
+    },
+    {
+     "id": "d",
+     "text": "ha finito il lavoro prima di dormire"
+    },
+    {
+     "id": "e",
+     "text": "perciò è andato a dormire senza fare nulla"
+    }
+   ],
+   "correct": "d",
+   "explanation": "'Anche se' karşıtlık bekler."
+  },
+  {
+   "position": 28,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Appena finirà la riunione, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "ti chiamerò per raccontarti"
+    },
+    {
+     "id": "b",
+     "text": "ti chiamo ieri mattina presto"
+    },
+    {
+     "id": "c",
+     "text": "ti chiamassi ieri stesso"
+    },
+    {
+     "id": "d",
+     "text": "ti avevi chiamato prima"
+    },
+    {
+     "id": "e",
+     "text": "ti chiamavo spesso da giovane"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Gelecek zaman bağlacı + futuro."
+  },
+  {
+   "position": 29,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Se non avesse piovuto tanto, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "potevamo fare la gita"
+    },
+    {
+     "id": "b",
+     "text": "potessimo fare la gita oggi"
+    },
+    {
+     "id": "c",
+     "text": "avremmo potuto fare la gita"
+    },
+    {
+     "id": "d",
+     "text": "potremo fare la gita intera"
+    },
+    {
+     "id": "e",
+     "text": "abbiamo potuto fare la gita"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Üçüncü tip koşul: condizionale passato."
+  },
+  {
+   "position": 30,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Per ottenere una borsa di studio, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "l'università ha una grande biblioteca"
+    },
+    {
+     "id": "b",
+     "text": "il professore è arrivato tardi ieri"
+    },
+    {
+     "id": "c",
+     "text": "gli esami si tengono a giugno e luglio"
+    },
+    {
+     "id": "d",
+     "text": "molti studenti vivono in residenza"
+    },
+    {
+     "id": "e",
+     "text": "serve presentare i documenti in tempo"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Amaç bildirir."
+  },
+  {
+   "position": 31,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Nonostante i prezzi siano aumentati, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "quindi i prezzi sono scesi"
+    },
+    {
+     "id": "b",
+     "text": "la gente compra quasi lo stesso"
+    },
+    {
+     "id": "c",
+     "text": "perché i negozi hanno aperto presto"
+    },
+    {
+     "id": "d",
+     "text": "dato che i clienti comprano molto meno"
+    },
+    {
+     "id": "e",
+     "text": "perciò la gente ha smesso di comprare"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Karşıtlık: fiyat arttı ama talep sürüyor."
+  },
+  {
+   "position": 32,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Non solo parla inglese con scioltezza, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "perciò non conosce il tedesco"
+    },
+    {
+     "id": "b",
+     "text": "però non conosce affatto il tedesco"
+    },
+    {
+     "id": "c",
+     "text": "e nemmeno conosce bene il tedesco"
+    },
+    {
+     "id": "d",
+     "text": "ma conosce anche bene il tedesco"
+    },
+    {
+     "id": "e",
+     "text": "benché conosca anche il tedesco"
+    }
+   ],
+   "correct": "d",
+   "explanation": "'Non solo ... ma anche' kalıbı."
+  },
+  {
+   "position": 33,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Prima di prendere una decisione, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "conviene valutare tutte le opzioni"
+    },
+    {
+     "id": "b",
+     "text": "l'ho presa l'anno scorso a casa"
+    },
+    {
+     "id": "c",
+     "text": "ieri abbiamo passeggiato in centro"
+    },
+    {
+     "id": "d",
+     "text": "la strada è molto lunga"
+    },
+    {
+     "id": "e",
+     "text": "vive da anni a Madrid"
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Prima di' = ...meden önce."
+  },
+  {
+   "position": 34,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Poiché il ponte era chiuso, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "i pescatori escono presto"
+    },
+    {
+     "id": "b",
+     "text": "ci sono molte barche nel porto"
+    },
+    {
+     "id": "c",
+     "text": "abbiamo fatto un lungo giro"
+    },
+    {
+     "id": "d",
+     "text": "il ponte fu costruito tempo fa"
+    },
+    {
+     "id": "e",
+     "text": "il fiume è molto largo d'estate"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Neden-sonuç."
+  },
+  {
+   "position": 35,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Più studia, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "come più risultati"
+    },
+    {
+     "id": "b",
+     "text": "tanto risultati ottiene"
+    },
+    {
+     "id": "c",
+     "text": "più meglio risultati ottiene"
+    },
+    {
+     "id": "d",
+     "text": "meno studia e risultato ottiene"
+    },
+    {
+     "id": "e",
+     "text": "migliori risultati ottiene"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Più ..., migliori ...' kalıbı."
+  },
+  {
+   "position": 36,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Il romanzo, ---- all'inizio del Novecento, racconta la vita di un paese.",
+   "options": [
+    {
+     "id": "a",
+     "text": "scrisse"
+    },
+    {
+     "id": "b",
+     "text": "scrive"
+    },
+    {
+     "id": "c",
+     "text": "scritto"
+    },
+    {
+     "id": "d",
+     "text": "scriverà"
+    },
+    {
+     "id": "e",
+     "text": "scrivendo"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Edilgen ortaç: 'scritto'."
+  },
+  {
+   "position": 37,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "Nonostante le difficoltà, la squadra è riuscita a terminare il progetto in tempo.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Zorluklara rağmen ekip projeyi zamanında bitirdi."
+    },
+    {
+     "id": "b",
+     "text": "Ekip projeyi bitirdiği için zorluklarla karşılaştı."
+    },
+    {
+     "id": "c",
+     "text": "Proje zor olduğundan ekip süreyi uzattı ve vazgeçti."
+    },
+    {
+     "id": "d",
+     "text": "Zorluklar yüzünden ekip projeyi zamanında bitiremedi."
+    },
+    {
+     "id": "e",
+     "text": "Zorluklar bitince ekip projeyi geç tamamladı."
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Nonostante' = rağmen."
+  },
+  {
+   "position": 38,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "Più si legge, più si allarga la visione del mondo.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ne kadar çok okunursa dünya görüşü o kadar genişler."
+    },
+    {
+     "id": "b",
+     "text": "Dünya görüşü genişledikçe insanlar okumayı bırakır."
+    },
+    {
+     "id": "c",
+     "text": "Okumak, dünya görüşünü genişletmek için yeterli değildir."
+    },
+    {
+     "id": "d",
+     "text": "Okuyanların dünya görüşü her zaman daralır."
+    },
+    {
+     "id": "e",
+     "text": "Çok okuyan kişi hiç kimseyle fikir paylaşmaz."
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Più ..., più ...' kalıbı."
+  },
+  {
+   "position": 39,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "Secondo gli esperti, la nuova misura aiuterà a ridurre la disoccupazione.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Uzmanlar işsizliğin yeni önlemle ilgisi olmadığını belirtti."
+    },
+    {
+     "id": "b",
+     "text": "Uzmanlara göre yeni önlem işsizliğin düşmesine yardım edecek."
+    },
+    {
+     "id": "c",
+     "text": "Uzmanlar yeni önlemin işsizliği daha da artıracağını düşünüyor."
+    },
+    {
+     "id": "d",
+     "text": "Yeni önlem uzmanların işsizlikten kurtulmasına yardım etti."
+    },
+    {
+     "id": "e",
+     "text": "İşsizlik azalınca uzmanlar yeni bir önlem aldı."
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Secondo' = göre; 'ridurre' = azaltmak."
+  },
+  {
+   "position": 40,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Toplantı, kötü hava koşulları nedeniyle gelecek haftaya ertelendi.",
+   "options": [
+    {
+     "id": "a",
+     "text": "La riunione ha rinviato il maltempo alla prossima settimana per i vicini."
+    },
+    {
+     "id": "b",
+     "text": "La riunione è stata rinviata alla prossima settimana a causa del maltempo."
+    },
+    {
+     "id": "c",
+     "text": "La riunione è stata annullata perché faceva molto bel tempo in città."
+    },
+    {
+     "id": "d",
+     "text": "A causa della prossima settimana, la riunione ha posticipato tutto il maltempo."
+    },
+    {
+     "id": "e",
+     "text": "Il maltempo è stato rinviato alla riunione della settimana scorsa."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Edilgen yapı ve 'a causa di'."
+  },
+  {
+   "position": 41,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Ne kadar çok çalışırsan, o kadar başarılı olursun.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Più successo hai, meno lavori durante il giorno."
+    },
+    {
+     "id": "b",
+     "text": "Se hai successo, allora lavori più di tutti."
+    },
+    {
+     "id": "c",
+     "text": "Più lavori, più successo hai."
+    },
+    {
+     "id": "d",
+     "text": "Lavori così tanto che non hai mai avuto alcun successo."
+    },
+    {
+     "id": "e",
+     "text": "Più successo ha il lavoro, più grande sei tu."
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Più ..., più ...' kalıbı."
+  },
+  {
+   "position": 42,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Yeni kütüphane öğrencilere geceleri de hizmet verecek.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Gli studenti serviranno la nuova biblioteca durante le notti."
+    },
+    {
+     "id": "b",
+     "text": "La nuova biblioteca servirà gli studenti anche di notte."
+    },
+    {
+     "id": "c",
+     "text": "La nuova biblioteca serviva gli studenti solo di notte ieri."
+    },
+    {
+     "id": "d",
+     "text": "La nuova biblioteca sarà chiusa agli studenti di notte."
+    },
+    {
+     "id": "e",
+     "text": "Agli studenti serviva la vecchia biblioteca ogni notte."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Gelecek zaman: 'servirà'."
+  },
+  {
+   "position": 43,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Leonardo da Vinci nacque nel 1452 vicino a Firenze e divenne uno dei geni più versatili della storia. Fu pittore, scultore, ingegnere e studioso della natura, e riempì migliaia di pagine di appunti e disegni scritti da destra a sinistra. Tra i suoi dipinti più celebri vi sono la Gioconda e l'Ultima Cena, ma molti progetti rimasero incompiuti perché la sua curiosità lo spingeva sempre verso nuove ricerche. Studiò l'anatomia umana osservando i corpi e disegnò macchine, come un prototipo di aliante, che furono costruite solo secoli dopo. Negli ultimi anni lavorò in Francia, dove morì nel 1519, e i suoi quaderni sono oggi conservati in musei di tutto il mondo.",
+   "question_text": "Di che cosa si occupava Leonardo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Soltanto di architettura militare"
+    },
+    {
+     "id": "b",
+     "text": "Di pittura, ingegneria e natura"
+    },
+    {
+     "id": "c",
+     "text": "Esclusivamente di medicina antica"
+    },
+    {
+     "id": "d",
+     "text": "Solo di musica e poesia"
+    },
+    {
+     "id": "e",
+     "text": "Di commercio e di navigazione"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Ressamlık, mühendislik ve doğa."
+  },
+  {
+   "position": 44,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Leonardo da Vinci nacque nel 1452 vicino a Firenze e divenne uno dei geni più versatili della storia. Fu pittore, scultore, ingegnere e studioso della natura, e riempì migliaia di pagine di appunti e disegni scritti da destra a sinistra. Tra i suoi dipinti più celebri vi sono la Gioconda e l'Ultima Cena, ma molti progetti rimasero incompiuti perché la sua curiosità lo spingeva sempre verso nuove ricerche. Studiò l'anatomia umana osservando i corpi e disegnò macchine, come un prototipo di aliante, che furono costruite solo secoli dopo. Negli ultimi anni lavorò in Francia, dove morì nel 1519, e i suoi quaderni sono oggi conservati in musei di tutto il mondo.",
+   "question_text": "Come scriveva i suoi appunti?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Da destra a sinistra"
+    },
+    {
+     "id": "b",
+     "text": "Su pergamene bruciate"
+    },
+    {
+     "id": "c",
+     "text": "Solo in forma di disegni"
+    },
+    {
+     "id": "d",
+     "text": "Con inchiostro invisibile"
+    },
+    {
+     "id": "e",
+     "text": "In lingue straniere"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Sağdan sola."
+  },
+  {
+   "position": 45,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Leonardo da Vinci nacque nel 1452 vicino a Firenze e divenne uno dei geni più versatili della storia. Fu pittore, scultore, ingegnere e studioso della natura, e riempì migliaia di pagine di appunti e disegni scritti da destra a sinistra. Tra i suoi dipinti più celebri vi sono la Gioconda e l'Ultima Cena, ma molti progetti rimasero incompiuti perché la sua curiosità lo spingeva sempre verso nuove ricerche. Studiò l'anatomia umana osservando i corpi e disegnò macchine, come un prototipo di aliante, che furono costruite solo secoli dopo. Negli ultimi anni lavorò in Francia, dove morì nel 1519, e i suoi quaderni sono oggi conservati in musei di tutto il mondo.",
+   "question_text": "Perché molti progetti rimasero incompiuti?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il re li proibì per anni"
+    },
+    {
+     "id": "b",
+     "text": "La curiosità lo portava altrove"
+    },
+    {
+     "id": "c",
+     "text": "Perse i suoi quaderni"
+    },
+    {
+     "id": "d",
+     "text": "Si ammalò da giovane"
+    },
+    {
+     "id": "e",
+     "text": "Mancavano i soldi per comprare i colori"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Merakı onu başka araştırmalara yöneltti."
+  },
+  {
+   "position": 46,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Leonardo da Vinci nacque nel 1452 vicino a Firenze e divenne uno dei geni più versatili della storia. Fu pittore, scultore, ingegnere e studioso della natura, e riempì migliaia di pagine di appunti e disegni scritti da destra a sinistra. Tra i suoi dipinti più celebri vi sono la Gioconda e l'Ultima Cena, ma molti progetti rimasero incompiuti perché la sua curiosità lo spingeva sempre verso nuove ricerche. Studiò l'anatomia umana osservando i corpi e disegnò macchine, come un prototipo di aliante, che furono costruite solo secoli dopo. Negli ultimi anni lavorò in Francia, dove morì nel 1519, e i suoi quaderni sono oggi conservati in musei di tutto il mondo.",
+   "question_text": "Che cosa studiò osservando i corpi?",
+   "options": [
+    {
+     "id": "a",
+     "text": "L'anatomia umana"
+    },
+    {
+     "id": "b",
+     "text": "Le stelle del cielo"
+    },
+    {
+     "id": "c",
+     "text": "La storia dell'arte"
+    },
+    {
+     "id": "d",
+     "text": "Le piante tropicali"
+    },
+    {
+     "id": "e",
+     "text": "I metalli antichi"
+    }
+   ],
+   "correct": "a",
+   "explanation": "İnsan anatomisi."
+  },
+  {
+   "position": 47,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Leonardo da Vinci nacque nel 1452 vicino a Firenze e divenne uno dei geni più versatili della storia. Fu pittore, scultore, ingegnere e studioso della natura, e riempì migliaia di pagine di appunti e disegni scritti da destra a sinistra. Tra i suoi dipinti più celebri vi sono la Gioconda e l'Ultima Cena, ma molti progetti rimasero incompiuti perché la sua curiosità lo spingeva sempre verso nuove ricerche. Studiò l'anatomia umana osservando i corpi e disegnò macchine, come un prototipo di aliante, che furono costruite solo secoli dopo. Negli ultimi anni lavorò in Francia, dove morì nel 1519, e i suoi quaderni sono oggi conservati in musei di tutto il mondo.",
+   "question_text": "Dove morì Leonardo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A Firenze nel 1500"
+    },
+    {
+     "id": "b",
+     "text": "In Spagna"
+    },
+    {
+     "id": "c",
+     "text": "In Francia"
+    },
+    {
+     "id": "d",
+     "text": "A Roma nel 1520"
+    },
+    {
+     "id": "e",
+     "text": "A Venezia"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Fransa'da öldü."
+  },
+  {
+   "position": 48,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Venezia è costruita su più di cento piccole isole nella laguna, e da secoli i suoi abitanti convivono con l'acqua. Quando alcuni fattori, come il vento di scirocco e l'alta marea, si combinano, il livello del mare sale e la città si allaga: è il fenomeno chiamato 'acqua alta'. Negli ultimi decenni gli episodi sono diventati più frequenti, in parte perché il livello del mare aumenta e in parte perché il suolo della città si abbassa lentamente. Per proteggere Venezia è stato costruito un sistema di barriere mobili, che si sollevano quando la marea supera una certa altezza. Il progetto ha richiesto molti anni ed è stato criticato per i costi, ma ha già evitato diverse inondazioni gravi.",
+   "question_text": "Su che cosa è costruita Venezia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Su colline vicino al mare"
+    },
+    {
+     "id": "b",
+     "text": "Su una pianura ghiacciata"
+    },
+    {
+     "id": "c",
+     "text": "Su rocce vulcaniche"
+    },
+    {
+     "id": "d",
+     "text": "Su isolette in laguna"
+    },
+    {
+     "id": "e",
+     "text": "Su un'unica grande isola"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Lagündaki küçük adalar."
+  },
+  {
+   "position": 49,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Venezia è costruita su più di cento piccole isole nella laguna, e da secoli i suoi abitanti convivono con l'acqua. Quando alcuni fattori, come il vento di scirocco e l'alta marea, si combinano, il livello del mare sale e la città si allaga: è il fenomeno chiamato 'acqua alta'. Negli ultimi decenni gli episodi sono diventati più frequenti, in parte perché il livello del mare aumenta e in parte perché il suolo della città si abbassa lentamente. Per proteggere Venezia è stato costruito un sistema di barriere mobili, che si sollevano quando la marea supera una certa altezza. Il progetto ha richiesto molti anni ed è stato criticato per i costi, ma ha già evitato diverse inondazioni gravi.",
+   "question_text": "Quando si verifica l'acqua alta?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Quando vento e marea coincidono"
+    },
+    {
+     "id": "b",
+     "text": "Quando i canali vengono chiusi"
+    },
+    {
+     "id": "c",
+     "text": "Quando i turisti sono troppi"
+    },
+    {
+     "id": "d",
+     "text": "Quando piove per un mese intero"
+    },
+    {
+     "id": "e",
+     "text": "Quando il suolo si solleva"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Rüzgar ve gelgit birleşince."
+  },
+  {
+   "position": 50,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Venezia è costruita su più di cento piccole isole nella laguna, e da secoli i suoi abitanti convivono con l'acqua. Quando alcuni fattori, come il vento di scirocco e l'alta marea, si combinano, il livello del mare sale e la città si allaga: è il fenomeno chiamato 'acqua alta'. Negli ultimi decenni gli episodi sono diventati più frequenti, in parte perché il livello del mare aumenta e in parte perché il suolo della città si abbassa lentamente. Per proteggere Venezia è stato costruito un sistema di barriere mobili, che si sollevano quando la marea supera una certa altezza. Il progetto ha richiesto molti anni ed è stato criticato per i costi, ma ha già evitato diverse inondazioni gravi.",
+   "question_text": "Perché gli episodi sono più frequenti?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il vento è cambiato in estate"
+    },
+    {
+     "id": "b",
+     "text": "Il sistema di barriere è rotto"
+    },
+    {
+     "id": "c",
+     "text": "La laguna si è svuotata"
+    },
+    {
+     "id": "d",
+     "text": "Sale il mare e scende il suolo"
+    },
+    {
+     "id": "e",
+     "text": "I canali sono stati ristretti"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Deniz yükselir, zemin alçalır."
+  },
+  {
+   "position": 51,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Venezia è costruita su più di cento piccole isole nella laguna, e da secoli i suoi abitanti convivono con l'acqua. Quando alcuni fattori, come il vento di scirocco e l'alta marea, si combinano, il livello del mare sale e la città si allaga: è il fenomeno chiamato 'acqua alta'. Negli ultimi decenni gli episodi sono diventati più frequenti, in parte perché il livello del mare aumenta e in parte perché il suolo della città si abbassa lentamente. Per proteggere Venezia è stato costruito un sistema di barriere mobili, che si sollevano quando la marea supera una certa altezza. Il progetto ha richiesto molti anni ed è stato criticato per i costi, ma ha già evitato diverse inondazioni gravi.",
+   "question_text": "Come funzionano le barriere?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Si spostano di notte"
+    },
+    {
+     "id": "b",
+     "text": "Salgono quando la marea è alta"
+    },
+    {
+     "id": "c",
+     "text": "Si chiudono d'estate"
+    },
+    {
+     "id": "d",
+     "text": "Si aprono quando c'è il vento"
+    },
+    {
+     "id": "e",
+     "text": "Restano sempre sott'acqua nella laguna"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Gelgit yükselince kalkarlar."
+  },
+  {
+   "position": 52,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Venezia è costruita su più di cento piccole isole nella laguna, e da secoli i suoi abitanti convivono con l'acqua. Quando alcuni fattori, come il vento di scirocco e l'alta marea, si combinano, il livello del mare sale e la città si allaga: è il fenomeno chiamato 'acqua alta'. Negli ultimi decenni gli episodi sono diventati più frequenti, in parte perché il livello del mare aumenta e in parte perché il suolo della città si abbassa lentamente. Per proteggere Venezia è stato costruito un sistema di barriere mobili, che si sollevano quando la marea supera una certa altezza. Il progetto ha richiesto molti anni ed è stato criticato per i costi, ma ha già evitato diverse inondazioni gravi.",
+   "question_text": "Che cosa si dice del progetto?",
+   "options": [
+    {
+     "id": "a",
+     "text": "È stato accolto da tutti senza critiche"
+    },
+    {
+     "id": "b",
+     "text": "Non ha mai funzionato"
+    },
+    {
+     "id": "c",
+     "text": "È stato criticato ma ha funzionato"
+    },
+    {
+     "id": "d",
+     "text": "È costato poco e si è concluso subito"
+    },
+    {
+     "id": "e",
+     "text": "È stato abbandonato presto"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Eleştirildi ama seli önledi."
+  },
+  {
+   "position": 53,
+   "category": "reading",
+   "group": "r3",
+   "passage": "La dieta mediterranea si basa su cereali, legumi, frutta, verdura e olio d'oliva, con quantità moderate di pesce e poca carne rossa. Gli studi condotti negli ultimi decenni mostrano che chi la segue ha meno probabilità di sviluppare malattie cardiache e diabete. Gli esperti sottolineano che non si tratta soltanto di cibo: il modello comprende anche il mangiare in compagnia, a tavola e senza fretta, e uno stile di vita attivo. Negli ultimi anni, tuttavia, in molti paesi del Mediterraneo i giovani consumano sempre più cibi industriali e il modello tradizionale si sta indebolendo. Per questo alcune scuole organizzano corsi di cucina per riscoprire le ricette dei nonni.",
+   "question_text": "Su che cosa si basa la dieta mediterranea?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Su carne rossa e dolci"
+    },
+    {
+     "id": "b",
+     "text": "Su latte e burro in abbondanza"
+    },
+    {
+     "id": "c",
+     "text": "Su cibi industriali e fritti"
+    },
+    {
+     "id": "d",
+     "text": "Su cereali, legumi e verdura"
+    },
+    {
+     "id": "e",
+     "text": "Su pesce crudo ogni giorno"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Tahıl, baklagil, meyve, sebze."
+  },
+  {
+   "position": 54,
+   "category": "reading",
+   "group": "r3",
+   "passage": "La dieta mediterranea si basa su cereali, legumi, frutta, verdura e olio d'oliva, con quantità moderate di pesce e poca carne rossa. Gli studi condotti negli ultimi decenni mostrano che chi la segue ha meno probabilità di sviluppare malattie cardiache e diabete. Gli esperti sottolineano che non si tratta soltanto di cibo: il modello comprende anche il mangiare in compagnia, a tavola e senza fretta, e uno stile di vita attivo. Negli ultimi anni, tuttavia, in molti paesi del Mediterraneo i giovani consumano sempre più cibi industriali e il modello tradizionale si sta indebolendo. Per questo alcune scuole organizzano corsi di cucina per riscoprire le ricette dei nonni.",
+   "question_text": "Che cosa mostrano gli studi?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una vita più breve"
+    },
+    {
+     "id": "b",
+     "text": "Un aumento di peso"
+    },
+    {
+     "id": "c",
+     "text": "Meno rischio di infarto"
+    },
+    {
+     "id": "d",
+     "text": "Nessuna differenza di salute"
+    },
+    {
+     "id": "e",
+     "text": "Più rischio di diabete"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Kalp hastalığı riski azalır."
+  },
+  {
+   "position": 55,
+   "category": "reading",
+   "group": "r3",
+   "passage": "La dieta mediterranea si basa su cereali, legumi, frutta, verdura e olio d'oliva, con quantità moderate di pesce e poca carne rossa. Gli studi condotti negli ultimi decenni mostrano che chi la segue ha meno probabilità di sviluppare malattie cardiache e diabete. Gli esperti sottolineano che non si tratta soltanto di cibo: il modello comprende anche il mangiare in compagnia, a tavola e senza fretta, e uno stile di vita attivo. Negli ultimi anni, tuttavia, in molti paesi del Mediterraneo i giovani consumano sempre più cibi industriali e il modello tradizionale si sta indebolendo. Per questo alcune scuole organizzano corsi di cucina per riscoprire le ricette dei nonni.",
+   "question_text": "Che cosa comprende il modello oltre al cibo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Contare ogni caloria"
+    },
+    {
+     "id": "b",
+     "text": "Saltare i pasti principali"
+    },
+    {
+     "id": "c",
+     "text": "Mangiare solo da soli"
+    },
+    {
+     "id": "d",
+     "text": "Cenare tardi davanti alla TV"
+    },
+    {
+     "id": "e",
+     "text": "Mangiare in compagnia"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Birlikte ve telaşsız yemek."
+  },
+  {
+   "position": 56,
+   "category": "reading",
+   "group": "r3",
+   "passage": "La dieta mediterranea si basa su cereali, legumi, frutta, verdura e olio d'oliva, con quantità moderate di pesce e poca carne rossa. Gli studi condotti negli ultimi decenni mostrano che chi la segue ha meno probabilità di sviluppare malattie cardiache e diabete. Gli esperti sottolineano che non si tratta soltanto di cibo: il modello comprende anche il mangiare in compagnia, a tavola e senza fretta, e uno stile di vita attivo. Negli ultimi anni, tuttavia, in molti paesi del Mediterraneo i giovani consumano sempre più cibi industriali e il modello tradizionale si sta indebolendo. Per questo alcune scuole organizzano corsi di cucina per riscoprire le ricette dei nonni.",
+   "question_text": "Che cosa sta accadendo tra i giovani?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cucinano ogni giorno"
+    },
+    {
+     "id": "b",
+     "text": "Seguono il modello alla perfezione"
+    },
+    {
+     "id": "c",
+     "text": "Evitano il pesce per legge"
+    },
+    {
+     "id": "d",
+     "text": "Mangiano più cibi industriali"
+    },
+    {
+     "id": "e",
+     "text": "Mangiano solo verdura"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Daha çok endüstriyel gıda."
+  },
+  {
+   "position": 57,
+   "category": "reading",
+   "group": "r3",
+   "passage": "La dieta mediterranea si basa su cereali, legumi, frutta, verdura e olio d'oliva, con quantità moderate di pesce e poca carne rossa. Gli studi condotti negli ultimi decenni mostrano che chi la segue ha meno probabilità di sviluppare malattie cardiache e diabete. Gli esperti sottolineano che non si tratta soltanto di cibo: il modello comprende anche il mangiare in compagnia, a tavola e senza fretta, e uno stile di vita attivo. Negli ultimi anni, tuttavia, in molti paesi del Mediterraneo i giovani consumano sempre più cibi industriali e il modello tradizionale si sta indebolendo. Per questo alcune scuole organizzano corsi di cucina per riscoprire le ricette dei nonni.",
+   "question_text": "Che cosa fanno alcune scuole?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Distribuiscono olio gratis"
+    },
+    {
+     "id": "b",
+     "text": "Organizzano corsi di cucina"
+    },
+    {
+     "id": "c",
+     "text": "Insegnano a fare il caffè"
+    },
+    {
+     "id": "d",
+     "text": "Vietano tutti i cibi industriali"
+    },
+    {
+     "id": "e",
+     "text": "Chiudono le mense"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Yemek kursları düzenler."
+  },
+  {
+   "position": 58,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Dante Alighieri nacque a Firenze nel 1265 e fu uno dei più grandi poeti della letteratura mondiale. Partecipò alla vita politica della città, ma nel 1302 fu condannato all'esilio e non vi tornò mai più. Durante gli anni lontano da casa scrisse la Divina Commedia, un lungo poema diviso in tre parti: Inferno, Purgatorio e Paradiso. L'opera racconta il viaggio immaginario del poeta attraverso i tre regni dell'aldilà, guidato prima da Virgilio e poi da Beatrice. Il poema, scritto in volgare fiorentino e non in latino, contribuì in modo decisivo alla nascita della lingua italiana. Dante morì a Ravenna nel 1321.",
+   "question_text": "Perché Dante lasciò Firenze?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Fu condannato all'esilio"
+    },
+    {
+     "id": "b",
+     "text": "Fu chiamato dal re di Francia"
+    },
+    {
+     "id": "c",
+     "text": "Si stancò della poesia"
+    },
+    {
+     "id": "d",
+     "text": "Fuggì per una malattia"
+    },
+    {
+     "id": "e",
+     "text": "Voleva studiare a Roma"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Sürgün cezası aldı."
+  },
+  {
+   "position": 59,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Dante Alighieri nacque a Firenze nel 1265 e fu uno dei più grandi poeti della letteratura mondiale. Partecipò alla vita politica della città, ma nel 1302 fu condannato all'esilio e non vi tornò mai più. Durante gli anni lontano da casa scrisse la Divina Commedia, un lungo poema diviso in tre parti: Inferno, Purgatorio e Paradiso. L'opera racconta il viaggio immaginario del poeta attraverso i tre regni dell'aldilà, guidato prima da Virgilio e poi da Beatrice. Il poema, scritto in volgare fiorentino e non in latino, contribuì in modo decisivo alla nascita della lingua italiana. Dante morì a Ravenna nel 1321.",
+   "question_text": "Come è divisa la Divina Commedia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "In dodici canti"
+    },
+    {
+     "id": "b",
+     "text": "In tre parti"
+    },
+    {
+     "id": "c",
+     "text": "In una sola lunga storia"
+    },
+    {
+     "id": "d",
+     "text": "In quattro stagioni"
+    },
+    {
+     "id": "e",
+     "text": "In due libri"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Üç bölüm."
+  },
+  {
+   "position": 60,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Dante Alighieri nacque a Firenze nel 1265 e fu uno dei più grandi poeti della letteratura mondiale. Partecipò alla vita politica della città, ma nel 1302 fu condannato all'esilio e non vi tornò mai più. Durante gli anni lontano da casa scrisse la Divina Commedia, un lungo poema diviso in tre parti: Inferno, Purgatorio e Paradiso. L'opera racconta il viaggio immaginario del poeta attraverso i tre regni dell'aldilà, guidato prima da Virgilio e poi da Beatrice. Il poema, scritto in volgare fiorentino e non in latino, contribuì in modo decisivo alla nascita della lingua italiana. Dante morì a Ravenna nel 1321.",
+   "question_text": "Chi guida Dante nel viaggio?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Prima Beatrice e poi un re"
+    },
+    {
+     "id": "b",
+     "text": "Un pastore di Firenze"
+    },
+    {
+     "id": "c",
+     "text": "Il suo maestro di latino"
+    },
+    {
+     "id": "d",
+     "text": "Solo un angelo"
+    },
+    {
+     "id": "e",
+     "text": "Virgilio e poi Beatrice"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Önce Vergilius sonra Beatrice."
+  },
+  {
+   "position": 61,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Dante Alighieri nacque a Firenze nel 1265 e fu uno dei più grandi poeti della letteratura mondiale. Partecipò alla vita politica della città, ma nel 1302 fu condannato all'esilio e non vi tornò mai più. Durante gli anni lontano da casa scrisse la Divina Commedia, un lungo poema diviso in tre parti: Inferno, Purgatorio e Paradiso. L'opera racconta il viaggio immaginario del poeta attraverso i tre regni dell'aldilà, guidato prima da Virgilio e poi da Beatrice. Il poema, scritto in volgare fiorentino e non in latino, contribuì in modo decisivo alla nascita della lingua italiana. Dante morì a Ravenna nel 1321.",
+   "question_text": "In quale lingua fu scritto il poema?",
+   "options": [
+    {
+     "id": "a",
+     "text": "In francese medievale"
+    },
+    {
+     "id": "b",
+     "text": "In dialetto siciliano"
+    },
+    {
+     "id": "c",
+     "text": "In latino classico medievale"
+    },
+    {
+     "id": "d",
+     "text": "Nel volgare di Firenze"
+    },
+    {
+     "id": "e",
+     "text": "In greco antico bizantino"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Floransa halk dilinde."
+  },
+  {
+   "position": 62,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Dante Alighieri nacque a Firenze nel 1265 e fu uno dei più grandi poeti della letteratura mondiale. Partecipò alla vita politica della città, ma nel 1302 fu condannato all'esilio e non vi tornò mai più. Durante gli anni lontano da casa scrisse la Divina Commedia, un lungo poema diviso in tre parti: Inferno, Purgatorio e Paradiso. L'opera racconta il viaggio immaginario del poeta attraverso i tre regni dell'aldilà, guidato prima da Virgilio e poi da Beatrice. Il poema, scritto in volgare fiorentino e non in latino, contribuì in modo decisivo alla nascita della lingua italiana. Dante morì a Ravenna nel 1321.",
+   "question_text": "Dove morì Dante?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A Verona"
+    },
+    {
+     "id": "b",
+     "text": "A Roma"
+    },
+    {
+     "id": "c",
+     "text": "A Ravenna"
+    },
+    {
+     "id": "d",
+     "text": "A Firenze"
+    },
+    {
+     "id": "e",
+     "text": "A Parigi"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Ravenna'da."
+  },
+  {
+   "position": 63,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Sai a che ora comincia domani la conferenza?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "È cominciata ieri ed è finita alle nove di sera in teatro."
+    },
+    {
+     "id": "b",
+     "text": "Domani comprerò un biglietto per il teatro della città."
+    },
+    {
+     "id": "c",
+     "text": "Credo alle nove, ma meglio controllare il programma."
+    },
+    {
+     "id": "d",
+     "text": "La conferenza è lunga perché ci sono molti libri."
+    },
+    {
+     "id": "e",
+     "text": "Il programma l'ha scritto un autore molto famoso."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Saat sorusuna saat bildiren yanıt."
+  },
+  {
+   "position": 64,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Scusi, come si arriva alla stazione della metro più vicina?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Vada dritto per due isolati e poi giri a sinistra."
+    },
+    {
+     "id": "b",
+     "text": "Io prendo la metro tutte le mattine per andare al lavoro."
+    },
+    {
+     "id": "c",
+     "text": "Il biglietto costa più dell'anno scorso."
+    },
+    {
+     "id": "d",
+     "text": "La metro ha richiesto più di vent'anni per essere costruita."
+    },
+    {
+     "id": "e",
+     "text": "La stazione ha il nome di un famoso poeta."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Yol tarifi."
+  },
+  {
+   "position": 65,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Mi sembra che questo film sia troppo lungo.\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sono d'accordo, ma il finale ne vale la pena."
+    },
+    {
+     "id": "b",
+     "text": "Sono d'accordo, il regista è nato in un piccolo paese."
+    },
+    {
+     "id": "c",
+     "text": "Sì, i biglietti si vendono alla cassa del cinema."
+    },
+    {
+     "id": "d",
+     "text": "Ho dimenticato dove ho parcheggiato la macchina."
+    },
+    {
+     "id": "e",
+     "text": "No, il film è stato girato in Italia l'estate scorsa."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Görüşe uygun yanıt."
+  },
+  {
+   "position": 66,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Potrebbe aiutarmi a portare queste borse?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Certo, con piacere."
+    },
+    {
+     "id": "b",
+     "text": "Studio all'università, sono al secondo anno."
+    },
+    {
+     "id": "c",
+     "text": "No, le borse sono di pelle marrone scuro."
+    },
+    {
+     "id": "d",
+     "text": "Certo, sono al secondo piano da ieri mattina."
+    },
+    {
+     "id": "e",
+     "text": "Le borse costano troppo per me, purtroppo."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Ricaya olumlu yanıt."
+  },
+  {
+   "position": 67,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Perché non sei venuto ieri alla riunione?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Di solito vado a molte riunioni il sabato."
+    },
+    {
+     "id": "b",
+     "text": "Mi dispiace, verrò ieri sera molto tardi."
+    },
+    {
+     "id": "c",
+     "text": "Mi dispiace, ero malato e non ti ho avvisato."
+    },
+    {
+     "id": "d",
+     "text": "La riunione era in una sala molto bella."
+    },
+    {
+     "id": "e",
+     "text": "Perché la riunione ci sarà domani pomeriggio, credo."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Neden sorusuna özür ve açıklama."
+  },
+  {
+   "position": 68,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Se non fosse stato per l'aiuto degli amici, non avrebbe finito i lavori.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Non ha iniziato i lavori perché gli amici aiutavano."
+    },
+    {
+     "id": "b",
+     "text": "Gli amici hanno rifiutato di aiutare e non ha finito."
+    },
+    {
+     "id": "c",
+     "text": "Ha finito i lavori anche se gli amici non lo hanno aiutato."
+    },
+    {
+     "id": "d",
+     "text": "Gli amici gli hanno impedito di finire i lavori."
+    },
+    {
+     "id": "e",
+     "text": "Ha finito i lavori grazie all'aiuto degli amici."
+    }
+   ],
+   "correct": "e",
+   "explanation": "Gerçek dışı koşul: arkadaşlar sayesinde."
+  },
+  {
+   "position": 69,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Appena sono entrato nella stanza, ha squillato il telefono.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sono entrato quando il telefono aveva già smesso di squillare."
+    },
+    {
+     "id": "b",
+     "text": "Sono entrato nella stanza per rispondere alla chiamata."
+    },
+    {
+     "id": "c",
+     "text": "Il telefono ha squillato subito dopo che sono entrato."
+    },
+    {
+     "id": "d",
+     "text": "Il telefono ha squillato mentre uscivo dalla stanza."
+    },
+    {
+     "id": "e",
+     "text": "Il telefono ha squillato molto prima del mio arrivo."
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Appena' = hemen."
+  },
+  {
+   "position": 70,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Non ha potuto fare a meno di accettare la proposta.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Non voleva accettare e ha discusso per ore."
+    },
+    {
+     "id": "b",
+     "text": "Si è sentito costretto ad accettarla subito."
+    },
+    {
+     "id": "c",
+     "text": "Non ha ascoltato la proposta del capo."
+    },
+    {
+     "id": "d",
+     "text": "Ha rifiutato la proposta senza pensarci."
+    },
+    {
+     "id": "e",
+     "text": "La proposta non lo riguardava affatto."
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Non poter fare a meno di' = zorunda kalmak."
+  },
+  {
+   "position": 71,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Solo pochi studenti hanno consegnato il lavoro in tempo.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Quasi tutti hanno consegnato il lavoro in tempo."
+    },
+    {
+     "id": "b",
+     "text": "Tutti hanno consegnato prima della scadenza."
+    },
+    {
+     "id": "c",
+     "text": "Nessuno studente ha potuto consegnare il lavoro."
+    },
+    {
+     "id": "d",
+     "text": "Gli studenti hanno chiesto di prorogare la scadenza."
+    },
+    {
+     "id": "e",
+     "text": "La maggior parte non ha consegnato in tempo."
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Solo pochi' = çok azı."
+  },
+  {
+   "position": 72,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "L'essere umano non può vivere a lungo senza acqua. ---- Per questo i medici consigliano di bere almeno un litro e mezzo al giorno.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il tè si beve in moltissimi paesi del mondo."
+    },
+    {
+     "id": "b",
+     "text": "A molti turisti piace riposare vicino ai laghi alpini."
+    },
+    {
+     "id": "c",
+     "text": "L'acqua partecipa a quasi tutti i processi."
+    },
+    {
+     "id": "d",
+     "text": "I fiumi italiani sfociano in mari diversi."
+    },
+    {
+     "id": "e",
+     "text": "In inverno il ghiaccio galleggia sull'acqua."
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Per questo' sonucu suyun önemine bağlanır."
+  },
+  {
+   "position": 73,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "I primi libri venivano copiati a mano, perciò erano molto costosi. ---- I libri diventarono molto più accessibili alla gente comune.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Agli scrittori piace lavorare di notte."
+    },
+    {
+     "id": "b",
+     "text": "Le biblioteche aprivano la mattina e chiudevano la sera."
+    },
+    {
+     "id": "c",
+     "text": "Molti monaci vivevano nei grandi monasteri d'Europa."
+    },
+    {
+     "id": "d",
+     "text": "La carta si faceva con stracci, legno e paglia."
+    },
+    {
+     "id": "e",
+     "text": "L'invenzione della stampa accelerò la produzione."
+    }
+   ],
+   "correct": "e",
+   "explanation": "Ucuzlamanın nedeni matbaa."
+  },
+  {
+   "position": 74,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Nelle grandi città la gente si lamenta spesso del rumore. ---- Questo provoca stanchezza e irritabilità.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il rumore costante influisce sul sistema nervoso."
+    },
+    {
+     "id": "b",
+     "text": "Nei centri storici si creano nuovi parchi pubblici."
+    },
+    {
+     "id": "c",
+     "text": "Le città si costruiscono di solito lungo i fiumi."
+    },
+    {
+     "id": "d",
+     "text": "Molti abitanti vanno al lavoro in macchina."
+    },
+    {
+     "id": "e",
+     "text": "La metropolitana funziona fin dal primo mattino."
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Questo provoca' gürültünün etkisini gerektirir."
+  },
+  {
+   "position": 75,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "In inverno molti uccelli migrano verso sud. ---- Quelli che restano imparano a cercare cibo sotto la neve.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Là trovano più cibo e un clima più mite."
+    },
+    {
+     "id": "b",
+     "text": "In primavera gli uccelli costruiscono i nidi sugli alberi."
+    },
+    {
+     "id": "c",
+     "text": "Alcuni uccelli cantano al mattino presto."
+    },
+    {
+     "id": "d",
+     "text": "Le piume aiutano gli uccelli a volare in alto."
+    },
+    {
+     "id": "e",
+     "text": "Gli zoologi studiano gli uccelli nei laboratori."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Göç nedeni: yiyecek ve iklim."
+  },
+  {
+   "position": 76,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) I vulcani si formano dove il magma sale verso la superficie della Terra.\n(II) Durante un'eruzione il cratere espelle cenere, gas e lava.\n(III) Alcuni vulcani restano dormienti per secoli e poi si risvegliano all'improvviso.\n(IV) I primi tornei di scacchi si svolsero nelle grandi città europee.\n(V) Gli scienziati li tengono sotto controllo con strumenti speciali.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "d",
+   "explanation": "(IV) satranç turnuvalarına geçer; yanardağ anlatımını bozar."
+  },
+  {
+   "position": 77,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Il pane è uno degli alimenti più antichi dell'umanità.\n(II) Il pianeta Venere gira intorno al Sole in senso contrario.\n(III) Il pane si prepara con farina, acqua e lievito.\n(IV) In ogni paese esistono centinaia di tipi di pane.\n(V) Il pane fresco si conserva meglio in un luogo asciutto e fresco.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "b",
+   "explanation": "(II) Venüs'e geçer; ekmek anlatımını bozar."
+  },
+  {
+   "position": 78,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) La bicicletta comparve all'inizio dell'Ottocento.\n(II) I primi modelli non avevano pedali e i ciclisti si spingevano con i piedi.\n(III) Più tardi il progetto fu migliorato e la bici divenne più comoda.\n(IV) Oggi è considerata uno dei mezzi di trasporto più ecologici.\n(V) I cigni di solito formano coppie per tutta la vita.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "e",
+   "explanation": "(V) kuğulara geçer; bisiklet anlatımını bozar."
+  },
+  {
+   "position": 79,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Il teatro nacque nell'antica Grecia come parte di feste religiose.\n(II) Gli attori recitavano all'aperto e portavano maschere.\n(III) Il caffè si coltiva nei paesi tropicali.\n(IV) Col tempo si costruirono teatri nelle città.\n(V) Molte opere attuali seguono le tradizioni degli autori classici.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "c",
+   "explanation": "(III) kahveye geçer; tiyatro anlatımını bozar."
+  },
+  {
+   "position": 80,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) I coccodrilli vivono nei fiumi caldi dell'Africa e dell'Asia.\n(II) Le banche custodiscono il denaro dei clienti e concedono prestiti.\n(III) Il prestito va restituito con gli interessi entro il termine stabilito.\n(IV) Prima di concederlo, la banca controlla il reddito del richiedente.\n(V) Se qualcuno non paga in tempo, la banca può applicare una multa.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "a",
+   "explanation": "(I) timsahlara geçer; banka anlatımını bozar."
+  }
+ ],
+ "year": 2027,
+ "season": 1
+}

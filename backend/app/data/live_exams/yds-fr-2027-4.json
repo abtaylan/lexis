@@ -1,0 +1,2490 @@
+{
+ "exam_type": "yds",
+ "lang": "fr",
+ "field": null,
+ "source": "claude-author-live",
+ "questions": [
+  {
+   "position": 1,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Le gouvernement a annoncé un plan pour ---- l'accès aux soins dans les zones rurales.",
+   "options": [
+    {
+     "id": "a",
+     "text": "ranger un tiroir"
+    },
+    {
+     "id": "b",
+     "text": "empoisonner"
+    },
+    {
+     "id": "c",
+     "text": "faciliter"
+    },
+    {
+     "id": "d",
+     "text": "calciner"
+    },
+    {
+     "id": "e",
+     "text": "éclabousser"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Erişimi kolaylaştırmak."
+  },
+  {
+   "position": 2,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "L'orateur a réussi à ---- l'attention du public dès les premières minutes.",
+   "options": [
+    {
+     "id": "a",
+     "text": "rembourser"
+    },
+    {
+     "id": "b",
+     "text": "essorer"
+    },
+    {
+     "id": "c",
+     "text": "captiver"
+    },
+    {
+     "id": "d",
+     "text": "farcir"
+    },
+    {
+     "id": "e",
+     "text": "bêcher"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Dikkat çekmek."
+  },
+  {
+   "position": 3,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Les résultats de l'enquête sont ---- : près de la moitié des personnes interrogées sont satisfaites.",
+   "options": [
+    {
+     "id": "a",
+     "text": "bruyants"
+    },
+    {
+     "id": "b",
+     "text": "mouillés"
+    },
+    {
+     "id": "c",
+     "text": "pointus"
+    },
+    {
+     "id": "d",
+     "text": "encourageants"
+    },
+    {
+     "id": "e",
+     "text": "comestibles"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Cesaret verici sonuçlar."
+  },
+  {
+   "position": 4,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Il a perdu son portefeuille et a dû ---- une déclaration au commissariat.",
+   "options": [
+    {
+     "id": "a",
+     "text": "sauter"
+    },
+    {
+     "id": "b",
+     "text": "casser"
+    },
+    {
+     "id": "c",
+     "text": "coudre"
+    },
+    {
+     "id": "d",
+     "text": "faire"
+    },
+    {
+     "id": "e",
+     "text": "boire"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Beyanda bulunmak: 'faire une déclaration'."
+  },
+  {
+   "position": 5,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Les prix de l'énergie ont fortement ---- depuis le début de l'hiver.",
+   "options": [
+    {
+     "id": "a",
+     "text": "augmenté"
+    },
+    {
+     "id": "b",
+     "text": "sommeillé"
+    },
+    {
+     "id": "c",
+     "text": "pleuré"
+    },
+    {
+     "id": "d",
+     "text": "bondi du lit"
+    },
+    {
+     "id": "e",
+     "text": "moisi"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Fiyatlar artmak."
+  },
+  {
+   "position": 6,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Cette règle ---- à tous les employés, sans aucune exception.",
+   "options": [
+    {
+     "id": "a",
+     "text": "s'évapore"
+    },
+    {
+     "id": "b",
+     "text": "s'endort"
+    },
+    {
+     "id": "c",
+     "text": "se dessine"
+    },
+    {
+     "id": "d",
+     "text": "s'applique"
+    },
+    {
+     "id": "e",
+     "text": "se cache"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Kural uygulanır: 's'appliquer'."
+  },
+  {
+   "position": 7,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Si on m'avait prévenu plus tôt, je ---- venu.",
+   "options": [
+    {
+     "id": "a",
+     "text": "suis"
+    },
+    {
+     "id": "b",
+     "text": "étais"
+    },
+    {
+     "id": "c",
+     "text": "sois"
+    },
+    {
+     "id": "d",
+     "text": "serais"
+    },
+    {
+     "id": "e",
+     "text": "serai"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Üçüncü tip koşul."
+  },
+  {
+   "position": 8,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Nous doutons que ce projet ---- réalisable avant l'été.",
+   "options": [
+    {
+     "id": "a",
+     "text": "serait"
+    },
+    {
+     "id": "b",
+     "text": "était"
+    },
+    {
+     "id": "c",
+     "text": "sera"
+    },
+    {
+     "id": "d",
+     "text": "est"
+    },
+    {
+     "id": "e",
+     "text": "soit"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Douter que' + subjonctif."
+  },
+  {
+   "position": 9,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "La ville ---- elle est originaire se trouve près de la frontière.",
+   "options": [
+    {
+     "id": "a",
+     "text": "où"
+    },
+    {
+     "id": "b",
+     "text": "qui"
+    },
+    {
+     "id": "c",
+     "text": "que"
+    },
+    {
+     "id": "d",
+     "text": "laquelle"
+    },
+    {
+     "id": "e",
+     "text": "dont"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Être originaire de' → dont."
+  },
+  {
+   "position": 10,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Quand j'étais enfant, nous ---- toujours nos vacances au bord de la mer.",
+   "options": [
+    {
+     "id": "a",
+     "text": "passions"
+    },
+    {
+     "id": "b",
+     "text": "passons"
+    },
+    {
+     "id": "c",
+     "text": "passerions"
+    },
+    {
+     "id": "d",
+     "text": "avons passé"
+    },
+    {
+     "id": "e",
+     "text": "passerons"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Alışkanlık: imparfait."
+  },
+  {
+   "position": 11,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Il est parti sans ---- au revoir à personne.",
+   "options": [
+    {
+     "id": "a",
+     "text": "dire"
+    },
+    {
+     "id": "b",
+     "text": "disant"
+    },
+    {
+     "id": "c",
+     "text": "dis"
+    },
+    {
+     "id": "d",
+     "text": "dit"
+    },
+    {
+     "id": "e",
+     "text": "avoir dit"
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Sans' + mastar."
+  },
+  {
+   "position": 12,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Le pont ---- reconstruit après la grande inondation de 1990.",
+   "options": [
+    {
+     "id": "a",
+     "text": "a été"
+    },
+    {
+     "id": "b",
+     "text": "est eu"
+    },
+    {
+     "id": "c",
+     "text": "sera"
+    },
+    {
+     "id": "d",
+     "text": "serait"
+    },
+    {
+     "id": "e",
+     "text": "avait"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Edilgen."
+  },
+  {
+   "position": 13,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Je voudrais que tu me ---- la vérité sur cette affaire.",
+   "options": [
+    {
+     "id": "a",
+     "text": "diras"
+    },
+    {
+     "id": "b",
+     "text": "dis"
+    },
+    {
+     "id": "c",
+     "text": "dises"
+    },
+    {
+     "id": "d",
+     "text": "disais"
+    },
+    {
+     "id": "e",
+     "text": "dirais"
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Vouloir que' + subjonctif."
+  },
+  {
+   "position": 14,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Elle est restée au lit ---- elle avait de la fièvre.",
+   "options": [
+    {
+     "id": "a",
+     "text": "parce qu'"
+    },
+    {
+     "id": "b",
+     "text": "pour qu'"
+    },
+    {
+     "id": "c",
+     "text": "sans qu'"
+    },
+    {
+     "id": "d",
+     "text": "bien qu'"
+    },
+    {
+     "id": "e",
+     "text": "avant qu'"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Neden."
+  },
+  {
+   "position": 15,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Les étudiants ---- les parents ont assisté à la cérémonie sont très fiers.",
+   "options": [
+    {
+     "id": "a",
+     "text": "où"
+    },
+    {
+     "id": "b",
+     "text": "que"
+    },
+    {
+     "id": "c",
+     "text": "quoi"
+    },
+    {
+     "id": "d",
+     "text": "dont"
+    },
+    {
+     "id": "e",
+     "text": "qui"
+    }
+   ],
+   "correct": "d",
+   "explanation": "İyelik."
+  },
+  {
+   "position": 16,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Ce livre est ---- intéressant que le précédent.",
+   "options": [
+    {
+     "id": "a",
+     "text": "très"
+    },
+    {
+     "id": "b",
+     "text": "autant"
+    },
+    {
+     "id": "c",
+     "text": "tant"
+    },
+    {
+     "id": "d",
+     "text": "plus de"
+    },
+    {
+     "id": "e",
+     "text": "aussi"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Eşitlik: 'aussi ... que'."
+  },
+  {
+   "position": 17,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "La tour Eiffel a été construite pour l'Exposition universelle de 1889, qui célébrait le centenaire de la Révolution. Son créateur, l'ingénieur Gustave Eiffel, (17) ---- d'abord été critiqué par de nombreux artistes, qui la trouvaient laide. Elle devait (18) ---- vingt ans plus tard, mais elle a été conservée parce qu'elle servait d'antenne radio. Haute de plus de trois cents mètres, elle est restée la plus haute construction du monde (19) ---- 1930. Chaque année, environ sept millions de visiteurs (20) ---- au sommet, d'où l'on découvre un panorama exceptionnel (21) ---- la capitale.",
+   "question_text": "Blank (1)",
+   "options": [
+    {
+     "id": "a",
+     "text": "a"
+    },
+    {
+     "id": "b",
+     "text": "ait"
+    },
+    {
+     "id": "c",
+     "text": "est"
+    },
+    {
+     "id": "d",
+     "text": "avait eu"
+    },
+    {
+     "id": "e",
+     "text": "aura"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Passé composé: 'a été critiqué'."
+  },
+  {
+   "position": 18,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "La tour Eiffel a été construite pour l'Exposition universelle de 1889, qui célébrait le centenaire de la Révolution. Son créateur, l'ingénieur Gustave Eiffel, (17) ---- d'abord été critiqué par de nombreux artistes, qui la trouvaient laide. Elle devait (18) ---- vingt ans plus tard, mais elle a été conservée parce qu'elle servait d'antenne radio. Haute de plus de trois cents mètres, elle est restée la plus haute construction du monde (19) ---- 1930. Chaque année, environ sept millions de visiteurs (20) ---- au sommet, d'où l'on découvre un panorama exceptionnel (21) ---- la capitale.",
+   "question_text": "Blank (2)",
+   "options": [
+    {
+     "id": "a",
+     "text": "démontant"
+    },
+    {
+     "id": "b",
+     "text": "être démontée"
+    },
+    {
+     "id": "c",
+     "text": "être démonter"
+    },
+    {
+     "id": "d",
+     "text": "démonté"
+    },
+    {
+     "id": "e",
+     "text": "démontera"
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Devoir' + edilgen mastar."
+  },
+  {
+   "position": 19,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "La tour Eiffel a été construite pour l'Exposition universelle de 1889, qui célébrait le centenaire de la Révolution. Son créateur, l'ingénieur Gustave Eiffel, (17) ---- d'abord été critiqué par de nombreux artistes, qui la trouvaient laide. Elle devait (18) ---- vingt ans plus tard, mais elle a été conservée parce qu'elle servait d'antenne radio. Haute de plus de trois cents mètres, elle est restée la plus haute construction du monde (19) ---- 1930. Chaque année, environ sept millions de visiteurs (20) ---- au sommet, d'où l'on découvre un panorama exceptionnel (21) ---- la capitale.",
+   "question_text": "Blank (3)",
+   "options": [
+    {
+     "id": "a",
+     "text": "avant de"
+    },
+    {
+     "id": "b",
+     "text": "dès"
+    },
+    {
+     "id": "c",
+     "text": "depuis"
+    },
+    {
+     "id": "d",
+     "text": "pendant que"
+    },
+    {
+     "id": "e",
+     "text": "jusqu'en"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Jusqu'en 1930'."
+  },
+  {
+   "position": 20,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "La tour Eiffel a été construite pour l'Exposition universelle de 1889, qui célébrait le centenaire de la Révolution. Son créateur, l'ingénieur Gustave Eiffel, (17) ---- d'abord été critiqué par de nombreux artistes, qui la trouvaient laide. Elle devait (18) ---- vingt ans plus tard, mais elle a été conservée parce qu'elle servait d'antenne radio. Haute de plus de trois cents mètres, elle est restée la plus haute construction du monde (19) ---- 1930. Chaque année, environ sept millions de visiteurs (20) ---- au sommet, d'où l'on découvre un panorama exceptionnel (21) ---- la capitale.",
+   "question_text": "Blank (4)",
+   "options": [
+    {
+     "id": "a",
+     "text": "montant"
+    },
+    {
+     "id": "b",
+     "text": "montent"
+    },
+    {
+     "id": "c",
+     "text": "monte"
+    },
+    {
+     "id": "d",
+     "text": "monter"
+    },
+    {
+     "id": "e",
+     "text": "montaient hier"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Çoğul fiil."
+  },
+  {
+   "position": 21,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "La tour Eiffel a été construite pour l'Exposition universelle de 1889, qui célébrait le centenaire de la Révolution. Son créateur, l'ingénieur Gustave Eiffel, (17) ---- d'abord été critiqué par de nombreux artistes, qui la trouvaient laide. Elle devait (18) ---- vingt ans plus tard, mais elle a été conservée parce qu'elle servait d'antenne radio. Haute de plus de trois cents mètres, elle est restée la plus haute construction du monde (19) ---- 1930. Chaque année, environ sept millions de visiteurs (20) ---- au sommet, d'où l'on découvre un panorama exceptionnel (21) ---- la capitale.",
+   "question_text": "Blank (5)",
+   "options": [
+    {
+     "id": "a",
+     "text": "à"
+    },
+    {
+     "id": "b",
+     "text": "contre"
+    },
+    {
+     "id": "c",
+     "text": "sur"
+    },
+    {
+     "id": "d",
+     "text": "chez"
+    },
+    {
+     "id": "e",
+     "text": "vers"
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Panorama sur la capitale'."
+  },
+  {
+   "position": 22,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Les croissants, symboles du petit-déjeuner français, ne sont pas vraiment d'origine française. On (22) ---- que leur forme viendrait de Vienne, en Autriche, où les boulangers (23) ---- un pain en forme de croissant de lune au XVIIe siècle. Ce n'est qu'au XIXe siècle qu'un officier autrichien a ouvert une boulangerie à Paris, (24) ---- il a vendu ces viennoiseries. Les Français ont ensuite amélioré la recette en utilisant une pâte feuilletée au beurre. Aujourd'hui, (25) ---- se rend dans une boulangerie le dimanche matin y trouve toujours une longue file d'attente, (26) ---- prouve le succès durable de ce produit.",
+   "question_text": "Blank (1)",
+   "options": [
+    {
+     "id": "a",
+     "text": "racontent"
+    },
+    {
+     "id": "b",
+     "text": "racontera hier"
+    },
+    {
+     "id": "c",
+     "text": "raconter"
+    },
+    {
+     "id": "d",
+     "text": "racontait déjà"
+    },
+    {
+     "id": "e",
+     "text": "raconte"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'On raconte que'."
+  },
+  {
+   "position": 23,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Les croissants, symboles du petit-déjeuner français, ne sont pas vraiment d'origine française. On (22) ---- que leur forme viendrait de Vienne, en Autriche, où les boulangers (23) ---- un pain en forme de croissant de lune au XVIIe siècle. Ce n'est qu'au XIXe siècle qu'un officier autrichien a ouvert une boulangerie à Paris, (24) ---- il a vendu ces viennoiseries. Les Français ont ensuite amélioré la recette en utilisant une pâte feuilletée au beurre. Aujourd'hui, (25) ---- se rend dans une boulangerie le dimanche matin y trouve toujours une longue file d'attente, (26) ---- prouve le succès durable de ce produit.",
+   "question_text": "Blank (2)",
+   "options": [
+    {
+     "id": "a",
+     "text": "fabriquaient"
+    },
+    {
+     "id": "b",
+     "text": "fabriquer"
+    },
+    {
+     "id": "c",
+     "text": "fabriqueront"
+    },
+    {
+     "id": "d",
+     "text": "fabriquant"
+    },
+    {
+     "id": "e",
+     "text": "fabriquent"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Geçmiş süregelen: imparfait."
+  },
+  {
+   "position": 24,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Les croissants, symboles du petit-déjeuner français, ne sont pas vraiment d'origine française. On (22) ---- que leur forme viendrait de Vienne, en Autriche, où les boulangers (23) ---- un pain en forme de croissant de lune au XVIIe siècle. Ce n'est qu'au XIXe siècle qu'un officier autrichien a ouvert une boulangerie à Paris, (24) ---- il a vendu ces viennoiseries. Les Français ont ensuite amélioré la recette en utilisant une pâte feuilletée au beurre. Aujourd'hui, (25) ---- se rend dans une boulangerie le dimanche matin y trouve toujours une longue file d'attente, (26) ---- prouve le succès durable de ce produit.",
+   "question_text": "Blank (3)",
+   "options": [
+    {
+     "id": "a",
+     "text": "quand même"
+    },
+    {
+     "id": "b",
+     "text": "où"
+    },
+    {
+     "id": "c",
+     "text": "que"
+    },
+    {
+     "id": "d",
+     "text": "qui"
+    },
+    {
+     "id": "e",
+     "text": "dont"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Yer zarfı: 'où'."
+  },
+  {
+   "position": 25,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Les croissants, symboles du petit-déjeuner français, ne sont pas vraiment d'origine française. On (22) ---- que leur forme viendrait de Vienne, en Autriche, où les boulangers (23) ---- un pain en forme de croissant de lune au XVIIe siècle. Ce n'est qu'au XIXe siècle qu'un officier autrichien a ouvert une boulangerie à Paris, (24) ---- il a vendu ces viennoiseries. Les Français ont ensuite amélioré la recette en utilisant une pâte feuilletée au beurre. Aujourd'hui, (25) ---- se rend dans une boulangerie le dimanche matin y trouve toujours une longue file d'attente, (26) ---- prouve le succès durable de ce produit.",
+   "question_text": "Blank (4)",
+   "options": [
+    {
+     "id": "a",
+     "text": "tout ce que"
+    },
+    {
+     "id": "b",
+     "text": "quiconque"
+    },
+    {
+     "id": "c",
+     "text": "quelque chose"
+    },
+    {
+     "id": "d",
+     "text": "n'importe où"
+    },
+    {
+     "id": "e",
+     "text": "partout"
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Quiconque' = kim olursa."
+  },
+  {
+   "position": 26,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Les croissants, symboles du petit-déjeuner français, ne sont pas vraiment d'origine française. On (22) ---- que leur forme viendrait de Vienne, en Autriche, où les boulangers (23) ---- un pain en forme de croissant de lune au XVIIe siècle. Ce n'est qu'au XIXe siècle qu'un officier autrichien a ouvert une boulangerie à Paris, (24) ---- il a vendu ces viennoiseries. Les Français ont ensuite amélioré la recette en utilisant une pâte feuilletée au beurre. Aujourd'hui, (25) ---- se rend dans une boulangerie le dimanche matin y trouve toujours une longue file d'attente, (26) ---- prouve le succès durable de ce produit.",
+   "question_text": "Blank (5)",
+   "options": [
+    {
+     "id": "a",
+     "text": "ce dont"
+    },
+    {
+     "id": "b",
+     "text": "quoi"
+    },
+    {
+     "id": "c",
+     "text": "ce qui"
+    },
+    {
+     "id": "d",
+     "text": "où"
+    },
+    {
+     "id": "e",
+     "text": "ce que"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Önceki cümleye gönderme."
+  },
+  {
+   "position": 27,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Quand bien même il aurait raison, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "tout le monde l'a écouté avec attention en général"
+    },
+    {
+     "id": "b",
+     "text": "il a toujours eu tort depuis hier"
+    },
+    {
+     "id": "c",
+     "text": "il n'avait jamais raison dans ses discours en réalité"
+    },
+    {
+     "id": "d",
+     "text": "c'est pourquoi tous l'ont félicité hier"
+    },
+    {
+     "id": "e",
+     "text": "personne ne l'écouterait dans cette réunion"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Quand bien même' = olsa bile."
+  },
+  {
+   "position": 28,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Aussi longtemps que tu habiteras chez nous, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "tu aurais respecté les règles sans problème"
+    },
+    {
+     "id": "b",
+     "text": "tu devras respecter les règles de la maison"
+    },
+    {
+     "id": "c",
+     "text": "nous n'avons aucune règle du tout"
+    },
+    {
+     "id": "d",
+     "text": "tu devais respecter les règles d'autrefois"
+    },
+    {
+     "id": "e",
+     "text": "tu as respecté toutes les règles hier"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Gelecek zaman."
+  },
+  {
+   "position": 29,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "À condition qu'il fasse beau, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "nous n'aimons pas du tout la mer"
+    },
+    {
+     "id": "b",
+     "text": "nous sommes restés au lit toute la matinée"
+    },
+    {
+     "id": "c",
+     "text": "nous sommes allés à la plage hier soir"
+    },
+    {
+     "id": "d",
+     "text": "nous irons à la plage dimanche"
+    },
+    {
+     "id": "e",
+     "text": "il pleuvait beaucoup l'été dernier"
+    }
+   ],
+   "correct": "d",
+   "explanation": "'À condition que' + subjonctif."
+  },
+  {
+   "position": 30,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "En vue d'améliorer les résultats, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "le directeur est né en juin"
+    },
+    {
+     "id": "b",
+     "text": "l'école se trouve près de la gare comme d'habitude"
+    },
+    {
+     "id": "c",
+     "text": "l'école a recruté deux nouveaux professeurs"
+    },
+    {
+     "id": "d",
+     "text": "la cour est entourée d'arbres"
+    },
+    {
+     "id": "e",
+     "text": "les élèves aiment beaucoup le chocolat en général"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Amaç."
+  },
+  {
+   "position": 31,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Alors que tout le monde le croyait perdu, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "tout le monde a fini par l'oublier"
+    },
+    {
+     "id": "b",
+     "text": "personne n'a jamais plus entendu parler de lui"
+    },
+    {
+     "id": "c",
+     "text": "c'est pourquoi on l'a vendu hier"
+    },
+    {
+     "id": "d",
+     "text": "le chien est revenu à la maison sain et sauf"
+    },
+    {
+     "id": "e",
+     "text": "le chien est resté perdu pendant des années"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Karşıtlık."
+  },
+  {
+   "position": 32,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Ni son frère ni sa sœur ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "sont venus à la fête avec plaisir"
+    },
+    {
+     "id": "b",
+     "text": "ont eu un grand plaisir à venir"
+    },
+    {
+     "id": "c",
+     "text": "seront contents de nous accueillir"
+    },
+    {
+     "id": "d",
+     "text": "viendront sûrement avec nous à la fête"
+    },
+    {
+     "id": "e",
+     "text": "ne sont venus à la fête d'anniversaire"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Ni ... ni' olumsuz."
+  },
+  {
+   "position": 33,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Au lieu de rester à la maison, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "il a refusé de quitter son lit"
+    },
+    {
+     "id": "b",
+     "text": "il est resté devant la télévision toute la journée"
+    },
+    {
+     "id": "c",
+     "text": "il n'a vu personne durant la semaine"
+    },
+    {
+     "id": "d",
+     "text": "ses amis sont restés chez lui hier"
+    },
+    {
+     "id": "e",
+     "text": "il a préféré sortir avec ses amis"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Au lieu de' = yerine."
+  },
+  {
+   "position": 34,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Étant donné que le restaurant était complet, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "le restaurant était presque vide"
+    },
+    {
+     "id": "b",
+     "text": "nous avons dîné tôt au restaurant ce soir-là en réalité"
+    },
+    {
+     "id": "c",
+     "text": "nous avons rencontré le chef en personne en réalité"
+    },
+    {
+     "id": "d",
+     "text": "nous avons réservé une table pour le lendemain"
+    },
+    {
+     "id": "e",
+     "text": "nous avons mangé à la table du fond hier"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Neden-sonuç."
+  },
+  {
+   "position": 35,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Mieux vaut tard ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "mais tôt"
+    },
+    {
+     "id": "b",
+     "text": "ou toujours"
+    },
+    {
+     "id": "c",
+     "text": "que jamais"
+    },
+    {
+     "id": "d",
+     "text": "sinon toujours"
+    },
+    {
+     "id": "e",
+     "text": "et jamais"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Atasözü."
+  },
+  {
+   "position": 36,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Les enfants, ---- de jouer, sont rentrés à la maison.",
+   "options": [
+    {
+     "id": "a",
+     "text": "fatigués"
+    },
+    {
+     "id": "b",
+     "text": "fatiguer"
+    },
+    {
+     "id": "c",
+     "text": "fatiguant"
+    },
+    {
+     "id": "d",
+     "text": "fatiguaient"
+    },
+    {
+     "id": "e",
+     "text": "fatiguera"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Participe passé."
+  },
+  {
+   "position": 37,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "Elle a passé ses vacances à lire des romans et à se promener dans les bois.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ormanlarda yürüdüğü için romanları bitiremedi diye yorumlandı."
+    },
+    {
+     "id": "b",
+     "text": "Romanlar okuduğu için tatile çıkamadı."
+    },
+    {
+     "id": "c",
+     "text": "Tatilini şehirde alışveriş yaparak geçirdi diye yorumlandı."
+    },
+    {
+     "id": "d",
+     "text": "Tatilden sonra roman yazmaya karar verdi."
+    },
+    {
+     "id": "e",
+     "text": "Tatilini roman okuyarak ve ormanlarda yürüyerek geçirdi."
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Passer ses vacances à'."
+  },
+  {
+   "position": 38,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "Il n'est pas toujours facile de dire la vérité, mais c'est souvent la meilleure solution.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Gerçeği söylemek her zaman kolay değildir ama çoğu zaman en iyi çözümdür."
+    },
+    {
+     "id": "b",
+     "text": "Gerçeği saklamak çoğu zaman daha zordur."
+    },
+    {
+     "id": "c",
+     "text": "Gerçeği söylemek zordur ve asla iyi bir çözüm değildir ve herkes bunu biliyor."
+    },
+    {
+     "id": "d",
+     "text": "Gerçeği söylemek her zaman kolaydır ve en iyi çözümdür ve herkes bunu biliyor."
+    },
+    {
+     "id": "e",
+     "text": "Yalan söylemek kolaydır ama pek tavsiye edilmez."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Nüanslı ifade."
+  },
+  {
+   "position": 39,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "Les écologistes demandent que les voitures polluantes soient interdites en centre-ville.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Çevreciler kirletici araçların satışını artırmak istiyor."
+    },
+    {
+     "id": "b",
+     "text": "Kirletici araçlar çevrecileri şehir merkezinden uzaklaştırıyor ve bu hâlâ sürüyor."
+    },
+    {
+     "id": "c",
+     "text": "Çevreciler şehir merkezinde araç kullanımını teşvik ediyor ve bu hâlâ sürüyor."
+    },
+    {
+     "id": "d",
+     "text": "Şehir merkezi kirli olduğu için çevreciler kayıp."
+    },
+    {
+     "id": "e",
+     "text": "Çevreciler kirletici araçların şehir merkezinde yasaklanmasını istiyor."
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Demander que' + subjonctif."
+  },
+  {
+   "position": 40,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Yeni yasa gelecek yıl yürürlüğe girecek.",
+   "options": [
+    {
+     "id": "a",
+     "text": "La loi nouvelle entrait en vigueur chaque année."
+    },
+    {
+     "id": "b",
+     "text": "L'année prochaine, la loi entre dans le vent."
+    },
+    {
+     "id": "c",
+     "text": "On a voté la nouvelle loi pour l'année passée."
+    },
+    {
+     "id": "d",
+     "text": "La nouvelle loi est entrée en vigueur l'année dernière."
+    },
+    {
+     "id": "e",
+     "text": "La nouvelle loi entrera en vigueur l'année prochaine."
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Entrer en vigueur'."
+  },
+  {
+   "position": 41,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Ne kadar çok acele edersen, o kadar çok hata yaparsın.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Moins tu te dépêches, plus tu fais d'erreurs."
+    },
+    {
+     "id": "b",
+     "text": "Tu fais des erreurs parce que tu es très lent."
+    },
+    {
+     "id": "c",
+     "text": "Tu te dépêches pour ne pas faire d'erreurs."
+    },
+    {
+     "id": "d",
+     "text": "Plus tu te dépêches, plus tu fais d'erreurs."
+    },
+    {
+     "id": "e",
+     "text": "Plus tu fais d'erreurs, moins tu te dépêches."
+    }
+   ],
+   "correct": "d",
+   "explanation": "'Plus..., plus...'"
+  },
+  {
+   "position": 42,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Toplantıya gelemeyen herkes bir not alacak.",
+   "options": [
+    {
+     "id": "a",
+     "text": "La réunion a reçu une note de tous ceux qui sont venus la plupart du temps."
+    },
+    {
+     "id": "b",
+     "text": "Tous ceux qui ne pourront pas venir à la réunion recevront une note."
+    },
+    {
+     "id": "c",
+     "text": "Ceux qui ne viennent pas écrivent la réunion."
+    },
+    {
+     "id": "d",
+     "text": "Quelqu'un prendra une note pour tous ceux qui viennent."
+    },
+    {
+     "id": "e",
+     "text": "Tous ceux qui sont venus à la réunion prennent une note comme d'habitude."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Gelecek zaman."
+  },
+  {
+   "position": 43,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Antoine de Saint-Exupéry est né à Lyon en 1900. Passionné d'aviation, il est devenu pilote et a travaillé pour une compagnie qui transportait le courrier entre la France, l'Afrique et l'Amérique du Sud. Ces années de vol lui ont fourni la matière de plusieurs romans, comme Vol de nuit et Terre des hommes. Son œuvre la plus connue, Le Petit Prince, publiée en 1943, raconte la rencontre d'un pilote tombé en panne dans le désert avec un jeune prince venu d'une autre planète. Pendant la Seconde Guerre mondiale, il a repris du service comme pilote de reconnaissance et a disparu en Méditerranée en 1944.",
+   "question_text": "Quel métier Saint-Exupéry a-t-il exercé ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pilote de courrier aérien"
+    },
+    {
+     "id": "b",
+     "text": "Capitaine de navire"
+    },
+    {
+     "id": "c",
+     "text": "Ingénieur des chemins de fer"
+    },
+    {
+     "id": "d",
+     "text": "Médecin de campagne"
+    },
+    {
+     "id": "e",
+     "text": "Journaliste sportif"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Posta pilotu."
+  },
+  {
+   "position": 44,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Antoine de Saint-Exupéry est né à Lyon en 1900. Passionné d'aviation, il est devenu pilote et a travaillé pour une compagnie qui transportait le courrier entre la France, l'Afrique et l'Amérique du Sud. Ces années de vol lui ont fourni la matière de plusieurs romans, comme Vol de nuit et Terre des hommes. Son œuvre la plus connue, Le Petit Prince, publiée en 1943, raconte la rencontre d'un pilote tombé en panne dans le désert avec un jeune prince venu d'une autre planète. Pendant la Seconde Guerre mondiale, il a repris du service comme pilote de reconnaissance et a disparu en Méditerranée en 1944.",
+   "question_text": "De quoi ses romans s'inspirent-ils ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "De son travail d'éditeur"
+    },
+    {
+     "id": "b",
+     "text": "De ses années de vol"
+    },
+    {
+     "id": "c",
+     "text": "De ses voyages en train"
+    },
+    {
+     "id": "d",
+     "text": "De ses années à Lyon"
+    },
+    {
+     "id": "e",
+     "text": "De ses études de droit"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Uçuş yılları."
+  },
+  {
+   "position": 45,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Antoine de Saint-Exupéry est né à Lyon en 1900. Passionné d'aviation, il est devenu pilote et a travaillé pour une compagnie qui transportait le courrier entre la France, l'Afrique et l'Amérique du Sud. Ces années de vol lui ont fourni la matière de plusieurs romans, comme Vol de nuit et Terre des hommes. Son œuvre la plus connue, Le Petit Prince, publiée en 1943, raconte la rencontre d'un pilote tombé en panne dans le désert avec un jeune prince venu d'une autre planète. Pendant la Seconde Guerre mondiale, il a repris du service comme pilote de reconnaissance et a disparu en Méditerranée en 1944.",
+   "question_text": "Quelle est son œuvre la plus connue ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "L'Aviateur"
+    },
+    {
+     "id": "b",
+     "text": "Le Petit Prince"
+    },
+    {
+     "id": "c",
+     "text": "Le Désert rouge"
+    },
+    {
+     "id": "d",
+     "text": "Terre des hommes"
+    },
+    {
+     "id": "e",
+     "text": "Vol de nuit"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Küçük Prens."
+  },
+  {
+   "position": 46,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Antoine de Saint-Exupéry est né à Lyon en 1900. Passionné d'aviation, il est devenu pilote et a travaillé pour une compagnie qui transportait le courrier entre la France, l'Afrique et l'Amérique du Sud. Ces années de vol lui ont fourni la matière de plusieurs romans, comme Vol de nuit et Terre des hommes. Son œuvre la plus connue, Le Petit Prince, publiée en 1943, raconte la rencontre d'un pilote tombé en panne dans le désert avec un jeune prince venu d'une autre planète. Pendant la Seconde Guerre mondiale, il a repris du service comme pilote de reconnaissance et a disparu en Méditerranée en 1944.",
+   "question_text": "Que raconte Le Petit Prince ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La rencontre d'un pilote et d'un jeune prince"
+    },
+    {
+     "id": "b",
+     "text": "Une enquête dans une ville pour la plupart des gens"
+    },
+    {
+     "id": "c",
+     "text": "Un voyage autour du monde"
+    },
+    {
+     "id": "d",
+     "text": "La vie d'un pilote de guerre dans la plupart des cas"
+    },
+    {
+     "id": "e",
+     "text": "L'histoire d'un marin"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Pilot ve prensin buluşması."
+  },
+  {
+   "position": 47,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Antoine de Saint-Exupéry est né à Lyon en 1900. Passionné d'aviation, il est devenu pilote et a travaillé pour une compagnie qui transportait le courrier entre la France, l'Afrique et l'Amérique du Sud. Ces années de vol lui ont fourni la matière de plusieurs romans, comme Vol de nuit et Terre des hommes. Son œuvre la plus connue, Le Petit Prince, publiée en 1943, raconte la rencontre d'un pilote tombé en panne dans le désert avec un jeune prince venu d'une autre planète. Pendant la Seconde Guerre mondiale, il a repris du service comme pilote de reconnaissance et a disparu en Méditerranée en 1944.",
+   "question_text": "Comment l'auteur a-t-il disparu ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pendant un voyage à Lyon la plupart du temps"
+    },
+    {
+     "id": "b",
+     "text": "En mission au-dessus de la Méditerranée"
+    },
+    {
+     "id": "c",
+     "text": "Dans le désert d'Afrique"
+    },
+    {
+     "id": "d",
+     "text": "Dans un accident de voiture comme d'habitude"
+    },
+    {
+     "id": "e",
+     "text": "À cause d'une maladie"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Akdeniz'de kayboldu."
+  },
+  {
+   "position": 48,
+   "category": "reading",
+   "group": "r2",
+   "passage": "La lavande est l'une des plantes les plus emblématiques de la Provence. Chaque été, de la fin juin à août, les champs violets attirent des milliers de touristes venus les photographier. Cultivée depuis des siècles, elle sert à fabriquer des huiles essentielles, des savons et des parfums. Les apiculteurs de la région produisent aussi un miel de lavande très apprécié. Cependant, depuis quelques années, la culture souffre de la sécheresse et d'une maladie transmise par des insectes, ce qui inquiète les producteurs. Certains agriculteurs essaient donc de planter des variétés plus résistantes à la chaleur.",
+   "question_text": "Quand les champs de lavande sont-ils en fleurs ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Au printemps seulement"
+    },
+    {
+     "id": "b",
+     "text": "En avril et mai"
+    },
+    {
+     "id": "c",
+     "text": "De la fin juin à août"
+    },
+    {
+     "id": "d",
+     "text": "En automne"
+    },
+    {
+     "id": "e",
+     "text": "Pendant l'hiver"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Yaz aylarında."
+  },
+  {
+   "position": 49,
+   "category": "reading",
+   "group": "r2",
+   "passage": "La lavande est l'une des plantes les plus emblématiques de la Provence. Chaque été, de la fin juin à août, les champs violets attirent des milliers de touristes venus les photographier. Cultivée depuis des siècles, elle sert à fabriquer des huiles essentielles, des savons et des parfums. Les apiculteurs de la région produisent aussi un miel de lavande très apprécié. Cependant, depuis quelques années, la culture souffre de la sécheresse et d'une maladie transmise par des insectes, ce qui inquiète les producteurs. Certains agriculteurs essaient donc de planter des variétés plus résistantes à la chaleur.",
+   "question_text": "À quoi sert la lavande ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À nourrir les animaux pour la plupart des gens en général"
+    },
+    {
+     "id": "b",
+     "text": "À fabriquer des huiles, des savons et des parfums"
+    },
+    {
+     "id": "c",
+     "text": "À produire du sucre"
+    },
+    {
+     "id": "d",
+     "text": "À fabriquer du papier"
+    },
+    {
+     "id": "e",
+     "text": "À construire des maisons pour la plupart des gens en réalité"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Yağ, sabun, parfüm."
+  },
+  {
+   "position": 50,
+   "category": "reading",
+   "group": "r2",
+   "passage": "La lavande est l'une des plantes les plus emblématiques de la Provence. Chaque été, de la fin juin à août, les champs violets attirent des milliers de touristes venus les photographier. Cultivée depuis des siècles, elle sert à fabriquer des huiles essentielles, des savons et des parfums. Les apiculteurs de la région produisent aussi un miel de lavande très apprécié. Cependant, depuis quelques années, la culture souffre de la sécheresse et d'une maladie transmise par des insectes, ce qui inquiète les producteurs. Certains agriculteurs essaient donc de planter des variétés plus résistantes à la chaleur.",
+   "question_text": "Quel produit fabriquent les apiculteurs ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un miel de lavande"
+    },
+    {
+     "id": "b",
+     "text": "Un fromage de chèvre"
+    },
+    {
+     "id": "c",
+     "text": "Une huile d'olive"
+    },
+    {
+     "id": "d",
+     "text": "Un vin rouge"
+    },
+    {
+     "id": "e",
+     "text": "Un pain de campagne"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Lavanta balı."
+  },
+  {
+   "position": 51,
+   "category": "reading",
+   "group": "r2",
+   "passage": "La lavande est l'une des plantes les plus emblématiques de la Provence. Chaque été, de la fin juin à août, les champs violets attirent des milliers de touristes venus les photographier. Cultivée depuis des siècles, elle sert à fabriquer des huiles essentielles, des savons et des parfums. Les apiculteurs de la région produisent aussi un miel de lavande très apprécié. Cependant, depuis quelques années, la culture souffre de la sécheresse et d'une maladie transmise par des insectes, ce qui inquiète les producteurs. Certains agriculteurs essaient donc de planter des variétés plus résistantes à la chaleur.",
+   "question_text": "Quel problème touche la culture ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un excès de pluie"
+    },
+    {
+     "id": "b",
+     "text": "La concurrence des touristes"
+    },
+    {
+     "id": "c",
+     "text": "Le prix des machines"
+    },
+    {
+     "id": "d",
+     "text": "La sécheresse et une maladie"
+    },
+    {
+     "id": "e",
+     "text": "Le manque d'ouvriers"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Kuraklık ve hastalık."
+  },
+  {
+   "position": 52,
+   "category": "reading",
+   "group": "r2",
+   "passage": "La lavande est l'une des plantes les plus emblématiques de la Provence. Chaque été, de la fin juin à août, les champs violets attirent des milliers de touristes venus les photographier. Cultivée depuis des siècles, elle sert à fabriquer des huiles essentielles, des savons et des parfums. Les apiculteurs de la région produisent aussi un miel de lavande très apprécié. Cependant, depuis quelques années, la culture souffre de la sécheresse et d'une maladie transmise par des insectes, ce qui inquiète les producteurs. Certains agriculteurs essaient donc de planter des variétés plus résistantes à la chaleur.",
+   "question_text": "Que font certains agriculteurs ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ils importent de la lavande"
+    },
+    {
+     "id": "b",
+     "text": "Ils arrêtent de produire du miel en général"
+    },
+    {
+     "id": "c",
+     "text": "Ils plantent des variétés plus résistantes"
+    },
+    {
+     "id": "d",
+     "text": "Ils cultivent le blé à la place comme d'habitude"
+    },
+    {
+     "id": "e",
+     "text": "Ils vendent leurs champs"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Dayanıklı çeşitler."
+  },
+  {
+   "position": 53,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Édith Piaf, de son vrai nom Édith Giovanna Gassion, est née à Paris en 1915 dans une famille très pauvre. Elle a d'abord chanté dans les rues pour gagner sa vie, avant d'être découverte par un directeur de cabaret qui l'a surnommée « la môme Piaf ». Sa voix puissante et émouvante l'a rendue célèbre en France, puis dans le monde entier. Elle a enregistré de nombreuses chansons, dont La Vie en rose, qui est devenue un classique international. Sa vie a été marquée par des drames personnels et des problèmes de santé, et elle est morte en 1963, à quarante-sept ans.",
+   "question_text": "Dans quel milieu Piaf est-elle née ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Une famille très pauvre"
+    },
+    {
+     "id": "b",
+     "text": "Une famille de nobles"
+    },
+    {
+     "id": "c",
+     "text": "Une famille d'artistes riches"
+    },
+    {
+     "id": "d",
+     "text": "Une famille de musiciens célèbres"
+    },
+    {
+     "id": "e",
+     "text": "Une famille de commerçants"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Çok yoksul bir aile."
+  },
+  {
+   "position": 54,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Édith Piaf, de son vrai nom Édith Giovanna Gassion, est née à Paris en 1915 dans une famille très pauvre. Elle a d'abord chanté dans les rues pour gagner sa vie, avant d'être découverte par un directeur de cabaret qui l'a surnommée « la môme Piaf ». Sa voix puissante et émouvante l'a rendue célèbre en France, puis dans le monde entier. Elle a enregistré de nombreuses chansons, dont La Vie en rose, qui est devenue un classique international. Sa vie a été marquée par des drames personnels et des problèmes de santé, et elle est morte en 1963, à quarante-sept ans.",
+   "question_text": "Comment a-t-elle commencé sa carrière ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En chantant dans les rues"
+    },
+    {
+     "id": "b",
+     "text": "En travaillant à la radio"
+    },
+    {
+     "id": "c",
+     "text": "En jouant dans un orchestre"
+    },
+    {
+     "id": "d",
+     "text": "En étudiant au conservatoire"
+    },
+    {
+     "id": "e",
+     "text": "En tournant des films"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Sokakta şarkı söyleyerek."
+  },
+  {
+   "position": 55,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Édith Piaf, de son vrai nom Édith Giovanna Gassion, est née à Paris en 1915 dans une famille très pauvre. Elle a d'abord chanté dans les rues pour gagner sa vie, avant d'être découverte par un directeur de cabaret qui l'a surnommée « la môme Piaf ». Sa voix puissante et émouvante l'a rendue célèbre en France, puis dans le monde entier. Elle a enregistré de nombreuses chansons, dont La Vie en rose, qui est devenue un classique international. Sa vie a été marquée par des drames personnels et des problèmes de santé, et elle est morte en 1963, à quarante-sept ans.",
+   "question_text": "Qui lui a donné son surnom ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sa mère"
+    },
+    {
+     "id": "b",
+     "text": "Un directeur de cabaret"
+    },
+    {
+     "id": "c",
+     "text": "Un chanteur célèbre en réalité"
+    },
+    {
+     "id": "d",
+     "text": "Son mari"
+    },
+    {
+     "id": "e",
+     "text": "Un journaliste en réalité"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Kabare müdürü."
+  },
+  {
+   "position": 56,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Édith Piaf, de son vrai nom Édith Giovanna Gassion, est née à Paris en 1915 dans une famille très pauvre. Elle a d'abord chanté dans les rues pour gagner sa vie, avant d'être découverte par un directeur de cabaret qui l'a surnommée « la môme Piaf ». Sa voix puissante et émouvante l'a rendue célèbre en France, puis dans le monde entier. Elle a enregistré de nombreuses chansons, dont La Vie en rose, qui est devenue un classique international. Sa vie a été marquée par des drames personnels et des problèmes de santé, et elle est morte en 1963, à quarante-sept ans.",
+   "question_text": "Quelle chanson est devenue un classique ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Paris la nuit"
+    },
+    {
+     "id": "b",
+     "text": "La Voix"
+    },
+    {
+     "id": "c",
+     "text": "Le Cabaret"
+    },
+    {
+     "id": "d",
+     "text": "La Môme"
+    },
+    {
+     "id": "e",
+     "text": "La Vie en rose"
+    }
+   ],
+   "correct": "e",
+   "explanation": "La Vie en rose."
+  },
+  {
+   "position": 57,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Édith Piaf, de son vrai nom Édith Giovanna Gassion, est née à Paris en 1915 dans une famille très pauvre. Elle a d'abord chanté dans les rues pour gagner sa vie, avant d'être découverte par un directeur de cabaret qui l'a surnommée « la môme Piaf ». Sa voix puissante et émouvante l'a rendue célèbre en France, puis dans le monde entier. Elle a enregistré de nombreuses chansons, dont La Vie en rose, qui est devenue un classique international. Sa vie a été marquée par des drames personnels et des problèmes de santé, et elle est morte en 1963, à quarante-sept ans.",
+   "question_text": "À quel âge est-elle morte ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À trente ans"
+    },
+    {
+     "id": "b",
+     "text": "À quarante-sept ans"
+    },
+    {
+     "id": "c",
+     "text": "À quatre-vingts ans"
+    },
+    {
+     "id": "d",
+     "text": "À soixante ans"
+    },
+    {
+     "id": "e",
+     "text": "À cinquante-deux ans"
+    }
+   ],
+   "correct": "b",
+   "explanation": "47 yaşında."
+  },
+  {
+   "position": 58,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Le Festival de Cannes se tient chaque année en mai dans cette ville de la Côte d'Azur. Créé en 1946, il est devenu l'un des événements cinématographiques les plus importants du monde. Des films venus de nombreux pays sont présentés devant un jury, qui décerne la Palme d'or au meilleur film. Les acteurs et les réalisateurs montent les célèbres marches du Palais des Festivals devant des centaines de photographes. Le festival ne sert pas seulement à récompenser des œuvres : c'est aussi un marché où les producteurs vendent et achètent des films. Malgré son prestige, il est parfois critiqué pour son caractère très élitiste.",
+   "question_text": "Quand a lieu le festival ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tous les quatre ans"
+    },
+    {
+     "id": "b",
+     "text": "Chaque été en août"
+    },
+    {
+     "id": "c",
+     "text": "En décembre"
+    },
+    {
+     "id": "d",
+     "text": "Chaque année en mai"
+    },
+    {
+     "id": "e",
+     "text": "Au printemps tous les deux ans"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Her yıl mayısta."
+  },
+  {
+   "position": 59,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Le Festival de Cannes se tient chaque année en mai dans cette ville de la Côte d'Azur. Créé en 1946, il est devenu l'un des événements cinématographiques les plus importants du monde. Des films venus de nombreux pays sont présentés devant un jury, qui décerne la Palme d'or au meilleur film. Les acteurs et les réalisateurs montent les célèbres marches du Palais des Festivals devant des centaines de photographes. Le festival ne sert pas seulement à récompenser des œuvres : c'est aussi un marché où les producteurs vendent et achètent des films. Malgré son prestige, il est parfois critiqué pour son caractère très élitiste.",
+   "question_text": "Quelle récompense principale décerne-t-il ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le César"
+    },
+    {
+     "id": "b",
+     "text": "L'Oscar"
+    },
+    {
+     "id": "c",
+     "text": "Le Lion d'or"
+    },
+    {
+     "id": "d",
+     "text": "Le Ruban bleu"
+    },
+    {
+     "id": "e",
+     "text": "La Palme d'or"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Altın Palmiye."
+  },
+  {
+   "position": 60,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Le Festival de Cannes se tient chaque année en mai dans cette ville de la Côte d'Azur. Créé en 1946, il est devenu l'un des événements cinématographiques les plus importants du monde. Des films venus de nombreux pays sont présentés devant un jury, qui décerne la Palme d'or au meilleur film. Les acteurs et les réalisateurs montent les célèbres marches du Palais des Festivals devant des centaines de photographes. Le festival ne sert pas seulement à récompenser des œuvres : c'est aussi un marché où les producteurs vendent et achètent des films. Malgré son prestige, il est parfois critiqué pour son caractère très élitiste.",
+   "question_text": "Qui monte les marches du Palais ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Des membres du jury seulement"
+    },
+    {
+     "id": "b",
+     "text": "Des journalistes sportifs"
+    },
+    {
+     "id": "c",
+     "text": "Des hommes politiques seulement"
+    },
+    {
+     "id": "d",
+     "text": "Des touristes ordinaires"
+    },
+    {
+     "id": "e",
+     "text": "Des acteurs et des réalisateurs"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Oyuncu ve yönetmenler."
+  },
+  {
+   "position": 61,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Le Festival de Cannes se tient chaque année en mai dans cette ville de la Côte d'Azur. Créé en 1946, il est devenu l'un des événements cinématographiques les plus importants du monde. Des films venus de nombreux pays sont présentés devant un jury, qui décerne la Palme d'or au meilleur film. Les acteurs et les réalisateurs montent les célèbres marches du Palais des Festivals devant des centaines de photographes. Le festival ne sert pas seulement à récompenser des œuvres : c'est aussi un marché où les producteurs vendent et achètent des films. Malgré son prestige, il est parfois critiqué pour son caractère très élitiste.",
+   "question_text": "Que se passe-t-il aussi au festival ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "On vote une loi"
+    },
+    {
+     "id": "b",
+     "text": "On enseigne le cinéma aux enfants comme d'habitude"
+    },
+    {
+     "id": "c",
+     "text": "On fabrique des caméras pour la plupart des gens"
+    },
+    {
+     "id": "d",
+     "text": "Des producteurs vendent et achètent des films"
+    },
+    {
+     "id": "e",
+     "text": "On construit des décors"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Film pazarı."
+  },
+  {
+   "position": 62,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Le Festival de Cannes se tient chaque année en mai dans cette ville de la Côte d'Azur. Créé en 1946, il est devenu l'un des événements cinématographiques les plus importants du monde. Des films venus de nombreux pays sont présentés devant un jury, qui décerne la Palme d'or au meilleur film. Les acteurs et les réalisateurs montent les célèbres marches du Palais des Festivals devant des centaines de photographes. Le festival ne sert pas seulement à récompenser des œuvres : c'est aussi un marché où les producteurs vendent et achètent des films. Malgré son prestige, il est parfois critiqué pour son caractère très élitiste.",
+   "question_text": "Que lui reproche-t-on parfois ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "De ne présenter que des films français"
+    },
+    {
+     "id": "b",
+     "text": "D'être trop court"
+    },
+    {
+     "id": "c",
+     "text": "D'être trop bon marché"
+    },
+    {
+     "id": "d",
+     "text": "D'être trop élitiste"
+    },
+    {
+     "id": "e",
+     "text": "De se tenir en hiver"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Elitist olmak."
+  },
+  {
+   "position": 63,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Pourriez-vous baisser un peu la musique, s'il vous plaît ?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Oui, la musique classique est très ancienne pour la plupart des gens."
+    },
+    {
+     "id": "b",
+     "text": "Bien sûr, excusez-moi, je ne pensais pas que cela vous gênait."
+    },
+    {
+     "id": "c",
+     "text": "Je préfère le jazz au rock, en général."
+    },
+    {
+     "id": "d",
+     "text": "La musique se trouve dans la salle de bains."
+    },
+    {
+     "id": "e",
+     "text": "Non, le concert a lieu demain soir à huit heures sans exception."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Nazik rica ve yanıt."
+  },
+  {
+   "position": 64,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Tu veux que je t'aide à déménager samedi ?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Je suis allé chez le médecin hier matin."
+    },
+    {
+     "id": "b",
+     "text": "Non, la ville a déménagé en bord de mer."
+    },
+    {
+     "id": "c",
+     "text": "Oui, ce serait vraiment gentil, merci d'avance."
+    },
+    {
+     "id": "d",
+     "text": "Samedi est le sixième jour de la semaine."
+    },
+    {
+     "id": "e",
+     "text": "Les cartons sont fabriqués avec du papier recyclé."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Yardım teklifi."
+  },
+  {
+   "position": 65,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Quel métier voudrais-tu faire plus tard ?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les ingénieurs coûtent chers à l'État."
+    },
+    {
+     "id": "b",
+     "text": "Plus tard, il pleuvra toute la matinée comme d'habitude."
+    },
+    {
+     "id": "c",
+     "text": "Je suis né dans un petit village du Nord comme d'habitude."
+    },
+    {
+     "id": "d",
+     "text": "Le métier est une table en bois."
+    },
+    {
+     "id": "e",
+     "text": "J'aimerais devenir ingénieur ou peut-être architecte."
+    }
+   ],
+   "correct": "e",
+   "explanation": "Meslek sorusu."
+  },
+  {
+   "position": 66,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Excusez-moi, vous avez l'heure, s'il vous plaît ?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Oui, j'ai une montre de grande valeur."
+    },
+    {
+     "id": "b",
+     "text": "Il est presque midi et demi."
+    },
+    {
+     "id": "c",
+     "text": "Non, je n'ai pas de rendez-vous aujourd'hui."
+    },
+    {
+     "id": "d",
+     "text": "Les heures passent très vite en hiver."
+    },
+    {
+     "id": "e",
+     "text": "Je suis arrivé en retard ce matin."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Saat sorusu."
+  },
+  {
+   "position": 67,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Je crois que j'ai perdu mon billet de train.\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cherche bien dans tes poches avant de paniquer."
+    },
+    {
+     "id": "b",
+     "text": "Les poches sont cousues sur le manteau."
+    },
+    {
+     "id": "c",
+     "text": "Un billet de banque coûte plus cher."
+    },
+    {
+     "id": "d",
+     "text": "Le train circule à grande vitesse depuis 1981."
+    },
+    {
+     "id": "e",
+     "text": "Je préfère voyager en avion plutôt qu'en voiture."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Pratik tavsiye."
+  },
+  {
+   "position": 68,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Elle ne peut pas ne pas y aller, puisqu'elle l'a promis.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elle ne veut plus lui promettre quoi que ce soit."
+    },
+    {
+     "id": "b",
+     "text": "Elle doit y aller parce qu'elle l'a promis."
+    },
+    {
+     "id": "c",
+     "text": "Elle a promis de ne jamais y aller."
+    },
+    {
+     "id": "d",
+     "text": "Elle peut y aller si elle en a envie."
+    },
+    {
+     "id": "e",
+     "text": "Elle n'ira pas parce qu'elle a oublié."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Çifte olumsuz = zorunluluk."
+  },
+  {
+   "position": 69,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Il a eu beau chercher, il n'a rien trouvé.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il a cherché pour trouver un cadeau."
+    },
+    {
+     "id": "b",
+     "text": "Il a trouvé beaucoup de belles choses."
+    },
+    {
+     "id": "c",
+     "text": "Il a cherché en vain."
+    },
+    {
+     "id": "d",
+     "text": "Il a trouvé ce qu'il cherchait facilement."
+    },
+    {
+     "id": "e",
+     "text": "Il n'a pas cherché du tout."
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Avoir beau' = boşuna."
+  },
+  {
+   "position": 70,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Je n'ai pas fermé l'œil de la nuit.",
+   "options": [
+    {
+     "id": "a",
+     "text": "J'ai dormi profondément toute la nuit en réalité."
+    },
+    {
+     "id": "b",
+     "text": "J'ai fermé les volets avant de dormir en réalité."
+    },
+    {
+     "id": "c",
+     "text": "J'ai fait un rêve très agréable."
+    },
+    {
+     "id": "d",
+     "text": "Je n'ai pas dormi du tout cette nuit-là."
+    },
+    {
+     "id": "e",
+     "text": "Je me suis couché très tôt ce soir-là."
+    }
+   ],
+   "correct": "d",
+   "explanation": "Deyim: uyumadım."
+  },
+  {
+   "position": 71,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Il suffit d'appuyer sur ce bouton pour que la porte s'ouvre.",
+   "options": [
+    {
+     "id": "a",
+     "text": "La porte ne s'ouvre jamais avec ce bouton."
+    },
+    {
+     "id": "b",
+     "text": "On peut ouvrir la porte sans appuyer sur rien en réalité."
+    },
+    {
+     "id": "c",
+     "text": "Il faut appuyer longtemps sur trois boutons sans exception."
+    },
+    {
+     "id": "d",
+     "text": "Le bouton est cassé depuis longtemps."
+    },
+    {
+     "id": "e",
+     "text": "Appuyer sur ce bouton est le seul geste nécessaire."
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Il suffit de' = yeterli."
+  },
+  {
+   "position": 72,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Apprendre une langue étrangère demande du temps et de la régularité. ---- C'est pourquoi les spécialistes recommandent de pratiquer un peu chaque jour.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Beaucoup de pays ont plusieurs langues officielles pour la plupart des gens en réalité."
+    },
+    {
+     "id": "b",
+     "text": "De courtes séances quotidiennes sont plus efficaces que de longues séances rares."
+    },
+    {
+     "id": "c",
+     "text": "Les manuels contiennent beaucoup d'images."
+    },
+    {
+     "id": "d",
+     "text": "Les dictionnaires sont souvent très épais."
+    },
+    {
+     "id": "e",
+     "text": "Les voyages à l'étranger coûtent de plus en plus cher pour la plupart des gens en général."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Düzenli çalışma gerekçesi."
+  },
+  {
+   "position": 73,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "La ville de Venise s'enfonce lentement dans la lagune. ---- Pour la protéger, on a construit un système de barrières mobiles.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les pigeons sont nombreux sur la place Saint-Marc pour la plupart des gens en général."
+    },
+    {
+     "id": "b",
+     "text": "Le verre de Murano est célèbre dans le monde entier pour la plupart des gens en général."
+    },
+    {
+     "id": "c",
+     "text": "Les inondations y sont devenues de plus en plus fréquentes ces dernières années."
+    },
+    {
+     "id": "d",
+     "text": "Le carnaval attire des milliers de visiteurs."
+    },
+    {
+     "id": "e",
+     "text": "Les gondoles sont peintes en noir."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Koruma önlemi sebebi: su baskınları."
+  },
+  {
+   "position": 74,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Beaucoup de jeunes passent plusieurs heures par jour devant un écran. ---- Les médecins conseillent donc de limiter ce temps.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Une exposition prolongée peut provoquer de la fatigue et des troubles du sommeil."
+    },
+    {
+     "id": "b",
+     "text": "Les téléphones existent en plusieurs couleurs pour la plupart des gens en général."
+    },
+    {
+     "id": "c",
+     "text": "Les films sont souvent diffusés le soir."
+    },
+    {
+     "id": "d",
+     "text": "Les ordinateurs ont été inventés au XXe siècle pour la plupart des gens sans exception."
+    },
+    {
+     "id": "e",
+     "text": "Les écrans sont de plus en plus fins."
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Donc' → zararlar."
+  },
+  {
+   "position": 75,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Le théâtre grec antique avait une fonction religieuse et sociale. ---- Les spectateurs y assistaient en foule, souvent toute une journée.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les villes étaient entourées de murs."
+    },
+    {
+     "id": "b",
+     "text": "Les masques étaient fabriqués en tissu pour la plupart des gens pour la plupart des gens en réalité."
+    },
+    {
+     "id": "c",
+     "text": "Les représentations étaient données lors de grandes fêtes en l'honneur du dieu Dionysos."
+    },
+    {
+     "id": "d",
+     "text": "Les acteurs voyageaient à cheval."
+    },
+    {
+     "id": "e",
+     "text": "Le marbre était extrait dans les montagnes pour la plupart des gens pour la plupart des gens."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Dini bayramlarda sahnelenirdi."
+  },
+  {
+   "position": 76,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Le chocolat noir contient davantage de cacao que le chocolat au lait.\n(II) Les nutritionnistes le jugent donc meilleur pour la santé.\n(III) Les musées nationaux sont gratuits le premier dimanche du mois.\n(IV) Il faut cependant le consommer avec modération.\n(V) Son goût est plus amer que celui du chocolat au lait.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "c",
+   "explanation": "(III) müzelere geçer."
+  },
+  {
+   "position": 77,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Les chauves-souris sont les seuls mammifères capables de voler.\n(II) Elles se repèrent dans le noir grâce à des ultrasons.\n(III) La plupart d'entre elles se nourrissent d'insectes.\n(IV) Les dictionnaires bilingues sont indispensables aux traducteurs.\n(V) Elles passent le jour la tête en bas dans des grottes.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "d",
+   "explanation": "(IV) sözlüklere geçer."
+  },
+  {
+   "position": 78,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) La photographie est née au XIXe siècle grâce à Nicéphore Niépce.\n(II) Les premières images demandaient plusieurs heures d'exposition.\n(III) Les saisons sont causées par l'inclinaison de la Terre.\n(IV) Peu à peu, les appareils sont devenus plus rapides.\n(V) Aujourd'hui, presque tout le monde en possède un sur son téléphone.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "c",
+   "explanation": "(III) mevsimlere geçer."
+  },
+  {
+   "position": 79,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Le marathon est une course de plus de quarante kilomètres.\n(II) Son nom vient d'une légende de la Grèce antique.\n(III) Les coureurs doivent s'entraîner pendant plusieurs mois.\n(IV) Le chocolat chaud est une boisson d'hiver populaire.\n(V) Des milliers de personnes participent aux grands marathons.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "d",
+   "explanation": "(IV) sıcak çikolataya geçer."
+  },
+  {
+   "position": 80,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Le cuivre est un métal qui conduit très bien l'électricité.\n(II) Il est donc utilisé dans la fabrication des fils électriques.\n(III) Les tulipes fleurissent au printemps dans beaucoup de jardins.\n(IV) On le trouve aussi dans certains instruments de musique.\n(V) Il se recycle facilement sans perdre ses qualités.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "c",
+   "explanation": "(III) lalelere geçer."
+  }
+ ],
+ "year": 2027,
+ "season": 4
+}

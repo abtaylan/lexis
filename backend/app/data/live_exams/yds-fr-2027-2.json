@@ -1,0 +1,2490 @@
+{
+ "exam_type": "yds",
+ "lang": "fr",
+ "field": null,
+ "source": "claude-author-live",
+ "questions": [
+  {
+   "position": 1,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Les chercheurs ont réussi à ---- une nouvelle méthode pour purifier l'eau.",
+   "options": [
+    {
+     "id": "a",
+     "text": "mettre en bouteille"
+    },
+    {
+     "id": "b",
+     "text": "mettre au monde"
+    },
+    {
+     "id": "c",
+     "text": "mettre de côté un dessin"
+    },
+    {
+     "id": "d",
+     "text": "mettre au point"
+    },
+    {
+     "id": "e",
+     "text": "mettre à la porte"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Yöntem geliştirmek: 'mettre au point'."
+  },
+  {
+   "position": 2,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Le maire a promis de ---- le chômage dans la région avant la fin de l'année.",
+   "options": [
+    {
+     "id": "a",
+     "text": "goûter"
+    },
+    {
+     "id": "b",
+     "text": "bavarder"
+    },
+    {
+     "id": "c",
+     "text": "plier un journal"
+    },
+    {
+     "id": "d",
+     "text": "cueillir"
+    },
+    {
+     "id": "e",
+     "text": "réduire"
+    }
+   ],
+   "correct": "e",
+   "explanation": "İşsizliği azaltmak: 'réduire'."
+  },
+  {
+   "position": 3,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Les ouvriers ont fait ---- pour obtenir de meilleurs salaires.",
+   "options": [
+    {
+     "id": "a",
+     "text": "vacances"
+    },
+    {
+     "id": "b",
+     "text": "sieste"
+    },
+    {
+     "id": "c",
+     "text": "naufrage"
+    },
+    {
+     "id": "d",
+     "text": "grève"
+    },
+    {
+     "id": "e",
+     "text": "fortune"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Grev yapmak: 'faire grève'."
+  },
+  {
+   "position": 4,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Il faut ---- les factures avant la fin du mois pour éviter une amende.",
+   "options": [
+    {
+     "id": "a",
+     "text": "planter"
+    },
+    {
+     "id": "b",
+     "text": "essuyer"
+    },
+    {
+     "id": "c",
+     "text": "régler"
+    },
+    {
+     "id": "d",
+     "text": "balayer"
+    },
+    {
+     "id": "e",
+     "text": "rêver"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Fatura ödemek: 'régler'."
+  },
+  {
+   "position": 5,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Ce médecin est très ---- : il soigne tous ses patients avec beaucoup de douceur.",
+   "options": [
+    {
+     "id": "a",
+     "text": "attentionné"
+    },
+    {
+     "id": "b",
+     "text": "bruyant"
+    },
+    {
+     "id": "c",
+     "text": "paresseux"
+    },
+    {
+     "id": "d",
+     "text": "maladroit"
+    },
+    {
+     "id": "e",
+     "text": "avare"
+    }
+   ],
+   "correct": "a",
+   "explanation": "İlgili, düşünceli: 'attentionné'."
+  },
+  {
+   "position": 6,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Le paysage était si ---- que tous les touristes ont pris des photos.",
+   "options": [
+    {
+     "id": "a",
+     "text": "poussiéreux"
+    },
+    {
+     "id": "b",
+     "text": "laid"
+    },
+    {
+     "id": "c",
+     "text": "ordinaire"
+    },
+    {
+     "id": "d",
+     "text": "dangereux"
+    },
+    {
+     "id": "e",
+     "text": "magnifique"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Fotoğraf çektiren: 'magnifique'."
+  },
+  {
+   "position": 7,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Si tu étudiais plus régulièrement, tu ---- tes examens plus facilement.",
+   "options": [
+    {
+     "id": "a",
+     "text": "réussiras"
+    },
+    {
+     "id": "b",
+     "text": "as réussi"
+    },
+    {
+     "id": "c",
+     "text": "réussis"
+    },
+    {
+     "id": "d",
+     "text": "réussissais"
+    },
+    {
+     "id": "e",
+     "text": "réussirais"
+    }
+   ],
+   "correct": "e",
+   "explanation": "İkinci tip koşul: conditionnel présent."
+  },
+  {
+   "position": 8,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Elle m'a dit qu'elle ---- à Lyon l'année suivante.",
+   "options": [
+    {
+     "id": "a",
+     "text": "déménageait déjà"
+    },
+    {
+     "id": "b",
+     "text": "déménage"
+    },
+    {
+     "id": "c",
+     "text": "déménagera"
+    },
+    {
+     "id": "d",
+     "text": "déménagerait"
+    },
+    {
+     "id": "e",
+     "text": "a déménagé"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Dolaylı anlatımda gelecek: conditionnel."
+  },
+  {
+   "position": 9,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Les enfants ---- on parle ont gagné le concours de dessin.",
+   "options": [
+    {
+     "id": "a",
+     "text": "dont"
+    },
+    {
+     "id": "b",
+     "text": "où"
+    },
+    {
+     "id": "c",
+     "text": "lesquels"
+    },
+    {
+     "id": "d",
+     "text": "que"
+    },
+    {
+     "id": "e",
+     "text": "qui"
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Parler de' → 'dont'."
+  },
+  {
+   "position": 10,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Il faut que nous ---- le projet avant vendredi.",
+   "options": [
+    {
+     "id": "a",
+     "text": "terminerions"
+    },
+    {
+     "id": "b",
+     "text": "terminerons"
+    },
+    {
+     "id": "c",
+     "text": "terminions"
+    },
+    {
+     "id": "d",
+     "text": "terminons demain"
+    },
+    {
+     "id": "e",
+     "text": "terminions déjà"
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Il faut que' + subjonctif."
+  },
+  {
+   "position": 11,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Après ---- le courrier, elle a quitté le bureau.",
+   "options": [
+    {
+     "id": "a",
+     "text": "lu"
+    },
+    {
+     "id": "b",
+     "text": "lire"
+    },
+    {
+     "id": "c",
+     "text": "avoir lu"
+    },
+    {
+     "id": "d",
+     "text": "avoir lisant"
+    },
+    {
+     "id": "e",
+     "text": "lisant"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Après + infinitif passé."
+  },
+  {
+   "position": 12,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Cette lettre ---- écrite par ma grand-mère il y a cinquante ans.",
+   "options": [
+    {
+     "id": "a",
+     "text": "fut à"
+    },
+    {
+     "id": "b",
+     "text": "avait"
+    },
+    {
+     "id": "c",
+     "text": "est eu"
+    },
+    {
+     "id": "d",
+     "text": "serait"
+    },
+    {
+     "id": "e",
+     "text": "a été"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Edilgen passé composé."
+  },
+  {
+   "position": 13,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Nous sommes rentrés tard ---- il y avait beaucoup de circulation.",
+   "options": [
+    {
+     "id": "a",
+     "text": "bien qu'"
+    },
+    {
+     "id": "b",
+     "text": "pour qu'"
+    },
+    {
+     "id": "c",
+     "text": "parce qu'"
+    },
+    {
+     "id": "d",
+     "text": "avant qu'"
+    },
+    {
+     "id": "e",
+     "text": "sans qu'"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Neden bağlacı: 'parce que'."
+  },
+  {
+   "position": 14,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Je cherche un livre qui ---- facile à lire pour les débutants.",
+   "options": [
+    {
+     "id": "a",
+     "text": "serait toujours"
+    },
+    {
+     "id": "b",
+     "text": "était toujours"
+    },
+    {
+     "id": "c",
+     "text": "est vraiment"
+    },
+    {
+     "id": "d",
+     "text": "sera"
+    },
+    {
+     "id": "e",
+     "text": "soit"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Aranan, belirsiz nesne: subjonctif."
+  },
+  {
+   "position": 15,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "---- la pluie, le match a eu lieu comme prévu.",
+   "options": [
+    {
+     "id": "a",
+     "text": "À cause de"
+    },
+    {
+     "id": "b",
+     "text": "Faute de"
+    },
+    {
+     "id": "c",
+     "text": "Grâce à"
+    },
+    {
+     "id": "d",
+     "text": "Malgré"
+    },
+    {
+     "id": "e",
+     "text": "Parmi"
+    }
+   ],
+   "correct": "d",
+   "explanation": "'Malgré' = rağmen."
+  },
+  {
+   "position": 16,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Elle parle ---- couramment que son frère.",
+   "options": [
+    {
+     "id": "a",
+     "text": "si bien"
+    },
+    {
+     "id": "b",
+     "text": "très"
+    },
+    {
+     "id": "c",
+     "text": "meilleur"
+    },
+    {
+     "id": "d",
+     "text": "aussi mieux"
+    },
+    {
+     "id": "e",
+     "text": "plus"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Karşılaştırma: 'plus couramment que'."
+  },
+  {
+   "position": 17,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Le fromage occupe une place importante dans la culture française : on dit même qu'il en existe un (17) ---- jour de l'année. Chaque région possède ses spécialités, qui (18) ---- souvent de la qualité du lait et des traditions locales. Le camembert, par exemple, vient de Normandie, (19) ---- le roquefort est fabriqué dans le Sud. Pour (20) ---- un bon fromage, il faut connaître la durée d'affinage. Beaucoup de Français le mangent à la fin du repas, (21) ---- le dessert.",
+   "question_text": "Blank (1)",
+   "options": [
+    {
+     "id": "a",
+     "text": "par un"
+    },
+    {
+     "id": "b",
+     "text": "en chaque"
+    },
+    {
+     "id": "c",
+     "text": "pour chaque"
+    },
+    {
+     "id": "d",
+     "text": "à tout"
+    },
+    {
+     "id": "e",
+     "text": "dans le"
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Un pour chaque jour' kalıbı."
+  },
+  {
+   "position": 18,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Le fromage occupe une place importante dans la culture française : on dit même qu'il en existe un (17) ---- jour de l'année. Chaque région possède ses spécialités, qui (18) ---- souvent de la qualité du lait et des traditions locales. Le camembert, par exemple, vient de Normandie, (19) ---- le roquefort est fabriqué dans le Sud. Pour (20) ---- un bon fromage, il faut connaître la durée d'affinage. Beaucoup de Français le mangent à la fin du repas, (21) ---- le dessert.",
+   "question_text": "Blank (2)",
+   "options": [
+    {
+     "id": "a",
+     "text": "dépend"
+    },
+    {
+     "id": "b",
+     "text": "dépendre"
+    },
+    {
+     "id": "c",
+     "text": "dépendant"
+    },
+    {
+     "id": "d",
+     "text": "dépendent"
+    },
+    {
+     "id": "e",
+     "text": "dépendra"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Çoğul özne: 'dépendent'."
+  },
+  {
+   "position": 19,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Le fromage occupe une place importante dans la culture française : on dit même qu'il en existe un (17) ---- jour de l'année. Chaque région possède ses spécialités, qui (18) ---- souvent de la qualité du lait et des traditions locales. Le camembert, par exemple, vient de Normandie, (19) ---- le roquefort est fabriqué dans le Sud. Pour (20) ---- un bon fromage, il faut connaître la durée d'affinage. Beaucoup de Français le mangent à la fin du repas, (21) ---- le dessert.",
+   "question_text": "Blank (3)",
+   "options": [
+    {
+     "id": "a",
+     "text": "parce que"
+    },
+    {
+     "id": "b",
+     "text": "jusqu'à ce que"
+    },
+    {
+     "id": "c",
+     "text": "bien que"
+    },
+    {
+     "id": "d",
+     "text": "afin que"
+    },
+    {
+     "id": "e",
+     "text": "tandis que"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Karşıtlık: 'tandis que'."
+  },
+  {
+   "position": 20,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Le fromage occupe une place importante dans la culture française : on dit même qu'il en existe un (17) ---- jour de l'année. Chaque région possède ses spécialités, qui (18) ---- souvent de la qualité du lait et des traditions locales. Le camembert, par exemple, vient de Normandie, (19) ---- le roquefort est fabriqué dans le Sud. Pour (20) ---- un bon fromage, il faut connaître la durée d'affinage. Beaucoup de Français le mangent à la fin du repas, (21) ---- le dessert.",
+   "question_text": "Blank (4)",
+   "options": [
+    {
+     "id": "a",
+     "text": "choisir"
+    },
+    {
+     "id": "b",
+     "text": "choisit"
+    },
+    {
+     "id": "c",
+     "text": "choisirent"
+    },
+    {
+     "id": "d",
+     "text": "choisissant"
+    },
+    {
+     "id": "e",
+     "text": "choisi"
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Pour' + mastar."
+  },
+  {
+   "position": 21,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Le fromage occupe une place importante dans la culture française : on dit même qu'il en existe un (17) ---- jour de l'année. Chaque région possède ses spécialités, qui (18) ---- souvent de la qualité du lait et des traditions locales. Le camembert, par exemple, vient de Normandie, (19) ---- le roquefort est fabriqué dans le Sud. Pour (20) ---- un bon fromage, il faut connaître la durée d'affinage. Beaucoup de Français le mangent à la fin du repas, (21) ---- le dessert.",
+   "question_text": "Blank (5)",
+   "options": [
+    {
+     "id": "a",
+     "text": "depuis"
+    },
+    {
+     "id": "b",
+     "text": "sans"
+    },
+    {
+     "id": "c",
+     "text": "pendant"
+    },
+    {
+     "id": "d",
+     "text": "malgré"
+    },
+    {
+     "id": "e",
+     "text": "avant"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Peynir tatlıdan önce."
+  },
+  {
+   "position": 22,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Le TGV, ou train à grande vitesse, a été mis en service en 1981 entre Paris et Lyon. Avant son (22) ----, le trajet durait près de quatre heures ; il n'en dure plus aujourd'hui que deux. Le succès a été (23) ---- que le réseau s'est rapidement étendu vers d'autres villes. Les ingénieurs ont dû (24) ---- des voies spéciales, car les rails classiques ne supportaient pas de telles vitesses. Le TGV transporte chaque année des dizaines de millions de passagers, (25) ---- contribue à réduire l'usage de la voiture. Beaucoup de pays (26) ---- inspirés de ce modèle pour construire leurs propres lignes.",
+   "question_text": "Blank (1)",
+   "options": [
+    {
+     "id": "a",
+     "text": "apparition"
+    },
+    {
+     "id": "b",
+     "text": "apparaissant"
+    },
+    {
+     "id": "c",
+     "text": "apparaîtra"
+    },
+    {
+     "id": "d",
+     "text": "apparaître"
+    },
+    {
+     "id": "e",
+     "text": "apparu"
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Son' sonrası isim: 'apparition'."
+  },
+  {
+   "position": 23,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Le TGV, ou train à grande vitesse, a été mis en service en 1981 entre Paris et Lyon. Avant son (22) ----, le trajet durait près de quatre heures ; il n'en dure plus aujourd'hui que deux. Le succès a été (23) ---- que le réseau s'est rapidement étendu vers d'autres villes. Les ingénieurs ont dû (24) ---- des voies spéciales, car les rails classiques ne supportaient pas de telles vitesses. Le TGV transporte chaque année des dizaines de millions de passagers, (25) ---- contribue à réduire l'usage de la voiture. Beaucoup de pays (26) ---- inspirés de ce modèle pour construire leurs propres lignes.",
+   "question_text": "Blank (2)",
+   "options": [
+    {
+     "id": "a",
+     "text": "tant"
+    },
+    {
+     "id": "b",
+     "text": "tel"
+    },
+    {
+     "id": "c",
+     "text": "aussi"
+    },
+    {
+     "id": "d",
+     "text": "plus"
+    },
+    {
+     "id": "e",
+     "text": "si peu"
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Si ... que' / 'tel ... que'."
+  },
+  {
+   "position": 24,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Le TGV, ou train à grande vitesse, a été mis en service en 1981 entre Paris et Lyon. Avant son (22) ----, le trajet durait près de quatre heures ; il n'en dure plus aujourd'hui que deux. Le succès a été (23) ---- que le réseau s'est rapidement étendu vers d'autres villes. Les ingénieurs ont dû (24) ---- des voies spéciales, car les rails classiques ne supportaient pas de telles vitesses. Le TGV transporte chaque année des dizaines de millions de passagers, (25) ---- contribue à réduire l'usage de la voiture. Beaucoup de pays (26) ---- inspirés de ce modèle pour construire leurs propres lignes.",
+   "question_text": "Blank (3)",
+   "options": [
+    {
+     "id": "a",
+     "text": "construire"
+    },
+    {
+     "id": "b",
+     "text": "construiront"
+    },
+    {
+     "id": "c",
+     "text": "construisant"
+    },
+    {
+     "id": "d",
+     "text": "construisit"
+    },
+    {
+     "id": "e",
+     "text": "construit"
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Devoir' + mastar."
+  },
+  {
+   "position": 25,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Le TGV, ou train à grande vitesse, a été mis en service en 1981 entre Paris et Lyon. Avant son (22) ----, le trajet durait près de quatre heures ; il n'en dure plus aujourd'hui que deux. Le succès a été (23) ---- que le réseau s'est rapidement étendu vers d'autres villes. Les ingénieurs ont dû (24) ---- des voies spéciales, car les rails classiques ne supportaient pas de telles vitesses. Le TGV transporte chaque année des dizaines de millions de passagers, (25) ---- contribue à réduire l'usage de la voiture. Beaucoup de pays (26) ---- inspirés de ce modèle pour construire leurs propres lignes.",
+   "question_text": "Blank (4)",
+   "options": [
+    {
+     "id": "a",
+     "text": "ce qui"
+    },
+    {
+     "id": "b",
+     "text": "dont"
+    },
+    {
+     "id": "c",
+     "text": "quoi"
+    },
+    {
+     "id": "d",
+     "text": "ce que"
+    },
+    {
+     "id": "e",
+     "text": "où"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Önceki cümleye gönderme."
+  },
+  {
+   "position": 26,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Le TGV, ou train à grande vitesse, a été mis en service en 1981 entre Paris et Lyon. Avant son (22) ----, le trajet durait près de quatre heures ; il n'en dure plus aujourd'hui que deux. Le succès a été (23) ---- que le réseau s'est rapidement étendu vers d'autres villes. Les ingénieurs ont dû (24) ---- des voies spéciales, car les rails classiques ne supportaient pas de telles vitesses. Le TGV transporte chaque année des dizaines de millions de passagers, (25) ---- contribue à réduire l'usage de la voiture. Beaucoup de pays (26) ---- inspirés de ce modèle pour construire leurs propres lignes.",
+   "question_text": "Blank (5)",
+   "options": [
+    {
+     "id": "a",
+     "text": "sont"
+    },
+    {
+     "id": "b",
+     "text": "se seraient"
+    },
+    {
+     "id": "c",
+     "text": "ont"
+    },
+    {
+     "id": "d",
+     "text": "s'étaient déjà"
+    },
+    {
+     "id": "e",
+     "text": "se sont"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Dönüşlü passé composé: 'se sont inspirés'."
+  },
+  {
+   "position": 27,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Même s'il avait très peu de temps, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "il a accepté d'aider ses collègues"
+    },
+    {
+     "id": "b",
+     "text": "il a refusé parce qu'il avait du temps libre"
+    },
+    {
+     "id": "c",
+     "text": "il n'avait donc aucune raison d'accepter"
+    },
+    {
+     "id": "d",
+     "text": "ses collègues sont partis sans lui parler"
+    },
+    {
+     "id": "e",
+     "text": "c'est pourquoi il a quitté l'entreprise"
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Même si' karşıtlık."
+  },
+  {
+   "position": 28,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Aussitôt que les résultats seront publiés, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "nous les communiquâmes l'an dernier"
+    },
+    {
+     "id": "b",
+     "text": "nous les communiquerons aux candidats"
+    },
+    {
+     "id": "c",
+     "text": "nous les aurions communiqués avant"
+    },
+    {
+     "id": "d",
+     "text": "nous les avions communiqués hier soir"
+    },
+    {
+     "id": "e",
+     "text": "nous les communiquions chaque semaine"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Gelecek zaman bağlacı + futur."
+  },
+  {
+   "position": 29,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Si elle avait su la vérité, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "elle ne signait jamais ce contrat"
+    },
+    {
+     "id": "b",
+     "text": "elle n'aurait jamais signé le contrat"
+    },
+    {
+     "id": "c",
+     "text": "elle ne signera jamais le contrat"
+    },
+    {
+     "id": "d",
+     "text": "elle ne signe jamais le contrat hier"
+    },
+    {
+     "id": "e",
+     "text": "elle n'a jamais signé son contrat demain"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Üçüncü tip koşul."
+  },
+  {
+   "position": 30,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Afin de réduire la pollution, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "les magasins ferment à dix-neuf heures"
+    },
+    {
+     "id": "b",
+     "text": "la ville a limité la circulation au centre"
+    },
+    {
+     "id": "c",
+     "text": "le maire est né dans un petit village"
+    },
+    {
+     "id": "d",
+     "text": "les habitants aiment les fêtes de quartier"
+    },
+    {
+     "id": "e",
+     "text": "la ville est située au bord de la mer"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Amaç ifadesi."
+  },
+  {
+   "position": 31,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "En dépit de ses efforts, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "donc le jury a été très convaincu"
+    },
+    {
+     "id": "b",
+     "text": "c'est pourquoi il a convaincu tout le jury"
+    },
+    {
+     "id": "c",
+     "text": "puisqu'il a réussi, il a gagné le prix"
+    },
+    {
+     "id": "d",
+     "text": "parce qu'il a travaillé il a gagné"
+    },
+    {
+     "id": "e",
+     "text": "il n'a pas réussi à convaincre le jury"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Karşıtlık."
+  },
+  {
+   "position": 32,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "À moins qu'il ne fasse beau, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "le pique-nique sera annulé"
+    },
+    {
+     "id": "b",
+     "text": "il faisait trop chaud la semaine dernière"
+    },
+    {
+     "id": "c",
+     "text": "le pique-nique a eu lieu hier"
+    },
+    {
+     "id": "d",
+     "text": "les enfants jouent dehors depuis ce matin"
+    },
+    {
+     "id": "e",
+     "text": "nous irons sûrement au bord de la mer"
+    }
+   ],
+   "correct": "a",
+   "explanation": "'À moins que' = olmadıkça."
+  },
+  {
+   "position": 33,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Dès son arrivée, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "la salle ferme habituellement à huit heures"
+    },
+    {
+     "id": "b",
+     "text": "le directeur a convoqué toute l'équipe"
+    },
+    {
+     "id": "c",
+     "text": "la réunion est restée très longue hier"
+    },
+    {
+     "id": "d",
+     "text": "les dossiers étaient dans l'armoire bleue"
+    },
+    {
+     "id": "e",
+     "text": "le café est plus cher dans ce quartier"
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Dès' = -dığı anda."
+  },
+  {
+   "position": 34,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Puisque personne ne connaissait la route, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "nous avons trouvé la route sans carte hier en réalité"
+    },
+    {
+     "id": "b",
+     "text": "nous avons demandé notre chemin à un passant"
+    },
+    {
+     "id": "c",
+     "text": "le passant connaissait toute la ville"
+    },
+    {
+     "id": "d",
+     "text": "personne ne veut jamais voyager"
+    },
+    {
+     "id": "e",
+     "text": "la route est longue de cent kilomètres en général"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Neden-sonuç."
+  },
+  {
+   "position": 35,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Moins il dort, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "plus il est fatigué pendant la journée"
+    },
+    {
+     "id": "b",
+     "text": "moins il est fatigué pendant le travail"
+    },
+    {
+     "id": "c",
+     "text": "aussi bien qu'il est fatigué"
+    },
+    {
+     "id": "d",
+     "text": "autant il est reposé chaque matin"
+    },
+    {
+     "id": "e",
+     "text": "plus il dort bien dans la nuit"
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Moins..., plus...' kalıbı."
+  },
+  {
+   "position": 36,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Les touristes, ---- par la beauté de la ville, ont prolongé leur séjour.",
+   "options": [
+    {
+     "id": "a",
+     "text": "séduirent"
+    },
+    {
+     "id": "b",
+     "text": "séduits"
+    },
+    {
+     "id": "c",
+     "text": "séduira"
+    },
+    {
+     "id": "d",
+     "text": "séduisant"
+    },
+    {
+     "id": "e",
+     "text": "séduire"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Participe passé."
+  },
+  {
+   "position": 37,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "Il a dû renoncer à son voyage à cause d'un problème de santé.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sağlığı iyi olduğundan yolculuğa gitmek istedi."
+    },
+    {
+     "id": "b",
+     "text": "Yolculuğu sağlık sorunlarını tamamen çözdü."
+    },
+    {
+     "id": "c",
+     "text": "Yolculuğundan vazgeçince sağlık sorunları başladı diye yorumlandı."
+    },
+    {
+     "id": "d",
+     "text": "Sağlık sorunu nedeniyle yolculuğundan vazgeçmek zorunda kaldı."
+    },
+    {
+     "id": "e",
+     "text": "Sağlık sorunu olduğu için yolculuğa çıkmaya karar verdi diye yorumlandı."
+    }
+   ],
+   "correct": "d",
+   "explanation": "'Renoncer à' = vazgeçmek."
+  },
+  {
+   "position": 38,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "Les prix augmentent plus vite que les salaires.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Maaşlar fiyatlardan daha hızlı artıyor."
+    },
+    {
+     "id": "b",
+     "text": "Fiyatlar yavaşça azalıyor ve maaşlar sabit kalıyor."
+    },
+    {
+     "id": "c",
+     "text": "Fiyatlar ve maaşlar aynı hızda düşüyor."
+    },
+    {
+     "id": "d",
+     "text": "Fiyatlar maaşlardan daha hızlı artıyor."
+    },
+    {
+     "id": "e",
+     "text": "Maaşlar arttıkça fiyatlar düşüyor."
+    }
+   ],
+   "correct": "d",
+   "explanation": "Karşılaştırma."
+  },
+  {
+   "position": 39,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "Le musée, qui a ouvert l'année dernière, attire déjà des milliers de visiteurs.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Geçen yıl açılan müze şimdiden binlerce ziyaretçi çekiyor."
+    },
+    {
+     "id": "b",
+     "text": "Binlerce ziyaretçi müzeyi gelecek yıl açacak."
+    },
+    {
+     "id": "c",
+     "text": "Müzeyi açan kişi her yıl binlerce ziyaretçi bekliyor ve bu hâlâ sürüyor."
+    },
+    {
+     "id": "d",
+     "text": "Müze geçen yıl kapandığı için ziyaretçi çekemiyor."
+    },
+    {
+     "id": "e",
+     "text": "Müze, ziyaretçiler çekildiği için geçen yıl açıldı diye yorumlandı."
+    }
+   ],
+   "correct": "a",
+   "explanation": "İlgi cümlesi."
+  },
+  {
+   "position": 40,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Bu yıl turist sayısı geçen yıla göre yüzde on arttı.",
+   "options": [
+    {
+     "id": "a",
+     "text": "L'an dernier, dix pour cent des touristes augmentent cette année."
+    },
+    {
+     "id": "b",
+     "text": "Cette année, le nombre de touristes a augmenté de dix pour cent par rapport à l'an dernier."
+    },
+    {
+     "id": "c",
+     "text": "Dix touristes sont venus de plus que l'an dernier."
+    },
+    {
+     "id": "d",
+     "text": "Cette année, les touristes ont diminué de dix pour cent depuis l'an dernier depuis longtemps."
+    },
+    {
+     "id": "e",
+     "text": "Le nombre de touristes augmentera de dix pour cent l'année prochaine pour la plupart des gens en réalité."
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Augmenter de ... par rapport à'."
+  },
+  {
+   "position": 41,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Hastanın ateşi düşünceye kadar doktor yanından ayrılmadı.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le malade a eu de la fièvre parce que le médecin est parti."
+    },
+    {
+     "id": "b",
+     "text": "Le médecin n'a pas quitté le malade jusqu'à ce que sa fièvre baisse."
+    },
+    {
+     "id": "c",
+     "text": "Le médecin a quitté le malade dès que sa fièvre a baissé."
+    },
+    {
+     "id": "d",
+     "text": "La fièvre du malade est montée jusqu'à ce que le médecin parte en réalité."
+    },
+    {
+     "id": "e",
+     "text": "Le malade n'a pas quitté le médecin avant que la fièvre monte en réalité."
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Jusqu'à ce que' + subjonctif."
+  },
+  {
+   "position": 42,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Eğer erken kalksaydık, treni kaçırmazdık.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Nous nous levions tôt pour que le train nous manque."
+    },
+    {
+     "id": "b",
+     "text": "Si nous nous étions levés tôt, nous n'aurions pas manqué le train."
+    },
+    {
+     "id": "c",
+     "text": "Nous n'avons pas manqué le train parce que nous nous levons tôt en général."
+    },
+    {
+     "id": "d",
+     "text": "Si nous nous levons tôt, nous ne manquerons pas le train en général."
+    },
+    {
+     "id": "e",
+     "text": "Si nous nous levions tôt, nous avons manqué le train."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Üçüncü tip koşul."
+  },
+  {
+   "position": 43,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Louis Pasteur est né en 1822 dans le Jura, dans une famille modeste. Chimiste de formation, il s'est d'abord intéressé à la structure des cristaux, puis à la fermentation. Il a montré que ce phénomène est provoqué par des micro-organismes vivants, ce qui a ouvert la voie à la microbiologie. Pour éviter que le vin et la bière ne s'abîment, il a mis au point un procédé de chauffage doux qui porte aujourd'hui son nom, la pasteurisation. En 1885, il a testé avec succès un vaccin contre la rage sur un jeune garçon mordu par un chien enragé. L'Institut Pasteur, fondé en 1887 grâce à des dons du monde entier, poursuit encore aujourd'hui des recherches sur les maladies infectieuses.",
+   "question_text": "Dans quel domaine Pasteur a-t-il d'abord étudié ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "L'histoire ancienne en réalité"
+    },
+    {
+     "id": "b",
+     "text": "L'agriculture"
+    },
+    {
+     "id": "c",
+     "text": "La médecine générale en général"
+    },
+    {
+     "id": "d",
+     "text": "La chimie des cristaux"
+    },
+    {
+     "id": "e",
+     "text": "L'astronomie"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Önce kristallerin kimyası."
+  },
+  {
+   "position": 44,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Louis Pasteur est né en 1822 dans le Jura, dans une famille modeste. Chimiste de formation, il s'est d'abord intéressé à la structure des cristaux, puis à la fermentation. Il a montré que ce phénomène est provoqué par des micro-organismes vivants, ce qui a ouvert la voie à la microbiologie. Pour éviter que le vin et la bière ne s'abîment, il a mis au point un procédé de chauffage doux qui porte aujourd'hui son nom, la pasteurisation. En 1885, il a testé avec succès un vaccin contre la rage sur un jeune garçon mordu par un chien enragé. L'Institut Pasteur, fondé en 1887 grâce à des dons du monde entier, poursuit encore aujourd'hui des recherches sur les maladies infectieuses.",
+   "question_text": "Que prouve-t-il sur la fermentation ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elle n'existe que dans la bière dans la plupart des cas"
+    },
+    {
+     "id": "b",
+     "text": "Elle est causée par des micro-organismes vivants"
+    },
+    {
+     "id": "c",
+     "text": "Elle est une maladie des plantes dans la plupart des cas"
+    },
+    {
+     "id": "d",
+     "text": "Elle vient de la chaleur seule"
+    },
+    {
+     "id": "e",
+     "text": "Elle est impossible dans le vin"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Fermantasyon canlı mikroorganizmalarla olur."
+  },
+  {
+   "position": 45,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Louis Pasteur est né en 1822 dans le Jura, dans une famille modeste. Chimiste de formation, il s'est d'abord intéressé à la structure des cristaux, puis à la fermentation. Il a montré que ce phénomène est provoqué par des micro-organismes vivants, ce qui a ouvert la voie à la microbiologie. Pour éviter que le vin et la bière ne s'abîment, il a mis au point un procédé de chauffage doux qui porte aujourd'hui son nom, la pasteurisation. En 1885, il a testé avec succès un vaccin contre la rage sur un jeune garçon mordu par un chien enragé. L'Institut Pasteur, fondé en 1887 grâce à des dons du monde entier, poursuit encore aujourd'hui des recherches sur les maladies infectieuses.",
+   "question_text": "À quoi sert la pasteurisation ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À empêcher que les boissons ne s'abîment"
+    },
+    {
+     "id": "b",
+     "text": "À rendre le lait plus sucré comme d'habitude"
+    },
+    {
+     "id": "c",
+     "text": "À colorer le vin et la bière depuis longtemps"
+    },
+    {
+     "id": "d",
+     "text": "À fabriquer du fromage"
+    },
+    {
+     "id": "e",
+     "text": "À conserver les cristaux"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Bozulmayı önler."
+  },
+  {
+   "position": 46,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Louis Pasteur est né en 1822 dans le Jura, dans une famille modeste. Chimiste de formation, il s'est d'abord intéressé à la structure des cristaux, puis à la fermentation. Il a montré que ce phénomène est provoqué par des micro-organismes vivants, ce qui a ouvert la voie à la microbiologie. Pour éviter que le vin et la bière ne s'abîment, il a mis au point un procédé de chauffage doux qui porte aujourd'hui son nom, la pasteurisation. En 1885, il a testé avec succès un vaccin contre la rage sur un jeune garçon mordu par un chien enragé. L'Institut Pasteur, fondé en 1887 grâce à des dons du monde entier, poursuit encore aujourd'hui des recherches sur les maladies infectieuses.",
+   "question_text": "Que s'est-il passé en 1885 ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "L'Institut Pasteur a fermé"
+    },
+    {
+     "id": "b",
+     "text": "Un vaccin contre la rage a été testé avec succès"
+    },
+    {
+     "id": "c",
+     "text": "Pasteur est né dans le Jura pour la plupart des gens"
+    },
+    {
+     "id": "d",
+     "text": "Le vin a été interdit"
+    },
+    {
+     "id": "e",
+     "text": "La fermentation a été découverte la plupart du temps"
+    }
+   ],
+   "correct": "b",
+   "explanation": "1885: kuduz aşısı."
+  },
+  {
+   "position": 47,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Louis Pasteur est né en 1822 dans le Jura, dans une famille modeste. Chimiste de formation, il s'est d'abord intéressé à la structure des cristaux, puis à la fermentation. Il a montré que ce phénomène est provoqué par des micro-organismes vivants, ce qui a ouvert la voie à la microbiologie. Pour éviter que le vin et la bière ne s'abîment, il a mis au point un procédé de chauffage doux qui porte aujourd'hui son nom, la pasteurisation. En 1885, il a testé avec succès un vaccin contre la rage sur un jeune garçon mordu par un chien enragé. L'Institut Pasteur, fondé en 1887 grâce à des dons du monde entier, poursuit encore aujourd'hui des recherches sur les maladies infectieuses.",
+   "question_text": "Comment l'Institut Pasteur a-t-il été financé ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Par des dons venus du monde entier"
+    },
+    {
+     "id": "b",
+     "text": "Par des brevets industriels en réalité"
+    },
+    {
+     "id": "c",
+     "text": "Par la vente du vin"
+    },
+    {
+     "id": "d",
+     "text": "Par le gouvernement seul"
+    },
+    {
+     "id": "e",
+     "text": "Par une école de médecine comme d'habitude"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Dünyanın dört bir yanından bağışlarla."
+  },
+  {
+   "position": 48,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Le Mont-Blanc, qui culmine à 4 806 mètres, est le plus haut sommet des Alpes. Il se trouve à la frontière entre la France, l'Italie et la Suisse, et les trois pays se partagent la région. Sa première ascension a eu lieu en 1786, par un médecin et un guide de montagne de Chamonix. Depuis, des milliers d'alpinistes tentent chaque année l'ascension, mais le sommet peut être dangereux à cause du froid, du vent et des avalanches. Un tunnel de onze kilomètres, ouvert en 1965, permet de traverser la montagne en voiture. Les scientifiques observent aussi que les glaciers de la région fondent de plus en plus vite sous l'effet du réchauffement climatique.",
+   "question_text": "Quelle est la hauteur du Mont-Blanc ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "1 786 mètres"
+    },
+    {
+     "id": "b",
+     "text": "11 kilomètres"
+    },
+    {
+     "id": "c",
+     "text": "1 965 mètres"
+    },
+    {
+     "id": "d",
+     "text": "4 806 mètres"
+    },
+    {
+     "id": "e",
+     "text": "5 000 mètres"
+    }
+   ],
+   "correct": "d",
+   "explanation": "4 806 metre."
+  },
+  {
+   "position": 49,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Le Mont-Blanc, qui culmine à 4 806 mètres, est le plus haut sommet des Alpes. Il se trouve à la frontière entre la France, l'Italie et la Suisse, et les trois pays se partagent la région. Sa première ascension a eu lieu en 1786, par un médecin et un guide de montagne de Chamonix. Depuis, des milliers d'alpinistes tentent chaque année l'ascension, mais le sommet peut être dangereux à cause du froid, du vent et des avalanches. Un tunnel de onze kilomètres, ouvert en 1965, permet de traverser la montagne en voiture. Les scientifiques observent aussi que les glaciers de la région fondent de plus en plus vite sous l'effet du réchauffement climatique.",
+   "question_text": "Qui a réussi la première ascension en 1786 ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un soldat et son chien"
+    },
+    {
+     "id": "b",
+     "text": "Deux ingénieurs français"
+    },
+    {
+     "id": "c",
+     "text": "Un médecin et un guide de Chamonix"
+    },
+    {
+     "id": "d",
+     "text": "Trois alpinistes italiens sans exception"
+    },
+    {
+     "id": "e",
+     "text": "Un groupe de touristes suisses en général"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Bir doktor ve bir rehber."
+  },
+  {
+   "position": 50,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Le Mont-Blanc, qui culmine à 4 806 mètres, est le plus haut sommet des Alpes. Il se trouve à la frontière entre la France, l'Italie et la Suisse, et les trois pays se partagent la région. Sa première ascension a eu lieu en 1786, par un médecin et un guide de montagne de Chamonix. Depuis, des milliers d'alpinistes tentent chaque année l'ascension, mais le sommet peut être dangereux à cause du froid, du vent et des avalanches. Un tunnel de onze kilomètres, ouvert en 1965, permet de traverser la montagne en voiture. Les scientifiques observent aussi que les glaciers de la région fondent de plus en plus vite sous l'effet du réchauffement climatique.",
+   "question_text": "Pourquoi l'ascension peut-elle être dangereuse ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À cause du bruit des tunnels la plupart du temps"
+    },
+    {
+     "id": "b",
+     "text": "À cause des animaux sauvages"
+    },
+    {
+     "id": "c",
+     "text": "À cause du froid, du vent et des avalanches"
+    },
+    {
+     "id": "d",
+     "text": "À cause de la foule des touristes comme d'habitude"
+    },
+    {
+     "id": "e",
+     "text": "À cause du manque de chemins"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Soğuk, rüzgâr, çığ."
+  },
+  {
+   "position": 51,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Le Mont-Blanc, qui culmine à 4 806 mètres, est le plus haut sommet des Alpes. Il se trouve à la frontière entre la France, l'Italie et la Suisse, et les trois pays se partagent la région. Sa première ascension a eu lieu en 1786, par un médecin et un guide de montagne de Chamonix. Depuis, des milliers d'alpinistes tentent chaque année l'ascension, mais le sommet peut être dangereux à cause du froid, du vent et des avalanches. Un tunnel de onze kilomètres, ouvert en 1965, permet de traverser la montagne en voiture. Les scientifiques observent aussi que les glaciers de la région fondent de plus en plus vite sous l'effet du réchauffement climatique.",
+   "question_text": "Que permet le tunnel ouvert en 1965 ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Monter au sommet en train en général"
+    },
+    {
+     "id": "b",
+     "text": "Traverser la montagne en voiture"
+    },
+    {
+     "id": "c",
+     "text": "Skier en été"
+    },
+    {
+     "id": "d",
+     "text": "Observer les glaciers depuis longtemps"
+    },
+    {
+     "id": "e",
+     "text": "Éviter les avalanches"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Arabayla geçiş."
+  },
+  {
+   "position": 52,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Le Mont-Blanc, qui culmine à 4 806 mètres, est le plus haut sommet des Alpes. Il se trouve à la frontière entre la France, l'Italie et la Suisse, et les trois pays se partagent la région. Sa première ascension a eu lieu en 1786, par un médecin et un guide de montagne de Chamonix. Depuis, des milliers d'alpinistes tentent chaque année l'ascension, mais le sommet peut être dangereux à cause du froid, du vent et des avalanches. Un tunnel de onze kilomètres, ouvert en 1965, permet de traverser la montagne en voiture. Les scientifiques observent aussi que les glaciers de la région fondent de plus en plus vite sous l'effet du réchauffement climatique.",
+   "question_text": "Que constatent les scientifiques ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le tunnel se ferme souvent"
+    },
+    {
+     "id": "b",
+     "text": "Le sommet devient plus haut"
+    },
+    {
+     "id": "c",
+     "text": "Les glaciers grossissent chaque année en réalité"
+    },
+    {
+     "id": "d",
+     "text": "Les avalanches disparaissent depuis longtemps"
+    },
+    {
+     "id": "e",
+     "text": "Les glaciers fondent de plus en plus vite"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Buzullar hızla eriyor."
+  },
+  {
+   "position": 53,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Le Louvre est le musée le plus visité du monde. À l'origine, c'était une forteresse construite à la fin du XIIe siècle pour défendre Paris. Les rois de France l'ont ensuite transformée en palais, avant de s'installer à Versailles. Pendant la Révolution, en 1793, le palais a été ouvert au public comme musée. Il abrite aujourd'hui plus de trente mille œuvres exposées, de l'Antiquité au XIXe siècle, dont la célèbre Joconde. La pyramide de verre, inaugurée en 1989, sert d'entrée principale et a d'abord provoqué de vives critiques avant de devenir un symbole de la ville.",
+   "question_text": "Qu'était le Louvre à l'origine ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un marché"
+    },
+    {
+     "id": "b",
+     "text": "Une église"
+    },
+    {
+     "id": "c",
+     "text": "Une école"
+    },
+    {
+     "id": "d",
+     "text": "Un hôpital"
+    },
+    {
+     "id": "e",
+     "text": "Une forteresse"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Başlangıçta bir kaleydi."
+  },
+  {
+   "position": 54,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Le Louvre est le musée le plus visité du monde. À l'origine, c'était une forteresse construite à la fin du XIIe siècle pour défendre Paris. Les rois de France l'ont ensuite transformée en palais, avant de s'installer à Versailles. Pendant la Révolution, en 1793, le palais a été ouvert au public comme musée. Il abrite aujourd'hui plus de trente mille œuvres exposées, de l'Antiquité au XIXe siècle, dont la célèbre Joconde. La pyramide de verre, inaugurée en 1989, sert d'entrée principale et a d'abord provoqué de vives critiques avant de devenir un symbole de la ville.",
+   "question_text": "Pourquoi les rois l'ont-ils quitté ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il était trop petit"
+    },
+    {
+     "id": "b",
+     "text": "Les Parisiens le refusaient en réalité"
+    },
+    {
+     "id": "c",
+     "text": "Il est devenu une prison comme d'habitude"
+    },
+    {
+     "id": "d",
+     "text": "Ils se sont installés à Versailles"
+    },
+    {
+     "id": "e",
+     "text": "Il a brûlé"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Versailles'a yerleştiler."
+  },
+  {
+   "position": 55,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Le Louvre est le musée le plus visité du monde. À l'origine, c'était une forteresse construite à la fin du XIIe siècle pour défendre Paris. Les rois de France l'ont ensuite transformée en palais, avant de s'installer à Versailles. Pendant la Révolution, en 1793, le palais a été ouvert au public comme musée. Il abrite aujourd'hui plus de trente mille œuvres exposées, de l'Antiquité au XIXe siècle, dont la célèbre Joconde. La pyramide de verre, inaugurée en 1989, sert d'entrée principale et a d'abord provoqué de vives critiques avant de devenir un symbole de la ville.",
+   "question_text": "Quand est-il devenu musée ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En 1989"
+    },
+    {
+     "id": "b",
+     "text": "Sous Louis XIV la plupart du temps"
+    },
+    {
+     "id": "c",
+     "text": "Pendant la Révolution, en 1793"
+    },
+    {
+     "id": "d",
+     "text": "Au XXe siècle"
+    },
+    {
+     "id": "e",
+     "text": "Au XIIe siècle comme d'habitude"
+    }
+   ],
+   "correct": "c",
+   "explanation": "1793'te."
+  },
+  {
+   "position": 56,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Le Louvre est le musée le plus visité du monde. À l'origine, c'était une forteresse construite à la fin du XIIe siècle pour défendre Paris. Les rois de France l'ont ensuite transformée en palais, avant de s'installer à Versailles. Pendant la Révolution, en 1793, le palais a été ouvert au public comme musée. Il abrite aujourd'hui plus de trente mille œuvres exposées, de l'Antiquité au XIXe siècle, dont la célèbre Joconde. La pyramide de verre, inaugurée en 1989, sert d'entrée principale et a d'abord provoqué de vives critiques avant de devenir un symbole de la ville.",
+   "question_text": "Quel type d'œuvres y expose-t-on ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Uniquement des sculptures en réalité"
+    },
+    {
+     "id": "b",
+     "text": "De l'Antiquité au XIXe siècle"
+    },
+    {
+     "id": "c",
+     "text": "Des objets scientifiques"
+    },
+    {
+     "id": "d",
+     "text": "Seulement de l'art moderne en général"
+    },
+    {
+     "id": "e",
+     "text": "Des films anciens"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Antik çağdan 19. yüzyıla."
+  },
+  {
+   "position": 57,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Le Louvre est le musée le plus visité du monde. À l'origine, c'était une forteresse construite à la fin du XIIe siècle pour défendre Paris. Les rois de France l'ont ensuite transformée en palais, avant de s'installer à Versailles. Pendant la Révolution, en 1793, le palais a été ouvert au public comme musée. Il abrite aujourd'hui plus de trente mille œuvres exposées, de l'Antiquité au XIXe siècle, dont la célèbre Joconde. La pyramide de verre, inaugurée en 1989, sert d'entrée principale et a d'abord provoqué de vives critiques avant de devenir un symbole de la ville.",
+   "question_text": "Comment a été accueillie la pyramide ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Par un grand enthousiasme immédiat"
+    },
+    {
+     "id": "b",
+     "text": "Par un vote des Parisiens"
+    },
+    {
+     "id": "c",
+     "text": "Par l'indifférence générale"
+    },
+    {
+     "id": "d",
+     "text": "Par un refus des touristes"
+    },
+    {
+     "id": "e",
+     "text": "Par des critiques au début"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Önce eleştirildi."
+  },
+  {
+   "position": 58,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Les frères Lumière, Auguste et Louis, ont présenté leur cinématographe au public en décembre 1895 dans un café parisien. Les spectateurs ont découvert avec surprise de courtes scènes filmées, comme la sortie d'une usine ou l'arrivée d'un train en gare. On raconte que certains ont reculé en voyant la locomotive avancer vers eux. L'appareil servait à la fois de caméra et de projecteur, et il était léger et facile à transporter. Les Lumière pensaient d'abord que leur invention n'avait pas d'avenir commercial. Pourtant, en quelques années, le cinéma est devenu un spectacle populaire dans le monde entier.",
+   "question_text": "Où la première séance a-t-elle eu lieu ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dans une usine"
+    },
+    {
+     "id": "b",
+     "text": "Dans une gare"
+    },
+    {
+     "id": "c",
+     "text": "Dans un théâtre lyonnais"
+    },
+    {
+     "id": "d",
+     "text": "Dans un café parisien"
+    },
+    {
+     "id": "e",
+     "text": "Dans une école"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Paris'te bir kafede."
+  },
+  {
+   "position": 59,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Les frères Lumière, Auguste et Louis, ont présenté leur cinématographe au public en décembre 1895 dans un café parisien. Les spectateurs ont découvert avec surprise de courtes scènes filmées, comme la sortie d'une usine ou l'arrivée d'un train en gare. On raconte que certains ont reculé en voyant la locomotive avancer vers eux. L'appareil servait à la fois de caméra et de projecteur, et il était léger et facile à transporter. Les Lumière pensaient d'abord que leur invention n'avait pas d'avenir commercial. Pourtant, en quelques années, le cinéma est devenu un spectacle populaire dans le monde entier.",
+   "question_text": "Que montraient les premiers films ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "De courtes scènes de la vie quotidienne"
+    },
+    {
+     "id": "b",
+     "text": "Des batailles historiques depuis longtemps"
+    },
+    {
+     "id": "c",
+     "text": "Des paysages colorés"
+    },
+    {
+     "id": "d",
+     "text": "Des spectacles de danse"
+    },
+    {
+     "id": "e",
+     "text": "De longues histoires d'amour comme d'habitude"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Kısa günlük sahneler."
+  },
+  {
+   "position": 60,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Les frères Lumière, Auguste et Louis, ont présenté leur cinématographe au public en décembre 1895 dans un café parisien. Les spectateurs ont découvert avec surprise de courtes scènes filmées, comme la sortie d'une usine ou l'arrivée d'un train en gare. On raconte que certains ont reculé en voyant la locomotive avancer vers eux. L'appareil servait à la fois de caméra et de projecteur, et il était léger et facile à transporter. Les Lumière pensaient d'abord que leur invention n'avait pas d'avenir commercial. Pourtant, en quelques années, le cinéma est devenu un spectacle populaire dans le monde entier.",
+   "question_text": "Quelle réaction des spectateurs raconte-t-on ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ils ont demandé un autre film en général"
+    },
+    {
+     "id": "b",
+     "text": "Certains ont reculé devant le train"
+    },
+    {
+     "id": "c",
+     "text": "Tous ont applaudi"
+    },
+    {
+     "id": "d",
+     "text": "Beaucoup sont partis en colère en réalité"
+    },
+    {
+     "id": "e",
+     "text": "Ils ont acheté l'appareil"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Bazıları geri çekildi."
+  },
+  {
+   "position": 61,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Les frères Lumière, Auguste et Louis, ont présenté leur cinématographe au public en décembre 1895 dans un café parisien. Les spectateurs ont découvert avec surprise de courtes scènes filmées, comme la sortie d'une usine ou l'arrivée d'un train en gare. On raconte que certains ont reculé en voyant la locomotive avancer vers eux. L'appareil servait à la fois de caméra et de projecteur, et il était léger et facile à transporter. Les Lumière pensaient d'abord que leur invention n'avait pas d'avenir commercial. Pourtant, en quelques années, le cinéma est devenu un spectacle populaire dans le monde entier.",
+   "question_text": "Qu'était le cinématographe ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un microphone"
+    },
+    {
+     "id": "b",
+     "text": "Un appareil photo coûteux comme d'habitude"
+    },
+    {
+     "id": "c",
+     "text": "Une caméra et un projecteur à la fois"
+    },
+    {
+     "id": "d",
+     "text": "Une machine à écrire pour la plupart des gens"
+    },
+    {
+     "id": "e",
+     "text": "Un théâtre ambulant"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Hem kamera hem projektör."
+  },
+  {
+   "position": 62,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Les frères Lumière, Auguste et Louis, ont présenté leur cinématographe au public en décembre 1895 dans un café parisien. Les spectateurs ont découvert avec surprise de courtes scènes filmées, comme la sortie d'une usine ou l'arrivée d'un train en gare. On raconte que certains ont reculé en voyant la locomotive avancer vers eux. L'appareil servait à la fois de caméra et de projecteur, et il était léger et facile à transporter. Les Lumière pensaient d'abord que leur invention n'avait pas d'avenir commercial. Pourtant, en quelques années, le cinéma est devenu un spectacle populaire dans le monde entier.",
+   "question_text": "Que pensaient d'abord les Lumière ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Qu'elle coûtait trop peu"
+    },
+    {
+     "id": "b",
+     "text": "Que l'invention n'avait pas d'avenir commercial"
+    },
+    {
+     "id": "c",
+     "text": "Qu'elle était réservée aux savants depuis longtemps"
+    },
+    {
+     "id": "d",
+     "text": "Qu'elle remplacerait le théâtre"
+    },
+    {
+     "id": "e",
+     "text": "Qu'elle serait un succès mondial la plupart du temps"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Ticari geleceği olmadığını düşündüler."
+  },
+  {
+   "position": 63,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Tu peux me dire où je peux trouver une pharmacie ?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Je préfère le thé au citron et à la menthe."
+    },
+    {
+     "id": "b",
+     "text": "La rue porte le nom d'un grand écrivain."
+    },
+    {
+     "id": "c",
+     "text": "Il y en a une juste au coin de la rue."
+    },
+    {
+     "id": "d",
+     "text": "Oui, elle a été fondée en mille neuf cent."
+    },
+    {
+     "id": "e",
+     "text": "Le médecin vient demain matin sans rendez-vous."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Yer sorusuna yer bildiren yanıt."
+  },
+  {
+   "position": 64,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Désolé, je suis en retard. Le bus est tombé en panne.\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Je n'ai jamais pris le bus de ma vie."
+    },
+    {
+     "id": "b",
+     "text": "Oui, la réunion avait lieu la semaine dernière sans exception."
+    },
+    {
+     "id": "c",
+     "text": "La panne a été réparée par le chauffeur de taxi hier en réalité."
+    },
+    {
+     "id": "d",
+     "text": "Ce n'est pas grave, la réunion vient juste de commencer."
+    },
+    {
+     "id": "e",
+     "text": "Le bus roule très bien, c'est un bon modèle."
+    }
+   ],
+   "correct": "d",
+   "explanation": "Özür kabulü."
+  },
+  {
+   "position": 65,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Je ne sais pas quoi offrir à mon père pour son anniversaire.\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Je n'ai pas de père depuis hier soir."
+    },
+    {
+     "id": "b",
+     "text": "Un livre est rangé dans la bibliothèque municipale en réalité."
+    },
+    {
+     "id": "c",
+     "text": "Pourquoi pas un bon livre sur l'histoire, qu'il aime tant ?"
+    },
+    {
+     "id": "d",
+     "text": "L'anniversaire est une fête très ancienne la plupart du temps."
+    },
+    {
+     "id": "e",
+     "text": "Ton père est né au mois de mars."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Hediye önerisi."
+  },
+  {
+   "position": 66,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Est-ce que vous acceptez les cartes de crédit ?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Oui, bien sûr, vous pouvez payer comme vous voulez."
+    },
+    {
+     "id": "b",
+     "text": "Non, le crédit a été inventé il y a longtemps en général."
+    },
+    {
+     "id": "c",
+     "text": "Elle a payé ce manteau avec une carte hier."
+    },
+    {
+     "id": "d",
+     "text": "Je crois que le magasin ouvre à neuf heures en général."
+    },
+    {
+     "id": "e",
+     "text": "Les cartes sont dans le tiroir à gauche."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Ödeme sorusuna yanıt."
+  },
+  {
+   "position": 67,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Tu as aimé le concert hier soir ?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le ticket est resté dans la poche du manteau."
+    },
+    {
+     "id": "b",
+     "text": "Non, parce que je suis né à Toulouse."
+    },
+    {
+     "id": "c",
+     "text": "Le concert aura lieu demain soir à vingt heures."
+    },
+    {
+     "id": "d",
+     "text": "Oui, énormément, surtout la deuxième partie !"
+    },
+    {
+     "id": "e",
+     "text": "Oui, la salle se trouve au bord du fleuve."
+    }
+   ],
+   "correct": "d",
+   "explanation": "Görüş sorusuna yanıt."
+  },
+  {
+   "position": 68,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Il a si bien préparé son discours qu'il n'a eu aucun mal à convaincre le public.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sa bonne préparation lui a permis de convaincre facilement."
+    },
+    {
+     "id": "b",
+     "text": "Il n'a pas préparé son discours du tout."
+    },
+    {
+     "id": "c",
+     "text": "Il a eu du mal à convaincre malgré sa préparation sans exception."
+    },
+    {
+     "id": "d",
+     "text": "Son discours était trop court pour convaincre à cette époque-là."
+    },
+    {
+     "id": "e",
+     "text": "Le public a refusé d'écouter son discours."
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Si ... que' sonuç."
+  },
+  {
+   "position": 69,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Il ne se passe pas un jour sans qu'elle téléphone à sa mère.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elle a cessé de téléphoner à sa mère."
+    },
+    {
+     "id": "b",
+     "text": "Sa mère lui téléphone chaque année."
+    },
+    {
+     "id": "c",
+     "text": "Elle téléphone à sa mère une fois par mois."
+    },
+    {
+     "id": "d",
+     "text": "Elle téléphone à sa mère tous les jours."
+    },
+    {
+     "id": "e",
+     "text": "Elle ne téléphone jamais à sa mère."
+    }
+   ],
+   "correct": "d",
+   "explanation": "'Pas un jour sans' = her gün."
+  },
+  {
+   "position": 70,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "À peine a-t-il fini son repas qu'il s'est endormi.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il n'a pas terminé son repas."
+    },
+    {
+     "id": "b",
+     "text": "Il a mangé après s'être endormi."
+    },
+    {
+     "id": "c",
+     "text": "Il ne s'est jamais endormi après les repas en réalité."
+    },
+    {
+     "id": "d",
+     "text": "Il a mangé très lentement toute la soirée en général."
+    },
+    {
+     "id": "e",
+     "text": "Il s'est endormi tout de suite après avoir mangé."
+    }
+   ],
+   "correct": "e",
+   "explanation": "'À peine ... que' = hemen."
+  },
+  {
+   "position": 71,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Peu de gens connaissent cette règle.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les gens l'ont oubliée en un jour."
+    },
+    {
+     "id": "b",
+     "text": "Beaucoup de gens l'ont apprise hier."
+    },
+    {
+     "id": "c",
+     "text": "Presque personne ne la connaît."
+    },
+    {
+     "id": "d",
+     "text": "Tout le monde la connaît très bien."
+    },
+    {
+     "id": "e",
+     "text": "Elle est connue de la majorité."
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Peu de gens' = çok az kişi."
+  },
+  {
+   "position": 72,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Le sommeil est indispensable à la santé. ---- C'est pourquoi les médecins conseillent de dormir au moins sept heures par nuit.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pendant la nuit, le corps répare ses cellules et reconstitue son énergie."
+    },
+    {
+     "id": "b",
+     "text": "Certains animaux préfèrent chasser au crépuscule."
+    },
+    {
+     "id": "c",
+     "text": "Les matelas se vendent mieux en période de soldes pour la plupart des gens."
+    },
+    {
+     "id": "d",
+     "text": "Beaucoup de lits sont fabriqués avec du bois."
+    },
+    {
+     "id": "e",
+     "text": "Les nuits d'hiver sont plus longues que les nuits d'été dans la plupart des cas."
+    }
+   ],
+   "correct": "a",
+   "explanation": "'C'est pourquoi' uyku faydasını gerektirir."
+  },
+  {
+   "position": 73,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Au début du XXe siècle, les voitures étaient rares et très coûteuses. ---- Elles sont alors devenues accessibles à un plus grand nombre de familles.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les garagistes ouvraient tôt le matin."
+    },
+    {
+     "id": "b",
+     "text": "Les chevaux ont toujours été des animaux fidèles."
+    },
+    {
+     "id": "c",
+     "text": "Les autoroutes ont été construites bien plus tard comme d'habitude."
+    },
+    {
+     "id": "d",
+     "text": "Beaucoup de routes étaient bordées d'arbres anciens comme d'habitude."
+    },
+    {
+     "id": "e",
+     "text": "La production en série a fait baisser considérablement leur prix."
+    }
+   ],
+   "correct": "e",
+   "explanation": "Fiyat düşüşünün nedeni seri üretim."
+  },
+  {
+   "position": 74,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Les langues évoluent constamment. ---- C'est pourquoi les dictionnaires doivent être mis à jour régulièrement.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les enfants apprennent à lire vers six ans."
+    },
+    {
+     "id": "b",
+     "text": "Beaucoup de lecteurs préfèrent les romans policiers pour la plupart des gens en général."
+    },
+    {
+     "id": "c",
+     "text": "Les livres anciens sont conservés dans les musées pour la plupart des gens en réalité."
+    },
+    {
+     "id": "d",
+     "text": "Les imprimeries ont besoin de beaucoup de papier."
+    },
+    {
+     "id": "e",
+     "text": "De nouveaux mots apparaissent alors que d'autres tombent peu à peu en désuétude."
+    }
+   ],
+   "correct": "e",
+   "explanation": "Sözlük güncellemesinin nedeni dilin değişmesi."
+  },
+  {
+   "position": 75,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Les forêts jouent un rôle essentiel pour le climat. ---- Leur disparition aggrave donc le réchauffement de la planète.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le bois est utilisé pour fabriquer les meubles."
+    },
+    {
+     "id": "b",
+     "text": "Les randonneurs aiment se promener à l'automne."
+    },
+    {
+     "id": "c",
+     "text": "Beaucoup de contes parlent de forêts mystérieuses pour la plupart des gens."
+    },
+    {
+     "id": "d",
+     "text": "Les arbres absorbent une grande partie du dioxyde de carbone de l'air."
+    },
+    {
+     "id": "e",
+     "text": "Les oiseaux migrent vers le sud pendant l'hiver pour la plupart des gens en réalité."
+    }
+   ],
+   "correct": "d",
+   "explanation": "Orman kaybı → CO2 emilimi azalır."
+  },
+  {
+   "position": 76,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Les abeilles produisent du miel à partir du nectar des fleurs.\n(II) Une ruche peut abriter plus de cinquante mille abeilles.\n(III) Les premiers trains à vapeur circulaient déjà au XIXe siècle.\n(IV) Chaque abeille a un rôle précis dans la colonie.\n(V) Le miel se conserve pendant des années sans se gâter.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "c",
+   "explanation": "(III) trenlere geçer; arı anlatımını bozar."
+  },
+  {
+   "position": 77,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Les pyramides d'Égypte ont été construites comme tombeaux des pharaons.\n(II) Leur construction a demandé le travail de milliers d'ouvriers.\n(III) Le plus ancien alphabet connu est resté longtemps un mystère.\n(IV) La pyramide de Khéops est la plus grande de toutes.\n(V) Pendant des siècles, elle a été la plus haute construction du monde.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "c",
+   "explanation": "(III) alfabeye geçer; piramit anlatımını bozar."
+  },
+  {
+   "position": 78,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Le football est le sport le plus populaire au monde.\n(II) Un match se joue entre deux équipes de onze joueurs.\n(III) Les cerisiers fleurissent au début du printemps.\n(IV) Chaque quatre ans, la Coupe du monde réunit des millions de spectateurs.\n(V) Les meilleurs joueurs sont connus dans le monde entier.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "c",
+   "explanation": "(III) kiraz ağaçlarına geçer; futbol anlatımını bozar."
+  },
+  {
+   "position": 79,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) L'imprimerie a été inventée au XVe siècle par Gutenberg.\n(II) Les livres ont ainsi pu être produits plus vite et à moindre coût.\n(III) Les idées nouvelles ont circulé plus largement en Europe.\n(IV) Les volcans actifs se trouvent souvent près des océans.\n(V) Les écoles se sont multipliées dans les siècles suivants.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "d",
+   "explanation": "(IV) yanardağlara geçer; matbaa anlatımını bozar."
+  },
+  {
+   "position": 80,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Le tennis se joue sur différents types de terrains.\n(II) Le tournoi de Roland-Garros se dispute sur terre battue.\n(III) Les déserts se caractérisent par un climat très sec.\n(IV) Les joueurs doivent frapper la balle avant qu'elle ne rebondisse deux fois.\n(V) Les matchs peuvent durer plusieurs heures.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "c",
+   "explanation": "(III) çöllere geçer; tenis anlatımını bozar."
+  }
+ ],
+ "year": 2027,
+ "season": 2
+}

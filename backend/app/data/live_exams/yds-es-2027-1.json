@@ -1,0 +1,2490 @@
+{
+ "exam_type": "yds",
+ "lang": "es",
+ "field": null,
+ "source": "claude-author-live",
+ "questions": [
+  {
+   "position": 1,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "El gobierno decidió ---- las ayudas para las familias con menos recursos.",
+   "options": [
+    {
+     "id": "a",
+     "text": "imitar"
+    },
+    {
+     "id": "b",
+     "text": "esconder"
+    },
+    {
+     "id": "c",
+     "text": "bostezar"
+    },
+    {
+     "id": "d",
+     "text": "ampliar"
+    },
+    {
+     "id": "e",
+     "text": "derretir"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Yardımları genişletmek: 'ampliar'."
+  },
+  {
+   "position": 2,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Tras la tormenta, los vecinos tuvieron que ---- los daños causados en sus casas.",
+   "options": [
+    {
+     "id": "a",
+     "text": "reparar"
+    },
+    {
+     "id": "b",
+     "text": "heredar"
+    },
+    {
+     "id": "c",
+     "text": "cosechar"
+    },
+    {
+     "id": "d",
+     "text": "bailar"
+    },
+    {
+     "id": "e",
+     "text": "disfrazar"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Hasarı onarmak: 'reparar'."
+  },
+  {
+   "position": 3,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "La empresa se ---- a pagar una indemnización a los trabajadores afectados.",
+   "options": [
+    {
+     "id": "a",
+     "text": "escondió"
+    },
+    {
+     "id": "b",
+     "text": "desmayó"
+    },
+    {
+     "id": "c",
+     "text": "comprometió"
+    },
+    {
+     "id": "d",
+     "text": "aburrió"
+    },
+    {
+     "id": "e",
+     "text": "arrepentiría"
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Comprometerse a' = taahhüt etmek."
+  },
+  {
+   "position": 4,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Los científicos advirtieron del ---- de una nueva epidemia si no se tomaban medidas.",
+   "options": [
+    {
+     "id": "a",
+     "text": "aplauso"
+    },
+    {
+     "id": "b",
+     "text": "techo"
+    },
+    {
+     "id": "c",
+     "text": "riesgo"
+    },
+    {
+     "id": "d",
+     "text": "relleno"
+    },
+    {
+     "id": "e",
+     "text": "pañuelo"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Yeni salgın riski: 'riesgo'."
+  },
+  {
+   "position": 5,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Es muy importante ---- las instrucciones antes de usar el aparato.",
+   "options": [
+    {
+     "id": "a",
+     "text": "tejer"
+    },
+    {
+     "id": "b",
+     "text": "leer"
+    },
+    {
+     "id": "c",
+     "text": "cavar"
+    },
+    {
+     "id": "d",
+     "text": "pintar"
+    },
+    {
+     "id": "e",
+     "text": "freír"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Talimatları okumak: 'leer'."
+  },
+  {
+   "position": 6,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "La conferencia fue tan ---- que muchos asistentes se durmieron.",
+   "options": [
+    {
+     "id": "a",
+     "text": "emocionante"
+    },
+    {
+     "id": "b",
+     "text": "aburrida"
+    },
+    {
+     "id": "c",
+     "text": "brillante"
+    },
+    {
+     "id": "d",
+     "text": "apasionante"
+    },
+    {
+     "id": "e",
+     "text": "divertida"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Uyumaya neden olan: 'aburrida'."
+  },
+  {
+   "position": 7,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Si hubiera tenido más tiempo, ---- a visitarte.",
+   "options": [
+    {
+     "id": "a",
+     "text": "habría ido"
+    },
+    {
+     "id": "b",
+     "text": "fui"
+    },
+    {
+     "id": "c",
+     "text": "iré"
+    },
+    {
+     "id": "d",
+     "text": "he estado yendo"
+    },
+    {
+     "id": "e",
+     "text": "iría"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Üçüncü tip koşul: 'habría ido'."
+  },
+  {
+   "position": 8,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Espero que ---- bien en el examen de mañana.",
+   "options": [
+    {
+     "id": "a",
+     "text": "te fue"
+    },
+    {
+     "id": "b",
+     "text": "te vaya"
+    },
+    {
+     "id": "c",
+     "text": "te irá"
+    },
+    {
+     "id": "d",
+     "text": "te habrá ido"
+    },
+    {
+     "id": "e",
+     "text": "te va"
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Esperar que' + subjuntivo."
+  },
+  {
+   "position": 9,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "La casa ---- vivimos es muy antigua.",
+   "options": [
+    {
+     "id": "a",
+     "text": "donde"
+    },
+    {
+     "id": "b",
+     "text": "quien"
+    },
+    {
+     "id": "c",
+     "text": "como"
+    },
+    {
+     "id": "d",
+     "text": "cuando"
+    },
+    {
+     "id": "e",
+     "text": "cuyo"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Yer ilgi zarfı: 'donde'."
+  },
+  {
+   "position": 10,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Cuando llegamos al cine, la película ya ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "empieza"
+    },
+    {
+     "id": "b",
+     "text": "había empezado"
+    },
+    {
+     "id": "c",
+     "text": "empezó ya"
+    },
+    {
+     "id": "d",
+     "text": "empezaba"
+    },
+    {
+     "id": "e",
+     "text": "habría empezado"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Geçmişte önceki eylem: pluscuamperfecto."
+  },
+  {
+   "position": 11,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "No creo que ---- la verdad.",
+   "options": [
+    {
+     "id": "a",
+     "text": "dice"
+    },
+    {
+     "id": "b",
+     "text": "decía"
+    },
+    {
+     "id": "c",
+     "text": "dirá"
+    },
+    {
+     "id": "d",
+     "text": "diga"
+    },
+    {
+     "id": "e",
+     "text": "dijo"
+    }
+   ],
+   "correct": "d",
+   "explanation": "'No creer que' + subjuntivo."
+  },
+  {
+   "position": 12,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "El informe ---- por el director la semana pasada.",
+   "options": [
+    {
+     "id": "a",
+     "text": "será presentado"
+    },
+    {
+     "id": "b",
+     "text": "había presentado ya"
+    },
+    {
+     "id": "c",
+     "text": "presentó"
+    },
+    {
+     "id": "d",
+     "text": "fue presentado"
+    },
+    {
+     "id": "e",
+     "text": "ha presentado"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Edilgen geçmiş: 'fue presentado'."
+  },
+  {
+   "position": 13,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Me gustaría que ---- más a menudo.",
+   "options": [
+    {
+     "id": "a",
+     "text": "vendrías pronto"
+    },
+    {
+     "id": "b",
+     "text": "viniste"
+    },
+    {
+     "id": "c",
+     "text": "vienes"
+    },
+    {
+     "id": "d",
+     "text": "vinierais"
+    },
+    {
+     "id": "e",
+     "text": "vinieras"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Me gustaría que' + imperfecto de subjuntivo."
+  },
+  {
+   "position": 14,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "---- llueva, saldremos de excursión.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Aunque"
+    },
+    {
+     "id": "b",
+     "text": "Mientras que"
+    },
+    {
+     "id": "c",
+     "text": "Ya que"
+    },
+    {
+     "id": "d",
+     "text": "Porque"
+    },
+    {
+     "id": "e",
+     "text": "Puesto que"
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Aunque' + subjuntivo = olsa bile."
+  },
+  {
+   "position": 15,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Siempre he querido aprender a tocar ---- piano.",
+   "options": [
+    {
+     "id": "a",
+     "text": "el"
+    },
+    {
+     "id": "b",
+     "text": "del"
+    },
+    {
+     "id": "c",
+     "text": "lo"
+    },
+    {
+     "id": "d",
+     "text": "al"
+    },
+    {
+     "id": "e",
+     "text": "un"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Çalgı adından önce belirli tanımlık: 'el'."
+  },
+  {
+   "position": 16,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Estuvimos esperando ---- el tren llegó, casi dos horas después.",
+   "options": [
+    {
+     "id": "a",
+     "text": "mientras"
+    },
+    {
+     "id": "b",
+     "text": "desde el momento que"
+    },
+    {
+     "id": "c",
+     "text": "para que ya"
+    },
+    {
+     "id": "d",
+     "text": "antes de"
+    },
+    {
+     "id": "e",
+     "text": "hasta que"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Hasta que' = ...e kadar."
+  },
+  {
+   "position": 17,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "El café llegó a Europa en el siglo XVII, pero su origen se encuentra en Etiopía, donde según la leyenda un pastor (17) ---- que sus cabras se volvían más enérgicas al comer los frutos de cierto arbusto. Los comerciantes árabes (18) ---- el cultivo en Yemen y, desde allí, la bebida se extendió por todo el mundo musulmán. En las ciudades europeas, las cafeterías se convirtieron en lugares (19) ---- se debatían ideas políticas y literarias. Hoy, Brasil es el mayor productor, (20) ---- países como Colombia y Etiopía destacan por la calidad de sus granos. Se calcula que cada día se consumen más de dos mil millones de tazas, lo que demuestra (21) ---- popular que es esta bebida.",
+   "question_text": "Blank (1)",
+   "options": [
+    {
+     "id": "a",
+     "text": "notaría"
+    },
+    {
+     "id": "b",
+     "text": "notando"
+    },
+    {
+     "id": "c",
+     "text": "notar"
+    },
+    {
+     "id": "d",
+     "text": "notó"
+    },
+    {
+     "id": "e",
+     "text": "notase ya"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Geçmiş olay anlatımı: pretérito."
+  },
+  {
+   "position": 18,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "El café llegó a Europa en el siglo XVII, pero su origen se encuentra en Etiopía, donde según la leyenda un pastor (17) ---- que sus cabras se volvían más enérgicas al comer los frutos de cierto arbusto. Los comerciantes árabes (18) ---- el cultivo en Yemen y, desde allí, la bebida se extendió por todo el mundo musulmán. En las ciudades europeas, las cafeterías se convirtieron en lugares (19) ---- se debatían ideas políticas y literarias. Hoy, Brasil es el mayor productor, (20) ---- países como Colombia y Etiopía destacan por la calidad de sus granos. Se calcula que cada día se consumen más de dos mil millones de tazas, lo que demuestra (21) ---- popular que es esta bebida.",
+   "question_text": "Blank (2)",
+   "options": [
+    {
+     "id": "a",
+     "text": "desarrolle"
+    },
+    {
+     "id": "b",
+     "text": "desarrollaron"
+    },
+    {
+     "id": "c",
+     "text": "desarrollar"
+    },
+    {
+     "id": "d",
+     "text": "desarrollarán"
+    },
+    {
+     "id": "e",
+     "text": "desarrollando"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Geçmiş zaman yüklem: 'desarrollaron'."
+  },
+  {
+   "position": 19,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "El café llegó a Europa en el siglo XVII, pero su origen se encuentra en Etiopía, donde según la leyenda un pastor (17) ---- que sus cabras se volvían más enérgicas al comer los frutos de cierto arbusto. Los comerciantes árabes (18) ---- el cultivo en Yemen y, desde allí, la bebida se extendió por todo el mundo musulmán. En las ciudades europeas, las cafeterías se convirtieron en lugares (19) ---- se debatían ideas políticas y literarias. Hoy, Brasil es el mayor productor, (20) ---- países como Colombia y Etiopía destacan por la calidad de sus granos. Se calcula que cada día se consumen más de dos mil millones de tazas, lo que demuestra (21) ---- popular que es esta bebida.",
+   "question_text": "Blank (3)",
+   "options": [
+    {
+     "id": "a",
+     "text": "cuyo"
+    },
+    {
+     "id": "b",
+     "text": "como"
+    },
+    {
+     "id": "c",
+     "text": "cual"
+    },
+    {
+     "id": "d",
+     "text": "quien"
+    },
+    {
+     "id": "e",
+     "text": "donde"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Yer bildiren ilgi: 'lugares donde'."
+  },
+  {
+   "position": 20,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "El café llegó a Europa en el siglo XVII, pero su origen se encuentra en Etiopía, donde según la leyenda un pastor (17) ---- que sus cabras se volvían más enérgicas al comer los frutos de cierto arbusto. Los comerciantes árabes (18) ---- el cultivo en Yemen y, desde allí, la bebida se extendió por todo el mundo musulmán. En las ciudades europeas, las cafeterías se convirtieron en lugares (19) ---- se debatían ideas políticas y literarias. Hoy, Brasil es el mayor productor, (20) ---- países como Colombia y Etiopía destacan por la calidad de sus granos. Se calcula que cada día se consumen más de dos mil millones de tazas, lo que demuestra (21) ---- popular que es esta bebida.",
+   "question_text": "Blank (4)",
+   "options": [
+    {
+     "id": "a",
+     "text": "con tal de que"
+    },
+    {
+     "id": "b",
+     "text": "para que"
+    },
+    {
+     "id": "c",
+     "text": "a menos que"
+    },
+    {
+     "id": "d",
+     "text": "mientras que"
+    },
+    {
+     "id": "e",
+     "text": "porque"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Karşıtlık: 'mientras que'."
+  },
+  {
+   "position": 21,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "El café llegó a Europa en el siglo XVII, pero su origen se encuentra en Etiopía, donde según la leyenda un pastor (17) ---- que sus cabras se volvían más enérgicas al comer los frutos de cierto arbusto. Los comerciantes árabes (18) ---- el cultivo en Yemen y, desde allí, la bebida se extendió por todo el mundo musulmán. En las ciudades europeas, las cafeterías se convirtieron en lugares (19) ---- se debatían ideas políticas y literarias. Hoy, Brasil es el mayor productor, (20) ---- países como Colombia y Etiopía destacan por la calidad de sus granos. Se calcula que cada día se consumen más de dos mil millones de tazas, lo que demuestra (21) ---- popular que es esta bebida.",
+   "question_text": "Blank (5)",
+   "options": [
+    {
+     "id": "a",
+     "text": "un"
+    },
+    {
+     "id": "b",
+     "text": "al"
+    },
+    {
+     "id": "c",
+     "text": "el"
+    },
+    {
+     "id": "d",
+     "text": "la"
+    },
+    {
+     "id": "e",
+     "text": "lo"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Lo + sıfat + que' kalıbı."
+  },
+  {
+   "position": 22,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Las primeras películas, rodadas a finales del siglo XIX, duraban apenas unos minutos y no tenían sonido. Aun así, el público (22) ---- con fascinación ante las imágenes en movimiento. Con el tiempo, los directores empezaron a (23) ---- historias más largas, con actores y decorados. La música en directo acompañaba la proyección, (24) ---- ayudaba a crear el ambiente. En 1927 se estrenó la primera película sonora, (25) ---- provocó que muchos actores del cine mudo perdieran su trabajo. Desde entonces, la industria no ha dejado de (26) ---- con nuevas tecnologías.",
+   "question_text": "Blank (1)",
+   "options": [
+    {
+     "id": "a",
+     "text": "reaccione"
+    },
+    {
+     "id": "b",
+     "text": "reaccionará"
+    },
+    {
+     "id": "c",
+     "text": "reaccionando"
+    },
+    {
+     "id": "d",
+     "text": "reaccionaba"
+    },
+    {
+     "id": "e",
+     "text": "reaccionar"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Geçmişte süregelen: imperfecto."
+  },
+  {
+   "position": 23,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Las primeras películas, rodadas a finales del siglo XIX, duraban apenas unos minutos y no tenían sonido. Aun así, el público (22) ---- con fascinación ante las imágenes en movimiento. Con el tiempo, los directores empezaron a (23) ---- historias más largas, con actores y decorados. La música en directo acompañaba la proyección, (24) ---- ayudaba a crear el ambiente. En 1927 se estrenó la primera película sonora, (25) ---- provocó que muchos actores del cine mudo perdieran su trabajo. Desde entonces, la industria no ha dejado de (26) ---- con nuevas tecnologías.",
+   "question_text": "Blank (2)",
+   "options": [
+    {
+     "id": "a",
+     "text": "cuente"
+    },
+    {
+     "id": "b",
+     "text": "contando"
+    },
+    {
+     "id": "c",
+     "text": "contar"
+    },
+    {
+     "id": "d",
+     "text": "contado"
+    },
+    {
+     "id": "e",
+     "text": "cuento"
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Empezar a' + mastar."
+  },
+  {
+   "position": 24,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Las primeras películas, rodadas a finales del siglo XIX, duraban apenas unos minutos y no tenían sonido. Aun así, el público (22) ---- con fascinación ante las imágenes en movimiento. Con el tiempo, los directores empezaron a (23) ---- historias más largas, con actores y decorados. La música en directo acompañaba la proyección, (24) ---- ayudaba a crear el ambiente. En 1927 se estrenó la primera película sonora, (25) ---- provocó que muchos actores del cine mudo perdieran su trabajo. Desde entonces, la industria no ha dejado de (26) ---- con nuevas tecnologías.",
+   "question_text": "Blank (3)",
+   "options": [
+    {
+     "id": "a",
+     "text": "quienes"
+    },
+    {
+     "id": "b",
+     "text": "adonde"
+    },
+    {
+     "id": "c",
+     "text": "lo que"
+    },
+    {
+     "id": "d",
+     "text": "el que"
+    },
+    {
+     "id": "e",
+     "text": "cuya"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Önceki cümleye gönderme: 'lo que'."
+  },
+  {
+   "position": 25,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Las primeras películas, rodadas a finales del siglo XIX, duraban apenas unos minutos y no tenían sonido. Aun así, el público (22) ---- con fascinación ante las imágenes en movimiento. Con el tiempo, los directores empezaron a (23) ---- historias más largas, con actores y decorados. La música en directo acompañaba la proyección, (24) ---- ayudaba a crear el ambiente. En 1927 se estrenó la primera película sonora, (25) ---- provocó que muchos actores del cine mudo perdieran su trabajo. Desde entonces, la industria no ha dejado de (26) ---- con nuevas tecnologías.",
+   "question_text": "Blank (4)",
+   "options": [
+    {
+     "id": "a",
+     "text": "lo cual"
+    },
+    {
+     "id": "b",
+     "text": "por lo cual"
+    },
+    {
+     "id": "c",
+     "text": "cuando"
+    },
+    {
+     "id": "d",
+     "text": "donde"
+    },
+    {
+     "id": "e",
+     "text": "quien"
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Lo cual' = bu da."
+  },
+  {
+   "position": 26,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Las primeras películas, rodadas a finales del siglo XIX, duraban apenas unos minutos y no tenían sonido. Aun así, el público (22) ---- con fascinación ante las imágenes en movimiento. Con el tiempo, los directores empezaron a (23) ---- historias más largas, con actores y decorados. La música en directo acompañaba la proyección, (24) ---- ayudaba a crear el ambiente. En 1927 se estrenó la primera película sonora, (25) ---- provocó que muchos actores del cine mudo perdieran su trabajo. Desde entonces, la industria no ha dejado de (26) ---- con nuevas tecnologías.",
+   "question_text": "Blank (5)",
+   "options": [
+    {
+     "id": "a",
+     "text": "experimentado"
+    },
+    {
+     "id": "b",
+     "text": "experimentar"
+    },
+    {
+     "id": "c",
+     "text": "experimento"
+    },
+    {
+     "id": "d",
+     "text": "experimente"
+    },
+    {
+     "id": "e",
+     "text": "experimentando"
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Dejar de' + mastar."
+  },
+  {
+   "position": 27,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Aunque estaba muy cansado, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "por eso se fue a dormir sin hacer nada"
+    },
+    {
+     "id": "b",
+     "text": "terminó el trabajo antes de acostarse"
+    },
+    {
+     "id": "c",
+     "text": "y por tanto no pudo terminar nada"
+    },
+    {
+     "id": "d",
+     "text": "porque tenía mucho sueño y se rindió"
+    },
+    {
+     "id": "e",
+     "text": "así que dejó todo para el día siguiente"
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Aunque' karşıtlık bekler."
+  },
+  {
+   "position": 28,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "En cuanto termine la reunión, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "te habías llamado antes"
+    },
+    {
+     "id": "b",
+     "text": "te llamara ayer mismo"
+    },
+    {
+     "id": "c",
+     "text": "te llamaba cuando era joven"
+    },
+    {
+     "id": "d",
+     "text": "te llamo ayer por la mañana"
+    },
+    {
+     "id": "e",
+     "text": "te llamaré para contártelo"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Gelecek için zaman bağlacı + futuro."
+  },
+  {
+   "position": 29,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Si no hubiera llovido tanto, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "podíamos hacer la excursión"
+    },
+    {
+     "id": "b",
+     "text": "habríamos podido ir de excursión"
+    },
+    {
+     "id": "c",
+     "text": "podremos hacer la excursión entera"
+    },
+    {
+     "id": "d",
+     "text": "pudiéramos hacer la excursión hoy"
+    },
+    {
+     "id": "e",
+     "text": "hemos podido hacer la excursión"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Üçüncü tip koşul: 'habríamos podido'."
+  },
+  {
+   "position": 30,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Para obtener una beca, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "hay que presentar los documentos a tiempo"
+    },
+    {
+     "id": "b",
+     "text": "la universidad tiene una biblioteca grande"
+    },
+    {
+     "id": "c",
+     "text": "los exámenes se celebran en junio y julio"
+    },
+    {
+     "id": "d",
+     "text": "muchos estudiantes viven en residencias"
+    },
+    {
+     "id": "e",
+     "text": "el profesor llegó tarde ayer"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Amaç bildirir."
+  },
+  {
+   "position": 31,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "A pesar de que los precios han subido, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "la gente sigue comprando casi lo mismo"
+    },
+    {
+     "id": "b",
+     "text": "ya que los clientes compran menos de la cuenta"
+    },
+    {
+     "id": "c",
+     "text": "por eso la gente dejó de comprar"
+    },
+    {
+     "id": "d",
+     "text": "porque las tiendas abrieron temprano"
+    },
+    {
+     "id": "e",
+     "text": "así que los precios bajaron"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Karşıtlık: fiyat arttı ama talep sürüyor."
+  },
+  {
+   "position": 32,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "No solo habla inglés con fluidez, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "pero tampoco domina bien el alemán"
+    },
+    {
+     "id": "b",
+     "text": "sino que también domina el alemán"
+    },
+    {
+     "id": "c",
+     "text": "ni siquiera domina el alemán"
+    },
+    {
+     "id": "d",
+     "text": "aunque también domina el alemán"
+    },
+    {
+     "id": "e",
+     "text": "por eso no domina el alemán"
+    }
+   ],
+   "correct": "b",
+   "explanation": "'No solo ... sino que también' kalıbı."
+  },
+  {
+   "position": 33,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Antes de tomar una decisión, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "la calle es muy larga"
+    },
+    {
+     "id": "b",
+     "text": "ayer paseamos por el centro"
+    },
+    {
+     "id": "c",
+     "text": "vive desde hace años en Madrid"
+    },
+    {
+     "id": "d",
+     "text": "la tomé el año pasado en casa"
+    },
+    {
+     "id": "e",
+     "text": "conviene analizar las opciones"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Antes de' = ...meden önce."
+  },
+  {
+   "position": 34,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Como el puente estaba cerrado, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "los pescadores salen temprano"
+    },
+    {
+     "id": "b",
+     "text": "tuvimos que dar un largo rodeo"
+    },
+    {
+     "id": "c",
+     "text": "el río es muy ancho en verano"
+    },
+    {
+     "id": "d",
+     "text": "el puente se construyó hace tiempo"
+    },
+    {
+     "id": "e",
+     "text": "hay muchos barcos en el puerto"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Neden-sonuç: köprü kapalı, dolaştık."
+  },
+  {
+   "position": 35,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Cuanto más estudia, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "tanto resultados obtiene"
+    },
+    {
+     "id": "b",
+     "text": "más mejor resultados obtiene"
+    },
+    {
+     "id": "c",
+     "text": "mejores resultados obtiene"
+    },
+    {
+     "id": "d",
+     "text": "cuanto menos obtiene resultado"
+    },
+    {
+     "id": "e",
+     "text": "como más resultados"
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Cuanto más ..., mejores ...' kalıbı."
+  },
+  {
+   "position": 36,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "La novela, ---- a principios del siglo XX, narra la vida de un pueblo.",
+   "options": [
+    {
+     "id": "a",
+     "text": "escribiendo"
+    },
+    {
+     "id": "b",
+     "text": "escribirá"
+    },
+    {
+     "id": "c",
+     "text": "escrita"
+    },
+    {
+     "id": "d",
+     "text": "escribe"
+    },
+    {
+     "id": "e",
+     "text": "escribió"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Edilgen ortaç: 'escrita'."
+  },
+  {
+   "position": 37,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "A pesar de las dificultades, el equipo logró terminar el proyecto a tiempo.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Zorluklara rağmen ekip projeyi zamanında bitirdi."
+    },
+    {
+     "id": "b",
+     "text": "Proje zor olduğundan ekip süreyi uzattı ve vazgeçti."
+    },
+    {
+     "id": "c",
+     "text": "Zorluklar bitince ekip projeyi geç tamamladı."
+    },
+    {
+     "id": "d",
+     "text": "Zorluklar yüzünden ekip projeyi zamanında bitiremedi."
+    },
+    {
+     "id": "e",
+     "text": "Ekip projeyi bitirdiği için zorluklarla karşılaştı."
+    }
+   ],
+   "correct": "a",
+   "explanation": "'A pesar de' = rağmen."
+  },
+  {
+   "position": 38,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "Cuanto más se lee, más amplia se vuelve la visión del mundo.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dünya görüşü genişledikçe insanlar okumayı bırakır."
+    },
+    {
+     "id": "b",
+     "text": "Çok okuyan kişi hiç kimseyle fikir paylaşmaz."
+    },
+    {
+     "id": "c",
+     "text": "Okuyanların dünya görüşü her zaman daralır."
+    },
+    {
+     "id": "d",
+     "text": "Okumak, dünya görüşünü genişletmek için yeterli değildir."
+    },
+    {
+     "id": "e",
+     "text": "Ne kadar çok okunursa dünya görüşü o kadar genişler."
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Cuanto más ..., más ...' kalıbı."
+  },
+  {
+   "position": 39,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "Según los expertos, la nueva medida ayudará a reducir el desempleo.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Yeni önlem uzmanların işsizlikten kurtulmasına yardım etti."
+    },
+    {
+     "id": "b",
+     "text": "Uzmanlar yeni önlemin işsizliği daha da artıracağını düşünüyor."
+    },
+    {
+     "id": "c",
+     "text": "Uzmanlar işsizliğin yeni önlemle ilgisi olmadığını belirtti."
+    },
+    {
+     "id": "d",
+     "text": "Uzmanlara göre yeni önlem işsizliğin düşmesine yardım edecek."
+    },
+    {
+     "id": "e",
+     "text": "İşsizlik azalınca uzmanlar yeni bir önlem aldı."
+    }
+   ],
+   "correct": "d",
+   "explanation": "'Según' = göre; 'reducir' = azaltmak."
+  },
+  {
+   "position": 40,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Toplantı, kötü hava koşulları nedeniyle gelecek haftaya ertelendi.",
+   "options": [
+    {
+     "id": "a",
+     "text": "La reunión aplazó el mal tiempo hasta la semana próxima por los vecinos."
+    },
+    {
+     "id": "b",
+     "text": "La reunión se canceló porque hacía muy buen tiempo en la ciudad."
+    },
+    {
+     "id": "c",
+     "text": "El mal tiempo se aplazó la reunión a la semana pasada."
+    },
+    {
+     "id": "d",
+     "text": "Debido a la semana próxima, la reunión pospuso todo el mal tiempo."
+    },
+    {
+     "id": "e",
+     "text": "La reunión se aplazó hasta la semana próxima debido al mal tiempo."
+    }
+   ],
+   "correct": "e",
+   "explanation": "Edilgen 'se aplazó' ve 'debido a'."
+  },
+  {
+   "position": 41,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Ne kadar çok çalışırsan, o kadar başarılı olursun.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cuanto más éxito tienes, menos trabajas en el día."
+    },
+    {
+     "id": "b",
+     "text": "Si tienes éxito, entonces trabajas más que todos."
+    },
+    {
+     "id": "c",
+     "text": "Cuanto más trabajas, más éxito tienes."
+    },
+    {
+     "id": "d",
+     "text": "Cuanto más éxito tiene el trabajo, más grande eres tú."
+    },
+    {
+     "id": "e",
+     "text": "Trabajas tanto que nunca has tenido éxito alguno."
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Cuanto más ..., más ...' kalıbı."
+  },
+  {
+   "position": 42,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Yeni kütüphane öğrencilere geceleri de hizmet verecek.",
+   "options": [
+    {
+     "id": "a",
+     "text": "La nueva biblioteca estará cerrada a los estudiantes por la noche."
+    },
+    {
+     "id": "b",
+     "text": "A los estudiantes les servía la biblioteca antigua cada noche."
+    },
+    {
+     "id": "c",
+     "text": "La nueva biblioteca atenderá a los estudiantes de noche también."
+    },
+    {
+     "id": "d",
+     "text": "La nueva biblioteca atendía a los estudiantes solo de noche ayer."
+    },
+    {
+     "id": "e",
+     "text": "Los estudiantes atenderán la nueva biblioteca durante las noches."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Gelecek zaman: 'atenderá'."
+  },
+  {
+   "position": 43,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Antoni Gaudí nació en 1852 en Cataluña y se convirtió en uno de los arquitectos más originales de su época. Inspirado por las formas de la naturaleza, rechazó las líneas rectas y diseñó edificios de curvas suaves, colores vivos y detalles de cerámica. Su obra más conocida es la Sagrada Familia, en Barcelona, cuya construcción comenzó en 1882 y todavía no ha terminado. Gaudí dedicó sus últimos años casi por completo a este templo y llegó a vivir en su taller. Murió en 1926, atropellado por un tranvía, y pocas personas reconocieron al anciano de ropa humilde. Hoy millones de turistas visitan cada año sus edificios, varios de los cuales son Patrimonio de la Humanidad.",
+   "question_text": "¿En qué se inspiró Gaudí?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En las líneas rectas del arte clásico"
+    },
+    {
+     "id": "b",
+     "text": "En los templos romanos"
+    },
+    {
+     "id": "c",
+     "text": "En las formas de la naturaleza"
+    },
+    {
+     "id": "d",
+     "text": "En los rascacielos modernos"
+    },
+    {
+     "id": "e",
+     "text": "En las fábricas industriales"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Doğanın biçimlerinden."
+  },
+  {
+   "position": 44,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Antoni Gaudí nació en 1852 en Cataluña y se convirtió en uno de los arquitectos más originales de su época. Inspirado por las formas de la naturaleza, rechazó las líneas rectas y diseñó edificios de curvas suaves, colores vivos y detalles de cerámica. Su obra más conocida es la Sagrada Familia, en Barcelona, cuya construcción comenzó en 1882 y todavía no ha terminado. Gaudí dedicó sus últimos años casi por completo a este templo y llegó a vivir en su taller. Murió en 1926, atropellado por un tranvía, y pocas personas reconocieron al anciano de ropa humilde. Hoy millones de turistas visitan cada año sus edificios, varios de los cuales son Patrimonio de la Humanidad.",
+   "question_text": "¿Qué caracteriza sus edificios?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Techos planos de madera"
+    },
+    {
+     "id": "b",
+     "text": "Paredes lisas y blancas"
+    },
+    {
+     "id": "c",
+     "text": "Torres de cristal y acero"
+    },
+    {
+     "id": "d",
+     "text": "Líneas rectas y colores apagados"
+    },
+    {
+     "id": "e",
+     "text": "Curvas suaves y colores vivos"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Yumuşak kıvrımlar ve canlı renkler."
+  },
+  {
+   "position": 45,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Antoni Gaudí nació en 1852 en Cataluña y se convirtió en uno de los arquitectos más originales de su época. Inspirado por las formas de la naturaleza, rechazó las líneas rectas y diseñó edificios de curvas suaves, colores vivos y detalles de cerámica. Su obra más conocida es la Sagrada Familia, en Barcelona, cuya construcción comenzó en 1882 y todavía no ha terminado. Gaudí dedicó sus últimos años casi por completo a este templo y llegó a vivir en su taller. Murió en 1926, atropellado por un tranvía, y pocas personas reconocieron al anciano de ropa humilde. Hoy millones de turistas visitan cada año sus edificios, varios de los cuales son Patrimonio de la Humanidad.",
+   "question_text": "¿Qué se dice de la Sagrada Familia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Está cerrada al público"
+    },
+    {
+     "id": "b",
+     "text": "Se construyó en pocos años"
+    },
+    {
+     "id": "c",
+     "text": "Se terminó en 1926"
+    },
+    {
+     "id": "d",
+     "text": "Aún no se ha terminado"
+    },
+    {
+     "id": "e",
+     "text": "La diseñó otro arquitecto"
+    }
+   ],
+   "correct": "d",
+   "explanation": "İnşaat hâlâ sürüyor."
+  },
+  {
+   "position": 46,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Antoni Gaudí nació en 1852 en Cataluña y se convirtió en uno de los arquitectos más originales de su época. Inspirado por las formas de la naturaleza, rechazó las líneas rectas y diseñó edificios de curvas suaves, colores vivos y detalles de cerámica. Su obra más conocida es la Sagrada Familia, en Barcelona, cuya construcción comenzó en 1882 y todavía no ha terminado. Gaudí dedicó sus últimos años casi por completo a este templo y llegó a vivir en su taller. Murió en 1926, atropellado por un tranvía, y pocas personas reconocieron al anciano de ropa humilde. Hoy millones de turistas visitan cada año sus edificios, varios de los cuales son Patrimonio de la Humanidad.",
+   "question_text": "¿Cómo murió Gaudí?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Durante un viaje al extranjero"
+    },
+    {
+     "id": "b",
+     "text": "Atropellado por un tranvía"
+    },
+    {
+     "id": "c",
+     "text": "En la construcción del templo"
+    },
+    {
+     "id": "d",
+     "text": "Por una enfermedad en el taller"
+    },
+    {
+     "id": "e",
+     "text": "Tras una larga vejez en su casa"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Tramvayın çarpması sonucu."
+  },
+  {
+   "position": 47,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Antoni Gaudí nació en 1852 en Cataluña y se convirtió en uno de los arquitectos más originales de su época. Inspirado por las formas de la naturaleza, rechazó las líneas rectas y diseñó edificios de curvas suaves, colores vivos y detalles de cerámica. Su obra más conocida es la Sagrada Familia, en Barcelona, cuya construcción comenzó en 1882 y todavía no ha terminado. Gaudí dedicó sus últimos años casi por completo a este templo y llegó a vivir en su taller. Murió en 1926, atropellado por un tranvía, y pocas personas reconocieron al anciano de ropa humilde. Hoy millones de turistas visitan cada año sus edificios, varios de los cuales son Patrimonio de la Humanidad.",
+   "question_text": "¿Por qué pocas personas lo reconocieron?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Vivía en otro país"
+    },
+    {
+     "id": "b",
+     "text": "Había cambiado de nombre"
+    },
+    {
+     "id": "c",
+     "text": "Era muy joven"
+    },
+    {
+     "id": "d",
+     "text": "Vestía ropa humilde"
+    },
+    {
+     "id": "e",
+     "text": "Llevaba una máscara"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Gösterişsiz giyinmişti."
+  },
+  {
+   "position": 48,
+   "category": "reading",
+   "group": "r2",
+   "passage": "La siesta, costumbre muy extendida en España y América Latina, tiene su origen en las horas más calurosas del día, cuando los agricultores descansaban antes de volver al campo. Hoy muchos expertos recomiendan siestas cortas, de unos veinte o treinta minutos, porque mejoran la concentración y el estado de ánimo. Sin embargo, dormir demasiado durante el día puede dificultar el sueño nocturno. Además, el ritmo de vida urbano y los horarios laborales han reducido esta práctica en las grandes ciudades. Algunas empresas, no obstante, han instalado salas de descanso para sus empleados, convencidas de que un breve descanso aumenta la productividad.",
+   "question_text": "¿Cuál es el origen de la siesta?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Las leyes laborales modernas"
+    },
+    {
+     "id": "b",
+     "text": "Los horarios de las escuelas"
+    },
+    {
+     "id": "c",
+     "text": "El calor de las horas centrales"
+    },
+    {
+     "id": "d",
+     "text": "El frío de las noches de invierno"
+    },
+    {
+     "id": "e",
+     "text": "La costumbre de cenar tarde"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Günün sıcak saatleri."
+  },
+  {
+   "position": 49,
+   "category": "reading",
+   "group": "r2",
+   "passage": "La siesta, costumbre muy extendida en España y América Latina, tiene su origen en las horas más calurosas del día, cuando los agricultores descansaban antes de volver al campo. Hoy muchos expertos recomiendan siestas cortas, de unos veinte o treinta minutos, porque mejoran la concentración y el estado de ánimo. Sin embargo, dormir demasiado durante el día puede dificultar el sueño nocturno. Además, el ritmo de vida urbano y los horarios laborales han reducido esta práctica en las grandes ciudades. Algunas empresas, no obstante, han instalado salas de descanso para sus empleados, convencidas de que un breve descanso aumenta la productividad.",
+   "question_text": "¿Cuánto deben durar las siestas según los expertos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Toda la tarde y la noche"
+    },
+    {
+     "id": "b",
+     "text": "Más de tres horas seguidas"
+    },
+    {
+     "id": "c",
+     "text": "Una hora y media exacta cada día"
+    },
+    {
+     "id": "d",
+     "text": "Solo cinco minutos al día"
+    },
+    {
+     "id": "e",
+     "text": "Unos veinte o treinta minutos"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Yirmi-otuz dakika."
+  },
+  {
+   "position": 50,
+   "category": "reading",
+   "group": "r2",
+   "passage": "La siesta, costumbre muy extendida en España y América Latina, tiene su origen en las horas más calurosas del día, cuando los agricultores descansaban antes de volver al campo. Hoy muchos expertos recomiendan siestas cortas, de unos veinte o treinta minutos, porque mejoran la concentración y el estado de ánimo. Sin embargo, dormir demasiado durante el día puede dificultar el sueño nocturno. Además, el ritmo de vida urbano y los horarios laborales han reducido esta práctica en las grandes ciudades. Algunas empresas, no obstante, han instalado salas de descanso para sus empleados, convencidas de que un breve descanso aumenta la productividad.",
+   "question_text": "¿Qué riesgo tiene dormir demasiado de día?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Mejorar el estado de ánimo"
+    },
+    {
+     "id": "b",
+     "text": "Dificultar el sueño nocturno"
+    },
+    {
+     "id": "c",
+     "text": "Aumentar la productividad"
+    },
+    {
+     "id": "d",
+     "text": "Reducir el cansancio acumulado"
+    },
+    {
+     "id": "e",
+     "text": "Provocar calor excesivo"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Gece uykusunu zorlaştırır."
+  },
+  {
+   "position": 51,
+   "category": "reading",
+   "group": "r2",
+   "passage": "La siesta, costumbre muy extendida en España y América Latina, tiene su origen en las horas más calurosas del día, cuando los agricultores descansaban antes de volver al campo. Hoy muchos expertos recomiendan siestas cortas, de unos veinte o treinta minutos, porque mejoran la concentración y el estado de ánimo. Sin embargo, dormir demasiado durante el día puede dificultar el sueño nocturno. Además, el ritmo de vida urbano y los horarios laborales han reducido esta práctica en las grandes ciudades. Algunas empresas, no obstante, han instalado salas de descanso para sus empleados, convencidas de que un breve descanso aumenta la productividad.",
+   "question_text": "¿Por qué ha disminuido la siesta en las ciudades?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Por el aumento del calor"
+    },
+    {
+     "id": "b",
+     "text": "Por el ritmo de vida urbano"
+    },
+    {
+     "id": "c",
+     "text": "Porque los médicos la desaconsejan siempre"
+    },
+    {
+     "id": "d",
+     "text": "Por la prohibición de las empresas"
+    },
+    {
+     "id": "e",
+     "text": "Porque los agricultores la prohibieron"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Yaşam temposu ve mesai."
+  },
+  {
+   "position": 52,
+   "category": "reading",
+   "group": "r2",
+   "passage": "La siesta, costumbre muy extendida en España y América Latina, tiene su origen en las horas más calurosas del día, cuando los agricultores descansaban antes de volver al campo. Hoy muchos expertos recomiendan siestas cortas, de unos veinte o treinta minutos, porque mejoran la concentración y el estado de ánimo. Sin embargo, dormir demasiado durante el día puede dificultar el sueño nocturno. Además, el ritmo de vida urbano y los horarios laborales han reducido esta práctica en las grandes ciudades. Algunas empresas, no obstante, han instalado salas de descanso para sus empleados, convencidas de que un breve descanso aumenta la productividad.",
+   "question_text": "¿Qué han hecho algunas empresas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cerrar por la tarde"
+    },
+    {
+     "id": "b",
+     "text": "Reducir el sueldo"
+    },
+    {
+     "id": "c",
+     "text": "Cambiar el horario de las escuelas"
+    },
+    {
+     "id": "d",
+     "text": "Prohibir cualquier descanso"
+    },
+    {
+     "id": "e",
+     "text": "Instalar salas de descanso"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Dinlenme odaları kurdular."
+  },
+  {
+   "position": 53,
+   "category": "reading",
+   "group": "r3",
+   "passage": "La energía solar es una de las fuentes renovables que más ha crecido en la última década. Los paneles transforman la luz del sol en electricidad sin emitir gases contaminantes, y su precio ha bajado de forma notable. Muchos hogares ya instalan paneles en sus tejados para reducir la factura de la luz. No obstante, esta tecnología presenta limitaciones: solo produce electricidad durante el día y su rendimiento disminuye en los días nublados. Para resolver este problema, los ingenieros trabajan en baterías capaces de almacenar el exceso de energía. Mientras tanto, los países con mayor número de horas de sol, como España o Chile, aprovechan al máximo esta ventaja.",
+   "question_text": "¿Por qué es una energía limpia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Usa baterías de carbón"
+    },
+    {
+     "id": "b",
+     "text": "Funciona con petróleo reciclado"
+    },
+    {
+     "id": "c",
+     "text": "Es más barata que cualquier otra"
+    },
+    {
+     "id": "d",
+     "text": "Se produce solo en invierno"
+    },
+    {
+     "id": "e",
+     "text": "No emite gases contaminantes"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Kirletici gaz salmaz."
+  },
+  {
+   "position": 54,
+   "category": "reading",
+   "group": "r3",
+   "passage": "La energía solar es una de las fuentes renovables que más ha crecido en la última década. Los paneles transforman la luz del sol en electricidad sin emitir gases contaminantes, y su precio ha bajado de forma notable. Muchos hogares ya instalan paneles en sus tejados para reducir la factura de la luz. No obstante, esta tecnología presenta limitaciones: solo produce electricidad durante el día y su rendimiento disminuye en los días nublados. Para resolver este problema, los ingenieros trabajan en baterías capaces de almacenar el exceso de energía. Mientras tanto, los países con mayor número de horas de sol, como España o Chile, aprovechan al máximo esta ventaja.",
+   "question_text": "¿Qué ha pasado con el precio de los paneles?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ha bajado notablemente"
+    },
+    {
+     "id": "b",
+     "text": "Depende del país vecino"
+    },
+    {
+     "id": "c",
+     "text": "Se ha mantenido igual"
+    },
+    {
+     "id": "d",
+     "text": "Ha subido mucho"
+    },
+    {
+     "id": "e",
+     "text": "Solo baja en invierno"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Belirgin biçimde düştü."
+  },
+  {
+   "position": 55,
+   "category": "reading",
+   "group": "r3",
+   "passage": "La energía solar es una de las fuentes renovables que más ha crecido en la última década. Los paneles transforman la luz del sol en electricidad sin emitir gases contaminantes, y su precio ha bajado de forma notable. Muchos hogares ya instalan paneles en sus tejados para reducir la factura de la luz. No obstante, esta tecnología presenta limitaciones: solo produce electricidad durante el día y su rendimiento disminuye en los días nublados. Para resolver este problema, los ingenieros trabajan en baterías capaces de almacenar el exceso de energía. Mientras tanto, los países con mayor número de horas de sol, como España o Chile, aprovechan al máximo esta ventaja.",
+   "question_text": "¿Qué limitación tiene la energía solar?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Solo produce durante el día"
+    },
+    {
+     "id": "b",
+     "text": "Contamina más que el carbón"
+    },
+    {
+     "id": "c",
+     "text": "Cuesta más que la gasolina"
+    },
+    {
+     "id": "d",
+     "text": "Solo sirve en zonas frías"
+    },
+    {
+     "id": "e",
+     "text": "Necesita agua caliente"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Yalnızca gündüz üretir."
+  },
+  {
+   "position": 56,
+   "category": "reading",
+   "group": "r3",
+   "passage": "La energía solar es una de las fuentes renovables que más ha crecido en la última década. Los paneles transforman la luz del sol en electricidad sin emitir gases contaminantes, y su precio ha bajado de forma notable. Muchos hogares ya instalan paneles en sus tejados para reducir la factura de la luz. No obstante, esta tecnología presenta limitaciones: solo produce electricidad durante el día y su rendimiento disminuye en los días nublados. Para resolver este problema, los ingenieros trabajan en baterías capaces de almacenar el exceso de energía. Mientras tanto, los países con mayor número de horas de sol, como España o Chile, aprovechan al máximo esta ventaja.",
+   "question_text": "¿En qué trabajan los ingenieros?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En paneles que consuman petróleo"
+    },
+    {
+     "id": "b",
+     "text": "En baterías de almacenamiento"
+    },
+    {
+     "id": "c",
+     "text": "En reducir las horas de sol"
+    },
+    {
+     "id": "d",
+     "text": "En tejados más grandes"
+    },
+    {
+     "id": "e",
+     "text": "En nuevos gases limpios"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Fazlayı depolayan bataryalar."
+  },
+  {
+   "position": 57,
+   "category": "reading",
+   "group": "r3",
+   "passage": "La energía solar es una de las fuentes renovables que más ha crecido en la última década. Los paneles transforman la luz del sol en electricidad sin emitir gases contaminantes, y su precio ha bajado de forma notable. Muchos hogares ya instalan paneles en sus tejados para reducir la factura de la luz. No obstante, esta tecnología presenta limitaciones: solo produce electricidad durante el día y su rendimiento disminuye en los días nublados. Para resolver este problema, los ingenieros trabajan en baterías capaces de almacenar el exceso de energía. Mientras tanto, los países con mayor número de horas de sol, como España o Chile, aprovechan al máximo esta ventaja.",
+   "question_text": "¿Qué países aprovechan mejor esta fuente?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Los que no tienen tejados"
+    },
+    {
+     "id": "b",
+     "text": "Los que prohíben las baterías"
+    },
+    {
+     "id": "c",
+     "text": "Los que tienen más lluvia"
+    },
+    {
+     "id": "d",
+     "text": "Los de muchas horas de sol"
+    },
+    {
+     "id": "e",
+     "text": "Los más fríos del norte"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Güneşli saati çok olanlar."
+  },
+  {
+   "position": 58,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Don Quijote de la Mancha, publicado en dos partes en 1605 y 1615, narra las aventuras de un hidalgo que, tras leer demasiados libros de caballerías, decide convertirse en caballero andante. Acompañado por su fiel escudero, Sancho Panza, recorre los campos de La Mancha confundiendo la realidad con la fantasía: así, los molinos de viento le parecen gigantes. Aunque la obra comenzó como una parodia de los libros de caballerías, con el tiempo se convirtió en una reflexión profunda sobre la libertad y la condición humana. Su autor, Miguel de Cervantes, vivió una vida llena de dificultades, pero su novela es hoy una de las más traducidas y leídas del mundo.",
+   "question_text": "¿Qué decide hacer el protagonista?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Estudiar derecho en la universidad"
+    },
+    {
+     "id": "b",
+     "text": "Escribir libros de caballerías"
+    },
+    {
+     "id": "c",
+     "text": "Dedicarse a la agricultura"
+    },
+    {
+     "id": "d",
+     "text": "Convertirse en caballero andante"
+    },
+    {
+     "id": "e",
+     "text": "Viajar a otro país en barco"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Gezgin şövalye olmaya karar verir."
+  },
+  {
+   "position": 59,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Don Quijote de la Mancha, publicado en dos partes en 1605 y 1615, narra las aventuras de un hidalgo que, tras leer demasiados libros de caballerías, decide convertirse en caballero andante. Acompañado por su fiel escudero, Sancho Panza, recorre los campos de La Mancha confundiendo la realidad con la fantasía: así, los molinos de viento le parecen gigantes. Aunque la obra comenzó como una parodia de los libros de caballerías, con el tiempo se convirtió en una reflexión profunda sobre la libertad y la condición humana. Su autor, Miguel de Cervantes, vivió una vida llena de dificultades, pero su novela es hoy una de las más traducidas y leídas del mundo.",
+   "question_text": "¿Quién lo acompaña?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un soldado de Cervantes"
+    },
+    {
+     "id": "b",
+     "text": "Su vecino el barbero"
+    },
+    {
+     "id": "c",
+     "text": "Su escudero Sancho Panza"
+    },
+    {
+     "id": "d",
+     "text": "Un joven pastor de ovejas"
+    },
+    {
+     "id": "e",
+     "text": "Su hermano menor"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Silahtarı Sancho Panza."
+  },
+  {
+   "position": 60,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Don Quijote de la Mancha, publicado en dos partes en 1605 y 1615, narra las aventuras de un hidalgo que, tras leer demasiados libros de caballerías, decide convertirse en caballero andante. Acompañado por su fiel escudero, Sancho Panza, recorre los campos de La Mancha confundiendo la realidad con la fantasía: así, los molinos de viento le parecen gigantes. Aunque la obra comenzó como una parodia de los libros de caballerías, con el tiempo se convirtió en una reflexión profunda sobre la libertad y la condición humana. Su autor, Miguel de Cervantes, vivió una vida llena de dificultades, pero su novela es hoy una de las más traducidas y leídas del mundo.",
+   "question_text": "¿Qué confunde el protagonista con gigantes?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Los molinos de viento"
+    },
+    {
+     "id": "b",
+     "text": "Los árboles del bosque"
+    },
+    {
+     "id": "c",
+     "text": "Las montañas lejanas"
+    },
+    {
+     "id": "d",
+     "text": "Las torres del castillo"
+    },
+    {
+     "id": "e",
+     "text": "Los rebaños de ovejas"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Yel değirmenleri."
+  },
+  {
+   "position": 61,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Don Quijote de la Mancha, publicado en dos partes en 1605 y 1615, narra las aventuras de un hidalgo que, tras leer demasiados libros de caballerías, decide convertirse en caballero andante. Acompañado por su fiel escudero, Sancho Panza, recorre los campos de La Mancha confundiendo la realidad con la fantasía: así, los molinos de viento le parecen gigantes. Aunque la obra comenzó como una parodia de los libros de caballerías, con el tiempo se convirtió en una reflexión profunda sobre la libertad y la condición humana. Su autor, Miguel de Cervantes, vivió una vida llena de dificultades, pero su novela es hoy una de las más traducidas y leídas del mundo.",
+   "question_text": "¿Cómo comenzó la obra?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Como una parodia de caballerías"
+    },
+    {
+     "id": "b",
+     "text": "Como un poema épico antiguo"
+    },
+    {
+     "id": "c",
+     "text": "Como un libro de viajes"
+    },
+    {
+     "id": "d",
+     "text": "Como una obra de teatro"
+    },
+    {
+     "id": "e",
+     "text": "Como un tratado de filosofía moral"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Şövalye romanlarının parodisi olarak."
+  },
+  {
+   "position": 62,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Don Quijote de la Mancha, publicado en dos partes en 1605 y 1615, narra las aventuras de un hidalgo que, tras leer demasiados libros de caballerías, decide convertirse en caballero andante. Acompañado por su fiel escudero, Sancho Panza, recorre los campos de La Mancha confundiendo la realidad con la fantasía: así, los molinos de viento le parecen gigantes. Aunque la obra comenzó como una parodia de los libros de caballerías, con el tiempo se convirtió en una reflexión profunda sobre la libertad y la condición humana. Su autor, Miguel de Cervantes, vivió una vida llena de dificultades, pero su novela es hoy una de las más traducidas y leídas del mundo.",
+   "question_text": "¿Qué se dice de Cervantes?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Nunca salió de su pueblo natal"
+    },
+    {
+     "id": "b",
+     "text": "Escribió solo poesía"
+    },
+    {
+     "id": "c",
+     "text": "Tuvo una vida muy difícil"
+    },
+    {
+     "id": "d",
+     "text": "Vivió siempre con grandes riquezas"
+    },
+    {
+     "id": "e",
+     "text": "No publicó ninguna obra en vida"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Zorluklarla dolu bir hayat sürdü."
+  },
+  {
+   "position": 63,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— ¿Sabes a qué hora empieza mañana la conferencia?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Creo que a las nueve, pero mejor confirmarlo."
+    },
+    {
+     "id": "b",
+     "text": "Mañana compraré una entrada para el teatro de la ciudad."
+    },
+    {
+     "id": "c",
+     "text": "Empezó ayer y acabó a las nueve de la noche en el teatro."
+    },
+    {
+     "id": "d",
+     "text": "La conferencia es larga porque hay muchos libros."
+    },
+    {
+     "id": "e",
+     "text": "El programa lo escribió un autor muy famoso."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Saat sorusuna saat bildiren yanıt."
+  },
+  {
+   "position": 64,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Perdone, ¿cómo se llega a la estación de metro más cercana?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Yo viajo en metro todas las mañanas."
+    },
+    {
+     "id": "b",
+     "text": "El billete cuesta más que el año pasado."
+    },
+    {
+     "id": "c",
+     "text": "Siga recto dos calles y gire a la izquierda."
+    },
+    {
+     "id": "d",
+     "text": "El metro tardó más de veinte años en construirse."
+    },
+    {
+     "id": "e",
+     "text": "La estación tiene el nombre de un poeta."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Yol tarifi."
+  },
+  {
+   "position": 65,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Me parece que esta película es demasiado larga.\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Estoy de acuerdo, aunque el final merece la pena."
+    },
+    {
+     "id": "b",
+     "text": "He olvidado dónde aparqué el coche esta mañana."
+    },
+    {
+     "id": "c",
+     "text": "Sí, las entradas se venden en la taquilla del cine."
+    },
+    {
+     "id": "d",
+     "text": "Estoy de acuerdo, el director nació en un pueblo pequeño."
+    },
+    {
+     "id": "e",
+     "text": "No, la película se rodó en Italia el verano pasado."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Görüşe uygun yanıt."
+  },
+  {
+   "position": 66,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— ¿Podría ayudarme a llevar estas bolsas?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "No, las bolsas son de cuero marrón."
+    },
+    {
+     "id": "b",
+     "text": "Las bolsas cuestan demasiado para mí."
+    },
+    {
+     "id": "c",
+     "text": "Claro, están en el segundo piso desde ayer."
+    },
+    {
+     "id": "d",
+     "text": "Estudio en la universidad, en segundo curso."
+    },
+    {
+     "id": "e",
+     "text": "Claro, con mucho gusto."
+    }
+   ],
+   "correct": "e",
+   "explanation": "Ricaya olumlu yanıt."
+  },
+  {
+   "position": 67,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— ¿Por qué no viniste ayer a la reunión?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Lo siento, iré ayer por la noche."
+    },
+    {
+     "id": "b",
+     "text": "La reunión fue en una sala muy bonita."
+    },
+    {
+     "id": "c",
+     "text": "Lo siento, estaba enfermo y no avisé."
+    },
+    {
+     "id": "d",
+     "text": "Porque la reunión será mañana por la tarde."
+    },
+    {
+     "id": "e",
+     "text": "Suelo ir a muchas reuniones los sábados."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Neden sorusuna özür ve açıklama."
+  },
+  {
+   "position": 68,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "De no ser por la ayuda de sus amigos, no habría terminado la reforma.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sus amigos le impidieron terminar la reforma."
+    },
+    {
+     "id": "b",
+     "text": "No empezó la reforma porque sus amigos ayudaban."
+    },
+    {
+     "id": "c",
+     "text": "Sus amigos se negaron a ayudar y no terminó."
+    },
+    {
+     "id": "d",
+     "text": "Terminó la reforma gracias a la ayuda de sus amigos."
+    },
+    {
+     "id": "e",
+     "text": "Terminó la reforma aunque sus amigos no le ayudaron."
+    }
+   ],
+   "correct": "d",
+   "explanation": "'De no ser por' = olmasaydı."
+  },
+  {
+   "position": 69,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Apenas entré en la habitación, sonó el teléfono.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Entré cuando el teléfono ya había dejado de sonar."
+    },
+    {
+     "id": "b",
+     "text": "El teléfono sonó mucho antes de que yo llegara."
+    },
+    {
+     "id": "c",
+     "text": "Entré en la habitación para contestar la llamada."
+    },
+    {
+     "id": "d",
+     "text": "El teléfono sonó mientras yo salía de la habitación."
+    },
+    {
+     "id": "e",
+     "text": "El teléfono sonó justo después de que yo entrara."
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Apenas' = hemen."
+  },
+  {
+   "position": 70,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "No pudo evitar aceptar la propuesta.",
+   "options": [
+    {
+     "id": "a",
+     "text": "La propuesta no tenía nada que ver con él."
+    },
+    {
+     "id": "b",
+     "text": "No escuchó la propuesta de su jefe."
+    },
+    {
+     "id": "c",
+     "text": "No quiso aceptar y discutió durante horas."
+    },
+    {
+     "id": "d",
+     "text": "Se vio obligado a aceptar la propuesta."
+    },
+    {
+     "id": "e",
+     "text": "Rechazó la propuesta sin pensarlo."
+    }
+   ],
+   "correct": "d",
+   "explanation": "'No pudo evitar' = zorunda kaldı."
+  },
+  {
+   "position": 71,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Solo unos pocos estudiantes entregaron el trabajo a tiempo.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ningún estudiante pudo entregar el trabajo."
+    },
+    {
+     "id": "b",
+     "text": "Todos entregaron el trabajo antes del plazo."
+    },
+    {
+     "id": "c",
+     "text": "Los estudiantes pidieron ampliar el plazo."
+    },
+    {
+     "id": "d",
+     "text": "La mayoría no entregó el trabajo a tiempo."
+    },
+    {
+     "id": "e",
+     "text": "Casi todos entregaron el trabajo a tiempo."
+    }
+   ],
+   "correct": "d",
+   "explanation": "'Solo unos pocos' = çok azı."
+  },
+  {
+   "position": 72,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "El ser humano no puede vivir mucho tiempo sin agua. ---- Por eso los médicos recomiendan beber al menos litro y medio al día.",
+   "options": [
+    {
+     "id": "a",
+     "text": "El té se bebe en muchos países del mundo."
+    },
+    {
+     "id": "b",
+     "text": "El hielo flota sobre el agua en invierno."
+    },
+    {
+     "id": "c",
+     "text": "A muchos turistas les gusta descansar junto a los lagos."
+    },
+    {
+     "id": "d",
+     "text": "El agua interviene en casi todos los procesos."
+    },
+    {
+     "id": "e",
+     "text": "Los ríos de España desembocan en distintos mares."
+    }
+   ],
+   "correct": "d",
+   "explanation": "'Por eso' sonucu suyun önemine bağlanır."
+  },
+  {
+   "position": 73,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Los primeros libros se copiaban a mano, por lo que eran muy caros. ---- Los libros se hicieron mucho más accesibles para la gente corriente.",
+   "options": [
+    {
+     "id": "a",
+     "text": "El papel se fabricaba con trapos, madera y paja."
+    },
+    {
+     "id": "b",
+     "text": "A los escritores les gusta trabajar de noche."
+    },
+    {
+     "id": "c",
+     "text": "La imprenta aceleró enormemente su producción."
+    },
+    {
+     "id": "d",
+     "text": "Muchos monjes vivían en grandes monasterios de Europa."
+    },
+    {
+     "id": "e",
+     "text": "Las bibliotecas abrían por la mañana."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Ucuzlama nedeni matbaadır."
+  },
+  {
+   "position": 74,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "En las grandes ciudades la gente se queja a menudo del ruido. ---- Esto provoca cansancio e irritabilidad.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Muchos vecinos van al trabajo en coche."
+    },
+    {
+     "id": "b",
+     "text": "Las ciudades suelen construirse junto a los ríos."
+    },
+    {
+     "id": "c",
+     "text": "El metro funciona desde primera hora."
+    },
+    {
+     "id": "d",
+     "text": "En el centro se crean parques nuevos."
+    },
+    {
+     "id": "e",
+     "text": "El ruido constante afecta al sistema nervioso."
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Esto provoca' gürültünün etkisini gerektirir."
+  },
+  {
+   "position": 75,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "En invierno, muchas aves migran hacia el sur. ---- Las que se quedan aprenden a buscar comida bajo la nieve.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Las plumas ayudan a las aves a volar."
+    },
+    {
+     "id": "b",
+     "text": "Allí encuentran más alimento y un clima más suave."
+    },
+    {
+     "id": "c",
+     "text": "Las aves construyen nidos en los árboles en primavera."
+    },
+    {
+     "id": "d",
+     "text": "Algunas aves cantan por la mañana."
+    },
+    {
+     "id": "e",
+     "text": "Los zoólogos estudian aves en laboratorios."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Göç nedeni: yiyecek ve ılıman iklim."
+  },
+  {
+   "position": 76,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Los volcanes se forman donde el magma sube hacia la superficie de la Tierra.\n(II) Durante una erupción, el cráter expulsa ceniza, gases y lava.\n(III) Algunos volcanes permanecen dormidos durante siglos y despiertan de repente.\n(IV) Los primeros torneos de ajedrez se celebraron en grandes ciudades europeas.\n(V) Los científicos los vigilan con instrumentos especiales.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "d",
+   "explanation": "(IV) satranç turnuvalarına geçer; yanardağ anlatımını bozar."
+  },
+  {
+   "position": 77,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) El pan es uno de los alimentos más antiguos de la humanidad.\n(II) El planeta Venus gira alrededor del Sol en sentido contrario.\n(III) El pan se prepara con harina, agua y levadura.\n(IV) En cada país existen cientos de tipos de pan.\n(V) El pan fresco se conserva mejor en un lugar seco y fresco.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "b",
+   "explanation": "(II) Venüs'e geçer; ekmek anlatımını bozar."
+  },
+  {
+   "position": 78,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) La bicicleta apareció a principios del siglo XIX.\n(II) Los primeros modelos no tenían pedales y los ciclistas se impulsaban con los pies.\n(III) Más tarde se mejoró el diseño y se hizo más cómoda.\n(IV) Hoy se considera uno de los transportes más ecológicos.\n(V) Los cisnes suelen formar parejas para toda la vida.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "e",
+   "explanation": "(V) kuğulara geçer; bisiklet anlatımını bozar."
+  },
+  {
+   "position": 79,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) El teatro nació en la antigua Grecia como parte de fiestas religiosas.\n(II) Los actores actuaban en espacios abiertos y llevaban máscaras.\n(III) El café se cultiva en países tropicales.\n(IV) Con el tiempo se construyeron teatros en las ciudades.\n(V) Muchas obras actuales siguen las tradiciones de los autores clásicos.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "c",
+   "explanation": "(III) kahveye geçer; tiyatro anlatımını bozar."
+  },
+  {
+   "position": 80,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Los cocodrilos viven en los ríos cálidos de África y Asia.\n(II) Los bancos guardan el dinero de los clientes y conceden préstamos.\n(III) El préstamo debe devolverse con intereses en el plazo acordado.\n(IV) Antes de concederlo, el banco comprueba los ingresos del solicitante.\n(V) Si alguien no paga a tiempo, el banco puede cobrar una multa.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "a",
+   "explanation": "(I) timsahlara geçer; banka anlatımını bozar."
+  }
+ ],
+ "year": 2027,
+ "season": 1
+}

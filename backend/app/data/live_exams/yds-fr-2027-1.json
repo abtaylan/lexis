@@ -1,0 +1,2490 @@
+{
+ "exam_type": "yds",
+ "lang": "fr",
+ "field": null,
+ "source": "claude-author-live",
+ "questions": [
+  {
+   "position": 1,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Le gouvernement a décidé d'---- les aides aux familles modestes.",
+   "options": [
+    {
+     "id": "a",
+     "text": "imiter"
+    },
+    {
+     "id": "b",
+     "text": "élargir"
+    },
+    {
+     "id": "c",
+     "text": "fondre"
+    },
+    {
+     "id": "d",
+     "text": "cacher"
+    },
+    {
+     "id": "e",
+     "text": "bâiller"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Yardımları genişletmek: 'élargir'."
+  },
+  {
+   "position": 2,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Après l'orage, les voisins ont dû ---- les dégâts causés à leurs maisons.",
+   "options": [
+    {
+     "id": "a",
+     "text": "danser"
+    },
+    {
+     "id": "b",
+     "text": "moissonner"
+    },
+    {
+     "id": "c",
+     "text": "réparer"
+    },
+    {
+     "id": "d",
+     "text": "hériter"
+    },
+    {
+     "id": "e",
+     "text": "déguiser"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Hasarı onarmak: 'réparer'."
+  },
+  {
+   "position": 3,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "L'entreprise s'est ---- à verser une indemnité aux employés concernés.",
+   "options": [
+    {
+     "id": "a",
+     "text": "évanouie"
+    },
+    {
+     "id": "b",
+     "text": "peignée"
+    },
+    {
+     "id": "c",
+     "text": "engagée"
+    },
+    {
+     "id": "d",
+     "text": "ennuyée"
+    },
+    {
+     "id": "e",
+     "text": "cachée"
+    }
+   ],
+   "correct": "c",
+   "explanation": "'S'engager à' = taahhüt etmek."
+  },
+  {
+   "position": 4,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Les scientifiques ont mis en garde contre le ---- d'une nouvelle épidémie.",
+   "options": [
+    {
+     "id": "a",
+     "text": "risque"
+    },
+    {
+     "id": "b",
+     "text": "applaudissement"
+    },
+    {
+     "id": "c",
+     "text": "plafond"
+    },
+    {
+     "id": "d",
+     "text": "mouchoir"
+    },
+    {
+     "id": "e",
+     "text": "petit-déjeuner"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Yeni salgın riski: 'risque'."
+  },
+  {
+   "position": 5,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Il est essentiel de ---- le mode d'emploi avant d'utiliser l'appareil.",
+   "options": [
+    {
+     "id": "a",
+     "text": "tisser"
+    },
+    {
+     "id": "b",
+     "text": "peindre"
+    },
+    {
+     "id": "c",
+     "text": "frire"
+    },
+    {
+     "id": "d",
+     "text": "lire"
+    },
+    {
+     "id": "e",
+     "text": "creuser"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Kullanım kılavuzunu okumak: 'lire'."
+  },
+  {
+   "position": 6,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "La conférence était si ---- que plusieurs auditeurs se sont endormis.",
+   "options": [
+    {
+     "id": "a",
+     "text": "passionnante"
+    },
+    {
+     "id": "b",
+     "text": "captivante"
+    },
+    {
+     "id": "c",
+     "text": "ennuyeuse"
+    },
+    {
+     "id": "d",
+     "text": "amusante"
+    },
+    {
+     "id": "e",
+     "text": "brillante"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Uyumaya neden olan: 'ennuyeuse'."
+  },
+  {
+   "position": 7,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Si j'avais eu plus de temps, je t'---- rendu visite.",
+   "options": [
+    {
+     "id": "a",
+     "text": "avais"
+    },
+    {
+     "id": "b",
+     "text": "ai"
+    },
+    {
+     "id": "c",
+     "text": "aurais"
+    },
+    {
+     "id": "d",
+     "text": "aurai"
+    },
+    {
+     "id": "e",
+     "text": "aie"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Üçüncü tip koşul: 'aurais rendu'."
+  },
+  {
+   "position": 8,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "J'espère que tout ---- bien pour toi à l'examen demain.",
+   "options": [
+    {
+     "id": "a",
+     "text": "se soit passé"
+    },
+    {
+     "id": "b",
+     "text": "se passait"
+    },
+    {
+     "id": "c",
+     "text": "se passerait"
+    },
+    {
+     "id": "d",
+     "text": "se passât"
+    },
+    {
+     "id": "e",
+     "text": "se passera"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Espérer que' + futur."
+  },
+  {
+   "position": 9,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "La maison ---- nous habitons est très ancienne.",
+   "options": [
+    {
+     "id": "a",
+     "text": "lequel"
+    },
+    {
+     "id": "b",
+     "text": "où"
+    },
+    {
+     "id": "c",
+     "text": "que"
+    },
+    {
+     "id": "d",
+     "text": "dont"
+    },
+    {
+     "id": "e",
+     "text": "qui"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Yer ilgi zamiri: 'où'."
+  },
+  {
+   "position": 10,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Quand nous sommes arrivés au cinéma, le film ---- déjà commencé.",
+   "options": [
+    {
+     "id": "a",
+     "text": "a"
+    },
+    {
+     "id": "b",
+     "text": "ait"
+    },
+    {
+     "id": "c",
+     "text": "avait"
+    },
+    {
+     "id": "d",
+     "text": "avait eu"
+    },
+    {
+     "id": "e",
+     "text": "aura"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Plus-que-parfait: 'avait commencé'."
+  },
+  {
+   "position": 11,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Je ne pense pas qu'il ---- la vérité.",
+   "options": [
+    {
+     "id": "a",
+     "text": "disait"
+    },
+    {
+     "id": "b",
+     "text": "dise"
+    },
+    {
+     "id": "c",
+     "text": "dit"
+    },
+    {
+     "id": "d",
+     "text": "dira"
+    },
+    {
+     "id": "e",
+     "text": "dirait"
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Ne pas penser que' + subjonctif."
+  },
+  {
+   "position": 12,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Le rapport ---- présenté par le directeur la semaine dernière.",
+   "options": [
+    {
+     "id": "a",
+     "text": "avait"
+    },
+    {
+     "id": "b",
+     "text": "était à"
+    },
+    {
+     "id": "c",
+     "text": "sera"
+    },
+    {
+     "id": "d",
+     "text": "a été"
+    },
+    {
+     "id": "e",
+     "text": "est"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Edilgen passé composé: 'a été présenté'."
+  },
+  {
+   "position": 13,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "J'aimerais que tu ---- plus souvent.",
+   "options": [
+    {
+     "id": "a",
+     "text": "venais"
+    },
+    {
+     "id": "b",
+     "text": "viennes"
+    },
+    {
+     "id": "c",
+     "text": "viendras"
+    },
+    {
+     "id": "d",
+     "text": "viendrais"
+    },
+    {
+     "id": "e",
+     "text": "viens"
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Aimer que' + subjonctif."
+  },
+  {
+   "position": 14,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "---- il pleuve, nous ferons quand même une excursion.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pour qu'"
+    },
+    {
+     "id": "b",
+     "text": "Bien qu'"
+    },
+    {
+     "id": "c",
+     "text": "Parce qu'"
+    },
+    {
+     "id": "d",
+     "text": "Dès qu'"
+    },
+    {
+     "id": "e",
+     "text": "Puisqu'"
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Bien que' + subjonctif = -e rağmen."
+  },
+  {
+   "position": 15,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Nous avons attendu ---- le train arrive, presque deux heures plus tard.",
+   "options": [
+    {
+     "id": "a",
+     "text": "afin que"
+    },
+    {
+     "id": "b",
+     "text": "pendant que"
+    },
+    {
+     "id": "c",
+     "text": "avant de"
+    },
+    {
+     "id": "d",
+     "text": "jusqu'à ce que"
+    },
+    {
+     "id": "e",
+     "text": "depuis que"
+    }
+   ],
+   "correct": "d",
+   "explanation": "'Jusqu'à ce que' = -e kadar."
+  },
+  {
+   "position": 16,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "L'étudiant ---- l'exposé nous a tous enthousiasmés a reçu un prix.",
+   "options": [
+    {
+     "id": "a",
+     "text": "que"
+    },
+    {
+     "id": "b",
+     "text": "qui"
+    },
+    {
+     "id": "c",
+     "text": "où"
+    },
+    {
+     "id": "d",
+     "text": "dont"
+    },
+    {
+     "id": "e",
+     "text": "auquel"
+    }
+   ],
+   "correct": "d",
+   "explanation": "İyelik ilgi zamiri: 'dont'."
+  },
+  {
+   "position": 17,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Le chocolat est fabriqué à partir des fèves du cacaoyer, un arbre qui (17) ---- originaire d'Amérique centrale. Les Aztèques buvaient une boisson amère à base de cacao, qu'ils (18) ---- comme un cadeau des dieux. Les Espagnols l'ont rapportée en Europe au XVIe siècle, mais ce n'est qu'après l'ajout de sucre (19) ---- elle est devenue populaire. Aujourd'hui, la Côte d'Ivoire est le premier producteur mondial, (20) ---- la Suisse et la Belgique sont réputées pour leurs fabricants. Les nutritionnistes rappellent que le chocolat noir est meilleur pour la santé (21) ---- le chocolat au lait.",
+   "question_text": "Blank (1)",
+   "options": [
+    {
+     "id": "a",
+     "text": "fût"
+    },
+    {
+     "id": "b",
+     "text": "est"
+    },
+    {
+     "id": "c",
+     "text": "serait"
+    },
+    {
+     "id": "d",
+     "text": "soit"
+    },
+    {
+     "id": "e",
+     "text": "étant"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Şimdiki zaman: 'est originaire'."
+  },
+  {
+   "position": 18,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Le chocolat est fabriqué à partir des fèves du cacaoyer, un arbre qui (17) ---- originaire d'Amérique centrale. Les Aztèques buvaient une boisson amère à base de cacao, qu'ils (18) ---- comme un cadeau des dieux. Les Espagnols l'ont rapportée en Europe au XVIe siècle, mais ce n'est qu'après l'ajout de sucre (19) ---- elle est devenue populaire. Aujourd'hui, la Côte d'Ivoire est le premier producteur mondial, (20) ---- la Suisse et la Belgique sont réputées pour leurs fabricants. Les nutritionnistes rappellent que le chocolat noir est meilleur pour la santé (21) ---- le chocolat au lait.",
+   "question_text": "Blank (2)",
+   "options": [
+    {
+     "id": "a",
+     "text": "considérant"
+    },
+    {
+     "id": "b",
+     "text": "considéraient"
+    },
+    {
+     "id": "c",
+     "text": "considérer"
+    },
+    {
+     "id": "d",
+     "text": "considéreront"
+    },
+    {
+     "id": "e",
+     "text": "considèrent déjà"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Geçmişte süregelen: imparfait."
+  },
+  {
+   "position": 19,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Le chocolat est fabriqué à partir des fèves du cacaoyer, un arbre qui (17) ---- originaire d'Amérique centrale. Les Aztèques buvaient une boisson amère à base de cacao, qu'ils (18) ---- comme un cadeau des dieux. Les Espagnols l'ont rapportée en Europe au XVIe siècle, mais ce n'est qu'après l'ajout de sucre (19) ---- elle est devenue populaire. Aujourd'hui, la Côte d'Ivoire est le premier producteur mondial, (20) ---- la Suisse et la Belgique sont réputées pour leurs fabricants. Les nutritionnistes rappellent que le chocolat noir est meilleur pour la santé (21) ---- le chocolat au lait.",
+   "question_text": "Blank (3)",
+   "options": [
+    {
+     "id": "a",
+     "text": "dont"
+    },
+    {
+     "id": "b",
+     "text": "quand"
+    },
+    {
+     "id": "c",
+     "text": "lequel"
+    },
+    {
+     "id": "d",
+     "text": "où"
+    },
+    {
+     "id": "e",
+     "text": "qu'"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Ce n'est qu'après ... qu'elle' vurgu kalıbı."
+  },
+  {
+   "position": 20,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Le chocolat est fabriqué à partir des fèves du cacaoyer, un arbre qui (17) ---- originaire d'Amérique centrale. Les Aztèques buvaient une boisson amère à base de cacao, qu'ils (18) ---- comme un cadeau des dieux. Les Espagnols l'ont rapportée en Europe au XVIe siècle, mais ce n'est qu'après l'ajout de sucre (19) ---- elle est devenue populaire. Aujourd'hui, la Côte d'Ivoire est le premier producteur mondial, (20) ---- la Suisse et la Belgique sont réputées pour leurs fabricants. Les nutritionnistes rappellent que le chocolat noir est meilleur pour la santé (21) ---- le chocolat au lait.",
+   "question_text": "Blank (4)",
+   "options": [
+    {
+     "id": "a",
+     "text": "tandis que"
+    },
+    {
+     "id": "b",
+     "text": "à moins que"
+    },
+    {
+     "id": "c",
+     "text": "jusqu'à ce que"
+    },
+    {
+     "id": "d",
+     "text": "parce que"
+    },
+    {
+     "id": "e",
+     "text": "afin que"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Karşıtlık: 'tandis que'."
+  },
+  {
+   "position": 21,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Le chocolat est fabriqué à partir des fèves du cacaoyer, un arbre qui (17) ---- originaire d'Amérique centrale. Les Aztèques buvaient une boisson amère à base de cacao, qu'ils (18) ---- comme un cadeau des dieux. Les Espagnols l'ont rapportée en Europe au XVIe siècle, mais ce n'est qu'après l'ajout de sucre (19) ---- elle est devenue populaire. Aujourd'hui, la Côte d'Ivoire est le premier producteur mondial, (20) ---- la Suisse et la Belgique sont réputées pour leurs fabricants. Les nutritionnistes rappellent que le chocolat noir est meilleur pour la santé (21) ---- le chocolat au lait.",
+   "question_text": "Blank (5)",
+   "options": [
+    {
+     "id": "a",
+     "text": "que"
+    },
+    {
+     "id": "b",
+     "text": "de"
+    },
+    {
+     "id": "c",
+     "text": "dont"
+    },
+    {
+     "id": "d",
+     "text": "comme"
+    },
+    {
+     "id": "e",
+     "text": "qu'à"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Karşılaştırma: 'meilleur ... que'."
+  },
+  {
+   "position": 22,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Le métro de Paris a été inauguré en 1900, à l'occasion de l'Exposition universelle. À l'époque, beaucoup d'habitants (22) ---- ce nouveau mode de transport avec méfiance. Avec le temps, le réseau s'est (23) ---- à toute l'agglomération, (24) ---- a permis à des millions de personnes de se déplacer rapidement. Les entrées de style Art nouveau, dessinées par Hector Guimard, (25) ---- aujourd'hui parmi les symboles de la capitale. Chaque jour, plus de quatre millions de voyageurs l'utilisent, (26) ---- en fait l'un des plus fréquentés au monde.",
+   "question_text": "Blank (1)",
+   "options": [
+    {
+     "id": "a",
+     "text": "regarder"
+    },
+    {
+     "id": "b",
+     "text": "regardaient"
+    },
+    {
+     "id": "c",
+     "text": "regardant"
+    },
+    {
+     "id": "d",
+     "text": "regardent"
+    },
+    {
+     "id": "e",
+     "text": "regarderont"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Geçmişte süregelen: imparfait."
+  },
+  {
+   "position": 23,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Le métro de Paris a été inauguré en 1900, à l'occasion de l'Exposition universelle. À l'époque, beaucoup d'habitants (22) ---- ce nouveau mode de transport avec méfiance. Avec le temps, le réseau s'est (23) ---- à toute l'agglomération, (24) ---- a permis à des millions de personnes de se déplacer rapidement. Les entrées de style Art nouveau, dessinées par Hector Guimard, (25) ---- aujourd'hui parmi les symboles de la capitale. Chaque jour, plus de quatre millions de voyageurs l'utilisent, (26) ---- en fait l'un des plus fréquentés au monde.",
+   "question_text": "Blank (2)",
+   "options": [
+    {
+     "id": "a",
+     "text": "étendue"
+    },
+    {
+     "id": "b",
+     "text": "étendus"
+    },
+    {
+     "id": "c",
+     "text": "étendant"
+    },
+    {
+     "id": "d",
+     "text": "étendre"
+    },
+    {
+     "id": "e",
+     "text": "étendu"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Passé composé dönüşlü: 's'est étendu'."
+  },
+  {
+   "position": 24,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Le métro de Paris a été inauguré en 1900, à l'occasion de l'Exposition universelle. À l'époque, beaucoup d'habitants (22) ---- ce nouveau mode de transport avec méfiance. Avec le temps, le réseau s'est (23) ---- à toute l'agglomération, (24) ---- a permis à des millions de personnes de se déplacer rapidement. Les entrées de style Art nouveau, dessinées par Hector Guimard, (25) ---- aujourd'hui parmi les symboles de la capitale. Chaque jour, plus de quatre millions de voyageurs l'utilisent, (26) ---- en fait l'un des plus fréquentés au monde.",
+   "question_text": "Blank (3)",
+   "options": [
+    {
+     "id": "a",
+     "text": "ce dont"
+    },
+    {
+     "id": "b",
+     "text": "quoi"
+    },
+    {
+     "id": "c",
+     "text": "ce qui"
+    },
+    {
+     "id": "d",
+     "text": "où"
+    },
+    {
+     "id": "e",
+     "text": "ce que"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Önceki cümleye gönderme: 'ce qui'."
+  },
+  {
+   "position": 25,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Le métro de Paris a été inauguré en 1900, à l'occasion de l'Exposition universelle. À l'époque, beaucoup d'habitants (22) ---- ce nouveau mode de transport avec méfiance. Avec le temps, le réseau s'est (23) ---- à toute l'agglomération, (24) ---- a permis à des millions de personnes de se déplacer rapidement. Les entrées de style Art nouveau, dessinées par Hector Guimard, (25) ---- aujourd'hui parmi les symboles de la capitale. Chaque jour, plus de quatre millions de voyageurs l'utilisent, (26) ---- en fait l'un des plus fréquentés au monde.",
+   "question_text": "Blank (4)",
+   "options": [
+    {
+     "id": "a",
+     "text": "figure"
+    },
+    {
+     "id": "b",
+     "text": "figurer"
+    },
+    {
+     "id": "c",
+     "text": "figurant"
+    },
+    {
+     "id": "d",
+     "text": "figurent"
+    },
+    {
+     "id": "e",
+     "text": "figuré"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Çoğul özne: 'figurent'."
+  },
+  {
+   "position": 26,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Le métro de Paris a été inauguré en 1900, à l'occasion de l'Exposition universelle. À l'époque, beaucoup d'habitants (22) ---- ce nouveau mode de transport avec méfiance. Avec le temps, le réseau s'est (23) ---- à toute l'agglomération, (24) ---- a permis à des millions de personnes de se déplacer rapidement. Les entrées de style Art nouveau, dessinées par Hector Guimard, (25) ---- aujourd'hui parmi les symboles de la capitale. Chaque jour, plus de quatre millions de voyageurs l'utilisent, (26) ---- en fait l'un des plus fréquentés au monde.",
+   "question_text": "Blank (5)",
+   "options": [
+    {
+     "id": "a",
+     "text": "quoi"
+    },
+    {
+     "id": "b",
+     "text": "ce qui"
+    },
+    {
+     "id": "c",
+     "text": "ce dont"
+    },
+    {
+     "id": "d",
+     "text": "où"
+    },
+    {
+     "id": "e",
+     "text": "ce que"
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Ce qui en fait' = bu da onu yapar."
+  },
+  {
+   "position": 27,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Bien qu'il fût très fatigué, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "et il n'a donc rien pu terminer"
+    },
+    {
+     "id": "b",
+     "text": "il a terminé son travail avant de se coucher"
+    },
+    {
+     "id": "c",
+     "text": "il a ainsi remis tout au lendemain"
+    },
+    {
+     "id": "d",
+     "text": "parce qu'il avait sommeil, il a abandonné"
+    },
+    {
+     "id": "e",
+     "text": "il est donc allé dormir sans rien faire"
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Bien que' karşıtlık bekler."
+  },
+  {
+   "position": 28,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Dès que la réunion sera terminée, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "je t'ai appelé hier matin très tôt"
+    },
+    {
+     "id": "b",
+     "text": "je t'appelasse hier soir même"
+    },
+    {
+     "id": "c",
+     "text": "je t'appellerai pour tout te raconter"
+    },
+    {
+     "id": "d",
+     "text": "je t'aurais appelé avant hier soir"
+    },
+    {
+     "id": "e",
+     "text": "je t'appelais quand j'étais enfant"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Gelecek zaman bağlacı + futur."
+  },
+  {
+   "position": 29,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "S'il n'avait pas autant plu, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "nous avons pu faire l'excursion hier"
+    },
+    {
+     "id": "b",
+     "text": "nous pourrions faire l'excursion hier"
+    },
+    {
+     "id": "c",
+     "text": "nous pourrons faire toute l'excursion"
+    },
+    {
+     "id": "d",
+     "text": "nous aurions pu faire l'excursion"
+    },
+    {
+     "id": "e",
+     "text": "nous pouvions faire l'excursion hier"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Üçüncü tip koşul: conditionnel passé."
+  },
+  {
+   "position": 30,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Pour obtenir une bourse, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "l'université possède une grande bibliothèque"
+    },
+    {
+     "id": "b",
+     "text": "beaucoup d'étudiants habitent en résidence"
+    },
+    {
+     "id": "c",
+     "text": "il faut déposer son dossier à temps"
+    },
+    {
+     "id": "d",
+     "text": "le professeur est arrivé en retard hier"
+    },
+    {
+     "id": "e",
+     "text": "les examens ont lieu en juin et en juillet"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Amaç bildirir."
+  },
+  {
+   "position": 31,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Malgré la hausse des prix, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "les gens achètent presque autant qu'avant"
+    },
+    {
+     "id": "b",
+     "text": "puisque les clients achètent bien moins"
+    },
+    {
+     "id": "c",
+     "text": "c'est pourquoi les gens ont cessé d'acheter"
+    },
+    {
+     "id": "d",
+     "text": "donc les prix ont fini par baisser"
+    },
+    {
+     "id": "e",
+     "text": "parce que les magasins ouvrent tôt"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Karşıtlık: fiyat arttı ama talep sürüyor."
+  },
+  {
+   "position": 32,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Non seulement il parle couramment anglais, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "c'est pourquoi il ne maîtrise pas l'allemand"
+    },
+    {
+     "id": "b",
+     "text": "mais il ne maîtrise pas du tout l'allemand"
+    },
+    {
+     "id": "c",
+     "text": "et il ne maîtrise même pas l'allemand"
+    },
+    {
+     "id": "d",
+     "text": "bien qu'il maîtrise aussi l'allemand"
+    },
+    {
+     "id": "e",
+     "text": "mais il maîtrise aussi bien l'allemand"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Non seulement ..., mais aussi' kalıbı."
+  },
+  {
+   "position": 33,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Avant de prendre une décision, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "je l'ai prise l'an dernier à la maison"
+    },
+    {
+     "id": "b",
+     "text": "la rue est très longue et très étroite"
+    },
+    {
+     "id": "c",
+     "text": "il habite à Madrid depuis des années"
+    },
+    {
+     "id": "d",
+     "text": "nous nous sommes promenés hier en ville"
+    },
+    {
+     "id": "e",
+     "text": "il convient d'examiner toutes les options"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Avant de' = -meden önce."
+  },
+  {
+   "position": 34,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Comme le pont était fermé, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "il y a beaucoup de bateaux dans le port"
+    },
+    {
+     "id": "b",
+     "text": "nous avons dû faire un long détour"
+    },
+    {
+     "id": "c",
+     "text": "le pont a été construit il y a longtemps"
+    },
+    {
+     "id": "d",
+     "text": "les pêcheurs sortent très tôt le matin"
+    },
+    {
+     "id": "e",
+     "text": "le fleuve est très large en été"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Neden-sonuç."
+  },
+  {
+   "position": 35,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Plus il étudie, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "autant de résultats sont les siens"
+    },
+    {
+     "id": "b",
+     "text": "plus meilleur sont ses résultats"
+    },
+    {
+     "id": "c",
+     "text": "moins il étudie et plus il réussit"
+    },
+    {
+     "id": "d",
+     "text": "comme plus de résultats sont obtenus"
+    },
+    {
+     "id": "e",
+     "text": "meilleurs sont ses résultats"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Plus ..., meilleurs ...' kalıbı."
+  },
+  {
+   "position": 36,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Le roman, ---- au début du XXe siècle, raconte la vie d'un village.",
+   "options": [
+    {
+     "id": "a",
+     "text": "écrivant"
+    },
+    {
+     "id": "b",
+     "text": "écrivit"
+    },
+    {
+     "id": "c",
+     "text": "écrit-il"
+    },
+    {
+     "id": "d",
+     "text": "écrira"
+    },
+    {
+     "id": "e",
+     "text": "écrit"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Participe passé: 'écrit'."
+  },
+  {
+   "position": 37,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "Malgré les difficultés, l'équipe a réussi à terminer le projet à temps.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Proje zor olduğundan ekip süreyi uzattı ve vazgeçti."
+    },
+    {
+     "id": "b",
+     "text": "Zorluklar yüzünden ekip projeyi zamanında bitiremedi."
+    },
+    {
+     "id": "c",
+     "text": "Zorluklar bitince ekip projeyi geç tamamladı."
+    },
+    {
+     "id": "d",
+     "text": "Ekip projeyi bitirdiği için zorluklarla karşılaştı."
+    },
+    {
+     "id": "e",
+     "text": "Zorluklara rağmen ekip projeyi zamanında bitirdi."
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Malgré' = rağmen."
+  },
+  {
+   "position": 38,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "Plus on lit, plus l'horizon s'élargit.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Çok okuyan kişi hiç kimseyle fikir paylaşmaz."
+    },
+    {
+     "id": "b",
+     "text": "İnsan çok okudukça ufku da genişler."
+    },
+    {
+     "id": "c",
+     "text": "Okumak, ufku genişletmek için yeterli değildir."
+    },
+    {
+     "id": "d",
+     "text": "Ufuk genişledikçe insanlar okumayı bırakır."
+    },
+    {
+     "id": "e",
+     "text": "Okuyanların ufku her zaman daralır."
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Plus ..., plus ...' kalıbı."
+  },
+  {
+   "position": 39,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "Selon les experts, la nouvelle mesure aidera à réduire le chômage.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Uzmanlar işsizliğin yeni önlemle ilgisi olmadığını belirtti."
+    },
+    {
+     "id": "b",
+     "text": "Yeni önlem uzmanların işsizlikten kurtulmasına yardım etti."
+    },
+    {
+     "id": "c",
+     "text": "Uzmanlara göre yeni önlem işsizliğin düşmesine yardım edecek."
+    },
+    {
+     "id": "d",
+     "text": "Uzmanlar yeni önlemin işsizliği daha da artıracağını düşünüyor."
+    },
+    {
+     "id": "e",
+     "text": "İşsizlik azalınca uzmanlar yeni bir önlem aldı."
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Selon' = göre; 'réduire' = azaltmak."
+  },
+  {
+   "position": 40,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Toplantı, kötü hava koşulları nedeniyle gelecek haftaya ertelendi.",
+   "options": [
+    {
+     "id": "a",
+     "text": "La réunion a été annulée parce qu'il faisait très beau en ville."
+    },
+    {
+     "id": "b",
+     "text": "La réunion a reporté le mauvais temps à la semaine prochaine pour les voisins."
+    },
+    {
+     "id": "c",
+     "text": "À cause de la semaine prochaine, la réunion a repoussé tout le mauvais temps."
+    },
+    {
+     "id": "d",
+     "text": "La réunion a été reportée à la semaine prochaine à cause du mauvais temps."
+    },
+    {
+     "id": "e",
+     "text": "Le mauvais temps a été reporté à la réunion de la semaine dernière."
+    }
+   ],
+   "correct": "d",
+   "explanation": "Edilgen yapı ve 'à cause de'."
+  },
+  {
+   "position": 41,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Ne kadar çok çalışırsan, o kadar başarılı olursun.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Si tu réussis, alors tu travailles plus que tout le monde."
+    },
+    {
+     "id": "b",
+     "text": "Tu travailles tellement que tu n'as jamais réussi."
+    },
+    {
+     "id": "c",
+     "text": "Plus tu réussis, moins tu travailles pendant la journée."
+    },
+    {
+     "id": "d",
+     "text": "Plus le travail réussit, plus tu deviens grand."
+    },
+    {
+     "id": "e",
+     "text": "Plus tu travailles, plus tu réussis."
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Plus ..., plus ...' kalıbı."
+  },
+  {
+   "position": 42,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Yeni kütüphane öğrencilere geceleri de hizmet verecek.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les étudiants accueilleront la nouvelle bibliothèque pendant les nuits."
+    },
+    {
+     "id": "b",
+     "text": "La nouvelle bibliothèque accueillait les étudiants seulement la nuit hier."
+    },
+    {
+     "id": "c",
+     "text": "La nouvelle bibliothèque accueillera aussi les étudiants la nuit."
+    },
+    {
+     "id": "d",
+     "text": "La nouvelle bibliothèque sera fermée aux étudiants la nuit."
+    },
+    {
+     "id": "e",
+     "text": "L'ancienne bibliothèque servait aux étudiants chaque nuit."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Gelecek zaman: 'accueillera'."
+  },
+  {
+   "position": 43,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Marie Curie est née en 1867 à Varsovie, à une époque où les femmes n'avaient pas le droit d'étudier à l'université en Pologne. Elle est donc partie à Paris à vingt-quatre ans pour suivre des études de physique et de mathématiques. Avec son mari Pierre, elle a découvert deux éléments, le polonium et le radium, et a étudié la radioactivité, un mot qu'elle a elle-même inventé. En 1903, le couple a reçu le prix Nobel de physique avec Henri Becquerel. Après la mort accidentelle de Pierre en 1906, elle a continué seule ses recherches et a obtenu en 1911 un second prix Nobel, de chimie cette fois. Pendant la Première Guerre mondiale, elle a organisé des unités de radiologie mobiles pour soigner les blessés.",
+   "question_text": "Pourquoi Marie Curie a-t-elle quitté la Pologne ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elle cherchait un travail de professeur"
+    },
+    {
+     "id": "b",
+     "text": "Elle voulait épouser Pierre Curie"
+    },
+    {
+     "id": "c",
+     "text": "Elle fuyait la guerre"
+    },
+    {
+     "id": "d",
+     "text": "Elle avait gagné une bourse d'État"
+    },
+    {
+     "id": "e",
+     "text": "Les femmes ne pouvaient pas y étudier à l'université"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Kadınlar üniversitede okuyamıyordu."
+  },
+  {
+   "position": 44,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Marie Curie est née en 1867 à Varsovie, à une époque où les femmes n'avaient pas le droit d'étudier à l'université en Pologne. Elle est donc partie à Paris à vingt-quatre ans pour suivre des études de physique et de mathématiques. Avec son mari Pierre, elle a découvert deux éléments, le polonium et le radium, et a étudié la radioactivité, un mot qu'elle a elle-même inventé. En 1903, le couple a reçu le prix Nobel de physique avec Henri Becquerel. Après la mort accidentelle de Pierre en 1906, elle a continué seule ses recherches et a obtenu en 1911 un second prix Nobel, de chimie cette fois. Pendant la Première Guerre mondiale, elle a organisé des unités de radiologie mobiles pour soigner les blessés.",
+   "question_text": "Quels éléments ont-ils découverts ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le polonium et le radium"
+    },
+    {
+     "id": "b",
+     "text": "L'oxygène et l'hydrogène"
+    },
+    {
+     "id": "c",
+     "text": "Le fer et le cuivre"
+    },
+    {
+     "id": "d",
+     "text": "Le sodium et le chlore"
+    },
+    {
+     "id": "e",
+     "text": "L'hélium et le néon"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Polonyum ve radyum."
+  },
+  {
+   "position": 45,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Marie Curie est née en 1867 à Varsovie, à une époque où les femmes n'avaient pas le droit d'étudier à l'université en Pologne. Elle est donc partie à Paris à vingt-quatre ans pour suivre des études de physique et de mathématiques. Avec son mari Pierre, elle a découvert deux éléments, le polonium et le radium, et a étudié la radioactivité, un mot qu'elle a elle-même inventé. En 1903, le couple a reçu le prix Nobel de physique avec Henri Becquerel. Après la mort accidentelle de Pierre en 1906, elle a continué seule ses recherches et a obtenu en 1911 un second prix Nobel, de chimie cette fois. Pendant la Première Guerre mondiale, elle a organisé des unités de radiologie mobiles pour soigner les blessés.",
+   "question_text": "Quel mot a-t-elle inventé ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Radioactivité"
+    },
+    {
+     "id": "b",
+     "text": "Rayonnement"
+    },
+    {
+     "id": "c",
+     "text": "Polonium"
+    },
+    {
+     "id": "d",
+     "text": "Physique"
+    },
+    {
+     "id": "e",
+     "text": "Laboratoire"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Radyoaktivite."
+  },
+  {
+   "position": 46,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Marie Curie est née en 1867 à Varsovie, à une époque où les femmes n'avaient pas le droit d'étudier à l'université en Pologne. Elle est donc partie à Paris à vingt-quatre ans pour suivre des études de physique et de mathématiques. Avec son mari Pierre, elle a découvert deux éléments, le polonium et le radium, et a étudié la radioactivité, un mot qu'elle a elle-même inventé. En 1903, le couple a reçu le prix Nobel de physique avec Henri Becquerel. Après la mort accidentelle de Pierre en 1906, elle a continué seule ses recherches et a obtenu en 1911 un second prix Nobel, de chimie cette fois. Pendant la Première Guerre mondiale, elle a organisé des unités de radiologie mobiles pour soigner les blessés.",
+   "question_text": "Combien de prix Nobel a-t-elle reçus ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Deux, tous deux en physique"
+    },
+    {
+     "id": "b",
+     "text": "Trois, en médecine, physique et chimie"
+    },
+    {
+     "id": "c",
+     "text": "Aucun, seulement son mari"
+    },
+    {
+     "id": "d",
+     "text": "Deux, en physique puis en chimie"
+    },
+    {
+     "id": "e",
+     "text": "Un seul, en physique"
+    }
+   ],
+   "correct": "d",
+   "explanation": "İki Nobel: fizik ve kimya."
+  },
+  {
+   "position": 47,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Marie Curie est née en 1867 à Varsovie, à une époque où les femmes n'avaient pas le droit d'étudier à l'université en Pologne. Elle est donc partie à Paris à vingt-quatre ans pour suivre des études de physique et de mathématiques. Avec son mari Pierre, elle a découvert deux éléments, le polonium et le radium, et a étudié la radioactivité, un mot qu'elle a elle-même inventé. En 1903, le couple a reçu le prix Nobel de physique avec Henri Becquerel. Après la mort accidentelle de Pierre en 1906, elle a continué seule ses recherches et a obtenu en 1911 un second prix Nobel, de chimie cette fois. Pendant la Première Guerre mondiale, elle a organisé des unités de radiologie mobiles pour soigner les blessés.",
+   "question_text": "Que fit-elle pendant la guerre ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elle enseigna à l'université de Varsovie"
+    },
+    {
+     "id": "b",
+     "text": "Elle écrivit un livre sur Pierre"
+    },
+    {
+     "id": "c",
+     "text": "Elle retourna en Pologne"
+    },
+    {
+     "id": "d",
+     "text": "Elle organisa des unités de radiologie mobiles"
+    },
+    {
+     "id": "e",
+     "text": "Elle ferma son laboratoire"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Seyyar radyoloji birimleri kurdu."
+  },
+  {
+   "position": 48,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Le Tour de France est une course cycliste créée en 1903 par un journal sportif qui voulait augmenter ses ventes. La première édition comptait soixante participants et six étapes, dont certaines dépassaient quatre cents kilomètres. Aujourd'hui, la course dure trois semaines et traverse la France entière, avec des étapes de plaine et de montagne. Le leader du classement porte un maillot jaune, couleur du papier du journal organisateur. Des millions de spectateurs bordent les routes, et la course est suivie à la télévision dans près de deux cents pays. Elle a cependant été marquée par des affaires de dopage, qui ont obligé les organisateurs à renforcer les contrôles.",
+   "question_text": "Pourquoi le Tour a-t-il été créé ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pour fêter l'Exposition universelle"
+    },
+    {
+     "id": "b",
+     "text": "Pour augmenter les ventes d'un journal"
+    },
+    {
+     "id": "c",
+     "text": "Pour remplacer les Jeux olympiques"
+    },
+    {
+     "id": "d",
+     "text": "Pour financer une équipe nationale"
+    },
+    {
+     "id": "e",
+     "text": "Pour promouvoir le tourisme en montagne"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Gazetenin satışlarını artırmak için."
+  },
+  {
+   "position": 49,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Le Tour de France est une course cycliste créée en 1903 par un journal sportif qui voulait augmenter ses ventes. La première édition comptait soixante participants et six étapes, dont certaines dépassaient quatre cents kilomètres. Aujourd'hui, la course dure trois semaines et traverse la France entière, avec des étapes de plaine et de montagne. Le leader du classement porte un maillot jaune, couleur du papier du journal organisateur. Des millions de spectateurs bordent les routes, et la course est suivie à la télévision dans près de deux cents pays. Elle a cependant été marquée par des affaires de dopage, qui ont obligé les organisateurs à renforcer les contrôles.",
+   "question_text": "Combien d'étapes avait la première édition ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Trois"
+    },
+    {
+     "id": "b",
+     "text": "Vingt et une"
+    },
+    {
+     "id": "c",
+     "text": "Quatre cents"
+    },
+    {
+     "id": "d",
+     "text": "Soixante"
+    },
+    {
+     "id": "e",
+     "text": "Six"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Altı etap."
+  },
+  {
+   "position": 50,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Le Tour de France est une course cycliste créée en 1903 par un journal sportif qui voulait augmenter ses ventes. La première édition comptait soixante participants et six étapes, dont certaines dépassaient quatre cents kilomètres. Aujourd'hui, la course dure trois semaines et traverse la France entière, avec des étapes de plaine et de montagne. Le leader du classement porte un maillot jaune, couleur du papier du journal organisateur. Des millions de spectateurs bordent les routes, et la course est suivie à la télévision dans près de deux cents pays. Elle a cependant été marquée par des affaires de dopage, qui ont obligé les organisateurs à renforcer les contrôles.",
+   "question_text": "Combien de temps dure la course aujourd'hui ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Six jours"
+    },
+    {
+     "id": "b",
+     "text": "Un mois et demi"
+    },
+    {
+     "id": "c",
+     "text": "Une semaine"
+    },
+    {
+     "id": "d",
+     "text": "Trois semaines"
+    },
+    {
+     "id": "e",
+     "text": "Un week-end"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Üç hafta."
+  },
+  {
+   "position": 51,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Le Tour de France est une course cycliste créée en 1903 par un journal sportif qui voulait augmenter ses ventes. La première édition comptait soixante participants et six étapes, dont certaines dépassaient quatre cents kilomètres. Aujourd'hui, la course dure trois semaines et traverse la France entière, avec des étapes de plaine et de montagne. Le leader du classement porte un maillot jaune, couleur du papier du journal organisateur. Des millions de spectateurs bordent les routes, et la course est suivie à la télévision dans près de deux cents pays. Elle a cependant été marquée par des affaires de dopage, qui ont obligé les organisateurs à renforcer les contrôles.",
+   "question_text": "Pourquoi le maillot du leader est-il jaune ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "C'est la couleur du soleil d'été"
+    },
+    {
+     "id": "b",
+     "text": "C'est celle du drapeau de la ville de départ"
+    },
+    {
+     "id": "c",
+     "text": "C'est la couleur du papier du journal"
+    },
+    {
+     "id": "d",
+     "text": "C'est la couleur des routes de montagne"
+    },
+    {
+     "id": "e",
+     "text": "C'est le choix du gagnant précédent"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Gazetenin kağıt rengi."
+  },
+  {
+   "position": 52,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Le Tour de France est une course cycliste créée en 1903 par un journal sportif qui voulait augmenter ses ventes. La première édition comptait soixante participants et six étapes, dont certaines dépassaient quatre cents kilomètres. Aujourd'hui, la course dure trois semaines et traverse la France entière, avec des étapes de plaine et de montagne. Le leader du classement porte un maillot jaune, couleur du papier du journal organisateur. Des millions de spectateurs bordent les routes, et la course est suivie à la télévision dans près de deux cents pays. Elle a cependant été marquée par des affaires de dopage, qui ont obligé les organisateurs à renforcer les contrôles.",
+   "question_text": "Que s'est-il passé à cause du dopage ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La course a été supprimée définitivement"
+    },
+    {
+     "id": "b",
+     "text": "Les spectateurs ont été interdits"
+    },
+    {
+     "id": "c",
+     "text": "Les contrôles ont été renforcés"
+    },
+    {
+     "id": "d",
+     "text": "Le maillot jaune a été abandonné"
+    },
+    {
+     "id": "e",
+     "text": "Les étapes ont été raccourcies"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Kontroller sıkılaştırıldı."
+  },
+  {
+   "position": 53,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Les abeilles jouent un rôle essentiel dans la nature, car elles assurent la pollinisation d'un grand nombre de plantes, dont beaucoup de fruits et de légumes que nous consommons. Pourtant, depuis plusieurs décennies, leur nombre diminue dans de nombreuses régions du monde. Les chercheurs citent plusieurs causes : l'usage de pesticides, la disparition des fleurs sauvages, les maladies et le réchauffement climatique. Certains agriculteurs ont donc réduit leur utilisation de produits chimiques et semé des fleurs le long de leurs champs pour nourrir les insectes. En ville aussi, les ruches installées sur les toits se multiplient, même si certains spécialistes avertissent que trop d'abeilles domestiques peuvent concurrencer les abeilles sauvages.",
+   "question_text": "Pourquoi les abeilles sont-elles essentielles ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elles fabriquent les pesticides naturels"
+    },
+    {
+     "id": "b",
+     "text": "Elles nettoient l'eau des rivières"
+    },
+    {
+     "id": "c",
+     "text": "Elles protègent les champs des maladies"
+    },
+    {
+     "id": "d",
+     "text": "Elles assurent la pollinisation de nombreuses plantes"
+    },
+    {
+     "id": "e",
+     "text": "Elles produisent tout le sucre du monde"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Tozlaşmayı sağlarlar."
+  },
+  {
+   "position": 54,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Les abeilles jouent un rôle essentiel dans la nature, car elles assurent la pollinisation d'un grand nombre de plantes, dont beaucoup de fruits et de légumes que nous consommons. Pourtant, depuis plusieurs décennies, leur nombre diminue dans de nombreuses régions du monde. Les chercheurs citent plusieurs causes : l'usage de pesticides, la disparition des fleurs sauvages, les maladies et le réchauffement climatique. Certains agriculteurs ont donc réduit leur utilisation de produits chimiques et semé des fleurs le long de leurs champs pour nourrir les insectes. En ville aussi, les ruches installées sur les toits se multiplient, même si certains spécialistes avertissent que trop d'abeilles domestiques peuvent concurrencer les abeilles sauvages.",
+   "question_text": "Que se passe-t-il depuis plusieurs décennies ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Leur nombre explose"
+    },
+    {
+     "id": "b",
+     "text": "Elles deviennent plus grosses"
+    },
+    {
+     "id": "c",
+     "text": "Elles quittent les villes"
+    },
+    {
+     "id": "d",
+     "text": "Leur nombre diminue"
+    },
+    {
+     "id": "e",
+     "text": "Elles changent de couleur"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Sayıları azalıyor."
+  },
+  {
+   "position": 55,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Les abeilles jouent un rôle essentiel dans la nature, car elles assurent la pollinisation d'un grand nombre de plantes, dont beaucoup de fruits et de légumes que nous consommons. Pourtant, depuis plusieurs décennies, leur nombre diminue dans de nombreuses régions du monde. Les chercheurs citent plusieurs causes : l'usage de pesticides, la disparition des fleurs sauvages, les maladies et le réchauffement climatique. Certains agriculteurs ont donc réduit leur utilisation de produits chimiques et semé des fleurs le long de leurs champs pour nourrir les insectes. En ville aussi, les ruches installées sur les toits se multiplient, même si certains spécialistes avertissent que trop d'abeilles domestiques peuvent concurrencer les abeilles sauvages.",
+   "question_text": "Quelle cause est citée ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "L'usage de pesticides"
+    },
+    {
+     "id": "b",
+     "text": "La lumière des villes"
+    },
+    {
+     "id": "c",
+     "text": "Le manque de soleil en été"
+    },
+    {
+     "id": "d",
+     "text": "La culture du blé"
+    },
+    {
+     "id": "e",
+     "text": "Le chant des oiseaux"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Pestisit kullanımı."
+  },
+  {
+   "position": 56,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Les abeilles jouent un rôle essentiel dans la nature, car elles assurent la pollinisation d'un grand nombre de plantes, dont beaucoup de fruits et de légumes que nous consommons. Pourtant, depuis plusieurs décennies, leur nombre diminue dans de nombreuses régions du monde. Les chercheurs citent plusieurs causes : l'usage de pesticides, la disparition des fleurs sauvages, les maladies et le réchauffement climatique. Certains agriculteurs ont donc réduit leur utilisation de produits chimiques et semé des fleurs le long de leurs champs pour nourrir les insectes. En ville aussi, les ruches installées sur les toits se multiplient, même si certains spécialistes avertissent que trop d'abeilles domestiques peuvent concurrencer les abeilles sauvages.",
+   "question_text": "Que font certains agriculteurs ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ils quittent leurs terres"
+    },
+    {
+     "id": "b",
+     "text": "Ils coupent les fleurs sauvages"
+    },
+    {
+     "id": "c",
+     "text": "Ils vendent leurs ruches"
+    },
+    {
+     "id": "d",
+     "text": "Ils augmentent les pesticides"
+    },
+    {
+     "id": "e",
+     "text": "Ils sèment des fleurs près des champs"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Tarla kenarına çiçek ekerler."
+  },
+  {
+   "position": 57,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Les abeilles jouent un rôle essentiel dans la nature, car elles assurent la pollinisation d'un grand nombre de plantes, dont beaucoup de fruits et de légumes que nous consommons. Pourtant, depuis plusieurs décennies, leur nombre diminue dans de nombreuses régions du monde. Les chercheurs citent plusieurs causes : l'usage de pesticides, la disparition des fleurs sauvages, les maladies et le réchauffement climatique. Certains agriculteurs ont donc réduit leur utilisation de produits chimiques et semé des fleurs le long de leurs champs pour nourrir les insectes. En ville aussi, les ruches installées sur les toits se multiplient, même si certains spécialistes avertissent que trop d'abeilles domestiques peuvent concurrencer les abeilles sauvages.",
+   "question_text": "Quel risque signalent des spécialistes ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Trop de ruches nuisent aux abeilles sauvages"
+    },
+    {
+     "id": "b",
+     "text": "Les toits ne supportent pas les ruches"
+    },
+    {
+     "id": "c",
+     "text": "Les abeilles quittent les villes"
+    },
+    {
+     "id": "d",
+     "text": "Les ruches attirent les oiseaux"
+    },
+    {
+     "id": "e",
+     "text": "Le miel devient trop cher"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Fazla kovan yabani arılara zarar verir."
+  },
+  {
+   "position": 58,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Victor Hugo est né en 1802 à Besançon et est considéré comme l'un des plus grands écrivains français. Poète, romancier et dramaturge, il s'est aussi engagé en politique. Opposé à Napoléon III, qui avait pris le pouvoir par la force, il a choisi l'exil et a vécu près de vingt ans sur les îles de la Manche. C'est pendant cette période qu'il a publié Les Misérables, un roman qui dénonce la misère et l'injustice sociale. Il est rentré en France en 1870, où il a été accueilli en héros. À sa mort en 1885, plus de deux millions de personnes ont suivi ses funérailles, et il repose au Panthéon à Paris.",
+   "question_text": "Quelles activités avait Victor Hugo ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Médecin et chercheur"
+    },
+    {
+     "id": "b",
+     "text": "Poète, romancier, dramaturge et homme politique"
+    },
+    {
+     "id": "c",
+     "text": "Journaliste et professeur"
+    },
+    {
+     "id": "d",
+     "text": "Seulement peintre et sculpteur"
+    },
+    {
+     "id": "e",
+     "text": "Soldat et explorateur"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Şair, romancı, oyun yazarı ve siyasetçi."
+  },
+  {
+   "position": 59,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Victor Hugo est né en 1802 à Besançon et est considéré comme l'un des plus grands écrivains français. Poète, romancier et dramaturge, il s'est aussi engagé en politique. Opposé à Napoléon III, qui avait pris le pouvoir par la force, il a choisi l'exil et a vécu près de vingt ans sur les îles de la Manche. C'est pendant cette période qu'il a publié Les Misérables, un roman qui dénonce la misère et l'injustice sociale. Il est rentré en France en 1870, où il a été accueilli en héros. À sa mort en 1885, plus de deux millions de personnes ont suivi ses funérailles, et il repose au Panthéon à Paris.",
+   "question_text": "Pourquoi a-t-il choisi l'exil ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il cherchait de nouveaux lecteurs"
+    },
+    {
+     "id": "b",
+     "text": "Il fuyait ses dettes"
+    },
+    {
+     "id": "c",
+     "text": "Il s'opposait à Napoléon III"
+    },
+    {
+     "id": "d",
+     "text": "Il avait été condamné pour vol"
+    },
+    {
+     "id": "e",
+     "text": "Il voulait étudier à l'étranger"
+    }
+   ],
+   "correct": "c",
+   "explanation": "III. Napolyon'a karşıydı."
+  },
+  {
+   "position": 60,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Victor Hugo est né en 1802 à Besançon et est considéré comme l'un des plus grands écrivains français. Poète, romancier et dramaturge, il s'est aussi engagé en politique. Opposé à Napoléon III, qui avait pris le pouvoir par la force, il a choisi l'exil et a vécu près de vingt ans sur les îles de la Manche. C'est pendant cette période qu'il a publié Les Misérables, un roman qui dénonce la misère et l'injustice sociale. Il est rentré en France en 1870, où il a été accueilli en héros. À sa mort en 1885, plus de deux millions de personnes ont suivi ses funérailles, et il repose au Panthéon à Paris.",
+   "question_text": "Que dénonce Les Misérables ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La misère et l'injustice sociale"
+    },
+    {
+     "id": "b",
+     "text": "Le pouvoir de l'Église seulement"
+    },
+    {
+     "id": "c",
+     "text": "La beauté de la nature"
+    },
+    {
+     "id": "d",
+     "text": "La guerre contre l'Angleterre"
+    },
+    {
+     "id": "e",
+     "text": "Les voyages en mer"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Yoksulluk ve adaletsizliği."
+  },
+  {
+   "position": 61,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Victor Hugo est né en 1802 à Besançon et est considéré comme l'un des plus grands écrivains français. Poète, romancier et dramaturge, il s'est aussi engagé en politique. Opposé à Napoléon III, qui avait pris le pouvoir par la force, il a choisi l'exil et a vécu près de vingt ans sur les îles de la Manche. C'est pendant cette période qu'il a publié Les Misérables, un roman qui dénonce la misère et l'injustice sociale. Il est rentré en France en 1870, où il a été accueilli en héros. À sa mort en 1885, plus de deux millions de personnes ont suivi ses funérailles, et il repose au Panthéon à Paris.",
+   "question_text": "Comment fut-il accueilli en 1870 ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En héros"
+    },
+    {
+     "id": "b",
+     "text": "En étranger"
+    },
+    {
+     "id": "c",
+     "text": "En ennemi de l'État"
+    },
+    {
+     "id": "d",
+     "text": "Avec indifférence"
+    },
+    {
+     "id": "e",
+     "text": "En prisonnier"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Kahraman olarak."
+  },
+  {
+   "position": 62,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Victor Hugo est né en 1802 à Besançon et est considéré comme l'un des plus grands écrivains français. Poète, romancier et dramaturge, il s'est aussi engagé en politique. Opposé à Napoléon III, qui avait pris le pouvoir par la force, il a choisi l'exil et a vécu près de vingt ans sur les îles de la Manche. C'est pendant cette période qu'il a publié Les Misérables, un roman qui dénonce la misère et l'injustice sociale. Il est rentré en France en 1870, où il a été accueilli en héros. À sa mort en 1885, plus de deux millions de personnes ont suivi ses funérailles, et il repose au Panthéon à Paris.",
+   "question_text": "Où repose-t-il ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À Versailles"
+    },
+    {
+     "id": "b",
+     "text": "Sur une île de la Manche"
+    },
+    {
+     "id": "c",
+     "text": "À Besançon"
+    },
+    {
+     "id": "d",
+     "text": "Au Louvre"
+    },
+    {
+     "id": "e",
+     "text": "Au Panthéon à Paris"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Paris Panthéon'unda."
+  },
+  {
+   "position": 63,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Tu sais à quelle heure commence la conférence demain ?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "La conférence est longue parce qu'il y a beaucoup de livres."
+    },
+    {
+     "id": "b",
+     "text": "Elle a commencé hier et s'est terminée à neuf heures du soir au théâtre."
+    },
+    {
+     "id": "c",
+     "text": "Demain j'achèterai un billet pour le théâtre de la ville."
+    },
+    {
+     "id": "d",
+     "text": "Je crois à neuf heures, mais vérifie le programme."
+    },
+    {
+     "id": "e",
+     "text": "Le programme a été écrit par un auteur très célèbre."
+    }
+   ],
+   "correct": "d",
+   "explanation": "Saat sorusuna saat bildiren yanıt."
+  },
+  {
+   "position": 64,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Excusez-moi, comment aller à la station de métro la plus proche ?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Allez tout droit sur deux rues, puis tournez à gauche."
+    },
+    {
+     "id": "b",
+     "text": "Je prends le métro tous les matins pour aller au travail."
+    },
+    {
+     "id": "c",
+     "text": "Le ticket coûte plus cher que l'année dernière."
+    },
+    {
+     "id": "d",
+     "text": "La station porte le nom d'un célèbre poète."
+    },
+    {
+     "id": "e",
+     "text": "Le métro a mis plus de vingt ans à être construit."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Yol tarifi."
+  },
+  {
+   "position": 65,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Je trouve que ce film est beaucoup trop long.\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Je suis d'accord, mais la fin vaut le coup."
+    },
+    {
+     "id": "b",
+     "text": "Non, le film a été tourné en Italie l'été dernier."
+    },
+    {
+     "id": "c",
+     "text": "J'ai oublié où j'ai garé la voiture ce matin."
+    },
+    {
+     "id": "d",
+     "text": "Oui, les billets se vendent à la caisse du cinéma."
+    },
+    {
+     "id": "e",
+     "text": "Je suis d'accord, le réalisateur est né dans un petit village."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Görüşe uygun yanıt."
+  },
+  {
+   "position": 66,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Pourriez-vous m'aider à porter ces sacs ?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Bien sûr, ils sont au deuxième étage depuis hier."
+    },
+    {
+     "id": "b",
+     "text": "J'étudie à l'université, en deuxième année."
+    },
+    {
+     "id": "c",
+     "text": "Non, les sacs sont en cuir marron foncé."
+    },
+    {
+     "id": "d",
+     "text": "Bien sûr, avec plaisir."
+    },
+    {
+     "id": "e",
+     "text": "Les sacs sont beaucoup trop chers pour moi."
+    }
+   ],
+   "correct": "d",
+   "explanation": "Ricaya olumlu yanıt."
+  },
+  {
+   "position": 67,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Pourquoi n'es-tu pas venu à la réunion hier ?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Désolé, j'étais malade et j'ai oublié de te prévenir."
+    },
+    {
+     "id": "b",
+     "text": "La réunion s'est tenue dans une très belle salle."
+    },
+    {
+     "id": "c",
+     "text": "D'habitude je vais à beaucoup de réunions le samedi."
+    },
+    {
+     "id": "d",
+     "text": "Désolé, je viendrai hier soir très tard."
+    },
+    {
+     "id": "e",
+     "text": "Parce que la réunion aura lieu demain après-midi."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Neden sorusuna özür ve açıklama."
+  },
+  {
+   "position": 68,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Sans l'aide de ses amis, il n'aurait pas terminé les travaux.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ses amis ont refusé d'aider et il n'a pas terminé."
+    },
+    {
+     "id": "b",
+     "text": "Ses amis l'ont empêché de terminer les travaux."
+    },
+    {
+     "id": "c",
+     "text": "Il n'a pas commencé les travaux parce que ses amis aidaient."
+    },
+    {
+     "id": "d",
+     "text": "Il a terminé les travaux bien que ses amis ne l'aient pas aidé."
+    },
+    {
+     "id": "e",
+     "text": "Il a terminé les travaux grâce à l'aide de ses amis."
+    }
+   ],
+   "correct": "e",
+   "explanation": "Gerçek dışı koşul: arkadaşlar sayesinde."
+  },
+  {
+   "position": 69,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "À peine étais-je entré dans la pièce que le téléphone a sonné.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le téléphone a sonné juste après mon entrée."
+    },
+    {
+     "id": "b",
+     "text": "Je suis entré quand le téléphone avait déjà cessé de sonner."
+    },
+    {
+     "id": "c",
+     "text": "Le téléphone a sonné pendant que je sortais de la pièce."
+    },
+    {
+     "id": "d",
+     "text": "Je suis entré dans la pièce pour répondre à l'appel."
+    },
+    {
+     "id": "e",
+     "text": "Le téléphone a sonné bien avant mon arrivée."
+    }
+   ],
+   "correct": "a",
+   "explanation": "'À peine ... que' = hemen."
+  },
+  {
+   "position": 70,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Il n'a pas pu s'empêcher d'accepter la proposition.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il n'a pas écouté la proposition de son chef."
+    },
+    {
+     "id": "b",
+     "text": "Il ne voulait pas accepter et a discuté des heures."
+    },
+    {
+     "id": "c",
+     "text": "Il a refusé la proposition sans réfléchir."
+    },
+    {
+     "id": "d",
+     "text": "Il s'est senti obligé d'accepter la proposition."
+    },
+    {
+     "id": "e",
+     "text": "La proposition ne le concernait pas du tout."
+    }
+   ],
+   "correct": "d",
+   "explanation": "'Ne pas pouvoir s'empêcher de' = zorunda kalmak."
+  },
+  {
+   "position": 71,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Seuls quelques étudiants ont rendu leur travail à temps.",
+   "options": [
+    {
+     "id": "a",
+     "text": "La plupart n'ont pas rendu leur travail à temps."
+    },
+    {
+     "id": "b",
+     "text": "Presque tous ont rendu leur travail à temps."
+    },
+    {
+     "id": "c",
+     "text": "Tous ont rendu leur travail avant la date limite."
+    },
+    {
+     "id": "d",
+     "text": "Aucun étudiant n'a pu rendre son travail."
+    },
+    {
+     "id": "e",
+     "text": "Les étudiants ont demandé de prolonger le délai."
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Seuls quelques' = çok azı."
+  },
+  {
+   "position": 72,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "L'être humain ne peut pas vivre longtemps sans eau. ---- C'est pourquoi les médecins conseillent d'en boire au moins un litre et demi par jour.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Beaucoup de touristes aiment se reposer au bord des lacs alpins."
+    },
+    {
+     "id": "b",
+     "text": "En hiver, la glace flotte à la surface de l'eau."
+    },
+    {
+     "id": "c",
+     "text": "L'eau intervient dans presque tous les processus de l'organisme."
+    },
+    {
+     "id": "d",
+     "text": "Les fleuves français se jettent dans des mers différentes."
+    },
+    {
+     "id": "e",
+     "text": "Le thé se boit dans énormément de pays du monde."
+    }
+   ],
+   "correct": "c",
+   "explanation": "'C'est pourquoi' sonucu suyun önemine bağlanır."
+  },
+  {
+   "position": 73,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Les premiers livres étaient copiés à la main, ce qui les rendait très chers. ---- Les livres sont devenus beaucoup plus accessibles aux gens ordinaires.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les bibliothèques ouvraient le matin et fermaient le soir."
+    },
+    {
+     "id": "b",
+     "text": "Beaucoup de moines vivaient dans de grands monastères d'Europe."
+    },
+    {
+     "id": "c",
+     "text": "L'invention de l'imprimerie a accéléré leur production."
+    },
+    {
+     "id": "d",
+     "text": "Les écrivains aiment travailler la nuit."
+    },
+    {
+     "id": "e",
+     "text": "Le papier se fabriquait avec des chiffons, du bois et de la paille."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Ucuzlamanın nedeni matbaa."
+  },
+  {
+   "position": 74,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Dans les grandes villes, les gens se plaignent souvent du bruit. ---- Cela provoque fatigue et irritabilité.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Beaucoup d'habitants vont au travail en voiture."
+    },
+    {
+     "id": "b",
+     "text": "Le métro fonctionne dès le petit matin."
+    },
+    {
+     "id": "c",
+     "text": "Les villes se construisent en général le long des fleuves."
+    },
+    {
+     "id": "d",
+     "text": "Dans les centres historiques, on crée de nouveaux parcs."
+    },
+    {
+     "id": "e",
+     "text": "Le bruit constant agit négativement sur le système nerveux."
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Cela provoque' gürültünün etkisini gerektirir."
+  },
+  {
+   "position": 75,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "En hiver, beaucoup d'oiseaux migrent vers le sud. ---- Ceux qui restent apprennent à chercher leur nourriture sous la neige.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Au printemps, les oiseaux construisent leurs nids dans les arbres."
+    },
+    {
+     "id": "b",
+     "text": "Là-bas, ils trouvent plus de nourriture et un climat plus doux."
+    },
+    {
+     "id": "c",
+     "text": "Certains oiseaux chantent tôt le matin."
+    },
+    {
+     "id": "d",
+     "text": "Les zoologues étudient les oiseaux en laboratoire."
+    },
+    {
+     "id": "e",
+     "text": "Les plumes aident les oiseaux à voler très haut."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Göç nedeni: yiyecek ve iklim."
+  },
+  {
+   "position": 76,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Les volcans se forment là où le magma monte vers la surface de la Terre.\n(II) Lors d'une éruption, le cratère rejette des cendres, des gaz et de la lave.\n(III) Certains volcans restent endormis pendant des siècles puis se réveillent soudain.\n(IV) Les premiers tournois d'échecs se sont tenus dans de grandes villes d'Europe.\n(V) Les scientifiques les surveillent avec des instruments spéciaux.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "d",
+   "explanation": "(IV) satranç turnuvalarına geçer; yanardağ anlatımını bozar."
+  },
+  {
+   "position": 77,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Le pain est l'un des plus anciens aliments de l'humanité.\n(II) La planète Vénus tourne autour du Soleil dans le sens inverse.\n(III) Le pain se prépare avec de la farine, de l'eau et de la levure.\n(IV) Il existe des centaines de sortes de pain dans chaque pays.\n(V) Le pain frais se conserve mieux dans un endroit sec et frais.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "b",
+   "explanation": "(II) Venüs'e geçer; ekmek anlatımını bozar."
+  },
+  {
+   "position": 78,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) La bicyclette est apparue au début du XIXe siècle.\n(II) Les premiers modèles n'avaient pas de pédales, et on se propulsait avec les pieds.\n(III) Plus tard, la conception a été améliorée et le vélo est devenu plus confortable.\n(IV) Aujourd'hui, il est considéré comme l'un des transports les plus écologiques.\n(V) Les cygnes forment généralement des couples pour la vie.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "e",
+   "explanation": "(V) kuğulara geçer; bisiklet anlatımını bozar."
+  },
+  {
+   "position": 79,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Le théâtre est né dans la Grèce antique lors de fêtes religieuses.\n(II) Les acteurs jouaient en plein air et portaient des masques.\n(III) Le café se cultive dans les pays tropicaux.\n(IV) Avec le temps, on a construit des théâtres dans les villes.\n(V) Beaucoup de pièces actuelles suivent les traditions des auteurs classiques.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "c",
+   "explanation": "(III) kahveye geçer; tiyatro anlatımını bozar."
+  },
+  {
+   "position": 80,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Les crocodiles vivent dans les fleuves chauds d'Afrique et d'Asie.\n(II) Les banques gardent l'argent des clients et accordent des prêts.\n(III) Un prêt doit être remboursé avec intérêts dans le délai convenu.\n(IV) Avant de l'accorder, la banque vérifie les revenus du demandeur.\n(V) Celui qui ne paie pas à temps risque de devoir une pénalité.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "a",
+   "explanation": "(I) timsahlara geçer; banka anlatımını bozar."
+  }
+ ],
+ "year": 2027,
+ "season": 1
+}

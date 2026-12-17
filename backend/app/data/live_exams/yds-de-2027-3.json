@@ -1,0 +1,2490 @@
+{
+ "exam_type": "yds",
+ "lang": "de",
+ "field": null,
+ "source": "claude-author-live",
+ "questions": [
+  {
+   "position": 1,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Der Koch hat beschlossen, die Speisekarte durch vegetarische Gerichte zu ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "stottern"
+    },
+    {
+     "id": "b",
+     "text": "ersticken"
+    },
+    {
+     "id": "c",
+     "text": "verrosten"
+    },
+    {
+     "id": "d",
+     "text": "bereichern"
+    },
+    {
+     "id": "e",
+     "text": "verschlucken"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Zenginleştirmek."
+  },
+  {
+   "position": 2,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Nach monatelangen Ermittlungen konnte die Polizei den Täter ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "beglückwünschen"
+    },
+    {
+     "id": "b",
+     "text": "weben"
+    },
+    {
+     "id": "c",
+     "text": "anbauen"
+    },
+    {
+     "id": "d",
+     "text": "festnehmen"
+    },
+    {
+     "id": "e",
+     "text": "zeichnen"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Yakalamak."
+  },
+  {
+   "position": 3,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Die Anwohner wurden die ganze Nacht durch den Baulärm ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "gekleidet"
+    },
+    {
+     "id": "b",
+     "text": "gestört"
+    },
+    {
+     "id": "c",
+     "text": "ernährt"
+    },
+    {
+     "id": "d",
+     "text": "beklatscht"
+    },
+    {
+     "id": "e",
+     "text": "belohnt"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Rahatsız."
+  },
+  {
+   "position": 4,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Dieses Projekt erfordert viel Geduld und ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Duft"
+    },
+    {
+     "id": "b",
+     "text": "Regal"
+    },
+    {
+     "id": "c",
+     "text": "Vorhang"
+    },
+    {
+     "id": "d",
+     "text": "Ausdauer"
+    },
+    {
+     "id": "e",
+     "text": "Gürtel"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Azim."
+  },
+  {
+   "position": 5,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Die Reisenden mussten den Flug wegen des Schneesturms ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "pfropfen"
+    },
+    {
+     "id": "b",
+     "text": "pfeifen"
+    },
+    {
+     "id": "c",
+     "text": "dünsten"
+    },
+    {
+     "id": "d",
+     "text": "stornieren"
+    },
+    {
+     "id": "e",
+     "text": "polieren"
+    }
+   ],
+   "correct": "d",
+   "explanation": "İptal."
+  },
+  {
+   "position": 6,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Diese Gegend ist besonders ---- für ihre Weinberge und historischen Burgen.",
+   "options": [
+    {
+     "id": "a",
+     "text": "verachtet"
+    },
+    {
+     "id": "b",
+     "text": "vergessen"
+    },
+    {
+     "id": "c",
+     "text": "berühmt"
+    },
+    {
+     "id": "d",
+     "text": "verspottet"
+    },
+    {
+     "id": "e",
+     "text": "gemieden"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Ünlü."
+  },
+  {
+   "position": 7,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Wenn wir den Zug um acht genommen ----, wären wir pünktlich angekommen.",
+   "options": [
+    {
+     "id": "a",
+     "text": "haben"
+    },
+    {
+     "id": "b",
+     "text": "würden"
+    },
+    {
+     "id": "c",
+     "text": "hatten"
+    },
+    {
+     "id": "d",
+     "text": "wären"
+    },
+    {
+     "id": "e",
+     "text": "hätten"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Üçüncü tip."
+  },
+  {
+   "position": 8,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Es ist möglich, dass der Direktor unseren Vorschlag morgen ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "angenommen hat"
+    },
+    {
+     "id": "b",
+     "text": "annimmt"
+    },
+    {
+     "id": "c",
+     "text": "annehmen wird hat"
+    },
+    {
+     "id": "d",
+     "text": "annahm hatte"
+    },
+    {
+     "id": "e",
+     "text": "annehmend"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Olasılık."
+  },
+  {
+   "position": 9,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Die Menschen, ---- ich gestern kennengelernt habe, arbeiten in derselben Firma.",
+   "options": [
+    {
+     "id": "a",
+     "text": "der"
+    },
+    {
+     "id": "b",
+     "text": "denen"
+    },
+    {
+     "id": "c",
+     "text": "dem"
+    },
+    {
+     "id": "d",
+     "text": "deren"
+    },
+    {
+     "id": "e",
+     "text": "die"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Ilgi."
+  },
+  {
+   "position": 10,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Während ich das Abendessen ----, sah mein Bruder fern.",
+   "options": [
+    {
+     "id": "a",
+     "text": "zubereiten werde"
+    },
+    {
+     "id": "b",
+     "text": "zubereitete"
+    },
+    {
+     "id": "c",
+     "text": "zubereitend"
+    },
+    {
+     "id": "d",
+     "text": "zubereitet hatte"
+    },
+    {
+     "id": "e",
+     "text": "zubereiten"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Eşzamanlı."
+  },
+  {
+   "position": 11,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Sie bedauert, das Studium im Ausland nicht ---- zu haben.",
+   "options": [
+    {
+     "id": "a",
+     "text": "fortsetzt"
+    },
+    {
+     "id": "b",
+     "text": "fortgesetzte"
+    },
+    {
+     "id": "c",
+     "text": "fortsetzend"
+    },
+    {
+     "id": "d",
+     "text": "fortsetzen"
+    },
+    {
+     "id": "e",
+     "text": "fortgesetzt"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Geçmiş mastar."
+  },
+  {
+   "position": 12,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Dieses Bild ---- im 18. Jahrhundert von einem unbekannten Künstler gemalt.",
+   "options": [
+    {
+     "id": "a",
+     "text": "ist"
+    },
+    {
+     "id": "b",
+     "text": "wurde"
+    },
+    {
+     "id": "c",
+     "text": "worden"
+    },
+    {
+     "id": "d",
+     "text": "wird"
+    },
+    {
+     "id": "e",
+     "text": "wären"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Edilgen."
+  },
+  {
+   "position": 13,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Es freut mich, dass ihr uns ---- besucht habt.",
+   "options": [
+    {
+     "id": "a",
+     "text": "niemals"
+    },
+    {
+     "id": "b",
+     "text": "nirgends"
+    },
+    {
+     "id": "c",
+     "text": "kaum"
+    },
+    {
+     "id": "d",
+     "text": "fast nie"
+    },
+    {
+     "id": "e",
+     "text": "endlich"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Zarf."
+  },
+  {
+   "position": 14,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Er arbeitet viel, ---- er sich sein Studium selbst bezahlen kann.",
+   "options": [
+    {
+     "id": "a",
+     "text": "wenn"
+    },
+    {
+     "id": "b",
+     "text": "weil nicht"
+    },
+    {
+     "id": "c",
+     "text": "damit"
+    },
+    {
+     "id": "d",
+     "text": "obwohl"
+    },
+    {
+     "id": "e",
+     "text": "während"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Amaç."
+  },
+  {
+   "position": 15,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Sie hat das Fenster offen gelassen, ---- sich zu erkälten.",
+   "options": [
+    {
+     "id": "a",
+     "text": "ohne"
+    },
+    {
+     "id": "b",
+     "text": "statt"
+    },
+    {
+     "id": "c",
+     "text": "außer"
+    },
+    {
+     "id": "d",
+     "text": "um"
+    },
+    {
+     "id": "e",
+     "text": "damit"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Ohne zu."
+  },
+  {
+   "position": 16,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Von den besuchten Städten hat mir Straßburg ---- am besten gefallen.",
+   "options": [
+    {
+     "id": "a",
+     "text": "am"
+    },
+    {
+     "id": "b",
+     "text": "der"
+    },
+    {
+     "id": "c",
+     "text": "den"
+    },
+    {
+     "id": "d",
+     "text": "dem"
+    },
+    {
+     "id": "e",
+     "text": "das"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Üstünlük."
+  },
+  {
+   "position": 17,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Der Karneval in Köln gehört zu den größten Straßenfesten Deutschlands. Schon im Mittelalter (17) ---- die Menschen vor der Fastenzeit noch einmal kräftig. Heute beginnt die «fünfte Jahreszeit» offiziell am elften November um elf Uhr elf. Höhepunkt ist der Rosenmontagszug, (18) ---- Hunderttausende Zuschauer am Straßenrand stehen. Die Teilnehmer werfen Süßigkeiten in die Menge, (19) ---- die Kinder besonders freuen. Viele Kölner verkleiden sich, (20) ---- sie sich mit ihrer Stadt (21) ---- verbunden fühlen.",
+   "question_text": "Blank (1)",
+   "options": [
+    {
+     "id": "a",
+     "text": "feierst"
+    },
+    {
+     "id": "b",
+     "text": "feierte hatte"
+    },
+    {
+     "id": "c",
+     "text": "feiern"
+    },
+    {
+     "id": "d",
+     "text": "gefeiert"
+    },
+    {
+     "id": "e",
+     "text": "feierten"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Geçmiş."
+  },
+  {
+   "position": 18,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Der Karneval in Köln gehört zu den größten Straßenfesten Deutschlands. Schon im Mittelalter (17) ---- die Menschen vor der Fastenzeit noch einmal kräftig. Heute beginnt die «fünfte Jahreszeit» offiziell am elften November um elf Uhr elf. Höhepunkt ist der Rosenmontagszug, (18) ---- Hunderttausende Zuschauer am Straßenrand stehen. Die Teilnehmer werfen Süßigkeiten in die Menge, (19) ---- die Kinder besonders freuen. Viele Kölner verkleiden sich, (20) ---- sie sich mit ihrer Stadt (21) ---- verbunden fühlen.",
+   "question_text": "Blank (2)",
+   "options": [
+    {
+     "id": "a",
+     "text": "mit der"
+    },
+    {
+     "id": "b",
+     "text": "in der"
+    },
+    {
+     "id": "c",
+     "text": "zu den"
+    },
+    {
+     "id": "d",
+     "text": "auf die"
+    },
+    {
+     "id": "e",
+     "text": "bei dem"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Ilgi."
+  },
+  {
+   "position": 19,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Der Karneval in Köln gehört zu den größten Straßenfesten Deutschlands. Schon im Mittelalter (17) ---- die Menschen vor der Fastenzeit noch einmal kräftig. Heute beginnt die «fünfte Jahreszeit» offiziell am elften November um elf Uhr elf. Höhepunkt ist der Rosenmontagszug, (18) ---- Hunderttausende Zuschauer am Straßenrand stehen. Die Teilnehmer werfen Süßigkeiten in die Menge, (19) ---- die Kinder besonders freuen. Viele Kölner verkleiden sich, (20) ---- sie sich mit ihrer Stadt (21) ---- verbunden fühlen.",
+   "question_text": "Blank (3)",
+   "options": [
+    {
+     "id": "a",
+     "text": "wofür nicht"
+    },
+    {
+     "id": "b",
+     "text": "wohin"
+    },
+    {
+     "id": "c",
+     "text": "womit nicht"
+    },
+    {
+     "id": "d",
+     "text": "woher"
+    },
+    {
+     "id": "e",
+     "text": "worüber"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Ilgi."
+  },
+  {
+   "position": 20,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Der Karneval in Köln gehört zu den größten Straßenfesten Deutschlands. Schon im Mittelalter (17) ---- die Menschen vor der Fastenzeit noch einmal kräftig. Heute beginnt die «fünfte Jahreszeit» offiziell am elften November um elf Uhr elf. Höhepunkt ist der Rosenmontagszug, (18) ---- Hunderttausende Zuschauer am Straßenrand stehen. Die Teilnehmer werfen Süßigkeiten in die Menge, (19) ---- die Kinder besonders freuen. Viele Kölner verkleiden sich, (20) ---- sie sich mit ihrer Stadt (21) ---- verbunden fühlen.",
+   "question_text": "Blank (4)",
+   "options": [
+    {
+     "id": "a",
+     "text": "obwohl"
+    },
+    {
+     "id": "b",
+     "text": "weil"
+    },
+    {
+     "id": "c",
+     "text": "falls"
+    },
+    {
+     "id": "d",
+     "text": "damit nicht"
+    },
+    {
+     "id": "e",
+     "text": "bevor"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Neden."
+  },
+  {
+   "position": 21,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Der Karneval in Köln gehört zu den größten Straßenfesten Deutschlands. Schon im Mittelalter (17) ---- die Menschen vor der Fastenzeit noch einmal kräftig. Heute beginnt die «fünfte Jahreszeit» offiziell am elften November um elf Uhr elf. Höhepunkt ist der Rosenmontagszug, (18) ---- Hunderttausende Zuschauer am Straßenrand stehen. Die Teilnehmer werfen Süßigkeiten in die Menge, (19) ---- die Kinder besonders freuen. Viele Kölner verkleiden sich, (20) ---- sie sich mit ihrer Stadt (21) ---- verbunden fühlen.",
+   "question_text": "Blank (5)",
+   "options": [
+    {
+     "id": "a",
+     "text": "eng"
+    },
+    {
+     "id": "b",
+     "text": "schwach"
+    },
+    {
+     "id": "c",
+     "text": "niemals"
+    },
+    {
+     "id": "d",
+     "text": "kaum"
+    },
+    {
+     "id": "e",
+     "text": "wenig"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Sıkı."
+  },
+  {
+   "position": 22,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Der Schwarzwald ist für seine Kuckucksuhren bekannt. Die ersten Uhren dieser Art wurden im 18. Jahrhundert (22) ---- Bauern hergestellt, die im Winter ein zusätzliches Einkommen brauchten. Im Inneren der Uhr sitzt ein kleiner Vogel, (23) ---- zu jeder vollen Stunde herausspringt und ruft. Heute (24) ---- die Uhren in alle Welt exportiert, (25) ---- die Produktion nach wie vor in Handarbeit erfolgt. Viele Touristen besuchen die Werkstätten, (26) ---- sie die Herstellung aus der Nähe sehen können.",
+   "question_text": "Blank (1)",
+   "options": [
+    {
+     "id": "a",
+     "text": "bei dem"
+    },
+    {
+     "id": "b",
+     "text": "mit"
+    },
+    {
+     "id": "c",
+     "text": "zu"
+    },
+    {
+     "id": "d",
+     "text": "nach dem"
+    },
+    {
+     "id": "e",
+     "text": "von"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Edilgen fail."
+  },
+  {
+   "position": 23,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Der Schwarzwald ist für seine Kuckucksuhren bekannt. Die ersten Uhren dieser Art wurden im 18. Jahrhundert (22) ---- Bauern hergestellt, die im Winter ein zusätzliches Einkommen brauchten. Im Inneren der Uhr sitzt ein kleiner Vogel, (23) ---- zu jeder vollen Stunde herausspringt und ruft. Heute (24) ---- die Uhren in alle Welt exportiert, (25) ---- die Produktion nach wie vor in Handarbeit erfolgt. Viele Touristen besuchen die Werkstätten, (26) ---- sie die Herstellung aus der Nähe sehen können.",
+   "question_text": "Blank (2)",
+   "options": [
+    {
+     "id": "a",
+     "text": "der"
+    },
+    {
+     "id": "b",
+     "text": "dessen"
+    },
+    {
+     "id": "c",
+     "text": "die"
+    },
+    {
+     "id": "d",
+     "text": "dem"
+    },
+    {
+     "id": "e",
+     "text": "den"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Ilgi."
+  },
+  {
+   "position": 24,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Der Schwarzwald ist für seine Kuckucksuhren bekannt. Die ersten Uhren dieser Art wurden im 18. Jahrhundert (22) ---- Bauern hergestellt, die im Winter ein zusätzliches Einkommen brauchten. Im Inneren der Uhr sitzt ein kleiner Vogel, (23) ---- zu jeder vollen Stunde herausspringt und ruft. Heute (24) ---- die Uhren in alle Welt exportiert, (25) ---- die Produktion nach wie vor in Handarbeit erfolgt. Viele Touristen besuchen die Werkstätten, (26) ---- sie die Herstellung aus der Nähe sehen können.",
+   "question_text": "Blank (3)",
+   "options": [
+    {
+     "id": "a",
+     "text": "geworden"
+    },
+    {
+     "id": "b",
+     "text": "wurde"
+    },
+    {
+     "id": "c",
+     "text": "worden"
+    },
+    {
+     "id": "d",
+     "text": "werden"
+    },
+    {
+     "id": "e",
+     "text": "wird"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Edilgen."
+  },
+  {
+   "position": 25,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Der Schwarzwald ist für seine Kuckucksuhren bekannt. Die ersten Uhren dieser Art wurden im 18. Jahrhundert (22) ---- Bauern hergestellt, die im Winter ein zusätzliches Einkommen brauchten. Im Inneren der Uhr sitzt ein kleiner Vogel, (23) ---- zu jeder vollen Stunde herausspringt und ruft. Heute (24) ---- die Uhren in alle Welt exportiert, (25) ---- die Produktion nach wie vor in Handarbeit erfolgt. Viele Touristen besuchen die Werkstätten, (26) ---- sie die Herstellung aus der Nähe sehen können.",
+   "question_text": "Blank (4)",
+   "options": [
+    {
+     "id": "a",
+     "text": "damit"
+    },
+    {
+     "id": "b",
+     "text": "sodass nicht"
+    },
+    {
+     "id": "c",
+     "text": "weil"
+    },
+    {
+     "id": "d",
+     "text": "obwohl"
+    },
+    {
+     "id": "e",
+     "text": "bevor"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Karşıtlık."
+  },
+  {
+   "position": 26,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Der Schwarzwald ist für seine Kuckucksuhren bekannt. Die ersten Uhren dieser Art wurden im 18. Jahrhundert (22) ---- Bauern hergestellt, die im Winter ein zusätzliches Einkommen brauchten. Im Inneren der Uhr sitzt ein kleiner Vogel, (23) ---- zu jeder vollen Stunde herausspringt und ruft. Heute (24) ---- die Uhren in alle Welt exportiert, (25) ---- die Produktion nach wie vor in Handarbeit erfolgt. Viele Touristen besuchen die Werkstätten, (26) ---- sie die Herstellung aus der Nähe sehen können.",
+   "question_text": "Blank (5)",
+   "options": [
+    {
+     "id": "a",
+     "text": "damit"
+    },
+    {
+     "id": "b",
+     "text": "weil"
+    },
+    {
+     "id": "c",
+     "text": "obwohl"
+    },
+    {
+     "id": "d",
+     "text": "als"
+    },
+    {
+     "id": "e",
+     "text": "ohne"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Amaç."
+  },
+  {
+   "position": 27,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Obwohl er noch sehr jung war, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "war er zu jung zum Arbeiten"
+    },
+    {
+     "id": "b",
+     "text": "blieb er gestern bei den Eltern in der Regel"
+    },
+    {
+     "id": "c",
+     "text": "leitete er schon ein kleines Unternehmen"
+    },
+    {
+     "id": "d",
+     "text": "deshalb verließ er die Schule schon seit langem"
+    },
+    {
+     "id": "e",
+     "text": "hatte er noch nie gearbeitet"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Karşıtlık."
+  },
+  {
+   "position": 28,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Sobald die Ergebnisse veröffentlicht werden, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "teilen wir sie den Bewerbern mit"
+    },
+    {
+     "id": "b",
+     "text": "hätten wir sie früher mitgeteilt"
+    },
+    {
+     "id": "c",
+     "text": "wurden sie im letzten Jahr mitgeteilt"
+    },
+    {
+     "id": "d",
+     "text": "teilten wir sie jede Woche mit"
+    },
+    {
+     "id": "e",
+     "text": "haben wir sie gestern mitgeteilt"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Gelecek."
+  },
+  {
+   "position": 29,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Wenn er die Wahrheit gewusst hätte, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "würde er heute Abend unterschreiben"
+    },
+    {
+     "id": "b",
+     "text": "unterschreibt er den Vertrag gestern wie üblich"
+    },
+    {
+     "id": "c",
+     "text": "wird er den Vertrag nie unterschreiben wie üblich"
+    },
+    {
+     "id": "d",
+     "text": "hätte er den Vertrag nie unterschrieben"
+    },
+    {
+     "id": "e",
+     "text": "unterschreibt er den Vertrag morgen"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Üçüncü tip."
+  },
+  {
+   "position": 30,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Um die Luftverschmutzung zu verringern, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "hat die Stadt den Verkehr in der Innenstadt begrenzt"
+    },
+    {
+     "id": "b",
+     "text": "schließen die Läden um sieben"
+    },
+    {
+     "id": "c",
+     "text": "liegt die Stadt direkt am Meer für die meisten Menschen"
+    },
+    {
+     "id": "d",
+     "text": "wurde der Bürgermeister in einem Dorf geboren in der Regel"
+    },
+    {
+     "id": "e",
+     "text": "mögen die Bürger Volksfeste"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Amaç."
+  },
+  {
+   "position": 31,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Trotz seiner großen Anstrengungen ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "gelang es ihm nicht, die Jury zu überzeugen"
+    },
+    {
+     "id": "b",
+     "text": "überzeugte er alle Mitglieder"
+    },
+    {
+     "id": "c",
+     "text": "war die Jury sehr zufrieden"
+    },
+    {
+     "id": "d",
+     "text": "erhielt er dafür den Preis"
+    },
+    {
+     "id": "e",
+     "text": "gewann er den Preis, weil er viel arbeitete"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Karşıtlık."
+  },
+  {
+   "position": 32,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Falls das Wetter nicht gut wird, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "spielen die Kinder seit morgens draußen"
+    },
+    {
+     "id": "b",
+     "text": "fahren wir bestimmt ans Meer"
+    },
+    {
+     "id": "c",
+     "text": "wird der Ausflug aufs Land abgesagt"
+    },
+    {
+     "id": "d",
+     "text": "fand der Ausflug gestern statt"
+    },
+    {
+     "id": "e",
+     "text": "war es letzte Woche sehr heiß"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Koşul."
+  },
+  {
+   "position": 33,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Kaum war er angekommen, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "rief der Direktor das ganze Team zusammen"
+    },
+    {
+     "id": "b",
+     "text": "war die Sitzung gestern sehr lang"
+    },
+    {
+     "id": "c",
+     "text": "schließt der Saal normalerweise um acht im Grunde"
+    },
+    {
+     "id": "d",
+     "text": "ist der Kaffee in diesem Viertel teurer im Grunde"
+    },
+    {
+     "id": "e",
+     "text": "lagen die Unterlagen im blauen Schrank"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Hemen."
+  },
+  {
+   "position": 34,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Da niemand den Weg kannte, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "ist der Weg hundert Kilometer lang schon seit langem"
+    },
+    {
+     "id": "b",
+     "text": "reist niemand gern"
+    },
+    {
+     "id": "c",
+     "text": "fanden wir den Weg gestern ohne Karte wie üblich"
+    },
+    {
+     "id": "d",
+     "text": "kannte der Passant die ganze Stadt"
+    },
+    {
+     "id": "e",
+     "text": "fragten wir einen Passanten nach der Richtung"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Sebep-sonuç."
+  },
+  {
+   "position": 35,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Je weniger er schläft, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "desto ruhiger fühlt er sich"
+    },
+    {
+     "id": "b",
+     "text": "desto mehr schläft er nachts"
+    },
+    {
+     "id": "c",
+     "text": "desto müder ist er tagsüber"
+    },
+    {
+     "id": "d",
+     "text": "desto besser ruht er bei der Arbeit"
+    },
+    {
+     "id": "e",
+     "text": "desto erfolgreicher ist er im Studium"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Je… desto."
+  },
+  {
+   "position": 36,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Die Kinder, vom Spiel ----, gingen nach Hause.",
+   "options": [
+    {
+     "id": "a",
+     "text": "müdend"
+    },
+    {
+     "id": "b",
+     "text": "ermüden"
+    },
+    {
+     "id": "c",
+     "text": "Müdigkeit"
+    },
+    {
+     "id": "d",
+     "text": "müde"
+    },
+    {
+     "id": "e",
+     "text": "ermüdet wird"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Sıfat."
+  },
+  {
+   "position": 37,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "Vorsicht ist besser als Nachsicht.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dikkatli olmak hiç gerekmez."
+    },
+    {
+     "id": "b",
+     "text": "Hoşgörü, önlemden her zaman daha iyidir ve bu hâlâ sürüyor."
+    },
+    {
+     "id": "c",
+     "text": "Önlem almak için pişman olmak gerekir ve bu hâlâ sürüyor."
+    },
+    {
+     "id": "d",
+     "text": "Önlem de hoşgörü de gereksizdir."
+    },
+    {
+     "id": "e",
+     "text": "Önlem almak, hoşgörü göstermekten daha iyidir."
+    }
+   ],
+   "correct": "e",
+   "explanation": "Atasözü."
+  },
+  {
+   "position": 38,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "Er musste wegen gesundheitlicher Probleme auf die Reise verzichten.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sağlık sorunu olduğu için yolculuğa çıkmaya karar verdi ve bu hâlâ sürüyor."
+    },
+    {
+     "id": "b",
+     "text": "Sağlık sorunları nedeniyle yolculuktan vazgeçmek zorunda kaldı."
+    },
+    {
+     "id": "c",
+     "text": "Yolculuk sağlık sorunlarını çözdü."
+    },
+    {
+     "id": "d",
+     "text": "Yolculuktan vazgeçince sağlık sorunları başladı ve bu hâlâ sürüyor."
+    },
+    {
+     "id": "e",
+     "text": "Sağlığı iyi olduğundan yolculuğa gitmek istedi."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Verzichten."
+  },
+  {
+   "position": 39,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "Das im letzten Jahr eröffnete Museum zieht schon jetzt Tausende Besucher an.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Geçen yıl açılan müze şimdiden binlerce ziyaretçi çekiyor."
+    },
+    {
+     "id": "b",
+     "text": "Müze ziyaretçiler çekildiği için geçen yıl açıldı diye yorumlandı."
+    },
+    {
+     "id": "c",
+     "text": "Müzeyi açan kişi her yıl binlerce ziyaretçi bekliyor ve bu hâlâ sürüyor."
+    },
+    {
+     "id": "d",
+     "text": "Binlerce ziyaretçi müzeyi gelecek yıl açacak."
+    },
+    {
+     "id": "e",
+     "text": "Müze geçen yıl kapandığı için ziyaretçi çekemiyor."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Partizip."
+  },
+  {
+   "position": 40,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Bu hafta sonu hava çok güzel olacağı için pikniğe gideceğiz.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Wir machen ein Picknick, obwohl das Wetter schlecht wird ve çoğu kişi bunu böyle biliyor."
+    },
+    {
+     "id": "b",
+     "text": "Wir machen dieses Wochenende ein Picknick, weil das Wetter sehr schön sein wird."
+    },
+    {
+     "id": "c",
+     "text": "Das Wetter wird schön, aber wir machen kein Picknick."
+    },
+    {
+     "id": "d",
+     "text": "Das Picknick wird dem schönen Wetter entgegengehen."
+    },
+    {
+     "id": "e",
+     "text": "Wir haben gestern ein Picknick gemacht, weil das Wetter schön war diye yorumlandı."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Gelecek."
+  },
+  {
+   "position": 41,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Kitabı bitirir bitirmez sana vereceğim.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ich gab dir das Buch, als ich es beendete."
+    },
+    {
+     "id": "b",
+     "text": "Sobald ich das Buch beendet habe, habe ich es dir gestern gegeben."
+    },
+    {
+     "id": "c",
+     "text": "Sobald ich das Buch zu Ende gelesen habe, gebe ich es dir."
+    },
+    {
+     "id": "d",
+     "text": "Wenn du das Buch beendest, gibst du es mir."
+    },
+    {
+     "id": "e",
+     "text": "Ich gebe dir das Buch nicht, bevor du es beendest."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Sobald."
+  },
+  {
+   "position": 42,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Bu şehirde yaşayanların çoğu işe bisikletle gidiyor.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Diese Stadt lebt mit den meisten Fahrrädern."
+    },
+    {
+     "id": "b",
+     "text": "Wenige Menschen in dieser Stadt fahren Fahrrad."
+    },
+    {
+     "id": "c",
+     "text": "Die meisten Fahrräder der Stadt fahren zu den Leuten für die meisten Menschen im Grunde."
+    },
+    {
+     "id": "d",
+     "text": "Die Leute lebten in der Stadt, wo das Fahrrad zur Arbeit fährt für die meisten Menschen."
+    },
+    {
+     "id": "e",
+     "text": "Die meisten Menschen, die in dieser Stadt leben, fahren mit dem Fahrrad zur Arbeit."
+    }
+   ],
+   "correct": "e",
+   "explanation": "Die meisten."
+  },
+  {
+   "position": 43,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Wilhelm Conrad Röntgen wurde 1845 in Lennep, heute ein Stadtteil von Remscheid, geboren. Er studierte Physik in Zürich und wurde später Professor in Würzburg. Im November 1895 entdeckte er dort zufällig eine unbekannte Strahlung, die durch Papier und sogar durch menschliches Gewebe dringen konnte. Er nannte sie X-Strahlen. Bald konnten Ärzte damit Knochenbrüche sichtbar machen, ohne den Körper zu öffnen. 1901 erhielt Röntgen den ersten Nobelpreis für Physik. Sein Patent ließ er nicht schützen, damit alle Menschen von der Entdeckung profitieren konnten.",
+   "question_text": "Wo wurde Röntgen geboren?",
+   "options": [
+    {
+     "id": "a",
+     "text": "In Lennep"
+    },
+    {
+     "id": "b",
+     "text": "In Berlin"
+    },
+    {
+     "id": "c",
+     "text": "In Würzburg"
+    },
+    {
+     "id": "d",
+     "text": "In München"
+    },
+    {
+     "id": "e",
+     "text": "In Zürich"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Lennep."
+  },
+  {
+   "position": 44,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Wilhelm Conrad Röntgen wurde 1845 in Lennep, heute ein Stadtteil von Remscheid, geboren. Er studierte Physik in Zürich und wurde später Professor in Würzburg. Im November 1895 entdeckte er dort zufällig eine unbekannte Strahlung, die durch Papier und sogar durch menschliches Gewebe dringen konnte. Er nannte sie X-Strahlen. Bald konnten Ärzte damit Knochenbrüche sichtbar machen, ohne den Körper zu öffnen. 1901 erhielt Röntgen den ersten Nobelpreis für Physik. Sein Patent ließ er nicht schützen, damit alle Menschen von der Entdeckung profitieren konnten.",
+   "question_text": "Wo wurde er später Professor?",
+   "options": [
+    {
+     "id": "a",
+     "text": "In Leipzig"
+    },
+    {
+     "id": "b",
+     "text": "In Hamburg"
+    },
+    {
+     "id": "c",
+     "text": "In Bonn"
+    },
+    {
+     "id": "d",
+     "text": "In Würzburg"
+    },
+    {
+     "id": "e",
+     "text": "In Wien"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Würzburg."
+  },
+  {
+   "position": 45,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Wilhelm Conrad Röntgen wurde 1845 in Lennep, heute ein Stadtteil von Remscheid, geboren. Er studierte Physik in Zürich und wurde später Professor in Würzburg. Im November 1895 entdeckte er dort zufällig eine unbekannte Strahlung, die durch Papier und sogar durch menschliches Gewebe dringen konnte. Er nannte sie X-Strahlen. Bald konnten Ärzte damit Knochenbrüche sichtbar machen, ohne den Körper zu öffnen. 1901 erhielt Röntgen den ersten Nobelpreis für Physik. Sein Patent ließ er nicht schützen, damit alle Menschen von der Entdeckung profitieren konnten.",
+   "question_text": "Was entdeckte er 1895?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ein neues Metall zu dieser Zeit"
+    },
+    {
+     "id": "b",
+     "text": "Ein Gas"
+    },
+    {
+     "id": "c",
+     "text": "Eine unbekannte Strahlung"
+    },
+    {
+     "id": "d",
+     "text": "Ein Heilmittel zu dieser Zeit"
+    },
+    {
+     "id": "e",
+     "text": "Einen Planeten"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Işın."
+  },
+  {
+   "position": 46,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Wilhelm Conrad Röntgen wurde 1845 in Lennep, heute ein Stadtteil von Remscheid, geboren. Er studierte Physik in Zürich und wurde später Professor in Würzburg. Im November 1895 entdeckte er dort zufällig eine unbekannte Strahlung, die durch Papier und sogar durch menschliches Gewebe dringen konnte. Er nannte sie X-Strahlen. Bald konnten Ärzte damit Knochenbrüche sichtbar machen, ohne den Körper zu öffnen. 1901 erhielt Röntgen den ersten Nobelpreis für Physik. Sein Patent ließ er nicht schützen, damit alle Menschen von der Entdeckung profitieren konnten.",
+   "question_text": "Wofür nutzten Ärzte die Strahlung?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Um Operationen zu ersetzen diye yorumlandı"
+    },
+    {
+     "id": "b",
+     "text": "Um Fieber zu messen"
+    },
+    {
+     "id": "c",
+     "text": "Um Wasser zu reinigen"
+    },
+    {
+     "id": "d",
+     "text": "Um Knochenbrüche sichtbar zu machen"
+    },
+    {
+     "id": "e",
+     "text": "Um Medikamente herzustellen diye yorumlandı"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Kemik."
+  },
+  {
+   "position": 47,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Wilhelm Conrad Röntgen wurde 1845 in Lennep, heute ein Stadtteil von Remscheid, geboren. Er studierte Physik in Zürich und wurde später Professor in Würzburg. Im November 1895 entdeckte er dort zufällig eine unbekannte Strahlung, die durch Papier und sogar durch menschliches Gewebe dringen konnte. Er nannte sie X-Strahlen. Bald konnten Ärzte damit Knochenbrüche sichtbar machen, ohne den Körper zu öffnen. 1901 erhielt Röntgen den ersten Nobelpreis für Physik. Sein Patent ließ er nicht schützen, damit alle Menschen von der Entdeckung profitieren konnten.",
+   "question_text": "Was erhielt er 1901?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ein Haus"
+    },
+    {
+     "id": "b",
+     "text": "Den ersten Nobelpreis für Physik"
+    },
+    {
+     "id": "c",
+     "text": "Einen Lehrstuhl in Zürich diye yorumlandı"
+    },
+    {
+     "id": "d",
+     "text": "Ein Patent"
+    },
+    {
+     "id": "e",
+     "text": "Den Literaturnobelpreis ve bu hâlâ sürüyor"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Nobel."
+  },
+  {
+   "position": 48,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Das Oktoberfest in München findet seit 1810 statt. Damals feierte man die Hochzeit des bayerischen Kronprinzen Ludwig mit Prinzessin Therese, und die Bürger der Stadt waren zu einem großen Pferderennen auf der Wiese eingeladen. Diese Wiese heißt noch heute «Theresienwiese». Das Fest dauert inzwischen etwa sechzehn bis achtzehn Tage und beginnt im September. Jedes Jahr kommen mehrere Millionen Besucher aus aller Welt. Sie genießen Bier, Brezeln und Hendl in riesigen Festzelten. Die Veranstalter achten zunehmend auf Sicherheit und Nachhaltigkeit.",
+   "question_text": "Seit wann gibt es das Oktoberfest?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Seit 1960"
+    },
+    {
+     "id": "b",
+     "text": "Seit 1500"
+    },
+    {
+     "id": "c",
+     "text": "Seit 1910"
+    },
+    {
+     "id": "d",
+     "text": "Seit 1810"
+    },
+    {
+     "id": "e",
+     "text": "Seit 1610"
+    }
+   ],
+   "correct": "d",
+   "explanation": "1810."
+  },
+  {
+   "position": 49,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Das Oktoberfest in München findet seit 1810 statt. Damals feierte man die Hochzeit des bayerischen Kronprinzen Ludwig mit Prinzessin Therese, und die Bürger der Stadt waren zu einem großen Pferderennen auf der Wiese eingeladen. Diese Wiese heißt noch heute «Theresienwiese». Das Fest dauert inzwischen etwa sechzehn bis achtzehn Tage und beginnt im September. Jedes Jahr kommen mehrere Millionen Besucher aus aller Welt. Sie genießen Bier, Brezeln und Hendl in riesigen Festzelten. Die Veranstalter achten zunehmend auf Sicherheit und Nachhaltigkeit.",
+   "question_text": "Was wurde damals gefeiert?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ein Weinfest"
+    },
+    {
+     "id": "b",
+     "text": "Ein Sieg im Krieg ve bu hâlâ sürüyor"
+    },
+    {
+     "id": "c",
+     "text": "Eine königliche Hochzeit"
+    },
+    {
+     "id": "d",
+     "text": "Ein Stadtjubiläum diye yorumlandı"
+    },
+    {
+     "id": "e",
+     "text": "Ein Erntefest"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Düğün."
+  },
+  {
+   "position": 50,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Das Oktoberfest in München findet seit 1810 statt. Damals feierte man die Hochzeit des bayerischen Kronprinzen Ludwig mit Prinzessin Therese, und die Bürger der Stadt waren zu einem großen Pferderennen auf der Wiese eingeladen. Diese Wiese heißt noch heute «Theresienwiese». Das Fest dauert inzwischen etwa sechzehn bis achtzehn Tage und beginnt im September. Jedes Jahr kommen mehrere Millionen Besucher aus aller Welt. Sie genießen Bier, Brezeln und Hendl in riesigen Festzelten. Die Veranstalter achten zunehmend auf Sicherheit und Nachhaltigkeit.",
+   "question_text": "Wie heißt die Festwiese?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Marktwiese"
+    },
+    {
+     "id": "b",
+     "text": "Ludwigswiese"
+    },
+    {
+     "id": "c",
+     "text": "Bierwiese"
+    },
+    {
+     "id": "d",
+     "text": "Kronenwiese"
+    },
+    {
+     "id": "e",
+     "text": "Theresienwiese"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Theresienwiese."
+  },
+  {
+   "position": 51,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Das Oktoberfest in München findet seit 1810 statt. Damals feierte man die Hochzeit des bayerischen Kronprinzen Ludwig mit Prinzessin Therese, und die Bürger der Stadt waren zu einem großen Pferderennen auf der Wiese eingeladen. Diese Wiese heißt noch heute «Theresienwiese». Das Fest dauert inzwischen etwa sechzehn bis achtzehn Tage und beginnt im September. Jedes Jahr kommen mehrere Millionen Besucher aus aller Welt. Sie genießen Bier, Brezeln und Hendl in riesigen Festzelten. Die Veranstalter achten zunehmend auf Sicherheit und Nachhaltigkeit.",
+   "question_text": "Wann beginnt das Fest?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Im Juli"
+    },
+    {
+     "id": "b",
+     "text": "Im September"
+    },
+    {
+     "id": "c",
+     "text": "Im Dezember"
+    },
+    {
+     "id": "d",
+     "text": "Im Mai"
+    },
+    {
+     "id": "e",
+     "text": "Im Januar"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Eylül."
+  },
+  {
+   "position": 52,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Das Oktoberfest in München findet seit 1810 statt. Damals feierte man die Hochzeit des bayerischen Kronprinzen Ludwig mit Prinzessin Therese, und die Bürger der Stadt waren zu einem großen Pferderennen auf der Wiese eingeladen. Diese Wiese heißt noch heute «Theresienwiese». Das Fest dauert inzwischen etwa sechzehn bis achtzehn Tage und beginnt im September. Jedes Jahr kommen mehrere Millionen Besucher aus aller Welt. Sie genießen Bier, Brezeln und Hendl in riesigen Festzelten. Die Veranstalter achten zunehmend auf Sicherheit und Nachhaltigkeit.",
+   "question_text": "Worauf achten die Veranstalter zunehmend?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Auf Ticketpreise für die meisten Menschen"
+    },
+    {
+     "id": "b",
+     "text": "Auf Reiten"
+    },
+    {
+     "id": "c",
+     "text": "Auf Werbung"
+    },
+    {
+     "id": "d",
+     "text": "Auf Sicherheit und Nachhaltigkeit"
+    },
+    {
+     "id": "e",
+     "text": "Auf Feuerwerk für die meisten Menschen"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Güvenlik."
+  },
+  {
+   "position": 53,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Johann Sebastian Bach wurde 1685 in Eisenach geboren und gehört zu den größten Komponisten der Musikgeschichte. Schon als Kind verlor er beide Eltern und wuchs bei seinem älteren Bruder auf. Später arbeitete er als Organist und Kapellmeister an verschiedenen Orten, unter anderem in Weimar, Köthen und Leipzig. In Leipzig war er fast dreißig Jahre lang Kantor an der Thomaskirche. Zu seinen berühmtesten Werken zählen die Brandenburgischen Konzerte und die Matthäus-Passion. Zu Lebzeiten war er vor allem als Orgelspieler bekannt; seine Kompositionen wurden erst im 19. Jahrhundert richtig gewürdigt. Er starb 1750 in Leipzig.",
+   "question_text": "Wo wurde Bach geboren?",
+   "options": [
+    {
+     "id": "a",
+     "text": "In Eisenach"
+    },
+    {
+     "id": "b",
+     "text": "In Leipzig"
+    },
+    {
+     "id": "c",
+     "text": "In Weimar"
+    },
+    {
+     "id": "d",
+     "text": "In Wien"
+    },
+    {
+     "id": "e",
+     "text": "In Köthen"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Eisenach."
+  },
+  {
+   "position": 54,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Johann Sebastian Bach wurde 1685 in Eisenach geboren und gehört zu den größten Komponisten der Musikgeschichte. Schon als Kind verlor er beide Eltern und wuchs bei seinem älteren Bruder auf. Später arbeitete er als Organist und Kapellmeister an verschiedenen Orten, unter anderem in Weimar, Köthen und Leipzig. In Leipzig war er fast dreißig Jahre lang Kantor an der Thomaskirche. Zu seinen berühmtesten Werken zählen die Brandenburgischen Konzerte und die Matthäus-Passion. Zu Lebzeiten war er vor allem als Orgelspieler bekannt; seine Kompositionen wurden erst im 19. Jahrhundert richtig gewürdigt. Er starb 1750 in Leipzig.",
+   "question_text": "Bei wem wuchs er auf?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Bei Mönchen"
+    },
+    {
+     "id": "b",
+     "text": "Bei seinem älteren Bruder"
+    },
+    {
+     "id": "c",
+     "text": "Bei einem Lehrer ohne Ausnahme"
+    },
+    {
+     "id": "d",
+     "text": "Bei den Großeltern ohne Ausnahme"
+    },
+    {
+     "id": "e",
+     "text": "Bei einem Onkel"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Abisi."
+  },
+  {
+   "position": 55,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Johann Sebastian Bach wurde 1685 in Eisenach geboren und gehört zu den größten Komponisten der Musikgeschichte. Schon als Kind verlor er beide Eltern und wuchs bei seinem älteren Bruder auf. Später arbeitete er als Organist und Kapellmeister an verschiedenen Orten, unter anderem in Weimar, Köthen und Leipzig. In Leipzig war er fast dreißig Jahre lang Kantor an der Thomaskirche. Zu seinen berühmtesten Werken zählen die Brandenburgischen Konzerte und die Matthäus-Passion. Zu Lebzeiten war er vor allem als Orgelspieler bekannt; seine Kompositionen wurden erst im 19. Jahrhundert richtig gewürdigt. Er starb 1750 in Leipzig.",
+   "question_text": "Wo war er fast dreißig Jahre Kantor?",
+   "options": [
+    {
+     "id": "a",
+     "text": "An der Thomaskirche in Leipzig"
+    },
+    {
+     "id": "b",
+     "text": "In Köthen für die meisten Menschen"
+    },
+    {
+     "id": "c",
+     "text": "In Berlin"
+    },
+    {
+     "id": "d",
+     "text": "In Dresden für die meisten Menschen"
+    },
+    {
+     "id": "e",
+     "text": "In Weimar"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Leipzig."
+  },
+  {
+   "position": 56,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Johann Sebastian Bach wurde 1685 in Eisenach geboren und gehört zu den größten Komponisten der Musikgeschichte. Schon als Kind verlor er beide Eltern und wuchs bei seinem älteren Bruder auf. Später arbeitete er als Organist und Kapellmeister an verschiedenen Orten, unter anderem in Weimar, Köthen und Leipzig. In Leipzig war er fast dreißig Jahre lang Kantor an der Thomaskirche. Zu seinen berühmtesten Werken zählen die Brandenburgischen Konzerte und die Matthäus-Passion. Zu Lebzeiten war er vor allem als Orgelspieler bekannt; seine Kompositionen wurden erst im 19. Jahrhundert richtig gewürdigt. Er starb 1750 in Leipzig.",
+   "question_text": "Was gehört zu seinen Werken?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Die Mondscheinsonate"
+    },
+    {
+     "id": "b",
+     "text": "Die Matthäus-Passion"
+    },
+    {
+     "id": "c",
+     "text": "Der Ring des Nibelungen"
+    },
+    {
+     "id": "d",
+     "text": "Die Vier Jahreszeiten"
+    },
+    {
+     "id": "e",
+     "text": "Die Zauberflöte"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Matthäus."
+  },
+  {
+   "position": 57,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Johann Sebastian Bach wurde 1685 in Eisenach geboren und gehört zu den größten Komponisten der Musikgeschichte. Schon als Kind verlor er beide Eltern und wuchs bei seinem älteren Bruder auf. Später arbeitete er als Organist und Kapellmeister an verschiedenen Orten, unter anderem in Weimar, Köthen und Leipzig. In Leipzig war er fast dreißig Jahre lang Kantor an der Thomaskirche. Zu seinen berühmtesten Werken zählen die Brandenburgischen Konzerte und die Matthäus-Passion. Zu Lebzeiten war er vor allem als Orgelspieler bekannt; seine Kompositionen wurden erst im 19. Jahrhundert richtig gewürdigt. Er starb 1750 in Leipzig.",
+   "question_text": "Wann wurden seine Kompositionen richtig gewürdigt?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Im 19. Jahrhundert"
+    },
+    {
+     "id": "b",
+     "text": "Im 12. Jahrhundert"
+    },
+    {
+     "id": "c",
+     "text": "Im Jahr 1700"
+    },
+    {
+     "id": "d",
+     "text": "Im 17. Jahrhundert"
+    },
+    {
+     "id": "e",
+     "text": "Zu Lebzeiten"
+    }
+   ],
+   "correct": "a",
+   "explanation": "19. yy."
+  },
+  {
+   "position": 58,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Die Hanse war ein Bund von Kaufleuten und Städten im Norden Europas, der vom 13. bis zum 17. Jahrhundert große Bedeutung hatte. Zu den wichtigsten Mitgliedern gehörten Lübeck, Hamburg und Bremen. Die Hansekaufleute handelten mit Holz, Fisch, Salz, Getreide und Tuch und schützten sich gegenseitig vor Piraten und Willkür. Sie unterhielten Handelsniederlassungen von London bis Nowgorod. Mit dem Aufstieg der Nationalstaaten und neuen Handelswegen verlor die Hanse an Macht. Noch heute tragen einige Städte den Titel «Hansestadt», und das Erbe der Hanse ist in alten Kaufmannshäusern zu sehen.",
+   "question_text": "Was war die Hanse?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ein Ritterorden für die meisten Menschen"
+    },
+    {
+     "id": "b",
+     "text": "Ein Königreich"
+    },
+    {
+     "id": "c",
+     "text": "Eine Universität in den meisten Fällen"
+    },
+    {
+     "id": "d",
+     "text": "Ein Bund von Kaufleuten und Städten"
+    },
+    {
+     "id": "e",
+     "text": "Ein Kloster"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Birlik."
+  },
+  {
+   "position": 59,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Die Hanse war ein Bund von Kaufleuten und Städten im Norden Europas, der vom 13. bis zum 17. Jahrhundert große Bedeutung hatte. Zu den wichtigsten Mitgliedern gehörten Lübeck, Hamburg und Bremen. Die Hansekaufleute handelten mit Holz, Fisch, Salz, Getreide und Tuch und schützten sich gegenseitig vor Piraten und Willkür. Sie unterhielten Handelsniederlassungen von London bis Nowgorod. Mit dem Aufstieg der Nationalstaaten und neuen Handelswegen verlor die Hanse an Macht. Noch heute tragen einige Städte den Titel «Hansestadt», und das Erbe der Hanse ist in alten Kaufmannshäusern zu sehen.",
+   "question_text": "Welche Stadt gehörte dazu?",
+   "options": [
+    {
+     "id": "a",
+     "text": "München"
+    },
+    {
+     "id": "b",
+     "text": "Stuttgart"
+    },
+    {
+     "id": "c",
+     "text": "Nürnberg"
+    },
+    {
+     "id": "d",
+     "text": "Dresden"
+    },
+    {
+     "id": "e",
+     "text": "Lübeck"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Lübeck."
+  },
+  {
+   "position": 60,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Die Hanse war ein Bund von Kaufleuten und Städten im Norden Europas, der vom 13. bis zum 17. Jahrhundert große Bedeutung hatte. Zu den wichtigsten Mitgliedern gehörten Lübeck, Hamburg und Bremen. Die Hansekaufleute handelten mit Holz, Fisch, Salz, Getreide und Tuch und schützten sich gegenseitig vor Piraten und Willkür. Sie unterhielten Handelsniederlassungen von London bis Nowgorod. Mit dem Aufstieg der Nationalstaaten und neuen Handelswegen verlor die Hanse an Macht. Noch heute tragen einige Städte den Titel «Hansestadt», und das Erbe der Hanse ist in alten Kaufmannshäusern zu sehen.",
+   "question_text": "Womit handelten die Kaufleute?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Mit Computern"
+    },
+    {
+     "id": "b",
+     "text": "Mit Gewürzen aus Amerika"
+    },
+    {
+     "id": "c",
+     "text": "Mit Holz, Fisch und Salz"
+    },
+    {
+     "id": "d",
+     "text": "Mit Autos"
+    },
+    {
+     "id": "e",
+     "text": "Mit Edelsteinen allein"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Mallar."
+  },
+  {
+   "position": 61,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Die Hanse war ein Bund von Kaufleuten und Städten im Norden Europas, der vom 13. bis zum 17. Jahrhundert große Bedeutung hatte. Zu den wichtigsten Mitgliedern gehörten Lübeck, Hamburg und Bremen. Die Hansekaufleute handelten mit Holz, Fisch, Salz, Getreide und Tuch und schützten sich gegenseitig vor Piraten und Willkür. Sie unterhielten Handelsniederlassungen von London bis Nowgorod. Mit dem Aufstieg der Nationalstaaten und neuen Handelswegen verlor die Hanse an Macht. Noch heute tragen einige Städte den Titel «Hansestadt», und das Erbe der Hanse ist in alten Kaufmannshäusern zu sehen.",
+   "question_text": "Warum verlor die Hanse an Macht?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Wegen eines Erdbebens für die meisten Menschen im Grunde"
+    },
+    {
+     "id": "b",
+     "text": "Wegen der Nationalstaaten und neuer Handelswege"
+    },
+    {
+     "id": "c",
+     "text": "Wegen fehlender Schiffe für die meisten Menschen"
+    },
+    {
+     "id": "d",
+     "text": "Wegen einer Krankheit"
+    },
+    {
+     "id": "e",
+     "text": "Wegen eines Verbots"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Çöküş."
+  },
+  {
+   "position": 62,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Die Hanse war ein Bund von Kaufleuten und Städten im Norden Europas, der vom 13. bis zum 17. Jahrhundert große Bedeutung hatte. Zu den wichtigsten Mitgliedern gehörten Lübeck, Hamburg und Bremen. Die Hansekaufleute handelten mit Holz, Fisch, Salz, Getreide und Tuch und schützten sich gegenseitig vor Piraten und Willkür. Sie unterhielten Handelsniederlassungen von London bis Nowgorod. Mit dem Aufstieg der Nationalstaaten und neuen Handelswegen verlor die Hanse an Macht. Noch heute tragen einige Städte den Titel «Hansestadt», und das Erbe der Hanse ist in alten Kaufmannshäusern zu sehen.",
+   "question_text": "Was erinnert heute an die Hanse?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Der Titel «Hansestadt»"
+    },
+    {
+     "id": "b",
+     "text": "Eine Zeitung in der Regel"
+    },
+    {
+     "id": "c",
+     "text": "Eine Währung wie üblich"
+    },
+    {
+     "id": "d",
+     "text": "Eine Sprache"
+    },
+    {
+     "id": "e",
+     "text": "Ein Feiertag"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Unvan."
+  },
+  {
+   "position": 63,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Haben Sie für heute Abend einen Tisch reserviert?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ja, der Tisch ist aus Eichenholz."
+    },
+    {
+     "id": "b",
+     "text": "Reservieren ist ein Wort lateinischen Ursprungs."
+    },
+    {
+     "id": "c",
+     "text": "Ja, auf den Namen Müller, für vier Personen um acht Uhr."
+    },
+    {
+     "id": "d",
+     "text": "Die Speisekarte ändert sich oft je nach Jahreszeit ve bu hâlâ sürüyor."
+    },
+    {
+     "id": "e",
+     "text": "Nein, das Restaurant wurde vor zehn Jahren geschlossen ve bu hâlâ sürüyor."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Rezervasyon."
+  },
+  {
+   "position": 64,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Ich bekomme diese Tür nicht auf.\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Du hast sehr schöne Vorhänge im Wohnzimmer ve herkes bunu biliyor."
+    },
+    {
+     "id": "b",
+     "text": "Schlüssel verkauft der Eisenwarenladen nebenan diye yorumlandı."
+    },
+    {
+     "id": "c",
+     "text": "Versuch mal, den Schlüssel in die andere Richtung zu drehen."
+    },
+    {
+     "id": "d",
+     "text": "Die Tür wurde letztes Jahr blau gestrichen."
+    },
+    {
+     "id": "e",
+     "text": "Ich bin in einem Haus auf dem Land geboren."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Öneri."
+  },
+  {
+   "position": 65,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Wie wird das Wetter morgen deiner Meinung nach?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Das Wetter war schon immer ein philosophisches Thema."
+    },
+    {
+     "id": "b",
+     "text": "Laut Vorhersage regnet es den ganzen Vormittag."
+    },
+    {
+     "id": "c",
+     "text": "Ich nehme einen Kaffee ohne Zucker, danke."
+    },
+    {
+     "id": "d",
+     "text": "Gestern schien am Strand eine herrliche Sonne."
+    },
+    {
+     "id": "e",
+     "text": "Morgen ist ein Wort lateinischen Ursprungs."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Hava."
+  },
+  {
+   "position": 66,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Wie viel kostet die Fahrkarte nach Bremen?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ich reise nicht gern ohne meine Freunde."
+    },
+    {
+     "id": "b",
+     "text": "Der Zug fuhr gestern um zwölf Uhr vom Bahnhof ab schon seit langem."
+    },
+    {
+     "id": "c",
+     "text": "Die Fahrkarte wurde auf weißes Papier gedruckt."
+    },
+    {
+     "id": "d",
+     "text": "Bremen ist eine Stadt mit berühmten Stadtmusikanten ohne Ausnahme."
+    },
+    {
+     "id": "e",
+     "text": "Vierzig Euro in der zweiten Klasse und sechzig in der ersten."
+    }
+   ],
+   "correct": "e",
+   "explanation": "Fiyat."
+  },
+  {
+   "position": 67,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Entschuldigung, ist dieser Platz noch frei?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Nein, der Rathausplatz ist wunderschön."
+    },
+    {
+     "id": "b",
+     "text": "Ich bin nur am Sonntagnachmittag frei."
+    },
+    {
+     "id": "c",
+     "text": "Ja, bitte, setzen Sie sich ruhig."
+    },
+    {
+     "id": "d",
+     "text": "Dieser Ort stammt aus dem 17. Jahrhundert."
+    },
+    {
+     "id": "e",
+     "text": "Ja, ich habe ihn gestern auf dem Markt gekauft."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Nazik."
+  },
+  {
+   "position": 68,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Erst als er seine Arbeit verlor, erkannte er den Wert einer Stelle.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Er erkannte den Wert der Arbeit erst nach dem Verlust."
+    },
+    {
+     "id": "b",
+     "text": "Er hat den Wert der Arbeit nie begriffen."
+    },
+    {
+     "id": "c",
+     "text": "Er erkannte den Wert der Arbeit, bevor er sie verlor wie üblich."
+    },
+    {
+     "id": "d",
+     "text": "Er verlor die Arbeit, weil er alles erkannt hatte wie üblich."
+    },
+    {
+     "id": "e",
+     "text": "Er fand die Arbeit dank seiner Einsicht wieder."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Erst als."
+  },
+  {
+   "position": 69,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Er hat nicht versäumt, sich für die Hilfe zu bedanken.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Er hat sie für die Hilfe kritisiert."
+    },
+    {
+     "id": "b",
+     "text": "Er lehnte ihre Hilfe höflich ab."
+    },
+    {
+     "id": "c",
+     "text": "Er brauchte ihre Hilfe nicht."
+    },
+    {
+     "id": "d",
+     "text": "Er hat sich bestimmt für die Hilfe bedankt."
+    },
+    {
+     "id": "e",
+     "text": "Er hat vergessen, sich für die Hilfe zu bedanken."
+    }
+   ],
+   "correct": "d",
+   "explanation": "Nicht versäumen."
+  },
+  {
+   "position": 70,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Nichts wird mich davon abhalten, meinen Traum zu verwirklichen.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ich gebe meinen Traum wegen der Hindernisse auf ohne Ausnahme."
+    },
+    {
+     "id": "b",
+     "text": "Man hat mir verboten, meinen Traum zu verwirklichen im Grunde."
+    },
+    {
+     "id": "c",
+     "text": "Ich werde meinen Traum verwirklichen, egal was passiert."
+    },
+    {
+     "id": "d",
+     "text": "Ich träume davon, nichts mehr zu tun."
+    },
+    {
+     "id": "e",
+     "text": "Mein Traum wird nie in Erfüllung gehen."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Kararlılık."
+  },
+  {
+   "position": 71,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Außer Paul haben alle Schüler die Prüfung bestanden.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Nur Paul hat die Prüfung bestanden ve bu hâlâ sürüyor."
+    },
+    {
+     "id": "b",
+     "text": "Nur Paul hat die Prüfung nicht bestanden."
+    },
+    {
+     "id": "c",
+     "text": "Alle sind durchgefallen, auch Paul diye yorumlandı."
+    },
+    {
+     "id": "d",
+     "text": "Paul hat alle Prüfungen korrigiert."
+    },
+    {
+     "id": "e",
+     "text": "Niemand hat die Prüfung bestanden."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Außer."
+  },
+  {
+   "position": 72,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Regelmäßige Bewegung ist gut für die Gesundheit. ---- Außerdem hilft sie, besser zu schlafen und Stress abzubauen.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Stadien liegen oft am Stadtrand."
+    },
+    {
+     "id": "b",
+     "text": "Fußball spielt man elf gegen elf wie üblich."
+    },
+    {
+     "id": "c",
+     "text": "Karten werden im Internet verkauft wie üblich."
+    },
+    {
+     "id": "d",
+     "text": "T-Shirts sind im Sommer teurer."
+    },
+    {
+     "id": "e",
+     "text": "Sport stärkt das Herz und die Muskeln."
+    }
+   ],
+   "correct": "e",
+   "explanation": "Spor."
+  },
+  {
+   "position": 73,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Früher brauchten Briefe Tage, bis sie ankamen. ---- Heute erreicht eine elektronische Nachricht den Empfänger in Sekunden.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Briefpapier gibt es in vielen Farben."
+    },
+    {
+     "id": "b",
+     "text": "Der technische Fortschritt hat die Kommunikation völlig verändert."
+    },
+    {
+     "id": "c",
+     "text": "Viele Briefmarken sind selten und teuer ve çoğu kişi bunu böyle biliyor."
+    },
+    {
+     "id": "d",
+     "text": "Umschläge werden mit Klebstoff verschlossen ki bu pek mümkün görünmüyor."
+    },
+    {
+     "id": "e",
+     "text": "Briefträger beginnen ihre Runde früh."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Teknoloji."
+  },
+  {
+   "position": 74,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "In manchen Städten schließen die Bibliotheken früh am Abend. ---- Deshalb fordern Studierende längere Öffnungszeiten.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Die ersten gedruckten Bücher waren sehr schwer ve bu durum uzun süre devam etti."
+    },
+    {
+     "id": "b",
+     "text": "Das erschwert das Lernen für alle, die keinen anderen ruhigen Ort haben."
+    },
+    {
+     "id": "c",
+     "text": "Vielen Bibliothekaren gefällt Poesie."
+    },
+    {
+     "id": "d",
+     "text": "Seltene Bücher werden in einem Sonderraum aufbewahrt ve herkes bunu biliyor."
+    },
+    {
+     "id": "e",
+     "text": "Der Katalog ist alphabetisch geordnet."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Talep."
+  },
+  {
+   "position": 75,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Bienen spielen in der Landwirtschaft eine Schlüsselrolle. ---- Deshalb beunruhigt ihr Verschwinden die Wissenschaftler so sehr.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Blumen öffnen sich im Frühling früher für die meisten Menschen im Grunde."
+    },
+    {
+     "id": "b",
+     "text": "Lavendelhonig wird sehr geschätzt."
+    },
+    {
+     "id": "c",
+     "text": "Bienenstöcke sind oft weiß gestrichen für die meisten Menschen im Grunde."
+    },
+    {
+     "id": "d",
+     "text": "Imker tragen Schutzkleidung."
+    },
+    {
+     "id": "e",
+     "text": "Ein großer Teil der Nutzpflanzen hängt von ihrer Bestäubung ab."
+    }
+   ],
+   "correct": "e",
+   "explanation": "Sonuç."
+  },
+  {
+   "position": 76,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Salz wird seit der Antike zum Haltbarmachen von Lebensmitteln verwendet.\n(II) Früher war es so wertvoll, dass man manchmal damit bezahlte.\n(III) Die Heißluftballons wurden Ende des 18. Jahrhunderts erfunden.\n(IV) Heute gewinnt man Salz aus dem Meer oder aus unterirdischen Bergwerken.\n(V) Zu viel Salz schadet der Gesundheit.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "c",
+   "explanation": "(III) balon."
+  },
+  {
+   "position": 77,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Delfine sind sehr intelligente Meeressäuger.\n(II) Sie verständigen sich durch verschiedene Laute.\n(III) Sie leben oft in Gruppen.\n(IV) Bell erfand 1876 das Telefon.\n(V) Manche Delfine helfen sogar den Fischern.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "d",
+   "explanation": "(IV) telefon."
+  },
+  {
+   "position": 78,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Der Jazz entstand Anfang des 20. Jahrhunderts in New Orleans.\n(II) Er verbindet Elemente afrikanischer und europäischer Musik.\n(III) Die Improvisation ist eines seiner wichtigsten Merkmale.\n(IV) Die Gletscher der Alpen ziehen sich jedes Jahr zurück.\n(V) Musiker wie Louis Armstrong machten ihn berühmt.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "d",
+   "explanation": "(IV) buzul."
+  },
+  {
+   "position": 79,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Die Seine fließt durch Paris, bevor sie in den Ärmelkanal mündet.\n(II) Ihre Ufer gehören seit 1991 zum Welterbe.\n(III) Zucker wird aus Zuckerrüben oder Zuckerrohr gewonnen.\n(IV) Zahlreiche Brücken ermöglichen die Überquerung des Flusses.\n(V) Ausflugsschiffe bieten Touristen Rundfahrten an.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "c",
+   "explanation": "(III) şeker."
+  },
+  {
+   "position": 80,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Die ersten Armbanduhren trugen Soldaten.\n(II) Sie waren praktischer als Taschenuhren.\n(III) Tee ist nach Wasser das meistgetrunkene Getränk.\n(IV) Heute messen sie auch die körperliche Aktivität.\n(V) Manche sind begehrte Sammlerstücke.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "c",
+   "explanation": "(III) çay."
+  }
+ ],
+ "year": 2027,
+ "season": 3
+}

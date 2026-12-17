@@ -1,0 +1,2490 @@
+{
+ "exam_type": "yds",
+ "lang": "en",
+ "field": null,
+ "source": "claude-author-live",
+ "questions": [
+  {
+   "position": 1,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "The mayor promised to ---- the old market square so that it could be used by pedestrians only.",
+   "options": [
+    {
+     "id": "a",
+     "text": "escape"
+    },
+    {
+     "id": "b",
+     "text": "applaud"
+    },
+    {
+     "id": "c",
+     "text": "restore"
+    },
+    {
+     "id": "d",
+     "text": "trouble"
+    },
+    {
+     "id": "e",
+     "text": "inherit"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Eski meydanı yenilemek: 'restore'."
+  },
+  {
+   "position": 2,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Despite months of searching, the police could find no ---- that the missing man had left the country.",
+   "options": [
+    {
+     "id": "a",
+     "text": "freedom"
+    },
+    {
+     "id": "b",
+     "text": "audience"
+    },
+    {
+     "id": "c",
+     "text": "courage"
+    },
+    {
+     "id": "d",
+     "text": "ambition"
+    },
+    {
+     "id": "e",
+     "text": "evidence"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Ülkeyi terk ettiğine dair kanıt bulunamadı: 'evidence'."
+  },
+  {
+   "position": 3,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "The new software is designed to ---- errors in large databases automatically, saving analysts many hours of work.",
+   "options": [
+    {
+     "id": "a",
+     "text": "inherit"
+    },
+    {
+     "id": "b",
+     "text": "bury"
+    },
+    {
+     "id": "c",
+     "text": "borrow"
+    },
+    {
+     "id": "d",
+     "text": "praise"
+    },
+    {
+     "id": "e",
+     "text": "detect"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Hataları otomatik saptamak: 'detect'."
+  },
+  {
+   "position": 4,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Farmers in the region have been ---- by the third consecutive year of severe drought.",
+   "options": [
+    {
+     "id": "a",
+     "text": "devastated"
+    },
+    {
+     "id": "b",
+     "text": "polished"
+    },
+    {
+     "id": "c",
+     "text": "entertained"
+    },
+    {
+     "id": "d",
+     "text": "relieved"
+    },
+    {
+     "id": "e",
+     "text": "promoted"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Üst üste üçüncü kuraklık çiftçileri perişan etti."
+  },
+  {
+   "position": 5,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "It would be ---- to ignore the warnings of experts who have studied the problem for decades.",
+   "options": [
+    {
+     "id": "a",
+     "text": "curious"
+    },
+    {
+     "id": "b",
+     "text": "tidy"
+    },
+    {
+     "id": "c",
+     "text": "foolish"
+    },
+    {
+     "id": "d",
+     "text": "generous"
+    },
+    {
+     "id": "e",
+     "text": "formal"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Uzmanların uyarılarını görmezden gelmek akılsızlıktır."
+  },
+  {
+   "position": 6,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "The treaty, which was ---- by twenty countries, aims to limit the sale of weapons to unstable regions.",
+   "options": [
+    {
+     "id": "a",
+     "text": "abandoned"
+    },
+    {
+     "id": "b",
+     "text": "inflated"
+    },
+    {
+     "id": "c",
+     "text": "disguised"
+    },
+    {
+     "id": "d",
+     "text": "ratified"
+    },
+    {
+     "id": "e",
+     "text": "rehearsed"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Anlaşma yirmi ülke tarafından onaylandı: 'ratified'."
+  },
+  {
+   "position": 7,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "She suggested that we ---- the meeting until all the reports had been received.",
+   "options": [
+    {
+     "id": "a",
+     "text": "postponed"
+    },
+    {
+     "id": "b",
+     "text": "postpone"
+    },
+    {
+     "id": "c",
+     "text": "would postpone"
+    },
+    {
+     "id": "d",
+     "text": "postponing"
+    },
+    {
+     "id": "e",
+     "text": "postpones"
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Suggest that' + yalın fiil."
+  },
+  {
+   "position": 8,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "The film, ---- was shot entirely in the desert, won several international awards.",
+   "options": [
+    {
+     "id": "a",
+     "text": "which"
+    },
+    {
+     "id": "b",
+     "text": "what"
+    },
+    {
+     "id": "c",
+     "text": "where"
+    },
+    {
+     "id": "d",
+     "text": "who"
+    },
+    {
+     "id": "e",
+     "text": "whose"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Nesne için ilgi zamiri: 'which'."
+  },
+  {
+   "position": 9,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "I wish I ---- more time to prepare before the presentation yesterday.",
+   "options": [
+    {
+     "id": "a",
+     "text": "have"
+    },
+    {
+     "id": "b",
+     "text": "had"
+    },
+    {
+     "id": "c",
+     "text": "had had"
+    },
+    {
+     "id": "d",
+     "text": "was having"
+    },
+    {
+     "id": "e",
+     "text": "would have"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Geçmiş pişmanlık: 'wish + past perfect'."
+  },
+  {
+   "position": 10,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Rarely ---- such a talented young player appeared in the history of the club.",
+   "options": [
+    {
+     "id": "a",
+     "text": "does"
+    },
+    {
+     "id": "b",
+     "text": "has"
+    },
+    {
+     "id": "c",
+     "text": "had"
+    },
+    {
+     "id": "d",
+     "text": "is"
+    },
+    {
+     "id": "e",
+     "text": "was"
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Rarely' ile devrik present perfect."
+  },
+  {
+   "position": 11,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "He is believed ---- the country shortly after the scandal broke.",
+   "options": [
+    {
+     "id": "a",
+     "text": "to have left"
+    },
+    {
+     "id": "b",
+     "text": "to leave"
+    },
+    {
+     "id": "c",
+     "text": "having leave"
+    },
+    {
+     "id": "d",
+     "text": "leaving"
+    },
+    {
+     "id": "e",
+     "text": "to be left"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Geçmiş rivayet: 'is believed to have left'."
+  },
+  {
+   "position": 12,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "The report was so detailed ---- it took the committee three days to read it.",
+   "options": [
+    {
+     "id": "a",
+     "text": "than"
+    },
+    {
+     "id": "b",
+     "text": "which"
+    },
+    {
+     "id": "c",
+     "text": "what"
+    },
+    {
+     "id": "d",
+     "text": "as"
+    },
+    {
+     "id": "e",
+     "text": "that"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'so ... that' kalıbı."
+  },
+  {
+   "position": 13,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Had the company ---- more carefully, it would not be in such serious financial trouble now.",
+   "options": [
+    {
+     "id": "a",
+     "text": "plans"
+    },
+    {
+     "id": "b",
+     "text": "planned"
+    },
+    {
+     "id": "c",
+     "text": "been planned"
+    },
+    {
+     "id": "d",
+     "text": "plan"
+    },
+    {
+     "id": "e",
+     "text": "planning"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Karma koşul: 'Had + özne + planned'."
+  },
+  {
+   "position": 14,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "There was ---- evidence to support the theory that the court rejected it.",
+   "options": [
+    {
+     "id": "a",
+     "text": "so little"
+    },
+    {
+     "id": "b",
+     "text": "too much"
+    },
+    {
+     "id": "c",
+     "text": "so many"
+    },
+    {
+     "id": "d",
+     "text": "very few"
+    },
+    {
+     "id": "e",
+     "text": "such a little"
+    }
+   ],
+   "correct": "a",
+   "explanation": "'So little ... that' kalıbı; 'evidence' sayılamaz."
+  },
+  {
+   "position": 15,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Not until the end of the lecture ---- the students ask any questions.",
+   "options": [
+    {
+     "id": "a",
+     "text": "did"
+    },
+    {
+     "id": "b",
+     "text": "had been"
+    },
+    {
+     "id": "c",
+     "text": "have"
+    },
+    {
+     "id": "d",
+     "text": "were"
+    },
+    {
+     "id": "e",
+     "text": "do"
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Not until' ile devrik yapı: 'did the students ask'."
+  },
+  {
+   "position": 16,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "The more carefully you read the instructions, ---- mistakes you are likely to make.",
+   "options": [
+    {
+     "id": "a",
+     "text": "as few"
+    },
+    {
+     "id": "b",
+     "text": "the least"
+    },
+    {
+     "id": "c",
+     "text": "less many"
+    },
+    {
+     "id": "d",
+     "text": "the fewer"
+    },
+    {
+     "id": "e",
+     "text": "fewer"
+    }
+   ],
+   "correct": "d",
+   "explanation": "'The more ..., the fewer ...' kalıbı."
+  },
+  {
+   "position": 17,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Paper money was first used in China more than a thousand years ago. Merchants who travelled long distances found it (17) ---- to carry heavy strings of copper coins, so they began to leave their coins with trusted traders and received paper receipts in return. The government soon saw the advantage of the system and (18) ---- to print its own notes. In Europe, however, paper money was slow to gain acceptance, because people feared that the notes might (19) ---- their value overnight. It was not until the seventeenth century that the first European bank notes were (20) ----, and even then they were backed by reserves of gold. Today, most money exists only as numbers on a computer screen, and cash is used (21) ---- less often than in the past.",
+   "question_text": "Blank (1)",
+   "options": [
+    {
+     "id": "a",
+     "text": "unprofitable"
+    },
+    {
+     "id": "b",
+     "text": "inconvenient"
+    },
+    {
+     "id": "c",
+     "text": "valuable"
+    },
+    {
+     "id": "d",
+     "text": "effortless"
+    },
+    {
+     "id": "e",
+     "text": "enjoyable"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Ağır bozuk para dizilerini taşımak elverişsizdi: 'inconvenient'."
+  },
+  {
+   "position": 18,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Paper money was first used in China more than a thousand years ago. Merchants who travelled long distances found it (17) ---- to carry heavy strings of copper coins, so they began to leave their coins with trusted traders and received paper receipts in return. The government soon saw the advantage of the system and (18) ---- to print its own notes. In Europe, however, paper money was slow to gain acceptance, because people feared that the notes might (19) ---- their value overnight. It was not until the seventeenth century that the first European bank notes were (20) ----, and even then they were backed by reserves of gold. Today, most money exists only as numbers on a computer screen, and cash is used (21) ---- less often than in the past.",
+   "question_text": "Blank (2)",
+   "options": [
+    {
+     "id": "a",
+     "text": "refused"
+    },
+    {
+     "id": "b",
+     "text": "forgot"
+    },
+    {
+     "id": "c",
+     "text": "stopped"
+    },
+    {
+     "id": "d",
+     "text": "began"
+    },
+    {
+     "id": "e",
+     "text": "dared"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Devlet kendi banknotlarını basmaya başladı: 'began to print'."
+  },
+  {
+   "position": 19,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Paper money was first used in China more than a thousand years ago. Merchants who travelled long distances found it (17) ---- to carry heavy strings of copper coins, so they began to leave their coins with trusted traders and received paper receipts in return. The government soon saw the advantage of the system and (18) ---- to print its own notes. In Europe, however, paper money was slow to gain acceptance, because people feared that the notes might (19) ---- their value overnight. It was not until the seventeenth century that the first European bank notes were (20) ----, and even then they were backed by reserves of gold. Today, most money exists only as numbers on a computer screen, and cash is used (21) ---- less often than in the past.",
+   "question_text": "Blank (3)",
+   "options": [
+    {
+     "id": "a",
+     "text": "record"
+    },
+    {
+     "id": "b",
+     "text": "inherit"
+    },
+    {
+     "id": "c",
+     "text": "gain"
+    },
+    {
+     "id": "d",
+     "text": "earn"
+    },
+    {
+     "id": "e",
+     "text": "lose"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Notların bir gecede değer kaybetmesi: 'lose their value'."
+  },
+  {
+   "position": 20,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Paper money was first used in China more than a thousand years ago. Merchants who travelled long distances found it (17) ---- to carry heavy strings of copper coins, so they began to leave their coins with trusted traders and received paper receipts in return. The government soon saw the advantage of the system and (18) ---- to print its own notes. In Europe, however, paper money was slow to gain acceptance, because people feared that the notes might (19) ---- their value overnight. It was not until the seventeenth century that the first European bank notes were (20) ----, and even then they were backed by reserves of gold. Today, most money exists only as numbers on a computer screen, and cash is used (21) ---- less often than in the past.",
+   "question_text": "Blank (4)",
+   "options": [
+    {
+     "id": "a",
+     "text": "squeezed"
+    },
+    {
+     "id": "b",
+     "text": "issued"
+    },
+    {
+     "id": "c",
+     "text": "denied"
+    },
+    {
+     "id": "d",
+     "text": "borrowed"
+    },
+    {
+     "id": "e",
+     "text": "buried"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Banknotlar ilk kez piyasaya sürüldü: 'issued'."
+  },
+  {
+   "position": 21,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Paper money was first used in China more than a thousand years ago. Merchants who travelled long distances found it (17) ---- to carry heavy strings of copper coins, so they began to leave their coins with trusted traders and received paper receipts in return. The government soon saw the advantage of the system and (18) ---- to print its own notes. In Europe, however, paper money was slow to gain acceptance, because people feared that the notes might (19) ---- their value overnight. It was not until the seventeenth century that the first European bank notes were (20) ----, and even then they were backed by reserves of gold. Today, most money exists only as numbers on a computer screen, and cash is used (21) ---- less often than in the past.",
+   "question_text": "Blank (5)",
+   "options": [
+    {
+     "id": "a",
+     "text": "much"
+    },
+    {
+     "id": "b",
+     "text": "so"
+    },
+    {
+     "id": "c",
+     "text": "very"
+    },
+    {
+     "id": "d",
+     "text": "quite"
+    },
+    {
+     "id": "e",
+     "text": "rather"
+    }
+   ],
+   "correct": "a",
+   "explanation": "'much less often' = çok daha az sıklıkla."
+  },
+  {
+   "position": 22,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Deserts cover about a third of the Earth's land surface, yet they are far from empty. Plants and animals living there have developed remarkable ways of (22) ---- the lack of water. Cacti store water in their thick stems, while many small animals avoid the heat of the day by hiding underground and coming out only at night. The temperature in a desert can change (23) ---- between day and night, sometimes by more than thirty degrees. Not all deserts are hot; Antarctica, (24) ---- receives almost no rainfall, is technically the largest desert in the world. Human activity is causing some deserts to (25) ----, as overgrazing and the cutting of trees turn fertile land into dust, a process known as (26) ----.",
+   "question_text": "Blank (1)",
+   "options": [
+    {
+     "id": "a",
+     "text": "coping with"
+    },
+    {
+     "id": "b",
+     "text": "causing"
+    },
+    {
+     "id": "c",
+     "text": "ignoring"
+    },
+    {
+     "id": "d",
+     "text": "applauding"
+    },
+    {
+     "id": "e",
+     "text": "escaping from"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Suyun azlığıyla başa çıkmak: 'coping with'."
+  },
+  {
+   "position": 23,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Deserts cover about a third of the Earth's land surface, yet they are far from empty. Plants and animals living there have developed remarkable ways of (22) ---- the lack of water. Cacti store water in their thick stems, while many small animals avoid the heat of the day by hiding underground and coming out only at night. The temperature in a desert can change (23) ---- between day and night, sometimes by more than thirty degrees. Not all deserts are hot; Antarctica, (24) ---- receives almost no rainfall, is technically the largest desert in the world. Human activity is causing some deserts to (25) ----, as overgrazing and the cutting of trees turn fertile land into dust, a process known as (26) ----.",
+   "question_text": "Blank (2)",
+   "options": [
+    {
+     "id": "a",
+     "text": "considerately"
+    },
+    {
+     "id": "b",
+     "text": "dramatically"
+    },
+    {
+     "id": "c",
+     "text": "politely"
+    },
+    {
+     "id": "d",
+     "text": "privately"
+    },
+    {
+     "id": "e",
+     "text": "reluctantly"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Gündüz-gece sıcaklık farkı çarpıcıdır: 'dramatically'."
+  },
+  {
+   "position": 24,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Deserts cover about a third of the Earth's land surface, yet they are far from empty. Plants and animals living there have developed remarkable ways of (22) ---- the lack of water. Cacti store water in their thick stems, while many small animals avoid the heat of the day by hiding underground and coming out only at night. The temperature in a desert can change (23) ---- between day and night, sometimes by more than thirty degrees. Not all deserts are hot; Antarctica, (24) ---- receives almost no rainfall, is technically the largest desert in the world. Human activity is causing some deserts to (25) ----, as overgrazing and the cutting of trees turn fertile land into dust, a process known as (26) ----.",
+   "question_text": "Blank (3)",
+   "options": [
+    {
+     "id": "a",
+     "text": "where"
+    },
+    {
+     "id": "b",
+     "text": "which"
+    },
+    {
+     "id": "c",
+     "text": "who"
+    },
+    {
+     "id": "d",
+     "text": "what"
+    },
+    {
+     "id": "e",
+     "text": "whose"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Antarktika için ilgi zamiri: ', which receives'."
+  },
+  {
+   "position": 25,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Deserts cover about a third of the Earth's land surface, yet they are far from empty. Plants and animals living there have developed remarkable ways of (22) ---- the lack of water. Cacti store water in their thick stems, while many small animals avoid the heat of the day by hiding underground and coming out only at night. The temperature in a desert can change (23) ---- between day and night, sometimes by more than thirty degrees. Not all deserts are hot; Antarctica, (24) ---- receives almost no rainfall, is technically the largest desert in the world. Human activity is causing some deserts to (25) ----, as overgrazing and the cutting of trees turn fertile land into dust, a process known as (26) ----.",
+   "question_text": "Blank (4)",
+   "options": [
+    {
+     "id": "a",
+     "text": "retire"
+    },
+    {
+     "id": "b",
+     "text": "shrink"
+    },
+    {
+     "id": "c",
+     "text": "expand"
+    },
+    {
+     "id": "d",
+     "text": "vanish"
+    },
+    {
+     "id": "e",
+     "text": "suffer"
+    }
+   ],
+   "correct": "c",
+   "explanation": "İnsan etkisiyle çöller genişler: 'expand'."
+  },
+  {
+   "position": 26,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Deserts cover about a third of the Earth's land surface, yet they are far from empty. Plants and animals living there have developed remarkable ways of (22) ---- the lack of water. Cacti store water in their thick stems, while many small animals avoid the heat of the day by hiding underground and coming out only at night. The temperature in a desert can change (23) ---- between day and night, sometimes by more than thirty degrees. Not all deserts are hot; Antarctica, (24) ---- receives almost no rainfall, is technically the largest desert in the world. Human activity is causing some deserts to (25) ----, as overgrazing and the cutting of trees turn fertile land into dust, a process known as (26) ----.",
+   "question_text": "Blank (5)",
+   "options": [
+    {
+     "id": "a",
+     "text": "migration"
+    },
+    {
+     "id": "b",
+     "text": "industrialisation"
+    },
+    {
+     "id": "c",
+     "text": "desertification"
+    },
+    {
+     "id": "d",
+     "text": "irrigation"
+    },
+    {
+     "id": "e",
+     "text": "decoration"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Verimli toprağın çölleşmesi: 'desertification'."
+  },
+  {
+   "position": 27,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Although the experiment failed to produce the expected results, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "the equipment was bought a year earlier"
+    },
+    {
+     "id": "b",
+     "text": "it gave useful data for later work"
+    },
+    {
+     "id": "c",
+     "text": "most scientists work in teams of five"
+    },
+    {
+     "id": "d",
+     "text": "its leader was awarded an honorary degree"
+    },
+    {
+     "id": "e",
+     "text": "it was carried out in a small laboratory"
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Although' karşıtlık bekler: başarısız ama değerli bilgi."
+  },
+  {
+   "position": 28,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "As soon as she heard the news, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "the news had been published in the morning"
+    },
+    {
+     "id": "b",
+     "text": "most people read newspapers in the evening"
+    },
+    {
+     "id": "c",
+     "text": "the telephone was invented in the nineteenth century"
+    },
+    {
+     "id": "d",
+     "text": "her sister had been working abroad"
+    },
+    {
+     "id": "e",
+     "text": "she called her sister to share it"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Haber duyulur duyulmaz yapılan eylem mantıklıdır."
+  },
+  {
+   "position": 29,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Unless more volunteers come forward, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "its office is located near the main station"
+    },
+    {
+     "id": "b",
+     "text": "summer is the busiest season for tourism"
+    },
+    {
+     "id": "c",
+     "text": "the volunteers were all students at the university"
+    },
+    {
+     "id": "d",
+     "text": "the charity was founded in the nineteen-fifties"
+    },
+    {
+     "id": "e",
+     "text": "the charity will cancel its summer programme"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Koşul: gönüllü gelmezse program iptal edilir."
+  },
+  {
+   "position": 30,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Many commuters prefer the train to the car because ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "the station was built by a famous architect"
+    },
+    {
+     "id": "b",
+     "text": "it lets them read or rest on the way"
+    },
+    {
+     "id": "c",
+     "text": "tickets are printed on coloured paper"
+    },
+    {
+     "id": "d",
+     "text": "the first railway was opened in England"
+    },
+    {
+     "id": "e",
+     "text": "cars are manufactured in several countries"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Neden: yolculuk sırasında okuma ya da dinlenme."
+  },
+  {
+   "position": 31,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "The harvest was poor this year, so ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "the rainfall was recorded for forty years"
+    },
+    {
+     "id": "b",
+     "text": "the price of wheat was written in the report"
+    },
+    {
+     "id": "c",
+     "text": "the price of wheat is expected to rise"
+    },
+    {
+     "id": "d",
+     "text": "most bakeries open at six in the morning"
+    },
+    {
+     "id": "e",
+     "text": "the farmers celebrated with a big festival"
+    }
+   ],
+   "correct": "c",
+   "explanation": "'So' sonuç bildirir: kötü hasat, fiyat artışı."
+  },
+  {
+   "position": 32,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Had he listened to the advice of his lawyer, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "he did not lose the case yesterday"
+    },
+    {
+     "id": "b",
+     "text": "he has not lost the case"
+    },
+    {
+     "id": "c",
+     "text": "he would not lose the case now"
+    },
+    {
+     "id": "d",
+     "text": "he will not lose the case"
+    },
+    {
+     "id": "e",
+     "text": "he would not have lost the case"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Üçüncü tip koşul: 'would not have lost'."
+  },
+  {
+   "position": 33,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "In spite of the poor weather, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "the stadium was designed by a local engineer"
+    },
+    {
+     "id": "b",
+     "text": "the champions come from the north"
+    },
+    {
+     "id": "c",
+     "text": "the tournament has a long history"
+    },
+    {
+     "id": "d",
+     "text": "the tickets were printed in several languages"
+    },
+    {
+     "id": "e",
+     "text": "thousands of fans came to watch the final"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'In spite of' + engel: kötü havaya rağmen binlerce taraftar geldi."
+  },
+  {
+   "position": 34,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "The harder the students worked, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "as much they enjoyed the subject"
+    },
+    {
+     "id": "b",
+     "text": "more they enjoyed the subject"
+    },
+    {
+     "id": "c",
+     "text": "so they enjoyed the subject more"
+    },
+    {
+     "id": "d",
+     "text": "the more they enjoyed the subject"
+    },
+    {
+     "id": "e",
+     "text": "the most they enjoyed the subject"
+    }
+   ],
+   "correct": "d",
+   "explanation": "'The harder ..., the more ...' kalıbı."
+  },
+  {
+   "position": 35,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "He has lived in the city for twenty years, yet ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "he still gets lost in the old quarter"
+    },
+    {
+     "id": "b",
+     "text": "he had always lived in a quiet village"
+    },
+    {
+     "id": "c",
+     "text": "he moved there because of his work"
+    },
+    {
+     "id": "d",
+     "text": "he will be moving house next year"
+    },
+    {
+     "id": "e",
+     "text": "he knows every street in the old quarter perfectly"
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Yet' beklenmeyen durumu bildirir."
+  },
+  {
+   "position": 36,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Few people realise that ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "bananas are sold by weight in most shops"
+    },
+    {
+     "id": "b",
+     "text": "the word comes from a West African language"
+    },
+    {
+     "id": "c",
+     "text": "fruit is eaten at breakfast in many countries"
+    },
+    {
+     "id": "d",
+     "text": "farmers pick them before they are fully ripe"
+    },
+    {
+     "id": "e",
+     "text": "bananas are technically a kind of berry"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Realise that' bilgi içeren yan cümle ister."
+  },
+  {
+   "position": 37,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "Despite the strong opposition of local residents, the council decided to go ahead with the construction of the new motorway.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Otoyol yapımına karşı çıkan yerel halk, belediye meclisinin kararını desteklemiştir."
+    },
+    {
+     "id": "b",
+     "text": "Belediye meclisi, otoyolun yapımına karar verdikten sonra yerel halk karşı çıkmıştır."
+    },
+    {
+     "id": "c",
+     "text": "Yerel halkın güçlü desteği sayesinde belediye meclisi yeni otoyolun yapımından vazgeçti."
+    },
+    {
+     "id": "d",
+     "text": "Yerel halkın güçlü muhalefetine rağmen meclis yeni otoyolun yapımına karar verdi."
+    },
+    {
+     "id": "e",
+     "text": "Yeni otoyolun yapımı sürerken yerel halk belediye meclisine itiraz etmiştir."
+    }
+   ],
+   "correct": "d",
+   "explanation": "'Despite' karşıtlığı ve 'go ahead with' korunmalı."
+  },
+  {
+   "position": 38,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "It has been suggested that the ancient city was abandoned not because of war but because its water supply had dried up.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Antik kentin su kaynaklarının kuruması nedeniyle savaşın başladığı öne sürülmüştür."
+    },
+    {
+     "id": "b",
+     "text": "Su kaynakları kurumadığı için antik kentin savaşta yok edildiği düşünülmektedir."
+    },
+    {
+     "id": "c",
+     "text": "Antik kentin savaştan değil, suyun kurumasından terk edildiği öne sürülmüştür."
+    },
+    {
+     "id": "d",
+     "text": "Antik kent terk edildikten sonra su kaynaklarının kuruduğu öne sürülmüştür."
+    },
+    {
+     "id": "e",
+     "text": "Antik kentin hem savaş hem de susuzluk yüzünden terk edildiği kesin olarak kanıtlanmıştır."
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Not because of ... but because ...' yapısı korunmalı."
+  },
+  {
+   "position": 39,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "Scarcely had the speaker finished when the audience rose to its feet and applauded for several minutes.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Konuşmacı zorlukla bitirebildi, çünkü dinleyiciler uzun süre alkışladı."
+    },
+    {
+     "id": "b",
+     "text": "Konuşmacı bitirmeden dinleyiciler ayağa kalkıp alkışlamaya başlamıştı."
+    },
+    {
+     "id": "c",
+     "text": "Konuşmacı bitirdikten birkaç dakika sonra dinleyiciler ayağa kalkmaya başladı."
+    },
+    {
+     "id": "d",
+     "text": "Dinleyiciler alkışlamayı bırakınca konuşmacı konuşmasını bitirebildi."
+    },
+    {
+     "id": "e",
+     "text": "Konuşmacı bitirir bitirmez dinleyiciler ayağa kalkıp dakikalarca alkışladı."
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Scarcely ... when' = ...r ...mez."
+  },
+  {
+   "position": 40,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Bu kadar hızlı kararlar almadan önce yeterli bilgi toplamak gerekirdi.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Information should have been gathered before such quick decisions."
+    },
+    {
+     "id": "b",
+     "text": "Enough information was gathered before such quick decisions were made."
+    },
+    {
+     "id": "c",
+     "text": "Making quick decisions was necessary to gather enough information."
+    },
+    {
+     "id": "d",
+     "text": "Quick decisions gathered enough information before they were necessary."
+    },
+    {
+     "id": "e",
+     "text": "Information is necessary only after such quick decisions are made."
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Gerekirdi' = would have been necessary."
+  },
+  {
+   "position": 41,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Eğer o gün yağmur yağmamış olsaydı, piknik planlandığı gibi yapılabilirdi.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Had it rained that day, the picnic could be held as planned."
+    },
+    {
+     "id": "b",
+     "text": "If it had not rained, the picnic could have gone ahead."
+    },
+    {
+     "id": "c",
+     "text": "If the picnic had planned, it could not have rained that day."
+    },
+    {
+     "id": "d",
+     "text": "If it did not rain that day, the picnic would be held as planned."
+    },
+    {
+     "id": "e",
+     "text": "If it had not rained, the picnic was planned to be held that day."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Üçüncü tip koşul: 'had not rained ..., could have been held'."
+  },
+  {
+   "position": 42,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Araştırma, öğrencilerin çoğunun sınavlara hazırlanırken yeterince uyumadığını ortaya koydu.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Most studies revealed that students were not sleeping enough for the exam."
+    },
+    {
+     "id": "b",
+     "text": "Preparing for the study, most students revealed enough sleep."
+    },
+    {
+     "id": "c",
+     "text": "The study revealed that exams did not prepare students to sleep enough."
+    },
+    {
+     "id": "d",
+     "text": "The study showed that most students slept too little."
+    },
+    {
+     "id": "e",
+     "text": "The students revealed that the study did not prepare them for exams."
+    }
+   ],
+   "correct": "d",
+   "explanation": "'Ortaya koydu' = revealed; neden-sonuç yönü korunmalı."
+  },
+  {
+   "position": 43,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Coffee is now one of the most traded commodities in the world, but its origins are surprisingly humble. According to legend, an Ethiopian goat herder noticed that his animals became unusually lively after eating the berries of a certain bush. By the fifteenth century, coffee was being brewed in Yemen, where Sufi monks drank it to stay awake during night prayers. From there, it spread rapidly through the Ottoman Empire, and coffeehouses opened in Istanbul, Cairo and Damascus. These establishments became centres of conversation, music and news, and some rulers, fearing that they encouraged political criticism, tried to close them. When coffee reached Europe in the seventeenth century, it met similar suspicion; yet within decades, coffeehouses in London and Vienna were meeting places for merchants, writers and scientists. Today, millions of small farmers in tropical countries depend on the crop, and its price on the world market often fluctuates sharply.",
+   "question_text": "According to the legend, how was coffee discovered?",
+   "options": [
+    {
+     "id": "a",
+     "text": "His goats became lively after eating berries."
+    },
+    {
+     "id": "b",
+     "text": "Monks found beans in a night prayer room."
+    },
+    {
+     "id": "c",
+     "text": "Merchants carried seeds from Istanbul to Vienna."
+    },
+    {
+     "id": "d",
+     "text": "A ruler tested the berries on his guests."
+    },
+    {
+     "id": "e",
+     "text": "Farmers noticed that the plant needed little water."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Efsaneye göre çoban, keçilerinin meyveleri yedikten sonra hareketlendiğini fark etti."
+  },
+  {
+   "position": 44,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Coffee is now one of the most traded commodities in the world, but its origins are surprisingly humble. According to legend, an Ethiopian goat herder noticed that his animals became unusually lively after eating the berries of a certain bush. By the fifteenth century, coffee was being brewed in Yemen, where Sufi monks drank it to stay awake during night prayers. From there, it spread rapidly through the Ottoman Empire, and coffeehouses opened in Istanbul, Cairo and Damascus. These establishments became centres of conversation, music and news, and some rulers, fearing that they encouraged political criticism, tried to close them. When coffee reached Europe in the seventeenth century, it met similar suspicion; yet within decades, coffeehouses in London and Vienna were meeting places for merchants, writers and scientists. Today, millions of small farmers in tropical countries depend on the crop, and its price on the world market often fluctuates sharply.",
+   "question_text": "Why did Sufi monks in Yemen drink coffee?",
+   "options": [
+    {
+     "id": "a",
+     "text": "It helped them stay awake at night prayers."
+    },
+    {
+     "id": "b",
+     "text": "It reduced the heat of the desert nights."
+    },
+    {
+     "id": "c",
+     "text": "It was cheaper than tea in the region."
+    },
+    {
+     "id": "d",
+     "text": "It made their meetings shorter."
+    },
+    {
+     "id": "e",
+     "text": "It was given to them by the Ottoman sultan."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Gece ibadetlerinde uyanık kalmak için içtiler."
+  },
+  {
+   "position": 45,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Coffee is now one of the most traded commodities in the world, but its origins are surprisingly humble. According to legend, an Ethiopian goat herder noticed that his animals became unusually lively after eating the berries of a certain bush. By the fifteenth century, coffee was being brewed in Yemen, where Sufi monks drank it to stay awake during night prayers. From there, it spread rapidly through the Ottoman Empire, and coffeehouses opened in Istanbul, Cairo and Damascus. These establishments became centres of conversation, music and news, and some rulers, fearing that they encouraged political criticism, tried to close them. When coffee reached Europe in the seventeenth century, it met similar suspicion; yet within decades, coffeehouses in London and Vienna were meeting places for merchants, writers and scientists. Today, millions of small farmers in tropical countries depend on the crop, and its price on the world market often fluctuates sharply.",
+   "question_text": "Why did some rulers try to close coffeehouses?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The houses charged too little for their drinks."
+    },
+    {
+     "id": "b",
+     "text": "Coffee was believed to cause serious illness."
+    },
+    {
+     "id": "c",
+     "text": "They competed with the mosques for visitors."
+    },
+    {
+     "id": "d",
+     "text": "Merchants refused to pay taxes there."
+    },
+    {
+     "id": "e",
+     "text": "They feared the places encouraged criticism."
+    }
+   ],
+   "correct": "e",
+   "explanation": "Siyasi eleştiriyi teşvik etmelerinden korktular."
+  },
+  {
+   "position": 46,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Coffee is now one of the most traded commodities in the world, but its origins are surprisingly humble. According to legend, an Ethiopian goat herder noticed that his animals became unusually lively after eating the berries of a certain bush. By the fifteenth century, coffee was being brewed in Yemen, where Sufi monks drank it to stay awake during night prayers. From there, it spread rapidly through the Ottoman Empire, and coffeehouses opened in Istanbul, Cairo and Damascus. These establishments became centres of conversation, music and news, and some rulers, fearing that they encouraged political criticism, tried to close them. When coffee reached Europe in the seventeenth century, it met similar suspicion; yet within decades, coffeehouses in London and Vienna were meeting places for merchants, writers and scientists. Today, millions of small farmers in tropical countries depend on the crop, and its price on the world market often fluctuates sharply.",
+   "question_text": "What happened when coffee reached Europe?",
+   "options": [
+    {
+     "id": "a",
+     "text": "It was used only as a medicine."
+    },
+    {
+     "id": "b",
+     "text": "Distrusted at first, it later became popular."
+    },
+    {
+     "id": "c",
+     "text": "It was banned permanently in London."
+    },
+    {
+     "id": "d",
+     "text": "It was grown on a large scale in Vienna."
+    },
+    {
+     "id": "e",
+     "text": "It was immediately accepted in every country."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Önce kuşkuyla karşılandı, sonra yaygınlaştı."
+  },
+  {
+   "position": 47,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Coffee is now one of the most traded commodities in the world, but its origins are surprisingly humble. According to legend, an Ethiopian goat herder noticed that his animals became unusually lively after eating the berries of a certain bush. By the fifteenth century, coffee was being brewed in Yemen, where Sufi monks drank it to stay awake during night prayers. From there, it spread rapidly through the Ottoman Empire, and coffeehouses opened in Istanbul, Cairo and Damascus. These establishments became centres of conversation, music and news, and some rulers, fearing that they encouraged political criticism, tried to close them. When coffee reached Europe in the seventeenth century, it met similar suspicion; yet within decades, coffeehouses in London and Vienna were meeting places for merchants, writers and scientists. Today, millions of small farmers in tropical countries depend on the crop, and its price on the world market often fluctuates sharply.",
+   "question_text": "What does the passage say about coffee prices today?",
+   "options": [
+    {
+     "id": "a",
+     "text": "They are lower than the price of tea."
+    },
+    {
+     "id": "b",
+     "text": "They have remained stable for centuries."
+    },
+    {
+     "id": "c",
+     "text": "They depend on the quality of cafés."
+    },
+    {
+     "id": "d",
+     "text": "They often swing sharply worldwide."
+    },
+    {
+     "id": "e",
+     "text": "They are set by the farmers' associations."
+    }
+   ],
+   "correct": "d",
+   "explanation": "Fiyatlar dünya piyasasında sert dalgalanır."
+  },
+  {
+   "position": 48,
+   "category": "reading",
+   "group": "r2",
+   "passage": "For most of history, maps were not simply tools for finding one's way; they were statements of power and belief. Medieval European maps often placed Jerusalem at the centre of the world, reflecting religious ideas rather than geography. Islamic scholars, meanwhile, drew on Greek and Persian knowledge to produce remarkably accurate charts of trade routes, and in the twelfth century al-Idrisi created a map for the king of Sicily that remained influential for hundreds of years. The great age of European exploration brought a new demand for precise charts, and the development of the printing press made it possible to spread them widely. Yet every map involves choices, because a flat surface cannot show a sphere without distortion. The popular Mercator projection, for example, makes regions near the poles appear much larger than they really are, which has led some critics to claim that it exaggerates the importance of Europe and North America.",
+   "question_text": "What did medieval European maps often show at the centre?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The place where the map was drawn"
+    },
+    {
+     "id": "b",
+     "text": "The routes of Islamic merchants"
+    },
+    {
+     "id": "c",
+     "text": "Jerusalem, for religious reasons"
+    },
+    {
+     "id": "d",
+     "text": "Sicily, because of its trade"
+    },
+    {
+     "id": "e",
+     "text": "Rome, as the capital of the empire"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Kudüs merkezde gösterilirdi."
+  },
+  {
+   "position": 49,
+   "category": "reading",
+   "group": "r2",
+   "passage": "For most of history, maps were not simply tools for finding one's way; they were statements of power and belief. Medieval European maps often placed Jerusalem at the centre of the world, reflecting religious ideas rather than geography. Islamic scholars, meanwhile, drew on Greek and Persian knowledge to produce remarkably accurate charts of trade routes, and in the twelfth century al-Idrisi created a map for the king of Sicily that remained influential for hundreds of years. The great age of European exploration brought a new demand for precise charts, and the development of the printing press made it possible to spread them widely. Yet every map involves choices, because a flat surface cannot show a sphere without distortion. The popular Mercator projection, for example, makes regions near the poles appear much larger than they really are, which has led some critics to claim that it exaggerates the importance of Europe and North America.",
+   "question_text": "What is said about the map made by al-Idrisi?",
+   "options": [
+    {
+     "id": "a",
+     "text": "It showed only the Mediterranean coast."
+    },
+    {
+     "id": "b",
+     "text": "It was useful for many centuries."
+    },
+    {
+     "id": "c",
+     "text": "It was based only on medieval European ideas."
+    },
+    {
+     "id": "d",
+     "text": "It was destroyed soon after it was made."
+    },
+    {
+     "id": "e",
+     "text": "It was printed in thousands of copies."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Harita yüzyıllarca etkili kaldı."
+  },
+  {
+   "position": 50,
+   "category": "reading",
+   "group": "r2",
+   "passage": "For most of history, maps were not simply tools for finding one's way; they were statements of power and belief. Medieval European maps often placed Jerusalem at the centre of the world, reflecting religious ideas rather than geography. Islamic scholars, meanwhile, drew on Greek and Persian knowledge to produce remarkably accurate charts of trade routes, and in the twelfth century al-Idrisi created a map for the king of Sicily that remained influential for hundreds of years. The great age of European exploration brought a new demand for precise charts, and the development of the printing press made it possible to spread them widely. Yet every map involves choices, because a flat surface cannot show a sphere without distortion. The popular Mercator projection, for example, makes regions near the poles appear much larger than they really are, which has led some critics to claim that it exaggerates the importance of Europe and North America.",
+   "question_text": "What made it possible to spread maps widely?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The invention of the compass"
+    },
+    {
+     "id": "b",
+     "text": "The discovery of new continents"
+    },
+    {
+     "id": "c",
+     "text": "The demand of the Sicilian king"
+    },
+    {
+     "id": "d",
+     "text": "The use of Persian paper"
+    },
+    {
+     "id": "e",
+     "text": "The printing press"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Matbaa haritaların yayılmasını sağladı."
+  },
+  {
+   "position": 51,
+   "category": "reading",
+   "group": "r2",
+   "passage": "For most of history, maps were not simply tools for finding one's way; they were statements of power and belief. Medieval European maps often placed Jerusalem at the centre of the world, reflecting religious ideas rather than geography. Islamic scholars, meanwhile, drew on Greek and Persian knowledge to produce remarkably accurate charts of trade routes, and in the twelfth century al-Idrisi created a map for the king of Sicily that remained influential for hundreds of years. The great age of European exploration brought a new demand for precise charts, and the development of the printing press made it possible to spread them widely. Yet every map involves choices, because a flat surface cannot show a sphere without distortion. The popular Mercator projection, for example, makes regions near the poles appear much larger than they really are, which has led some critics to claim that it exaggerates the importance of Europe and North America.",
+   "question_text": "Why does every map involve choices?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Map makers must follow the orders of governments."
+    },
+    {
+     "id": "b",
+     "text": "A flat map always distorts a sphere somewhat."
+    },
+    {
+     "id": "c",
+     "text": "Seas are difficult to draw accurately."
+    },
+    {
+     "id": "d",
+     "text": "Cartographers dislike the shape of the continents."
+    },
+    {
+     "id": "e",
+     "text": "Printing presses limit the size of the map."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Düz yüzey küreyi bozulmadan gösteremez."
+  },
+  {
+   "position": 52,
+   "category": "reading",
+   "group": "r2",
+   "passage": "For most of history, maps were not simply tools for finding one's way; they were statements of power and belief. Medieval European maps often placed Jerusalem at the centre of the world, reflecting religious ideas rather than geography. Islamic scholars, meanwhile, drew on Greek and Persian knowledge to produce remarkably accurate charts of trade routes, and in the twelfth century al-Idrisi created a map for the king of Sicily that remained influential for hundreds of years. The great age of European exploration brought a new demand for precise charts, and the development of the printing press made it possible to spread them widely. Yet every map involves choices, because a flat surface cannot show a sphere without distortion. The popular Mercator projection, for example, makes regions near the poles appear much larger than they really are, which has led some critics to claim that it exaggerates the importance of Europe and North America.",
+   "question_text": "What criticism of the Mercator projection is mentioned?",
+   "options": [
+    {
+     "id": "a",
+     "text": "It leaves out the Pacific Ocean."
+    },
+    {
+     "id": "b",
+     "text": "It was designed to hide trade routes."
+    },
+    {
+     "id": "c",
+     "text": "It makes polar areas look larger."
+    },
+    {
+     "id": "d",
+     "text": "It cannot be printed on paper."
+    },
+    {
+     "id": "e",
+     "text": "It shows Europe smaller than Africa."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Kutup bölgelerini olduğundan büyük gösterir."
+  },
+  {
+   "position": 53,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Hibernation is often pictured as a long, deep sleep, but in reality it is a carefully controlled survival strategy. When food becomes scarce in winter, animals such as bears and ground squirrels lower their body temperature, heart rate and breathing to save energy. A ground squirrel's temperature can fall to just above freezing, and its heart may beat only a few times a minute. Remarkably, the animal does not stay in this state continuously; every few days it warms up for several hours, and scientists believe that this may be necessary for the brain to function properly. Bears are a special case, since their body temperature drops only slightly, and they can wake quickly if disturbed. Researchers are studying hibernators in the hope of finding ways to protect human patients with severe injuries or to make long space journeys possible by slowing the body's needs.",
+   "question_text": "What is hibernation, according to the passage?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A way of storing food for the winter"
+    },
+    {
+     "id": "b",
+     "text": "A strategy to save energy in scarcity"
+    },
+    {
+     "id": "c",
+     "text": "A disease of animals in cold climates"
+    },
+    {
+     "id": "d",
+     "text": "A habit that only bears have developed"
+    },
+    {
+     "id": "e",
+     "text": "A deep sleep that animals enjoy in warm weather"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Yiyecek kıtken enerji tasarrufu sağlayan bir hayatta kalma stratejisidir."
+  },
+  {
+   "position": 54,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Hibernation is often pictured as a long, deep sleep, but in reality it is a carefully controlled survival strategy. When food becomes scarce in winter, animals such as bears and ground squirrels lower their body temperature, heart rate and breathing to save energy. A ground squirrel's temperature can fall to just above freezing, and its heart may beat only a few times a minute. Remarkably, the animal does not stay in this state continuously; every few days it warms up for several hours, and scientists believe that this may be necessary for the brain to function properly. Bears are a special case, since their body temperature drops only slightly, and they can wake quickly if disturbed. Researchers are studying hibernators in the hope of finding ways to protect human patients with severe injuries or to make long space journeys possible by slowing the body's needs.",
+   "question_text": "What happens to a ground squirrel during hibernation?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Its breathing increases every minute."
+    },
+    {
+     "id": "b",
+     "text": "Its brain stops working completely."
+    },
+    {
+     "id": "c",
+     "text": "Its body grows larger to store energy."
+    },
+    {
+     "id": "d",
+     "text": "Its heart beats faster than usual."
+    },
+    {
+     "id": "e",
+     "text": "Its temperature falls close to zero."
+    }
+   ],
+   "correct": "e",
+   "explanation": "Vücut sıcaklığı donma noktasının hemen üstüne düşer."
+  },
+  {
+   "position": 55,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Hibernation is often pictured as a long, deep sleep, but in reality it is a carefully controlled survival strategy. When food becomes scarce in winter, animals such as bears and ground squirrels lower their body temperature, heart rate and breathing to save energy. A ground squirrel's temperature can fall to just above freezing, and its heart may beat only a few times a minute. Remarkably, the animal does not stay in this state continuously; every few days it warms up for several hours, and scientists believe that this may be necessary for the brain to function properly. Bears are a special case, since their body temperature drops only slightly, and they can wake quickly if disturbed. Researchers are studying hibernators in the hope of finding ways to protect human patients with severe injuries or to make long space journeys possible by slowing the body's needs.",
+   "question_text": "Why do hibernating animals warm up every few days?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Their bodies cannot remain cold for long."
+    },
+    {
+     "id": "b",
+     "text": "They need to look for food in the snow."
+    },
+    {
+     "id": "c",
+     "text": "It may be needed for brain function."
+    },
+    {
+     "id": "d",
+     "text": "They must move to a different shelter."
+    },
+    {
+     "id": "e",
+     "text": "They are woken by the sound of predators."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Beyin işlevi için gerekli olabilir."
+  },
+  {
+   "position": 56,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Hibernation is often pictured as a long, deep sleep, but in reality it is a carefully controlled survival strategy. When food becomes scarce in winter, animals such as bears and ground squirrels lower their body temperature, heart rate and breathing to save energy. A ground squirrel's temperature can fall to just above freezing, and its heart may beat only a few times a minute. Remarkably, the animal does not stay in this state continuously; every few days it warms up for several hours, and scientists believe that this may be necessary for the brain to function properly. Bears are a special case, since their body temperature drops only slightly, and they can wake quickly if disturbed. Researchers are studying hibernators in the hope of finding ways to protect human patients with severe injuries or to make long space journeys possible by slowing the body's needs.",
+   "question_text": "How are bears different from other hibernators?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Their temperature falls only slightly."
+    },
+    {
+     "id": "b",
+     "text": "They never wake up during the winter."
+    },
+    {
+     "id": "c",
+     "text": "They eat constantly while they sleep."
+    },
+    {
+     "id": "d",
+     "text": "They hibernate only in warm countries."
+    },
+    {
+     "id": "e",
+     "text": "They hibernate for shorter periods."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Ayıların vücut sıcaklığı az düşer."
+  },
+  {
+   "position": 57,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Hibernation is often pictured as a long, deep sleep, but in reality it is a carefully controlled survival strategy. When food becomes scarce in winter, animals such as bears and ground squirrels lower their body temperature, heart rate and breathing to save energy. A ground squirrel's temperature can fall to just above freezing, and its heart may beat only a few times a minute. Remarkably, the animal does not stay in this state continuously; every few days it warms up for several hours, and scientists believe that this may be necessary for the brain to function properly. Bears are a special case, since their body temperature drops only slightly, and they can wake quickly if disturbed. Researchers are studying hibernators in the hope of finding ways to protect human patients with severe injuries or to make long space journeys possible by slowing the body's needs.",
+   "question_text": "Why are researchers interested in hibernation?",
+   "options": [
+    {
+     "id": "a",
+     "text": "It can predict how long winter will last."
+    },
+    {
+     "id": "b",
+     "text": "It may explain why some animals are larger."
+    },
+    {
+     "id": "c",
+     "text": "It might help patients or space travel."
+    },
+    {
+     "id": "d",
+     "text": "It would allow humans to live without food."
+    },
+    {
+     "id": "e",
+     "text": "It could make winters shorter in cold regions."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Hastaları korumak ve uzay yolculuklarına yardım için."
+  },
+  {
+   "position": 58,
+   "category": "reading",
+   "group": "r4",
+   "passage": "The ancient Olympic Games, held every four years at Olympia in Greece, began in 776 BC and continued for nearly twelve centuries. They were part of a religious festival honouring Zeus, and the early programme consisted of a single foot race. Over time, wrestling, boxing, chariot racing and the pentathlon were added. Only free Greek men could take part, and married women were forbidden even to watch. During the Games, a sacred truce was declared so that athletes and spectators could travel safely, although wars were not always stopped. The winners received no money, only a wreath of olive leaves, but they returned home as heroes and were often rewarded by their cities. The Games ended when a Roman emperor banned pagan festivals in the late fourth century AD. When they were revived in Athens in 1896, the organisers hoped to promote peace and understanding between nations, and the modern Games have since grown into the world's largest sporting event.",
+   "question_text": "What was the earliest event in the ancient Olympic Games?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A single foot race"
+    },
+    {
+     "id": "b",
+     "text": "A boxing match"
+    },
+    {
+     "id": "c",
+     "text": "A chariot race"
+    },
+    {
+     "id": "d",
+     "text": "The pentathlon"
+    },
+    {
+     "id": "e",
+     "text": "A wrestling contest"
+    }
+   ],
+   "correct": "a",
+   "explanation": "İlk program tek bir koşu yarışından ibaretti."
+  },
+  {
+   "position": 59,
+   "category": "reading",
+   "group": "r4",
+   "passage": "The ancient Olympic Games, held every four years at Olympia in Greece, began in 776 BC and continued for nearly twelve centuries. They were part of a religious festival honouring Zeus, and the early programme consisted of a single foot race. Over time, wrestling, boxing, chariot racing and the pentathlon were added. Only free Greek men could take part, and married women were forbidden even to watch. During the Games, a sacred truce was declared so that athletes and spectators could travel safely, although wars were not always stopped. The winners received no money, only a wreath of olive leaves, but they returned home as heroes and were often rewarded by their cities. The Games ended when a Roman emperor banned pagan festivals in the late fourth century AD. When they were revived in Athens in 1896, the organisers hoped to promote peace and understanding between nations, and the modern Games have since grown into the world's largest sporting event.",
+   "question_text": "Who could take part in the ancient Games?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Citizens of Athens only"
+    },
+    {
+     "id": "b",
+     "text": "Free Greek men and women alike"
+    },
+    {
+     "id": "c",
+     "text": "Only free Greek men"
+    },
+    {
+     "id": "d",
+     "text": "Soldiers and foreign merchants"
+    },
+    {
+     "id": "e",
+     "text": "Everyone who could travel to Olympia"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Yalnızca özgür Yunan erkekleri katılabilirdi."
+  },
+  {
+   "position": 60,
+   "category": "reading",
+   "group": "r4",
+   "passage": "The ancient Olympic Games, held every four years at Olympia in Greece, began in 776 BC and continued for nearly twelve centuries. They were part of a religious festival honouring Zeus, and the early programme consisted of a single foot race. Over time, wrestling, boxing, chariot racing and the pentathlon were added. Only free Greek men could take part, and married women were forbidden even to watch. During the Games, a sacred truce was declared so that athletes and spectators could travel safely, although wars were not always stopped. The winners received no money, only a wreath of olive leaves, but they returned home as heroes and were often rewarded by their cities. The Games ended when a Roman emperor banned pagan festivals in the late fourth century AD. When they were revived in Athens in 1896, the organisers hoped to promote peace and understanding between nations, and the modern Games have since grown into the world's largest sporting event.",
+   "question_text": "What was the purpose of the sacred truce?",
+   "options": [
+    {
+     "id": "a",
+     "text": "To keep women away from the Games"
+    },
+    {
+     "id": "b",
+     "text": "To raise money for the festival"
+    },
+    {
+     "id": "c",
+     "text": "To end every war in Greece"
+    },
+    {
+     "id": "d",
+     "text": "To honour the winners of the race"
+    },
+    {
+     "id": "e",
+     "text": "To let travellers journey safely"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Sporcu ve seyircilerin güvenle seyahat etmesi içindi."
+  },
+  {
+   "position": 61,
+   "category": "reading",
+   "group": "r4",
+   "passage": "The ancient Olympic Games, held every four years at Olympia in Greece, began in 776 BC and continued for nearly twelve centuries. They were part of a religious festival honouring Zeus, and the early programme consisted of a single foot race. Over time, wrestling, boxing, chariot racing and the pentathlon were added. Only free Greek men could take part, and married women were forbidden even to watch. During the Games, a sacred truce was declared so that athletes and spectators could travel safely, although wars were not always stopped. The winners received no money, only a wreath of olive leaves, but they returned home as heroes and were often rewarded by their cities. The Games ended when a Roman emperor banned pagan festivals in the late fourth century AD. When they were revived in Athens in 1896, the organisers hoped to promote peace and understanding between nations, and the modern Games have since grown into the world's largest sporting event.",
+   "question_text": "What did winners receive at the ancient Games?",
+   "options": [
+    {
+     "id": "a",
+     "text": "An olive wreath"
+    },
+    {
+     "id": "b",
+     "text": "A statue of Zeus"
+    },
+    {
+     "id": "c",
+     "text": "A position in the army"
+    },
+    {
+     "id": "d",
+     "text": "A large sum of money"
+    },
+    {
+     "id": "e",
+     "text": "A house in Olympia"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Zeytin yapraklarından bir taç."
+  },
+  {
+   "position": 62,
+   "category": "reading",
+   "group": "r4",
+   "passage": "The ancient Olympic Games, held every four years at Olympia in Greece, began in 776 BC and continued for nearly twelve centuries. They were part of a religious festival honouring Zeus, and the early programme consisted of a single foot race. Over time, wrestling, boxing, chariot racing and the pentathlon were added. Only free Greek men could take part, and married women were forbidden even to watch. During the Games, a sacred truce was declared so that athletes and spectators could travel safely, although wars were not always stopped. The winners received no money, only a wreath of olive leaves, but they returned home as heroes and were often rewarded by their cities. The Games ended when a Roman emperor banned pagan festivals in the late fourth century AD. When they were revived in Athens in 1896, the organisers hoped to promote peace and understanding between nations, and the modern Games have since grown into the world's largest sporting event.",
+   "question_text": "What did the organisers of the 1896 Games hope to achieve?",
+   "options": [
+    {
+     "id": "a",
+     "text": "To bring back the old rules of the Games"
+    },
+    {
+     "id": "b",
+     "text": "To honour the god Zeus again"
+    },
+    {
+     "id": "c",
+     "text": "To promote peace between nations"
+    },
+    {
+     "id": "d",
+     "text": "To make profit for the city of Athens"
+    },
+    {
+     "id": "e",
+     "text": "To end all wars in Europe"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Uluslar arasında barış ve anlayışı teşvik etmek."
+  },
+  {
+   "position": 63,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Excuse me, is this seat taken?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "No, please go ahead and sit down."
+    },
+    {
+     "id": "b",
+     "text": "Sure, the seats were repaired last year."
+    },
+    {
+     "id": "c",
+     "text": "I think it's made of wood and leather."
+    },
+    {
+     "id": "d",
+     "text": "No, I haven't seen it in the shop."
+    },
+    {
+     "id": "e",
+     "text": "Yes, I took the train this morning."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Boş koltuk sorusuna 'No, go ahead' uygundur."
+  },
+  {
+   "position": 64,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— I'm sorry I'm late; the traffic was terrible.\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "That's good, because I'm leaving early."
+    },
+    {
+     "id": "b",
+     "text": "Why did you build the road there?"
+    },
+    {
+     "id": "c",
+     "text": "Don't worry, we've only just started."
+    },
+    {
+     "id": "d",
+     "text": "Never mind, I didn't see the traffic."
+    },
+    {
+     "id": "e",
+     "text": "I'm afraid the meeting was last week."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Geç kalmaya karşı anlayışlı yanıt."
+  },
+  {
+   "position": 65,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Could you give me a hand with these boxes?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Yes, the boxes are made of cardboard."
+    },
+    {
+     "id": "b",
+     "text": "I'm afraid hands are too expensive."
+    },
+    {
+     "id": "c",
+     "text": "Of course, I bought them last year."
+    },
+    {
+     "id": "d",
+     "text": "No, I've already had lunch today."
+    },
+    {
+     "id": "e",
+     "text": "Sure, where would you like them?"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Yardım isteğine kabul ve soruyla yanıt verilir."
+  },
+  {
+   "position": 66,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— What did you think of the exhibition?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "It was impressive, though a bit crowded."
+    },
+    {
+     "id": "b",
+     "text": "I thought of a different shop on the corner."
+    },
+    {
+     "id": "c",
+     "text": "It is held on the first floor of the museum."
+    },
+    {
+     "id": "d",
+     "text": "The tickets are available at the entrance."
+    },
+    {
+     "id": "e",
+     "text": "Yes, I went there on the bus."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Görüş soran soruya değerlendirme ile yanıt verilir."
+  },
+  {
+   "position": 67,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Would you prefer tea or coffee?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "I would, but the cup is broken now."
+    },
+    {
+     "id": "b",
+     "text": "Tea, please, with a slice of lemon."
+    },
+    {
+     "id": "c",
+     "text": "Yes, I prefer to go by bus."
+    },
+    {
+     "id": "d",
+     "text": "Coffee was first grown in Ethiopia."
+    },
+    {
+     "id": "e",
+     "text": "No, it is too late in the evening."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Tercih sorusuna seçimle yanıt verilir."
+  },
+  {
+   "position": 68,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Few students could answer the last question correctly.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Most students answered the last question correctly."
+    },
+    {
+     "id": "b",
+     "text": "Almost no student got the last question right."
+    },
+    {
+     "id": "c",
+     "text": "Several students corrected the last question."
+    },
+    {
+     "id": "d",
+     "text": "Few questions were asked about the students."
+    },
+    {
+     "id": "e",
+     "text": "The last question was answered by few teachers."
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Few' = çok azı."
+  },
+  {
+   "position": 69,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "The match would have been cancelled had the pitch not been dry.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The pitch was dried before the match was cancelled."
+    },
+    {
+     "id": "b",
+     "text": "The match was played although the pitch was wet."
+    },
+    {
+     "id": "c",
+     "text": "The match was cancelled because the pitch was dry."
+    },
+    {
+     "id": "d",
+     "text": "The match was played because the pitch was dry."
+    },
+    {
+     "id": "e",
+     "text": "The pitch was wet, so the match was postponed."
+    }
+   ],
+   "correct": "d",
+   "explanation": "Üçüncü tip koşul: saha kuruydu, maç oynandı."
+  },
+  {
+   "position": 70,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "The hotel was so expensive that we could hardly afford to stay more than one night.",
+   "options": [
+    {
+     "id": "a",
+     "text": "We stayed more than one night as the hotel was free."
+    },
+    {
+     "id": "b",
+     "text": "The hotel was cheap, so we stayed for several nights."
+    },
+    {
+     "id": "c",
+     "text": "The hotel was too small for our family to stay long."
+    },
+    {
+     "id": "d",
+     "text": "We stayed one night as the hotel was costly."
+    },
+    {
+     "id": "e",
+     "text": "We could not find an expensive hotel for one night."
+    }
+   ],
+   "correct": "d",
+   "explanation": "'So expensive that ... hardly afford' = çok pahalı olduğundan ancak bir gece."
+  },
+  {
+   "position": 71,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Not until he had checked every detail did the engineer approve the plan.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The engineer never approved the plan at all."
+    },
+    {
+     "id": "b",
+     "text": "The engineer checked every detail after approving the plan."
+    },
+    {
+     "id": "c",
+     "text": "The engineer approved the plan before reading it."
+    },
+    {
+     "id": "d",
+     "text": "The engineer approved it only after checking every detail."
+    },
+    {
+     "id": "e",
+     "text": "The plan was approved by an engineer who ignored the details."
+    }
+   ],
+   "correct": "d",
+   "explanation": "'Not until' = ancak ...den sonra."
+  },
+  {
+   "position": 72,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Coral reefs cover less than one percent of the ocean floor. ---- This is why scientists consider their loss a serious threat to marine life.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Some reefs can be seen from space."
+    },
+    {
+     "id": "b",
+     "text": "Many fish have bright colours and unusual shapes."
+    },
+    {
+     "id": "c",
+     "text": "Yet they support a quarter of marine species."
+    },
+    {
+     "id": "d",
+     "text": "They are built by tiny animals called polyps."
+    },
+    {
+     "id": "e",
+     "text": "Divers visit them in warm tropical waters."
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Bu yüzden kaybı ciddi tehdit' sonucu, küçük alana karşı yüksek biyolojik çeşitlilikle bağlanır."
+  },
+  {
+   "position": 73,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Many people think that the Earth is closest to the Sun in summer. ---- The seasons are in fact caused by the tilt of the Earth's axis.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The Sun is a star at the centre of our solar system."
+    },
+    {
+     "id": "b",
+     "text": "The Earth takes about a year to circle the Sun."
+    },
+    {
+     "id": "c",
+     "text": "In reality, it is nearest in early January."
+    },
+    {
+     "id": "d",
+     "text": "Many people enjoy spending summer by the sea."
+    },
+    {
+     "id": "e",
+     "text": "Summer days are longer than winter days."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Sonraki cümle mevsimlerin gerçek nedenini verir; boşluk yaygın inancı çürütmeli."
+  },
+  {
+   "position": 74,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Early printed books were extremely expensive. ---- Libraries were therefore rare and were found mostly in monasteries and universities.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Some publishers used red ink on the title pages."
+    },
+    {
+     "id": "b",
+     "text": "Writers often worked in cold and dark rooms."
+    },
+    {
+     "id": "c",
+     "text": "Paper was made from cotton rags in several workshops."
+    },
+    {
+     "id": "d",
+     "text": "The alphabet has twenty-six letters in English."
+    },
+    {
+     "id": "e",
+     "text": "Only the wealthy could afford a collection."
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Bu yüzden kütüphaneler nadirdi' sonucu, yalnızca zenginlerin koleksiyon yapabilmesine bağlanır."
+  },
+  {
+   "position": 75,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Honey is made by bees from the nectar of flowers. ---- Enzymes in the bees' bodies then break the nectar down into simpler sugars.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Honey has been used as a medicine for centuries."
+    },
+    {
+     "id": "b",
+     "text": "Beekeepers wear protective clothes and veils."
+    },
+    {
+     "id": "c",
+     "text": "Bears are fond of honey and often raid wild hives."
+    },
+    {
+     "id": "d",
+     "text": "Workers collect nectar and carry it to the hive."
+    },
+    {
+     "id": "e",
+     "text": "Some flowers open only at night."
+    }
+   ],
+   "correct": "d",
+   "explanation": "'Then' ile devam eden cümle, nektarın toplanıp taşınmasını önceler."
+  },
+  {
+   "position": 76,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) The Mediterranean climate is characterised by hot, dry summers and mild, wet winters.\n(II) It is found around the Mediterranean Sea and in parts of California and Chile.\n(III) Olives, grapes and citrus fruits thrive in these conditions.\n(IV) Rembrandt painted several famous portraits in the seventeenth century.\n(V) Water shortages are a growing problem in these regions.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "d",
+   "explanation": "(IV) Rembrandt'a geçer; iklim anlatımını bozar."
+  },
+  {
+   "position": 77,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) The human eye adjusts automatically to different levels of light.\n(II) In bright light, the pupil becomes smaller to protect the retina.\n(III) In the dark, it widens to let in as much light as possible.\n(IV) The Danube flows through several European capitals.\n(V) It takes several minutes for the eye to adapt fully to darkness.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "d",
+   "explanation": "(IV) Tuna'ya geçer; göz anlatımını bozar."
+  },
+  {
+   "position": 78,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Wind turbines convert the energy of moving air into electricity.\n(II) The blades turn a generator inside the tower.\n(III) The best locations are on hills and out at sea, where winds are strong.\n(IV) Many chefs use fresh herbs to flavour their dishes.\n(V) Critics complain about their noise and their effect on birds.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "d",
+   "explanation": "(IV) aşçılığa geçer; rüzgâr türbini anlatımını bozar."
+  },
+  {
+   "position": 79,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) The invention of the bicycle gave ordinary people a new kind of freedom.\n(II) Early models had a large front wheel and were hard to ride safely.\n(III) The 'safety bicycle' with two equal wheels appeared in the 1880s.\n(IV) Granite is a hard rock formed by cooled magma.\n(V) Soon, millions of people used bicycles to travel to work.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "d",
+   "explanation": "(IV) granite (kayaç) konusuna geçer; bisiklet anlatımını bozar."
+  },
+  {
+   "position": 80,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Reading aloud to young children helps to develop their language skills.\n(II) It introduces them to new words and the rhythm of speech.\n(III) It also strengthens the emotional bond between child and parent.\n(IV) The tallest tree in the world is a redwood in California.\n(V) Experts recommend making it part of the daily routine.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "d",
+   "explanation": "(IV) ağaçlara geçer; çocuğa sesli okuma anlatımını bozar."
+  }
+ ],
+ "year": 2027,
+ "season": 4
+}

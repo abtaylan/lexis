@@ -1,0 +1,2490 @@
+{
+ "exam_type": "yds",
+ "lang": "fr",
+ "field": null,
+ "source": "claude-author-live",
+ "questions": [
+  {
+   "position": 1,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Le chef a décidé de ---- le menu en ajoutant plusieurs plats végétariens.",
+   "options": [
+    {
+     "id": "a",
+     "text": "avaler"
+    },
+    {
+     "id": "b",
+     "text": "étouffer"
+    },
+    {
+     "id": "c",
+     "text": "balbutier"
+    },
+    {
+     "id": "d",
+     "text": "rouiller"
+    },
+    {
+     "id": "e",
+     "text": "enrichir"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Menüyü zenginleştirmek."
+  },
+  {
+   "position": 2,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Après plusieurs mois d'enquête, la police a fini par ---- le coupable.",
+   "options": [
+    {
+     "id": "a",
+     "text": "dessiner"
+    },
+    {
+     "id": "b",
+     "text": "arrêter"
+    },
+    {
+     "id": "c",
+     "text": "cultiver"
+    },
+    {
+     "id": "d",
+     "text": "tricoter"
+    },
+    {
+     "id": "e",
+     "text": "féliciter"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Suçluyu yakalamak: 'arrêter'."
+  },
+  {
+   "position": 3,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Les habitants ont été ---- par le bruit des travaux pendant toute la nuit.",
+   "options": [
+    {
+     "id": "a",
+     "text": "récompensés"
+    },
+    {
+     "id": "b",
+     "text": "nourris"
+    },
+    {
+     "id": "c",
+     "text": "dérangés"
+    },
+    {
+     "id": "d",
+     "text": "habillés"
+    },
+    {
+     "id": "e",
+     "text": "applaudis"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Rahatsız edilmek."
+  },
+  {
+   "position": 4,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Ce projet exige beaucoup de patience et de ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "étagère"
+    },
+    {
+     "id": "b",
+     "text": "rideau"
+    },
+    {
+     "id": "c",
+     "text": "ceinture"
+    },
+    {
+     "id": "d",
+     "text": "parfum"
+    },
+    {
+     "id": "e",
+     "text": "persévérance"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Sabır ve azim."
+  },
+  {
+   "position": 5,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Les voyageurs ont dû ---- leur vol à cause de la tempête de neige.",
+   "options": [
+    {
+     "id": "a",
+     "text": "annuler"
+    },
+    {
+     "id": "b",
+     "text": "siffler"
+    },
+    {
+     "id": "c",
+     "text": "greffer"
+    },
+    {
+     "id": "d",
+     "text": "mijoter"
+    },
+    {
+     "id": "e",
+     "text": "cirer"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Uçuşu iptal etmek."
+  },
+  {
+   "position": 6,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Cette région est surtout ---- pour ses vignobles et ses châteaux historiques.",
+   "options": [
+    {
+     "id": "a",
+     "text": "évitée"
+    },
+    {
+     "id": "b",
+     "text": "réputée"
+    },
+    {
+     "id": "c",
+     "text": "oubliée"
+    },
+    {
+     "id": "d",
+     "text": "méprisée"
+    },
+    {
+     "id": "e",
+     "text": "plaisantée"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Ünlü olmak: 'réputée pour'."
+  },
+  {
+   "position": 7,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Si nous avions pris le train de huit heures, nous ---- à l'heure.",
+   "options": [
+    {
+     "id": "a",
+     "text": "arriverions"
+    },
+    {
+     "id": "b",
+     "text": "sommes arrivés"
+    },
+    {
+     "id": "c",
+     "text": "arriverons"
+    },
+    {
+     "id": "d",
+     "text": "serions arrivés"
+    },
+    {
+     "id": "e",
+     "text": "étions arrivés"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Üçüncü tip koşul."
+  },
+  {
+   "position": 8,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Il est possible que le directeur ---- notre proposition demain.",
+   "options": [
+    {
+     "id": "a",
+     "text": "accepterait"
+    },
+    {
+     "id": "b",
+     "text": "accepte déjà"
+    },
+    {
+     "id": "c",
+     "text": "acceptera"
+    },
+    {
+     "id": "d",
+     "text": "acceptait"
+    },
+    {
+     "id": "e",
+     "text": "accepte"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Il est possible que' + subjonctif."
+  },
+  {
+   "position": 9,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Les personnes ---- j'ai rencontré hier travaillent dans la même entreprise.",
+   "options": [
+    {
+     "id": "a",
+     "text": "lesquelles"
+    },
+    {
+     "id": "b",
+     "text": "qui"
+    },
+    {
+     "id": "c",
+     "text": "où"
+    },
+    {
+     "id": "d",
+     "text": "que"
+    },
+    {
+     "id": "e",
+     "text": "dont"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Doğrudan nesne: 'que'."
+  },
+  {
+   "position": 10,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Pendant que je ---- le dîner, mon frère regardait la télévision.",
+   "options": [
+    {
+     "id": "a",
+     "text": "préparerai"
+    },
+    {
+     "id": "b",
+     "text": "prépara"
+    },
+    {
+     "id": "c",
+     "text": "prépare"
+    },
+    {
+     "id": "d",
+     "text": "préparais"
+    },
+    {
+     "id": "e",
+     "text": "préparerais"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Süregelen eylem: imparfait."
+  },
+  {
+   "position": 11,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Elle regrette de ne pas ---- ses études à l'étranger.",
+   "options": [
+    {
+     "id": "a",
+     "text": "avoir poursuivant"
+    },
+    {
+     "id": "b",
+     "text": "poursuivre"
+    },
+    {
+     "id": "c",
+     "text": "poursuivant"
+    },
+    {
+     "id": "d",
+     "text": "poursuivi"
+    },
+    {
+     "id": "e",
+     "text": "avoir poursuivi"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Geçmiş mastar."
+  },
+  {
+   "position": 12,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Ce tableau ---- peint par un artiste inconnu au XVIIIe siècle.",
+   "options": [
+    {
+     "id": "a",
+     "text": "avait"
+    },
+    {
+     "id": "b",
+     "text": "fut avait"
+    },
+    {
+     "id": "c",
+     "text": "était"
+    },
+    {
+     "id": "d",
+     "text": "sera"
+    },
+    {
+     "id": "e",
+     "text": "a été"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Edilgen yapı."
+  },
+  {
+   "position": 13,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Je suis content que vous ---- venus nous rendre visite.",
+   "options": [
+    {
+     "id": "a",
+     "text": "serez"
+    },
+    {
+     "id": "b",
+     "text": "êtes"
+    },
+    {
+     "id": "c",
+     "text": "soyez"
+    },
+    {
+     "id": "d",
+     "text": "étiez"
+    },
+    {
+     "id": "e",
+     "text": "seriez"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Duygu ifadesi + subjonctif."
+  },
+  {
+   "position": 14,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Il travaille ---- il puisse payer ses études à l'université.",
+   "options": [
+    {
+     "id": "a",
+     "text": "alors qu'"
+    },
+    {
+     "id": "b",
+     "text": "bien qu'"
+    },
+    {
+     "id": "c",
+     "text": "pour qu'"
+    },
+    {
+     "id": "d",
+     "text": "parce qu'"
+    },
+    {
+     "id": "e",
+     "text": "dès qu'"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Amaç: 'pour que' + subjonctif."
+  },
+  {
+   "position": 15,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Elle a laissé la fenêtre ouverte ---- prendre froid.",
+   "options": [
+    {
+     "id": "a",
+     "text": "après"
+    },
+    {
+     "id": "b",
+     "text": "sans"
+    },
+    {
+     "id": "c",
+     "text": "avec"
+    },
+    {
+     "id": "d",
+     "text": "pour"
+    },
+    {
+     "id": "e",
+     "text": "avant"
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Sans' + mastar."
+  },
+  {
+   "position": 16,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Parmi les villes visitées, ---- qui m'a le plus plu est Strasbourg.",
+   "options": [
+    {
+     "id": "a",
+     "text": "ceux"
+    },
+    {
+     "id": "b",
+     "text": "cela"
+    },
+    {
+     "id": "c",
+     "text": "ce"
+    },
+    {
+     "id": "d",
+     "text": "celle"
+    },
+    {
+     "id": "e",
+     "text": "celui"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Dişil tekil işaret zamiri."
+  },
+  {
+   "position": 17,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "La baguette est devenue le symbole du pain français. Elle a été (17) ---- au début du XXe siècle, quand une loi a interdit aux boulangers de travailler avant quatre heures du matin. Il fallait donc un pain qui (18) ---- vite. Aujourd'hui, la baguette traditionnelle ne doit contenir que de la farine, de l'eau, du sel et de la levure. Beaucoup de Français (19) ---- une chaque jour, souvent le matin, (20) ---- ils passent devant la boulangerie. En 2022, l'UNESCO a inscrit le savoir-faire de la baguette au patrimoine culturel, ce qui (21) ---- sa réputation dans le monde entier.",
+   "question_text": "Blank (1)",
+   "options": [
+    {
+     "id": "a",
+     "text": "popularisée"
+    },
+    {
+     "id": "b",
+     "text": "populariserait"
+    },
+    {
+     "id": "c",
+     "text": "populariser"
+    },
+    {
+     "id": "d",
+     "text": "popularisant"
+    },
+    {
+     "id": "e",
+     "text": "populariseras"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Edilgen: 'a été popularisée'."
+  },
+  {
+   "position": 18,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "La baguette est devenue le symbole du pain français. Elle a été (17) ---- au début du XXe siècle, quand une loi a interdit aux boulangers de travailler avant quatre heures du matin. Il fallait donc un pain qui (18) ---- vite. Aujourd'hui, la baguette traditionnelle ne doit contenir que de la farine, de l'eau, du sel et de la levure. Beaucoup de Français (19) ---- une chaque jour, souvent le matin, (20) ---- ils passent devant la boulangerie. En 2022, l'UNESCO a inscrit le savoir-faire de la baguette au patrimoine culturel, ce qui (21) ---- sa réputation dans le monde entier.",
+   "question_text": "Blank (2)",
+   "options": [
+    {
+     "id": "a",
+     "text": "cuirait"
+    },
+    {
+     "id": "b",
+     "text": "cuise"
+    },
+    {
+     "id": "c",
+     "text": "cuit déjà"
+    },
+    {
+     "id": "d",
+     "text": "cuisait"
+    },
+    {
+     "id": "e",
+     "text": "cuira"
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Pain qui cuise vite' → subjonctif."
+  },
+  {
+   "position": 19,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "La baguette est devenue le symbole du pain français. Elle a été (17) ---- au début du XXe siècle, quand une loi a interdit aux boulangers de travailler avant quatre heures du matin. Il fallait donc un pain qui (18) ---- vite. Aujourd'hui, la baguette traditionnelle ne doit contenir que de la farine, de l'eau, du sel et de la levure. Beaucoup de Français (19) ---- une chaque jour, souvent le matin, (20) ---- ils passent devant la boulangerie. En 2022, l'UNESCO a inscrit le savoir-faire de la baguette au patrimoine culturel, ce qui (21) ---- sa réputation dans le monde entier.",
+   "question_text": "Blank (3)",
+   "options": [
+    {
+     "id": "a",
+     "text": "achètent"
+    },
+    {
+     "id": "b",
+     "text": "acheté"
+    },
+    {
+     "id": "c",
+     "text": "achetons"
+    },
+    {
+     "id": "d",
+     "text": "achetaient hier"
+    },
+    {
+     "id": "e",
+     "text": "acheter"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Çoğul özne, şimdiki zaman."
+  },
+  {
+   "position": 20,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "La baguette est devenue le symbole du pain français. Elle a été (17) ---- au début du XXe siècle, quand une loi a interdit aux boulangers de travailler avant quatre heures du matin. Il fallait donc un pain qui (18) ---- vite. Aujourd'hui, la baguette traditionnelle ne doit contenir que de la farine, de l'eau, du sel et de la levure. Beaucoup de Français (19) ---- une chaque jour, souvent le matin, (20) ---- ils passent devant la boulangerie. En 2022, l'UNESCO a inscrit le savoir-faire de la baguette au patrimoine culturel, ce qui (21) ---- sa réputation dans le monde entier.",
+   "question_text": "Blank (4)",
+   "options": [
+    {
+     "id": "a",
+     "text": "avant que"
+    },
+    {
+     "id": "b",
+     "text": "bien que"
+    },
+    {
+     "id": "c",
+     "text": "pour que"
+    },
+    {
+     "id": "d",
+     "text": "quand"
+    },
+    {
+     "id": "e",
+     "text": "parce que"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Zaman bağlacı."
+  },
+  {
+   "position": 21,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "La baguette est devenue le symbole du pain français. Elle a été (17) ---- au début du XXe siècle, quand une loi a interdit aux boulangers de travailler avant quatre heures du matin. Il fallait donc un pain qui (18) ---- vite. Aujourd'hui, la baguette traditionnelle ne doit contenir que de la farine, de l'eau, du sel et de la levure. Beaucoup de Français (19) ---- une chaque jour, souvent le matin, (20) ---- ils passent devant la boulangerie. En 2022, l'UNESCO a inscrit le savoir-faire de la baguette au patrimoine culturel, ce qui (21) ---- sa réputation dans le monde entier.",
+   "question_text": "Blank (5)",
+   "options": [
+    {
+     "id": "a",
+     "text": "renforcera hier"
+    },
+    {
+     "id": "b",
+     "text": "a renforcer"
+    },
+    {
+     "id": "c",
+     "text": "renforçant"
+    },
+    {
+     "id": "d",
+     "text": "avait renforçant"
+    },
+    {
+     "id": "e",
+     "text": "a renforcé"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Passé composé."
+  },
+  {
+   "position": 22,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Le vélo en libre-service a changé la vie de nombreuses villes. À Paris, le système Vélib' a été lancé en 2007, et il (22) ---- aujourd'hui des dizaines de milliers de bicyclettes. Les usagers peuvent prendre un vélo dans une station et le (23) ---- dans une autre, ce qui est très pratique pour les trajets courts. Les villes espèrent ainsi (24) ---- la circulation automobile et la pollution. Toutefois, certains habitants se plaignent (25) ---- les stations sont parfois vides le matin. Malgré ces difficultés, le succès (26) ---- d'une année à l'autre.",
+   "question_text": "Blank (1)",
+   "options": [
+    {
+     "id": "a",
+     "text": "comptât"
+    },
+    {
+     "id": "b",
+     "text": "compte"
+    },
+    {
+     "id": "c",
+     "text": "comptera hier"
+    },
+    {
+     "id": "d",
+     "text": "comptant"
+    },
+    {
+     "id": "e",
+     "text": "compter"
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Il compte' = sayısı ... olan."
+  },
+  {
+   "position": 23,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Le vélo en libre-service a changé la vie de nombreuses villes. À Paris, le système Vélib' a été lancé en 2007, et il (22) ---- aujourd'hui des dizaines de milliers de bicyclettes. Les usagers peuvent prendre un vélo dans une station et le (23) ---- dans une autre, ce qui est très pratique pour les trajets courts. Les villes espèrent ainsi (24) ---- la circulation automobile et la pollution. Toutefois, certains habitants se plaignent (25) ---- les stations sont parfois vides le matin. Malgré ces difficultés, le succès (26) ---- d'une année à l'autre.",
+   "question_text": "Blank (2)",
+   "options": [
+    {
+     "id": "a",
+     "text": "déposer"
+    },
+    {
+     "id": "b",
+     "text": "déposant"
+    },
+    {
+     "id": "c",
+     "text": "déposé"
+    },
+    {
+     "id": "d",
+     "text": "dépose hier"
+    },
+    {
+     "id": "e",
+     "text": "déposerait"
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Pouvoir ... et le déposer'."
+  },
+  {
+   "position": 24,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Le vélo en libre-service a changé la vie de nombreuses villes. À Paris, le système Vélib' a été lancé en 2007, et il (22) ---- aujourd'hui des dizaines de milliers de bicyclettes. Les usagers peuvent prendre un vélo dans une station et le (23) ---- dans une autre, ce qui est très pratique pour les trajets courts. Les villes espèrent ainsi (24) ---- la circulation automobile et la pollution. Toutefois, certains habitants se plaignent (25) ---- les stations sont parfois vides le matin. Malgré ces difficultés, le succès (26) ---- d'une année à l'autre.",
+   "question_text": "Blank (3)",
+   "options": [
+    {
+     "id": "a",
+     "text": "réduirait"
+    },
+    {
+     "id": "b",
+     "text": "réduire"
+    },
+    {
+     "id": "c",
+     "text": "réduisent"
+    },
+    {
+     "id": "d",
+     "text": "réduisant"
+    },
+    {
+     "id": "e",
+     "text": "réduit"
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Espérer' + mastar."
+  },
+  {
+   "position": 25,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Le vélo en libre-service a changé la vie de nombreuses villes. À Paris, le système Vélib' a été lancé en 2007, et il (22) ---- aujourd'hui des dizaines de milliers de bicyclettes. Les usagers peuvent prendre un vélo dans une station et le (23) ---- dans une autre, ce qui est très pratique pour les trajets courts. Les villes espèrent ainsi (24) ---- la circulation automobile et la pollution. Toutefois, certains habitants se plaignent (25) ---- les stations sont parfois vides le matin. Malgré ces difficultés, le succès (26) ---- d'une année à l'autre.",
+   "question_text": "Blank (4)",
+   "options": [
+    {
+     "id": "a",
+     "text": "qui"
+    },
+    {
+     "id": "b",
+     "text": "où"
+    },
+    {
+     "id": "c",
+     "text": "dont"
+    },
+    {
+     "id": "d",
+     "text": "de ce que"
+    },
+    {
+     "id": "e",
+     "text": "que"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Se plaindre que' kalıbı."
+  },
+  {
+   "position": 26,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Le vélo en libre-service a changé la vie de nombreuses villes. À Paris, le système Vélib' a été lancé en 2007, et il (22) ---- aujourd'hui des dizaines de milliers de bicyclettes. Les usagers peuvent prendre un vélo dans une station et le (23) ---- dans une autre, ce qui est très pratique pour les trajets courts. Les villes espèrent ainsi (24) ---- la circulation automobile et la pollution. Toutefois, certains habitants se plaignent (25) ---- les stations sont parfois vides le matin. Malgré ces difficultés, le succès (26) ---- d'une année à l'autre.",
+   "question_text": "Blank (5)",
+   "options": [
+    {
+     "id": "a",
+     "text": "grandit"
+    },
+    {
+     "id": "b",
+     "text": "grandir"
+    },
+    {
+     "id": "c",
+     "text": "grandissant"
+    },
+    {
+     "id": "d",
+     "text": "grandît"
+    },
+    {
+     "id": "e",
+     "text": "grandirait"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Şimdiki zaman: 'grandit'."
+  },
+  {
+   "position": 27,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Quoiqu'elle soit encore très jeune, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "elle dirige déjà une petite entreprise"
+    },
+    {
+     "id": "b",
+     "text": "elle est donc trop jeune pour travailler"
+    },
+    {
+     "id": "c",
+     "text": "c'est pourquoi elle ne travaille pas du tout"
+    },
+    {
+     "id": "d",
+     "text": "elle n'a jamais voulu quitter l'école"
+    },
+    {
+     "id": "e",
+     "text": "elle est restée chez ses parents hier"
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Quoique' = -e rağmen."
+  },
+  {
+   "position": 28,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Une fois que le courrier sera arrivé, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "je l'aurais lu sans répondre jamais en réalité"
+    },
+    {
+     "id": "b",
+     "text": "il a lu le courrier hier soir"
+    },
+    {
+     "id": "c",
+     "text": "je l'ai lu avant de répondre hier"
+    },
+    {
+     "id": "d",
+     "text": "je le lirai attentivement avant de répondre"
+    },
+    {
+     "id": "e",
+     "text": "je le lisais souvent avant de répondre en réalité"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Gelecek zaman: futur."
+  },
+  {
+   "position": 29,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Si le conducteur avait respecté la limitation de vitesse, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "l'accident s'est produit hier soir"
+    },
+    {
+     "id": "b",
+     "text": "l'accident ne se serait pas produit"
+    },
+    {
+     "id": "c",
+     "text": "l'accident se produit chaque matin"
+    },
+    {
+     "id": "d",
+     "text": "l'accident ne se produira pas demain"
+    },
+    {
+     "id": "e",
+     "text": "l'accident se produirait sans doute demain"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Üçüncü tip koşul."
+  },
+  {
+   "position": 30,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Pour que les touristes se sentent bien accueillis, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "les hôtels sont chers pendant l'été en réalité"
+    },
+    {
+     "id": "b",
+     "text": "l'office de tourisme a formé son personnel"
+    },
+    {
+     "id": "c",
+     "text": "le train part de la gare centrale"
+    },
+    {
+     "id": "d",
+     "text": "la ville se trouve au bord de la mer en réalité"
+    },
+    {
+     "id": "e",
+     "text": "les musées ferment le lundi matin"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Amaç cümlesi."
+  },
+  {
+   "position": 31,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Tandis que son frère préfère la ville, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "elle se plaît beaucoup plus à la campagne"
+    },
+    {
+     "id": "b",
+     "text": "leur maison est vendue depuis hier"
+    },
+    {
+     "id": "c",
+     "text": "il aime aussi la vie en ville comme lui en général"
+    },
+    {
+     "id": "d",
+     "text": "les deux détestent voyager en voiture en réalité"
+    },
+    {
+     "id": "e",
+     "text": "ils habitent ensemble depuis dix ans"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Karşıtlık."
+  },
+  {
+   "position": 32,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Faute de temps, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "le directeur a eu plus de temps que prévu"
+    },
+    {
+     "id": "b",
+     "text": "nous avons discuté pendant toute la nuit"
+    },
+    {
+     "id": "c",
+     "text": "la réunion s'est terminée avant l'heure prévue"
+    },
+    {
+     "id": "d",
+     "text": "nous avons travaillé avec beaucoup de calme"
+    },
+    {
+     "id": "e",
+     "text": "nous avons dû reporter la réunion à lundi"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Faute de' = -den dolayı yetersizlik."
+  },
+  {
+   "position": 33,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Bien qu'il ait neigé toute la nuit, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "les routes principales sont restées ouvertes"
+    },
+    {
+     "id": "b",
+     "text": "les routes sont fermées à cause de la neige"
+    },
+    {
+     "id": "c",
+     "text": "il n'y avait pas du tout de neige"
+    },
+    {
+     "id": "d",
+     "text": "c'est pourquoi tout le monde est resté chez soi"
+    },
+    {
+     "id": "e",
+     "text": "la neige a empêché tout déplacement"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Karşıtlık."
+  },
+  {
+   "position": 34,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "À mesure que la ville grandissait, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "les rues devenaient plus petites et plus vides en réalité"
+    },
+    {
+     "id": "b",
+     "text": "les problèmes de circulation devenaient plus importants"
+    },
+    {
+     "id": "c",
+     "text": "les habitants quittaient tous la région depuis longtemps"
+    },
+    {
+     "id": "d",
+     "text": "la population a diminué de moitié"
+    },
+    {
+     "id": "e",
+     "text": "la circulation a complètement disparu"
+    }
+   ],
+   "correct": "b",
+   "explanation": "'À mesure que' = -dıkça."
+  },
+  {
+   "position": 35,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Ce n'est qu'après avoir lu le rapport entier ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "si bien qu'il a rien compris"
+    },
+    {
+     "id": "b",
+     "text": "qu'il avait compris toute la gravité hier"
+    },
+    {
+     "id": "c",
+     "text": "il comprendra jamais le problème"
+    },
+    {
+     "id": "d",
+     "text": "que le rapport est écrit en italien"
+    },
+    {
+     "id": "e",
+     "text": "qu'il a compris la gravité du problème"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Ce n'est qu'après ... que' kalıbı."
+  },
+  {
+   "position": 36,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "La vieille église, ---- au XIIe siècle, attire de nombreux visiteurs.",
+   "options": [
+    {
+     "id": "a",
+     "text": "construisît"
+    },
+    {
+     "id": "b",
+     "text": "construire"
+    },
+    {
+     "id": "c",
+     "text": "construite"
+    },
+    {
+     "id": "d",
+     "text": "construisant"
+    },
+    {
+     "id": "e",
+     "text": "construira"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Participe passé accordé."
+  },
+  {
+   "position": 37,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "Il vaut mieux prévenir que guérir.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Hastalıkları iyileştirmek için doktora gitmek gerekir."
+    },
+    {
+     "id": "b",
+     "text": "Önlem almak kadar tedavi etmek de gereksizdir."
+    },
+    {
+     "id": "c",
+     "text": "Önlem almadan tedavi başlamamalıdır."
+    },
+    {
+     "id": "d",
+     "text": "Tedavi etmek önlem almaktan her zaman daha iyidir."
+    },
+    {
+     "id": "e",
+     "text": "Önlem almak tedavi etmekten iyidir."
+    }
+   ],
+   "correct": "e",
+   "explanation": "Atasözü."
+  },
+  {
+   "position": 38,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "La plupart des étudiants n'ont pas compris la question posée par le professeur.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Birkaç öğrenci öğretmene soru sormaktan çekindi."
+    },
+    {
+     "id": "b",
+     "text": "Öğretmen öğrencilerin sorusunu hiç anlayamadı."
+    },
+    {
+     "id": "c",
+     "text": "Öğrenciler soruyu anladığı için öğretmeni tebrik etti."
+    },
+    {
+     "id": "d",
+     "text": "Öğrencilerin çoğu öğretmenin sorusunu hemen cevapladı."
+    },
+    {
+     "id": "e",
+     "text": "Öğrencilerin çoğu öğretmenin sorduğu soruyu anlamadı."
+    }
+   ],
+   "correct": "e",
+   "explanation": "'La plupart' = çoğu."
+  },
+  {
+   "position": 39,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "Si les prix continuent à monter, beaucoup de familles devront changer leurs habitudes.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Birçok aile fiyatları yükselttiği için alışkanlıklarını değiştirdi ki bu pek mümkün görünmüyor."
+    },
+    {
+     "id": "b",
+     "text": "Fiyatlar yükselmeye devam ederse birçok aile alışkanlıklarını değiştirmek zorunda kalacak."
+    },
+    {
+     "id": "c",
+     "text": "Fiyatlar yükseldiğinde aileler hiçbir şeyi değiştirmedi."
+    },
+    {
+     "id": "d",
+     "text": "Fiyatlar düşmeye devam ederse birçok aile alışkanlıklarını koruyacak ve herkes bunu biliyor."
+    },
+    {
+     "id": "e",
+     "text": "Aileler alışkanlıklarını değiştirirse fiyatlar da düşecek."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Birinci tip koşul."
+  },
+  {
+   "position": 40,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Bu hafta sonu hava çok güzel olacağı için pikniğe gideceğiz.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Nous irons pique-niquer bien qu'il fasse très mauvais."
+    },
+    {
+     "id": "b",
+     "text": "Nous sommes allés pique-niquer parce qu'il fait très beau hier."
+    },
+    {
+     "id": "c",
+     "text": "Nous irons pique-niquer ce week-end parce qu'il fera très beau."
+    },
+    {
+     "id": "d",
+     "text": "Ce week-end, le pique-nique ira à la rencontre du beau temps."
+    },
+    {
+     "id": "e",
+     "text": "Il fera beau ce week-end, mais nous n'irons pas pique-niquer."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Gelecek zaman ve neden."
+  },
+  {
+   "position": 41,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Kitabı bitirir bitirmez sana vereceğim.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Je ne te donnerai pas le livre avant que tu le finisses."
+    },
+    {
+     "id": "b",
+     "text": "Quand tu finiras le livre, tu me le donneras."
+    },
+    {
+     "id": "c",
+     "text": "Dès que j'ai fini le livre, je te l'ai donné hier."
+    },
+    {
+     "id": "d",
+     "text": "Dès que j'aurai fini le livre, je te le donnerai."
+    },
+    {
+     "id": "e",
+     "text": "Je te donnais le livre dès qu'il était fini."
+    }
+   ],
+   "correct": "d",
+   "explanation": "Futur antérieur + futur."
+  },
+  {
+   "position": 42,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Bu şehirde yaşayan insanların çoğu bisikletle işe gidiyor.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les gens ont vécu dans la ville où le vélo va travailler dans la plupart des cas."
+    },
+    {
+     "id": "b",
+     "text": "Peu de gens qui vivent dans cette ville vont à vélo."
+    },
+    {
+     "id": "c",
+     "text": "La plupart des vélos de cette ville vont chez les gens la plupart du temps."
+    },
+    {
+     "id": "d",
+     "text": "Cette ville vit avec la plupart des vélos des gens."
+    },
+    {
+     "id": "e",
+     "text": "La plupart des gens qui vivent dans cette ville vont au travail à vélo."
+    }
+   ],
+   "correct": "e",
+   "explanation": "'La plupart des gens'."
+  },
+  {
+   "position": 43,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Jules Verne est né à Nantes en 1828. Son père, avocat, voulait qu'il suive la même carrière, mais le jeune homme préférait écrire. Il s'installe à Paris, où il rencontre un éditeur, Pierre-Jules Hetzel, qui accepte de publier ses romans. Ainsi naît la série des Voyages extraordinaires, qui comprend Vingt mille lieues sous les mers et Le Tour du monde en quatre-vingts jours. Verne se documentait beaucoup sur les sciences et les techniques de son époque, et certaines de ses idées, comme le voyage vers la Lune, semblent aujourd'hui prophétiques. Ses livres ont été traduits dans plus de cent langues.",
+   "question_text": "Que voulait le père de Jules Verne ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Qu'il étudie la médecine"
+    },
+    {
+     "id": "b",
+     "text": "Que son fils devienne avocat"
+    },
+    {
+     "id": "c",
+     "text": "Qu'il voyage autour du monde"
+    },
+    {
+     "id": "d",
+     "text": "Qu'il reste marin"
+    },
+    {
+     "id": "e",
+     "text": "Qu'il devienne éditeur"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Babası avukat olmasını istedi."
+  },
+  {
+   "position": 44,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Jules Verne est né à Nantes en 1828. Son père, avocat, voulait qu'il suive la même carrière, mais le jeune homme préférait écrire. Il s'installe à Paris, où il rencontre un éditeur, Pierre-Jules Hetzel, qui accepte de publier ses romans. Ainsi naît la série des Voyages extraordinaires, qui comprend Vingt mille lieues sous les mers et Le Tour du monde en quatre-vingts jours. Verne se documentait beaucoup sur les sciences et les techniques de son époque, et certaines de ses idées, comme le voyage vers la Lune, semblent aujourd'hui prophétiques. Ses livres ont été traduits dans plus de cent langues.",
+   "question_text": "Qui a publié ses romans ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pierre-Jules Hetzel"
+    },
+    {
+     "id": "b",
+     "text": "Une société savante"
+    },
+    {
+     "id": "c",
+     "text": "Un journal nantais"
+    },
+    {
+     "id": "d",
+     "text": "Un ami marin"
+    },
+    {
+     "id": "e",
+     "text": "Son père"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Hetzel yayımladı."
+  },
+  {
+   "position": 45,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Jules Verne est né à Nantes en 1828. Son père, avocat, voulait qu'il suive la même carrière, mais le jeune homme préférait écrire. Il s'installe à Paris, où il rencontre un éditeur, Pierre-Jules Hetzel, qui accepte de publier ses romans. Ainsi naît la série des Voyages extraordinaires, qui comprend Vingt mille lieues sous les mers et Le Tour du monde en quatre-vingts jours. Verne se documentait beaucoup sur les sciences et les techniques de son époque, et certaines de ses idées, comme le voyage vers la Lune, semblent aujourd'hui prophétiques. Ses livres ont été traduits dans plus de cent langues.",
+   "question_text": "Comment s'appelle la série de ses romans ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le Monde souterrain"
+    },
+    {
+     "id": "b",
+     "text": "Les Grandes Découvertes en général"
+    },
+    {
+     "id": "c",
+     "text": "Les Voyages extraordinaires"
+    },
+    {
+     "id": "d",
+     "text": "Les Mers lointaines"
+    },
+    {
+     "id": "e",
+     "text": "Les Aventures fantastiques en réalité"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Voyages extraordinaires."
+  },
+  {
+   "position": 46,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Jules Verne est né à Nantes en 1828. Son père, avocat, voulait qu'il suive la même carrière, mais le jeune homme préférait écrire. Il s'installe à Paris, où il rencontre un éditeur, Pierre-Jules Hetzel, qui accepte de publier ses romans. Ainsi naît la série des Voyages extraordinaires, qui comprend Vingt mille lieues sous les mers et Le Tour du monde en quatre-vingts jours. Verne se documentait beaucoup sur les sciences et les techniques de son époque, et certaines de ses idées, comme le voyage vers la Lune, semblent aujourd'hui prophétiques. Ses livres ont été traduits dans plus de cent langues.",
+   "question_text": "Pourquoi ses idées semblent-elles prophétiques ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il s'informait beaucoup sur les sciences de son temps"
+    },
+    {
+     "id": "b",
+     "text": "Il écrivait sans documentation"
+    },
+    {
+     "id": "c",
+     "text": "Il a voyagé sur la Lune"
+    },
+    {
+     "id": "d",
+     "text": "Il travaillait avec des astronomes anglais comme d'habitude"
+    },
+    {
+     "id": "e",
+     "text": "Il était lui-même ingénieur de la NASA comme d'habitude"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Bilimleri çok araştırdı."
+  },
+  {
+   "position": 47,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Jules Verne est né à Nantes en 1828. Son père, avocat, voulait qu'il suive la même carrière, mais le jeune homme préférait écrire. Il s'installe à Paris, où il rencontre un éditeur, Pierre-Jules Hetzel, qui accepte de publier ses romans. Ainsi naît la série des Voyages extraordinaires, qui comprend Vingt mille lieues sous les mers et Le Tour du monde en quatre-vingts jours. Verne se documentait beaucoup sur les sciences et les techniques de son époque, et certaines de ses idées, comme le voyage vers la Lune, semblent aujourd'hui prophétiques. Ses livres ont été traduits dans plus de cent langues.",
+   "question_text": "Combien de langues ses livres ont-ils été traduits ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Plus de cent"
+    },
+    {
+     "id": "b",
+     "text": "Deux seulement"
+    },
+    {
+     "id": "c",
+     "text": "Une dizaine"
+    },
+    {
+     "id": "d",
+     "text": "Environ cinquante"
+    },
+    {
+     "id": "e",
+     "text": "Une vingtaine"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Yüzden fazla dile."
+  },
+  {
+   "position": 48,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Le Mont-Saint-Michel est un îlot rocheux situé en Normandie, au bord de la Manche. Selon la légende, l'archange Michel serait apparu à un évêque au VIIIe siècle et lui aurait demandé d'y construire une église. Au fil des siècles, des moines ont bâti une abbaye grandiose au sommet du rocher. Le lieu est célèbre pour ses marées, parmi les plus fortes d'Europe : à marée haute, il devient presque une île. Classé au patrimoine mondial par l'UNESCO en 1979, il reçoit plus de deux millions de visiteurs chaque année, ce qui pose des problèmes de protection du site.",
+   "question_text": "Où se trouve le Mont-Saint-Michel ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En Bretagne centrale"
+    },
+    {
+     "id": "b",
+     "text": "Dans les Alpes"
+    },
+    {
+     "id": "c",
+     "text": "En Normandie"
+    },
+    {
+     "id": "d",
+     "text": "Au bord de la Méditerranée"
+    },
+    {
+     "id": "e",
+     "text": "En Alsace"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Normandiya'da."
+  },
+  {
+   "position": 49,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Le Mont-Saint-Michel est un îlot rocheux situé en Normandie, au bord de la Manche. Selon la légende, l'archange Michel serait apparu à un évêque au VIIIe siècle et lui aurait demandé d'y construire une église. Au fil des siècles, des moines ont bâti une abbaye grandiose au sommet du rocher. Le lieu est célèbre pour ses marées, parmi les plus fortes d'Europe : à marée haute, il devient presque une île. Classé au patrimoine mondial par l'UNESCO en 1979, il reçoit plus de deux millions de visiteurs chaque année, ce qui pose des problèmes de protection du site.",
+   "question_text": "Que raconte la légende ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un roi a gagné une bataille"
+    },
+    {
+     "id": "b",
+     "text": "Une princesse a fondé l'abbaye pour la plupart des gens"
+    },
+    {
+     "id": "c",
+     "text": "Un pêcheur a découvert un trésor pour la plupart des gens"
+    },
+    {
+     "id": "d",
+     "text": "Un archange a demandé la construction d'une église"
+    },
+    {
+     "id": "e",
+     "text": "Un moine a inventé les marées"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Başmelek kilise yaptırdı."
+  },
+  {
+   "position": 50,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Le Mont-Saint-Michel est un îlot rocheux situé en Normandie, au bord de la Manche. Selon la légende, l'archange Michel serait apparu à un évêque au VIIIe siècle et lui aurait demandé d'y construire une église. Au fil des siècles, des moines ont bâti une abbaye grandiose au sommet du rocher. Le lieu est célèbre pour ses marées, parmi les plus fortes d'Europe : à marée haute, il devient presque une île. Classé au patrimoine mondial par l'UNESCO en 1979, il reçoit plus de deux millions de visiteurs chaque année, ce qui pose des problèmes de protection du site.",
+   "question_text": "Qui a construit l'abbaye ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Des architectes modernes"
+    },
+    {
+     "id": "b",
+     "text": "Des moines"
+    },
+    {
+     "id": "c",
+     "text": "Des soldats"
+    },
+    {
+     "id": "d",
+     "text": "Des marchands"
+    },
+    {
+     "id": "e",
+     "text": "Des pêcheurs"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Keşişler."
+  },
+  {
+   "position": 51,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Le Mont-Saint-Michel est un îlot rocheux situé en Normandie, au bord de la Manche. Selon la légende, l'archange Michel serait apparu à un évêque au VIIIe siècle et lui aurait demandé d'y construire une église. Au fil des siècles, des moines ont bâti une abbaye grandiose au sommet du rocher. Le lieu est célèbre pour ses marées, parmi les plus fortes d'Europe : à marée haute, il devient presque une île. Classé au patrimoine mondial par l'UNESCO en 1979, il reçoit plus de deux millions de visiteurs chaque année, ce qui pose des problèmes de protection du site.",
+   "question_text": "Pourquoi le lieu est-il célèbre ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pour ses vignobles"
+    },
+    {
+     "id": "b",
+     "text": "Pour ses mines d'or comme d'habitude"
+    },
+    {
+     "id": "c",
+     "text": "Pour ses montagnes"
+    },
+    {
+     "id": "d",
+     "text": "Pour ses marées très fortes"
+    },
+    {
+     "id": "e",
+     "text": "Pour son climat tropical en général"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Gelgitleriyle."
+  },
+  {
+   "position": 52,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Le Mont-Saint-Michel est un îlot rocheux situé en Normandie, au bord de la Manche. Selon la légende, l'archange Michel serait apparu à un évêque au VIIIe siècle et lui aurait demandé d'y construire une église. Au fil des siècles, des moines ont bâti une abbaye grandiose au sommet du rocher. Le lieu est célèbre pour ses marées, parmi les plus fortes d'Europe : à marée haute, il devient presque une île. Classé au patrimoine mondial par l'UNESCO en 1979, il reçoit plus de deux millions de visiteurs chaque année, ce qui pose des problèmes de protection du site.",
+   "question_text": "Quel problème le tourisme pose-t-il ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La pollution des sources chaudes"
+    },
+    {
+     "id": "b",
+     "text": "Le prix des billets d'avion"
+    },
+    {
+     "id": "c",
+     "text": "Le manque d'hôtels de luxe"
+    },
+    {
+     "id": "d",
+     "text": "La protection du site"
+    },
+    {
+     "id": "e",
+     "text": "La disparition des moines"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Alanın korunması."
+  },
+  {
+   "position": 53,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Les océans couvrent plus de soixante-dix pour cent de la surface de la Terre et produisent une grande partie de l'oxygène que nous respirons. Pourtant, ils sont menacés par la pollution, notamment par les déchets en plastique. On estime que des millions de tonnes de plastique y sont rejetées chaque année. Les animaux marins les confondent avec de la nourriture, et certains en meurent. Pour limiter ce problème, plusieurs pays ont interdit les sacs en plastique à usage unique, et des associations organisent des nettoyages de plages. Les scientifiques rappellent cependant que le plus important reste de réduire la production de plastique à la source.",
+   "question_text": "Quelle part de la Terre les océans couvrent-ils ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Environ vingt pour cent en réalité"
+    },
+    {
+     "id": "b",
+     "text": "Plus de soixante-dix pour cent"
+    },
+    {
+     "id": "c",
+     "text": "Presque cent pour cent sans exception"
+    },
+    {
+     "id": "d",
+     "text": "Un tiers"
+    },
+    {
+     "id": "e",
+     "text": "La moitié exactement"
+    }
+   ],
+   "correct": "b",
+   "explanation": "%70'ten fazlası."
+  },
+  {
+   "position": 54,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Les océans couvrent plus de soixante-dix pour cent de la surface de la Terre et produisent une grande partie de l'oxygène que nous respirons. Pourtant, ils sont menacés par la pollution, notamment par les déchets en plastique. On estime que des millions de tonnes de plastique y sont rejetées chaque année. Les animaux marins les confondent avec de la nourriture, et certains en meurent. Pour limiter ce problème, plusieurs pays ont interdit les sacs en plastique à usage unique, et des associations organisent des nettoyages de plages. Les scientifiques rappellent cependant que le plus important reste de réduire la production de plastique à la source.",
+   "question_text": "Quelle est la menace principale évoquée ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La pollution par le plastique"
+    },
+    {
+     "id": "b",
+     "text": "Les tempêtes de sable en réalité"
+    },
+    {
+     "id": "c",
+     "text": "Le bruit des bateaux"
+    },
+    {
+     "id": "d",
+     "text": "Le manque de poissons rares en réalité"
+    },
+    {
+     "id": "e",
+     "text": "La chaleur du soleil"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Plastik kirliliği."
+  },
+  {
+   "position": 55,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Les océans couvrent plus de soixante-dix pour cent de la surface de la Terre et produisent une grande partie de l'oxygène que nous respirons. Pourtant, ils sont menacés par la pollution, notamment par les déchets en plastique. On estime que des millions de tonnes de plastique y sont rejetées chaque année. Les animaux marins les confondent avec de la nourriture, et certains en meurent. Pour limiter ce problème, plusieurs pays ont interdit les sacs en plastique à usage unique, et des associations organisent des nettoyages de plages. Les scientifiques rappellent cependant que le plus important reste de réduire la production de plastique à la source.",
+   "question_text": "Pourquoi les animaux marins sont-ils en danger ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ils quittent les océans"
+    },
+    {
+     "id": "b",
+     "text": "Ils ne peuvent plus nager vite dans la plupart des cas"
+    },
+    {
+     "id": "c",
+     "text": "Ils sont chassés par les touristes la plupart du temps"
+    },
+    {
+     "id": "d",
+     "text": "Ils confondent les déchets avec de la nourriture"
+    },
+    {
+     "id": "e",
+     "text": "Ils manquent d'oxygène"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Atığı yiyecekle karıştırırlar."
+  },
+  {
+   "position": 56,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Les océans couvrent plus de soixante-dix pour cent de la surface de la Terre et produisent une grande partie de l'oxygène que nous respirons. Pourtant, ils sont menacés par la pollution, notamment par les déchets en plastique. On estime que des millions de tonnes de plastique y sont rejetées chaque année. Les animaux marins les confondent avec de la nourriture, et certains en meurent. Pour limiter ce problème, plusieurs pays ont interdit les sacs en plastique à usage unique, et des associations organisent des nettoyages de plages. Les scientifiques rappellent cependant que le plus important reste de réduire la production de plastique à la source.",
+   "question_text": "Que font certains pays ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ils construisent des îles artificielles depuis longtemps"
+    },
+    {
+     "id": "b",
+     "text": "Ils interdisent les sacs en plastique à usage unique"
+    },
+    {
+     "id": "c",
+     "text": "Ils ferment leurs ports"
+    },
+    {
+     "id": "d",
+     "text": "Ils pêchent davantage"
+    },
+    {
+     "id": "e",
+     "text": "Ils vendent plus de bouteilles pour la plupart des gens"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Tek kullanımlık poşeti yasaklarlar."
+  },
+  {
+   "position": 57,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Les océans couvrent plus de soixante-dix pour cent de la surface de la Terre et produisent une grande partie de l'oxygène que nous respirons. Pourtant, ils sont menacés par la pollution, notamment par les déchets en plastique. On estime que des millions de tonnes de plastique y sont rejetées chaque année. Les animaux marins les confondent avec de la nourriture, et certains en meurent. Pour limiter ce problème, plusieurs pays ont interdit les sacs en plastique à usage unique, et des associations organisent des nettoyages de plages. Les scientifiques rappellent cependant que le plus important reste de réduire la production de plastique à la source.",
+   "question_text": "Que disent les scientifiques ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il suffit de nettoyer les plages pour la plupart des gens en réalité"
+    },
+    {
+     "id": "b",
+     "text": "Le problème est déjà résolu"
+    },
+    {
+     "id": "c",
+     "text": "Les océans produisent trop d'oxygène pour la plupart des gens"
+    },
+    {
+     "id": "d",
+     "text": "Il faut réduire la production de plastique à la source"
+    },
+    {
+     "id": "e",
+     "text": "Il faut pêcher moins de poissons"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Kaynağında azaltmak."
+  },
+  {
+   "position": 58,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Claude Monet est l'un des fondateurs de l'impressionnisme. Son tableau Impression, soleil levant, exposé en 1874, a donné son nom au mouvement, d'abord utilisé par un critique de façon moqueuse. Monet aimait peindre en plein air, afin de saisir les variations de la lumière. Il a ainsi réalisé des séries de toiles représentant la même scène à différentes heures du jour, comme les meules de foin ou la cathédrale de Rouen. À partir de 1883, il s'est installé à Giverny, où il a créé un jardin avec un étang couvert de nymphéas, qui est devenu le sujet de ses dernières œuvres.",
+   "question_text": "Que signifie le tableau de 1874 pour l'histoire de l'art ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il a été refusé par les critiques en général"
+    },
+    {
+     "id": "b",
+     "text": "Il a marqué la fin du mouvement"
+    },
+    {
+     "id": "c",
+     "text": "Il a été peint par un élève"
+    },
+    {
+     "id": "d",
+     "text": "Il a rendu Monet célèbre en Chine en réalité"
+    },
+    {
+     "id": "e",
+     "text": "Il a donné son nom à l'impressionnisme"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Akıma adını verdi."
+  },
+  {
+   "position": 59,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Claude Monet est l'un des fondateurs de l'impressionnisme. Son tableau Impression, soleil levant, exposé en 1874, a donné son nom au mouvement, d'abord utilisé par un critique de façon moqueuse. Monet aimait peindre en plein air, afin de saisir les variations de la lumière. Il a ainsi réalisé des séries de toiles représentant la même scène à différentes heures du jour, comme les meules de foin ou la cathédrale de Rouen. À partir de 1883, il s'est installé à Giverny, où il a créé un jardin avec un étang couvert de nymphéas, qui est devenu le sujet de ses dernières œuvres.",
+   "question_text": "Pourquoi Monet peignait-il en plein air ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pour saisir les variations de la lumière"
+    },
+    {
+     "id": "b",
+     "text": "Pour peindre plus vite"
+    },
+    {
+     "id": "c",
+     "text": "Parce qu'il détestait les musées en général"
+    },
+    {
+     "id": "d",
+     "text": "Pour éviter les critiques"
+    },
+    {
+     "id": "e",
+     "text": "Parce qu'il n'avait pas d'atelier en général"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Işığın değişimini yakalamak."
+  },
+  {
+   "position": 60,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Claude Monet est l'un des fondateurs de l'impressionnisme. Son tableau Impression, soleil levant, exposé en 1874, a donné son nom au mouvement, d'abord utilisé par un critique de façon moqueuse. Monet aimait peindre en plein air, afin de saisir les variations de la lumière. Il a ainsi réalisé des séries de toiles représentant la même scène à différentes heures du jour, comme les meules de foin ou la cathédrale de Rouen. À partir de 1883, il s'est installé à Giverny, où il a créé un jardin avec un étang couvert de nymphéas, qui est devenu le sujet de ses dernières œuvres.",
+   "question_text": "Que représentent ses séries de toiles ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Des batailles célèbres"
+    },
+    {
+     "id": "b",
+     "text": "La même scène à différentes heures du jour"
+    },
+    {
+     "id": "c",
+     "text": "Des paysages imaginaires dans la plupart des cas"
+    },
+    {
+     "id": "d",
+     "text": "Des scènes de marché"
+    },
+    {
+     "id": "e",
+     "text": "Des portraits de famille dans la plupart des cas"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Aynı sahne farklı saatlerde."
+  },
+  {
+   "position": 61,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Claude Monet est l'un des fondateurs de l'impressionnisme. Son tableau Impression, soleil levant, exposé en 1874, a donné son nom au mouvement, d'abord utilisé par un critique de façon moqueuse. Monet aimait peindre en plein air, afin de saisir les variations de la lumière. Il a ainsi réalisé des séries de toiles représentant la même scène à différentes heures du jour, comme les meules de foin ou la cathédrale de Rouen. À partir de 1883, il s'est installé à Giverny, où il a créé un jardin avec un étang couvert de nymphéas, qui est devenu le sujet de ses dernières œuvres.",
+   "question_text": "Où s'est-il installé en 1883 ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À Nantes"
+    },
+    {
+     "id": "b",
+     "text": "À Paris"
+    },
+    {
+     "id": "c",
+     "text": "À Giverny"
+    },
+    {
+     "id": "d",
+     "text": "Au Havre"
+    },
+    {
+     "id": "e",
+     "text": "À Rouen"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Giverny'ye."
+  },
+  {
+   "position": 62,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Claude Monet est l'un des fondateurs de l'impressionnisme. Son tableau Impression, soleil levant, exposé en 1874, a donné son nom au mouvement, d'abord utilisé par un critique de façon moqueuse. Monet aimait peindre en plein air, afin de saisir les variations de la lumière. Il a ainsi réalisé des séries de toiles représentant la même scène à différentes heures du jour, comme les meules de foin ou la cathédrale de Rouen. À partir de 1883, il s'est installé à Giverny, où il a créé un jardin avec un étang couvert de nymphéas, qui est devenu le sujet de ses dernières œuvres.",
+   "question_text": "Quel sujet domine ses dernières œuvres ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La cathédrale de Rouen"
+    },
+    {
+     "id": "b",
+     "text": "Les meules de foin"
+    },
+    {
+     "id": "c",
+     "text": "Les ports normands"
+    },
+    {
+     "id": "d",
+     "text": "Les nymphéas de son étang"
+    },
+    {
+     "id": "e",
+     "text": "Les portraits de critiques"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Nilüferler."
+  },
+  {
+   "position": 63,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Vous avez réservé une table pour ce soir ?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Non, le restaurant est fermé depuis dix ans dans la plupart des cas."
+    },
+    {
+     "id": "b",
+     "text": "Oui, la table a été fabriquée en chêne."
+    },
+    {
+     "id": "c",
+     "text": "Le menu change souvent selon la saison, je pense comme d'habitude."
+    },
+    {
+     "id": "d",
+     "text": "La réservation est un mot d'origine latine."
+    },
+    {
+     "id": "e",
+     "text": "Oui, au nom de Martin, pour quatre personnes à vingt heures."
+    }
+   ],
+   "correct": "e",
+   "explanation": "Rezervasyon bilgisi."
+  },
+  {
+   "position": 64,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Je n'arrive pas à ouvrir cette porte.\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les clés se vendent chez le quincaillier voisin."
+    },
+    {
+     "id": "b",
+     "text": "Je suis né dans une maison de campagne."
+    },
+    {
+     "id": "c",
+     "text": "Essayez de tourner la clé dans l'autre sens."
+    },
+    {
+     "id": "d",
+     "text": "Vous avez de beaux rideaux dans votre salon."
+    },
+    {
+     "id": "e",
+     "text": "La porte a été peinte en bleu l'année dernière."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Pratik çözüm önerisi."
+  },
+  {
+   "position": 65,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Quel temps fera-t-il demain, à ton avis ?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Demain est un mot qui vient du latin."
+    },
+    {
+     "id": "b",
+     "text": "D'après la météo, il pleuvra toute la matinée."
+    },
+    {
+     "id": "c",
+     "text": "Le temps a toujours été un sujet de philosophie."
+    },
+    {
+     "id": "d",
+     "text": "Hier, il y avait un soleil magnifique sur la plage."
+    },
+    {
+     "id": "e",
+     "text": "Je prendrai un café sans sucre, merci."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Hava durumu."
+  },
+  {
+   "position": 66,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Combien coûte ce billet pour Marseille ?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Marseille est une ville située au bord de la mer sans exception."
+    },
+    {
+     "id": "b",
+     "text": "Le billet a été imprimé sur du papier blanc comme d'habitude."
+    },
+    {
+     "id": "c",
+     "text": "Quarante euros en seconde classe, et soixante en première."
+    },
+    {
+     "id": "d",
+     "text": "Le train est parti de la gare hier à midi."
+    },
+    {
+     "id": "e",
+     "text": "Je n'aime pas voyager sans mes amis."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Fiyat sorusu."
+  },
+  {
+   "position": 67,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Excusez-moi, est-ce que cette place est libre ?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Oui, je vous en prie, asseyez-vous."
+    },
+    {
+     "id": "b",
+     "text": "Je suis libre dimanche après-midi seulement."
+    },
+    {
+     "id": "c",
+     "text": "Oui, je l'ai achetée hier au marché."
+    },
+    {
+     "id": "d",
+     "text": "Non, la place de la mairie est très belle."
+    },
+    {
+     "id": "e",
+     "text": "Cette place date du XVIIe siècle."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Yer sorusuna nazik yanıt."
+  },
+  {
+   "position": 68,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Ce n'est que lorsqu'il a perdu son emploi qu'il a compris la valeur du travail.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il n'a jamais compris la valeur du travail."
+    },
+    {
+     "id": "b",
+     "text": "Il a perdu son emploi parce qu'il comprenait tout en réalité."
+    },
+    {
+     "id": "c",
+     "text": "Il a retrouvé son emploi grâce à sa compréhension."
+    },
+    {
+     "id": "d",
+     "text": "Il a compris la valeur du travail avant de le perdre en réalité."
+    },
+    {
+     "id": "e",
+     "text": "Il n'a compris la valeur du travail qu'après l'avoir perdu."
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Ce n'est que lorsque'."
+  },
+  {
+   "position": 69,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Elle n'a pas manqué de le remercier pour son aide.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elle l'a critiqué pour son aide."
+    },
+    {
+     "id": "b",
+     "text": "Elle a oublié de le remercier pour son aide."
+    },
+    {
+     "id": "c",
+     "text": "Elle l'a bien remercié pour son aide."
+    },
+    {
+     "id": "d",
+     "text": "Elle n'avait pas besoin de son aide."
+    },
+    {
+     "id": "e",
+     "text": "Elle a refusé son aide poliment."
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Ne pas manquer de' = mutlaka yapmak."
+  },
+  {
+   "position": 70,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Rien ne m'empêchera de réaliser mon rêve.",
+   "options": [
+    {
+     "id": "a",
+     "text": "J'abandonne mon rêve à cause des obstacles."
+    },
+    {
+     "id": "b",
+     "text": "On m'a interdit de réaliser mon rêve."
+    },
+    {
+     "id": "c",
+     "text": "Je rêve de ne plus rien faire."
+    },
+    {
+     "id": "d",
+     "text": "Je réaliserai mon rêve quoi qu'il arrive."
+    },
+    {
+     "id": "e",
+     "text": "Mon rêve ne se réalisera jamais."
+    }
+   ],
+   "correct": "d",
+   "explanation": "Kararlılık."
+  },
+  {
+   "position": 71,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "À l'exception de Paul, tous les étudiants ont réussi l'examen.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Seul Paul a échoué à l'examen."
+    },
+    {
+     "id": "b",
+     "text": "Personne n'a réussi l'examen."
+    },
+    {
+     "id": "c",
+     "text": "Seul Paul a réussi l'examen."
+    },
+    {
+     "id": "d",
+     "text": "Tous les étudiants, y compris Paul, ont échoué."
+    },
+    {
+     "id": "e",
+     "text": "Paul a corrigé tous les examens."
+    }
+   ],
+   "correct": "a",
+   "explanation": "'À l'exception de'."
+  },
+  {
+   "position": 72,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Les abeilles jouent un rôle central dans l'agriculture. ---- C'est pourquoi leur disparition inquiète autant les scientifiques.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les apiculteurs portent des vêtements de protection dans la plupart des cas."
+    },
+    {
+     "id": "b",
+     "text": "Le miel de lavande est très apprécié en Provence dans la plupart des cas."
+    },
+    {
+     "id": "c",
+     "text": "Une grande partie des cultures dépend de leur travail de pollinisation."
+    },
+    {
+     "id": "d",
+     "text": "Les fleurs s'ouvrent plus tôt au printemps."
+    },
+    {
+     "id": "e",
+     "text": "Les ruches sont souvent peintes en blanc."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Sonuç: arıların önemi."
+  },
+  {
+   "position": 73,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Autrefois, les lettres mettaient plusieurs jours à arriver. ---- Aujourd'hui, un message électronique arrive en quelques secondes.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les progrès techniques ont complètement transformé la communication."
+    },
+    {
+     "id": "b",
+     "text": "Beaucoup de timbres sont rares et très chers pour la plupart des gens en réalité."
+    },
+    {
+     "id": "c",
+     "text": "Les facteurs commençaient leur tournée tôt."
+    },
+    {
+     "id": "d",
+     "text": "Les enveloppes se ferment avec de la colle."
+    },
+    {
+     "id": "e",
+     "text": "Le papier à lettres existe en plusieurs couleurs pour la plupart des gens."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Karşıtlık: eskiden vs bugün."
+  },
+  {
+   "position": 74,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Faire du sport régulièrement est bon pour la santé. ---- Il aide aussi à mieux dormir et à réduire le stress.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les stades sont souvent situés en périphérie sans exception."
+    },
+    {
+     "id": "b",
+     "text": "Les maillots coûtent plus cher en été."
+    },
+    {
+     "id": "c",
+     "text": "Les billets de match se vendent en ligne comme d'habitude."
+    },
+    {
+     "id": "d",
+     "text": "Le football se joue à onze contre onze."
+    },
+    {
+     "id": "e",
+     "text": "L'activité physique renforce le cœur et les muscles."
+    }
+   ],
+   "correct": "e",
+   "explanation": "Sporun faydası."
+  },
+  {
+   "position": 75,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Dans certaines villes, les bibliothèques ferment tôt le soir. ---- Les étudiants réclament donc des horaires plus longs.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les livres anciens sont gardés dans une salle spéciale pour la plupart des gens."
+    },
+    {
+     "id": "b",
+     "text": "Beaucoup de bibliothécaires aiment la poésie."
+    },
+    {
+     "id": "c",
+     "text": "Cela rend difficile le travail de ceux qui n'ont pas d'autre endroit calme."
+    },
+    {
+     "id": "d",
+     "text": "Le catalogue est classé par ordre alphabétique."
+    },
+    {
+     "id": "e",
+     "text": "Les premiers livres imprimés étaient très lourds pour la plupart des gens en réalité."
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Donc' → talep sonucu."
+  },
+  {
+   "position": 76,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Le sel est utilisé depuis l'Antiquité pour conserver les aliments.\n(II) Dans le passé, il était si précieux qu'on le payait parfois comme de l'argent.\n(III) Les montgolfières ont été inventées à la fin du XVIIIe siècle.\n(IV) Aujourd'hui, le sel est extrait de la mer ou de mines souterraines.\n(V) Une consommation excessive de sel peut nuire à la santé.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "c",
+   "explanation": "(III) balonlara geçer."
+  },
+  {
+   "position": 77,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Les dauphins sont des mammifères marins très intelligents.\n(II) Ils communiquent entre eux par des sons variés.\n(III) Les dauphins vivent souvent en groupes appelés bancs.\n(IV) Le premier téléphone a été inventé par Bell en 1876.\n(V) Certains dauphins aident même les pêcheurs à attraper du poisson.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "d",
+   "explanation": "(IV) telefona geçer."
+  },
+  {
+   "position": 78,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Le jazz est né à La Nouvelle-Orléans au début du XXe siècle.\n(II) Il mélange des éléments de la musique africaine et européenne.\n(III) L'improvisation est l'une de ses caractéristiques principales.\n(IV) Les glaciers des Alpes reculent chaque année.\n(V) Des musiciens comme Louis Armstrong l'ont rendu célèbre.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "d",
+   "explanation": "(IV) buzullara geçer."
+  },
+  {
+   "position": 79,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) La Seine traverse Paris avant de se jeter dans la Manche.\n(II) Ses berges sont inscrites au patrimoine mondial depuis 1991.\n(III) Le sucre est extrait de la betterave ou de la canne.\n(IV) De nombreux ponts permettent de traverser le fleuve.\n(V) Les bateaux-mouches offrent une promenade aux touristes.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "c",
+   "explanation": "(III) şekere geçer."
+  },
+  {
+   "position": 80,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Les premières montres-bracelets ont été portées par des soldats.\n(II) Elles étaient plus pratiques que les montres de poche.\n(III) Le thé est la boisson la plus consommée après l'eau.\n(IV) Aujourd'hui, elles servent aussi à mesurer l'activité physique.\n(V) Certaines sont de véritables objets de collection.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "c",
+   "explanation": "(III) çaya geçer."
+  }
+ ],
+ "year": 2027,
+ "season": 3
+}

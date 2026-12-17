@@ -1,0 +1,2490 @@
+{
+ "exam_type": "yds",
+ "lang": "de",
+ "field": null,
+ "source": "claude-author-live",
+ "questions": [
+  {
+   "position": 1,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Die Forscher haben ein neues Verfahren zur Reinigung von Trinkwasser ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "gepflanzt"
+    },
+    {
+     "id": "b",
+     "text": "gefüttert"
+    },
+    {
+     "id": "c",
+     "text": "gebraten"
+    },
+    {
+     "id": "d",
+     "text": "entwickelt"
+    },
+    {
+     "id": "e",
+     "text": "gekämmt"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Geliştirmek."
+  },
+  {
+   "position": 2,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Der Bürgermeister hat versprochen, die Arbeitslosigkeit in der Region zu ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "falten"
+    },
+    {
+     "id": "b",
+     "text": "plaudern"
+    },
+    {
+     "id": "c",
+     "text": "senken"
+    },
+    {
+     "id": "d",
+     "text": "schmecken"
+    },
+    {
+     "id": "e",
+     "text": "reißen"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Azaltmak."
+  },
+  {
+   "position": 3,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Die Arbeiter haben einen ---- ausgerufen, um bessere Löhne zu erreichen.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Spaziergang"
+    },
+    {
+     "id": "b",
+     "text": "Streik"
+    },
+    {
+     "id": "c",
+     "text": "Schiffbruch"
+    },
+    {
+     "id": "d",
+     "text": "Ausflug"
+    },
+    {
+     "id": "e",
+     "text": "Schlummer"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Grev."
+  },
+  {
+   "position": 4,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Man muss die Rechnungen vor Monatsende ----, sonst droht eine Mahngebühr.",
+   "options": [
+    {
+     "id": "a",
+     "text": "bezahlen"
+    },
+    {
+     "id": "b",
+     "text": "pflanzen"
+    },
+    {
+     "id": "c",
+     "text": "fegen"
+    },
+    {
+     "id": "d",
+     "text": "träumen"
+    },
+    {
+     "id": "e",
+     "text": "trocknen"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Ödemek."
+  },
+  {
+   "position": 5,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Dieser Arzt ist sehr ----: Er kümmert sich um jeden Patienten mit großer Sorgfalt.",
+   "options": [
+    {
+     "id": "a",
+     "text": "geizig"
+    },
+    {
+     "id": "b",
+     "text": "laut"
+    },
+    {
+     "id": "c",
+     "text": "tollpatschig"
+    },
+    {
+     "id": "d",
+     "text": "fürsorglich"
+    },
+    {
+     "id": "e",
+     "text": "faul"
+    }
+   ],
+   "correct": "d",
+   "explanation": "İlgili."
+  },
+  {
+   "position": 6,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Die Landschaft war so ----, dass alle Touristen Fotos machten.",
+   "options": [
+    {
+     "id": "a",
+     "text": "staubig"
+    },
+    {
+     "id": "b",
+     "text": "gewöhnlich"
+    },
+    {
+     "id": "c",
+     "text": "hässlich"
+    },
+    {
+     "id": "d",
+     "text": "gefährlich"
+    },
+    {
+     "id": "e",
+     "text": "großartig"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Muhteşem."
+  },
+  {
+   "position": 7,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Wenn du regelmäßig lernen ----, würdest du die Prüfung leichter bestehen.",
+   "options": [
+    {
+     "id": "a",
+     "text": "würdest"
+    },
+    {
+     "id": "b",
+     "text": "wurdest"
+    },
+    {
+     "id": "c",
+     "text": "wirst"
+    },
+    {
+     "id": "d",
+     "text": "werdest"
+    },
+    {
+     "id": "e",
+     "text": "hast"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Konjunktiv II."
+  },
+  {
+   "position": 8,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Sie sagte, dass sie im nächsten Jahr nach Hamburg ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "gezogen sei hat"
+    },
+    {
+     "id": "b",
+     "text": "ziehen werde"
+    },
+    {
+     "id": "c",
+     "text": "zieht gerade"
+    },
+    {
+     "id": "d",
+     "text": "zieht hatte"
+    },
+    {
+     "id": "e",
+     "text": "zog wird"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Dolaylı anlatım."
+  },
+  {
+   "position": 9,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Die Kinder, von ---- wir sprechen, haben den Malwettbewerb gewonnen.",
+   "options": [
+    {
+     "id": "a",
+     "text": "deren"
+    },
+    {
+     "id": "b",
+     "text": "dem"
+    },
+    {
+     "id": "c",
+     "text": "die"
+    },
+    {
+     "id": "d",
+     "text": "der"
+    },
+    {
+     "id": "e",
+     "text": "denen"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Ilgi zamiri."
+  },
+  {
+   "position": 10,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Es ist wichtig, dass wir das Projekt bis Freitag ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "abschließen"
+    },
+    {
+     "id": "b",
+     "text": "abschloss war"
+    },
+    {
+     "id": "c",
+     "text": "abzuschließen"
+    },
+    {
+     "id": "d",
+     "text": "abschließt"
+    },
+    {
+     "id": "e",
+     "text": "abgeschlossen sein"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Dass-cümlesi."
+  },
+  {
+   "position": 11,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Nachdem sie den Brief ----, verließ sie das Büro.",
+   "options": [
+    {
+     "id": "a",
+     "text": "gelesen hat sein"
+    },
+    {
+     "id": "b",
+     "text": "lesen wird"
+    },
+    {
+     "id": "c",
+     "text": "liest"
+    },
+    {
+     "id": "d",
+     "text": "gelesen hatte"
+    },
+    {
+     "id": "e",
+     "text": "las hatte"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Plusquamperfekt."
+  },
+  {
+   "position": 12,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Dieser Brief ---- vor fünfzig Jahren von meiner Großmutter geschrieben.",
+   "options": [
+    {
+     "id": "a",
+     "text": "ist"
+    },
+    {
+     "id": "b",
+     "text": "wurden"
+    },
+    {
+     "id": "c",
+     "text": "worden"
+    },
+    {
+     "id": "d",
+     "text": "wird"
+    },
+    {
+     "id": "e",
+     "text": "wurde"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Edilgen."
+  },
+  {
+   "position": 13,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Wir kamen spät zurück, ---- viel Verkehr war.",
+   "options": [
+    {
+     "id": "a",
+     "text": "bevor"
+    },
+    {
+     "id": "b",
+     "text": "weil"
+    },
+    {
+     "id": "c",
+     "text": "ohne dass"
+    },
+    {
+     "id": "d",
+     "text": "obwohl"
+    },
+    {
+     "id": "e",
+     "text": "damit"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Neden."
+  },
+  {
+   "position": 14,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Ich suche ein Buch, ---- für Anfänger leicht verständlich ist.",
+   "options": [
+    {
+     "id": "a",
+     "text": "den"
+    },
+    {
+     "id": "b",
+     "text": "dem"
+    },
+    {
+     "id": "c",
+     "text": "die"
+    },
+    {
+     "id": "d",
+     "text": "der"
+    },
+    {
+     "id": "e",
+     "text": "das"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Ilgi."
+  },
+  {
+   "position": 15,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Das Spiel fand ---- des Regens statt.",
+   "options": [
+    {
+     "id": "a",
+     "text": "vor"
+    },
+    {
+     "id": "b",
+     "text": "während nicht"
+    },
+    {
+     "id": "c",
+     "text": "wegen"
+    },
+    {
+     "id": "d",
+     "text": "dank"
+    },
+    {
+     "id": "e",
+     "text": "trotz"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Karşıtlık."
+  },
+  {
+   "position": 16,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Er spricht Englisch ---- fließender als sein Bruder.",
+   "options": [
+    {
+     "id": "a",
+     "text": "viel"
+    },
+    {
+     "id": "b",
+     "text": "gut"
+    },
+    {
+     "id": "c",
+     "text": "sehr"
+    },
+    {
+     "id": "d",
+     "text": "so"
+    },
+    {
+     "id": "e",
+     "text": "ebenso"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Mukayese."
+  },
+  {
+   "position": 17,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Die Brezel ist eines der bekanntesten deutschen Backwaren. Der Legende nach (17) ---- sie im Mittelalter von Mönchen erfunden, die damit Kinder belohnten, die ihre Gebete lernten. Die gekreuzten Teigstränge sollen die Arme eines betenden Menschen darstellen. Heute (18) ---- man Brezeln vor allem in Süddeutschland, (19) ---- sie oft mit Butter oder mit Bier zusammen gegessen werden. Der Teig wird vor dem Backen kurz in Natronlauge getaucht, (20) ---- die Kruste dunkelbraun und glänzend wird. Brezeln sind (21) ---- ein Symbol der Bäckerzunft.",
+   "question_text": "Blank (1)",
+   "options": [
+    {
+     "id": "a",
+     "text": "will"
+    },
+    {
+     "id": "b",
+     "text": "kann nicht"
+    },
+    {
+     "id": "c",
+     "text": "darf"
+    },
+    {
+     "id": "d",
+     "text": "mag"
+    },
+    {
+     "id": "e",
+     "text": "soll"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Rivayet."
+  },
+  {
+   "position": 18,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Die Brezel ist eines der bekanntesten deutschen Backwaren. Der Legende nach (17) ---- sie im Mittelalter von Mönchen erfunden, die damit Kinder belohnten, die ihre Gebete lernten. Die gekreuzten Teigstränge sollen die Arme eines betenden Menschen darstellen. Heute (18) ---- man Brezeln vor allem in Süddeutschland, (19) ---- sie oft mit Butter oder mit Bier zusammen gegessen werden. Der Teig wird vor dem Backen kurz in Natronlauge getaucht, (20) ---- die Kruste dunkelbraun und glänzend wird. Brezeln sind (21) ---- ein Symbol der Bäckerzunft.",
+   "question_text": "Blank (2)",
+   "options": [
+    {
+     "id": "a",
+     "text": "finden"
+    },
+    {
+     "id": "b",
+     "text": "findest"
+    },
+    {
+     "id": "c",
+     "text": "findet"
+    },
+    {
+     "id": "d",
+     "text": "gefunden"
+    },
+    {
+     "id": "e",
+     "text": "fand sich hat"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Şimdiki."
+  },
+  {
+   "position": 19,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Die Brezel ist eines der bekanntesten deutschen Backwaren. Der Legende nach (17) ---- sie im Mittelalter von Mönchen erfunden, die damit Kinder belohnten, die ihre Gebete lernten. Die gekreuzten Teigstränge sollen die Arme eines betenden Menschen darstellen. Heute (18) ---- man Brezeln vor allem in Süddeutschland, (19) ---- sie oft mit Butter oder mit Bier zusammen gegessen werden. Der Teig wird vor dem Backen kurz in Natronlauge getaucht, (20) ---- die Kruste dunkelbraun und glänzend wird. Brezeln sind (21) ---- ein Symbol der Bäckerzunft.",
+   "question_text": "Blank (3)",
+   "options": [
+    {
+     "id": "a",
+     "text": "wie"
+    },
+    {
+     "id": "b",
+     "text": "wer"
+    },
+    {
+     "id": "c",
+     "text": "wo"
+    },
+    {
+     "id": "d",
+     "text": "wann"
+    },
+    {
+     "id": "e",
+     "text": "was"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Yer."
+  },
+  {
+   "position": 20,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Die Brezel ist eines der bekanntesten deutschen Backwaren. Der Legende nach (17) ---- sie im Mittelalter von Mönchen erfunden, die damit Kinder belohnten, die ihre Gebete lernten. Die gekreuzten Teigstränge sollen die Arme eines betenden Menschen darstellen. Heute (18) ---- man Brezeln vor allem in Süddeutschland, (19) ---- sie oft mit Butter oder mit Bier zusammen gegessen werden. Der Teig wird vor dem Backen kurz in Natronlauge getaucht, (20) ---- die Kruste dunkelbraun und glänzend wird. Brezeln sind (21) ---- ein Symbol der Bäckerzunft.",
+   "question_text": "Blank (4)",
+   "options": [
+    {
+     "id": "a",
+     "text": "weil"
+    },
+    {
+     "id": "b",
+     "text": "obwohl"
+    },
+    {
+     "id": "c",
+     "text": "falls nicht"
+    },
+    {
+     "id": "d",
+     "text": "sobald nicht"
+    },
+    {
+     "id": "e",
+     "text": "damit"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Amaç."
+  },
+  {
+   "position": 21,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Die Brezel ist eines der bekanntesten deutschen Backwaren. Der Legende nach (17) ---- sie im Mittelalter von Mönchen erfunden, die damit Kinder belohnten, die ihre Gebete lernten. Die gekreuzten Teigstränge sollen die Arme eines betenden Menschen darstellen. Heute (18) ---- man Brezeln vor allem in Süddeutschland, (19) ---- sie oft mit Butter oder mit Bier zusammen gegessen werden. Der Teig wird vor dem Backen kurz in Natronlauge getaucht, (20) ---- die Kruste dunkelbraun und glänzend wird. Brezeln sind (21) ---- ein Symbol der Bäckerzunft.",
+   "question_text": "Blank (5)",
+   "options": [
+    {
+     "id": "a",
+     "text": "weniger"
+    },
+    {
+     "id": "b",
+     "text": "auch"
+    },
+    {
+     "id": "c",
+     "text": "kaum"
+    },
+    {
+     "id": "d",
+     "text": "nie"
+    },
+    {
+     "id": "e",
+     "text": "niemals"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Ayrıca."
+  },
+  {
+   "position": 22,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Der Rhein ist einer der längsten Flüsse Europas. Er entspringt in den Schweizer Alpen und fließt durch mehrere Länder, bevor er in die Nordsee mündet. Seit Jahrhunderten ist er eine wichtige Handelsstraße, (22) ---- Schiffe Waren aus den Häfen der Nordsee bis tief ins Landesinnere transportieren. Besonders schön ist das Mittelrheintal, (23) ---- zahlreiche Burgen auf den Hügeln stehen. Seit 2002 (24) ---- dieser Abschnitt zum UNESCO-Welterbe. Im Sommer unternehmen viele Touristen Schifffahrten, (25) ---- sie die Landschaft genießen, (26) ---- gleichzeitig Weine der Region probieren können.",
+   "question_text": "Blank (1)",
+   "options": [
+    {
+     "id": "a",
+     "text": "an den"
+    },
+    {
+     "id": "b",
+     "text": "auf der"
+    },
+    {
+     "id": "c",
+     "text": "von den"
+    },
+    {
+     "id": "d",
+     "text": "aus dem"
+    },
+    {
+     "id": "e",
+     "text": "in dem"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Yer."
+  },
+  {
+   "position": 23,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Der Rhein ist einer der längsten Flüsse Europas. Er entspringt in den Schweizer Alpen und fließt durch mehrere Länder, bevor er in die Nordsee mündet. Seit Jahrhunderten ist er eine wichtige Handelsstraße, (22) ---- Schiffe Waren aus den Häfen der Nordsee bis tief ins Landesinnere transportieren. Besonders schön ist das Mittelrheintal, (23) ---- zahlreiche Burgen auf den Hügeln stehen. Seit 2002 (24) ---- dieser Abschnitt zum UNESCO-Welterbe. Im Sommer unternehmen viele Touristen Schifffahrten, (25) ---- sie die Landschaft genießen, (26) ---- gleichzeitig Weine der Region probieren können.",
+   "question_text": "Blank (2)",
+   "options": [
+    {
+     "id": "a",
+     "text": "was"
+    },
+    {
+     "id": "b",
+     "text": "wie"
+    },
+    {
+     "id": "c",
+     "text": "wenn"
+    },
+    {
+     "id": "d",
+     "text": "wo"
+    },
+    {
+     "id": "e",
+     "text": "wann"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Yer."
+  },
+  {
+   "position": 24,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Der Rhein ist einer der längsten Flüsse Europas. Er entspringt in den Schweizer Alpen und fließt durch mehrere Länder, bevor er in die Nordsee mündet. Seit Jahrhunderten ist er eine wichtige Handelsstraße, (22) ---- Schiffe Waren aus den Häfen der Nordsee bis tief ins Landesinnere transportieren. Besonders schön ist das Mittelrheintal, (23) ---- zahlreiche Burgen auf den Hügeln stehen. Seit 2002 (24) ---- dieser Abschnitt zum UNESCO-Welterbe. Im Sommer unternehmen viele Touristen Schifffahrten, (25) ---- sie die Landschaft genießen, (26) ---- gleichzeitig Weine der Region probieren können.",
+   "question_text": "Blank (3)",
+   "options": [
+    {
+     "id": "a",
+     "text": "gehörten"
+    },
+    {
+     "id": "b",
+     "text": "gehört"
+    },
+    {
+     "id": "c",
+     "text": "gehört wird"
+    },
+    {
+     "id": "d",
+     "text": "gehörte hat"
+    },
+    {
+     "id": "e",
+     "text": "gehören"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Şimdiki."
+  },
+  {
+   "position": 25,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Der Rhein ist einer der längsten Flüsse Europas. Er entspringt in den Schweizer Alpen und fließt durch mehrere Länder, bevor er in die Nordsee mündet. Seit Jahrhunderten ist er eine wichtige Handelsstraße, (22) ---- Schiffe Waren aus den Häfen der Nordsee bis tief ins Landesinnere transportieren. Besonders schön ist das Mittelrheintal, (23) ---- zahlreiche Burgen auf den Hügeln stehen. Seit 2002 (24) ---- dieser Abschnitt zum UNESCO-Welterbe. Im Sommer unternehmen viele Touristen Schifffahrten, (25) ---- sie die Landschaft genießen, (26) ---- gleichzeitig Weine der Region probieren können.",
+   "question_text": "Blank (4)",
+   "options": [
+    {
+     "id": "a",
+     "text": "weil"
+    },
+    {
+     "id": "b",
+     "text": "als ob"
+    },
+    {
+     "id": "c",
+     "text": "bevor"
+    },
+    {
+     "id": "d",
+     "text": "obwohl"
+    },
+    {
+     "id": "e",
+     "text": "damit nicht"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Neden."
+  },
+  {
+   "position": 26,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Der Rhein ist einer der längsten Flüsse Europas. Er entspringt in den Schweizer Alpen und fließt durch mehrere Länder, bevor er in die Nordsee mündet. Seit Jahrhunderten ist er eine wichtige Handelsstraße, (22) ---- Schiffe Waren aus den Häfen der Nordsee bis tief ins Landesinnere transportieren. Besonders schön ist das Mittelrheintal, (23) ---- zahlreiche Burgen auf den Hügeln stehen. Seit 2002 (24) ---- dieser Abschnitt zum UNESCO-Welterbe. Im Sommer unternehmen viele Touristen Schifffahrten, (25) ---- sie die Landschaft genießen, (26) ---- gleichzeitig Weine der Region probieren können.",
+   "question_text": "Blank (5)",
+   "options": [
+    {
+     "id": "a",
+     "text": "und"
+    },
+    {
+     "id": "b",
+     "text": "oder"
+    },
+    {
+     "id": "c",
+     "text": "denn nicht"
+    },
+    {
+     "id": "d",
+     "text": "sondern auch nicht"
+    },
+    {
+     "id": "e",
+     "text": "aber"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Bağlaç."
+  },
+  {
+   "position": 27,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Obwohl er nur wenig Zeit hatte, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "deshalb verließ er die Firma"
+    },
+    {
+     "id": "b",
+     "text": "half er den Kollegen bei der Arbeit"
+    },
+    {
+     "id": "c",
+     "text": "lehnte er ab, weil er viel Zeit hatte"
+    },
+    {
+     "id": "d",
+     "text": "hatte er keinen Grund zu helfen"
+    },
+    {
+     "id": "e",
+     "text": "gingen die Kollegen ohne ein Wort"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Karşıtlık."
+  },
+  {
+   "position": 28,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Sobald du den Brief bekommst, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "antworte mir bitte sofort"
+    },
+    {
+     "id": "b",
+     "text": "antwortete er im letzten Jahr"
+    },
+    {
+     "id": "c",
+     "text": "habe ich dir gestern geantwortet"
+    },
+    {
+     "id": "d",
+     "text": "antworteten wir jede Woche"
+    },
+    {
+     "id": "e",
+     "text": "hätte ich früher geantwortet"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Gelecek."
+  },
+  {
+   "position": 29,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Wenn der Fahrer die Geschwindigkeit eingehalten hätte, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "passiert der Unfall jeden Morgen"
+    },
+    {
+     "id": "b",
+     "text": "ist der Unfall gestern passiert"
+    },
+    {
+     "id": "c",
+     "text": "wäre der Unfall nicht passiert"
+    },
+    {
+     "id": "d",
+     "text": "wird der Unfall nicht passieren"
+    },
+    {
+     "id": "e",
+     "text": "passiert morgen vielleicht ein Unfall"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Üçüncü tip."
+  },
+  {
+   "position": 30,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Damit sich die Touristen willkommen fühlen, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "wurde der Bürgermeister in einem Dorf geboren"
+    },
+    {
+     "id": "b",
+     "text": "hat die Stadt das Hotelpersonal geschult"
+    },
+    {
+     "id": "c",
+     "text": "mögen die Bürger Volksfeste"
+    },
+    {
+     "id": "d",
+     "text": "liegt die Stadt direkt am Meer"
+    },
+    {
+     "id": "e",
+     "text": "schließen die Läden um sieben"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Amaç."
+  },
+  {
+   "position": 31,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Während sein Bruder die Stadt bevorzugt, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "fühlt er sich auf dem Land viel wohler"
+    },
+    {
+     "id": "b",
+     "text": "leben sie seit zehn Jahren zusammen ve bu hâlâ sürüyor"
+    },
+    {
+     "id": "c",
+     "text": "wurde ihr Haus gestern verkauft ve bu hâlâ sürüyor"
+    },
+    {
+     "id": "d",
+     "text": "hassen beide das Autofahren"
+    },
+    {
+     "id": "e",
+     "text": "liebt auch er das Stadtleben"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Karşıtlık."
+  },
+  {
+   "position": 32,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Aus Zeitmangel ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "arbeiteten wir in aller Ruhe"
+    },
+    {
+     "id": "b",
+     "text": "hatte der Direktor mehr Zeit als nötig in der Regel"
+    },
+    {
+     "id": "c",
+     "text": "endete die Sitzung früher als geplant in der Regel"
+    },
+    {
+     "id": "d",
+     "text": "mussten wir die Sitzung auf Montag verschieben"
+    },
+    {
+     "id": "e",
+     "text": "diskutierten wir die ganze Nacht"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Sebep."
+  },
+  {
+   "position": 33,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Auch wenn es die ganze Nacht geschneit hat, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "deshalb blieben alle zu Hause"
+    },
+    {
+     "id": "b",
+     "text": "blieben die Hauptstraßen geöffnet"
+    },
+    {
+     "id": "c",
+     "text": "wurden die Straßen wegen Schnee gesperrt"
+    },
+    {
+     "id": "d",
+     "text": "verhinderte der Schnee jede Fahrt"
+    },
+    {
+     "id": "e",
+     "text": "gab es gar keinen Schnee"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Karşıtlık."
+  },
+  {
+   "position": 34,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Je größer die Stadt wurde, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "verschwand der Verkehr ganz"
+    },
+    {
+     "id": "b",
+     "text": "desto schlimmer wurden die Verkehrsprobleme"
+    },
+    {
+     "id": "c",
+     "text": "verließen alle Bewohner das Gebiet im Grunde"
+    },
+    {
+     "id": "d",
+     "text": "halbierte sich die Bevölkerung"
+    },
+    {
+     "id": "e",
+     "text": "desto kleiner wurden die Straßen in der Regel"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Je… desto."
+  },
+  {
+   "position": 35,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Erst nachdem er den ganzen Bericht gelesen hatte, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "ist der Bericht auf Spanisch geschrieben"
+    },
+    {
+     "id": "b",
+     "text": "versteht er das Problem nie"
+    },
+    {
+     "id": "c",
+     "text": "verstand er den Ernst des Problems"
+    },
+    {
+     "id": "d",
+     "text": "verstand er gestern schon alles"
+    },
+    {
+     "id": "e",
+     "text": "verstand er überhaupt nichts"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Ancak."
+  },
+  {
+   "position": 36,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Die alte Kirche, ---- im 12. Jahrhundert, zieht viele Besucher an.",
+   "options": [
+    {
+     "id": "a",
+     "text": "baut"
+    },
+    {
+     "id": "b",
+     "text": "bauend"
+    },
+    {
+     "id": "c",
+     "text": "Bau"
+    },
+    {
+     "id": "d",
+     "text": "erbaut"
+    },
+    {
+     "id": "e",
+     "text": "bauen"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Partizip II."
+  },
+  {
+   "position": 37,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "Vorbeugen ist besser als heilen.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tedavi etmek her zaman önlem almaktan iyidir."
+    },
+    {
+     "id": "b",
+     "text": "Hastalıkları iyileştirmek için doktora gitmek gerekir."
+    },
+    {
+     "id": "c",
+     "text": "Önlem almak da tedavi etmek de gereksizdir."
+    },
+    {
+     "id": "d",
+     "text": "Önlem almadan tedavi başlamamalıdır."
+    },
+    {
+     "id": "e",
+     "text": "Önlem almak tedavi etmekten iyidir."
+    }
+   ],
+   "correct": "e",
+   "explanation": "Atasözü."
+  },
+  {
+   "position": 38,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "Die meisten Schüler haben die Frage des Lehrers nicht verstanden.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Öğrenciler soruyu anlayınca öğretmeni tebrik etti ve bu hâlâ sürüyor."
+    },
+    {
+     "id": "b",
+     "text": "Birkaç öğrenci öğretmene soru sormaktan çekindi diye yorumlandı."
+    },
+    {
+     "id": "c",
+     "text": "Öğretmen öğrencilerin sorusunu anlayamadı."
+    },
+    {
+     "id": "d",
+     "text": "Öğrencilerin çoğu öğretmenin sorduğu soruyu anlamadı."
+    },
+    {
+     "id": "e",
+     "text": "Öğrencilerin çoğu soruyu hemen cevapladı."
+    }
+   ],
+   "correct": "d",
+   "explanation": "Die meisten."
+  },
+  {
+   "position": 39,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "Wenn die Preise weiter steigen, müssen viele Familien ihre Gewohnheiten ändern.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Birçok aile fiyatları yükselttiği için alışkanlık değiştirdi ve bu durum uzun süre devam etti."
+    },
+    {
+     "id": "b",
+     "text": "Fiyatlar yükselmeye devam ederse birçok aile alışkanlıklarını değiştirmek zorunda kalacak."
+    },
+    {
+     "id": "c",
+     "text": "Fiyatlar yükselince aileler hiçbir şey değiştirmedi."
+    },
+    {
+     "id": "d",
+     "text": "Aileler alışkanlıklarını değiştirirse fiyatlar düşecek."
+    },
+    {
+     "id": "e",
+     "text": "Fiyatlar düşmeye devam ederse aileler alışkanlıklarını koruyacak ki bu pek mümkün görünmüyor."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Koşul."
+  },
+  {
+   "position": 40,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Bu yıl turist sayısı geçen yıla göre yüzde on arttı.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Nächstes Jahr wird die Zahl der Touristen um zehn Prozent steigen für die meisten Menschen wie üblich."
+    },
+    {
+     "id": "b",
+     "text": "In diesem Jahr ist die Zahl der Touristen im Vergleich zum Vorjahr um zehn Prozent gestiegen."
+    },
+    {
+     "id": "c",
+     "text": "In diesem Jahr ist die Zahl der Touristen um zehn Prozent gesunken für die meisten Menschen wie üblich."
+    },
+    {
+     "id": "d",
+     "text": "Es sind zehn Touristen mehr gekommen als im letzten Jahr."
+    },
+    {
+     "id": "e",
+     "text": "Im letzten Jahr sind zehn Prozent mehr Touristen gekommen."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Artış."
+  },
+  {
+   "position": 41,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Hastanın ateşi düşünceye kadar doktor yanından ayrılmadı.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Der Kranke wurde krank, weil der Arzt wegging."
+    },
+    {
+     "id": "b",
+     "text": "Der Arzt verließ den Kranken, sobald das Fieber gesunken war."
+    },
+    {
+     "id": "c",
+     "text": "Der Kranke verließ den Arzt nicht, bis das Fieber gestiegen war."
+    },
+    {
+     "id": "d",
+     "text": "Das Fieber des Kranken stieg, bis der Arzt ging."
+    },
+    {
+     "id": "e",
+     "text": "Der Arzt verließ den Kranken nicht, bis das Fieber gesunken war."
+    }
+   ],
+   "correct": "e",
+   "explanation": "Bis."
+  },
+  {
+   "position": 42,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Eğer erken kalksaydık, treni kaçırmazdık.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Wir standen früh auf, um den Zug zu verpassen."
+    },
+    {
+     "id": "b",
+     "text": "Wir haben den Zug nicht verpasst, weil wir früh aufstehen ve bu hâlâ sürüyor."
+    },
+    {
+     "id": "c",
+     "text": "Wenn wir früh aufstehen, verpassen wir den Zug nicht."
+    },
+    {
+     "id": "d",
+     "text": "Wenn wir früh aufstehen würden, haben wir den Zug verpasst ve bu hâlâ sürüyor."
+    },
+    {
+     "id": "e",
+     "text": "Wenn wir früh aufgestanden wären, hätten wir den Zug nicht verpasst."
+    }
+   ],
+   "correct": "e",
+   "explanation": "Üçüncü tip."
+  },
+  {
+   "position": 43,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Ludwig van Beethoven wurde 1770 in Bonn geboren. Sein Vater, ein Sänger am Hof, erkannte früh das musikalische Talent des Jungen und unterrichtete ihn streng. Mit zweiundzwanzig Jahren zog Beethoven nach Wien, wo er bald als Pianist berühmt wurde. Ab etwa dreißig verlor er allmählich sein Gehör, was ihn tief belastete. Dennoch komponierte er weiter und schuf Werke wie die Mondscheinsonate und die neun Sinfonien. Seine letzte Sinfonie enthält den Chor «An die Freude», der später zur Europahymne wurde. Beethoven starb 1827 in Wien.",
+   "question_text": "Wo wurde Beethoven geboren?",
+   "options": [
+    {
+     "id": "a",
+     "text": "In Berlin"
+    },
+    {
+     "id": "b",
+     "text": "In Hamburg"
+    },
+    {
+     "id": "c",
+     "text": "In Salzburg"
+    },
+    {
+     "id": "d",
+     "text": "In Wien"
+    },
+    {
+     "id": "e",
+     "text": "In Bonn"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Bonn."
+  },
+  {
+   "position": 44,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Ludwig van Beethoven wurde 1770 in Bonn geboren. Sein Vater, ein Sänger am Hof, erkannte früh das musikalische Talent des Jungen und unterrichtete ihn streng. Mit zweiundzwanzig Jahren zog Beethoven nach Wien, wo er bald als Pianist berühmt wurde. Ab etwa dreißig verlor er allmählich sein Gehör, was ihn tief belastete. Dennoch komponierte er weiter und schuf Werke wie die Mondscheinsonate und die neun Sinfonien. Seine letzte Sinfonie enthält den Chor «An die Freude», der später zur Europahymne wurde. Beethoven starb 1827 in Wien.",
+   "question_text": "Wer unterrichtete ihn zuerst?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ein Lehrer an der Schule"
+    },
+    {
+     "id": "b",
+     "text": "Seine Mutter"
+    },
+    {
+     "id": "c",
+     "text": "Ein Mönch"
+    },
+    {
+     "id": "d",
+     "text": "Sein Vater"
+    },
+    {
+     "id": "e",
+     "text": "Ein Pianist aus Wien"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Babası."
+  },
+  {
+   "position": 45,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Ludwig van Beethoven wurde 1770 in Bonn geboren. Sein Vater, ein Sänger am Hof, erkannte früh das musikalische Talent des Jungen und unterrichtete ihn streng. Mit zweiundzwanzig Jahren zog Beethoven nach Wien, wo er bald als Pianist berühmt wurde. Ab etwa dreißig verlor er allmählich sein Gehör, was ihn tief belastete. Dennoch komponierte er weiter und schuf Werke wie die Mondscheinsonate und die neun Sinfonien. Seine letzte Sinfonie enthält den Chor «An die Freude», der später zur Europahymne wurde. Beethoven starb 1827 in Wien.",
+   "question_text": "Wann zog er nach Wien?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Mit zweiundzwanzig Jahren"
+    },
+    {
+     "id": "b",
+     "text": "Mit zehn Jahren"
+    },
+    {
+     "id": "c",
+     "text": "Mit fünfzig Jahren ohne Ausnahme"
+    },
+    {
+     "id": "d",
+     "text": "Mit sechzig Jahren ohne Ausnahme"
+    },
+    {
+     "id": "e",
+     "text": "Als Kind"
+    }
+   ],
+   "correct": "a",
+   "explanation": "22 yaşında."
+  },
+  {
+   "position": 46,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Ludwig van Beethoven wurde 1770 in Bonn geboren. Sein Vater, ein Sänger am Hof, erkannte früh das musikalische Talent des Jungen und unterrichtete ihn streng. Mit zweiundzwanzig Jahren zog Beethoven nach Wien, wo er bald als Pianist berühmt wurde. Ab etwa dreißig verlor er allmählich sein Gehör, was ihn tief belastete. Dennoch komponierte er weiter und schuf Werke wie die Mondscheinsonate und die neun Sinfonien. Seine letzte Sinfonie enthält den Chor «An die Freude», der später zur Europahymne wurde. Beethoven starb 1827 in Wien.",
+   "question_text": "Was verlor er allmählich?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sein Augenlicht"
+    },
+    {
+     "id": "b",
+     "text": "Seine Hände"
+    },
+    {
+     "id": "c",
+     "text": "Sein Gehör"
+    },
+    {
+     "id": "d",
+     "text": "Sein Vermögen"
+    },
+    {
+     "id": "e",
+     "text": "Seine Stimme"
+    }
+   ],
+   "correct": "c",
+   "explanation": "İşitme."
+  },
+  {
+   "position": 47,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Ludwig van Beethoven wurde 1770 in Bonn geboren. Sein Vater, ein Sänger am Hof, erkannte früh das musikalische Talent des Jungen und unterrichtete ihn streng. Mit zweiundzwanzig Jahren zog Beethoven nach Wien, wo er bald als Pianist berühmt wurde. Ab etwa dreißig verlor er allmählich sein Gehör, was ihn tief belastete. Dennoch komponierte er weiter und schuf Werke wie die Mondscheinsonate und die neun Sinfonien. Seine letzte Sinfonie enthält den Chor «An die Freude», der später zur Europahymne wurde. Beethoven starb 1827 in Wien.",
+   "question_text": "Was wurde später zur Europahymne?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Der Chor «An die Freude»"
+    },
+    {
+     "id": "b",
+     "text": "Ein Wiegenlied"
+    },
+    {
+     "id": "c",
+     "text": "Eine Oper"
+    },
+    {
+     "id": "d",
+     "text": "Die Mondscheinsonate im Grunde"
+    },
+    {
+     "id": "e",
+     "text": "Ein Klavierstück wie üblich"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Avrupa marşı."
+  },
+  {
+   "position": 48,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Johannes Gutenberg lebte im 15. Jahrhundert in Mainz. Um 1450 entwickelte er ein Verfahren, bei dem Bücher mit beweglichen Metallbuchstaben gedruckt wurden. Vorher mussten Bücher von Hand abgeschrieben werden, was Monate dauerte und sehr teuer war. Sein berühmtestes Werk ist die Gutenberg-Bibel, von der heute noch etwa fünfzig Exemplare existieren. Durch den Buchdruck verbreiteten sich Wissen und neue Ideen schneller in ganz Europa, was Wissenschaft, Religion und Bildung stark veränderte. Viele Historiker zählen die Erfindung zu den wichtigsten der Geschichte.",
+   "question_text": "Wo lebte Gutenberg?",
+   "options": [
+    {
+     "id": "a",
+     "text": "In Dresden"
+    },
+    {
+     "id": "b",
+     "text": "In Mainz"
+    },
+    {
+     "id": "c",
+     "text": "In Hamburg"
+    },
+    {
+     "id": "d",
+     "text": "In Berlin"
+    },
+    {
+     "id": "e",
+     "text": "In Köln"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Mainz."
+  },
+  {
+   "position": 49,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Johannes Gutenberg lebte im 15. Jahrhundert in Mainz. Um 1450 entwickelte er ein Verfahren, bei dem Bücher mit beweglichen Metallbuchstaben gedruckt wurden. Vorher mussten Bücher von Hand abgeschrieben werden, was Monate dauerte und sehr teuer war. Sein berühmtestes Werk ist die Gutenberg-Bibel, von der heute noch etwa fünfzig Exemplare existieren. Durch den Buchdruck verbreiteten sich Wissen und neue Ideen schneller in ganz Europa, was Wissenschaft, Religion und Bildung stark veränderte. Viele Historiker zählen die Erfindung zu den wichtigsten der Geschichte.",
+   "question_text": "Was entwickelte er um 1450?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Eine Dampfmaschine für die meisten Menschen wie üblich"
+    },
+    {
+     "id": "b",
+     "text": "Eine Uhr"
+    },
+    {
+     "id": "c",
+     "text": "Ein Papierrezept für die meisten Menschen im Grunde"
+    },
+    {
+     "id": "d",
+     "text": "Ein Fernrohr"
+    },
+    {
+     "id": "e",
+     "text": "Ein Druckverfahren mit beweglichen Buchstaben"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Matbaa."
+  },
+  {
+   "position": 50,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Johannes Gutenberg lebte im 15. Jahrhundert in Mainz. Um 1450 entwickelte er ein Verfahren, bei dem Bücher mit beweglichen Metallbuchstaben gedruckt wurden. Vorher mussten Bücher von Hand abgeschrieben werden, was Monate dauerte und sehr teuer war. Sein berühmtestes Werk ist die Gutenberg-Bibel, von der heute noch etwa fünfzig Exemplare existieren. Durch den Buchdruck verbreiteten sich Wissen und neue Ideen schneller in ganz Europa, was Wissenschaft, Religion und Bildung stark veränderte. Viele Historiker zählen die Erfindung zu den wichtigsten der Geschichte.",
+   "question_text": "Wie wurden Bücher früher hergestellt?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sie wurden von Hand abgeschrieben"
+    },
+    {
+     "id": "b",
+     "text": "Sie wurden gestickt für die meisten Menschen"
+    },
+    {
+     "id": "c",
+     "text": "Sie wurden gemalt"
+    },
+    {
+     "id": "d",
+     "text": "Sie wurden gegossen schon seit langem"
+    },
+    {
+     "id": "e",
+     "text": "Sie wurden gefaltet"
+    }
+   ],
+   "correct": "a",
+   "explanation": "El yazması."
+  },
+  {
+   "position": 51,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Johannes Gutenberg lebte im 15. Jahrhundert in Mainz. Um 1450 entwickelte er ein Verfahren, bei dem Bücher mit beweglichen Metallbuchstaben gedruckt wurden. Vorher mussten Bücher von Hand abgeschrieben werden, was Monate dauerte und sehr teuer war. Sein berühmtestes Werk ist die Gutenberg-Bibel, von der heute noch etwa fünfzig Exemplare existieren. Durch den Buchdruck verbreiteten sich Wissen und neue Ideen schneller in ganz Europa, was Wissenschaft, Religion und Bildung stark veränderte. Viele Historiker zählen die Erfindung zu den wichtigsten der Geschichte.",
+   "question_text": "Wie viele Gutenberg-Bibeln gibt es noch?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Etwa tausend"
+    },
+    {
+     "id": "b",
+     "text": "Keine einzige"
+    },
+    {
+     "id": "c",
+     "text": "Etwa fünf"
+    },
+    {
+     "id": "d",
+     "text": "Etwa fünfzig"
+    },
+    {
+     "id": "e",
+     "text": "Nur eine"
+    }
+   ],
+   "correct": "d",
+   "explanation": "~50."
+  },
+  {
+   "position": 52,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Johannes Gutenberg lebte im 15. Jahrhundert in Mainz. Um 1450 entwickelte er ein Verfahren, bei dem Bücher mit beweglichen Metallbuchstaben gedruckt wurden. Vorher mussten Bücher von Hand abgeschrieben werden, was Monate dauerte und sehr teuer war. Sein berühmtestes Werk ist die Gutenberg-Bibel, von der heute noch etwa fünfzig Exemplare existieren. Durch den Buchdruck verbreiteten sich Wissen und neue Ideen schneller in ganz Europa, was Wissenschaft, Religion und Bildung stark veränderte. Viele Historiker zählen die Erfindung zu den wichtigsten der Geschichte.",
+   "question_text": "Was bewirkte der Buchdruck?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Das Verbot neuer Ideen für die meisten Menschen"
+    },
+    {
+     "id": "b",
+     "text": "Eine schnellere Verbreitung von Wissen"
+    },
+    {
+     "id": "c",
+     "text": "Das Ende der Schulen für die meisten Menschen"
+    },
+    {
+     "id": "d",
+     "text": "Weniger Lesende"
+    },
+    {
+     "id": "e",
+     "text": "Weniger Handel"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Bilgi."
+  },
+  {
+   "position": 53,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Das Bauhaus wurde 1919 von Walter Gropius in Weimar gegründet. Die Schule wollte Kunst, Handwerk und Technik verbinden und Alltagsgegenstände so gestalten, dass sie schön und zugleich praktisch sind. Später zog sie nach Dessau und schließlich nach Berlin um. Lehrer wie Wassily Kandinsky und Paul Klee prägten die Ausbildung. 1933 wurde das Bauhaus unter dem Druck der Nationalsozialisten geschlossen. Viele Lehrende und Schüler wanderten aus und verbreiteten den Stil in der ganzen Welt. Heute gelten klare Linien, einfache Formen und funktionale Möbel als typisch für diese Richtung.",
+   "question_text": "Wann wurde das Bauhaus gegründet?",
+   "options": [
+    {
+     "id": "a",
+     "text": "1919"
+    },
+    {
+     "id": "b",
+     "text": "1819"
+    },
+    {
+     "id": "c",
+     "text": "1950"
+    },
+    {
+     "id": "d",
+     "text": "1933"
+    },
+    {
+     "id": "e",
+     "text": "2000"
+    }
+   ],
+   "correct": "a",
+   "explanation": "1919."
+  },
+  {
+   "position": 54,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Das Bauhaus wurde 1919 von Walter Gropius in Weimar gegründet. Die Schule wollte Kunst, Handwerk und Technik verbinden und Alltagsgegenstände so gestalten, dass sie schön und zugleich praktisch sind. Später zog sie nach Dessau und schließlich nach Berlin um. Lehrer wie Wassily Kandinsky und Paul Klee prägten die Ausbildung. 1933 wurde das Bauhaus unter dem Druck der Nationalsozialisten geschlossen. Viele Lehrende und Schüler wanderten aus und verbreiteten den Stil in der ganzen Welt. Heute gelten klare Linien, einfache Formen und funktionale Möbel als typisch für diese Richtung.",
+   "question_text": "Wer war der Gründer?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Goethe"
+    },
+    {
+     "id": "b",
+     "text": "Paul Klee"
+    },
+    {
+     "id": "c",
+     "text": "Mies van der Rohe"
+    },
+    {
+     "id": "d",
+     "text": "Walter Gropius"
+    },
+    {
+     "id": "e",
+     "text": "Kandinsky"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Gropius."
+  },
+  {
+   "position": 55,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Das Bauhaus wurde 1919 von Walter Gropius in Weimar gegründet. Die Schule wollte Kunst, Handwerk und Technik verbinden und Alltagsgegenstände so gestalten, dass sie schön und zugleich praktisch sind. Später zog sie nach Dessau und schließlich nach Berlin um. Lehrer wie Wassily Kandinsky und Paul Klee prägten die Ausbildung. 1933 wurde das Bauhaus unter dem Druck der Nationalsozialisten geschlossen. Viele Lehrende und Schüler wanderten aus und verbreiteten den Stil in der ganzen Welt. Heute gelten klare Linien, einfache Formen und funktionale Möbel als typisch für diese Richtung.",
+   "question_text": "Was wollte die Schule verbinden?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Musik und Sport"
+    },
+    {
+     "id": "b",
+     "text": "Medizin und Recht ohne Ausnahme"
+    },
+    {
+     "id": "c",
+     "text": "Kunst, Handwerk und Technik"
+    },
+    {
+     "id": "d",
+     "text": "Landwirtschaft und Handel wie üblich"
+    },
+    {
+     "id": "e",
+     "text": "Theater und Film"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Sanat."
+  },
+  {
+   "position": 56,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Das Bauhaus wurde 1919 von Walter Gropius in Weimar gegründet. Die Schule wollte Kunst, Handwerk und Technik verbinden und Alltagsgegenstände so gestalten, dass sie schön und zugleich praktisch sind. Später zog sie nach Dessau und schließlich nach Berlin um. Lehrer wie Wassily Kandinsky und Paul Klee prägten die Ausbildung. 1933 wurde das Bauhaus unter dem Druck der Nationalsozialisten geschlossen. Viele Lehrende und Schüler wanderten aus und verbreiteten den Stil in der ganzen Welt. Heute gelten klare Linien, einfache Formen und funktionale Möbel als typisch für diese Richtung.",
+   "question_text": "Was geschah 1933?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Das Bauhaus wurde geschlossen"
+    },
+    {
+     "id": "b",
+     "text": "Es bekam ein neues Gebäude wie üblich"
+    },
+    {
+     "id": "c",
+     "text": "Es zog nach Weimar ohne Ausnahme"
+    },
+    {
+     "id": "d",
+     "text": "Es wurde berühmt"
+    },
+    {
+     "id": "e",
+     "text": "Es wurde gegründet"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Kapatıldı."
+  },
+  {
+   "position": 57,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Das Bauhaus wurde 1919 von Walter Gropius in Weimar gegründet. Die Schule wollte Kunst, Handwerk und Technik verbinden und Alltagsgegenstände so gestalten, dass sie schön und zugleich praktisch sind. Später zog sie nach Dessau und schließlich nach Berlin um. Lehrer wie Wassily Kandinsky und Paul Klee prägten die Ausbildung. 1933 wurde das Bauhaus unter dem Druck der Nationalsozialisten geschlossen. Viele Lehrende und Schüler wanderten aus und verbreiteten den Stil in der ganzen Welt. Heute gelten klare Linien, einfache Formen und funktionale Möbel als typisch für diese Richtung.",
+   "question_text": "Was ist für den Stil typisch?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Viele Verzierungen in den meisten Fällen"
+    },
+    {
+     "id": "b",
+     "text": "Barocke Möbel"
+    },
+    {
+     "id": "c",
+     "text": "Bunte Muster"
+    },
+    {
+     "id": "d",
+     "text": "Klare Linien und einfache Formen"
+    },
+    {
+     "id": "e",
+     "text": "Schwere Vorhänge in den meisten Fällen"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Sade."
+  },
+  {
+   "position": 58,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Die Alpen erstrecken sich über acht Länder, darunter Deutschland, Österreich, die Schweiz und Italien. Der höchste Berg ist der Mont Blanc, der fast viertausendachthundert Meter hoch ist. Im Winter kommen Millionen Skifahrer in die Region, im Sommer wandern viele Touristen auf den zahlreichen Wegen. Die Gletscher der Alpen schmelzen jedoch durch die Erderwärmung immer schneller, was die Wasserversorgung gefährden könnte. Zudem leben dort viele seltene Tiere wie Steinböcke und Murmeltiere. Naturschützer fordern deshalb, den Tourismus nachhaltiger zu gestalten.",
+   "question_text": "In wie vielen Ländern liegen die Alpen?",
+   "options": [
+    {
+     "id": "a",
+     "text": "In nur einem"
+    },
+    {
+     "id": "b",
+     "text": "In zwei"
+    },
+    {
+     "id": "c",
+     "text": "In acht"
+    },
+    {
+     "id": "d",
+     "text": "In vierzig"
+    },
+    {
+     "id": "e",
+     "text": "In zwölf"
+    }
+   ],
+   "correct": "c",
+   "explanation": "8."
+  },
+  {
+   "position": 59,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Die Alpen erstrecken sich über acht Länder, darunter Deutschland, Österreich, die Schweiz und Italien. Der höchste Berg ist der Mont Blanc, der fast viertausendachthundert Meter hoch ist. Im Winter kommen Millionen Skifahrer in die Region, im Sommer wandern viele Touristen auf den zahlreichen Wegen. Die Gletscher der Alpen schmelzen jedoch durch die Erderwärmung immer schneller, was die Wasserversorgung gefährden könnte. Zudem leben dort viele seltene Tiere wie Steinböcke und Murmeltiere. Naturschützer fordern deshalb, den Tourismus nachhaltiger zu gestalten.",
+   "question_text": "Welcher Berg ist der höchste?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Der Großglockner"
+    },
+    {
+     "id": "b",
+     "text": "Der Etna"
+    },
+    {
+     "id": "c",
+     "text": "Die Zugspitze"
+    },
+    {
+     "id": "d",
+     "text": "Der Everest"
+    },
+    {
+     "id": "e",
+     "text": "Der Mont Blanc"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Mont Blanc."
+  },
+  {
+   "position": 60,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Die Alpen erstrecken sich über acht Länder, darunter Deutschland, Österreich, die Schweiz und Italien. Der höchste Berg ist der Mont Blanc, der fast viertausendachthundert Meter hoch ist. Im Winter kommen Millionen Skifahrer in die Region, im Sommer wandern viele Touristen auf den zahlreichen Wegen. Die Gletscher der Alpen schmelzen jedoch durch die Erderwärmung immer schneller, was die Wasserversorgung gefährden könnte. Zudem leben dort viele seltene Tiere wie Steinböcke und Murmeltiere. Naturschützer fordern deshalb, den Tourismus nachhaltiger zu gestalten.",
+   "question_text": "Was tun Touristen im Sommer?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sie surfen"
+    },
+    {
+     "id": "b",
+     "text": "Sie pflanzen Bäume"
+    },
+    {
+     "id": "c",
+     "text": "Sie fahren Ski"
+    },
+    {
+     "id": "d",
+     "text": "Sie bauen Hütten"
+    },
+    {
+     "id": "e",
+     "text": "Sie wandern"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Yürüyüş."
+  },
+  {
+   "position": 61,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Die Alpen erstrecken sich über acht Länder, darunter Deutschland, Österreich, die Schweiz und Italien. Der höchste Berg ist der Mont Blanc, der fast viertausendachthundert Meter hoch ist. Im Winter kommen Millionen Skifahrer in die Region, im Sommer wandern viele Touristen auf den zahlreichen Wegen. Die Gletscher der Alpen schmelzen jedoch durch die Erderwärmung immer schneller, was die Wasserversorgung gefährden könnte. Zudem leben dort viele seltene Tiere wie Steinböcke und Murmeltiere. Naturschützer fordern deshalb, den Tourismus nachhaltiger zu gestalten.",
+   "question_text": "Was passiert mit den Gletschern?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sie schmelzen immer schneller"
+    },
+    {
+     "id": "b",
+     "text": "Sie bleiben gleich"
+    },
+    {
+     "id": "c",
+     "text": "Sie werden dicker"
+    },
+    {
+     "id": "d",
+     "text": "Sie wachsen schnell ohne Ausnahme"
+    },
+    {
+     "id": "e",
+     "text": "Sie verschwinden nie im Grunde"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Erimek."
+  },
+  {
+   "position": 62,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Die Alpen erstrecken sich über acht Länder, darunter Deutschland, Österreich, die Schweiz und Italien. Der höchste Berg ist der Mont Blanc, der fast viertausendachthundert Meter hoch ist. Im Winter kommen Millionen Skifahrer in die Region, im Sommer wandern viele Touristen auf den zahlreichen Wegen. Die Gletscher der Alpen schmelzen jedoch durch die Erderwärmung immer schneller, was die Wasserversorgung gefährden könnte. Zudem leben dort viele seltene Tiere wie Steinböcke und Murmeltiere. Naturschützer fordern deshalb, den Tourismus nachhaltiger zu gestalten.",
+   "question_text": "Welche Tiere leben dort?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elefanten ki bu pek mümkün değil"
+    },
+    {
+     "id": "b",
+     "text": "Steinböcke und Murmeltiere"
+    },
+    {
+     "id": "c",
+     "text": "Kamele"
+    },
+    {
+     "id": "d",
+     "text": "Pinguine"
+    },
+    {
+     "id": "e",
+     "text": "Krokodile ve bunun önemi büyük"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Hayvanlar."
+  },
+  {
+   "position": 63,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Entschuldigung, wissen Sie, wo hier die nächste Apotheke ist?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Der Arzt kommt morgen ohne Termin."
+    },
+    {
+     "id": "b",
+     "text": "Diese Straße trägt den Namen eines Dichters."
+    },
+    {
+     "id": "c",
+     "text": "Ja, gleich an der Straßenecke da vorne."
+    },
+    {
+     "id": "d",
+     "text": "Ja, sie wurde im Mittelalter gegründet."
+    },
+    {
+     "id": "e",
+     "text": "Ich trinke lieber Tee mit Zitrone."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Yer."
+  },
+  {
+   "position": 64,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Tut mir leid, dass ich zu spät komme. Der Bus hatte eine Panne.\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Die Panne hat gestern ein Taxifahrer repariert in der Regel."
+    },
+    {
+     "id": "b",
+     "text": "Ja, die Besprechung war letzte Woche."
+    },
+    {
+     "id": "c",
+     "text": "Der Bus fährt gut, es ist ein tolles Modell in den meisten Fällen."
+    },
+    {
+     "id": "d",
+     "text": "Ich bin noch nie mit einem Bus gefahren."
+    },
+    {
+     "id": "e",
+     "text": "Kein Problem, die Besprechung hat gerade erst angefangen."
+    }
+   ],
+   "correct": "e",
+   "explanation": "Özür."
+  },
+  {
+   "position": 65,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Ich weiß nicht, was ich meinem Vater zum Geburtstag schenken soll.\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Das Buch steht in der Stadtbibliothek."
+    },
+    {
+     "id": "b",
+     "text": "Wie wäre es mit einem Geschichtsbuch? Das liest er doch so gern."
+    },
+    {
+     "id": "c",
+     "text": "Dein Vater wurde im März geboren."
+    },
+    {
+     "id": "d",
+     "text": "Ich habe seit gestern keinen Vater mehr für die meisten Menschen wie üblich."
+    },
+    {
+     "id": "e",
+     "text": "Der Geburtstag ist ein sehr altes Fest für die meisten Menschen wie üblich."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Hediye."
+  },
+  {
+   "position": 66,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Nehmen Sie Kreditkarten an?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Natürlich, Sie können zahlen, wie Sie möchten."
+    },
+    {
+     "id": "b",
+     "text": "Sie hat den Mantel gestern mit Karte bezahlt diye yorumlandı."
+    },
+    {
+     "id": "c",
+     "text": "Die Karten liegen in der linken Schublade ve bu hâlâ sürüyor."
+    },
+    {
+     "id": "d",
+     "text": "Ich glaube, der Laden öffnet um neun."
+    },
+    {
+     "id": "e",
+     "text": "Nein, Kredit gibt es schon sehr lange."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Ödeme."
+  },
+  {
+   "position": 67,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Hat dir das Konzert gestern Abend gefallen?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ja, der Saal liegt in der Nähe des Flusses."
+    },
+    {
+     "id": "b",
+     "text": "Das Konzert findet morgen um acht statt."
+    },
+    {
+     "id": "c",
+     "text": "Ja, sehr, besonders der zweite Teil."
+    },
+    {
+     "id": "d",
+     "text": "Die Karte blieb in der Manteltasche."
+    },
+    {
+     "id": "e",
+     "text": "Nein, weil ich in München geboren bin."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Görüş."
+  },
+  {
+   "position": 68,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Er hat die Rede so gut vorbereitet, dass er das Publikum mühelos überzeugte.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Er hat die Rede gar nicht vorbereitet."
+    },
+    {
+     "id": "b",
+     "text": "Trotz der Vorbereitung überzeugte er das Publikum nur schwer ve bu hâlâ sürüyor."
+    },
+    {
+     "id": "c",
+     "text": "Das Publikum weigerte sich, der Rede zuzuhören ve bunun önemi büyük."
+    },
+    {
+     "id": "d",
+     "text": "Dank der guten Vorbereitung überzeugte er das Publikum leicht."
+    },
+    {
+     "id": "e",
+     "text": "Seine Rede war zu kurz, um zu überzeugen."
+    }
+   ],
+   "correct": "d",
+   "explanation": "So… dass."
+  },
+  {
+   "position": 69,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Es vergeht kein Tag, ohne dass er seine Mutter anruft.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Er ruft seine Mutter nie an."
+    },
+    {
+     "id": "b",
+     "text": "Seine Mutter ruft ihn einmal im Jahr an."
+    },
+    {
+     "id": "c",
+     "text": "Er hat aufgehört, seine Mutter anzurufen."
+    },
+    {
+     "id": "d",
+     "text": "Er ruft seine Mutter einmal im Monat an."
+    },
+    {
+     "id": "e",
+     "text": "Er ruft seine Mutter jeden Tag an."
+    }
+   ],
+   "correct": "e",
+   "explanation": "Her gün."
+  },
+  {
+   "position": 70,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Kaum war das Mittagessen zu Ende, schlief er ein.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Er aß, nachdem er eingeschlafen war."
+    },
+    {
+     "id": "b",
+     "text": "Er schlief nach dem Essen nie ein."
+    },
+    {
+     "id": "c",
+     "text": "Er aß den ganzen Nachmittag langsam."
+    },
+    {
+     "id": "d",
+     "text": "Er schlief gleich nach dem Essen ein."
+    },
+    {
+     "id": "e",
+     "text": "Er hat das Mittagessen nicht beendet."
+    }
+   ],
+   "correct": "d",
+   "explanation": "Kaum."
+  },
+  {
+   "position": 71,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Nur wenige kennen diese Regel.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Die Leute haben sie an einem Tag vergessen."
+    },
+    {
+     "id": "b",
+     "text": "Die Mehrheit kennt sie."
+    },
+    {
+     "id": "c",
+     "text": "Fast niemand kennt sie."
+    },
+    {
+     "id": "d",
+     "text": "Viele haben sie gestern gelernt."
+    },
+    {
+     "id": "e",
+     "text": "Alle kennen sie perfekt."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Wenige."
+  },
+  {
+   "position": 72,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Schlaf ist für die Gesundheit unverzichtbar. ---- Deshalb empfehlen Ärzte, mindestens sieben Stunden pro Nacht zu schlafen.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Manche Tiere jagen bei Sonnenuntergang."
+    },
+    {
+     "id": "b",
+     "text": "Betten bestehen oft aus Holz."
+    },
+    {
+     "id": "c",
+     "text": "Nachts repariert der Körper Zellen und gewinnt Energie zurück."
+    },
+    {
+     "id": "d",
+     "text": "Matratzen verkaufen sich im Schlussverkauf besser ve bu hâlâ sürüyor."
+    },
+    {
+     "id": "e",
+     "text": "Die Winternächte sind länger als die Sommernächte ve bu hâlâ sürüyor."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Neden."
+  },
+  {
+   "position": 73,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Zu Beginn des 20. Jahrhunderts waren Autos selten und sehr teuer. ---- So wurden sie für mehr Familien erschwinglich.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Die Autobahnen wurden viel später gebaut wie üblich."
+    },
+    {
+     "id": "b",
+     "text": "Viele Straßen waren von Bäumen gesäumt ohne Ausnahme."
+    },
+    {
+     "id": "c",
+     "text": "Die Mechaniker öffneten früh am Morgen."
+    },
+    {
+     "id": "d",
+     "text": "Die Serienfertigung senkte den Preis erheblich."
+    },
+    {
+     "id": "e",
+     "text": "Pferde sind immer treue Tiere gewesen."
+    }
+   ],
+   "correct": "d",
+   "explanation": "Seri üretim."
+  },
+  {
+   "position": 74,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Sprachen verändern sich ständig. ---- Deshalb müssen Wörterbücher regelmäßig aktualisiert werden.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Neue Wörter entstehen, während andere langsam verschwinden."
+    },
+    {
+     "id": "b",
+     "text": "Vielen Lesern gefallen Krimis."
+    },
+    {
+     "id": "c",
+     "text": "Alte Bücher werden in Museen aufbewahrt ki bu pek mümkün değil."
+    },
+    {
+     "id": "d",
+     "text": "Kinder lernen mit sechs Jahren lesen ve çoğu kişi bunu böyle biliyor."
+    },
+    {
+     "id": "e",
+     "text": "Druckereien brauchen viel Papier."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Sözlük."
+  },
+  {
+   "position": 75,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Wälder spielen eine wichtige Rolle für das Klima. ---- Darum verschärft ihr Verschwinden die globale Erwärmung.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Wanderer gehen im Herbst gern spazieren."
+    },
+    {
+     "id": "b",
+     "text": "Zugvögel fliegen im Winter nach Süden."
+    },
+    {
+     "id": "c",
+     "text": "Holz wird zur Herstellung von Möbeln benutzt für die meisten Menschen."
+    },
+    {
+     "id": "d",
+     "text": "Bäume nehmen einen großen Teil des Kohlendioxids aus der Luft auf."
+    },
+    {
+     "id": "e",
+     "text": "Viele Märchen handeln von geheimnisvollen Wäldern in den meisten Fällen."
+    }
+   ],
+   "correct": "d",
+   "explanation": "CO2."
+  },
+  {
+   "position": 76,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Bienen stellen aus dem Nektar der Blüten Honig her.\n(II) Ein Bienenstock kann über fünfzigtausend Bienen beherbergen.\n(III) Die ersten Dampfzüge fuhren im 19. Jahrhundert.\n(IV) Jede Biene hat in der Kolonie eine feste Aufgabe.\n(V) Honig hält sich jahrelang, ohne zu verderben.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "c",
+   "explanation": "(III) tren."
+  },
+  {
+   "position": 77,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Die Pyramiden in Ägypten wurden als Gräber für die Pharaonen gebaut.\n(II) Ihr Bau erforderte die Arbeit von Tausenden Arbeitern.\n(III) Das älteste bekannte Alphabet blieb lange ein Rätsel.\n(IV) Die Cheops-Pyramide ist die größte von allen.\n(V) Jahrhundertelang war sie das höchste Bauwerk der Welt.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "c",
+   "explanation": "(III) alfabe."
+  },
+  {
+   "position": 78,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Fußball ist die beliebteste Sportart der Welt.\n(II) Bei einem Spiel treten zwei Mannschaften mit je elf Spielern an.\n(III) Kirschbäume blühen im frühen Frühling.\n(IV) Alle vier Jahre vereint die Weltmeisterschaft Millionen Zuschauer.\n(V) Die besten Spieler sind weltweit bekannt.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "c",
+   "explanation": "(III) kiraz."
+  },
+  {
+   "position": 79,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Die Buchdruckerkunst entstand im 15. Jahrhundert.\n(II) Bücher konnten schneller und billiger hergestellt werden.\n(III) Neue Ideen verbreiteten sich in ganz Europa.\n(IV) Aktive Vulkane liegen oft in der Nähe von Ozeanen.\n(V) In den folgenden Jahrhunderten stieg die Zahl der Schulen.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "d",
+   "explanation": "(IV) volkan."
+  },
+  {
+   "position": 80,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Tennis wird auf verschiedenen Belägen gespielt.\n(II) Das Turnier von Wimbledon findet auf Rasen statt.\n(III) Wüsten haben ein sehr trockenes Klima.\n(IV) Der Spieler muss den Ball vor dem zweiten Aufsprung treffen.\n(V) Die Spiele können mehrere Stunden dauern.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "c",
+   "explanation": "(III) çöl."
+  }
+ ],
+ "year": 2027,
+ "season": 2
+}

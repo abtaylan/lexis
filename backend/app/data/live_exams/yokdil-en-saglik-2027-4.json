@@ -1,0 +1,2490 @@
+{
+ "exam_type": "yokdil",
+ "lang": "en",
+ "field": "saglik",
+ "source": "claude-author-live",
+ "questions": [
+  {
+   "position": 1,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Regular blood tests can ---- early signs of kidney disease before any symptoms appear.",
+   "options": [
+    {
+     "id": "a",
+     "text": "forgive"
+    },
+    {
+     "id": "b",
+     "text": "reveal"
+    },
+    {
+     "id": "c",
+     "text": "conceal"
+    },
+    {
+     "id": "d",
+     "text": "borrow"
+    },
+    {
+     "id": "e",
+     "text": "imitate"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Kan testleri belirtiden önce hastalığı ortaya çıkarır: 'reveal'."
+  },
+  {
+   "position": 2,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "The patient was given a ---- injection to numb the area before the minor operation.",
+   "options": [
+    {
+     "id": "a",
+     "text": "casual"
+    },
+    {
+     "id": "b",
+     "text": "formal"
+    },
+    {
+     "id": "c",
+     "text": "local"
+    },
+    {
+     "id": "d",
+     "text": "hostile"
+    },
+    {
+     "id": "e",
+     "text": "fragile"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Küçük ameliyattan önce bölgeyi uyuşturan yerel iğne."
+  },
+  {
+   "position": 3,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Smoking is the leading ---- of lung cancer, responsible for the great majority of cases.",
+   "options": [
+    {
+     "id": "a",
+     "text": "rhythm"
+    },
+    {
+     "id": "b",
+     "text": "guest"
+    },
+    {
+     "id": "c",
+     "text": "cure"
+    },
+    {
+     "id": "d",
+     "text": "ceiling"
+    },
+    {
+     "id": "e",
+     "text": "cause"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Sigara akciğer kanserinin başlıca nedenidir: 'cause'."
+  },
+  {
+   "position": 4,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "The doctor ---- that the patient should rest for at least a week before returning to work.",
+   "options": [
+    {
+     "id": "a",
+     "text": "resisted"
+    },
+    {
+     "id": "b",
+     "text": "boasted"
+    },
+    {
+     "id": "c",
+     "text": "advised"
+    },
+    {
+     "id": "d",
+     "text": "wandered"
+    },
+    {
+     "id": "e",
+     "text": "sprinkled"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Doktor hastaya bir hafta dinlenmesini tavsiye etti."
+  },
+  {
+   "position": 5,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "After the stroke, she had to learn how to ---- her speech through months of therapy.",
+   "options": [
+    {
+     "id": "a",
+     "text": "decorate"
+    },
+    {
+     "id": "b",
+     "text": "resent"
+    },
+    {
+     "id": "c",
+     "text": "regain"
+    },
+    {
+     "id": "d",
+     "text": "applaud"
+    },
+    {
+     "id": "e",
+     "text": "invent"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Felçten sonra konuşmayı yeniden kazanmak: 'regain'."
+  },
+  {
+   "position": 6,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Unlike a cold, which develops gradually, influenza usually ---- very suddenly, with a high fever.",
+   "options": [
+    {
+     "id": "a",
+     "text": "sleeps"
+    },
+    {
+     "id": "b",
+     "text": "bows"
+    },
+    {
+     "id": "c",
+     "text": "strikes"
+    },
+    {
+     "id": "d",
+     "text": "shrinks"
+    },
+    {
+     "id": "e",
+     "text": "vanishes"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Grip birdenbire başlar: 'strikes'."
+  },
+  {
+   "position": 7,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "The hospital has introduced strict rules to ---- the spread of infection between wards.",
+   "options": [
+    {
+     "id": "a",
+     "text": "admire"
+    },
+    {
+     "id": "b",
+     "text": "decorate"
+    },
+    {
+     "id": "c",
+     "text": "inherit"
+    },
+    {
+     "id": "d",
+     "text": "promote"
+    },
+    {
+     "id": "e",
+     "text": "limit"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Enfeksiyonun yayılmasını sınırlamak: 'limit'."
+  },
+  {
+   "position": 8,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Obesity is a major risk factor for several chronic conditions, ---- type 2 diabetes and heart disease.",
+   "options": [
+    {
+     "id": "a",
+     "text": "denying"
+    },
+    {
+     "id": "b",
+     "text": "resenting"
+    },
+    {
+     "id": "c",
+     "text": "avoiding"
+    },
+    {
+     "id": "d",
+     "text": "escaping"
+    },
+    {
+     "id": "e",
+     "text": "including"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Diyabet ve kalp hastalığı dahil: 'including'."
+  },
+  {
+   "position": 9,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "A balanced diet should ---- enough protein, vitamins and minerals to keep the body healthy.",
+   "options": [
+    {
+     "id": "a",
+     "text": "forbid"
+    },
+    {
+     "id": "b",
+     "text": "contain"
+    },
+    {
+     "id": "c",
+     "text": "escape"
+    },
+    {
+     "id": "d",
+     "text": "resent"
+    },
+    {
+     "id": "e",
+     "text": "applaud"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Dengeli diyet yeterli protein ve vitamin içermelidir: 'contain'."
+  },
+  {
+   "position": 10,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "The injection is ---- in the upper arm, where the muscle is thick enough to absorb the medicine.",
+   "options": [
+    {
+     "id": "a",
+     "text": "given"
+    },
+    {
+     "id": "b",
+     "text": "spoken"
+    },
+    {
+     "id": "c",
+     "text": "sung"
+    },
+    {
+     "id": "d",
+     "text": "rested"
+    },
+    {
+     "id": "e",
+     "text": "dressed"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Enjeksiyon üst koldaki kasa yapılır: 'given'."
+  },
+  {
+   "position": 11,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Mild exercise can ---- stiffness in the joints and improve the patient's mobility.",
+   "options": [
+    {
+     "id": "a",
+     "text": "postpone"
+    },
+    {
+     "id": "b",
+     "text": "reduce"
+    },
+    {
+     "id": "c",
+     "text": "invite"
+    },
+    {
+     "id": "d",
+     "text": "admire"
+    },
+    {
+     "id": "e",
+     "text": "disguise"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Hafif egzersiz eklem sertliğini azaltır: 'reduce'."
+  },
+  {
+   "position": 12,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Because the symptoms are so ----, the disease is often mistaken for a common cold in its early stages.",
+   "options": [
+    {
+     "id": "a",
+     "text": "similar"
+    },
+    {
+     "id": "b",
+     "text": "tidy"
+    },
+    {
+     "id": "c",
+     "text": "fortunate"
+    },
+    {
+     "id": "d",
+     "text": "ancient"
+    },
+    {
+     "id": "e",
+     "text": "distant"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Belirtiler benzer olduğu için ilk evrede soğuk algınlığı sanılır."
+  },
+  {
+   "position": 13,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Only when the fever had dropped ---- the doctor allow the boy to leave the hospital.",
+   "options": [
+    {
+     "id": "a",
+     "text": "did"
+    },
+    {
+     "id": "b",
+     "text": "had"
+    },
+    {
+     "id": "c",
+     "text": "was"
+    },
+    {
+     "id": "d",
+     "text": "has"
+    },
+    {
+     "id": "e",
+     "text": "does"
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Only when' ile devrik yapı: 'did the doctor allow'."
+  },
+  {
+   "position": 14,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "The sooner a tumour is found, ---- the chances of a full recovery.",
+   "options": [
+    {
+     "id": "a",
+     "text": "the greatest"
+    },
+    {
+     "id": "b",
+     "text": "so well"
+    },
+    {
+     "id": "c",
+     "text": "better"
+    },
+    {
+     "id": "d",
+     "text": "as good"
+    },
+    {
+     "id": "e",
+     "text": "the better"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'The sooner ..., the better ...' kalıbı."
+  },
+  {
+   "position": 15,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "The nurse wondered whether the patient ---- his medicine at the right time.",
+   "options": [
+    {
+     "id": "a",
+     "text": "takes"
+    },
+    {
+     "id": "b",
+     "text": "would take"
+    },
+    {
+     "id": "c",
+     "text": "had taken"
+    },
+    {
+     "id": "d",
+     "text": "is taking"
+    },
+    {
+     "id": "e",
+     "text": "has taken"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Dolaylı soruda zaman uyumu: 'had taken'."
+  },
+  {
+   "position": 16,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "If she ---- the symptoms earlier, she might have avoided a long stay in hospital.",
+   "options": [
+    {
+     "id": "a",
+     "text": "had noticed"
+    },
+    {
+     "id": "b",
+     "text": "notices"
+    },
+    {
+     "id": "c",
+     "text": "has noticed"
+    },
+    {
+     "id": "d",
+     "text": "noticed"
+    },
+    {
+     "id": "e",
+     "text": "would notice"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Üçüncü tip koşul: 'if + past perfect'."
+  },
+  {
+   "position": 17,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "The surgeon, ---- hands were steady despite the long hours, completed the operation successfully.",
+   "options": [
+    {
+     "id": "a",
+     "text": "which"
+    },
+    {
+     "id": "b",
+     "text": "who"
+    },
+    {
+     "id": "c",
+     "text": "whose"
+    },
+    {
+     "id": "d",
+     "text": "whom"
+    },
+    {
+     "id": "e",
+     "text": "that"
+    }
+   ],
+   "correct": "c",
+   "explanation": "İyelik ilgi zamiri: 'whose hands'."
+  },
+  {
+   "position": 18,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "It is essential that the wound ---- clean and dry until the stitches are removed.",
+   "options": [
+    {
+     "id": "a",
+     "text": "staying"
+    },
+    {
+     "id": "b",
+     "text": "stays"
+    },
+    {
+     "id": "c",
+     "text": "stay"
+    },
+    {
+     "id": "d",
+     "text": "stayed"
+    },
+    {
+     "id": "e",
+     "text": "will stay"
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Essential that' + yalın fiil."
+  },
+  {
+   "position": 19,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "No sooner ---- the patient arrived than the doctors began the examination.",
+   "options": [
+    {
+     "id": "a",
+     "text": "was"
+    },
+    {
+     "id": "b",
+     "text": "had"
+    },
+    {
+     "id": "c",
+     "text": "did"
+    },
+    {
+     "id": "d",
+     "text": "having"
+    },
+    {
+     "id": "e",
+     "text": "has"
+    }
+   ],
+   "correct": "b",
+   "explanation": "'No sooner ... than' ile devrik past perfect."
+  },
+  {
+   "position": 20,
+   "category": "vocab_grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "The vaccine ---- to more than two million children since the programme began.",
+   "options": [
+    {
+     "id": "a",
+     "text": "has been given"
+    },
+    {
+     "id": "b",
+     "text": "is giving"
+    },
+    {
+     "id": "c",
+     "text": "has given"
+    },
+    {
+     "id": "d",
+     "text": "has been giving"
+    },
+    {
+     "id": "e",
+     "text": "was giving"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Süregelen edilgen yapı: present perfect passive."
+  },
+  {
+   "position": 21,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Heart disease is the leading cause of death worldwide. It develops when the arteries that supply the heart with blood become narrowed by fatty deposits, a process that can continue unnoticed for decades. When a clot (21) ---- the blood supply completely, part of the heart muscle dies, causing a heart attack. Risk factors include smoking, high blood pressure, high cholesterol and a lack of exercise, (22) ---- most of them can be changed. Doctors therefore advise patients to eat less salt, to stay active and to (23) ---- regular check-ups. Modern treatments such as stents, which are tiny tubes used to keep arteries open, have (24) ---- the chances of survival, but prevention remains far more effective and far (25) ---- expensive than treatment.",
+   "question_text": "Blank (1)",
+   "options": [
+    {
+     "id": "a",
+     "text": "opens"
+    },
+    {
+     "id": "b",
+     "text": "cleans"
+    },
+    {
+     "id": "c",
+     "text": "feeds"
+    },
+    {
+     "id": "d",
+     "text": "blocks"
+    },
+    {
+     "id": "e",
+     "text": "praises"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Pıhtı kan akışını tamamen tıkarsa: 'blocks'."
+  },
+  {
+   "position": 22,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Heart disease is the leading cause of death worldwide. It develops when the arteries that supply the heart with blood become narrowed by fatty deposits, a process that can continue unnoticed for decades. When a clot (21) ---- the blood supply completely, part of the heart muscle dies, causing a heart attack. Risk factors include smoking, high blood pressure, high cholesterol and a lack of exercise, (22) ---- most of them can be changed. Doctors therefore advise patients to eat less salt, to stay active and to (23) ---- regular check-ups. Modern treatments such as stents, which are tiny tubes used to keep arteries open, have (24) ---- the chances of survival, but prevention remains far more effective and far (25) ---- expensive than treatment.",
+   "question_text": "Blank (2)",
+   "options": [
+    {
+     "id": "a",
+     "text": "because"
+    },
+    {
+     "id": "b",
+     "text": "although"
+    },
+    {
+     "id": "c",
+     "text": "unless"
+    },
+    {
+     "id": "d",
+     "text": "whenever"
+    },
+    {
+     "id": "e",
+     "text": "once"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Risk faktörleri çok ama çoğu değiştirilebilir: 'although'."
+  },
+  {
+   "position": 23,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Heart disease is the leading cause of death worldwide. It develops when the arteries that supply the heart with blood become narrowed by fatty deposits, a process that can continue unnoticed for decades. When a clot (21) ---- the blood supply completely, part of the heart muscle dies, causing a heart attack. Risk factors include smoking, high blood pressure, high cholesterol and a lack of exercise, (22) ---- most of them can be changed. Doctors therefore advise patients to eat less salt, to stay active and to (23) ---- regular check-ups. Modern treatments such as stents, which are tiny tubes used to keep arteries open, have (24) ---- the chances of survival, but prevention remains far more effective and far (25) ---- expensive than treatment.",
+   "question_text": "Blank (3)",
+   "options": [
+    {
+     "id": "a",
+     "text": "forgive"
+    },
+    {
+     "id": "b",
+     "text": "resent"
+    },
+    {
+     "id": "c",
+     "text": "borrow"
+    },
+    {
+     "id": "d",
+     "text": "avoid"
+    },
+    {
+     "id": "e",
+     "text": "undergo"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Düzenli kontrollerden geçmek: 'undergo'."
+  },
+  {
+   "position": 24,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Heart disease is the leading cause of death worldwide. It develops when the arteries that supply the heart with blood become narrowed by fatty deposits, a process that can continue unnoticed for decades. When a clot (21) ---- the blood supply completely, part of the heart muscle dies, causing a heart attack. Risk factors include smoking, high blood pressure, high cholesterol and a lack of exercise, (22) ---- most of them can be changed. Doctors therefore advise patients to eat less salt, to stay active and to (23) ---- regular check-ups. Modern treatments such as stents, which are tiny tubes used to keep arteries open, have (24) ---- the chances of survival, but prevention remains far more effective and far (25) ---- expensive than treatment.",
+   "question_text": "Blank (4)",
+   "options": [
+    {
+     "id": "a",
+     "text": "forbidden"
+    },
+    {
+     "id": "b",
+     "text": "ignored"
+    },
+    {
+     "id": "c",
+     "text": "improved"
+    },
+    {
+     "id": "d",
+     "text": "painted"
+    },
+    {
+     "id": "e",
+     "text": "reduced"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Sağkalım şansını artırdı: 'improved'."
+  },
+  {
+   "position": 25,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Heart disease is the leading cause of death worldwide. It develops when the arteries that supply the heart with blood become narrowed by fatty deposits, a process that can continue unnoticed for decades. When a clot (21) ---- the blood supply completely, part of the heart muscle dies, causing a heart attack. Risk factors include smoking, high blood pressure, high cholesterol and a lack of exercise, (22) ---- most of them can be changed. Doctors therefore advise patients to eat less salt, to stay active and to (23) ---- regular check-ups. Modern treatments such as stents, which are tiny tubes used to keep arteries open, have (24) ---- the chances of survival, but prevention remains far more effective and far (25) ---- expensive than treatment.",
+   "question_text": "Blank (5)",
+   "options": [
+    {
+     "id": "a",
+     "text": "very"
+    },
+    {
+     "id": "b",
+     "text": "more"
+    },
+    {
+     "id": "c",
+     "text": "too"
+    },
+    {
+     "id": "d",
+     "text": "much"
+    },
+    {
+     "id": "e",
+     "text": "less"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Önleme tedaviden çok daha az pahalıdır: 'far less expensive'."
+  },
+  {
+   "position": 26,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "For most of history, hospitals were places where the poor went to die rather than to recover. Before the nineteenth century, patients often shared beds, surgery was carried out without any (26) ---- against infection, and many people left in worse condition than when they arrived. Reform came slowly. In the 1850s, nurses working in military hospitals observed that far more soldiers died of disease than of wounds, and they (27) ---- better ventilation, clean water and regular washing. The introduction of anaesthetics and antiseptics made surgery both painless and much safer. During the twentieth century, hospitals developed into centres of specialised care, (28) ---- laboratories, X-ray machines and intensive care units. Today, however, many health systems are (29) ---- pressure to shorten stays, because long periods in hospital can (30) ---- patients to new infections.",
+   "question_text": "Blank (1)",
+   "options": [
+    {
+     "id": "a",
+     "text": "protection"
+    },
+    {
+     "id": "b",
+     "text": "supervision"
+    },
+    {
+     "id": "c",
+     "text": "decoration"
+    },
+    {
+     "id": "d",
+     "text": "permission"
+    },
+    {
+     "id": "e",
+     "text": "ambition"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Enfeksiyona karşı koruma olmadan ameliyat: 'protection'."
+  },
+  {
+   "position": 27,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "For most of history, hospitals were places where the poor went to die rather than to recover. Before the nineteenth century, patients often shared beds, surgery was carried out without any (26) ---- against infection, and many people left in worse condition than when they arrived. Reform came slowly. In the 1850s, nurses working in military hospitals observed that far more soldiers died of disease than of wounds, and they (27) ---- better ventilation, clean water and regular washing. The introduction of anaesthetics and antiseptics made surgery both painless and much safer. During the twentieth century, hospitals developed into centres of specialised care, (28) ---- laboratories, X-ray machines and intensive care units. Today, however, many health systems are (29) ---- pressure to shorten stays, because long periods in hospital can (30) ---- patients to new infections.",
+   "question_text": "Blank (2)",
+   "options": [
+    {
+     "id": "a",
+     "text": "borrowed"
+    },
+    {
+     "id": "b",
+     "text": "avoided"
+    },
+    {
+     "id": "c",
+     "text": "resented"
+    },
+    {
+     "id": "d",
+     "text": "forgot"
+    },
+    {
+     "id": "e",
+     "text": "demanded"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Daha iyi havalandırma ve temiz su talep ettiler: 'demanded'."
+  },
+  {
+   "position": 28,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "For most of history, hospitals were places where the poor went to die rather than to recover. Before the nineteenth century, patients often shared beds, surgery was carried out without any (26) ---- against infection, and many people left in worse condition than when they arrived. Reform came slowly. In the 1850s, nurses working in military hospitals observed that far more soldiers died of disease than of wounds, and they (27) ---- better ventilation, clean water and regular washing. The introduction of anaesthetics and antiseptics made surgery both painless and much safer. During the twentieth century, hospitals developed into centres of specialised care, (28) ---- laboratories, X-ray machines and intensive care units. Today, however, many health systems are (29) ---- pressure to shorten stays, because long periods in hospital can (30) ---- patients to new infections.",
+   "question_text": "Blank (3)",
+   "options": [
+    {
+     "id": "a",
+     "text": "frightened of"
+    },
+    {
+     "id": "b",
+     "text": "tired of"
+    },
+    {
+     "id": "c",
+     "text": "afraid of"
+    },
+    {
+     "id": "d",
+     "text": "deprived of"
+    },
+    {
+     "id": "e",
+     "text": "equipped with"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Laboratuvar ve röntgen cihazlarıyla donatılmış: 'equipped with'."
+  },
+  {
+   "position": 29,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "For most of history, hospitals were places where the poor went to die rather than to recover. Before the nineteenth century, patients often shared beds, surgery was carried out without any (26) ---- against infection, and many people left in worse condition than when they arrived. Reform came slowly. In the 1850s, nurses working in military hospitals observed that far more soldiers died of disease than of wounds, and they (27) ---- better ventilation, clean water and regular washing. The introduction of anaesthetics and antiseptics made surgery both painless and much safer. During the twentieth century, hospitals developed into centres of specialised care, (28) ---- laboratories, X-ray machines and intensive care units. Today, however, many health systems are (29) ---- pressure to shorten stays, because long periods in hospital can (30) ---- patients to new infections.",
+   "question_text": "Blank (4)",
+   "options": [
+    {
+     "id": "a",
+     "text": "beside"
+    },
+    {
+     "id": "b",
+     "text": "over"
+    },
+    {
+     "id": "c",
+     "text": "under"
+    },
+    {
+     "id": "d",
+     "text": "among"
+    },
+    {
+     "id": "e",
+     "text": "above"
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Under pressure' = baskı altında."
+  },
+  {
+   "position": 30,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "For most of history, hospitals were places where the poor went to die rather than to recover. Before the nineteenth century, patients often shared beds, surgery was carried out without any (26) ---- against infection, and many people left in worse condition than when they arrived. Reform came slowly. In the 1850s, nurses working in military hospitals observed that far more soldiers died of disease than of wounds, and they (27) ---- better ventilation, clean water and regular washing. The introduction of anaesthetics and antiseptics made surgery both painless and much safer. During the twentieth century, hospitals developed into centres of specialised care, (28) ---- laboratories, X-ray machines and intensive care units. Today, however, many health systems are (29) ---- pressure to shorten stays, because long periods in hospital can (30) ---- patients to new infections.",
+   "question_text": "Blank (5)",
+   "options": [
+    {
+     "id": "a",
+     "text": "shelter"
+    },
+    {
+     "id": "b",
+     "text": "expose"
+    },
+    {
+     "id": "c",
+     "text": "reward"
+    },
+    {
+     "id": "d",
+     "text": "protect"
+    },
+    {
+     "id": "e",
+     "text": "invite"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Hastaları yeni enfeksiyonlara maruz bırakmak: 'expose'."
+  },
+  {
+   "position": 31,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Although the treatment is painful, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "it was developed in a university hospital"
+    },
+    {
+     "id": "b",
+     "text": "the waiting room has comfortable chairs"
+    },
+    {
+     "id": "c",
+     "text": "most patients recover within weeks"
+    },
+    {
+     "id": "d",
+     "text": "doctors work long hours at night"
+    },
+    {
+     "id": "e",
+     "text": "the clinic opened a new wing last summer"
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Although' karşıtlık bekler: acı verici ama hızlı iyileşme."
+  },
+  {
+   "position": 32,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Since the virus spreads through the air, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "many hospitals were built in the last century"
+    },
+    {
+     "id": "b",
+     "text": "the patients were given different drinks"
+    },
+    {
+     "id": "c",
+     "text": "doctors usually wear white clothes"
+    },
+    {
+     "id": "d",
+     "text": "winter is the longest season in some countries"
+    },
+    {
+     "id": "e",
+     "text": "wearing a mask lowers the risk"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Havadan bulaşma; maske riski azaltır."
+  },
+  {
+   "position": 33,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Unless the bleeding is stopped quickly, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "many accidents occur on the motorway"
+    },
+    {
+     "id": "b",
+     "text": "the ambulance was painted yellow"
+    },
+    {
+     "id": "c",
+     "text": "the hospital is near the station"
+    },
+    {
+     "id": "d",
+     "text": "the person may lose consciousness"
+    },
+    {
+     "id": "e",
+     "text": "the nurse had studied abroad"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Koşul: kanama durmazsa bilinç kaybı olabilir."
+  },
+  {
+   "position": 34,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "The patient followed the diet strictly; as a result, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "his doctor was transferred to another clinic"
+    },
+    {
+     "id": "b",
+     "text": "his brother visited him on Sunday"
+    },
+    {
+     "id": "c",
+     "text": "the hospital changed its name"
+    },
+    {
+     "id": "d",
+     "text": "his blood pressure fell to a normal level"
+    },
+    {
+     "id": "e",
+     "text": "the weather improved at the weekend"
+    }
+   ],
+   "correct": "d",
+   "explanation": "'As a result' sonuç bildirir."
+  },
+  {
+   "position": 35,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Medical knowledge has grown enormously, yet ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "doctors no longer need any training"
+    },
+    {
+     "id": "b",
+     "text": "hospitals have become unnecessary"
+    },
+    {
+     "id": "c",
+     "text": "many common illnesses have no sure cure"
+    },
+    {
+     "id": "d",
+     "text": "all diseases are now treated at home"
+    },
+    {
+     "id": "e",
+     "text": "patients have stopped asking questions"
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Yet' karşıtlık: bilgi arttı ama kesin tedavi yok."
+  },
+  {
+   "position": 36,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Not only does regular exercise strengthen the muscles, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "so it also improves the quality of sleep"
+    },
+    {
+     "id": "b",
+     "text": "while it also improves the quality of sleep"
+    },
+    {
+     "id": "c",
+     "text": "and it also improves the quality of sleep"
+    },
+    {
+     "id": "d",
+     "text": "since it also improves the quality of sleep"
+    },
+    {
+     "id": "e",
+     "text": "but it also improves the quality of sleep"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Not only ... but also' kalıbı."
+  },
+  {
+   "position": 37,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "The doctor ordered an X-ray in order to ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "explain the cost of the treatment"
+    },
+    {
+     "id": "b",
+     "text": "measure the length of the corridor"
+    },
+    {
+     "id": "c",
+     "text": "check whether the bone was broken"
+    },
+    {
+     "id": "d",
+     "text": "make the patient feel warmer"
+    },
+    {
+     "id": "e",
+     "text": "decide where the patient lived"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Amaç: kemiğin kırık olup olmadığını kontrol etmek."
+  },
+  {
+   "position": 38,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Had the ambulance been called immediately, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "the child would receive help in time"
+    },
+    {
+     "id": "b",
+     "text": "the child receives help in time"
+    },
+    {
+     "id": "c",
+     "text": "the child will receive help in time"
+    },
+    {
+     "id": "d",
+     "text": "the child would have been helped"
+    },
+    {
+     "id": "e",
+     "text": "the child had received help in time"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Üçüncü tip koşul: 'would have received'."
+  },
+  {
+   "position": 39,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Many people feel tired in winter, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "whereas the days are always very long"
+    },
+    {
+     "id": "b",
+     "text": "even if their clocks are regulated by winter"
+    },
+    {
+     "id": "c",
+     "text": "since there is less sunlight to regulate their body clock"
+    },
+    {
+     "id": "d",
+     "text": "although there is more sunlight to regulate their body clock"
+    },
+    {
+     "id": "e",
+     "text": "unless there is less sunlight in the morning"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Neden bildiren 'since'."
+  },
+  {
+   "position": 40,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Wilhelm Röntgen, ----, discovered X-rays in 1895.",
+   "options": [
+    {
+     "id": "a",
+     "text": "that received the first Nobel Prize in Physics"
+    },
+    {
+     "id": "b",
+     "text": "who received the first Nobel Prize in Physics"
+    },
+    {
+     "id": "c",
+     "text": "whose received the first Nobel Prize in Physics"
+    },
+    {
+     "id": "d",
+     "text": "what received the first Nobel Prize in Physics"
+    },
+    {
+     "id": "e",
+     "text": "whom received the first Nobel Prize in Physics"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Özel isimden sonra virgüllü yan cümle: 'who'."
+  },
+  {
+   "position": 41,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "If hospitals had more nurses, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "patients receive far better care"
+    },
+    {
+     "id": "b",
+     "text": "patients would get far better care"
+    },
+    {
+     "id": "c",
+     "text": "patients will receive far better care"
+    },
+    {
+     "id": "d",
+     "text": "patients had received far better care"
+    },
+    {
+     "id": "e",
+     "text": "patients received far better care"
+    }
+   ],
+   "correct": "b",
+   "explanation": "İkinci tip koşul: 'would receive'."
+  },
+  {
+   "position": 42,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "Although the drug is effective, it can cause serious side effects in patients with kidney problems.",
+   "options": [
+    {
+     "id": "a",
+     "text": "İlaç etkili olsa da böbrek sorunu olan hastalarda ciddi yan etkilere yol açabilir."
+    },
+    {
+     "id": "b",
+     "text": "İlaç, ciddi yan etkilere yol açtığı için böbrek hastalarında etkili değildir."
+    },
+    {
+     "id": "c",
+     "text": "İlacın yan etkileri ciddidir; bu yüzden böbrek hastalarında kullanılması zorunludur."
+    },
+    {
+     "id": "d",
+     "text": "Böbrek sorunu olan hastalar etkili ilacı kullandıkları için ciddi yan etki yaşarlar."
+    },
+    {
+     "id": "e",
+     "text": "İlaç etkili olduğu için böbrek sorunu olan hastalarda yan etki görülmez."
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Although' karşıtlığı ve 'can cause' korunmalı."
+  },
+  {
+   "position": 43,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "Researchers have found that people who eat a Mediterranean diet are less likely to develop heart disease.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Araştırmacılara göre Akdeniz tipi beslenenlerde kalp hastalığı olasılığı daha düşüktür."
+    },
+    {
+     "id": "b",
+     "text": "Araştırmacılar, kalp hastalığı olanların Akdeniz tipi beslendiğini bulmuştur."
+    },
+    {
+     "id": "c",
+     "text": "Kalp hastalığını araştıran kişiler Akdeniz tipi beslenmeyi bırakmıştır."
+    },
+    {
+     "id": "d",
+     "text": "Araştırmacılar, Akdeniz diyetinin kalp hastalığının tek nedeni olduğunu belirtmiştir."
+    },
+    {
+     "id": "e",
+     "text": "Akdeniz tipi beslenen kişilerde kalp hastalığı olasılığı daha yüksektir, diyor araştırmacılar."
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Less likely' = daha az olası."
+  },
+  {
+   "position": 44,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "Few patients realise how important it is to take their medicine at the same time each day.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Birçok hasta, ilaç almanın her gün aynı saatte yapılmasının önemini fark etmiştir."
+    },
+    {
+     "id": "b",
+     "text": "Çok az hasta, ilacı her gün aynı saatte almanın önemini fark eder."
+    },
+    {
+     "id": "c",
+     "text": "Hastaların fark ettiği önemli ilaçlar günün aynı saatinde alınmaktadır."
+    },
+    {
+     "id": "d",
+     "text": "Çok az ilaç, hastaların her gün aynı saatte alınmasıyla önem kazanır."
+    },
+    {
+     "id": "e",
+     "text": "Hastaların çoğu ilacı her gün farklı saatlerde almanın önemli olduğunu düşünür."
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Few patients realise' = çok az hasta fark eder."
+  },
+  {
+   "position": 45,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Düzenli uyku, bağışıklık sisteminin sağlıklı çalışması için büyük önem taşımaktadır.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The immune system is of great sleep for regular importance."
+    },
+    {
+     "id": "b",
+     "text": "Regular immune systems are important for working sleep."
+    },
+    {
+     "id": "c",
+     "text": "Great sleep regularly works for the importance of the immune system."
+    },
+    {
+     "id": "d",
+     "text": "Working properly, the immune system requires regular sleep of importance."
+    },
+    {
+     "id": "e",
+     "text": "Regular sleep is vital for the immune system to work well."
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Büyük önem taşımak' = be of great importance."
+  },
+  {
+   "position": 46,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Doktor, hastanın tedaviye iyi yanıt verdiğini ve yakında taburcu edilebileceğini söyledi.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The doctor said that the treatment was responding to the patient who was discharged soon."
+    },
+    {
+     "id": "b",
+     "text": "The patient said that the doctor could respond well and discharge the treatment."
+    },
+    {
+     "id": "c",
+     "text": "The discharged patient said that the doctor was treated well soon."
+    },
+    {
+     "id": "d",
+     "text": "The doctor said the patient was responding well and could soon be discharged."
+    },
+    {
+     "id": "e",
+     "text": "The doctor responded that the patient would soon treat the discharge well."
+    }
+   ],
+   "correct": "d",
+   "explanation": "Dolaylı anlatım ve edilgen 'be discharged'."
+  },
+  {
+   "position": 47,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Hastalığın erken evrede fark edilmesi, tedavinin başarı şansını önemli ölçüde artırmaktadır.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Noticing the disease early greatly increases the chance of successful treatment."
+    },
+    {
+     "id": "b",
+     "text": "Successful treatment greatly increases the chance of noticing the early stage."
+    },
+    {
+     "id": "c",
+     "text": "The early stage of treatment noticed the disease with a chance of success."
+    },
+    {
+     "id": "d",
+     "text": "The chance of a disease is noticed by the successful treatment of the early stage."
+    },
+    {
+     "id": "e",
+     "text": "Increasing the disease at an early stage notices the chance of treatment."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Neden-sonuç yönü: erken fark etmek başarı şansını artırır."
+  },
+  {
+   "position": 48,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Cancer is not a single disease but a group of more than a hundred, all of which begin when cells start to divide uncontrollably. Traditionally, doctors have relied on three main treatments: surgery to remove the tumour, radiotherapy to destroy it with focused radiation, and chemotherapy, which uses drugs to kill rapidly dividing cells. Because chemotherapy also harms healthy cells, such as those in the hair and the lining of the stomach, it often causes unpleasant side effects. In recent years, a fourth approach, immunotherapy, has attracted great attention. It aims not to attack the cancer directly but to help the patient's own immune system to recognise and destroy it. The results have been striking in some cancers, such as melanoma, yet the treatment does not work for everyone, and researchers are still trying to understand why.",
+   "question_text": "What do all forms of cancer have in common?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cells begin to divide uncontrollably."
+    },
+    {
+     "id": "b",
+     "text": "They all begin in the stomach."
+    },
+    {
+     "id": "c",
+     "text": "They are all caused by smoking."
+    },
+    {
+     "id": "d",
+     "text": "They can all be cured by surgery."
+    },
+    {
+     "id": "e",
+     "text": "They all produce a visible lump in the skin."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Tüm kanserlerde hücreler kontrolsüz bölünür."
+  },
+  {
+   "position": 49,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Cancer is not a single disease but a group of more than a hundred, all of which begin when cells start to divide uncontrollably. Traditionally, doctors have relied on three main treatments: surgery to remove the tumour, radiotherapy to destroy it with focused radiation, and chemotherapy, which uses drugs to kill rapidly dividing cells. Because chemotherapy also harms healthy cells, such as those in the hair and the lining of the stomach, it often causes unpleasant side effects. In recent years, a fourth approach, immunotherapy, has attracted great attention. It aims not to attack the cancer directly but to help the patient's own immune system to recognise and destroy it. The results have been striking in some cancers, such as melanoma, yet the treatment does not work for everyone, and researchers are still trying to understand why.",
+   "question_text": "Why does chemotherapy often cause side effects?",
+   "options": [
+    {
+     "id": "a",
+     "text": "It uses radiation rather than drugs."
+    },
+    {
+     "id": "b",
+     "text": "It also harms healthy cells that divide quickly."
+    },
+    {
+     "id": "c",
+     "text": "It removes part of the immune system."
+    },
+    {
+     "id": "d",
+     "text": "It is given only after the tumour has been removed."
+    },
+    {
+     "id": "e",
+     "text": "It is given to patients who are already weak."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Sağlıklı hücrelere de zarar verir."
+  },
+  {
+   "position": 50,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Cancer is not a single disease but a group of more than a hundred, all of which begin when cells start to divide uncontrollably. Traditionally, doctors have relied on three main treatments: surgery to remove the tumour, radiotherapy to destroy it with focused radiation, and chemotherapy, which uses drugs to kill rapidly dividing cells. Because chemotherapy also harms healthy cells, such as those in the hair and the lining of the stomach, it often causes unpleasant side effects. In recent years, a fourth approach, immunotherapy, has attracted great attention. It aims not to attack the cancer directly but to help the patient's own immune system to recognise and destroy it. The results have been striking in some cancers, such as melanoma, yet the treatment does not work for everyone, and researchers are still trying to understand why.",
+   "question_text": "How does immunotherapy work?",
+   "options": [
+    {
+     "id": "a",
+     "text": "It prevents healthy cells from dividing."
+    },
+    {
+     "id": "b",
+     "text": "It replaces healthy cells with new ones from donors."
+    },
+    {
+     "id": "c",
+     "text": "It kills rapidly dividing cells with drugs."
+    },
+    {
+     "id": "d",
+     "text": "It removes the tumour with focused radiation."
+    },
+    {
+     "id": "e",
+     "text": "It helps the body's own defences attack the cancer."
+    }
+   ],
+   "correct": "e",
+   "explanation": "Bağışıklık sisteminin kanseri tanıyıp yok etmesine yardım eder."
+  },
+  {
+   "position": 51,
+   "category": "reading",
+   "group": "r2",
+   "passage": "In 1895, the German physicist Wilhelm Röntgen was experimenting with electric currents in a glass tube when he noticed that a screen on the other side of his laboratory had begun to glow, even though the tube was covered with cardboard. He realised that an invisible kind of ray was passing through the cardboard. Within weeks, he had made a photograph of his wife's hand, in which the bones and her wedding ring were clearly visible. Because he did not know what the rays were, he named them 'X-rays', using the letter that mathematicians use for an unknown quantity. The discovery caused a sensation, and doctors began to use the new technique almost at once to find broken bones and bullets. It was only later that people realised that repeated exposure to X-rays can be harmful, and strict safety rules were introduced.",
+   "question_text": "How did Röntgen first notice the rays?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A nurse told him about a strange noise."
+    },
+    {
+     "id": "b",
+     "text": "A photograph of a hand turned black."
+    },
+    {
+     "id": "c",
+     "text": "The glass tube suddenly burst."
+    },
+    {
+     "id": "d",
+     "text": "A screen across the room began to glow."
+    },
+    {
+     "id": "e",
+     "text": "His wife told him about a strange light."
+    }
+   ],
+   "correct": "d",
+   "explanation": "Odanın diğer ucundaki ekran parladı."
+  },
+  {
+   "position": 52,
+   "category": "reading",
+   "group": "r2",
+   "passage": "In 1895, the German physicist Wilhelm Röntgen was experimenting with electric currents in a glass tube when he noticed that a screen on the other side of his laboratory had begun to glow, even though the tube was covered with cardboard. He realised that an invisible kind of ray was passing through the cardboard. Within weeks, he had made a photograph of his wife's hand, in which the bones and her wedding ring were clearly visible. Because he did not know what the rays were, he named them 'X-rays', using the letter that mathematicians use for an unknown quantity. The discovery caused a sensation, and doctors began to use the new technique almost at once to find broken bones and bullets. It was only later that people realised that repeated exposure to X-rays can be harmful, and strict safety rules were introduced.",
+   "question_text": "Why did he call them 'X-rays'?",
+   "options": [
+    {
+     "id": "a",
+     "text": "He did not know what they were."
+    },
+    {
+     "id": "b",
+     "text": "They came from a tube marked with an X."
+    },
+    {
+     "id": "c",
+     "text": "They could pass through only one kind of material."
+    },
+    {
+     "id": "d",
+     "text": "They were first used by a mathematician."
+    },
+    {
+     "id": "e",
+     "text": "They were named after the town of the discovery."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Ne olduklarını bilmediği için bilinmeyen anlamında X dedi."
+  },
+  {
+   "position": 53,
+   "category": "reading",
+   "group": "r2",
+   "passage": "In 1895, the German physicist Wilhelm Röntgen was experimenting with electric currents in a glass tube when he noticed that a screen on the other side of his laboratory had begun to glow, even though the tube was covered with cardboard. He realised that an invisible kind of ray was passing through the cardboard. Within weeks, he had made a photograph of his wife's hand, in which the bones and her wedding ring were clearly visible. Because he did not know what the rays were, he named them 'X-rays', using the letter that mathematicians use for an unknown quantity. The discovery caused a sensation, and doctors began to use the new technique almost at once to find broken bones and bullets. It was only later that people realised that repeated exposure to X-rays can be harmful, and strict safety rules were introduced.",
+   "question_text": "What was realised only later?",
+   "options": [
+    {
+     "id": "a",
+     "text": "X-rays cannot be used to take pictures of hands."
+    },
+    {
+     "id": "b",
+     "text": "Repeated exposure to X-rays can be harmful."
+    },
+    {
+     "id": "c",
+     "text": "Bullets cannot be found with X-rays."
+    },
+    {
+     "id": "d",
+     "text": "X-rays cannot pass through bone."
+    },
+    {
+     "id": "e",
+     "text": "Doctors had no use for the technique."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Tekrarlı maruziyetin zararlı olduğu sonradan anlaşıldı."
+  },
+  {
+   "position": 54,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Dementia is a general term for a decline in memory and thinking that is severe enough to interfere with everyday life. The most common form is Alzheimer's disease, in which abnormal proteins build up in the brain and gradually destroy nerve cells. Age is the strongest risk factor, but dementia is not an inevitable part of growing old, and many people live into their nineties with sharp minds. Studies suggest that some risk factors can be changed: high blood pressure, smoking, hearing loss and physical inactivity have all been linked to a greater risk. Staying socially active and mentally engaged also appears to help. At present, no treatment can cure Alzheimer's, although some drugs may slow the progress of symptoms for a time. For this reason, doctors stress the importance of support for families, since most people with dementia are cared for at home by relatives.",
+   "question_text": "What is the most common form of dementia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Alzheimer's disease"
+    },
+    {
+     "id": "b",
+     "text": "Hearing loss"
+    },
+    {
+     "id": "c",
+     "text": "Dementia caused by an injury to the head"
+    },
+    {
+     "id": "d",
+     "text": "A decline caused by physical inactivity"
+    },
+    {
+     "id": "e",
+     "text": "High blood pressure"
+    }
+   ],
+   "correct": "a",
+   "explanation": "En yaygın biçim Alzheimer hastalığıdır."
+  },
+  {
+   "position": 55,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Dementia is a general term for a decline in memory and thinking that is severe enough to interfere with everyday life. The most common form is Alzheimer's disease, in which abnormal proteins build up in the brain and gradually destroy nerve cells. Age is the strongest risk factor, but dementia is not an inevitable part of growing old, and many people live into their nineties with sharp minds. Studies suggest that some risk factors can be changed: high blood pressure, smoking, hearing loss and physical inactivity have all been linked to a greater risk. Staying socially active and mentally engaged also appears to help. At present, no treatment can cure Alzheimer's, although some drugs may slow the progress of symptoms for a time. For this reason, doctors stress the importance of support for families, since most people with dementia are cared for at home by relatives.",
+   "question_text": "What does the passage say about age and dementia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Age raises risk, but dementia is not inevitable."
+    },
+    {
+     "id": "b",
+     "text": "Dementia can be caught from other patients."
+    },
+    {
+     "id": "c",
+     "text": "Everyone who lives past ninety develops dementia."
+    },
+    {
+     "id": "d",
+     "text": "Dementia affects only people with sharp minds."
+    },
+    {
+     "id": "e",
+     "text": "Age has no connection with the disease."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Yaş en güçlü risk faktörü ama kaçınılmaz değildir."
+  },
+  {
+   "position": 56,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Dementia is a general term for a decline in memory and thinking that is severe enough to interfere with everyday life. The most common form is Alzheimer's disease, in which abnormal proteins build up in the brain and gradually destroy nerve cells. Age is the strongest risk factor, but dementia is not an inevitable part of growing old, and many people live into their nineties with sharp minds. Studies suggest that some risk factors can be changed: high blood pressure, smoking, hearing loss and physical inactivity have all been linked to a greater risk. Staying socially active and mentally engaged also appears to help. At present, no treatment can cure Alzheimer's, although some drugs may slow the progress of symptoms for a time. For this reason, doctors stress the importance of support for families, since most people with dementia are cared for at home by relatives.",
+   "question_text": "Why do doctors stress the support of families?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Specialists prefer not to treat elderly patients."
+    },
+    {
+     "id": "b",
+     "text": "Medicines for the disease are too expensive."
+    },
+    {
+     "id": "c",
+     "text": "Most patients are cared for at home by relatives."
+    },
+    {
+     "id": "d",
+     "text": "Relatives can cure the disease."
+    },
+    {
+     "id": "e",
+     "text": "Hospitals refuse to treat dementia."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Hastaların çoğuna evde akrabaları bakar."
+  },
+  {
+   "position": 57,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Telemedicine, the use of video calls and digital tools to provide health care at a distance, has expanded rapidly. For patients in remote villages, who may live hours from the nearest hospital, a consultation with a specialist on a screen can save a long and expensive journey. It is also convenient for people with chronic conditions, who can send measurements such as blood pressure or blood sugar to their doctor without leaving home. However, the approach has limits. A doctor cannot listen to a patient's chest or feel the abdomen through a camera, and some conditions can be diagnosed only by a physical examination. There are also concerns about privacy, since sensitive medical information travels over the internet, and about fairness, since older people and the poor may lack the equipment or the skills to use the service. Most experts therefore see telemedicine as a supplement to, not a replacement for, traditional care.",
+   "question_text": "Who benefits most from telemedicine according to the passage?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Companies that sell medical equipment"
+    },
+    {
+     "id": "b",
+     "text": "Doctors who work in large cities"
+    },
+    {
+     "id": "c",
+     "text": "Patients who need an urgent operation"
+    },
+    {
+     "id": "d",
+     "text": "Specialists who prefer to work from home"
+    },
+    {
+     "id": "e",
+     "text": "People who live far from hospitals"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Hastaneden uzakta yaşayanlar en çok yarar görür."
+  },
+  {
+   "position": 58,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Telemedicine, the use of video calls and digital tools to provide health care at a distance, has expanded rapidly. For patients in remote villages, who may live hours from the nearest hospital, a consultation with a specialist on a screen can save a long and expensive journey. It is also convenient for people with chronic conditions, who can send measurements such as blood pressure or blood sugar to their doctor without leaving home. However, the approach has limits. A doctor cannot listen to a patient's chest or feel the abdomen through a camera, and some conditions can be diagnosed only by a physical examination. There are also concerns about privacy, since sensitive medical information travels over the internet, and about fairness, since older people and the poor may lack the equipment or the skills to use the service. Most experts therefore see telemedicine as a supplement to, not a replacement for, traditional care.",
+   "question_text": "What is one limitation of telemedicine?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Specialists refuse to use video calls."
+    },
+    {
+     "id": "b",
+     "text": "A camera prevents physical examination."
+    },
+    {
+     "id": "c",
+     "text": "Video calls are too expensive for any hospital."
+    },
+    {
+     "id": "d",
+     "text": "Patients cannot send any measurements."
+    },
+    {
+     "id": "e",
+     "text": "Hospitals have stopped treating chronic conditions."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Kamera üzerinden fiziksel muayene yapılamaz."
+  },
+  {
+   "position": 59,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Telemedicine, the use of video calls and digital tools to provide health care at a distance, has expanded rapidly. For patients in remote villages, who may live hours from the nearest hospital, a consultation with a specialist on a screen can save a long and expensive journey. It is also convenient for people with chronic conditions, who can send measurements such as blood pressure or blood sugar to their doctor without leaving home. However, the approach has limits. A doctor cannot listen to a patient's chest or feel the abdomen through a camera, and some conditions can be diagnosed only by a physical examination. There are also concerns about privacy, since sensitive medical information travels over the internet, and about fairness, since older people and the poor may lack the equipment or the skills to use the service. Most experts therefore see telemedicine as a supplement to, not a replacement for, traditional care.",
+   "question_text": "What do most experts think about telemedicine?",
+   "options": [
+    {
+     "id": "a",
+     "text": "It should add to traditional care."
+    },
+    {
+     "id": "b",
+     "text": "It will probably be forgotten within a few years."
+    },
+    {
+     "id": "c",
+     "text": "It is useful only for the young."
+    },
+    {
+     "id": "d",
+     "text": "It is dangerous and must be banned."
+    },
+    {
+     "id": "e",
+     "text": "It should replace all hospital visits."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Geleneksel bakımın tamamlayıcısı olarak görülür."
+  },
+  {
+   "position": 60,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— I get a sharp pain in my lower back whenever I bend forward.\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Then you should bend forward even more often."
+    },
+    {
+     "id": "b",
+     "text": "Let me examine you, then we'll decide on a scan."
+    },
+    {
+     "id": "c",
+     "text": "I'm sure the pain is caused by your shoes."
+    },
+    {
+     "id": "d",
+     "text": "That's wonderful; back pain keeps people young."
+    },
+    {
+     "id": "e",
+     "text": "My own back hurts when I read the newspaper."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Önce muayene sonra tetkik mantıklıdır."
+  },
+  {
+   "position": 61,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Is it all right to drink alcohol while I'm taking this medicine?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "I'd advise against it; it can weaken the drug."
+    },
+    {
+     "id": "b",
+     "text": "It was written by a doctor in the last century."
+    },
+    {
+     "id": "c",
+     "text": "Yes, it will make the tablets taste sweeter."
+    },
+    {
+     "id": "d",
+     "text": "No, since the pharmacy sells drinks in bottles."
+    },
+    {
+     "id": "e",
+     "text": "That depends on the colour of the box."
+    }
+   ],
+   "correct": "a",
+   "explanation": "İlaçla alkol tavsiye edilmez."
+  },
+  {
+   "position": 62,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— How long will the recovery take after the operation?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "It takes a long time to walk to the hospital."
+    },
+    {
+     "id": "b",
+     "text": "Recovery is the name of a famous clinic."
+    },
+    {
+     "id": "c",
+     "text": "The operation was performed on a Tuesday."
+    },
+    {
+     "id": "d",
+     "text": "Usually about six weeks, though it varies."
+    },
+    {
+     "id": "e",
+     "text": "I would rather recover in the summer."
+    }
+   ],
+   "correct": "d",
+   "explanation": "Süre sorusuna süre bildiren yanıt verilir."
+  },
+  {
+   "position": 63,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Would you like me to arrange a follow-up appointment for next week?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Of course not; I have never been to a doctor's."
+    },
+    {
+     "id": "b",
+     "text": "Yes, please; Tuesday morning suits me best."
+    },
+    {
+     "id": "c",
+     "text": "No, I follow the instructions on my phone."
+    },
+    {
+     "id": "d",
+     "text": "Yes, next week is the seventh day of the month."
+    },
+    {
+     "id": "e",
+     "text": "I'm afraid the appointment is painted blue."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Randevu önerisine olumlu ve uygun yanıt."
+  },
+  {
+   "position": 64,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Although the pain had disappeared, the doctor told him to finish the course of tablets.",
+   "options": [
+    {
+     "id": "a",
+     "text": "He finished the tablets because the pain had disappeared."
+    },
+    {
+     "id": "b",
+     "text": "The doctor stopped the tablets once the pain was gone."
+    },
+    {
+     "id": "c",
+     "text": "He refused the tablets since the pain had disappeared."
+    },
+    {
+     "id": "d",
+     "text": "The pain returned because the doctor told him to stop."
+    },
+    {
+     "id": "e",
+     "text": "The pain was gone, but he was told to finish them."
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Although' karşıtlık bildirir."
+  },
+  {
+   "position": 65,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "The nurse could hardly have been kinder to the frightened child.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The nurse could not find the frightened child."
+    },
+    {
+     "id": "b",
+     "text": "The nurse was extremely kind to the child."
+    },
+    {
+     "id": "c",
+     "text": "The nurse was unkind to the frightened child."
+    },
+    {
+     "id": "d",
+     "text": "The nurse hardly noticed the child."
+    },
+    {
+     "id": "e",
+     "text": "The child was kinder to the nurse than expected."
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Could hardly have been kinder' = son derece nazikti."
+  },
+  {
+   "position": 66,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Unless the patient is monitored closely, complications may go unnoticed.",
+   "options": [
+    {
+     "id": "a",
+     "text": "If the patient is not watched, complications may be missed."
+    },
+    {
+     "id": "b",
+     "text": "The patient will be monitored once complications appear."
+    },
+    {
+     "id": "c",
+     "text": "Complications will be noticed only if the patient is left alone."
+    },
+    {
+     "id": "d",
+     "text": "Close monitoring causes complications to go unnoticed."
+    },
+    {
+     "id": "e",
+     "text": "Complications never occur in monitored patients."
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Unless' = 'if ... not'."
+  },
+  {
+   "position": 67,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Only after the test results had come back did the doctor decide on the treatment.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The test results came back after the treatment was decided."
+    },
+    {
+     "id": "b",
+     "text": "The doctor never decided on any treatment."
+    },
+    {
+     "id": "c",
+     "text": "The doctor chose the treatment before the test was done."
+    },
+    {
+     "id": "d",
+     "text": "The doctor chose the treatment only after the results."
+    },
+    {
+     "id": "e",
+     "text": "The results were decided by the treatment."
+    }
+   ],
+   "correct": "d",
+   "explanation": "'Only after ... did' = ...den sonra ancak."
+  },
+  {
+   "position": 68,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "A fever is the body's way of fighting infection. ---- For this reason, doctors do not always try to bring it down at once.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Thermometers are made of glass, metal or plastic."
+    },
+    {
+     "id": "b",
+     "text": "A raised temperature stops many germs multiplying."
+    },
+    {
+     "id": "c",
+     "text": "Some people prefer to drink hot tea when they are ill."
+    },
+    {
+     "id": "d",
+     "text": "Children often catch colds at nursery school."
+    },
+    {
+     "id": "e",
+     "text": "Hospitals keep records of patients' temperatures."
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Bu nedenle hemen düşürmeye çalışmazlar' sonucu, ateşin yararıyla bağlanır."
+  },
+  {
+   "position": 69,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "The spine is made up of thirty-three small bones called vertebrae. ---- Between them lie soft discs that act as cushions.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Several doctors recommend sleeping on a firm mattress."
+    },
+    {
+     "id": "b",
+     "text": "The skull protects the brain from injury."
+    },
+    {
+     "id": "c",
+     "text": "Some people practise yoga every morning."
+    },
+    {
+     "id": "d",
+     "text": "Together they protect the spinal cord."
+    },
+    {
+     "id": "e",
+     "text": "Back pain is among the most common complaints in adults."
+    }
+   ],
+   "correct": "d",
+   "explanation": "'Aralarında yastık diskler' ifadesi, öncesinde omurların işlevini gerektirir."
+  },
+  {
+   "position": 70,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Antibodies are produced after a vaccination. ---- This explains why some vaccines require a second or third dose.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Vaccines are usually stored in refrigerators."
+    },
+    {
+     "id": "b",
+     "text": "Smallpox was eradicated through worldwide vaccination."
+    },
+    {
+     "id": "c",
+     "text": "Sometimes the amount made is too small."
+    },
+    {
+     "id": "d",
+     "text": "Nurses give most injections in the upper arm."
+    },
+    {
+     "id": "e",
+     "text": "Many parents keep a record of their children's vaccines."
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Bu yüzden ikinci doz' sonucu, tek dozun yetersizliğiyle bağlanır."
+  },
+  {
+   "position": 71,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Many people believe that they must drink eight glasses of water every day. ---- The body also receives water from food and from other drinks.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rivers supply drinking water to many cities."
+    },
+    {
+     "id": "b",
+     "text": "Water is essential for life on Earth."
+    },
+    {
+     "id": "c",
+     "text": "Mineral water is sold in bottles in every supermarket."
+    },
+    {
+     "id": "d",
+     "text": "Athletes often drink more water during training."
+    },
+    {
+     "id": "e",
+     "text": "In fact, the amount needed varies between people."
+    }
+   ],
+   "correct": "e",
+   "explanation": "Sonraki cümle başka su kaynaklarını anlatır; boşluk sekiz bardak inancını çürütmeli."
+  },
+  {
+   "position": 72,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Muscles grow stronger when they are used regularly. ---- That is why people who stay in bed for long periods lose strength quickly.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Bones are stronger in young people than in old people."
+    },
+    {
+     "id": "b",
+     "text": "Weightlifters train in gyms several days a week."
+    },
+    {
+     "id": "c",
+     "text": "Protein can be found in meat, fish and beans."
+    },
+    {
+     "id": "d",
+     "text": "Athletes compete in many different sports."
+    },
+    {
+     "id": "e",
+     "text": "Without activity, muscle fibres shrink."
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Bu yüzden yatak istirahati kuvvet kaybettirir' sonucu, hareketsizliğin etkisiyle bağlanır."
+  },
+  {
+   "position": 73,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Mental health is as important as physical health. ---- For this reason, many workplaces now offer counselling services to their employees.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Offices are often built in the centre of cities."
+    },
+    {
+     "id": "b",
+     "text": "Many people take holidays in the summer months."
+    },
+    {
+     "id": "c",
+     "text": "Long stress and anxiety affect sleep and work."
+    },
+    {
+     "id": "d",
+     "text": "Employees receive their pay at the end of the month."
+    },
+    {
+     "id": "e",
+     "text": "Doctors work in hospitals, clinics and surgeries."
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Bu nedenle danışmanlık hizmeti' sonucu, stresin etkileriyle bağlanır."
+  },
+  {
+   "position": 74,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) The lungs are the main organs of the respiratory system.\n(II) Air enters through the nose and mouth and travels down the windpipe.\n(III) In tiny air sacs, oxygen passes into the blood.\n(IV) Venice is built on more than a hundred small islands.\n(V) Carbon dioxide leaves the body when we breathe out.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "d",
+   "explanation": "(IV) Venedik'e geçer; akciğer anlatımını bozar."
+  },
+  {
+   "position": 75,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) The thyroid is a small gland in the neck that produces hormones.\n(II) These hormones control how quickly the body uses energy.\n(III) If too little is produced, a person may feel tired and gain weight.\n(IV) Cinnamon is a spice obtained from the bark of a tree.\n(V) The condition can usually be treated with daily tablets.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "d",
+   "explanation": "(IV) tarçına geçer; tiroid anlatımını bozar."
+  },
+  {
+   "position": 76,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) First aid is the immediate help given to an injured person before professional care arrives.\n(II) Its aim is to save life and prevent the condition from becoming worse.\n(III) Simple actions, such as pressing on a wound, can stop dangerous bleeding.\n(IV) Copper is a metal that conducts heat and electricity well.\n(V) Many organisations offer short courses that anyone can attend.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "d",
+   "explanation": "(IV) bakıra geçer; ilk yardım anlatımını bozar."
+  },
+  {
+   "position": 77,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Eyes need a regular supply of tears to stay healthy.\n(II) Tears wash away dust and protect the surface from infection.\n(III) Some people produce too few tears, which makes their eyes feel dry.\n(IV) The Great Pyramid was built for the pharaoh Khufu.\n(V) Artificial tears, sold as eye drops, can relieve the discomfort.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "d",
+   "explanation": "(IV) piramide geçer; göz anlatımını bozar."
+  },
+  {
+   "position": 78,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Tetanus is a serious infection caused by bacteria found in soil and dust.\n(II) The bacteria enter the body through cuts or deep wounds.\n(III) They produce a toxin that causes painful stiffness in the muscles.\n(IV) Violins are made of spruce and maple wood.\n(V) Fortunately, a vaccine gives long-lasting protection against the disease.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "d",
+   "explanation": "(IV) kemana geçer; tetanoz anlatımını bozar."
+  },
+  {
+   "position": 79,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Bones are living tissue that is constantly being renewed.\n(II) Calcium is the mineral that makes them hard and strong.\n(III) With age, the body may lose more bone than it replaces.\n(IV) The invention of the telephone is credited to Alexander Graham Bell.\n(V) This condition, called osteoporosis, makes fractures more likely.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "d",
+   "explanation": "(IV) telefona geçer; kemik anlatımını bozar."
+  },
+  {
+   "position": 80,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Vitamin K is essential for blood to clot properly.\n(II) Without it, even a small cut could bleed for a long time.\n(III) It is found in green vegetables such as spinach and cabbage.\n(IV) Football is the most popular sport in the world.\n(V) Newborn babies are often given an injection of it as a precaution.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "d",
+   "explanation": "(IV) futbola geçer; K vitamini anlatımını bozar."
+  }
+ ],
+ "year": 2027,
+ "season": 4
+}

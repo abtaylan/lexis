@@ -1,0 +1,2490 @@
+{
+ "exam_type": "yds",
+ "lang": "de",
+ "field": null,
+ "source": "claude-author-live",
+ "questions": [
+  {
+   "position": 1,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Die Regierung hat beschlossen, neue Maßnahmen zum Schutz der Umwelt zu ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "ergreifen"
+    },
+    {
+     "id": "b",
+     "text": "schälen"
+    },
+    {
+     "id": "c",
+     "text": "sticken"
+    },
+    {
+     "id": "d",
+     "text": "singen"
+    },
+    {
+     "id": "e",
+     "text": "mischen"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Önlem almak."
+  },
+  {
+   "position": 2,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Nach der langen Krankheit hat der Patient seine Kräfte nur langsam ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "gemalt"
+    },
+    {
+     "id": "b",
+     "text": "geschrieben"
+    },
+    {
+     "id": "c",
+     "text": "verkauft"
+    },
+    {
+     "id": "d",
+     "text": "wiedererlangt"
+    },
+    {
+     "id": "e",
+     "text": "verschenkt"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Güç toparlamak."
+  },
+  {
+   "position": 3,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Die Studenten haben ihre ---- vor Ablauf der Frist abgegeben.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Arbeiten"
+    },
+    {
+     "id": "b",
+     "text": "Teppiche"
+    },
+    {
+     "id": "c",
+     "text": "Laken"
+    },
+    {
+     "id": "d",
+     "text": "Regenschirme"
+    },
+    {
+     "id": "e",
+     "text": "Kämme"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Ödevler."
+  },
+  {
+   "position": 4,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Die neue Software ermöglicht es, die Daten in wenigen Sekunden zu ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "nähen"
+    },
+    {
+     "id": "b",
+     "text": "meißeln"
+    },
+    {
+     "id": "c",
+     "text": "verarbeiten"
+    },
+    {
+     "id": "d",
+     "text": "gießen"
+    },
+    {
+     "id": "e",
+     "text": "grüßen"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Işlemek."
+  },
+  {
+   "position": 5,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Er ist ein sehr ---- Sportler: Selbst nach der Verletzung hat er nie aufgehört zu trainieren.",
+   "options": [
+    {
+     "id": "a",
+     "text": "hartnäckiger"
+    },
+    {
+     "id": "b",
+     "text": "tollpatschiger"
+    },
+    {
+     "id": "c",
+     "text": "schüchterner"
+    },
+    {
+     "id": "d",
+     "text": "zerstreuter"
+    },
+    {
+     "id": "e",
+     "text": "fauler"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Azimli."
+  },
+  {
+   "position": 6,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Die Konferenz hatte wichtige ---- auf die öffentliche Debatte.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Auswirkungen"
+    },
+    {
+     "id": "b",
+     "text": "Brunnen"
+    },
+    {
+     "id": "c",
+     "text": "Suppen"
+    },
+    {
+     "id": "d",
+     "text": "Frisuren"
+    },
+    {
+     "id": "e",
+     "text": "Mehle"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Yansımalar."
+  },
+  {
+   "position": 7,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Wenn du aufmerksamer ----, hättest du den Fehler nicht gemacht.",
+   "options": [
+    {
+     "id": "a",
+     "text": "gewesen wärst"
+    },
+    {
+     "id": "b",
+     "text": "wärest geblieben"
+    },
+    {
+     "id": "c",
+     "text": "warst"
+    },
+    {
+     "id": "d",
+     "text": "gewesen bist"
+    },
+    {
+     "id": "e",
+     "text": "bist"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Üçüncü tip."
+  },
+  {
+   "position": 8,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Ich glaube, dass der Zug schon ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "abfahren wird"
+    },
+    {
+     "id": "b",
+     "text": "abfuhr hat"
+    },
+    {
+     "id": "c",
+     "text": "abgefahren ist"
+    },
+    {
+     "id": "d",
+     "text": "abgefahren werden"
+    },
+    {
+     "id": "e",
+     "text": "abfährt gewesen"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Geçmiş."
+  },
+  {
+   "position": 9,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Der Junge, ---- ich das Buch geliehen habe, hat es verloren.",
+   "options": [
+    {
+     "id": "a",
+     "text": "dessen"
+    },
+    {
+     "id": "b",
+     "text": "das"
+    },
+    {
+     "id": "c",
+     "text": "dem"
+    },
+    {
+     "id": "d",
+     "text": "den"
+    },
+    {
+     "id": "e",
+     "text": "der"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Ilgi."
+  },
+  {
+   "position": 10,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Er versprach uns, dass er am nächsten Tag ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "zurückkommt gerade"
+    },
+    {
+     "id": "b",
+     "text": "zurückkommen werde"
+    },
+    {
+     "id": "c",
+     "text": "zurückkam wird"
+    },
+    {
+     "id": "d",
+     "text": "zurückgekommen sei hat"
+    },
+    {
+     "id": "e",
+     "text": "zurückkomme war"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Dolaylı."
+  },
+  {
+   "position": 11,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Nachdem er die ganze Nacht ----, war er völlig erschöpft.",
+   "options": [
+    {
+     "id": "a",
+     "text": "arbeiten wird"
+    },
+    {
+     "id": "b",
+     "text": "arbeitete hatte"
+    },
+    {
+     "id": "c",
+     "text": "gearbeitet hat sein"
+    },
+    {
+     "id": "d",
+     "text": "arbeitet"
+    },
+    {
+     "id": "e",
+     "text": "gearbeitet hatte"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Plusquamperfekt."
+  },
+  {
+   "position": 12,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Die Informationen ---- gestern Morgen auf der Webseite veröffentlicht.",
+   "options": [
+    {
+     "id": "a",
+     "text": "worden"
+    },
+    {
+     "id": "b",
+     "text": "werden"
+    },
+    {
+     "id": "c",
+     "text": "wurden"
+    },
+    {
+     "id": "d",
+     "text": "wären"
+    },
+    {
+     "id": "e",
+     "text": "sind"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Edilgen."
+  },
+  {
+   "position": 13,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Ich gehe nicht aus dem Haus, ---- es aufhört zu regnen.",
+   "options": [
+    {
+     "id": "a",
+     "text": "bis"
+    },
+    {
+     "id": "b",
+     "text": "sobald nicht"
+    },
+    {
+     "id": "c",
+     "text": "weil"
+    },
+    {
+     "id": "d",
+     "text": "während"
+    },
+    {
+     "id": "e",
+     "text": "damit"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Bis."
+  },
+  {
+   "position": 14,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Ich hätte gern ein Auto, das wenig Benzin ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "verbraucht wird"
+    },
+    {
+     "id": "b",
+     "text": "verbraucht"
+    },
+    {
+     "id": "c",
+     "text": "verbrauchend"
+    },
+    {
+     "id": "d",
+     "text": "verbrauchen wird"
+    },
+    {
+     "id": "e",
+     "text": "verbrauchte hatte"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Belirsiz."
+  },
+  {
+   "position": 15,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Er hat seinen Abschluss gemacht, ---- er jahrelang abends gearbeitet hatte.",
+   "options": [
+    {
+     "id": "a",
+     "text": "ohne dass"
+    },
+    {
+     "id": "b",
+     "text": "nachdem"
+    },
+    {
+     "id": "c",
+     "text": "weil nicht"
+    },
+    {
+     "id": "d",
+     "text": "bevor"
+    },
+    {
+     "id": "e",
+     "text": "anstatt"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Zaman."
+  },
+  {
+   "position": 16,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Sie hat ruhiger geantwortet, ---- ich erwartet hatte.",
+   "options": [
+    {
+     "id": "a",
+     "text": "ob"
+    },
+    {
+     "id": "b",
+     "text": "wie"
+    },
+    {
+     "id": "c",
+     "text": "als"
+    },
+    {
+     "id": "d",
+     "text": "denn"
+    },
+    {
+     "id": "e",
+     "text": "so"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Mukayese."
+  },
+  {
+   "position": 17,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Schokolade hat in der Schweiz und in Deutschland eine lange Tradition. Im 18. Jahrhundert (17) ---- Kakao noch so teuer, dass ihn nur reiche Familien trinken konnten. Erst die Erfindung neuer Maschinen im 19. Jahrhundert machte es möglich, feste Tafelschokolade (18) ---- herzustellen. Heute essen die Deutschen im Durchschnitt mehr als zehn Kilogramm Schokolade pro Jahr, (19) ---- sie zu den größten Verbrauchern der Welt gehören. Besonders beliebt sind Sorten mit Haselnüssen, (20) ---- viele Hersteller (21) ---- spezielle Rezepte entwickeln.",
+   "question_text": "Blank (1)",
+   "options": [
+    {
+     "id": "a",
+     "text": "sein"
+    },
+    {
+     "id": "b",
+     "text": "ist"
+    },
+    {
+     "id": "c",
+     "text": "wurde"
+    },
+    {
+     "id": "d",
+     "text": "war"
+    },
+    {
+     "id": "e",
+     "text": "hatte"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Geçmiş."
+  },
+  {
+   "position": 18,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Schokolade hat in der Schweiz und in Deutschland eine lange Tradition. Im 18. Jahrhundert (17) ---- Kakao noch so teuer, dass ihn nur reiche Familien trinken konnten. Erst die Erfindung neuer Maschinen im 19. Jahrhundert machte es möglich, feste Tafelschokolade (18) ---- herzustellen. Heute essen die Deutschen im Durchschnitt mehr als zehn Kilogramm Schokolade pro Jahr, (19) ---- sie zu den größten Verbrauchern der Welt gehören. Besonders beliebt sind Sorten mit Haselnüssen, (20) ---- viele Hersteller (21) ---- spezielle Rezepte entwickeln.",
+   "question_text": "Blank (2)",
+   "options": [
+    {
+     "id": "a",
+     "text": "schwer"
+    },
+    {
+     "id": "b",
+     "text": "kaum"
+    },
+    {
+     "id": "c",
+     "text": "selten"
+    },
+    {
+     "id": "d",
+     "text": "billig"
+    },
+    {
+     "id": "e",
+     "text": "niemals"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Ucuz."
+  },
+  {
+   "position": 19,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Schokolade hat in der Schweiz und in Deutschland eine lange Tradition. Im 18. Jahrhundert (17) ---- Kakao noch so teuer, dass ihn nur reiche Familien trinken konnten. Erst die Erfindung neuer Maschinen im 19. Jahrhundert machte es möglich, feste Tafelschokolade (18) ---- herzustellen. Heute essen die Deutschen im Durchschnitt mehr als zehn Kilogramm Schokolade pro Jahr, (19) ---- sie zu den größten Verbrauchern der Welt gehören. Besonders beliebt sind Sorten mit Haselnüssen, (20) ---- viele Hersteller (21) ---- spezielle Rezepte entwickeln.",
+   "question_text": "Blank (3)",
+   "options": [
+    {
+     "id": "a",
+     "text": "damit nicht"
+    },
+    {
+     "id": "b",
+     "text": "obwohl"
+    },
+    {
+     "id": "c",
+     "text": "sodass"
+    },
+    {
+     "id": "d",
+     "text": "weil"
+    },
+    {
+     "id": "e",
+     "text": "ob"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Sonuç."
+  },
+  {
+   "position": 20,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Schokolade hat in der Schweiz und in Deutschland eine lange Tradition. Im 18. Jahrhundert (17) ---- Kakao noch so teuer, dass ihn nur reiche Familien trinken konnten. Erst die Erfindung neuer Maschinen im 19. Jahrhundert machte es möglich, feste Tafelschokolade (18) ---- herzustellen. Heute essen die Deutschen im Durchschnitt mehr als zehn Kilogramm Schokolade pro Jahr, (19) ---- sie zu den größten Verbrauchern der Welt gehören. Besonders beliebt sind Sorten mit Haselnüssen, (20) ---- viele Hersteller (21) ---- spezielle Rezepte entwickeln.",
+   "question_text": "Blank (4)",
+   "options": [
+    {
+     "id": "a",
+     "text": "woher"
+    },
+    {
+     "id": "b",
+     "text": "wohin"
+    },
+    {
+     "id": "c",
+     "text": "wofür nicht"
+    },
+    {
+     "id": "d",
+     "text": "womit nicht"
+    },
+    {
+     "id": "e",
+     "text": "weshalb"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Bu yüzden."
+  },
+  {
+   "position": 21,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Schokolade hat in der Schweiz und in Deutschland eine lange Tradition. Im 18. Jahrhundert (17) ---- Kakao noch so teuer, dass ihn nur reiche Familien trinken konnten. Erst die Erfindung neuer Maschinen im 19. Jahrhundert machte es möglich, feste Tafelschokolade (18) ---- herzustellen. Heute essen die Deutschen im Durchschnitt mehr als zehn Kilogramm Schokolade pro Jahr, (19) ---- sie zu den größten Verbrauchern der Welt gehören. Besonders beliebt sind Sorten mit Haselnüssen, (20) ---- viele Hersteller (21) ---- spezielle Rezepte entwickeln.",
+   "question_text": "Blank (5)",
+   "options": [
+    {
+     "id": "a",
+     "text": "niemals"
+    },
+    {
+     "id": "b",
+     "text": "immer neue"
+    },
+    {
+     "id": "c",
+     "text": "nur alte"
+    },
+    {
+     "id": "d",
+     "text": "keine"
+    },
+    {
+     "id": "e",
+     "text": "kaum"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Yeni."
+  },
+  {
+   "position": 22,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Das Wattenmeer an der Nordseeküste ist ein einzigartiger Lebensraum. Bei Ebbe zieht sich das Wasser weit zurück, (22) ---- der Meeresboden stundenlang trocken liegt. Dann kann man bei geführten Wanderungen Muscheln, Krebse und Würmer entdecken. Millionen Zugvögel nutzen das Gebiet als Rastplatz, (23) ---- es dort reichlich Nahrung gibt. Seit 2009 (24) ---- das Wattenmeer zum Welterbe der UNESCO. Der Klimawandel (25) ---- jedoch den Meeresspiegel, (26) ---- die Küstengebiete langfristig gefährdet sind.",
+   "question_text": "Blank (1)",
+   "options": [
+    {
+     "id": "a",
+     "text": "bevor"
+    },
+    {
+     "id": "b",
+     "text": "sodass"
+    },
+    {
+     "id": "c",
+     "text": "obwohl"
+    },
+    {
+     "id": "d",
+     "text": "damit nicht"
+    },
+    {
+     "id": "e",
+     "text": "weil"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Sonuç."
+  },
+  {
+   "position": 23,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Das Wattenmeer an der Nordseeküste ist ein einzigartiger Lebensraum. Bei Ebbe zieht sich das Wasser weit zurück, (22) ---- der Meeresboden stundenlang trocken liegt. Dann kann man bei geführten Wanderungen Muscheln, Krebse und Würmer entdecken. Millionen Zugvögel nutzen das Gebiet als Rastplatz, (23) ---- es dort reichlich Nahrung gibt. Seit 2009 (24) ---- das Wattenmeer zum Welterbe der UNESCO. Der Klimawandel (25) ---- jedoch den Meeresspiegel, (26) ---- die Küstengebiete langfristig gefährdet sind.",
+   "question_text": "Blank (2)",
+   "options": [
+    {
+     "id": "a",
+     "text": "damit"
+    },
+    {
+     "id": "b",
+     "text": "weil"
+    },
+    {
+     "id": "c",
+     "text": "obwohl"
+    },
+    {
+     "id": "d",
+     "text": "falls"
+    },
+    {
+     "id": "e",
+     "text": "bevor"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Neden."
+  },
+  {
+   "position": 24,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Das Wattenmeer an der Nordseeküste ist ein einzigartiger Lebensraum. Bei Ebbe zieht sich das Wasser weit zurück, (22) ---- der Meeresboden stundenlang trocken liegt. Dann kann man bei geführten Wanderungen Muscheln, Krebse und Würmer entdecken. Millionen Zugvögel nutzen das Gebiet als Rastplatz, (23) ---- es dort reichlich Nahrung gibt. Seit 2009 (24) ---- das Wattenmeer zum Welterbe der UNESCO. Der Klimawandel (25) ---- jedoch den Meeresspiegel, (26) ---- die Küstengebiete langfristig gefährdet sind.",
+   "question_text": "Blank (3)",
+   "options": [
+    {
+     "id": "a",
+     "text": "gehörte hat"
+    },
+    {
+     "id": "b",
+     "text": "gehören"
+    },
+    {
+     "id": "c",
+     "text": "gehörend"
+    },
+    {
+     "id": "d",
+     "text": "gehört"
+    },
+    {
+     "id": "e",
+     "text": "gehört wird"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Şimdiki."
+  },
+  {
+   "position": 25,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Das Wattenmeer an der Nordseeküste ist ein einzigartiger Lebensraum. Bei Ebbe zieht sich das Wasser weit zurück, (22) ---- der Meeresboden stundenlang trocken liegt. Dann kann man bei geführten Wanderungen Muscheln, Krebse und Würmer entdecken. Millionen Zugvögel nutzen das Gebiet als Rastplatz, (23) ---- es dort reichlich Nahrung gibt. Seit 2009 (24) ---- das Wattenmeer zum Welterbe der UNESCO. Der Klimawandel (25) ---- jedoch den Meeresspiegel, (26) ---- die Küstengebiete langfristig gefährdet sind.",
+   "question_text": "Blank (4)",
+   "options": [
+    {
+     "id": "a",
+     "text": "lässt"
+    },
+    {
+     "id": "b",
+     "text": "ließ hat"
+    },
+    {
+     "id": "c",
+     "text": "gelassen"
+    },
+    {
+     "id": "d",
+     "text": "lässt wird"
+    },
+    {
+     "id": "e",
+     "text": "lassen"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Şimdiki."
+  },
+  {
+   "position": 26,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Das Wattenmeer an der Nordseeküste ist ein einzigartiger Lebensraum. Bei Ebbe zieht sich das Wasser weit zurück, (22) ---- der Meeresboden stundenlang trocken liegt. Dann kann man bei geführten Wanderungen Muscheln, Krebse und Würmer entdecken. Millionen Zugvögel nutzen das Gebiet als Rastplatz, (23) ---- es dort reichlich Nahrung gibt. Seit 2009 (24) ---- das Wattenmeer zum Welterbe der UNESCO. Der Klimawandel (25) ---- jedoch den Meeresspiegel, (26) ---- die Küstengebiete langfristig gefährdet sind.",
+   "question_text": "Blank (5)",
+   "options": [
+    {
+     "id": "a",
+     "text": "bevor"
+    },
+    {
+     "id": "b",
+     "text": "weil"
+    },
+    {
+     "id": "c",
+     "text": "damit nicht"
+    },
+    {
+     "id": "d",
+     "text": "obwohl"
+    },
+    {
+     "id": "e",
+     "text": "sodass"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Sonuç."
+  },
+  {
+   "position": 27,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Obwohl der Weg weit war, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "kamen alle Gäste pünktlich zur Feier"
+    },
+    {
+     "id": "b",
+     "text": "war die Feier schon vorbei ve bu hâlâ sürüyor"
+    },
+    {
+     "id": "c",
+     "text": "fuhr man deshalb nicht los"
+    },
+    {
+     "id": "d",
+     "text": "blieben alle Gäste zu Hause diye yorumlandı"
+    },
+    {
+     "id": "e",
+     "text": "kam niemand zur Feier"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Karşıtlık."
+  },
+  {
+   "position": 28,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Wenn ich mein Studium beendet habe, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "werde ich eine Stelle im Bereich Forschung suchen"
+    },
+    {
+     "id": "b",
+     "text": "suchte ich immer ein neues Hobby"
+    },
+    {
+     "id": "c",
+     "text": "hätte ich früher eine Stelle gesucht in den meisten Fällen"
+    },
+    {
+     "id": "d",
+     "text": "habe ich letztes Jahr eine Stelle gesucht im Grunde"
+    },
+    {
+     "id": "e",
+     "text": "habe ich das Studium gestern beendet"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Gelecek."
+  },
+  {
+   "position": 29,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Wenn ich von dem Unfall gewusst hätte, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "habe ich dich gestern angerufen"
+    },
+    {
+     "id": "b",
+     "text": "rufe ich dich morgen früh an"
+    },
+    {
+     "id": "c",
+     "text": "rufe ich dich gleich an"
+    },
+    {
+     "id": "d",
+     "text": "hätte ich dich sofort angerufen"
+    },
+    {
+     "id": "e",
+     "text": "rief ich dich jeden Tag an"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Üçüncü tip."
+  },
+  {
+   "position": 30,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Um Staus zu vermeiden, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "öffnen die Läden um neun"
+    },
+    {
+     "id": "b",
+     "text": "wurde die Straße vor Kurzem asphaltiert diye yorumlandı"
+    },
+    {
+     "id": "c",
+     "text": "ist das Dorf von Hügeln umgeben"
+    },
+    {
+     "id": "d",
+     "text": "fahren viele Arbeitnehmer sehr früh am Morgen los"
+    },
+    {
+     "id": "e",
+     "text": "kommen im Sommer viele Touristen ve bunun önemi büyük"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Amaç."
+  },
+  {
+   "position": 31,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Je mehr er trainiert, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "desto weniger läuft er jeden Tag im Grunde"
+    },
+    {
+     "id": "b",
+     "text": "desto müder wird er ohne Grund"
+    },
+    {
+     "id": "c",
+     "text": "desto häufiger lässt er Training ausfallen"
+    },
+    {
+     "id": "d",
+     "text": "desto besser schläft er nachts"
+    },
+    {
+     "id": "e",
+     "text": "desto besser werden seine Ergebnisse"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Je… desto."
+  },
+  {
+   "position": 32,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Wegen des starken Windes ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "war das Wetter herrlich"
+    },
+    {
+     "id": "b",
+     "text": "half der Wind den Touristen wie üblich"
+    },
+    {
+     "id": "c",
+     "text": "blieben die Fähren im Hafen"
+    },
+    {
+     "id": "d",
+     "text": "fuhren alle pünktlich ab"
+    },
+    {
+     "id": "e",
+     "text": "war das Meer vollkommen ruhig"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Sebep."
+  },
+  {
+   "position": 33,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Obwohl er ein gutes Gehalt hat, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "hat er sich deshalb ein Haus gekauft"
+    },
+    {
+     "id": "b",
+     "text": "ist er mit dem Ergebnis sehr zufrieden"
+    },
+    {
+     "id": "c",
+     "text": "hat er viel Geld gespart"
+    },
+    {
+     "id": "d",
+     "text": "kann er nichts sparen"
+    },
+    {
+     "id": "e",
+     "text": "hat er ein Konto eröffnet"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Karşıtlık."
+  },
+  {
+   "position": 34,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Da das Museum montags geschlossen ist, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "war der Besuch für gestern geplant"
+    },
+    {
+     "id": "b",
+     "text": "besuchen wir es am Dienstag"
+    },
+    {
+     "id": "c",
+     "text": "besuchen wir es am Montagmorgen"
+    },
+    {
+     "id": "d",
+     "text": "sind die Karten günstig"
+    },
+    {
+     "id": "e",
+     "text": "ist das Museum seit vielen Jahren zu"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Sebep."
+  },
+  {
+   "position": 35,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Bis er das Problem gelöst hat, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "ist die Lösung sehr einfach"
+    },
+    {
+     "id": "b",
+     "text": "ist sie früher gegangen"
+    },
+    {
+     "id": "c",
+     "text": "sind alle schon nach Hause gegangen"
+    },
+    {
+     "id": "d",
+     "text": "hat er das Büro früh verlassen ve bu hâlâ sürüyor"
+    },
+    {
+     "id": "e",
+     "text": "wird er das Büro nicht verlassen"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Bis."
+  },
+  {
+   "position": 36,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Das Paket, ---- von einem Kurier, kam heute Morgen an.",
+   "options": [
+    {
+     "id": "a",
+     "text": "liefern"
+    },
+    {
+     "id": "b",
+     "text": "Lieferung"
+    },
+    {
+     "id": "c",
+     "text": "geliefert"
+    },
+    {
+     "id": "d",
+     "text": "liefert"
+    },
+    {
+     "id": "e",
+     "text": "liefernd"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Partizip."
+  },
+  {
+   "position": 37,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "Aller Anfang ist schwer.",
+   "options": [
+    {
+     "id": "a",
+     "text": "İyi başlayan işin yarısını bitirir."
+    },
+    {
+     "id": "b",
+     "text": "Her başlangıç zordur."
+    },
+    {
+     "id": "c",
+     "text": "Başlamak hiç zor değildir."
+    },
+    {
+     "id": "d",
+     "text": "İşe geç başlayan yarıda bırakır."
+    },
+    {
+     "id": "e",
+     "text": "Son her zaman başlangıçtan zordur."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Atasözü."
+  },
+  {
+   "position": 38,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "Die Leitung hat angekündigt, dass die Renovierungsarbeiten nächsten Monat beginnen.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Çalışanlar yenileme için gelecek ay izin istedi ve bunun önemi büyük."
+    },
+    {
+     "id": "b",
+     "text": "Yenileme çalışmaları duyurulmadan başladı."
+    },
+    {
+     "id": "c",
+     "text": "Yönetim yenileme çalışmalarını iptal etti."
+    },
+    {
+     "id": "d",
+     "text": "Yönetim, yenileme çalışmalarının gelecek ay başlayacağını duyurdu."
+    },
+    {
+     "id": "e",
+     "text": "Yönetim yenileme çalışmalarının geçen ay bittiğini duyurdu diye yorumlandı."
+    }
+   ],
+   "correct": "d",
+   "explanation": "Duyuru."
+  },
+  {
+   "position": 39,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "So sehr ich mich auch anstrenge, ich kann mich nicht an seinen Namen erinnern.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ne kadar uğraşsam da adını hatırlayamıyorum."
+    },
+    {
+     "id": "b",
+     "text": "Onun çabasına rağmen adımı hatırlamadı."
+    },
+    {
+     "id": "c",
+     "text": "Adını hatırlamak için hiç çaba göstermedim ve bu hâlâ sürüyor."
+    },
+    {
+     "id": "d",
+     "text": "Adını hatırlayınca çok sevindim."
+    },
+    {
+     "id": "e",
+     "text": "Çabaladığım için adını hemen hatırladım ve bu hâlâ sürüyor."
+    }
+   ],
+   "correct": "a",
+   "explanation": "So sehr."
+  },
+  {
+   "position": 40,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Bu bölgede yağmur nadiren yağdığı için tarım zor.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Da es in dieser Gegend oft regnet, ist die Landwirtschaft leicht wie üblich."
+    },
+    {
+     "id": "b",
+     "text": "Es regnet selten, weil die Landwirtschaft schwierig ist."
+    },
+    {
+     "id": "c",
+     "text": "In dieser Gegend hängt die Landwirtschaft nicht vom Regen ab in der Regel."
+    },
+    {
+     "id": "d",
+     "text": "Die Landwirtschaft ist schwierig, obwohl es viel regnet."
+    },
+    {
+     "id": "e",
+     "text": "Da es in dieser Gegend selten regnet, ist die Landwirtschaft schwierig."
+    }
+   ],
+   "correct": "e",
+   "explanation": "Sebep."
+  },
+  {
+   "position": 41,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Toplantı bitmeden salondan çıkmak istemiyordu.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Er verließ den Saal, als die Sitzung zu Ende war wie üblich."
+    },
+    {
+     "id": "b",
+     "text": "Die Sitzung endete, weil er hinausging."
+    },
+    {
+     "id": "c",
+     "text": "Er betrat den Sitzungssaal nie."
+    },
+    {
+     "id": "d",
+     "text": "Er wollte den Saal vor der Sitzung verlassen zu dieser Zeit."
+    },
+    {
+     "id": "e",
+     "text": "Er wollte den Saal nicht vor Ende der Sitzung verlassen."
+    }
+   ],
+   "correct": "e",
+   "explanation": "Vor."
+  },
+  {
+   "position": 42,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Daha fazla uyusaydım, bu kadar yorgun olmazdım.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Wenn ich mehr schliefe, war ich weniger müde."
+    },
+    {
+     "id": "b",
+     "text": "Ich würde auch nicht mehr schlafen, wenn ich müde wäre ve bu hâlâ sürüyor."
+    },
+    {
+     "id": "c",
+     "text": "Ich schlafe mehr, weil ich müde bin."
+    },
+    {
+     "id": "d",
+     "text": "Wenn ich mehr schlafe, werde ich nicht müde sein ve bu hâlâ sürüyor."
+    },
+    {
+     "id": "e",
+     "text": "Wenn ich mehr geschlafen hätte, wäre ich nicht so müde."
+    }
+   ],
+   "correct": "e",
+   "explanation": "Karma koşul."
+  },
+  {
+   "position": 43,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Wolfgang Amadeus Mozart wurde 1756 in Salzburg geboren. Sein Vater Leopold, selbst Musiker, erkannte früh die außergewöhnliche Begabung seines Sohnes und unternahm mit ihm und seiner Schwester Konzertreisen durch ganz Europa. Schon mit fünf Jahren komponierte Mozart kleine Stücke. Später zog er nach Wien, wo er Opern wie «Die Hochzeit des Figaro» und «Die Zauberflöte» schuf. Trotz seines Erfolgs hatte er oft Geldsorgen. Mozart starb 1791 im Alter von nur fünfunddreißig Jahren. Sein Requiem blieb unvollendet; es wurde von seinem Schüler fertiggestellt.",
+   "question_text": "Wo wurde Mozart geboren?",
+   "options": [
+    {
+     "id": "a",
+     "text": "In Leipzig"
+    },
+    {
+     "id": "b",
+     "text": "In Wien"
+    },
+    {
+     "id": "c",
+     "text": "In Bonn"
+    },
+    {
+     "id": "d",
+     "text": "In Salzburg"
+    },
+    {
+     "id": "e",
+     "text": "In Prag"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Salzburg."
+  },
+  {
+   "position": 44,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Wolfgang Amadeus Mozart wurde 1756 in Salzburg geboren. Sein Vater Leopold, selbst Musiker, erkannte früh die außergewöhnliche Begabung seines Sohnes und unternahm mit ihm und seiner Schwester Konzertreisen durch ganz Europa. Schon mit fünf Jahren komponierte Mozart kleine Stücke. Später zog er nach Wien, wo er Opern wie «Die Hochzeit des Figaro» und «Die Zauberflöte» schuf. Trotz seines Erfolgs hatte er oft Geldsorgen. Mozart starb 1791 im Alter von nur fünfunddreißig Jahren. Sein Requiem blieb unvollendet; es wurde von seinem Schüler fertiggestellt.",
+   "question_text": "Wer förderte sein Talent?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ein Kaiser"
+    },
+    {
+     "id": "b",
+     "text": "Sein Vater Leopold"
+    },
+    {
+     "id": "c",
+     "text": "Sein Onkel"
+    },
+    {
+     "id": "d",
+     "text": "Ein Lehrer in Wien im Grunde"
+    },
+    {
+     "id": "e",
+     "text": "Seine Mutter wie üblich"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Babası."
+  },
+  {
+   "position": 45,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Wolfgang Amadeus Mozart wurde 1756 in Salzburg geboren. Sein Vater Leopold, selbst Musiker, erkannte früh die außergewöhnliche Begabung seines Sohnes und unternahm mit ihm und seiner Schwester Konzertreisen durch ganz Europa. Schon mit fünf Jahren komponierte Mozart kleine Stücke. Später zog er nach Wien, wo er Opern wie «Die Hochzeit des Figaro» und «Die Zauberflöte» schuf. Trotz seines Erfolgs hatte er oft Geldsorgen. Mozart starb 1791 im Alter von nur fünfunddreißig Jahren. Sein Requiem blieb unvollendet; es wurde von seinem Schüler fertiggestellt.",
+   "question_text": "Wie alt war er, als er erste Stücke komponierte?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dreißig Jahre alt"
+    },
+    {
+     "id": "b",
+     "text": "Zwölf Jahre alt"
+    },
+    {
+     "id": "c",
+     "text": "Zwanzig Jahre alt"
+    },
+    {
+     "id": "d",
+     "text": "Fünf Jahre alt"
+    },
+    {
+     "id": "e",
+     "text": "Fünfzig Jahre alt"
+    }
+   ],
+   "correct": "d",
+   "explanation": "5 yaş."
+  },
+  {
+   "position": 46,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Wolfgang Amadeus Mozart wurde 1756 in Salzburg geboren. Sein Vater Leopold, selbst Musiker, erkannte früh die außergewöhnliche Begabung seines Sohnes und unternahm mit ihm und seiner Schwester Konzertreisen durch ganz Europa. Schon mit fünf Jahren komponierte Mozart kleine Stücke. Später zog er nach Wien, wo er Opern wie «Die Hochzeit des Figaro» und «Die Zauberflöte» schuf. Trotz seines Erfolgs hatte er oft Geldsorgen. Mozart starb 1791 im Alter von nur fünfunddreißig Jahren. Sein Requiem blieb unvollendet; es wurde von seinem Schüler fertiggestellt.",
+   "question_text": "Welche Oper schrieb er?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Die Zauberflöte"
+    },
+    {
+     "id": "b",
+     "text": "Aida"
+    },
+    {
+     "id": "c",
+     "text": "Fidelio"
+    },
+    {
+     "id": "d",
+     "text": "Carmen"
+    },
+    {
+     "id": "e",
+     "text": "Der Freischütz"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Zauberflöte."
+  },
+  {
+   "position": 47,
+   "category": "reading",
+   "group": "r1",
+   "passage": "Wolfgang Amadeus Mozart wurde 1756 in Salzburg geboren. Sein Vater Leopold, selbst Musiker, erkannte früh die außergewöhnliche Begabung seines Sohnes und unternahm mit ihm und seiner Schwester Konzertreisen durch ganz Europa. Schon mit fünf Jahren komponierte Mozart kleine Stücke. Später zog er nach Wien, wo er Opern wie «Die Hochzeit des Figaro» und «Die Zauberflöte» schuf. Trotz seines Erfolgs hatte er oft Geldsorgen. Mozart starb 1791 im Alter von nur fünfunddreißig Jahren. Sein Requiem blieb unvollendet; es wurde von seinem Schüler fertiggestellt.",
+   "question_text": "Wer vollendete sein Requiem?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Seine Schwester"
+    },
+    {
+     "id": "b",
+     "text": "Sein Schüler"
+    },
+    {
+     "id": "c",
+     "text": "Sein Vater"
+    },
+    {
+     "id": "d",
+     "text": "Ein Priester"
+    },
+    {
+     "id": "e",
+     "text": "Beethoven"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Öğrencisi."
+  },
+  {
+   "position": 48,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Die Brüder Jacob und Wilhelm Grimm wurden 1785 und 1786 in Hanau geboren. Beide studierten Rechtswissenschaft und interessierten sich außerdem für Sprache und Literatur. Von 1812 an veröffentlichten sie die «Kinder- und Hausmärchen», eine Sammlung, die sie bei Erzählerinnen und Erzählern gesammelt hatten. Zu den bekanntesten Geschichten gehören «Hänsel und Gretel», «Aschenputtel» und «Schneewittchen». Die Brüder arbeiteten auch jahrzehntelang an einem Deutschen Wörterbuch, das erst nach ihrem Tod abgeschlossen wurde. Heute sind die Märchen in über hundert Sprachen übersetzt.",
+   "question_text": "Wo wurden die Brüder Grimm geboren?",
+   "options": [
+    {
+     "id": "a",
+     "text": "In Berlin"
+    },
+    {
+     "id": "b",
+     "text": "In Göttingen"
+    },
+    {
+     "id": "c",
+     "text": "In Marburg"
+    },
+    {
+     "id": "d",
+     "text": "In Hanau"
+    },
+    {
+     "id": "e",
+     "text": "In Kassel"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Hanau."
+  },
+  {
+   "position": 49,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Die Brüder Jacob und Wilhelm Grimm wurden 1785 und 1786 in Hanau geboren. Beide studierten Rechtswissenschaft und interessierten sich außerdem für Sprache und Literatur. Von 1812 an veröffentlichten sie die «Kinder- und Hausmärchen», eine Sammlung, die sie bei Erzählerinnen und Erzählern gesammelt hatten. Zu den bekanntesten Geschichten gehören «Hänsel und Gretel», «Aschenputtel» und «Schneewittchen». Die Brüder arbeiteten auch jahrzehntelang an einem Deutschen Wörterbuch, das erst nach ihrem Tod abgeschlossen wurde. Heute sind die Märchen in über hundert Sprachen übersetzt.",
+   "question_text": "Was studierten sie?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Architektur in der Regel"
+    },
+    {
+     "id": "b",
+     "text": "Physik"
+    },
+    {
+     "id": "c",
+     "text": "Musik"
+    },
+    {
+     "id": "d",
+     "text": "Medizin in der Regel"
+    },
+    {
+     "id": "e",
+     "text": "Rechtswissenschaft"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Hukuk."
+  },
+  {
+   "position": 50,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Die Brüder Jacob und Wilhelm Grimm wurden 1785 und 1786 in Hanau geboren. Beide studierten Rechtswissenschaft und interessierten sich außerdem für Sprache und Literatur. Von 1812 an veröffentlichten sie die «Kinder- und Hausmärchen», eine Sammlung, die sie bei Erzählerinnen und Erzählern gesammelt hatten. Zu den bekanntesten Geschichten gehören «Hänsel und Gretel», «Aschenputtel» und «Schneewittchen». Die Brüder arbeiteten auch jahrzehntelang an einem Deutschen Wörterbuch, das erst nach ihrem Tod abgeschlossen wurde. Heute sind die Märchen in über hundert Sprachen übersetzt.",
+   "question_text": "Ab wann erschienen die Märchen?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ab 1500"
+    },
+    {
+     "id": "b",
+     "text": "Ab 1950"
+    },
+    {
+     "id": "c",
+     "text": "Ab 1650"
+    },
+    {
+     "id": "d",
+     "text": "Ab 1812"
+    },
+    {
+     "id": "e",
+     "text": "Ab 1900"
+    }
+   ],
+   "correct": "d",
+   "explanation": "1812."
+  },
+  {
+   "position": 51,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Die Brüder Jacob und Wilhelm Grimm wurden 1785 und 1786 in Hanau geboren. Beide studierten Rechtswissenschaft und interessierten sich außerdem für Sprache und Literatur. Von 1812 an veröffentlichten sie die «Kinder- und Hausmärchen», eine Sammlung, die sie bei Erzählerinnen und Erzählern gesammelt hatten. Zu den bekanntesten Geschichten gehören «Hänsel und Gretel», «Aschenputtel» und «Schneewittchen». Die Brüder arbeiteten auch jahrzehntelang an einem Deutschen Wörterbuch, das erst nach ihrem Tod abgeschlossen wurde. Heute sind die Märchen in über hundert Sprachen übersetzt.",
+   "question_text": "Welches Märchen gehört dazu?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pinocchio"
+    },
+    {
+     "id": "b",
+     "text": "Aladin"
+    },
+    {
+     "id": "c",
+     "text": "Hänsel und Gretel"
+    },
+    {
+     "id": "d",
+     "text": "Peter Pan"
+    },
+    {
+     "id": "e",
+     "text": "Das tapfere Schneiderlein von Andersen"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Hänsel."
+  },
+  {
+   "position": 52,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Die Brüder Jacob und Wilhelm Grimm wurden 1785 und 1786 in Hanau geboren. Beide studierten Rechtswissenschaft und interessierten sich außerdem für Sprache und Literatur. Von 1812 an veröffentlichten sie die «Kinder- und Hausmärchen», eine Sammlung, die sie bei Erzählerinnen und Erzählern gesammelt hatten. Zu den bekanntesten Geschichten gehören «Hänsel und Gretel», «Aschenputtel» und «Schneewittchen». Die Brüder arbeiteten auch jahrzehntelang an einem Deutschen Wörterbuch, das erst nach ihrem Tod abgeschlossen wurde. Heute sind die Märchen in über hundert Sprachen übersetzt.",
+   "question_text": "Woran arbeiteten sie jahrzehntelang?",
+   "options": [
+    {
+     "id": "a",
+     "text": "An einem Reiseführer diye yorumlandı"
+    },
+    {
+     "id": "b",
+     "text": "An einer Oper"
+    },
+    {
+     "id": "c",
+     "text": "An einem Atlas"
+    },
+    {
+     "id": "d",
+     "text": "An einer Zeitung ve bu hâlâ sürüyor"
+    },
+    {
+     "id": "e",
+     "text": "An einem Deutschen Wörterbuch"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Sözlük."
+  },
+  {
+   "position": 53,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Der Kölner Dom ist eine der größten gotischen Kathedralen der Welt. Der Grundstein wurde 1248 gelegt, doch wegen Geldmangels und Kriegen ruhte der Bau jahrhundertelang. Erst 1880 wurde die Kirche vollendet, also nach über sechshundert Jahren. Mit seinen zwei Türmen ist er rund einhundertsiebenundfünfzig Meter hoch und war zeitweise das höchste Gebäude der Welt. Im Zweiten Weltkrieg wurde er mehrfach getroffen, blieb aber stehen. Seit 1996 steht er auf der UNESCO-Welterbeliste. Millionen Menschen besuchen ihn jedes Jahr, und die Restaurierung ist nie ganz abgeschlossen.",
+   "question_text": "Wann wurde der Grundstein gelegt?",
+   "options": [
+    {
+     "id": "a",
+     "text": "1500"
+    },
+    {
+     "id": "b",
+     "text": "1880"
+    },
+    {
+     "id": "c",
+     "text": "1900"
+    },
+    {
+     "id": "d",
+     "text": "1248"
+    },
+    {
+     "id": "e",
+     "text": "1996"
+    }
+   ],
+   "correct": "d",
+   "explanation": "1248."
+  },
+  {
+   "position": 54,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Der Kölner Dom ist eine der größten gotischen Kathedralen der Welt. Der Grundstein wurde 1248 gelegt, doch wegen Geldmangels und Kriegen ruhte der Bau jahrhundertelang. Erst 1880 wurde die Kirche vollendet, also nach über sechshundert Jahren. Mit seinen zwei Türmen ist er rund einhundertsiebenundfünfzig Meter hoch und war zeitweise das höchste Gebäude der Welt. Im Zweiten Weltkrieg wurde er mehrfach getroffen, blieb aber stehen. Seit 1996 steht er auf der UNESCO-Welterbeliste. Millionen Menschen besuchen ihn jedes Jahr, und die Restaurierung ist nie ganz abgeschlossen.",
+   "question_text": "Warum ruhte der Bau lange?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Wegen eines Verbots"
+    },
+    {
+     "id": "b",
+     "text": "Wegen Geldmangels und Kriegen"
+    },
+    {
+     "id": "c",
+     "text": "Wegen eines Brandes"
+    },
+    {
+     "id": "d",
+     "text": "Wegen eines Streits mit Rom im Grunde"
+    },
+    {
+     "id": "e",
+     "text": "Wegen fehlenden Steins wie üblich"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Para."
+  },
+  {
+   "position": 55,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Der Kölner Dom ist eine der größten gotischen Kathedralen der Welt. Der Grundstein wurde 1248 gelegt, doch wegen Geldmangels und Kriegen ruhte der Bau jahrhundertelang. Erst 1880 wurde die Kirche vollendet, also nach über sechshundert Jahren. Mit seinen zwei Türmen ist er rund einhundertsiebenundfünfzig Meter hoch und war zeitweise das höchste Gebäude der Welt. Im Zweiten Weltkrieg wurde er mehrfach getroffen, blieb aber stehen. Seit 1996 steht er auf der UNESCO-Welterbeliste. Millionen Menschen besuchen ihn jedes Jahr, und die Restaurierung ist nie ganz abgeschlossen.",
+   "question_text": "Wann wurde der Dom vollendet?",
+   "options": [
+    {
+     "id": "a",
+     "text": "1880"
+    },
+    {
+     "id": "b",
+     "text": "1945"
+    },
+    {
+     "id": "c",
+     "text": "1700"
+    },
+    {
+     "id": "d",
+     "text": "1248"
+    },
+    {
+     "id": "e",
+     "text": "1996"
+    }
+   ],
+   "correct": "a",
+   "explanation": "1880."
+  },
+  {
+   "position": 56,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Der Kölner Dom ist eine der größten gotischen Kathedralen der Welt. Der Grundstein wurde 1248 gelegt, doch wegen Geldmangels und Kriegen ruhte der Bau jahrhundertelang. Erst 1880 wurde die Kirche vollendet, also nach über sechshundert Jahren. Mit seinen zwei Türmen ist er rund einhundertsiebenundfünfzig Meter hoch und war zeitweise das höchste Gebäude der Welt. Im Zweiten Weltkrieg wurde er mehrfach getroffen, blieb aber stehen. Seit 1996 steht er auf der UNESCO-Welterbeliste. Millionen Menschen besuchen ihn jedes Jahr, und die Restaurierung ist nie ganz abgeschlossen.",
+   "question_text": "Wie hoch ist er ungefähr?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Etwa 500 Meter"
+    },
+    {
+     "id": "b",
+     "text": "Etwa 30 Meter"
+    },
+    {
+     "id": "c",
+     "text": "Etwa 50 Meter"
+    },
+    {
+     "id": "d",
+     "text": "Etwa 10 Meter"
+    },
+    {
+     "id": "e",
+     "text": "Etwa 157 Meter"
+    }
+   ],
+   "correct": "e",
+   "explanation": "157 m."
+  },
+  {
+   "position": 57,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Der Kölner Dom ist eine der größten gotischen Kathedralen der Welt. Der Grundstein wurde 1248 gelegt, doch wegen Geldmangels und Kriegen ruhte der Bau jahrhundertelang. Erst 1880 wurde die Kirche vollendet, also nach über sechshundert Jahren. Mit seinen zwei Türmen ist er rund einhundertsiebenundfünfzig Meter hoch und war zeitweise das höchste Gebäude der Welt. Im Zweiten Weltkrieg wurde er mehrfach getroffen, blieb aber stehen. Seit 1996 steht er auf der UNESCO-Welterbeliste. Millionen Menschen besuchen ihn jedes Jahr, und die Restaurierung ist nie ganz abgeschlossen.",
+   "question_text": "Was gilt für die Restaurierung?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sie wird verboten"
+    },
+    {
+     "id": "b",
+     "text": "Sie hat nie begonnen ohne Ausnahme"
+    },
+    {
+     "id": "c",
+     "text": "Sie ist sehr einfach"
+    },
+    {
+     "id": "d",
+     "text": "Sie ist seit 1880 beendet im Grunde"
+    },
+    {
+     "id": "e",
+     "text": "Sie ist nie ganz abgeschlossen"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Sürekli."
+  },
+  {
+   "position": 58,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Der Hamburger Hafen ist der größte Seehafen Deutschlands und einer der größten Europas. Er liegt etwa hundert Kilometer von der Nordsee entfernt an der Elbe. Jedes Jahr werden hier viele Millionen Container umgeschlagen. Tausende Schiffe laufen den Hafen an, und rund um den Hafen arbeiten Zehntausende Menschen. Neben dem Güterverkehr ist er auch ein Anziehungspunkt für Touristen, die Hafenrundfahrten machen oder die Speicherstadt besuchen, ein Viertel mit Lagerhäusern aus roten Ziegeln. Wegen der immer größeren Schiffe muss die Elbe regelmäßig vertieft werden, was Umweltschützer kritisch sehen.",
+   "question_text": "Wo liegt der Hamburger Hafen?",
+   "options": [
+    {
+     "id": "a",
+     "text": "An der Isar"
+    },
+    {
+     "id": "b",
+     "text": "An der Elbe"
+    },
+    {
+     "id": "c",
+     "text": "An der Donau"
+    },
+    {
+     "id": "d",
+     "text": "Am Main"
+    },
+    {
+     "id": "e",
+     "text": "Am Rhein"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Elbe."
+  },
+  {
+   "position": 59,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Der Hamburger Hafen ist der größte Seehafen Deutschlands und einer der größten Europas. Er liegt etwa hundert Kilometer von der Nordsee entfernt an der Elbe. Jedes Jahr werden hier viele Millionen Container umgeschlagen. Tausende Schiffe laufen den Hafen an, und rund um den Hafen arbeiten Zehntausende Menschen. Neben dem Güterverkehr ist er auch ein Anziehungspunkt für Touristen, die Hafenrundfahrten machen oder die Speicherstadt besuchen, ein Viertel mit Lagerhäusern aus roten Ziegeln. Wegen der immer größeren Schiffe muss die Elbe regelmäßig vertieft werden, was Umweltschützer kritisch sehen.",
+   "question_text": "Wie weit ist er ungefähr von der Nordsee entfernt?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Zwei Kilometer in der Regel"
+    },
+    {
+     "id": "b",
+     "text": "Etwa hundert Kilometer"
+    },
+    {
+     "id": "c",
+     "text": "Fünf Kilometer"
+    },
+    {
+     "id": "d",
+     "text": "Zehn Meter"
+    },
+    {
+     "id": "e",
+     "text": "Tausend Kilometer wie üblich"
+    }
+   ],
+   "correct": "b",
+   "explanation": "100 km."
+  },
+  {
+   "position": 60,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Der Hamburger Hafen ist der größte Seehafen Deutschlands und einer der größten Europas. Er liegt etwa hundert Kilometer von der Nordsee entfernt an der Elbe. Jedes Jahr werden hier viele Millionen Container umgeschlagen. Tausende Schiffe laufen den Hafen an, und rund um den Hafen arbeiten Zehntausende Menschen. Neben dem Güterverkehr ist er auch ein Anziehungspunkt für Touristen, die Hafenrundfahrten machen oder die Speicherstadt besuchen, ein Viertel mit Lagerhäusern aus roten Ziegeln. Wegen der immer größeren Schiffe muss die Elbe regelmäßig vertieft werden, was Umweltschützer kritisch sehen.",
+   "question_text": "Was wird dort umgeschlagen?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Autos allein"
+    },
+    {
+     "id": "b",
+     "text": "Nur Kohle"
+    },
+    {
+     "id": "c",
+     "text": "Nur Getreide"
+    },
+    {
+     "id": "d",
+     "text": "Nur Öl"
+    },
+    {
+     "id": "e",
+     "text": "Container"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Konteyner."
+  },
+  {
+   "position": 61,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Der Hamburger Hafen ist der größte Seehafen Deutschlands und einer der größten Europas. Er liegt etwa hundert Kilometer von der Nordsee entfernt an der Elbe. Jedes Jahr werden hier viele Millionen Container umgeschlagen. Tausende Schiffe laufen den Hafen an, und rund um den Hafen arbeiten Zehntausende Menschen. Neben dem Güterverkehr ist er auch ein Anziehungspunkt für Touristen, die Hafenrundfahrten machen oder die Speicherstadt besuchen, ein Viertel mit Lagerhäusern aus roten Ziegeln. Wegen der immer größeren Schiffe muss die Elbe regelmäßig vertieft werden, was Umweltschützer kritisch sehen.",
+   "question_text": "Was ist die Speicherstadt?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ein Park"
+    },
+    {
+     "id": "b",
+     "text": "Ein Einkaufszentrum für die meisten Menschen im Grunde"
+    },
+    {
+     "id": "c",
+     "text": "Ein Schloss"
+    },
+    {
+     "id": "d",
+     "text": "Ein Flughafen für die meisten Menschen in der Regel"
+    },
+    {
+     "id": "e",
+     "text": "Ein Viertel mit Lagerhäusern aus roten Ziegeln"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Depo."
+  },
+  {
+   "position": 62,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Der Hamburger Hafen ist der größte Seehafen Deutschlands und einer der größten Europas. Er liegt etwa hundert Kilometer von der Nordsee entfernt an der Elbe. Jedes Jahr werden hier viele Millionen Container umgeschlagen. Tausende Schiffe laufen den Hafen an, und rund um den Hafen arbeiten Zehntausende Menschen. Neben dem Güterverkehr ist er auch ein Anziehungspunkt für Touristen, die Hafenrundfahrten machen oder die Speicherstadt besuchen, ein Viertel mit Lagerhäusern aus roten Ziegeln. Wegen der immer größeren Schiffe muss die Elbe regelmäßig vertieft werden, was Umweltschützer kritisch sehen.",
+   "question_text": "Was kritisieren Umweltschützer?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Den Tourismus"
+    },
+    {
+     "id": "b",
+     "text": "Das regelmäßige Vertiefen der Elbe"
+    },
+    {
+     "id": "c",
+     "text": "Die Lagerhäuser"
+    },
+    {
+     "id": "d",
+     "text": "Die Hafenrundfahrten in den meisten Fällen"
+    },
+    {
+     "id": "e",
+     "text": "Die roten Ziegel in den meisten Fällen"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Derinleştirme."
+  },
+  {
+   "position": 63,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Entschuldige, könntest du die Musik bitte etwas leiser stellen? Ich muss lernen.\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Klar, tut mir leid, ich wusste nicht, dass sie dich stört."
+    },
+    {
+     "id": "b",
+     "text": "Nein, mein Radio ist zu teuer."
+    },
+    {
+     "id": "c",
+     "text": "Das Konzert fand gestern Abend auf dem Platz statt ve bu hâlâ sürüyor."
+    },
+    {
+     "id": "d",
+     "text": "Ja, ich studiere seit zwei Jahren Medizin."
+    },
+    {
+     "id": "e",
+     "text": "Musik entstand vor langer Zeit in Griechenland diye yorumlandı."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Rica."
+  },
+  {
+   "position": 64,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Morgen muss ich umziehen und weiß nicht, wie ich das mit den Möbeln machen soll.\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ich bin gestern in die Stadt gekommen für die meisten Menschen."
+    },
+    {
+     "id": "b",
+     "text": "Antike Möbel sind sehr teuer."
+    },
+    {
+     "id": "c",
+     "text": "Wenn du willst, komme ich nach der Arbeit und helfe dir."
+    },
+    {
+     "id": "d",
+     "text": "Umziehen ist ein Wort lateinischen Ursprungs in der Regel."
+    },
+    {
+     "id": "e",
+     "text": "Meine Wohnung hat zwei Zimmer."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Yardım."
+  },
+  {
+   "position": 65,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Was für einen Beruf möchtest du später einmal ausüben?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ich würde gern Ingenieur werden und im Ausland arbeiten."
+    },
+    {
+     "id": "b",
+     "text": "Das Ausland ist weit von hier entfernt ve bunun önemi büyük."
+    },
+    {
+     "id": "c",
+     "text": "Die Arbeit wurde schlecht bezahlt."
+    },
+    {
+     "id": "d",
+     "text": "Zukunft ist ein Wort mit zwei Silben."
+    },
+    {
+     "id": "e",
+     "text": "Gestern bin ich früh mit meiner Arbeit fertig geworden diye yorumlandı."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Meslek."
+  },
+  {
+   "position": 66,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Entschuldigung, wie spät ist es?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Das vierte Stockwerk ist besetzt."
+    },
+    {
+     "id": "b",
+     "text": "Es ist Viertel nach vier."
+    },
+    {
+     "id": "c",
+     "text": "Meine Uhr ist ein Hochzeitsgeschenk."
+    },
+    {
+     "id": "d",
+     "text": "Die Sommerzeit wurde 1916 eingeführt."
+    },
+    {
+     "id": "e",
+     "text": "Um vier öffnet die Bibliothek."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Saat."
+  },
+  {
+   "position": 67,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Ich habe meine Fahrkarte verloren. Was soll ich tun?\n— ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Eine Fahrkarte ist ein rechteckiges Stück Papier schon seit langem."
+    },
+    {
+     "id": "b",
+     "text": "Ich fahre immer mit dem Bus."
+    },
+    {
+     "id": "c",
+     "text": "Wende dich sofort an den Schaffner und erkläre, was passiert ist."
+    },
+    {
+     "id": "d",
+     "text": "Der Zug fuhr gestern um zehn Uhr ab für die meisten Menschen wie üblich."
+    },
+    {
+     "id": "e",
+     "text": "Der Bahnhof wurde 1900 gebaut."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Bilet."
+  },
+  {
+   "position": 68,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Er hatte kaum Zeit, sich von allen zu verabschieden, bevor er abreiste.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Er verabschiedete sich nach der Abreise von allen in der Regel."
+    },
+    {
+     "id": "b",
+     "text": "Er reiste nicht ab, weil er sich verabschiedete."
+    },
+    {
+     "id": "c",
+     "text": "Er hatte viel Zeit, sich von allen zu verabschieden wie üblich."
+    },
+    {
+     "id": "d",
+     "text": "Er vergaß abzureisen."
+    },
+    {
+     "id": "e",
+     "text": "Er verabschiedete sich in Eile von allen, bevor er abreiste."
+    }
+   ],
+   "correct": "e",
+   "explanation": "Kaum."
+  },
+  {
+   "position": 69,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Ich habe von diesem Lärm die Nase voll.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dieser Lärm gefällt mir sehr im Grunde."
+    },
+    {
+     "id": "b",
+     "text": "Dieser Lärm geht mir auf die Nerven."
+    },
+    {
+     "id": "c",
+     "text": "Ich höre überhaupt keinen Lärm wie üblich."
+    },
+    {
+     "id": "d",
+     "text": "Der Lärm ist längst vorbei."
+    },
+    {
+     "id": "e",
+     "text": "Ich möchte mehr Lärm hören."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Bıktım."
+  },
+  {
+   "position": 70,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Diese Nachricht hat uns die Sprache verschlagen.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Diese Nachricht hat uns sehr überrascht."
+    },
+    {
+     "id": "b",
+     "text": "Diese Nachricht war völlig vorhersehbar."
+    },
+    {
+     "id": "c",
+     "text": "Diese Nachricht hat uns einschlafen lassen."
+    },
+    {
+     "id": "d",
+     "text": "Diese Nachricht hat uns gleichgültig gelassen."
+    },
+    {
+     "id": "e",
+     "text": "Wir haben diese Nachricht nie gehört."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Şaşkın."
+  },
+  {
+   "position": 71,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Vorbehaltlich unvorhergesehener Ereignisse kommen wir vor Mittag an.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Wir kommen sicher nach Mittag an."
+    },
+    {
+     "id": "b",
+     "text": "Wir kommen nur an, wenn es Probleme gibt in den meisten Fällen."
+    },
+    {
+     "id": "c",
+     "text": "Wenn nichts Besonderes passiert, kommen wir vor Mittag an."
+    },
+    {
+     "id": "d",
+     "text": "Wir sind gestern am Mittag angekommen in den meisten Fällen."
+    },
+    {
+     "id": "e",
+     "text": "Wir kommen nicht vor dem Abend an."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Vorbehaltlich."
+  },
+  {
+   "position": 72,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Pralinen sind ein sehr beliebtes Geschenk. ---- Deshalb verschenken viele sie zu Festen und Geburtstagen.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Flugzeuge starten auf sehr langen Bahnen."
+    },
+    {
+     "id": "b",
+     "text": "Bibliotheken sind sonntags geschlossen."
+    },
+    {
+     "id": "c",
+     "text": "Manche Maler benutzen Ölfarben."
+    },
+    {
+     "id": "d",
+     "text": "Sie schmecken süß und halten sich lange."
+    },
+    {
+     "id": "e",
+     "text": "Berge sind im Winter mit Schnee bedeckt diye yorumlandı."
+    }
+   ],
+   "correct": "d",
+   "explanation": "Hediye."
+  },
+  {
+   "position": 73,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Viele Menschen ziehen in der Stadt das Fahrrad dem Auto vor. ---- Deshalb bauen viele Gemeinden Radwege.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Der Helm ist nur für Kinder Pflicht."
+    },
+    {
+     "id": "b",
+     "text": "Gummi wird aus manchen Pflanzen gewonnen für die meisten Menschen."
+    },
+    {
+     "id": "c",
+     "text": "Es erlaubt, sich ohne Abgase und ohne Stau fortzubewegen."
+    },
+    {
+     "id": "d",
+     "text": "Antike Fahrräder werden im Museum ausgestellt ohne Ausnahme."
+    },
+    {
+     "id": "e",
+     "text": "Profiradfahrer reisen viel."
+    }
+   ],
+   "correct": "c",
+   "explanation": "Bisiklet."
+  },
+  {
+   "position": 74,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Die Gebärdensprache ist eine echte Sprache mit eigener Grammatik. ---- Deshalb ist es wichtig, sie auch in Schulen zu unterrichten.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Viele Musiker spielen mehrere Instrumente ve bu durum uzun süre devam etti."
+    },
+    {
+     "id": "b",
+     "text": "Manche Bücher haben feste Einbände."
+    },
+    {
+     "id": "c",
+     "text": "Das Theater gibt es seit vielen Jahrhunderten ve çoğu kişi bunu böyle biliyor."
+    },
+    {
+     "id": "d",
+     "text": "Mobiltelefone werden immer dünner."
+    },
+    {
+     "id": "e",
+     "text": "Sie ermöglicht Gehörlosen, vollständig mit anderen zu kommunizieren."
+    }
+   ],
+   "correct": "e",
+   "explanation": "İşaret dili."
+  },
+  {
+   "position": 75,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Städte mit vielen Bäumen sind im Sommer kühler. ---- Deshalb raten Stadtplaner dazu, mehr Grün zu pflanzen.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Die Kronen spenden Schatten und kühlen die Luft."
+    },
+    {
+     "id": "b",
+     "text": "Einige Straßen sind Fußgängerzonen diye yorumlandı."
+    },
+    {
+     "id": "c",
+     "text": "Gärtner arbeiten im Frühling."
+    },
+    {
+     "id": "d",
+     "text": "Pizza wird in Holzöfen gebacken."
+    },
+    {
+     "id": "e",
+     "text": "Die Busse fahren morgens häufiger ve bu hâlâ sürüyor."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Ağaç."
+  },
+  {
+   "position": 76,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Dunkle Schokolade enthält viel Kakao.\n(II) Der Kakao stammt von Pflanzen aus Mittelamerika.\n(III) Museen bewahren Werke von hohem Wert auf.\n(IV) Die Azteken tranken ihn als bittere Flüssigkeit.\n(V) Heute wird er vor allem in Westafrika angebaut.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "c",
+   "explanation": "(III) müze."
+  },
+  {
+   "position": 77,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Fledermäuse sind die einzigen Säugetiere, die fliegen können.\n(II) Nachts orientieren sie sich mit Ultraschall.\n(III) Viele Arten ernähren sich von Insekten.\n(IV) Wörterbücher sammeln die Wörter einer Sprache.\n(V) Den Tag verbringen sie kopfüber hängend.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "d",
+   "explanation": "(IV) sözlük."
+  },
+  {
+   "position": 78,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Die Fotografie entstand im 19. Jahrhundert.\n(II) Die ersten Bilder erforderten lange Belichtungszeiten.\n(III) Im Frühling werden die Tage länger.\n(IV) Heute fotografieren fast alle mit dem Handy.\n(V) Moderne Kameras sind viel schneller.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "c",
+   "explanation": "(III) mevsim."
+  },
+  {
+   "position": 79,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Der Marathon ist etwa zweiundvierzig Kilometer lang.\n(II) Sein Name erinnert an eine Ebene im alten Griechenland.\n(III) Er wird meist auf der Straße gelaufen.\n(IV) Heiße Schokolade ist ein Wintergetränk.\n(V) Jedes Jahr nehmen Tausende Menschen teil.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "d",
+   "explanation": "(IV) çikolata."
+  },
+  {
+   "position": 80,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Kupfer leitet Strom sehr gut.\n(II) Deshalb wird es in Elektrokabeln verwendet.\n(III) Tulpen blühen im Frühling.\n(IV) Es ist außerdem korrosionsbeständig.\n(V) Es lässt sich leicht verarbeiten und recyceln.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "c",
+   "explanation": "(III) lale."
+  }
+ ],
+ "year": 2027,
+ "season": 4
+}
