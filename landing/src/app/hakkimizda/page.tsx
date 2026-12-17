@@ -10,7 +10,8 @@ import { WorldBackdrop } from '@/components/WorldBackdrop';
 import { COMPANY_INFO } from '@/lib/config';
 
 export const metadata: Metadata = {
-  title: 'Hakkımızda — Lexis',
+  title: 'Hakkımızda',
+  alternates: { canonical: '/hakkimizda' },
   description:
     'Lexis; 13 dilde arayüz, 16 oyun modu, 20 sınav türü ve çocuklar için Lexo & Lexa dünyasıyla kelime öğrenmeyi alışkanlığa dönüştüren bir dil öğrenme uygulamasıdır.',
 };

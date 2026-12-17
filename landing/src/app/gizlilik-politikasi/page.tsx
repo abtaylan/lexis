@@ -3,7 +3,8 @@ import { LegalLayout } from '@/components/LegalLayout';
 import { COMPANY_INFO } from '@/lib/config';
 
 export const metadata: Metadata = {
-  title: 'Gizlilik Politikası — Lexis',
+  title: 'Gizlilik Politikası',
+  alternates: { canonical: '/gizlilik-politikasi' },
   description: 'Lexis gizlilik politikası ve KVKK aydınlatma metni.',
 };
 

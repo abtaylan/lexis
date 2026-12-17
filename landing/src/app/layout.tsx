@@ -5,8 +5,9 @@ import { SITE_URL, SOCIAL_LINKS, CONTACT_EMAIL } from '@/lib/config';
 import { SplashGate } from '@/components/SplashGate';
 
 const TITLE = 'Lexis — Kelime, program ve oyunla dil öğren';
+// ≤155 karakter: Google arama sonucunda kesilmesin.
 const DESCRIPTION =
-  'Lexis; kişisel kelime listeni, günlük çalışma programını ve arkadaşlarınla yarışabildiğin oyunları tek bir yerde birleştiren, 13 dilde arayüz sunan ücretsiz dil öğrenme uygulaması.';
+  'Kelime listesi, günlük program ve arkadaşlarla oynanan oyunlar tek yerde. 13 dilde arayüzü olan ücretsiz dil öğrenme uygulaması.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -34,9 +35,8 @@ export const metadata: Metadata = {
     icon: '/logo-icon.png',
     apple: '/logo-icon.png',
   },
-  alternates: {
-    canonical: '/',
-  },
+  // canonical burada TANIMLANMAZ: layout'taki canonical tüm alt sayfalara miras kalıp
+  // hepsini ana sayfaya işaret ediyordu. Her sayfa kendi canonical'ını verir.
   robots: {
     index: true,
     follow: true,
@@ -93,6 +93,7 @@ const softwareAppJsonLd = {
   name: 'Lexis',
   applicationCategory: 'EducationApplication',
   operatingSystem: 'Android, iOS, Web',
+  inLanguage: ['tr', 'en', 'de', 'fr', 'es', 'it', 'ru', 'ar', 'ja', 'pt', 'zh', 'ko', 'nl'],
   description: DESCRIPTION,
   url: SITE_URL,
   image: `${SITE_URL}/logo-full.png`,
@@ -149,7 +150,7 @@ const faqJsonLd = {
       name: 'Hangi dilleri destekliyor?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Uygulama arayüzü 12 dilde (Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, İtalyanca, Portekizce, Arapça, Rusça, Japonca, Korece, Çince) kullanılabilir; öğrenebileceğin diller de aynı dil havuzuna dayanır.',
+        text: 'Uygulama arayüzü 13 dilde (Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, İtalyanca, Portekizce, Felemenkçe, Arapça, Rusça, Japonca, Korece, Çince) kullanılabilir; öğrenebileceğin diller de aynı dil havuzuna dayanır.',
       },
     },
     {

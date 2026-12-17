@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { KidsLanding } from '@/components/KidsLanding';
 
 export const metadata: Metadata = {
-  title: 'Lexis Çocuk — Lexo ve Lexa ile kelime öğren',
+  title: { absolute: 'Lexis Çocuk — Lexo ve Lexa ile kelime öğren' },
   description:
     'Çizgi film izleyerek, saklı kelimeleri bularak ve oyun oynayarak 13 dilde kelime öğrenin. Reklamsız, sosyal özelliksiz ve ebeveyn PIN\'li çocuk modu. 9 yaş ve üzeri için tasarlandı.',
   alternates: { canonical: '/cocuk' },

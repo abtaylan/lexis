@@ -3,7 +3,8 @@ import { LegalLayout } from '@/components/LegalLayout';
 import { COMPANY_INFO } from '@/lib/config';
 
 export const metadata: Metadata = {
-  title: 'Mesafeli Satış Sözleşmesi — Lexis',
+  title: 'Mesafeli Satış Sözleşmesi',
+  alternates: { canonical: '/mesafeli-satis-sozlesmesi' },
   description: 'Lexis Premium abonelik hizmeti mesafeli satış sözleşmesi.',
 };
 

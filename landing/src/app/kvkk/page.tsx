@@ -3,7 +3,8 @@ import { LegalLayout } from '@/components/LegalLayout';
 import { COMPANY_INFO } from '@/lib/config';
 
 export const metadata: Metadata = {
-  title: 'KVKK Aydınlatma Metni — Lexis',
+  title: 'KVKK Aydınlatma Metni',
+  alternates: { canonical: '/kvkk' },
   description: '6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında Lexis aydınlatma metni.',
 };
 

@@ -7,7 +7,10 @@ export const APP_URL = process.env.NEXT_PUBLIC_APP_URL || 'https://lexis-web.ver
 // lexiswords.com satın alınıp Vercel'e bağlandı (doğrulandı: site şu an
 // bu adresten yayında); Vercel'de env değişkeni tanımlıysa onu, tanımlı
 // değilse bu gerçek marka adresini kullanır.
-export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://lexiswords.com';
+// 17 Aralık 2026: Vercel'de lexiswords.com (apex) 308 ile www.lexiswords.com'a yönleniyor;
+// yani sitenin gerçek (kanonik) adresi www'dur. canonical / sitemap / OG / JSON-LD hep
+// bu adresi göstermeli, aksi halde Google "yönlendirilen sayfa" uyarısı verir.
+export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.lexiswords.com';
 
 export const LOGIN_URL = `${APP_URL}/login`;
 export const REGISTER_URL = `${APP_URL}/register`;

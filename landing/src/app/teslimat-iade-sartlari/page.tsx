@@ -3,7 +3,8 @@ import { LegalLayout } from '@/components/LegalLayout';
 import { COMPANY_INFO } from '@/lib/config';
 
 export const metadata: Metadata = {
-  title: 'Teslimat ve İade Şartları — Lexis',
+  title: 'Teslimat ve İade Şartları',
+  alternates: { canonical: '/teslimat-iade-sartlari' },
   description: 'Lexis Premium abonelik hizmeti teslimat ve iade şartları.',
 };
 

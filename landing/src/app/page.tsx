@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import { Header } from '@/components/Header';
 import { Hero } from '@/components/Hero';
 import { Features } from '@/components/Features';
@@ -17,6 +18,10 @@ import { LangMarquee } from '@/components/LangMarquee';
 // Lexo & Lexa bölümündeki video, yayındaki en son bölüme otomatik güncellenir
 // (10 dk önbellek; backend'e ulaşılamazsa ilk bölüm gösterilir).
 export const revalidate = 600;
+
+export const metadata: Metadata = {
+  alternates: { canonical: '/' },
+};
 
 export default function HomePage() {
   return (

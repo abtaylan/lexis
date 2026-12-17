@@ -3,7 +3,8 @@ import { LegalLayout } from '@/components/LegalLayout';
 import { COMPANY_INFO } from '@/lib/config';
 
 export const metadata: Metadata = {
-  title: 'Kullanım Şartları — Lexis',
+  title: 'Kullanım Şartları',
+  alternates: { canonical: '/kullanim-sartlari' },
   description: 'Lexis web sitesi ve mobil uygulamasının kullanım şartları.',
 };
 

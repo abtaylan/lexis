@@ -3,7 +3,8 @@ import { LegalLayout } from '@/components/LegalLayout';
 import { COMPANY_INFO, LOGIN_URL } from '@/lib/config';
 
 export const metadata: Metadata = {
-  title: 'Hesap Silme — Lexis',
+  title: 'Hesap Silme',
+  alternates: { canonical: '/hesap-silme' },
   description: 'Lexis hesabınızı ve verilerinizi nasıl silebileceğinizi öğrenin.',
 };
 
