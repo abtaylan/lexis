@@ -24,12 +24,27 @@ TR = ZoneInfo("Europe/Istanbul")
 # Canlı sınav premium: bronz 40, gümüş 60, altın tüm 80 soru (ücretsiz üyeler giremez). Soru sayısı kullanıcıya göre
 # eşit aralıklı seçilir (blueprint dağılımı korunur); puan kullanıcının kendi soru sayısı üzerinden yüzde olarak hesaplanır.
 LIVE_QUESTIONS = {"bronze": 40, "silver": 60, "gold": 80}
-LANG = "en"  # şimdilik İngilizce; diğer diller için soru bankası hazır oldukça açılır
+LANG = "en"  # varsayılan dil; schedule-year `lang` ile başka dil için de sınav açabilir (soru bankası hazır oldukça)
+LANGS = {"en": "", "de": "Almanca", "fr": "Fransızca", "ru": "Rusça", "ar": "Arapça", "es": "İspanyolca", "it": "İtalyanca"}
+PAGE = 1000  # Supabase tek yanıtta en fazla 1000 satır döner; limit(100000) sessizce kırpılırdı
 
 
-def _title(exam_type: str, field: str | None, year: int, season: int) -> str:
+def _fetch_all(make_query) -> list[dict]:
+    """make_query() her çağrıda taze bir sorgu üretir; sayfa sayfa okuyup hepsini birleştirir."""
+    out: list[dict] = []
+    start = 0
+    while True:
+        chunk = make_query().range(start, start + PAGE - 1).execute().data or []
+        out.extend(chunk)
+        if len(chunk) < PAGE:
+            return out
+        start += PAGE
+
+
+def _title(exam_type: str, field: str | None, year: int, season: int, lang: str = "en") -> str:
     base = "YDS" if exam_type == "yds" else f"YÖKDİL {({'fen': 'Fen', 'saglik': 'Sağlık', 'sosyal': 'Sosyal'}).get(field or '', '')}".strip()
-    return f"{base} Canlı Sınav {year}/{season}"
+    lang_name = LANGS.get(lang, "")
+    return f"{base}{' ' + lang_name if lang_name else ''} Canlı Sınav {year}/{season}"
 
 
 def _ready_count(exam_id: str) -> int:
@@ -45,7 +60,7 @@ def _pick(rows: list[dict], n: int) -> list[dict]:
 
 def _view(exam: dict, uid: str, now: datetime, tier: str | None = None) -> dict:
     opts = supabase_admin.table("live_exam_options").select("id,starts_at").eq("live_exam_id", exam["id"]).order("starts_at").execute().data or []
-    votes = supabase_admin.table("live_exam_votes").select("option_id,user_id").eq("live_exam_id", exam["id"]).limit(100000).execute().data or []
+    votes = _fetch_all(lambda: supabase_admin.table("live_exam_votes").select("option_id,user_id").eq("live_exam_id", exam["id"]).order("user_id"))
     cnt: dict[str, int] = {}
     mine = None
     for v in votes:
@@ -166,7 +181,7 @@ def leaderboard(exam_id: str, current_user=Depends(get_current_user)):
     exam = refresh(ex[0], now)
     if exam["status"] != "finished":
         raise HTTPException(409, "Sıralama sınav bittikten sonra açılır")
-    rows = supabase_admin.table("mock_sessions").select("user_id,score,correct,elapsed_sec").eq("live_exam_id", exam_id).eq("status", "finished").limit(100000).execute().data or []
+    rows = _fetch_all(lambda: supabase_admin.table("mock_sessions").select("user_id,score,correct,elapsed_sec").eq("live_exam_id", exam_id).eq("status", "finished").order("user_id"))
     rows.sort(key=lambda r: (-float(r["score"] or 0), r["elapsed_sec"] or 0))
     me = next((i for i, r in enumerate(rows) if r["user_id"] == current_user.id), None)
     top = [{"rank": i + 1, "score": float(r["score"] or 0), "correct": r["correct"], "elapsed_sec": r["elapsed_sec"], "me": r["user_id"] == current_user.id} for i, r in enumerate(rows[:20])]
@@ -181,22 +196,25 @@ def _sundays(year: int, month: int) -> list[date]:
 
 class YearBody(BaseModel):
     year: int
+    lang: str = LANG  # sınav dili (en, de, fr, ru, ar, es, it)
 
 
 @router.post("/admin/schedule-year")
 def schedule_year(body: YearBody, admin=Depends(get_current_admin_full)):
     """Yıl için 4 sezon × (YDS + YÖKDİL Fen/Sağlık/Sosyal) = 16 sınav açar; her biri için 3 pazar günü 10:00 anket seçeneği.
     Sezonlar: Şubat, Mayıs, Ağustos, Kasım. Anket, ilk seçeneğin 5 gün öncesinde kapanır. Mevcutlar atlanır."""
+    if body.lang not in LANGS:
+        raise HTTPException(400, f"Geçersiz dil: {body.lang}")
     created = 0
     for season, month in enumerate((2, 5, 8, 11), start=1):
         opts = [datetime.combine(d, datetime.min.time(), tzinfo=TR).replace(hour=10).astimezone(UTC) for d in _sundays(body.year, month)]
         for et, fld in (("yds", None), *(("yokdil", f) for f in FIELDS)):
-            ex = supabase_admin.table("live_exams").select("id").eq("exam_type", et).eq("lang", LANG).eq("year", body.year).eq("season", season)
+            ex = supabase_admin.table("live_exams").select("id").eq("exam_type", et).eq("lang", body.lang).eq("year", body.year).eq("season", season)
             ex = ex.eq("field", fld) if fld else ex.is_("field", "null")
             if ex.execute().data:
                 continue
             row = supabase_admin.table("live_exams").insert({
-                "exam_type": et, "lang": LANG, "field": fld, "title": _title(et, fld, body.year, season), "year": body.year, "season": season,
+                "exam_type": et, "lang": body.lang, "field": fld, "title": _title(et, fld, body.year, season, body.lang), "year": body.year, "season": season,
                 "duration_min": DURATION_MIN, "poll_closes_at": (opts[0] - timedelta(days=5)).isoformat(),
             }).execute().data[0]
             supabase_admin.table("live_exam_options").insert([{"live_exam_id": row["id"], "starts_at": o.isoformat()} for o in opts]).execute()

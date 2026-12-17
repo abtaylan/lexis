@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "es",
+  "field": null,
+  "mock_no": 1,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "El gobierno anunció un plan para ------ el consumo de agua durante los meses de sequía.",
+      "options": [
+        {
+          "id": "a",
+          "text": "multiplicar"
+        },
+        {
+          "id": "b",
+          "text": "ignorar"
+        },
+        {
+          "id": "c",
+          "text": "heredar"
+        },
+        {
+          "id": "d",
+          "text": "reducir"
+        },
+        {
+          "id": "e",
+          "text": "prestar"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Kuraklıkta tüketimi azaltmak mantıklıdır; 'reducir el consumo' doğru kolokasyondur."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "La empresa decidió ------ a veinte empleados nuevos para atender la creciente demanda.",
+      "options": [
+        {
+          "id": "a",
+          "text": "multar"
+        },
+        {
+          "id": "b",
+          "text": "heredar"
+        },
+        {
+          "id": "c",
+          "text": "despedir"
+        },
+        {
+          "id": "d",
+          "text": "jubilar"
+        },
+        {
+          "id": "e",
+          "text": "contratar"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Artan talep için yeni çalışan 'contratar' (işe almak) edilir."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Sus explicaciones ------ no convencieron a nadie, porque estaban llenas de contradicciones.",
+      "options": [
+        {
+          "id": "a",
+          "text": "confusas"
+        },
+        {
+          "id": "b",
+          "text": "evidentes"
+        },
+        {
+          "id": "c",
+          "text": "claras"
+        },
+        {
+          "id": "d",
+          "text": "precisas"
+        },
+        {
+          "id": "e",
+          "text": "coherentes"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Çelişkilerle dolu açıklamalar 'confusas' (karışık) olur; diğerleri olumlu anlamlıdır."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Tras años de esfuerzo, logró ------ su sueño de abrir una pequeña librería.",
+      "options": [
+        {
+          "id": "a",
+          "text": "evitar"
+        },
+        {
+          "id": "b",
+          "text": "vender"
+        },
+        {
+          "id": "c",
+          "text": "cumplir"
+        },
+        {
+          "id": "d",
+          "text": "romper"
+        },
+        {
+          "id": "e",
+          "text": "perder"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Cumplir un sueño' hayali gerçekleştirmek demektir."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "El médico le aconsejó ------ de las bebidas azucaradas para controlar su peso.",
+      "options": [
+        {
+          "id": "a",
+          "text": "abstenerse"
+        },
+        {
+          "id": "b",
+          "text": "acordarse"
+        },
+        {
+          "id": "c",
+          "text": "ocuparse"
+        },
+        {
+          "id": "d",
+          "text": "enterarse"
+        },
+        {
+          "id": "e",
+          "text": "quejarse"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Abstenerse de' bir şeyden uzak durmak demektir; kilo kontrolü ile uyumludur."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "La película recibió críticas ------, y casi todos los periodistas la elogiaron.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dudosas"
+        },
+        {
+          "id": "b",
+          "text": "escasas"
+        },
+        {
+          "id": "c",
+          "text": "adversas"
+        },
+        {
+          "id": "d",
+          "text": "hostiles"
+        },
+        {
+          "id": "e",
+          "text": "favorables"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Gazetecilerin övgüsü eleştirilerin 'favorables' (olumlu) olduğunu gösterir."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Si ------ más tiempo libre, viajaría por toda América Latina.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tendría"
+        },
+        {
+          "id": "b",
+          "text": "tuviera"
+        },
+        {
+          "id": "c",
+          "text": "tenga"
+        },
+        {
+          "id": "d",
+          "text": "tendré"
+        },
+        {
+          "id": "e",
+          "text": "tengo"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Gerçek dışı şimdiki koşul: 'si + pretérito imperfecto de subjuntivo' + koşul kipi."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Espero que ------ pronto la noticia que tanto esperas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "recibas"
+        },
+        {
+          "id": "b",
+          "text": "recibías"
+        },
+        {
+          "id": "c",
+          "text": "recibes"
+        },
+        {
+          "id": "d",
+          "text": "recibiste"
+        },
+        {
+          "id": "e",
+          "text": "recibirás"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Esperar que' subjuntivo ister."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Me alegro de que ------ aprobado el examen de conducir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "habrás"
+        },
+        {
+          "id": "b",
+          "text": "habías"
+        },
+        {
+          "id": "c",
+          "text": "has"
+        },
+        {
+          "id": "d",
+          "text": "hayas"
+        },
+        {
+          "id": "e",
+          "text": "hubiste"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Duygu bildiren ifadeden sonra 'pretérito perfecto de subjuntivo': hayas aprobado."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Este es el problema ------ te hablé ayer.",
+      "options": [
+        {
+          "id": "a",
+          "text": "que"
+        },
+        {
+          "id": "b",
+          "text": "quien"
+        },
+        {
+          "id": "c",
+          "text": "cuyo"
+        },
+        {
+          "id": "d",
+          "text": "donde"
+        },
+        {
+          "id": "e",
+          "text": "del que"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Hablar de' fiili edat gerektirir: 'del que'."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Mientras ------ la cena, sonó el teléfono.",
+      "options": [
+        {
+          "id": "a",
+          "text": "prepararé"
+        },
+        {
+          "id": "b",
+          "text": "haya preparado"
+        },
+        {
+          "id": "c",
+          "text": "preparé"
+        },
+        {
+          "id": "d",
+          "text": "prepararía"
+        },
+        {
+          "id": "e",
+          "text": "preparaba"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Sürmekte olan eylem 'imperfecto' ile, araya giren olay 'indefinido' ile anlatılır."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Ayer ------ a mi hermana en el centro comercial por casualidad.",
+      "options": [
+        {
+          "id": "a",
+          "text": "encontré"
+        },
+        {
+          "id": "b",
+          "text": "encuentre"
+        },
+        {
+          "id": "c",
+          "text": "encuentro"
+        },
+        {
+          "id": "d",
+          "text": "encontraré"
+        },
+        {
+          "id": "e",
+          "text": "encontraría"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Ayer' ile tamamlanmış eylem: pretérito indefinido."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Este paquete es ------ ti; lo trajo el cartero esta mañana.",
+      "options": [
+        {
+          "id": "a",
+          "text": "por"
+        },
+        {
+          "id": "b",
+          "text": "hacia"
+        },
+        {
+          "id": "c",
+          "text": "para"
+        },
+        {
+          "id": "d",
+          "text": "de"
+        },
+        {
+          "id": "e",
+          "text": "desde"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Alıcıyı belirtmek için 'para' kullanılır."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Ojalá ------ tiempo para acompañarte al aeropuerto ayer.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tuve"
+        },
+        {
+          "id": "b",
+          "text": "tenga"
+        },
+        {
+          "id": "c",
+          "text": "tendría"
+        },
+        {
+          "id": "d",
+          "text": "tuviera"
+        },
+        {
+          "id": "e",
+          "text": "hubiera tenido"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Geçmişteki pişmanlık için 'ojalá + pluscuamperfecto de subjuntivo'."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "La casa ------ vivimos fue construida en 1950.",
+      "options": [
+        {
+          "id": "a",
+          "text": "lo que"
+        },
+        {
+          "id": "b",
+          "text": "que"
+        },
+        {
+          "id": "c",
+          "text": "quien"
+        },
+        {
+          "id": "d",
+          "text": "cuya"
+        },
+        {
+          "id": "e",
+          "text": "en la que"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Vivir en' edat gerektirir; nispi zamir 'en la que'."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Cuando llegué, mis hermanos ya ------ la mesa.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ponían"
+        },
+        {
+          "id": "b",
+          "text": "habrán puesto"
+        },
+        {
+          "id": "c",
+          "text": "habían puesto"
+        },
+        {
+          "id": "d",
+          "text": "pondrían"
+        },
+        {
+          "id": "e",
+          "text": "pongan"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Geçmişte başka bir eylemden önce tamamlanan eylem: pluscuamperfecto."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "El turismo rural ha (1) ------ un auge notable en España durante la última década. Cada vez más familias eligen pasar sus vacaciones en pequeños pueblos (2) ------ del bullicio de las grandes ciudades. Esta tendencia beneficia a las zonas despobladas, (3) ------ los visitantes consumen productos locales y contratan servicios de la zona. (4) ------ las ventajas económicas, algunos vecinos temen que la llegada masiva de turistas altere la tranquilidad que (5) ------ a esos lugares.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "experimentando"
+        },
+        {
+          "id": "b",
+          "text": "experimentado"
+        },
+        {
+          "id": "c",
+          "text": "experimentaba"
+        },
+        {
+          "id": "d",
+          "text": "experimente"
+        },
+        {
+          "id": "e",
+          "text": "experimentar"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Ha + participio' bileşik geçmiş zaman: ha experimentado."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "El turismo rural ha (1) ------ un auge notable en España durante la última década. Cada vez más familias eligen pasar sus vacaciones en pequeños pueblos (2) ------ del bullicio de las grandes ciudades. Esta tendencia beneficia a las zonas despobladas, (3) ------ los visitantes consumen productos locales y contratan servicios de la zona. (4) ------ las ventajas económicas, algunos vecinos temen que la llegada masiva de turistas altere la tranquilidad que (5) ------ a esos lugares.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "contra"
+        },
+        {
+          "id": "b",
+          "text": "tras"
+        },
+        {
+          "id": "c",
+          "text": "dentro"
+        },
+        {
+          "id": "d",
+          "text": "lejos"
+        },
+        {
+          "id": "e",
+          "text": "cerca"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Gürültüden uzakta tatil: 'lejos del bullicio'."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "El turismo rural ha (1) ------ un auge notable en España durante la última década. Cada vez más familias eligen pasar sus vacaciones en pequeños pueblos (2) ------ del bullicio de las grandes ciudades. Esta tendencia beneficia a las zonas despobladas, (3) ------ los visitantes consumen productos locales y contratan servicios de la zona. (4) ------ las ventajas económicas, algunos vecinos temen que la llegada masiva de turistas altere la tranquilidad que (5) ------ a esos lugares.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "aunque"
+        },
+        {
+          "id": "b",
+          "text": "antes de que"
+        },
+        {
+          "id": "c",
+          "text": "a menos que"
+        },
+        {
+          "id": "d",
+          "text": "porque"
+        },
+        {
+          "id": "e",
+          "text": "sin que"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Neden bildirir: ziyaretçiler yerel ürün tükettiği için."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "El turismo rural ha (1) ------ un auge notable en España durante la última década. Cada vez más familias eligen pasar sus vacaciones en pequeños pueblos (2) ------ del bullicio de las grandes ciudades. Esta tendencia beneficia a las zonas despobladas, (3) ------ los visitantes consumen productos locales y contratan servicios de la zona. (4) ------ las ventajas económicas, algunos vecinos temen que la llegada masiva de turistas altere la tranquilidad que (5) ------ a esos lugares.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mediante"
+        },
+        {
+          "id": "b",
+          "text": "Pese a"
+        },
+        {
+          "id": "c",
+          "text": "Según"
+        },
+        {
+          "id": "d",
+          "text": "Gracias a"
+        },
+        {
+          "id": "e",
+          "text": "Debido a"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Karşıtlık: ekonomik avantajlara rağmen bazı komşular endişelenir."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "El turismo rural ha (1) ------ un auge notable en España durante la última década. Cada vez más familias eligen pasar sus vacaciones en pequeños pueblos (2) ------ del bullicio de las grandes ciudades. Esta tendencia beneficia a las zonas despobladas, (3) ------ los visitantes consumen productos locales y contratan servicios de la zona. (4) ------ las ventajas económicas, algunos vecinos temen que la llegada masiva de turistas altere la tranquilidad que (5) ------ a esos lugares.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "caractericen"
+        },
+        {
+          "id": "b",
+          "text": "caracterizar"
+        },
+        {
+          "id": "c",
+          "text": "caracteriza"
+        },
+        {
+          "id": "d",
+          "text": "caracterizarse"
+        },
+        {
+          "id": "e",
+          "text": "caracterizado"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Nispi cümlede şimdiki zaman: la tranquilidad que caracteriza a esos lugares."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "La lectura en pantalla se ha (1) ------ en parte de la vida cotidiana de millones de personas. Muchos lectores prefieren los libros electrónicos (2) ------ pueden llevar cientos de títulos en un solo dispositivo. (3) ------, varios estudios indican que se comprende mejor lo que se lee en papel. (4) ------ sea la preferencia, lo importante es mantener el hábito de la lectura. De hecho, quienes leen con regularidad (5) ------ un vocabulario más amplio y una mayor capacidad de concentración.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "convierta"
+        },
+        {
+          "id": "b",
+          "text": "convertir"
+        },
+        {
+          "id": "c",
+          "text": "convirtiendo"
+        },
+        {
+          "id": "d",
+          "text": "convertido"
+        },
+        {
+          "id": "e",
+          "text": "convertiste"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Se ha convertido en' kalıbı."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "La lectura en pantalla se ha (1) ------ en parte de la vida cotidiana de millones de personas. Muchos lectores prefieren los libros electrónicos (2) ------ pueden llevar cientos de títulos en un solo dispositivo. (3) ------, varios estudios indican que se comprende mejor lo que se lee en papel. (4) ------ sea la preferencia, lo importante es mantener el hábito de la lectura. De hecho, quienes leen con regularidad (5) ------ un vocabulario más amplio y una mayor capacidad de concentración.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "pues no"
+        },
+        {
+          "id": "b",
+          "text": "porque"
+        },
+        {
+          "id": "c",
+          "text": "aunque"
+        },
+        {
+          "id": "d",
+          "text": "mientras"
+        },
+        {
+          "id": "e",
+          "text": "sino"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Neden bildirir: tek cihazda yüzlerce kitap taşıyabildikleri için."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "La lectura en pantalla se ha (1) ------ en parte de la vida cotidiana de millones de personas. Muchos lectores prefieren los libros electrónicos (2) ------ pueden llevar cientos de títulos en un solo dispositivo. (3) ------, varios estudios indican que se comprende mejor lo que se lee en papel. (4) ------ sea la preferencia, lo importante es mantener el hábito de la lectura. De hecho, quienes leen con regularidad (5) ------ un vocabulario más amplio y una mayor capacidad de concentración.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sin embargo"
+        },
+        {
+          "id": "b",
+          "text": "Por ejemplo"
+        },
+        {
+          "id": "c",
+          "text": "Es decir"
+        },
+        {
+          "id": "d",
+          "text": "Por lo tanto"
+        },
+        {
+          "id": "e",
+          "text": "En resumen"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Önceki cümleyle karşıtlık kurar."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "La lectura en pantalla se ha (1) ------ en parte de la vida cotidiana de millones de personas. Muchos lectores prefieren los libros electrónicos (2) ------ pueden llevar cientos de títulos en un solo dispositivo. (3) ------, varios estudios indican que se comprende mejor lo que se lee en papel. (4) ------ sea la preferencia, lo importante es mantener el hábito de la lectura. De hecho, quienes leen con regularidad (5) ------ un vocabulario más amplio y una mayor capacidad de concentración.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mientras que"
+        },
+        {
+          "id": "b",
+          "text": "Aunque no"
+        },
+        {
+          "id": "c",
+          "text": "Cualquiera que"
+        },
+        {
+          "id": "d",
+          "text": "Para que"
+        },
+        {
+          "id": "e",
+          "text": "Quienquiera que"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Cualquiera que sea la preferencia' = tercih ne olursa olsun."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "La lectura en pantalla se ha (1) ------ en parte de la vida cotidiana de millones de personas. Muchos lectores prefieren los libros electrónicos (2) ------ pueden llevar cientos de títulos en un solo dispositivo. (3) ------, varios estudios indican que se comprende mejor lo que se lee en papel. (4) ------ sea la preferencia, lo importante es mantener el hábito de la lectura. De hecho, quienes leen con regularidad (5) ------ un vocabulario más amplio y una mayor capacidad de concentración.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "desarrollarían"
+        },
+        {
+          "id": "b",
+          "text": "desarrollando"
+        },
+        {
+          "id": "c",
+          "text": "desarrollen"
+        },
+        {
+          "id": "d",
+          "text": "desarrollan"
+        },
+        {
+          "id": "e",
+          "text": "desarrollaron"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Genel doğru: presente de indicativo."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Aunque llovía a cántaros, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "los niños salieron a jugar al parque"
+        },
+        {
+          "id": "b",
+          "text": "nadie necesitó un paraguas ese día"
+        },
+        {
+          "id": "c",
+          "text": "las calles se llenaron de turistas bronceados"
+        },
+        {
+          "id": "d",
+          "text": "hacía un calor insoportable en la calle"
+        },
+        {
+          "id": "e",
+          "text": "el cielo estaba completamente despejado"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Aunque' karşıtlık bildirir: sağanak olmasına rağmen çocuklar parka çıktı."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Como no había suficiente presupuesto, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "el festival se amplió con nuevos escenarios"
+        },
+        {
+          "id": "b",
+          "text": "se contrató a los artistas más caros del país"
+        },
+        {
+          "id": "c",
+          "text": "los organizadores duplicaron el número de conciertos"
+        },
+        {
+          "id": "d",
+          "text": "todas las actividades se realizaron sin cambios"
+        },
+        {
+          "id": "e",
+          "text": "el ayuntamiento canceló el festival de verano"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Yetersiz bütçe → festival iptali; diğerleri bütçe artışı gerektirir."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Si hubiéramos salido antes, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "llegábamos a tiempo a la estación siempre"
+        },
+        {
+          "id": "b",
+          "text": "llegaremos a tiempo a la estación"
+        },
+        {
+          "id": "c",
+          "text": "habríamos llegado a tiempo a la estación"
+        },
+        {
+          "id": "d",
+          "text": "llegáramos a tiempo a la estación hoy"
+        },
+        {
+          "id": "e",
+          "text": "llegaríamos con retraso a la estación"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Üçüncü tip koşul: si + pluscuamperfecto de subjuntivo → condicional compuesto."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Los turistas que visitan la ciudad por primera vez ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "suelen quedarse sorprendidos por su arquitectura"
+        },
+        {
+          "id": "b",
+          "text": "se sorprendió mañana por su arquitectura"
+        },
+        {
+          "id": "c",
+          "text": "sorprenden por su arquitectura propia"
+        },
+        {
+          "id": "d",
+          "text": "suele sorprenderse por su arquitectura"
+        },
+        {
+          "id": "e",
+          "text": "han sorprendido por su arquitectura"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Çoğul özne 'los turistas' ile çoğul fiil ve yansıma yapısı gerekir."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "No solo mejoró su rendimiento académico, sino que ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "apenas notó diferencias en clase"
+        },
+        {
+          "id": "b",
+          "text": "sin embargo perdió el interés"
+        },
+        {
+          "id": "c",
+          "text": "nunca se sintió capaz de nada"
+        },
+        {
+          "id": "d",
+          "text": "tampoco quiso estudiar más"
+        },
+        {
+          "id": "e",
+          "text": "también ganó más confianza en sí mismo"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'No solo..., sino que también' yapısı ek bir olumlu sonuç bekler."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Cuanto más practicas un idioma, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tan difícil resulta hablarlo"
+        },
+        {
+          "id": "b",
+          "text": "menos útil resulta repasarlo"
+        },
+        {
+          "id": "c",
+          "text": "más tarde empiezas a olvidarlo"
+        },
+        {
+          "id": "d",
+          "text": "más fácil resulta expresarte con fluidez"
+        },
+        {
+          "id": "e",
+          "text": "más lejos queda tu objetivo"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Cuanto más..., más...' orantılı karşılaştırma."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Los precios subieron tanto que ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "los salarios dejaron de importar a todos"
+        },
+        {
+          "id": "b",
+          "text": "nadie notó el cambio en el mercado"
+        },
+        {
+          "id": "c",
+          "text": "las ventas se multiplicaron sin esfuerzo"
+        },
+        {
+          "id": "d",
+          "text": "los comerciantes bajaron todas sus tarifas"
+        },
+        {
+          "id": "e",
+          "text": "muchas familias tuvieron que recortar gastos"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Tanto que' sonuç bildirir: fiyat artışı → harcama kısma."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "A pesar de que el equipo jugó muy bien, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "perdió el partido por un error final"
+        },
+        {
+          "id": "b",
+          "text": "recibió muchos elogios del público"
+        },
+        {
+          "id": "c",
+          "text": "celebró la victoria con sus seguidores"
+        },
+        {
+          "id": "d",
+          "text": "los aficionados aplaudieron al final"
+        },
+        {
+          "id": "e",
+          "text": "ganó el campeonato con facilidad"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'A pesar de que' karşıtlık: iyi oynadı ama kaybetti."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Dado que la reunión se prolongó más de lo previsto, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "los participantes llegaron tarde a ella"
+        },
+        {
+          "id": "b",
+          "text": "varios asistentes tuvieron que marcharse antes del final"
+        },
+        {
+          "id": "c",
+          "text": "se canceló antes de que nadie llegara"
+        },
+        {
+          "id": "d",
+          "text": "la reunión terminó antes de empezar"
+        },
+        {
+          "id": "e",
+          "text": "todos llegaron mucho más temprano"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Uzayan toplantı → bazı katılımcıların erken ayrılması."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Siempre que tengo un día libre, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "aprovecharía para viajar si tuviera dinero"
+        },
+        {
+          "id": "b",
+          "text": "aproveché para limpiar la casa anoche"
+        },
+        {
+          "id": "c",
+          "text": "habré aprovechado para descansar ya"
+        },
+        {
+          "id": "d",
+          "text": "aprovecho para dar un paseo largo por el campo"
+        },
+        {
+          "id": "e",
+          "text": "aproveche para leer en el sofá mañana"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Siempre que' + alışkanlık: presente de indicativo."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Aunque la propuesta parecía atractiva, los inversores decidieron no arriesgarse debido a la inestabilidad del mercado.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Teklif cazip görünse de, yatırımcılar piyasadaki istikrarsızlık nedeniyle risk almamaya karar verdi."
+        },
+        {
+          "id": "b",
+          "text": "Piyasadaki istikrarsızlık yüzünden cazip teklif yatırımcılar tarafından hiç değerlendirilmedi."
+        },
+        {
+          "id": "c",
+          "text": "Yatırımcılar cazip teklifi reddetti, çünkü piyasa çok istikrarlıydı ve risk yoktu."
+        },
+        {
+          "id": "d",
+          "text": "Teklif cazip olmadığından yatırımcılar piyasanın istikrar kazanmasını bekledi."
+        },
+        {
+          "id": "e",
+          "text": "Teklif cazip göründüğü için yatırımcılar piyasadaki istikrarsızlığa rağmen risk almaya karar verdi."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Aunque' karşıtlık, 'debido a' neden bildirir."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Si se hubiera informado a tiempo a los vecinos, la mayoría de los daños se habrían evitado.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Komşuları zamanında bilgilendirdikleri için zararların çoğu önlenebildi."
+        },
+        {
+          "id": "b",
+          "text": "Komşular zamanında bilgilendirilmiş olsaydı, zararların çoğu önlenmiş olurdu."
+        },
+        {
+          "id": "c",
+          "text": "Zararların çoğu önlenebilseydi komşular zamanında bilgilendirilmiş olacaktı."
+        },
+        {
+          "id": "d",
+          "text": "Komşular bilgilendirilmediği halde zararların çoğu önlenmiş olurdu."
+        },
+        {
+          "id": "e",
+          "text": "Komşular zamanında bilgilendirilirse zararların çoğu önlenmiş olacak."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Geçmişe yönelik gerçek dışı koşul: 'olsaydı ... olurdu'."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Los estudios recientes sugieren que el consumo moderado de café podría reducir el riesgo de ciertas enfermedades.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Son çalışmalar ölçülü kahve içmenin bazı hastalıklara yol açabileceğini ileri sürmüştür."
+        },
+        {
+          "id": "b",
+          "text": "Araştırmacılar, kahve içenlerin hastalık riskini azalttığını zaten kanıtlamıştır."
+        },
+        {
+          "id": "c",
+          "text": "Yakın zamandaki araştırmalar, aşırı kahve tüketiminin hastalık riskini artırdığını öne sürmektedir."
+        },
+        {
+          "id": "d",
+          "text": "Son çalışmalar, kahve tüketiminin bazı hastalıkların riskini kesinlikle ortadan kaldırdığını göstermiştir."
+        },
+        {
+          "id": "e",
+          "text": "Son çalışmalar, ölçülü kahve tüketiminin bazı hastalıkların riskini azaltabileceğini düşündürmektedir."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Podría reducir' = azaltabilir; kesinlik veya aşırı tüketim vurgusu yoktur."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Hükümet, kırsal bölgelerdeki okulların sayısını artırmak için yeni bir program başlatacağını açıkladı.",
+      "options": [
+        {
+          "id": "a",
+          "text": "El gobierno anunció que un nuevo programa había aumentado las escuelas urbanas."
+        },
+        {
+          "id": "b",
+          "text": "El gobierno ha anunciado el inicio de nuevas escuelas rurales sin programa alguno."
+        },
+        {
+          "id": "c",
+          "text": "El gobierno anunció que pondrá en marcha un nuevo programa para aumentar el número de escuelas en las zonas rurales."
+        },
+        {
+          "id": "d",
+          "text": "El gobierno anunció que ha reducido el número de escuelas en las zonas rurales mediante un nuevo programa."
+        },
+        {
+          "id": "e",
+          "text": "El gobierno anuncia que pondría en marcha un programa para cerrar escuelas rurales."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Doğru seçenek artırma, kırsal bölge ve gelecekte başlatılacak programı birlikte verir."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Daha erken yola çıksaydık, trafiğe yakalanmayacak ve toplantıya zamanında yetişecektik.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si saliéramos antes, habríamos evitado el tráfico y llegábamos a la reunión."
+        },
+        {
+          "id": "b",
+          "text": "Si salimos antes, no quedaremos atrapados en el tráfico y llegaremos a tiempo a la reunión."
+        },
+        {
+          "id": "c",
+          "text": "Aunque salimos antes, no pudimos evitar el tráfico y llegamos tarde a la reunión."
+        },
+        {
+          "id": "d",
+          "text": "Si hubiéramos salido antes, no habríamos quedado atrapados en el tráfico y habríamos llegado a tiempo a la reunión."
+        },
+        {
+          "id": "e",
+          "text": "Si hubiéramos salido antes, habríamos quedado atrapados en el tráfico y llegado tarde a la reunión."
+        }
+      ],
+      "correct": "d",
+      "explanation": "Geçmişe yönelik gerçek dışı koşul: si + pluscuamperfecto de subjuntivo, condicional compuesto."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Uzmanlar, su kıtlığının önümüzdeki yıllarda daha da artabileceği konusunda uyarıyor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Los expertos explicaron que el agua escasea menos que antes en los próximos años."
+        },
+        {
+          "id": "b",
+          "text": "Los expertos advirtieron que habrá más agua disponible durante los próximos años."
+        },
+        {
+          "id": "c",
+          "text": "Los expertos advierten de que la escasez de agua ha desaparecido por completo en los últimos años."
+        },
+        {
+          "id": "d",
+          "text": "Los expertos dudan de que la escasez de agua sea un problema en los años anteriores."
+        },
+        {
+          "id": "e",
+          "text": "Los expertos advierten de que la escasez de agua podría agravarse aún más en los próximos años."
+        }
+      ],
+      "correct": "e",
+      "explanation": "Doğru seçenek uyarı, olasılık ve gelecek zamanı korur."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "El café llegó a Europa en el siglo XVI, procedente del mundo árabe, donde ya se consumía desde hacía generaciones. Según la tradición, un pastor etíope observó que sus cabras se mostraban inquietas tras comer los frutos rojos de un arbusto. Los primeros cafés públicos se abrieron en Estambul y pronto se convirtieron en lugares de conversación y debate. En Europa, estos establecimientos atrajeron a escritores, comerciantes y científicos, y algunas autoridades los vigilaban porque temían que allí se criticara al gobierno. Con el paso del tiempo, el cultivo se extendió a las colonias de América, y el café dejó de ser un lujo para convertirse en una bebida cotidiana. Hoy es uno de los productos más comerciados del mundo, aunque muchos de los agricultores que lo cultivan reciben ingresos muy bajos.",
+      "question_text": "Según el texto, los primeros cafés públicos de Estambul ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "se dedicaban solo a vender granos de café"
+        },
+        {
+          "id": "b",
+          "text": "se abrieron por primera vez en Europa occidental"
+        },
+        {
+          "id": "c",
+          "text": "se convirtieron en espacios de conversación y debate"
+        },
+        {
+          "id": "d",
+          "text": "fueron prohibidos de inmediato por las autoridades"
+        },
+        {
+          "id": "e",
+          "text": "eran frecuentados únicamente por pastores"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin: 'pronto se convirtieron en lugares de conversación y debate'."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "El café llegó a Europa en el siglo XVI, procedente del mundo árabe, donde ya se consumía desde hacía generaciones. Según la tradición, un pastor etíope observó que sus cabras se mostraban inquietas tras comer los frutos rojos de un arbusto. Los primeros cafés públicos se abrieron en Estambul y pronto se convirtieron en lugares de conversación y debate. En Europa, estos establecimientos atrajeron a escritores, comerciantes y científicos, y algunas autoridades los vigilaban porque temían que allí se criticara al gobierno. Con el paso del tiempo, el cultivo se extendió a las colonias de América, y el café dejó de ser un lujo para convertirse en una bebida cotidiana. Hoy es uno de los productos más comerciados del mundo, aunque muchos de los agricultores que lo cultivan reciben ingresos muy bajos.",
+      "question_text": "¿Por qué algunas autoridades vigilaban los cafés europeos?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porque competían con los mercados locales"
+        },
+        {
+          "id": "b",
+          "text": "Porque los científicos pagaban menos impuestos"
+        },
+        {
+          "id": "c",
+          "text": "Porque atraían a demasiados visitantes extranjeros"
+        },
+        {
+          "id": "d",
+          "text": "Porque vendían bebidas alcohólicas sin permiso"
+        },
+        {
+          "id": "e",
+          "text": "Porque temían que en ellos se criticara al gobierno"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin: 'temían que allí se criticara al gobierno'."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "El café llegó a Europa en el siglo XVI, procedente del mundo árabe, donde ya se consumía desde hacía generaciones. Según la tradición, un pastor etíope observó que sus cabras se mostraban inquietas tras comer los frutos rojos de un arbusto. Los primeros cafés públicos se abrieron en Estambul y pronto se convirtieron en lugares de conversación y debate. En Europa, estos establecimientos atrajeron a escritores, comerciantes y científicos, y algunas autoridades los vigilaban porque temían que allí se criticara al gobierno. Con el paso del tiempo, el cultivo se extendió a las colonias de América, y el café dejó de ser un lujo para convertirse en una bebida cotidiana. Hoy es uno de los productos más comerciados del mundo, aunque muchos de los agricultores que lo cultivan reciben ingresos muy bajos.",
+      "question_text": "¿Qué ocurrió con el café tras extenderse su cultivo a América?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Solo lo bebían los propios agricultores"
+        },
+        {
+          "id": "b",
+          "text": "Fue sustituido por el té en las colonias"
+        },
+        {
+          "id": "c",
+          "text": "Se volvió más caro y exclusivo en Europa"
+        },
+        {
+          "id": "d",
+          "text": "Dejó de ser un producto de lujo y pasó a ser cotidiano"
+        },
+        {
+          "id": "e",
+          "text": "Dejó de consumirse en las ciudades europeas"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin: 'dejó de ser un lujo para convertirse en una bebida cotidiana'."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "El café llegó a Europa en el siglo XVI, procedente del mundo árabe, donde ya se consumía desde hacía generaciones. Según la tradición, un pastor etíope observó que sus cabras se mostraban inquietas tras comer los frutos rojos de un arbusto. Los primeros cafés públicos se abrieron en Estambul y pronto se convirtieron en lugares de conversación y debate. En Europa, estos establecimientos atrajeron a escritores, comerciantes y científicos, y algunas autoridades los vigilaban porque temían que allí se criticara al gobierno. Con el paso del tiempo, el cultivo se extendió a las colonias de América, y el café dejó de ser un lujo para convertirse en una bebida cotidiana. Hoy es uno de los productos más comerciados del mundo, aunque muchos de los agricultores que lo cultivan reciben ingresos muy bajos.",
+      "question_text": "Del texto se deduce que el origen del café ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "se atribuye en la tradición a la observación de un pastor etíope"
+        },
+        {
+          "id": "b",
+          "text": "se relaciona con la llegada a las colonias americanas"
+        },
+        {
+          "id": "c",
+          "text": "es desconocido incluso para la tradición popular"
+        },
+        {
+          "id": "d",
+          "text": "se sitúa en Estambul durante el siglo XVI"
+        },
+        {
+          "id": "e",
+          "text": "está documentado con exactitud en archivos europeos"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin: 'Según la tradición, un pastor etíope observó...'."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r1",
+      "passage": "El café llegó a Europa en el siglo XVI, procedente del mundo árabe, donde ya se consumía desde hacía generaciones. Según la tradición, un pastor etíope observó que sus cabras se mostraban inquietas tras comer los frutos rojos de un arbusto. Los primeros cafés públicos se abrieron en Estambul y pronto se convirtieron en lugares de conversación y debate. En Europa, estos establecimientos atrajeron a escritores, comerciantes y científicos, y algunas autoridades los vigilaban porque temían que allí se criticara al gobierno. Con el paso del tiempo, el cultivo se extendió a las colonias de América, y el café dejó de ser un lujo para convertirse en una bebida cotidiana. Hoy es uno de los productos más comerciados del mundo, aunque muchos de los agricultores que lo cultivan reciben ingresos muy bajos.",
+      "question_text": "¿Cuál de las siguientes afirmaciones NO aparece en el texto?",
+      "options": [
+        {
+          "id": "a",
+          "text": "El café llegó a Europa desde el mundo árabe en el siglo XVI."
+        },
+        {
+          "id": "b",
+          "text": "El café se cultivó primero en Europa para exportarlo a Estambul."
+        },
+        {
+          "id": "c",
+          "text": "Muchos agricultores que cultivan café ganan muy poco dinero."
+        },
+        {
+          "id": "d",
+          "text": "El café es hoy un producto muy comerciado en el mundo."
+        },
+        {
+          "id": "e",
+          "text": "Los cafés de Estambul fueron lugares de conversación."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metinde kahvenin Avrupa'da yetiştirilip Estambul'a ihraç edildiği söylenmez; diğer dördü metinde geçer."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "La transición hacia las energías renovables avanza a un ritmo desigual en el mundo. Países como Dinamarca obtienen más de la mitad de su electricidad del viento, mientras que otros dependen todavía del carbón. Los expertos señalan que el principal obstáculo no es tecnológico, sino de almacenamiento: el sol y el viento no producen energía de forma constante, por lo que se necesitan baterías y redes eléctricas más flexibles. Además, la instalación de grandes parques solares puede provocar rechazo entre los vecinos, que temen perder paisajes y terrenos agrícolas. Sin embargo, el coste de producir electricidad solar ha descendido casi un noventa por ciento en diez años, lo que ha convertido a esta fuente en la opción más barata en numerosas regiones. Los gobiernos que combinan incentivos económicos con diálogo social han logrado, hasta ahora, los mejores resultados.",
+      "question_text": "Según los expertos, ¿cuál es el principal obstáculo de la transición?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La dependencia total del carbón en todos los países"
+        },
+        {
+          "id": "b",
+          "text": "El almacenamiento de la energía que no se produce de forma constante"
+        },
+        {
+          "id": "c",
+          "text": "La falta de tecnología para producir electricidad solar"
+        },
+        {
+          "id": "d",
+          "text": "El elevado precio de la electricidad eólica en Dinamarca"
+        },
+        {
+          "id": "e",
+          "text": "La ausencia de vecinos dispuestos a instalar parques"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin: 'no es tecnológico, sino de almacenamiento'."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "La transición hacia las energías renovables avanza a un ritmo desigual en el mundo. Países como Dinamarca obtienen más de la mitad de su electricidad del viento, mientras que otros dependen todavía del carbón. Los expertos señalan que el principal obstáculo no es tecnológico, sino de almacenamiento: el sol y el viento no producen energía de forma constante, por lo que se necesitan baterías y redes eléctricas más flexibles. Además, la instalación de grandes parques solares puede provocar rechazo entre los vecinos, que temen perder paisajes y terrenos agrícolas. Sin embargo, el coste de producir electricidad solar ha descendido casi un noventa por ciento en diez años, lo que ha convertido a esta fuente en la opción más barata en numerosas regiones. Los gobiernos que combinan incentivos económicos con diálogo social han logrado, hasta ahora, los mejores resultados.",
+      "question_text": "¿Por qué rechazan algunos vecinos los grandes parques solares?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porque consideran que la electricidad solar es más cara que el carbón"
+        },
+        {
+          "id": "b",
+          "text": "Porque temen perder paisajes y terrenos agrícolas"
+        },
+        {
+          "id": "c",
+          "text": "Porque prefieren que los gobiernos no ofrezcan incentivos"
+        },
+        {
+          "id": "d",
+          "text": "Porque creen que las baterías contaminan sus ríos"
+        },
+        {
+          "id": "e",
+          "text": "Porque piensan que el sol no produce suficiente energía"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin: 'temen perder paisajes y terrenos agrícolas'."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "La transición hacia las energías renovables avanza a un ritmo desigual en el mundo. Países como Dinamarca obtienen más de la mitad de su electricidad del viento, mientras que otros dependen todavía del carbón. Los expertos señalan que el principal obstáculo no es tecnológico, sino de almacenamiento: el sol y el viento no producen energía de forma constante, por lo que se necesitan baterías y redes eléctricas más flexibles. Además, la instalación de grandes parques solares puede provocar rechazo entre los vecinos, que temen perder paisajes y terrenos agrícolas. Sin embargo, el coste de producir electricidad solar ha descendido casi un noventa por ciento en diez años, lo que ha convertido a esta fuente en la opción más barata en numerosas regiones. Los gobiernos que combinan incentivos económicos con diálogo social han logrado, hasta ahora, los mejores resultados.",
+      "question_text": "¿Qué ha ocurrido con el coste de la electricidad solar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ha subido por la necesidad de instalar baterías"
+        },
+        {
+          "id": "b",
+          "text": "Se ha mantenido estable durante diez años"
+        },
+        {
+          "id": "c",
+          "text": "Ha descendido solo en las regiones agrícolas"
+        },
+        {
+          "id": "d",
+          "text": "Ha igualado al del carbón únicamente en Dinamarca"
+        },
+        {
+          "id": "e",
+          "text": "Ha bajado casi un noventa por ciento en una década"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin: 'ha descendido casi un noventa por ciento en diez años'."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "La transición hacia las energías renovables avanza a un ritmo desigual en el mundo. Países como Dinamarca obtienen más de la mitad de su electricidad del viento, mientras que otros dependen todavía del carbón. Los expertos señalan que el principal obstáculo no es tecnológico, sino de almacenamiento: el sol y el viento no producen energía de forma constante, por lo que se necesitan baterías y redes eléctricas más flexibles. Además, la instalación de grandes parques solares puede provocar rechazo entre los vecinos, que temen perder paisajes y terrenos agrícolas. Sin embargo, el coste de producir electricidad solar ha descendido casi un noventa por ciento en diez años, lo que ha convertido a esta fuente en la opción más barata en numerosas regiones. Los gobiernos que combinan incentivos económicos con diálogo social han logrado, hasta ahora, los mejores resultados.",
+      "question_text": "¿Qué enfoque ha dado mejores resultados hasta ahora?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Imponer los parques solares sin consultar a los vecinos"
+        },
+        {
+          "id": "b",
+          "text": "Combinar incentivos económicos con diálogo social"
+        },
+        {
+          "id": "c",
+          "text": "Reducir los incentivos para abaratar los costes"
+        },
+        {
+          "id": "d",
+          "text": "Mantener el carbón como principal fuente eléctrica"
+        },
+        {
+          "id": "e",
+          "text": "Evitar cualquier forma de almacenamiento energético"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "La transición hacia las energías renovables avanza a un ritmo desigual en el mundo. Países como Dinamarca obtienen más de la mitad de su electricidad del viento, mientras que otros dependen todavía del carbón. Los expertos señalan que el principal obstáculo no es tecnológico, sino de almacenamiento: el sol y el viento no producen energía de forma constante, por lo que se necesitan baterías y redes eléctricas más flexibles. Además, la instalación de grandes parques solares puede provocar rechazo entre los vecinos, que temen perder paisajes y terrenos agrícolas. Sin embargo, el coste de producir electricidad solar ha descendido casi un noventa por ciento en diez años, lo que ha convertido a esta fuente en la opción más barata en numerosas regiones. Los gobiernos que combinan incentivos económicos con diálogo social han logrado, hasta ahora, los mejores resultados.",
+      "question_text": "¿Qué se infiere sobre la situación mundial de la transición?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Que Dinamarca depende sobre todo del carbón"
+        },
+        {
+          "id": "b",
+          "text": "Que el carbón ha desaparecido de la producción eléctrica"
+        },
+        {
+          "id": "c",
+          "text": "Que los países avanzan de manera muy distinta"
+        },
+        {
+          "id": "d",
+          "text": "Que todos usan ya la misma proporción de renovables"
+        },
+        {
+          "id": "e",
+          "text": "Que el viento produce energía constante en todas partes"
+        }
+      ],
+      "correct": "c",
+      "explanation": "İlk cümle: 'ritmo desigual'."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Durante décadas se pensó que el sueño era simplemente un periodo de descanso en el que el cerebro se apagaba. Hoy sabemos que ocurre lo contrario: mientras dormimos, el cerebro reorganiza la información que ha recibido durante el día. En la fase de sueño profundo, los recuerdos recientes se transfieren a zonas donde se almacenan a largo plazo, y en la fase REM se refuerzan las conexiones emocionales. En un experimento, un grupo de estudiantes aprendió una lista de palabras y la mitad durmió después ocho horas, mientras que la otra mitad permaneció despierta. Al día siguiente, quienes habían dormido recordaron un veinte por ciento más palabras. Los investigadores advierten que una siesta breve puede ayudar, pero no sustituye a una noche completa de sueño.",
+      "question_text": "¿Qué se creía durante décadas sobre el sueño?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Que solo era necesario durante la infancia"
+        },
+        {
+          "id": "b",
+          "text": "Que servía para reorganizar los recuerdos recientes"
+        },
+        {
+          "id": "c",
+          "text": "Que era un periodo en el que el cerebro dejaba de funcionar"
+        },
+        {
+          "id": "d",
+          "text": "Que reforzaba las conexiones emocionales"
+        },
+        {
+          "id": "e",
+          "text": "Que se dividía en fases con funciones distintas"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin: 'el cerebro se apagaba'."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Durante décadas se pensó que el sueño era simplemente un periodo de descanso en el que el cerebro se apagaba. Hoy sabemos que ocurre lo contrario: mientras dormimos, el cerebro reorganiza la información que ha recibido durante el día. En la fase de sueño profundo, los recuerdos recientes se transfieren a zonas donde se almacenan a largo plazo, y en la fase REM se refuerzan las conexiones emocionales. En un experimento, un grupo de estudiantes aprendió una lista de palabras y la mitad durmió después ocho horas, mientras que la otra mitad permaneció despierta. Al día siguiente, quienes habían dormido recordaron un veinte por ciento más palabras. Los investigadores advierten que una siesta breve puede ayudar, pero no sustituye a una noche completa de sueño.",
+      "question_text": "¿Qué ocurre durante el sueño profundo?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Se olvidan primero los recuerdos más antiguos"
+        },
+        {
+          "id": "b",
+          "text": "Se aprende una lista nueva de palabras"
+        },
+        {
+          "id": "c",
+          "text": "Los recuerdos recientes pasan a zonas de almacenamiento a largo plazo"
+        },
+        {
+          "id": "d",
+          "text": "Se refuerzan principalmente las conexiones emocionales"
+        },
+        {
+          "id": "e",
+          "text": "El cerebro se apaga por completo hasta la mañana"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin: 'los recuerdos recientes se transfieren a zonas donde se almacenan a largo plazo'."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Durante décadas se pensó que el sueño era simplemente un periodo de descanso en el que el cerebro se apagaba. Hoy sabemos que ocurre lo contrario: mientras dormimos, el cerebro reorganiza la información que ha recibido durante el día. En la fase de sueño profundo, los recuerdos recientes se transfieren a zonas donde se almacenan a largo plazo, y en la fase REM se refuerzan las conexiones emocionales. En un experimento, un grupo de estudiantes aprendió una lista de palabras y la mitad durmió después ocho horas, mientras que la otra mitad permaneció despierta. Al día siguiente, quienes habían dormido recordaron un veinte por ciento más palabras. Los investigadores advierten que una siesta breve puede ayudar, pero no sustituye a una noche completa de sueño.",
+      "question_text": "En el experimento, ¿qué ocurrió con los estudiantes que durmieron?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Olvidaron la lista nada más despertarse"
+        },
+        {
+          "id": "b",
+          "text": "Recordaron lo mismo que los que permanecieron despiertos"
+        },
+        {
+          "id": "c",
+          "text": "Aprendieron palabras nuevas mientras dormían"
+        },
+        {
+          "id": "d",
+          "text": "Recordaron un veinte por ciento más de palabras al día siguiente"
+        },
+        {
+          "id": "e",
+          "text": "Recordaron la mitad de palabras que los demás"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin: 'recordaron un veinte por ciento más palabras'."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Durante décadas se pensó que el sueño era simplemente un periodo de descanso en el que el cerebro se apagaba. Hoy sabemos que ocurre lo contrario: mientras dormimos, el cerebro reorganiza la información que ha recibido durante el día. En la fase de sueño profundo, los recuerdos recientes se transfieren a zonas donde se almacenan a largo plazo, y en la fase REM se refuerzan las conexiones emocionales. En un experimento, un grupo de estudiantes aprendió una lista de palabras y la mitad durmió después ocho horas, mientras que la otra mitad permaneció despierta. Al día siguiente, quienes habían dormido recordaron un veinte por ciento más palabras. Los investigadores advierten que una siesta breve puede ayudar, pero no sustituye a una noche completa de sueño.",
+      "question_text": "¿Qué opinan los investigadores sobre la siesta?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Es más eficaz que dormir ocho horas seguidas"
+        },
+        {
+          "id": "b",
+          "text": "Equivale a una noche de sueño profundo"
+        },
+        {
+          "id": "c",
+          "text": "Resulta perjudicial para la memoria a largo plazo"
+        },
+        {
+          "id": "d",
+          "text": "Solo sirve para reforzar las emociones"
+        },
+        {
+          "id": "e",
+          "text": "Puede ayudar, pero no reemplaza una noche completa"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin: 'puede ayudar, pero no sustituye a una noche completa'."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Durante décadas se pensó que el sueño era simplemente un periodo de descanso en el que el cerebro se apagaba. Hoy sabemos que ocurre lo contrario: mientras dormimos, el cerebro reorganiza la información que ha recibido durante el día. En la fase de sueño profundo, los recuerdos recientes se transfieren a zonas donde se almacenan a largo plazo, y en la fase REM se refuerzan las conexiones emocionales. En un experimento, un grupo de estudiantes aprendió una lista de palabras y la mitad durmió después ocho horas, mientras que la otra mitad permaneció despierta. Al día siguiente, quienes habían dormido recordaron un veinte por ciento más palabras. Los investigadores advierten que una siesta breve puede ayudar, pero no sustituye a una noche completa de sueño.",
+      "question_text": "El objetivo principal del texto es ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "recomendar cuántas horas debe dormir cada persona"
+        },
+        {
+          "id": "b",
+          "text": "describir cómo se diseñan experimentos con listas de palabras"
+        },
+        {
+          "id": "c",
+          "text": "comparar la siesta con el sueño nocturno en distintas edades"
+        },
+        {
+          "id": "d",
+          "text": "explicar que el sueño participa activamente en la memoria"
+        },
+        {
+          "id": "e",
+          "text": "criticar los hábitos de sueño de los estudiantes"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin boyunca uykunun belleği aktif olarak düzenlediği anlatılır."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Los huertos urbanos han dejado de ser una simple afición para convertirse en una herramienta de transformación de las ciudades. En Madrid o Barcelona, grupos de vecinos transforman solares abandonados en pequeños espacios de cultivo donde se reúnen personas de todas las edades. Los beneficios son variados: reducen la temperatura de los barrios en verano, mejoran la calidad del aire y ofrecen verduras frescas a quienes tienen menos recursos. Con todo, no están exentos de dificultades. El suelo de algunas zonas urbanas contiene metales pesados, por lo que se recomienda analizarlo antes de plantar. Además, muchos proyectos dependen de la constancia de unos pocos voluntarios y desaparecen cuando estos se cansan. Por eso, los expertos aconsejan crear asociaciones con normas claras y reparto de tareas.",
+      "question_text": "¿Qué hacen en Madrid o Barcelona algunos grupos de vecinos?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Organizan mercados para vender verduras importadas"
+        },
+        {
+          "id": "b",
+          "text": "Compran terrenos agrícolas fuera de la ciudad"
+        },
+        {
+          "id": "c",
+          "text": "Convierten solares abandonados en espacios de cultivo comunitarios"
+        },
+        {
+          "id": "d",
+          "text": "Cultivan únicamente plantas ornamentales"
+        },
+        {
+          "id": "e",
+          "text": "Diseñan edificios con azoteas verdes para empresas"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin: 'transforman solares abandonados en pequeños espacios de cultivo'."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Los huertos urbanos han dejado de ser una simple afición para convertirse en una herramienta de transformación de las ciudades. En Madrid o Barcelona, grupos de vecinos transforman solares abandonados en pequeños espacios de cultivo donde se reúnen personas de todas las edades. Los beneficios son variados: reducen la temperatura de los barrios en verano, mejoran la calidad del aire y ofrecen verduras frescas a quienes tienen menos recursos. Con todo, no están exentos de dificultades. El suelo de algunas zonas urbanas contiene metales pesados, por lo que se recomienda analizarlo antes de plantar. Además, muchos proyectos dependen de la constancia de unos pocos voluntarios y desaparecen cuando estos se cansan. Por eso, los expertos aconsejan crear asociaciones con normas claras y reparto de tareas.",
+      "question_text": "¿Cuál de estos beneficios se menciona en el texto?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Disminuyen el ruido del tráfico urbano"
+        },
+        {
+          "id": "b",
+          "text": "Sustituyen a los supermercados del barrio"
+        },
+        {
+          "id": "c",
+          "text": "Aumentan el precio de las viviendas cercanas"
+        },
+        {
+          "id": "d",
+          "text": "Reducen la temperatura de los barrios durante el verano"
+        },
+        {
+          "id": "e",
+          "text": "Eliminan por completo la contaminación del suelo"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin: 'reducen la temperatura de los barrios en verano'."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Los huertos urbanos han dejado de ser una simple afición para convertirse en una herramienta de transformación de las ciudades. En Madrid o Barcelona, grupos de vecinos transforman solares abandonados en pequeños espacios de cultivo donde se reúnen personas de todas las edades. Los beneficios son variados: reducen la temperatura de los barrios en verano, mejoran la calidad del aire y ofrecen verduras frescas a quienes tienen menos recursos. Con todo, no están exentos de dificultades. El suelo de algunas zonas urbanas contiene metales pesados, por lo que se recomienda analizarlo antes de plantar. Además, muchos proyectos dependen de la constancia de unos pocos voluntarios y desaparecen cuando estos se cansan. Por eso, los expertos aconsejan crear asociaciones con normas claras y reparto de tareas.",
+      "question_text": "¿Por qué se recomienda analizar el suelo antes de plantar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porque suele ser demasiado seco para cualquier cultivo"
+        },
+        {
+          "id": "b",
+          "text": "Porque las autoridades lo exigen para vender verduras"
+        },
+        {
+          "id": "c",
+          "text": "Porque los solares tienen dueños desconocidos"
+        },
+        {
+          "id": "d",
+          "text": "Porque puede contener metales pesados"
+        },
+        {
+          "id": "e",
+          "text": "Porque los vecinos no saben qué plantas elegir"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin: 'contiene metales pesados, por lo que se recomienda analizarlo'."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Los huertos urbanos han dejado de ser una simple afición para convertirse en una herramienta de transformación de las ciudades. En Madrid o Barcelona, grupos de vecinos transforman solares abandonados en pequeños espacios de cultivo donde se reúnen personas de todas las edades. Los beneficios son variados: reducen la temperatura de los barrios en verano, mejoran la calidad del aire y ofrecen verduras frescas a quienes tienen menos recursos. Con todo, no están exentos de dificultades. El suelo de algunas zonas urbanas contiene metales pesados, por lo que se recomienda analizarlo antes de plantar. Además, muchos proyectos dependen de la constancia de unos pocos voluntarios y desaparecen cuando estos se cansan. Por eso, los expertos aconsejan crear asociaciones con normas claras y reparto de tareas.",
+      "question_text": "¿Por qué desaparecen muchos proyectos de huertos urbanos?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porque las asociaciones cobran cuotas demasiado altas"
+        },
+        {
+          "id": "b",
+          "text": "Porque dependen de unos pocos voluntarios que acaban cansándose"
+        },
+        {
+          "id": "c",
+          "text": "Porque los vecinos pierden el interés por la comida fresca"
+        },
+        {
+          "id": "d",
+          "text": "Porque el clima urbano impide que crezcan las plantas"
+        },
+        {
+          "id": "e",
+          "text": "Porque las ciudades prohíben el uso de solares"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin: 'dependen de la constancia de unos pocos voluntarios'."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Los huertos urbanos han dejado de ser una simple afición para convertirse en una herramienta de transformación de las ciudades. En Madrid o Barcelona, grupos de vecinos transforman solares abandonados en pequeños espacios de cultivo donde se reúnen personas de todas las edades. Los beneficios son variados: reducen la temperatura de los barrios en verano, mejoran la calidad del aire y ofrecen verduras frescas a quienes tienen menos recursos. Con todo, no están exentos de dificultades. El suelo de algunas zonas urbanas contiene metales pesados, por lo que se recomienda analizarlo antes de plantar. Además, muchos proyectos dependen de la constancia de unos pocos voluntarios y desaparecen cuando estos se cansan. Por eso, los expertos aconsejan crear asociaciones con normas claras y reparto de tareas.",
+      "question_text": "¿Qué recomiendan los expertos?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Limitar cada huerto a una sola persona responsable"
+        },
+        {
+          "id": "b",
+          "text": "Cultivar únicamente en los meses de verano"
+        },
+        {
+          "id": "c",
+          "text": "Crear asociaciones con normas claras y reparto de tareas"
+        },
+        {
+          "id": "d",
+          "text": "Evitar los solares abandonados y usar solo terrazas"
+        },
+        {
+          "id": "e",
+          "text": "Reducir la participación de las personas mayores"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— ¿Has terminado ya el informe para el lunes?\n— ------\n— Entonces te ayudo esta tarde, si quieres.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Todavía no, me faltan las conclusiones."
+        },
+        {
+          "id": "b",
+          "text": "Eso depende de lo que cuesta el billete."
+        },
+        {
+          "id": "c",
+          "text": "No, nunca escribo informes los lunes."
+        },
+        {
+          "id": "d",
+          "text": "Sí, ya lo he enviado a toda la oficina."
+        },
+        {
+          "id": "e",
+          "text": "Sí, lo terminé hace una hora y ya lo entregué."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Entonces te ayudo' yanıtın henüz bitmediğini gösterir."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Perdone, ¿sabe a qué hora sale el próximo tren a Sevilla?\n— ------\n— Gracias, tengo tiempo para tomar un café.",
+      "options": [
+        {
+          "id": "a",
+          "text": "No, yo prefiero ir en autobús a Madrid."
+        },
+        {
+          "id": "b",
+          "text": "Los billetes se compran en la ventanilla de la derecha."
+        },
+        {
+          "id": "c",
+          "text": "Sale a las cinco y cuarto, dentro de cuarenta minutos."
+        },
+        {
+          "id": "d",
+          "text": "Sevilla está a unos cuarenta kilómetros de aquí."
+        },
+        {
+          "id": "e",
+          "text": "Acaba de salir hace un momento y el siguiente no existe."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Kahve içecek zamanı olduğunu söyleyen yanıt, 40 dakika sonraki kalkışla uyumludur."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Me encantaría cambiar de trabajo, pero me da miedo.\n— ------\n— Tienes razón, debería pensarlo con calma.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Entiendo, pero quizá deberías valorar con calma las ventajas antes de decidir."
+        },
+        {
+          "id": "b",
+          "text": "Qué suerte, a mí me encanta mi puesto y no pienso cambiar."
+        },
+        {
+          "id": "c",
+          "text": "Mañana empieza el nuevo trabajo en la fábrica."
+        },
+        {
+          "id": "d",
+          "text": "No te preocupes, nadie tiene miedo de nada."
+        },
+        {
+          "id": "e",
+          "text": "Pues despídete hoy mismo y no pienses más."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Pensarlo con calma' önerisini destekleyen yanıt gerekir."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— ¿Te importaría cerrar la ventana? Hace bastante frío.\n— ------",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prefiero que hables más alto, no te oigo."
+        },
+        {
+          "id": "b",
+          "text": "Claro, ahora mismo la cierro."
+        },
+        {
+          "id": "c",
+          "text": "Cierra tú la puerta, porque estoy bien así."
+        },
+        {
+          "id": "d",
+          "text": "Lo siento, la ventana ya no existe."
+        },
+        {
+          "id": "e",
+          "text": "Sí, hace bastante calor, la abro del todo."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Rica kabul eden en doğal yanıt: 'Claro, ahora mismo la cierro'."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— ¿Qué te pareció la conferencia de ayer?\n— ------\n— Pues a mí me pareció algo larga.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Los asientos eran muy cómodos, pero llovía."
+        },
+        {
+          "id": "b",
+          "text": "Muy interesante, sobre todo la parte sobre energías renovables."
+        },
+        {
+          "id": "c",
+          "text": "No sé, nunca me han gustado los conciertos."
+        },
+        {
+          "id": "d",
+          "text": "Todavía no he decidido si voy a asistir."
+        },
+        {
+          "id": "e",
+          "text": "Mañana la daré a las diez en el auditorio."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Pues a mí...' ikinci kişinin farklı görüşünü belirtir; ilk yanıt görüş bildirmelidir."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Apenas tuvo tiempo de desayunar antes de salir corriendo hacia la oficina.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pasó la mañana desayunando con sus compañeros de oficina."
+        },
+        {
+          "id": "b",
+          "text": "Salió de casa sin ganas y se saltó la oficina."
+        },
+        {
+          "id": "c",
+          "text": "Casi no pudo desayunar porque llegaba tarde al trabajo."
+        },
+        {
+          "id": "d",
+          "text": "Tardó mucho tiempo en desayunar y llegó tarde."
+        },
+        {
+          "id": "e",
+          "text": "Desayunó tranquilamente antes de ir andando a la oficina."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Apenas' = neredeyse hiç; acele vurgusu korunur."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "A menos que se resuelva el problema de financiación, el proyecto no se llevará a cabo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "El proyecto se realizará aunque no se resuelva la financiación."
+        },
+        {
+          "id": "b",
+          "text": "El proyecto solo se realizará si se soluciona la falta de fondos."
+        },
+        {
+          "id": "c",
+          "text": "Como el proyecto no se hizo, se resolvió la financiación."
+        },
+        {
+          "id": "d",
+          "text": "El proyecto no tiene problemas de financiación y se hará pronto."
+        },
+        {
+          "id": "e",
+          "text": "Se resolvió la financiación y por eso el proyecto no se hizo."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'A menos que' = 'solo si ... (olumsuz koşul)'."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Dudo que llegue a tiempo, dado que el vuelo sufrió un retraso considerable.",
+      "options": [
+        {
+          "id": "a",
+          "text": "No dudo de que llegue a tiempo, ya que el avión salió puntual."
+        },
+        {
+          "id": "b",
+          "text": "Llegará pronto, porque el vuelo se adelantó considerablemente."
+        },
+        {
+          "id": "c",
+          "text": "Seguro que llega a tiempo, aunque el vuelo salió con retraso."
+        },
+        {
+          "id": "d",
+          "text": "Llegó tarde porque dudó antes de tomar el vuelo."
+        },
+        {
+          "id": "e",
+          "text": "Probablemente no llegue a tiempo porque el avión salió con mucho retraso."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Dudo que' = şüphe; neden: uçuşun gecikmesi."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Ni el director ni los empleados conocían los detalles del acuerdo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nadie en la empresa, ni jefes ni trabajadores, sabía los detalles del acuerdo."
+        },
+        {
+          "id": "b",
+          "text": "Solo los empleados desconocían el acuerdo firmado por el director."
+        },
+        {
+          "id": "c",
+          "text": "Tanto el director como los empleados conocían bien el acuerdo."
+        },
+        {
+          "id": "d",
+          "text": "Los empleados prefirieron no conocer los detalles que explicó el director."
+        },
+        {
+          "id": "e",
+          "text": "El director conocía el acuerdo, pero los empleados no."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Ni ... ni ...' ikisinin de bilmediğini bildirir."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Las bibliotecas públicas han cambiado mucho en las últimas décadas. ------. Hoy ofrecen acceso a internet, talleres para mayores y espacios de trabajo compartido. Gracias a ello, han recuperado su papel como centros de la vida comunitaria.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Su número ha descendido porque nadie quiere talleres"
+        },
+        {
+          "id": "b",
+          "text": "Dejaron de ser lugares destinados únicamente al préstamo de libros"
+        },
+        {
+          "id": "c",
+          "text": "Solo los jóvenes pueden entrar en ellas actualmente"
+        },
+        {
+          "id": "d",
+          "text": "Siguen limitándose a prestar libros como hace cien años"
+        },
+        {
+          "id": "e",
+          "text": "Han cerrado casi todas sus puertas por falta de lectores"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Boşluktan sonra gelen yeni hizmetler, kütüphanelerin yalnızca ödünç vermekten öteye geçtiğini gösterir."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "La escasez de agua preocupa cada vez más a los agricultores. ------. Por ello, muchos han instalado sistemas de riego por goteo, que reducen el consumo hasta en un cuarenta por ciento.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Los cultivos tradicionales necesitan grandes cantidades de agua en los meses secos"
+        },
+        {
+          "id": "b",
+          "text": "La lluvia ha aumentado tanto que los campos se inundan"
+        },
+        {
+          "id": "c",
+          "text": "Los riegos modernos son demasiado antiguos para ahorrar"
+        },
+        {
+          "id": "d",
+          "text": "El agua es hoy más barata que nunca en el campo"
+        },
+        {
+          "id": "e",
+          "text": "Los agricultores prefieren regar a mano durante el día"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Por ello' sonucu: su ihtiyacı → damla sulama."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "El teletrabajo permite ahorrar tiempo de desplazamiento. ------. Por eso, algunas empresas combinan días en casa con días en la oficina.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sin embargo, el contacto diario entre compañeros se debilita cuando casi nadie coincide"
+        },
+        {
+          "id": "b",
+          "text": "Con todo, el desplazamiento es imprescindible para trabajar"
+        },
+        {
+          "id": "c",
+          "text": "Por tanto, ningún trabajador ha ahorrado nunca tiempo"
+        },
+        {
+          "id": "d",
+          "text": "Además, todos los empleados desean trabajar solo en la oficina"
+        },
+        {
+          "id": "e",
+          "text": "De hecho, la oficina ha sido sustituida por completo"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Dezavantaj belirtilmeli; hibrit modele geçişi 'Por eso' açıklar."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Aprender un idioma exige constancia más que talento. ------. Quien dedica veinte minutos diarios progresa más que quien estudia cinco horas una vez al mes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La práctica regular, aunque sea breve, da mejores resultados que los esfuerzos aislados"
+        },
+        {
+          "id": "b",
+          "text": "Los estudiantes con talento no necesitan practicar nunca"
+        },
+        {
+          "id": "c",
+          "text": "Estudiar en grandes sesiones espaciadas es la mejor técnica"
+        },
+        {
+          "id": "d",
+          "text": "Un idioma se aprende sin esfuerzo si se viaja"
+        },
+        {
+          "id": "e",
+          "text": "Es preferible esperar a tener tiempo para estudiar mucho"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Sonraki örnek düzenli kısa çalışmanın üstünlüğünü gösterir."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) El flamenco nació en Andalucía y combina cante, baile y guitarra.\n(II) Sus orígenes se relacionan con la mezcla de culturas gitana, árabe y andaluza.\n(III) La masa del pan se fermenta durante varias horas antes de hornearse.\n(IV) En 2010 fue declarado Patrimonio Cultural Inmaterial de la Humanidad.\n(V) Hoy se enseña en escuelas y festivales de todo el mundo.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) ekmek hamuru ile ilgilidir; paragraf flamenko hakkındadır."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Los glaciares almacenan una gran parte del agua dulce del planeta.\n(II) Con el aumento de las temperaturas, muchos se están derritiendo rápidamente.\n(III) Este proceso eleva el nivel del mar y amenaza a las ciudades costeras.\n(IV) El tenis es un deporte que se juega con raqueta sobre una pista rectangular.\n(V) Los científicos vigilan los glaciares con satélites para medir su retroceso.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) tenis hakkındadır; paragraf buzullar hakkındadır."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) La invención de la imprenta facilitó la difusión de ideas en Europa.\n(II) El Mediterráneo es famoso por su clima templado y sus veranos secos.\n(III) Los libros, antes copiados a mano, pasaron a ser más baratos.\n(IV) Esto aumentó el número de lectores y favoreció la expansión de las universidades.\n(V) La imprenta contribuyó así a transformar la ciencia y la educación.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "b",
+      "explanation": "(II) Akdeniz iklimi hakkındadır; paragraf matbaa hakkındadır."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Una dieta equilibrada incluye frutas, verduras, cereales y proteínas.\n(II) El agua es también esencial para el buen funcionamiento del organismo.\n(III) Los expertos recomiendan reducir el consumo de azúcares añadidos.\n(IV) Seguir estos consejos ayuda a prevenir numerosas enfermedades.\n(V) El primer ordenador personal se vendió a finales de los años setenta.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "e",
+      "explanation": "(V) kişisel bilgisayarlarla ilgilidir; paragraf sağlıklı beslenme hakkındadır."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Las abejas son fundamentales para la polinización de muchas plantas.\n(II) Gracias a ellas se producen frutas y verduras que forman parte de nuestra dieta.\n(III) En las últimas décadas, su población ha disminuido por el uso de pesticidas.\n(IV) La Revolución Industrial transformó las fábricas del siglo diecinueve.\n(V) Muchos apicultores trasladan las colmenas a los campos durante la floración.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) Sanayi Devrimi ile ilgilidir; paragraf arılar hakkındadır."
+    }
+  ]
+}

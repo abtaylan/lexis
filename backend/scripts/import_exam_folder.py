@@ -38,6 +38,14 @@ TRACKS = {  # anahtar: (klasör, exam_type, field, lang)
     "saglik_de": ("2-Yökdil/Sağlık Bilimleri/2-Almanca", "yokdil", "saglik", "de"),
     "sosyal_de": ("2-Yökdil/Sosyal Bilimler/2-Almanca", "yokdil", "sosyal", "de"),
     "sosyal_ar": ("2-Yökdil/Sosyal Bilimler/3-Arapça", "yokdil", "sosyal", "ar"),
+    # Gemini ile üretilecek yeni diller (17 Aralık 2026)
+    "fen_ar": ("2-Yökdil/Fen Bilimleri/3-Arapça", "yokdil", "fen", "ar"),
+    "saglik_ar": ("2-Yökdil/Sağlık Bilimleri/3-Arapça", "yokdil", "saglik", "ar"),
+    "fen_fr": ("2-Yökdil/Fen Bilimleri/4-Fransızca", "yokdil", "fen", "fr"),
+    "saglik_fr": ("2-Yökdil/Sağlık Bilimleri/4-Fransızca", "yokdil", "saglik", "fr"),
+    "sosyal_fr": ("2-Yökdil/Sosyal Bilimler/4-Fransızca", "yokdil", "sosyal", "fr"),
+    "yds_es": ("1-YDS/6-İspanyolca", "yds", None, "es"),
+    "yds_it": ("1-YDS/7-İtalyanca", "yds", None, "it"),
 }
 sys.path.insert(0, str(HERE / "mockgen" / "patches"))
 from apply import patch as patch_raw, extra_exams  # noqa: E402  (Gemini'nin eksik/bozuk bıraktığı soruların yamaları)

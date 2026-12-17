@@ -1,0 +1,2489 @@
+{
+  "exam_type": "yds",
+  "lang": "es",
+  "field": null,
+  "mock_no": 2,
+  "source": "gemini-user",
+  "questions": [
+    {
+      "position": 1,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Los vecinos decidieron ------ una petición para pedir más zonas verdes en el barrio.",
+      "options": [
+        {
+          "id": "a",
+          "text": "derretir"
+        },
+        {
+          "id": "b",
+          "text": "digerir"
+        },
+        {
+          "id": "c",
+          "text": "aplaudir"
+        },
+        {
+          "id": "d",
+          "text": "presentar"
+        },
+        {
+          "id": "e",
+          "text": "hundir"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Presentar una petición' dilekçe vermek demektir."
+    },
+    {
+      "position": 2,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "La conferencia fue tan ------ que muchos asistentes se quedaron dormidos en sus asientos.",
+      "options": [
+        {
+          "id": "a",
+          "text": "conmovedora"
+        },
+        {
+          "id": "b",
+          "text": "novedosa"
+        },
+        {
+          "id": "c",
+          "text": "divertida"
+        },
+        {
+          "id": "d",
+          "text": "monótona"
+        },
+        {
+          "id": "e",
+          "text": "apasionante"
+        }
+      ],
+      "correct": "d",
+      "explanation": "İzleyicilerin uyuması, konuşmanın 'monótona' (tekdüze) olduğunu gösterir."
+    },
+    {
+      "position": 3,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "El jefe le pidió que ------ el contrato antes de firmarlo, para evitar sorpresas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "cantara"
+        },
+        {
+          "id": "b",
+          "text": "revisara"
+        },
+        {
+          "id": "c",
+          "text": "adornara"
+        },
+        {
+          "id": "d",
+          "text": "quemara"
+        },
+        {
+          "id": "e",
+          "text": "pintara"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Sözleşme imzalanmadan önce 'revisar' (gözden geçirmek) gerekir."
+    },
+    {
+      "position": 4,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "La nueva ley pretende ------ las desigualdades entre las regiones más ricas y las más pobres.",
+      "options": [
+        {
+          "id": "a",
+          "text": "disminuir"
+        },
+        {
+          "id": "b",
+          "text": "premiar"
+        },
+        {
+          "id": "c",
+          "text": "ocultar"
+        },
+        {
+          "id": "d",
+          "text": "fomentar"
+        },
+        {
+          "id": "e",
+          "text": "inventar"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Eşitsizliklerin 'disminuir' (azaltılması) hedeflenir; diğerleri mantıksızdır."
+    },
+    {
+      "position": 5,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "Aunque estaba muy cansado, ------ en terminar el trabajo antes de irse a dormir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dudó"
+        },
+        {
+          "id": "b",
+          "text": "renunció"
+        },
+        {
+          "id": "c",
+          "text": "insistió"
+        },
+        {
+          "id": "d",
+          "text": "rechazó"
+        },
+        {
+          "id": "e",
+          "text": "olvidó"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Insistir en + mastar' ısrar etmek; 'aunque' ile karşıtlık kurar."
+    },
+    {
+      "position": 6,
+      "category": "vocab",
+      "group": null,
+      "passage": null,
+      "question_text": "El científico explicó que los resultados eran todavía ------ y necesitaban más pruebas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "provisionales"
+        },
+        {
+          "id": "b",
+          "text": "probados"
+        },
+        {
+          "id": "c",
+          "text": "inmejorables"
+        },
+        {
+          "id": "d",
+          "text": "definitivos"
+        },
+        {
+          "id": "e",
+          "text": "irrefutables"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Daha fazla teste ihtiyaç duyulması sonuçların 'provisionales' (geçici) olduğunu gösterir."
+    },
+    {
+      "position": 7,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Si no ------ tanto ruido, podríamos dormir tranquilamente por las noches.",
+      "options": [
+        {
+          "id": "a",
+          "text": "hacían"
+        },
+        {
+          "id": "b",
+          "text": "hacen"
+        },
+        {
+          "id": "c",
+          "text": "harán"
+        },
+        {
+          "id": "d",
+          "text": "hayan hecho"
+        },
+        {
+          "id": "e",
+          "text": "hicieran"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Gerçek dışı şimdiki koşul: si + imperfecto de subjuntivo."
+    },
+    {
+      "position": 8,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Es importante que todos los alumnos ------ el reglamento antes del examen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "conocerán"
+        },
+        {
+          "id": "b",
+          "text": "conocían"
+        },
+        {
+          "id": "c",
+          "text": "conocen"
+        },
+        {
+          "id": "d",
+          "text": "conozcan"
+        },
+        {
+          "id": "e",
+          "text": "conocieron"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Es importante que' subjuntivo ister."
+    },
+    {
+      "position": 9,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Nos dijeron que ------ tarde si no salíamos inmediatamente.",
+      "options": [
+        {
+          "id": "a",
+          "text": "llegaríamos"
+        },
+        {
+          "id": "b",
+          "text": "llegábamos"
+        },
+        {
+          "id": "c",
+          "text": "lleguemos"
+        },
+        {
+          "id": "d",
+          "text": "llegaremos"
+        },
+        {
+          "id": "e",
+          "text": "llegamos"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Dolaylı anlatımda gelecek, koşul kipine döner."
+    },
+    {
+      "position": 10,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "El profesor, ------ libros se utilizan en muchas universidades, dará una charla mañana.",
+      "options": [
+        {
+          "id": "a",
+          "text": "cuyo"
+        },
+        {
+          "id": "b",
+          "text": "cuya"
+        },
+        {
+          "id": "c",
+          "text": "los que"
+        },
+        {
+          "id": "d",
+          "text": "quienes"
+        },
+        {
+          "id": "e",
+          "text": "cuyos"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Sahiplik bildiren nispi sıfat, ismin ('libros') sayısıyla uyumlu: cuyos."
+    },
+    {
+      "position": 11,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Hace dos años que ------ en esta ciudad y todavía no conozco a mis vecinos.",
+      "options": [
+        {
+          "id": "a",
+          "text": "vivo"
+        },
+        {
+          "id": "b",
+          "text": "viviera"
+        },
+        {
+          "id": "c",
+          "text": "viviré"
+        },
+        {
+          "id": "d",
+          "text": "había vivido"
+        },
+        {
+          "id": "e",
+          "text": "viví"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Hace + süre + que' ile süren eylem: presente."
+    },
+    {
+      "position": 12,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "No creo que ------ la verdad sobre lo que ocurrió aquella noche.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sabrán"
+        },
+        {
+          "id": "b",
+          "text": "sepan"
+        },
+        {
+          "id": "c",
+          "text": "sabían"
+        },
+        {
+          "id": "d",
+          "text": "saben"
+        },
+        {
+          "id": "e",
+          "text": "supieron"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'No creer que' subjuntivo ister."
+    },
+    {
+      "position": 13,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Apenas ------ a casa, empezó a llover con mucha fuerza.",
+      "options": [
+        {
+          "id": "a",
+          "text": "llegando"
+        },
+        {
+          "id": "b",
+          "text": "llegué"
+        },
+        {
+          "id": "c",
+          "text": "llegaré"
+        },
+        {
+          "id": "d",
+          "text": "llegaría"
+        },
+        {
+          "id": "e",
+          "text": "llegara"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Apenas' ile geçmiş tamamlanmış eylem: pretérito indefinido."
+    },
+    {
+      "position": 14,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Los resultados ------ publicados la semana pasada en una revista científica.",
+      "options": [
+        {
+          "id": "a",
+          "text": "estaban"
+        },
+        {
+          "id": "b",
+          "text": "han de"
+        },
+        {
+          "id": "c",
+          "text": "fueron"
+        },
+        {
+          "id": "d",
+          "text": "son"
+        },
+        {
+          "id": "e",
+          "text": "serán"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Geçmişte tamamlanmış edilgen: fueron publicados."
+    },
+    {
+      "position": 15,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Me pidió que le ------ el libro que me había prestado el año anterior.",
+      "options": [
+        {
+          "id": "a",
+          "text": "devuelvo"
+        },
+        {
+          "id": "b",
+          "text": "devolveré"
+        },
+        {
+          "id": "c",
+          "text": "devolví"
+        },
+        {
+          "id": "d",
+          "text": "devolviera"
+        },
+        {
+          "id": "e",
+          "text": "devolvería"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Geçmiş zamanlı ana cümle → imperfecto de subjuntivo."
+    },
+    {
+      "position": 16,
+      "category": "grammar",
+      "group": null,
+      "passage": null,
+      "question_text": "Prefiero quedarme en casa ------ salir con este frío tan intenso.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ante"
+        },
+        {
+          "id": "b",
+          "text": "por"
+        },
+        {
+          "id": "c",
+          "text": "que"
+        },
+        {
+          "id": "d",
+          "text": "de"
+        },
+        {
+          "id": "e",
+          "text": "a"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Preferir + mastar + a + mastar' karşılaştırması."
+    },
+    {
+      "position": 17,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "La gastronomía mediterránea (1) ------ reconocida por la UNESCO como Patrimonio Cultural Inmaterial. Su base son el aceite de oliva, las verduras y el pescado, productos que (2) ------ en las costas desde hace siglos. Los médicos recomiendan esta dieta (3) ------ reduce el riesgo de enfermedades del corazón. (4) ------, el ritmo de vida actual ha provocado que muchas personas abandonen estas costumbres. Por eso, varias instituciones (5) ------ campañas para recuperar la comida tradicional.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "estaba"
+        },
+        {
+          "id": "b",
+          "text": "ha de"
+        },
+        {
+          "id": "c",
+          "text": "fue"
+        },
+        {
+          "id": "d",
+          "text": "será"
+        },
+        {
+          "id": "e",
+          "text": "sería"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Geçmişte tamamlanmış tanınma: fue reconocida."
+    },
+    {
+      "position": 18,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "La gastronomía mediterránea (1) ------ reconocida por la UNESCO como Patrimonio Cultural Inmaterial. Su base son el aceite de oliva, las verduras y el pescado, productos que (2) ------ en las costas desde hace siglos. Los médicos recomiendan esta dieta (3) ------ reduce el riesgo de enfermedades del corazón. (4) ------, el ritmo de vida actual ha provocado que muchas personas abandonen estas costumbres. Por eso, varias instituciones (5) ------ campañas para recuperar la comida tradicional.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "se cultivan"
+        },
+        {
+          "id": "b",
+          "text": "cultivarían"
+        },
+        {
+          "id": "c",
+          "text": "cultivando"
+        },
+        {
+          "id": "d",
+          "text": "se cultivarán"
+        },
+        {
+          "id": "e",
+          "text": "se cultivaron"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Sürekli yapılan eylem: presente de indicativo pasivo reflejo."
+    },
+    {
+      "position": 19,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "La gastronomía mediterránea (1) ------ reconocida por la UNESCO como Patrimonio Cultural Inmaterial. Su base son el aceite de oliva, las verduras y el pescado, productos que (2) ------ en las costas desde hace siglos. Los médicos recomiendan esta dieta (3) ------ reduce el riesgo de enfermedades del corazón. (4) ------, el ritmo de vida actual ha provocado que muchas personas abandonen estas costumbres. Por eso, varias instituciones (5) ------ campañas para recuperar la comida tradicional.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "hasta que"
+        },
+        {
+          "id": "b",
+          "text": "sino"
+        },
+        {
+          "id": "c",
+          "text": "aunque"
+        },
+        {
+          "id": "d",
+          "text": "a no ser que"
+        },
+        {
+          "id": "e",
+          "text": "porque"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Neden bildirir: kalp hastalığı riskini azalttığı için."
+    },
+    {
+      "position": 20,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "La gastronomía mediterránea (1) ------ reconocida por la UNESCO como Patrimonio Cultural Inmaterial. Su base son el aceite de oliva, las verduras y el pescado, productos que (2) ------ en las costas desde hace siglos. Los médicos recomiendan esta dieta (3) ------ reduce el riesgo de enfermedades del corazón. (4) ------, el ritmo de vida actual ha provocado que muchas personas abandonen estas costumbres. Por eso, varias instituciones (5) ------ campañas para recuperar la comida tradicional.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Además"
+        },
+        {
+          "id": "b",
+          "text": "Asimismo"
+        },
+        {
+          "id": "c",
+          "text": "Es decir"
+        },
+        {
+          "id": "d",
+          "text": "Sin embargo"
+        },
+        {
+          "id": "e",
+          "text": "Por tanto"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Önceki olumlu bilgiyle karşıtlık kurar."
+    },
+    {
+      "position": 21,
+      "category": "cloze",
+      "group": "c1",
+      "passage": "La gastronomía mediterránea (1) ------ reconocida por la UNESCO como Patrimonio Cultural Inmaterial. Su base son el aceite de oliva, las verduras y el pescado, productos que (2) ------ en las costas desde hace siglos. Los médicos recomiendan esta dieta (3) ------ reduce el riesgo de enfermedades del corazón. (4) ------, el ritmo de vida actual ha provocado que muchas personas abandonen estas costumbres. Por eso, varias instituciones (5) ------ campañas para recuperar la comida tradicional.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "promovieron"
+        },
+        {
+          "id": "b",
+          "text": "promueven"
+        },
+        {
+          "id": "c",
+          "text": "promoviendo"
+        },
+        {
+          "id": "d",
+          "text": "promuevan"
+        },
+        {
+          "id": "e",
+          "text": "promoverían"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Şimdiki zamanda süren eylem: presente de indicativo."
+    },
+    {
+      "position": 22,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Los festivales de música se han (1) ------ en uno de los motores del turismo en verano. Cada año, miles de jóvenes viajan a pequeñas localidades (2) ------ asistir a conciertos que duran varios días. Los ayuntamientos reciben ingresos importantes, (3) ------ también deben afrontar problemas de tráfico y de limpieza. (4) ------ la cantidad de público, la mayoría de los festivales mantienen un ambiente tranquilo. Los organizadores aseguran que (5) ------ esfuerzos para reducir el impacto ambiental.",
+      "question_text": "Blank (1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "convirtiendo"
+        },
+        {
+          "id": "b",
+          "text": "convertir"
+        },
+        {
+          "id": "c",
+          "text": "conviertan"
+        },
+        {
+          "id": "d",
+          "text": "convertido"
+        },
+        {
+          "id": "e",
+          "text": "convertía"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Se han convertido en' kalıbı."
+    },
+    {
+      "position": 23,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Los festivales de música se han (1) ------ en uno de los motores del turismo en verano. Cada año, miles de jóvenes viajan a pequeñas localidades (2) ------ asistir a conciertos que duran varios días. Los ayuntamientos reciben ingresos importantes, (3) ------ también deben afrontar problemas de tráfico y de limpieza. (4) ------ la cantidad de público, la mayoría de los festivales mantienen un ambiente tranquilo. Los organizadores aseguran que (5) ------ esfuerzos para reducir el impacto ambiental.",
+      "question_text": "Blank (2)",
+      "options": [
+        {
+          "id": "a",
+          "text": "desde"
+        },
+        {
+          "id": "b",
+          "text": "ante"
+        },
+        {
+          "id": "c",
+          "text": "sobre"
+        },
+        {
+          "id": "d",
+          "text": "por"
+        },
+        {
+          "id": "e",
+          "text": "para"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Amaç bildirir: konserlere katılmak için."
+    },
+    {
+      "position": 24,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Los festivales de música se han (1) ------ en uno de los motores del turismo en verano. Cada año, miles de jóvenes viajan a pequeñas localidades (2) ------ asistir a conciertos que duran varios días. Los ayuntamientos reciben ingresos importantes, (3) ------ también deben afrontar problemas de tráfico y de limpieza. (4) ------ la cantidad de público, la mayoría de los festivales mantienen un ambiente tranquilo. Los organizadores aseguran que (5) ------ esfuerzos para reducir el impacto ambiental.",
+      "question_text": "Blank (3)",
+      "options": [
+        {
+          "id": "a",
+          "text": "así que"
+        },
+        {
+          "id": "b",
+          "text": "pero"
+        },
+        {
+          "id": "c",
+          "text": "sino"
+        },
+        {
+          "id": "d",
+          "text": "mientras"
+        },
+        {
+          "id": "e",
+          "text": "porque"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Karşıtlık: gelir elde eder AMA sorunlar da vardır."
+    },
+    {
+      "position": 25,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Los festivales de música se han (1) ------ en uno de los motores del turismo en verano. Cada año, miles de jóvenes viajan a pequeñas localidades (2) ------ asistir a conciertos que duran varios días. Los ayuntamientos reciben ingresos importantes, (3) ------ también deben afrontar problemas de tráfico y de limpieza. (4) ------ la cantidad de público, la mayoría de los festivales mantienen un ambiente tranquilo. Los organizadores aseguran que (5) ------ esfuerzos para reducir el impacto ambiental.",
+      "question_text": "Blank (4)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gracias a"
+        },
+        {
+          "id": "b",
+          "text": "En lugar de"
+        },
+        {
+          "id": "c",
+          "text": "A causa de"
+        },
+        {
+          "id": "d",
+          "text": "A pesar de"
+        },
+        {
+          "id": "e",
+          "text": "Según"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Karşıtlık: kalabalığa rağmen sakin ortam."
+    },
+    {
+      "position": 26,
+      "category": "cloze",
+      "group": "c2",
+      "passage": "Los festivales de música se han (1) ------ en uno de los motores del turismo en verano. Cada año, miles de jóvenes viajan a pequeñas localidades (2) ------ asistir a conciertos que duran varios días. Los ayuntamientos reciben ingresos importantes, (3) ------ también deben afrontar problemas de tráfico y de limpieza. (4) ------ la cantidad de público, la mayoría de los festivales mantienen un ambiente tranquilo. Los organizadores aseguran que (5) ------ esfuerzos para reducir el impacto ambiental.",
+      "question_text": "Blank (5)",
+      "options": [
+        {
+          "id": "a",
+          "text": "hagan"
+        },
+        {
+          "id": "b",
+          "text": "hicieron"
+        },
+        {
+          "id": "c",
+          "text": "harían"
+        },
+        {
+          "id": "d",
+          "text": "haciendo"
+        },
+        {
+          "id": "e",
+          "text": "hacen"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Aseguran que' + indicativo: presente."
+    },
+    {
+      "position": 27,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Aunque había estudiado durante semanas, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "recibió la nota máxima sin ninguna dificultad"
+        },
+        {
+          "id": "b",
+          "text": "se puso muy nervioso y no recordó las respuestas"
+        },
+        {
+          "id": "c",
+          "text": "todos sus compañeros lo ayudaron durante la prueba"
+        },
+        {
+          "id": "d",
+          "text": "aprobó el examen sin sentir ningún miedo en absoluto"
+        },
+        {
+          "id": "e",
+          "text": "no necesitó estudiar nada para el examen final"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Aunque' karşıtlık: çalışmasına rağmen sınavda başarısızlık."
+    },
+    {
+      "position": 28,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Como el tren llevaba más de una hora de retraso, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "los pasajeros llegaron mucho antes de lo previsto"
+        },
+        {
+          "id": "b",
+          "text": "la estación cerró para siempre ese mismo día"
+        },
+        {
+          "id": "c",
+          "text": "el conductor aceleró para ganar una hora más"
+        },
+        {
+          "id": "d",
+          "text": "todos los viajeros esperaron contentos en el andén"
+        },
+        {
+          "id": "e",
+          "text": "muchos viajeros decidieron continuar el viaje en autobús"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Gecikme nedeniyle alternatif ulaşım seçilir."
+    },
+    {
+      "position": 29,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Si hubiera tenido más dinero, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "compraría una casa en el campo ayer"
+        },
+        {
+          "id": "b",
+          "text": "habría comprado una casa en el campo"
+        },
+        {
+          "id": "c",
+          "text": "compré una casa en el campo hoy"
+        },
+        {
+          "id": "d",
+          "text": "compraré una casa en el campo"
+        },
+        {
+          "id": "e",
+          "text": "había comprado una casa en el campo"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Üçüncü tip koşul: habría + participio."
+    },
+    {
+      "position": 30,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "El restaurante, ------, ofrece platos típicos de la región.",
+      "options": [
+        {
+          "id": "a",
+          "text": "quien abrió sus puertas el año pasado"
+        },
+        {
+          "id": "b",
+          "text": "cuyo abrió sus puertas el año pasado"
+        },
+        {
+          "id": "c",
+          "text": "que abre sus puertas el año pasado de"
+        },
+        {
+          "id": "d",
+          "text": "lo que abrió sus puertas el año pasado"
+        },
+        {
+          "id": "e",
+          "text": "que abrió sus puertas el año pasado"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Nispi zamir 'que' ile açıklayıcı yan cümle."
+    },
+    {
+      "position": 31,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Cuando era niño, mis abuelos ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "me contarán historias antes de dormir cada noche"
+        },
+        {
+          "id": "b",
+          "text": "me contaban historias antes de dormir cada noche"
+        },
+        {
+          "id": "c",
+          "text": "me contaron historias antes de dormir cada noche siempre"
+        },
+        {
+          "id": "d",
+          "text": "me cuenten historias antes de dormir cada noche"
+        },
+        {
+          "id": "e",
+          "text": "me han contado historias antes de dormir ayer"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Geçmişte alışkanlık: pretérito imperfecto."
+    },
+    {
+      "position": 32,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Tan pronto como termine el trabajo, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "te llamaba para quedar a cenar"
+        },
+        {
+          "id": "b",
+          "text": "te hubiera llamado para quedar a cenar"
+        },
+        {
+          "id": "c",
+          "text": "te llamé para quedar a cenar"
+        },
+        {
+          "id": "d",
+          "text": "te llamaría ayer para quedar a cenar"
+        },
+        {
+          "id": "e",
+          "text": "te llamaré para quedar a cenar"
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Tan pronto como' + subjuntivo → gelecek zaman."
+    },
+    {
+      "position": 33,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "No solo nos ayudó con la mudanza, sino ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "y sin embargo no comió en su casa"
+        },
+        {
+          "id": "b",
+          "text": "que además nos invitó a comer en su casa"
+        },
+        {
+          "id": "c",
+          "text": "pero nos invitó a comer en su casa"
+        },
+        {
+          "id": "d",
+          "text": "que tampoco nos invitó a comer en su casa"
+        },
+        {
+          "id": "e",
+          "text": "aunque nos invitó a comer en su casa"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'No solo..., sino que además' yapısı."
+    },
+    {
+      "position": 34,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "A medida que aumentaban las temperaturas, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "los glaciares se derretían con mayor rapidez"
+        },
+        {
+          "id": "b",
+          "text": "los ríos se secaban para volver a llenarse"
+        },
+        {
+          "id": "c",
+          "text": "la nieve cubría más cantidad de montañas"
+        },
+        {
+          "id": "d",
+          "text": "los glaciares se congelaban con mayor rapidez"
+        },
+        {
+          "id": "e",
+          "text": "los esquiadores llegaban con menos ropa de nieve"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Sıcaklık arttıkça buzullar daha hızlı erir."
+    },
+    {
+      "position": 35,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Por mucho que lo intentes, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "no conseguirás convencerlo de que cambie de opinión"
+        },
+        {
+          "id": "b",
+          "text": "habrás conseguido convencerlo en seguida"
+        },
+        {
+          "id": "c",
+          "text": "conseguirías convencerlo si lo hubieras intentado"
+        },
+        {
+          "id": "d",
+          "text": "conseguiste convencerlo de que cambie de opinión"
+        },
+        {
+          "id": "e",
+          "text": "consigues convencerlo con cada nuevo intento"
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Por mucho que' + subjuntivo: ne kadar denesen de sonuç olumsuz."
+    },
+    {
+      "position": 36,
+      "category": "sentence_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Dado que el museo estaba cerrado por obras, ------.",
+      "options": [
+        {
+          "id": "a",
+          "text": "la entrada nos costó el doble para ver las obras"
+        },
+        {
+          "id": "b",
+          "text": "el guía nos explicó la historia de las salas abiertas"
+        },
+        {
+          "id": "c",
+          "text": "decidimos visitar el parque que había al lado"
+        },
+        {
+          "id": "d",
+          "text": "decidimos entrar en las salas de exposición principales"
+        },
+        {
+          "id": "e",
+          "text": "los visitantes pudieron ver todos los cuadros nuevos"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Müze kapalı → alternatif plan."
+    },
+    {
+      "position": 37,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "A pesar de que el equipo había entrenado durante meses, no consiguió clasificarse para la final por una diferencia mínima.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Takım finale kalabildi, çünkü aylarca yaptığı antrenmanlar küçük bir fark yarattı."
+        },
+        {
+          "id": "b",
+          "text": "Takım aylarca antrenman yapmadığı için küçük bir farkla finale kalamadı."
+        },
+        {
+          "id": "c",
+          "text": "Takım küçük bir fark yüzünden aylarca antrenman yapmaktan vazgeçti."
+        },
+        {
+          "id": "d",
+          "text": "Takım aylarca antrenman yaptığı için çok küçük bir farkla finale kalmayı başardı."
+        },
+        {
+          "id": "e",
+          "text": "Takım aylarca antrenman yapmış olmasına rağmen çok küçük bir farkla finale kalamadı."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'A pesar de que' = -e rağmen; sonuç olumsuz."
+    },
+    {
+      "position": 38,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Cuanto más se desarrolla la tecnología, más depende la sociedad de ella para realizar actividades cotidianas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Toplum günlük faaliyetleri yaparken teknolojiden uzaklaştıkça teknoloji daha çok gelişir."
+        },
+        {
+          "id": "b",
+          "text": "Teknoloji geliştiği halde toplum günlük faaliyetlerde ona hâlâ ihtiyaç duymamaktadır."
+        },
+        {
+          "id": "c",
+          "text": "Günlük faaliyetler gelişmedikçe toplum teknolojiye daha az bağımlı olur."
+        },
+        {
+          "id": "d",
+          "text": "Teknoloji geliştikçe toplum günlük faaliyetleri yerine getirmek için ona daha çok bağımlı hale gelir."
+        },
+        {
+          "id": "e",
+          "text": "Toplum teknolojiyi geliştirdikçe günlük faaliyetleri başkalarına bırakmayı seçer."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'Cuanto más..., más...' = -dıkça daha çok."
+    },
+    {
+      "position": 39,
+      "category": "translation_en_tr",
+      "group": null,
+      "passage": null,
+      "question_text": "Se prevé que el número de turistas aumente un diez por ciento durante los próximos cinco años, según los datos oficiales.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Önümüzdeki beş yılda turistlerin yüzde onu resmi verilere göre ülkeyi terk edecektir."
+        },
+        {
+          "id": "b",
+          "text": "Resmi verilere göre turist sayısı son beş yıl içinde yüzde on artmıştır."
+        },
+        {
+          "id": "c",
+          "text": "Resmi verilere göre turist sayısının önümüzdeki beş yıl içinde yüzde on artması öngörülüyor."
+        },
+        {
+          "id": "d",
+          "text": "Resmi verilerin yüzde onu turist sayısının beş yıl içinde artacağını göstermektedir."
+        },
+        {
+          "id": "e",
+          "text": "Turist sayısının önümüzdeki beş yılda yüzde on azalacağı tahmin edilmektedir."
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Se prevé que ... aumente' = artması öngörülüyor."
+    },
+    {
+      "position": 40,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Şirket, maliyetleri düşürmek amacıyla bazı çalışanların evden çalışmasına izin vermeye karar verdi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La empresa decidió permitir que algunos empleados trabajaran desde casa con el fin de reducir los costes."
+        },
+        {
+          "id": "b",
+          "text": "La empresa permitió a los clientes trabajar desde casa para reducir los salarios."
+        },
+        {
+          "id": "c",
+          "text": "La empresa decidió obligar a todos los empleados a trabajar en la oficina con el fin de aumentar los costes."
+        },
+        {
+          "id": "d",
+          "text": "Algunos empleados decidieron que la empresa redujera los costes desde su casa."
+        },
+        {
+          "id": "e",
+          "text": "La empresa ha decidido que algunos empleados trabajen desde casa porque los costes no importan."
+        }
+      ],
+      "correct": "a",
+      "explanation": "İzin verme + amaç: 'con el fin de reducir los costes'."
+    },
+    {
+      "position": 41,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Yağmur yağmasaydı, piknik için nehir kıyısına gidecektik.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si no hubiera llovido, iríamos a la orilla del río porque hizo un picnic."
+        },
+        {
+          "id": "b",
+          "text": "Si no lloviera, hemos ido a la orilla del río para hacer un picnic."
+        },
+        {
+          "id": "c",
+          "text": "Si no hubiera llovido, habríamos ido a la orilla del río para hacer un picnic."
+        },
+        {
+          "id": "d",
+          "text": "Si no llueve, iremos a la orilla del río para hacer un picnic."
+        },
+        {
+          "id": "e",
+          "text": "Como no llovió, habíamos ido a la orilla del río para el picnic."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Geçmişe yönelik gerçek dışı koşul yapısı."
+    },
+    {
+      "position": 42,
+      "category": "translation_tr_en",
+      "group": null,
+      "passage": null,
+      "question_text": "Uzmanlara göre, mikroplastikler yalnızca okyanuslarda değil, içme suyunda da bulunabilir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Los expertos encontraron microplásticos en los océanos pero no en ninguna otra agua."
+        },
+        {
+          "id": "b",
+          "text": "Según los expertos, los microplásticos pueden encontrarse no solo en los océanos, sino también en el agua potable."
+        },
+        {
+          "id": "c",
+          "text": "Los expertos opinan que el agua potable solo contiene microplásticos de los océanos."
+        },
+        {
+          "id": "d",
+          "text": "Según los expertos, los microplásticos no se encuentran ni en los océanos ni en el agua potable."
+        },
+        {
+          "id": "e",
+          "text": "Según los expertos, los océanos solo pueden encontrarse en el agua potable con microplásticos."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'no solo ..., sino también' yapısı."
+    },
+    {
+      "position": 43,
+      "category": "reading",
+      "group": "r1",
+      "passage": "El teletrabajo existía antes de 2020, pero la pandemia lo convirtió de la noche a la mañana en una realidad para millones de personas. Al principio, muchos empleados celebraron la posibilidad de ahorrar tiempo de desplazamiento y organizar mejor su jornada. Con los meses, sin embargo, aparecieron problemas que casi nadie había previsto: la dificultad de separar la vida laboral de la personal, el aislamiento y la sensación de estar siempre disponible. Las empresas también descubrieron que mantener la cultura de equipo a distancia exigía más esfuerzo del esperado. Hoy, muchas organizaciones han adoptado un modelo híbrido, en el que los empleados acuden a la oficina unos días a la semana. Los estudios muestran que la productividad no baja necesariamente, pero que la satisfacción depende en gran medida de cómo se gestione la comunicación.",
+      "question_text": "Según el texto, ¿cuál fue una ventaja inicial del teletrabajo?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Permitió a las empresas cerrar sus oficinas definitivamente"
+        },
+        {
+          "id": "b",
+          "text": "Hizo que todos los empleados ganaran un sueldo más alto"
+        },
+        {
+          "id": "c",
+          "text": "Permitió ahorrar tiempo de desplazamiento y organizar mejor la jornada"
+        },
+        {
+          "id": "d",
+          "text": "Redujo de inmediato el número de reuniones en las oficinas"
+        },
+        {
+          "id": "e",
+          "text": "Eliminó la necesidad de comunicarse con los compañeros"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin: 'ahorrar tiempo de desplazamiento y organizar mejor su jornada'."
+    },
+    {
+      "position": 44,
+      "category": "reading",
+      "group": "r1",
+      "passage": "El teletrabajo existía antes de 2020, pero la pandemia lo convirtió de la noche a la mañana en una realidad para millones de personas. Al principio, muchos empleados celebraron la posibilidad de ahorrar tiempo de desplazamiento y organizar mejor su jornada. Con los meses, sin embargo, aparecieron problemas que casi nadie había previsto: la dificultad de separar la vida laboral de la personal, el aislamiento y la sensación de estar siempre disponible. Las empresas también descubrieron que mantener la cultura de equipo a distancia exigía más esfuerzo del esperado. Hoy, muchas organizaciones han adoptado un modelo híbrido, en el que los empleados acuden a la oficina unos días a la semana. Los estudios muestran que la productividad no baja necesariamente, pero que la satisfacción depende en gran medida de cómo se gestione la comunicación.",
+      "question_text": "¿Qué problema mencionado casi nadie había previsto?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La dificultad de separar la vida laboral de la personal"
+        },
+        {
+          "id": "b",
+          "text": "La falta de ordenadores en los hogares de los empleados"
+        },
+        {
+          "id": "c",
+          "text": "La prohibición de trabajar desde casa en algunos países"
+        },
+        {
+          "id": "d",
+          "text": "La escasez de programas para escribir documentos"
+        },
+        {
+          "id": "e",
+          "text": "El exceso de reuniones presenciales en las oficinas"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin: 'la dificultad de separar la vida laboral de la personal'."
+    },
+    {
+      "position": 45,
+      "category": "reading",
+      "group": "r1",
+      "passage": "El teletrabajo existía antes de 2020, pero la pandemia lo convirtió de la noche a la mañana en una realidad para millones de personas. Al principio, muchos empleados celebraron la posibilidad de ahorrar tiempo de desplazamiento y organizar mejor su jornada. Con los meses, sin embargo, aparecieron problemas que casi nadie había previsto: la dificultad de separar la vida laboral de la personal, el aislamiento y la sensación de estar siempre disponible. Las empresas también descubrieron que mantener la cultura de equipo a distancia exigía más esfuerzo del esperado. Hoy, muchas organizaciones han adoptado un modelo híbrido, en el que los empleados acuden a la oficina unos días a la semana. Los estudios muestran que la productividad no baja necesariamente, pero que la satisfacción depende en gran medida de cómo se gestione la comunicación.",
+      "question_text": "¿Qué descubrieron las empresas sobre la cultura de equipo?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Que solo dependía de las reuniones en la oficina"
+        },
+        {
+          "id": "b",
+          "text": "Que mejoraba sin necesidad de ninguna iniciativa especial"
+        },
+        {
+          "id": "c",
+          "text": "Que mantenerla a distancia requería más esfuerzo de lo esperado"
+        },
+        {
+          "id": "d",
+          "text": "Que no tenía ninguna influencia en los resultados"
+        },
+        {
+          "id": "e",
+          "text": "Que desaparecía por completo cuando se trabajaba en casa"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin: 'exigía más esfuerzo del esperado'."
+    },
+    {
+      "position": 46,
+      "category": "reading",
+      "group": "r1",
+      "passage": "El teletrabajo existía antes de 2020, pero la pandemia lo convirtió de la noche a la mañana en una realidad para millones de personas. Al principio, muchos empleados celebraron la posibilidad de ahorrar tiempo de desplazamiento y organizar mejor su jornada. Con los meses, sin embargo, aparecieron problemas que casi nadie había previsto: la dificultad de separar la vida laboral de la personal, el aislamiento y la sensación de estar siempre disponible. Las empresas también descubrieron que mantener la cultura de equipo a distancia exigía más esfuerzo del esperado. Hoy, muchas organizaciones han adoptado un modelo híbrido, en el que los empleados acuden a la oficina unos días a la semana. Los estudios muestran que la productividad no baja necesariamente, pero que la satisfacción depende en gran medida de cómo se gestione la comunicación.",
+      "question_text": "¿Qué modelo han adoptado muchas organizaciones hoy?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uno híbrido, con algunos días a la semana en la oficina"
+        },
+        {
+          "id": "b",
+          "text": "Uno exclusivamente remoto sin ninguna reunión"
+        },
+        {
+          "id": "c",
+          "text": "Uno totalmente presencial como antes de la pandemia"
+        },
+        {
+          "id": "d",
+          "text": "Uno en el que cada empleado elige la ciudad de su oficina"
+        },
+        {
+          "id": "e",
+          "text": "Uno basado en jornadas más largas en casa"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin: 'modelo híbrido'."
+    },
+    {
+      "position": 47,
+      "category": "reading",
+      "group": "r1",
+      "passage": "El teletrabajo existía antes de 2020, pero la pandemia lo convirtió de la noche a la mañana en una realidad para millones de personas. Al principio, muchos empleados celebraron la posibilidad de ahorrar tiempo de desplazamiento y organizar mejor su jornada. Con los meses, sin embargo, aparecieron problemas que casi nadie había previsto: la dificultad de separar la vida laboral de la personal, el aislamiento y la sensación de estar siempre disponible. Las empresas también descubrieron que mantener la cultura de equipo a distancia exigía más esfuerzo del esperado. Hoy, muchas organizaciones han adoptado un modelo híbrido, en el que los empleados acuden a la oficina unos días a la semana. Los estudios muestran que la productividad no baja necesariamente, pero que la satisfacción depende en gran medida de cómo se gestione la comunicación.",
+      "question_text": "¿De qué depende, según los estudios, la satisfacción de los empleados?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De la distancia entre su hogar y la oficina"
+        },
+        {
+          "id": "b",
+          "text": "Del número de días que trabajan desde casa"
+        },
+        {
+          "id": "c",
+          "text": "De la cantidad de reuniones que se organicen"
+        },
+        {
+          "id": "d",
+          "text": "De cómo se gestione la comunicación"
+        },
+        {
+          "id": "e",
+          "text": "Del tamaño de la empresa en la que trabajan"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 48,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Los Juegos Olímpicos de la antigüedad se celebraban en Olimpia, una ciudad de Grecia, en honor a Zeus. Según los historiadores, los primeros se disputaron en el año 776 a. C., aunque algunos estudiosos creen que la tradición era anterior. Los atletas competían desnudos y solo los hombres libres de origen griego podían participar. Durante los juegos se declaraba una tregua sagrada que permitía a los viajeros cruzar territorios en guerra sin ser atacados. A diferencia de los Juegos modernos, no había medallas: el premio consistía en una corona de olivo, que simbolizaba honor y prestigio. Los juegos desaparecieron a finales del siglo IV, cuando un emperador romano los prohibió por considerarlos una costumbre pagana. Fueron recuperados en 1896 gracias a la iniciativa del barón Pierre de Coubertin.",
+      "question_text": "¿En honor a quién se celebraban los antiguos Juegos Olímpicos?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En honor a la ciudad de Atenas"
+        },
+        {
+          "id": "b",
+          "text": "En honor al emperador romano"
+        },
+        {
+          "id": "c",
+          "text": "En honor a los atletas victoriosos"
+        },
+        {
+          "id": "d",
+          "text": "En honor a Zeus"
+        },
+        {
+          "id": "e",
+          "text": "En honor al barón de Coubertin"
+        }
+      ],
+      "correct": "d",
+      "explanation": "Metin: 'en honor a Zeus'."
+    },
+    {
+      "position": 49,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Los Juegos Olímpicos de la antigüedad se celebraban en Olimpia, una ciudad de Grecia, en honor a Zeus. Según los historiadores, los primeros se disputaron en el año 776 a. C., aunque algunos estudiosos creen que la tradición era anterior. Los atletas competían desnudos y solo los hombres libres de origen griego podían participar. Durante los juegos se declaraba una tregua sagrada que permitía a los viajeros cruzar territorios en guerra sin ser atacados. A diferencia de los Juegos modernos, no había medallas: el premio consistía en una corona de olivo, que simbolizaba honor y prestigio. Los juegos desaparecieron a finales del siglo IV, cuando un emperador romano los prohibió por considerarlos una costumbre pagana. Fueron recuperados en 1896 gracias a la iniciativa del barón Pierre de Coubertin.",
+      "question_text": "¿Qué permitía la tregua sagrada durante los juegos?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Que los atletas compitieran sin ser juzgados"
+        },
+        {
+          "id": "b",
+          "text": "Que los esclavos compitieran junto a los ciudadanos"
+        },
+        {
+          "id": "c",
+          "text": "Que los viajeros cruzaran territorios en guerra sin ser atacados"
+        },
+        {
+          "id": "d",
+          "text": "Que las ciudades sin ejército participaran en las pruebas"
+        },
+        {
+          "id": "e",
+          "text": "Que los emperadores romanos visitaran Olimpia"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin: 'permitía a los viajeros cruzar territorios en guerra sin ser atacados'."
+    },
+    {
+      "position": 50,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Los Juegos Olímpicos de la antigüedad se celebraban en Olimpia, una ciudad de Grecia, en honor a Zeus. Según los historiadores, los primeros se disputaron en el año 776 a. C., aunque algunos estudiosos creen que la tradición era anterior. Los atletas competían desnudos y solo los hombres libres de origen griego podían participar. Durante los juegos se declaraba una tregua sagrada que permitía a los viajeros cruzar territorios en guerra sin ser atacados. A diferencia de los Juegos modernos, no había medallas: el premio consistía en una corona de olivo, que simbolizaba honor y prestigio. Los juegos desaparecieron a finales del siglo IV, cuando un emperador romano los prohibió por considerarlos una costumbre pagana. Fueron recuperados en 1896 gracias a la iniciativa del barón Pierre de Coubertin.",
+      "question_text": "¿Cuál era el premio para los vencedores?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un título para participar en los juegos modernos"
+        },
+        {
+          "id": "b",
+          "text": "Un terreno en la ciudad de Olimpia"
+        },
+        {
+          "id": "c",
+          "text": "Una gran suma de dinero entregada por el emperador"
+        },
+        {
+          "id": "d",
+          "text": "Una medalla de oro con el rostro de Zeus"
+        },
+        {
+          "id": "e",
+          "text": "Una corona de olivo que simbolizaba honor y prestigio"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin: 'una corona de olivo'."
+    },
+    {
+      "position": 51,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Los Juegos Olímpicos de la antigüedad se celebraban en Olimpia, una ciudad de Grecia, en honor a Zeus. Según los historiadores, los primeros se disputaron en el año 776 a. C., aunque algunos estudiosos creen que la tradición era anterior. Los atletas competían desnudos y solo los hombres libres de origen griego podían participar. Durante los juegos se declaraba una tregua sagrada que permitía a los viajeros cruzar territorios en guerra sin ser atacados. A diferencia de los Juegos modernos, no había medallas: el premio consistía en una corona de olivo, que simbolizaba honor y prestigio. Los juegos desaparecieron a finales del siglo IV, cuando un emperador romano los prohibió por considerarlos una costumbre pagana. Fueron recuperados en 1896 gracias a la iniciativa del barón Pierre de Coubertin.",
+      "question_text": "¿Por qué desaparecieron los juegos a finales del siglo IV?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porque un emperador romano los prohibió por considerarlos paganos"
+        },
+        {
+          "id": "b",
+          "text": "Porque ya nadie viajaba a Olimpia por las guerras"
+        },
+        {
+          "id": "c",
+          "text": "Porque no había atletas dispuestos a competir desnudos"
+        },
+        {
+          "id": "d",
+          "text": "Porque Zeus dejó de ser adorado en Grecia"
+        },
+        {
+          "id": "e",
+          "text": "Porque los griegos perdieron interés en el deporte"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin: 'un emperador romano los prohibió por considerarlos una costumbre pagana'."
+    },
+    {
+      "position": 52,
+      "category": "reading",
+      "group": "r2",
+      "passage": "Los Juegos Olímpicos de la antigüedad se celebraban en Olimpia, una ciudad de Grecia, en honor a Zeus. Según los historiadores, los primeros se disputaron en el año 776 a. C., aunque algunos estudiosos creen que la tradición era anterior. Los atletas competían desnudos y solo los hombres libres de origen griego podían participar. Durante los juegos se declaraba una tregua sagrada que permitía a los viajeros cruzar territorios en guerra sin ser atacados. A diferencia de los Juegos modernos, no había medallas: el premio consistía en una corona de olivo, que simbolizaba honor y prestigio. Los juegos desaparecieron a finales del siglo IV, cuando un emperador romano los prohibió por considerarlos una costumbre pagana. Fueron recuperados en 1896 gracias a la iniciativa del barón Pierre de Coubertin.",
+      "question_text": "¿Cuál de estas afirmaciones se deduce del texto?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Los primeros juegos modernos se celebraron en Olimpia"
+        },
+        {
+          "id": "b",
+          "text": "Los antiguos juegos incluían competiciones para mujeres"
+        },
+        {
+          "id": "c",
+          "text": "Los premios actuales son iguales que los de la antigüedad"
+        },
+        {
+          "id": "d",
+          "text": "Los Juegos modernos se retomaron muchos siglos después de su desaparición"
+        },
+        {
+          "id": "e",
+          "text": "Los historiadores coinciden en la fecha exacta de su origen"
+        }
+      ],
+      "correct": "d",
+      "explanation": "1896'da yeniden canlandırıldıkları belirtilir; geri kalanlar metinle çelişir."
+    },
+    {
+      "position": 53,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Los microplásticos son fragmentos de menos de cinco milímetros que se desprenden de objetos más grandes o se fabrican de forma intencionada, como los gránulos que se añaden a algunos cosméticos. Se han encontrado en el mar, en la nieve de la Antártida e incluso en la sal de mesa. Los científicos han comprobado que muchos animales marinos los confunden con alimento, lo que daña su aparato digestivo. Aunque todavía no se conocen con exactitud los efectos en la salud humana, algunos estudios sugieren que podrían alterar el sistema hormonal. Para reducir el problema, varios países han prohibido los cosméticos con microplásticos y las bolsas de un solo uso. Los expertos subrayan, no obstante, que la medida más eficaz sería disminuir la producción de plástico desde el principio.",
+      "question_text": "¿Qué son los microplásticos, según el texto?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Piezas de plástico de gran tamaño en el fondo del mar"
+        },
+        {
+          "id": "b",
+          "text": "Gránulos que solo se encuentran en los cosméticos"
+        },
+        {
+          "id": "c",
+          "text": "Fragmentos de menos de cinco milímetros"
+        },
+        {
+          "id": "d",
+          "text": "Bolsas que se disuelven en el agua del mar"
+        },
+        {
+          "id": "e",
+          "text": "Productos químicos que se añaden a la sal de mesa"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin: 'fragmentos de menos de cinco milímetros'."
+    },
+    {
+      "position": 54,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Los microplásticos son fragmentos de menos de cinco milímetros que se desprenden de objetos más grandes o se fabrican de forma intencionada, como los gránulos que se añaden a algunos cosméticos. Se han encontrado en el mar, en la nieve de la Antártida e incluso en la sal de mesa. Los científicos han comprobado que muchos animales marinos los confunden con alimento, lo que daña su aparato digestivo. Aunque todavía no se conocen con exactitud los efectos en la salud humana, algunos estudios sugieren que podrían alterar el sistema hormonal. Para reducir el problema, varios países han prohibido los cosméticos con microplásticos y las bolsas de un solo uso. Los expertos subrayan, no obstante, que la medida más eficaz sería disminuir la producción de plástico desde el principio.",
+      "question_text": "¿Qué ocurre con muchos animales marinos?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Los transportan hasta la Antártida"
+        },
+        {
+          "id": "b",
+          "text": "Los usan para construir sus refugios"
+        },
+        {
+          "id": "c",
+          "text": "Los confunden con alimento y sufren daños digestivos"
+        },
+        {
+          "id": "d",
+          "text": "Los expulsan sin sufrir ningún daño"
+        },
+        {
+          "id": "e",
+          "text": "Los evitan porque huelen mal"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin: 'los confunden con alimento, lo que daña su aparato digestivo'."
+    },
+    {
+      "position": 55,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Los microplásticos son fragmentos de menos de cinco milímetros que se desprenden de objetos más grandes o se fabrican de forma intencionada, como los gránulos que se añaden a algunos cosméticos. Se han encontrado en el mar, en la nieve de la Antártida e incluso en la sal de mesa. Los científicos han comprobado que muchos animales marinos los confunden con alimento, lo que daña su aparato digestivo. Aunque todavía no se conocen con exactitud los efectos en la salud humana, algunos estudios sugieren que podrían alterar el sistema hormonal. Para reducir el problema, varios países han prohibido los cosméticos con microplásticos y las bolsas de un solo uso. Los expertos subrayan, no obstante, que la medida más eficaz sería disminuir la producción de plástico desde el principio.",
+      "question_text": "¿Qué se sabe sobre los efectos en la salud humana?",
+      "options": [
+        {
+          "id": "a",
+          "text": "No se conocen con exactitud, aunque podrían alterar el sistema hormonal"
+        },
+        {
+          "id": "b",
+          "text": "Se ha demostrado que causan enfermedades graves en todos"
+        },
+        {
+          "id": "c",
+          "text": "Solo afectan a quienes consumen cosméticos"
+        },
+        {
+          "id": "d",
+          "text": "Se sabe que no tienen ningún efecto en las personas"
+        },
+        {
+          "id": "e",
+          "text": "Solo afectan a quienes viven cerca del mar"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin: 'todavía no se conocen con exactitud'."
+    },
+    {
+      "position": 56,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Los microplásticos son fragmentos de menos de cinco milímetros que se desprenden de objetos más grandes o se fabrican de forma intencionada, como los gránulos que se añaden a algunos cosméticos. Se han encontrado en el mar, en la nieve de la Antártida e incluso en la sal de mesa. Los científicos han comprobado que muchos animales marinos los confunden con alimento, lo que daña su aparato digestivo. Aunque todavía no se conocen con exactitud los efectos en la salud humana, algunos estudios sugieren que podrían alterar el sistema hormonal. Para reducir el problema, varios países han prohibido los cosméticos con microplásticos y las bolsas de un solo uso. Los expertos subrayan, no obstante, que la medida más eficaz sería disminuir la producción de plástico desde el principio.",
+      "question_text": "¿Qué medidas han adoptado algunos países?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Retirar todo el plástico de los océanos"
+        },
+        {
+          "id": "b",
+          "text": "Prohibir los cosméticos con microplásticos y las bolsas de un solo uso"
+        },
+        {
+          "id": "c",
+          "text": "Cerrar las fábricas de plástico"
+        },
+        {
+          "id": "d",
+          "text": "Prohibir el consumo de pescado y sal"
+        },
+        {
+          "id": "e",
+          "text": "Obligar a limpiar las playas cada día"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin: 'prohibido los cosméticos con microplásticos y las bolsas de un solo uso'."
+    },
+    {
+      "position": 57,
+      "category": "reading",
+      "group": "r3",
+      "passage": "Los microplásticos son fragmentos de menos de cinco milímetros que se desprenden de objetos más grandes o se fabrican de forma intencionada, como los gránulos que se añaden a algunos cosméticos. Se han encontrado en el mar, en la nieve de la Antártida e incluso en la sal de mesa. Los científicos han comprobado que muchos animales marinos los confunden con alimento, lo que daña su aparato digestivo. Aunque todavía no se conocen con exactitud los efectos en la salud humana, algunos estudios sugieren que podrían alterar el sistema hormonal. Para reducir el problema, varios países han prohibido los cosméticos con microplásticos y las bolsas de un solo uso. Los expertos subrayan, no obstante, que la medida más eficaz sería disminuir la producción de plástico desde el principio.",
+      "question_text": "¿Qué consideran más eficaz los expertos?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Reducir la producción de plástico desde el principio"
+        },
+        {
+          "id": "b",
+          "text": "Cambiar los hábitos de los animales marinos"
+        },
+        {
+          "id": "c",
+          "text": "Limpiar los océanos con barcos especiales"
+        },
+        {
+          "id": "d",
+          "text": "Fabricar plásticos de mayor tamaño"
+        },
+        {
+          "id": "e",
+          "text": "Prohibir la sal de mesa con impurezas"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin son cümlesi."
+    },
+    {
+      "position": 58,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Las bibliotecas públicas llevan décadas anunciando su desaparición, pero ocurre justo lo contrario: en muchas ciudades reciben más visitantes que nunca. La razón es que han ampliado su función. Además de prestar libros, ofrecen cursos de informática, clubes de lectura, salas de estudio y actividades para niños. Para muchas personas con pocos recursos, son el único lugar gratuito donde acceder a internet. Los bibliotecarios, por su parte, ya no solo ordenan libros, sino que orientan a los usuarios en la búsqueda de información fiable. Sin embargo, los presupuestos no siempre acompañan este cambio. En varios países se han reducido las horas de apertura, lo que limita precisamente el acceso de quienes más las necesitan.",
+      "question_text": "¿Qué ocurre con las bibliotecas públicas, según el texto?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Reciben más visitantes que nunca en muchas ciudades"
+        },
+        {
+          "id": "b",
+          "text": "Prestan solo libros a los niños de la ciudad"
+        },
+        {
+          "id": "c",
+          "text": "Han desaparecido en la mayoría de los países"
+        },
+        {
+          "id": "d",
+          "text": "Tienen cada vez menos servicios disponibles"
+        },
+        {
+          "id": "e",
+          "text": "Cobran una entrada a quienes acceden a internet"
+        }
+      ],
+      "correct": "a",
+      "explanation": "Metin: 'en muchas ciudades reciben más visitantes que nunca'."
+    },
+    {
+      "position": 59,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Las bibliotecas públicas llevan décadas anunciando su desaparición, pero ocurre justo lo contrario: en muchas ciudades reciben más visitantes que nunca. La razón es que han ampliado su función. Además de prestar libros, ofrecen cursos de informática, clubes de lectura, salas de estudio y actividades para niños. Para muchas personas con pocos recursos, son el único lugar gratuito donde acceder a internet. Los bibliotecarios, por su parte, ya no solo ordenan libros, sino que orientan a los usuarios en la búsqueda de información fiable. Sin embargo, los presupuestos no siempre acompañan este cambio. En varios países se han reducido las horas de apertura, lo que limita precisamente el acceso de quienes más las necesitan.",
+      "question_text": "¿Por qué han aumentado las visitas?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porque solo abren en los fines de semana"
+        },
+        {
+          "id": "b",
+          "text": "Porque han sustituido a las escuelas del barrio"
+        },
+        {
+          "id": "c",
+          "text": "Porque han reducido el precio de los libros nuevos"
+        },
+        {
+          "id": "d",
+          "text": "Porque los libros se pueden leer sin salir de casa"
+        },
+        {
+          "id": "e",
+          "text": "Porque han ampliado su función con nuevos servicios y actividades"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin: 'han ampliado su función'."
+    },
+    {
+      "position": 60,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Las bibliotecas públicas llevan décadas anunciando su desaparición, pero ocurre justo lo contrario: en muchas ciudades reciben más visitantes que nunca. La razón es que han ampliado su función. Además de prestar libros, ofrecen cursos de informática, clubes de lectura, salas de estudio y actividades para niños. Para muchas personas con pocos recursos, son el único lugar gratuito donde acceder a internet. Los bibliotecarios, por su parte, ya no solo ordenan libros, sino que orientan a los usuarios en la búsqueda de información fiable. Sin embargo, los presupuestos no siempre acompañan este cambio. En varios países se han reducido las horas de apertura, lo que limita precisamente el acceso de quienes más las necesitan.",
+      "question_text": "¿Por qué son importantes para personas con pocos recursos?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porque les prestan ordenadores nuevos cada mes"
+        },
+        {
+          "id": "b",
+          "text": "Porque les regalan los libros que pidan"
+        },
+        {
+          "id": "c",
+          "text": "Porque les enseñan idiomas de forma gratuita"
+        },
+        {
+          "id": "d",
+          "text": "Porque les ofrecen empleo en sus propias salas"
+        },
+        {
+          "id": "e",
+          "text": "Porque son el único lugar gratuito donde pueden acceder a internet"
+        }
+      ],
+      "correct": "e",
+      "explanation": "Metin: 'único lugar gratuito donde acceder a internet'."
+    },
+    {
+      "position": 61,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Las bibliotecas públicas llevan décadas anunciando su desaparición, pero ocurre justo lo contrario: en muchas ciudades reciben más visitantes que nunca. La razón es que han ampliado su función. Además de prestar libros, ofrecen cursos de informática, clubes de lectura, salas de estudio y actividades para niños. Para muchas personas con pocos recursos, son el único lugar gratuito donde acceder a internet. Los bibliotecarios, por su parte, ya no solo ordenan libros, sino que orientan a los usuarios en la búsqueda de información fiable. Sin embargo, los presupuestos no siempre acompañan este cambio. En varios países se han reducido las horas de apertura, lo que limita precisamente el acceso de quienes más las necesitan.",
+      "question_text": "¿Cómo ha cambiado el papel de los bibliotecarios?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ahora se ocupan solo de ordenar los libros"
+        },
+        {
+          "id": "b",
+          "text": "Ahora han sido sustituidos por ordenadores"
+        },
+        {
+          "id": "c",
+          "text": "Ahora orientan a los usuarios en la búsqueda de información fiable"
+        },
+        {
+          "id": "d",
+          "text": "Ahora venden libros a los visitantes"
+        },
+        {
+          "id": "e",
+          "text": "Ahora trabajan únicamente con niños"
+        }
+      ],
+      "correct": "c",
+      "explanation": "Metin: 'orientan a los usuarios en la búsqueda de información fiable'."
+    },
+    {
+      "position": 62,
+      "category": "reading",
+      "group": "r4",
+      "passage": "Las bibliotecas públicas llevan décadas anunciando su desaparición, pero ocurre justo lo contrario: en muchas ciudades reciben más visitantes que nunca. La razón es que han ampliado su función. Además de prestar libros, ofrecen cursos de informática, clubes de lectura, salas de estudio y actividades para niños. Para muchas personas con pocos recursos, son el único lugar gratuito donde acceder a internet. Los bibliotecarios, por su parte, ya no solo ordenan libros, sino que orientan a los usuarios en la búsqueda de información fiable. Sin embargo, los presupuestos no siempre acompañan este cambio. En varios países se han reducido las horas de apertura, lo que limita precisamente el acceso de quienes más las necesitan.",
+      "question_text": "¿Qué problema se menciona al final del texto?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Los usuarios no saben utilizar los ordenadores"
+        },
+        {
+          "id": "b",
+          "text": "Los presupuestos no acompañan el cambio y se reducen las horas de apertura"
+        },
+        {
+          "id": "c",
+          "text": "Los libros digitales son más baratos que los impresos"
+        },
+        {
+          "id": "d",
+          "text": "Las bibliotecas tienen demasiados visitantes jóvenes"
+        },
+        {
+          "id": "e",
+          "text": "Los bibliotecarios rechazan las nuevas funciones"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Metin son cümleleri."
+    },
+    {
+      "position": 63,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— ¿Podrías ayudarme a mover este armario? Pesa muchísimo.\n— ------\n— Muchas gracias, eres un amigo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lo siento, yo no tengo ningún armario en mi casa."
+        },
+        {
+          "id": "b",
+          "text": "Pesa más de lo que pensaba pero no lo he comprado."
+        },
+        {
+          "id": "c",
+          "text": "Claro, dime dónde quieres ponerlo y lo movemos entre los dos."
+        },
+        {
+          "id": "d",
+          "text": "Sí, el armario es de madera y tiene tres puertas."
+        },
+        {
+          "id": "e",
+          "text": "No, el armario está en el comedor desde hace tiempo."
+        }
+      ],
+      "correct": "c",
+      "explanation": "Yardım isteğine olumlu yanıt gerekir."
+    },
+    {
+      "position": 64,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— ¿Qué tal si cenamos hoy en ese restaurante nuevo?\n— ------\n— Vale, entonces reservo mesa para las nueve.",
+      "options": [
+        {
+          "id": "a",
+          "text": "No sé, nunca he conocido a nadie en ese restaurante."
+        },
+        {
+          "id": "b",
+          "text": "Cené ayer en mi casa con mis padres y mi hermano."
+        },
+        {
+          "id": "c",
+          "text": "Prefiero que cenemos antes de que abra el restaurante."
+        },
+        {
+          "id": "d",
+          "text": "Creo que el restaurante cierra los domingos por la tarde, ¿no?"
+        },
+        {
+          "id": "e",
+          "text": "Me parece una buena idea, a mí también me apetece probarlo."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Vale, entonces reservo' kabul edildiğini gösterir."
+    },
+    {
+      "position": 65,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— Disculpe, ¿dónde puedo comprar un billete de metro?\n— ------\n— Muchas gracias, es usted muy amable.",
+      "options": [
+        {
+          "id": "a",
+          "text": "En las máquinas que hay a la entrada, a la derecha de las escaleras."
+        },
+        {
+          "id": "b",
+          "text": "El metro funciona desde las seis de la mañana hasta medianoche."
+        },
+        {
+          "id": "c",
+          "text": "El billete cuesta más que el año pasado, la verdad."
+        },
+        {
+          "id": "d",
+          "text": "Hay un museo muy interesante cerca de esta estación."
+        },
+        {
+          "id": "e",
+          "text": "Yo suelo ir al trabajo en bicicleta porque es más rápido."
+        }
+      ],
+      "correct": "a",
+      "explanation": "Soru bilet satın alma yeri sorar."
+    },
+    {
+      "position": 66,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— ¿Has visto mis gafas? No las encuentro por ninguna parte.\n— ------\n— Ah, menos mal, no me había fijado.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Las has dejado encima del sofá, junto al periódico."
+        },
+        {
+          "id": "b",
+          "text": "No uso gafas, pero mi hermano tiene unas muy parecidas."
+        },
+        {
+          "id": "c",
+          "text": "Ayer fuiste al médico para revisar la vista, ¿no?"
+        },
+        {
+          "id": "d",
+          "text": "Los cristales son demasiado caros para cambiarlos ahora."
+        },
+        {
+          "id": "e",
+          "text": "Las vi en la tienda de la esquina hace dos años."
+        }
+      ],
+      "correct": "a",
+      "explanation": "'Menos mal, no me había fijado' yerini bulduğunu gösterir."
+    },
+    {
+      "position": 67,
+      "category": "dialogue",
+      "group": null,
+      "passage": null,
+      "question_text": "— ¿A qué hora empieza la película?\n— ------\n— Entonces tenemos tiempo para tomar algo antes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Está dirigida por un cineasta muy conocido de Argentina."
+        },
+        {
+          "id": "b",
+          "text": "A las ocho y media, así que aún falta casi una hora."
+        },
+        {
+          "id": "c",
+          "text": "Es una película de acción con muchos efectos especiales."
+        },
+        {
+          "id": "d",
+          "text": "Ya la vi el año pasado y me gustó bastante."
+        },
+        {
+          "id": "e",
+          "text": "Dura casi dos horas y media según la crítica."
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Entonces tenemos tiempo' için süre bilgisi gerekir."
+    },
+    {
+      "position": 68,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Aunque le ofrecieron un puesto mejor pagado, decidió quedarse en su empresa actual.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aceptó la oferta de mayor sueldo y dejó su empresa actual."
+        },
+        {
+          "id": "b",
+          "text": "Se quedó en la empresa porque no pudo encontrar otro puesto."
+        },
+        {
+          "id": "c",
+          "text": "No recibió ninguna oferta y se quedó en su puesto."
+        },
+        {
+          "id": "d",
+          "text": "Pidió un sueldo mejor y la empresa se lo concedió enseguida."
+        },
+        {
+          "id": "e",
+          "text": "Rechazó una oferta con más sueldo y siguió en la misma empresa."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Aunque' karşıtlık; teklifi reddedip kaldı."
+    },
+    {
+      "position": 69,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "No iré a la reunión a menos que me lo pida el director personalmente.",
+      "options": [
+        {
+          "id": "a",
+          "text": "No asistí a la reunión porque el director no estuvo presente."
+        },
+        {
+          "id": "b",
+          "text": "Asistiré a la reunión aunque el director no me invite."
+        },
+        {
+          "id": "c",
+          "text": "Iré a la reunión para pedirle al director que me escuche."
+        },
+        {
+          "id": "d",
+          "text": "Solo asistiré a la reunión si el director me invita en persona."
+        },
+        {
+          "id": "e",
+          "text": "El director me ha pedido personalmente que no vaya a la reunión."
+        }
+      ],
+      "correct": "d",
+      "explanation": "'A menos que' = yalnızca ... olursa."
+    },
+    {
+      "position": 70,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Tras varios intentos fallidos, por fin logró arrancar el motor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Después de arrancar el motor, falló varias veces en el intento."
+        },
+        {
+          "id": "b",
+          "text": "Logró arrancar el motor al primer intento sin ningún problema."
+        },
+        {
+          "id": "c",
+          "text": "Arrancó el motor varias veces para probar el sistema."
+        },
+        {
+          "id": "d",
+          "text": "Dejó de intentarlo porque el motor no arrancaba nunca."
+        },
+        {
+          "id": "e",
+          "text": "Después de intentarlo varias veces sin éxito, consiguió poner el motor en marcha."
+        }
+      ],
+      "correct": "e",
+      "explanation": "'Tras varios intentos fallidos' = birkaç başarısız denemeden sonra."
+    },
+    {
+      "position": 71,
+      "category": "close_meaning",
+      "group": null,
+      "passage": null,
+      "question_text": "Nadie se esperaba que la película fuera a tener tanto éxito en taquilla.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La película no tuvo éxito aunque todos lo esperaban."
+        },
+        {
+          "id": "b",
+          "text": "El gran éxito de la película en taquilla sorprendió a todo el mundo."
+        },
+        {
+          "id": "c",
+          "text": "Todos esperaban que la película fracasara en taquilla."
+        },
+        {
+          "id": "d",
+          "text": "La película tuvo un éxito previsto por la mayoría del público."
+        },
+        {
+          "id": "e",
+          "text": "Nadie fue a ver la película porque no se esperaba su estreno."
+        }
+      ],
+      "correct": "b",
+      "explanation": "Beklenmeyen başarı → herkesi şaşırttı."
+    },
+    {
+      "position": 72,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Los trenes de alta velocidad han transformado el transporte en Europa. ------. Un viaje entre dos capitales que antes duraba medio día ahora se hace en pocas horas. Esto ha reducido el uso del avión en distancias medias.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Han desaparecido de muchos países por su elevado coste"
+        },
+        {
+          "id": "b",
+          "text": "Han acortado de forma notable los tiempos de viaje entre grandes ciudades"
+        },
+        {
+          "id": "c",
+          "text": "Han aumentado la duración de los trayectos entre las capitales"
+        },
+        {
+          "id": "d",
+          "text": "Se utilizan solo para transportar mercancías pesadas"
+        },
+        {
+          "id": "e",
+          "text": "Han sustituido por completo a todos los trenes regionales del continente"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Sonraki cümle seyahat süresindeki kısalmayı örnekler."
+    },
+    {
+      "position": 73,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Muchas personas creen que beber café impide dormir bien. ------. Por eso, los especialistas recomiendan evitarlo al menos seis horas antes de acostarse.",
+      "options": [
+        {
+          "id": "a",
+          "text": "El café no contiene ninguna sustancia que afecte al sueño"
+        },
+        {
+          "id": "b",
+          "text": "Dormir bien depende exclusivamente de la temperatura de la habitación"
+        },
+        {
+          "id": "c",
+          "text": "Es cierto que la cafeína puede permanecer en el cuerpo durante muchas horas"
+        },
+        {
+          "id": "d",
+          "text": "Los especialistas aconsejan beber café justo antes de dormir"
+        },
+        {
+          "id": "e",
+          "text": "La cafeína desaparece del cuerpo en cuestión de minutos"
+        }
+      ],
+      "correct": "c",
+      "explanation": "'Por eso' ile verilen öneri, kafeinin uzun süre vücutta kalmasına dayanır."
+    },
+    {
+      "position": 74,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "Los museos modernos intentan atraer a un público más joven. ------. De este modo, la visita deja de ser una simple contemplación y se convierte en una experiencia participativa.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Por esa razón, prohíben la entrada a menores de veinte años"
+        },
+        {
+          "id": "b",
+          "text": "Con ese fin, reducen su horario de apertura al público"
+        },
+        {
+          "id": "c",
+          "text": "Para conseguirlo, retiran las obras más antiguas de sus colecciones"
+        },
+        {
+          "id": "d",
+          "text": "Para lograrlo, incorporan pantallas interactivas y actividades que invitan a participar"
+        },
+        {
+          "id": "e",
+          "text": "Desde entonces, cobran precios más altos a las familias"
+        }
+      ],
+      "correct": "d",
+      "explanation": "'De este modo ... experiencia participativa' etkileşimli uygulamalara işaret eder."
+    },
+    {
+      "position": 75,
+      "category": "paragraph_completion",
+      "group": null,
+      "passage": null,
+      "question_text": "El sueño de muchos jóvenes es vivir en el extranjero. ------. Sin embargo, quienes lo han hecho aseguran que la experiencia les cambió la forma de ver el mundo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Casi ningún joven desea cambiar de residencia con el tiempo"
+        },
+        {
+          "id": "b",
+          "text": "Es verdad que adaptarse a otro idioma y otra cultura no siempre resulta fácil"
+        },
+        {
+          "id": "c",
+          "text": "Vivir en el extranjero cuesta menos que hacerlo en el propio país"
+        },
+        {
+          "id": "d",
+          "text": "Los jóvenes que no viajan nunca suelen aprender idiomas con facilidad"
+        },
+        {
+          "id": "e",
+          "text": "Todos los países ofrecen las mismas oportunidades a los jóvenes"
+        }
+      ],
+      "correct": "b",
+      "explanation": "'Sin embargo' karşıtlığı: zorluklar vardır ama deneyim değerlidir."
+    },
+    {
+      "position": 76,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) El café es una de las bebidas más consumidas en el mundo.\n(II) Se cultiva principalmente en regiones tropicales de América, África y Asia.\n(III) Los aviones comerciales utilizan combustible especial para vuelos largos.\n(IV) Su consumo moderado se asocia con algunos beneficios para la salud.\n(V) Muchos agricultores dependen económicamente de su cultivo.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) uçak yakıtı ile ilgilidir; paragraf kahve hakkındadır."
+    },
+    {
+      "position": 77,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) Los volcanes se forman cuando el magma sale a la superficie terrestre.\n(II) Algunos permanecen inactivos durante siglos antes de una nueva erupción.\n(III) Los suelos de las zonas volcánicas suelen ser muy fértiles.\n(IV) La mayoría de los trenes eléctricos funcionan con energía de una red aérea.\n(V) Por eso, muchas comunidades viven y cultivan cerca de ellos.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) elektrikli trenlerle ilgilidir; paragraf volkanlar hakkındadır."
+    },
+    {
+      "position": 78,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) La música tiene un efecto importante sobre el estado de ánimo.\n(II) Escuchar canciones tranquilas ayuda a reducir el estrés.\n(III) Las tormentas de arena son frecuentes en las zonas desérticas.\n(IV) Por el contrario, los ritmos rápidos aumentan la energía durante el ejercicio.\n(V) Por eso, muchos deportistas entrenan con su música preferida.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "c",
+      "explanation": "(III) kum fırtınaları ile ilgilidir; paragraf müzik hakkındadır."
+    },
+    {
+      "position": 79,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) La Alhambra es uno de los monumentos más visitados de España.\n(II) Fue construida durante el periodo nazarí en la ciudad de Granada.\n(III) Sus jardines y patios destacan por el uso del agua como elemento decorativo.\n(IV) Hoy en día, cada ciudad tiene un sistema de reciclaje distinto.\n(V) Cada año recibe millones de turistas procedentes de todo el mundo.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) geri dönüşüm sistemleri ile ilgilidir; paragraf Elhamra hakkındadır."
+    },
+    {
+      "position": 80,
+      "category": "irrelevant_sentence",
+      "group": null,
+      "passage": "(I) El agua es indispensable para la vida en la Tierra.\n(II) Los océanos contienen la mayor parte del agua del planeta.\n(III) Una pequeña parte es agua dulce y se encuentra en ríos, lagos y glaciares.\n(IV) Las pirámides de Egipto se construyeron hace más de cuatro mil años.\n(V) Por eso, es fundamental utilizarla de forma responsable.",
+      "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I"
+        },
+        {
+          "id": "b",
+          "text": "II"
+        },
+        {
+          "id": "c",
+          "text": "III"
+        },
+        {
+          "id": "d",
+          "text": "IV"
+        },
+        {
+          "id": "e",
+          "text": "V"
+        }
+      ],
+      "correct": "d",
+      "explanation": "(IV) Mısır piramitleri ile ilgilidir; paragraf su hakkındadır."
+    }
+  ]
+}

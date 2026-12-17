@@ -25,7 +25,7 @@ for (_n, _q), _ds in list(fen_len4.OV.items()) + list(fen_len5.OV.items()):
 def _load_authored():
     """Claude'un yazdığı tam denemeler (EXTRA[track][n]) ve eksik soru tamamlamaları (COMPLETE[(track, n)])."""
     extra, complete = {}, {}
-    for name in ("yds_extra", "saglik_de_extra"):
+    for name in ("yds_extra", "saglik_de_extra", "yds_es_extra"):
         try:
             mod = __import__(name)
         except ImportError:
