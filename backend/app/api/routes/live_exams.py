@@ -26,6 +26,16 @@ TR = ZoneInfo("Europe/Istanbul")
 LIVE_QUESTIONS = {"bronze": 40, "silver": 60, "gold": 80}
 LANG = "en"  # varsayılan dil; schedule-year `lang` ile başka dil için de sınav açabilir (soru bankası hazır oldukça)
 LANGS = {"en": "", "de": "Almanca", "fr": "Fransızca", "ru": "Rusça", "ar": "Arapça", "es": "İspanyolca", "it": "İtalyanca"}
+# Dil başına açılabilecek sınav türleri (gerçek ÖSYM: YÖKDİL'de Almanca/Fransızca/Arapça yalnız Sosyal, Rusça/İspanyolca/İtalyanca YDS)
+LANG_EXAMS: dict[str, tuple[tuple[str, str | None], ...]] = {
+    "en": (("yds", None), ("yokdil", "fen"), ("yokdil", "saglik"), ("yokdil", "sosyal")),
+    "de": (("yds", None), ("yokdil", "sosyal")),
+    "fr": (("yds", None), ("yokdil", "sosyal")),
+    "ar": (("yds", None), ("yokdil", "sosyal")),
+    "ru": (("yds", None),),
+    "es": (("yds", None),),
+    "it": (("yds", None),),
+}
 PAGE = 1000  # Supabase tek yanıtta en fazla 1000 satır döner; limit(100000) sessizce kırpılırdı
 
 
@@ -201,14 +211,14 @@ class YearBody(BaseModel):
 
 @router.post("/admin/schedule-year")
 def schedule_year(body: YearBody, admin=Depends(get_current_admin_full)):
-    """Yıl için 4 sezon × (YDS + YÖKDİL Fen/Sağlık/Sosyal) = 16 sınav açar; her biri için 3 pazar günü 10:00 anket seçeneği.
+    """Yıl için 4 sezon × dilin sınav türleri (LANG_EXAMS; İngilizce 4 tür = 16 sınav, Rusça/İspanyolca/İtalyanca yalnız YDS) açar; her biri için 3 pazar günü 10:00 anket seçeneği.
     Sezonlar: Şubat, Mayıs, Ağustos, Kasım. Anket, ilk seçeneğin 5 gün öncesinde kapanır. Mevcutlar atlanır."""
     if body.lang not in LANGS:
         raise HTTPException(400, f"Geçersiz dil: {body.lang}")
     created = 0
     for season, month in enumerate((2, 5, 8, 11), start=1):
         opts = [datetime.combine(d, datetime.min.time(), tzinfo=TR).replace(hour=10).astimezone(UTC) for d in _sundays(body.year, month)]
-        for et, fld in (("yds", None), *(("yokdil", f) for f in FIELDS)):
+        for et, fld in LANG_EXAMS[body.lang]:
             ex = supabase_admin.table("live_exams").select("id").eq("exam_type", et).eq("lang", body.lang).eq("year", body.year).eq("season", season)
             ex = ex.eq("field", fld) if fld else ex.is_("field", "null")
             if ex.execute().data:

@@ -1,0 +1,2490 @@
+{
+ "exam_type": "yds",
+ "lang": "en",
+ "field": null,
+ "source": "claude-author-live",
+ "questions": [
+  {
+   "position": 1,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Despite the heavy snowfall, the mountain pass remained ---- throughout the winter thanks to constant clearing.",
+   "options": [
+    {
+     "id": "a",
+     "text": "fertile"
+    },
+    {
+     "id": "b",
+     "text": "abundant"
+    },
+    {
+     "id": "c",
+     "text": "accessible"
+    },
+    {
+     "id": "d",
+     "text": "indifferent"
+    },
+    {
+     "id": "e",
+     "text": "unavoidable"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Karla örtülü olsa da sürekli temizlendiği için geçit kullanılabilir ('accessible') kaldı."
+  },
+  {
+   "position": 2,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "The new policy is intended to ---- the gap between the wealthy and the poor regions of the country.",
+   "options": [
+    {
+     "id": "a",
+     "text": "dismiss"
+    },
+    {
+     "id": "b",
+     "text": "resemble"
+    },
+    {
+     "id": "c",
+     "text": "postpone"
+    },
+    {
+     "id": "d",
+     "text": "inhabit"
+    },
+    {
+     "id": "e",
+     "text": "bridge"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Bridge the gap' = aradaki farkı kapatmak."
+  },
+  {
+   "position": 3,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Scientists have been trying to ---- the cause of the mysterious illness for several decades.",
+   "options": [
+    {
+     "id": "a",
+     "text": "abolish"
+    },
+    {
+     "id": "b",
+     "text": "neglect"
+    },
+    {
+     "id": "c",
+     "text": "pinpoint"
+    },
+    {
+     "id": "d",
+     "text": "forecast"
+    },
+    {
+     "id": "e",
+     "text": "reinforce"
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Pinpoint the cause' = nedeni tam olarak belirlemek."
+  },
+  {
+   "position": 4,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "Her ---- remarks during the meeting offended several colleagues who had worked hard on the project.",
+   "options": [
+    {
+     "id": "a",
+     "text": "spotless"
+    },
+    {
+     "id": "b",
+     "text": "tactless"
+    },
+    {
+     "id": "c",
+     "text": "fearless"
+    },
+    {
+     "id": "d",
+     "text": "reckless"
+    },
+    {
+     "id": "e",
+     "text": "tireless"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Alınmalarına yol açan sözler 'tactless' (patavatsız) olmalı."
+  },
+  {
+   "position": 5,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "The company's profits ---- sharply after its main rival launched a cheaper version of the same product.",
+   "options": [
+    {
+     "id": "a",
+     "text": "bloomed"
+    },
+    {
+     "id": "b",
+     "text": "flourished"
+    },
+    {
+     "id": "c",
+     "text": "swelled"
+    },
+    {
+     "id": "d",
+     "text": "plummeted"
+    },
+    {
+     "id": "e",
+     "text": "escalated"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Rakip ürün karşısında kâr sert biçimde düşer: 'plummet'."
+  },
+  {
+   "position": 6,
+   "category": "vocab",
+   "group": null,
+   "passage": null,
+   "question_text": "He was widely ---- as the most innovative architect of his generation, although he never won a major prize.",
+   "options": [
+    {
+     "id": "a",
+     "text": "relieved"
+    },
+    {
+     "id": "b",
+     "text": "resigned"
+    },
+    {
+     "id": "c",
+     "text": "resorted"
+    },
+    {
+     "id": "d",
+     "text": "reproached"
+    },
+    {
+     "id": "e",
+     "text": "regarded"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Be regarded as' = ... olarak kabul edilmek."
+  },
+  {
+   "position": 7,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Not until the experiment had been repeated several times ---- the results accepted by the scientific community.",
+   "options": [
+    {
+     "id": "a",
+     "text": "were"
+    },
+    {
+     "id": "b",
+     "text": "was"
+    },
+    {
+     "id": "c",
+     "text": "had"
+    },
+    {
+     "id": "d",
+     "text": "did"
+    },
+    {
+     "id": "e",
+     "text": "would"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Olumsuz zarf başta olunca devrik yapı; özne 'the results' çoğul: 'were ... accepted'."
+  },
+  {
+   "position": 8,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "I would rather you ---- the details with anyone else until the contract has been signed.",
+   "options": [
+    {
+     "id": "a",
+     "text": "won't discuss"
+    },
+    {
+     "id": "b",
+     "text": "didn't discuss"
+    },
+    {
+     "id": "c",
+     "text": "aren't discussing"
+    },
+    {
+     "id": "d",
+     "text": "haven't discussed"
+    },
+    {
+     "id": "e",
+     "text": "don't discuss"
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Would rather + özne' yapısında geçmiş zaman kullanılır: didn't discuss."
+  },
+  {
+   "position": 9,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "The more attention the media pays to such incidents, ---- the public becomes about its own safety.",
+   "options": [
+    {
+     "id": "a",
+     "text": "more anxious"
+    },
+    {
+     "id": "b",
+     "text": "the most anxious"
+    },
+    {
+     "id": "c",
+     "text": "the more anxious"
+    },
+    {
+     "id": "d",
+     "text": "so anxious"
+    },
+    {
+     "id": "e",
+     "text": "as anxious"
+    }
+   ],
+   "correct": "c",
+   "explanation": "'The more ..., the more ...' karşılaştırma kalıbı."
+  },
+  {
+   "position": 10,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "By the time the rescue team arrived, the hikers ---- missing for nearly two days.",
+   "options": [
+    {
+     "id": "a",
+     "text": "have been"
+    },
+    {
+     "id": "b",
+     "text": "would be"
+    },
+    {
+     "id": "c",
+     "text": "were being"
+    },
+    {
+     "id": "d",
+     "text": "had to be"
+    },
+    {
+     "id": "e",
+     "text": "had been"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'By the time' + geçmiş: past perfect ('had been')."
+  },
+  {
+   "position": 11,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "She is said ---- the first woman to cross the desert on foot, although no official record exists.",
+   "options": [
+    {
+     "id": "a",
+     "text": "have been"
+    },
+    {
+     "id": "b",
+     "text": "to being"
+    },
+    {
+     "id": "c",
+     "text": "to have been"
+    },
+    {
+     "id": "d",
+     "text": "to be having"
+    },
+    {
+     "id": "e",
+     "text": "being"
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Is said to have been' geçmişe dönük bilgi aktarır."
+  },
+  {
+   "position": 12,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "---- the weather improves, the outdoor concert will be moved to the main hall of the university.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Unless"
+    },
+    {
+     "id": "b",
+     "text": "Whereas"
+    },
+    {
+     "id": "c",
+     "text": "Once"
+    },
+    {
+     "id": "d",
+     "text": "Since"
+    },
+    {
+     "id": "e",
+     "text": "Although"
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Unless' = eğer ... olmazsa; hava düzelmezse konser salona alınır."
+  },
+  {
+   "position": 13,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "The manager insisted that every employee ---- the safety training before the end of the month.",
+   "options": [
+    {
+     "id": "a",
+     "text": "completes"
+    },
+    {
+     "id": "b",
+     "text": "has completed"
+    },
+    {
+     "id": "c",
+     "text": "will complete"
+    },
+    {
+     "id": "d",
+     "text": "completed"
+    },
+    {
+     "id": "e",
+     "text": "complete"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Insist that' + subjunctive: yalın fiil 'complete'."
+  },
+  {
+   "position": 14,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "Hardly ---- the building when the fire alarm went off and everybody rushed back outside.",
+   "options": [
+    {
+     "id": "a",
+     "text": "have they entered"
+    },
+    {
+     "id": "b",
+     "text": "had they entered"
+    },
+    {
+     "id": "c",
+     "text": "did they enter"
+    },
+    {
+     "id": "d",
+     "text": "they had entered"
+    },
+    {
+     "id": "e",
+     "text": "they entered"
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Hardly ... when' ile devrik yapı: 'had they entered'."
+  },
+  {
+   "position": 15,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "The report, ---- findings were published last week, has caused a heated debate among economists.",
+   "options": [
+    {
+     "id": "a",
+     "text": "which"
+    },
+    {
+     "id": "b",
+     "text": "of which"
+    },
+    {
+     "id": "c",
+     "text": "whose"
+    },
+    {
+     "id": "d",
+     "text": "who"
+    },
+    {
+     "id": "e",
+     "text": "that"
+    }
+   ],
+   "correct": "c",
+   "explanation": "İyelik ilgi zamiri: 'whose findings'."
+  },
+  {
+   "position": 16,
+   "category": "grammar",
+   "group": null,
+   "passage": null,
+   "question_text": "It is high time the government ---- measures to curb the rising cost of living.",
+   "options": [
+    {
+     "id": "a",
+     "text": "takes"
+    },
+    {
+     "id": "b",
+     "text": "would take"
+    },
+    {
+     "id": "c",
+     "text": "will take"
+    },
+    {
+     "id": "d",
+     "text": "took"
+    },
+    {
+     "id": "e",
+     "text": "has taken"
+    }
+   ],
+   "correct": "d",
+   "explanation": "'It is high time' + geçmiş zaman: took."
+  },
+  {
+   "position": 17,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Urban beekeeping has grown (17) ---- in popularity over the past decade, with hives now appearing on the rooftops of offices, hotels and even museums. Supporters argue that cities can offer bees a more varied diet (18) ---- the monoculture fields of the countryside, where a single crop may bloom for only a few weeks. (19) ----, urban bees face difficulties of their own, such as pollution and a shortage of nesting sites. Ecologists warn that the enthusiasm for hives may (20) ---- wild pollinators, which compete with honeybees for the same flowers and are far more (21) ---- to habitat loss.",
+   "question_text": "Blank (1)",
+   "options": [
+    {
+     "id": "a",
+     "text": "greatly"
+    },
+    {
+     "id": "b",
+     "text": "lately"
+    },
+    {
+     "id": "c",
+     "text": "partly"
+    },
+    {
+     "id": "d",
+     "text": "approximately"
+    },
+    {
+     "id": "e",
+     "text": "hardly"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Kovan sayısındaki belirgin artış: 'grown greatly'."
+  },
+  {
+   "position": 18,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Urban beekeeping has grown (17) ---- in popularity over the past decade, with hives now appearing on the rooftops of offices, hotels and even museums. Supporters argue that cities can offer bees a more varied diet (18) ---- the monoculture fields of the countryside, where a single crop may bloom for only a few weeks. (19) ----, urban bees face difficulties of their own, such as pollution and a shortage of nesting sites. Ecologists warn that the enthusiasm for hives may (20) ---- wild pollinators, which compete with honeybees for the same flowers and are far more (21) ---- to habitat loss.",
+   "question_text": "Blank (2)",
+   "options": [
+    {
+     "id": "a",
+     "text": "like"
+    },
+    {
+     "id": "b",
+     "text": "as"
+    },
+    {
+     "id": "c",
+     "text": "over"
+    },
+    {
+     "id": "d",
+     "text": "than"
+    },
+    {
+     "id": "e",
+     "text": "from"
+    }
+   ],
+   "correct": "d",
+   "explanation": "'More varied ... than' karşılaştırması."
+  },
+  {
+   "position": 19,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Urban beekeeping has grown (17) ---- in popularity over the past decade, with hives now appearing on the rooftops of offices, hotels and even museums. Supporters argue that cities can offer bees a more varied diet (18) ---- the monoculture fields of the countryside, where a single crop may bloom for only a few weeks. (19) ----, urban bees face difficulties of their own, such as pollution and a shortage of nesting sites. Ecologists warn that the enthusiasm for hives may (20) ---- wild pollinators, which compete with honeybees for the same flowers and are far more (21) ---- to habitat loss.",
+   "question_text": "Blank (3)",
+   "options": [
+    {
+     "id": "a",
+     "text": "Consequently"
+    },
+    {
+     "id": "b",
+     "text": "Therefore"
+    },
+    {
+     "id": "c",
+     "text": "Similarly"
+    },
+    {
+     "id": "d",
+     "text": "Moreover"
+    },
+    {
+     "id": "e",
+     "text": "That said"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Önceki olumlu görüşle karşıtlık kuran ifade."
+  },
+  {
+   "position": 20,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Urban beekeeping has grown (17) ---- in popularity over the past decade, with hives now appearing on the rooftops of offices, hotels and even museums. Supporters argue that cities can offer bees a more varied diet (18) ---- the monoculture fields of the countryside, where a single crop may bloom for only a few weeks. (19) ----, urban bees face difficulties of their own, such as pollution and a shortage of nesting sites. Ecologists warn that the enthusiasm for hives may (20) ---- wild pollinators, which compete with honeybees for the same flowers and are far more (21) ---- to habitat loss.",
+   "question_text": "Blank (4)",
+   "options": [
+    {
+     "id": "a",
+     "text": "threaten"
+    },
+    {
+     "id": "b",
+     "text": "assist"
+    },
+    {
+     "id": "c",
+     "text": "reward"
+    },
+    {
+     "id": "d",
+     "text": "accompany"
+    },
+    {
+     "id": "e",
+     "text": "imitate"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Vahşi tozlaştırıcılar rekabetten zarar görür: 'threaten'."
+  },
+  {
+   "position": 21,
+   "category": "cloze",
+   "group": "c1",
+   "passage": "Urban beekeeping has grown (17) ---- in popularity over the past decade, with hives now appearing on the rooftops of offices, hotels and even museums. Supporters argue that cities can offer bees a more varied diet (18) ---- the monoculture fields of the countryside, where a single crop may bloom for only a few weeks. (19) ----, urban bees face difficulties of their own, such as pollution and a shortage of nesting sites. Ecologists warn that the enthusiasm for hives may (20) ---- wild pollinators, which compete with honeybees for the same flowers and are far more (21) ---- to habitat loss.",
+   "question_text": "Blank (5)",
+   "options": [
+    {
+     "id": "a",
+     "text": "vulnerable"
+    },
+    {
+     "id": "b",
+     "text": "resistant"
+    },
+    {
+     "id": "c",
+     "text": "indifferent"
+    },
+    {
+     "id": "d",
+     "text": "adjacent"
+    },
+    {
+     "id": "e",
+     "text": "attractive"
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Vulnerable to' = ...e karşı savunmasız."
+  },
+  {
+   "position": 22,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Sleep researchers have long suspected that the brain uses the hours of rest to (22) ---- the day's experiences. Recent studies on volunteers who learned a list of words before bed (23) ---- that those who slept recalled markedly more than those kept awake. (24) ---- the precise mechanism remains unclear, many scientists believe that during deep sleep memories are gradually transferred from the hippocampus to the cortex, where they can be stored (25) ---- the long term. This might explain why students who stay up all night before an exam often perform worse than they (26) ---- if they had slept.",
+   "question_text": "Blank (1)",
+   "options": [
+    {
+     "id": "a",
+     "text": "erase"
+    },
+    {
+     "id": "b",
+     "text": "shorten"
+    },
+    {
+     "id": "c",
+     "text": "process"
+    },
+    {
+     "id": "d",
+     "text": "recite"
+    },
+    {
+     "id": "e",
+     "text": "invent"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Beyin gün içindeki deneyimleri işler: 'process'."
+  },
+  {
+   "position": 23,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Sleep researchers have long suspected that the brain uses the hours of rest to (22) ---- the day's experiences. Recent studies on volunteers who learned a list of words before bed (23) ---- that those who slept recalled markedly more than those kept awake. (24) ---- the precise mechanism remains unclear, many scientists believe that during deep sleep memories are gradually transferred from the hippocampus to the cortex, where they can be stored (25) ---- the long term. This might explain why students who stay up all night before an exam often perform worse than they (26) ---- if they had slept.",
+   "question_text": "Blank (2)",
+   "options": [
+    {
+     "id": "a",
+     "text": "requested"
+    },
+    {
+     "id": "b",
+     "text": "revealed"
+    },
+    {
+     "id": "c",
+     "text": "reversed"
+    },
+    {
+     "id": "d",
+     "text": "denied"
+    },
+    {
+     "id": "e",
+     "text": "assumed"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Çalışmalar sonucu ortaya koyar: 'revealed that'."
+  },
+  {
+   "position": 24,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Sleep researchers have long suspected that the brain uses the hours of rest to (22) ---- the day's experiences. Recent studies on volunteers who learned a list of words before bed (23) ---- that those who slept recalled markedly more than those kept awake. (24) ---- the precise mechanism remains unclear, many scientists believe that during deep sleep memories are gradually transferred from the hippocampus to the cortex, where they can be stored (25) ---- the long term. This might explain why students who stay up all night before an exam often perform worse than they (26) ---- if they had slept.",
+   "question_text": "Blank (3)",
+   "options": [
+    {
+     "id": "a",
+     "text": "Whether"
+    },
+    {
+     "id": "b",
+     "text": "Although"
+    },
+    {
+     "id": "c",
+     "text": "Provided"
+    },
+    {
+     "id": "d",
+     "text": "Because"
+    },
+    {
+     "id": "e",
+     "text": "Unless"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Mekanizma belirsiz olsa da: 'Although'."
+  },
+  {
+   "position": 25,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Sleep researchers have long suspected that the brain uses the hours of rest to (22) ---- the day's experiences. Recent studies on volunteers who learned a list of words before bed (23) ---- that those who slept recalled markedly more than those kept awake. (24) ---- the precise mechanism remains unclear, many scientists believe that during deep sleep memories are gradually transferred from the hippocampus to the cortex, where they can be stored (25) ---- the long term. This might explain why students who stay up all night before an exam often perform worse than they (26) ---- if they had slept.",
+   "question_text": "Blank (4)",
+   "options": [
+    {
+     "id": "a",
+     "text": "at"
+    },
+    {
+     "id": "b",
+     "text": "with"
+    },
+    {
+     "id": "c",
+     "text": "by"
+    },
+    {
+     "id": "d",
+     "text": "from"
+    },
+    {
+     "id": "e",
+     "text": "for"
+    }
+   ],
+   "correct": "e",
+   "explanation": "'For the long term' = uzun vadede."
+  },
+  {
+   "position": 26,
+   "category": "cloze",
+   "group": "c2",
+   "passage": "Sleep researchers have long suspected that the brain uses the hours of rest to (22) ---- the day's experiences. Recent studies on volunteers who learned a list of words before bed (23) ---- that those who slept recalled markedly more than those kept awake. (24) ---- the precise mechanism remains unclear, many scientists believe that during deep sleep memories are gradually transferred from the hippocampus to the cortex, where they can be stored (25) ---- the long term. This might explain why students who stay up all night before an exam often perform worse than they (26) ---- if they had slept.",
+   "question_text": "Blank (5)",
+   "options": [
+    {
+     "id": "a",
+     "text": "are having"
+    },
+    {
+     "id": "b",
+     "text": "will have"
+    },
+    {
+     "id": "c",
+     "text": "would be having"
+    },
+    {
+     "id": "d",
+     "text": "would have"
+    },
+    {
+     "id": "e",
+     "text": "have been"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Geçmişe dönük koşul cümlesi: 'would have (performed)'."
+  },
+  {
+   "position": 27,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Although the museum's collection is relatively small, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "its catalogue has recently been translated into several different languages"
+    },
+    {
+     "id": "b",
+     "text": "visitors can enter the building only on certain public holidays in winter"
+    },
+    {
+     "id": "c",
+     "text": "most of the paintings were stolen from its galleries long before it opened"
+    },
+    {
+     "id": "d",
+     "text": "it nevertheless attracts large crowds of visitors every summer"
+    },
+    {
+     "id": "e",
+     "text": "the number of its exhibits will be reduced even further by the end of next year"
+    }
+   ],
+   "correct": "d",
+   "explanation": "'Although' karşıtlık bekler: küçük koleksiyona rağmen kalabalık."
+  },
+  {
+   "position": 28,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Had the government invested more in public transport, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "traffic problems are certain to disappear in the near future"
+    },
+    {
+     "id": "b",
+     "text": "congestion in the centre has been reduced to a minimum"
+    },
+    {
+     "id": "c",
+     "text": "the city would not be suffering from such severe congestion now"
+    },
+    {
+     "id": "d",
+     "text": "many commuters had already left the city before the project began"
+    },
+    {
+     "id": "e",
+     "text": "the new motorway would never have been opened to traffic"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Üçüncü tip koşul (had + V3) → 'would + V' (karma) sonuç cümlesi."
+  },
+  {
+   "position": 29,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "The patient's condition was so critical that ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "nobody was really surprised when the final test results arrived"
+    },
+    {
+     "id": "b",
+     "text": "the doctors moved him to the intensive care unit immediately"
+    },
+    {
+     "id": "c",
+     "text": "he was allowed to go home with his relatives the following morning"
+    },
+    {
+     "id": "d",
+     "text": "the hospital cafeteria was reopened for visitors and their families"
+    },
+    {
+     "id": "e",
+     "text": "his relatives had already booked a long holiday abroad for the summer"
+    }
+   ],
+   "correct": "b",
+   "explanation": "'So ... that' sonucu: kritik durum → yoğun bakım."
+  },
+  {
+   "position": 30,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Unlike her brother, who prefers living in a big city, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "she wishes to join him in the busiest district of the town"
+    },
+    {
+     "id": "b",
+     "text": "Maria has always dreamed of a quiet life in the countryside"
+    },
+    {
+     "id": "c",
+     "text": "their parents are planning to sell the family home in a few months"
+    },
+    {
+     "id": "d",
+     "text": "both of them have chosen to settle down in the capital after graduation"
+    },
+    {
+     "id": "e",
+     "text": "he has decided to move to an even larger and noisier metropolis"
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Unlike' karşıtlık: kardeşin tersine, kırsal yaşamı seviyor."
+  },
+  {
+   "position": 31,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "The more cautiously the engineers worked, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "the fewer mistakes they made during the construction"
+    },
+    {
+     "id": "b",
+     "text": "they made so many mistakes that the project failed"
+    },
+    {
+     "id": "c",
+     "text": "the more mistakes they have made since that time"
+    },
+    {
+     "id": "d",
+     "text": "most of the mistakes were noticed by their assistants"
+    },
+    {
+     "id": "e",
+     "text": "the construction was completed as quickly as possible"
+    }
+   ],
+   "correct": "a",
+   "explanation": "'The more ..., the fewer ...' orantı kalıbı."
+  },
+  {
+   "position": 32,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "No sooner had the results been announced than ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "nobody had learnt who the winner would be"
+    },
+    {
+     "id": "b",
+     "text": "the candidates were still waiting for the votes to be counted"
+    },
+    {
+     "id": "c",
+     "text": "the commission can postpone its decision indefinitely"
+    },
+    {
+     "id": "d",
+     "text": "crowds of supporters poured into the main square"
+    },
+    {
+     "id": "e",
+     "text": "the election will be held again next spring"
+    }
+   ],
+   "correct": "d",
+   "explanation": "'No sooner ... than' ardışık olay: sonuç açıklanır açıklanmaz kalabalık toplandı."
+  },
+  {
+   "position": 33,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Since the new regulations came into force last year, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "the roads had been repaired by a team of foreign experts and engineers"
+    },
+    {
+     "id": "b",
+     "text": "the number of accidents on the motorway has fallen significantly"
+    },
+    {
+     "id": "c",
+     "text": "the minister is planning to introduce lower speed limits early next week"
+    },
+    {
+     "id": "d",
+     "text": "most of the road signs were removed from the motorway before the winter"
+    },
+    {
+     "id": "e",
+     "text": "all drivers will be required to carry a first-aid kit in their cars"
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Since' + geçmiş → present perfect sonuç ('has fallen')."
+  },
+  {
+   "position": 34,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "He would have accepted the job offer if ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "the salary will be raised in the near future"
+    },
+    {
+     "id": "b",
+     "text": "the salary had been a little higher"
+    },
+    {
+     "id": "c",
+     "text": "the company offers him a better position"
+    },
+    {
+     "id": "d",
+     "text": "they have asked him a few weeks earlier"
+    },
+    {
+     "id": "e",
+     "text": "he is not interested in working abroad"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Üçüncü tip koşul: if + past perfect."
+  },
+  {
+   "position": 35,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Despite her fear of heights, ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "her colleagues were pleased that she disliked the view from the top"
+    },
+    {
+     "id": "b",
+     "text": "she refused to take the lift because it was far too slow and crowded"
+    },
+    {
+     "id": "c",
+     "text": "she agreed to climb the tower to take photographs of the old town"
+    },
+    {
+     "id": "d",
+     "text": "she was thrilled to be afraid of such tall buildings in the old town"
+    },
+    {
+     "id": "e",
+     "text": "she has never visited a place that was higher than the ground floor"
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Despite' karşıtlık: yükseklik korkusuna rağmen kuleye çıkmayı kabul etti."
+  },
+  {
+   "position": 36,
+   "category": "sentence_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Few people are aware of the fact that ----.",
+   "options": [
+    {
+     "id": "a",
+     "text": "sound travels roughly four times faster through water than through air"
+    },
+    {
+     "id": "b",
+     "text": "nobody could ever see the light of the faraway stars without a telescope"
+    },
+    {
+     "id": "c",
+     "text": "scientists will be able to explain the problem in a very short time"
+    },
+    {
+     "id": "d",
+     "text": "everyone has always known exactly how the machine really works inside"
+    },
+    {
+     "id": "e",
+     "text": "the lecture was cancelled because of the heavy storm that hit us yesterday"
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Few people are aware' bilinmeyen bir bilgiyi sunar; diğer şıklar bu anlamla çelişir."
+  },
+  {
+   "position": 37,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "The study suggests that children who are read to regularly develop a richer vocabulary than their peers.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Araştırmaya göre, düzenli olarak kendilerine kitap okunan çocuklar akranlarından daha zengin bir kelime hazinesi geliştiriyor."
+    },
+    {
+     "id": "b",
+     "text": "Çalışmaya göre, çocuklara düzenli kitap okumak onların kelime hazinelerini akranlarıyla aynı düzeye getiriyor."
+    },
+    {
+     "id": "c",
+     "text": "Araştırma, düzenli olarak kitap okuyan çocukların kendi akranlarına da kitap okumayı öğrettiğini gösteriyor."
+    },
+    {
+     "id": "d",
+     "text": "Çalışmaya göre, akranlarından daha zengin bir kelime hazinesine sahip olan çocuklara daha düzenli kitap okunuyor."
+    },
+    {
+     "id": "e",
+     "text": "Araştırma, çocuklara düzenli kitap okunmasının kelime hazinesini pek etkilemediğini ileri sürüyor."
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Who are read to regularly' = kendilerine düzenli kitap okunan; karşılaştırma 'than their peers'."
+  },
+  {
+   "position": 38,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "Had it not been for the volunteers, the flood victims would have received no help at all.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Gönüllüler gelmeseydi sel mağdurları çok daha fazla yardım alacaktı."
+    },
+    {
+     "id": "b",
+     "text": "Sel mağdurları gönüllülere rağmen hiçbir yardım alamadı."
+    },
+    {
+     "id": "c",
+     "text": "Gönüllüler sayesinde sel mağdurları beklediklerinden çok yardım aldı."
+    },
+    {
+     "id": "d",
+     "text": "Gönüllüler olmasaydı sel mağdurları hiçbir yardım alamayacaktı."
+    },
+    {
+     "id": "e",
+     "text": "Gönüllüler olmadığı için sel mağdurları hiçbir yardım alamadı."
+    }
+   ],
+   "correct": "d",
+   "explanation": "'Had it not been for' = ... olmasaydı (üçüncü tip koşul)."
+  },
+  {
+   "position": 39,
+   "category": "translation_en_tr",
+   "group": null,
+   "passage": null,
+   "question_text": "Although the proposal was widely criticised, it was eventually approved by a narrow majority.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Öneri sonunda dar bir çoğunlukla kabul edilince geniş çapta eleştirilmeye başlandı."
+    },
+    {
+     "id": "b",
+     "text": "Öneri geniş çapta eleştirildiği için sonunda dar bir çoğunlukla reddedilmiş oldu."
+    },
+    {
+     "id": "c",
+     "text": "Dar bir çoğunlukla kabul edilen öneri, kamuoyundan hiç eleştiri almadı."
+    },
+    {
+     "id": "d",
+     "text": "Öneri geniş çapta eleştirilmesine rağmen sonunda dar bir çoğunlukla kabul edildi."
+    },
+    {
+     "id": "e",
+     "text": "Öneri hiç eleştirilmediği hâlde sonunda çok büyük bir çoğunlukla kabul edilmiş oldu."
+    }
+   ],
+   "correct": "d",
+   "explanation": "'Although' karşıtlığı ve 'narrow majority' dikkate alınmalı."
+  },
+  {
+   "position": 40,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Yeni yasa, çalışanların fazla mesai ücretlerini artırmayı amaçlıyor.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The new law aims to increase the overtime pay of employees."
+    },
+    {
+     "id": "b",
+     "text": "The employees aim to introduce a new law on overtime pay."
+    },
+    {
+     "id": "c",
+     "text": "The new law is aimed at reducing the overtime work of employees."
+    },
+    {
+     "id": "d",
+     "text": "Overtime pay of employees was increased by the earlier law."
+    },
+    {
+     "id": "e",
+     "text": "The new law has increased the overtime hours of the employees."
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Amaçlıyor' = aims to; 'fazla mesai ücreti' = overtime pay."
+  },
+  {
+   "position": 41,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Toplantıya katılmasaydın, bu önemli kararı kaçırmış olurdun.",
+   "options": [
+    {
+     "id": "a",
+     "text": "If you hadn't attended the meeting, you would have missed this important decision."
+    },
+    {
+     "id": "b",
+     "text": "Had you missed the meeting, you would attend this important decision tomorrow."
+    },
+    {
+     "id": "c",
+     "text": "Unless you had attended the meeting, you missed out on this important decision."
+    },
+    {
+     "id": "d",
+     "text": "If you hadn't attended the meeting, you wouldn't have missed this important decision."
+    },
+    {
+     "id": "e",
+     "text": "If you don't attend the meeting, you will certainly miss this important decision."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Üçüncü tip koşul: if + had + V3, would have + V3."
+  },
+  {
+   "position": 42,
+   "category": "translation_tr_en",
+   "group": null,
+   "passage": null,
+   "question_text": "Bilim insanlarının çoğu iklim değişikliğinin hâlâ önlenebileceğine inanıyor.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Most scientists still believe that climate change can be prevented."
+    },
+    {
+     "id": "b",
+     "text": "Most scientists no longer believe that climate change prevents anything."
+    },
+    {
+     "id": "c",
+     "text": "Scientists still prevent most of the changes in the climate."
+    },
+    {
+     "id": "d",
+     "text": "Many scientists have believed that climate change was prevented."
+    },
+    {
+     "id": "e",
+     "text": "Most scientists still believe that climate change could not be prevented."
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Önlenebileceğine' = can be prevented; 'hâlâ' = still."
+  },
+  {
+   "position": 43,
+   "category": "reading",
+   "group": "r1",
+   "passage": "For years, psychologists have debated whether willpower behaves like a muscle that tires with use. The idea gained popularity after experiments suggested that people who had resisted tempting snacks gave up more quickly on a subsequent puzzle than those who had not. This phenomenon, often called decision fatigue, was soon invoked to explain everything from impulse shopping to the lenient rulings judges allegedly hand down late in the day. Yet when other laboratories attempted to repeat the original studies, many failed to find the same effect. Critics point out that participants' beliefs may matter more than any physiological depletion: those who are told that effort is draining perform worse, whereas those who see challenges as energising do not slow down. This does not mean that mental effort is costless, researchers stress, but it does suggest that tiredness may be partly a signal that motivates us to switch tasks rather than a sign that a resource has run out.",
+   "question_text": "What is the main point of the passage?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Judges tend to make much harsher decisions toward the end of a long working day."
+    },
+    {
+     "id": "b",
+     "text": "Laboratory studies are generally less trustworthy than evidence from daily life."
+    },
+    {
+     "id": "c",
+     "text": "Psychologists have clearly shown that mental effort carries no cost whatsoever."
+    },
+    {
+     "id": "d",
+     "text": "The notion that willpower wears out like a muscle is less certain than once believed."
+    },
+    {
+     "id": "e",
+     "text": "Resisting temptation reliably improves the results that people achieve on later puzzles."
+    }
+   ],
+   "correct": "d",
+   "explanation": "Metin, irade tükenmesi fikrinin tekrarlanamadığını ve tartışmalı olduğunu anlatır."
+  },
+  {
+   "position": 44,
+   "category": "reading",
+   "group": "r1",
+   "passage": "For years, psychologists have debated whether willpower behaves like a muscle that tires with use. The idea gained popularity after experiments suggested that people who had resisted tempting snacks gave up more quickly on a subsequent puzzle than those who had not. This phenomenon, often called decision fatigue, was soon invoked to explain everything from impulse shopping to the lenient rulings judges allegedly hand down late in the day. Yet when other laboratories attempted to repeat the original studies, many failed to find the same effect. Critics point out that participants' beliefs may matter more than any physiological depletion: those who are told that effort is draining perform worse, whereas those who see challenges as energising do not slow down. This does not mean that mental effort is costless, researchers stress, but it does suggest that tiredness may be partly a signal that motivates us to switch tasks rather than a sign that a resource has run out.",
+   "question_text": "According to the passage, the original experiments found that people who had resisted snacks ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "solved later puzzles more quickly than the others"
+    },
+    {
+     "id": "b",
+     "text": "were less affected by decisions made earlier in the day"
+    },
+    {
+     "id": "c",
+     "text": "performed better because they felt energised"
+    },
+    {
+     "id": "d",
+     "text": "ate more snacks once the puzzle was over"
+    },
+    {
+     "id": "e",
+     "text": "gave up sooner on a later puzzle"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Atıştırmalığa direnenler sonraki bulmacada daha çabuk vazgeçti."
+  },
+  {
+   "position": 45,
+   "category": "reading",
+   "group": "r1",
+   "passage": "For years, psychologists have debated whether willpower behaves like a muscle that tires with use. The idea gained popularity after experiments suggested that people who had resisted tempting snacks gave up more quickly on a subsequent puzzle than those who had not. This phenomenon, often called decision fatigue, was soon invoked to explain everything from impulse shopping to the lenient rulings judges allegedly hand down late in the day. Yet when other laboratories attempted to repeat the original studies, many failed to find the same effect. Critics point out that participants' beliefs may matter more than any physiological depletion: those who are told that effort is draining perform worse, whereas those who see challenges as energising do not slow down. This does not mean that mental effort is costless, researchers stress, but it does suggest that tiredness may be partly a signal that motivates us to switch tasks rather than a sign that a resource has run out.",
+   "question_text": "The word 'invoked' in the passage is closest in meaning to ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "rejected"
+    },
+    {
+     "id": "b",
+     "text": "ignored"
+    },
+    {
+     "id": "c",
+     "text": "cited"
+    },
+    {
+     "id": "d",
+     "text": "postponed"
+    },
+    {
+     "id": "e",
+     "text": "imitated"
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Invoke' burada 'açıklama olarak ileri sürmek/anmak'."
+  },
+  {
+   "position": 46,
+   "category": "reading",
+   "group": "r1",
+   "passage": "For years, psychologists have debated whether willpower behaves like a muscle that tires with use. The idea gained popularity after experiments suggested that people who had resisted tempting snacks gave up more quickly on a subsequent puzzle than those who had not. This phenomenon, often called decision fatigue, was soon invoked to explain everything from impulse shopping to the lenient rulings judges allegedly hand down late in the day. Yet when other laboratories attempted to repeat the original studies, many failed to find the same effect. Critics point out that participants' beliefs may matter more than any physiological depletion: those who are told that effort is draining perform worse, whereas those who see challenges as energising do not slow down. This does not mean that mental effort is costless, researchers stress, but it does suggest that tiredness may be partly a signal that motivates us to switch tasks rather than a sign that a resource has run out.",
+   "question_text": "Critics suggest that the effect may depend on ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "whether volunteers have eaten before the study begins"
+    },
+    {
+     "id": "b",
+     "text": "the physical condition of the laboratory staff members"
+    },
+    {
+     "id": "c",
+     "text": "what participants believe about the effort involved"
+    },
+    {
+     "id": "d",
+     "text": "the difficulty of the puzzle used in each experiment"
+    },
+    {
+     "id": "e",
+     "text": "how many decisions judges make during a single day"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Eleştirmenler katılımcıların inançlarının belirleyici olabileceğini söyler."
+  },
+  {
+   "position": 47,
+   "category": "reading",
+   "group": "r1",
+   "passage": "For years, psychologists have debated whether willpower behaves like a muscle that tires with use. The idea gained popularity after experiments suggested that people who had resisted tempting snacks gave up more quickly on a subsequent puzzle than those who had not. This phenomenon, often called decision fatigue, was soon invoked to explain everything from impulse shopping to the lenient rulings judges allegedly hand down late in the day. Yet when other laboratories attempted to repeat the original studies, many failed to find the same effect. Critics point out that participants' beliefs may matter more than any physiological depletion: those who are told that effort is draining perform worse, whereas those who see challenges as energising do not slow down. This does not mean that mental effort is costless, researchers stress, but it does suggest that tiredness may be partly a signal that motivates us to switch tasks rather than a sign that a resource has run out.",
+   "question_text": "It can be inferred from the passage that researchers ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "have successfully repeated all of the early experiments in their own laboratories"
+    },
+    {
+     "id": "b",
+     "text": "think that energising challenges inevitably slow people down"
+    },
+    {
+     "id": "c",
+     "text": "regard tiredness as possibly useful in prompting a change of activity"
+    },
+    {
+     "id": "d",
+     "text": "believe that mental effort never has any cost for the people involved"
+    },
+    {
+     "id": "e",
+     "text": "doubt that judges are ever influenced by anything but the law itself"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Son cümle: yorgunluk görev değiştirmeyi teşvik eden bir sinyal olabilir."
+  },
+  {
+   "position": 48,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Few architectural styles divide opinion as sharply as Brutalism. Emerging in the 1950s, its name derives not from any brutality but from the French phrase for raw concrete, which architects left exposed to show how a building was made. Governments across Europe embraced the approach after the war, since concrete was cheap, durable and suited to the rapid construction of housing, universities and libraries. Over time, however, the weathered grey surfaces that once symbolised honesty came to look cold and oppressive to many residents, and numerous buildings were neglected or demolished. In recent years, a reappraisal has begun. Younger visitors photograph the monumental forms, preservation societies campaign for protection, and some structures have been converted into fashionable flats. Defenders argue that the style's best examples were generous in their ambitions, offering public space and light to people who had little of either.",
+   "question_text": "What is the main idea of the passage?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Brutalism, once widely disliked, is now attracting renewed appreciation."
+    },
+    {
+     "id": "b",
+     "text": "The name Brutalism reflects the cruelty of its designers' original intentions."
+    },
+    {
+     "id": "c",
+     "text": "Concrete remains the cheapest and most durable material for building housing today."
+    },
+    {
+     "id": "d",
+     "text": "European governments have gradually stopped constructing any public buildings."
+    },
+    {
+     "id": "e",
+     "text": "Architects should leave concrete exposed in every modern building project."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Metin, Brutalizmin eleştirilen bir üslup olduktan sonra yeniden takdir gördüğünü anlatır."
+  },
+  {
+   "position": 49,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Few architectural styles divide opinion as sharply as Brutalism. Emerging in the 1950s, its name derives not from any brutality but from the French phrase for raw concrete, which architects left exposed to show how a building was made. Governments across Europe embraced the approach after the war, since concrete was cheap, durable and suited to the rapid construction of housing, universities and libraries. Over time, however, the weathered grey surfaces that once symbolised honesty came to look cold and oppressive to many residents, and numerous buildings were neglected or demolished. In recent years, a reappraisal has begun. Younger visitors photograph the monumental forms, preservation societies campaign for protection, and some structures have been converted into fashionable flats. Defenders argue that the style's best examples were generous in their ambitions, offering public space and light to people who had little of either.",
+   "question_text": "Why did European governments adopt the style after the war?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Residents admired it for its warm and welcoming appearance."
+    },
+    {
+     "id": "b",
+     "text": "Concrete allowed buildings to be put up quickly and cheaply."
+    },
+    {
+     "id": "c",
+     "text": "It had been strongly recommended by leading French politicians."
+    },
+    {
+     "id": "d",
+     "text": "It was meant to symbolise the brutality of the recent conflict."
+    },
+    {
+     "id": "e",
+     "text": "It required skilled craftsmen, who were plentiful at that time."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Beton ucuz, dayanıklı ve hızlı inşaata uygundu."
+  },
+  {
+   "position": 50,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Few architectural styles divide opinion as sharply as Brutalism. Emerging in the 1950s, its name derives not from any brutality but from the French phrase for raw concrete, which architects left exposed to show how a building was made. Governments across Europe embraced the approach after the war, since concrete was cheap, durable and suited to the rapid construction of housing, universities and libraries. Over time, however, the weathered grey surfaces that once symbolised honesty came to look cold and oppressive to many residents, and numerous buildings were neglected or demolished. In recent years, a reappraisal has begun. Younger visitors photograph the monumental forms, preservation societies campaign for protection, and some structures have been converted into fashionable flats. Defenders argue that the style's best examples were generous in their ambitions, offering public space and light to people who had little of either.",
+   "question_text": "The name of the style comes from ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "a French phrase meaning raw concrete"
+    },
+    {
+     "id": "b",
+     "text": "the cruelty shown in wartime construction"
+    },
+    {
+     "id": "c",
+     "text": "an architect who disliked every kind of decoration"
+    },
+    {
+     "id": "d",
+     "text": "the harsh attitude of its earliest critics"
+    },
+    {
+     "id": "e",
+     "text": "the grey colour of weathered stone"
+    }
+   ],
+   "correct": "a",
+   "explanation": "İsim, Fransızca 'ham beton' ifadesinden gelir."
+  },
+  {
+   "position": 51,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Few architectural styles divide opinion as sharply as Brutalism. Emerging in the 1950s, its name derives not from any brutality but from the French phrase for raw concrete, which architects left exposed to show how a building was made. Governments across Europe embraced the approach after the war, since concrete was cheap, durable and suited to the rapid construction of housing, universities and libraries. Over time, however, the weathered grey surfaces that once symbolised honesty came to look cold and oppressive to many residents, and numerous buildings were neglected or demolished. In recent years, a reappraisal has begun. Younger visitors photograph the monumental forms, preservation societies campaign for protection, and some structures have been converted into fashionable flats. Defenders argue that the style's best examples were generous in their ambitions, offering public space and light to people who had little of either.",
+   "question_text": "Which of the following is NOT mentioned as part of the recent reappraisal?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Defenders praising the public space they provide"
+    },
+    {
+     "id": "b",
+     "text": "Preservation societies campaigning for legal protection"
+    },
+    {
+     "id": "c",
+     "text": "Younger visitors taking photographs of the monumental forms"
+    },
+    {
+     "id": "d",
+     "text": "Some structures being converted into fashionable flats"
+    },
+    {
+     "id": "e",
+     "text": "Planners ordering the demolition of concrete buildings"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Yıkım emri yeniden değerlendirme kapsamında anılmaz; diğer dördü metinde geçer."
+  },
+  {
+   "position": 52,
+   "category": "reading",
+   "group": "r2",
+   "passage": "Few architectural styles divide opinion as sharply as Brutalism. Emerging in the 1950s, its name derives not from any brutality but from the French phrase for raw concrete, which architects left exposed to show how a building was made. Governments across Europe embraced the approach after the war, since concrete was cheap, durable and suited to the rapid construction of housing, universities and libraries. Over time, however, the weathered grey surfaces that once symbolised honesty came to look cold and oppressive to many residents, and numerous buildings were neglected or demolished. In recent years, a reappraisal has begun. Younger visitors photograph the monumental forms, preservation societies campaign for protection, and some structures have been converted into fashionable flats. Defenders argue that the style's best examples were generous in their ambitions, offering public space and light to people who had little of either.",
+   "question_text": "The author's attitude toward Brutalism can best be described as ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "bitterly sarcastic and dismissive"
+    },
+    {
+     "id": "b",
+     "text": "mildly nostalgic"
+    },
+    {
+     "id": "c",
+     "text": "balanced but sympathetic"
+    },
+    {
+     "id": "d",
+     "text": "strongly disapproving and openly hostile"
+    },
+    {
+     "id": "e",
+     "text": "entirely uninterested in the subject"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Yazar hem eleştirileri hem savunuları aktarır, savunanlara anlayışlıdır."
+  },
+  {
+   "position": 53,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Paper was invented in China, probably around the second century, but it took roughly six centuries for the technique to travel westward. According to tradition, the knowledge passed to the Islamic world after a battle near Samarkand in 751, when Chinese prisoners taught their captors how to make it from rags and plant fibres. Baghdad soon had its own paper mills, and the new material gradually replaced costly parchment, allowing scholars to copy books in large numbers. By the twelfth century, paper had reached Spain and Italy, where watermarks and improved presses made it still cheaper. Historians stress that the technology did not simply move; it was adapted at every stage, with Muslim craftsmen, for instance, introducing sizing with starch to prevent ink from spreading. Without such steady improvement, they argue, the printing revolution of the fifteenth century would have lacked its essential material.",
+   "question_text": "What is the main purpose of the passage?",
+   "options": [
+    {
+     "id": "a",
+     "text": "To prove that printing was invented in the fifteenth century in Europe"
+    },
+    {
+     "id": "b",
+     "text": "To criticise historians who persistently neglect Chinese inventions"
+    },
+    {
+     "id": "c",
+     "text": "To describe the battle that changed the entire history of Samarkand"
+    },
+    {
+     "id": "d",
+     "text": "To trace how paper-making spread and was improved across cultures"
+    },
+    {
+     "id": "e",
+     "text": "To explain why parchment was always superior to paper in the Islamic world"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Metin kâğıt üretiminin yayılışını ve gelişimini izler."
+  },
+  {
+   "position": 54,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Paper was invented in China, probably around the second century, but it took roughly six centuries for the technique to travel westward. According to tradition, the knowledge passed to the Islamic world after a battle near Samarkand in 751, when Chinese prisoners taught their captors how to make it from rags and plant fibres. Baghdad soon had its own paper mills, and the new material gradually replaced costly parchment, allowing scholars to copy books in large numbers. By the twelfth century, paper had reached Spain and Italy, where watermarks and improved presses made it still cheaper. Historians stress that the technology did not simply move; it was adapted at every stage, with Muslim craftsmen, for instance, introducing sizing with starch to prevent ink from spreading. Without such steady improvement, they argue, the printing revolution of the fifteenth century would have lacked its essential material.",
+   "question_text": "According to tradition, the Islamic world learned paper-making from ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "Chinese merchants who had settled in Baghdad many years before"
+    },
+    {
+     "id": "b",
+     "text": "monks who made parchment from rags and plant fibres"
+    },
+    {
+     "id": "c",
+     "text": "craftsmen who had invented watermarks in the twelfth century"
+    },
+    {
+     "id": "d",
+     "text": "scholars who had studied for years in Spain and Italy"
+    },
+    {
+     "id": "e",
+     "text": "prisoners captured in a battle near Samarkand"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Gelenek: Semerkant yakınlarındaki savaşta esir alınan Çinliler."
+  },
+  {
+   "position": 55,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Paper was invented in China, probably around the second century, but it took roughly six centuries for the technique to travel westward. According to tradition, the knowledge passed to the Islamic world after a battle near Samarkand in 751, when Chinese prisoners taught their captors how to make it from rags and plant fibres. Baghdad soon had its own paper mills, and the new material gradually replaced costly parchment, allowing scholars to copy books in large numbers. By the twelfth century, paper had reached Spain and Italy, where watermarks and improved presses made it still cheaper. Historians stress that the technology did not simply move; it was adapted at every stage, with Muslim craftsmen, for instance, introducing sizing with starch to prevent ink from spreading. Without such steady improvement, they argue, the printing revolution of the fifteenth century would have lacked its essential material.",
+   "question_text": "Paper replaced parchment partly because it was ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "better against damp"
+    },
+    {
+     "id": "b",
+     "text": "more transparent"
+    },
+    {
+     "id": "c",
+     "text": "less costly"
+    },
+    {
+     "id": "d",
+     "text": "easier to decorate"
+    },
+    {
+     "id": "e",
+     "text": "more durable"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Parşömen pahalıydı; kâğıt daha ucuzdu."
+  },
+  {
+   "position": 56,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Paper was invented in China, probably around the second century, but it took roughly six centuries for the technique to travel westward. According to tradition, the knowledge passed to the Islamic world after a battle near Samarkand in 751, when Chinese prisoners taught their captors how to make it from rags and plant fibres. Baghdad soon had its own paper mills, and the new material gradually replaced costly parchment, allowing scholars to copy books in large numbers. By the twelfth century, paper had reached Spain and Italy, where watermarks and improved presses made it still cheaper. Historians stress that the technology did not simply move; it was adapted at every stage, with Muslim craftsmen, for instance, introducing sizing with starch to prevent ink from spreading. Without such steady improvement, they argue, the printing revolution of the fifteenth century would have lacked its essential material.",
+   "question_text": "What did Muslim craftsmen contribute to paper-making?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The use of watermarks to identify the mills that produced it"
+    },
+    {
+     "id": "b",
+     "text": "A press that produced paper in much larger and cheaper sheets"
+    },
+    {
+     "id": "c",
+     "text": "A way of making parchment cheaper to produce in large quantities"
+    },
+    {
+     "id": "d",
+     "text": "The idea of making paper out of rags and plant fibres"
+    },
+    {
+     "id": "e",
+     "text": "A starch treatment that stopped ink from spreading"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Nişasta ile haşıllama mürekkebin yayılmasını önler."
+  },
+  {
+   "position": 57,
+   "category": "reading",
+   "group": "r3",
+   "passage": "Paper was invented in China, probably around the second century, but it took roughly six centuries for the technique to travel westward. According to tradition, the knowledge passed to the Islamic world after a battle near Samarkand in 751, when Chinese prisoners taught their captors how to make it from rags and plant fibres. Baghdad soon had its own paper mills, and the new material gradually replaced costly parchment, allowing scholars to copy books in large numbers. By the twelfth century, paper had reached Spain and Italy, where watermarks and improved presses made it still cheaper. Historians stress that the technology did not simply move; it was adapted at every stage, with Muslim craftsmen, for instance, introducing sizing with starch to prevent ink from spreading. Without such steady improvement, they argue, the printing revolution of the fifteenth century would have lacked its essential material.",
+   "question_text": "It can be inferred from the passage that the printing revolution ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "depended on earlier gradual advances in paper production"
+    },
+    {
+     "id": "b",
+     "text": "began as soon as paper had reached Spain and Italy"
+    },
+    {
+     "id": "c",
+     "text": "was possible only with the help of expensive parchment"
+    },
+    {
+     "id": "d",
+     "text": "was started by Muslim craftsmen working in Baghdad"
+    },
+    {
+     "id": "e",
+     "text": "had little to do with any advances in technology or materials"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Son cümle: baskı devrimi sürekli iyileştirmeler sayesinde gerekli malzemeye kavuştu."
+  },
+  {
+   "position": 58,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Until the middle of the twentieth century, many educators believed that raising children bilingually confused them and slowed their intellectual development. Subsequent research has largely overturned this view. Bilingual speakers, studies suggest, become adept at switching between languages and suppressing the one they are not using, a habit that appears to strengthen the brain's executive control. Some researchers have even reported that bilingualism delays the onset of dementia by several years. However, the evidence is not uniform: larger, better-controlled experiments often find little difference between bilingual and monolingual participants in everyday cognitive tasks. Scientists now suspect that earlier positive results may reflect differences in the groups tested, such as education or immigration background, rather than language itself. Nonetheless, nobody disputes the social benefits, which include access to a wider community and a deeper understanding of other cultures.",
+   "question_text": "Which of the following best summarises the passage?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Experts now agree that bilingualism protects people against dementia."
+    },
+    {
+     "id": "b",
+     "text": "The mental benefits of bilingualism are doubtful, but its social benefits are not."
+    },
+    {
+     "id": "c",
+     "text": "Bilingual children progress more slowly than monolingual ones in primary school."
+    },
+    {
+     "id": "d",
+     "text": "Educators should therefore discourage parents from teaching two languages."
+    },
+    {
+     "id": "e",
+     "text": "Immigrant children generally have richer social lives than local children."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Metin bilişsel faydaların tartışmalı, sosyal faydaların tartışmasız olduğunu söyler."
+  },
+  {
+   "position": 59,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Until the middle of the twentieth century, many educators believed that raising children bilingually confused them and slowed their intellectual development. Subsequent research has largely overturned this view. Bilingual speakers, studies suggest, become adept at switching between languages and suppressing the one they are not using, a habit that appears to strengthen the brain's executive control. Some researchers have even reported that bilingualism delays the onset of dementia by several years. However, the evidence is not uniform: larger, better-controlled experiments often find little difference between bilingual and monolingual participants in everyday cognitive tasks. Scientists now suspect that earlier positive results may reflect differences in the groups tested, such as education or immigration background, rather than language itself. Nonetheless, nobody disputes the social benefits, which include access to a wider community and a deeper understanding of other cultures.",
+   "question_text": "Early educators believed that bilingualism ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "made children better at switching tasks"
+    },
+    {
+     "id": "b",
+     "text": "improved memory in older adults"
+    },
+    {
+     "id": "c",
+     "text": "increased the risk of dementia in later life"
+    },
+    {
+     "id": "d",
+     "text": "was a sign of strong executive control"
+    },
+    {
+     "id": "e",
+     "text": "hindered children's intellectual development"
+    }
+   ],
+   "correct": "e",
+   "explanation": "Eski görüş: iki dillilik gelişimi yavaşlatır."
+  },
+  {
+   "position": 60,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Until the middle of the twentieth century, many educators believed that raising children bilingually confused them and slowed their intellectual development. Subsequent research has largely overturned this view. Bilingual speakers, studies suggest, become adept at switching between languages and suppressing the one they are not using, a habit that appears to strengthen the brain's executive control. Some researchers have even reported that bilingualism delays the onset of dementia by several years. However, the evidence is not uniform: larger, better-controlled experiments often find little difference between bilingual and monolingual participants in everyday cognitive tasks. Scientists now suspect that earlier positive results may reflect differences in the groups tested, such as education or immigration background, rather than language itself. Nonetheless, nobody disputes the social benefits, which include access to a wider community and a deeper understanding of other cultures.",
+   "question_text": "The word 'adept' in the passage is closest in meaning to ----",
+   "options": [
+    {
+     "id": "a",
+     "text": "reluctant"
+    },
+    {
+     "id": "b",
+     "text": "skilful"
+    },
+    {
+     "id": "c",
+     "text": "anxious"
+    },
+    {
+     "id": "d",
+     "text": "careless"
+    },
+    {
+     "id": "e",
+     "text": "unwilling"
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Adept' = usta, becerikli."
+  },
+  {
+   "position": 61,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Until the middle of the twentieth century, many educators believed that raising children bilingually confused them and slowed their intellectual development. Subsequent research has largely overturned this view. Bilingual speakers, studies suggest, become adept at switching between languages and suppressing the one they are not using, a habit that appears to strengthen the brain's executive control. Some researchers have even reported that bilingualism delays the onset of dementia by several years. However, the evidence is not uniform: larger, better-controlled experiments often find little difference between bilingual and monolingual participants in everyday cognitive tasks. Scientists now suspect that earlier positive results may reflect differences in the groups tested, such as education or immigration background, rather than language itself. Nonetheless, nobody disputes the social benefits, which include access to a wider community and a deeper understanding of other cultures.",
+   "question_text": "Why do scientists doubt the earlier positive results?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Larger and better-controlled studies had never been carried out before."
+    },
+    {
+     "id": "b",
+     "text": "The groups compared may have differed in education or background."
+    },
+    {
+     "id": "c",
+     "text": "Dementia was not measured in any of the earlier experiments at all."
+    },
+    {
+     "id": "d",
+     "text": "The tasks tested were far too difficult for the bilingual participants."
+    },
+    {
+     "id": "e",
+     "text": "Bilingual participants had refused to cooperate fully with the researchers."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Gruplar eğitim ve göç geçmişi bakımından farklı olabilir."
+  },
+  {
+   "position": 62,
+   "category": "reading",
+   "group": "r4",
+   "passage": "Until the middle of the twentieth century, many educators believed that raising children bilingually confused them and slowed their intellectual development. Subsequent research has largely overturned this view. Bilingual speakers, studies suggest, become adept at switching between languages and suppressing the one they are not using, a habit that appears to strengthen the brain's executive control. Some researchers have even reported that bilingualism delays the onset of dementia by several years. However, the evidence is not uniform: larger, better-controlled experiments often find little difference between bilingual and monolingual participants in everyday cognitive tasks. Scientists now suspect that earlier positive results may reflect differences in the groups tested, such as education or immigration background, rather than language itself. Nonetheless, nobody disputes the social benefits, which include access to a wider community and a deeper understanding of other cultures.",
+   "question_text": "Which statement would the author most likely agree with?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Immigrants perform better in tests because of their languages alone."
+    },
+    {
+     "id": "b",
+     "text": "Bilingualism should be avoided until much more evidence appears."
+    },
+    {
+     "id": "c",
+     "text": "Monolinguals are likely to develop dementia much earlier in life."
+    },
+    {
+     "id": "d",
+     "text": "Knowing two languages is valuable even if it does not sharpen the mind."
+    },
+    {
+     "id": "e",
+     "text": "The social benefits of bilingualism depend on the brain's executive control."
+    }
+   ],
+   "correct": "d",
+   "explanation": "Son cümle: sosyal faydalar tartışılmaz."
+  },
+  {
+   "position": 63,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— I'm thinking of applying for the transfer to the Berlin office, but I'm not sure my German is good enough.\n— ----\n— That's encouraging. I'll start the application tonight.",
+   "options": [
+    {
+     "id": "a",
+     "text": "You should have told me about the transfer last year."
+    },
+    {
+     "id": "b",
+     "text": "I think the office closes at five o'clock on Fridays."
+    },
+    {
+     "id": "c",
+     "text": "Applications must be handed in by the end of the month."
+    },
+    {
+     "id": "d",
+     "text": "Most of the team works in English anyway, so I wouldn't let that stop you."
+    },
+    {
+     "id": "e",
+     "text": "Berlin is actually a lot smaller than I remembered it to be."
+    }
+   ],
+   "correct": "d",
+   "explanation": "Cevap kaygıyı giderir; ardından 'cesaret verici' denir."
+  },
+  {
+   "position": 64,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Excuse me, is this seat taken?\n— ----\n— Thanks. I'll just put my bag under it.",
+   "options": [
+    {
+     "id": "a",
+     "text": "I'm afraid the train doesn't go that far north."
+    },
+    {
+     "id": "b",
+     "text": "Let me know if you happen to find my umbrella."
+    },
+    {
+     "id": "c",
+     "text": "It's twenty minutes late again today, as usual."
+    },
+    {
+     "id": "d",
+     "text": "Yes, I saw him leave his coat here a moment ago."
+    },
+    {
+     "id": "e",
+     "text": "No, go ahead. I'm getting off at the next stop anyway."
+    }
+   ],
+   "correct": "e",
+   "explanation": "Yer boş olduğu için teşekkür edilir."
+  },
+  {
+   "position": 65,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— I'd like to return this jacket. It doesn't fit me.\n— ----\n— Here's the receipt. Do I get a refund?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Certainly. Do you have the receipt with you?"
+    },
+    {
+     "id": "b",
+     "text": "You can pick it up from the counter tomorrow morning."
+    },
+    {
+     "id": "c",
+     "text": "I'm sorry, we no longer sell that colour in this size."
+    },
+    {
+     "id": "d",
+     "text": "Try the changing rooms on the second floor, please."
+    },
+    {
+     "id": "e",
+     "text": "It was quite expensive when it arrived last season."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Fiş verilmesi, fişin istenmiş olmasıyla uyumludur."
+  },
+  {
+   "position": 66,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— How did the interview go?\n— ----\n— Don't worry; they'll probably call you by Friday.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The office is only five minutes away from the station."
+    },
+    {
+     "id": "b",
+     "text": "I'm not sure. I answered most questions well, but I froze on the last one."
+    },
+    {
+     "id": "c",
+     "text": "They've offered me twice the salary that I asked for."
+    },
+    {
+     "id": "d",
+     "text": "It was the first interview I have had this year."
+    },
+    {
+     "id": "e",
+     "text": "I got there early and waited for half an hour in the lobby."
+    }
+   ],
+   "correct": "b",
+   "explanation": "'Don't worry' sözü belirsizlik/endişe ifadesine karşılık verir."
+  },
+  {
+   "position": 67,
+   "category": "dialogue",
+   "group": null,
+   "passage": null,
+   "question_text": "— Do you mind if I open the window?\n— ----\n— Great, it's getting stuffy in here.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The window is broken, I'm afraid, so we can't."
+    },
+    {
+     "id": "b",
+     "text": "Not at all; I was just about to ask you the same thing."
+    },
+    {
+     "id": "c",
+     "text": "I don't think the heating is working today."
+    },
+    {
+     "id": "d",
+     "text": "It was already open when I arrived this morning."
+    },
+    {
+     "id": "e",
+     "text": "Yes, I'd like it to be closed, please."
+    }
+   ],
+   "correct": "b",
+   "explanation": "Nezaketle kabul: 'Not at all'."
+  },
+  {
+   "position": 68,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Hardly anyone attended the lecture, which disappointed the organisers.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Almost everyone came to the lecture, which pleased the organisers."
+    },
+    {
+     "id": "b",
+     "text": "The organisers were disappointed because the lecture was cancelled."
+    },
+    {
+     "id": "c",
+     "text": "Very few people came to the lecture, and the organisers were disappointed."
+    },
+    {
+     "id": "d",
+     "text": "Nobody except the organisers knew about the lecture."
+    },
+    {
+     "id": "e",
+     "text": "The lecture disappointed those who hardly attended it."
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Hardly anyone' = çok az kişi."
+  },
+  {
+   "position": 69,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "He is too proud to admit that he needs help.",
+   "options": [
+    {
+     "id": "a",
+     "text": "He admits that he is proud and that he needs help."
+    },
+    {
+     "id": "b",
+     "text": "He is proud enough to admit that he needs help."
+    },
+    {
+     "id": "c",
+     "text": "His pride prevents him from admitting that he needs help."
+    },
+    {
+     "id": "d",
+     "text": "Because he needs help, he is no longer proud."
+    },
+    {
+     "id": "e",
+     "text": "He needs help so that he can be proud of admitting it."
+    }
+   ],
+   "correct": "c",
+   "explanation": "'Too ... to' = ...mek için fazla ...; gurur yardım istemeyi engeller."
+  },
+  {
+   "position": 70,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "Unless the company reduces its costs, it will not survive the crisis.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The company will survive the crisis only if it reduces its costs."
+    },
+    {
+     "id": "b",
+     "text": "The company will survive the crisis whether or not it cuts costs."
+    },
+    {
+     "id": "c",
+     "text": "The company has reduced its costs, so it will survive."
+    },
+    {
+     "id": "d",
+     "text": "The company cannot reduce its costs because of the crisis."
+    },
+    {
+     "id": "e",
+     "text": "If the company survives the crisis, it will reduce its costs."
+    }
+   ],
+   "correct": "a",
+   "explanation": "'Unless' = 'only if ... not' eşdeğeri: yalnızca maliyetleri düşürürse hayatta kalır."
+  },
+  {
+   "position": 71,
+   "category": "close_meaning",
+   "group": null,
+   "passage": null,
+   "question_text": "It was not until she moved abroad that she realised how much she missed her family.",
+   "options": [
+    {
+     "id": "a",
+     "text": "She moved abroad because she missed her family so much."
+    },
+    {
+     "id": "b",
+     "text": "She realised she missed her family, so she never moved abroad."
+    },
+    {
+     "id": "c",
+     "text": "She missed her family before she moved abroad and still does."
+    },
+    {
+     "id": "d",
+     "text": "Moving abroad made her forget about her family completely."
+    },
+    {
+     "id": "e",
+     "text": "She only realised how much she missed her family after she moved abroad."
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Not until ... that' = ancak ...-dikten sonra."
+  },
+  {
+   "position": 72,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "The first electric cars appeared in the nineteenth century and were for a time more popular than petrol-driven ones. ---- Petrol cars, meanwhile, became cheaper and could travel far greater distances, and by the 1920s electric models had virtually disappeared.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Manufacturers therefore stopped selling petrol cars to ordinary customers."
+    },
+    {
+     "id": "b",
+     "text": "Their popularity continued to grow steadily throughout the twentieth century."
+    },
+    {
+     "id": "c",
+     "text": "They were first designed in Germany by a team of racing drivers."
+    },
+    {
+     "id": "d",
+     "text": "Their limited range and the lack of charging points, however, restricted them to short city journeys."
+    },
+    {
+     "id": "e",
+     "text": "Their engines were so loud that city authorities banned them from the streets."
+    }
+   ],
+   "correct": "d",
+   "explanation": "Sonraki cümle benzinli araçların menzil avantajını vurgular; boşluk elektrikli araçların sınırlılığını anlatmalı."
+  },
+  {
+   "position": 73,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Many people assume that humour is a purely social tool, a way of making friends and easing tension. ---- Laughter, for example, lowers the level of stress hormones and may even strengthen the immune system.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Such assumptions are shared by almost all psychologists today."
+    },
+    {
+     "id": "b",
+     "text": "Comedians, therefore, tend to live longer than other professionals."
+    },
+    {
+     "id": "c",
+     "text": "The best jokes are usually those that no one has heard before."
+    },
+    {
+     "id": "d",
+     "text": "Research indicates, however, that it also has measurable effects on our physical health."
+    },
+    {
+     "id": "e",
+     "text": "Humour, in fact, is far more common among adults than among children."
+    }
+   ],
+   "correct": "d",
+   "explanation": "Sonraki cümle gülmenin fiziksel etkilerini örnekler."
+  },
+  {
+   "position": 74,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "---- Instead of simply memorising dates, students are now asked to analyse sources and to explain why events unfolded as they did. This approach, teachers say, helps pupils see that history is an argument about the past rather than a list of facts.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Few teachers believe that written sources are useful in lessons."
+    },
+    {
+     "id": "b",
+     "text": "The study of the past began in ancient Greece and has not changed."
+    },
+    {
+     "id": "c",
+     "text": "History has always been the least popular subject among students."
+    },
+    {
+     "id": "d",
+     "text": "Memorising dates is still regarded as the most important skill in schools."
+    },
+    {
+     "id": "e",
+     "text": "History teaching in many schools has changed considerably over the past few decades."
+    }
+   ],
+   "correct": "e",
+   "explanation": "'Instead of simply memorising' değişimi ima eder."
+  },
+  {
+   "position": 75,
+   "category": "paragraph_completion",
+   "group": null,
+   "passage": null,
+   "question_text": "Coral reefs cover less than one percent of the ocean floor, yet they support about a quarter of all marine species. ---- When corals are stressed by unusually warm water, they expel the algae living in their tissues and turn white, a process known as bleaching.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Algae are the only organisms that are able to live in a coral reef."
+    },
+    {
+     "id": "b",
+     "text": "Tourism is the single most important cause of bleaching worldwide."
+    },
+    {
+     "id": "c",
+     "text": "Marine biologists have therefore stopped studying coral reefs altogether."
+    },
+    {
+     "id": "d",
+     "text": "Most of these species can survive only in cold and deep water."
+    },
+    {
+     "id": "e",
+     "text": "This richness is now under serious threat from rising sea temperatures."
+    }
+   ],
+   "correct": "e",
+   "explanation": "Sonraki cümle ısınan suyun beyazlamaya yol açtığını anlatır; tehdit vurgusu uygun."
+  },
+  {
+   "position": 76,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Honey has been used as a natural remedy for thousands of years.\n(II) Ancient Egyptians applied it to wounds to prevent infection.\n(III) Modern studies confirm that certain types of honey have antibacterial properties.\n(IV) Beekeepers must wear protective clothing to avoid being stung.\n(V) Today, medical-grade honey is used in some hospital dressings.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "d",
+   "explanation": "(IV) bal şifa edici kullanımından kopar, arıcılık güvenliğine geçer."
+  },
+  {
+   "position": 77,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) The Great Wall of China was built over many centuries by successive dynasties.\n(II) Its main purpose was to protect the northern borders from nomadic raids.\n(III) Watchtowers along the wall allowed soldiers to send signals with smoke and fire.\n(IV) China is also the world's largest producer of rice.\n(V) Large sections have since collapsed or been dismantled for building materials.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "d",
+   "explanation": "(IV) Çin Seddi konusundan çıkıp pirinç üretimine geçer."
+  },
+  {
+   "position": 78,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Introverts are often misunderstood as being shy or unfriendly.\n(II) In fact, they simply tend to recharge their energy through time alone.\n(III) Public libraries often organise reading groups for teenagers.\n(IV) Extroverts, by contrast, usually feel energised by large gatherings.\n(V) Understanding this difference can improve teamwork in the workplace.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "c",
+   "explanation": "(III) içe dönüklük/dışa dönüklük akışıyla ilgisizdir."
+  },
+  {
+   "position": 79,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Volcanic eruptions can influence the global climate for several years.\n(II) Ash and sulphur dioxide released into the atmosphere reflect sunlight back into space.\n(III) After the 1991 eruption of Mount Pinatubo, average global temperatures fell by about half a degree.\n(IV) The resulting cooling, however, was temporary and eventually faded.\n(V) Mount Everest attracts thousands of climbers every spring.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "e",
+   "explanation": "(V) yanardağ-iklim konusuna bağlı değildir."
+  },
+  {
+   "position": 80,
+   "category": "irrelevant_sentence",
+   "group": null,
+   "passage": "(I) Public transport systems reduce traffic congestion in large cities.\n(II) Cheap airline tickets have made weekend trips abroad much more popular.\n(III) A single bus can take dozens of private cars off the road.\n(IV) Cities with efficient networks also tend to have cleaner air.\n(V) For these reasons, many governments invest heavily in rail and tram lines.",
+   "question_text": "Which one of the numbered sentences disrupts the flow of the paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I"
+    },
+    {
+     "id": "b",
+     "text": "II"
+    },
+    {
+     "id": "c",
+     "text": "III"
+    },
+    {
+     "id": "d",
+     "text": "IV"
+    },
+    {
+     "id": "e",
+     "text": "V"
+    }
+   ],
+   "correct": "b",
+   "explanation": "(II) şehir içi toplu taşıma akışını bozar, havayolu bileti konusuna kayar."
+  }
+ ],
+ "year": 2027,
+ "season": 1
+}
